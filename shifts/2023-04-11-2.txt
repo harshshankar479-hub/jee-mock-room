@@ -1,0 +1,452 @@
+# JEE Main 2023 · 11 Apr, Shift 2
+@ m2304112-1|Permutations and combinations
+All arrangements of the letters of MATHS are listed in dictionary order. At what position does THAMS come?
+- $101$
+- $102$
+- $103$
+- $104$
+= 3
+~ Count the words that come before it, one place at a time.
+> In order the letters are A, H, M, S, T. Four letters come before T: $4\times4! = 96$ words.
+> After T, only A comes before H: $3! = 6$ words.
+> The remaining letters A, M, S are already in order. The position is $96+6+1 = 103$.
+! Forgetting to add $1$ for the word itself.
+@ m2304112-2|Differential equations
+$\dfrac{dy}{dx}+\dfrac5{x(1+x^5)}y = \dfrac{(1+x^5)^2}{x^7}$ for $x>0$, and $y(1) = 2$. Find $y(2)$.
+- $\dfrac{693}{128}$
+- $\dfrac{697}{128}$
+- $\dfrac{637}{128}$
+- $\dfrac{627}{128}$
+= 1
+~ The equation is linear. Find the integrating factor by splitting $\dfrac5{x(1+x^5)}$.
+> $\dfrac5{x(1+x^5)} = \dfrac5x-\dfrac{5x^4}{1+x^5}$, so the integrating factor is $\dfrac{x^5}{1+x^5}$.
+> $\dfrac{x^5y}{1+x^5} = \displaystyle\int\dfrac{1+x^5}{x^2}\,dx = -\dfrac1x+\dfrac{x^4}4+C$.
+> At $x = 1$: $1 = -1+\dfrac14+C$, so $C = \dfrac74$.
+> At $x = 2$: $\dfrac{32}{33}y = -\dfrac12+4+\dfrac74 = \dfrac{21}4$, so $y = \dfrac{693}{128}$.
+! Multiplying only the left side by the integrating factor.
+@ m2304112-3|Functions
+$[x]$ is the greatest integer not more than $x$. Find the domain of $f(x) = \dfrac1{\sqrt{[x]^2-3[x]-10}}$.
+- $(-\infty,-3]\cup[6,\infty)$
+- $(-\infty,-2)\cup(5,\infty)$
+- $(-\infty,-3]\cup(5,\infty)$
+- $(-\infty,-2)\cup[6,\infty)$
+= 4
+~ Solve for $[x]$ first, then turn the result into a condition on $x$.
+> $([x]-5)([x]+2)>0$, so $[x]<-2$ or $[x]>5$.
+> $[x]\le-3$ means $x<-2$.
+> $[x]\ge6$ means $x\ge6$.
+! Writing $x\le-3$ for $[x]\le-3$. Numbers such as $-2.5$ also have $[x] = -3$.
+@ m2304112-4|Sequences and series
+$a,b,c,d$ are positive and $a+b+c+d = 11$. The greatest value of $a^5b^3c^2d$ is $3750\beta$. Find $\beta$.
+- $90$
+- $115$
+- $120$
+- $85$
+= 1
+~ Use AM-GM on five parts $\dfrac a5$, three parts $\dfrac b3$, two parts $\dfrac c2$ and one part $d$.
+> These $11$ parts add to $11$, so their mean is $1$ and their product is at most $1$.
+> Equality holds at $a = 5$, $b = 3$, $c = 2$, $d = 1$.
+> The greatest value is $5^5\cdot3^3\cdot2^2 = 337500 = 3750\times90$.
+! Taking $a = b = c = d$, which ignores the different powers.
+@ m2304112-5|Binomial theorem
+In $\left(\dfrac{4x}5-\dfrac5{2x}\right)^{2022}$ the 1011th term from the end is $1024$ times the 1011th term from the start. Find $|x|$.
+- $\dfrac{16}7$
+- $\dfrac{16}5$
+- $\dfrac5{16}$
+- $\dfrac85$
+= 3
+~ There are $2023$ terms, so the 1011th from the end is the 1013th from the start.
+> With $a = \dfrac{4x}5$ and $b = -\dfrac5{2x}$: $T_{1013} = {}^{2022}C_{1012}\,a^{1010}b^{1012}$ and $T_{1011} = {}^{2022}C_{1010}\,a^{1012}b^{1010}$.
+> The two coefficients are equal, so the ratio is $\left(\dfrac ba\right)^2 = 1024$ and $\left|\dfrac ba\right| = 32$.
+> $\dfrac{25}{8x^2} = 32$, so $x^2 = \dfrac{25}{256}$ and $|x| = \dfrac5{16}$.
+! Counting $2022$ terms in the expansion.
+@ m2304112-6|Conic sections
+A circle with centre $(2,0)$ and the largest possible radius $r$ lies inside the ellipse $\dfrac{x^2}{36}+\dfrac{y^2}9 = 1$. Find $12r^2$.
+- $108$
+- $172$
+- $83$
+- $92$
+= 4
+~ $r$ is the shortest distance from $(2,0)$ to the ellipse.
+> On the ellipse $y^2 = 9-\dfrac{x^2}4$, so $D^2 = (x-2)^2+9-\dfrac{x^2}4$.
+> The derivative $2(x-2)-\dfrac x2$ is zero at $x = \dfrac83$.
+> $r^2 = \dfrac49+9-\dfrac{16}9 = \dfrac{23}3$, so $12r^2 = 92$.
+! Taking the distance to the end of the major axis, which is $4$ and is not the shortest.
+@ m2304112-7|Definite integration
+$f$ is continuous and $\displaystyle\int_0^{\pi/2}f(\sin2x)\sin x\,dx+\alpha\int_0^{\pi/4}f(\cos2x)\cos x\,dx = 0$ holds for every such $f$. Find $\alpha$.
+- $\sqrt2$
+- $\sqrt3$
+- $-\sqrt2$
+- $-\sqrt3$
+= 3
+~ Fold the first integral about $\dfrac\pi4$, where $\sin2x$ is symmetric.
+> The first integral is $\displaystyle\int_0^{\pi/4}f(\sin2x)(\sin x+\cos x)\,dx$.
+> $\sin x+\cos x = \sqrt2\cos\left(\dfrac\pi4-x\right)$. With $u = \dfrac\pi4-x$ this becomes $\sqrt2\displaystyle\int_0^{\pi/4}f(\cos2u)\cos u\,du$.
+> So $\sqrt2+\alpha = 0$ and $\alpha = -\sqrt2$.
+! Replacing $x$ by $\dfrac\pi2-x$ and stopping there. The limits still do not match.
+@ m2304112-8|Binomial theorem
+Three consecutive terms of $(1+x)^{n+2}$ have coefficients in the ratio $1:3:5$. Find the sum of these coefficients.
+- $41$
+- $64$
+- $63$
+- $43$
+= 3
+~ Use $\dfrac{{}^NC_r}{{}^NC_{r-1}} = \dfrac{N-r+1}r$ with $N = n+2$.
+> $\dfrac{N-r+1}r = 3$ gives $N = 4r-1$.
+> $\dfrac{N-r}{r+1} = \dfrac53$ gives $3N = 8r+5$.
+> So $r = 2$ and $N = 7$. The coefficients are $7, 21, 35$, with sum $63$.
+! Taking the power as $n$ and then adding $2$ a second time.
+@ m2304112-9|Sets and relations
+What is the converse of the statement $(\sim p\wedge q)\Rightarrow r$?
+- $r\Rightarrow(\sim p\wedge q)$
+- $r\Rightarrow(p\vee\sim q)$
+- $\sim r\Rightarrow(p\vee\sim q)$
+- $\sim r\Rightarrow(\sim p\wedge q)$
+= 1
+~ The converse of $A\Rightarrow B$ is $B\Rightarrow A$.
+> Here $A$ is $\sim p\wedge q$ and $B$ is $r$.
+> The converse is $r\Rightarrow(\sim p\wedge q)$.
+! Giving the contrapositive $\sim r\Rightarrow(p\vee\sim q)$.
+@ m2304112-10|Vectors
+Four points with position vectors $\vec a,\vec b,\vec c,\vec d$ lie in one plane. Then $[\vec a\;\vec b\;\vec c]$ equals
+- $[\vec b\;\vec d\;\vec c]+[\vec a\;\vec d\;\vec b]+[\vec a\;\vec d\;\vec c]$
+- $[\vec b\;\vec d\;\vec c]+[\vec a\;\vec b\;\vec d]+[\vec a\;\vec d\;\vec c]$
+- $[\vec b\;\vec c\;\vec d]+[\vec a\;\vec b\;\vec d]+[\vec a\;\vec d\;\vec c]$
+- $[\vec b\;\vec c\;\vec d]+[\vec a\;\vec d\;\vec b]+[\vec a\;\vec d\;\vec c]$
+= 3
+~ For points in one plane, $[\vec b-\vec a\;\;\vec c-\vec a\;\;\vec d-\vec a] = 0$.
+> Expanding: $[\vec b\;\vec c\;\vec d]-[\vec a\;\vec c\;\vec d]+[\vec a\;\vec b\;\vec d]-[\vec a\;\vec b\;\vec c] = 0$.
+> $-[\vec a\;\vec c\;\vec d] = [\vec a\;\vec d\;\vec c]$.
+> So $[\vec a\;\vec b\;\vec c] = [\vec b\;\vec c\;\vec d]+[\vec a\;\vec b\;\vec d]+[\vec a\;\vec d\;\vec c]$.
+! Forgetting that swapping two vectors changes the sign.
+@ m2304112-11|Area under curves
+Find the area enclosed by the parabola $y = 2x^2+1$, its tangent at $(1,3)$ and the line $x+y = 1$, in the region $x\ge0$.
+- $\dfrac1{15}$
+- $\dfrac1{60}$
+- $\dfrac4{15}$
+- $\dfrac83$
+= 3
+~ The parabola is the top edge. The line and then the tangent form the bottom edge.
+> The tangent is $y = 4x-1$. It meets $x+y = 1$ at $x = \dfrac25$.
+> The line meets the parabola at $(0,1)$.
+> Area $= \displaystyle\int_0^1(2x^2+1)\,dx-\int_0^{2/5}(1-x)\,dx-\int_{2/5}^1(4x-1)\,dx = \dfrac53-\dfrac8{25}-\dfrac{27}{25}$.
+> $= \dfrac4{15}$.
+! Using the tangent as the lower edge all the way from $x = 0$.
+@ m2304112-12|Quadratic equations
+How many real solutions does $e^{8x}-e^{6x}-3e^{4x}-e^{2x}+1 = 0$ have?
+= 2
+~ The coefficients read the same both ways. Divide by $e^{4x}$ and use $u = e^{2x}+e^{-2x}$.
+> $e^{4x}+e^{-4x} = u^2-2$, so $u^2-2-u-3 = 0$, that is $u^2-u-5 = 0$.
+> $u = \dfrac{1\pm\sqrt{21}}2$. Since $u\ge2$, only $u\approx2.79$ is allowed.
+> This gives two values of $e^{2x}$, both positive, so there are $2$ solutions.
+! Accepting the negative value of $u$.
+@ m2304112-13|Functions
+How many functions $f:\{1,2,3,4,5\}\to\{1,2,3,4,5,6\}$ satisfy $f(1)+f(2) = f(4)-1$?
+= 360
+~ Count the choices for $f(1), f(2), f(4)$ first. The other two values are free.
+> $f(1)+f(2)$ is at least $2$, and $f(4)-1$ is at most $5$.
+> Sums $2, 3, 4, 5$ come in $1, 2, 3, 4$ ways, so there are $10$ ways. Each one fixes $f(4)$.
+> $f(3)$ and $f(5)$ can be chosen in $36$ ways. The total is $360$.
+! Multiplying again by choices for $f(4)$, which is already fixed.
+@ m2304112-14|Probability
+A biased coin shows heads with probability $\dfrac14$. It is tossed until the first head, which comes on toss $n$. The probability that $64x^2+2nx+1 = 0$ has no real root is $\dfrac PQ$ in lowest terms. Find $Q-P$.
+= 2187
+~ No real root means a negative discriminant, which limits $n$.
+> $4n^2-256<0$ gives $n\le7$.
+> $P(n\le7) = 1-\left(\dfrac34\right)^7 = \dfrac{4^7-3^7}{4^7}$.
+> $Q-P = 3^7 = 2187$.
+! Including $n = 8$, for which the roots are real and equal.
+@ p2304112-1|Units and dimensions
+Density is written as $\rho = KF^av^bt^c$, where $F$ is force, $v$ speed, $t$ time and $K$ has no dimensions. Find $a,b,c$.
+- $1,-4,-2$
+- $2,-4,-1$
+- $-1,-4,2$
+- $1,4,-2$
+= 1
+~ Match the powers of M, L and T on both sides.
+> $[\mathrm{ML^{-3}}] = [\mathrm{MLT^{-2}}]^a[\mathrm{LT^{-1}}]^b[\mathrm T]^c$.
+> M: $a = 1$. L: $a+b = -3$, so $b = -4$.
+> T: $-2a-b+c = 0$, so $c = -2$.
+! A sign slip in the T equation, because $v$ adds $-b$.
+@ p2304112-2|Thermodynamics
+In which process does the internal energy of an ideal gas stay constant?
+- isothermal
+- isochoric
+- isobaric
+- adiabatic
+= 1
+~ The internal energy of an ideal gas depends only on temperature.
+> An isothermal process keeps $T$ fixed, so $\Delta U = nC_v\Delta T = 0$.
+! Choosing adiabatic. There $Q = 0$, but $U$ changes as work is done.
+@ p2304112-3|Motion in a plane
+A projectile is fired at $40$ m/s at $30^\circ$ to the ground. Find its speed after $2$ s. ($g = 10$ m/s²)
+- $20\sqrt2$ m/s
+- $20\sqrt3$ m/s
+- $20$ m/s
+- $10\sqrt3$ m/s
+= 2
+~ The horizontal velocity stays the same. Only the vertical part changes.
+> $v_x = 40\cos30^\circ = 20\sqrt3$ m/s.
+> $v_y = 40\sin30^\circ-10\times2 = 0$, so the body is at its highest point.
+> The speed is $20\sqrt3$ m/s.
+! Giving zero, as if the whole velocity vanished at the top.
+@ p2304112-4|Electrostatics
+The surface of a uniformly charged solid non-conducting sphere is at potential $V$. Find the potential at its centre, with zero potential at infinity.
+- $0$
+- $\dfrac V2$
+- $2V$
+- $\dfrac{3V}2$
+= 4
+~ Inside the sphere $V(r) = \dfrac{kQ}{2R^3}(3R^2-r^2)$.
+> At the surface $V = \dfrac{kQ}R$.
+> At the centre it is $\dfrac{3kQ}{2R} = \dfrac{3V}2$.
+! Giving $V$, which is the result for a conducting sphere.
+@ p2304112-5|Vectors
+$\vec A = 2\hat i+3\hat j+2\hat k$ and $\vec A-\vec B = 2\hat j$. Find $|\vec B|$.
+- $3$
+- $\sqrt{33}$
+- $2$
+- $\sqrt{17}$
+= 1
+~ $\vec B = \vec A-2\hat j$.
+> $\vec B = 2\hat i+\hat j+2\hat k$.
+> $|\vec B| = \sqrt{4+1+4} = 3$.
+! Adding $2\hat j$ instead of subtracting, which gives $\sqrt{33}$.
+@ p2304112-6|Electromagnetic waves
+A plane electromagnetic wave travels along $+x$ in vacuum. At one moment the electric field at a point is $6.6\,\hat j$ N/C. Find the magnetic field there.
+- $2.2\times10^{-8}\,\hat k$ T
+- $-2.2\times10^{-8}\,\hat k$ T
+- $2.2\times10^{-8}\,\hat i$ T
+- $19.8\times10^{-8}\,\hat k$ T
+= 1
+~ $B = \dfrac Ec$, and $\vec E\times\vec B$ points the way the wave travels.
+> $B = \dfrac{6.6}{3\times10^8} = 2.2\times10^{-8}$ T.
+> $\hat j\times\hat k = \hat i$, so $\vec B$ is along $+\hat k$.
+! Working out $\vec B\times\vec E$, which gives the wrong sign.
+@ p2304112-7|Kinetic theory
+Find the average speed of nitrogen molecules at $27^\circ$C. ($R = 8.3$ J mol⁻¹ K⁻¹, take the nearest value)
+- $476$ m/s
+- $517$ m/s
+- $422$ m/s
+- $336$ m/s
+= 1
+~ The average speed is $\sqrt{\dfrac{8RT}{\pi M}}$.
+> $T = 300$ K and $M = 0.028$ kg/mol.
+> $v = \sqrt{\dfrac{8\times8.3\times300}{3.14\times0.028}}\approx476$ m/s.
+! Using $\sqrt{\dfrac{3RT}M}$, the rms speed, which gives $517$ m/s.
+@ p2304112-8|Moving charges and magnetism
+A charged particle is shot along the axis of a long solenoid that carries a steady current. Consider: (a) it moves in a straight line, (b) the field has no effect on it, (c) its path is a parabola, (d) its path is a circle. Which are correct?
+- a and d only
+- a and b only
+- b and d only
+- a, b and d
+= 2
+~ The force is $q\vec v\times\vec B$.
+> Inside a long solenoid $\vec B$ is along the axis, so it is parallel to $\vec v$.
+> The force is zero, and the particle goes straight at constant speed. Only a and b hold.
+! Expecting a circle whenever a charge enters a magnetic field.
+@ p2304112-9|Mechanical properties of fluids
+Six equal raindrops, each falling at a terminal speed of $10$ m/s, join into one drop. Find the terminal speed of the big drop.
+- $10\times6^{1/3}$ m/s
+- $10\times6^{2/3}$ m/s
+- $60$ m/s
+- $10\times6^{1/2}$ m/s
+= 2
+~ Terminal speed is proportional to the square of the radius.
+> The volume is conserved, so $R^3 = 6r^3$ and $R = 6^{1/3}r$.
+> $v' = 10\left(\dfrac Rr\right)^2 = 10\times6^{2/3}$ m/s.
+! Taking terminal speed as proportional to the radius.
+@ p2304112-10|Gravitation
+A satellite circles close to the Earth's surface. By how much must its speed be raised, at the least, for it to escape? ($R$ is the Earth's radius.)
+- $\sqrt{2gR}$
+- $(\sqrt2-1)\sqrt{gR}$
+- $\sqrt{gR}$
+- $(\sqrt3-1)\sqrt{gR}$
+= 2
+~ Take the orbital speed away from the escape speed.
+> Orbital speed near the surface: $\sqrt{gR}$. Escape speed: $\sqrt{2gR}$.
+> The increase is $(\sqrt2-1)\sqrt{gR}$.
+! Giving the escape speed itself, not the increase.
+@ p2304112-11|Electromagnetic induction
+Assertion: a bar magnet falling through a metal pipe is slowed down.
+Reason: eddy currents are set up in the pipe.
+- The assertion is true but the reason is false
+- Both are false
+- Both are true
+- The assertion is false but the reason is true
+= 3
+~ Use Lenz's law.
+> The moving magnet changes the flux through the pipe wall, so eddy currents flow.
+> Their field opposes the motion of the magnet and slows it. Both are true.
+! Thinking that a non-magnetic metal such as copper cannot affect the magnet.
+@ p2304112-12|Waves and sound
+A source of sound of frequency $400$ Hz moves away from a listener at rest at $40$ m/s. Sound travels at $360$ m/s. What frequency is heard?
+- $330$ Hz
+- $320$ Hz
+- $360$ Hz
+- $280$ Hz
+= 3
+~ For a source moving away, $f' = f\dfrac v{v+v_s}$.
+> $f' = 400\times\dfrac{360}{400} = 360$ Hz.
+! Using $\dfrac{v-v_s}v$, which is for a listener moving away.
+@ p2304112-13|Rotational motion
+A body has rotational kinetic energy $E$. Its angular velocity is made three times as large. The new kinetic energy is $nE$. Find $n$.
+= 9
+~ $K = \dfrac12I\omega^2$ with the same $I$.
+> $K\propto\omega^2$, so the factor is $3^2 = 9$.
+! Treating the angular momentum as fixed.
+@ p2304112-14|Dual nature of matter
+A proton and an electron have equal kinetic energies. The ratio of their de Broglie wavelengths is $\lambda_p:\lambda_e = 1:x$. Find $x$. (Proton mass $= 1849$ times the electron mass)
+= 43
+~ $\lambda = \dfrac h{\sqrt{2mK}}$.
+> For equal $K$, $\lambda\propto\dfrac1{\sqrt m}$.
+> $x = \sqrt{1849} = 43$.
+! Using the ratio of masses without the square root.
+@ p2304112-15|Atoms and nuclei
+The ground state energy of hydrogen is $-13.6$ eV. The first excited state of $\mathrm{He^+}$ has energy $-13.6x$ eV. Find $x$.
+= 1
+~ $E_n = -13.6\dfrac{Z^2}{n^2}$ eV.
+> The first excited state is $n = 2$, and $Z = 2$.
+> $\dfrac{Z^2}{n^2} = 1$, so $x = 1$.
+! Taking the first excited state as $n = 1$.
+@ c2304112-1|Periodic properties
+Which of these metals has the lowest boiling point?
+- Na
+- K
+- Rb
+- Cs
+= 4
+~ Metallic bonding in group 1 gets weaker as the atoms get larger.
+> Each atom gives one electron, and the distance from the nucleus to it grows down the group.
+> Caesium has the largest atoms here, so the weakest metallic bonding and the lowest boiling point.
+! Using the rule for molecules, where a larger mass raises the boiling point.
+@ c2304112-2|Chemical bonding
+Which species has the most lone pairs on its central atom?
+- $\mathrm{ClO_3^-}$
+- $\mathrm{SF_4}$
+- $\mathrm{XeF_4}$
+- $\mathrm{I_3^-}$
+= 4
+~ Count the electrons on the central atom that are not used in bonds.
+> $\mathrm{ClO_3^-}$ has $1$, $\mathrm{SF_4}$ has $1$ and $\mathrm{XeF_4}$ has $2$.
+> In $\mathrm{I_3^-}$ the central iodine has $3$ lone pairs and two bonds, so it is linear.
+! Leaving out the extra electron of the negative charge in $\mathrm{I_3^-}$.
+@ c2304112-3|d- and f-block elements
+Statement I: sulphide ores are usually changed to oxides before the metal is extracted.
+Statement II: oxides are easier to reduce than sulphides.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Think about the free energy of reducing each with carbon.
+> Roasting turns the sulphide into the oxide, which is the usual step. I is true.
+> Reducing a sulphide with carbon would give $\mathrm{CS_2}$, which is not favoured. Reducing an oxide gives stable $\mathrm{CO}$ or $\mathrm{CO_2}$. II is true.
+! Thinking that roasting is only for removing water. That is calcination of hydrated ores.
+@ c2304112-4|Biomolecules
+Which of these gives a red precipitate with Benedict's solution?
+- glucose
+- RNA
+- DNA
+- sucrose
+= 1
+~ Benedict's solution tests for reducing sugars.
+> Glucose can open to a free aldehyde group and reduces $\mathrm{Cu^{2+}}$ to red $\mathrm{Cu_2O}$.
+> In sucrose both anomeric carbons are tied up, so it does not reduce.
+! Choosing sucrose because it is a sugar.
+@ c2304112-5|Coordination compounds
+The spin-only magnetic moments of $[\mathrm{Fe(H_2O)_6}]^{3+}$ and $[\mathrm{Fe(CN)_6}]^{3-}$, in BM, are about
+- $3.87$ and $5.92$
+- $5.92$ and $1.73$
+- $5.92$ and $5.92$
+- $3.87$ and $1.73$
+= 2
+~ Both have $\mathrm{Fe^{3+}}$, $3d^5$. The ligand decides the spin.
+> Water is a weak ligand, so there are $5$ unpaired electrons: $\sqrt{35} = 5.92$ BM.
+> Cyanide is a strong ligand, so $t_{2g}^5$ has $1$ unpaired electron: $\sqrt3 = 1.73$ BM.
+! Giving both the same value because the ion is the same.
+@ c2304112-6|Hydrocarbons
+Statement I: nylon-6 is made from caprolactam.
+Statement II: low density polythene is made with the catalyst $\mathrm{TiCl_4}$ and $\mathrm{Al(C_2H_5)_3}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Recall how each polymer is made.
+> Caprolactam opens with water and heat and then polymerises to nylon-6. I is true.
+> The Ziegler-Natta catalyst gives high density polythene. Low density polythene uses high pressure and a trace of oxygen or peroxide. II is false.
+! Mixing up the conditions for the two kinds of polythene.
+@ c2304112-7|Haloalkanes and haloarenes
+What is the formula of freon-12?
+- $\mathrm{C_2Cl_2F_4}$
+- $\mathrm{C_2H_4F_2}$
+- $\mathrm{CHF_3}$
+- $\mathrm{CCl_2F_2}$
+= 4
+~ Freons are chlorofluorocarbons, and freon-12 is the most common one.
+> Freon-12 is dichlorodifluoromethane, $\mathrm{CCl_2F_2}$.
+! Choosing $\mathrm{CHF_3}$, which has no chlorine.
+@ c2304112-8|Solutions
+$2$ g of a substance $X$ is dissolved in $1$ mol of water. Find the mass percentage of $X$.
+- $10\%$
+- $20\%$
+- $5\%$
+- $7\%$
+= 1
+~ Mass percentage uses the mass of the whole solution.
+> One mole of water is $18$ g, so the solution is $20$ g.
+> $\dfrac2{20}\times100 = 10\%$.
+! Dividing by $18$ g, the mass of the solvent only.
+@ c2304112-9|Solutions
+Glucose dissolved in $100$ g of water lowers the vapour pressure by $0.2$ mmHg. Pure water has vapour pressure $54.2$ mmHg at this temperature. Find the mass of glucose, to the nearest value.
+- $3.70$ g
+- $4.92$ g
+- $6.73$ g
+- $8.74$ g
+= 1
+~ For a solution, $\dfrac{p^0-p}p = \dfrac{n_2}{n_1}$.
+> $\dfrac{0.2}{54.0} = \dfrac{n_2}{100/18}$, so $n_2 = 0.0206$ mol.
+> The mass is $0.0206\times180\approx3.70$ g.
+! Using $0.2$ itself as the mole fraction of glucose.
+@ c2304112-10|States of matter
+Find the rms speed of $\mathrm{N_2}$ molecules at $27^\circ$C. ($R = 8.314$ J mol⁻¹ K⁻¹)
+- $426$ m/s
+- $517$ m/s
+- $327$ m/s
+- $646$ m/s
+= 2
+~ $v_{rms} = \sqrt{\dfrac{3RT}M}$ with $M$ in kg/mol.
+> $v = \sqrt{\dfrac{3\times8.314\times300}{0.028}}$.
+> $v\approx517$ m/s.
+! Putting $M = 28$ in place of $0.028$.
+@ c2304112-11|Chemical thermodynamics
+How many of these are intensive properties: Gibbs energy, $E^\circ_{cell}$, volume, molarity?
+= 2
+~ An intensive property does not depend on the amount of matter.
+> Gibbs energy and volume double when the system is doubled, so they are extensive.
+> $E^\circ_{cell}$ and molarity stay the same. The count is $2$.
+! Counting Gibbs energy. Only molar Gibbs energy is intensive.
+@ c2304112-12|Hydrocarbons
+$\mathrm{HCl}$ adds to 2-chlorobut-1-ene. Leaving out rearranged products, how many isomeric products can form in all, counting stereoisomers?
+= 3
+~ Write both ways of adding, then look for chiral carbons.
+> $\mathrm{H}$ on $\mathrm{C_1}$ and $\mathrm{Cl}$ on $\mathrm{C_2}$ gives 2,2-dichlorobutane, which has no chiral carbon: $1$ product.
+> $\mathrm{Cl}$ on $\mathrm{C_1}$ and $\mathrm H$ on $\mathrm{C_2}$ gives 1,2-dichlorobutane, which has one chiral carbon: $2$ products.
+> The total is $3$.
+! Counting only the two structural isomers.
+@ c2304112-13|Mole concept
+$2$ g of magnesium reacts with excess $\mathrm{HCl}$. The hydrogen formed has a volume of $n\times10^{-2}$ L at STP. Find $n$ to the nearest integer. (Mg $= 24$, molar volume $22.4$ L)
+= 187
+~ $\mathrm{Mg+2HCl\to MgCl_2+H_2}$, so one mole of Mg gives one mole of $\mathrm{H_2}$.
+> Moles of Mg $= \dfrac2{24} = \dfrac1{12}$.
+> Volume $= \dfrac{22.4}{12} = 1.867$ L $= 186.7\times10^{-2}$ L, so $n = 187$.
+! Halving the hydrogen because two moles of $\mathrm{HCl}$ are used.
+@ c2304112-14|p-block elements
+White phosphorus reacts with thionyl chloride: $\mathrm{P_4+8SOCl_2\to4PCl_3}+x\,\mathrm{SO_2}+y\,\mathrm{S_2Cl_2}$. Find $x+y$.
+= 6
+~ Balance oxygen first, then sulphur.
+> Oxygen: $8 = 2x$, so $x = 4$.
+> Sulphur: $8 = x+2y$, so $y = 2$.
+> Chlorine checks: $16 = 12+4$. So $x+y = 6$.
+! Writing the sulphur product as $\mathrm{SCl_2}$ and balancing that.
