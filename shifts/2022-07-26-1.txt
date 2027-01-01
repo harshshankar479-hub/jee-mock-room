@@ -1,0 +1,763 @@
+# JEE Main 2022 · 26 Jul, Shift 1
+@ m2207261-1|Functions
+$f:\mathbb R\to\mathbb R$ is continuous, $f(3x)-f(x) = x$ for all $x$, and $f(8) = 7$. Find $f(14)$.
+- $4$
+- $10$
+- $11$
+- $16$
+= 2
+~ Replace $x$ by $\dfrac x3, \dfrac x9, \dots$ and add, so that the left side telescopes.
+> $f(x)-f\left(\dfrac x{3^n}\right) = \dfrac x3+\dfrac x9+\dots+\dfrac x{3^n}$.
+> As $n\to\infty$, continuity gives $f(x)-f(0) = \dfrac x2$.
+> $f(8) = 7$ gives $f(0) = 3$, so $f(14) = 7+3 = 10$.
+! Assuming $f(0) = 0$.
+@ m2207261-2|Complex numbers
+$O$ is the origin and $A$ is $z_1 = 1+2i$. $B$ is $z_2$ with $\operatorname{Re}(z_2)<0$, and $OAB$ is a right-angled isosceles triangle with hypotenuse $OB$. Which is not true?
+- $\arg z_2 = \pi-\tan^{-1}3$
+- $\arg(z_1-2z_2) = -\tan^{-1}\dfrac43$
+- $|z_2| = \sqrt{10}$
+- $|2z_1-z_2| = 5$
+= 4
+~ The right angle is at $A$, so $AB$ is $OA$ turned through $90^\circ$.
+> $z_2 = z_1\pm iz_1$. The choice with negative real part is $(1+2i)(1+i) = -1+3i$.
+> $|z_2| = \sqrt{10}$, $\arg z_2 = \pi-\tan^{-1}3$, and $z_1-2z_2 = 3-4i$. The first three hold.
+> $2z_1-z_2 = 3+i$, whose size is $\sqrt{10}$, not $5$.
+! Putting the right angle at $O$.
+@ m2207261-3|Three-dimensional geometry
+$8x+y+4z = -2$, $x+y+z = 0$ and $\lambda x-3y = \mu$ have infinitely many solutions. Find the distance of $\left(\lambda,\mu,-\dfrac12\right)$ from the plane $8x+y+4z+2 = 0$.
+- $3\sqrt5$
+- $4$
+- $\dfrac{26}9$
+- $\dfrac{10}3$
+= 4
+~ Write the third equation as a combination of the first two.
+> $z$: $4p+q = 0$. $y$: $p+q = -3$. So $p = 1$, $q = -4$.
+> $\lambda = 8-4 = 4$ and $\mu = -2$.
+> Distance $= \dfrac{|32-2-2+2|}{\sqrt{64+1+16}} = \dfrac{30}9 = \dfrac{10}3$.
+! Taking the sign of $\mu$ as positive.
+@ m2207261-4|Area under curves
+$a$ is an odd natural number, and the area bounded by $y = 1$, $y = 3$, $x = 0$ and $x = y^a$ is $\dfrac{364}3$. Find $a$.
+- $3$
+- $5$
+- $7$
+- $9$
+= 2
+~ Integrate along $y$.
+> $\displaystyle\int_1^3y^a\,dy = \dfrac{3^{a+1}-1}{a+1}$.
+> For $a = 5$: $\dfrac{728}6 = \dfrac{364}3$.
+> The value grows with $a$, so $a = 5$ is the only answer.
+! Integrating along $x$ with the limits $1$ and $3$.
+@ m2207261-5|Sequences and series
+The $60$ terms $2, 2^2, 2^3, \dots$ and the $n$ terms $4, 4^2, 4^3, \dots$ together have geometric mean $2^{225/8}$. Find $\displaystyle\sum_{k=1}^nk(n-k)$.
+- $560$
+- $1540$
+- $1330$
+- $2600$
+= 3
+~ Add all the powers of $2$ and divide by the number of terms.
+> $\dfrac{60\cdot61}2+n(n+1) = \dfrac{225}8(60+n)$.
+> $8n^2-217n+1140 = 0$, so $n = 20$ (the other root is not whole).
+> $\displaystyle\sum_{k=1}^nk(n-k) = \dfrac{n(n^2-1)}6 = \dfrac{20\cdot399}6 = 1330$.
+! Forgetting that $4^k = 2^{2k}$.
+@ m2207261-6|Limits and continuity
+$f(x) = \dfrac{\ln(1-x+x^2)+\ln(1+x+x^2)}{\sec x-\cos x}$ for $x\ne0$ in $\left(-\dfrac\pi2,\dfrac\pi2\right)$, and $f(0) = k$. $f$ is continuous at $0$. Find $k$.
+- $1$
+- $-1$
+- $e$
+- $0$
+= 1
+~ Join the logarithms and simplify the denominator.
+> The top is $\ln(1+x^2+x^4)$, which behaves like $x^2$.
+> The bottom is $\dfrac{\sin^2x}{\cos x}$, which also behaves like $x^2$.
+> So $k = 1$.
+! Expanding each logarithm only to the first power of $x$, which gives $0$ on top.
+@ m2207261-7|Functions
+$f(x) = x+a$ for $x\le0$ and $|x-4|$ for $x>0$. $g(x) = x+1$ for $x<0$ and $(x-4)^2+b$ for $x\ge0$. Both are continuous on $\mathbb R$. Find $g(f(2))+f(g(-2))$.
+- $-10$
+- $10$
+- $8$
+- $-8$
+= 4
+~ Match the two pieces of each function at $x = 0$.
+> $a = 4$. Also $16+b = 1$, so $b = -15$.
+> $f(2) = 2$ and $g(2) = 4-15 = -11$.
+> $g(-2) = -1$ and $f(-1) = 3$. The sum is $-8$.
+! Using the wrong piece of $f$ for $f(-1)$.
+@ m2207261-8|Application of derivatives
+$f(x) = x^3-x^2+10x-7$ for $x\le1$ and $f(x) = -2x+\log_2(b^2-4)$ for $x>1$. For which real $b$ does $f$ have its maximum value at $x = 1$?
+- $(-6,-2)$
+- $(2,6)$
+- $[-6,-2)\cup(2,6]$
+- $[-\sqrt6,-2)\cup(2,\sqrt6]$
+= 3
+~ The left piece rises and the right piece falls, so compare them at $x = 1$.
+> For $x\le1$, $f'(x) = 3x^2-2x+10>0$ and $f(1) = 3$.
+> Just to the right of $1$ the values approach $-2+\log_2(b^2-4)$, which must be at most $3$.
+> $0<b^2-4\le32$, so $2<|b|\le6$.
+! Forgetting that the logarithm needs $b^2>4$.
+@ m2207261-9|Differential equations
+$\dfrac{dy}{dx}+2y\tan x = \sin x$ for $0<x<\dfrac\pi2$, and $y\left(\dfrac\pi3\right) = 0$. Find the largest value of $y$.
+- $\dfrac18$
+- $\dfrac34$
+- $\dfrac14$
+- $\dfrac38$
+= 1
+~ The integrating factor is $\sec^2x$.
+> $y\sec^2x = \displaystyle\int\sec x\tan x\,dx = \sec x+C$, and $C = -2$.
+> $y = \cos x-2\cos^2x$.
+> This is largest at $\cos x = \dfrac14$, where $y = \dfrac14-\dfrac18 = \dfrac18$.
+! Giving $\cos x = \dfrac14$ itself as the answer.
+@ m2207261-10|Circles
+The sum of the squares of the distances of $P$ from $(1,2)$ and $(-2,1)$ is $14$. The locus of $P$ meets the $x$-axis at $A$, $B$ and the $y$-axis at $C$, $D$. Find the area of the quadrilateral $ACBD$.
+- $\dfrac92$
+- $\dfrac{3\sqrt{17}}2$
+- $\dfrac{3\sqrt{17}}4$
+- $9$
+= 2
+~ The diagonals $AB$ and $CD$ lie along the axes, so they are perpendicular.
+> The locus is $x^2+y^2+x-3y-2 = 0$.
+> $y = 0$: $x = 1, -2$, so $AB = 3$. $x = 0$: $y^2-3y-2 = 0$, so $CD = \sqrt{17}$.
+> Area $= \dfrac12\cdot3\cdot\sqrt{17} = \dfrac{3\sqrt{17}}2$.
+! Halving twice, as if only one triangle were needed.
+@ m2207261-11|Three-dimensional geometry
+A line through $(1,2,4)$ is parallel to the line $x+y-z = 0 = x-2y+3z-5$. Find the distance of $(1,-2,5)$ from it.
+- $\sqrt{\dfrac{21}2}$
+- $\sqrt{\dfrac92}$
+- $\sqrt{\dfrac{73}2}$
+- $1$
+= 1
+~ The direction is the cross product of the normals of the two planes.
+> $(1,1,-1)\times(1,-2,3) = (1,-4,-3)$.
+> The joining vector is $(0,-4,1)$, and its dot product with the direction is $13$.
+> Distance$^2 = 17-\dfrac{169}{26} = \dfrac{21}2$.
+! Forgetting to divide by $|\vec d|^2 = 26$.
+@ m2207261-12|Vectors
+$\vec a = \alpha\hat i+\hat j-\hat k$ and $\vec b = 2\hat i+\hat j-\alpha\hat k$ with $\alpha>0$. The projection of $\vec a\times\vec b$ on $-\hat i+2\hat j-2\hat k$ is $30$. Find $\alpha$.
+- $\dfrac{15}2$
+- $8$
+- $\dfrac{13}2$
+- $7$
+= 4
+~ Find the cross product, take the dot product, and divide by the length $3$.
+> $\vec a\times\vec b = (1-\alpha,\ \alpha^2-2,\ \alpha-2)$.
+> $\dfrac{(\alpha-1)+2(\alpha^2-2)-2(\alpha-2)}3 = \dfrac{2\alpha^2-\alpha-1}3 = 30$.
+> $2\alpha^2-\alpha-91 = 0$, so $\alpha = \dfrac{1+27}4 = 7$.
+! Forgetting to divide by $3$.
+@ m2207261-13|Probability
+$E_1,E_2,E_3$ are mutually exclusive with $P(E_1) = \dfrac{2+3p}6$, $P(E_2) = \dfrac{2-p}8$ and $P(E_3) = \dfrac{1-p}2$. Add the largest and smallest possible values of $p$.
+- $\dfrac23$
+- $\dfrac53$
+- $\dfrac54$
+- $1$
+= 2
+~ Each probability lies in $[0,1]$, and for exclusive events the sum is at most $1$.
+> The single conditions give $-\dfrac23\le p\le\dfrac43$, $-6\le p\le2$ and $-1\le p\le1$.
+> The sum is $\dfrac{26-3p}{24}\le1$, so $p\ge\dfrac23$.
+> $p$ lies in $\left[\dfrac23,1\right]$, and the sum of the ends is $\dfrac53$.
+! Leaving out the condition on the sum.
+@ m2207261-14|Inverse trigonometric functions
+Find $\tan\left(2\tan^{-1}\dfrac15+\sec^{-1}\dfrac{\sqrt5}2+2\tan^{-1}\dfrac18\right)$.
+- $1$
+- $2$
+- $\dfrac14$
+- $\dfrac54$
+= 2
+~ Join the two double angles first.
+> $\tan^{-1}\dfrac15+\tan^{-1}\dfrac18 = \tan^{-1}\dfrac{13}{39} = \tan^{-1}\dfrac13$, and $2\tan^{-1}\dfrac13 = \tan^{-1}\dfrac34$.
+> $\sec^{-1}\dfrac{\sqrt5}2 = \tan^{-1}\dfrac12$.
+> $\dfrac{\frac34+\frac12}{1-\frac38} = 2$.
+! Writing $\sec^{-1}\dfrac{\sqrt5}2$ as $\tan^{-1}2$.
+@ m2207261-15|Matrices and determinants
+$A$ is a $2\times2$ matrix with $|A| = -1$ and $|(A+I)(\operatorname{adj}A+I)| = 4$. Which can be the trace of $A$?
+- $-1$
+- $2$
+- $1$
+- $-\sqrt2$
+= 2
+~ For a $2\times2$ matrix, $|A+I| = 1+\operatorname{tr}A+|A|$.
+> With $|A| = -1$, $|A+I| = \operatorname{tr}A = t$.
+> $\operatorname{adj}A$ has the same trace and determinant, so $|\operatorname{adj}A+I| = t$.
+> $t^2 = 4$, so $t = \pm2$.
+! Taking $|A+I| = |A|+1 = 0$.
+@ m2207261-16|Definite integration
+$a = \displaystyle\lim_{n\to\infty}\sum_{k=1}^n\dfrac{2n}{n^2+k^2}$ and $f(x) = \sqrt{\dfrac{1-\cos x}{1+\cos x}}$ for $0<x<\pi$. Then
+- $2\sqrt2f\left(\dfrac a2\right) = f'\left(\dfrac a2\right)$
+- $f\left(\dfrac a2\right)f'\left(\dfrac a2\right) = \sqrt2$
+- $\sqrt2f\left(\dfrac a2\right) = f'\left(\dfrac a2\right)$
+- $f\left(\dfrac a2\right) = \sqrt2f'\left(\dfrac a2\right)$
+= 3
+~ Turn the sum into an integral, and simplify $f$ with half angles.
+> $a = \displaystyle\int_0^1\dfrac2{1+x^2}\,dx = \dfrac\pi2$.
+> $f(x) = \tan\dfrac x2$, so $f\left(\dfrac\pi4\right) = \tan\dfrac\pi8 = \sqrt2-1$.
+> $f'\left(\dfrac\pi4\right) = \dfrac12\left(1+(\sqrt2-1)^2\right) = 2-\sqrt2 = \sqrt2(\sqrt2-1)$.
+! Forgetting the $\dfrac12$ in the derivative of $\tan\dfrac x2$.
+@ m2207261-17|Conic sections
+The tangent to $y^2 = 24x$ at $(\alpha,\beta)$ is perpendicular to $2x+2y = 5$. The normal to $\dfrac{x^2}{\alpha^2}-\dfrac{y^2}{\beta^2} = 1$ at $(\alpha+4,\beta+4)$ does not pass through
+- $(25,10)$
+- $(20,12)$
+- $(30,8)$
+- $(15,13)$
+= 4
+~ Find the point of contact from the slope, then write the normal to the hyperbola.
+> The slope is $1$, so the point is $(6,12)$.
+> At $(10,16)$ the normal is $\dfrac{36x}{10}+\dfrac{144y}{16} = 36+144$, that is $2x+5y = 100$.
+> $(25,10)$, $(20,12)$ and $(30,8)$ satisfy it. $(15,13)$ gives $95$.
+! Using a minus sign in the normal. For a hyperbola it is $\dfrac{a^2x}{x_1}+\dfrac{b^2y}{y_1} = a^2+b^2$.
+@ m2207261-18|Probability
+$X$ is binomial with mean $\alpha$ and variance $\dfrac\alpha3$, and $P(X = 1) = \dfrac4{243}$. Find $P(X = 4\text{ or }5)$.
+- $\dfrac59$
+- $\dfrac{64}{81}$
+- $\dfrac{16}{27}$
+- $\dfrac{145}{243}$
+= 3
+~ Variance over mean gives $q$.
+> $q = \dfrac13$ and $p = \dfrac23$. Then $P(X = 1) = \dfrac{2n}{3^n} = \dfrac4{243}$, so $n = 6$.
+> $P(4)+P(5) = \dfrac{15\cdot16+6\cdot32}{729} = \dfrac{432}{729}$.
+> $= \dfrac{16}{27}$.
+! Taking $p = \dfrac13$.
+@ m2207261-19|Trigonometry
+$S$ is the set of $\theta$ in $[0,2\pi]$ with $8^{2\sin^2\theta}+8^{2\cos^2\theta} = 16$. Find $n(S)+\displaystyle\sum_{\theta\in S}\sec\left(\dfrac\pi4+2\theta\right)\operatorname{cosec}\left(\dfrac\pi4+2\theta\right)$.
+- $0$
+- $-2$
+- $-4$
+- $12$
+= 3
+~ The two powers have product $64$ and sum $16$, so each is $8$.
+> $\sin^2\theta = \dfrac12$, so $\theta = \dfrac\pi4,\dfrac{3\pi}4,\dfrac{5\pi}4,\dfrac{7\pi}4$ and $n(S) = 4$.
+> $\sec u\operatorname{cosec}u = \dfrac2{\sin2u}$, which here is $\dfrac2{\cos4\theta} = -2$ for each $\theta$.
+> The value is $4-8 = -4$.
+! Taking $\cos4\theta = +1$ at these angles.
+@ m2207261-20|Sets and relations
+The statement $(\sim(p\Leftrightarrow\sim q))\wedge q$ is
+- a tautology
+- a contradiction
+- equivalent to $(p\Rightarrow q)\wedge q$
+- equivalent to $(p\Rightarrow q)\wedge p$
+= 4
+~ $\sim(p\Leftrightarrow\sim q)$ is the same as $p\Leftrightarrow q$.
+> $(p\Leftrightarrow q)\wedge q$ is true only when both are true, so it is $p\wedge q$.
+> $(p\Rightarrow q)\wedge p$ is also $p\wedge q$, while $(p\Rightarrow q)\wedge q$ is just $q$.
+! Forgetting the case $p$ false, $q$ true, which separates the last two.
+@ m2207261-21|Quadratic equations
+$p,q,r$ are real, non-zero and not all of the same sign. The equations $(p^2+q^2)x^2-2q(p+r)x+q^2+r^2 = 0$ and $x^2+2x-8 = 0$ have a common root. Find $\dfrac{q^2+r^2}{p^2}$.
+= 272
+~ The first equation is a sum of two squares.
+> $(px-q)^2+(qx-r)^2 = 0$, so $x = \dfrac qp = \dfrac rq$.
+> The second equation gives $x = 2$ or $-4$. A positive ratio would make all the signs equal, so $x = -4$.
+> $q = -4p$ and $r = 16p$, so the value is $16+256 = 272$.
+! Using $x = 2$, which gives $20$.
+@ m2207261-22|Permutations and combinations
+How many five-digit natural numbers have digits whose product is $36$?
+= 180
+~ List the sets of five digits from $1$ to $9$ with product $36$, then arrange each.
+> $\{1,1,1,4,9\}$: $20$. $\{1,1,1,6,6\}$: $10$.
+> $\{1,1,2,2,9\}$: $30$. $\{1,1,2,3,6\}$: $60$. $\{1,1,3,3,4\}$: $30$.
+> $\{1,2,2,3,3\}$: $30$. The total is $180$.
+! Missing a set such as $\{1,1,1,6,6\}$.
+@ m2207261-23|Quadratic equations
+How many distinct real roots does $x^5(x^3-x^2-x+1)+x(3x^3-4x^2-2x+4)-1 = 0$ have?
+= 3
+~ Factor by grouping around $(x-1)$.
+> The polynomial equals $(x-1)^2(x+1)(x^5+3x-1)$.
+> $x^5+3x-1$ always rises, so it has exactly one real root, which lies between $0$ and $1$.
+> The distinct real roots are $1$, $-1$ and this one, so $3$.
+! Counting the double root $x = 1$ twice.
+@ m2207261-24|Definite integration
+For a natural number $n$, $n(2n+1)\displaystyle\int_0^1(1-x^n)^{2n}dx = 1177\int_0^1(1-x^n)^{2n+1}dx$. Find $n$.
+= 24
+~ Integrate the right-hand integral by parts to link it with the left.
+> Let $I_m = \displaystyle\int_0^1(1-x^n)^m\,dx$. By parts, $I_m = nm(I_{m-1}-I_m)$.
+> With $m = 2n+1$: $\left(1+n(2n+1)\right)I_{2n+1} = n(2n+1)I_{2n}$.
+> So $2n^2+n+1 = 1177$, which gives $n = 24$.
+! Missing the $+1$, so that $2n^2+n = 1177$ has no whole solution.
+@ m2207261-25|Coordinate geometry
+The sides $AB$, $BC$, $CA$ of a triangle lie along $2x+y = 0$, $x+py = 15a$ and $x-y = 3$. Its orthocentre is $(2,a)$ with $-\dfrac12<a<2$. Find $p$.
+= 3
+~ Use the altitudes through $A$ and $B$.
+> $A = (1,-2)$. The altitude from $A$ has slope $p$, so $\dfrac{a+2}{2-1} = p$.
+> $B = (t,-2t)$, and its altitude has slope $-1$: $a+2t = -(2-t)$, so $t = -a-2 = -p$ and $B = (-p,2p)$.
+> $B$ is on $BC$: $-p+2p^2 = 15(p-2)$, so $p^2-8p+15 = 0$ and $p = 3$ or $5$.
+> $a = 1$ or $3$, and only $a = 1$ is allowed. So $p = 3$.
+! Forgetting to use the range of $a$.
+@ m2207261-26|Conic sections
+$f(x) = 2x^2-\ln x$ falls on $(0,a)$ and rises on $(a,4)$. The tangent to $y^2 = 4ax$ at $P$ passes through $(8a,8a-1)$ but not through $\left(-\dfrac1a,0\right)$. The normal at $P$ is $\dfrac x\alpha+\dfrac y\beta = 1$. Find $\alpha+\beta$.
+= 45
+~ Find $a$ from $f'(x) = 0$, then use the parametric tangent.
+> $4x = \dfrac1x$ gives $a = \dfrac12$, so the parabola is $y^2 = 2x$.
+> The tangent at $\left(\dfrac{t^2}2,t\right)$ is $ty = x+\dfrac{t^2}2$. Through $(4,3)$: $t = 2$ or $4$.
+> $t = 2$ passes through $(-2,0)$, so $t = 4$ and $P = (8,4)$.
+> The normal is $y-4 = -4(x-8)$, with intercepts $9$ and $36$. The sum is $45$.
+! Keeping $t = 2$.
+@ m2207261-27|Three-dimensional geometry
+$Q$ and $R$ lie on $\dfrac{x+1}2 = \dfrac{y+2}3 = \dfrac{z-1}2$, each at distance $\sqrt{26}$ from $P(4,2,7)$. Find the square of the area of triangle $PQR$.
+= 153
+~ Drop the perpendicular from $P$ to the line. Its foot is the mid-point of $QR$.
+> $(5,4,6)\cdot(2,3,2) = 34$ and $|\vec d|^2 = 17$, so the parameter is $2$ and the foot is $(3,4,5)$.
+> The height$^2$ is $1+4+4 = 9$, and half of $QR$ has square $26-9 = 17$.
+> Area$^2 = 9\times17 = 153$.
+! Using all of $QR$ and also leaving out the $\dfrac12$.
+@ m2207261-28|Sequences and series
+The positive multiples of $3$ are put into sets $\{3\}$, $\{6,9,12\}$, $\{15,18,21,24,27\}$ and so on, each set having two more elements than the one before. Find the sum of the elements of the 11th set.
+= 6993
+~ The first $n$ sets hold $n^2$ numbers.
+> The first $10$ sets hold $100$ numbers, so the 11th runs from $3\times101$ to $3\times121$.
+> It has $21$ elements with mean $3\times111 = 333$.
+> The sum is $21\times333 = 6993$.
+! Giving the 11th set $11$ elements.
+@ m2207261-29|Binomial theorem
+In $(1+x)^p(1-x)^q$ with $p,q\le15$, the coefficients of $x$ and $x^2$ are $-3$ and $-5$. Find the coefficient of $x^3$.
+= 23
+~ Get $p-q$ and $p+q$ from the two given coefficients.
+> $p-q = -3$. The coefficient of $x^2$ is $\dfrac{(p-q)^2-(p+q)}2 = -5$, so $p+q = 19$.
+> $p = 8$ and $q = 11$, so the product is $(1-x^2)^8(1-x)^3$.
+> Coefficient of $x^3$: $-1+(-8)(-3) = 23$.
+! Forgetting the $-x^3$ from $(1-x)^3$.
+@ p2207261-1|Dual nature of matter
+A parallel beam of wavelength $900$ nm and intensity $100$ W/m² falls normally on an area of $1$ cm². How many photons cross it each second?
+- $3\times10^{16}$
+- $4.5\times10^{16}$
+- $4.5\times10^{17}$
+- $4.5\times10^{20}$
+= 2
+~ Divide the power on the area by the energy of one photon.
+> Power $= 100\times10^{-4} = 10^{-2}$ W.
+> Photon energy $= \dfrac{hc}\lambda = 2.2\times10^{-19}$ J.
+> Number $= \dfrac{10^{-2}}{2.2\times10^{-19}}\approx4.5\times10^{16}$.
+! Not changing cm² to m².
+@ p2207261-2|Wave optics
+In Young's double slit experiment the fringe width is $12$ mm. The whole set-up is put in water of refractive index $\dfrac43$. Find the new fringe width.
+- $16$ mm
+- $9$ mm
+- $48$ mm
+- $12$ mm
+= 2
+~ Fringe width is $\dfrac{\lambda D}d$, and the wavelength in water is $\dfrac\lambda n$.
+> $\beta' = \dfrac{12}{4/3} = 9$ mm.
+! Multiplying by the refractive index.
+@ p2207261-3|Electromagnetic waves
+In an electromagnetic wave $B_y = 2\times10^{-8}\sin(0.5\times10^3x+1.5\times10^{11}t)$ T. The electric field has amplitude
+- $6$ V/m along $x$
+- $3$ V/m along $z$
+- $6$ V/m along $z$
+- $2\times10^{-8}$ V/m along $z$
+= 3
+~ $E_0 = cB_0$, and $\vec E$ is perpendicular to both $\vec B$ and the direction of travel.
+> $c = \dfrac{1.5\times10^{11}}{0.5\times10^3} = 3\times10^8$ m/s.
+> $E_0 = 3\times10^8\times2\times10^{-8} = 6$ V/m.
+> The wave travels along $x$ and $\vec B$ is along $y$, so $\vec E$ is along $z$.
+! Putting $\vec E$ along the direction of travel.
+@ p2207261-4|Alternating current
+A series LR circuit has $X_L = R$ and power factor $P_1$. A capacitor with $X_C = X_L$ is added in series and the power factor becomes $P_2$. Find $\dfrac{P_1}{P_2}$.
+- $\dfrac12$
+- $\dfrac1{\sqrt2}$
+- $\dfrac{\sqrt3}{\sqrt2}$
+- $2$
+= 2
+~ Power factor $= \dfrac RZ$.
+> $P_1 = \dfrac R{\sqrt{R^2+R^2}} = \dfrac1{\sqrt2}$.
+> At resonance $Z = R$, so $P_2 = 1$.
+! Taking $P_1 = \dfrac12$ from $\dfrac R{R+X_L}$.
+@ p2207261-5|Moving charges and magnetism
+A charged particle moves in a uniform field $\vec B = (2\hat i+3\hat j)$ T with acceleration $(\alpha\hat i-4\hat j)$ m/s². Find $\alpha$.
+- $3$
+- $6$
+- $12$
+- $2$
+= 2
+~ The magnetic force is perpendicular to $\vec B$.
+> $\vec a\cdot\vec B = 2\alpha-12 = 0$.
+> $\alpha = 6$.
+! Making the acceleration parallel to the field.
+@ p2207261-6|Moving charges and magnetism
+Coil $X$ has $200$ turns and coil $Y$ has $400$ turns. Both have radius $20$ cm and carry equal currents. Find the ratio $B_X:B_Y$ at their centres.
+- $1:1$
+- $1:2$
+- $2:1$
+- $4:1$
+= 2
+~ $B = \dfrac{\mu_0NI}{2R}$.
+> $I$ and $R$ are equal, so $B\propto N$.
+> The ratio is $200:400 = 1:2$.
+! Using $N^2$, which belongs to inductance.
+@ p2207261-7|Capacitors
+Capacitors of $1$, $2$, $4$ and $3\ \mu$F are joined in parallel across a $20$ V battery. Find the total charge.
+- $200\ \mu$C
+- $200$ C
+- $10\ \mu$C
+- $10$ C
+= 1
+~ Parallel capacitances add.
+> $C = 10\ \mu$F.
+> $Q = CV = 200\ \mu$C.
+! Dropping the micro in the unit.
+@ p2207261-8|Oscillations
+For a particle in simple harmonic motion (with $\omega\ne1$ rad/s), the graph of velocity against displacement is
+- a circle
+- an ellipse
+- a sine curve
+- a straight line
+= 2
+~ Remove the time from $x = A\sin\omega t$ and $v = A\omega\cos\omega t$.
+> $\dfrac{x^2}{A^2}+\dfrac{v^2}{A^2\omega^2} = 1$.
+> This is an ellipse.
+! Choosing a straight line, which is the graph of acceleration against displacement.
+@ p2207261-9|Thermodynamics
+$7$ mol of a monatomic ideal gas is warmed by $40$ K at constant pressure. Find the rise in internal energy. ($R = 8.3$ J K⁻¹ mol⁻¹)
+- $5810$ J
+- $3486$ J
+- $11620$ J
+- $6972$ J
+= 2
+~ $\Delta U = nC_v\Delta T$ for every process of an ideal gas.
+> $C_v = \dfrac32R$.
+> $\Delta U = 7\times1.5\times8.3\times40 = 3486$ J.
+! Using $C_p$, which gives the heat supplied, $5810$ J.
+@ p2207261-10|Thermodynamics
+A monatomic gas at pressure $P$ and volume $V$ is suddenly compressed to $\dfrac V8$ with no change in entropy. Find its final pressure.
+- $P$
+- $8P$
+- $32P$
+- $64P$
+= 3
+~ The process is a reversible adiabatic one: $PV^\gamma$ is constant with $\gamma = \dfrac53$.
+> $P' = P\cdot8^{5/3}$.
+> $8^{5/3} = 2^5 = 32$.
+! Using $PV$ constant, which is for constant temperature.
+@ p2207261-11|Mechanical properties of fluids
+A water drop of radius $1$ cm breaks into $729$ equal drops. Surface tension is $75$ dyne/cm. Find the gain in surface energy. ($\pi = 3.14$)
+- $8.5\times10^{-4}$ J
+- $8.2\times10^{-4}$ J
+- $7.5\times10^{-4}$ J
+- $5.3\times10^{-4}$ J
+= 3
+~ The gain is surface tension times the increase in area.
+> $r = \dfrac R9$, so the new area is $729\cdot\dfrac{4\pi R^2}{81} = 9\cdot4\pi R^2$.
+> Gain $= 8\cdot4\pi R^2T = 8\times4\times3.14\times10^{-4}\times0.075$.
+> $= 7.5\times10^{-4}$ J.
+! Using $9$ in place of $8$, which forgets the starting energy.
+@ p2207261-12|Gravitation
+By about what percentage does the weight of a rocket fall at a height of $32$ km? (Earth's radius $6400$ km)
+- $1\%$
+- $3\%$
+- $4\%$
+- $0.5\%$
+= 1
+~ For small heights $g' = g\left(1-\dfrac{2h}R\right)$.
+> $\dfrac{2h}R = \dfrac{64}{6400} = 0.01$.
+> The fall is $1\%$.
+! Using $\dfrac hR$, which is the rule for depth.
+@ p2207261-13|Oscillations
+Two blocks of $250$ g each are joined by a spring of constant $2$ N/m on a smooth table. With the spring at its natural length, both get speed $v$ m/s in opposite directions, away from each other. Find the greatest extension in metres.
+- $\dfrac v{2\sqrt2}$
+- $\dfrac v2$
+- $\dfrac v4$
+- $\dfrac v{\sqrt2}$
+= 2
+~ The total momentum is zero, so both blocks stop at the same moment. All the energy is then in the spring.
+> $2\cdot\dfrac12\cdot0.25v^2 = \dfrac12\cdot2x^2$.
+> $x^2 = 0.25v^2$, so $x = \dfrac v2$.
+! Using the kinetic energy of only one block.
+@ p2207261-14|Laws of motion
+A $50$ kg monkey is on a rope that can bear $350$ N. First it climbs down with acceleration $4$ m/s², and then it climbs up with acceleration $5$ m/s². Which is right? ($g = 10$ m/s²)
+- The tension is $700$ N while it climbs up
+- The tension is $350$ N while it climbs down
+- The rope breaks while it climbs up
+- The rope breaks while it climbs down
+= 3
+~ Going down with acceleration $a$, $T = m(g-a)$. Going up, $T = m(g+a)$.
+> Down: $50\times6 = 300$ N, which is below $350$ N.
+> Up: $50\times15 = 750$ N, which is above $350$ N.
+> The rope breaks on the way up.
+! Swapping the two formulas.
+@ p2207261-15|Motion in a plane
+Two projectiles fired at $30^\circ$ and $45^\circ$ take equal times to reach their highest points. Find the ratio of their launch speeds.
+- $1:\sqrt2$
+- $2:1$
+- $\sqrt2:1$
+- $1:2$
+= 3
+~ The time to the top is $\dfrac{u\sin\theta}g$.
+> $u_1\sin30^\circ = u_2\sin45^\circ$.
+> $\dfrac{u_1}{u_2} = \dfrac{1/\sqrt2}{1/2} = \sqrt2$.
+! Turning the ratio of sines upside down.
+@ p2207261-16|Experimental skills
+A screw gauge has pitch $0.5$ mm and $50$ divisions on its circular scale. For a wire $6.8$ cm long the main scale reads $1.5$ mm and the circular scale reads $7$. Find the curved surface area of the wire to the right number of significant figures.
+- $6.8$ cm²
+- $3.4$ cm²
+- $3.9$ cm²
+- $2.4$ cm²
+= 2
+~ Find the diameter, then use $\pi dl$.
+> Least count $= \dfrac{0.5}{50} = 0.01$ mm, so $d = 1.5+0.07 = 1.57$ mm.
+> Area $= 3.14\times0.157\times6.8 = 3.35$ cm².
+> The length has two significant figures, so the answer is $3.4$ cm².
+! Treating the diameter as the radius.
+@ p2207261-17|Electromagnetic waves
+A radio can tune to stations from $6$ MHz to $10$ MHz. Find the width of this band in wavelength.
+- $4$ m
+- $20$ m
+- $30$ m
+- $50$ m
+= 2
+~ Change each end to a wavelength with $\lambda = \dfrac cf$.
+> $6$ MHz: $50$ m. $10$ MHz: $30$ m.
+> The width is $20$ m.
+! Working out $\dfrac c{4\text{ MHz}} = 75$ m.
+@ p2207261-18|Atoms and nuclei
+The activity of a sample falls from $4250$ to $2250$ disintegrations per minute in $10$ minutes. Find the decay constant. ($\log_{10}1.89 = 0.276$)
+- $0.02$ min⁻¹
+- $2.7$ min⁻¹
+- $0.063$ min⁻¹
+- $6.3$ min⁻¹
+= 3
+~ $\lambda = \dfrac{2.303}t\log_{10}\dfrac{A_0}A$.
+> $\dfrac{4250}{2250} = 1.89$.
+> $\lambda = \dfrac{2.303\times0.276}{10}\approx0.063$ min⁻¹.
+! Leaving out the factor $2.303$.
+@ p2207261-19|Motion in a plane
+A projectile has horizontal velocity $1$ m/s and path $y = 5x(1-x)$ in SI units. Find the vertical part of its initial velocity in m/s. ($g = 10$ m/s²)
+= 5
+~ At the start, $\dfrac{dy}{dx} = \dfrac{u_y}{u_x}$.
+> $\dfrac{dy}{dx} = 5-10x$, which is $5$ at $x = 0$.
+> $u_y = 5\times1 = 5$ m/s.
+! Giving the speed $\sqrt{26}$ instead of the vertical part.
+@ p2207261-20|Rotational motion
+A uniform disc of mass $1$ kg and radius $R$ can turn freely about a horizontal axis through its centre, perpendicular to its plane. A $1$ kg body is fixed at its highest point. The system is released, and when the body is at the lowest point the angular speed is $4\sqrt{\dfrac x{3R}}$ rad/s. Find $x$. ($g = 10$ m/s²)
+= 5
+~ The potential energy lost by the body becomes rotational energy of both.
+> $mg(2R) = \dfrac12\left(\dfrac12mR^2+mR^2\right)\omega^2 = \dfrac34mR^2\omega^2$.
+> $\omega^2 = \dfrac{8g}{3R} = \dfrac{80}{3R}$.
+> $\dfrac{16x}{3R} = \dfrac{80}{3R}$, so $x = 5$.
+! Leaving out the moment of inertia of the fixed body.
+@ p2207261-21|Atomic structure
+The first line of the Lyman series of hydrogen has wavelength $\lambda$. The wavelengths of the third Paschen line and the second Balmer line differ by $a\lambda$. Find $a$.
+= 5
+~ Use $\dfrac1\lambda = R\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Lyman $2\to1$: $\lambda = \dfrac4{3R}$.
+> Paschen $6\to3$: $\dfrac{12}R$. Balmer $4\to2$: $\dfrac{16}{3R}$.
+> The difference is $\dfrac{20}{3R} = 5\lambda$.
+! Taking the third Paschen line as $5\to3$.
+@ p2207261-22|Waves and sound
+A person standing by a road hears a car's horn at $100$ Hz as the car comes nearer and at $50$ Hz after it passes, at the same steady speed. The driver hears $\dfrac x3$ Hz. Find $x$.
+= 200
+~ The driver moves with the horn, so the driver hears the true frequency $f$.
+> $100 = \dfrac{fv}{v-u}$ and $50 = \dfrac{fv}{v+u}$.
+> Dividing: $v+u = 2(v-u)$, so $v = 3u$.
+> $f = 100\times\dfrac{2u}{3u} = \dfrac{200}3$ Hz, so $x = 200$.
+! Taking the average, $75$ Hz.
+@ c2207261-1|Chemical bonding
+Match each species with its shape. A: $\mathrm{BrF_5}$, B: $[\mathrm{CrF_6}]^{3-}$, C: $\mathrm{O_3}$, D: $\mathrm{PCl_5}$. I: bent, II: square pyramidal, III: trigonal bipyramidal, IV: octahedral.
+- A-I, B-II, C-III, D-IV
+- A-IV, B-III, C-II, D-I
+- A-II, B-IV, C-I, D-III
+- A-III, B-IV, C-II, D-I
+= 3
+~ Count bond pairs and lone pairs.
+> $\mathrm{BrF_5}$ has five bonds and a lone pair: square pyramidal. Six ligands round Cr: octahedral.
+> The central O of ozone has a lone pair: bent. $\mathrm{PCl_5}$ has no lone pair: trigonal bipyramidal.
+! Giving $\mathrm{BrF_5}$ the shape of $\mathrm{PCl_5}$.
+@ c2207261-2|Chemical kinetics
+Match each process with its catalyst. A: $\mathrm{2SO_2+O_2\to2SO_3}$, B: $\mathrm{4NH_3+5O_2\to4NO+6H_2O}$, C: $\mathrm{N_2+3H_2\to2NH_3}$, D: hydrogenation of vegetable oil. I: Fe, II: Pt-Rh, III: $\mathrm{V_2O_5}$, IV: Ni.
+- A-III, B-I, C-II, D-IV
+- A-III, B-II, C-I, D-IV
+- A-IV, B-III, C-I, D-II
+- A-IV, B-II, C-III, D-I
+= 2
+~ These are the contact, Ostwald and Haber processes, and the making of solid fats.
+> Contact: $\mathrm{V_2O_5}$. Ostwald: Pt-Rh gauze.
+> Haber: finely divided iron. Hydrogenation of oils: nickel.
+! Swapping the Haber and Ostwald catalysts.
+@ c2207261-3|Periodic properties
+Statement I: in $\mathrm{Cl_2}$ the covalent radius is double the atomic radius of chlorine.
+Statement II: an anion is always larger than its parent atom.
+- Both are true
+- Both are false
+- I is true, II is false
+- I is false, II is true
+= 4
+~ The covalent radius is half the distance between two bonded nuclei.
+> It is a measure of the atomic radius of chlorine itself, not double it. I is false.
+> Extra electrons repel more while the nuclear charge is the same, so an anion is larger. II is true.
+! Mixing up the covalent radius with the bond length.
+@ c2207261-4|Redox reactions
+Which is not a disproportionation reaction?
+- $\mathrm{2H_2O_2\to2H_2O+O_2}$
+- $\mathrm{2NO_2+H_2O\to HNO_3+HNO_2}$
+- $\mathrm{MnO_4^-+4H^++3e^-\to MnO_2+2H_2O}$
+- $\mathrm{3MnO_4^{2-}+4H^+\to2MnO_4^-+MnO_2+2H_2O}$
+= 3
+~ In disproportionation the same element is both oxidised and reduced.
+> O in $\mathrm{H_2O_2}$ goes from $-1$ to $-2$ and $0$. N goes from $+4$ to $+5$ and $+3$. Mn goes from $+6$ to $+7$ and $+4$.
+> In the $\mathrm{MnO_4^-}$ half-reaction Mn is only reduced, from $+7$ to $+4$.
+! Choosing by the presence of manganese.
+@ c2207261-5|Redox reactions
+Purple $\mathrm{KMnO_4}$ loses its colour when titrated with oxalic acid in acid. By how much does the oxidation number of manganese change?
+- $5$
+- $1$
+- $7$
+- $2$
+= 1
+~ In acid, permanganate goes to $\mathrm{Mn^{2+}}$.
+> Mn is $+7$ in $\mathrm{MnO_4^-}$ and ends at $+2$.
+> The change is $5$.
+! Giving the final oxidation number, $2$.
+@ c2207261-6|Hydrocarbons
+A chlorine radical meets methane. What forms in this step?
+- $\mathrm{C_2H_6}$ and $\mathrm{Cl_2}$
+- $\mathrm{^\bullet CHCl_2}$ and $\mathrm{H_2}$
+- $\mathrm{^\bullet CH_3}$ and $\mathrm{HCl}$
+- $\mathrm{C_2H_6}$ and $\mathrm{HCl}$
+= 3
+~ This is a propagation step: one radical makes another.
+> The chlorine radical takes a hydrogen atom from methane.
+> $\mathrm{Cl^\bullet+CH_4\to{}^\bullet CH_3+HCl}$.
+! Choosing ethane, which forms only when two methyl radicals meet.
+@ c2207261-7|Alcohols, phenols and ethers
+Phenol gives mainly a monobromo product with $\mathrm{Br_2}$ in $\mathrm{CHCl_3}$ but 2,4,6-tribromophenol with bromine water. The difference is due to
+- hyperconjugation in the substrate
+- the polarity of the solvent
+- formation of free radicals
+- the electromeric effect of the substrate
+= 2
+~ The substrate is the same in both, so look at the solvent.
+> In water phenol partly ionises to phenoxide, which is far more reactive, and bromine is strongly polarised. Three Br atoms enter.
+> In $\mathrm{CHCl_3}$, which has low polarity, the reaction stops at one Br.
+! Blaming a radical route. Both are electrophilic substitutions.
+@ c2207261-8|Amines
+Assertion: $\mathrm{CH_3Cl}$ with aniline and anhydrous $\mathrm{AlCl_3}$ does not give o- and p-methylaniline.
+Reason: the $\mathrm{NH_2}$ group becomes deactivating by forming a salt with $\mathrm{AlCl_3}$, and so m-methylaniline is formed.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 3
+~ Aniline does not undergo Friedel-Crafts reactions.
+> The lone pair on nitrogen bonds to $\mathrm{AlCl_3}$, and the nitrogen becomes positive. This switches the ring off.
+> So no methylaniline forms, not even the meta one. The second part of the reason is wrong.
+! Accepting the reason because its first half is right.
+@ c2207261-9|d- and f-block elements
+Liquation is the best way to refine metals that have
+- a low melting point
+- a high boiling point
+- high electrical conductivity
+- less tendency to dissolve in the melt than the impurities
+= 1
+~ In liquation the metal melts and flows away from solid impurities.
+> This needs the metal to melt more easily than the impurities.
+> Tin is an example.
+! Mixing it up with zone refining, which depends on solubility in the melt.
+@ c2207261-10|p-block elements
+Which substance can stop hydrogen peroxide from decomposing?
+- urea
+- formaldehyde
+- formic acid
+- ethanol
+= 1
+~ $\mathrm{H_2O_2}$ is kept with a stabiliser.
+> Urea is the stabiliser added to stored hydrogen peroxide.
+> The other three can be oxidised by it.
+! Choosing formic acid, thinking that any acid will do.
+@ c2207261-11|p-block elements
+$\mathrm{BeCl_2}$ reacts with $\mathrm{LiAlH_4}$. Which of these form: (A) $\mathrm{AlCl_3}$, (B) $\mathrm{BeH_2}$, (C) $\mathrm{LiH}$, (D) $\mathrm{LiCl}$, (E) $\mathrm{BeAlH_4}$?
+- A, D and E
+- A, B and D
+- D and E
+- B, C and D
+= 2
+~ The hydride ions go to beryllium, and chloride goes to lithium and aluminium.
+> $\mathrm{2BeCl_2+LiAlH_4\to2BeH_2+LiCl+AlCl_3}$.
+! Thinking that the $\mathrm{AlH_4^-}$ ion stays whole.
+@ c2207261-12|p-block elements
+Borazine is made from $3$ equivalents of $X$ and $6$ equivalents of $Y$. $X$ and $Y$ are
+- $\mathrm{B(OH)_3}$ and $\mathrm{NH_3}$
+- $\mathrm{B_2H_6}$ and $\mathrm{NH_3}$
+- $\mathrm{B_2H_6}$ and $\mathrm{HN_3}$
+- $\mathrm{NH_3}$ and $\mathrm{B_2O_3}$
+= 2
+~ Borazine is $\mathrm{B_3N_3H_6}$.
+> $\mathrm{3B_2H_6+6NH_3\to2B_3N_3H_6+12H_2}$ on heating.
+! Confusing $\mathrm{NH_3}$ with $\mathrm{HN_3}$.
+@ c2207261-13|Biomolecules
+Stearic acid reacts with polyethylene glycol. The detergent formed is
+- cationic
+- a soap
+- anionic
+- non-ionic
+= 4
+~ Look for a charged group in the product.
+> An ester forms: $\mathrm{CH_3(CH_2)_{16}COO(CH_2CH_2O)_nCH_2CH_2OH}$.
+> It has no ions, so it is a non-ionic detergent.
+! Calling it a soap because stearic acid is used. A soap is a salt of the acid.
+@ c2207261-14|Mole concept
+$2$ L of a chlorophyll solution has $48$ ppm of magnesium. The number of Mg atoms is $x\times10^{20}$. Find $x$ to the nearest integer. (Mg $= 24$, $N_A = 6.02\times10^{23}$, density of the solution $1$ g/mL)
+= 24
+~ $48$ ppm is $48$ mg per litre here.
+> Mass of Mg $= 96$ mg, so $4\times10^{-3}$ mol.
+> Atoms $= 4\times10^{-3}\times6.02\times10^{23} = 24.08\times10^{20}$.
+! Using only one litre.
+@ c2207261-15|Atomic structure
+An electron and a neutron have equal de Broglie wavelengths. The electron's speed is $x$ times the neutron's. Find $x$ to the nearest integer. (Masses $9.1\times10^{-31}$ kg and $1.6\times10^{-27}$ kg)
+= 1758
+~ Equal wavelengths mean equal momenta.
+> $m_ev_e = m_nv_n$.
+> $x = \dfrac{1.6\times10^{-27}}{9.1\times10^{-31}} = 1758$.
+! Taking the square root of the mass ratio, which is for equal kinetic energies.
+@ c2207261-16|Chemical thermodynamics
+$2.4$ g of coal, taken as pure carbon, is burnt in a bomb calorimeter of heat capacity $20.0$ kJ/K. The temperature rises from $298$ K to $300$ K. The enthalpy of combustion is $-x$ kJ/mol. Find $x$.
+= 200
+~ For $\mathrm{C(s)+O_2(g)\to CO_2(g)}$ the gas moles do not change, so $\Delta H = \Delta U$.
+> Heat released $= 20.0\times2 = 40$ kJ.
+> Carbon: $\dfrac{2.4}{12} = 0.2$ mol.
+> $x = \dfrac{40}{0.2} = 200$.
+! Giving the heat for the sample, $40$ kJ.
+@ c2207261-17|Solutions
+$800$ mL of $0.5$ M $\mathrm{HNO_3}$ is heated until its volume is halved, and $11.5$ g of $\mathrm{HNO_3}$ escapes. The molarity left is $x\times10^{-2}$ M. Find $x$ to the nearest integer. ($\mathrm{HNO_3} = 63$ g/mol)
+= 54
+~ Take the lost moles from the starting moles.
+> Start: $0.400$ mol. Lost: $\dfrac{11.5}{63} = 0.1825$ mol.
+> Left: $0.2175$ mol in $0.400$ L, which is $0.544$ M.
+> $x = 54$.
+! Dividing by the first volume, $0.8$ L.
+@ c2207261-18|Equilibrium
+At $298$ K, $\mathrm{Cu(s)+2Ag^+(aq)\rightleftharpoons Cu^{2+}(aq)+2Ag(s)}$ has $K = 2\times10^{15}$. For $\mathrm{\frac12Cu^{2+}(aq)+Ag(s)\rightleftharpoons\frac12Cu(s)+Ag^+(aq)}$, $K = x\times10^{-8}$. Find $x$ to the nearest integer.
+= 2
+~ The second reaction is the first one reversed and halved.
+> $K' = \dfrac1{\sqrt K} = \dfrac1{\sqrt{2\times10^{15}}}$.
+> $K' = 2.24\times10^{-8}$, so $x = 2$.
+! Halving $K$ instead of taking the square root.
+@ c2207261-19|Electrochemistry
+How many faradays are needed to get one mole of Fe from $\mathrm{Fe_3O_4}$? Give the nearest integer.
+= 3
+~ The average oxidation state of iron in $\mathrm{Fe_3O_4}$ is $+\dfrac83$.
+> Three Fe atoms need $8$ electrons.
+> One mole needs $\dfrac83 = 2.67$ F, which rounds to $3$.
+! Giving $8$ F, which is for three moles of iron.
+@ c2207261-20|Chemical kinetics
+For $\mathrm{A\to2B+C}$ the half-life is $100$ s at $[\mathrm A] = 0.5$ mol/L and $50$ s at $[\mathrm A] = 1.0$ mol/L. Find the order.
+= 2
+~ $t_{1/2}\propto[\mathrm A]_0^{1-n}$.
+> Doubling the concentration halves the half-life, so $2^{1-n} = \dfrac12$.
+> $n = 2$.
+! Choosing first order, for which the half-life would not change.
+@ c2207261-21|Coordination compounds
+Find the difference between the spin-only magnetic moments, in BM, of $[\mathrm{Co(H_2O)_6}]\mathrm{Cl_2}$ and $[\mathrm{Cr(H_2O)_6}]\mathrm{Cl_3}$.
+= 0
+~ Count the unpaired electrons in each.
+> $\mathrm{Co^{2+}}$ is $d^7$, and water is a weak ligand: $t_{2g}^5e_g^2$ with $3$ unpaired electrons.
+> $\mathrm{Cr^{3+}}$ is $d^3$ with $3$ unpaired electrons.
+> Both have $\sqrt{15}$ BM, so the difference is $0$.
+! Treating the cobalt complex as low spin, with $1$ unpaired electron.
+@ c2207261-22|Aromatic compounds
+Benzene and excess chlorine in bright sunlight give a product $X$. How many hydrogen atoms does one molecule of $X$ have?
+= 6
+~ In ultraviolet light chlorine adds to the ring. It does not replace hydrogen.
+> $\mathrm{C_6H_6+3Cl_2\to C_6H_6Cl_6}$.
+> $X$ is benzene hexachloride, with $6$ hydrogen atoms.
+! Giving $\mathrm{C_6Cl_6}$, which needs a Lewis acid catalyst.
+@ c2207261-23|States of matter
+A mixture of $\mathrm{H_2}$ and $\mathrm{O_2}$ has $40\%$ hydrogen by mass and a total pressure of $2.2$ bar. Find the partial pressure of $\mathrm{H_2}$ in bar, to the nearest integer.
+= 2
+~ Partial pressure follows the mole fraction.
+> In $100$ g: $20$ mol of $\mathrm{H_2}$ and $\dfrac{60}{32} = 1.875$ mol of $\mathrm{O_2}$.
+> $p = \dfrac{20}{21.875}\times2.2 = 2.01$ bar.
+! Taking $40\%$ of $2.2$ bar.
