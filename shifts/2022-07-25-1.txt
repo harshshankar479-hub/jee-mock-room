@@ -1,0 +1,752 @@
+# JEE Main 2022 · 25 Jul, Shift 1
+@ m2207251-1|Functions
+How many functions $f:\{1,2,3,4\}\to\{1,2,3,4,5,6\}$ satisfy $f(1)+f(2)=f(3)$?
+- $60$
+- $90$
+- $108$
+- $126$
+= 2
+~ Fix $f(3)$ and count the pairs $(f(1),f(2))$. The value $f(4)$ is free.
+> If $f(3)=k$, there are $k-1$ ordered pairs of positive integers with sum $k$.
+> For $k=2$ to $6$ the total is $1+2+3+4+5=15$.
+> $f(4)$ has 6 choices, so there are $15\times6=90$ functions.
+! Do not forget the free choice of $f(4)$.
+@ m2207251-2|Complex numbers
+$\alpha,\beta,\gamma,\delta$ are the roots of $x^4+x^3+x^2+x+1=0$. Find $\alpha^{2021}+\beta^{2021}+\gamma^{2021}+\delta^{2021}$.
+- $-4$
+- $-1$
+- $1$
+- $4$
+= 2
+~ The roots are the fifth roots of unity other than 1.
+> Each root satisfies $x^5=1$.
+> $2021=5\times404+1$, so each power equals the root itself.
+> The sum of the roots is $-1$.
+! The root $x=1$ is not in this equation, so the sum is $-1$ and not 0.
+@ m2207251-3|Matrices and determinants
+For how many $\theta\in(0,4\pi)$ does this system have no solution? $3(\sin3\theta)x-y+z=2$, $3(\cos2\theta)x+4y+3z=3$, $6x+7y+7z=9$.
+- $6$
+- $7$
+- $8$
+- $9$
+= 2
+~ Set the determinant to zero, then check that the equations contradict each other.
+> The determinant is $21\sin3\theta+42\cos2\theta-42=0$, so $\sin3\theta+2\cos2\theta=2$.
+> With $s=\sin\theta$: $s(3-4s-4s^2)=0$, so $s=0$ or $s=\dfrac12$ ($-\dfrac32$ is impossible).
+> In $(0,4\pi)$, $s=0$ at 3 points and $s=\dfrac12$ at 4 points. Both cases contradict the third equation, so all 7 count.
+! The ends $0$ and $4\pi$ are not in the open interval.
+@ m2207251-4|Limits and continuity
+If $\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2-n-1}+n\alpha+\beta\right)=0$, find $8(\alpha+\beta)$.
+- $4$
+- $-8$
+- $-4$
+- $8$
+= 3
+~ For large $n$, $\sqrt{n^2-n-1}$ behaves like $n-\dfrac12$.
+> The terms in $n$ cancel only if $\alpha=-1$.
+> The constants cancel only if $\beta=\dfrac12$.
+> $8\left(-1+\dfrac12\right)=-4$.
+! The root does not tend to $n$ exactly. The $-n$ inside it leaves $-\dfrac12$.
+@ m2207251-5|Application of derivatives
+On $[-3,0]$, where does $f(x)=(x^2-2x+7)\,e^{4x^3-12x^2-180x+31}$ have its absolute maximum?
+- At $x=0$
+- At $x=-3$
+- At a point in $(-1,0)$
+- At a point in $(-3,-1)$
+= 2
+~ Look at the sign of each factor of the derivative.
+> The exponent has derivative $12(x-5)(x+3)$, which is negative on $(-3,0)$.
+> $x^2-2x+7$ is positive and its derivative $2x-2$ is negative there.
+> So $f'(x)<0$ on $(-3,0)$: $f$ decreases and its maximum is at $x=-3$.
+! An absolute maximum on a closed interval can be at an end point.
+@ m2207251-6|Application of derivatives
+The curve $y=ax^3+bx^2+cx+5$ touches the $x$-axis at $(-2,0)$ and cuts the $y$-axis at a point where $y'=3$. Find the local maximum value of $y$.
+- $\dfrac{27}4$
+- $\dfrac{29}4$
+- $\dfrac{37}4$
+- $\dfrac92$
+= 1
+~ Touching the axis gives $y=0$ and $y'=0$ at $x=-2$.
+> $y'(0)=c=3$.
+> $-8a+4b-1=0$ and $12a-4b+3=0$ give $a=-\dfrac12$ and $b=-\dfrac34$.
+> $y'=-\dfrac32(x-1)(x+2)$, so the local maximum is at $x=1$.
+> $y(1)=-\dfrac12-\dfrac34+3+5=\dfrac{27}4$.
+! At $x=-2$ the curve has a local minimum with value 0.
+@ m2207251-7|Area under curves
+Find the area of the region $x^2\le y\le\min\{x+2,\ 4-3x\}$.
+- $\dfrac{31}8$
+- $\dfrac{17}6$
+- $\dfrac{19}6$
+- $\dfrac{27}8$
+= 2
+~ The upper boundary changes where $x+2=4-3x$, at $x=\dfrac12$.
+> $x^2=x+2$ gives the left end $x=-1$, and $x^2=4-3x$ gives the right end $x=1$.
+> $\displaystyle\int_{-1}^{1/2}(x+2)dx=\dfrac{21}8$ and $\displaystyle\int_{1/2}^{1}(4-3x)dx=\dfrac78$.
+> Area $=\dfrac{21}8+\dfrac78-\displaystyle\int_{-1}^1x^2dx=\dfrac72-\dfrac23=\dfrac{17}6$.
+! Using only one of the two lines for the whole region gives a wrong area.
+@ m2207251-8|Definite integration
+On $[-10,10]$, $f(x)=x-[x]$ when $[x]$ is odd and $f(x)=1+[x]-x$ when $[x]$ is even, where $[x]$ is the greatest integer function. Find $\dfrac{\pi^2}{10}\displaystyle\int_{-10}^{10}f(x)\cos\pi x\,dx$.
+- $4$
+- $2$
+- $1$
+- $0$
+= 1
+~ Both $f(x)$ and $\cos\pi x$ have period 2, so the integral is 10 times the integral from 0 to 2.
+> On $[0,1)$: $\displaystyle\int_0^1(1-x)\cos\pi x\,dx=\dfrac2{\pi^2}$.
+> On $[1,2)$: $\displaystyle\int_1^2(x-1)\cos\pi x\,dx=\dfrac2{\pi^2}$.
+> The whole integral is $\dfrac{40}{\pi^2}$, so the value is 4.
+! $\cos\pi x$ changes sign when $x$ moves by 1, so the two parts add up instead of cancelling.
+@ m2207251-9|Differential equations
+The slope of a curve at $(x,y)$ is $\dfrac{2e^{2x}-6e^{-x}+9}{2+9e^{-2x}}$. The curve passes through $\left(0,\dfrac12+\dfrac\pi{2\sqrt2}\right)$ and $\left(\alpha,\dfrac12e^{2\alpha}\right)$. Find $e^\alpha$.
+- $\dfrac{3+\sqrt2}{3-\sqrt2}$
+- $\dfrac3{\sqrt2}\left(\dfrac{3+\sqrt2}{3-\sqrt2}\right)$
+- $\dfrac1{\sqrt2}\left(\dfrac{\sqrt2+1}{\sqrt2-1}\right)$
+- $\dfrac{\sqrt2+1}{\sqrt2-1}$
+= 2
+~ Multiply the top and bottom by $e^{2x}$ and split the fraction.
+> The slope is $e^{2x}-\dfrac{6e^x}{2e^{2x}+9}$.
+> So $y=\dfrac{e^{2x}}2-\sqrt2\tan^{-1}\dfrac{\sqrt2e^x}3+C$.
+> The first point gives $\dfrac C{\sqrt2}=\dfrac\pi4+\tan^{-1}\dfrac{\sqrt2}3$. The second gives $\dfrac C{\sqrt2}=\tan^{-1}\dfrac{\sqrt2e^\alpha}3$.
+> Taking tangents: $\dfrac{\sqrt2e^\alpha}3=\dfrac{1+\sqrt2/3}{1-\sqrt2/3}=\dfrac{3+\sqrt2}{3-\sqrt2}$, which gives $e^\alpha$.
+! Keep the factor $\dfrac{\sqrt2}3$ inside the inverse tangent.
+@ m2207251-10|Differential equations
+Find the general solution of $(x-y^2)\,dx+y(5x+y^2)\,dy=0$.
+- $(y^2+x)^4=C\,|(y^2+2x)^3|$
+- $(y^2+2x)^4=C\,|(y^2+x)^3|$
+- $|(y^2+x)^3|=C(2y^2+x)^4$
+- $|(y^2+2x)^3|=C(2y^2+x)^4$
+= 1
+~ Put $v=y^2$, which makes the equation homogeneous.
+> $\dfrac{dv}{dx}=\dfrac{2(v-x)}{5x+v}$. Put $v=tx$.
+> $x\dfrac{dt}{dx}=-\dfrac{(t+1)(t+2)}{t+5}$, and $\dfrac{t+5}{(t+1)(t+2)}=\dfrac4{t+1}-\dfrac3{t+2}$.
+> So $\dfrac{(t+1)^4}{|t+2|^3}=\dfrac{C}{|x|}$, which is $(y^2+x)^4=C\,|(y^2+2x)^3|$.
+! $y\,dy=\dfrac{dv}2$, so a factor of 2 appears.
+@ m2207251-11|Coordinate geometry
+A line with slope greater than 1 passes through $A(4,3)$ and meets $x-y-2=0$ at $B$, with $AB=\dfrac{\sqrt{29}}3$. On which line does $B$ lie?
+- $2x+y=9$
+- $3x-2y=7$
+- $x+2y=6$
+- $2x-3y=3$
+= 3
+~ Write $B$ as $(t+2,t)$ and use the distance.
+> $(t-2)^2+(t-3)^2=\dfrac{29}9$ gives $9t^2-45t+44=0$, so $t=\dfrac{11}3$ or $\dfrac43$.
+> The slopes of $AB$ are $\dfrac25$ and $\dfrac52$, so $t=\dfrac43$.
+> $B=\left(\dfrac{10}3,\dfrac43\right)$, and $\dfrac{10}3+\dfrac83=6$.
+! Check the slope condition before choosing a root.
+@ m2207251-12|Circles
+A circle with centre above the $x$-axis touches the $x$-axis and touches $x^2+(y-1)^2=1$ externally. Find the area between the locus of its centre and the line $y=4$.
+- $\dfrac{32\sqrt2}3$
+- $\dfrac{40\sqrt2}3$
+- $\dfrac{64}3$
+- $\dfrac{32}3$
+= 3
+~ If the centre is $(\alpha,\beta)$, the radius is $\beta$ and the distance between the centres is $\beta+1$.
+> $\alpha^2+(\beta-1)^2=(\beta+1)^2$ gives $\alpha^2=4\beta$, so the locus is $x^2=4y$.
+> Area $=2\displaystyle\int_0^42\sqrt y\,dy=\dfrac{64}3$.
+! The region lies on both sides of the $y$-axis, so double the one-sided area.
+@ m2207251-13|Three-dimensional geometry
+Plane $P$ contains the line $\dfrac{x-3}9=\dfrac{y+4}{-1}=\dfrac{z-7}{-5}$ and is perpendicular to the plane containing the lines $\dfrac x2=\dfrac y3=\dfrac z5$ and $\dfrac x3=\dfrac y7=\dfrac z8$. If $d$ is the distance of $P$ from $(2,-5,11)$, find $d^2$.
+- $\dfrac{147}2$
+- $96$
+- $\dfrac{32}3$
+- $54$
+= 3
+~ The normal of $P$ is perpendicular to the given line and to the normal of the other plane.
+> The other plane has normal $(2,3,5)\times(3,7,8)=(-11,-1,5)$.
+> $(9,-1,-5)\times(-11,-1,5)=(-10,10,-20)$, so $P$ has normal $(1,-1,2)$.
+> $P$ passes through $(3,-4,7)$: $x-y+2z=21$.
+> $d=\dfrac{|2+5+22-21|}{\sqrt6}=\dfrac8{\sqrt6}$, so $d^2=\dfrac{32}3$.
+! The question asks for $d^2$, not $d$.
+@ m2207251-14|Vectors
+In triangle $ABC$, $\overrightarrow{BC}=\vec a$, $\overrightarrow{CA}=\vec b$, $\overrightarrow{AB}=\vec c$, $|\vec a|=6\sqrt2$, $|\vec b|=2\sqrt3$ and $\vec b\cdot\vec c=12$.
+I: $|(\vec a\times\vec b)+(\vec c\times\vec b)|-|\vec c|=6(2\sqrt2-1)$.
+II: $\angle ACB=\cos^{-1}\sqrt{\dfrac23}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Going round the triangle, $\vec a+\vec b+\vec c=\vec0$.
+> $|\vec a|^2=|\vec b+\vec c|^2$: $72=12+24+|\vec c|^2$, so $|\vec c|=6$.
+> $(\vec a+\vec c)\times\vec b=-\vec b\times\vec b=\vec0$, so the left side of I is $-6$. I is false.
+> $36=72+12+2\vec a\cdot\vec b$ gives $\vec a\cdot\vec b=-24$. So $\cos ACB=\dfrac{24}{(6\sqrt2)(2\sqrt3)}=\sqrt{\dfrac23}$. II is true.
+! The angle at $C$ is between $-\vec a$ and $\vec b$, so the sign changes.
+@ m2207251-15|Probability
+For a binomial distribution the sum of the mean and the variance is 24 and their product is 128. Find the probability of one or two successes.
+- $\dfrac{33}{2^{32}}$
+- $\dfrac{33}{2^{29}}$
+- $\dfrac{33}{2^{28}}$
+- $\dfrac{33}{2^{27}}$
+= 3
+~ The mean and the variance are the roots of $t^2-24t+128=0$.
+> They are 16 and 8. The mean is the larger one.
+> $q=\dfrac12$ and $n=32$.
+> $\dfrac{32+496}{2^{32}}=\dfrac{528}{2^{32}}=\dfrac{33}{2^{28}}$.
+! The variance $npq$ is always less than the mean $np$.
+@ m2207251-16|Probability
+A fair die is thrown twice, giving $\alpha$ and then $\beta$. Find the probability that $x^2+\alpha x+\beta>0$ for every real $x$.
+- $\dfrac{17}{36}$
+- $\dfrac49$
+- $\dfrac12$
+- $\dfrac{19}{36}$
+= 1
+~ The quadratic must have a negative discriminant: $\alpha^2<4\beta$.
+> For $\beta=1,2,3,4,5,6$ the number of values of $\alpha$ is $1,2,3,3,4,4$.
+> The total is 17 out of 36.
+! If $\alpha^2=4\beta$ the quadratic becomes 0 at one point, so that case is not allowed.
+@ m2207251-17|Trigonometry
+How many solutions does $|\cos x|=\sin x$ have in $-4\pi\le x\le4\pi$?
+- $4$
+- $6$
+- $8$
+- $12$
+= 3
+~ $\sin x$ must be positive, so $x$ is in the first or second quadrant.
+> In each period of $2\pi$ the solutions are $\dfrac\pi4$ and $\dfrac{3\pi}4$.
+> The interval holds 4 periods, so there are 8 solutions.
+! Squaring gives four solutions per period. Those with $\sin x<0$ must be dropped.
+@ m2207251-18|Trigonometry
+A tower $PQ$ stands on level ground with its foot at $Q$. $R$ is on the tower with $QR=15$ m. From a point $A$ on the ground, $R$ has an angle of elevation of $60^\circ$ and the part $PR$ subtends $15^\circ$. Find the height of the tower.
+- $5(2\sqrt3+3)$ m
+- $5(\sqrt3+3)$ m
+- $10(\sqrt3+1)$ m
+- $10(2\sqrt3+1)$ m
+= 1
+~ The top $P$ is seen at $60^\circ+15^\circ=75^\circ$.
+> $AQ=\dfrac{15}{\tan60^\circ}=5\sqrt3$ m.
+> $PQ=5\sqrt3\tan75^\circ=5\sqrt3(2+\sqrt3)=10\sqrt3+15=5(2\sqrt3+3)$ m.
+! $15^\circ$ is the angle between $AR$ and $AP$, not the elevation of $P$.
+@ m2207251-19|Logic
+Which statement is a tautology?
+- $((\sim p)\vee q)\Rightarrow p$
+- $p\Rightarrow((\sim p)\vee q)$
+- $((\sim p)\vee q)\Rightarrow q$
+- $q\Rightarrow((\sim p)\vee q)$
+= 4
+~ An implication fails only when the left side is true and the right side is false.
+> If $q$ is true, $(\sim p)\vee q$ is true, so $q\Rightarrow((\sim p)\vee q)$ never fails.
+> $p$ false breaks the first and, with $q$ false, $((\sim p)\vee q)\Rightarrow q$. $p$ true with $q$ false breaks $p\Rightarrow((\sim p)\vee q)$.
+! One failing row is enough to reject a statement.
+@ m2207251-20|Matrices and determinants
+$A=\begin{bmatrix}2&-1&-1\\1&0&-1\\1&-1&0\end{bmatrix}$, $B=A-I$ and $\omega=\dfrac{\sqrt3\,i-1}2$. For how many $n\in\{1,2,\dots,100\}$ is $A^n+(\omega B)^n=A+B$?
+= 17
+~ Find $A^2$ and $B^2$ first.
+> Every row of $B$ is $(1,-1,-1)$, so $B^2=-B$. Then $A^2=(I+B)^2=I+B=A$.
+> So $A^n=A$ and $(\omega B)^n=\omega^n(-1)^{n-1}B$.
+> We need $\omega^n(-1)^{n-1}=1$, so $n$ is odd and a multiple of 3: $3,9,\dots,99$.
+> That is 17 values.
+! If $n$ is an even multiple of 3, the product is $-B$, not $B$.
+@ m2207251-21|Permutations and combinations
+All arrangements of the letters of MANKIND are listed in dictionary order. What is the position of MANKIND?
+= 1492
+~ Count the words that come before it, letter by letter. N occurs twice.
+> First letter A, D, I or K: $4\times\dfrac{6!}{2!}=1440$.
+> Starting MA, third letter D, I or K: $3\times\dfrac{4!}{2!}=36$.
+> Starting MAN, then D or I: $2\times3!=12$. Starting MANK, then D: $2!=2$. Starting MANKI, then D: 1.
+> $1440+36+12+2+1=1491$ words come before, so the position is 1492.
+! Divide by $2!$ only while both Ns are still to be placed.
+@ m2207251-22|Quadratic equations
+$a,b$ are non-zero reals. $p,r$ are the roots of $x^2-8ax+2a=0$ and $q,s$ are the roots of $x^2+12bx+6b=0$. If $\dfrac1p,\dfrac1q,\dfrac1r,\dfrac1s$ are in A.P., find $\dfrac1a-\dfrac1b$.
+= 38
+~ Sum and product of roots give the sums of the reciprocals.
+> $\dfrac1p+\dfrac1r=\dfrac{8a}{2a}=4$ and $\dfrac1q+\dfrac1s=\dfrac{-12b}{6b}=-2$.
+> So the second term is 2 and the third is $-1$. The A.P. is $5,2,-1,-4$.
+> $\dfrac1{pr}=\dfrac1{2a}=-5$ gives $\dfrac1a=-10$. $\dfrac1{qs}=\dfrac1{6b}=-8$ gives $\dfrac1b=-48$.
+> The difference is $-10+48=38$.
+! In an A.P. the average of the first and third terms is the second term.
+@ m2207251-23|Sequences and series
+$a_1=b_1=1$, and for $n\ge2$, $a_n=a_{n-1}+2$ and $b_n=a_n+b_{n-1}$. Find $\displaystyle\sum_{n=1}^{15}a_nb_n$.
+= 27560
+~ Find closed forms for both sequences.
+> $a_n=2n-1$, and $b_n$ is the sum of the first $n$ odd numbers, so $b_n=n^2$.
+> $\sum(2n^3-n^2)=2\left(\dfrac{15\times16}2\right)^2-\dfrac{15\times16\times31}6=28800-1240$.
+> The sum is 27560.
+! $\sum n^3$ is the square of $\sum n$.
+@ m2207251-24|Limits and continuity
+$f(x)=|4x^2-8x+5|$ where $8x^2-6x+1\ge0$, and $f(x)=[4x^2-8x+5]$ where $8x^2-6x+1<0$. Here $[\,\cdot\,]$ is the greatest integer function. At how many real points is $f$ not differentiable?
+= 3
+~ $4x^2-8x+5=4(x-1)^2+1$ is always positive, so the modulus adds no corner.
+> $8x^2-6x+1<0$ for $\dfrac14<x<\dfrac12$. There the quadratic falls from $\dfrac{13}4$ to 2.
+> The greatest integer jumps from 3 to 2 at $x=1-\dfrac1{\sqrt2}$.
+> At $x=\dfrac14$ the value jumps from $\dfrac{13}4$ to 3.
+> At $x=\dfrac12$ it is continuous, but the slopes are 0 and $-4$. So there are 3 points.
+! A function can be continuous at a joint and still have a corner there.
+@ m2207251-25|Limits and continuity
+Find the positive integer $k$ for which $\displaystyle\lim_{n\to\infty}\dfrac{(n+1)^{k-1}}{n^{k+1}}\left[(nk+1)+(nk+2)+\dots+(nk+n)\right]=33\lim_{n\to\infty}\dfrac{1^k+2^k+\dots+n^k}{n^{k+1}}$.
+= 5
+~ The right side is 33 times $\displaystyle\int_0^1x^kdx$.
+> The bracket is $n^2k+\dfrac{n(n+1)}2$, so the left limit is $k+\dfrac12$.
+> $k+\dfrac12=\dfrac{33}{k+1}$ gives $2k^2+3k-65=0$.
+> $(k-5)(2k+13)=0$, so $k=5$.
+! $(n+1)^{k-1}$ behaves like $n^{k-1}$, so the total power of $n$ on top is $k+1$.
+@ m2207251-26|Conic sections
+$2px-y=1$ and $2x+py=4p$ are along two diameters of the circle $x^2+y^2-2x+2fy+1=0$. A tangent to the hyperbola $3x^2-y^2=3$ passes through the centre of the circle and has slope $m>0$. Find $m$.
+= 2
+~ The centre $(1,-f)$ lies on both diameters.
+> $2p+f=1$ and $2-pf=4p$ give $2p^2-5p+2=0$, so $(p,f)=(2,-3)$ or $\left(\dfrac12,0\right)$.
+> The radius is $|f|$, so $f\ne0$ and the centre is $(1,3)$.
+> A tangent is $y=mx\pm\sqrt{m^2-3}$. So $(3-m)^2=m^2-3$, which gives $m=2$.
+! $f=0$ makes the circle a single point, so it is rejected.
+@ m2207251-27|Circles
+Circles touch the parabola $75x^2=64(5y-3)$ at $\left(\dfrac85,\dfrac65\right)$ and also touch the $y$-axis. Find the sum of their diameters.
+= 10
+~ The centres lie on the normal to the parabola at the given point.
+> The slope of the tangent is $\dfrac{150x}{320}=\dfrac34$, so a unit normal is $\left(-\dfrac35,\dfrac45\right)$.
+> The centre has $x$-coordinate $\dfrac85\mp\dfrac35r$, and this must equal $r$.
+> $r=1$ or $r=4$, so the diameters add up to $2+8=10$.
+! There is one circle on each side of the curve. Count both.
+@ p2207251-1|Units and dimensions
+If momentum $P$, area $A$ and time $T$ are the fundamental quantities, the dimensions of the coefficient of viscosity are
+- $[PA^{-1}T^0]$
+- $[PAT^{-1}]$
+- $[PA^{-1}T]$
+- $[PA^{-1}T^{-1}]$
+= 1
+~ Viscosity has dimensions $ML^{-1}T^{-1}$.
+> $P=MLT^{-1}$ and $A=L^2$.
+> $\dfrac PA=ML^{-1}T^{-1}$, which already matches, so $T$ has power 0.
+! Momentum already contains $T^{-1}$, so no extra time factor is needed.
+@ p2207251-2|Units and dimensions
+Which pair has the same dimensions?
+- Electric displacement and surface charge density
+- Displacement current and electric field
+- Current density and surface charge density
+- Electric potential and energy
+= 1
+~ Near a conductor, $D=\sigma$.
+> $D=\varepsilon_0E$ has unit $\mathrm{C\,m^{-2}}$, the same as surface charge density.
+> The other pairs differ: for example, current density is $\mathrm{A\,m^{-2}}$ and potential is energy per unit charge.
+! Electric displacement is not a length.
+@ p2207251-3|Motion in a plane
+A person walks 60 m along a circular arc that subtends $135^\circ$ at the centre. The size of the displacement is nearly (take $\cos135^\circ=-0.7$)
+- $42$ m
+- $47$ m
+- $19$ m
+- $40$ m
+= 2
+~ The displacement is the chord of the arc.
+> $R=\dfrac{60}{3\pi/4}=25.5$ m.
+> Chord $=\sqrt{2R^2(1-\cos135^\circ)}=R\sqrt{3.4}=47$ m.
+! Change $135^\circ$ to $\dfrac{3\pi}4$ radians before using $s=R\theta$.
+@ p2207251-4|Work, energy and power
+A 0.5 kg body moves in a straight line with $v=(3x^2+4)$ m/s, where $x$ is in metres. Find the net work done on it from $x=0$ to $x=2$ m.
+- $64$ J
+- $60$ J
+- $120$ J
+- $128$ J
+= 2
+~ The net work equals the change in kinetic energy.
+> $v(0)=4$ m/s and $v(2)=16$ m/s.
+> $W=\dfrac12(0.5)(256-16)=60$ J.
+! The body already has speed at $x=0$, so subtract that kinetic energy.
+@ p2207251-5|Rotational motion
+A solid cylinder and a solid sphere of the same mass and radius start from rest and roll without slipping down the same incline. The ratio of the speed of the cylinder to that of the sphere at the bottom is
+- $\sqrt{\dfrac53}$
+- $\sqrt{\dfrac45}$
+- $\sqrt{\dfrac35}$
+- $\sqrt{\dfrac{14}{15}}$
+= 4
+~ For rolling, $v^2=\dfrac{2gh}{1+I/MR^2}$.
+> The cylinder has $v^2=\dfrac43gh$ and the sphere has $v^2=\dfrac{10}7gh$.
+> The ratio is $\sqrt{\dfrac{4/3}{10/7}}=\sqrt{\dfrac{14}{15}}$.
+! The sphere has the smaller $I/MR^2$, so it is the faster one.
+@ p2207251-6|Gravitation
+Three particles $A,B,C$ of 100 kg each lie on a line with $AB=BC=13$ m. A fourth 100 kg particle is 13 m from $B$ on the perpendicular bisector of $AC$. The gravitational force on it is nearly
+- $21G$
+- $100G$
+- $59G$
+- $42G$
+= 2
+~ The pulls of $A$ and $C$ add along the line to $B$. Their sideways parts cancel.
+> $A$ and $C$ are $13\sqrt2$ m away, and each pull makes $45^\circ$ with the bisector.
+> $F=\dfrac{G(100)^2}{169}\left(1+2\times\dfrac12\times\dfrac1{\sqrt2}\right)=59.2G\times1.707\approx101G$.
+> The closest value is $100G$.
+! $59G$ is the pull of $B$ alone.
+@ p2207251-7|Thermodynamics
+A gas at $2\times10^7$ N/m² and $27^\circ$C doubles its volume isothermally and then doubles it again adiabatically ($\gamma=1.5$). The final pressure is
+- $3.536\times10^5$ Pa
+- $3.536\times10^6$ Pa
+- $1.25\times10^6$ Pa
+- $1.25\times10^5$ Pa
+= 2
+~ Use $PV$ constant for the first step and $PV^\gamma$ constant for the second.
+> After the isothermal step, $P=10^7$ Pa.
+> After the adiabatic step, $P=\dfrac{10^7}{2^{1.5}}=3.536\times10^6$ Pa.
+! The adiabatic step starts from the halved pressure.
+@ p2207251-8|Oscillations
+On a smooth floor, block 1 of total mass $3m$ sits between two walls, joined to each by a spring of constant $k$. Block 2 of mass $m$ also sits between two walls, joined to one by a spring $k$ and to the other by a spring $2k$. The ratio $\dfrac{T_1}{T_2}$ of their periods is
+- $\dfrac3{\sqrt2}$
+- $\sqrt{\dfrac32}$
+- $\sqrt{\dfrac23}$
+- $\dfrac{\sqrt2}3$
+= 1
+~ Springs on opposite sides of a block act as parallel springs.
+> $T_1=2\pi\sqrt{\dfrac{3m}{2k}}$ and $T_2=2\pi\sqrt{\dfrac m{3k}}$.
+> $\dfrac{T_1}{T_2}=\sqrt{\dfrac92}=\dfrac3{\sqrt2}$.
+! When the block moves, one spring stretches and the other shortens, but both push it back. So the constants add.
+@ p2207251-9|Moving charges and magnetism
+Two charged particles with equal kinetic energies move at right angles to a uniform magnetic field. Their radii are in the ratio $6:5$ and their masses in the ratio $9:4$. The ratio of their charges is
+- $8:5$
+- $5:4$
+- $5:3$
+- $8:7$
+= 2
+~ $r=\dfrac{\sqrt{2mK}}{qB}$, so $q\propto\dfrac{\sqrt m}r$.
+> $\dfrac{q_1}{q_2}=\sqrt{\dfrac94}\times\dfrac56=\dfrac54$.
+! Equal kinetic energies do not mean equal speeds.
+@ p2207251-10|Alternating current
+Which change raises the resonant frequency of a series LCR circuit?
+- Raising the source frequency
+- Adding another resistance in series
+- Adding another capacitor in series with the first
+- Lowering the source frequency
+= 3
+~ $f_0=\dfrac1{2\pi\sqrt{LC}}$ depends only on $L$ and $C$.
+> Capacitors in series have a smaller total capacitance.
+> A smaller $C$ gives a larger $f_0$.
+! The source frequency does not change the resonant frequency of the circuit.
+@ p2207251-11|Electromagnetic induction
+A small square loop of side $l$ lies inside a large square loop of side $L$ ($L\gg l$). They are in one plane with the same centre. Their mutual inductance is
+- $\dfrac{2\sqrt2\mu_0l^2}{\pi L}$
+- $\dfrac{\mu_0l^2}{2\sqrt2\pi L}$
+- $\dfrac{2\sqrt2\mu_0L^2}{\pi l}$
+- $\dfrac{\mu_0L^2}{2\sqrt2\pi l}$
+= 1
+~ Find the field of the large loop at its centre and multiply by the area of the small loop.
+> One side gives $\dfrac{\mu_0I}{4\pi(L/2)}(2\sin45^\circ)=\dfrac{\mu_0I}{\sqrt2\pi L}$.
+> Four sides give $B=\dfrac{2\sqrt2\mu_0I}{\pi L}$.
+> $M=\dfrac{Bl^2}I=\dfrac{2\sqrt2\mu_0l^2}{\pi L}$.
+! Pass the current through the large loop. Its field is nearly uniform over the small one.
+@ p2207251-12|Electromagnetic waves
+A parallel-plate capacitor on a 230 V (rms) supply of angular frequency 600 rad/s has an rms conduction current of 6.9 μA. Its capacitance is
+- $5$ pF
+- $50$ pF
+- $100$ pF
+- $200$ pF
+= 2
+~ $I_{rms}=V_{rms}\,\omega C$.
+> $C=\dfrac{6.9\times10^{-6}}{230\times600}=5\times10^{-11}$ F $=50$ pF.
+! 600 rad/s is already $\omega$, so do not multiply by $2\pi$.
+@ p2207251-13|Ray optics
+Which statement about rainbows is correct?
+- In the primary rainbow the observer sees red at the top and violet at the bottom
+- In the primary rainbow the observer sees violet at the top and red at the bottom
+- In the primary rainbow light is internally reflected twice in each drop
+- The primary rainbow is less bright than the secondary one
+= 1
+~ The primary bow forms by one internal reflection, and red leaves at the larger angle.
+> Red reaches the eye at about $42^\circ$ and violet at about $40^\circ$, so red comes from higher drops.
+> Two internal reflections make the secondary bow. It is fainter, with its colours reversed.
+! The order of colours in the secondary bow is the opposite.
+@ p2207251-14|Ray optics
+Light crosses slabs $A$ and $B$ of equal thickness in times $t_1$ and $t_2$. The refractive indices are in the ratio $\mu_A:\mu_B=1:2$ and $t_2-t_1=5\times10^{-10}$ s. If $v_A$ and $v_B$ are the speeds of light in the slabs, the thickness in metres is
+- $5\times10^{-10}\,v_A$
+- $5\times10^{-10}$
+- $1.5\times10^{-10}$
+- $5\times10^{-10}\,v_B$
+= 1
+~ The time is proportional to the refractive index.
+> $t_2=2t_1$, so $t_1=5\times10^{-10}$ s.
+> Thickness $=v_At_1=5\times10^{-10}\,v_A$.
+! The time in $B$ is $10^{-9}$ s, so it goes with $v_B$ as $10^{-9}v_B$.
+@ p2207251-15|Dual nature of matter
+The greatest kinetic energy of the photoelectrons from a metal doubles when the light is changed from 800 nm to 500 nm. Take $hc=1230$ eV nm. The work function is
+- $1.537$ eV
+- $2.46$ eV
+- $0.615$ eV
+- $1.23$ eV
+= 3
+~ Write Einstein's equation for both wavelengths.
+> The photon energies are $1.5375$ eV and $2.46$ eV.
+> $2.46-\phi=2(1.5375-\phi)$, so $\phi=0.615$ eV.
+! The kinetic energy doubles, not the photon energy.
+@ p2207251-16|Atoms and nuclei
+The momentum of an electron in the $n$th Bohr orbit of radius $r$ is
+- $\dfrac{nh}{2\pi r}$
+- $\dfrac{nh}{2r}$
+- $\dfrac{nh}{2\pi}$
+- $\dfrac{2\pi r}{nh}$
+= 1
+~ Bohr's condition is $mvr=\dfrac{nh}{2\pi}$.
+> Divide by $r$: $mv=\dfrac{nh}{2\pi r}$.
+! $\dfrac{nh}{2\pi}$ is the angular momentum.
+@ p2207251-17|Magnetism and matter
+An electron has orbital angular momentum $\vec L$. Its orbital magnetic moment is
+- $\dfrac{e\vec L}{2m}$
+- $-\dfrac{e\vec L}{2m}$
+- $-\dfrac{e\vec L}m$
+- $\dfrac{2e\vec L}m$
+= 2
+~ The ratio of magnetic moment to angular momentum is $\dfrac q{2m}$.
+> For an electron $q=-e$, so $\vec\mu=-\dfrac{e\vec L}{2m}$.
+! The negative charge makes $\vec\mu$ and $\vec L$ point in opposite directions.
+@ p2207251-18|Motion in a straight line
+A car at 150 km/h stops in 27 m after the brakes are applied. With the same braking, in how many metres does it stop from one-third of that speed?
+= 3
+~ For a fixed deceleration, the stopping distance varies as $v^2$.
+> $\dfrac{27}{3^2}=3$ m.
+! The distance falls by a factor of 9, not 3.
+@ p2207251-19|Mechanical properties of solids
+A wire of length $L$ and radius $r$ stretches by 5 cm under a pull $F$. By how many cm does a wire of the same material, with length $4L$ and radius $4r$, stretch under a pull $4F$?
+= 5
+~ $\Delta L=\dfrac{FL}{\pi r^2Y}$.
+> The factor is $\dfrac{4\times4}{4^2}=1$.
+> The extension stays 5 cm.
+! The area grows with the square of the radius.
+@ p2207251-20|Thermal properties
+A 20 cm length standard is the difference between a brass strip 40 cm long and an iron strip. This difference must not change with temperature. Find the length of the iron strip in cm. ($\alpha_{iron}=1.2\times10^{-5}$ K⁻¹, $\alpha_{brass}=1.8\times10^{-5}$ K⁻¹)
+= 60
+~ The two strips must expand by the same amount.
+> $L_i\alpha_i=L_b\alpha_b$.
+> $L_i=\dfrac{40\times1.8}{1.2}=60$ cm, and $60-40=20$ cm as needed.
+! The strip with the smaller $\alpha$ must be longer.
+@ p2207251-21|Waves and sound
+A cyclist rides at 18 km/h towards a hill. A source at rest behind him sounds at 640 Hz. Sound travels at 320 m/s. How many beats per second does he hear between the direct and the reflected sound?
+= 20
+~ He moves away from the source but towards the reflected sound.
+> His speed is 5 m/s.
+> Direct: $640\times\dfrac{315}{320}=630$ Hz. Reflected: $640\times\dfrac{325}{320}=650$ Hz.
+> The beat frequency is 20 Hz.
+! The hill reflects 640 Hz, because the source and the hill are at rest.
+@ p2207251-22|Electrostatics
+A sphere of radius 6 m has a uniform volume charge density of $2\ \mu\mathrm{C\,cm^{-3}}$. The electric field at its surface is $x\times10^{10}$ N/C. Find $x$ to the nearest integer. ($\varepsilon_0=8.85\times10^{-12}$ SI units)
+= 45
+~ By Gauss's law, $E=\dfrac{\rho R}{3\varepsilon_0}$ at the surface.
+> $2\ \mu\mathrm{C\,cm^{-3}}=2\ \mathrm{C\,m^{-3}}$.
+> $E=\dfrac{2\times6}{3\times8.85\times10^{-12}}=4.52\times10^{11}$ N/C, which is $45.2\times10^{10}$ N/C.
+! $1\ \mathrm{cm^3}=10^{-6}\ \mathrm{m^3}$, which cancels the micro exactly.
+@ p2207251-23|Current electricity
+Eight copper wires, each of length $l$ and diameter $d$, are joined in parallel. A single copper wire of length $2l$ has the same resistance. Its diameter is $xd$. Find $x$.
+= 4
+~ $R=\dfrac{\rho l}A$, and eight wires in parallel have 8 times the area.
+> $\dfrac l{8d^2}=\dfrac{2l}{x^2d^2}$ gives $x^2=16$.
+> $x=4$.
+! The longer wire needs twice the area on top of the factor of 8.
+@ p2207251-24|Semiconductors
+A violet LED emits light of wavelength 4000 Å. Find the band gap of its semiconductor in eV, to the nearest integer.
+= 3
+~ The photon energy equals the band gap.
+> $E=\dfrac{12400}{4000}=3.1$ eV, which rounds to 3.
+! Use $hc=12400$ eV Å when the wavelength is in ångströms.
+@ p2207251-25|Electromagnetic waves
+A TV tower must reach 6.03 lakh people. The average population density is 100 per km² and the radius of the Earth is 6400 km. Find the height of the tower in metres, to the nearest 10 m.
+= 150
+~ The area covered is $\pi d^2=2\pi Rh$.
+> Area needed: $\dfrac{6.03\times10^5}{100}=6030$ km².
+> $h=\dfrac{6030}{2\pi\times6400}=0.15$ km $=150$ m.
+! 6.03 lakh is $6.03\times10^5$.
+@ c2207251-1|Mole concept
+$\mathrm{SO_2Cl_2+2H_2O\to H_2SO_4+2HCl}$. The acids formed need 16 mol of NaOH for neutralisation. How many moles of $\mathrm{SO_2Cl_2}$ were used?
+- $16$
+- $8$
+- $4$
+- $2$
+= 3
+~ Count the $\mathrm{H^+}$ ions from each mole of $\mathrm{SO_2Cl_2}$.
+> $\mathrm{H_2SO_4}$ gives 2 and the two HCl give 2, so 4 in all.
+> $\dfrac{16}4=4$ mol.
+! Sulphuric acid needs two moles of NaOH.
+@ c2207251-2|Atomic structure
+Which set of quantum numbers $(n,l,m_l,m_s)$ is not allowed?
+- $3,\ 2,\ 0,\ +\dfrac12$
+- $3,\ 2,\ -2,\ +\dfrac12$
+- $3,\ 3,\ -3,\ -\dfrac12$
+- $3,\ 0,\ 0,\ -\dfrac12$
+= 3
+~ $l$ goes from 0 to $n-1$.
+> For $n=3$, $l$ can be 0, 1 or 2, so $l=3$ is not allowed.
+! $m_l=-l$ is allowed. The fault is in $l$.
+@ c2207251-3|Solutions
+A solution with 0.5 mL of formic acid (density 1.05 g/mL) per litre of water freezes $0.0405^\circ$C below water. $K_f=1.86$ K kg mol⁻¹. The van't Hoff factor is nearly
+- $0.8$
+- $1.1$
+- $1.9$
+- $2.4$
+= 3
+~ $i$ is the observed depression divided by $K_fm$.
+> Moles: $\dfrac{0.5\times1.05}{46}=0.0114$ in about 1 kg of water.
+> $K_fm=0.0212$, so $i=\dfrac{0.0405}{0.0212}=1.9$.
+! Change the volume of acid to mass with its density first.
+@ c2207251-4|Equilibrium
+20 mL of 0.1 M $\mathrm{NH_4OH}$ is mixed with 40 mL of 0.05 M HCl. $K_b=10^{-5}$. The pH is nearest to ($\log2=0.30$, $\log3=0.48$)
+- $3.2$
+- $4.2$
+- $5.2$
+- $6.2$
+= 3
+~ The amounts are equal, so only the salt $\mathrm{NH_4Cl}$ is left. It makes the solution acidic.
+> 2 mmol of salt in 60 mL is $\dfrac1{30}$ M.
+> $K_a=10^{-9}$, so $[\mathrm{H^+}]=\sqrt{\dfrac{10^{-9}}{30}}$.
+> $\mathrm{pH}=\dfrac12(9+1.48)=5.24$.
+! Use the total volume of 60 mL for the salt.
+@ c2207251-5|Chemical kinetics
+Match each reaction with its catalyst.
+A: $\mathrm{N_2+3H_2\to2NH_3}$; B: $\mathrm{CO+3H_2\to CH_4+H_2O}$; C: $\mathrm{CO+H_2\to HCHO}$; D: $\mathrm{CO+2H_2\to CH_3OH}$.
+(i) Cu; (ii) $\mathrm{Cu/ZnO-Cr_2O_3}$; (iii) $\mathrm{Fe_xO_y+K_2O+Al_2O_3}$; (iv) Ni.
+- A-ii, B-iv, C-i, D-iii
+- A-ii, B-i, C-iv, D-iii
+- A-iii, B-iv, C-i, D-ii
+- A-iii, B-i, C-iv, D-ii
+= 3
+~ The same gases, CO and $\mathrm{H_2}$, give different products with different catalysts.
+> Ammonia needs the iron oxide catalyst with promoters.
+> Ni gives methane, Cu gives methanal, and $\mathrm{Cu/ZnO-Cr_2O_3}$ gives methanol.
+! Cu alone gives methanal. The mixed oxide catalyst gives methanol.
+@ c2207251-6|Periodic properties
+The IUPAC temporary name of the element with configuration $[\mathrm{Rn}]\,5f^{14}6d^17s^2$ is
+- Unnilbium
+- Unnilunium
+- Unnilquadium
+- Unniltrium
+= 4
+~ Add the electrons to find the atomic number.
+> $86+14+1+2=103$.
+> The digits 1, 0, 3 read un, nil, tri, so the name is unniltrium.
+! Radon has 86 electrons.
+@ c2207251-7|p-block elements
+Which of CaO, FeO, $\mathrm{Al_2O_3}$, ZnO and NiO is removed as slag in the extraction of copper?
+- $\mathrm{Al_2O_3}$ and ZnO only
+- CaO, FeO and NiO only
+- CaO and FeO only
+- FeO only
+= 4
+~ Silica is added to remove the iron in the ore.
+> Roasting turns the iron sulphide into FeO.
+> $\mathrm{FeO+SiO_2\to FeSiO_3}$, which is the slag.
+! Calcium silicate slag belongs to the blast furnace for iron.
+@ c2207251-8|Redox reactions
+In acidic medium, $\mathrm{KMnO_4}$ reacts with $\mathrm{H_2O_2}$ to give mainly
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{Mn^{4+}}$
+- $\mathrm{Mn^{3+}}$
+- $\mathrm{Mn^{6+}}$
+= 1
+~ In acid, permanganate takes five electrons.
+> $\mathrm{2MnO_4^-+5H_2O_2+6H^+\to2Mn^{2+}+5O_2+8H_2O}$.
+! $\mathrm{MnO_2}$ forms in neutral or weakly basic medium.
+@ c2207251-9|Periodic properties
+The correct order of density of the alkali metals is
+- $\mathrm{Li<K<Na<Rb<Cs}$
+- $\mathrm{Li<Na<K<Rb<Cs}$
+- $\mathrm{Cs<Rb<K<Na<Li}$
+- $\mathrm{Li<Na<K<Cs<Rb}$
+= 1
+~ Density rises down the group, with one exception.
+> Potassium (0.86 g/cm³) is less dense than sodium (0.97 g/cm³).
+> So the order is $\mathrm{Li<K<Na<Rb<Cs}$.
+! The jump in atomic size at K outweighs the rise in mass.
+@ c2207251-10|Chemical bonding
+$\mathrm{BF_3}$ reacts with NaH at 450 K to give A and NaF. A reacts with $\mathrm{NMe_3}$ to give B. The geometry around boron in B is
+- trigonal planar
+- tetrahedral
+- pyramidal
+- square planar
+= 2
+~ A is diborane, and the amine gives it an adduct.
+> $\mathrm{2BF_3+6NaH\to B_2H_6+6NaF}$.
+> $\mathrm{B_2H_6+2NMe_3\to2BH_3\cdot NMe_3}$. Boron now has four bond pairs, so it is tetrahedral.
+! Boron is planar only when it has three bond pairs.
+@ c2207251-11|p-block elements
+Which is not usually a component of photochemical smog?
+- $\mathrm{NO}$
+- $\mathrm{NO_2}$
+- $\mathrm{SO_2}$
+- $\mathrm{HCHO}$
+= 3
+~ Photochemical smog is oxidising. It comes from nitrogen oxides and hydrocarbons.
+> Its parts include NO, $\mathrm{NO_2}$, ozone, methanal, acrolein and PAN.
+> $\mathrm{SO_2}$ belongs to classical smog.
+! Classical smog is smoke, fog and $\mathrm{SO_2}$, and it is reducing.
+@ c2207251-12|Biomolecules
+Which structure of a protein stays intact when it is denatured?
+- Primary
+- Secondary
+- Tertiary
+- Quaternary
+= 1
+~ Denaturation unfolds the chain but does not break peptide bonds.
+> Heat or a change of pH breaks hydrogen bonds and other weak links.
+> The order of the amino acids stays the same.
+! Breaking the peptide bonds would be hydrolysis.
+@ c2207251-13|Biomolecules
+Drugs that bind to a receptor, stop its natural function and block a message are called
+- agonists
+- antagonists
+- allosteric effectors
+- antihistamines
+= 2
+~ An antagonist works against the natural messenger.
+> It occupies the binding site, so the messenger cannot bind and the message is blocked.
+! An agonist copies the natural messenger and switches the receptor on.
+@ c2207251-14|Alcohols, phenols and ethers
+I: Heating glycerol with $\mathrm{KHSO_4}$ removes water and gives acrolein.
+II: Acrolein has a fruity smell and its formation is a test for glycerol.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $\mathrm{KHSO_4}$ is a dehydrating agent, and acrolein smells sharp.
+> Glycerol loses two molecules of water to give $\mathrm{CH_2{=}CHCHO}$, so I is true.
+> Acrolein does show that glycerol is present, but its smell is pungent, not fruity. II is false.
+! A fruity smell is typical of esters.
+@ c2207251-15|Chemical bonding
+How many of these are diamagnetic: $\mathrm{N_2,\ N_2^+,\ N_2^-,\ N_2^{2-},\ O_2,\ O_2^+,\ O_2^-,\ O_2^{2-}}$?
+= 2
+~ A species with an odd number of electrons is always paramagnetic.
+> $\mathrm{N_2^+,N_2^-,O_2^+,O_2^-}$ have odd numbers of electrons.
+> $\mathrm{N_2^{2-}}$ and $\mathrm{O_2}$ have 16 electrons, with two unpaired in $\pi^*$.
+> Only $\mathrm{N_2}$ and $\mathrm{O_2^{2-}}$ have all electrons paired.
+! $\mathrm{N_2^{2-}}$ has the same number of electrons as $\mathrm{O_2}$, so it is paramagnetic.
+@ c2207251-16|Chemical thermodynamics
+The enthalpies of combustion at 298 K are: propane $-2220.0$, graphite $-393.5$ and hydrogen $-285.8$ kJ/mol. Find the magnitude of the enthalpy of formation of propane in kJ/mol, to the nearest integer.
+= 104
+~ Formation enthalpy is the combustion enthalpy of the elements minus that of the compound.
+> $\mathrm{3C+4H_2\to C_3H_8}$.
+> $\Delta H=3(-393.5)+4(-285.8)+2220.0=-103.7$ kJ/mol.
+> The magnitude is 104.
+! Propane needs 4 mol of $\mathrm{H_2}$, not 8.
+@ c2207251-17|States of matter
+A moist gas is at 4 atm and $27^\circ$C. Its volume is doubled at the same temperature, with water still present. The new pressure is $x\times10^{-1}$ atm. Find $x$. (Vapour pressure of water at $27^\circ$C is 0.4 atm.)
+= 22
+~ Only the dry gas follows Boyle's law here. The vapour pressure stays the same.
+> Dry gas: $4-0.4=3.6$ atm, which becomes 1.8 atm.
+> Total: $1.8+0.4=2.2$ atm $=22\times10^{-1}$ atm.
+! Halving the total pressure would give 2.0 atm, which is wrong.
+@ c2207251-18|Electrochemistry
+The cell $\mathrm{Zn\,|\,Zn^{2+}\,||\,Sn^{x+}\,|\,Sn}$ has an emf of 0.801 V at 298 K when the reaction quotient is $10^{-2}$. $E^\circ(\mathrm{Zn^{2+}/Zn})=-0.763$ V, $E^\circ(\mathrm{Sn^{x+}/Sn})=+0.008$ V and $\dfrac{2.303RT}F=0.06$ V. How many electrons are transferred in the cell reaction?
+= 4
+~ Use the Nernst equation.
+> $E^\circ=0.008+0.763=0.771$ V.
+> $0.801=0.771-\dfrac{0.06}n\log10^{-2}=0.771+\dfrac{0.12}n$.
+> $n=\dfrac{0.12}{0.03}=4$.
+! $\log10^{-2}$ is negative, so the emf is above $E^\circ$.
+@ c2207251-19|Chemical kinetics
+The half-life of a gas A is 240 s when its initial pressure is 500 torr and 4.0 min when it is 250 torr. Find the order of the reaction.
+= 1
+~ Compare the two half-lives in the same unit.
+> $4.0$ min $=240$ s, so the half-life does not depend on the pressure.
+> That is true only for first order.
+! Change minutes to seconds before comparing.
+@ c2207251-20|Coordination compounds
+Among $\mathrm{[Co(NH_3)_6]^{3+}}$, $\mathrm{[CoCl(NH_3)_5]^{2+}}$, $\mathrm{[Co(CN)_6]^{3-}}$ and $\mathrm{[Co(NH_3)_5(H_2O)]^{3+}}$, take the one that absorbs light of the shortest wavelength. Find its spin-only magnetic moment in B.M.
+= 0
+~ The strongest ligands give the largest splitting, so the shortest wavelength.
+> $\mathrm{CN^-}$ is the strongest ligand here, so the complex is $\mathrm{[Co(CN)_6]^{3-}}$.
+> $\mathrm{Co^{3+}}$ is $d^6$ and low spin, $t_{2g}^6$. It has no unpaired electrons.
+! A large splitting means high energy and a short wavelength.
+@ c2207251-21|d- and f-block elements
+One of the ions $\mathrm{Co^{3+},\ Ti^{2+},\ V^{2+},\ Cr^{2+}}$ cannot set hydrogen free from a dilute mineral acid. Find its spin-only magnetic moment as a gaseous ion in B.M., to the nearest integer.
+= 5
+~ To release hydrogen, the ion must be a strong reducing agent.
+> $\mathrm{Ti^{2+},V^{2+},Cr^{2+}}$ are easily oxidised. $\mathrm{Co^{3+}}$ is an oxidising agent, so it is the one.
+> Gaseous $\mathrm{Co^{3+}}$ is $3d^6$ with 4 unpaired electrons.
+> $\sqrt{4\times6}=4.9$, which rounds to 5.
+! A free gaseous ion has no ligands, so its electrons are not forced to pair.
+@ c2207251-22|Organic purification
+In Kjeldahl's method, the ammonia from 0.25 g of a compound neutralised 2.5 mL of 2 M $\mathrm{H_2SO_4}$. Find the percentage of nitrogen in the compound.
+= 56
+~ One mole of $\mathrm{H_2SO_4}$ takes up two moles of ammonia.
+> Moles of $\mathrm{H_2SO_4}$: $5\times10^{-3}$, so moles of N: $10^{-2}$.
+> Mass of N: 0.14 g, and $\dfrac{0.14}{0.25}\times100=56\%$.
+! Missing the factor of 2 gives 28%.
