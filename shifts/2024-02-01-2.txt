@@ -1,0 +1,795 @@
+# JEE Main 2024 · 1 Feb, Shift 2
+@ m2402012-1|Limits and continuity
+Let $f(x)=\left|2x^2+5|x|-3\right|$ for real $x$. If $f$ is discontinuous at $m$ points and not differentiable at $n$ points, find $m+n$.
+- $5$
+- $2$
+- $0$
+- $3$
+= 4
+~ The function is made of continuous pieces. Corners can appear at $x=0$ and where the inside is zero.
+> $f$ is continuous everywhere, so $m=0$.
+> $2x^2+5|x|-3=(2|x|-1)(|x|+3)=0$ at $x=\pm\dfrac12$, and the graph has corners there.
+> Near 0, $f=3-5|x|-2x^2$ has a corner at $x=0$. So $n=3$ and $m+n=3$.
+! The corner at $x=0$ comes from the inner $|x|$ and is easy to miss.
+@ m2402012-2|Quadratic equations
+$\alpha,\beta$ are the roots of $px^2+qx-r=0$, where $p,q,r$ are consecutive terms of a non-constant geometric progression. If $\dfrac1\alpha+\dfrac1\beta=\dfrac34$, find $(\alpha-\beta)^2$.
+- $\dfrac{80}9$
+- $9$
+- $\dfrac{20}3$
+- $8$
+= 1
+~ The sum of reciprocals gives the common ratio.
+> $\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac{-q/p}{-r/p}=\dfrac qr=\dfrac34$, so the common ratio is $\dfrac43$.
+> $\alpha+\beta=-\dfrac43$ and $\alpha\beta=-\dfrac{16}9$.
+> $(\alpha-\beta)^2=\dfrac{16}9+\dfrac{64}9=\dfrac{80}9$.
+! The constant term is $-r$, so the product of the roots is negative.
+@ m2402012-3|Trigonometry
+How many solutions does $4\sin^2x-4\cos^3x+9-4\cos x=0$ have in $[-2\pi,2\pi]$?
+- $1$
+- $3$
+- $2$
+- $0$
+= 4
+~ Write everything in $c=\cos x$ and remember that $c\le1$.
+> The equation becomes $4c^3+4c^2+4c=13$.
+> The left side increases with $c$, since $12c^2+8c+4>0$. Its greatest value, at $c=1$, is 12.
+> It never reaches 13, so there are no solutions.
+! The cubic does have a real root, but it is greater than 1.
+@ m2402012-4|Definite integration
+Evaluate $\displaystyle\int_0^1(2x^3-3x^2-x+1)^3\,dx$.
+- $0$
+- $1$
+- $2$
+- $-1$
+= 1
+~ Replace $x$ by $1-x$ and see what happens to the bracket.
+> $2(1-x)^3-3(1-x)^2-(1-x)+1=-(2x^3-3x^2-x+1)$.
+> An odd power keeps the minus sign, so $I=-I$.
+> $I=0$.
+! There is no need to expand the cube. The symmetry about $x=\dfrac12$ does all the work.
+@ m2402012-5|Conic sections
+$P$ is on $\dfrac{x^2}9+\dfrac{y^2}4=1$. The vertical line through $P$ meets $x^2+y^2=9$ at $Q$, on the same side of the $x$-axis as $P$. $R$ on $PQ$ has $PR:RQ=4:3$. The eccentricity of the locus of $R$ is
+- $\dfrac{11}{19}$
+- $\dfrac{13}{21}$
+- $\dfrac{\sqrt{139}}{23}$
+- $\dfrac{\sqrt{13}}7$
+= 4
+~ $P$ and $Q$ share the same angle: $P(3\cos\theta,2\sin\theta)$ and $Q(3\cos\theta,3\sin\theta)$.
+> The $y$-coordinate of $R$ is $\dfrac{4(3\sin\theta)+3(2\sin\theta)}7=\dfrac{18}7\sin\theta$.
+> The locus is an ellipse with semi-axes 3 and $\dfrac{18}7$.
+> $e^2=1-\dfrac{36}{49}=\dfrac{13}{49}$.
+! In the section formula 4 multiplies the coordinate of $Q$, the far end.
+@ m2402012-6|Binomial theorem
+In the expansion of $\left(\dfrac{x^{1/3}}3+\dfrac1{2x^{2/3}}\right)^{18}$, $m$ and $n$ are the coefficients of the 7th and 13th terms. Find $\left(\dfrac nm\right)^{1/3}$.
+- $\dfrac49$
+- $\dfrac19$
+- $\dfrac14$
+- $\dfrac94$
+= 4
+~ The binomial coefficients ${}^{18}C_6$ and ${}^{18}C_{12}$ are equal and cancel.
+> $m={}^{18}C_6\left(\dfrac13\right)^{12}\left(\dfrac12\right)^6$ and $n={}^{18}C_{12}\left(\dfrac13\right)^6\left(\dfrac12\right)^{12}$.
+> $\dfrac nm=\dfrac{3^6}{2^6}$.
+> The cube root is $\dfrac{3^2}{2^2}=\dfrac94$.
+! The 7th term has $r=6$ and the 13th has $r=12$.
+@ m2402012-7|Differential equations
+$f$ is differentiable on $\mathbb R$ with $f'(x)=\alpha f(x)+3$, $f(0)=2$ and $\displaystyle\lim_{x\to\infty}f(x)=1$ $(\alpha\ne0)$. Find $f(-\log_e2)$.
+- $3$
+- $5$
+- $9$
+- $7$
+= 3
+~ When $f$ settles at 1 its slope tends to 0, which gives $\alpha$.
+> $0=\alpha+3$, so $\alpha=-3$.
+> The solution is $f(x)=1+Ce^{-3x}$, and $f(0)=2$ gives $C=1$.
+> $f(-\log_e2)=1+2^3=9$.
+! $e^{-3(-\log_e2)}=8$, not $\dfrac18$.
+@ m2402012-8|Three-dimensional geometry
+$P$ and $Q$ are the points of $\dfrac{x+3}8=\dfrac{y-4}2=\dfrac{z+1}2$ at distance 6 from $R(1,2,3)$. If the centroid of triangle $PQR$ is $(\alpha,\beta,\gamma)$, find $\alpha^2+\beta^2+\gamma^2$.
+- $26$
+- $36$
+- $18$
+- $24$
+= 3
+~ Use the simpler direction $(4,1,1)$ for the parameter.
+> A point is $(-3+4t,4+t,-1+t)$. Its squared distance from $R$ is $(4t-4)^2+(t+2)^2+(t-4)^2=18t^2-36t+36$.
+> This equals 36 for $t=0,2$: $P(-3,4,-1)$ and $Q(5,6,1)$.
+> The centroid is $(1,4,1)$ and the sum is 18.
+! The centroid includes $R$ and divides by 3.
+@ m2402012-9|Sequences and series
+In an arithmetic progression $S_{10}=390$ and the ratio of the 10th to the 5th term is $15:7$. Find $S_{15}-S_5$.
+- $800$
+- $890$
+- $790$
+- $690$
+= 3
+~ Turn both facts into equations in $a$ and $d$.
+> $7(a+9d)=15(a+4d)$ gives $3d=8a$.
+> $10a+45d=390$ becomes $130a=390$, so $a=3$ and $d=8$.
+> $S_{15}=45+840=885$ and $S_5=15+80=95$. The difference is 790.
+! $S_{15}-S_5$ is the sum of terms 6 to 15, not of terms 5 to 15.
+@ m2402012-10|Definite integration
+If $\displaystyle\int_0^{\pi/3}\cos^4x\,dx=a\pi+b\sqrt3$ with $a,b$ rational, find $9a+8b$.
+- $2$
+- $1$
+- $3$
+- $\dfrac32$
+= 1
+~ Use $\cos^4x=\dfrac38+\dfrac12\cos2x+\dfrac18\cos4x$.
+> The integral is $\left[\dfrac{3x}8+\dfrac{\sin2x}4+\dfrac{\sin4x}{32}\right]_0^{\pi/3}$.
+> This is $\dfrac\pi8+\dfrac{\sqrt3}8-\dfrac{\sqrt3}{64}=\dfrac\pi8+\dfrac{7\sqrt3}{64}$.
+> $9a+8b=\dfrac98+\dfrac78=2$.
+! $\sin\dfrac{4\pi}3$ is negative.
+@ m2402012-11|Functions
+The domain of $f(x)=\dfrac{\sqrt{x^2-25}}{4-x^2}+\log_{10}(x^2+2x-15)$ is $(-\infty,\alpha)\cup[\beta,\infty)$. Find $\alpha^2+\beta^3$.
+- $140$
+- $175$
+- $150$
+- $125$
+= 3
+~ Take the overlap of the conditions from the root, the fraction and the log.
+> Root: $x\le-5$ or $x\ge5$. This already leaves out $x=\pm2$.
+> Log: $(x+5)(x-3)>0$, so $x<-5$ or $x>3$.
+> The domain is $(-\infty,-5)\cup[5,\infty)$. So $25+125=150$.
+! $x=-5$ makes the log undefined, but $x=5$ is allowed.
+@ m2402012-12|Sets and relations
+On $\mathbb R$, $a\,R_1\,b$ when $a^2+b^2=1$. On $\mathbb N\times\mathbb N$, $(a,b)\,R_2\,(c,d)$ when $a+d=b+c$. Which are equivalence relations?
+- only $R_1$
+- only $R_2$
+- both $R_1$ and $R_2$
+- neither $R_1$ nor $R_2$
+= 2
+~ Rewrite $R_2$ as $a-b=c-d$: two pairs are related when they have the same difference.
+> Having the same value of a function is always reflexive, symmetric and transitive. So $R_2$ is an equivalence relation.
+> $R_1$ fails to be reflexive: $1^2+1^2\ne1$.
+! One failed property is enough to reject $R_1$.
+@ m2402012-13|Three-dimensional geometry
+The mirror image of $P(3,4,9)$ in the line $\dfrac{x-1}3=\dfrac{y+1}2=\dfrac{z-2}1$ is $(\alpha,\beta,\gamma)$. Find $14(\alpha+\beta+\gamma)$.
+- $102$
+- $138$
+- $108$
+- $132$
+= 3
+~ The foot of the perpendicular is the midpoint of $P$ and its image.
+> $(1+3t,-1+2t,2+t)$ is the foot when $14t=3(2)+2(5)+1(7)=23$.
+> Its coordinates add to $2+6t=2+\dfrac{138}{14}$.
+> For the image: $2\left(2+\dfrac{138}{14}\right)-16=-12+\dfrac{276}{14}$. Times 14 this is 108.
+! Only the sum is needed, so there is no need to find each coordinate.
+@ m2402012-14|Matrices and determinants
+The system $x+2y+3z=5$, $2x+3y+z=9$, $4x+3y+\lambda z=\mu$ has infinitely many solutions. Find $\lambda+2\mu$.
+- $28$
+- $17$
+- $22$
+- $15$
+= 2
+~ The last equation must be $p$ times the first plus $q$ times the second.
+> $p+2q=4$ and $2p+3q=3$ give $q=5$, $p=-6$.
+> $\lambda=-18+5=-13$ and $\mu=-30+45=15$.
+> $\lambda+2\mu=17$.
+! The constants must fit the same combination, or there is no solution at all.
+@ m2402012-15|Statistics
+Ten observations satisfy $\sum(x_i-\alpha)=2$ and $\sum(x_i-\beta)^2=40$, with $\alpha,\beta$ positive integers. Their mean is $\dfrac65$ and variance $\dfrac{84}{25}$. Find $\dfrac\beta\alpha$.
+- $2$
+- $\dfrac32$
+- $\dfrac52$
+- $1$
+= 1
+~ The mean and variance give $\sum x_i$ and $\sum x_i^2$.
+> $\sum x_i=12$, so $12-10\alpha=2$ and $\alpha=1$.
+> $\sum x_i^2=10\left(\dfrac{84}{25}+\dfrac{36}{25}\right)=48$.
+> $48-24\beta+10\beta^2=40$ gives $\beta=2$ or $\beta=0.4$. The integer is 2, so the ratio is 2.
+! $\beta$ is not the mean, so $\sum(x_i-\beta)^2$ is not 10 times the variance.
+@ m2402012-16|Probability
+The probability that Ajay does not appear in an exam is $\dfrac27$, and the probability that both Ajay and Vijay appear is $\dfrac15$. The probability that Ajay appears and Vijay does not is
+- $\dfrac9{35}$
+- $\dfrac{18}{35}$
+- $\dfrac{24}{35}$
+- $\dfrac3{35}$
+= 2
+~ Ajay appearing splits into two cases: with Vijay and without Vijay.
+> $P(\text{Ajay appears})=1-\dfrac27=\dfrac57$.
+> $\dfrac57-\dfrac15=\dfrac{18}{35}$.
+! Do not assume the two events are independent.
+@ m2402012-17|Circles
+The locus of the midpoints of chords of $x^2+(y-1)^2=1$ drawn through the origin meets $x+y=1$ at $P$ and $Q$. Find $PQ$.
+- $\dfrac1{\sqrt2}$
+- $\sqrt2$
+- $\dfrac12$
+- $1$
+= 1
+~ The origin is on the circle. Halving each chord from it gives a circle of half the size.
+> If the midpoint is $(h,k)$, then $(2h,2k)$ is on the circle: $h^2+k^2-k=0$.
+> Its centre is $\left(0,\dfrac12\right)$ and its radius $\dfrac12$.
+> The distance from the centre to $x+y=1$ is $\dfrac1{2\sqrt2}$, so $PQ=2\sqrt{\dfrac14-\dfrac18}=\dfrac1{\sqrt2}$.
+! Do not use the original circle for the chord length. Use the locus.
+@ m2402012-18|Sequences and series
+Three successive terms of a geometric progression with ratio $r>1$ are the sides of a triangle. With $[x]$ the greatest integer not above $x$, find $3[r]+[-r]$.
+= 1
+~ The two shorter sides must add to more than the longest.
+> $a+ar>ar^2$ gives $r^2-r-1<0$, so $1<r<\dfrac{1+\sqrt5}2\approx1.62$.
+> $[r]=1$ and $[-r]=-2$.
+> $3-2=1$.
+! $[-r]$ is not $-[r]$ when $r$ is not an integer.
+@ m2402012-19|Matrices and determinants
+$M$ is a real $2\times1$ matrix with $M^TM=[1]$, and $A=I_2-MM^T$. $\lambda$ is a real number with $AX=\lambda X$ for some non-zero real $2\times1$ matrix $X$. Find the sum of the squares of all possible values of $\lambda$.
+= 1
+~ Show that $A^2=A$. Then $\lambda$ can only be 0 or 1.
+> $A^2=I-2MM^T+M(M^TM)M^T=I-MM^T=A$, so $\lambda^2=\lambda$.
+> $AM=M-M=0$ gives $\lambda=0$. A vector perpendicular to $M$ gives $\lambda=1$.
+> The sum of squares is $0+1=1$.
+! $M^TM$ is a number, but $MM^T$ is a $2\times2$ matrix.
+@ m2402012-20|Definite integration
+For $x>0$ let $F(x)=\displaystyle\int_0^xt\,f(t)\,dt$. If $F(x^2)=x^4+x^5$, find $\displaystyle\sum_{r=1}^{12}f(r^2)$.
+= 219
+~ Write $F$ in its own variable, then differentiate.
+> $F(u)=u^2+u^{5/2}$, so $uf(u)=2u+\dfrac52u^{3/2}$.
+> $f(u)=2+\dfrac52\sqrt u$ and $f(r^2)=2+\dfrac52r$.
+> The sum is $24+\dfrac52\times78=219$.
+! Differentiating $F(x^2)$ directly needs the chain rule factor $2x$.
+@ m2402012-21|Differentiation
+Let $y=\dfrac{(\sqrt x+1)(x^2-\sqrt x)}{x\sqrt x+x+\sqrt x}+\dfrac1{15}(3\cos^2x-5)\cos^3x$. Find $96\,y'\left(\dfrac\pi6\right)$.
+= 105
+~ Simplify the algebraic part before differentiating.
+> $x^2-\sqrt x=\sqrt x(\sqrt x-1)(x+\sqrt x+1)$, so the first part is $(\sqrt x+1)(\sqrt x-1)=x-1$.
+> The derivative of $\dfrac{3\cos^5x-5\cos^3x}{15}$ is $\sin x\cos^2x(1-\cos^2x)=\sin^3x\cos^2x$.
+> $y'\left(\dfrac\pi6\right)=1+\dfrac18\cdot\dfrac34=\dfrac{35}{32}$, and 96 times this is 105.
+! The derivative of $\cos^nx$ carries a factor $-\sin x$.
+@ m2402012-22|Vectors
+Let $\vec a=\hat i+\hat j+\hat k$, $\vec b=-\hat i-8\hat j+2\hat k$ and $\vec c=4\hat i+c_2\hat j+c_3\hat k$ with $\vec b\times\vec a=\vec c\times\vec a$. $\theta$ is the angle between $\vec c$ and $3\hat i+4\hat j+\hat k$. Find the greatest integer not above $\tan^2\theta$.
+= 38
+~ $(\vec b-\vec c)\times\vec a=\vec0$, so $\vec b-\vec c$ is a multiple of $\vec a$.
+> The $\hat i$ part gives $-1-4=-5$, so $-8-c_2=-5$ and $2-c_3=-5$. Then $\vec c=4\hat i-3\hat j+7\hat k$.
+> $\cos\theta=\dfrac{12-12+7}{\sqrt{74}\sqrt{26}}$, so $\cos^2\theta=\dfrac{49}{1924}$.
+> $\tan^2\theta=\dfrac{1924-49}{49}=38.27$. The integer part is 38.
+! $\vec b\times\vec a=\vec c\times\vec a$ does not mean $\vec b=\vec c$.
+@ m2402012-23|Permutations and combinations
+Of 20 distinct lines $L_1,\ldots,L_{20}$, the ten with odd numbers are parallel to each other and the ten with even numbers all pass through a point $P$. What is the greatest possible number of points where two of the lines meet?
+= 101
+~ Start with all pairs and correct for the parallel and the concurrent lines.
+> All pairs: ${}^{20}C_2=190$.
+> The parallel lines lose ${}^{10}C_2=45$ points.
+> The concurrent lines give 1 point in place of 45, a loss of 44. $190-45-44=101$.
+! The concurrent lines still give one point, so take away 44 and not 45.
+@ m2402012-24|Area under curves
+$O(0,0)$, $P(a,a^2)$ and $Q(-b,b^2)$ with $a,b>0$ lie on $y=x^2$. $S_1$ is the area between $PQ$ and the parabola, and $S_2$ is the area of triangle $OPQ$. The least value of $\dfrac{S_1}{S_2}$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 7
+~ The area cut off a parabola $y=x^2$ by a chord is $\dfrac{(\text{horizontal width})^3}6$.
+> $S_1=\dfrac{(a+b)^3}6$.
+> $S_2=\dfrac12|ab^2+a^2b|=\dfrac{ab(a+b)}2$.
+> $\dfrac{S_1}{S_2}=\dfrac{(a+b)^2}{3ab}\ge\dfrac43$, with equality at $a=b$. So $m+n=7$.
+! $(a+b)^2\ge4ab$, not $2ab$.
+@ m2402012-25|Area under curves
+The area enclosed by $2y^2=kx$ and $ky^2=2(y-x)$ is greatest for certain values of $k$. Find the sum of the squares of all such $k$.
+= 8
+~ Integrate with respect to $y$ between the points where the curves meet.
+> $x=\dfrac{2y^2}k$ and $x=y-\dfrac{ky^2}2$ meet at $y=0$ and $y_0=\dfrac{2k}{k^2+4}$.
+> The area is $\dfrac{y_0^2}6$, so $|y_0|=\dfrac2{|k|+\frac4{|k|}}$ must be greatest.
+> This happens at $|k|=2$. Both $k=2$ and $k=-2$ work, and the sum of squares is 8.
+! The negative value of $k$ also counts.
+@ m2402012-26|Differential equations
+If $\dfrac{dx}{dy}=\dfrac{1+x-y^2}y$ and $x(1)=1$, find $5x(2)$.
+= 5
+~ Treat $x$ as a function of $y$. The equation is linear in $x$.
+> $\dfrac{dx}{dy}-\dfrac xy=\dfrac{1-y^2}y$, with integrating factor $\dfrac1y$.
+> $\dfrac xy=\displaystyle\int\dfrac{1-y^2}{y^2}dy=-\dfrac1y-y+C$, and $x(1)=1$ gives $C=3$.
+> $x(2)=-1-4+6=1$, so $5x(2)=5$.
+! $x(2)$ means the value of $x$ at $y=2$.
+@ m2402012-27|Coordinate geometry
+In triangle $ABC$, $A$ is $(-1,0)$, $\angle A=\dfrac{2\pi}3$, $AB=AC$, $BC=4\sqrt3$ and $B$ is on the positive $x$-axis. Line $BC$ meets $y=x+3$ at $(\alpha,\beta)$. Find $\dfrac{\beta^4}{\alpha^2}$.
+= 36
+~ Find $AB$ from the isosceles triangle. Line $BC$ makes $30^\circ$ with the $x$-axis.
+> $BC=2AB\sin60^\circ$ gives $AB=4$, so $B$ is $(3,0)$.
+> With $C$ above the axis, $BC$ is $y=-\dfrac{x-3}{\sqrt3}$.
+> Solving with $y=x+3$: $\alpha=-3(2-\sqrt3)$ and $\beta=3(\sqrt3-1)$.
+> $\beta^2=18(2-\sqrt3)$, so $\dfrac{\beta^4}{\alpha^2}=\dfrac{324}9=36$. $C$ below the axis gives the same value.
+! Use $\beta^2=18(2-\sqrt3)$ to cancel the surds and avoid decimals.
+@ p2402012-1|Current electricity
+In an ammeter 5% of the main current passes through the galvanometer, of resistance $G$. The resistance of the ammeter is
+- $\dfrac G{19}$
+- $\dfrac G{20}$
+- $20G$
+- $19G$
+= 2
+~ The voltage across the ammeter is the voltage across the galvanometer.
+> $V=0.05I\times G$.
+> Ammeter resistance $=\dfrac VI=0.05G=\dfrac G{20}$.
+! $\dfrac G{19}$ is the resistance of the shunt alone.
+@ p2402012-2|Thermodynamics
+A diatomic gas $(\gamma=1.4)$ does 200 J of work in an expansion at constant pressure. The heat given to it is
+- $850$ J
+- $800$ J
+- $600$ J
+- $700$ J
+= 4
+~ At constant pressure, $Q=nC_p\Delta T$ and $W=nR\Delta T$.
+> $\dfrac QW=\dfrac{C_p}R=\dfrac\gamma{\gamma-1}=3.5$.
+> $Q=3.5\times200=700$ J.
+! 500 J is only the rise in internal energy.
+@ p2402012-3|Rotational motion
+A uniform disc of mass $M$ rolls without slipping on a level floor with speed $v$ and then goes up a smooth incline. The greatest height it reaches is
+- $\dfrac{v^2}g$
+- $\dfrac34\dfrac{v^2}g$
+- $\dfrac12\dfrac{v^2}g$
+- $\dfrac23\dfrac{v^2}g$
+= 3
+~ On a smooth incline there is no friction, so nothing changes the spin.
+> The rotational energy stays the same all the way up.
+> Only the translational energy turns into height: $\dfrac12Mv^2=Mgh$.
+> $h=\dfrac{v^2}{2g}$.
+! $\dfrac{3v^2}{4g}$ is right for a rough incline, where the disc keeps rolling.
+@ p2402012-4|Semiconductors
+A photodiode conducts only for light of wavelength below 660 nm. Its band gap is $\dfrac X8$ eV. Taking $hc=1240$ eV nm, $X$ is nearest to
+- $15$
+- $11$
+- $13$
+- $21$
+= 1
+~ At the longest wavelength the photon energy equals the band gap.
+> $E_g=\dfrac{1240}{660}=1.88$ eV.
+> $X=8\times1.88=15$.
+! Longer wavelengths carry less energy, so 660 nm gives the gap itself.
+@ p2402012-5|Mechanical properties of fluids
+1000 equal small water drops join to form one big drop. The surface energy becomes how many times the total before?
+- $100$
+- $10$
+- $\dfrac1{100}$
+- $\dfrac1{10}$
+= 4
+~ The volume stays the same, and surface energy goes with the area.
+> $R=10r$.
+> $\dfrac{4\pi R^2}{1000\times4\pi r^2}=\dfrac{100}{1000}=\dfrac1{10}$.
+! Compare with all 1000 drops, not with one of them.
+@ p2402012-6|Electromagnetic waves
+An electromagnetic wave of frequency 60 MHz travels in air. Its wavelength in metres is
+- $2.5$
+- $10$
+- $5$
+- $2$
+= 3
+~ Use $\lambda=\dfrac c\nu$.
+> $\lambda=\dfrac{3\times10^8}{60\times10^6}=5$ m.
+! Mega is $10^6$.
+@ p2402012-7|Laws of motion
+A 120 g ball moving at 25 m/s is caught and stopped in 0.1 s. The average force on the hands in newtons is
+- $24$
+- $12$
+- $25$
+- $30$
+= 4
+~ Force is the rate of change of momentum.
+> $\Delta p=0.12\times25=3$ kg m/s.
+> $F=\dfrac3{0.1}=30$ N.
+! Taking longer to stop the ball makes the force smaller.
+@ p2402012-8|Dual nature of matter
+A laser of frequency $6\times10^{14}$ Hz has a power of $2\times10^{-3}$ W. The number of photons it emits each second is about
+- $9\times10^{18}$
+- $6\times10^{15}$
+- $5\times10^{15}$
+- $7\times10^{16}$
+= 3
+~ Divide the power by the energy of one photon.
+> $h\nu=6.63\times10^{-34}\times6\times10^{14}=3.98\times10^{-19}$ J.
+> $n=\dfrac{2\times10^{-3}}{3.98\times10^{-19}}=5\times10^{15}$.
+! Keep the power in watts: 2 mW is $2\times10^{-3}$ W.
+@ p2402012-9|Wave optics
+Microwaves of wavelength 2.0 cm fall normally on a slit 4.0 cm wide. The angular spread of the central maximum on a screen 1.5 m away is
+- $30^\circ$
+- $15^\circ$
+- $60^\circ$
+- $45^\circ$
+= 3
+~ The first minima are at $a\sin\theta=\lambda$ on both sides.
+> $\sin\theta=\dfrac24$, so $\theta=30^\circ$.
+> The spread is $2\theta=60^\circ$.
+! The angle is large, so $\sin\theta\approx\theta$ must not be used.
+@ p2402012-10|Electrostatics
+A hollow cube $C_1$ encloses a charge $2Q$. A larger hollow cube $C_2$ surrounds $C_1$, with a further charge $3Q$ between them. The ratio of the electric flux through $C_1$ to that through $C_2$ is
+- $2:5$
+- $5:2$
+- $2:3$
+- $3:2$
+= 1
+~ By Gauss's law the flux is the total enclosed charge divided by $\varepsilon_0$.
+> $C_1$ encloses $2Q$.
+> $C_2$ encloses $2Q+3Q=5Q$.
+> The ratio is $2:5$.
+! $C_2$ also encloses the charge inside $C_1$.
+@ p2402012-11|Kinetic theory
+The rms speed of hydrogen molecules is 2 km/s. At the same temperature the rms speed of oxygen molecules in km/s is
+- $2.0$
+- $0.5$
+- $1.5$
+- $1.0$
+= 2
+~ At a fixed temperature $v_{rms}\propto\dfrac1{\sqrt M}$.
+> $\dfrac{v_{O_2}}{v_{H_2}}=\sqrt{\dfrac2{32}}=\dfrac14$.
+> $v=\dfrac24=0.5$ km/s.
+! Use the square root of the mass ratio, not the ratio itself.
+@ p2402012-12|Motion in a straight line
+On parallel tracks, train A moves north at 72 km/h and train B south at 108 km/h. Taking north as positive, the velocity of B relative to A and of the ground relative to B in m/s are
+- $-30$ and $50$
+- $-50$ and $-30$
+- $-50$ and $30$
+- $50$ and $-30$
+= 3
+~ Relative velocity is a difference: $v_{BA}=v_B-v_A$.
+> $v_A=20$ m/s and $v_B=-30$ m/s.
+> $v_{BA}=-30-20=-50$ m/s.
+> Ground relative to B: $0-(-30)=30$ m/s.
+! The ground seems to move the opposite way to the train.
+@ p2402012-13|Current electricity
+In a metre bridge a $2\ \Omega$ resistor is in the left gap and an unknown resistor in the right gap. The balance length is 40 cm. When the unknown is shunted with $2\ \Omega$, the balance length changes by
+- $22.5$ cm
+- $20$ cm
+- $62.5$ cm
+- $65$ cm
+= 1
+~ Find the unknown from the first balance, then the new right-hand resistance.
+> $\dfrac2X=\dfrac{40}{60}$ gives $X=3\ \Omega$.
+> With the shunt: $\dfrac{3\times2}5=1.2\ \Omega$.
+> $\dfrac l{100-l}=\dfrac2{1.2}$ gives $l=62.5$ cm. The change is 22.5 cm.
+! 62.5 cm is the new balance length, not the change.
+@ p2402012-14|Errors and measurement
+Match each number with its count of significant figures. (A) 1001 (B) 010.1 (C) 100.100 (D) 0.0010010. (I) 3 (II) 4 (III) 5 (IV) 6
+- A-III, B-IV, C-II, D-I
+- A-IV, B-III, C-II, D-I
+- A-II, B-I, C-IV, D-III
+- A-I, B-II, C-III, D-IV
+= 3
+~ Zeros at the front never count. Zeros between digits and zeros at the end after the decimal point do.
+> 1001 has 4, and 010.1 has 3.
+> 100.100 has 6.
+> 0.0010010 has 5: the digits 1, 0, 0, 1, 0.
+! The last zero in 0.0010010 counts.
+@ p2402012-15|Alternating current
+A transformer of efficiency 80% takes 4 kW at 10 V. Its secondary voltage is 240 V. The secondary current is
+- $1.59$ A
+- $13.33$ A
+- $1.33$ A
+- $15.1$ A
+= 2
+~ Output power is the efficiency times the input power.
+> Output $=0.8\times4000=3200$ W.
+> $I=\dfrac{3200}{240}=13.33$ A.
+! Using 4000 W for the output gives 16.7 A.
+@ p2402012-16|Gravitation
+A light planet moves in a circle of radius $R$ with period $T$ around a star that attracts it with a force proportional to $R^{-3/2}$. Then
+- $T^2\propto R^{5/2}$
+- $T^2\propto R^{7/2}$
+- $T^2\propto R^{3/2}$
+- $T^2\propto R^3$
+= 1
+~ The attraction supplies the centripetal force $\dfrac{4\pi^2mR}{T^2}$.
+> $\dfrac R{T^2}\propto R^{-3/2}$.
+> $T^2\propto R^{1+3/2}=R^{5/2}$.
+! $T^2\propto R^3$ holds only for a force proportional to $R^{-2}$.
+@ p2402012-17|Oscillations
+A mass $m$ on a spring oscillates with frequency $f_1$. With a mass $9m$ on the same spring the frequency is $f_2$. Find $\dfrac{f_1}{f_2}$.
+= 3
+~ $f=\dfrac1{2\pi}\sqrt{\dfrac km}$, so $f\propto\dfrac1{\sqrt m}$.
+> $\dfrac{f_1}{f_2}=\sqrt{\dfrac{9m}m}=3$.
+! A heavier mass moves more slowly, so $f_1>f_2$.
+@ p2402012-18|Motion in a straight line
+A particle moves along the $x$-axis from $x=0$ with speed $v=4\sqrt x$ in SI units. Find its acceleration in $\mathrm{m/s^2}$.
+= 8
+~ Square the relation and compare with $v^2=2ax$.
+> $v^2=16x$.
+> $2a=16$, so $a=8\ \mathrm{m/s^2}$.
+! The acceleration is constant even though $v$ depends on $x$. $\dfrac{dv}{dx}$ alone is not the acceleration.
+@ p2402012-19|Moving charges and magnetism
+A moving coil galvanometer has 100 turns of area $2.0\ \mathrm{cm^2}$ in a field of 0.01 T. A current of 10 mA turns it by 0.05 rad. The torsion constant of its suspension is $x\times10^{-5}$ N m/rad. Find $x$.
+= 4
+~ At balance the magnetic torque equals the twisting torque: $NIAB=k\theta$.
+> $NIAB=100\times0.01\times2\times10^{-4}\times0.01=2\times10^{-6}$ N m.
+> $k=\dfrac{2\times10^{-6}}{0.05}=4\times10^{-5}$ N m/rad.
+! $2.0\ \mathrm{cm^2}=2\times10^{-4}\ \mathrm{m^2}$.
+@ p2402012-20|Mechanical properties of solids
+A light wire fixed to a ceiling carries a 2 kg load. An identical wire hangs below this load and carries 1 kg. Find the ratio of the longitudinal strain in the upper wire to that in the lower wire.
+= 3
+~ The strain is $\dfrac F{AY}$, so the ratio is the ratio of the tensions.
+> The upper wire supports both loads, $3g$.
+> The lower wire supports only $1g$.
+> The ratio is 3.
+! The upper wire carries 3 kg, not just the 2 kg fixed to its end.
+@ p2402012-21|Atomic structure
+For a hydrogen-like ion the jump $n=2\to1$ emits radiation of frequency $3\times10^{15}$ Hz. The jump $n=3\to1$ emits $\dfrac x9\times10^{15}$ Hz. Find $x$.
+= 32
+~ The frequency is proportional to $1-\dfrac1{n^2}$ for jumps to $n=1$.
+> $\dfrac{\nu_{31}}{\nu_{21}}=\dfrac{8/9}{3/4}=\dfrac{32}{27}$.
+> $\nu_{31}=3\times\dfrac{32}{27}\times10^{15}=\dfrac{32}9\times10^{15}$ Hz.
+! The nuclear charge cancels, so the ion does not need to be known.
+@ p2402012-22|Electromagnetic induction
+A coil of 200 turns and area $0.20\ \mathrm{m^2}$ turns at half a revolution per second in a field of 0.01 T perpendicular to its axis. The greatest emf is $\dfrac{2\pi}\beta$ V. Find $\beta$.
+= 5
+~ The greatest emf of a turning coil is $NBA\omega$.
+> $\omega=2\pi\times0.5=\pi$ rad/s.
+> $200\times0.01\times0.20\times\pi=0.4\pi=\dfrac{2\pi}5$ V.
+! Change revolutions per second to rad/s by multiplying by $2\pi$.
+@ p2402012-23|Wave optics
+In a double slit experiment the slits are 1.0 mm apart, the screen is 1.0 m away and the wavelength is 5000 Å. The smallest distance from the centre at which the intensity is half the maximum is $N\times10^{-6}$ m. Find $N$.
+= 125
+~ $I=I_{max}\cos^2\dfrac\phi2$, so half the maximum needs $\phi=\dfrac\pi2$.
+> The path difference is $\dfrac\lambda4$.
+> $y=\dfrac{\lambda D}{4d}=\dfrac{5\times10^{-7}\times1}{4\times10^{-3}}=125\times10^{-6}$ m.
+! Half the intensity is at a quarter of the fringe width, not at half of it.
+@ p2402012-24|Rotational motion
+A uniform rod of mass 2 kg and length 30 cm lies at rest on a smooth table. An impulse of 0.2 N s is given to one end at right angles to the rod. The rod turns through a right angle in $\dfrac\pi x$ s. Find $x$.
+= 4
+~ The angular impulse about the centre of mass gives the angular speed, which then stays constant.
+> $J\dfrac l2=\dfrac{ml^2}{12}\omega$ gives $\omega=\dfrac{6J}{ml}=\dfrac{1.2}{0.6}=2$ rad/s.
+> $t=\dfrac{\pi/2}2=\dfrac\pi4$ s.
+! The rod is free, so it turns about its centre of mass and not about the other end.
+@ p2402012-25|Electrostatics
+A vertical charged wall gives a uniform field of $2\times10^4$ N/C normal to it. A 2 g particle hangs from the wall by a 20 cm silk thread and stays 10 cm from the wall. Its charge is $\sqrt{\dfrac1x}\ \mu\mathrm C$. Find $x$. $(g=10\ \mathrm{m/s^2})$
+= 3
+~ The thread makes an angle $\theta$ with the wall, where $\tan\theta=\dfrac{qE}{mg}$.
+> $\sin\theta=\dfrac{10}{20}$, so $\theta=30^\circ$.
+> $q=\dfrac{mg\tan30^\circ}E=\dfrac{0.02}{2\times10^4}\cdot\dfrac1{\sqrt3}=\dfrac1{\sqrt3}\times10^{-6}$ C.
+> So $x=3$.
+! $\dfrac{10}{20}$ is the sine of the angle, not the tangent.
+@ c2402012-1|d- and f-block elements
+Which of these metals has the highest third ionisation enthalpy?
+- Cr
+- Mn
+- V
+- Fe
+= 2
+~ Look at the ion from which the third electron is taken.
+> $\mathrm{Mn^{2+}}$ is $3d^5$, a stable half-filled set.
+> Breaking it needs the most energy (about 3260 kJ/mol).
+! $\mathrm{Fe^{2+}}$ is $3d^6$. It loses one electron to become $3d^5$, so its value is lower.
+@ c2402012-2|Chemical bonding
+Statement I: A π bonding molecular orbital has a lower electron density above and below the internuclear axis. Statement II: A π* antibonding molecular orbital has a node between the nuclei.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A π bond comes from sideways overlap of p orbitals.
+> The electron density of the bonding orbital is high above and below the axis. I is false.
+> In the antibonding orbital the waves cancel between the nuclei, which gives a node there. II is true.
+! On the axis itself the π orbital has no electron density, because the axis lies in a nodal plane.
+@ c2402012-3|d- and f-block elements
+Assertion (A): In water $\mathrm{Cr^{2+}}$ is reducing while $\mathrm{Mn^{3+}}$ is oxidising. Reason (R): A half-filled set of orbitals is more stable than an incompletely filled one.
+- Both A and R are true and R explains A
+- Both A and R are true but R does not explain A
+- A is false but R is true
+- A is true but R is false
+= 1
+~ See what each $d^4$ ion turns into.
+> $\mathrm{Cr^{2+}}$ $(d^4)$ loses an electron to give $d^3$, with a half-filled $t_{2g}$ set.
+> $\mathrm{Mn^{3+}}$ $(d^4)$ gains an electron to give $d^5$, a half-filled $d$ set.
+> Both changes lead to a half-filled set, so R explains A.
+! Both ions are $d^4$, yet they react in opposite ways.
+@ c2402012-4|Alcohols, phenols and ethers
+Match the reagents used on phenol with the product. (A) Zn, heat (B) $\mathrm{CHCl_3}$, $\mathrm{NaOH}$, then $\mathrm{HCl}$ (C) $\mathrm{CO_2}$, $\mathrm{NaOH}$, then $\mathrm{HCl}$ (D) conc. $\mathrm{HNO_3}$. (I) Salicylaldehyde (II) Salicylic acid (III) Benzene (IV) Picric acid
+- A-IV, B-II, C-I, D-III
+- A-IV, B-I, C-II, D-III
+- A-III, B-I, C-II, D-IV
+- A-III, B-IV, C-I, D-II
+= 3
+~ B is the Reimer-Tiemann reaction and C is Kolbe's reaction.
+> Zinc dust removes the oxygen and gives benzene.
+> $\mathrm{CHCl_3}$ with alkali puts in $-\mathrm{CHO}$, and $\mathrm{CO_2}$ with alkali puts in $-\mathrm{COOH}$.
+> Concentrated nitric acid gives 2,4,6-trinitrophenol, picric acid.
+! One carbon reagent gives the aldehyde and the other the acid. Do not swap them.
+@ c2402012-5|Periodic properties
+Statement I: Both the p-block and the d-block contain metals and non-metals. Statement II: Non-metals have higher ionisation enthalpy and electronegativity than metals.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Check each block separately.
+> The p-block has metals, metalloids and non-metals, but every d-block element is a metal. I is false.
+> Non-metals hold and attract electrons more strongly. II is true.
+! Mercury is a liquid, but it is still a metal.
+@ c2402012-6|p-block elements
+The strongest reducing agent among these hydrides is
+- $\mathrm{NH_3}$
+- $\mathrm{SbH_3}$
+- $\mathrm{BiH_3}$
+- $\mathrm{PH_3}$
+= 3
+~ The weaker the bond to hydrogen, the more easily the hydride gives hydrogen up.
+> Down group 15 the atoms grow and the M–H bond gets weaker.
+> $\mathrm{BiH_3}$ has the weakest bond, so it is the strongest reducing agent.
+! Basic strength runs the other way: $\mathrm{NH_3}$ is the strongest base.
+@ c2402012-7|Coordination compounds
+Which compound owes its colour to a d–d transition?
+- $\mathrm{CuSO_4\cdot5H_2O}$
+- $\mathrm{K_2Cr_2O_7}$
+- $\mathrm{K_2CrO_4}$
+- $\mathrm{KMnO_4}$
+= 1
+~ A d–d transition needs a partly filled d subshell.
+> $\mathrm{Cu^{2+}}$ is $3d^9$, so it can show one.
+> Cr(VI) and Mn(VII) are $3d^0$. Their colours come from charge transfer from oxygen to the metal.
+! A deep colour does not prove a d–d transition. Charge transfer colours are stronger.
+@ c2402012-8|Aromatic compounds
+In which set are all the groups meta-directing?
+- $-\mathrm{CN}$, $-\mathrm{NH_2}$, $-\mathrm{NHR}$, $-\mathrm{OCH_3}$
+- $-\mathrm{NO_2}$, $-\mathrm{NH_2}$, $-\mathrm{COOH}$, $-\mathrm{COOR}$
+- $-\mathrm{NO_2}$, $-\mathrm{CHO}$, $-\mathrm{SO_3H}$, $-\mathrm{COR}$
+- $-\mathrm{CN}$, $-\mathrm{CHO}$, $-\mathrm{NHCOCH_3}$, $-\mathrm{COOR}$
+= 3
+~ Meta-directing groups pull electrons out of the ring by resonance.
+> $-\mathrm{NO_2}$, $-\mathrm{CHO}$, $-\mathrm{SO_3H}$ and $-\mathrm{COR}$ all do this.
+> Each of the other sets has a group with a lone pair on the atom joined to the ring ($-\mathrm{NH_2}$ or $-\mathrm{NHCOCH_3}$), which directs to ortho and para.
+! $-\mathrm{NHCOCH_3}$ is joined through nitrogen, so it is ortho/para-directing.
+@ c2402012-9|Organic analysis
+Lassaigne's test can detect
+- nitrogen and sulphur only
+- nitrogen, sulphur and phosphorus only
+- phosphorus and halogens only
+- nitrogen, sulphur, phosphorus and halogens
+= 4
+~ Fusion with sodium turns these elements into ions that dissolve in water.
+> They become $\mathrm{CN^-}$, $\mathrm{S^{2-}}$, phosphide (then phosphate) and halide ions.
+> Each can then be found with its own test.
+! Carbon and hydrogen are found by heating with copper(II) oxide, not by this test.
+@ c2402012-10|Alcohols, phenols and ethers
+Which has the highest boiling point?
+- $\mathrm{CH_3CH_2CH_2CH_3}$
+- $\mathrm{CH_3CH_2CH_2CH_2OH}$
+- $\mathrm{CH_3CH_2CH_2CHO}$
+- $\mathrm{C_2H_5OC_2H_5}$
+= 2
+~ Compare the strongest force between molecules of similar mass.
+> Only butan-1-ol has an O–H bond, so only it forms hydrogen bonds with its own kind.
+> It boils at 391 K, well above butanal (348 K), ethoxyethane (308 K) and butane (273 K).
+! An ether has oxygen but no O–H bond, so its molecules cannot hydrogen bond to each other.
+@ c2402012-11|Atomic structure
+How many radial nodes does a 3p orbital have?
+- $1$
+- $4$
+- $2$
+- $3$
+= 1
+~ The number of radial nodes is $n-l-1$.
+> For 3p, $n=3$ and $l=1$.
+> $3-1-1=1$.
+! The total number of nodes is $n-1=2$. One of them is angular.
+@ c2402012-12|Haloalkanes and haloarenes
+Match the compounds with their uses. (A) $\mathrm{CCl_4}$ (B) $\mathrm{CH_2Cl_2}$ (C) DDT (D) Freons. (I) Paint remover (II) Refrigerators and air conditioners (III) Fire extinguisher (IV) Insecticide that does not biodegrade
+- A-I, B-II, C-III, D-IV
+- A-III, B-I, C-IV, D-II
+- A-IV, B-III, C-II, D-I
+- A-II, B-III, C-I, D-IV
+= 2
+~ Start with the two best known: DDT is an insecticide and freons are refrigerants.
+> C-IV and D-II.
+> Dichloromethane dissolves paint (I), and tetrachloromethane was used in fire extinguishers (III).
+! Tetrachloromethane does not burn, which is why it was used on fires.
+@ c2402012-13|Organic analysis
+Which group shows a negative resonance (−R) effect?
+- $-\mathrm{NH_2}$
+- $-\mathrm{OH}$
+- $-\mathrm{COOH}$
+- $-\mathrm{OR}$
+= 3
+~ A −R group has a multiple bond to a more electronegative atom next to the chain or ring.
+> In $-\mathrm{COOH}$ the C=O pulls π electrons towards oxygen.
+> The other three push a lone pair in, which is a +R effect.
+! Oxygen pulls by induction in $-\mathrm{OH}$ and $-\mathrm{OR}$, but their resonance effect is +R.
+@ c2402012-14|Coordination compounds
+$[\mathrm{Co(NH_3)_6}]^{3+}$ and $[\mathrm{CoF_6}]^{3-}$ are, in that order,
+- spin-free and spin-paired
+- spin-paired and spin-free
+- outer orbital and inner orbital
+- inner orbital and spin-paired
+= 2
+~ Both have $d^6$ cobalt(III). The ligand decides the spin.
+> $\mathrm{NH_3}$ gives a large splitting with $\mathrm{Co^{3+}}$, so the electrons pair: $d^2sp^3$, no unpaired electrons.
+> $\mathrm{F^-}$ is a weak ligand, so four electrons stay unpaired: $sp^3d^2$.
+! Spin-paired goes with inner orbital, and spin-free with outer orbital.
+@ c2402012-15|p-block elements
+Statement I: $\mathrm{SiO_2}$ and $\mathrm{GeO_2}$ are acidic while $\mathrm{SnO}$ and $\mathrm{PbO}$ are amphoteric. Statement II: Carbon forms allotropes because of its catenation and its $p\pi{-}p\pi$ bonding.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Oxides in group 14 become less acidic down the group.
+> $\mathrm{SiO_2}$ and $\mathrm{GeO_2}$ react with bases. $\mathrm{SnO}$ and $\mathrm{PbO}$ react with both acids and bases. I is true.
+> Carbon links to itself in chains, sheets and networks, and its small atoms form strong π bonds. II is true.
+! $\mathrm{CO}$ is neutral, so not every oxide of this group is acidic or amphoteric.
+@ c2402012-16|Haloalkanes and haloarenes
+$\mathrm{C_2H_5Br}$ with alcoholic $\mathrm{KOH}$ gives A. A with $\mathrm{Br_2}$ in $\mathrm{CCl_4}$ gives B. B with excess $\mathrm{KCN}$ gives C, and C with excess $\mathrm{H_3O^+}$ gives the acid D. D is
+- gluconic acid
+- succinic acid
+- oxalic acid
+- malonic acid
+= 2
+~ Follow the number of carbon atoms. Each cyanide group adds one.
+> A is ethene and B is 1,2-dibromoethane.
+> C is butanedinitrile, $\mathrm{NC{-}CH_2CH_2{-}CN}$.
+> Hydrolysis gives $\mathrm{HOOC{-}CH_2CH_2{-}COOH}$, succinic acid.
+! Two cyanide groups add two carbons, so the acid has 4 carbon atoms, not 3.
+@ c2402012-17|Equilibrium
+$W$ g of calcium phosphate (molar mass $M$ g/mol) dissolves in 100 mL of water. Its solubility product is about
+- $10^7\left(\dfrac WM\right)^3$
+- $10^7\left(\dfrac WM\right)^5$
+- $10^3\left(\dfrac WM\right)^5$
+- $10^5\left(\dfrac WM\right)^5$
+= 2
+~ $\mathrm{Ca_3(PO_4)_2}$ gives 3 cations and 2 anions, so $K_{sp}=(3s)^3(2s)^2=108s^5$.
+> $s=\dfrac{10W}M$ mol/L.
+> $K_{sp}=108\times10^5\left(\dfrac WM\right)^5\approx10^7\left(\dfrac WM\right)^5$.
+! Change from 100 mL to 1 L first. This gives the factor $10^5$.
+@ c2402012-18|Coordination compounds
+Statement I: Dimethylglyoxime forms a six-membered covalent chelate with $\mathrm{NiCl_2}$ in the presence of $\mathrm{NH_4OH}$. Statement II: Prussian blue contains iron in the +2 and +3 states.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Count the atoms in the ring formed by the metal and the ligand.
+> Nickel binds through both nitrogen atoms. The ring is Ni, N, C, C, N: five-membered. I is false.
+> Prussian blue is $\mathrm{Fe_4[Fe(CN)_6]_3}$, with $\mathrm{Fe^{3+}}$ outside and $\mathrm{Fe^{2+}}$ inside. II is true.
+! The red complex also has hydrogen-bonded rings, but the chelate rings have five members.
+@ c2402012-19|Hydrocarbons
+How many isomeric products, counting stereoisomers, can form in the monochlorination of 2-methylbutane?
+= 6
+~ Find the different kinds of hydrogen, then check each product for a chiral carbon.
+> 1-Chloro-2-methylbutane is chiral: 2 isomers. 2-Chloro-2-methylbutane: 1.
+> 2-Chloro-3-methylbutane is chiral: 2 isomers. 1-Chloro-3-methylbutane: 1.
+> The total is 6.
+! Counting only structural isomers gives 4.
+@ c2402012-20|Chemical kinetics
+$\mathrm{A(g)\to2B(g)+C(g)}$ is first order and runs at constant volume, starting with pure A at 0.1 atm. After 115 s the total pressure is 0.28 atm. The rate constant is $k\times10^{-2}\ \mathrm{s^{-1}}$. Find $k$ to the nearest integer.
+= 2
+~ Get the pressure of A from the total pressure.
+> Total $=0.1+2x=0.28$, so $x=0.09$ and $P_A=0.01$ atm.
+> $k=\dfrac{2.303}{115}\log\dfrac{0.1}{0.01}=0.020\ \mathrm{s^{-1}}$.
+> This is $2\times10^{-2}\ \mathrm{s^{-1}}$.
+! One mole of A gives 3 moles of gas, so the pressure rises by $2x$ and not $x$.
+@ c2402012-21|Biomolecules
+How many different tripeptides can be made from three different amino acids, using each one once?
+= 6
+~ The order matters, because a peptide has an N-end and a C-end.
+> The number of orders is $3!=6$.
+! A–B–C and C–B–A are different peptides.
+@ c2402012-22|Solutions
+What mass of ethylene glycol (62 g/mol) in kg must be added to 18.6 kg of water to lower the freezing point to $-24{}^\circ\mathrm{C}$? Give the nearest integer. $(K_f=1.86\ \mathrm{K\,kg\,mol^{-1}})$
+= 15
+~ Use $\Delta T_f=K_fm$ to find the moles of glycol.
+> $n=\dfrac{24\times18.6}{1.86}=240$ mol.
+> Mass $=240\times62=14880$ g $=14.88$ kg, or 15 to the nearest integer.
+! Molality uses the mass of water, not of the solution.
+@ c2402012-23|Organic analysis
+In Kjeldahl's method the ammonia from 1 g of a compound neutralises 10 mL of 2 M $\mathrm{H_2SO_4}$. Find the percentage of nitrogen.
+= 56
+~ One mole of $\mathrm{H_2SO_4}$ takes up two moles of $\mathrm{NH_3}$.
+> 20 mmol of acid takes up 40 mmol of $\mathrm{NH_3}$.
+> Nitrogen: $0.040\times14=0.56$ g in 1 g, or 56%.
+! Forgetting that the acid is dibasic gives 28%.
+@ c2402012-24|Electrochemistry
+The charge needed to oxidise 1 mol of $\mathrm{H_2O}$ to $\mathrm{O_2}$ is $q\times10^5$ C. Find $q$ to the nearest integer. $(F=96500\ \mathrm{C\,mol^{-1}})$
+= 2
+~ Write the half-reaction for one mole of water.
+> $\mathrm{H_2O\to\tfrac12O_2+2H^++2e^-}$.
+> Charge $=2\times96500=1.93\times10^5$ C, so $q\approx2$.
+! 4 electrons are needed per mole of $\mathrm{O_2}$, which comes from 2 moles of water.
+@ c2402012-25|Chemical thermodynamics
+At 300 K a reaction has equilibrium constant 10. Its $\Delta G^\circ$ is $-y\times10^{-1}$ kJ/mol. Find $y$ to the nearest integer. $(R=8.314\ \mathrm{J\,K^{-1}mol^{-1}})$
+= 57
+~ Use $\Delta G^\circ=-2.303RT\log_{10}K$.
+> $\Delta G^\circ=-2.303\times8.314\times300\times1=-5744$ J/mol.
+> This is $-5.744$ kJ/mol $=-57.4\times10^{-1}$ kJ/mol, so $y=57$.
+! Change joules to kilojoules before comparing.
+@ c2402012-26|Electrochemistry
+Permanganate oxidises oxalic acid in acid solution. With $E^\circ(\mathrm{MnO_4^-/Mn^{2+}})=1.51$ V and $E^\circ(\mathrm{CO_2/H_2C_2O_4})=-0.49$ V, the equilibrium constant of the balanced reaction $\mathrm{2MnO_4^-+5H_2C_2O_4+6H^+\to2Mn^{2+}+10CO_2+8H_2O}$ is $10^x$. Find $x$ to the nearest integer. (Use 0.0591 V.)
+= 338
+~ $\log_{10}K=\dfrac{nE^\circ_{cell}}{0.0591}$ with $n$ for the balanced equation.
+> $E^\circ_{cell}=1.51-(-0.49)=2.00$ V.
+> Two Mn atoms each gain 5 electrons, so $n=10$.
+> $x=\dfrac{10\times2.00}{0.0591}=338.4$, which rounds to 338.
+! $n$ is 10 for this equation, not 5.
+@ c2402012-27|Hydrocarbons
+10 mL of a gaseous hydrocarbon burns to give 40 mL of $\mathrm{CO_2}$ and 50 mL of water vapour, all at the same temperature and pressure. How many atoms are in one molecule of it?
+= 14
+~ At equal temperature and pressure, volumes are in the ratio of moles.
+> 1 mole gives 4 moles of $\mathrm{CO_2}$: 4 carbon atoms.
+> 1 mole gives 5 moles of $\mathrm{H_2O}$: 10 hydrogen atoms.
+> The formula is $\mathrm{C_4H_{10}}$, with 14 atoms.
+! Each water molecule has 2 hydrogen atoms.
