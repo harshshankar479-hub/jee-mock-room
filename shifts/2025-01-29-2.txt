@@ -1,0 +1,426 @@
+# JEE Main 2025 · 29 Jan, Shift 2
+@ m2501292-1|Permutations and combinations
+All arrangements of the letters of KANPUR are listed in dictionary order. Which word is in the 440th place?
+- PRKAUN
+- PRKUAN
+- PRKNAU
+- PRKUNA
+= 1
+~ Fix the letters one at a time by counting how many words start with each choice. In order, the letters are A, K, N, P, R, U.
+> Each first letter starts $5!=120$ words. A, K and N cover 360, so the word starts with P, and we need the 80th word in that group.
+> Each second letter covers $4!=24$. A, K and N cover 72, so the second letter is R, and we need the 8th.
+> Each third letter covers $3!=6$. A covers 6, so the third letter is K, and we need the 2nd.
+> The letters left are A, N, U. The words are PRKANU, PRKAUN, … The 2nd is PRKAUN.
+! After each step, carry forward the remaining count (80, 8, 2), not the original 440.
+@ m2501292-2|Definite integration
+Let $f(x)=\displaystyle\int_0^x t\,(t^2-3t+20)\,dt$ for $x\in(1,3)$. Its range is $(\alpha,\beta)$. Find $\alpha+\beta$.
+- $\dfrac{185}{4}$
+- $\dfrac{185}{2}$
+- $\dfrac{185}{3}$
+- $\dfrac{37}{4}$
+= 2
+~ The derivative is the integrand. If it keeps one sign, the range comes from the two end values.
+> $f'(x)=x(x^2-3x+20)$. The quadratic has discriminant $9-80<0$, so $f'>0$ on $(1,3)$ and $f$ is increasing.
+> $f(x)=\dfrac{x^4}{4}-x^3+10x^2$.
+> $f(1)=\dfrac{37}{4}$ and $f(3)=\dfrac{81}{4}-27+90=\dfrac{333}{4}$.
+> The sum is $\dfrac{370}{4}=\dfrac{185}{2}$.
+! $\dfrac{37}{4}$ is only the lower end of the range.
+@ m2501292-3|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\operatorname{cosec}x\left(\sqrt{2\cos^2x+3\cos x}-\sqrt{\cos^2x+\sin x+4}\right)$.
+- $0$
+- $1$
+- $\dfrac{1}{2\sqrt5}$
+- $-\dfrac{1}{2\sqrt5}$
+= 4
+~ Both roots tend to $\sqrt5$, so multiply and divide by their sum.
+> The limit equals that of $\dfrac{\cos^2x+3\cos x-4-\sin x}{\sin x\left(\sqrt{\cdots}+\sqrt{\cdots}\right)}$, and the bracket tends to $2\sqrt5$.
+> $\cos^2x+3\cos x-4=(\cos x-1)(\cos x+4)$, which goes as $-\dfrac{5x^2}{2}$. Divided by $\sin x$, it tends to 0.
+> The term $\dfrac{-\sin x}{\sin x}=-1$ remains. The limit is $-\dfrac{1}{2\sqrt5}$.
+! It is easy to miss the single $\sin x$ inside the second root, which decides the answer.
+@ m2501292-4|Three-dimensional geometry
+The foot of the perpendicular from $(1,-2,-1)$ to the line $\dfrac{x-1}{1}=\dfrac{y-4}{3}=\dfrac{z-7}{5}$ is $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+\gamma$.
+- $-\dfrac{69}{35}$
+- $\dfrac{102}{35}$
+- $\dfrac{69}{35}$
+- $-\dfrac{102}{35}$
+= 4
+~ The vector from the point to the foot is perpendicular to the line.
+> A point on the line is $(1+t,\,4+3t,\,7+5t)$. The vector from the given point is $(t,\,6+3t,\,8+5t)$.
+> Its dot product with $(1,3,5)$ is zero: $t+18+9t+40+25t=0$, so $t=-\dfrac{58}{35}$.
+> The sum of the coordinates is $12+9t=12-\dfrac{522}{35}=-\dfrac{102}{35}$.
+! Losing the minus sign in $t$ changes the answer completely.
+@ m2501292-5|Quadratic equations
+The equation $2x^2+(a-5)x+15=3a$ has no real roots exactly when $\alpha<a<\beta$. Find $|4(\alpha+\beta)|$.
+- $56$
+- $52$
+- $54$
+- $18$
+= 1
+~ Bring everything to one side and make the discriminant negative.
+> $2x^2+(a-5)x+(15-3a)=0$ needs $(a-5)^2-8(15-3a)<0$.
+> This gives $a^2+14a-95<0$, that is $(a+19)(a-5)<0$.
+> So $\alpha=-19$, $\beta=5$ and $|4(-14)|=56$.
+! The constant term is $15-3a$, not 15.
+@ m2501292-6|Area under curves
+The area of the region inside the circle $x^2+y^2=1$ but outside the region $|y|\le1-x^2$ is $\pi-\lambda$. Find $9\lambda$.
+- $8$
+- $16$
+- $32$
+- $24$
+= 4
+~ The region $|y|\le1-x^2$ lies inside the circle, so subtract its area from that of the circle.
+> If $|y|\le1-x^2$, then $x^2+y^2\le x^2+(1-x^2)^2\le1$ for $|x|\le1$. So the region does lie inside.
+> Its area is $2\displaystyle\int_{-1}^{1}(1-x^2)\,dx=2\cdot\dfrac43=\dfrac83$.
+> So $\lambda=\dfrac83$ and $9\lambda=24$.
+! $|y|$ gives two parabolic arcs, one above and one below the x-axis. Counting one gives half the area.
+@ m2501292-7|Sequences and series
+In an A.P. $a_1,a_2,\dots,a_{2024}$, $a_1+(a_5+a_{10}+a_{15}+\cdots+a_{2020})+a_{2024}=2233$. Find the sum of all 2024 terms.
+- $11034$
+- $11132$
+- $10432$
+- $20462$
+= 2
+~ Terms equally far from the two ends of an A.P. have the same sum, $a_1+a_{2024}$.
+> The bracket has $\dfrac{2020}{5}=404$ terms. Since $5+2020=10+2015=\cdots=2025$, they form 202 pairs of sum $a_1+a_{2024}$.
+> So $203(a_1+a_{2024})=2233$ and $a_1+a_{2024}=11$.
+> The total is $\dfrac{2024}{2}\times11=11132$.
+! Do not forget the extra pair made by $a_1$ and $a_{2024}$ themselves: 203, not 202.
+@ m2501292-8|Circles
+A circle passes through $(4,2)$ and $(0,2)$, and its centre lies on $3x+2y+2=0$. How long is the chord whose midpoint is $(1,2)$?
+- $3$
+- $5$
+- $2\sqrt3$
+- $2\sqrt5$
+= 3
+~ The centre is on the perpendicular bisector of the two points. Then half the chord is $\sqrt{r^2-d^2}$.
+> The bisector is $x=2$. On the given line, $6+2y+2=0$ gives $y=-4$. The centre is $(2,-4)$.
+> $r^2=(4-2)^2+(2+4)^2=40$.
+> The distance squared from the centre to $(1,2)$ is $1+36=37$.
+> Chord length $=2\sqrt{40-37}=2\sqrt3$.
+! The point $(1,2)$ is on the line joining the two given points, but that chord has midpoint $(2,2)$. The chord asked for is a different one.
+@ m2501292-9|Matrices and determinants
+$A=[a_{ij}]$ is a $3\times3$ matrix with $a_{ij}=(\sqrt2)^{\,i+j}$. The sum of the entries of the third row of $A^2$ is $\alpha+\beta\sqrt2$, with $\alpha,\beta$ integers. Find $\alpha+\beta$.
+= 224
+~ Since $a_{ij}=(\sqrt2)^i(\sqrt2)^j$, $A^2$ is just a number times $A$.
+> $(A^2)_{ij}=\displaystyle\sum_k(\sqrt2)^{i+k}(\sqrt2)^{k+j}=(\sqrt2)^{i+j}(2+4+8)=14\,a_{ij}$.
+> The third row of $A$ is $4,\ 4\sqrt2,\ 8$, with sum $12+4\sqrt2$.
+> The required sum is $14(12+4\sqrt2)=168+56\sqrt2$, so $\alpha+\beta=224$.
+! The entries of $A^2$ are not the squares of the entries of $A$.
+@ m2501292-10|Number theory
+Find the remainder when $3^{107}$ is divided by 23.
+= 6
+~ Look for a small power of 3 that leaves remainder 1.
+> $3^3=27\equiv4$, so $3^9\equiv64\equiv18$ and $3^{11}\equiv18\times9=162\equiv1\pmod{23}$.
+> $107=11\times9+8$, so $3^{107}\equiv3^8$.
+> $3^8=6561=23\times285+6$. The remainder is 6.
+! By Fermat's theorem $3^{22}\equiv1$ also works, but then you still have to reduce $3^{19}$.
+@ m2501292-11|Matrices and determinants
+The system $x+y+2z=1$, $x+2y+4z=m$, $x+4y+8z=m^2$ has infinitely many solutions for $m=\alpha$ and $m=\beta$. Find $\displaystyle\sum_{n=1}^{10}(\alpha^n+\beta^n)$.
+= 2056
+~ $y$ and $z$ appear only as $y+2z$, so treat that as one unknown.
+> Let $w=y+2z$. The equations become $x+w=1$, $x+2w=m$, $x+4w=m^2$.
+> The first two give $w=m-1$. The last two give $2w=m^2-m$.
+> So $m^2-3m+2=0$ and $m=1$ or $2$.
+> $\displaystyle\sum_{n=1}^{10}(1+2^n)=10+(2^{11}-2)=10+2046=2056$.
+! The sum $2+4+\cdots+2^{10}$ is $2^{11}-2$, not $2^{11}-1$.
+@ m2501292-12|Logarithms
+The domain of $\log_{(x-1)}\dfrac{2x^2-9x+4}{x^2-4x+5}$ is $(\alpha,\infty)$, and that of $\log_5(18x-x^2-77)$ is $(\beta,\gamma)$. Find $\alpha^2+\beta^2+\gamma^2$.
+= 186
+~ The argument must be positive, and the base must be positive and not 1.
+> $x^2-4x+5=(x-2)^2+1$ is always positive. So we need $(2x-1)(x-4)>0$: $x<\dfrac12$ or $x>4$.
+> The base needs $x>1$ and $x\ne2$. Together these give $x>4$, so $\alpha=4$.
+> $x^2-18x+77<0$ gives $(x-7)(x-11)<0$, so $\beta=7$ and $\gamma=11$.
+> $16+49+121=186$.
+! Without the condition on the base, $x<\dfrac12$ would be wrongly included.
+@ m2501292-13|Conic sections
+The chord of the ellipse $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$ with midpoint $\left(\dfrac52,\dfrac12\right)$ is $\alpha x+\beta y=109$. Find $\alpha+\beta$.
+= 58
+~ A chord with a given midpoint $(x_1,y_1)$ has the equation $\dfrac{xx_1}{9}+\dfrac{yy_1}{4}=\dfrac{x_1^2}{9}+\dfrac{y_1^2}{4}$.
+> $\dfrac{5x}{18}+\dfrac y8=\dfrac{25}{36}+\dfrac{1}{16}=\dfrac{109}{144}$.
+> Multiply by 144: $40x+18y=109$.
+> $\alpha+\beta=58$.
+! Putting 1 on the right side gives the polar line of the point, not the chord with that midpoint.
+@ p2501292-1|Moving charges and magnetism
+A solenoid of radius 10 cm has 200 turns and carries 0.29 A. The field inside is $2.9\times10^{-4}$ T. Treating it as a long solenoid, its length is
+- $6\pi$ cm
+- $8\pi$ cm
+- $4.5$ cm
+- $16$ cm
+= 2
+~ For a long solenoid $B=\dfrac{\mu_0NI}{L}$. The radius does not matter.
+> $L=\dfrac{4\pi\times10^{-7}\times200\times0.29}{2.9\times10^{-4}}$.
+> $L=8\pi\times10^{-2}$ m $=8\pi$ cm.
+! The radius is extra information. Do not use the formula for a flat coil.
+@ p2501292-2|Units and dimensions
+Match each quantity with its dimensions.
+(A) Young's modulus, (B) magnetic moment, (C) magnetic flux, (D) magnetic intensity
+(i) $[AL^2]$, (ii) $[ML^2T^{-2}A^{-1}]$, (iii) $[AL^{-1}]$, (iv) $[ML^{-1}T^{-2}]$
+- A-iv, B-i, C-ii, D-iii
+- A-iv, B-ii, C-i, D-iii
+- A-iii, B-i, C-ii, D-iv
+- A-iii, B-ii, C-i, D-iv
+= 1
+~ Use a simple formula for each quantity.
+> Young's modulus is stress: force over area, $[ML^{-1}T^{-2}]$.
+> Magnetic moment is $IA$: $[AL^2]$. Magnetic intensity is $nI$: $[AL^{-1}]$.
+> Flux is $BA$, with $[B]=[MT^{-2}A^{-1}]$: $[ML^2T^{-2}A^{-1}]$.
+! Magnetic intensity $H$ and magnetic field $B$ have different dimensions.
+@ p2501292-3|Oscillations
+Two particles of equal mass hang from springs of force constants $K_1$ and $K_2$ and oscillate vertically with equal amplitudes. The ratio of their maximum speeds (first to second) is
+- $\sqrt{\dfrac{K_1}{K_2}}$
+- $\sqrt{\dfrac{K_2}{K_1}}$
+- $\dfrac{K_1}{K_2}$
+- $\dfrac{K_2}{K_1}$
+= 1
+~ The maximum speed in SHM is $A\omega$, with $\omega=\sqrt{\dfrac Km}$.
+> $A$ and $m$ are the same for both.
+> $\dfrac{v_1}{v_2}=\dfrac{\omega_1}{\omega_2}=\sqrt{\dfrac{K_1}{K_2}}$.
+! The time periods are in the inverse ratio. A stiffer spring means a faster particle.
+@ p2501292-4|Errors and measurement
+A quantity is found from $Q=\dfrac{ab^4}{cd}$. The percentage errors in $a$, $b$, $c$ and $d$ are $2\%$, $1\%$, $2\%$ and $1\%$. The greatest percentage error in $Q$ is
+- $5\%$
+- $15\%$
+- $9\%$
+- $2\%$
+= 3
+~ Percentage errors always add, each multiplied by the size of its power.
+> $\dfrac{\Delta Q}{Q}=2+4(1)+2+1=9\%$.
+! Do not subtract the errors of the quantities in the denominator.
+@ p2501292-5|Capacitors
+A 6 μF capacitor is charged by a 5 V cell, removed, and joined to an uncharged 12 μF capacitor. The final charges on the 6 μF and 12 μF capacitors are
+- 0 and 30 μC
+- 10 μC and 20 μC
+- 20 μC and 10 μC
+- 30 μC and 0
+= 2
+~ Charge is conserved, and the two capacitors reach the same voltage.
+> Initial charge $=6\times5=30\ \mu$C.
+> Common voltage $=\dfrac{30}{6+12}=\dfrac53$ V.
+> Charges: $6\times\dfrac53=10\ \mu$C and $12\times\dfrac53=20\ \mu$C.
+! The larger capacitor takes the larger share of the charge.
+@ p2501292-6|Electromagnetic waves
+An electromagnetic wave travels along the $+X$ direction. Its electric and magnetic fields, in that order, can be along
+- $+X$ and $+Y$
+- $+Y$ and $+Z$
+- $+Z$ and $+Y$
+- $+Y$ and $+X$
+= 2
+~ The wave travels in the direction of $\vec E\times\vec B$.
+> $\hat j\times\hat k=\hat i$, so $\vec E$ along $+Y$ and $\vec B$ along $+Z$ fits.
+> $\hat k\times\hat j=-\hat i$, which is a wave along $-X$.
+! Being perpendicular to $X$ is not enough. The order of the two fields decides the direction.
+@ p2501292-7|Heat transfer
+Coffee in a cup cools from $90^\circ$C to $80^\circ$C in time $t$ in a room at $20^\circ$C. Using the average-temperature form of Newton's law of cooling, the time it takes to cool from $80^\circ$C to $60^\circ$C is
+- $\dfrac{13t}{5}$
+- $\dfrac{5t}{13}$
+- $\dfrac{12t}{5}$
+- $2t$
+= 1
+~ Rate of cooling $=k\times$(average temperature $-$ room temperature).
+> First stage: $\dfrac{10}{t}=k(85-20)=65k$.
+> Second stage: $\dfrac{20}{t'}=k(70-20)=50k$.
+> Dividing: $\dfrac{t'}{t}=\dfrac{20}{10}\times\dfrac{65}{50}=\dfrac{13}{5}$.
+! $2t$ assumes the same rate of cooling. The cup cools more slowly as it nears room temperature.
+@ p2501292-8|Ray optics
+A converging lens of focal length 24 cm in air is made of glass of refractive index 1.5. It is placed fully in water of refractive index $\dfrac43$. Find its focal length there in cm.
+= 96
+~ By the lens maker's formula, $f$ is inversely proportional to $\left(\dfrac{\mu_g}{\mu_m}-1\right)$.
+> In air the factor is $0.5$. In water it is $\dfrac{3/2}{4/3}-1=\dfrac98-1=\dfrac18$.
+> $f_w=24\times\dfrac{1/2}{1/8}=96$ cm.
+! In water a glass lens is 4 times weaker, so its focal length is 4 times longer, not shorter.
+@ p2501292-9|Atoms and nuclei
+A large number of hydrogen atoms in the $n=4$ state return to the ground state. What is the greatest number of different spectral lines they can give?
+= 6
+~ A line is possible for every pair of levels from 4 down to 1.
+> Number of pairs $={}^{4}C_2=6$.
+> They are $4\to3,\ 4\to2,\ 4\to1,\ 3\to2,\ 3\to1,\ 2\to1$.
+! A single atom can give at most 3 lines. The count of 6 is for many atoms.
+@ p2501292-10|Work, energy and power
+A body collects dust from space at a rate $\dfrac{dm}{dt}$ that is proportional to its speed $v$. The power an engine must supply to keep the speed at $v$ is proportional to $v^{n/2}$. Find $n$.
+= 6
+~ At constant speed, the force needed is $F=v\dfrac{dm}{dt}$.
+> $\dfrac{dm}{dt}\propto v$, so $F\propto v^2$.
+> $P=Fv\propto v^3$.
+> $\dfrac n2=3$ gives $n=6$.
+! Stopping at the force gives $n=4$. Power has one more factor of $v$.
+@ p2501292-11|Motion in a plane
+A river flows at 9 km/h. A boat moves downstream at 27 km/h relative to the water. A person in it throws a ball straight up, as seen by him, at 10 m/s. Seen from the bank, what is the horizontal range of the ball in cm when it returns to the level of the throw? ($g=10\ \mathrm{m/s^2}$)
+= 2000
+~ Seen from the bank, the ball has the boat's full ground speed as its horizontal velocity.
+> Ground speed of the boat $=27+9=36$ km/h $=10$ m/s.
+> Time of flight $=\dfrac{2\times10}{10}=2$ s.
+> Range $=10\times2=20$ m $=2000$ cm.
+! Add the speed of the river to that of the boat, and give the answer in cm.
+@ c2501292-1|Haloalkanes and haloarenes
+Which bromide gives the most stable carbocation when it loses bromide ion?
+- $\mathrm{(C_6H_5)_3CBr}$
+- $\mathrm{C_6H_5CH_2Br}$
+- $\mathrm{C_6H_5CH(Br)CH_3}$
+- $\mathrm{CH_3CH_2CH_2CH_2Br}$
+= 1
+~ Resonance with benzene rings spreads the positive charge. More rings mean more stability.
+> The triphenylmethyl cation is stabilised by three rings.
+> The other two benzylic cations have one ring each, and the butyl cation is primary with none.
+! Counting alkyl groups alone misses the much larger effect of resonance.
+@ c2501292-2|Hydrocarbons
+How many $\sigma$ and $\pi$ bonds, in that order, are in hex-1-en-4-yne?
+- 13 and 3
+- 14 and 3
+- 3 and 14
+- 14 and 13
+= 1
+~ Every bond has one $\sigma$ bond. A double bond adds one $\pi$ and a triple bond adds two.
+> The compound is $\mathrm{CH_2{=}CH{-}CH_2{-}C{\equiv}C{-}CH_3}$, $\mathrm{C_6H_8}$.
+> $\sigma$ bonds: 8 C–H and 5 C–C, in all 13.
+> $\pi$ bonds: 1 from the double bond and 2 from the triple bond, in all 3.
+! An open chain of 6 carbons has 5 C–C $\sigma$ bonds, not 6.
+@ c2501292-3|Periodic properties
+Which group 15 element has the lowest first ionisation enthalpy?
+- Bi
+- P
+- As
+- Sb
+= 1
+~ Ionisation enthalpy falls down a group as the atom gets larger.
+> Approximate values in kJ/mol: P 1012, As 947, Sb 834, Bi 703.
+> Bismuth is the lowest.
+! In groups 13 and 14 the heaviest element does not have the lowest value, but in group 15 it does.
+@ c2501292-4|Chemical thermodynamics
+Changing 1 mol of diamond into graphite gives out $x$ kJ. Burning 1 mol of diamond to $\mathrm{CO_2}$ gives out $y$ kJ, and burning 1 mol of graphite to $\mathrm{CO_2}$ gives out $z$ kJ. Which relation is right?
+- $x=y+z$
+- $x=y-z$
+- $x+y=z$
+- $x+y=-z$
+= 2
+~ By Hess's law, going from diamond to $\mathrm{CO_2}$ directly or through graphite gives the same heat.
+> Direct: $y$. Through graphite: $x+z$.
+> So $y=x+z$, that is $x=y-z$.
+! Here $x$, $y$ and $z$ are amounts of heat given out, so all are positive. Adding minus signs again causes errors.
+@ c2501292-5|Organic analysis
+Which compound gives the azo dye test?
+- Aniline
+- Anisole
+- Benzene
+- Benzaldehyde
+= 1
+~ The test needs a primary aromatic amine, which can form a diazonium salt.
+> Aniline with $\mathrm{NaNO_2}$ and HCl at 0–5 °C gives benzenediazonium chloride.
+> This couples with alkaline 2-naphthol to give an orange-red dye.
+! Anisole can couple with a diazonium salt, but it cannot form one, so it does not give the test.
+@ c2501292-6|Biomolecules
+Which of these is an essential amino acid?
+- Alanine
+- Glycine
+- Valine
+- Aspartic acid
+= 3
+~ Essential amino acids cannot be made in the body and must come from food.
+> Valine is essential, along with leucine, isoleucine, lysine and a few others.
+> Alanine, glycine and aspartic acid are made in the body.
+! "Essential" refers to diet, not to how important the amino acid is.
+@ c2501292-7|Chemical kinetics
+A drug decomposes by first-order kinetics and is useless once its amount falls to 50% of the initial value. 16 mg of it falls to 4 mg in 12 months. After how long does it become useless?
+- 6 months
+- 3 months
+- 2 months
+- 12 months
+= 1
+~ The drug becomes useless after one half-life.
+> $16\to8\to4$ mg takes two half-lives, which is 12 months.
+> So one half-life is 6 months.
+! For a first-order change the half-life does not depend on the starting amount.
+@ c2501292-8|Electrochemistry
+In which of these electrolyses is $\mathrm{O_2}$ the main product at the anode?
+(A) aqueous $\mathrm{AgNO_3}$, platinum electrodes
+(B) aqueous $\mathrm{AgNO_3}$, silver electrodes
+(C) concentrated $\mathrm{H_2SO_4}$, platinum electrodes
+(D) dilute $\mathrm{H_2SO_4}$, platinum electrodes
+- A and B only
+- B and C only
+- A, B and C only
+- A and D only
+= 4
+~ Oxygen forms only when water or hydroxide is the easiest thing to oxidise at the anode.
+> A and D: the electrodes are inert, and nitrate and sulphate are hard to oxidise, so water gives $\mathrm{O_2}$.
+> B: the silver anode itself dissolves as $\mathrm{Ag^+}$.
+> C: in concentrated acid, $\mathrm{HSO_4^-}$ is oxidised to $\mathrm{S_2O_8^{2-}}$.
+! Check whether the electrode is inert before deciding the anode product.
+@ c2501292-9|Periodic properties
+A is the element with the smallest atoms among Li, Na, K, Be, B and Mg. What is the formula type of the oxide of A?
+- $\mathrm{A_2O_3}$
+- $\mathrm{AO}$
+- $\mathrm{AO_2}$
+- $\mathrm{A_2O_2}$
+= 1
+~ Atomic size falls across a period and rises down a group.
+> Li, Be and B are in period 2, and boron is farthest to the right. So A is B.
+> Boron is trivalent, so its oxide is $\mathrm{B_2O_3}$.
+! Beryllium is small too, but boron is smaller.
+@ c2501292-10|Organic purification
+Consider two statements.
+I: In partition chromatography, a thin film of liquid held on a solid is the stationary phase.
+II: Paper chromatography is not a type of partition chromatography.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ In partition chromatography the components share themselves between two liquids, one fixed and one moving.
+> The fixed liquid is a thin film on a support, so I is true.
+> In paper chromatography, water trapped in the paper is the stationary phase. So it is a type of partition chromatography, and II is false.
+! The paper itself is only the support. The water held in it does the work.
+@ c2501292-11|Aldehydes and ketones
+10.6 g of benzaldehyde reacts with excess acetone to give 7.3 g of benzalacetone, $\mathrm{C_6H_5CH{=}CHCOCH_3}$. The percentage yield is
+- $50\%$
+- $27\%$
+- $90\%$
+- $40\%$
+= 1
+~ One mole of benzaldehyde gives one mole of benzalacetone.
+> Moles of benzaldehyde $=\dfrac{10.6}{106}=0.1$.
+> Molar mass of benzalacetone, $\mathrm{C_{10}H_{10}O}$, is 146 g/mol, so the theoretical mass is 14.6 g.
+> Yield $=\dfrac{7.3}{14.6}\times100=50\%$.
+! Dibenzalacetone would need two moles of benzaldehyde. The product here has only one phenyl group.
+@ c2501292-12|Electrochemistry
+A material used to turn heat directly into electrical energy should have
+- low thermal and low electrical conductivity
+- high thermal and high electrical conductivity
+- high thermal and low electrical conductivity
+- low thermal and high electrical conductivity
+= 4
+~ A thermoelectric material works only while one end stays hot and the other cold, and the current must flow easily.
+> Low thermal conductivity keeps the temperature difference.
+> High electrical conductivity reduces the loss of energy as heat in the material.
+! Good electrical conductors such as metals usually conduct heat well too, which makes them poor for this use.
+@ c2501292-13|Organic analysis
+In a Carius estimation, 0.2 g of an organic compound gives 0.41 g of $\mathrm{BaSO_4}$. Find the percentage of sulphur, to the nearest integer. (Molar mass of $\mathrm{BaSO_4}=233$ g/mol, $\mathrm{S}=32$)
+= 28
+~ Each mole of $\mathrm{BaSO_4}$ holds one mole of sulphur.
+> Mass of sulphur $=\dfrac{32}{233}\times0.41=0.0563$ g.
+> Percentage $=\dfrac{0.0563}{0.2}\times100=28.2\%$, or 28 to the nearest integer.
+! Use the mass of the organic compound in the denominator, not that of $\mathrm{BaSO_4}$.
+@ c2501292-14|Aromatic compounds
+How many benzenoid structural isomers of $\mathrm{C_9H_{12}}$ do not decolourise Baeyer's reagent?
+= 8
+~ $\mathrm{C_9H_{12}}$ with a benzene ring has only saturated side chains, so none of its benzenoid isomers gives the test. Count them all.
+> One substituent: propylbenzene and isopropylbenzene, 2.
+> Two substituents: ethylmethylbenzene, ortho, meta and para, 3.
+> Three methyl groups: 1,2,3-, 1,2,4- and 1,3,5-trimethylbenzene, 3.
+> Total $=2+3+3=8$.
+! Baeyer's reagent is cold, dilute, alkaline $\mathrm{KMnO_4}$. It does not oxidise alkyl side chains as the hot reagent does.
+@ c2501292-15|Chemical bonding
+How many non-bonding electrons are there in the nitrite ion, $\mathrm{NO_2^-}$?
+= 12
+~ Count all valence electrons and take away those used in bonds.
+> Valence electrons: $5+2\times6+1=18$.
+> The Lewis structure has one $\mathrm{N{=}O}$ and one $\mathrm{N{-}O}$ bond, which use 6 electrons.
+> Left over: 12 electrons, that is 6 lone pairs (1 on N, 2 and 3 on the two O atoms).
+! Do not forget the extra electron from the negative charge.
+@ c2501292-16|Coordination compounds
+Of $\mathrm{K_3[Co(NO_2)_6]}$, $\mathrm{Cu_2[Fe(CN)_6]}$, $\mathrm{Zn_2[Fe(CN)_6]}$ and $\mathrm{Cu_3[Fe(CN)_6]_2}$, take the yellow one that is used to confirm potassium ions. What is its spin-only magnetic moment in BM?
+= 0
+~ The yellow precipitate in the test for potassium is potassium cobaltinitrite, $\mathrm{K_3[Co(NO_2)_6]}$.
+> Cobalt is $+3$, which is $d^6$.
+> $\mathrm{NO_2^-}$ bonded through N is a strong-field ligand, so all six electrons pair in $t_{2g}$.
+> No unpaired electrons, so $\mu=0$.
+! $\mathrm{Cu_2[Fe(CN)_6]}$ is chocolate brown and $\mathrm{Zn_2[Fe(CN)_6]}$ is white.
