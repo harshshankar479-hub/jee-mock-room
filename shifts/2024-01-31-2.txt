@@ -1,0 +1,741 @@
+# JEE Main 2024 · 31 Jan, Shift 2
+@ m2401312-1|Permutations and combinations
+In how many ways can 21 identical apples be shared among 3 children so that each gets at least 2?
+- $406$
+- $130$
+- $142$
+- $136$
+= 4
+~ Give each child 2 apples first, then share the rest freely.
+> 6 apples are used, so 15 are left for 3 children.
+> Number of ways $={}^{15+3-1}C_{3-1}={}^{17}C_2=136$.
+! The apples are identical, so only the numbers each child gets matter.
+@ m2401312-2|Coordinate geometry
+A triangle has centroid $(a,b)$, circumcentre $(3,4)$ and orthocentre $(-6,-8)$. The distance of $P(2a+3,7b+5)$ from the line $2x+3y-4=0$, measured parallel to $x-2y-1=0$, is
+- $\dfrac{15\sqrt5}{7}$
+- $\dfrac{17\sqrt5}{6}$
+- $\dfrac{17\sqrt5}{7}$
+- $\dfrac{\sqrt5}{17}$
+= 3
+~ The centroid divides the line from the orthocentre to the circumcentre in the ratio $2:1$.
+> Centroid $=\dfrac{2(3,4)+(-6,-8)}{3}=(0,0)$, so $P$ is $(3,5)$.
+> The given direction has slope $\dfrac12$. Points on it are $(3+2t,5+t)$.
+> On the line: $2(3+2t)+3(5+t)-4=0$ gives $t=-\dfrac{17}{7}$.
+> Distance $=|t|\sqrt{2^2+1^2}=\dfrac{17\sqrt5}{7}$.
+! This is not the perpendicular distance. The direction of measurement is given.
+@ m2401312-3|Complex numbers
+If $z_1+z_2=5$ and $z_1^3+z_2^3=20+15i$, then $|z_1^4+z_2^4|$ equals
+- $30\sqrt3$
+- $75$
+- $15\sqrt{15}$
+- $25\sqrt3$
+= 2
+~ Find the product $z_1z_2$ from the sum of cubes, then build the fourth powers.
+> $125-15z_1z_2=20+15i$, so $z_1z_2=7-i$.
+> $z_1^2+z_2^2=25-2(7-i)=11+2i$.
+> $z_1^4+z_2^4=(11+2i)^2-2(7-i)^2=(117+44i)-(96-28i)=21+72i$.
+> Its modulus is $\sqrt{441+5184}=75$.
+! $(7-i)^2=48-14i$. Keep the sign of the imaginary part.
+@ m2401312-4|Circles
+A variable line through the centre of $x^2+y^2-16x-4y=0$ meets the positive axes at $A$ and $B$. With $O$ the origin, the least value of $OA+OB$ is
+- $12$
+- $18$
+- $20$
+- $24$
+= 2
+~ Write the line in intercept form through the centre and use the Cauchy–Schwarz inequality.
+> The centre is $(8,2)$, so $\dfrac8p+\dfrac2q=1$ with $p=OA$, $q=OB$.
+> $p+q=(p+q)\left(\dfrac8p+\dfrac2q\right)\ge(\sqrt8+\sqrt2)^2=18$.
+> Equality holds at $p=12$, $q=6$.
+! Taking $p=q$ gives 20, which is not the least value.
+@ m2401312-5|Definite integration
+For $x>0$ let $f(x)=\displaystyle\int_{-x}^{x}(|t|-t^2)e^{-t^2}dt$ and $g(x)=\displaystyle\int_0^{x^2}t^{1/2}e^{-t}dt$. Find $9\left[f(\sqrt{\ln9})+g(\sqrt{\ln9})\right]$.
+- $6$
+- $9$
+- $8$
+- $10$
+= 3
+~ Change the variable in $g$ so that it cancels part of $f$.
+> The integrand of $f$ is even: $f(x)=2\displaystyle\int_0^x(t-t^2)e^{-t^2}dt$.
+> With $t=u^2$, $g(x)=2\displaystyle\int_0^xu^2e^{-u^2}du$.
+> Adding: $f+g=2\displaystyle\int_0^xte^{-t^2}dt=1-e^{-x^2}$.
+> At $x^2=\ln9$ this is $1-\dfrac19=\dfrac89$, so the answer is 8.
+! Neither integral can be found alone in simple form. Look for the cancellation first.
+@ m2401312-6|Three-dimensional geometry
+The mirror image of $(2,3,5)$ in the line $\dfrac{x-1}{2}=\dfrac{y-2}{3}=\dfrac{z-3}{4}$ is $(\alpha,\beta,\gamma)$. Find $2\alpha+3\beta+4\gamma$.
+- $32$
+- $33$
+- $31$
+- $34$
+= 2
+~ The line joining a point and its image is perpendicular to the mirror line, so both have the same value of $2x+3y+4z$.
+> The direction of the line is $(2,3,4)$, so $(\alpha-2,\beta-3,\gamma-5)\cdot(2,3,4)=0$.
+> $2\alpha+3\beta+4\gamma=4+9+20=33$.
+! There is no need to find the image itself. Look at what is asked first.
+@ m2401312-7|Conic sections
+A parabola has vertex $(2,3)$ and directrix $2x+y=6$. An ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ of eccentricity $\dfrac{1}{\sqrt2}$ passes through its focus. The square of the length of the latus rectum of the ellipse is
+- $\dfrac{385}{8}$
+- $\dfrac{347}{8}$
+- $\dfrac{512}{25}$
+- $\dfrac{656}{25}$
+= 4
+~ The vertex is midway between the focus and the foot of the perpendicular from it to the directrix.
+> The foot from $(2,3)$ on $2x+y=6$ is $(2,3)-\dfrac15(2,1)$, so the focus is $(2,3)+\dfrac15(2,1)=\left(\dfrac{12}{5},\dfrac{16}{5}\right)$.
+> $e^2=\dfrac12$ gives $a^2=2b^2$. So $\dfrac{144}{50b^2}+\dfrac{256}{25b^2}=1$ and $b^2=\dfrac{328}{25}$.
+> The square of the latus rectum is $\dfrac{4b^4}{a^2}=2b^2=\dfrac{656}{25}$.
+! The focus is on the other side of the vertex from the directrix.
+@ m2401312-8|Differential equations
+A body's temperature $T$ in °F satisfies $\dfrac{dT}{dt}=-K(T-80)$ with $K>0$, $T(0)=160$ and $T(15)=120$. Find $T(45)$.
+- 85 °F
+- 95 °F
+- 90 °F
+- 80 °F
+= 3
+~ $T-80$ decays exponentially, so it is multiplied by the same factor in each 15-unit interval.
+> $T-80$ goes from 80 to 40 in the first interval: it halves.
+> After three intervals: $80\times\dfrac18=10$.
+> $T(45)=90$ °F.
+! It is $T-80$ that halves, not $T$.
+@ m2401312-9|Sequences and series
+The first term of a non-constant A.P. is 1. Its 2nd, 8th and 44th terms are the first three terms of a G.P. The sum of the first 20 terms of the A.P. is
+- $980$
+- $960$
+- $990$
+- $970$
+= 4
+~ For a G.P., the square of the middle term equals the product of the other two.
+> $(1+7d)^2=(1+d)(1+43d)$ gives $6d^2=30d$, so $d=5$.
+> $S_{20}=\dfrac{20}{2}\left[2+19\times5\right]=970$.
+! $d=0$ is also a root, but the A.P. is not constant.
+@ m2401312-10|Limits and continuity
+$f:\mathbb R\to(0,\infty)$ is strictly increasing and $\displaystyle\lim_{x\to\infty}\dfrac{f(7x)}{f(x)}=1$. Then $\displaystyle\lim_{x\to\infty}\left[\dfrac{f(5x)}{f(x)}-1\right]$ is
+- $4$
+- $0$
+- $\dfrac75$
+- $1$
+= 2
+~ Use the sandwich theorem, with $x<5x<7x$ for positive $x$.
+> $f$ is increasing, so $f(x)<f(5x)<f(7x)$.
+> Dividing by $f(x)>0$: $1<\dfrac{f(5x)}{f(x)}<\dfrac{f(7x)}{f(x)}$, and the right side tends to 1.
+> So the ratio tends to 1 and the limit asked is 0.
+! 1 is the limit of the ratio. The question subtracts 1 from it.
+@ m2401312-11|Area under curves
+The area enclosed by $y=4x-x^2$ and $3y=(x-4)^2$ is
+- $\dfrac{32}{9}$
+- $4$
+- $6$
+- $\dfrac{14}{3}$
+= 3
+~ Find the two meeting points, then integrate the difference.
+> $3x(4-x)=(4-x)^2$ gives $x=4$ or $3x=4-x$, so $x=1$.
+> $\displaystyle\int_1^4(4x-x^2)\,dx=30-21=9$.
+> $\displaystyle\int_1^4\dfrac{(x-4)^2}{3}\,dx=\dfrac{27}{9}=3$.
+> The area is $9-3=6$.
+! Cancelling $4-x$ from both sides loses the point $x=4$.
+@ m2401312-12|Statistics
+Six observations $a,b,68,44,48,60$ have mean 55 and variance 194, with $a>b$. Find $a+3b$.
+- $200$
+- $190$
+- $180$
+- $210$
+= 3
+~ The mean gives $a+b$ and the variance gives $a^2+b^2$.
+> $a+b=330-220=110$.
+> Sum of squares $=6(194+55^2)=19314$. The four known squares add to 12464, so $a^2+b^2=6850$.
+> $2ab=110^2-6850=5250$, so $ab=2625$, and $a=75$, $b=35$.
+> $a+3b=180$.
+! Variance is the mean of squares minus the square of the mean. Add $55^2$, not 55.
+@ m2401312-13|Functions
+$f:(-\infty,-1]\to(a,b]$, $f(x)=e^{x^3-3x+1}$, is one-one and onto. The distance of $P(2b+4,a+2)$ from the line $x+e^{-3}y=4$ is
+- $2\sqrt{1+e^6}$
+- $4\sqrt{1+e^6}$
+- $3\sqrt{1+e^6}$
+- $\sqrt{1+e^6}$
+= 1
+~ Find the range of $f$ to get $a$ and $b$.
+> $f'(x)=3(x^2-1)e^{x^3-3x+1}\ge0$ for $x\le-1$, so $f$ increases from 0 (not reached) to $f(-1)=e^3$.
+> So $a=0$, $b=e^3$ and $P=(2e^3+4,2)$.
+> Distance $=\dfrac{2e^3+2e^{-3}}{\sqrt{1+e^{-6}}}=2e^3\sqrt{1+e^{-6}}=2\sqrt{1+e^6}$.
+! $a$ is the limit of $f$ as $x\to-\infty$, which is 0, not $-\infty$.
+@ m2401312-14|Differentiation
+Let $f(x)=e^{-|\ln x|}$ for $x>0$. If $m$ is the number of points where $f$ is not continuous and $n$ the number of points where it is not differentiable, then $m+n$ is
+- $0$
+- $3$
+- $1$
+- $2$
+= 3
+~ Remove the modulus on each side of $x=1$.
+> For $0<x<1$: $f=e^{\ln x}=x$. For $x\ge1$: $f=e^{-\ln x}=\dfrac1x$.
+> Both give 1 at $x=1$, so $f$ is continuous everywhere: $m=0$.
+> The one-sided derivatives at 1 are $1$ and $-1$, so $n=1$.
+! Continuity does not guarantee a derivative. Check the two slopes.
+@ m2401312-15|Trigonometry
+The number of real solutions of $e^{\sin x}-2e^{-\sin x}=2$ is
+- $2$
+- more than 2
+- $1$
+- $0$
+= 4
+~ Put $t=e^{\sin x}$ and remember that $t$ lies between $\dfrac1e$ and $e$.
+> $t-\dfrac2t=2$ gives $t^2-2t-2=0$, so $t=1\pm\sqrt3$.
+> $1-\sqrt3$ is negative, so reject it.
+> $1+\sqrt3\approx2.732$ is greater than $e\approx2.718$, so $\sin x$ would have to be greater than 1. There is no solution.
+! 2.732 and 2.718 are very close. Rounding both to 2.7 hides the result.
+@ m2401312-16|Inverse trigonometric functions
+If $a=\sin^{-1}(\sin5)$ and $b=\cos^{-1}(\cos5)$, then $a^2+b^2$ is
+- $4\pi^2+25$
+- $8\pi^2-40\pi+50$
+- $4\pi^2-20\pi+50$
+- $25$
+= 2
+~ 5 radians is in the fourth quadrant. Bring it to the principal range of each function.
+> $5-2\pi\approx-1.28$ is in $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$, so $a=5-2\pi$.
+> $2\pi-5\approx1.28$ is in $[0,\pi]$, so $b=2\pi-5$.
+> $a^2+b^2=2(2\pi-5)^2=8\pi^2-40\pi+50$.
+! $\sin^{-1}(\sin5)$ is not 5, because 5 is outside the principal range.
+@ m2401312-17|Permutations and combinations
+Given ${}^{6}C_m+2\,{}^{6}C_{m+1}+{}^{6}C_{m+2}>{}^{8}C_3$ and ${}^{n-1}P_3:{}^{n}P_4=1:8$, the value of ${}^{n}P_{m+1}+{}^{n+1}C_m$ is
+- $380$
+- $376$
+- $384$
+- $372$
+= 4
+~ Use Pascal's rule twice on the left side of the first condition.
+> ${}^{6}C_m+2\,{}^{6}C_{m+1}+{}^{6}C_{m+2}={}^{7}C_{m+1}+{}^{7}C_{m+2}={}^{8}C_{m+2}$.
+> ${}^{8}C_{m+2}>56$ is true only for ${}^{8}C_4=70$, so $m=2$.
+> ${}^{n}P_4=n\cdot{}^{n-1}P_3$, so $n=8$.
+> ${}^{8}P_3+{}^{9}C_2=336+36=372$.
+! ${}^{8}C_5$ equals ${}^{8}C_3$, so it is not greater than it.
+@ m2401312-18|Probability
+A coin is biased so that a head is twice as likely as a tail. It is tossed 3 times. The probability of two tails and one head is
+- $\dfrac29$
+- $\dfrac19$
+- $\dfrac{2}{27}$
+- $\dfrac{1}{27}$
+= 1
+~ Find the probabilities for one toss, then use the binomial distribution.
+> $P(H)=\dfrac23$ and $P(T)=\dfrac13$.
+> Probability $={}^{3}C_1\cdot\dfrac23\cdot\left(\dfrac13\right)^2=\dfrac29$.
+! The head can come in any of the three tosses. Leaving out the 3 gives $\dfrac{2}{27}$.
+@ m2401312-19|Matrices and determinants
+A real $3\times3$ matrix $A$ satisfies $A\begin{bmatrix}1\\0\\1\end{bmatrix}=2\begin{bmatrix}1\\0\\1\end{bmatrix}$, $A\begin{bmatrix}-1\\0\\1\end{bmatrix}=4\begin{bmatrix}-1\\0\\1\end{bmatrix}$ and $A\begin{bmatrix}0\\1\\0\end{bmatrix}=2\begin{bmatrix}0\\1\\0\end{bmatrix}$. The system $(A-3I)\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}1\\2\\3\end{bmatrix}$ has
+- a unique solution
+- exactly two solutions
+- no solution
+- infinitely many solutions
+= 1
+~ The three vectors are independent, so they show exactly how $A-3I$ acts.
+> $A-3I$ multiplies the three vectors by $2-3=-1$, $4-3=1$ and $2-3=-1$.
+> Its determinant is the product $(-1)(1)(-1)=1$, which is not zero.
+> So $A-3I$ is invertible and the solution is unique.
+! A linear system can never have exactly two solutions.
+@ m2401312-20|Three-dimensional geometry
+$L_1$ is $\dfrac{x-1}{2}=\dfrac{y+1}{-3}=\dfrac{z+4}{2}$, and $L_2$ passes through $A(-4,4,3)$ and $B(-1,6,3)$. The shortest distance between them is
+- $\dfrac{121}{\sqrt{221}}$
+- $\dfrac{24}{\sqrt{117}}$
+- $\dfrac{141}{\sqrt{221}}$
+- $\dfrac{42}{\sqrt{117}}$
+= 3
+~ Find the common normal, then project a joining vector on it.
+> The directions are $(2,-3,2)$ and $\vec{AB}=(3,2,0)$. Their cross product is $(-4,6,13)$, of length $\sqrt{221}$.
+> The vector from $(1,-1,-4)$ to $A$ is $(-5,5,7)$.
+> Its dot product with the normal is $20+30+91=141$, so the distance is $\dfrac{141}{\sqrt{221}}$.
+! $L_2$ is parallel to the xy-plane, so its direction has zero z-component. Do not replace it by 1.
+@ m2401312-21|Definite integration
+Find $\left|\dfrac{120}{\pi^3}\displaystyle\int_0^{\pi}\dfrac{x^2\sin x\cos x}{\sin^4x+\cos^4x}\,dx\right|$.
+= 15
+~ Replace $x$ by $\pi-x$ to lower the power of $x$, and do it once more on half the interval.
+> Let $h(x)=\dfrac{\sin x\cos x}{\sin^4x+\cos^4x}$. Then $h(\pi-x)=-h(x)$.
+> Pairing $x$ with $\pi-x$: $I=\displaystyle\int_0^{\pi/2}\left[x^2-(\pi-x)^2\right]h\,dx=\displaystyle\int_0^{\pi/2}(2\pi x-\pi^2)h\,dx$.
+> $h\left(\tfrac{\pi}{2}-x\right)=h(x)$, so $x$ can be replaced by $\dfrac{\pi}{4}$: $I=-\dfrac{\pi^2}{2}\displaystyle\int_0^{\pi/2}h\,dx$.
+> With $t=\tan^2x$: $\displaystyle\int_0^{\pi/2}h\,dx=\dfrac12\int_0^\infty\dfrac{dt}{1+t^2}=\dfrac{\pi}{4}$.
+> $I=-\dfrac{\pi^3}{8}$, so the value is $\dfrac{120}{8}=15$.
+! $h$ changes sign on $[0,\pi]$. Treating it as symmetric about $\dfrac{\pi}{2}$ gives a wrong result.
+@ m2401312-22|Quadratic equations
+The sides $a,b,c$ of a triangle satisfy $(a^2+b^2)x^2-2b(a+c)x+(b^2+c^2)=0$ for some real $x$. The possible values of $x$ form the interval $(\alpha,\beta)$. Find $12(\alpha^2+\beta^2)$.
+= 36
+~ The left side is a sum of two squares, so each square must be zero.
+> $(ax-b)^2+(bx-c)^2=0$ gives $b=ax$ and $c=ax^2$.
+> The triangle inequalities for sides $1,x,x^2$: $1+x>x^2$ and $x+x^2>1$. The third, $1+x^2>x$, always holds.
+> So $\dfrac{\sqrt5-1}{2}<x<\dfrac{\sqrt5+1}{2}$.
+> $\alpha^2+\beta^2=\dfrac{(6-2\sqrt5)+(6+2\sqrt5)}{4}=3$, and the answer is 36.
+! $x$ is a ratio of sides, so it must be positive.
+@ m2401312-23|Coordinate geometry
+$A(-2,-1)$, $B(1,0)$, $C(\alpha,\beta)$ and $D(\gamma,\delta)$ are the vertices of a parallelogram $ABCD$. $C$ lies on $2x-y=5$ and $D$ lies on $3x-2y=6$. Find $|\alpha+\beta+\gamma+\delta|$.
+= 32
+~ The diagonals of a parallelogram bisect each other, so $A+C=B+D$.
+> $\gamma=\alpha-3$ and $\delta=\beta-1$.
+> $2\alpha-\beta=5$, and $3(\alpha-3)-2(\beta-1)=6$ gives $3\alpha-2\beta=13$.
+> So $\alpha=-3$, $\beta=-11$, $\gamma=-6$, $\delta=-12$. The sum is $-32$.
+! The order of the vertices matters: $AC$ and $BD$ are the diagonals.
+@ m2401312-24|Binomial theorem
+The coefficient of $x^r$ in $(x+3)^{n-1}+(x+3)^{n-2}(x+2)+(x+3)^{n-3}(x+2)^2+\cdots+(x+2)^{n-1}$ is $\alpha_r$. If the sum of all the $\alpha_r$ is $\beta^n-\gamma^n$ with $\beta,\gamma$ natural numbers, find $\beta^2+\gamma^2$.
+= 25
+~ The expression is a G.P. with the sum $\dfrac{p^n-q^n}{p-q}$.
+> With $p=x+3$ and $q=x+2$, $p-q=1$. So the sum is $(x+3)^n-(x+2)^n$.
+> The sum of the coefficients is its value at $x=1$: $4^n-3^n$.
+> $\beta^2+\gamma^2=16+9=25$.
+! Putting $x=0$ gives only the constant term.
+@ m2401312-25|Matrices and determinants
+$A$ is a $3\times3$ matrix with $\det A=2$. Taking the adjoint 2024 times in succession, starting from $A$, gives a matrix with determinant $n$. Find the remainder when $n$ is divided by 9.
+= 7
+~ For order 3, each adjoint squares the determinant.
+> So $n=2^{2^{2024}}$.
+> $2^6=64\equiv1\pmod 9$, so find $2^{2024}$ modulo 6. Even powers of 2 leave remainder 4 on division by 6.
+> $n\equiv2^4=16\equiv7\pmod 9$.
+! The exponent is $2^{2024}$, not $2\times2024$.
+@ m2401312-26|Vectors
+Let $\vec a=3\hat i+2\hat j+\hat k$ and $\vec b=2\hat i-\hat j+3\hat k$. A vector $\vec c$ satisfies $(\vec a+\vec b)\times\vec c=2(\vec a\times\vec b)+24\hat j-6\hat k$ and $(\vec a-\vec b+\hat i)\cdot\vec c=-3$. Find $|\vec c|^2$.
+= 38
+~ Write $\vec c=(x,y,z)$ and compare components.
+> $\vec a\times\vec b=(7,-7,-7)$, so the right side is $(14,10,-20)$.
+> $(5,1,4)\times(x,y,z)=(z-4y,\;4x-5z,\;5y-x)$. So $z=14+4y$ and $x=5y+20$.
+> $(2,3,-2)\cdot\vec c=-3$ gives $10y+40+3y-28-8y=-3$, so $y=-3$.
+> $\vec c=(5,-3,2)$ and $|\vec c|^2=25+9+4=38$.
+! The cross product alone does not fix $\vec c$. The dot product condition is needed.
+@ m2401312-27|Limits and continuity
+If $\displaystyle\lim_{x\to0}\dfrac{ax^2e^x-b\ln(1+x)+cxe^{-x}}{x^2\sin x}=1$, find $16(a^2+b^2+c^2)$.
+= 81
+~ The denominator behaves like $x^3$, so the coefficients of $x$ and $x^2$ in the numerator must vanish and that of $x^3$ must be 1.
+> Coefficient of $x$: $-b+c=0$.
+> Coefficient of $x^2$: $a+\dfrac b2-c=0$. Coefficient of $x^3$: $a-\dfrac b3+\dfrac c2=1$.
+> So $c=b$, $a=\dfrac b2$ and $\dfrac{2b}{3}=1$. This gives $b=c=\dfrac32$, $a=\dfrac34$.
+> $16\left(\dfrac{9}{16}+\dfrac94+\dfrac94\right)=9+36+36=81$.
+! Expand each function up to $x^3$. Stopping at $x^2$ loses the last equation.
+@ m2401312-28|Three-dimensional geometry
+A line passes through $A(4,-6,-2)$ and $B(16,-2,4)$. $P$ is a point on it with non-negative integer coordinates, 21 units from $A$. $Q$ is $(4,-12,3)$. Find the distance $PQ$.
+= 22
+~ Move 21 units from $A$ along the unit vector of the line.
+> $\vec{AB}=(12,4,6)$ has length 14, so the unit vector is $\dfrac17(6,2,3)$.
+> $P=(4,-6,-2)\pm(18,6,9)$. Only the plus sign gives non-negative coordinates: $P=(22,0,7)$.
+> $PQ=\sqrt{18^2+12^2+4^2}=\sqrt{484}=22$.
+! The other point, $(-14,-12,-11)$, is also 21 from $A$ but has negative coordinates.
+@ m2401312-29|Differential equations
+$\sec^2x\,dx+(e^{2y}\tan^2x+\tan x)\,dy=0$ for $0<x<\dfrac{\pi}{2}$, with $y\left(\dfrac{\pi}{4}\right)=0$. If $y\left(\dfrac{\pi}{6}\right)=\alpha$, find $e^{8\alpha}$.
+= 9
+~ Put $t=\tan x$ to get a Bernoulli equation in $t$, with $y$ as the variable.
+> $\dfrac{dt}{dy}+t=-e^{2y}t^2$. With $u=\dfrac1t$ this becomes $\dfrac{du}{dy}-u=e^{2y}$.
+> So $u=e^{2y}+Ce^{y}$. At $y=0$, $t=1$, so $u=1$ and $C=0$.
+> $\cot x=e^{2y}$. At $x=\dfrac{\pi}{6}$, $e^{2\alpha}=\sqrt3$.
+> $e^{8\alpha}=(\sqrt3)^4=9$.
+! Solving for $y$ in terms of $x$ directly is hard. Treat $x$ as the dependent variable.
+@ m2401312-30|Sets and relations
+On $A=\{1,2,\dots,100\}$ let $R=\{(x,y):2x=3y\}$. $R_1$ is a symmetric relation on $A$ that contains $R$. What is the least possible number of elements in $R_1$?
+= 66
+~ Add the reverse of every pair in $R$.
+> $2x=3y$ gives $x=3k$, $y=2k$ with $3k\le100$, so $k=1$ to $33$. $R$ has 33 pairs.
+> No pair has $x=y$, and no reversed pair is already in $R$.
+> So $R_1$ needs at least $33+33=66$ pairs.
+! Reflexive pairs are not needed. Only symmetry is asked for.
+@ p2401312-1|Laws of motion
+Two blocks of masses $m_1>m_2$ hang from the ends of a light string over a smooth light pulley. Their acceleration is $\dfrac g8$. The ratio $m_1:m_2$ is
+- $9:7$
+- $8:1$
+- $4:3$
+- $5:3$
+= 1
+~ For this system $a=\dfrac{m_1-m_2}{m_1+m_2}\,g$.
+> $\dfrac{m_1-m_2}{m_1+m_2}=\dfrac18$.
+> $8m_1-8m_2=m_1+m_2$, so $7m_1=9m_2$ and $m_1:m_2=9:7$.
+! The difference of the masses is divided by their sum, not by the larger mass.
+@ p2401312-2|Errors and measurement
+In a pendulum experiment the length is 20 cm with an accuracy of 2 mm. The time for 50 oscillations is 40 s, measured with a watch of 1 s resolution. The accuracy in the value of $g$ is $N\%$. Find $N$.
+- $4$
+- $8$
+- $6$
+- $5$
+= 3
+~ $g=\dfrac{4\pi^2L}{T^2}$, so $\dfrac{\Delta g}{g}=\dfrac{\Delta L}{L}+2\dfrac{\Delta T}{T}$.
+> $\dfrac{\Delta L}{L}=\dfrac{0.2}{20}=1\%$.
+> $\dfrac{\Delta T}{T}=\dfrac{1}{40}=2.5\%$, the same for the total time as for one oscillation.
+> $N=1+2(2.5)=6$.
+! Do not divide the 1 s error by 50 while leaving the total time as 40 s.
+@ p2401312-3|Electrostatics
+Two charges $r$ cm apart in vacuum repel with force $F$. They are put in a medium of dielectric constant 5 at a distance $\dfrac r5$ cm. The new force is
+- $\dfrac{F}{25}$
+- $5F$
+- $\dfrac F5$
+- $25F$
+= 2
+~ The force goes as $\dfrac{1}{Kr^2}$.
+> The smaller distance multiplies it by 25. The medium divides it by 5.
+> New force $=\dfrac{25}{5}F=5F$.
+! Both changes act together. $25F$ leaves out the medium.
+@ p2401312-4|Alternating current
+A voltage $V=20\sin(200\pi t)$ volt drives a current $I=10\sin\left(200\pi t+\dfrac{\pi}{3}\right)$ ampere in a series LCR circuit. The average power is
+- $21.6$ W
+- $200$ W
+- $173.2$ W
+- $50$ W
+= 4
+~ $P=\dfrac{V_0I_0}{2}\cos\phi$.
+> $\phi=\dfrac{\pi}{3}$, so $\cos\phi=\dfrac12$.
+> $P=\dfrac{20\times10}{2}\times\dfrac12=50$ W.
+! 20 and 10 are peak values. The factor $\dfrac12$ changes their product to rms values.
+@ p2401312-5|Wave optics
+Unpolarised light in air falls at $60^\circ$ on a transparent medium, and the reflected light is fully polarised. The angle of refraction is
+- $30^\circ$
+- $60^\circ$
+- $90^\circ$
+- $45^\circ$
+= 1
+~ At Brewster's angle the reflected and refracted rays are perpendicular.
+> So $i_p+r=90^\circ$.
+> $r=90^\circ-60^\circ=30^\circ$.
+! $60^\circ$ is the angle of incidence and also of reflection.
+@ p2401312-6|Kinetic theory
+A mixture has 8 mol of argon and 6 mol of oxygen at temperature $T$. Ignoring vibration, its total internal energy is
+- $29RT$
+- $20RT$
+- $27RT$
+- $21RT$
+= 3
+~ Each mole has energy $\dfrac f2RT$, with $f=3$ for argon and $f=5$ for oxygen.
+> Argon: $8\times\dfrac32RT=12RT$.
+> Oxygen: $6\times\dfrac52RT=15RT$.
+> Total: $27RT$.
+! Using $f=3$ for both gives $21RT$.
+@ p2401312-7|Current electricity
+In a metre bridge, an unknown resistance is in the left gap and 25 Ω in the right gap. The balance point is 40 cm from the left. The uniform wire is replaced by another uniform wire with twice the resistance per cm. The new balancing length is
+- 20 cm
+- 10 cm
+- 80 cm
+- 40 cm
+= 4
+~ The balance depends only on the ratio of the resistances of the two parts of the wire.
+> $\dfrac{X}{25}=\dfrac{r\,l}{r\,(100-l)}=\dfrac{l}{100-l}$.
+> The resistance per cm cancels, so the length stays 40 cm.
+! The wire must be uniform for this to hold, and both wires are.
+@ p2401312-8|Electromagnetic waves
+Consider two statements.
+I: Electromagnetic waves carry energy, which is shared equally by the electric and magnetic fields.
+II: Electromagnetic waves exert pressure on a surface they strike.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Electromagnetic waves carry both energy and momentum.
+> Since $E=cB$, $\dfrac12\varepsilon_0E^2=\dfrac{B^2}{2\mu_0}$. So I is true.
+> They deliver momentum when absorbed or reflected, which gives radiation pressure. So II is true.
+! Radiation pressure is very small in daily life, but it is not zero.
+@ p2401312-9|Dual nature of matter
+Light of frequency 1.5 times the threshold frequency causes photoemission. If the frequency is halved and the intensity is doubled, the number of photoelectrons emitted per second becomes
+- double
+- four times
+- zero
+- half
+= 3
+~ No electrons come out below the threshold frequency, whatever the intensity.
+> The new frequency is $0.75\nu_0$, which is less than $\nu_0$.
+> So there is no emission.
+! More intensity means more photons, but each still has too little energy.
+@ p2401312-10|Heat transfer
+The illumination of a lamp is proportional to the power it uses. If the current through it drops by 20% and its resistance does not change, its illumination falls by
+- $46\%$
+- $26\%$
+- $36\%$
+- $56\%$
+= 3
+~ Power is $I^2R$.
+> New power $=(0.8)^2P=0.64P$.
+> The fall is 36%.
+! Doubling the percentage gives 40%. That rule works only for small changes.
+@ p2401312-11|Vectors
+Vectors $\vec A$ and $\vec B$ both have magnitude $R$, and the angle between them is $\theta$. Which is correct?
+- $|\vec A-\vec B|=\sqrt2\,R\sin\dfrac\theta2$
+- $|\vec A+\vec B|=2R\sin\dfrac\theta2$
+- $|\vec A+\vec B|=2R\cos\dfrac\theta2$
+- $|\vec A-\vec B|=2R\cos\dfrac\theta2$
+= 3
+~ Use $1+\cos\theta=2\cos^2\dfrac\theta2$ and $1-\cos\theta=2\sin^2\dfrac\theta2$.
+> $|\vec A+\vec B|^2=2R^2(1+\cos\theta)=4R^2\cos^2\dfrac\theta2$.
+> $|\vec A-\vec B|^2=2R^2(1-\cos\theta)=4R^2\sin^2\dfrac\theta2$.
+> So $|\vec A+\vec B|=2R\cos\dfrac\theta2$ is correct.
+! Test with $\theta=0$: the sum must be $2R$ and the difference 0.
+@ p2401312-12|Atoms and nuclei
+What is the mass number of a nucleus whose radius is half that of a nucleus of mass number 192?
+- $24$
+- $32$
+- $40$
+- $20$
+= 1
+~ $R=R_0A^{1/3}$, so the mass number goes as the cube of the radius.
+> $A=192\times\left(\dfrac12\right)^3=24$.
+! Halving the radius does not halve the mass number.
+@ p2401312-13|Gravitation
+A moon has $\dfrac{1}{144}$ of the mass and $\dfrac{1}{16}$ of the diameter of its planet. If the escape velocity from the planet is $v$, that from the moon is
+- $\dfrac v3$
+- $\dfrac v4$
+- $\dfrac{v}{12}$
+- $\dfrac v6$
+= 1
+~ $v_e=\sqrt{\dfrac{2GM}{R}}$.
+> $\dfrac{v_m}{v}=\sqrt{\dfrac{1/144}{1/16}}=\sqrt{\dfrac{1}{9}}=\dfrac13$.
+! A smaller radius raises the escape velocity, so divide by $\dfrac1{16}$.
+@ p2401312-14|Mechanical properties of fluids
+A small ball of radius $r$ falls with terminal velocity $v$ through a viscous medium of negligible density. Another ball of the same mass but radius $2r$ falls in the same medium. Its terminal velocity is
+- $\dfrac v2$
+- $\dfrac v4$
+- $4v$
+- $2v$
+= 1
+~ At terminal velocity the weight equals the viscous force: $mg=6\pi\eta rv$.
+> For the same mass, $v\propto\dfrac1r$.
+> Doubling the radius halves the velocity: $\dfrac v2$.
+! $v\propto r^2$ is for balls of the same density. Here the masses are the same.
+@ p2401312-15|Work, energy and power
+A 2 kg body starts from rest under $\vec F=(6t\,\hat i+6t^2\,\hat j)$ N. The power delivered at time $t$, in watt, is
+- $6t^4+9t^3$
+- $3t^3+6t^5$
+- $9t^5+6t^3$
+- $9t^3+6t^5$
+= 4
+~ Integrate the acceleration to get the velocity, then use $P=\vec F\cdot\vec v$.
+> $\vec a=3t\,\hat i+3t^2\,\hat j$, so $\vec v=\dfrac{3t^2}{2}\hat i+t^3\hat j$.
+> $P=6t\cdot\dfrac{3t^2}{2}+6t^2\cdot t^3=9t^3+6t^5$.
+! Divide by the mass, 2 kg, before integrating.
+@ p2401312-16|Units and dimensions
+In $E=\dfrac{B-x^2}{At}$, $E$ is energy, $x$ is length and $t$ is time. The dimensions of $AB$ are
+- $[L^{-2}M^1T^0]$
+- $[L^2M^{-1}T^1]$
+- $[L^{-3}M^1T^{-1}]$
+- $[L^0M^{-1}T^1]$
+= 2
+~ $B$ must have the dimensions of $x^2$, since they are subtracted.
+> $[B]=[L^2]$.
+> $[A]=\dfrac{[L^2]}{[E][t]}=\dfrac{L^2}{ML^2T^{-2}\cdot T}=[M^{-1}T]$.
+> $[AB]=[L^2M^{-1}T]$.
+! $[M^{-1}T]$ is $A$ alone.
+@ p2401312-17|Ray optics
+A point source in air is 100 cm from a convex spherical glass surface of radius 20 cm and refractive index 1.5. How far is the image from the source, in cm?
+= 200
+~ Use $\dfrac{\mu_2}{v}-\dfrac{\mu_1}{u}=\dfrac{\mu_2-\mu_1}{R}$.
+> $\dfrac{1.5}{v}+\dfrac{1}{100}=\dfrac{0.5}{20}=\dfrac{1}{40}$.
+> $\dfrac{1.5}{v}=\dfrac{3}{200}$, so $v=100$ cm inside the glass.
+> Distance from the source $=100+100=200$ cm.
+! The question asks for the distance from the source, not from the surface.
+@ p2401312-18|Electromagnetic induction
+The magnetic flux through a closed circuit of resistance 8 Ω is $\Phi=5t^2-36t+1$ weber, with $t$ in seconds. Find the size of the induced current at $t=2$ s, in ampere.
+= 2
+~ The induced emf has the size $\left|\dfrac{d\Phi}{dt}\right|$.
+> $\dfrac{d\Phi}{dt}=10t-36=-16$ at $t=2$ s, so the emf is 16 V.
+> Current $=\dfrac{16}{8}=2$ A.
+! Differentiate the flux. Do not put $t=2$ in $\Phi$ itself.
+@ p2401312-19|Motion in a plane
+A body of mass $m$ is projected at $45^\circ$ with speed $u$. Its angular momentum about the point of projection, at the highest point, is $\dfrac{\sqrt2\,mu^3}{Xg}$. Find $X$.
+= 8
+~ At the top, the velocity is horizontal. Angular momentum is $m(u\cos\theta)H$.
+> $H=\dfrac{u^2\sin^245^\circ}{2g}=\dfrac{u^2}{4g}$.
+> $L=m\cdot\dfrac{u}{\sqrt2}\cdot\dfrac{u^2}{4g}=\dfrac{mu^3}{4\sqrt2\,g}=\dfrac{\sqrt2\,mu^3}{8g}$.
+> $X=8$.
+! Write the result in the form given, with $\sqrt2$ on top, before reading off $X$.
+@ p2401312-20|Moving charges and magnetism
+Two coils of 100 turns each and radius $\pi$ cm have a common centre and perpendicular planes. They carry 1 A and 2 A. The field at the centre is $\sqrt x$ mT. Find $x$. ($\mu_0=4\pi\times10^{-7}$ SI)
+= 20
+~ Each coil gives $B=\dfrac{\mu_0NI}{2r}$ along its own axis. The two axes are perpendicular.
+> For 1 A: $B_1=\dfrac{4\pi\times10^{-7}\times100}{2\pi\times10^{-2}}=2\times10^{-3}$ T $=2$ mT. For 2 A: $B_2=4$ mT.
+> $B=\sqrt{2^2+4^2}=\sqrt{20}$ mT.
+! Add the fields as vectors. Their plain sum of 6 mT is wrong.
+@ p2401312-21|Rotational motion
+Two identical solid spheres, each of mass 2 kg and radius 50 cm, are fixed to the ends of a light rod so that their centres are 150 cm apart. The moment of inertia about an axis perpendicular to the rod through its midpoint is $\dfrac{x}{20}\ \mathrm{kg\,m^2}$. Find $x$.
+= 53
+~ Use the parallel axis theorem for each sphere, with $d=75$ cm.
+> For one sphere: $\dfrac25(2)(0.5)^2+2(0.75)^2=0.2+1.125=1.325$.
+> For two: $2.65=\dfrac{53}{20}$.
+! The spheres are not point masses. Leaving out $\dfrac25mr^2$ gives 45.
+@ p2401312-22|Atoms and nuclei
+Two nuclei have mass numbers $A_1$ and $A_2=4A_1$. Find the ratio of their volumes, $\dfrac{V_2}{V_1}$.
+= 4
+~ Nuclear density is the same for all nuclei, so volume is proportional to mass number.
+> $R^3\propto A$, and $V\propto R^3$.
+> $\dfrac{V_2}{V_1}=\dfrac{A_2}{A_1}=4$.
+! It is the radius, not the volume, that goes as $A^{1/3}$.
+@ c2401312-1|Mole concept
+2.21 g of a mixture of $\mathrm{CaCO_3}$ and $\mathrm{MgCO_3}$ is ignited to a constant mass of 1.152 g. The composition of the mixture is (molar masses 100 and 84 g/mol)
+- 1.187 g $\mathrm{CaCO_3}$ and 1.023 g $\mathrm{MgCO_3}$
+- 1.023 g $\mathrm{CaCO_3}$ and 1.023 g $\mathrm{MgCO_3}$
+- 1.187 g $\mathrm{CaCO_3}$ and 1.187 g $\mathrm{MgCO_3}$
+- 1.023 g $\mathrm{CaCO_3}$ and 1.187 g $\mathrm{MgCO_3}$
+= 1
+~ The solid left is a mixture of CaO and MgO. Write its mass in terms of the starting masses.
+> Let there be $x$ g of $\mathrm{CaCO_3}$. Then $\dfrac{56x}{100}+\dfrac{40(2.21-x)}{84}=1.152$.
+> $0.56x+1.0524-0.4762x=1.152$, so $0.0838x=0.0996$.
+> $x\approx1.19$ g, and the rest is about 1.02 g of $\mathrm{MgCO_3}$.
+! Check the total first: the two masses must add to 2.21 g.
+@ c2401312-2|Redox reactions
+Consider two statements.
+I: $\mathrm{S_8}$ disproportionates in alkali to $\mathrm{S^{2-}}$ and $\mathrm{S_2O_3^{2-}}$.
+II: $\mathrm{ClO_4^-}$ can disproportionate in acidic medium.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A species can disproportionate only if its element is in a middle oxidation state.
+> Sulphur goes from 0 to $-2$ in $\mathrm{S^{2-}}$ and $+2$ (average) in $\mathrm{S_2O_3^{2-}}$. So I is true.
+> In $\mathrm{ClO_4^-}$ chlorine is $+7$, its highest state. It can only be reduced. So II is false.
+! $\mathrm{ClO_3^-}$, with chlorine at $+5$, can disproportionate. $\mathrm{ClO_4^-}$ cannot.
+@ c2401312-3|Coordination compounds
+Which is correct about the magnetic nature of $\mathrm{[Ni(CO)_4]}$ and $\mathrm{[NiCl_4]^{2-}}$?
+- Both are diamagnetic
+- Both are paramagnetic
+- $\mathrm{[NiCl_4]^{2-}}$ is diamagnetic and $\mathrm{[Ni(CO)_4]}$ is paramagnetic
+- $\mathrm{[Ni(CO)_4]}$ is diamagnetic and $\mathrm{[NiCl_4]^{2-}}$ is paramagnetic
+= 4
+~ Find the oxidation state of nickel and the strength of the ligand in each.
+> In $\mathrm{[Ni(CO)_4]}$ nickel is 0. CO is a strong ligand, and the configuration becomes $3d^{10}$ with all electrons paired.
+> In $\mathrm{[NiCl_4]^{2-}}$ nickel is $+2$, $3d^8$. $\mathrm{Cl^-}$ is a weak ligand, so 2 electrons stay unpaired.
+! Both are tetrahedral, $sp^3$. The shape alone does not decide the magnetism.
+@ c2401312-4|Aromatic compounds
+Consider two statements about aniline.
+I: With concentrated $\mathrm{H_2SO_4}$ and heating at 453–473 K it gives p-aminobenzenesulphonic acid, which gives a blood-red colour in Lassaigne's test.
+II: In Friedel–Crafts reactions it forms a salt with $\mathrm{AlCl_3}$, so its nitrogen becomes positively charged and deactivates the ring.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ For I, check that both N and S are in the product. For II, recall that $\mathrm{AlCl_3}$ is a Lewis acid.
+> Sulphanilic acid has both N and S, so sodium fusion gives $\mathrm{NaSCN}$, which turns blood red with $\mathrm{Fe^{3+}}$. So I is true.
+> The lone pair of nitrogen goes to $\mathrm{AlCl_3}$. The positive nitrogen withdraws electrons and deactivates the ring. So II is true.
+! The $\mathrm{NH_2}$ group is normally strongly activating. This changes once its lone pair is used.
+@ c2401312-5|Equilibrium
+For $\mathrm{A(g)\rightleftharpoons B(g)+\tfrac12C(g)}$, starting from pure A, the degree of dissociation is $\alpha$ and the equilibrium pressure is $P$. Then $K_p$ is
+- $\dfrac{\alpha^{1/2}P^{1/2}}{(2+\alpha)^{1/2}}$
+- $\dfrac{\alpha^{3/2}P^{1/2}}{(2+\alpha)^{1/2}(1-\alpha)}$
+- $\dfrac{\alpha^{1/2}P^{3/2}}{(2+\alpha)^{3/2}}$
+- $\dfrac{\alpha^{1/2}P^{1/2}}{(2+\alpha)^{3/2}}$
+= 2
+~ Write moles at equilibrium, then partial pressures.
+> Moles: A $1-\alpha$, B $\alpha$, C $\dfrac\alpha2$. Total $=1+\dfrac\alpha2=\dfrac{2+\alpha}{2}$.
+> $K_p=\dfrac{\alpha\left(\frac\alpha2\right)^{1/2}}{1-\alpha}\left(\dfrac{2P}{2+\alpha}\right)^{1/2}$.
+> This is $\dfrac{\alpha^{3/2}P^{1/2}}{(2+\alpha)^{1/2}(1-\alpha)}$.
+! Dimensions help: $K_p$ must go as $P^{1/2}$ because $\Delta n=\dfrac12$.
+@ c2401312-6|p-block elements
+Which statements are correct?
+(A) Group 16 elements S, Se, Te and Po form oxides $\mathrm{EO_2}$ and $\mathrm{EO_3}$, and both types are acidic.
+(B) $\mathrm{TeO_2}$ is an oxidising agent while $\mathrm{SO_2}$ is a reducing agent.
+(C) Reducing power falls from $\mathrm{H_2S}$ to $\mathrm{H_2Te}$.
+(D) The ozone molecule has five lone pairs.
+- A and D
+- B and C
+- C and D
+- A and B
+= 4
+~ Down group 16, the $+4$ state becomes more stable than $+6$, and the E–H bond gets weaker.
+> A is the standard description of these oxides, and it is correct.
+> B is correct: $\mathrm{SO_2}$ goes easily to $+6$, while $\mathrm{TeO_2}$ tends to be reduced.
+> C is wrong: the weaker E–H bond makes $\mathrm{H_2Te}$ the strongest reducing agent of the three.
+> D is wrong: ozone has 18 valence electrons, 6 of them in bonds, so it has 6 lone pairs.
+! Count all lone pairs in ozone: 1 on the central atom, and 2 and 3 on the end atoms.
+@ c2401312-7|Organic purification
+Essential oils from flowers are steam volatile, do not dissolve in water at room temperature, but mix with water vapour. The best way to extract them is
+- crystallisation
+- distillation under reduced pressure
+- simple distillation
+- steam distillation
+= 4
+~ Steam distillation suits substances that are volatile in steam and do not mix with water.
+> The mixture boils when the two vapour pressures add to the atmospheric pressure. This is below $100^\circ$C, so the oil does not decompose.
+> The distillate separates into two layers.
+! Distillation under reduced pressure is for liquids that decompose at their boiling point. Steam volatility is the hint here.
+@ c2401312-8|p-block elements
+Consider two statements.
+I: Trivalent halides of group 13 are easily hydrolysed by water because they are covalent.
+II: In acidified water, $\mathrm{AlCl_3}$ forms the octahedral ion $\mathrm{[Al(H_2O)_6]^{3+}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The trihalides are electron-deficient, so water molecules can attack the central atom.
+> Most are covalent and hydrolyse in water, so I is true.
+> Aluminium has empty $3d$ orbitals and can hold six water molecules, which gives the octahedral ion. So II is true.
+! Boron cannot go beyond a covalency of 4. It forms $\mathrm{[B(OH)_4]^-}$, not an octahedral ion.
+@ c2401312-9|Atomic structure
+The four quantum numbers of the outermost electron of potassium ($Z=19$) can be
+- $n=4,\ l=2,\ m=-1,\ s=+\tfrac12$
+- $n=4,\ l=0,\ m=0,\ s=+\tfrac12$
+- $n=3,\ l=0,\ m=1,\ s=+\tfrac12$
+- $n=2,\ l=0,\ m=0,\ s=+\tfrac12$
+= 2
+~ The $4s$ orbital fills before the $3d$.
+> Potassium is $\mathrm{[Ar]\,4s^1}$.
+> For $4s$: $n=4$, $l=0$, $m=0$.
+! For $l=0$, $m$ can only be 0. So the set with $n=3$, $l=0$, $m=1$ cannot exist.
+@ c2401312-10|d- and f-block elements
+Which statements are correct?
+(A) $\mathrm{Mn_2O_7}$ is an oil at room temperature.
+(B) $\mathrm{V_2O_4}$ reacts with acids to give $\mathrm{VO^{2+}}$.
+(C) $\mathrm{CrO}$ is a basic oxide.
+(D) $\mathrm{V_2O_5}$ does not react with acids.
+- A, B and D only
+- A and C only
+- A, B and C only
+- B and C only
+= 3
+~ A metal's oxides change from basic to acidic as its oxidation state rises.
+> $\mathrm{Mn_2O_7}$ is covalent and is a green oil. $\mathrm{CrO}$, with chromium at $+2$, is basic.
+> $\mathrm{V_2O_4}$ dissolves in acids as the blue $\mathrm{VO^{2+}}$ ion.
+> $\mathrm{V_2O_5}$ is amphoteric, so it does react with acids. D is wrong.
+! In $\mathrm{VO^{2+}}$ vanadium is $+4$, the same as in $\mathrm{V_2O_4}$. $\mathrm{VO_2^+}$ comes from $\mathrm{V_2O_5}$.
+@ c2401312-11|Chemical kinetics
+A reaction follows $r=k[\mathrm A]$, and 50% of A decomposes in 120 min. How long, in minutes, does 90% decomposition take? Give the nearest integer. ($\log2=0.301$)
+= 399
+~ For first order, $t=\dfrac{t_{1/2}}{\log2}\log\dfrac{[\mathrm A]_0}{[\mathrm A]}$.
+> For 90% decomposition, $\dfrac{[\mathrm A]_0}{[\mathrm A]}=10$, and its logarithm is 1.
+> $t=\dfrac{120}{0.301}=398.7$ min, or 399 to the nearest integer.
+! 90% decomposed means that 10% remains, not 90%.
+@ c2401312-12|Organic analysis
+A compound X of molar mass 108 g/mol gives, on complete acetylation of its amino groups, a product of molar mass 192 g/mol. How many amino groups are in X?
+= 2
+~ Each $\mathrm{NH_2}$ that is acetylated becomes $\mathrm{NHCOCH_3}$. One H is replaced by $\mathrm{COCH_3}$.
+> The gain in mass per group is $43-1=42$.
+> Number of groups $=\dfrac{192-108}{42}=2$.
+! Use 42, not 43. One hydrogen is lost for each acetyl group added.
+@ c2401312-13|Hydrocarbons
+2-Methylbutane is monochlorinated in sunlight. Counting stereoisomers separately, how many isomeric monochloro products are possible?
+= 6
+~ Replace each type of hydrogen in turn, then check each product for a chiral centre.
+> There are four structural isomers: 1-chloro-2-methylbutane, 2-chloro-2-methylbutane, 2-chloro-3-methylbutane and 1-chloro-3-methylbutane.
+> 1-Chloro-2-methylbutane and 2-chloro-3-methylbutane each have one chiral carbon, so each exists as 2 enantiomers.
+> Total $=2+1+2+1=6$.
+! Without stereoisomers the count is 4. Read which count is asked.
+@ c2401312-14|Redox reactions
+How many moles of $\mathrm{H^+}$ does one mole of $\mathrm{MnO_4^-}$ need to oxidise oxalate ion to $\mathrm{CO_2}$ in acidic medium?
+= 8
+~ Write the half-reaction for permanganate in acid.
+> $\mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}$.
+> The oxidation of oxalate, $\mathrm{C_2O_4^{2-}\to2CO_2+2e^-}$, does not involve $\mathrm{H^+}$.
+> So 8 mol of $\mathrm{H^+}$ is needed.
+! In the full equation for 2 mol of permanganate the number is 16. The question is about one mole.
+@ c2401312-15|d- and f-block elements
+$\mathrm{K_2Cr_2O_7}$ is heated with KCl and concentrated $\mathrm{H_2SO_4}$. What is the oxidation state of chromium in the product that forms as a red vapour?
+= 6
+~ This is the chromyl chloride test for chloride ions.
+> The red vapour is $\mathrm{CrO_2Cl_2}$.
+> $x+2(-2)+2(-1)=0$ gives $x=+6$.
+! Chromium is not reduced here. It is $+6$ in the dichromate and in the product.
+@ c2401312-16|Mole concept
+A sample of orthophosphoric acid, $\mathrm{H_3PO_4}$ (98 g/mol), is 70% pure by mass and has a density of $1.54\ \mathrm{g\,cm^{-3}}$. Find its molarity.
+= 11
+~ Find the mass of acid in 1 L, then change it to moles.
+> Mass of 1 L $=1540$ g. Mass of acid in it $=0.70\times1540=1078$ g.
+> Molarity $=\dfrac{1078}{98}=11$ M.
+! Use the density. 700 g of acid per litre would be wrong, since 1 L weighs more than 1000 g.
+@ c2401312-17|Biomolecules
+Of the vitamins A, $\mathrm{B_1}$, $\mathrm{B_6}$, $\mathrm{B_{12}}$, C, D, E and K, how many can be stored in the body?
+= 5
+~ Fat-soluble vitamins are stored in the liver and fatty tissue. Most water-soluble ones leave in urine.
+> A, D, E and K are fat-soluble: 4.
+> $\mathrm{B_{12}}$ is water-soluble but is an exception, and it is stored in the liver.
+> The total is 5.
+! Forgetting the exception of $\mathrm{B_{12}}$ gives 4.
+@ c2401312-18|Chemical thermodynamics
+5 mol of an ideal gas at 300 K expands isothermally and reversibly from 10 L to 100 L. The work is $w=-x$ J. Find $x$ to the nearest integer. ($R=8.314\ \mathrm{J\,K^{-1}mol^{-1}}$, $\ln10=2.303$)
+= 28721
+~ For a reversible isothermal expansion, $w=-nRT\ln\dfrac{V_2}{V_1}$.
+> $\ln\dfrac{100}{10}=2.303$.
+> $x=5\times8.314\times300\times2.303=28720.7$, or 28721 to the nearest integer.
+! $w=-p\,\Delta V$ with a fixed outside pressure is for an irreversible expansion.
