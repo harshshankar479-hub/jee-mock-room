@@ -1,0 +1,522 @@
+# JEE Main 2026 · 21 Jan, Shift 1
+@ p2601211-1|Capacitors
+A capacitor $C$ charged to $V$ and a capacitor $2C$ charged to $2V$ are joined in parallel, with the positive plate of each connected to the negative plate of the other. The common potential difference becomes:
+- $V$
+- $\dfrac V2$
+- $\dfrac{5V}3$
+- $3V$
+= 1
+~ With opposite plates joined, the net charge is the difference of the two charges.
+> Charges are $Q_1=CV$ and $Q_2=2C\times2V=4CV$.
+> Net charge $=4CV-CV=3CV$, and total capacitance $=3C$.
+> Common potential $=\dfrac{3CV}{3C}=V$.
+! Adding the charges gives $\dfrac{5V}3$, which is right only when like plates are joined.
+@ p2601211-2|Dual nature of matter
+A proton and an alpha particle are accelerated from rest through the same potential difference. The ratio of their de Broglie wavelengths, proton to alpha, is:
+- $2\sqrt2:1$
+- $1:2\sqrt2$
+- $2:1$
+- $4:1$
+= 1
+~ For a charge accelerated through $V$, $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> At the same $V$, $\lambda\propto\dfrac1{\sqrt{mq}}$.
+> $m_\alpha=4m_p$ and $q_\alpha=2q_p$.
+> $\dfrac{\lambda_p}{\lambda_\alpha}=\sqrt{4\times2}=2\sqrt2$.
+! Using only the mass ratio gives $2:1$. The charge also changes the kinetic energy.
+@ p2601211-3|Capacitors
+An air-filled parallel plate capacitor has capacitance $C$ and plate separation $d$. A slab of dielectric constant $3$ and thickness $\dfrac d3$, with the same area as the plates, is placed inside. The new capacitance is:
+- $\dfrac{9C}5$
+- $\dfrac{5C}4$
+- $\dfrac{4C}3$
+- $\dfrac{9C}7$
+= 4
+~ A slab of thickness $t$ acts like an air gap of thickness $\dfrac tk$.
+> Effective gap $=d-\dfrac d3+\dfrac{d/3}3=\dfrac{2d}3+\dfrac d9=\dfrac{7d}9$.
+> $C\propto\dfrac1{\text{gap}}$, so $C'=\dfrac{9C}7$.
+! Do not multiply $C$ by 3. The slab fills only a third of the gap.
+@ p2601211-4|Atoms and nuclei
+An alpha particle of kinetic energy $7.7$ MeV moves head-on towards a fixed gold nucleus ($Z=79$). Taking $\dfrac{e^2}{4\pi\varepsilon_0}=1.44$ MeV fm, find the distance of closest approach in fm, to the nearest integer.
+= 30
+~ At closest approach all the kinetic energy has become electrostatic potential energy.
+> $K=\dfrac{1}{4\pi\varepsilon_0}\dfrac{(2e)(79e)}{r}$.
+> $r=\dfrac{1.44\times158}{7.7}=29.55$ fm.
+> To the nearest integer, $r=30$ fm.
+! The alpha particle has charge $2e$. Using $e$ halves the answer.
+@ p2601211-5|Moving charges and magnetism
+A long ideal solenoid has its axis vertical and carries a steady current $I_0$. A charge $q$ is thrown vertically downward along the axis inside it. Its acceleration is:
+- $g$ downward
+- $g$ upward
+- zero
+- dependent on $I_0$
+= 1
+~ The field inside is along the axis, so it is parallel to the velocity.
+> Magnetic force $=q\vec v\times\vec B=0$, because $\vec v$ and $\vec B$ are along the same line.
+> Only gravity acts, so the acceleration is $g$ downward.
+! A magnetic field does not always push a moving charge. There is no force when it moves along the field.
+@ p2601211-6|Electromagnetic waves
+The electric field of an electromagnetic wave is $\vec E=69\sin(\omega t-kx)\,\hat j$. At the instant $\vec E$ is along $+\hat j$, its magnetic field is along:
+- $\hat k$
+- $-\hat k$
+- $\dfrac{\hat i+\hat j}{\sqrt2}$
+- $\dfrac{\hat i-\hat j}{\sqrt2}$
+= 1
+~ $\vec E\times\vec B$ points along the direction in which the wave travels.
+> The phase $\omega t-kx$ means the wave moves along $+\hat i$.
+> We need $\hat j\times\hat B=\hat i$, and $\hat j\times\hat k=\hat i$.
+> So $\vec B$ is along $\hat k$.
+! The order matters: $\hat k\times\hat j=-\hat i$.
+@ p2601211-7|Thermal properties
+Two rods, each $60$ cm long at $30^\circ$C, are joined end to end. Their coefficients of linear expansion are $24\times10^{-6}$ and $1.2\times10^{-5}$ per $^\circ$C. At $100^\circ$C the total length in cm is:
+- $120.1321$
+- $120.1123$
+- $120.1512$
+- $120.1084$
+= 3
+~ Each rod expands by $L\alpha\Delta T$. Add the two expansions.
+> $\Delta T=70^\circ$C.
+> Rod 1: $60\times24\times10^{-6}\times70=0.1008$ cm.
+> Rod 2: $60\times12\times10^{-6}\times70=0.0504$ cm.
+> Total length $=120+0.1512=120.1512$ cm.
+! $1.2\times10^{-5}$ is $12\times10^{-6}$. Match the powers of ten before comparing.
+@ p2601211-8|Thermodynamics
+The temperature of $10$ mol of an ideal gas rises by $10$ K. Given $C_P=7$ cal/mol K and $R=2$ cal/mol K, the change in internal energy is:
+- $500$ cal
+- $1000$ cal
+- $700$ cal
+- $100$ cal
+= 1
+~ $\Delta U=nC_V\Delta T$ for an ideal gas in any process.
+> $C_V=C_P-R=7-2=5$ cal/mol K.
+> $\Delta U=10\times5\times10=500$ cal.
+! Using $C_P$ gives $700$ cal. That is the heat at constant pressure, not $\Delta U$.
+@ p2601211-9|Waves and sound
+Two strings have the same length and the same tension. Their masses per unit length are in the ratio $\mu_1:\mu_2=1:2$. Neglecting gravity, the ratio $t_1:t_2$ of the times a pulse takes to cross them is:
+- $1:2$
+- $1:\sqrt2$
+- $\sqrt2:1$
+- $2:1$
+= 2
+~ Pulse speed on a string is $v=\sqrt{\dfrac T\mu}$.
+> $t=\dfrac Lv=L\sqrt{\dfrac\mu T}$, so $t\propto\sqrt\mu$.
+> $\dfrac{t_1}{t_2}=\sqrt{\dfrac12}=\dfrac1{\sqrt2}$.
+! The speed ratio is $\sqrt2:1$. The time ratio is its inverse.
+@ p2601211-10|Gravitation
+A satellite of mass $m$ moves round a planet of mass $M$ in a circular orbit of radius $1.5R$. The least extra energy needed to move it to a circular orbit of radius $3R$ is:
+- $\dfrac{GMm}{6R}$
+- $\dfrac{GMm}{3R}$
+- $\dfrac{GMm}{12R}$
+- $\dfrac{GMm}{2R}$
+= 1
+~ The total energy in a circular orbit of radius $r$ is $-\dfrac{GMm}{2r}$.
+> $E_1=-\dfrac{GMm}{3R}$ and $E_2=-\dfrac{GMm}{6R}$.
+> $E_2-E_1=\dfrac{GMm}{3R}-\dfrac{GMm}{6R}=\dfrac{GMm}{6R}$.
+! Using only potential energy gives $\dfrac{GMm}{3R}$. The kinetic energy falls too.
+@ p2601211-11|Errors and measurement
+Springs of constants $(20\pm0.2)$ N/m and $(30\pm0.3)$ N/m are connected in parallel. Find the percentage error in the equivalent spring constant.
+= 1
+~ In parallel $k=k_1+k_2$, and for a sum the absolute errors add.
+> $k=20+30=50$ N/m.
+> $\Delta k=0.2+0.3=0.5$ N/m.
+> Percentage error $=\dfrac{0.5}{50}\times100=1\%$.
+! Each spring has a 1% error, but the percentages do not add to 2% for a sum.
+@ p2601211-12|Wave optics
+In a double slit set-up the slits are $1$ mm apart and the screen is $50$ cm away. A transparent sheet of refractive index $1.5$ over one slit shifts the pattern by $0.2$ cm. Find the thickness of the sheet in $\mu$m.
+= 8
+~ The sheet adds a path $(\mu-1)t$, which moves the pattern by $(\mu-1)t\dfrac Dd$.
+> $0.2\times10^{-2}=0.5\,t\times\dfrac{0.5}{10^{-3}}$.
+> $0.002=250\,t$, so $t=8\times10^{-6}$ m $=8\ \mu$m.
+! The extra path is $(\mu-1)t$, not $\mu t$.
+@ p2601211-13|Laws of motion
+A particle of mass $1$ kg starts from rest under the force $\vec F=4t^3\hat i-3t^2\hat j$ (SI units). Its speed at $t=1$ s is $\sqrt\alpha$ m/s. Find $\alpha$.
+= 2
+~ Integrate the acceleration over time to get the velocity.
+> $\vec a=\vec F$ since $m=1$ kg.
+> $\vec v=t^4\hat i-t^3\hat j$.
+> At $t=1$ s, $\vec v=\hat i-\hat j$ and the speed is $\sqrt2$ m/s. So $\alpha=2$.
+! Do not use $v=at$. The force changes with time.
+@ p2601211-14|Ray optics
+A compound microscope has an objective of focal length $1.25$ cm and an eyepiece of focal length $5$ cm. Its tube length, measured between the inner focal points of the two lenses, is $26$ cm. The near point is $25$ cm. Find the size of the magnification in normal adjustment.
+= 104
+~ In normal adjustment $m=\dfrac L{f_o}\times\dfrac D{f_e}$, with $L$ measured between the focal points.
+> Objective: $\dfrac{26}{1.25}=20.8$.
+> Eyepiece with the final image at infinity: $\dfrac{25}5=5$.
+> $m=20.8\times5=104$.
+! The eyepiece factor $1+\dfrac D{f_e}$ is for an image at the near point, not at infinity.
+@ c2601211-1|Alcohols, phenols and ethers
+Arrange in decreasing order of acid strength: (I) phenol, (II) p-cresol, (III) m-nitrophenol, (IV) p-nitrophenol.
+- IV > III > I > II
+- III > IV > I > II
+- IV > I > III > II
+- III > I > IV > II
+= 1
+~ Groups that spread out the negative charge of the phenoxide ion raise the acidity. Electron donors lower it.
+> A para nitro group withdraws by both resonance and induction, so IV is the strongest.
+> A meta nitro group withdraws by induction only, so III comes next.
+> The methyl group in p-cresol donates electrons, so it is weaker than phenol.
+! The meta nitro group is closer, but it cannot take the charge by resonance.
+@ c2601211-2|Organic analysis
+In a Carius estimation, $0.7$ g of an organic compound gave $1$ g of $\mathrm{BaSO_4}$. The percentage of sulphur is about ($\mathrm{Ba}=137$, $\mathrm S=32$, $\mathrm O=16$):
+- $19.61$
+- $23.85$
+- $27.93$
+- $14.57$
+= 1
+~ All the sulphur ends up in $\mathrm{BaSO_4}$, and $233$ g of it contains $32$ g of S.
+> Mass of S $=\dfrac{32}{233}\times1=0.1373$ g.
+> Percentage $=\dfrac{0.1373}{0.7}\times100\approx19.6$.
+! Divide by the mass of the compound, $0.7$ g, and not by the mass of the precipitate.
+@ c2601211-3|Periodic properties
+Which order is correct for the property given?
+- $\mathrm{Cl>F}$ (ionisation energy)
+- $\mathrm{K_2O>Na_2O>Al_2O_3}$ (basic nature)
+- $\mathrm{K>Na>Al>Mg}$ (metallic character)
+- None of these
+= 2
+~ Metallic character and the basic nature of oxides fall across a period and rise down a group.
+> K is below Na, so $\mathrm{K_2O}$ is more basic than $\mathrm{Na_2O}$.
+> $\mathrm{Al_2O_3}$ is amphoteric, so it is the least basic of the three.
+> F has a higher ionisation energy than Cl, and Mg is more metallic than Al.
+! Mg comes before Al in the period, so Mg is the more metallic of the two.
+@ c2601211-4|Biomolecules
+Statement I: Arginine and tryptophan are essential amino acids.
+Statement II: Glycine has no chiral carbon.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Essential amino acids must come from food. A chiral carbon needs four different groups.
+> NCERT lists both arginine and tryptophan as essential.
+> Glycine is $\mathrm{H_2N{-}CH_2{-}COOH}$. Its $\alpha$-carbon carries two H atoms, so it is not chiral.
+! Glycine is the only one of the common $\alpha$-amino acids that is not optically active.
+@ c2601211-5|Amines
+In the sequence $\mathrm{P\xrightarrow{NH_3,\ \Delta}Q\xrightarrow{Br_2/KOH}R}$, the compounds P, Q and R can be:
+- benzoic acid, benzamide, aniline
+- benzoic acid, ammonium benzoate, benzene
+- ammonium benzoate, benzamide, benzene
+- benzoic acid, aniline, benzene
+= 1
+~ The second step is the Hofmann bromamide reaction. It turns an amide into an amine with one carbon less.
+> Benzoic acid and ammonia give ammonium benzoate, which loses water on heating to give benzamide.
+> Benzamide with $\mathrm{Br_2/KOH}$ gives aniline.
+! The carbonyl carbon is lost as carbonate. The product is an amine, not benzene.
+@ c2601211-6|d- and f-block elements
+In acidic solution the manganate ion $\mathrm{MnO_4^{2-}}$ disproportionates to:
+- $\mathrm{MnO_2}$ and $\mathrm{MnO_4^-}$
+- $\mathrm{MnO}$ and $\mathrm{MnO_2}$
+- $\mathrm{Mn^{2+}}$ and $\mathrm{MnO_2}$
+- $\mathrm{MnO_4^-}$ and $\mathrm{MnO}$
+= 1
+~ In disproportionation one oxidation state goes both up and down. Here Mn starts at $+6$.
+> $\mathrm{3MnO_4^{2-}+4H^+\to2MnO_4^-+MnO_2+2H_2O}$.
+> Mn goes from $+6$ to $+7$ in $\mathrm{MnO_4^-}$ and to $+4$ in $\mathrm{MnO_2}$.
+! Check that one product is above $+6$ and the other is below it.
+@ c2601211-7|Mole concept
+$80$ mL of a gaseous hydrocarbon is exploded with $264$ mL of oxygen. After cooling, $224$ mL of gas is left, and $64$ mL remains after treatment with KOH. All volumes are at the same conditions. The hydrocarbon is:
+- $\mathrm{C_2H_4}$
+- $\mathrm{C_2H_2}$
+- $\mathrm{C_4H_{10}}$
+- $\mathrm{C_3H_6}$
+= 2
+~ KOH absorbs $\mathrm{CO_2}$, and the gas left is unused oxygen.
+> $\mathrm{CO_2}=224-64=160$ mL, so each molecule has $\dfrac{160}{80}=2$ carbon atoms.
+> Oxygen used $=264-64=200$ mL, which is $2.5$ per molecule.
+> $x+\dfrac y4=2.5$ with $x=2$ gives $y=2$. The compound is $\mathrm{C_2H_2}$.
+! Water is a liquid after cooling, so it is not part of the $224$ mL.
+@ c2601211-8|Mole concept
+$14$ g of calcium reacts completely with excess HCl: $\mathrm{Ca+2HCl\to CaCl_2+H_2}$. Which statement is wrong? ($\mathrm{Ca}=40$, $\mathrm{Cl}=35.5$; molar volume at STP $22.4$ L)
+- $38.85$ g of $\mathrm{CaCl_2}$ forms
+- $0.35$ mol of $\mathrm{H_2}$ forms
+- $7.84$ L of $\mathrm{H_2}$ forms at STP
+- $3.885$ g of $\mathrm{CaCl_2}$ forms
+= 4
+~ Find the moles of Ca. One mole gives one mole each of $\mathrm{CaCl_2}$ and $\mathrm{H_2}$.
+> Moles of Ca $=\dfrac{14}{40}=0.35$.
+> $\mathrm{CaCl_2}$: $0.35\times111=38.85$ g.
+> $\mathrm{H_2}$: $0.35$ mol, or $0.35\times22.4=7.84$ L.
+> So $3.885$ g is the wrong figure.
+! Watch the decimal point. Two of the values differ only by a factor of ten.
+@ c2601211-9|Solutions
+$1$ g of a non-electrolyte dissolved in $50$ g of a solvent lowers its freezing point by $0.689$ K. $K_f$ of the solvent is $5$ K kg/mol. Find the molar mass of the solute in g/mol, to the nearest integer.
+= 145
+~ $\Delta T_f=K_fm$, where the molality uses the mass of solvent in kg.
+> $M=\dfrac{K_f\times w\times1000}{\Delta T_f\times W}$.
+> $M=\dfrac{5\times1\times1000}{0.689\times50}=145.1$.
+> To the nearest integer, $145$ g/mol.
+! Use the mass of the solvent, $50$ g, and not of the solution, $51$ g.
+@ c2601211-10|Chemical bonding
+How many of these species are tetrahedral? $\mathrm{NH_4^+}$, $\mathrm{XeF_4}$, $\mathrm{[NiCl_4]^{2-}}$, $\mathrm{[PtCl_4]^{2-}}$, $\mathrm{[Cu(NH_3)_4]^{2+}}$, $\mathrm{BF_3}$, $\mathrm{[Ni(CO)_4]}$
+= 3
+~ Four bonded groups do not always give a tetrahedron. Check lone pairs and the hybridisation of the metal.
+> $\mathrm{NH_4^+}$, $\mathrm{[NiCl_4]^{2-}}$ and $\mathrm{[Ni(CO)_4]}$ are $sp^3$ and tetrahedral.
+> $\mathrm{XeF_4}$, $\mathrm{[PtCl_4]^{2-}}$ and $\mathrm{[Cu(NH_3)_4]^{2+}}$ are square planar.
+> $\mathrm{BF_3}$ is trigonal planar.
+! $\mathrm{XeF_4}$ has two lone pairs on Xe, so it is square planar.
+@ c2601211-11|Aldehydes and ketones
+A compound $\mathrm{C_6H_{12}O_3}$ gives the iodoform test. Hydrolysis with dilute acid gives a product that answers both Tollens' test and the iodoform test. The compound is:
+- $\mathrm{CH_3COCH_2CH_2CH(OH)OCH_3}$
+- $\mathrm{CH_3CH_2COCH_2CH(OH)OCH_3}$
+- $\mathrm{CH_3CH(OH)CH_2CH_2COOCH_3}$
+- $\mathrm{CH_3CH_2COCH(OH)CH_2OCH_3}$
+= 1
+~ A hemiacetal breaks down in acid to an aldehyde, which gives Tollens' test. The iodoform test needs $\mathrm{CH_3CO-}$ or $\mathrm{CH_3CH(OH)-}$.
+> $\mathrm{CH_3COCH_2CH_2CH(OH)OCH_3}$ has a $\mathrm{CH_3CO}$ group, so it gives iodoform.
+> Its hemiacetal end hydrolyses to give $\mathrm{CH_3COCH_2CH_2CHO}$ and methanol.
+> This keto-aldehyde gives both tests.
+! The ester $\mathrm{CH_3CH(OH)CH_2CH_2COOCH_3}$ gives iodoform, but it hydrolyses to an acid, not an aldehyde.
+@ c2601211-12|Organic analysis
+Which of these statements are correct?
+(A) Propanal and propanone are functional isomers.
+(B) Ethoxyethane and methoxypropane are metamers.
+(C) But-2-ene shows optical isomerism.
+(D) But-1-ene and but-2-ene are functional isomers.
+(E) Pentane and 2,2-dimethylpropane are chain isomers.
+- A, B and D only
+- B, C and D only
+- A, B and E only
+- A, B, D and E only
+= 3
+~ Name the one feature that differs in each pair: functional group, alkyl groups on the hetero atom, position or chain.
+> A: aldehyde and ketone, so functional isomers. Correct.
+> B: different alkyl groups on the same ether oxygen, so metamers. Correct.
+> C: but-2-ene shows geometrical isomerism. It has no chiral carbon.
+> D: only the place of the double bond differs, so they are position isomers.
+> E: the carbon chain differs. Correct.
+! Moving a double bond does not change the functional group.
+@ c2601211-13|Atomic structure
+Statement I: Hydrogen gas in an electric discharge emits radiation of discrete frequencies.
+Statement II: The second Balmer line of $\mathrm{He^+}$ has the same frequency as the first Lyman line of hydrogen.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The frequency is proportional to $Z^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Hydrogen gives a line spectrum, so the frequencies are discrete.
+> $\mathrm{He^+}$, $4\to2$: $4\left(\dfrac14-\dfrac1{16}\right)=\dfrac34$.
+> H, $2\to1$: $1-\dfrac14=\dfrac34$. They are equal.
+! The second Balmer line is $4\to2$. The first one is $3\to2$.
+@ c2601211-14|Coordination compounds
+Which of these is paramagnetic?
+- $\mathrm{[Ni(CO)_4]}$
+- $\mathrm{[Ni(CN)_4]^{2-}}$
+- $\mathrm{[NiCl_4]^{2-}}$
+- $\mathrm{[Co(H_2O)_6]^{3+}}$
+= 3
+~ Find the d-electron count and see whether the ligand pairs the electrons.
+> $\mathrm{[NiCl_4]^{2-}}$: $\mathrm{Ni^{2+}}$ is $3d^8$ with a weak ligand, tetrahedral, with 2 unpaired electrons.
+> $\mathrm{[Ni(CO)_4]}$ is $3d^{10}$ and $\mathrm{[Ni(CN)_4]^{2-}}$ is square planar $d^8$. Both have all electrons paired.
+> $\mathrm{[Co(H_2O)_6]^{3+}}$ is low spin $d^6$, $t_{2g}^6$, and is diamagnetic.
+! Water usually gives high spin complexes, but $\mathrm{Co^{3+}}$ is an exception.
+@ c2601211-15|Chemical kinetics
+Two reactions have the same pre-exponential factor. The activation energy of the second is $20$ kJ/mol lower. At $300$ K, find $\ln\dfrac{k_2}{k_1}$ to the nearest integer. ($R=8.3$ J/mol K)
+= 8
+~ With equal $A$, the Arrhenius equation gives $\ln\dfrac{k_2}{k_1}=\dfrac{E_1-E_2}{RT}$.
+> $\dfrac{20000}{8.3\times300}=\dfrac{20000}{2490}=8.03$.
+> To the nearest integer, $8$.
+! Change kJ to J before dividing by $R$.
+@ m2601211-1|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{\sin2x-2\sin x}{x^3}$ equals:
+- $1$
+- $-1$
+- $0$
+- $2$
+= 2
+~ Take $2\sin x$ common and use the limit of $\dfrac{1-\cos x}{x^2}$.
+> $\sin2x-2\sin x=2\sin x(\cos x-1)$.
+> $\dfrac{2\sin x}x\cdot\dfrac{\cos x-1}{x^2}\to2\times\left(-\dfrac12\right)=-1$.
+! Replacing each sine by its angle gives $0$, which drops the $x^3$ terms that matter here.
+@ m2601211-2|Trigonometry
+The value of $\operatorname{cosec}10^\circ-\sqrt3\sec10^\circ$ is:
+- $1$
+- $2$
+- $4$
+- $8$
+= 3
+~ Combine over a common denominator and turn the numerator into a single sine.
+> $\dfrac{\cos10^\circ-\sqrt3\sin10^\circ}{\sin10^\circ\cos10^\circ}$.
+> Numerator $=2\cos70^\circ=2\sin20^\circ$.
+> Denominator $=\dfrac12\sin20^\circ$.
+> The value is $4$.
+! Remember the $\dfrac12$ in $\sin\theta\cos\theta=\dfrac12\sin2\theta$.
+@ m2601211-3|Differential equations
+If $(1+x^2)\,dy+(1-\tan^{-1}x)\,dx=0$ and $y(0)=1$, then $y(1)$ is:
+- $\dfrac{\pi^2}{32}+\dfrac\pi4+1$
+- $\dfrac{\pi^2}{32}-\dfrac\pi4+1$
+- $\dfrac{\pi^2}{32}-\dfrac\pi2-1$
+- $\dfrac{\pi^2}{32}-\dfrac\pi2+1$
+= 2
+~ Separate the variables and put $t=\tan^{-1}x$.
+> $dy=\dfrac{\tan^{-1}x-1}{1+x^2}\,dx=(t-1)\,dt$.
+> $y=\dfrac{t^2}2-t+c$, and $y(0)=1$ gives $c=1$.
+> At $x=1$, $t=\dfrac\pi4$, so $y=\dfrac{\pi^2}{32}-\dfrac\pi4+1$.
+! Keep the sign when the $dx$ term moves to the other side.
+@ m2601211-4|Quadratic equations
+Find the sum of all real roots of $|x-1|^2-5|x-1|+6=0$.
+= 4
+~ Put $t=|x-1|$ and solve the quadratic in $t$.
+> $t^2-5t+6=0$ gives $t=2$ or $3$.
+> $|x-1|=2$ gives $x=3,-1$, and $|x-1|=3$ gives $x=4,-2$.
+> Sum $=3-1+4-2=4$.
+! Each positive $t$ gives two values of $x$, so there are four roots.
+@ m2601211-5|Sets and relations
+The number of relations on $S=\{a,b,c,d\}$ that are both reflexive and symmetric is:
+- $1024$
+- $256$
+- $16$
+- $64$
+= 4
+~ The four diagonal pairs are forced. Each unordered pair of different elements is in or out as a unit.
+> There are ${}^4C_2=6$ unordered pairs.
+> Each has 2 choices, so the count is $2^6=64$.
+! $1024$ counts all symmetric relations, where the diagonal is free.
+@ m2601211-6|Circles
+Two tangents from a point to the circle $(x-2)^2+(y-3)^2=16$ meet at $120^\circ$. The locus of the point is:
+- $3x^2+3y^2-12x-18y-25=0$
+- $x^2+y^2-12x-18y-25=0$
+- $3x^2+3y^2+12x+18y-25=0$
+- $x^2+y^2+12x+18y-25=0$
+= 1
+~ The line from the point to the centre bisects the angle between the tangents, so $\sin60^\circ=\dfrac rd$.
+> $d=\dfrac4{\sin60^\circ}=\dfrac8{\sqrt3}$, so $d^2=\dfrac{64}3$.
+> $(x-2)^2+(y-3)^2=\dfrac{64}3$.
+> Multiply by 3: $3x^2+3y^2-12x-18y+39-64=0$, which gives $-25$ as the constant.
+! Use half of the angle between the tangents, $60^\circ$, and not the full $120^\circ$.
+@ m2601211-7|Sequences and series
+In an increasing G.P. of positive terms, $a_1+a_3+a_5=21$ and $a_1a_3a_5=64$. Then $a_1+a_2+a_3$ equals:
+- $5$
+- $7$
+- $10$
+- $15$
+= 2
+~ $a_1a_5=a_3^2$, so the product gives $a_3$ at once.
+> $a_3^3=64$, so $a_3=4$ and $a_1+a_5=17$.
+> $\dfrac4{r^2}+4r^2=17$ gives $r^2=4$ or $\dfrac14$.
+> The G.P. increases, so $r=2$ and the terms are $1,2,4$. Their sum is $7$.
+! $r=\dfrac12$ also fits the equations, but the G.P. would then decrease.
+@ m2601211-8|Conic sections
+$O$ is the vertex of the parabola $x^2=4y$ and $Q$ is any point on it. $C$ is the locus of the point that divides $OQ$ internally in the ratio $2:3$. The chord of $C$ with midpoint $(1,2)$ is:
+- $5x+4y+3=0$
+- $5x-4y-3=0$
+- $5x-4y+3=0$
+- $5x+4y-3=0$
+= 3
+~ First find the locus, then use the midpoint chord formula $T=S_1$.
+> $Q=(2t,t^2)$, so the point is $\dfrac25Q=\left(\dfrac{4t}5,\dfrac{2t^2}5\right)$.
+> Eliminating $t$: $x^2=\dfrac85y$.
+> $T=S_1$: $x-\dfrac45(y+2)=1-\dfrac{16}5$.
+> Multiply by 5: $5x-4y-8=-11$, so $5x-4y+3=0$.
+! The ratio $2:3$ means $\dfrac25$ of $OQ$ measured from $O$, not $\dfrac23$.
+@ m2601211-9|Complex numbers
+If $x^2+x+1=0$, find the value of $\displaystyle\sum_{k=1}^{25}\left(x^k+\dfrac1{x^k}\right)^4$.
+= 145
+~ The roots are the complex cube roots of unity, so $x^k$ repeats every 3 steps.
+> If 3 does not divide $k$, then $x^k+x^{-k}=-1$ and the term is $1$.
+> If 3 divides $k$, then $x^k+x^{-k}=2$ and the term is $16$.
+> From 1 to 25 there are 8 multiples of 3 and 17 other numbers.
+> Sum $=8\times16+17=145$.
+! Count the multiples of 3 up to 25 with care: $3,6,\dots,24$ is 8 numbers.
+@ m2601211-10|Conic sections
+A hyperbola has the same foci as the ellipse $\dfrac{x^2}{36}+\dfrac{y^2}{16}=1$ and eccentricity $5$. The length of its latus rectum is:
+- $\dfrac{96}{\sqrt5}$
+- $24\sqrt5$
+- $18\sqrt5$
+- $12\sqrt5$
+= 1
+~ The same foci means the same $c$. Find $a$ from $c=ae$, then $b^2=c^2-a^2$.
+> $c^2=36-16=20$, so $c=2\sqrt5$.
+> $a=\dfrac c5=\dfrac2{\sqrt5}$ and $a^2=\dfrac45$.
+> $b^2=20-\dfrac45=\dfrac{96}5$.
+> Latus rectum $=\dfrac{2b^2}a=\dfrac{192}5\cdot\dfrac{\sqrt5}2=\dfrac{96}{\sqrt5}$.
+! For the hyperbola $b^2=c^2-a^2$. Do not use the ellipse relation.
+@ m2601211-11|Statistics
+The observations $x,y,12,14,4,10,2$ have mean $8$ and variance $16$. If $x>y$, then $3x-y$ is:
+- $18$
+- $20$
+- $22$
+- $24$
+= 1
+~ The mean gives $x+y$ and the variance gives $x^2+y^2$.
+> Sum $=56$, so $x+y=56-42=14$.
+> $\dfrac{\sum x_i^2}7=16+64=80$, so $\sum x_i^2=560$ and $x^2+y^2=560-460=100$.
+> So $x=8$, $y=6$, and $3x-y=18$.
+! Variance is the mean of the squares minus the square of the mean. Do not forget the $64$.
+@ m2601211-12|Functions
+Let $A=\{1,2,\dots,6\}$ and $B=\{1,2,\dots,9\}$. Find the number of strictly increasing functions $f:A\to B$ with $f(i)\ne i$ for every $i$.
+= 28
+~ For a strictly increasing function, $f(1)\ne1$ already forces $f(i)>i$ for all $i$.
+> $f(1)\ge2$, and each value is at least one more than the last, so $f(i)\ge i+1$.
+> So every value lies in $\{2,\dots,9\}$, and any 6 of these 8 numbers give one function.
+> Count $={}^8C_6=28$.
+! There is no need for a derangement formula. The increasing order does the work.
+@ m2601211-13|Definite integration
+$\displaystyle\int_{-\pi/6}^{\pi/6}\dfrac{\pi+4x^{11}}{1-\sin\left(|x|+\frac\pi6\right)}\,dx$ equals:
+- $3\pi$
+- $4\pi$
+- $6\pi$
+- $12\pi$
+= 2
+~ The denominator is even, so the odd term $4x^{11}$ gives zero.
+> The integral is $2\pi\displaystyle\int_0^{\pi/6}\dfrac{dx}{1-\sin\left(x+\frac\pi6\right)}=2\pi\int_{\pi/6}^{\pi/3}\dfrac{du}{1-\sin u}$.
+> $\dfrac1{1-\sin u}=\sec^2u+\sec u\tan u$, whose integral is $\tan u+\sec u$.
+> $\left(\sqrt3+2\right)-\left(\dfrac1{\sqrt3}+\dfrac2{\sqrt3}\right)=2$.
+> The value is $4\pi$.
+! Shift the limits along with the variable: $u$ runs from $\dfrac\pi6$ to $\dfrac\pi3$.
+@ m2601211-14|Limits and continuity
+A twice differentiable function has $f(3)=18$, $f'(3)=0$ and $f''(3)=4$. Then $\displaystyle\lim_{x\to1}\ln\left(\dfrac{f(x+2)}{f(3)}\right)^{\frac{18}{(x-1)^2}}$ is:
+- $2$
+- $4$
+- $6$
+- $8$
+= 1
+~ Bring the power in front of the log and expand $f$ near 3.
+> Put $h=x-1$. Then $f(3+h)\approx18+\dfrac{4h^2}2=18+2h^2$.
+> $\ln\dfrac{f(3+h)}{18}\approx\dfrac{2h^2}{18}$.
+> The limit is $\dfrac{18}{h^2}\cdot\dfrac{2h^2}{18}=2$.
+! The second-order term has a $\dfrac12$: $\dfrac{f''(3)}2h^2$.
+@ m2601211-15|Binomial theorem
+In the expansion of $(ax^2+bx+c)(1-2x)^{26}$, the coefficients of $x$, $x^2$ and $x^3$ are $-56$, $0$ and $0$. Then $a+b+c$ is:
+- $1500$
+- $1403$
+- $1300$
+- $1483$
+= 2
+~ Write the first few terms of $(1-2x)^{26}$ and collect each power.
+> $(1-2x)^{26}=1-52x+1300x^2-20800x^3+\cdots$
+> $x$: $b-52c=-56$. $x^2$: $a-52b+1300c=0$. $x^3$: $-52a+1300b-20800c=0$.
+> Substituting $b=52c-56$ and $a=1404c-2912$ gives $c=3$.
+> So $b=100$, $a=1300$, and the sum is $1403$.
+! Keep the signs: odd powers of $(1-2x)^{26}$ have negative coefficients.
+@ m2601211-16|Sequences and series
+Let $a_1=1$ and $a_{n+1}=\dfrac12a_n+\dfrac{n^2-2n-1}{n^2(n+1)^2}$ for $n\ge1$. Find $\left|\displaystyle\sum_{n=1}^\infty\left(a_n-\dfrac2{n^2}\right)\right|$.
+= 2
+~ Look for a G.P. hidden in $b_n=a_n-\dfrac2{n^2}$.
+> $\dfrac{n^2-2n-1}{n^2(n+1)^2}=\dfrac2{(n+1)^2}-\dfrac1{n^2}$.
+> So $a_{n+1}-\dfrac2{(n+1)^2}=\dfrac12\left(a_n-\dfrac2{n^2}\right)$, that is $b_{n+1}=\dfrac12b_n$.
+> $b_1=1-2=-1$, so the sum is $\dfrac{-1}{1-\frac12}=-2$.
+> Its absolute value is $2$.
+! There is no need to sum $\dfrac1{n^2}$ on its own.
+@ m2601211-17|Area under curves
+The area of the region $x^2+4y^2\le4$, $y\le|x|-1$, $y\ge1-|x|$ is:
+- $4\sin^{-1}\dfrac35+\dfrac65$
+- $\sin^{-1}\dfrac35-\dfrac65$
+- $4\sin^{-1}\dfrac35+\dfrac{12}5$
+- $4\sin^{-1}\dfrac35-\dfrac65$
+= 4
+~ The region is symmetric about both axes, so find the part in the first quadrant and multiply by 4.
+> In the first quadrant it lies between the line $x=1+y$ and the ellipse $x=2\sqrt{1-y^2}$.
+> They meet where $5x^2-8x=0$, so $x=\dfrac85$ and $y=\dfrac35$.
+> Quarter area $=\displaystyle\int_0^{3/5}\left(2\sqrt{1-y^2}-1-y\right)dy=\sin^{-1}\dfrac35+\dfrac{12}{25}-\dfrac35-\dfrac9{50}$.
+> This is $\sin^{-1}\dfrac35-\dfrac3{10}$. Multiply by 4: $4\sin^{-1}\dfrac35-\dfrac65$.
+! Integrate along $y$. Along $x$ the upper curve changes at $x=\dfrac85$.
+@ m2601211-18|Definite integration
+$\displaystyle\int_0^{\pi/2}(\sin x+\sin2x+\sin3x)\,dx$ equals:
+- $\dfrac83$
+- $\dfrac73$
+- $\dfrac23$
+- $3$
+= 2
+~ $\displaystyle\int_0^{\pi/2}\sin nx\,dx=\dfrac{1-\cos\frac{n\pi}2}n$.
+> $n=1$: $1$. $n=2$: $\dfrac{1+1}2=1$. $n=3$: $\dfrac{1-0}3=\dfrac13$.
+> Sum $=1+1+\dfrac13=\dfrac73$.
+! $\cos\pi=-1$, so the middle term is $1$ and not $0$.
