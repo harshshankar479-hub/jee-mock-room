@@ -1,0 +1,727 @@
+# JEE Main 2023 · 29 Jan, Shift 2
+@ m2301292-1|Differential equations
+For $x>1$, $x\ln x\,\dfrac{dy}{dx}+y = x^2\ln x$ and $y(2) = 2$. Find $y(e)$.
+- $\dfrac{2+e^2}2$
+- $\dfrac{1+e^2}2$
+- $\dfrac{1+e^2}4$
+- $\dfrac{4+e^2}4$
+= 4
+~ Divide by $x\ln x$ to get a linear equation. The integrating factor is $\ln x$.
+> $\dfrac d{dx}(y\ln x) = x\ln x$.
+> $y\ln x = \dfrac{x^2}2\ln x-\dfrac{x^2}4+C$.
+> At $x = 2$: $2\ln2 = 2\ln2-1+C$, so $C = 1$.
+> At $x = e$: $y = \dfrac{e^2}2-\dfrac{e^2}4+1 = \dfrac{4+e^2}4$.
+! Forgetting to divide the right side by $x\ln x$ as well.
+@ m2301292-2|Sets and relations
+On the natural numbers, $a\,R\,b$ means that $2a+3b$ is a multiple of $5$. Then $R$ is
+- transitive but not symmetric
+- an equivalence relation
+- not reflexive
+- symmetric but not transitive
+= 2
+~ Rewrite the condition using remainders on division by $5$.
+> $2a+3b = 5b+2(a-b)$, so the condition is that $5$ divides $a-b$.
+> This means that $a$ and $b$ leave the same remainder, which is an equivalence relation.
+! Deciding that it is not symmetric because the numbers $2$ and $3$ are different.
+@ m2301292-3|Permutations and combinations
+All arrangements of the letters of OUGHT are listed in dictionary order. At what position does TOUGH come?
+- $79$
+- $86$
+- $84$
+- $89$
+= 4
+~ Count the words before it, place by place.
+> In order the letters are G, H, O, T, U. First letter before T: $3\times4! = 72$.
+> After T, letters before O: $2\times3! = 12$. After TO, letters before U: $2\times2! = 4$.
+> After TOU, the letters G, H are already in order. The position is $72+12+4+1 = 89$.
+! Putting U before T in the alphabet.
+@ m2301292-4|Vectors
+$\vec a = \hat i+2\hat k$, $\vec b = \hat i+\hat j+\hat k$ and $\vec c = 7\hat i-3\hat j+4\hat k$. $\vec r\times\vec b+\vec b\times\vec c = \vec0$ and $\vec r\cdot\vec a = 0$. Find $\vec r\cdot\vec c$.
+- $30$
+- $32$
+- $36$
+- $34$
+= 4
+~ The first condition is $(\vec r-\vec c)\times\vec b = \vec0$.
+> So $\vec r = \vec c+\lambda\vec b$.
+> $\vec r\cdot\vec a = 15+3\lambda = 0$, so $\lambda = -5$ and $\vec r = (2,-8,-1)$.
+> $\vec r\cdot\vec c = 14+24-4 = 34$.
+! Writing $\vec r = \lambda\vec b$ and losing $\vec c$.
+@ m2301292-5|Number theory
+How many three-digit numbers are divisible by $3$ or $4$ but not by $48$?
+- $507$
+- $432$
+- $472$
+- $400$
+= 2
+~ Count with inclusion and exclusion, then take away the multiples of $48$.
+> Multiples of $3$: $300$. Of $4$: $225$. Of $12$: $75$. So $300+225-75 = 450$.
+> Multiples of $48$ from $144$ to $960$: $18$. All of them were counted.
+> $450-18 = 432$.
+! Forgetting to take away the multiples of $12$.
+@ m2301292-6|Probability
+A sample space is $\{w_1,w_2,w_3,\dots\}$ with $P(w_n) = \dfrac{P(w_{n-1})}2$ for $n\ge2$. Let $A = \{2k+3l: k,l\in\mathbb N\}$ and $B = \{w_n: n\in A\}$. Find $P(B)$.
+- $\dfrac3{64}$
+- $\dfrac1{16}$
+- $\dfrac1{32}$
+- $\dfrac3{32}$
+= 1
+~ The probabilities add to $1$, so $P(w_n) = \dfrac1{2^n}$.
+> With $k,l\ge1$, $A = \{5,7,8,9,\dots\}$. The number $6$ is missing.
+> $P(B) = \dfrac1{32}+\left(\dfrac1{2^7}+\dfrac1{2^8}+\dots\right) = \dfrac1{32}+\dfrac1{64}$.
+> $P(B) = \dfrac3{64}$.
+! Including $6$, which would need $k = 0$ or $l = 0$.
+@ m2301292-7|Sequences and series
+$f(1) = 1$ and $\displaystyle\sum_{r=1}^xr\,f(r) = x(x+1)f(x)$ for every natural number $x\ge2$. Find $\dfrac1{f(2022)}+\dfrac1{f(2028)}$.
+- $8100$
+- $8400$
+- $8000$
+- $8200$
+= 1
+~ Take away the relation for $x-1$ from the relation for $x$.
+> For $x = 2$: $1+2f(2) = 6f(2)$, so $f(2) = \dfrac14$.
+> For $x\ge3$: $xf(x) = x(x+1)f(x)-(x-1)x\,f(x-1)$, which gives $xf(x) = (x-1)f(x-1)$.
+> So $xf(x) = 2f(2) = \dfrac12$ and $f(x) = \dfrac1{2x}$.
+> The sum is $4044+4056 = 8100$.
+! Using $xf(x) = (x-1)f(x-1)$ from $x = 2$. The given relation fails at $x = 1$.
+@ m2301292-8|Trigonometry
+For which $\lambda$ does $\cos^22x-2\sin^4x-2\cos^2x = \lambda$ have a real solution?
+- $\left[-1,-\dfrac12\right]$
+- $\left[-\dfrac32,-1\right]$
+- $\left[-2,-\dfrac32\right]$
+- $[-2,-1]$
+= 2
+~ Write everything in terms of $c = \cos2x$.
+> $2\sin^4x = \dfrac{(1-c)^2}2$ and $2\cos^2x = 1+c$.
+> The left side is $c^2-\dfrac{(1-c)^2}2-1-c = \dfrac{c^2-3}2$.
+> $0\le c^2\le1$, so $\lambda$ runs over $\left[-\dfrac32,-1\right]$.
+! Treating $\sin^4x$ and $\cos^2x$ as if they could vary separately.
+@ m2301292-9|Area under curves
+Find the area of the region $|\cos x-\sin x|\le y\le\sin x$, $0\le x\le\dfrac\pi2$.
+- $\sqrt5-2\sqrt2+1$
+- $1-\dfrac3{\sqrt2}+\dfrac4{\sqrt5}$
+- $\dfrac3{\sqrt5}-\dfrac3{\sqrt2}+1$
+- $\sqrt5+2\sqrt2-\dfrac92$
+= 1
+~ The region starts where $\cos x-\sin x = \sin x$, at $\tan x = \dfrac12$.
+> Let $\tan\theta = \dfrac12$, so $\sin\theta = \dfrac1{\sqrt5}$ and $\cos\theta = \dfrac2{\sqrt5}$. Then $\displaystyle\int_\theta^{\pi/2}\sin x\,dx = \dfrac2{\sqrt5}$.
+> Split the modulus at $\dfrac\pi4$: $\displaystyle\int_\theta^{\pi/2}|\cos x-\sin x|\,dx = \left(\sqrt2-\dfrac3{\sqrt5}\right)+(\sqrt2-1)$.
+> Area $= \dfrac5{\sqrt5}-2\sqrt2+1 = \sqrt5-2\sqrt2+1$.
+! Starting the region at $x = 0$, where $\sin x$ is below $|\cos x-\sin x|$.
+@ m2301292-10|Vectors
+$\vec a = 4\hat i+3\hat j$ and $\vec b = 3\hat i-4\hat j+5\hat k$. $\vec c\cdot(\vec a\times\vec b)+25 = 0$, $\vec c\cdot(\hat i+\hat j+\hat k) = 4$, and the projection of $\vec c$ on $\vec a$ is $1$. Find the projection of $\vec c$ on $\vec b$.
+- $\dfrac5{\sqrt2}$
+- $\dfrac15$
+- $\dfrac1{\sqrt2}$
+- $\dfrac3{\sqrt2}$
+= 1
+~ Turn the three conditions into three equations for $\vec c = (x,y,z)$.
+> $\vec a\times\vec b = (15,-20,-25)$, so $3x-4y-5z = -5$.
+> $x+y+z = 4$ and $4x+3y = 5$.
+> Solving: $\vec c = (2,-1,3)$.
+> The projection on $\vec b$ is $\dfrac{6+4+15}{5\sqrt2} = \dfrac5{\sqrt2}$.
+! Giving $\vec c\cdot\vec b = 25$ without dividing by $|\vec b|$.
+@ m2301292-11|Definite integration
+Find $\displaystyle\int_1^2\dfrac{t^4+1}{t^6+1}\,dt$.
+- $\tan^{-1}2-\dfrac13\tan^{-1}8+\dfrac\pi3$
+- $\tan^{-1}2-\dfrac13\tan^{-1}8-\dfrac\pi3$
+- $\tan^{-1}2+\dfrac13\tan^{-1}8-\dfrac\pi3$
+- $\tan^{-1}\dfrac12+\dfrac13\tan^{-1}8-\dfrac\pi3$
+= 3
+~ Use $t^6+1 = (t^2+1)(t^4-t^2+1)$ and split the top as $(t^4-t^2+1)+t^2$.
+> The integrand is $\dfrac1{1+t^2}+\dfrac{t^2}{1+t^6}$.
+> An antiderivative is $\tan^{-1}t+\dfrac13\tan^{-1}t^3$.
+> Value: $\tan^{-1}2+\dfrac13\tan^{-1}8-\dfrac\pi4-\dfrac\pi{12} = \tan^{-1}2+\dfrac13\tan^{-1}8-\dfrac\pi3$.
+! Forgetting the value at the lower limit.
+@ m2301292-12|Binomial theorem
+$K$ is the sum of the coefficients of the odd powers of $x$ in $(1+x)^{99}$, and $a$ is the middle term of $\left(2+\dfrac1{\sqrt2}\right)^{200}$. If $\dfrac{{}^{200}C_{99}K}a = \dfrac{2^lm}n$ with $m$ and $n$ odd and in lowest terms, find $(l,n)$.
+- $(50,51)$
+- $(50,101)$
+- $(51,99)$
+- $(51,101)$
+= 2
+~ Find $K$ and $a$ as powers of $2$, then use the ratio of two neighbouring binomial coefficients.
+> $K = \dfrac{2^{99}}2 = 2^{98}$.
+> $a = {}^{200}C_{100}\,2^{100}\left(\dfrac1{\sqrt2}\right)^{100} = {}^{200}C_{100}\,2^{50}$.
+> $\dfrac{{}^{200}C_{99}}{{}^{200}C_{100}} = \dfrac{100}{101}$, so the value is $\dfrac{100}{101}\cdot2^{48} = \dfrac{2^{50}\cdot25}{101}$.
+> $(l,n) = (50,101)$.
+! Stopping at $2^{48}$ and not taking the factor $4$ out of $100$.
+@ m2301292-13|Definite integration
+Find $\displaystyle\int_{1/2}^2\dfrac{\tan^{-1}x}x\,dx$.
+- $\dfrac\pi2\ln2$
+- $2\ln2$
+- $\dfrac12\ln2$
+- $\dfrac\pi4\ln2$
+= 1
+~ Replace $x$ by $\dfrac1x$ and add the two forms.
+> The integral also equals $\displaystyle\int_{1/2}^2\dfrac{\tan^{-1}\frac1x}x\,dx$.
+> $\tan^{-1}x+\tan^{-1}\dfrac1x = \dfrac\pi2$, so $2I = \dfrac\pi2\displaystyle\int_{1/2}^2\dfrac{dx}x = \dfrac\pi2\cdot2\ln2$.
+> $I = \dfrac\pi2\ln2$.
+! Dividing by $2$ twice, which gives $\dfrac\pi4\ln2$.
+@ m2301292-14|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-1}2 = \dfrac{y-2}1 = \dfrac{z-6}{-3}$ and $\dfrac{x-1}2 = \dfrac{y+8}{-7} = \dfrac{z-4}5$.
+- $5\sqrt3$
+- $2\sqrt3$
+- $3\sqrt3$
+- $4\sqrt3$
+= 4
+~ Project the vector joining a point on each line on the common normal.
+> $(2,1,-3)\times(2,-7,5) = -16(1,1,1)$.
+> The joining vector is $(1,2,6)-(1,-8,4) = (0,10,2)$.
+> Distance $= \dfrac{0+10+2}{\sqrt3} = 4\sqrt3$.
+! Reading the point on the second line as $(1,8,4)$.
+@ m2301292-15|Three-dimensional geometry
+The plane $2x-y+z = 4$ meets the segment joining $A(a,-2,4)$ and $B(2,b,-3)$ at $C$, which divides $AB$ in the ratio $2:1$. $C$ is $\sqrt5$ from the origin, $ab<0$, and $P = (a-b,\,b,\,2b-a)$. Find $CP^2$.
+- $\dfrac{16}3$
+- $\dfrac{17}3$
+- $\dfrac{73}3$
+- $\dfrac{97}3$
+= 2
+~ Write $C$ by the section formula and use the plane and the distance.
+> $C = \left(\dfrac{a+4}3,\dfrac{2b-2}3,-\dfrac23\right)$. The plane gives $a-b = 2$.
+> $(a+4)^2+(2b-2)^2+4 = 45$ becomes $5b^2+4b-1 = 0$, so $b = -1$ or $\dfrac15$.
+> $ab<0$ picks $b = -1$, $a = 1$. Then $C = \left(\dfrac53,-\dfrac43,-\dfrac23\right)$ and $P = (2,-1,-3)$.
+> $CP^2 = \dfrac{1+1+49}9 = \dfrac{17}3$.
+! Keeping $b = \dfrac15$, for which $ab>0$.
+@ m2301292-16|Conic sections
+$P$ is the point of $y^2 = 3x$ where the tangent is parallel to $x+2y = 1$. $Q$ and $R$ are the points of $\dfrac{x^2}4+y^2 = 1$ where the tangents are perpendicular to $x-y = 2$. Find the area of triangle $PQR$.
+- $\dfrac32\sqrt5$
+- $5\sqrt3$
+- $3\sqrt5$
+- $\dfrac9{\sqrt5}$
+= 3
+~ Find the points of contact from the slopes.
+> On the parabola $a = \dfrac34$ and the slope is $-\dfrac12$, so $P = \left(\dfrac a{m^2},\dfrac{2a}m\right) = (3,-3)$.
+> On the ellipse the slope is $-1$, so $x = 4y$ there, and $Q,R = \pm\left(\dfrac4{\sqrt5},\dfrac1{\sqrt5}\right)$.
+> The origin is the mid-point of $QR$, so the area is $|3\cdot1+3\cdot4|\cdot\dfrac1{\sqrt5} = \dfrac{15}{\sqrt5} = 3\sqrt5$.
+! Halving once too often. Triangle $OPQ$ is only half of triangle $PQR$.
+@ m2301292-17|Three-dimensional geometry
+The lines $\dfrac{x-1}1 = \dfrac{y-2}2 = \dfrac{z+3}1$ and $\dfrac{x-a}2 = \dfrac{y+2}3 = \dfrac{z-3}1$ meet at $P$. Find the distance of $P$ from the plane $z = a$.
+- $10$
+- $22$
+- $28$
+- $16$
+= 3
+~ Use the $y$ and $z$ parts to find the parameters, then $x$ to find $a$.
+> $2+2t = -2+3s$ and $-3+t = 3+s$ give $s = 16$, $t = 22$.
+> $1+t = a+2s$ gives $a = 23-32 = -9$. At $P$, $z = 19$.
+> The distance is $19-(-9) = 28$.
+! Writing $19-9 = 10$ by missing the sign of $a$.
+@ m2301292-18|Number theory
+How many four-digit numbers have greatest common divisor $2$ with $54$?
+= 3000
+~ $54 = 2\cdot3^3$, so the number must be even and not a multiple of $3$.
+> There are $4500$ even four-digit numbers.
+> Of these, $1500$ are multiples of $6$.
+> $4500-1500 = 3000$.
+! Also leaving out multiples of $4$. They still have common divisor $2$ with $54$.
+@ m2301292-19|Statistics
+$X = \{11,12,\dots,41\}$ and $Y = \{61,62,\dots,91\}$ have means $\bar x$ and $\bar y$. $\sigma^2$ is the variance of $X\cup Y$. Find $|\bar x+\bar y-\sigma^2|$.
+= 603
+~ For $n$ consecutive integers the variance is $\dfrac{n^2-1}{12}$.
+> $\bar x = 26$ and $\bar y = 76$. Each set has $31$ numbers and variance $\dfrac{960}{12} = 80$.
+> The combined mean is $51$, which is $25$ from each mean, so $\sigma^2 = 80+625 = 705$.
+> $|102-705| = 603$.
+! Leaving out the $625$ that comes from the gap between the sets.
+@ m2301292-20|Complex numbers
+$\alpha = 8-14i$. $A$ is the set of $z$ with $\dfrac{\alpha z-\bar\alpha\bar z}{z^2-(\bar z)^2-112i} = 1$, and $B$ is the set with $|z+3i| = 4$. Add $\operatorname{Re}z-\operatorname{Im}z$ over all $z$ in $A\cap B$.
+= 14
+~ Put $z = x+iy$. Both the top and the bottom are then purely imaginary.
+> Top: $2i(8y-14x)$. Bottom: $i(4xy-112)$.
+> Equality gives $xy+7x-4y-28 = 0$, that is $(x-4)(y+7) = 0$.
+> With $x^2+(y+3)^2 = 16$: $x = 4$ gives $(4,-3)$, and $y = -7$ gives $(0,-7)$.
+> The sum is $7+7 = 14$.
+! Cancelling one factor and losing one of the two points.
+@ m2301292-21|Quadratic equations
+The roots of $x^7+3x^5-13x^3-15x = 0$ are $\alpha_1,\dots,\alpha_7$ with $|\alpha_1|\ge|\alpha_2|\ge\dots\ge|\alpha_7|$. Find $\alpha_1\alpha_2-\alpha_3\alpha_4+\alpha_5\alpha_6$.
+= 9
+~ Take out $x$ and put $u = x^2$.
+> $u^3+3u^2-13u-15 = (u-3)(u+1)(u+5)$.
+> In falling order of size, the roots are $\pm\sqrt5i$, $\pm\sqrt3$, $\pm i$ and $0$.
+> $\alpha_1\alpha_2 = 5$, $\alpha_3\alpha_4 = -3$ and $\alpha_5\alpha_6 = 1$. The value is $5+3+1 = 9$.
+! Writing $(\sqrt5i)(-\sqrt5i) = -5$.
+@ m2301292-22|Sequences and series
+Two geometric progressions $a_k$ and $b_k$ both start at $4$ and have ratios $r_1<r_2$. Let $c_k = a_k+b_k$ with $c_2 = 5$ and $c_3 = \dfrac{13}4$. Find $\displaystyle\sum_{k=1}^\infty c_k-(12a_6+8b_4)$.
+= 9
+~ Find the ratios from their sum and the sum of their squares.
+> $r_1+r_2 = \dfrac54$ and $r_1^2+r_2^2 = \dfrac{13}{16}$, so $r_1r_2 = \dfrac38$. The ratios are $\dfrac12$ and $\dfrac34$.
+> The infinite sum is $8+16 = 24$.
+> $12a_6 = 12\cdot\dfrac4{32} = \dfrac32$ and $8b_4 = 8\cdot\dfrac{27}{16} = \dfrac{27}2$.
+> $24-15 = 9$.
+! Swapping the two ratios, although $r_1<r_2$ is given.
+@ m2301292-23|Circles
+The line $x+y = 3$ meets the circle with centre $(2,3)$ and radius $4$ at $P$ and $Q$. The tangents at $P$ and $Q$ meet at $S(\alpha,\beta)$. Find $4\alpha-7\beta$.
+= 11
+~ The line is the chord of contact of $S$. Compare it with $T = 0$.
+> The chord of contact is $(\alpha-2)(x-2)+(\beta-3)(y-3) = 16$.
+> The line is $(x-2)+(y-3) = -2$, that is $-8(x-2)-8(y-3) = 16$.
+> So $S = (-6,-5)$ and $4\alpha-7\beta = -24+35 = 11$.
+! Comparing coefficients without making the constants equal.
+@ m2301292-24|Conic sections
+The tangents at $(2,2)$ to $y^2 = 2x$ and to $x^2+y^2 = 4x$, together with the line $x+y+2 = 0$, form a triangle with circumradius $r$. Find $r^2$.
+= 10
+~ Find the three corners, then use $r = \dfrac{abc}{4\Delta}$.
+> The tangents are $2y = x+2$ and $y = 2$.
+> The corners are $(2,2)$, $(-4,2)$ and $(-2,0)$.
+> The sides are $6$, $\sqrt{20}$ and $\sqrt8$, and the area is $\dfrac12\cdot6\cdot2 = 6$.
+> $r = \dfrac{6\sqrt{160}}{24} = \sqrt{10}$, so $r^2 = 10$.
+! Taking the tangent to the circle as vertical. Its centre is $(2,0)$, so the radius is vertical.
+@ m2301292-25|Sequences and series
+$a_1 = b_1 = 1$, and for $n\ge2$, $a_n = a_{n-1}+(n-1)$ and $b_n = b_{n-1}+a_{n-1}$. If $S = \displaystyle\sum_{n=1}^{10}\dfrac{b_n}{2^n}$ and $T = \displaystyle\sum_{n=1}^8\dfrac n{2^{n-1}}$, find $2^7(2S-T)$.
+= 461
+~ Take $\dfrac S2$ from $S$ to replace $b_n$ by $a_n$, and do the same once more.
+> $S-\dfrac S2 = \dfrac{b_1}2+\displaystyle\sum_{n=2}^{10}\dfrac{a_{n-1}}{2^n}-\dfrac{b_{10}}{2^{11}}$. So $S = 1+\displaystyle\sum_{n=1}^9\dfrac{a_n}{2^n}-\dfrac{b_{10}}{2^{10}}$.
+> In the same way $\displaystyle\sum_{n=1}^9\dfrac{a_n}{2^n} = 1+\sum_{n=1}^8\dfrac n{2^n}-\dfrac{a_9}{2^9} = 1+\dfrac T2-\dfrac{a_9}{2^9}$.
+> $2S-T = 4-\dfrac{a_9}{2^8}-\dfrac{b_{10}}{2^9}$, with $a_9 = 37$ and $b_{10} = 130$.
+> $2^7(2S-T) = 512-18.5-32.5 = 461$.
+! Dropping the end terms $a_9$ and $b_{10}$, which gives $512$.
+@ p2301292-1|Dual nature of matter
+An $\alpha$-particle and a proton start from rest and pass through the same potential difference. The ratio of the de Broglie wavelength of the $\alpha$-particle to that of the proton is $\dfrac1{\sqrt m}$. Find $m$.
+- $16$
+- $4$
+- $2$
+- $8$
+= 4
+~ $\lambda = \dfrac h{\sqrt{2MqV}}$.
+> The $\alpha$-particle has $4$ times the mass and $2$ times the charge.
+> The ratio is $\dfrac1{\sqrt{4\times2}} = \dfrac1{\sqrt8}$, so $m = 8$.
+! Comparing the masses only.
+@ p2301292-2|Laws of motion
+A constant force acts for $20$ s on a $20$ kg body that was at rest. The force then stops, and the body covers $50$ m in the next $10$ s. Find the force.
+- $40$ N
+- $5$ N
+- $20$ N
+- $10$ N
+= 2
+~ After the force stops, the speed is constant.
+> Speed $= \dfrac{50}{10} = 5$ m/s.
+> $a = \dfrac5{20} = 0.25$ m/s².
+> $F = 20\times0.25 = 5$ N.
+! Assuming that the body keeps accelerating during the last $10$ s.
+@ p2301292-3|Electromagnetic induction
+A square loop of area $25$ cm² and resistance $10\ \Omega$ lies with its plane perpendicular to a uniform field of $40$ T. It is pulled out of the field slowly and steadily in $1.0$ s. Find the work done.
+- $1.0\times10^{-3}$ J
+- $2.5\times10^{-3}$ J
+- $5\times10^{-3}$ J
+- $1.0\times10^{-4}$ J
+= 1
+~ The work done becomes heat in the loop.
+> Emf $= \dfrac{BA}t = 40\times25\times10^{-4} = 0.1$ V.
+> $W = \dfrac{\varepsilon^2}Rt = \dfrac{0.01}{10}\times1 = 1.0\times10^{-3}$ J.
+! Changing cm² to m² with $10^{-2}$ in place of $10^{-4}$.
+@ p2301292-4|Thermal properties
+$184$ kJ of heat is given to $600$ g of ice at $-12^\circ$C. The specific heat of ice is $2222.3$ J kg⁻¹ °C⁻¹ and the latent heat of fusion is $336$ kJ/kg. Consider: (A) the final temperature is $0^\circ$C, (B) the final temperature is above $0^\circ$C, (C) ice and water are in the ratio $5:1$, (D) ice and water are in the ratio $1:5$, (E) only water is left. Which are correct?
+- A and D only
+- A and E only
+- A and C only
+- B and D only
+= 1
+~ Warm the ice to $0^\circ$C first, then see how much melts.
+> Warming: $0.6\times2222.3\times12\approx16$ kJ. This leaves $168$ kJ.
+> Melted: $\dfrac{168}{336} = 0.5$ kg, and $0.1$ kg stays as ice.
+> The mixture is at $0^\circ$C with ice to water $1:5$.
+! Reversing the ratio of ice to water.
+@ p2301292-5|Work, energy and power
+Which statements about the sign of work are right? (A) By a man on a bucket he lifts from a well: negative. (B) By gravity on that bucket: negative. (C) By friction on a body sliding down an incline: positive. (D) By the force that keeps a body moving at constant velocity on a rough floor: zero. (E) By air resistance on a swinging pendulum: negative.
+- B, D and E only
+- A and C only
+- B and D only
+- B and E only
+= 4
+~ Work is positive when force and displacement point the same way, and negative when they are opposite.
+> The man pulls up and the bucket goes up, so A is positive work. Gravity does negative work, so B is right.
+> Friction opposes sliding, so C is wrong. The applied force in D acts along the motion, so its work is positive.
+> Air resistance always opposes the motion, so E is right.
+! Mixing up zero net work with zero work by the applied force in D.
+@ p2301292-6|Ray optics
+To see smaller bacteria clearly, the resolving power of a compound microscope must go up. What helps?
+- raising the refractive index of the medium between the object and the objective
+- using an objective of smaller diameter
+- using light of longer wavelength
+- using an eyepiece of smaller focal length
+= 1
+~ The resolving power is $\dfrac{2n\sin\theta}{1.22\lambda}$.
+> A larger $n$ increases it. This is why oil immersion is used.
+> A smaller objective lowers $\sin\theta$, and a longer wavelength lowers the resolving power.
+! Choosing the eyepiece. It changes magnification, not resolution.
+@ p2301292-7|Electromagnetic waves
+Statement I: electromagnetic waves are not deflected by electric or magnetic fields.
+Statement II: in an electromagnetic wave in vacuum, the amplitudes are related by $E_0 = \sqrt{\dfrac{\mu_0}{\varepsilon_0}}\,B_0$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The waves carry no charge, and the amplitudes are related through $c$.
+> With no charge there is no force from the fields, so I is true.
+> $E_0 = cB_0 = \dfrac{B_0}{\sqrt{\mu_0\varepsilon_0}}$, so II is false.
+! Mixing up $B_0$ with $H_0$. The ratio $\dfrac{E_0}{H_0}$ is $\sqrt{\dfrac{\mu_0}{\varepsilon_0}}$.
+@ p2301292-8|Laws of motion
+A body takes $n$ times as long to slide down a rough $45^\circ$ incline as down a smooth one of the same length. Find the coefficient of kinetic friction.
+- $\sqrt{1-\dfrac1{n^2}}$
+- $1+\dfrac1{n^2}$
+- $1-\dfrac1{n^2}$
+- $\sqrt{\dfrac1{1-n^2}}$
+= 3
+~ From rest over the same length, $t^2\propto\dfrac1a$.
+> Smooth: $a = g\sin45^\circ$. Rough: $a' = g(\sin45^\circ-\mu\cos45^\circ) = a(1-\mu)$.
+> $n^2 = \dfrac a{a'} = \dfrac1{1-\mu}$.
+> $\mu = 1-\dfrac1{n^2}$.
+! Taking $t\propto\dfrac1a$.
+@ p2301292-9|Circular motion
+An object moves at constant speed on a circle centred at the origin. At $x = +2$ m, $y = 0$ its velocity is $-4\hat j$ m/s. Find its velocity (m/s) and acceleration (m/s²) at $x = -2$ m, $y = 0$.
+- $\vec v = 4\hat j,\ \vec a = 8\hat i$
+- $\vec v = -4\hat j,\ \vec a = 8\hat i$
+- $\vec v = 4\hat j,\ \vec a = -8\hat i$
+- $\vec v = -4\hat j,\ \vec a = -8\hat i$
+= 1
+~ After half a circle the velocity is reversed, and the acceleration points to the centre.
+> $\vec v = +4\hat j$ m/s.
+> $a = \dfrac{v^2}r = \dfrac{16}2 = 8$ m/s², from $x = -2$ m towards the origin, which is along $+\hat i$.
+! Giving the acceleration at $x = +2$ m, which is $-8\hat i$.
+@ p2301292-10|Gravitation
+A satellite goes round the Earth in $24$ h. Its distance from the centre of the Earth is reduced to one-fourth. Find the new period.
+- $4$ h
+- $6$ h
+- $3$ h
+- $12$ h
+= 3
+~ Kepler's third law: $T\propto r^{3/2}$.
+> $\left(\dfrac14\right)^{3/2} = \dfrac18$.
+> $T = \dfrac{24}8 = 3$ h.
+! Taking $T\propto r$, which gives $6$ h.
+@ p2301292-11|Moving charges and magnetism
+A flat circular coil of $4$ turns gives a field of $32$ T at its centre. The wire is unwound and made into one circular turn, with the same current. Find the field at its centre.
+- $16$ T
+- $2$ T
+- $8$ T
+- $4$ T
+= 2
+~ $B = \dfrac{\mu_0NI}{2r}$, and the length of wire stays the same.
+> One turn needs a radius $4$ times as large.
+> $B$ falls by $4$ from the number of turns and by $4$ from the radius.
+> $B = \dfrac{32}{16} = 2$ T.
+! Changing the number of turns but not the radius.
+@ p2301292-12|Mechanical properties of fluids
+An aircraft of mass $5.4\times10^5$ kg and wing area $500$ m² flies level at $1080$ km/h. Air density is $1.2$ kg/m³. By about what percentage is the air faster over the wing than under it? ($g = 10$ m/s²)
+- $16$
+- $10$
+- $8$
+- $6$
+= 2
+~ The pressure difference holds up the weight: $\dfrac12\rho(v_1^2-v_2^2)\approx\rho v\,\Delta v$.
+> $\Delta P = \dfrac{5.4\times10^6}{500} = 10800$ Pa, and $v = 300$ m/s.
+> $\dfrac{\Delta v}v = \dfrac{10800}{1.2\times300^2} = 0.10$.
+> The difference is $10\%$.
+! Leaving the speed in km/h.
+@ p2301292-13|Kinetic theory
+At $300$ K the rms speed of oxygen molecules is $\sqrt{\dfrac{\alpha+5}\alpha}$ times their average speed. Take $\pi = \dfrac{22}7$ and find $\alpha$.
+- $28$
+- $24$
+- $32$
+- $27$
+= 1
+~ The ratio of the two speeds does not depend on the gas or the temperature.
+> $\dfrac{v_{rms}}{v_{av}} = \sqrt{\dfrac{3RT/M}{8RT/(\pi M)}} = \sqrt{\dfrac{3\pi}8}$.
+> $\dfrac{3\pi}8 = \dfrac{66}{56} = \dfrac{33}{28}$.
+> $\dfrac{\alpha+5}\alpha = \dfrac{33}{28}$, so $\alpha = 28$.
+! Using the most probable speed instead of the average speed.
+@ p2301292-14|Electrostatics
+A charge of $2\times10^{-2}$ C is moved from $P(1,2,0)$ m to the origin in a uniform field of $30$ N/C along $+x$. Find the work done by the field.
+- $1200$ mJ
+- $-1200$ mJ
+- $-600$ mJ
+- $600$ mJ
+= 3
+~ $W = q\vec E\cdot\vec d$, and only the $x$ part of the displacement counts.
+> The displacement along $x$ is $-1$ m.
+> $W = 2\times10^{-2}\times30\times(-1) = -0.6$ J $= -600$ mJ.
+! Dropping the sign. The charge moves against the field.
+@ p2301292-15|Current electricity
+Which statements about the sensitivity of a potentiometer are right? (A) It increases with the length of the wire. (B) It is directly proportional to the potential gradient. (C) It is inversely proportional to the potential gradient. (D) It is inversely proportional to the length of the wire.
+- A only
+- C only
+- A and C only
+- B and D only
+= 3
+~ A sensitive potentiometer moves the null point a long way for a small change in voltage.
+> This needs a small potential gradient, so C is right and B is wrong.
+> A longer wire with the same voltage has a smaller gradient, so A is right and D is wrong.
+! Thinking that a steeper gradient gives a better reading.
+@ p2301292-16|Electromagnetic waves
+An amplitude-modulated wave has largest and smallest peak-to-peak voltages of $14$ mV and $6$ mV. Find the modulation index.
+- $0.4$
+- $0.6$
+- $0.2$
+- $1.4$
+= 1
+~ $\mu = \dfrac{V_{max}-V_{min}}{V_{max}+V_{min}}$.
+> $\mu = \dfrac{14-6}{14+6} = 0.4$.
+! Halving the voltages in only one place. The factor cancels.
+@ p2301292-17|Rotational motion
+A $100$ g ball is thrown at $t = 0$ at $20$ m/s, $45^\circ$ to the horizontal. At $t = 2$ s the size of its angular momentum about the point of projection is $\sqrt K$ kg m²/s. Find $K$. ($g = 10$ m/s²)
+= 800
+~ The torque of gravity about the starting point is $mgx$, with $x = u_xt$.
+> $L = \displaystyle\int_0^tmgu_xt\,dt = \dfrac12mgu_xt^2$.
+> $u_x = 10\sqrt2$ m/s, so $L = \dfrac12\times0.1\times10\times10\sqrt2\times4 = 20\sqrt2$.
+> $K = (20\sqrt2)^2 = 800$.
+! Using $mu_xy$ alone and leaving out the part from the vertical velocity.
+@ p2301292-18|Alternating current
+A $2\ \mu$H inductor, a resistor and a variable capacitor are in series with an a.c. source of $7$ kHz. The current is largest when the capacitance is $\dfrac1x$ F. Find $x$. $\left(\pi = \dfrac{22}7\right)$
+= 3872
+~ The current is largest at resonance, where $\omega^2LC = 1$.
+> $\omega = 2\times\dfrac{22}7\times7000 = 44000$ rad/s.
+> $x = \omega^2L = (44000)^2\times2\times10^{-6} = 3872$.
+! Using the frequency $f$ in place of $\omega$.
+@ p2301292-19|Oscillations
+A $250$ g particle moves under the force $F = -25x$ newton, with $x$ in metres. Its largest speed is $4$ m/s. Find the amplitude in cm.
+= 40
+~ This is simple harmonic motion with $v_{max} = A\omega$.
+> $\omega = \sqrt{\dfrac{25}{0.25}} = 10$ rad/s.
+> $A = \dfrac4{10} = 0.4$ m $= 40$ cm.
+! Using the mass as $250$ kg, or stopping at $0.4$.
+@ p2301292-20|Mechanical properties of fluids
+A block with base area $0.20$ m² slides at constant speed on a film of oil $0.25$ mm thick. The horizontal pull is $0.1$ N and the viscosity of the oil is $5.0\times10^{-3}$ Pa s. The speed is $n\times10^{-3}$ m/s. Find $n$.
+= 25
+~ At constant speed the pull equals the viscous force $\eta A\dfrac vd$.
+> $v = \dfrac{Fd}{\eta A} = \dfrac{0.1\times0.25\times10^{-3}}{5.0\times10^{-3}\times0.20}$.
+> $v = 25\times10^{-3}$ m/s.
+! Leaving the thickness in millimetres.
+@ p2301292-21|Circular motion
+A car moves on a circle of radius $600$ m so that its tangential and centripetal accelerations are always equal in size. Its speed is $54$ km/h at the start and grows. It covers the first quarter of the circle in $t(1-e^{-\pi/2})$ s. Find $t$.
+= 40
+~ Set $\dfrac{dv}{dt} = \dfrac{v^2}R$ and integrate.
+> $\dfrac{dv}{ds} = \dfrac vR$, so $v = v_0e^{s/R}$.
+> The time is $\displaystyle\int_0^s\dfrac{ds}v = \dfrac R{v_0}\left(1-e^{-s/R}\right)$, with $\dfrac sR = \dfrac\pi2$.
+> $\dfrac R{v_0} = \dfrac{600}{15} = 40$ s.
+! Treating the tangential acceleration as constant.
+@ p2301292-22|Wave optics
+Unpolarised light goes from a medium of dielectric constant $2.8$ to one of dielectric constant $6.8$. Both have $\mu_r = 1$. The reflected and refracted rays are at right angles. The angle of incidence is $\tan^{-1}\left(1+\dfrac{10}\theta\right)^{1/2}$. Find $\theta$.
+= 7
+~ The rays are at right angles at Brewster's angle, where $\tan i = \dfrac{n_2}{n_1}$.
+> $n = \sqrt{\varepsilon_r}$, so $\tan i = \sqrt{\dfrac{6.8}{2.8}}$.
+> $\dfrac{6.8}{2.8} = \dfrac{17}7 = 1+\dfrac{10}7$, so $\theta = 7$.
+! Using the dielectric constants as refractive indices.
+@ p2301292-23|Electrostatics
+Inside a charged ball the potential depends on the distance $r$ from the centre as $V = 2ar^2+b$, with $a$ and $b$ constant. The charge density is $-\lambda a\varepsilon_0$. Find $\lambda$.
+= 12
+~ Get the field from $E = -\dfrac{dV}{dr}$, then use Gauss's law.
+> $E = -4ar$.
+> $E\cdot4\pi r^2 = \dfrac{\rho}{\varepsilon_0}\cdot\dfrac43\pi r^3$, so $\rho = \dfrac{3\varepsilon_0E}r = -12a\varepsilon_0$.
+> $\lambda = 12$.
+! Taking $\rho = \varepsilon_0\dfrac{dE}{dr}$, which misses the spherical shape and gives $4$.
+@ p2301292-24|Current electricity
+In a metre bridge, $R_1$ and $R_2$ in series in the left gap with $10\ \Omega$ in the right gap give a null point at $60$ cm from the left. In parallel in the left gap with $3\ \Omega$ in the right gap, they give a null point at $40$ cm. Find $R_1R_2$ in $\Omega^2$.
+= 30
+~ At balance $\dfrac{\text{left}}{\text{right}} = \dfrac l{100-l}$.
+> Series: $R_1+R_2 = 10\times\dfrac{60}{40} = 15\ \Omega$.
+> Parallel: $\dfrac{R_1R_2}{R_1+R_2} = 3\times\dfrac{40}{60} = 2\ \Omega$.
+> $R_1R_2 = 2\times15 = 30$.
+! Solving for $R_1$ and $R_2$ one by one. Only the product is asked.
+@ p2301292-25|Current electricity
+A cell balances at $200$ cm on a potentiometer wire when it is shunted by $5\ \Omega$, and at $300$ cm when shunted by $15\ \Omega$. Find the internal resistance of the cell in ohms.
+= 5
+~ The balance length is proportional to the terminal voltage $\dfrac{ER}{R+r}$.
+> $\dfrac{5/(5+r)}{15/(15+r)} = \dfrac{200}{300}$.
+> $\dfrac{15+r}{3(5+r)} = \dfrac23$, so $15+r = 10+2r$ and $r = 5\ \Omega$.
+! Taking one of the lengths as the balance length for the emf itself.
+@ c2301292-1|Periodic properties
+Statement I: the fall in first ionisation enthalpy from B to Al is much larger than the change from Al to Ga.
+Statement II: the $d$ orbitals of Ga are completely filled.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The filled $3d$ shell shields poorly, so Ga holds its outer electrons about as strongly as Al does.
+> The values are about $801$, $577$ and $579$ kJ/mol for B, Al and Ga. I is true.
+> Ga is $[\mathrm{Ar}]\,3d^{10}4s^24p^1$, so II is true.
+! Expecting an equal fall at every step down the group.
+@ c2301292-2|p-block elements
+Statement I: nickel is used as a catalyst in making syn gas and edible fats.
+Statement II: silicon forms both electron-rich and electron-deficient hydrides.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Group 14 elements have four valence electrons, just enough for four bonds.
+> Nickel is used for steam with methane, and for the hydrogenation of oils. I is true.
+> Silicon forms electron-precise hydrides such as $\mathrm{SiH_4}$. II is false.
+! Putting silicon with boron, which forms electron-deficient hydrides.
+@ c2301292-3|Chemical thermodynamics
+Which relations are right? (A) $\Delta U = q+p\Delta V$, (B) $\Delta G = \Delta H-T\Delta S$, (C) $\Delta S = \dfrac{q_{rev}}T$, (D) $\Delta H = \Delta U-\Delta n_gRT$.
+- B and D only
+- A and B only
+- B and C only
+- C and D only
+= 3
+~ Check the signs in each one.
+> Work done on the system is $-p\Delta V$, so $\Delta U = q-p\Delta V$ and A is wrong.
+> $\Delta H = \Delta U+\Delta n_gRT$, so D is wrong.
+> B and C are the standard forms.
+! Missing the sign in A.
+@ c2301292-4|Chemical bonding
+Find the bond orders of $\mathrm{O_2^{2-}}$, $\mathrm{CO}$ and $\mathrm{NO^+}$, in this order.
+- $1, 2, 3$
+- $1, 3, 2$
+- $2, 3, 3$
+- $1, 3, 3$
+= 4
+~ Count electrons. Species with the same number of electrons have the same bond order here.
+> $\mathrm{CO}$ and $\mathrm{NO^+}$ have $14$ electrons, like $\mathrm{N_2}$, so the bond order is $3$.
+> $\mathrm{O_2^{2-}}$ has $18$ electrons, like $\mathrm{F_2}$, so the bond order is $1$.
+! Taking the bond order of $\mathrm{NO^+}$ as $2$ because NO looks like $\mathrm{N{=}O}$.
+@ c2301292-5|Mole concept
+One mole of a hydrocarbon needs $9.5$ mol of $\mathrm{O_2}$ to burn completely and gives $3$ mol of water. What is its formula?
+- $\mathrm{C_9H_9}$
+- $\mathrm{C_8H_6}$
+- $\mathrm{C_9H_6}$
+- $\mathrm{C_6H_6}$
+= 2
+~ $\mathrm{C_xH_y}$ needs $x+\dfrac y4$ mol of $\mathrm{O_2}$ and gives $\dfrac y2$ mol of water.
+> $\dfrac y2 = 3$, so $y = 6$.
+> $x+1.5 = 9.5$, so $x = 8$. The formula is $\mathrm{C_8H_6}$.
+! Using $y = 3$.
+@ c2301292-6|d- and f-block elements
+Which statements are right? (i) Mn shows oxidation state $+7$ in its oxide. (ii) Ru and Os show $+8$ in their oxides. (iii) Sc shows $+4$ and is oxidising. (iv) Cr in state $+6$ is oxidising.
+- ii and iii only
+- i, ii and iv only
+- ii, iii and iv only
+- i and iii only
+= 2
+~ Recall the highest oxides of each metal.
+> $\mathrm{Mn_2O_7}$ has Mn(VII), and $\mathrm{RuO_4}$ and $\mathrm{OsO_4}$ have $+8$.
+> Cr(VI), as in $\mathrm{Cr_2O_7^{2-}}$, is a strong oxidising agent.
+> Scandium has only three valence electrons and shows $+3$, so iii is wrong.
+! Giving scandium $+4$ by comparing it with titanium.
+@ c2301292-7|Coordination compounds
+What is the order of the spin-only magnetic moments of $\mathrm{A} = [\mathrm{FeF_6}]^{3-}$, $\mathrm{B} = [\mathrm{Co(C_2O_4)_3}]^{3-}$ and $\mathrm{C} = [\mathrm{CoF_6}]^{3-}$?
+- $\mathrm{B<C<A}$
+- $\mathrm{B<A<C}$
+- $\mathrm{A<C<B}$
+- $\mathrm{C<A<B}$
+= 1
+~ Count the unpaired electrons.
+> $[\mathrm{FeF_6}]^{3-}$: $d^5$ high spin, $5$ unpaired.
+> $[\mathrm{CoF_6}]^{3-}$: $d^6$ high spin, $4$ unpaired.
+> $[\mathrm{Co(C_2O_4)_3}]^{3-}$: $d^6$ low spin, $0$ unpaired. So $\mathrm{B<C<A}$.
+! Treating the oxalate complex of cobalt(III) as high spin.
+@ c2301292-8|Amines
+Propanamide is treated with $\mathrm{Br_2}$ in aqueous $\mathrm{KOH}$. What forms?
+- propylamine
+- ethyl nitrile
+- propanenitrile
+- ethylamine
+= 4
+~ This is the Hofmann bromamide reaction, which removes one carbon.
+> $\mathrm{CH_3CH_2CONH_2\to CH_3CH_2NH_2}$, and the carbonyl carbon leaves as carbonate.
+> The product is ethylamine.
+! Keeping all three carbons and giving propylamine.
+@ c2301292-9|Solutions
+Match. A: van't Hoff factor, B: $K_f$, C: solutions with the same osmotic pressure, D: azeotropes. I: cryoscopic constant, II: isotonic solutions, III: normal molar mass divided by abnormal molar mass, IV: solutions with the same composition in vapour and liquid.
+- A-I, B-III, C-II, D-IV
+- A-III, B-I, C-IV, D-II
+- A-III, B-I, C-II, D-IV
+- A-III, B-II, C-I, D-IV
+= 3
+~ These are definitions from colligative properties.
+> The van't Hoff factor is the ratio of normal to abnormal molar mass. $K_f$ is the cryoscopic constant.
+> Equal osmotic pressure means isotonic. An azeotrope boils without a change in composition.
+! Swapping isotonic and azeotrope.
+@ c2301292-10|Haloalkanes and haloarenes
+Which compound gives the most isomeric alkenes, counting geometrical isomers, on loss of $\mathrm{HBr}$ without rearrangement?
+- 2-bromopropane
+- 2-bromo-3,3-dimethylpentane
+- 1-bromo-2-methylbutane
+- 2-bromopentane
+= 4
+~ Count the different $\beta$-hydrogens, then look for cis and trans forms.
+> 2-Bromopentane gives pent-1-ene, cis-pent-2-ene and trans-pent-2-ene: $3$.
+> 2-Bromopropane gives $1$. 2-Bromo-3,3-dimethylpentane has hydrogen on only one $\beta$-carbon, the $\mathrm{CH_3}$: $1$. 1-Bromo-2-methylbutane gives $1$.
+! Counting pent-2-ene only once.
+@ c2301292-11|Chemical kinetics
+In the study of the reaction of iodide with $\mathrm{H_2O_2}$, an indicator X gives a blue complex with a substance A. X and A are
+- methyl orange and $\mathrm{H_2O_2}$
+- starch and iodine
+- starch and $\mathrm{H_2O_2}$
+- methyl orange and iodine
+= 2
+~ $\mathrm{H_2O_2}$ turns iodide into iodine.
+> $\mathrm{2I^-+H_2O_2+2H^+\to I_2+2H_2O}$.
+> Iodine gives a deep blue complex with starch.
+! Linking the colour with $\mathrm{H_2O_2}$ instead of the iodine that forms.
+@ c2301292-12|Solutions
+Growth of fish is held back when dissolved oxygen falls below $X$ ppm, and clean water has BOD below $Y$ ppm. $X$ and $Y$ are
+- $6$ and $5$
+- $5$ and $6$
+- $6$ and $17$
+- $17$ and $5$
+= 1
+~ These are the standard figures in NCERT environmental chemistry.
+> Below $6$ ppm of dissolved oxygen, fish growth is held back.
+> Clean water has BOD below $5$ ppm, and badly polluted water can have $17$ ppm or more.
+! Swapping the two numbers.
+@ c2301292-13|d- and f-block elements
+Which of these is a sulphide ore?
+- calamine
+- siderite
+- sphalerite
+- malachite
+= 3
+~ Recall the formulas.
+> Sphalerite is $\mathrm{ZnS}$.
+> Calamine is $\mathrm{ZnCO_3}$, siderite is $\mathrm{FeCO_3}$ and malachite is $\mathrm{CuCO_3\cdot Cu(OH)_2}$.
+! Mixing up the two zinc ores, calamine and sphalerite.
+@ c2301292-14|Chemical kinetics
+A reaction has rate constant $4.6\times10^{-5}$ L mol⁻¹ s⁻¹. What is its order?
+= 2
+~ The units of $k$ are $(\text{mol L}^{-1})^{1-n}\,\text s^{-1}$.
+> L mol⁻¹ s⁻¹ needs $1-n = -1$.
+> So $n = 2$.
+! Reading order $1$ from the power of seconds.
+@ c2301292-15|p-block elements
+How many of these oxides are acidic: $\mathrm{N_2O_3, NO, N_2O, Cl_2O_7, SO_2, CO, CaO, Na_2O, NO_2}$?
+= 4
+~ Non-metal oxides are acidic, apart from a few neutral ones.
+> Acidic: $\mathrm{N_2O_3}$, $\mathrm{Cl_2O_7}$, $\mathrm{SO_2}$ and $\mathrm{NO_2}$.
+> Neutral: $\mathrm{NO}$, $\mathrm{N_2O}$ and $\mathrm{CO}$. Basic: $\mathrm{CaO}$ and $\mathrm{Na_2O}$.
+! Counting the neutral oxides as acidic.
+@ c2301292-16|Mole concept
+$0.01$ mol of an organic compound that is $60\%$ carbon by mass gives $4.4$ g of $\mathrm{CO_2}$ on complete combustion. Find its molar mass in g/mol.
+= 200
+~ All the carbon ends up in the $\mathrm{CO_2}$.
+> $4.4$ g of $\mathrm{CO_2}$ is $0.1$ mol, so the carbon is $1.2$ g.
+> The sample is $\dfrac{1.2}{0.60} = 2.0$ g.
+> Molar mass $= \dfrac{2.0}{0.01} = 200$ g/mol.
+! Taking $60\%$ of $1.2$ g instead of dividing by $0.60$.
+@ c2301292-17|States of matter
+A metal crystallises in the hcp structure. The number of voids, of both kinds, in $0.02$ mol of it is $n\times10^{21}$. Find $n$ to the nearest integer. ($N_A = 6.02\times10^{23}$)
+= 36
+~ In close packing each atom goes with one octahedral and two tetrahedral voids.
+> Atoms: $0.02\times6.02\times10^{23} = 1.204\times10^{22}$.
+> Voids: $3\times1.204\times10^{22} = 36.1\times10^{21}$, so $n = 36$.
+! Counting only the tetrahedral voids, which gives $24$.
+@ c2301292-18|Atomic structure
+Take the radius of the first orbit of hydrogen as $0.6$ Å. Find the radius of the third orbit of $\mathrm{He^+}$ in pm.
+= 270
+~ $r_n = r_1\dfrac{n^2}Z$.
+> $r = 0.6\times\dfrac92 = 2.7$ Å.
+> $2.7$ Å $= 270$ pm.
+! Multiplying by $n$ instead of $n^2$.
+@ c2301292-19|Electrochemistry
+$\mathrm{Zn(s)+Sn^{2+}\rightleftharpoons Zn^{2+}+Sn(s)}$ has $K = 1\times10^{20}$ at $298$ K, and $E^\circ_{\mathrm{Zn^{2+}/Zn}} = -0.76$ V. The size of $E^\circ_{\mathrm{Sn^{2+}/Sn}}$ is $n\times10^{-2}$ V. Find $n$ to the nearest integer. $\left(\dfrac{2.303RT}F = 0.059\text{ V}\right)$
+= 17
+~ At equilibrium $E^\circ_{cell} = \dfrac{0.059}2\log K$.
+> $E^\circ_{cell} = \dfrac{0.059}2\times20 = 0.59$ V.
+> $0.59 = E^\circ_{\mathrm{Sn}}-(-0.76)$, so $E^\circ_{\mathrm{Sn}} = -0.17$ V.
+> $n = 17$.
+! Using $1$ electron in place of $2$.
+@ c2301292-20|Mole concept
+$0.69$ g of sodium reacts fully with water. What volume in mL of $\mathrm{HCl}$ solution holding $73$ g of $\mathrm{HCl}$ per litre neutralises the $\mathrm{NaOH}$? (Na $= 23$, HCl $= 36.5$)
+= 15
+~ One mole of Na gives one mole of $\mathrm{NaOH}$, which needs one mole of $\mathrm{HCl}$.
+> Na: $\dfrac{0.69}{23} = 0.03$ mol.
+> The acid is $\dfrac{73}{36.5} = 2$ M.
+> Volume $= \dfrac{0.03}2 = 0.015$ L $= 15$ mL.
+! Taking $73$ g/L as $1$ M.
