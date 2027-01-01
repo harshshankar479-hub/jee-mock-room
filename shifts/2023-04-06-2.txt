@@ -1,0 +1,604 @@
+# JEE Main 2023 · 6 Apr, Shift 2
+@ m2304062-1|Sequences and series
+$1^2-2^2+3^2-4^2+\dots-2022^2+2023^2=1012\,m^2n$, where $m,n$ are coprime natural numbers and $m>1$. Find $m^2-n^2$.
+- $180$
+- $220$
+- $200$
+- $240$
+= 4
+~ Pair the terms as differences of squares.
+> $1+(3^2-2^2)+(5^2-4^2)+\dots=1+2+3+\dots+2023$.
+> This is $\dfrac{2023\times2024}2=1012\times2023$, so $m^2n=2023=17^2\times7$.
+> $m=17$ and $n=7$, so $m^2-n^2=289-49=240$.
+! $2023$ has the square factor $17^2$, so split it as $289\times7$.
+@ m2304062-2|Area under curves
+Find the area of the region between $y=|x-1|+|x-2|$ and $y=3$.
+- $5$
+- $4$
+- $6$
+- $3$
+= 2
+~ The graph has a flat bottom at $y=1$ for $1\le x\le2$ and slopes up on both sides.
+> $y=3$ meets it at $x=0$ and $x=3$.
+> The region is a trapezium with parallel sides 3 and 1 and height 2.
+> Area $=\dfrac12(3+1)(2)=4$.
+! The lowest value of the function is 1, not 0.
+@ m2304062-3|Matrices and determinants
+A square matrix $P$ satisfies $P^2=I-P$. Natural numbers $\alpha,\beta,\gamma,\delta$ satisfy $P^\alpha+P^\beta=\gamma I-29P$ and $P^\alpha-P^\beta=\delta I-13P$. Find $\alpha+\beta+\gamma-\delta$.
+- $40$
+- $22$
+- $24$
+- $18$
+= 3
+~ Every power of $P$ can be written as $aI+bP$.
+> Adding and subtracting, the coefficients of $P$ in $P^\alpha$ and $P^\beta$ are $-21$ and $-8$.
+> $P^3=2P-I$, $P^4=2I-3P$, $P^5=5P-3I$, $P^6=5I-8P$, $P^7=13P-8I$, $P^8=13I-21P$.
+> So $\alpha=8$, $\beta=6$, $\gamma=13+5=18$, $\delta=13-5=8$.
+> $8+6+18-8=24$.
+! Use $P^2=I-P$ again after each multiplication by $P$.
+@ m2304062-4|Three-dimensional geometry
+A plane contains the line common to $\vec r\cdot(\hat i+\hat j+\hat k)=6$ and $\vec r\cdot(2\hat i+3\hat j+4\hat k)=-5$, and passes through $(0,2,-2)$. Find the square of the distance of $(12,12,18)$ from it.
+- $620$
+- $1240$
+- $310$
+- $155$
+= 1
+~ Write the family of planes through the line and use the given point.
+> $(x+y+z-6)+\lambda(2x+3y+4z+5)=0$ at $(0,2,-2)$: $-6+3\lambda=0$, so $\lambda=2$.
+> The plane is $5x+7y+9z+4=0$.
+> The distance is $\dfrac{60+84+162+4}{\sqrt{155}}=\dfrac{310}{\sqrt{155}}$, and its square is 620.
+! In the second plane the constant becomes $+5$ when moved to the left.
+@ m2304062-5|Definite integration
+For all real $x$, $f(x)+f(\pi-x)=\pi^2$, and $f$ is continuous. Find $\displaystyle\int_0^\pi f(x)\sin x\,dx$.
+- $\dfrac{\pi^2}2$
+- $\pi^2$
+- $2\pi^2$
+- $\dfrac{\pi^2}4$
+= 2
+~ Replace $x$ by $\pi-x$ and add.
+> $I=\displaystyle\int_0^\pi f(\pi-x)\sin x\,dx$ as well.
+> $2I=\pi^2\displaystyle\int_0^\pi\sin x\,dx=2\pi^2$, so $I=\pi^2$.
+! $\int_0^\pi\sin x\,dx$ is 2, not 1.
+@ m2304062-6|Binomial theorem
+The coefficient of $x^7$ in $\left(ax^2+\dfrac1{2bx}\right)^{11}$ equals the coefficient of $x^{-7}$ in $\left(ax-\dfrac1{3bx^2}\right)^{11}$, with $a,b\ne0$. Then
+- $64ab=243$
+- $32ab=729$
+- $729ab=32$
+- $243ab=64$
+= 3
+~ Find the right value of $r$ in each expansion.
+> First: $22-3r=7$, so $r=5$ and the coefficient is ${}^{11}C_5\dfrac{a^6}{32b^5}$.
+> Second: $11-3r=-7$, so $r=6$ and the coefficient is ${}^{11}C_6\dfrac{a^5}{729b^6}$.
+> ${}^{11}C_5={}^{11}C_6$, so $\dfrac a{32}=\dfrac1{729b}$ and $729ab=32$.
+! In the second one $r$ is even, so the minus sign goes away.
+@ m2304062-7|Circles
+The tangents to $x^2+y^2-2x+y=5$ at $P$ and $Q$ meet at $R\left(\dfrac94,2\right)$. Find the area of triangle $PQR$.
+- $\dfrac{13}4$
+- $\dfrac58$
+- $\dfrac54$
+- $\dfrac{13}8$
+= 2
+~ With tangent length $L$ and radius $r$, the area is $\dfrac{rL^3}{r^2+L^2}$.
+> Centre $\left(1,-\dfrac12\right)$ and $r^2=1+\dfrac14+5=\dfrac{25}4$, so $r=\dfrac52$.
+> $L^2=\dfrac{81}{16}+4-\dfrac92+2-5=\dfrac{25}{16}$, so $L=\dfrac54$.
+> Area $=\dfrac{\frac52\cdot\frac{125}{64}}{\frac{125}{16}}=\dfrac58$.
+! $\dfrac12rL$ gives the area of a different triangle, with the centre as a vertex.
+@ m2304062-8|Probability
+Three dice are rolled. The probability that the three numbers are all different is $\dfrac pq$ in lowest terms. Find $q-p$.
+- $1$
+- $2$
+- $4$
+- $3$
+= 3
+~ Let the dice be taken one after another.
+> $\dfrac66\times\dfrac56\times\dfrac46=\dfrac59$.
+> $q-p=9-5=4$.
+! Reduce $\dfrac{120}{216}$ to lowest terms first.
+@ m2304062-9|Conic sections
+Each of 100 people speaks English or Hindi or both. 75 speak English and 40 speak Hindi. $\alpha$ speak only English and $\beta$ only Hindi. Find the eccentricity of $25(\beta^2x^2+\alpha^2y^2)=\alpha^2\beta^2$.
+- $\dfrac{\sqrt{129}}{12}$
+- $\dfrac{\sqrt{117}}{12}$
+- $\dfrac{\sqrt{119}}{12}$
+- $\dfrac{3\sqrt{15}}{12}$
+= 3
+~ Find $\alpha$ and $\beta$ first. The factor 25 does not change the shape.
+> Both languages: $75+40-100=15$. So $\alpha=60$ and $\beta=25$.
+> The ellipse is $\dfrac{x^2}{\alpha^2}+\dfrac{y^2}{\beta^2}=\dfrac1{25}$.
+> $e^2=1-\dfrac{25^2}{60^2}=1-\dfrac{25}{144}=\dfrac{119}{144}$.
+! $\alpha$ is those who speak only English, so it is 60 and not 75.
+@ m2304062-10|Differential equations
+For $x>0$ the curve given by $(1+\ln x)\dfrac{dx}{dy}-x\ln x=e^y$ passes through $(1,0)$ and $(\alpha,2)$. Then $\alpha^\alpha$ equals
+- $e^{2e^2}$
+- $e^{e^2}$
+- $e^{2e}$
+- $2e^{e^2}$
+= 1
+~ Put $u=x\ln x$, since $\dfrac{du}{dy}=(1+\ln x)\dfrac{dx}{dy}$.
+> $\dfrac{du}{dy}-u=e^y$, so $ue^{-y}=y+C$.
+> At $(1,0)$: $0=C$, so $x\ln x=ye^y$.
+> At $y=2$: $\alpha\ln\alpha=2e^2$, so $\alpha^\alpha=e^{2e^2}$.
+! Treat $y$ as the independent variable here.
+@ m2304062-11|Complex numbers
+$a$ and $b$ are non-zero real numbers with $a^2\ne b^2$. How many complex numbers $z$ satisfy both $\mathrm{Re}(az^2+bz)=a$ and $\mathrm{Re}(bz^2+az)=b$?
+- $0$
+- $2$
+- $1$
+- $3$
+= 1
+~ With $z=x+iy$ these are two linear equations in $x^2-y^2$ and $x$.
+> Let $D=x^2-y^2$. Then $aD+bx=a$ and $bD+ax=b$.
+> As $a^2\ne b^2$, the only solution is $D=1$, $x=0$.
+> Then $-y^2=1$, which no real $y$ satisfies. So there is no such $z$.
+! $x$ and $y$ must be real, so the last step cannot be passed over.
+@ m2304062-12|Three-dimensional geometry
+Line $L$ passes through $(0,1,2)$, meets the line $\dfrac{x-1}2=\dfrac{y-2}3=\dfrac{z-3}4$, and is parallel to the plane $2x+y-3z=4$. Find the distance of $P(1,-9,2)$ from $L$.
+- $9$
+- $\sqrt{54}$
+- $\sqrt{69}$
+- $\sqrt{74}$
+= 4
+~ Use the point of meeting to write the direction of $L$.
+> The meeting point is $(1+2t,2+3t,3+4t)$, so the direction is $(1+2t,1+3t,1+4t)$.
+> Parallel to the plane: $2(1+2t)+(1+3t)-3(1+4t)=-5t=0$, so $t=0$ and the direction is $(1,1,1)$.
+> From $(0,1,2)$ to $P$ is $(1,-10,0)$. Its projection on $L$ has length $\dfrac9{\sqrt3}$.
+> Distance$^2=101-27=74$.
+! Parallel to a plane means perpendicular to its normal.
+@ m2304062-13|Permutations and combinations
+All arrangements of the letters of PUBLIC are listed as in a dictionary. The serial number of PUBLIC is
+- $580$
+- $578$
+- $576$
+- $582$
+= 4
+~ Count the words that come before it, letter by letter. The order is B, C, I, L, P, U.
+> First letter before P: B, C, I, L give $4\times120=480$.
+> Then U: before it are B, C, I, L, giving $4\times24=96$. Then B is the smallest left: 0.
+> Then L: before it are C, I, giving $2\times2=4$. Then I: before it is C, giving 1.
+> $480+96+4+1=581$ words come before, so the rank is 582.
+! Add 1 at the end for the word itself.
+@ m2304062-14|Trigonometry
+Find the value of $\tan9^\circ-\tan27^\circ-\tan63^\circ+\tan81^\circ$.
+= 4
+~ $\tan\theta+\cot\theta=\dfrac2{\sin2\theta}$.
+> $\tan9^\circ+\tan81^\circ=\dfrac2{\sin18^\circ}$ and $\tan27^\circ+\tan63^\circ=\dfrac2{\sin54^\circ}$.
+> $\sin18^\circ=\dfrac{\sqrt5-1}4$ and $\sin54^\circ=\dfrac{\sqrt5+1}4$.
+> $\dfrac8{\sqrt5-1}-\dfrac8{\sqrt5+1}=\dfrac{16}4=4$.
+! Pair $9^\circ$ with $81^\circ$ and $27^\circ$ with $63^\circ$.
+@ m2304062-15|Sequences and series
+$20^{19}+2(21)(20)^{18}+3(21)^2(20)^{17}+\dots+20(21)^{19}=k(20)^{19}$. Find $k$.
+= 400
+~ Divide by $20^{19}$ to get an arithmetic-geometric series with ratio $x=\dfrac{21}{20}$.
+> $k=1+2x+3x^2+\dots+20x^{19}$.
+> $k(1-x)=\dfrac{1-x^{20}}{1-x}-20x^{20}$.
+> With $1-x=-\dfrac1{20}$: $-\dfrac k{20}=-20+20x^{20}-20x^{20}=-20$, so $k=400$.
+! The terms in $x^{20}$ cancel, so there is no need to work out that power.
+@ m2304062-16|Conic sections
+The eccentricity of the ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ is the reciprocal of that of the hyperbola $2x^2-2y^2=1$. The two curves cut at right angles. Find the square of the length of the latus rectum of the ellipse.
+= 2
+~ An ellipse and a hyperbola with the same axes that cut at right angles have the same foci.
+> The hyperbola is rectangular with $a^2=\dfrac12$, so its eccentricity is $\sqrt2$ and its foci are $(\pm1,0)$.
+> For the ellipse $e=\dfrac1{\sqrt2}$ and $ae=1$, so $a^2=2$ and $b^2=1$.
+> The latus rectum is $\dfrac{2b^2}a=\sqrt2$. Its square is 2.
+! In $2x^2-2y^2=1$ the semi-axis is $\dfrac1{\sqrt2}$, not 1.
+@ m2304062-17|Differential equations
+The curve $y=f(x)$, $x>0$, passes through $P\left(1,\dfrac32\right)$ and $Q\left(a,\dfrac12\right)$. The tangent at any point $R(b,f(b))$ cuts the $y$-axis at $(0,c)$, and $bc=3$ always. Find $PQ^2$.
+= 5
+~ The tangent's intercept on the $y$-axis is $y-xy'$.
+> $x(y-xy')=3$ gives $\dfrac{d}{dx}\left(\dfrac yx\right)=-\dfrac3{x^3}$.
+> $\dfrac yx=\dfrac3{2x^2}+C$, and $P$ gives $C=0$. So $y=\dfrac3{2x}$.
+> $y=\dfrac12$ at $x=3$, so $a=3$ and $PQ^2=2^2+1^2=5$.
+! Use the point $P$ to find the constant before finding $a$.
+@ m2304062-18|Application of derivatives
+At how many points does $y=x^5-20x^3+50x+2$ cross the $x$-axis?
+= 5
+~ Look for changes of sign between the turning points.
+> $y'=5x^4-60x^2+50=0$ gives $x^2=6\pm\sqrt{26}$, so the turning points are at about $\pm0.95$ and $\pm3.33$.
+> $y(-3.33)>0$, $y(-0.95)<0$, $y(0.95)>0$ and $y(3.33)<0$.
+> $y\to-\infty$ on the left and $+\infty$ on the right, so there are 5 crossings.
+! Four turning points alone do not prove five roots. The signs there must alternate.
+@ m2304062-19|Permutations and combinations
+How many four-letter words with 2 vowels and 2 consonants, all four letters different, can be made from the letters of UNIVERSE?
+= 432
+~ Choose the letters, then arrange them.
+> Different vowels: U, I, E. Consonants: N, V, R, S.
+> ${}^3C_2\times{}^4C_2\times4!=3\times6\times24=432$.
+! E occurs twice in the word, but it counts once among the different letters.
+@ p2304062-1|Kinetic theory
+An ideal gas is heated from 200 K to 800 K. If its rms speed at 200 K is $v_0$, at 800 K it is
+- $4v_0$
+- $2v_0$
+- $v_0$
+- $\dfrac{v_0}4$
+= 2
+~ $v_{rms}\propto\sqrt T$.
+> $\sqrt{\dfrac{800}{200}}=2$.
+! The speed does not grow in proportion to $T$ itself.
+@ p2304062-2|Wave optics
+Assertion: when two light waves pass through equal thicknesses of media with different refractive indices, their phase difference changes.
+Reason: the wavelength of light is different in different media.
+- Both are true, and the reason explains the assertion
+- The assertion is false, the reason is true
+- The assertion is true, the reason is false
+- Both are true, but the reason does not explain the assertion
+= 1
+~ The phase change over a thickness $t$ is $\dfrac{2\pi t}{\lambda_m}$.
+> In a medium $\lambda_m=\dfrac\lambda\mu$, so it differs for different $\mu$.
+> The same thickness then gives different phase changes, so the reason explains the assertion.
+! The frequency stays the same. Only the wavelength and speed change.
+@ p2304062-3|Waves and sound
+The ratio of the speed of sound in hydrogen to that in oxygen at the same temperature is
+- $1:4$
+- $1:2$
+- $1:1$
+- $4:1$
+= 4
+~ $v=\sqrt{\dfrac{\gamma RT}M}$, and both gases are diatomic.
+> $\sqrt{\dfrac{32}2}=4$.
+! Sound is faster in the lighter gas.
+@ p2304062-4|Mechanical properties of fluids
+Assertion: squeezing a tube of toothpaste to push the paste out is an example of Pascal's principle.
+Reason: a change of pressure applied to an enclosed incompressible fluid passes undiminished to every part of the fluid and to the walls.
+- The assertion is true, the reason is false
+- Both are true, and the reason explains the assertion
+- The assertion is false, the reason is true
+- Both are true, but the reason does not explain the assertion
+= 2
+~ The reason is the statement of Pascal's principle.
+> Pressure applied at one end of the tube acts through all the paste, also at the open mouth, and pushes it out.
+! The pressure does not act only in the direction of the squeeze.
+@ p2304062-5|Thermal properties
+A body cools from 60 °C to 40 °C in 7 minutes in surroundings at 10 °C. By Newton's law of cooling its temperature after 7 more minutes is
+- $30$ °C
+- $34$ °C
+- $32$ °C
+- $28$ °C
+= 4
+~ The excess temperature falls by the same factor in equal times.
+> The excess goes from 50 to 30, a factor $\dfrac35$.
+> Next it becomes $30\times\dfrac35=18$, so the temperature is $10+18=28$ °C.
+! It is the excess over the surroundings that is multiplied, not the temperature itself.
+@ p2304062-6|Electromagnetic waves
+The energy densities of the electric and magnetic fields of an electromagnetic wave in vacuum are
+- $\dfrac{\epsilon_0E^2}2$ and $\dfrac{B^2}{2\mu_0}$
+- $\dfrac{E^2}{2\epsilon_0}$ and $\dfrac{\mu_0B^2}2$
+- $\dfrac{E^2}{2\epsilon_0}$ and $\dfrac{B^2}{2\mu_0}$
+- $\dfrac{\epsilon_0E^2}2$ and $\dfrac{\mu_0B^2}2$
+= 1
+~ These are the same as the energy densities in a capacitor and in an inductor.
+> $u_E=\dfrac12\epsilon_0E^2$ and $u_B=\dfrac{B^2}{2\mu_0}$.
+> With $E=cB$ and $c^2=\dfrac1{\mu_0\epsilon_0}$ the two are equal, as they should be.
+! $\mu_0$ is in the denominator, $\epsilon_0$ in the numerator.
+@ p2304062-7|Gravitation
+A body weighs 100 N at the Earth's surface. The gravitational force on it at a height of one-fourth of the Earth's radius is
+- $64$ N
+- $25$ N
+- $100$ N
+- $50$ N
+= 1
+~ The force varies as $\dfrac1{r^2}$, with $r$ from the centre of the Earth.
+> $r=\dfrac54R$, so $F=100\times\left(\dfrac45\right)^2=64$ N.
+! The formula $g\left(1-\dfrac{2h}R\right)$ is only for small heights.
+@ p2304062-8|Alternating current
+A $150.0\ \mu$F capacitor is connected to an emf $E=36\sin(120\pi t)$ volt. The greatest current is about
+- $\sqrt2$ A
+- $2\sqrt2$ A
+- $\dfrac1{\sqrt2}$ A
+- $2$ A
+= 4
+~ $I_0=E_0\omega C$.
+> $36\times120\pi\times150\times10^{-6}=2.04$ A, about 2 A.
+! 36 V is already the peak value, so there is no factor $\sqrt2$.
+@ p2304062-9|Atoms and nuclei
+A particle of mass $m$ moves in circles with potential energy $U=\dfrac12m\omega^2r^2$, where $\omega$ is constant. If Bohr's rule for angular momentum holds, the radius of the $n$th orbit is proportional to
+- $n$
+- $n^2$
+- $\dfrac1n$
+- $\sqrt n$
+= 4
+~ Find the force from the potential energy, then use $mvr=\dfrac{nh}{2\pi}$.
+> $F=m\omega^2r=\dfrac{mv^2}r$, so $v=\omega r$.
+> $m\omega r^2=\dfrac{nh}{2\pi}$, so $r\propto\sqrt n$.
+! $r\propto n^2$ holds only for the $\dfrac1r$ potential of the hydrogen atom.
+@ p2304062-10|Semiconductors
+Assertion: in a forward-biased p-n junction the diffusion current is greater than the drift current.
+Reason: under forward bias the diffusion current, taken as conventional current, flows from the n-side to the p-side.
+- The assertion is false, the reason is true
+- Both are true, and the reason explains the assertion
+- The assertion is true, the reason is false
+- Both are true, but the reason does not explain the assertion
+= 3
+~ Forward bias lowers the barrier, so more majority carriers diffuse across.
+> That makes the diffusion current much greater than the drift current.
+> Holes diffuse from p to n and electrons from n to p. Both give a conventional current from p to n, so the reason is false.
+! Electron flow and conventional current are in opposite directions.
+@ p2304062-11|Gravitation
+Which statement is wrong?
+- The linear speed of a planet going round the Sun is constant
+- The speed of a satellite in a given circular orbit is constant
+- When a body falls to the Earth, the Earth's own displacement towards it is negligible
+- For a planet in an elliptical orbit the total energy is constant
+= 1
+~ The orbits of planets are ellipses, and the areal speed is what stays constant.
+> A planet moves fastest when nearest the Sun and slowest when farthest, so its linear speed changes.
+> The other three are true.
+! Kepler's second law is about the area swept, not about the speed.
+@ p2304062-12|Circular motion
+A 5 kg child sits 2 m from the centre of a merry-go-round that turns once in 3.14 s. The centrifugal force on the child is
+- $40$ N
+- $100$ N
+- $80$ N
+- $50$ N
+= 1
+~ $F=m\omega^2r$.
+> $\omega=\dfrac{2\pi}{3.14}=2$ rad/s.
+> $F=5\times4\times2=40$ N.
+! Square the angular speed.
+@ p2304062-13|Dual nature of matter
+The work functions of aluminium and gold are 4.1 eV and 5.1 eV. The ratio of the slopes of their graphs of stopping potential against frequency, gold to aluminium, is
+- $1$
+- $2$
+- $1.24$
+- $1.5$
+= 1
+~ $V_s=\dfrac he\,\nu-\dfrac\phi e$ is a straight line in the frequency $\nu $.
+> The slope is $\dfrac he$ for every metal.
+> So the ratio is 1.
+! The work function changes only the intercept.
+@ p2304062-14|Motion in a straight line
+A body has a velocity of 10.0 m/s along $x$ and a uniform acceleration of 2.0 $\mathrm{m/s^2}$ in the same direction. It reaches 60.0 m/s in
+- $3$ s
+- $6$ s
+- $25$ s
+- $30$ s
+= 3
+~ $v=u+at$.
+> $t=\dfrac{60-10}2=25$ s.
+! Take away the starting velocity first.
+@ p2304062-15|Oscillations
+A pendulum has length 100 cm and a bob of mass 250 g, and swings with amplitude 10 cm. The greatest tension in the string is $\dfrac x{40}$ N. Find $x$ to the nearest integer. ($g=9.8\ \mathrm{m/s^2}$)
+= 99
+~ The tension is greatest at the lowest point: $T=mg+\dfrac{mv^2}l$.
+> $v=\omega A$, so $v^2=\dfrac glA^2$ and $T=mg\left(1+\dfrac{A^2}{l^2}\right)$.
+> $T=0.25\times9.8\times1.01=2.4745$ N.
+> $x=40T=98.98\approx99$.
+! Leaving out the centripetal term gives 98.
+@ p2304062-16|Atoms and nuclei
+In one model it takes 12.8 eV to separate a hydrogen atom into a proton and an electron. The radius of the electron's orbit is $\dfrac9x\times10^{-10}$ m. Find $x$. ($k=9\times10^9\ \mathrm{N\,m^2/C^2}$, $e=1.6\times10^{-19}$ C)
+= 16
+~ The total energy in a circular orbit is $-\dfrac{ke^2}{2r}$.
+> $r=\dfrac{ke^2}{2E}=\dfrac{9\times10^9\times1.6\times10^{-19}}{2\times12.8}$.
+> $=\dfrac{14.4}{25.6}\times10^{-10}=\dfrac9{16}\times10^{-10}$ m.
+! The binding energy is half the size of the potential energy, which gives the 2.
+@ p2304062-17|Wave optics
+Light of wavelengths 7000 Å and 5500 Å is used together in Young's experiment. The slits are 2.5 mm apart and the screen is 150 cm away. The least distance from the central fringe at which bright fringes of both coincide is $n\times10^{-5}$ m. Find $n$.
+= 462
+~ Bright fringes coincide when $n_1\lambda_1=n_2\lambda_2$.
+> $\dfrac{n_1}{n_2}=\dfrac{5500}{7000}=\dfrac{11}{14}$.
+> $y=\dfrac{11\times7\times10^{-7}\times1.5}{2.5\times10^{-3}}=4.62\times10^{-3}$ m.
+> So $n=462$.
+! Reduce the ratio to lowest terms to get the least distance.
+@ p2304062-18|Electromagnetic induction
+Two coils with the same centre and plane have radii 1 cm and 1000 cm and 10 and 200 turns. Find their mutual inductance in units of $10^{-8}$ H. (Take $\pi^2=10$.)
+= 4
+~ The field of the big coil is nearly uniform over the small one.
+> $M=\dfrac{\mu_0N_1N_2\pi r^2}{2R}=\dfrac{4\pi\times10^{-7}\times10\times200\times\pi\times10^{-4}}{2\times10}$.
+> $=4\pi^2\times10^{-9}=4\times10^{-8}$ H.
+! Use the area of the small coil and the radius of the big one.
+@ p2304062-19|Moving charges and magnetism
+A proton with kinetic energy 2.0 eV moves at $60^\circ$ to a uniform field of $\dfrac\pi2\times10^{-3}$ T. Find the pitch of its path in cm. (Proton mass $1.6\times10^{-27}$ kg, charge $1.6\times10^{-19}$ C)
+= 40
+~ Pitch $=v\cos\theta\times\dfrac{2\pi m}{qB}$.
+> $v=\sqrt{\dfrac{2\times2\times1.6\times10^{-19}}{1.6\times10^{-27}}}=2\times10^4$ m/s, so $v\cos60^\circ=10^4$ m/s.
+> $T=\dfrac{2\pi\times1.6\times10^{-27}}{1.6\times10^{-19}\times\frac\pi2\times10^{-3}}=4\times10^{-5}$ s.
+> Pitch $=0.4$ m $=40$ cm.
+! Use the velocity along the field, $v\cos\theta$. The part $v\sin\theta$ gives the radius.
+@ p2304062-20|Conservation of momentum
+A dropped body bounces off the ground. The ratio of its speeds just before and just after the hit is 4. It loses $\dfrac x4$ per cent of its kinetic energy. Find $x$.
+= 375
+~ Kinetic energy varies as the square of the speed.
+> The fraction kept is $\dfrac1{16}$, so the loss is $\dfrac{15}{16}=93.75\%$.
+> $\dfrac x4=93.75$, so $x=375$.
+! The loss in speed is 75%, but the loss in energy is greater.
+@ p2304062-21|Rotational motion
+A ring and a solid sphere have equal radii of gyration about axes through their centres. The ring's axis is perpendicular to its plane. The ratio of the radius of the ring to that of the sphere is $\sqrt{\dfrac2x}$. Find $x$.
+= 5
+~ $I=MK^2$ gives $K$ for each body.
+> Ring: $K=R_1$. Solid sphere: $K=\sqrt{\dfrac25}R_2$.
+> $\dfrac{R_1}{R_2}=\sqrt{\dfrac25}$, so $x=5$.
+! $\dfrac23$ would be for a hollow sphere.
+@ p2304062-22|Mechanical properties of solids
+A block hangs from a metal wire of diameter 14 mm, and the tensile stress in the wire is $7\times10^5\ \mathrm{N/m^2}$. Find the mass of the block in kg. ($g=9.8\ \mathrm{m/s^2}$, $\pi=\dfrac{22}7$)
+= 11
+~ Stress is weight divided by the area of cross-section.
+> $A=\dfrac{22}7\times(7\times10^{-3})^2=1.54\times10^{-4}\ \mathrm{m^2}$.
+> $mg=7\times10^5\times1.54\times10^{-4}=107.8$ N, so $m=11$ kg.
+! The radius is 7 mm, not 14 mm.
+@ c2304062-1|Equilibrium
+Which lead compound cannot serve as a confirmatory test for $\mathrm{Pb^{2+}}$ by being precipitated?
+- lead sulphate
+- lead nitrate
+- lead chromate
+- lead iodide
+= 2
+~ A confirmatory test needs a solid that can be seen.
+> $\mathrm{PbSO_4}$ is white, $\mathrm{PbCrO_4}$ is yellow and $\mathrm{PbI_2}$ is yellow. All are poorly soluble in cold water.
+> $\mathrm{Pb(NO_3)_2}$ is soluble, as all nitrates are.
+! Lead iodide dissolves in hot water but comes back as yellow crystals on cooling.
+@ c2304062-2|Mole concept
+What volume of 0.02 M HBr neutralises 10.0 mL of 0.01 M $\mathrm{Ba(OH)_2}$?
+- $5.0$ mL
+- $10.0$ mL
+- $2.5$ mL
+- $7.5$ mL
+= 2
+~ One mole of $\mathrm{Ba(OH)_2}$ gives two moles of $\mathrm{OH^-}$.
+> $\mathrm{OH^-}$: $2\times10.0\times0.01=0.2$ mmol.
+> Volume $=\dfrac{0.2}{0.02}=10.0$ mL.
+! Without the factor 2 the answer comes out as 5 mL.
+@ c2304062-3|p-block elements
+Group 13 elements form oxides $\mathrm{M_2O_3}$. Which is the most basic?
+- $\mathrm{Al_2O_3}$
+- $\mathrm{Tl_2O_3}$
+- $\mathrm{Ga_2O_3}$
+- $\mathrm{B_2O_3}$
+= 2
+~ Metallic character grows down the group, and so does the basic nature of the oxide.
+> $\mathrm{B_2O_3}$ is acidic. $\mathrm{Al_2O_3}$ and $\mathrm{Ga_2O_3}$ are amphoteric.
+> $\mathrm{Tl_2O_3}$ is basic.
+! Aluminium oxide reacts with acids, but also with bases.
+@ c2304062-4|Coordination compounds
+The IUPAC name of $\mathrm{K_3[Co(C_2O_4)_3]}$ is
+- tripotassium trioxalatocobalt(III)
+- potassium trioxalatocobalt(III)
+- potassium trioxalatocobaltate(II)
+- potassium trioxalatocobaltate(III)
+= 4
+~ The metal is in the anion, so its name ends in "-ate".
+> $3+x+3(-2)=0$ gives $x=+3$.
+> The name is potassium trioxalatocobaltate(III).
+! The number of potassium ions is not written in the name.
+@ c2304062-5|Atomic structure
+The radius of the first orbit of hydrogen is $a_0$. The de Broglie wavelength of the electron in the third orbit is
+- $\dfrac{\pi a_0}6$
+- $\dfrac{\pi a_0}3$
+- $6\pi a_0$
+- $3\pi a_0$
+= 3
+~ The orbit holds a whole number of wavelengths: $2\pi r_n=n\lambda$.
+> $r_3=9a_0$.
+> $\lambda=\dfrac{2\pi\times9a_0}3=6\pi a_0$.
+! $r_n=n^2a_0$, so one factor of $n$ is left after dividing.
+@ c2304062-6|Periodic properties
+Which ion has the highest hydration enthalpy in size?
+- $\mathrm{Be^{2+}}$
+- $\mathrm{Ba^{2+}}$
+- $\mathrm{Ca^{2+}}$
+- $\mathrm{Sr^{2+}}$
+= 1
+~ For equal charge, a smaller ion attracts water more strongly.
+> The ions grow from $\mathrm{Be^{2+}}$ to $\mathrm{Ba^{2+}}$.
+> So $\mathrm{Be^{2+}}$ has the highest value.
+! The small ion is also the one that carries the most water with it in solution.
+@ c2304062-7|Chemical bonding
+In the solid, in the vapour, and in the vapour at very high temperature, $\mathrm{BeCl_2}$ is, in that order,
+- polymeric, dimeric, monomeric
+- dimeric, polymeric, monomeric
+- monomeric, dimeric, polymeric
+- polymeric, monomeric, dimeric
+= 1
+~ Beryllium is short of electrons, so chlorine atoms form bridges. Heat breaks these bridges step by step.
+> The solid is a chain with chlorine bridges. The vapour has $\mathrm{Be_2Cl_4}$ units.
+> At about 1200 K it splits into linear $\mathrm{BeCl_2}$ molecules.
+! The simple linear molecule is not the form in the solid.
+@ c2304062-8|Electrochemistry
+Which of these is not a product when brine is electrolysed?
+- HCl
+- NaOH
+- $\mathrm{Cl_2}$
+- $\mathrm{H_2}$
+= 1
+~ At the cathode water is reduced, and at the anode chloride is oxidised.
+> Cathode: $\mathrm{2H_2O+2e^-\to H_2+2OH^-}$. Anode: $\mathrm{2Cl^-\to Cl_2+2e^-}$.
+> $\mathrm{Na^+}$ and $\mathrm{OH^-}$ left in solution give NaOH.
+! $\mathrm{H_2}$ and $\mathrm{Cl_2}$ form at different electrodes, so they do not join to give HCl.
+@ c2304062-9|p-block elements
+Which element stays as a liquid in pure boiling water?
+- Li
+- Ga
+- Cs
+- Br
+= 2
+~ It must melt below 100 °C, boil well above it, and not react with water.
+> Gallium melts at about 30 °C and boils at about 2400 °C.
+> Li and Cs react with water, and bromine boils at about 59 °C.
+! Caesium also melts at a low temperature, but it reacts violently with water.
+@ c2304062-10|Coordination compounds
+Assertion: nickel in $\mathrm{Ni(CO)_4}$ and iron in $\mathrm{Fe(CO)_5}$ have oxidation state zero.
+Reason: low oxidation states are found when a complex has ligands with $\pi$-donor character as well as $\sigma$-bonding.
+- The assertion is false, the reason is true
+- The assertion is true, the reason is false
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+= 2
+~ CO is a neutral ligand that takes back electron density from the metal.
+> CO has no charge, so the metals are in the zero state.
+> Low states are made stable by $\pi$-acceptor ligands such as CO, not by $\pi$-donors. So the reason is false.
+! One word decides this: acceptor, not donor.
+@ c2304062-11|d- and f-block elements
+When permanganate reacts with thiosulphate, the oxidation state of Mn changes by 3. The medium is
+- aqueous neutral
+- aqueous acidic
+- both aqueous acidic and neutral
+- both aqueous acidic and faintly alkaline
+= 1
+~ A change of 3 from $+7$ gives $+4$, that is $\mathrm{MnO_2}$.
+> In a neutral or faintly alkaline medium: $\mathrm{8MnO_4^-+3S_2O_3^{2-}+H_2O\to8MnO_2+6SO_4^{2-}+2OH^-}$.
+> In an acidic medium Mn goes to $+2$, a change of 5.
+! The product depends on the medium, not on the amount of thiosulphate.
+@ c2304062-12|p-block elements
+Which element is not present in Nessler's reagent?
+- K
+- N
+- I
+- Hg
+= 2
+~ Nessler's reagent is an alkaline solution of $\mathrm{K_2[HgI_4]}$.
+> It contains K, Hg and I, with KOH to make it alkaline.
+> Nitrogen comes from the ammonia it is used to find.
+! The reagent detects ammonia but does not contain it.
+@ c2304062-13|Electrochemistry
+The standard reduction potentials are: $\mathrm{NO_3^-/NO}$ $0.97$ V, $\mathrm{V^{2+}/V}$ $-1.19$ V, $\mathrm{Fe^{3+}/Fe}$ $-0.04$ V, $\mathrm{Ag^+/Ag}$ $0.80$ V, $\mathrm{Au^{3+}/Au}$ $1.40$ V. How many of these four metals can $\mathrm{NO_3^-}$ oxidise in acidic aqueous solution under standard conditions?
+= 3
+~ A metal is oxidised if its reduction potential is below 0.97 V.
+> V, Fe and Ag have lower values, so the cell emf is positive.
+> Au at 1.40 V is not oxidised.
+! Nitrate alone does not dissolve gold. Aqua regia works because chloride forms a complex with the gold.
+@ c2304062-14|Aldehydes and ketones
+How many of these give a positive iodoform test: 1-phenylbutan-2-one, 2-methylbutan-2-ol, 3-methylbutan-2-ol, 1-phenylethanol, 3,3-dimethylbutan-2-one, 1-phenylpropan-2-ol?
+= 4
+~ The test needs a $\mathrm{CH_3CO-}$ group or a $\mathrm{CH_3CH(OH)-}$ group.
+> 3-methylbutan-2-ol, 1-phenylethanol and 1-phenylpropan-2-ol have $\mathrm{CH_3CH(OH)-}$.
+> 3,3-dimethylbutan-2-one has $\mathrm{CH_3CO-}$. That makes 4.
+! 2-methylbutan-2-ol is a tertiary alcohol and cannot be oxidised to a methyl ketone.
+@ c2304062-15|Solutions
+At the same temperature, and with full dissociation of the salts, how many of these pairs are isotonic?
+(A) 1 M NaCl and 2 M urea
+(B) 1 M $\mathrm{CaCl_2}$ and 1.5 M KCl
+(C) 1.5 M $\mathrm{AlCl_3}$ and 2 M $\mathrm{Na_2SO_4}$
+(D) 2.5 M KCl and 1 M $\mathrm{Al_2(SO_4)_3}$
+= 4
+~ Isotonic solutions have equal $iC$.
+> A: $2$ and $2$. B: $3$ and $3$.
+> C: $4\times1.5=6$ and $3\times2=6$. D: $2\times2.5=5$ and $5\times1=5$.
+> All 4 pairs are isotonic.
+! Compare the concentration of particles, not the molarity.
+@ c2304062-16|Chemical bonding
+In ice, each water molecule is hydrogen bonded to how many neighbouring molecules?
+= 4
+~ Each oxygen atom in ice has a tetrahedral arrangement of hydrogen atoms around it.
+> A molecule gives two hydrogen bonds through its H atoms and accepts two through its lone pairs.
+> That makes 4 neighbours.
+! Count the bonds accepted as well as those given.
+@ c2304062-17|Chemical thermodynamics
+The enthalpies of combustion of $\mathrm{H_2(g)}$, $\mathrm{C(s)}$ and $\mathrm{C_2H_5OH(l)}$ are $-241.8$, $-393.5$ and $-1234.7$ kJ/mol. The enthalpy of formation of $\mathrm{C_2H_5OH(l)}$ is $-x$ kJ/mol. Find $x$ to the nearest integer.
+= 278
+~ $\Delta_fH$ = (combustion enthalpies of the elements) $-$ (combustion enthalpy of the compound).
+> $2(-393.5)+3(-241.8)-(-1234.7)$.
+> $=-787-725.4+1234.7=-277.7$ kJ/mol, so $x\approx278$.
+! Ethanol has 6 hydrogen atoms, so 3 mol of $\mathrm{H_2}$ are needed.
+@ c2304062-18|Equilibrium
+For $\mathrm{PCl_3+Cl_2\rightleftharpoons PCl_5}$ in a 1 L vessel, the equilibrium concentrations of $\mathrm{PCl_3}$, $\mathrm{Cl_2}$ and $\mathrm{PCl_5}$ are 0.2, 0.1 and 0.40 mol/L. 0.2 mol of $\mathrm{Cl_2}$ is added at the same temperature. The new concentration of $\mathrm{PCl_5}$ is how many times $10^{-2}$ mol/L, to the nearest integer?
+= 49
+~ $K_c$ stays the same, so find it and then solve for the shift.
+> $K_c=\dfrac{0.40}{0.2\times0.1}=20$.
+> After adding, $\mathrm{Cl_2}$ is 0.3. Let $x$ react: $\dfrac{0.4+x}{(0.2-x)(0.3-x)}=20$, so $20x^2-11x+0.8=0$.
+> $x=0.086$, and the new concentration is $0.486$ mol/L, about $49\times10^{-2}$.
+! Take the root that is less than 0.2.
+@ c2304062-19|Chemical bonding
+How many of these are square planar: $\mathrm{XeF_4,\ SF_4,\ SiF_4,\ BF_4^-,\ BrF_4^-,\ [Cu(NH_3)_4]^{2+},\ [FeCl_4]^{2-},\ [PtCl_4]^{2-}}$?
+= 4
+~ For main-group species, four bonds with two lone pairs give a square plane.
+> $\mathrm{XeF_4}$ and $\mathrm{BrF_4^-}$ have two lone pairs on the central atom: square planar.
+> $\mathrm{[Cu(NH_3)_4]^{2+}}$ and $\mathrm{[PtCl_4]^{2-}}$ are square planar complexes.
+> $\mathrm{SF_4}$ is a see-saw. $\mathrm{SiF_4}$, $\mathrm{BF_4^-}$ and $\mathrm{[FeCl_4]^{2-}}$ are tetrahedral.
+! Chloride is a weak ligand, but $\mathrm{Pt^{2+}}$ is still square planar with it.
