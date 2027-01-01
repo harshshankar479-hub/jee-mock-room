@@ -1,0 +1,375 @@
+# JEE Main 2023 · 10 Apr, Shift 2
+@ p2304102-1|Motion in a straight line
+A body covers a distance $x$ at speed $v_1$ and then an equal distance $x$ in the same direction at speed $v_2$. Its average velocity $v$ is
+- $\dfrac{v_1+v_2}2$
+- $\dfrac{v_1v_2}{v_1+v_2}$
+- $\dfrac{2v_1v_2}{v_1+v_2}$
+- $\dfrac{v_1-v_2}2$
+= 3
+~ Average velocity is the total displacement divided by the total time.
+> Total time $= \dfrac x{v_1}+\dfrac x{v_2}$.
+> $v = \dfrac{2x}{x/v_1+x/v_2} = \dfrac{2v_1v_2}{v_1+v_2}$.
+! Taking the plain average of the speeds. That works for equal times, not equal distances.
+@ p2304102-2|Rotational motion
+Assertion A: a fan keeps turning for a while after it is switched off.
+Reason R: a turning fan has rotational inertia.
+- Both are correct and R explains A
+- Both are correct but R does not explain A
+- A is correct but R is not
+- Both are wrong
+= 1
+~ Rotational inertia is the tendency of a turning body to keep turning.
+> With the power off, only small friction torques act on the fan.
+> Its inertia keeps it turning until friction stops it, so R explains A.
+! Thinking that a torque is needed to keep a body turning at a steady rate.
+@ p2304102-3|Mechanical properties of solids
+Wires A and B have Young's moduli in the ratio $1:3$, areas in the ratio $1:2$ and lengths in the ratio $3:4$. The same force stretches each. Find the ratio of their extensions.
+- $8:1$
+- $1:12$
+- $1:8$
+- $9:2$
+= 4
+~ $\Delta l = \dfrac{Fl}{AY}$.
+> $\dfrac{\Delta l_A}{\Delta l_B} = \dfrac34\times\dfrac21\times\dfrac31 = \dfrac92$.
+! Multiplying by the ratios of area and modulus instead of dividing.
+@ p2304102-4|Atoms and nuclei
+A radioactive sample has half-life $T$. After what time has $\dfrac78$ of it decayed?
+- $3T$
+- $2T$
+- $\dfrac T2$
+- $4T$
+= 1
+~ Work with what is left, not with what has decayed.
+> The part left is $1-\dfrac78 = \dfrac18 = \left(\dfrac12\right)^3$.
+> That takes three half-lives, $3T$.
+! Using $\dfrac78$ as the part that is left.
+@ p2304102-5|Current electricity
+An electric field is set up in a metal wire. What do the free electrons do?
+- Move in straight lines
+- Drift from higher to lower potential
+- Drift from lower to higher potential
+- Move with constant velocity
+= 3
+~ The force on a negative charge is opposite to the field.
+> The field points from higher to lower potential.
+> Electrons drift against it, towards the higher potential, while still colliding at random.
+! Giving the direction of the conventional current.
+@ p2304102-6|Capacitors
+A parallel-plate capacitor has plate gap $d$ and capacitance $C_1$. A metal slab of thickness $\dfrac{2d}3$ and the same area as the plates is put in, parallel to them. The capacitance becomes $C_2$. Find $\dfrac{C_2}{C_1}$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ There is no field inside the metal, so the slab simply reduces the gap.
+> The gap left is $d-\dfrac{2d}3 = \dfrac d3$.
+> $C\propto\dfrac1{\text{gap}}$, so $C_2 = 3C_1$.
+! Using $\dfrac32$ by taking the slab thickness as the new gap.
+@ p2304102-7|Magnetism and matter
+Statement I: the magnetic susceptibility $\chi$ of a diamagnetic material satisfies $-1\le\chi<0$.
+Statement II: a diamagnetic material tends to move from a stronger to a weaker field.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A diamagnetic material is magnetised against the applied field.
+> So $\chi$ is negative. Its lowest value is $-1$, for a superconductor.
+> The material is pushed towards the weaker field.
+! Mixing it up with a paramagnet, which moves towards the stronger field.
+@ p2304102-8|Wave optics
+In a double slit experiment with equal slits, the phase differences at points $P$ and $Q$ are $\dfrac\pi3$ and $\dfrac\pi2$. Find $I_P:I_Q$.
+- $3:2$
+- $2:3$
+- $1:4$
+- $1:2$
+= 1
+~ $I = 4I_0\cos^2\dfrac\phi2$.
+> $I_P = 4I_0\cos^230^\circ = 3I_0$.
+> $I_Q = 4I_0\cos^245^\circ = 2I_0$.
+> The ratio is $3:2$.
+! Using $\cos^2\phi$ in place of $\cos^2\dfrac\phi2$.
+@ p2304102-9|Gravitation
+A satellite just above the Earth's surface has period $T$. What is the period of a satellite at a height equal to the Earth's radius?
+- $\sqrt8\,T$
+- $2T$
+- $4T$
+- $\sqrt2\,T$
+= 1
+~ Kepler's third law: $T^2\propto r^3$, with $r$ measured from the centre.
+> $r$ goes from $R$ to $2R$.
+> $T' = 2^{3/2}T = \sqrt8\,T$.
+! Using the height as the orbit radius.
+@ p2304102-10|Kinetic theory
+A mixture holds $0.5$ mol of $\mathrm{O_2}$ and $4$ mol of Ne at temperature $T$. Ignoring vibration, find its internal energy.
+- $\dfrac{13RT}2$
+- $\dfrac{11RT}4$
+- $\dfrac{29RT}4$
+- $\dfrac{13RT}4$
+= 3
+~ Each mole has energy $\dfrac f2RT$, with $f = 5$ for $\mathrm{O_2}$ and $f = 3$ for Ne.
+> $\mathrm{O_2}$: $0.5\times\dfrac52RT = \dfrac54RT$.
+> Ne: $4\times\dfrac32RT = 6RT$.
+> Total $= \dfrac{29}4RT$.
+! Using $f = 3$ for both gases.
+@ p2304102-11|Electrostatics
+An infinite line has positive charge $\lambda$ per unit length. A particle of charge $-q$ and mass $m$ moves round it in a circle of radius $r$ under the electric force alone. Find its speed.
+- $\sqrt{\dfrac{\lambda q}{2\pi\varepsilon_0m}}$
+- $\sqrt{\dfrac{\lambda q}{4\pi\varepsilon_0m}}$
+- $\sqrt{\dfrac{\lambda q}{2\pi\varepsilon_0mr}}$
+- $\sqrt{\dfrac{\lambda q}{\pi\varepsilon_0m}}$
+= 1
+~ The pull of the line, $\dfrac{\lambda q}{2\pi\varepsilon_0r}$, is the centripetal force.
+> $\dfrac{mv^2}r = \dfrac{\lambda q}{2\pi\varepsilon_0r}$.
+> The radius cancels: $v = \sqrt{\dfrac{\lambda q}{2\pi\varepsilon_0m}}$.
+! Using the field of a point charge, which falls as $\dfrac1{r^2}$.
+@ p2304102-12|Thermodynamics
+An ideal gas is compressed adiabatically. Which statement is not correct?
+- Its internal energy stays constant
+- Its temperature rises
+- The size of the work done equals the size of the change in internal energy
+- No heat is given to the gas
+= 1
+~ With $Q = 0$, the first law gives $\Delta U = -W$.
+> Work is done on the gas, so $W<0$ and $\Delta U>0$.
+> The internal energy and the temperature rise, so it is not constant.
+! Confusing adiabatic (no heat) with isothermal (constant temperature).
+@ p2304102-13|Work, energy and power
+A lift of total mass $1400$ kg rises at a steady $3$ m/s against a friction force of $2000$ N. Find the power of the motor in kW. ($g = 10\ \mathrm{m/s^2}$)
+= 48
+~ At steady speed the pull of the motor balances the weight and the friction.
+> Force $= 14000+2000 = 16000$ N.
+> $P = Fv = 16000\times3 = 48000$ W $= 48$ kW.
+! Leaving out friction, or subtracting it.
+@ p2304102-14|Oscillations
+A particle moves as $y = \sin\omega t+\cos\omega t$. The angular frequency of its motion is $k\omega$. Find $k$.
+= 1
+~ Two oscillations of the same frequency add to one of that frequency.
+> $y = \sqrt2\sin\left(\omega t+\dfrac\pi4\right)$.
+> The angular frequency is $\omega$, so $k = 1$.
+! Reading the amplitude $\sqrt2$ as the change in frequency.
+@ c2304102-1|States of matter
+In a face-centred cubic lattice with edge $a$, what is the radius of the atoms?
+- $\dfrac a2$
+- $\dfrac{\sqrt2\,a}2$
+- $\dfrac{\sqrt2\,a}4$
+- $\dfrac{\sqrt3\,a}4$
+= 3
+~ In this lattice the atoms touch along the diagonal of a face.
+> The face diagonal is $\sqrt2\,a = 4r$.
+> $r = \dfrac{\sqrt2\,a}4$.
+! Using the body diagonal, which gives $\dfrac{\sqrt3\,a}4$ for a body-centred lattice.
+@ c2304102-2|Periodic properties
+Which is the correct order of metallic character?
+- $\mathrm{Be>Ca>K}$
+- $\mathrm{K>Ca>Be}$
+- $\mathrm{Ca>K>Be}$
+- $\mathrm{K>Be>Ca}$
+= 2
+~ Metallic character grows down a group and falls across a period.
+> K and Ca are in period 4, and K is further left, so $\mathrm{K>Ca}$.
+> Ca is below Be in group 2, so $\mathrm{Ca>Be}$.
+! Placing Ca above K because it has more valence electrons.
+@ c2304102-3|Coordination compounds
+Which is the correct order of spin-only magnetic moment?
+- $[\mathrm{FeF_6}]^{3-}>[\mathrm{CoF_6}]^{3-}>[\mathrm{Cr(H_2O)_6}]^{3+}>[\mathrm{Ni(CO)_4}]$
+- $[\mathrm{FeF_6}]^{3-}>[\mathrm{Ni(CO)_4}]>[\mathrm{Cr(H_2O)_6}]^{3+}>[\mathrm{CoF_6}]^{3-}$
+- $[\mathrm{CoF_6}]^{3-}>[\mathrm{FeF_6}]^{3-}>[\mathrm{Ni(CO)_4}]>[\mathrm{Cr(H_2O)_6}]^{3+}$
+- $[\mathrm{CoF_6}]^{3-}>[\mathrm{Ni(CO)_4}]>[\mathrm{Cr(H_2O)_6}]^{3+}>[\mathrm{FeF_6}]^{3-}$
+= 1
+~ Count the unpaired electrons. Fluoride is a weak ligand and gives high spin.
+> $[\mathrm{FeF_6}]^{3-}$: $d^5$ high spin, $5$. $[\mathrm{CoF_6}]^{3-}$: $d^6$ high spin, $4$.
+> $[\mathrm{Cr(H_2O)_6}]^{3+}$: $d^3$, $3$. $[\mathrm{Ni(CO)_4}]$: $d^{10}$, $0$.
+! Giving $\mathrm{Ni}$ in $[\mathrm{Ni(CO)_4}]$ a charge. Its oxidation state is $0$.
+@ c2304102-4|Chemical thermodynamics
+A mixture holds $2$ mol of oxygen and $4$ mol of neon at temperature $T$. Ignore vibration and take the energy as zero at $0$ K. Find the total internal energy.
+- $5RT$
+- $11RT$
+- $6RT$
+- $7RT$
+= 2
+~ Use $\dfrac52RT$ per mole for a diatomic gas and $\dfrac32RT$ per mole for a monatomic gas.
+> Oxygen: $2\times\dfrac52RT = 5RT$.
+> Neon: $4\times\dfrac32RT = 6RT$.
+> Total $= 11RT$.
+! Forgetting the rotation of the $\mathrm{O_2}$ molecule.
+@ c2304102-5|Organic analysis
+An organic compound is heated with fuming $\mathrm{HNO_3}$. Adding aqueous $\mathrm{BaCl_2}$ then gives a white precipitate. Which compound could it be?
+- Phenylalanine
+- Proline
+- Cysteine
+- Valine
+= 3
+~ This is the Carius test for sulphur, and the white solid is $\mathrm{BaSO_4}$.
+> Fuming $\mathrm{HNO_3}$ turns sulphur into $\mathrm{H_2SO_4}$.
+> Of the four amino acids only cysteine has sulphur, in its $\mathrm{SH}$ group.
+! Taking the white solid as $\mathrm{AgCl}$. That needs silver nitrate.
+@ c2304102-6|Coordination compounds
+Match each ion with its crystal field stabilisation energy. Take all four as high spin.
+(a) $[\mathrm{Ti(H_2O)_6}]^{2+}$, (b) $[\mathrm{V(H_2O)_6}]^{2+}$, (c) $[\mathrm{Mn(H_2O)_6}]^{3+}$, (d) $[\mathrm{Fe(H_2O)_6}]^{3+}$
+(i) $-1.2\Delta_o$, (ii) $-0.6\Delta_o$, (iii) $0$, (iv) $-0.8\Delta_o$
+- a-iv, b-i, c-ii, d-iii
+- a-i, b-ii, c-iv, d-iii
+- a-iv, b-iii, c-i, d-ii
+- a-i, b-ii, c-iii, d-iv
+= 1
+~ Each $t_{2g}$ electron adds $-0.4\Delta_o$ and each $e_g$ electron adds $+0.6\Delta_o$.
+> $\mathrm{Ti^{2+}}$, $d^2$: $-0.8$. $\mathrm{V^{2+}}$, $d^3$: $-1.2$.
+> $\mathrm{Mn^{3+}}$, $t_{2g}^3e_g^1$: $-1.2+0.6 = -0.6$.
+> $\mathrm{Fe^{3+}}$, $t_{2g}^3e_g^2$: $-1.2+1.2 = 0$.
+! Using the wrong $d$ count, for example $d^3$ for $\mathrm{Ti^{2+}}$.
+@ c2304102-7|d- and f-block elements
+A transition metal ion has a spin-only magnetic moment of $4.9$ BM. How many unpaired electrons does it have?
+= 4
+~ $\mu = \sqrt{n(n+2)}$ BM.
+> $4.9^2\approx24 = n(n+2)$.
+> $n = 4$.
+! Rounding $4.9$ to $5$ and saying $5$. Five unpaired electrons give $5.92$ BM.
+@ c2304102-8|Chemical bonding
+Among $\mathrm{NH_3, NO, N_2, F_2, CO, CO_2, H_2O, XeF_4}$, how many molecules have exactly two lone pairs in all?
+= 3
+~ Draw each Lewis structure and count the lone pairs on every atom.
+> $\mathrm{N_2}$ has one on each N, $\mathrm{CO}$ one on each atom, and $\mathrm{H_2O}$ two on O.
+> $\mathrm{NH_3}$ has $1$, $\mathrm{CO_2}$ has $4$, $\mathrm{F_2}$ has $6$ and $\mathrm{XeF_4}$ has $14$. $\mathrm{NO}$ has an odd electron and does not have two.
+> The count is $3$.
+! Counting $\mathrm{XeF_4}$, which has two lone pairs on Xe but many more on F.
+@ c2304102-9|d- and f-block elements
+In strongly alkaline solution, how many electrons does each $\mathrm{MnO_4^-}$ ion gain?
+= 1
+~ The product depends on the medium. In strong alkali it is the green manganate ion.
+> $\mathrm{MnO_4^-+e^-\to MnO_4^{2-}}$.
+> Mn goes from $+7$ to $+6$, a gain of $1$ electron.
+! Giving $3$ (neutral or weakly alkaline) or $5$ (acidic).
+@ c2304102-10|Equilibrium
+A $0.02$ M solution of acetic acid has conductivity $5\times10^{-5}\ \mathrm{S\,cm^{-1}}$. The limiting molar conductivity is $400\ \mathrm{S\,cm^2\,mol^{-1}}$. If $K_a = y\times10^{-7}$ M, find $y$ to the nearest whole number.
+= 8
+~ Find the degree of ionisation from the molar conductivity, then $K_a\approx c\alpha^2$.
+> $\Lambda_m = \dfrac{1000\times5\times10^{-5}}{0.02} = 2.5\ \mathrm{S\,cm^2\,mol^{-1}}$.
+> $\alpha = \dfrac{2.5}{400} = 6.25\times10^{-3}$.
+> $K_a\approx0.02\times(6.25\times10^{-3})^2 = 7.8\times10^{-7}$, so $y\approx8$.
+! Forgetting the factor of $1000$ that changes litres to $\mathrm{cm^3}$.
+@ c2304102-11|Chemical kinetics
+A first-order reaction has half-life $T$. The time for $\dfrac78$ of the reactant to be used up is $nT$. Find $n$.
+= 3
+~ In a first-order reaction each half-life halves what is left.
+> The part left is $\dfrac18 = \left(\dfrac12\right)^3$.
+> So three half-lives are needed.
+! Working with $\dfrac78$ left instead of used up.
+@ c2304102-12|Chemical thermodynamics
+How many of these changes take in heat?
+(a) $\mathrm{2HCl(g)\to H_2(g)+Cl_2(g)}$
+(b) $\mathrm{H_2O(l)\to H_2O(g)}$
+(c) $\mathrm{C(s)+O_2(g)\to CO_2(g)}$
+(d) dissolving $\mathrm{NH_4Cl}$ in water
+(e) $\mathrm{I_2(g)\to2I(g)}$
+= 4
+~ Breaking up a stable compound, a bond or a liquid takes in heat. Burning gives it out.
+> (a) is the reverse of an exothermic formation, so it takes in heat.
+> (b) is evaporation, (d) cools the water, and (e) breaks a bond, so all three take in heat.
+> (c) is combustion and gives out heat. The count is $4$.
+! Thinking that dissolving always gives out heat.
+@ m2304102-1|Circles
+Lines through $(1,2)$ cut the circle $x^2+y^2 = 16$ at $A$ and $B$. Find the locus of the midpoint of $AB$.
+- $x^2+y^2+x+y = 0$
+- $x^2+y^2-x+2y = 0$
+- $x^2+y^2-x-2y = 0$
+- $x^2+y^2+x+2y = 0$
+= 3
+~ The line from the centre to the midpoint of a chord is perpendicular to the chord.
+> Let the midpoint be $(h,k)$. Then $(h,k)\cdot(h-1,k-2) = 0$.
+> So $x^2+y^2-x-2y = 0$.
+! Sign slips in the vector from $(1,2)$ to the midpoint.
+@ m2304102-2|Permutations and combinations
+Eight people travel in $3$ different cars. Each car takes at most $3$ people. In how many ways can they be placed in the cars?
+- $1880$
+- $1800$
+- $1680$
+- $1600$
+= 3
+~ With at most $3$ in a car, the numbers must be $3$, $3$ and $2$.
+> Choose the car that takes $2$ people: $3$ ways.
+> Place the people: $\dfrac{8!}{3!\,3!\,2!} = 560$ ways.
+> Total $= 3\times560 = 1680$.
+! Forgetting that the cars are different, which gives $560$.
+@ m2304102-3|Probability
+A fair die is thrown $n$ times. The chance of exactly $7$ odd results equals the chance of exactly $9$ even results. The chance of exactly $2$ even results is $\dfrac K{2^{15}}$. Find $K$.
+- $58$
+- $60$
+- $48$
+- $65$
+= 2
+~ Odd and even are equally likely, so the chances depend only on ${}^nC_r$.
+> ${}^nC_7 = {}^nC_9$ gives $n = 16$.
+> $P = \dfrac{{}^{16}C_2}{2^{16}} = \dfrac{120}{2^{16}} = \dfrac{60}{2^{15}}$.
+! Giving $120$ and missing that the bottom is $2^{15}$.
+@ m2304102-4|Conic sections
+The ellipse $19x^2+15y^2 = 285$ and a circle of radius $4$ have the same centre. What angle does a common tangent make with the minor axis of the ellipse?
+- $\dfrac\pi3$
+- $\dfrac\pi2$
+- $\dfrac\pi6$
+- $\dfrac\pi4$
+= 1
+~ Write the tangent conditions for both curves with the same line $y = mx+c$.
+> The ellipse is $\dfrac{x^2}{15}+\dfrac{y^2}{19} = 1$, so its minor axis is along the $x$-axis.
+> $c^2 = 15m^2+19$ and $c^2 = 16(1+m^2)$ give $m^2 = 3$.
+> The tangent makes $\dfrac\pi3$ with the $x$-axis.
+! Taking the $x$-axis as the major axis, which gives $\dfrac\pi6$.
+@ m2304102-5|Application of derivatives
+A parabola $y = f(x)$, with $f$ quadratic, passes through $(-1,0)$ and touches the line $y = x$ at $(1,1)$. Find the $x$-intercept of its normal at the point $(\alpha,\alpha+1)$, where $\alpha>0$.
+= 11
+~ Three conditions fix the quadratic: two values and one slope.
+> $f(-1) = 0$, $f(1) = 1$ and $f'(1) = 1$ give $f(x) = \dfrac{(x+1)^2}4$.
+> $\dfrac{(\alpha+1)^2}4 = \alpha+1$ gives $\alpha = 3$, so the point is $(3,4)$.
+> $f'(3) = 2$, so the normal is $y-4 = -\dfrac12(x-3)$. It meets $y = 0$ at $x = 11$.
+! Using the tangent slope $2$ for the normal.
+@ m2304102-6|Permutations and combinations
+Find the sum of all the different four-digit numbers that use all of the digits $1, 2, 2, 3$.
+= 26664
+~ Find the sum of the digits in one place, then multiply by $1111$.
+> In any place, $1$ appears $3$ times, $3$ appears $3$ times and $2$ appears $6$ times.
+> The sum in each place is $3+9+12 = 24$.
+> Total $= 24\times1111 = 26664$.
+! Treating the two $2$s as different and doubling the sum.
+@ m2304102-7|Sequences and series
+$S_n$ is the sum of the first $n$ terms of $4, 11, 21, 34, \dots$, whose differences are in arithmetic progression. Find $\dfrac{S_{29}-S_9}{60}$.
+= 223
+~ The differences $7, 10, 13,\dots$ rise by $3$, so the $n$th term is a quadratic in $n$.
+> $t_n = \dfrac{3n^2+5n}2$, which gives $4, 11, 21, 34$.
+> $S_n = \dfrac{n(n+1)(n+3)}2$.
+> $S_{29} = 13920$ and $S_9 = 540$, so the answer is $\dfrac{13380}{60} = 223$.
+! Treating the terms themselves as an arithmetic progression.
+@ m2304102-8|Vectors
+In triangle $ABC$, $P$ is the circumcentre and $Q$ is the orthocentre. Then $\vec{PA}+\vec{PB}+\vec{PC}$ equals
+- $2\vec{PQ}$
+- $\vec{PQ}$
+- $3\vec{PQ}$
+- $\dfrac12\vec{PQ}$
+= 2
+~ The centroid $G$ lies on $PQ$ with $PG:GQ = 1:2$.
+> $\vec{PA}+\vec{PB}+\vec{PC} = 3\vec{PG}$.
+> $\vec{PG} = \dfrac13\vec{PQ}$, so the sum is $\vec{PQ}$.
+! Swapping the two parts of the ratio $1:2$.
+@ m2304102-9|Binomial theorem
+In $(1+x)^p(1-x)^q$ the coefficients of $x$ and $x^2$ are $4$ and $-5$. Find $2p+3q$.
+= 63
+~ Write both coefficients in terms of $p-q$ and $p+q$.
+> $p-q = 4$.
+> $\dfrac{(p-q)^2-(p+q)}2 = -5$ gives $p+q = 26$.
+> $p = 15$ and $q = 11$, so $2p+3q = 63$.
+! Leaving out the cross term $-pq$ in the coefficient of $x^2$.
+@ m2304102-10|Number theory
+Let $N = 22^{2022}+2022^{22}$. It leaves remainder $\alpha$ when divided by $3$ and $\beta$ when divided by $7$. Find $\alpha^2+\beta^2$.
+= 5
+~ Replace each base by its remainder first.
+> Modulo $3$: $22\equiv1$ and $2022\equiv0$, so $\alpha = 1$.
+> Modulo $7$: $22\equiv1$ and $2022\equiv-1$, so $\beta = 1+1 = 2$.
+> $\alpha^2+\beta^2 = 5$.
+! Forgetting that $(-1)^{22} = +1$.
+@ m2304102-11|Area under curves
+$A$ is the area of the region $|x^2-2|\le y\le x$. Find $6A+16\sqrt2$.
+= 27
+~ The curve changes form at $x = \sqrt2$, so split the integral there.
+> The line meets $y = 2-x^2$ at $x = 1$ and $y = x^2-2$ at $x = 2$.
+> $A = \displaystyle\int_1^{\sqrt2}(x-2+x^2)\,dx+\int_{\sqrt2}^2(x-x^2+2)\,dx = \dfrac92-\dfrac{8\sqrt2}3$.
+> $6A+16\sqrt2 = 27$.
+! Ignoring the absolute value and using $x^2-2$ all the way.
