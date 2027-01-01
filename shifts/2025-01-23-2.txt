@@ -1,0 +1,712 @@
+# JEE Main 2025 · 23 Jan, Shift 2
+@ m2501232-1|Binomial theorem
+In the expansion of $(1+x)^p(1-x)^q$ the coefficient of $x$ is $1$ and that of $x^2$ is $-2$. Find $p^2+q^2$.
+- $8$
+- $18$
+- $13$
+- $20$
+= 3
+~ Write both coefficients in terms of $p$ and $q$.
+> Coefficient of $x$: $p-q=1$.
+> Coefficient of $x^2$: $\dfrac{p(p-1)}2+\dfrac{q(q-1)}2-pq=\dfrac{(p-q)^2-(p+q)}2=-2$.
+> So $p+q=5$, giving $p=3$, $q=2$ and $p^2+q^2=13$.
+! Do not leave out the cross term $-pq$.
+@ m2501232-2|Sets and relations
+Let $A=\{(x,y):|x+y|\ge3\}$, $B=\{(x,y):|x|+|y|\le3\}$ and $C=\{(x,y)\in A\cap B:x=0\text{ or }y=0\}$. Find $\displaystyle\sum_{(x,y)\in C}(|x|+|y|)$.
+- $15$
+- $18$
+- $24$
+- $12$
+= 4
+~ On an axis, $|x+y|$ and $|x|+|y|$ are the same number.
+> So on the axes both conditions together force $|x|+|y|=3$.
+> The points are $(3,0),(-3,0),(0,3),(0,-3)$.
+> The sum is $4\times3=12$.
+! There are only four such points, even though $A\cap B$ itself is infinite.
+@ m2501232-3|Matrices and determinants
+The system $x+y+z=6$, $x+2y+5z=9$, $x+5y+\lambda z=\mu$ has no solution when:
+- $\lambda=17$, $\mu\ne18$
+- $\lambda\ne17$, $\mu\ne18$
+- $\lambda=15$, $\mu\ne17$
+- $\lambda=17$, $\mu=18$
+= 1
+~ Eliminate $x$, then compare the two equations that are left.
+> Subtracting the first: $y+4z=3$ and $4y+(\lambda-1)z=\mu-6$.
+> Four times the first of these is $4y+16z=12$.
+> No solution needs $\lambda-1=16$ and $\mu-6\ne12$.
+! With $\lambda=17$ and $\mu=18$ there are infinitely many solutions.
+@ m2501232-4|Indefinite integration
+If $\displaystyle\int x^3\sin x\,dx=g(x)+C$ with $g(0)=0$, and $8\left(g\left(\dfrac{\pi}2\right)+g'\left(\dfrac{\pi}2\right)\right)=\alpha\pi^3+\beta\pi^2+\gamma$ for integers $\alpha,\beta,\gamma$, find $\alpha+\beta-\gamma$.
+- $55$
+- $47$
+- $48$
+- $62$
+= 1
+~ Integrate by parts three times. $g'$ is just the integrand.
+> $g(x)=-x^3\cos x+3x^2\sin x+6x\cos x-6\sin x$.
+> $g\left(\dfrac{\pi}2\right)=\dfrac{3\pi^2}4-6$ and $g'\left(\dfrac{\pi}2\right)=\dfrac{\pi^3}8$.
+> Times $8$: $\pi^3+6\pi^2-48$.
+> $1+6+48=55$.
+! $\gamma=-48$, so subtracting it adds $48$.
+@ m2501232-5|Coordinate geometry
+A rod of length $8$ slides with end $A$ on $x-y+2=0$ and end $B$ on $y+2=0$. Point $P$ divides $AB$ internally in the ratio $2:1$. Its locus is $9(x^2+\alpha y^2+\beta xy+\gamma x+28y)-76=0$. Find $\alpha-\beta-\gamma$.
+- $24$
+- $23$
+- $21$
+- $22$
+= 2
+~ Write $A$ and $B$ in terms of the coordinates of $P$, then use $AB=8$.
+> $A=(a,a+2)$, $B=(b,-2)$ and $P=\left(\dfrac{a+2b}3,\dfrac{a-2}3\right)$.
+> So $a=3y+2$ and $b=\dfrac{3x-3y-2}2$.
+> $(a-b)^2+(a+4)^2=64$ becomes $9(3y-x+2)^2+36(y+2)^2=256$.
+> Expanding: $9(x^2+13y^2-6xy-4x+28y)-76=0$.
+> $13+6+4=23$.
+! $AP:PB=2:1$ gives weight $2$ to $B$, not to $A$.
+@ m2501232-6|Three-dimensional geometry
+Find the distance of the line $\dfrac{x-2}2=\dfrac{y-6}3=\dfrac{z-3}4$ from the point $(1,4,0)$, measured along the line $\dfrac x1=\dfrac{y-2}2=\dfrac{z+3}3$.
+- $\sqrt{17}$
+- $\sqrt{14}$
+- $\sqrt{15}$
+- $\sqrt{13}$
+= 2
+~ Move from the point in the given direction until you meet the first line.
+> The moving point is $(1+t,4+2t,3t)$.
+> On the first line: $\dfrac{t-1}2=\dfrac{2t-2}3=\dfrac{3t-3}4$, so $t=1$.
+> The distance is $|t|\sqrt{1+4+9}=\sqrt{14}$.
+! This is not the perpendicular distance.
+@ m2501232-7|Vectors
+Let $P(-1,-1,2)$ and $Q(5,5,10)$, with $O$ the origin. Point $A$ divides $PQ$ internally in the ratio $r:1$, $r>0$. If $\overrightarrow{OQ}\cdot\overrightarrow{OA}-\dfrac15\left|\overrightarrow{OP}\times\overrightarrow{OA}\right|^2=10$, find $r$.
+- $14$
+- $3$
+- $\sqrt7$
+- $7$
+= 4
+~ Write $\overrightarrow{OA}=\dfrac{r\overrightarrow{OQ}+\overrightarrow{OP}}{r+1}$ and use $\overrightarrow{OP}\times\overrightarrow{OP}=\vec0$.
+> $|OP|^2=6$, $|OQ|^2=150$ and $\overrightarrow{OP}\cdot\overrightarrow{OQ}=10$, so $|\overrightarrow{OP}\times\overrightarrow{OQ}|^2=900-100=800$.
+> The condition is $\dfrac{150r+10}{r+1}-\dfrac{160r^2}{(r+1)^2}=10$.
+> This reduces to $20r^2-140r=0$, so $r=7$.
+! The root $r=0$ is not allowed because $r>0$.
+@ m2501232-8|Area under curves
+For $a>0$, the region $\{(x,y):-1\le x\le1,\;0\le y\le a+e^{|x|}-e^{-x}\}$ has area $\dfrac{e^2+8e+1}e$. Find $a$.
+- $7$
+- $6$
+- $8$
+- $5$
+= 4
+~ Integrate the upper curve, using symmetry for $e^{|x|}$.
+> $\displaystyle\int_{-1}^1e^{|x|}dx=2(e-1)$ and $\displaystyle\int_{-1}^1e^{-x}dx=e-\dfrac1e$.
+> Area $=2a+2e-2-e+\dfrac1e=2a-2+e+\dfrac1e$.
+> This equals $e+8+\dfrac1e$, so $a=5$.
+! $e^{|x|}-e^{-x}$ is zero for $x<0$, but the strip of height $a$ still counts there.
+@ m2501232-9|Application of derivatives
+A spherical chocolate ball is covered by an even layer of ice cream. When the layer is $1$ cm thick, the ice cream melts at $81$ cm³/min and the thickness falls at $\dfrac1{4\pi}$ cm/min. Find the surface area of the chocolate ball in cm².
+- $225\pi$
+- $128\pi$
+- $196\pi$
+- $256\pi$
+= 4
+~ The volume changes only through the outer radius.
+> $\dfrac{dV}{dt}=4\pi r^2\dfrac{dr}{dt}$, so $81=4\pi r^2\cdot\dfrac1{4\pi}$ and $r=9$ cm.
+> The chocolate ball has radius $9-1=8$ cm.
+> Its surface area is $4\pi\times64=256\pi$ cm².
+! $r=9$ is the outer radius. Take off the layer before finding the area.
+@ m2501232-10|Probability
+Two squares are picked at random from a $4\times4$ board of $16$ squares. The probability that they have no side in common is:
+- $\dfrac45$
+- $\dfrac7{10}$
+- $\dfrac35$
+- $\dfrac{23}{30}$
+= 1
+~ Count the pairs that do share a side and subtract.
+> All pairs: ${}^{16}C_2=120$.
+> Pairs sharing a side: $3$ in each of $4$ rows and $3$ in each of $4$ columns, so $24$.
+> Probability $=1-\dfrac{24}{120}=\dfrac45$.
+! Squares that touch only at a corner do not share a side.
+@ m2501232-11|Differential equations
+For $y>0$, $x=x(y)$ satisfies $\dfrac{dx}{dy}=\dfrac xy-\mathrm{cosec}\left(\dfrac xy\right)$ with $x(1)=\dfrac{\pi}2$. Find $\cos(x(2))$.
+- $1-2(\ln2)^2$
+- $2(\ln2)^2-1$
+- $2\ln2-1$
+- $1-2\ln2$
+= 2
+~ Put $x=vy$ to separate the variables.
+> $v+y\dfrac{dv}{dy}=v-\mathrm{cosec}\,v$, so $-\sin v\,dv=\dfrac{dy}y$.
+> $\cos v=\ln y+C$, and $v(1)=\dfrac{\pi}2$ gives $C=0$.
+> At $y=2$, $\cos v=\ln2$ and $x=2v$.
+> $\cos2v=2\cos^2v-1=2(\ln2)^2-1$.
+! At $y=2$ you need $\cos2v$, not $\cos v$.
+@ m2501232-12|Trigonometry
+The range of $f(x)=6+16\cos x\cos\left(\dfrac{\pi}3-x\right)\cos\left(\dfrac{\pi}3+x\right)\sin3x\cos6x$ is $[\alpha,\beta]$. Find the distance of the point $(\alpha,\beta)$ from the line $3x+4y+12=0$.
+- $11$
+- $8$
+- $10$
+- $9$
+= 1
+~ Use $4\cos x\cos\left(\frac{\pi}3-x\right)\cos\left(\frac{\pi}3+x\right)=\cos3x$, then double angles.
+> $f=6+4\cos3x\sin3x\cos6x=6+2\sin6x\cos6x=6+\sin12x$.
+> So the range is $[5,7]$.
+> Distance $=\dfrac{15+28+12}5=11$.
+! Use each double-angle step once. Each one takes up a factor of $2$.
+@ m2501232-13|Conic sections
+The shortest distance from $(a,0)$, $a>0$, to the parabola $y^2=4x$ is $4$. The circle through $(a,0)$ and the focus of the parabola, with centre on the axis of the parabola, is:
+- $x^2+y^2-6x+5=0$
+- $x^2+y^2-4x+3=0$
+- $x^2+y^2-10x+9=0$
+- $x^2+y^2-8x+7=0$
+= 1
+~ Minimise the distance to a point of the parabola to find $a$.
+> $D^2=(x-a)^2+4x$ is least at $x=a-2$, where $D^2=4a-4$.
+> $4a-4=16$ gives $a=5$.
+> The circle has $(1,0)$ and $(5,0)$ as ends of a diameter: $(x-1)(x-5)+y^2=0$.
+! $a=4$ is wrong. For $a>2$ the vertex is not the nearest point.
+@ m2501232-14|Sets and relations
+On $\mathbb R\times\mathbb R$ define $(a_1,b_1)R(a_2,b_2)$ if and only if $b_1=b_2$.
+Statement I: $R$ is an equivalence relation.
+Statement II: For some $(a,b)$, the set of points related to $(a,b)$ is a line parallel to $y=x$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Two points are related when they have the same $y$-coordinate.
+> Having equal second coordinates is reflexive, symmetric and transitive. I is true.
+> The points related to $(a,b)$ form the line $y=b$, which is parallel to the $x$-axis. II is false.
+! The equivalence classes are horizontal lines for every $(a,b)$.
+@ m2501232-15|Conic sections
+Find the length of the chord of the ellipse $\dfrac{x^2}4+\dfrac{y^2}2=1$ whose midpoint is $\left(1,\dfrac12\right)$.
+- $\dfrac{2\sqrt{15}}3$
+- $\dfrac{5\sqrt{15}}3$
+- $\dfrac{\sqrt{15}}3$
+- $\sqrt{15}$
+= 1
+~ Find the slope from the midpoint, then the difference of the roots.
+> Slope $=-\dfrac{b^2x_1}{a^2y_1}=-\dfrac{2\cdot1}{4\cdot\frac12}=-1$, so the chord is $y=\dfrac32-x$.
+> Substituting: $6x^2-12x+1=0$, so $|x_1-x_2|=\dfrac{\sqrt{120}}6=\dfrac{\sqrt{30}}3$.
+> Length $=\sqrt2\cdot\dfrac{\sqrt{30}}3=\dfrac{2\sqrt{15}}3$.
+! Multiply by $\sqrt{1+m^2}$ to change a difference in $x$ into a length.
+@ m2501232-16|Matrices and determinants
+A $3\times3$ matrix $A=[a_{ij}]$ satisfies $A\begin{bmatrix}0\\1\\0\end{bmatrix}=\begin{bmatrix}0\\0\\1\end{bmatrix}$, $A\begin{bmatrix}4\\1\\3\end{bmatrix}=\begin{bmatrix}0\\1\\0\end{bmatrix}$ and $A\begin{bmatrix}2\\1\\2\end{bmatrix}=\begin{bmatrix}1\\0\\0\end{bmatrix}$. Find $a_{23}$.
+- $-1$
+- $0$
+- $2$
+- $1$
+= 1
+~ Only the second row of $A$ matters, so read the second entry of each product.
+> First: $a_{22}=0$.
+> Second: $4a_{21}+a_{22}+3a_{23}=1$. Third: $2a_{21}+a_{22}+2a_{23}=0$.
+> So $a_{21}=-a_{23}$ and $-4a_{23}+3a_{23}=1$, which gives $a_{23}=-1$.
+! There is no need to find the whole matrix.
+@ m2501232-17|Complex numbers
+How many complex numbers $z$ satisfy $|z|=1$ and $\left|\dfrac z{\bar z}+\dfrac{\bar z}z\right|=1$?
+- $6$
+- $4$
+- $10$
+- $8$
+= 4
+~ Put $z=e^{i\theta}$.
+> $\dfrac z{\bar z}=e^{2i\theta}$, so the sum is $2\cos2\theta$.
+> $|\cos2\theta|=\dfrac12$ gives $\cos2\theta=\pm\dfrac12$.
+> For $\theta\in[0,2\pi)$ each sign gives $4$ values, so there are $8$.
+! Leaving out the negative sign gives only $4$.
+@ m2501232-18|Three-dimensional geometry
+The square of the shortest distance between $\dfrac{x-2}1=\dfrac{y-1}2=\dfrac{z+3}{-3}$ and $\dfrac{x+1}2=\dfrac{y+3}4=\dfrac{z+5}{-5}$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+- $6$
+- $9$
+- $21$
+- $14$
+= 2
+~ Use $d=\dfrac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> $(1,2,-3)\times(2,4,-5)=(2,-1,0)$, of length $\sqrt5$.
+> The join of the points is $(3,4,2)$, and its dot product with $(2,-1,0)$ is $2$.
+> $d^2=\dfrac45$, so $m+n=9$.
+! The square of the distance is asked, so do not stop at $\dfrac2{\sqrt5}$.
+@ m2501232-19|Definite integration
+Evaluate $\displaystyle\int_0^{\pi/2}\dfrac{x\sin x\cos x}{\sin^4x+\cos^4x}\,dx$.
+- $\dfrac{\pi^2}{16}$
+- $\dfrac{\pi^2}4$
+- $\dfrac{\pi^2}8$
+- $\dfrac{\pi^2}{12}$
+= 1
+~ Replace $x$ by $\dfrac{\pi}2-x$ and add, which removes the factor $x$.
+> $2I=\dfrac{\pi}2\displaystyle\int_0^{\pi/2}\dfrac{\sin x\cos x}{\sin^4x+\cos^4x}\,dx$.
+> Divide by $\cos^4x$ and put $t=\tan^2x$: the integral is $\dfrac12\displaystyle\int_0^{\infty}\dfrac{dt}{1+t^2}=\dfrac{\pi}4$.
+> $2I=\dfrac{\pi^2}8$, so $I=\dfrac{\pi^2}{16}$.
+! Halve at the end, because the added equation is for $2I$.
+@ m2501232-20|Permutations and combinations
+Five boys and four girls sit in a row. In how many ways can this be done so that either all the boys sit together or no two boys sit together?
+= 17280
+~ The two cases cannot happen together, so add the counts.
+> Boys together: one block and $4$ girls give $5!$ orders, and the boys can be ordered in $5!$ ways: $120\times120=14400$.
+> No two boys together: the $4$ girls leave exactly $5$ gaps, so $4!\times5!=2880$.
+> Total $=17280$.
+! In the second case all $5$ gaps are used, so there is no extra choice of gaps.
+@ m2501232-21|Quadratic equations
+Let $\alpha,\beta$ be the roots of $x^2-ax-b=0$ with $\mathrm{Im}(\alpha)<\mathrm{Im}(\beta)$, and let $P_n=\alpha^n-\beta^n$. Given $P_3=-5\sqrt7\,i$, $P_4=-3\sqrt7\,i$, $P_5=11\sqrt7\,i$ and $P_6=45\sqrt7\,i$, find $|\alpha^4+\beta^4|$.
+= 31
+~ Since $\alpha^2=a\alpha+b$, we get $P_{n+2}=aP_{n+1}+bP_n$.
+> $11=-3a-5b$ and $45=11a-3b$, so $a=3$ and $b=-4$.
+> So $\alpha+\beta=3$ and $\alpha\beta=4$.
+> $\alpha^2+\beta^2=9-8=1$ and $\alpha^4+\beta^4=1-2\times16=-31$.
+> The modulus is $31$.
+! The product of the roots is $-b$, which is $+4$.
+@ m2501232-22|Circles
+The focus of the parabola $y^2=4x+16$ is the centre of a circle $C$ of radius $5$. The values of $\lambda$ for which $C$ passes through the common point of $3x-y=0$ and $x+\lambda y=4$ are $\lambda_1<\lambda_2$. Find $12\lambda_1+29\lambda_2$.
+= 15
+~ Find the circle, then put the common point of the lines in it.
+> $y^2=4(x+4)$ has focus $(-3,0)$, so $C$ is $(x+3)^2+y^2=25$.
+> The lines meet at $(4u,12u)$ with $u=\dfrac1{1+3\lambda}$.
+> $(4u+3)^2+144u^2=25$ gives $20u^2+3u-2=0$, so $u=\dfrac14$ or $-\dfrac25$.
+> $\lambda=1$ or $-\dfrac76$. Then $12\left(-\dfrac76\right)+29=15$.
+! The vertex is $(-4,0)$, so the focus is $(-3,0)$, not $(1,0)$.
+@ m2501232-23|Statistics
+Find the variance of the numbers $8,21,34,47,\ldots,320$.
+= 8788
+~ For $n$ terms of an AP with common difference $d$, the variance is $\dfrac{d^2(n^2-1)}{12}$.
+> $d=13$ and $n=\dfrac{320-8}{13}+1=25$.
+> Variance $=\dfrac{169\times624}{12}=169\times52=8788$.
+! The first term does not affect the variance.
+@ m2501232-24|Sequences and series
+The roots of $3x^2-px+q=0$ are the $10$th and $11$th terms of an AP with common difference $\dfrac32$. The first $11$ terms of the AP add to $88$. Find $q-2p$.
+= 474
+~ The sum gives the first term. Then use the sum and product of the roots.
+> $\dfrac{11}2(2a+15)=88$ gives $a=\dfrac12$.
+> The $10$th and $11$th terms are $14$ and $\dfrac{31}2$.
+> $p=3\times\dfrac{59}2=\dfrac{177}2$ and $q=3\times217=651$.
+> $q-2p=651-177=474$.
+! The leading coefficient is $3$, so the sum of the roots is $\dfrac p3$.
+@ p2501232-1|Motion in a plane
+A ball is thrown with kinetic energy $K$ at $60^\circ$ to the horizontal. At its highest point its kinetic energy is:
+- $\dfrac K8$
+- $\dfrac K4$
+- $\dfrac K{16}$
+- $\dfrac K2$
+= 2
+~ Only the horizontal velocity is left at the top.
+> $v=u\cos60^\circ=\dfrac u2$.
+> Kinetic energy varies as $v^2$, so it is $\dfrac K4$.
+! It is not zero at the top, because the ball is still moving forward.
+@ p2501232-2|Electrostatics
+Charges of $7\ \mu$C and $-4\ \mu$C are at $(-7,0,0)$ cm and $(7,0,0)$ cm. The electrostatic potential energy of the pair is about:
+- $-1.5$ J
+- $-2.0$ J
+- $-1.2$ J
+- $-1.8$ J
+= 4
+~ $U=\dfrac{kq_1q_2}r$, with the signs kept.
+> $r=14$ cm $=0.14$ m.
+> $U=\dfrac{9\times10^9\times7\times10^{-6}\times(-4)\times10^{-6}}{0.14}=-1.8$ J.
+! The distance is $14$ cm, not $7$ cm.
+@ p2501232-3|Ray optics
+A prism of refractive index $\sqrt3$ has a minimum deviation equal to its own angle. The angle of the prism is:
+- $50^\circ$
+- $60^\circ$
+- $58^\circ$
+- $48^\circ$
+= 2
+~ Use $\mu=\dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$ with $\delta_m=A$.
+> $\sqrt3=\dfrac{\sin A}{\sin\frac A2}=2\cos\dfrac A2$.
+> $\dfrac A2=30^\circ$, so $A=60^\circ$.
+! $30^\circ$ is half the angle of the prism.
+@ p2501232-4|Waves and sound
+A wave is $y=4.0\sin(20\times10^{-3}x+600t)$ mm, with $x$ in mm and $t$ in s. Its velocity is:
+- $+30$ m/s
+- $-60$ m/s
+- $-30$ m/s
+- $+60$ m/s
+= 3
+~ The speed is $\dfrac{\omega}k$, and the sign between $kx$ and $\omega t$ gives the direction.
+> $v=\dfrac{600}{20\times10^{-3}}=30000$ mm/s $=30$ m/s.
+> Both terms have a plus sign, so the wave moves towards $-x$.
+! $x$ is in mm, so convert the speed to m/s.
+@ p2501232-5|Errors and measurement
+The energy of a system is $E(t)=\alpha^3e^{-\beta t}$ with $\beta=0.3$ s$^{-1}$ exact. The errors in $\alpha$ and $t$ are $1.2\%$ and $1.6\%$. The greatest percentage error in $E$ at $t=5$ s is:
+- $4\%$
+- $11.6\%$
+- $6\%$
+- $8.4\%$
+= 3
+~ Take logarithms, then differentiate.
+> $\dfrac{\Delta E}E=3\dfrac{\Delta\alpha}{\alpha}+\beta\,\Delta t$.
+> $3\times1.2\%=3.6\%$.
+> $\Delta t=1.6\%$ of $5$ s $=0.08$ s, so $\beta\,\Delta t=0.024=2.4\%$.
+> Total $=6\%$.
+! The time term is $\beta t$ times the percentage error in $t$, not the percentage error itself.
+@ p2501232-6|Dual nature of matter
+A metal has work function $2.14$ eV. The stopping potential for the light used is $2$ V. Take $hc=1242$ eV nm. The wavelength of the light is:
+- $400$ nm
+- $600$ nm
+- $200$ nm
+- $300$ nm
+= 4
+~ Photon energy is the work function plus the greatest kinetic energy.
+> $E=2.14+2=4.14$ eV.
+> $\lambda=\dfrac{1242}{4.14}=300$ nm.
+! Subtracting the two energies instead of adding gives a wrong, longer wavelength.
+@ p2501232-7|Rotational motion
+A uniform disc of mass $M$ and radius $R$ turns about its central axis so that $\theta=5t^2-8t$ in SI units. The power delivered by the torque at $t=2$ s is:
+- $60MR^2$
+- $72MR^2$
+- $108MR^2$
+- $8MR^2$
+= 1
+~ Power $=\tau\omega=I\alpha\omega$.
+> $\omega=10t-8=12$ rad/s and $\alpha=10$ rad/s².
+> $I=\dfrac12MR^2$.
+> $P=\dfrac12MR^2\times10\times12=60MR^2$.
+! Do not miss the $\dfrac12$ in the moment of inertia of a disc.
+@ p2501232-8|Mechanical properties of fluids
+A gauge on a horizontal pipe reads $P_1$ when the valve is shut and $P_2$ when water flows. The speed of the water is proportional to:
+- $\sqrt{P_1-P_2}$
+- $(P_1-P_2)^2$
+- $(P_1-P_2)^4$
+- $P_1-P_2$
+= 1
+~ Use Bernoulli's equation at one level for still and for moving water.
+> $P_1=P_2+\dfrac12\rho v^2$.
+> $v=\sqrt{\dfrac{2(P_1-P_2)}{\rho}}$.
+! The pressure drop goes as $v^2$, so the speed goes as its square root.
+@ p2501232-9|Units and dimensions
+Match each quantity with its dimensions.
+(A) permeability of free space, (B) magnetic field, (C) magnetic moment, (D) torsional constant
+(I) $ML^2T^{-2}$, (II) $MT^{-2}A^{-1}$, (III) $MLT^{-2}A^{-2}$, (IV) $L^2A$
+- A-I, B-IV, C-II, D-III
+- A-II, B-I, C-III, D-IV
+- A-IV, B-III, C-I, D-II
+- A-III, B-II, C-IV, D-I
+= 4
+~ Get each from a formula you know.
+> $F=BIl$ gives $[B]=MT^{-2}A^{-1}$.
+> $B=\dfrac{\mu_0I}{2\pi r}$ gives $[\mu_0]=MLT^{-2}A^{-2}$.
+> Magnetic moment $=IA$: $L^2A$.
+> Torsional constant $=\dfrac{\tau}{\theta}$: $ML^2T^{-2}$.
+! An angle has no dimensions, so the torsional constant has the dimensions of torque.
+@ p2501232-10|Gravitation
+A satellite's orbit round the Earth has one-ninth of the radius of the Moon's orbit. The Moon's period is $27$ days. The satellite's period is:
+- $1$ day
+- $81$ days
+- $27$ days
+- $3$ days
+= 1
+~ Kepler's third law: $T\propto r^{3/2}$.
+> $\dfrac T{27}=\left(\dfrac19\right)^{3/2}=\dfrac1{27}$.
+> $T=1$ day.
+! Using $T\propto r$ gives $3$ days, which is wrong.
+@ p2501232-11|Electrostatics
+Charges $-4\ \mu$C and $+4\ \mu$C are fixed at $(-9,0,0)$ cm and $(9,0,0)$ cm in a uniform field of $10^4$ N/C along $+x$. The work needed to turn this dipole from equilibrium through $180^\circ$ is:
+- $14.4$ mJ
+- $18.4$ mJ
+- $12.4$ mJ
+- $16.4$ mJ
+= 1
+~ $W=pE(\cos0^\circ-\cos180^\circ)=2pE$.
+> $p=4\times10^{-6}\times0.18=7.2\times10^{-7}$ C m.
+> $W=2\times7.2\times10^{-7}\times10^4=14.4$ mJ.
+! The separation is $18$ cm, not $9$ cm.
+@ p2501232-12|Moving charges and magnetism
+A galvanometer coil of $30\ \Omega$ gives full-scale deflection at $20$ mA. To read up to $3$ A, a shunt of $\dfrac{30}X\ \Omega$ is used. $X$ is:
+- $447$
+- $298$
+- $149$
+- $596$
+= 3
+~ The shunt and the coil have the same voltage.
+> $0.02\times30=(3-0.02)S$.
+> $S=\dfrac{0.6}{2.98}=\dfrac{30}{149}\ \Omega$, so $X=149$.
+! The shunt carries $2.98$ A, not $3$ A.
+@ p2501232-13|Wave optics
+In a double-slit set-up one slit is $x$ times as wide as the other, with $x>1$. Take the amplitude from a slit as proportional to its width. If $\dfrac{I_{max}}{I_{min}}=\dfrac94$, then $x$ is:
+- $2$
+- $3$
+- $5$
+- $4$
+= 3
+~ Amplitudes add at a maximum and subtract at a minimum.
+> $\left(\dfrac{x+1}{x-1}\right)^2=\dfrac94$.
+> $2(x+1)=3(x-1)$, so $x=5$.
+! Here the amplitude, not the intensity, goes with the width, as stated.
+@ p2501232-14|Atoms and nuclei
+Statement I: The binding energy per nucleon is nearly the same for mass numbers from $30$ to $170$.
+Statement II: The nuclear force has a long range.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A nearly constant binding energy per nucleon is a sign of a short-range force.
+> In this range the value is close to $8$ MeV per nucleon. I is true.
+> Each nucleon is pulled only by its near neighbours, within a few femtometres. II is false.
+! With a long-range force, the binding energy per nucleon would keep rising with $A$.
+@ p2501232-15|Thermodynamics
+$m$ grams of water, of specific heat $1$ cal g$^{-1}$ K$^{-1}$, is warmed slowly from $T_1$ to $T_2$ (in kelvin). The change in its entropy, in cal/K, is:
+- zero
+- $m(T_2-T_1)$
+- $m\ln\dfrac{T_1}{T_2}$
+- $m\ln\dfrac{T_2}{T_1}$
+= 4
+~ $dS=\dfrac{dQ}T$ with $dQ=mc\,dT$.
+> $\Delta S=\displaystyle\int_{T_1}^{T_2}\dfrac{m\,dT}T=m\ln\dfrac{T_2}{T_1}$.
+> It is positive because heat is taken in.
+! $m(T_2-T_1)$ is the heat absorbed, not the entropy change.
+@ p2501232-16|Electromagnetic waves
+A plane electromagnetic wave of frequency $20$ MHz moves along $+x$. At one point and moment $E_y=9.3$ V/m. The magnetic field $B_z$ there is:
+- $9.3\times10^{-8}$ T
+- $1.55\times10^{-8}$ T
+- $6.2\times10^{-8}$ T
+- $3.1\times10^{-8}$ T
+= 4
+~ At every point and moment $B=\dfrac Ec$.
+> $B_z=\dfrac{9.3}{3\times10^8}=3.1\times10^{-8}$ T.
+! The frequency is extra information.
+@ p2501232-17|Ray optics
+A concave mirror has focal length $f$ in air. It is put in a liquid of refractive index $\mu$. Its focal length becomes:
+- $\dfrac f{\mu}$
+- $\dfrac f{\mu-1}$
+- $\mu f$
+- $f$
+= 4
+~ Reflection does not depend on the medium.
+> For a mirror $f=\dfrac R2$, which depends only on its shape.
+> So the focal length stays $f$.
+! It is a lens, not a mirror, whose focal length changes in a liquid.
+@ p2501232-18|Mechanical properties of solids
+A light spring stretches by $x_1$ under a pull of $5$ N and by $x_2$ under $7$ N. The pull that stretches it by $5x_1-2x_2$ is:
+- $15$ N
+- $20$ N
+- $11$ N
+- $39$ N
+= 3
+~ By Hooke's law the force follows the same combination as the extension.
+> $kx_1=5$ and $kx_2=7$.
+> $k(5x_1-2x_2)=25-14=11$ N.
+! You do not need the value of $k$.
+@ p2501232-19|Mechanical properties of fluids
+An air bubble of radius $1.0$ mm is $20$ cm below the surface of a liquid with surface tension $0.095$ J/m² and density $10^3$ kg/m³. Take $g=10$ m/s². By how many N/m² is the pressure in the bubble above atmospheric pressure?
+= 2190
+~ Add the pressure of the liquid column and the excess pressure due to surface tension.
+> Liquid: $\rho gh=10^3\times10\times0.20=2000$ N/m².
+> Bubble in a liquid: $\dfrac{2T}r=\dfrac{2\times0.095}{10^{-3}}=190$ N/m².
+> Total $=2190$ N/m².
+! A bubble inside a liquid has one surface, so use $\dfrac{2T}r$, not $\dfrac{4T}r$.
+@ p2501232-20|Gravitation
+A satellite of mass $\dfrac M2$ moves in a circular orbit at height $\dfrac R3$ above the Earth, which has mass $M$ and radius $R$. Treat the Earth as fixed. The angular momentum of the satellite is $M\sqrt{\dfrac{GMR}x}$. Find $x$.
+= 3
+~ For a circular orbit $L=m\sqrt{GMr}$.
+> $r=R+\dfrac R3=\dfrac{4R}3$.
+> $L=\dfrac M2\sqrt{\dfrac{4GMR}3}=M\sqrt{\dfrac{GMR}3}$, so $x=3$.
+! Use the orbit's radius from the Earth's centre, not the height.
+@ p2501232-21|Electromagnetic waves
+A parallel-plate capacitor of $2.5\ \mu$F with air between the plates has a displacement current of $0.25$ mA. Find the rate of change of its voltage in V/s.
+= 100
+~ The displacement current is $I_d=C\dfrac{dV}{dt}$.
+> $\dfrac{dV}{dt}=\dfrac{0.25\times10^{-3}}{2.5\times10^{-6}}=100$ V/s.
+! Change mA and $\mu$F to SI units first.
+@ p2501232-22|Alternating current
+A series circuit has $R=300\ \Omega$, $C=25$ nF and $L=100$ mH. The current is greatest at angular frequency $x\times10^4$ rad/s. Find $x$.
+= 2
+~ The current is greatest at resonance, $\omega=\dfrac1{\sqrt{LC}}$.
+> $LC=0.1\times25\times10^{-9}=2.5\times10^{-9}$.
+> $\omega=\dfrac1{5\times10^{-5}}=2\times10^4$ rad/s.
+! The resistance sets the size of the current, not the resonant frequency.
+@ c2501232-1|Chemical thermodynamics
+Which of these statements are right?
+(A) $\Delta H>0$, $\Delta S<0$: not spontaneous at any temperature
+(B) $\Delta H>0$, $\Delta S>0$: spontaneous at low temperature
+(C) $\Delta H<0$, $\Delta S<0$: not spontaneous at low temperature
+(D) $\Delta H<0$, $\Delta S>0$: spontaneous at all temperatures
+- B and D only
+- A and D only
+- B and C only
+- A and C only
+= 2
+~ Look at the sign of $\Delta G=\Delta H-T\Delta S$.
+> (A) Both terms are positive, so $\Delta G>0$ always. Right.
+> (D) Both terms are negative, so $\Delta G<0$ always. Right.
+> (B) needs a high temperature, and (C) is spontaneous at low temperature. Both are wrong.
+! At low temperature the sign of $\Delta H$ decides.
+@ c2501232-2|Electrochemistry
+$E^\circ$ values: $\mathrm{Cu^{2+}/Cu}=0.34$ V, $\mathrm{Zn^{2+}/Zn}=-0.76$ V, $\mathrm{Ag^+/Ag}=0.80$ V, $\mathrm{Mg^{2+}/Mg}=-2.37$ V. All ions are at $1$ M. Which cell has the most negative $\Delta G^\circ$?
+- $\mathrm{Zn|Zn^{2+}||Ag^+|Ag}$
+- $\mathrm{Zn|Zn^{2+}||Mg^{2+}|Mg}$
+- $\mathrm{Ag|Ag^+||Mg^{2+}|Mg}$
+- $\mathrm{Cu|Cu^{2+}||Ag^+|Ag}$
+= 1
+~ $\Delta G^\circ=-nFE^\circ$, so look for the largest positive cell potential. Here $n=2$ in every case.
+> Zn–Ag: $0.80+0.76=1.56$ V. Cu–Ag: $0.80-0.34=0.46$ V.
+> Zn–Mg: $-2.37+0.76=-1.61$ V. Ag–Mg: $-2.37-0.80=-3.17$ V.
+> The largest is $1.56$ V.
+! A negative cell potential gives a positive $\Delta G^\circ$.
+@ c2501232-3|Biomolecules
+The $\alpha$-helix and the $\beta$-pleated sheet are forms of a protein's:
+- quaternary structure
+- primary structure
+- secondary structure
+- tertiary structure
+= 3
+~ Each level of structure describes a different scale of folding.
+> The primary structure is the order of the amino acids.
+> Hydrogen bonds between $\mathrm{C{=}O}$ and $\mathrm{N{-}H}$ groups of the chain make helices and sheets. This is the secondary structure.
+! The tertiary structure is the folding of the whole chain.
+@ c2501232-4|Aldehydes and ketones
+Carbonyl compounds add water to form gem-diols.
+Statement I: For methanal this equilibrium constant is large, about $2280$.
+Statement II: For trichloroethanal it is also large, about $2000$, because of the $-I$ effect of chlorine.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Addition of water is favoured when the carbonyl carbon is unhindered and electron poor.
+> Methanal has two small H atoms and no alkyl group giving electrons. I is true.
+> Three Cl atoms pull electrons away from the carbonyl carbon and make the diol more stable. II is true.
+! Chloral hydrate is a stable solid, which fits the large value.
+@ c2501232-5|Organic analysis
+In a test for lead, sulphide A dissolves in $\mathrm{HNO_3}$ to give $\mathrm{Pb(NO_3)_2}$. Adding $\mathrm{H_2SO_4}$ gives a white solid B. B is dissolved in ammonium acetate, and acetic acid and $\mathrm{K_2CrO_4}$ then give a yellow solid C. A, B and C are:
+- $\mathrm{PbS,\ PbSO_4,\ PbCrO_4}$
+- $\mathrm{PbS,\ PbSO_4,\ Pb(CH_3COO)_2}$
+- $\mathrm{PbS,\ Pb(SO_4)_2,\ PbCrO_4}$
+- $\mathrm{PbS,\ Pb(SO_4)_2,\ PbCr_2O_7}$
+= 1
+~ Follow lead through each step. It stays in the $+2$ state.
+> The sulphide of lead is black PbS.
+> Sulphuric acid precipitates white $\mathrm{PbSO_4}$.
+> Ammonium acetate dissolves it, and chromate then gives yellow $\mathrm{PbCrO_4}$.
+! Lead acetate is soluble. It is not the yellow solid.
+@ c2501232-6|Alcohols, phenols and ethers
+Statement I: The boiling points of alcohols and phenols rise as the number of carbon atoms grows.
+Statement II: Alcohols and phenols boil at higher temperatures than ethers and haloalkanes of similar molar mass.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Boiling points depend on van der Waals forces and on hydrogen bonds.
+> More carbon atoms mean stronger van der Waals forces. I is true.
+> The $\mathrm{-OH}$ group forms hydrogen bonds between molecules, which ethers and haloalkanes cannot. II is true.
+! Compare compounds of similar molar mass, or the second rule can fail.
+@ c2501232-7|Solutions
+A non-volatile solute at mole fraction $0.2$ lowers the vapour pressure of a solvent by $10$ mm Hg. What is the mole fraction of the solvent when the lowering is $20$ mm Hg?
+- $0.6$
+- $0.4$
+- $0.2$
+- $0.8$
+= 1
+~ By Raoult's law the lowering is proportional to the mole fraction of solute.
+> $10=0.2P^\circ$, so $P^\circ=50$ mm Hg.
+> $20=x\times50$, so the solute has mole fraction $0.4$.
+> The solvent has $1-0.4=0.6$.
+! $0.4$ is for the solute. The question asks for the solvent.
+@ c2501232-8|Atomic structure
+Statement I: The number of orbitals in the shell $n$ is $n^2$.
+Statement II: The orbitals of a subshell have $m_l$ values from $-l$ to $+l$, including zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Count the orbitals subshell by subshell.
+> A subshell has $2l+1$ orbitals, with $m_l=-l,\ldots,0,\ldots,+l$. II is true.
+> Adding $1+3+5+\cdots+(2n-1)$ gives $n^2$. I is true.
+! $2n^2$ is the number of electrons, not of orbitals.
+@ c2501232-9|d- and f-block elements
+Match each alloy with its elements.
+(A) Bronze, (B) Brass, (C) UK silver coin, (D) Stainless steel
+(I) Cu and Ni, (II) Fe, Cr, Ni and C, (III) Cu and Zn, (IV) Cu and Sn
+- A-IV, B-II, C-III, D-I
+- A-IV, B-III, C-I, D-II
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+= 2
+~ Learn the common alloys of copper and iron.
+> Bronze is copper and tin. Brass is copper and zinc.
+> UK "silver" coins are copper and nickel.
+> Stainless steel is iron with chromium, nickel and carbon.
+! Bronze and brass are easily swapped. Brass is the one with zinc.
+@ c2501232-10|Coordination compounds
+In which of these does the central metal ion have a $d^4$ configuration?
+(A) $\mathrm{[FeO_4]^{2-}}$, (B) $\mathrm{[Mn(CN)_6]^{3-}}$, (C) $\mathrm{[Fe(CN)_6]^{3-}}$, (D) $\mathrm{Cr_2(OCOCH_3)_4(H_2O)_2}$, (E) $\mathrm{[NiF_6]^{2-}}$
+- C and E only
+- B, C and D only
+- B and D only
+- A, B and E only
+= 3
+~ Find each oxidation state and count the $d$ electrons.
+> A: $\mathrm{Fe^{6+}}$, $d^2$. B: $\mathrm{Mn^{3+}}$, $d^4$.
+> C: $\mathrm{Fe^{3+}}$, $d^5$. D: $\mathrm{Cr^{2+}}$, $d^4$. E: $\mathrm{Ni^{4+}}$, $d^6$.
+> Only B and D are $d^4$.
+! In the chromium acetate, four acetates share charge $4+$ over two metals, so each is $\mathrm{Cr^{2+}}$.
+@ c2501232-11|p-block elements
+The group 14 element with the lowest melting point has atomic number:
+- $14$
+- $6$
+- $82$
+- $50$
+= 4
+~ The melting points fall down the group, but not all the way.
+> Melting points: C above $3900$ K, Si about $1693$ K, Sn about $505$ K, Pb about $600$ K.
+> The lowest is tin, $Z=50$.
+! Lead is at the bottom, but it melts higher than tin.
+@ c2501232-12|Equilibrium
+Pure water has pH $7$ at $25^\circ$C. When it is heated to $80^\circ$C:
+- its pH decreases
+- its pH stays the same
+- $[\mathrm{H^+}]$ increases and $[\mathrm{OH^-}]$ decreases
+- its pH increases
+= 1
+~ The self-ionisation of water absorbs heat, so $K_w$ grows with temperature.
+> A larger $K_w$ means more $\mathrm{H^+}$ and more $\mathrm{OH^-}$, in equal amounts.
+> With more $\mathrm{H^+}$ the pH falls below $7$.
+! The water is still neutral. Neutral means equal amounts of the two ions, not pH $7$.
+@ c2501232-13|Periodic properties
+Statement I: The frequency $\nu$ of the characteristic X-rays of elements, plotted against atomic mass, gives a straight line.
+Statement II: $\nu$ plotted against atomic number gives a straight line.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Moseley found that $\sqrt\nu$, not $\nu$, is linear in the atomic number.
+> $\sqrt\nu=a(Z-b)$, so $\nu$ against $Z$ is a curve. II is false.
+> Against atomic mass there is no straight line either. I is false.
+! Watch for the square root in Moseley's law.
+@ c2501232-14|d- and f-block elements
+$\mathrm{K_2Cr_2O_7}$ reacts with KOH to give a yellow compound A. A reacts with $\mathrm{H_2SO_4}$ to give B along with $\mathrm{K_2SO_4}$ and water. A and B are:
+- $\mathrm{K_2Cr(OH)_6}$ and $\mathrm{Cr_2O_3}$
+- $\mathrm{K_2CrO_4}$ and $\mathrm{Cr_2O_3}$
+- $\mathrm{K_2CrO_4}$ and $\mathrm{K_2Cr_2O_7}$
+- $\mathrm{K_2CrO_4}$ and CrO
+= 3
+~ Chromate and dichromate change into each other with pH. Chromium stays $+6$.
+> Base: $\mathrm{K_2Cr_2O_7+2KOH\to2K_2CrO_4+H_2O}$.
+> Acid: $\mathrm{2K_2CrO_4+H_2SO_4\to K_2Cr_2O_7+K_2SO_4+H_2O}$.
+! This is not a redox reaction, so products with $\mathrm{Cr^{3+}}$ or $\mathrm{Cr^{2+}}$ are wrong.
+@ c2501232-15|Mole concept
+$0.01$ mol of an organic compound with $10\%$ hydrogen by mass gives $0.9$ g of water on complete combustion. Find its molar mass in g/mol.
+= 100
+~ All the hydrogen ends up in the water.
+> Hydrogen in $0.9$ g of water: $0.9\times\dfrac2{18}=0.1$ g.
+> This is $10\%$ of the sample, so the sample has mass $1$ g.
+> Molar mass $=\dfrac1{0.01}=100$ g/mol.
+! One mole of water holds two moles of H atoms.
+@ c2501232-16|Mole concept
+$81.0$ g of aluminium is heated with $128.0$ g of oxygen gas. Find the greatest mass of $\mathrm{Al_2O_3}$ in grams. (Al $=27.0$, O $=16.0$.)
+= 153
+~ Find the limiting reagent from $\mathrm{4Al+3O_2\to2Al_2O_3}$.
+> Al: $3$ mol. $\mathrm{O_2}$: $4$ mol.
+> $3$ mol Al needs only $2.25$ mol $\mathrm{O_2}$, so Al runs out first.
+> $\mathrm{Al_2O_3}$: $1.5$ mol $\times102=153$ g.
+! Adding the two masses, $209$ g, ignores the oxygen left over.
+@ c2501232-17|Chemical thermodynamics
+For a solid MX: breaking the lattice into gaseous ions takes $+800$ kJ/mol, sublimation of M takes $+100$, ionisation of M takes $+500$, the electron gain enthalpy of X is $-300$, and the enthalpy of formation of MX is $-400$ kJ/mol. Find the bond dissociation enthalpy of $\mathrm{X_2}$ in kJ/mol.
+= 200
+~ Use a Born–Haber cycle. Only half a mole of $\mathrm{X_2}$ is needed for one MX.
+> $-400=100+500+\dfrac D2-300-800$.
+> $\dfrac D2=100$, so $D=200$ kJ/mol.
+! Forming the lattice gives out $800$ kJ, so its sign is negative in the cycle.
+@ c2501232-18|Hydrocarbons
+A hydrocarbon X takes up $2$ mol of $\mathrm{H_2}$ per mole. Hot acidic $\mathrm{KMnO_4}$ breaks it into $\mathrm{CH_3COCH_3}$, $\mathrm{CH_3COOH}$ and $\mathrm{CH_3COCH_2CH_2COOH}$, one mole of each. Find the number of $\sigma$ bonds in X.
+= 27
+~ Join the fragments at the carbonyl carbons to rebuild the two double bonds.
+> The fragments have $3+2+5=10$ carbon atoms and X has two $\mathrm{C{=}C}$ bonds, so X is $\mathrm{C_{10}H_{18}}$.
+> One structure that fits is $\mathrm{(CH_3)_2C{=}CHCH_2CH_2C(CH_3){=}CHCH_3}$.
+> $\sigma$ bonds: $9$ C–C and $18$ C–H, so $27$.
+! Each double bond has one $\sigma$ bond. Count it once.
