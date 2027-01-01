@@ -1,0 +1,706 @@
+# JEE Main 2023 · 6 Apr, Shift 1
+@ m2304061-1|Coordinate geometry
+Two lines through the origin, with slopes $m_1$ and $m_2$, divide the part of $9x+5y = 45$ between the axes into three equal parts. The line $y = (m_1+m_2)x$ meets $9x+5y = 45$ at a point that lies on
+- $6x+y = 10$
+- $6x-y = 15$
+- $y-2x = 5$
+- $y-x = 5$
+= 4
+~ Find the two points of trisection with the section formula.
+> The ends are $(5,0)$ and $(0,9)$, so the points are $\left(\dfrac{10}3,3\right)$ and $\left(\dfrac53,6\right)$.
+> The slopes are $\dfrac9{10}$ and $\dfrac{18}5$, with sum $\dfrac92$.
+> $y = \dfrac92x$ in $9x+5y = 45$ gives $x = \dfrac{10}7$ and $y = \dfrac{45}7$, so $y-x = 5$.
+! Splitting the segment into two parts instead of three.
+@ m2304061-2|Vectors
+Four points have position vectors $5\hat i+5\hat j+2\lambda\hat k$, $\hat i+2\hat j+3\hat k$, $-2\hat i+\lambda\hat j+4\hat k$ and $-\hat i+5\hat j+6\hat k$. Add $(\lambda+2)^2$ over every real $\lambda$ for which the points are coplanar.
+- $9$
+- $13$
+- $25$
+- $41$
+= 4
+~ The box product of three edges from one point must be zero.
+> From the second point the edges are $(4,3,2\lambda-3)$, $(-3,\lambda-2,1)$ and $(-2,3,3)$.
+> The determinant is $4(3\lambda-9)-3(-7)+(2\lambda-3)(2\lambda-13) = 4\lambda^2-20\lambda+24$.
+> $\lambda^2-5\lambda+6 = 0$, so $\lambda = 2, 3$.
+> The sum is $16+25 = 41$.
+! Adding $\lambda^2$ instead of $(\lambda+2)^2$, which gives $13$.
+@ m2304061-3|Indefinite integration
+$I(x) = \displaystyle\int\dfrac{x^2(x\sec^2x+\tan x)}{(x\tan x+1)^2}\,dx$ and $I(0) = 0$. Find $I\left(\dfrac\pi4\right)$.
+- $\ln\dfrac{(\pi+4)^2}{16}+\dfrac{\pi^2}{4(\pi+4)}$
+- $\ln\dfrac{(\pi+4)^2}{32}-\dfrac{\pi^2}{4(\pi+4)}$
+- $\ln\dfrac{(\pi+4)^2}{16}-\dfrac{\pi^2}{4(\pi+4)}$
+- $\ln\dfrac{(\pi+4)^2}{32}+\dfrac{\pi^2}{4(\pi+4)}$
+= 2
+~ $x\sec^2x+\tan x$ is the derivative of $x\tan x+1$, so integrate by parts.
+> $I = -\dfrac{x^2}{x\tan x+1}+\displaystyle\int\dfrac{2x}{x\tan x+1}\,dx$.
+> $\dfrac{2x}{x\tan x+1} = \dfrac{2x\cos x}{x\sin x+\cos x}$, which integrates to $2\ln|x\sin x+\cos x|$.
+> Both parts are $0$ at $x = 0$. At $\dfrac\pi4$: $x\sin x+\cos x = \dfrac{\pi+4}{4\sqrt2}$ and $x\tan x+1 = \dfrac{\pi+4}4$.
+> $I = \ln\dfrac{(\pi+4)^2}{32}-\dfrac{\pi^2}{4(\pi+4)}$.
+! Forgetting to square the $\sqrt2$ inside the logarithm, which gives $16$.
+@ m2304061-4|Sequences and series
+Find the sum of the first $20$ terms of $5, 11, 19, 29, 41, \dots$
+- $3450$
+- $3420$
+- $3520$
+- $3250$
+= 3
+~ The differences $6, 8, 10, 12$ rise steadily, so the $n$th term is a quadratic.
+> $a_n = n^2+3n+1$.
+> $\displaystyle\sum_{n=1}^{20}a_n = 2870+3\cdot210+20$.
+> The sum is $3520$.
+! Treating the terms as an arithmetic progression.
+@ m2304061-5|Probability
+Two dice are thrown five times. A total of $5$ counts as a success. The probability of at least $4$ successes is $\dfrac k{3^{11}}$. Find $k$.
+- $164$
+- $123$
+- $82$
+- $75$
+= 2
+~ The number of successes is binomial with $p = \dfrac4{36} = \dfrac19$.
+> $P = 5\left(\dfrac19\right)^4\dfrac89+\left(\dfrac19\right)^5 = \dfrac{41}{9^5}$.
+> $9^5 = 3^{10}$, so $P = \dfrac{41}{3^{10}} = \dfrac{123}{3^{11}}$.
+! Leaving out the case of five successes.
+@ m2304061-6|Matrices and determinants
+$A$ is a $2\times2$ matrix with no zero entry and $A^2 = I$. If $a$ is the sum of its diagonal entries and $b = |A|$, find $3a^2+4b^2$.
+- $14$
+- $4$
+- $3$
+- $7$
+= 2
+~ Compare the off-diagonal entries of $A^2$ and $I$.
+> For $A = \begin{bmatrix}p&q\\r&s\end{bmatrix}$ the entry $q(p+s)$ of $A^2$ is $0$. Since $q\ne0$, $a = p+s = 0$.
+> $b = ps-qr = -(p^2+qr) = -1$.
+> $3a^2+4b^2 = 4$.
+! Taking $A = I$, which has zero entries.
+@ m2304061-7|Limits and continuity
+$a_1,a_2,a_3,\dots$ are positive terms of an arithmetic progression with common difference $d>0$. Find $\displaystyle\lim_{n\to\infty}\sqrt{\dfrac dn}\left(\dfrac1{\sqrt{a_1}+\sqrt{a_2}}+\dfrac1{\sqrt{a_2}+\sqrt{a_3}}+\dots+\dfrac1{\sqrt{a_{n-1}}+\sqrt{a_n}}\right)$.
+- $\dfrac1{\sqrt d}$
+- $1$
+- $\sqrt d$
+- $0$
+= 2
+~ Rationalise each term. The sum then telescopes.
+> Each term is $\dfrac{\sqrt{a_{k+1}}-\sqrt{a_k}}d$, so the bracket is $\dfrac{\sqrt{a_n}-\sqrt{a_1}}d$.
+> $a_n = a_1+(n-1)d$, so $\dfrac{\sqrt{a_n}}{\sqrt n}\to\sqrt d$.
+> The limit is $\sqrt d\cdot\dfrac{\sqrt d}d = 1$.
+! Forgetting the $d$ in the denominator after rationalising.
+@ m2304061-8|Permutations and combinations
+${}^{2n}C_3:{}^nC_3 = 10:1$. Find $(n^2+3n):(n^2-3n+4)$.
+- $27:11$
+- $35:16$
+- $2:1$
+- $65:37$
+= 3
+~ Cancel the common factors first.
+> $\dfrac{2n(2n-1)(2n-2)}{n(n-1)(n-2)} = \dfrac{4(2n-1)}{n-2} = 10$.
+> $8n-4 = 10n-20$, so $n = 8$.
+> $(64+24):(64-24+4) = 88:44 = 2:1$.
+! Writing ${}^{2n}C_3$ as $2\,{}^nC_3$.
+@ m2304061-9|Three-dimensional geometry
+A box has one corner at the origin $O$ and edges $3, 4, 5$ along the $x$, $y$ and $z$ axes. $P$ is $(3,4,5)$. Find the shortest distance between $OP$ and an edge that is parallel to the $z$-axis but passes through neither $O$ nor $P$.
+- $\dfrac{12}{5\sqrt5}$
+- $\dfrac{12\sqrt5}5$
+- $\dfrac{12}5$
+- $12$
+= 3
+~ Look down the $z$-axis. The edge becomes a point and $OP$ becomes a line.
+> The edge through $(3,0)$ is seen as the point $(3,0)$.
+> $OP$ is seen as the line $4x-3y = 0$.
+> The distance is $\dfrac{12}5$. The edge through $(0,4)$ gives the same value.
+! Using the full length $OP = \sqrt{50}$ in the denominator.
+@ m2304061-10|Three-dimensional geometry
+A plane passes through the line common to $2x-y+z = 3$ and $4x-3y+5z+9 = 0$ and is parallel to $\dfrac{x+1}{-2} = \dfrac{y+3}4 = \dfrac{z-2}5$. Its equation is $ax+by+cz+6 = 0$. Find $a+b+c$.
+- $15$
+- $14$
+- $13$
+- $12$
+= 2
+~ Write the family of planes, then make the normal perpendicular to the line.
+> The plane is $(2x-y+z-3)+k(4x-3y+5z+9) = 0$.
+> $-2(2+4k)+4(-1-3k)+5(1+5k) = 0$ gives $k = \dfrac35$.
+> This is $22x-14y+20z+12 = 0$, that is $11x-7y+10z+6 = 0$.
+> $a+b+c = 14$.
+! Not scaling the equation so that the constant becomes $6$.
+@ m2304061-11|Binomial theorem
+In the expansion of $\left(\sqrt[4]2+\dfrac1{\sqrt[4]3}\right)^n$, the fifth term from the start and the fifth term from the end are in the ratio $\sqrt6:1$. Find the third term from the start.
+- $30\sqrt2$
+- $60\sqrt2$
+- $30\sqrt3$
+- $60\sqrt3$
+= 4
+~ The two fifth terms have equal binomial coefficients, so only the powers matter.
+> The ratio is $\left(\sqrt[4]2\cdot\sqrt[4]3\right)^{n-8} = 6^{(n-8)/4} = 6^{1/2}$, so $n = 10$.
+> $T_3 = {}^{10}C_2\,(2^{1/4})^8\,(3^{-1/4})^2 = 45\cdot4\cdot\dfrac1{\sqrt3}$.
+> $T_3 = 60\sqrt3$.
+! Using ${}^{10}C_3$ for the third term.
+@ m2304061-12|Quadratic equations
+Find the sum of all real roots of $|x^2-8x+15|-2x+7 = 0$.
+- $11-\sqrt3$
+- $9-\sqrt3$
+- $9+\sqrt3$
+- $11+\sqrt3$
+= 3
+~ Split at $x = 3$ and $x = 5$, and remember that $2x-7\ge0$.
+> For $x\ge5$: $x^2-10x+22 = 0$, so $x = 5+\sqrt3$. The root $5-\sqrt3$ is outside this range.
+> For $3.5\le x<5$: $x^2-6x+8 = 0$, so $x = 4$. The root $2$ is outside.
+> The sum is $9+\sqrt3$.
+! Keeping roots that do not lie in the range of their own case.
+@ m2304061-13|Trigonometry
+A vertical wall $AB$ is $30$ m high, with $B$ on the ground. From $A$, the angles of depression of the top $P$ and the foot $Q$ of a tower are $15^\circ$ and $60^\circ$. $B$ and $Q$ are on level ground. $C$ is the point of $AB$ for which $CQ$ is parallel to $BP$. Find the area of $BCPQ$ in m².
+- $300(\sqrt3-1)$
+- $300(\sqrt3+1)$
+- $600$
+- $600(\sqrt3-1)$
+= 4
+~ $BC\parallel PQ$ and $CQ\parallel BP$ make $BC = PQ$, so $BCPQ$ is a rectangle.
+> $BQ = \dfrac{30}{\tan60^\circ} = 10\sqrt3$ m.
+> $PQ = 30-10\sqrt3\tan15^\circ = 30-10\sqrt3(2-\sqrt3) = 60-20\sqrt3$ m.
+> Area $= 10\sqrt3(60-20\sqrt3) = 600(\sqrt3-1)$ m².
+! Using $\tan15^\circ = 2+\sqrt3$, which is $\tan75^\circ$.
+@ m2304061-14|Vectors
+$\vec a = 2\hat i+3\hat j+4\hat k$, $\vec b = \hat i-2\hat j-2\hat k$ and $\vec c = -\hat i+4\hat j+3\hat k$. $\vec d$ is perpendicular to both $\vec b$ and $\vec c$, and $\vec a\cdot\vec d = 18$. Find $|\vec a\times\vec d|^2$.
+- $760$
+- $640$
+- $720$
+- $680$
+= 3
+~ $\vec d$ is along $\vec b\times\vec c$. Then use $|\vec a\times\vec d|^2 = |\vec a|^2|\vec d|^2-(\vec a\cdot\vec d)^2$.
+> $\vec b\times\vec c = 2\hat i-\hat j+2\hat k$, and its dot product with $\vec a$ is $9$.
+> So $\vec d = 2(2\hat i-\hat j+2\hat k)$ and $|\vec d|^2 = 36$.
+> $29\cdot36-18^2 = 1044-324 = 720$.
+! Forgetting to scale $\vec b\times\vec c$ to get $18$.
+@ m2304061-15|Differentiation
+If $2x^y+3y^x = 20$, find $\dfrac{dy}{dx}$ at $(2,2)$.
+- $-\dfrac{3+\ln8}{2+\ln4}$
+- $-\dfrac{2+\ln8}{3+\ln4}$
+- $-\dfrac{3+\ln4}{2+\ln8}$
+- $-\dfrac{3+\ln16}{4+\ln8}$
+= 2
+~ Differentiate $x^y$ and $y^x$ through logarithms.
+> $2x^y\left(y'\ln x+\dfrac yx\right)+3y^x\left(\ln y+\dfrac{xy'}y\right) = 0$.
+> At $(2,2)$: $8(y'\ln2+1)+12(\ln2+y') = 0$.
+> $y' = -\dfrac{8+12\ln2}{12+8\ln2} = -\dfrac{2+\ln8}{3+\ln4}$.
+! Treating $y$ as a constant power in $x^y$.
+@ m2304061-16|Matrices and determinants
+The equations $x+y+az = b$, $2x+5y+2z = 6$ and $x+2y+3z = 3$ have infinitely many solutions. Find $2a+3b$.
+- $28$
+- $20$
+- $25$
+- $23$
+= 4
+~ One equation must be a combination of the other two.
+> Let the second be $p$ times the first plus $q$ times the third: $p+q = 2$ and $p+2q = 5$, so $q = 3$ and $p = -1$.
+> For $z$: $-a+9 = 2$, so $a = 7$. For the constants: $-b+9 = 6$, so $b = 3$.
+> $2a+3b = 23$.
+! Setting only the determinant to zero. That fixes $a$ but not $b$.
+@ m2304061-17|Sets and relations
+$(P\Rightarrow Q)\wedge(R\Rightarrow Q)$ is logically equivalent to
+- $(P\vee R)\Rightarrow Q$
+- $(P\Rightarrow R)\vee(Q\Rightarrow R)$
+- $(P\Rightarrow R)\wedge(Q\Rightarrow R)$
+- $(P\wedge R)\Rightarrow Q$
+= 1
+~ Write $P\Rightarrow Q$ as $\sim P\vee Q$.
+> $(\sim P\vee Q)\wedge(\sim R\vee Q) = (\sim P\wedge\sim R)\vee Q$.
+> $= \;\sim(P\vee R)\vee Q$, which is $(P\vee R)\Rightarrow Q$.
+! Keeping the $\wedge$ sign and giving $(P\wedge R)\Rightarrow Q$.
+@ m2304061-18|Definite integration
+For $x>0$, $5f(x)+4f\left(\dfrac1x\right) = \dfrac1x+3$. Find $18\displaystyle\int_1^2f(x)\,dx$.
+- $10\ln2-6$
+- $10\ln2+6$
+- $5\ln2-3$
+- $5\ln2+3$
+= 1
+~ Replace $x$ by $\dfrac1x$ to get a second equation, and solve for $f(x)$.
+> $5f\left(\dfrac1x\right)+4f(x) = x+3$.
+> Eliminating: $9f(x) = \dfrac5x-4x+3$.
+> $18\displaystyle\int_1^2f\,dx = 2\left[5\ln x-2x^2+3x\right]_1^2 = 2(5\ln2-3) = 10\ln2-6$.
+! Dropping the constant $3$ while eliminating.
+@ m2304061-19|Statistics
+One set of $15$ numbers has mean $12$ and variance $14$. Another set of $15$ numbers has mean $14$ and variance $\sigma^2$. All $30$ together have variance $13$. Find $\sigma^2$.
+- $12$
+- $10$
+- $11$
+- $9$
+= 2
+~ The combined variance is the mean of the variances plus the spread of the two means.
+> The combined mean is $13$, and each group mean is $1$ away from it.
+> $13 = \dfrac{14+\sigma^2}2+1$.
+> $\sigma^2 = 10$.
+! Averaging the two variances only, which gives $12$.
+@ m2304061-20|Conic sections
+The tangent to $x^2+2x-4y+9 = 0$ at $P(1,3)$ meets the $y$-axis at $A$. The line through $P$ parallel to $x-3y = 6$ meets $y^2 = 4x$ at $B$, and $B$ lies on $2x-3y = 8$. Find $(AB)^2$.
+= 292
+~ Find $A$ from the slope at $P$, and choose the right point $B$.
+> The slope is $\dfrac{2x+2}4 = 1$ at $P$, so the tangent is $y = x+2$ and $A = (0,2)$.
+> The line through $P$ is $x-3y = -8$. With $x = \dfrac{y^2}4$: $y^2-12y+32 = 0$, so $y = 4$ or $8$.
+> Only $(16,8)$ lies on $2x-3y = 8$. So $AB^2 = 16^2+6^2 = 292$.
+! Using $(4,4)$, which does not satisfy $2x-3y = 8$.
+@ m2304061-21|Quadratic equations
+The point $(p,p+1)$ lies inside the region $3-x\le y\le\sqrt{9-x^2}$, $0<x<3$. All such $p$ form the interval $(a,b)$. Find $b^2+b-a^2$.
+= 3
+~ Put the point into both conditions.
+> $p+1>3-p$ gives $p>1$, so $a = 1$.
+> $p+1<\sqrt{9-p^2}$ gives $p^2+p-4<0$, so $b$ is the positive root and $b^2+b = 4$.
+> $b^2+b-a^2 = 4-1 = 3$.
+! Working out $b$ in surds. The equation gives $b^2+b$ directly.
+@ m2304061-22|Limits and continuity
+$a$ is an integer and $[t]$ is the greatest integer not more than $t$. At how many points of $(0,\pi)$ is $f(x) = [a+13\sin x]$ not differentiable?
+= 25
+~ $f$ jumps where $13\sin x$ reaches an integer.
+> $a$ is an integer, so it does not matter.
+> $13\sin x$ takes each of $1, 2, \dots, 12$ twice on $(0,\pi)$, which is $24$ points.
+> It takes $13$ once, at $x = \dfrac\pi2$, where $f$ also jumps. The total is $25$.
+! Counting $13$ twice, or leaving it out.
+@ m2304061-23|Permutations and combinations
+In how many ways can $20$ different oranges be given to $3$ children so that each child gets at least one?
+= 3483638676
+~ Count all ways and use inclusion and exclusion for children who get none.
+> $3^{20}-3\cdot2^{20}+3$.
+> $= 3486784401-3145728+3 = 3483638676$.
+! Using ${}^{19}C_2$, which is for identical oranges.
+@ m2304061-24|Three-dimensional geometry
+$Q$ is the image of $P(1,2,3)$ in the plane $2x-y+z = 9$, and $R$ is $(6,10,7)$. Find the square of the area of triangle $PQR$.
+= 594
+~ Get $Q$ from the image formula, then use a cross product.
+> At $P$, $2x-y+z-9 = -6$, so $Q = P+2(2,-1,1) = (5,0,5)$.
+> $\vec{PQ} = (4,-2,2)$ and $\vec{PR} = (5,8,4)$, with cross product $(-24,-6,42)$.
+> Area$^2 = \dfrac{576+36+1764}4 = 594$.
+! Using the foot of the perpendicular in place of the image.
+@ m2304061-25|Circles
+$P(\alpha,\beta)$ is a point in the first quadrant on a circle that touches both axes, at $A$ and $B$. $P$ lies above the line $AB$, and its distance from $AB$ is $11$. Find $\alpha\beta$.
+= 121
+~ Let the radius be $r$. Then $AB$ is $x+y = r$.
+> Distance: $\dfrac{\alpha+\beta-r}{\sqrt2} = 11$, so $(\alpha+\beta-r)^2 = 242$.
+> The circle $(\alpha-r)^2+(\beta-r)^2 = r^2$ can be written $(\alpha+\beta-r)^2 = 2\alpha\beta$.
+> So $2\alpha\beta = 242$ and $\alpha\beta = 121$.
+! Trying to find $r$, which is not fixed by the data.
+@ m2304061-26|Binomial theorem
+Find the coefficient of $x^{18}$ in $\left(x^4-\dfrac1{x^3}\right)^{15}$.
+= 5005
+~ Write the general term and match the power of $x$.
+> $T_{r+1} = {}^{15}C_r(-1)^rx^{60-7r}$.
+> $60-7r = 18$ gives $r = 6$.
+> The coefficient is ${}^{15}C_6 = 5005$.
+! A sign error. Since $r = 6$ is even, the term is positive.
+@ m2304061-27|Sets and relations
+$A = \{1,2,\dots,10\}$ and $B = \{0,1,2,3,4\}$. How many pairs $(a,b)$ in $A\times A$ have $2(a-b)^2+3(a-b)$ in $B$?
+= 18
+~ Put $d = a-b$ and find which integers $d$ work.
+> $2d^2+3d$ is $0$ at $d = 0$, $5$ at $d = 1$, $-1$ at $d = -1$, $2$ at $d = -2$ and $9$ at $d = -3$.
+> Only $d = 0$ and $d = -2$ work.
+> There are $10$ pairs with $d = 0$ and $8$ with $d = -2$, so $18$ in all.
+! Looking only at positive differences.
+@ p2304061-1|Dual nature of matter
+The kinetic energies of an electron, an $\alpha$-particle and a proton are $4K$, $2K$ and $K$. Compare their de Broglie wavelengths.
+- $\lambda_\alpha>\lambda_p>\lambda_e$
+- $\lambda_\alpha = \lambda_p>\lambda_e$
+- $\lambda_\alpha = \lambda_p<\lambda_e$
+- $\lambda_\alpha<\lambda_p<\lambda_e$
+= 4
+~ $\lambda = \dfrac h{\sqrt{2mE}}$, so a larger $mE$ means a shorter wavelength.
+> With proton mass $m$: the $\alpha$-particle has $4m\cdot2K = 8mK$ and the proton has $mK$.
+> The electron has about $\dfrac{4mK}{1836}$, the smallest.
+> So $\lambda_\alpha<\lambda_p<\lambda_e$.
+! Comparing only the energies and ignoring the masses.
+@ p2304061-2|Gravitation
+Assertion: the Earth has an atmosphere but the Moon does not.
+Reason: the escape speed on the Moon is much smaller than on the Earth.
+- Both are true and the reason explains the assertion
+- The assertion is false but the reason is true
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+= 1
+~ A body keeps its gases only if the escape speed is well above the molecular speeds.
+> The Moon's escape speed is about $2.4$ km/s and the Earth's is about $11.2$ km/s.
+> Gas molecules on the Moon could escape over time, so it has no atmosphere. The reason explains the assertion.
+! Putting it down to the Moon's distance from the Sun.
+@ p2304061-3|Thermodynamics
+Heat is supplied to a system at $1000$ W while it does work at $200$ W. At what rate does its internal energy rise?
+- $500$ W
+- $600$ W
+- $800$ W
+- $1200$ W
+= 3
+~ Use the first law for rates: $\dfrac{dU}{dt} = \dfrac{dQ}{dt}-\dfrac{dW}{dt}$.
+> $1000-200 = 800$ W.
+! Adding the work. Work done by the system takes energy out of it.
+@ p2304061-4|Mechanical properties of fluids
+A ball of mass $M$ and density $\rho$ falls in a liquid of density $\rho_0$ and reaches constant velocity. Find the viscous force on it then.
+- $Mg\left(1+\dfrac{\rho_0}\rho\right)$
+- $Mg\left(1+\dfrac\rho{\rho_0}\right)$
+- $Mg\left(1-\dfrac{\rho_0}\rho\right)$
+- $Mg(1+\rho\rho_0)$
+= 3
+~ At constant velocity the weight equals buoyancy plus viscous force.
+> The volume is $\dfrac M\rho$, so the buoyancy is $\dfrac{M\rho_0g}\rho$.
+> Viscous force $= Mg-\dfrac{M\rho_0g}\rho = Mg\left(1-\dfrac{\rho_0}\rho\right)$.
+! Leaving out the buoyancy.
+@ p2304061-5|Circular motion
+A $100$ g block is tied to one end of a spring of natural length $20$ cm and constant $7.5$ N/m. The other end is fixed on a smooth horizontal table. The block moves in a circle about the fixed end at $5$ rad/s. Find the tension in the spring.
+- $0.75$ N
+- $1.5$ N
+- $0.25$ N
+- $0.50$ N
+= 1
+~ The radius is the stretched length, and the spring force is the centripetal force.
+> $7.5x = 0.1\times25(0.2+x)$.
+> $5x = 0.5$, so $x = 0.1$ m.
+> Tension $= 7.5\times0.1 = 0.75$ N.
+! Using $0.2$ m as the radius, which gives $0.50$ N.
+@ p2304061-6|Circular motion
+A particle moves round a circle at constant speed. When it has turned through $90^\circ$, its speed and the size of its average velocity are in the ratio $\pi:x\sqrt2$. Find $x$.
+- $7$
+- $2$
+- $1$
+- $5$
+= 2
+~ Average velocity is displacement over time.
+> The displacement is $\sqrt2R$ and the time is $\dfrac{\pi R}{2v}$.
+> Average velocity $= \dfrac{2\sqrt2v}\pi$.
+> The ratio is $\pi:2\sqrt2$, so $x = 2$.
+! Using the arc length as the displacement.
+@ p2304061-7|Errors and measurement
+$R_1 = (10\pm0.5)\ \Omega$ and $R_2 = (15\pm0.5)\ \Omega$ are joined in parallel. Find the percentage error in the equivalent resistance.
+- $2.33\%$
+- $4.33\%$
+- $5.33\%$
+- $6.33\%$
+= 2
+~ From $\dfrac1R = \dfrac1{R_1}+\dfrac1{R_2}$, $\dfrac{\Delta R}{R^2} = \dfrac{\Delta R_1}{R_1^2}+\dfrac{\Delta R_2}{R_2^2}$.
+> $R = \dfrac{150}{25} = 6\ \Omega$.
+> $\dfrac{\Delta R}R = 6\left(\dfrac{0.5}{100}+\dfrac{0.5}{225}\right) = 0.0433$.
+> The error is $4.33\%$.
+! Adding the percentage errors of the two resistors.
+@ p2304061-8|Moving charges and magnetism
+A long straight wire of circular cross-section, radius $a$, carries current spread evenly over the section. How does its magnetic field depend on the distance $r$ from the axis?
+- zero for $r<a$, and as $\dfrac1r$ for $r>a$
+- as $\dfrac1r$ for $r<a$, and uniform for $r>a$
+- as $r$ for $r<a$, and as $\dfrac1r$ for $r>a$
+- uniform for $r<a$, and as $\dfrac1r$ for $r>a$
+= 3
+~ Use Ampere's law on a circle of radius $r$.
+> Inside, the enclosed current is $I\dfrac{r^2}{a^2}$, so $B = \dfrac{\mu_0Ir}{2\pi a^2}\propto r$.
+> Outside, all of $I$ is enclosed, so $B = \dfrac{\mu_0I}{2\pi r}\propto\dfrac1r$.
+! Taking zero field inside, which is true only for a thin hollow pipe.
+@ p2304061-9|Electromagnetic waves
+The height of a television tower is raised by $21\%$. By what percentage does its range grow?
+- $12\%$
+- $15\%$
+- $14\%$
+- $10\%$
+= 4
+~ The range is $d = \sqrt{2hR}$, so $d\propto\sqrt h$.
+> $\dfrac{d'}d = \sqrt{1.21} = 1.1$.
+> The range grows by $10\%$.
+! Halving $21\%$ to get $10.5\%$. That rule is only for small changes.
+@ p2304061-10|Kinetic theory
+The number of air molecules per cm³ rises from $3\times10^{19}$ to $12\times10^{19}$ at the same temperature. Find the ratio of the collision frequency before to that after.
+- $0.25$
+- $0.75$
+- $1.25$
+- $0.50$
+= 1
+~ Collision frequency is $\sqrt2\pi d^2\bar vn$.
+> $\bar v$ is fixed by the temperature, so the frequency is proportional to $n$.
+> The ratio is $\dfrac3{12} = 0.25$.
+! Using the mean free path, which varies as $\dfrac1n$.
+@ p2304061-11|Electromagnetic waves
+In a plane electromagnetic wave $E = E_0\sin(\omega t-kx)$ and $B = B_0\sin(\omega t-kx)$. Find the ratio of the average electric to the average magnetic energy density.
+- $2$
+- $\dfrac12$
+- $1$
+- $4$
+= 3
+~ Compare $\dfrac14\varepsilon_0E_0^2$ with $\dfrac{B_0^2}{4\mu_0}$.
+> $E_0 = cB_0$ and $c^2 = \dfrac1{\mu_0\varepsilon_0}$.
+> $\dfrac14\varepsilon_0c^2B_0^2 = \dfrac{B_0^2}{4\mu_0}$, so the ratio is $1$.
+! Thinking that the electric part is larger because $E_0$ is a larger number than $B_0$.
+@ p2304061-12|Gravitation
+A planet has the same average density as the Earth and twice its mass. An object weighs $W$ on the Earth. What does it weigh on the planet?
+- $2^{1/3}W$
+- $2W$
+- $W$
+- $2^{2/3}W$
+= 1
+~ $g = \dfrac{GM}{R^2}$, and equal density gives $R\propto M^{1/3}$.
+> $g\propto\dfrac M{M^{2/3}} = M^{1/3}$.
+> The weight is $2^{1/3}W$.
+! Keeping the radius the same, which gives $2W$.
+@ p2304061-13|Ray optics
+Light of wavelength $\lambda_1$ and frequency $\nu_1$ in air enters a medium. The angle of incidence is $45^\circ$ and the angle of refraction is $30^\circ$. Find the wavelength $\lambda_2$ and frequency $\nu_2$ in the medium.
+- $\lambda_2 = \dfrac{\lambda_1}{\sqrt2},\ \nu_2 = \nu_1$
+- $\lambda_2 = \lambda_1,\ \nu_2 = \dfrac{\nu_1}{\sqrt2}$
+- $\lambda_2 = \lambda_1,\ \nu_2 = \sqrt2\nu_1$
+- $\lambda_2 = \sqrt2\lambda_1,\ \nu_2 = \nu_1$
+= 1
+~ The frequency does not change on refraction.
+> $n = \dfrac{\sin45^\circ}{\sin30^\circ} = \sqrt2$.
+> The speed falls by the factor $\sqrt2$, so $\lambda_2 = \dfrac{\lambda_1}{\sqrt2}$.
+! Letting the frequency change with the speed.
+@ p2304061-14|Oscillations
+A block of mass $m$ on a smooth table is held between two walls by springs of constants $K_1$ and $K_2$, one on each side. Find the period of small oscillations along the line of the springs.
+- $\dfrac1{2\pi}\sqrt{\dfrac m{K_1-K_2}}$
+- $\dfrac1{2\pi}\sqrt{\dfrac{K_1+K_2}m}$
+- $2\pi\sqrt{\dfrac m{K_1+K_2}}$
+- $2\pi\sqrt{\dfrac{K_1-K_2}m}$
+= 3
+~ A displacement $x$ stretches one spring and squeezes the other by the same $x$.
+> Both forces point back to the middle, so the total is $-(K_1+K_2)x$.
+> $T = 2\pi\sqrt{\dfrac m{K_1+K_2}}$.
+! Adding the springs as if they were in series because they lie on one line.
+@ p2304061-15|Motion in a plane
+Assertion: for a given speed, a projectile fired at $45^\circ$ has the largest horizontal range.
+Reason: for the largest range, $\sin2\theta = 1$.
+- Both are true but the reason does not explain the assertion
+- The assertion is false but the reason is true
+- Both are true and the reason explains the assertion
+- The assertion is true but the reason is false
+= 3
+~ The range is $R = \dfrac{u^2\sin2\theta}g$.
+> $R$ is largest when $\sin2\theta = 1$, so $2\theta = 90^\circ$ and $\theta = 45^\circ$.
+> The reason leads straight to the assertion.
+! Mixing up greatest range with greatest height, which needs $90^\circ$.
+@ p2304061-16|Atomic structure
+$a_0$ is the radius of the first Bohr orbit of hydrogen. Find the de Broglie wavelength of the electron in the third orbit.
+- $\dfrac{\pi a_0}6$
+- $\dfrac{\pi a_0}3$
+- $6\pi a_0$
+- $3\pi a_0$
+= 3
+~ Bohr's condition puts $n$ whole wavelengths round the orbit: $2\pi r_n = n\lambda$.
+> $r_3 = 9a_0$.
+> $\lambda = \dfrac{2\pi\cdot9a_0}3 = 6\pi a_0$.
+! Using $r_3 = 3a_0$. The radius grows as $n^2$.
+@ p2304061-17|Moving charges and magnetism
+Two circular loops of radius $20$ cm each carry a current of $\sqrt2$ A. They have the same centre and their planes are at right angles. The field at the centre is $n\times10^{-8}$ T. Find $n$. ($\pi = 3.14$)
+= 628
+~ Each loop gives $\dfrac{\mu_0I}{2R}$ along its own axis, and the axes are perpendicular.
+> One loop: $\dfrac{4\pi\times10^{-7}\times\sqrt2}{0.4} = \sqrt2\pi\times10^{-6}$ T.
+> The two add as perpendicular vectors: $\sqrt2\times\sqrt2\pi\times10^{-6} = 2\pi\times10^{-6}$ T.
+> This is $628\times10^{-8}$ T.
+! Adding the two fields as plain numbers.
+@ p2304061-18|Mechanical properties of solids
+A steel rod of radius $20$ mm and length $2.0$ m is pulled along its length by a force of $62.8$ kN. Its longitudinal strain is $n\times10^{-5}$. Find $n$. ($Y = 2.0\times10^{11}$ N/m², $\pi = 3.14$)
+= 25
+~ Strain is stress divided by Young's modulus.
+> Area $= 3.14\times(0.02)^2 = 1.256\times10^{-3}$ m², so the stress is $\dfrac{62.8\times10^3}{1.256\times10^{-3}} = 5\times10^7$ N/m².
+> Strain $= \dfrac{5\times10^7}{2\times10^{11}} = 25\times10^{-5}$.
+! Using $20$ mm as the diameter.
+@ p2304061-19|Current electricity
+The length of a conductor is made $20\%$ more and its area of cross-section $4\%$ less. Find the percentage rise in its resistance.
+= 25
+~ $R = \dfrac{\rho l}A$.
+> $\dfrac{R'}R = \dfrac{1.2}{0.96} = 1.25$.
+> The rise is $25\%$.
+! Adding the percentages to get $24$, which is only good for small changes.
+@ p2304061-20|Atoms and nuclei
+The fifth orbit of $\mathrm{Li^{2+}}$ has radius $n\times10^{-12}$ m. Find $n$. (First Bohr radius of hydrogen $= 0.51$ Å)
+= 425
+~ $r_n = r_0\dfrac{n^2}Z$.
+> $r = 0.51\times\dfrac{25}3 = 4.25$ Å.
+> This is $425\times10^{-12}$ m.
+! Dividing by $Z^2$ instead of $Z$.
+@ p2304061-21|Work, energy and power
+A $10$ g particle moves in a straight line with retardation $2x$, where $x$ is its displacement, in SI units. Its loss of kinetic energy over the displacement $x$ is $\left(\dfrac{10}x\right)^{-n}$ J. Find $n$.
+= 2
+~ The loss of kinetic energy equals the work done against the retarding force.
+> $\displaystyle\int_0^xm\cdot2x\,dx = mx^2 = 0.01x^2$.
+> $0.01x^2 = \left(\dfrac x{10}\right)^2 = \left(\dfrac{10}x\right)^{-2}$, so $n = 2$.
+! Multiplying the force by the distance, as if the force were constant.
+@ p2304061-22|Alternating current
+An ideal transformer with a resistive load has its primary at $12$ kV and supplies houses at $120$ V. They use $60$ kW on average. Find the load resistance in the secondary in m$\Omega$.
+= 240
+~ Use the secondary side only: $P = \dfrac{V_s^2}{R_s}$.
+> $R_s = \dfrac{120^2}{60000} = 0.24\ \Omega$.
+> This is $240$ m$\Omega$.
+! Using the primary voltage $12$ kV.
+@ p2304061-23|Capacitors
+A parallel-plate capacitor has plate gap $d$. A slab of dielectric constant $4$ and thickness $x$ is placed in it. The capacitance is $2\ \mu$F when $x = \dfrac d3$. Find the capacitance in $\mu$F when $x = \dfrac{2d}3$.
+= 3
+~ With a slab, $C = \dfrac{\varepsilon_0A}{d-x+\frac xK}$.
+> For $x = \dfrac d3$ the denominator is $d-\dfrac34\cdot\dfrac d3 = \dfrac{3d}4$.
+> For $x = \dfrac{2d}3$ it is $d-\dfrac34\cdot\dfrac{2d}3 = \dfrac d2$.
+> $C_2 = 2\times\dfrac{3/4}{1/2} = 3\ \mu$F.
+! Doubling the capacitance because the slab is twice as thick.
+@ p2304061-24|Rotational motion
+Two solid spheres, each of mass $2$ kg and radius $10$ cm, are fixed to the ends of a light rod with their centres $40$ cm apart. The moment of inertia about an axis through the mid-point of the rod and perpendicular to it is $n\times10^{-3}$ kg m². Find $n$.
+= 176
+~ Use the parallel axis theorem for each sphere.
+> Each: $\dfrac25\times2\times0.1^2+2\times0.2^2 = 0.008+0.08 = 0.088$.
+> Both: $0.176 = 176\times10^{-3}$ kg m².
+! Treating the spheres as point masses, which gives $160$.
+@ p2304061-25|Waves and sound
+A car moves at $15$ m/s towards a wall and sounds its horn. The driver hears the echo at a frequency $40$ Hz higher than that of the horn. Sound travels at $330$ m/s. Find the frequency of the horn in Hz.
+= 420
+~ The car is first a moving source and then a moving listener.
+> $f' = f\dfrac{330+15}{330-15} = \dfrac{345}{315}f$.
+> $\dfrac{30}{315}f = 40$.
+> $f = 420$ Hz.
+! Using the Doppler shift only once.
+@ c2304061-1|Biomolecules
+The one-letter codes R, D, N, A stand for which amino acids, in this order?
+- arginine, asparagine, aspartic acid, alanine
+- arginine, aspartic acid, asparagine, alanine
+- alanine, aspartic acid, asparagine, arginine
+- asparagine, aspartic acid, arginine, alanine
+= 2
+~ Four amino acids start with A, so only alanine keeps that letter.
+> A is alanine, R is arginine, N is asparagine and D is aspartic acid.
+! Swapping N and D.
+@ c2304061-2|Organic analysis
+Which lead compound does not form in a confirmatory test for $\mathrm{Pb^{2+}}$?
+- lead sulphate
+- lead nitrate
+- lead chromate
+- lead iodide
+= 2
+~ A confirmatory test needs a clear precipitate.
+> $\mathrm{PbSO_4}$ (white), $\mathrm{PbCrO_4}$ (yellow) and $\mathrm{PbI_2}$ (yellow) are all insoluble in cold water.
+> $\mathrm{Pb(NO_3)_2}$ is soluble, so it shows nothing.
+! Leaving out lead sulphate because it is white.
+@ c2304061-3|Mole concept
+What volume of $0.02$ M $\mathrm{HBr}$ neutralises $10.0$ mL of $0.01$ M $\mathrm{Ba(OH)_2}$?
+- $5.0$ mL
+- $10.0$ mL
+- $2.5$ mL
+- $7.5$ mL
+= 2
+~ Each $\mathrm{Ba(OH)_2}$ gives two $\mathrm{OH^-}$.
+> $\mathrm{OH^-}$: $10.0\times0.01\times2 = 0.2$ mmol.
+> Volume of $\mathrm{HBr} = \dfrac{0.2}{0.02} = 10.0$ mL.
+! Forgetting the factor $2$, which gives $5.0$ mL.
+@ c2304061-4|p-block elements
+Which oxide is the most basic?
+- $\mathrm{Al_2O_3}$
+- $\mathrm{Tl_2O_3}$
+- $\mathrm{Ga_2O_3}$
+- $\mathrm{B_2O_3}$
+= 2
+~ Basic character of oxides increases down a group.
+> $\mathrm{B_2O_3}$ is acidic, and $\mathrm{Al_2O_3}$ and $\mathrm{Ga_2O_3}$ are amphoteric.
+> Thallium is the lowest in group 13, so $\mathrm{Tl_2O_3}$ is the most basic.
+! Choosing $\mathrm{Al_2O_3}$ because aluminium is a well-known metal.
+@ c2304061-5|Coordination compounds
+What is the IUPAC name of $\mathrm{K_3[Co(C_2O_4)_3]}$?
+- potassium tris(oxalato)cobaltate(III)
+- potassium tris(oxalato)cobalt(III)
+- potassium trioxalatocobalt(II)
+- tripotassium tris(oxalato)cobalt(III)
+= 1
+~ A complex anion ends in -ate, and oxalate carries charge $-2$.
+> $x+3(-2) = -3$, so cobalt is $+3$.
+> Three oxalato ligands take the prefix tris, so the name is potassium tris(oxalato)cobaltate(III).
+! Writing cobalt in place of cobaltate.
+@ c2304061-6|Periodic properties
+Which ion has the largest hydration enthalpy in size?
+- $\mathrm{Be^{2+}}$
+- $\mathrm{Ba^{2+}}$
+- $\mathrm{Ca^{2+}}$
+- $\mathrm{Sr^{2+}}$
+= 1
+~ For equal charge, a smaller ion holds water more strongly.
+> $\mathrm{Be^{2+}}$ is the smallest ion in group 2.
+> So it has the largest hydration enthalpy.
+! Thinking that a bigger ion, with room for more water, must release more energy.
+@ c2304061-7|Alcohols, phenols and ethers
+Which is the strongest acid?
+- phenol
+- 4-chlorophenol
+- 4-methylphenol
+- 4-nitrophenol
+= 4
+~ A group that pulls electrons away steadies the phenoxide ion.
+> $\mathrm{NO_2}$ at the 4-position withdraws electrons by both resonance and induction.
+> Chlorine withdraws only weakly, and $\mathrm{CH_3}$ pushes electrons in. So 4-nitrophenol is the strongest.
+! Choosing chlorophenol because chlorine is very electronegative.
+@ c2304061-8|Chemical bonding
+How does $\mathrm{BeCl_2}$ exist in the solid state, in the vapour, and at very high temperature, in this order?
+- polymer, dimer, monomer
+- dimer, polymer, monomer
+- monomer, dimer, polymer
+- polymer, monomer, dimer
+= 1
+~ Beryllium is short of electrons, so it accepts lone pairs from chlorine when molecules are close.
+> The solid is a chain with chlorine bridges.
+> The vapour has the chlorine-bridged dimer, which breaks into linear monomers at about $1200$ K.
+! Expecting an ionic lattice, as in the other group 2 chlorides.
+@ c2304061-9|Electrochemistry
+Which of these is not obtained when brine is electrolysed?
+- $\mathrm{HCl}$
+- $\mathrm{NaOH}$
+- $\mathrm{Cl_2}$
+- $\mathrm{H_2}$
+= 1
+~ Look at what happens at each electrode.
+> Cathode: $\mathrm{2H_2O+2e^-\to H_2+2OH^-}$. Anode: $\mathrm{2Cl^-\to Cl_2+2e^-}$.
+> $\mathrm{Na^+}$ and $\mathrm{OH^-}$ stay in solution as $\mathrm{NaOH}$. $\mathrm{HCl}$ is not a product.
+! Assuming that $\mathrm{H_2}$ and $\mathrm{Cl_2}$ combine in the cell. They form at separate electrodes.
+@ c2304061-10|Redox reactions
+Permanganate oxidises thiosulphate, and the oxidation number of manganese changes by $3$. The medium is
+- strongly acidic
+- aqueous neutral
+- aqueous acidic
+- both acidic and neutral
+= 2
+~ Work out which manganese product means a change of $3$.
+> From $+7$, a change of $3$ gives $+4$, which is $\mathrm{MnO_2}$.
+> $\mathrm{MnO_2}$ forms in neutral or faintly alkaline solution: $\mathrm{8MnO_4^-+3S_2O_3^{2-}+H_2O\to8MnO_2+6SO_4^{2-}+2OH^-}$.
+! Choosing an acidic medium, where the change is $5$ and $\mathrm{Mn^{2+}}$ forms.
+@ c2304061-11|Organic analysis
+Which element is not present in the active compound of Nessler's reagent, $\mathrm{K_2[HgI_4]}$?
+- K
+- N
+- I
+- Hg
+= 2
+~ Nessler's reagent is an alkaline solution of $\mathrm{K_2[HgI_4]}$.
+> It has potassium, mercury and iodine.
+> Nitrogen comes from the ammonia that is being tested.
+! Choosing nitrogen as present because the reagent detects ammonia.
+@ c2304061-12|Electrochemistry
+In acid, $E^\circ = 0.97$ V for the reduction of $\mathrm{NO_3^-}$ to $\mathrm{NO}$. The reduction potentials of four metals are: $\mathrm{V^{2+}/V}$ $-1.19$ V, $\mathrm{Fe^{3+}/Fe}$ $-0.04$ V, $\mathrm{Ag^+/Ag}$ $0.80$ V, $\mathrm{Au^{3+}/Au}$ $1.40$ V. How many of these metals can $\mathrm{NO_3^-}$ oxidise under standard conditions?
+= 3
+~ $\mathrm{NO_3^-}$ oxidises a metal when the metal's reduction potential is below $0.97$ V.
+> V, Fe and Ag are below $0.97$ V.
+> Au, at $1.40$ V, is above it and is not oxidised. The count is $3$.
+! Leaving out silver because its potential is positive.
+@ c2304061-13|States of matter
+How many of the seven crystal systems have a body-centred unit cell among their Bravais lattices?
+= 3
+~ Recall the 14 Bravais lattices.
+> Body-centred cells occur in the cubic, tetragonal and orthorhombic systems.
+> The monoclinic system has an end-centred cell, not a body-centred one, in the usual list. The count is $3$.
+! Counting only the cubic system.
+@ c2304061-14|Chemical bonding
+In ordinary ice, to how many other water molecules is each water molecule joined by hydrogen bonds?
+= 4
+~ A water molecule can give two hydrogen bonds and accept two.
+> Its two H atoms bond to two neighbours, and its two lone pairs accept H from two more.
+> The total is $4$, arranged as a tetrahedron around the oxygen.
+! Giving $2$ by counting only the hydrogen atoms.
+@ c2304061-15|Chemical thermodynamics
+The enthalpies of formation of $\mathrm{H_2O(g)}$ and $\mathrm{CO_2(g)}$ are $-241.8$ and $-393.5$ kJ/mol. Burning one mole of liquid ethanol to these products has $\Delta H = -1234.7$ kJ. Find the size of the enthalpy of formation of liquid ethanol in kJ/mol, to the nearest integer.
+= 278
+~ $\Delta H_{comb} = \sum\Delta H_f(\text{products})-\Delta H_f(\text{ethanol})$.
+> $\mathrm{C_2H_5OH+3O_2\to2CO_2+3H_2O}$.
+> Products: $2(-393.5)+3(-241.8) = -1512.4$ kJ.
+> $\Delta H_f = -1512.4+1234.7 = -277.7$ kJ/mol, so the size is $278$.
+! Using two moles of water instead of three.
+@ c2304061-16|Equilibrium
+In a $1$ L vessel at equilibrium, $\mathrm{PCl_3+Cl_2\rightleftharpoons PCl_5}$ has $[\mathrm{PCl_3}] = 0.2$, $[\mathrm{Cl_2}] = 0.1$ and $[\mathrm{PCl_5}] = 0.40$ mol/L. Then $0.2$ mol of $\mathrm{Cl_2}$ is added at the same temperature. The new $[\mathrm{PCl_5}]$ is $n\times10^{-2}$ mol/L. Find $n$ to the nearest integer.
+= 49
+~ Find $K_c$ from the first equilibrium and use it for the second.
+> $K_c = \dfrac{0.40}{0.2\times0.1} = 20$.
+> After adding, $\dfrac{0.4+x}{(0.2-x)(0.3-x)} = 20$, so $20x^2-11x+0.8 = 0$.
+> $x = \dfrac{11-\sqrt{57}}{40} = 0.086$.
+> $[\mathrm{PCl_5}] = 0.486$ mol/L, so $n = 49$.
+! Assuming that all the added chlorine reacts.
+@ c2304061-17|Chemical bonding
+How many of these are square planar: $\mathrm{XeF_4, SF_4, SiF_4, BrF_4^-, [Cu(NH_3)_4]^{2+}, [FeCl_4]^{2-}, [PtCl_4]^{2-}}$?
+= 4
+~ Look for two lone pairs on a main-group atom, or a $dsp^2$ metal ion.
+> $\mathrm{XeF_4}$ and $\mathrm{BrF_4^-}$ have four bonds and two lone pairs, so they are square planar.
+> $[\mathrm{Cu(NH_3)_4}]^{2+}$ and $[\mathrm{PtCl_4}]^{2-}$ are square planar too.
+> $\mathrm{SF_4}$ is a see-saw, and $\mathrm{SiF_4}$ and $[\mathrm{FeCl_4}]^{2-}$ are tetrahedral.
+! Counting $[\mathrm{FeCl_4}]^{2-}$. Chloride is a weak ligand and the ion is tetrahedral.
