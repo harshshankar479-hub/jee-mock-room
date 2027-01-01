@@ -1,0 +1,773 @@
+# JEE Main 2023 · 24 Jan, Shift 2
+@ m2301242-1|Sequences and series
+$f(x+y)=f(x)f(y)$ for all natural numbers $x,y$, and $f(1)=3$. If $\displaystyle\sum_{k=1}^nf(k)=3279$, then $n$ is
+- $8$
+- $6$
+- $7$
+- $9$
+= 3
+~ The rule gives $f(k)=3^k$, so the sum is a G.P.
+> $\dfrac{3(3^n-1)}{2}=3279$ gives $3^n=2187$.
+> $2187=3^7$, so $n=7$.
+! The first term of the G.P. is 3, not 1.
+@ m2301242-2|Quadratic equations
+The number of real solutions of $3\left(x^2+\dfrac{1}{x^2}\right)-2\left(x+\dfrac1x\right)+5=0$ is
+- $4$
+- $3$
+- $2$
+- $0$
+= 4
+~ Put $t=x+\dfrac1x$. For real $x$, $|t|\ge2$.
+> $3(t^2-2)-2t+5=0$ gives $3t^2-2t-1=0$.
+> $t=1$ or $-\dfrac13$. Neither has $|t|\ge2$.
+> So there are no real solutions.
+! Two values of $t$ do not mean four values of $x$.
+@ m2301242-3|Permutations and combinations
+How many integers greater than 7000 can be formed from the digits 3, 5, 6, 7, 8 without repetition?
+- $168$
+- $120$
+- $220$
+- $48$
+= 1
+~ Count 4-digit and 5-digit numbers separately.
+> 4 digits: the first digit is 7 or 8, so $2\times4\times3\times2=48$.
+> 5 digits: all $5!=120$ are greater than 7000.
+> Total $=168$.
+! Do not leave out the 5-digit numbers.
+@ m2301242-4|Vectors
+$\vec\alpha=4\hat i+3\hat j+5\hat k$ and $\vec\beta=\hat i+2\hat j-4\hat k$. $\vec\beta=\vec\beta_1+\vec\beta_2$ with $\vec\beta_1$ parallel and $\vec\beta_2$ perpendicular to $\vec\alpha$. Then $5\vec\beta_2\cdot(\hat i+\hat j+\hat k)$ is
+- $9$
+- $11$
+- $7$
+- $6$
+= 3
+~ $\vec\beta_1$ is the projection of $\vec\beta$ along $\vec\alpha$.
+> $\vec\beta_1=\dfrac{\vec\alpha\cdot\vec\beta}{|\vec\alpha|^2}\vec\alpha=\dfrac{-10}{50}\vec\alpha=-\dfrac15\vec\alpha$.
+> $5\vec\beta_2=5\vec\beta+\vec\alpha=(9,13,-15)$.
+> The dot product is $9+13-15=7$.
+! The projection is negative here, so it is added when you find $\vec\beta_2$.
+@ m2301242-5|Matrices and determinants
+The system $x+2y+3z=3$, $4x+3y-4z=4$, $8x+4y-\lambda z=9+\mu$ has infinitely many solutions. Then $(\lambda,\mu)$ is
+- $\left(\dfrac{72}{5},-\dfrac{21}{5}\right)$
+- $\left(\dfrac{72}{5},\dfrac{21}{5}\right)$
+- $\left(-\dfrac{72}{5},-\dfrac{21}{5}\right)$
+- $\left(-\dfrac{72}{5},\dfrac{21}{5}\right)$
+= 1
+~ Write the third equation as $a(\text{first})+b(\text{second})$.
+> $a+4b=8$ and $2a+3b=4$ give $b=\dfrac{12}{5}$, $a=-\dfrac85$.
+> $-\lambda=3a-4b=-\dfrac{72}{5}$, so $\lambda=\dfrac{72}{5}$.
+> $9+\mu=3a+4b=\dfrac{24}{5}$, so $\mu=-\dfrac{21}{5}$.
+! The constant is $9+\mu$, not $\mu$.
+@ m2301242-6|Limits and continuity
+$[\,\cdot\,]$ is the greatest integer function. The set of all $a$ for which $\displaystyle\lim_{x\to a}\left([x-5]-[2x+2]\right)=0$ is
+- $[-7.5,-6.5)$
+- $(-7.5,-6.5)$
+- $(-7.5,-6.5]$
+- $[-7.5,-6.5]$
+= 2
+~ Take the integers out and check both sides of each end point.
+> The condition becomes $[x]-[2x]=7$ on both sides of $a$.
+> For $-7.5\le x<-7$: $-8+15=7$. For $-7\le x<-6.5$: $-7+14=7$.
+> Just below $-7.5$: $-8+16=8$. At and above $-6.5$: $-7+13=6$.
+> So the limit fails at both ends, and the set is $(-7.5,-6.5)$.
+! The value at a point is not the same as the limit there.
+@ m2301242-7|Circles
+The midpoints of chords of $(x-4)^2+(y-5)^2=4$ that subtend an angle $\theta_i$ at the centre lie on a circle of radius $r_i$. If $\theta_1=\dfrac\pi3$, $\theta_3=\dfrac{2\pi}3$ and $r_1^2=r_2^2+r_3^2$, then $\theta_2$ is
+- $\dfrac\pi2$
+- $\dfrac\pi4$
+- $\dfrac\pi6$
+- $\dfrac{3\pi}4$
+= 1
+~ The distance of a chord from the centre is $r\cos\dfrac\theta2$.
+> $r_i=2\cos\dfrac{\theta_i}{2}$, so $r_1=\sqrt3$ and $r_3=1$.
+> $r_2^2=3-1=2$, so $\cos\dfrac{\theta_2}{2}=\dfrac{1}{\sqrt2}$ and $\theta_2=\dfrac\pi2$.
+! Use half the angle.
+@ m2301242-8|Functions
+If $f(x)=\dfrac{2^{2x}}{2^{2x}+2}$, then $f\left(\dfrac{1}{2023}\right)+f\left(\dfrac{2}{2023}\right)+\cdots+f\left(\dfrac{2022}{2023}\right)$ is
+- $1011$
+- $2010$
+- $1010$
+- $2011$
+= 1
+~ Check that $f(x)+f(1-x)=1$.
+> $f(1-x)=\dfrac{4/4^x}{4/4^x+2}=\dfrac{2}{2+4^x}$, so the sum is 1.
+> The 2022 terms make 1011 such pairs.
+! There are 2022 terms, not 2023.
+@ m2301242-9|Matrices and determinants
+The number of $5\times5$ matrices with entries 0 or 1 in which every row sum and every column sum is 1 is
+- $225$
+- $120$
+- $125$
+- $150$
+= 2
+~ Each row has exactly one 1, and no two of them share a column.
+> The first row has 5 places for its 1, the second 4, and so on.
+> $5!=120$.
+! $5^5$ would count matrices with row sums 1 only.
+@ m2301242-10|Statistics
+Six numbers $a_1,\dots,a_6$ in A.P. have $a_1+a_3=10$ and mean $\dfrac{19}{2}$. If their variance is $\sigma^2$, then $8\sigma^2$ is
+- $105$
+- $210$
+- $200$
+- $220$
+= 2
+~ Find the common difference. Variance of an A.P. of $n$ terms is $\dfrac{d^2(n^2-1)}{12}$.
+> $a_2=5$ and the mean $=a_2+\dfrac32d=\dfrac{19}{2}$, so $d=3$.
+> $\sigma^2=\dfrac{9\times35}{12}=\dfrac{105}{4}$.
+> $8\sigma^2=210$.
+! $a_1+a_3=2a_2$, so $a_2=5$.
+@ m2301242-11|Complex numbers
+The value of $\left(\dfrac{1+\sin\frac{2\pi}{9}+i\cos\frac{2\pi}{9}}{1+\sin\frac{2\pi}{9}-i\cos\frac{2\pi}{9}}\right)^3$ is
+- $-\dfrac12(1-i\sqrt3)$
+- $\dfrac12(\sqrt3+i)$
+- $-\dfrac12(\sqrt3-i)$
+- $\dfrac12(1-i\sqrt3)$
+= 3
+~ If $w=\sin\theta+i\cos\theta$, then $|w|=1$ and $\dfrac{1+w}{1+\bar w}=w$.
+> $w=e^{i(\pi/2-2\pi/9)}=e^{5\pi i/18}$.
+> $w^3=e^{5\pi i/6}=-\dfrac{\sqrt3}{2}+\dfrac i2$.
+! $\sin\theta+i\cos\theta$ has the argument $\dfrac\pi2-\theta$, not $\theta$.
+@ m2301242-12|Differentiation
+If $f(x)=x^3-x^2f'(1)+xf''(2)-f'''(3)$ for real $x$, then
+- $2f(0)-f(1)+f(3)=f(2)$
+- $f(3)-f(2)=f(1)$
+- $3f(1)+f(2)=f(3)$
+- $f(1)+f(2)+f(3)=f(0)$
+= 1
+~ Treat $f'(1)=a$, $f''(2)=b$, $f'''(3)=c$ as constants and solve for them.
+> $c=6$, $b=12-2a$ and $a=3-2a+b$, so $a=3$, $b=6$.
+> $f(x)=x^3-3x^2+6x-6$: $f(0)=-6$, $f(1)=-2$, $f(2)=2$, $f(3)=12$.
+> $2(-6)+2+12=2=f(2)$.
+! Do not differentiate $f'(1)$. It is a number.
+@ m2301242-13|Definite integration
+The value of $\displaystyle\int_{3\sqrt2/4}^{3\sqrt3/4}\dfrac{48}{\sqrt{9-4x^2}}\,dx$ is
+- $2\pi$
+- $\dfrac\pi6$
+- $\dfrac\pi3$
+- $\dfrac\pi2$
+= 1
+~ $\displaystyle\int\dfrac{dx}{\sqrt{9-4x^2}}=\dfrac12\sin^{-1}\dfrac{2x}{3}$.
+> The integral is $24\left[\sin^{-1}\dfrac{\sqrt3}{2}-\sin^{-1}\dfrac{1}{\sqrt2}\right]$.
+> This is $24\left(\dfrac\pi3-\dfrac\pi4\right)=2\pi$.
+! Keep the factor $\dfrac12$ from $2x$.
+@ m2301242-14|Three-dimensional geometry
+A line through $(3,2,1)$ is parallel to the planes $x+2y+z=0$ and $3y-z=3$. The foot of the perpendicular from $(1,9,7)$ on it is $(\alpha,\beta,\gamma)$. Then $\alpha+\beta+\gamma$ is
+- $-1$
+- $1$
+- $3$
+- $5$
+= 4
+~ The line's direction is perpendicular to both normals.
+> $(1,2,1)\times(0,3,-1)=(-5,1,3)$.
+> $(-2,7,6)\cdot(-5,1,3)=35$ and $|(-5,1,3)|^2=35$, so the parameter is 1.
+> Foot $=(-2,3,4)$. The sum is 5.
+! The normal of $3y-z=3$ is $(0,3,-1)$.
+@ m2301242-15|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|\mathrm{adj}(\mathrm{adj}(\mathrm{adj}A))|=12^4$. Then $|A^{-1}\mathrm{adj}A|$ is (take $|A|>0$)
+- $1$
+- $\sqrt6$
+- $12$
+- $2\sqrt3$
+= 4
+~ Each adjoint of a $3\times3$ matrix squares the determinant.
+> $|A|^8=12^4$, so $|A|^2=12$ and $|A|=2\sqrt3$.
+> $|A^{-1}\mathrm{adj}A|=\dfrac{|A|^2}{|A|}=|A|=2\sqrt3$.
+! Three adjoints give the power $2^3=8$, not 6.
+@ m2301242-16|Three-dimensional geometry
+A plane through the line of intersection of $x+(\lambda+4)y+z=1$ and $P_2:2x+y+z=2$ passes through $(0,1,0)$ and $(1,0,1)$. The distance of $(2\lambda,\lambda,-\lambda)$ from $P_2$ is
+- $5\sqrt6$
+- $2\sqrt6$
+- $3\sqrt6$
+- $4\sqrt6$
+= 3
+~ Write the family of planes as first $+\,k\,$(second).
+> At $(1,0,1)$: $(1+1-1)+k(2+1-2)=0$ gives $k=-1$.
+> At $(0,1,0)$: $(\lambda+4-1)-1(1-2)=0$ gives $\lambda=-4$.
+> The point is $(-8,-4,4)$. Distance $=\dfrac{|-16-4+4-2|}{\sqrt6}=3\sqrt6$.
+! Move the constants to the left side before you substitute.
+@ m2301242-17|Conic sections
+In triangle $ABC$, $AB$ is $(\lambda+1)x+\lambda y=4$, $AC$ is $\lambda x+(1-\lambda)y+\lambda=0$, $A$ is on the y-axis and the orthocentre is $(1,2)$. The length of the tangent from $C$ to the part of $y^2=6x$ in the first quadrant is
+- $2\sqrt2$
+- $2$
+- $\sqrt6$
+- $4$
+= 1
+~ Find $\lambda$ from $A$, then $C$ from the altitude, then the point of contact.
+> At $x=0$: $\dfrac4\lambda=-\dfrac{\lambda}{1-\lambda}$ gives $\lambda=2$. So $AB:3x+2y=4$ and $AC:y=2x+2$.
+> The altitude from $C$ has slope $\dfrac23$ and passes through $(1,2)$. It meets $AC$ at $C\left(-\dfrac12,1\right)$.
+> The tangent at $\left(\dfrac32t^2,3t\right)$ passes through $C$ if $3t^2-2t-1=0$, so $t=1$ and the point is $\left(\dfrac32,3\right)$.
+> Length $=\sqrt{4+4}=2\sqrt2$.
+! $t=-\dfrac13$ gives a point in the fourth quadrant.
+@ m2301242-18|Logic
+$\sim(p\wedge(p\Rightarrow\sim q))$ is equivalent to
+- $p\vee(p\wedge q)$
+- $(\sim p)\vee q$
+- $p\vee(p\wedge(\sim q))$
+- $p\vee((\sim p)\wedge q)$
+= 2
+~ Replace $p\Rightarrow\sim q$ by $\sim p\vee\sim q$.
+> $p\wedge(\sim p\vee\sim q)=p\wedge\sim q$.
+> Its negation is $\sim p\vee q$.
+! Simplify inside the bracket before you negate.
+@ m2301242-19|Binomial theorem
+If $({}^{30}C_1)^2+2({}^{30}C_2)^2+3({}^{30}C_3)^2+\cdots+30({}^{30}C_{30})^2=\dfrac{\alpha\,60!}{(30!)^2}$, then $\alpha$ is
+- $60$
+- $10$
+- $15$
+- $30$
+= 3
+~ Pair the sum with its reverse, using ${}^{30}C_r={}^{30}C_{30-r}$.
+> Let the sum be $S$. Reversing gives $S=\displaystyle\sum(30-r)({}^{30}C_r)^2$.
+> Adding: $2S=30\displaystyle\sum({}^{30}C_r)^2=30\,{}^{60}C_{30}$.
+> $S=15\cdot\dfrac{60!}{(30!)^2}$.
+! Include the term $r=0$ in the reversed sum.
+@ m2301242-20|Differential equations
+$y=y(x)$ satisfies $\dfrac{dy}{dx}=\dfrac{4y^3+2yx^2}{3xy^2+x^3}$ and $y(1)=1$. If $y(2)\in[n-1,n)$ for a natural number $n$, find $n$.
+= 3
+~ The equation is homogeneous, so put $y=vx$.
+> $x\dfrac{dv}{dx}=\dfrac{v^3+v}{3v^2+1}$, which gives $v^3+v=Cx$ with $C=2$.
+> At $x=2$: $v^3+v=4$. At $v=1$ the left side is 2 and at $v=1.5$ it is 4.875, so $1<v<1.5$.
+> $y(2)=2v$ is between 2 and 3, so $n=3$.
+! Multiply $v$ by 2 to get $y$.
+@ m2301242-21|Sets and relations
+Find the least number of pairs to add to $R=\{(a,b),(b,c),(b,d)\}$ on $\{a,b,c,d\}$ to make it an equivalence relation.
+= 13
+~ All four elements are linked, so they must be in one class.
+> An equivalence relation with one class of 4 elements has $4^2=16$ pairs.
+> $16-3=13$.
+! Transitivity links $a$, $c$ and $d$ through $b$.
+@ m2301242-22|Three-dimensional geometry
+The shortest distance between $\dfrac{x+\sqrt6}{2}=\dfrac{y-\sqrt6}{3}=\dfrac{z-\sqrt6}{4}$ and $\dfrac{x-\lambda}{3}=\dfrac{y-2\sqrt6}{4}=\dfrac{z+2\sqrt6}{5}$ is 6. Find the square of the sum of all possible values of $\lambda$.
+= 384
+~ Use the formula with the cross product of the directions.
+> $(2,3,4)\times(3,4,5)=(-1,2,-1)$, of length $\sqrt6$.
+> Joining vector: $(\lambda+\sqrt6,\sqrt6,-3\sqrt6)$. Its dot product with the above is $4\sqrt6-\lambda$.
+> $|4\sqrt6-\lambda|=6\sqrt6$ gives $\lambda=-2\sqrt6$ or $10\sqrt6$.
+> The sum is $8\sqrt6$ and its square is 384.
+! Keep both signs of the modulus.
+@ m2301242-23|Vectors
+$\vec a=\hat i+2\hat j+\lambda\hat k$, $\vec b=3\hat i-5\hat j-\lambda\hat k$, $\vec a\cdot\vec c=7$, $2\vec b\cdot\vec c+43=0$ and $\vec a\times\vec c=\vec b\times\vec c$. Find $|\vec a\cdot\vec b|$.
+= 8
+~ $(\vec a-\vec b)\times\vec c=0$, so $\vec c$ is parallel to $\vec a-\vec b$.
+> $\vec c=t(-2,7,2\lambda)$.
+> $t(12+2\lambda^2)=7$ and $t(41+2\lambda^2)=\dfrac{43}{2}$. Dividing gives $\lambda^2=1$.
+> $\vec a\cdot\vec b=3-10-\lambda^2=-8$, so the answer is 8.
+! Only $\lambda^2$ is needed, so the sign of $\lambda$ does not matter.
+@ m2301242-24|Binomial theorem
+The sum of the coefficients of the first three terms of $\left(x-\dfrac{3}{x^2}\right)^n$ is 376. Find the coefficient of $x^4$.
+= 405
+~ Find $n$ first, then the term with $x^4$.
+> $1-3n+\dfrac{9n(n-1)}{2}=376$ gives $n=10$.
+> The power of $x$ is $10-3r=4$, so $r=2$.
+> Coefficient $={}^{10}C_2\times9=405$.
+! The second coefficient is negative: $-3n$.
+@ m2301242-25|Coordinate geometry
+The sides of triangle $ABC$ are $AB:2x+y=0$, $BC:x+py=21a$ $(a\ne0)$ and $CA:x-y=3$. Its centroid is $(2,a)$. Find $BC^2$.
+= 122
+~ Find $A$, then write $B$ and $C$ with one unknown each.
+> $A=(1,-2)$, $B=(b,-2b)$, $C=(c,c-3)$. The centroid gives $b+c=5$ and $a=-b$.
+> $B$ on $BC$: $b(1-2p)=-21b$, so $p=11$.
+> $C$ on $BC$: $12c-33=-21(5-c)$, so $c=8$, $b=-3$.
+> $B=(-3,6)$, $C=(8,5)$ and $BC^2=121+1=122$.
+! $b\ne0$ because $a\ne0$. This allows you to divide by $b$.
+@ m2301242-26|Differential equations
+$f$ is differentiable and positive on $\left[0,\dfrac\pi2\right]$, and $f(x)+\displaystyle\int_0^xf(t)\sqrt{1-(\ln f(t))^2}\,dt=e$. Find $\left(6\ln f\left(\dfrac\pi6\right)\right)^2$.
+= 27
+~ Differentiate and put $g=\ln f$.
+> $f(0)=e$, so $g(0)=1$, and $g'=-\sqrt{1-g^2}$.
+> The solution that falls from 1 is $g=\cos x$.
+> $\left(6\cos\dfrac\pi6\right)^2=36\times\dfrac34=27$.
+! $f(0)=e$ comes from putting $x=0$ in the given equation.
+@ m2301242-27|Area under curves
+$A$ is the area enclosed by $y^2-2y=-x$ and $x+y=0$. Find $8A$.
+= 36
+~ Integrate with respect to $y$.
+> $x=2y-y^2$ and $x=-y$ meet at $y=0$ and $y=3$.
+> $A=\displaystyle\int_0^3(3y-y^2)\,dy=\dfrac{27}{2}-9=\dfrac92$.
+> $8A=36$.
+! Subtract the line's $x$ from the parabola's $x$: $2y-y^2+y$.
+@ m2301242-28|Conic sections
+Urn A has 4 red and 6 black balls, B has 5 red and 5 black, and C has $\lambda$ red and 4 black. An urn is chosen at random and a ball drawn from it is red. The probability that it came from C is 0.4. Find the square of the side of the largest equilateral triangle inscribed in $y^2=\lambda x$ with one vertex at the vertex of the parabola.
+= 432
+~ Find $\lambda$ by Bayes' theorem. Then use a side that makes $30^\circ$ with the axis.
+> With $p=\dfrac{\lambda}{\lambda+4}$: $\dfrac{p}{0.4+0.5+p}=0.4$ gives $p=0.6$ and $\lambda=6$.
+> A vertex of the triangle is $\left(\dfrac{\sqrt3}{2}s,\dfrac s2\right)$.
+> $\dfrac{s^2}{4}=6\cdot\dfrac{\sqrt3}{2}s$ gives $s=12\sqrt3$ and $s^2=432$.
+! The side makes $30^\circ$ with the axis, not $60^\circ$.
+@ m2301242-29|Trigonometry
+$S=\{\theta\in[0,2\pi):\tan(\pi\cos\theta)+\tan(\pi\sin\theta)=0\}$. Find $\displaystyle\sum_{\theta\in S}\sin^2\left(\theta+\dfrac\pi4\right)$.
+= 2
+~ $\tan A=-\tan B$ means $A+B$ is a multiple of $\pi$.
+> $\cos\theta+\sin\theta=n$, an integer, so $n=-1,0,1$. Then $\sin\left(\theta+\dfrac\pi4\right)=\dfrac{n}{\sqrt2}$.
+> $n=\pm1$: $\theta=0,\dfrac\pi2,\pi,\dfrac{3\pi}{2}$, each giving $\dfrac12$.
+> $n=0$: two angles, each giving 0.
+> The sum is $4\times\dfrac12=2$.
+! $|\sin\theta+\cos\theta|\le\sqrt2$ limits $n$.
+@ m2301242-30|Sequences and series
+If $\dfrac{1^3+2^3+\cdots+n^3}{1\cdot3+2\cdot5+3\cdot7+\cdots\text{ to }n\text{ terms}}=\dfrac95$, find $n$.
+= 5
+~ The $k$th term below is $k(2k+1)$.
+> Denominator $=\dfrac{n(n+1)(2n+1)}{3}+\dfrac{n(n+1)}{2}=\dfrac{n(n+1)(4n+5)}{6}$.
+> The ratio is $\dfrac{3n(n+1)}{2(4n+5)}=\dfrac95$, so $5n^2-19n-30=0$.
+> $n=5$.
+! The other root, $-\dfrac65$, is not a natural number.
+@ p2301242-1|Moving charges and magnetism
+A long solenoid with 70 turns per cm carries 2.0 A. The magnetic field inside it is
+- $88\times10^{-4}$ T
+- $123.2\times10^{-4}$ T
+- $352\times10^{-4}$ T
+- $176\times10^{-4}$ T
+= 4
+~ $B=\mu_0nI$ with $n$ in turns per metre.
+> $n=7000$ per metre.
+> $B=4\pi\times10^{-7}\times7000\times2=176\times10^{-4}$ T.
+! 70 turns per cm is 7000 turns per metre.
+@ p2301242-2|Current electricity
+A 90 V cell of negligible resistance is joined across two 100 Ω resistors in series. A voltmeter of resistance 400 Ω is put across one of them. It reads
+- 45 V
+- 40 V
+- 80 V
+- 90 V
+= 2
+~ The voltmeter is in parallel with one resistor and lowers its effective resistance.
+> $100\parallel400=80$ Ω.
+> Reading $=90\times\dfrac{80}{180}=40$ V.
+! 45 V is the reading of an ideal voltmeter.
+@ p2301242-3|Dual nature of matter
+An α-particle, a proton and an electron have the same kinetic energy. Their de Broglie wavelengths are in the order
+- $\lambda_e>\lambda_p>\lambda_\alpha$
+- $\lambda_\alpha>\lambda_e>\lambda_p$
+- $\lambda_p=\lambda_\alpha=\lambda_e$
+- $\lambda_p>\lambda_e>\lambda_\alpha$
+= 1
+~ $\lambda=\dfrac{h}{\sqrt{2mK}}$.
+> For equal $K$, $\lambda\propto\dfrac{1}{\sqrt m}$.
+> The electron is the lightest and the α-particle the heaviest.
+! If the speeds were equal, $\lambda\propto\dfrac1m$. The order would be the same.
+@ p2301242-4|Oscillations
+Assertion (A): A pendulum clock taken to the top of Mount Everest runs fast.
+Reason (R): $g$ is smaller at Mount Everest than at the earth's surface.
+- Both are true, but R does not explain A
+- Both are true and R explains A
+- A is false but R is true
+- A is true but R is false
+= 3
+~ $T=2\pi\sqrt{\dfrac lg}$.
+> $g$ is smaller at a height, so R is true.
+> A smaller $g$ makes the period longer, so the clock runs slow. A is false.
+! A longer period means fewer swings in a day, so the clock loses time.
+@ p2301242-5|Kinetic theory
+$\gamma_1$ is the ratio of specific heats of a monatomic gas and $\gamma_2$ that of a diatomic gas with rigid molecules. Then $\dfrac{\gamma_1}{\gamma_2}$ is
+- $\dfrac{21}{25}$
+- $\dfrac{25}{21}$
+- $\dfrac{35}{27}$
+- $\dfrac{27}{35}$
+= 2
+~ $\gamma=1+\dfrac2f$.
+> $\gamma_1=\dfrac53$ with $f=3$ and $\gamma_2=\dfrac75$ with $f=5$.
+> Ratio $=\dfrac53\times\dfrac57=\dfrac{25}{21}$.
+! Rigid means no vibration, so $f=5$.
+@ p2301242-6|Ray optics
+White light falls on a convex lens parallel to its axis. Different colours meet the axis at different points. This is called
+- scattering
+- chromatic aberration
+- spherical aberration
+- polarisation
+= 2
+~ The refractive index of glass depends on the colour.
+> So the focal length is different for each colour. Violet is focused nearest to the lens.
+! Spherical aberration occurs even with light of one colour.
+@ p2301242-7|Electromagnetic waves
+In a vacuum $E_x=E_0\sin(kz-\omega t)$ and $B_y=B_0\sin(kz-\omega t)$. Then
+- $E_0B_0=\omega k$
+- $E_0=kB_0$
+- $kE_0=\omega B_0$
+- $\omega E_0=kB_0$
+= 3
+~ $\dfrac{E_0}{B_0}=c$ and $c=\dfrac\omega k$.
+> So $\dfrac{E_0}{B_0}=\dfrac\omega k$, which gives $kE_0=\omega B_0$.
+! The wave speed is $\dfrac\omega k$, not $\dfrac k\omega$.
+@ p2301242-8|Mechanical properties of solids
+Assertion (A): Steel is used in the construction of buildings and bridges.
+Reason (R): Steel is more elastic and its elastic limit is high.
+- Both are true, but R does not explain A
+- Both are true and R explains A
+- A is false but R is true
+- A is true but R is false
+= 2
+~ A good building material changes shape very little under load and recovers.
+> Steel has a large Young's modulus, so a given stress gives a small strain.
+> A high elastic limit means it bears large loads without permanent change.
+! More elastic means a larger modulus, not easier to stretch.
+@ p2301242-9|Gravitation
+The earth is $1.5\times10^8$ km from the sun. A planet goes round the sun once in 2.83 years. Its distance from the sun is
+- $6\times10^8$ km
+- $3\times10^8$ km
+- $6\times10^7$ km
+- $4.2\times10^8$ km
+= 2
+~ Kepler's third law: $T^2\propto r^3$.
+> $\dfrac{r}{r_E}=(2.83)^{2/3}=\left(2\sqrt2\right)^{2/3}=2$.
+> $r=3\times10^8$ km.
+! Take the cube root of the square, not the square root of the cube.
+@ p2301242-10|Gravitation
+Statement I: Acceleration due to gravity decreases as we go up or down from the earth's surface.
+Statement II: Its value at a height $h$ equals its value at a depth $d$ when $h=d$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Compare the formulas for height and depth.
+> Near the surface: $g\left(1-\dfrac{2h}{R}\right)$ above and $g\left(1-\dfrac dR\right)$ below. Both are less than $g$.
+> They are equal when $d=2h$, not when $d=h$.
+! $g$ falls faster with height than with depth.
+@ p2301242-11|Atoms and nuclei
+An electron in hydrogen falls from $n=4$ to $n=1$. With $h=4\times10^{-15}$ eV s, the wavelength of the photon is about
+- 99.3 nm
+- 94.1 nm
+- 974 nm
+- 941 nm
+= 2
+~ $\lambda=\dfrac{hc}{\Delta E}$.
+> $\Delta E=13.6\left(1-\dfrac1{16}\right)=12.75$ eV.
+> $\lambda=\dfrac{4\times10^{-15}\times3\times10^8}{12.75}=9.41\times10^{-8}$ m $=94.1$ nm.
+! Use the given value of $h$. The usual value gives 97 nm.
+@ p2301242-12|Units and dimensions
+The frequency of an oscillating liquid drop is $\nu=k\,r^a\rho^bs^c$, where $r$ is the radius, $\rho$ the density and $s$ the surface tension. $(a,b,c)$ is
+- $\left(-\dfrac32,\dfrac12,\dfrac12\right)$
+- $\left(-\dfrac32,-\dfrac12,\dfrac12\right)$
+- $\left(\dfrac32,\dfrac12,-\dfrac12\right)$
+- $\left(\dfrac32,-\dfrac12,\dfrac12\right)$
+= 2
+~ Match the powers of T, M and L.
+> $[s]=MT^{-2}$ and $[\rho]=ML^{-3}$.
+> T: $-1=-2c$, so $c=\dfrac12$. M: $b+c=0$, so $b=-\dfrac12$.
+> L: $a-3b=0$, so $a=-\dfrac32$.
+! Surface tension has no power of length.
+@ p2301242-13|Vectors
+$\vec P=\hat i+2m\hat j+m\hat k$ and $\vec Q=4\hat i-2\hat j+m\hat k$ are perpendicular. Then $m$ is
+- $-3$
+- $2$
+- $-1$
+- $1$
+= 2
+~ The dot product of perpendicular vectors is zero.
+> $4-4m+m^2=0$.
+> $(m-2)^2=0$, so $m=2$.
+! $(2m)(-2)=-4m$.
+@ p2301242-14|Circular motion
+A 200 g body on a smooth horizontal table is tied to a spring of force constant 12.5 N/m, whose other end is fixed. It moves in a circle at 5 rad/s. The ratio of the extension to the natural length of the spring is
+- $1:1$
+- $2:3$
+- $2:5$
+- $1:2$
+= 2
+~ The spring force gives the centripetal force. The radius is the stretched length.
+> $kx=m\omega^2(l+x)$.
+> $12.5x=0.2\times25\,(l+x)=5l+5x$.
+> $7.5x=5l$, so $x:l=2:3$.
+! The radius is $l+x$, not $l$.
+@ p2301242-15|Electromagnetic waves
+Match each service with its frequency range.
+A. AM broadcast, B. FM broadcast, C. Television, D. Satellite communication
+I. 88–108 MHz, II. 540–1600 kHz, III. 3.7–4.2 GHz, IV. 54–890 MHz
+- A-II, B-III, C-I, D-IV
+- A-II, B-I, C-IV, D-III
+- A-IV, B-III, C-I, D-II
+- A-I, B-III, C-II, D-IV
+= 2
+~ Put the services in order of frequency.
+> AM radio is the lowest, in kHz. Satellites use the highest, in GHz.
+> FM is the narrow band 88–108 MHz. Television covers 54–890 MHz.
+! The TV range is wide and is interrupted by the FM band.
+@ p2301242-16|Ray optics
+A convex lens of refractive index 1.5 has focal length 18 cm in air. It is put in water of refractive index $\dfrac43$. Find the change in its focal length, in cm.
+= 54
+~ Use the lens maker's formula in both media.
+> $\dfrac{f_w}{f_a}=\dfrac{1.5-1}{\frac{1.5}{4/3}-1}=\dfrac{0.5}{0.125}=4$.
+> $f_w=72$ cm, so the change is $72-18=54$ cm.
+! The question asks for the change, not the new focal length.
+@ p2301242-17|Work, energy and power
+A 1 kg body starts from rest under the force $\vec F=(t\,\hat i+3t^2\,\hat j)$ N. Find the power at $t=2$ s, in W.
+= 100
+~ Power is $\vec F\cdot\vec v$. Integrate the acceleration for the velocity.
+> $\vec v=\dfrac{t^2}{2}\hat i+t^3\hat j=2\hat i+8\hat j$ at $t=2$ s.
+> $\vec F=2\hat i+12\hat j$.
+> $P=4+96=100$ W.
+! Integrate. Do not multiply the force at 2 s by the time.
+@ p2301242-18|Atoms and nuclei
+Each fission of a nucleus of $^{240}X$ gives 200 MeV. The energy from the fission of all atoms in 120 g of pure $^{240}X$ is $x\times10^{25}$ MeV. Find $x$. ($N_A=6\times10^{23}$)
+= 6
+~ Count the nuclei, then multiply by the energy of one fission.
+> Number of nuclei $=\dfrac{120}{240}\times6\times10^{23}=3\times10^{23}$.
+> Energy $=3\times10^{23}\times200=6\times10^{25}$ MeV.
+! 120 g is half a mole.
+@ p2301242-19|Rotational motion
+A solid cylinder of radius $R$ and length $L$ has moment of inertia $I_1$ about its axis. A coaxial cylinder of radius $\dfrac R2$ and length $\dfrac L2$ of the same material has moment of inertia $I_2$ about the same axis. Find $\dfrac{I_1}{I_2}$.
+= 32
+~ $I=\dfrac12MR^2$, and for the same density $M\propto R^2L$.
+> So $I\propto R^4L$.
+> Ratio $=2^4\times2=32$.
+! The mass changes too, so the ratio is not 4.
+@ p2301242-20|Current electricity
+A copper wire is stretched so that its length increases by 20%. Find the percentage increase in its resistance.
+= 44
+~ The volume is constant, so $R\propto l^2$.
+> $\dfrac{R'}{R}=(1.2)^2=1.44$.
+> The increase is 44%.
+! The area falls as the length rises, so the change is more than 20%.
+@ p2301242-21|Capacitors
+An air-filled parallel plate capacitor has capacitance 15 pF. The separation is doubled and the gap is filled with a dielectric of constant 3.5. The new capacitance is $\dfrac x4$ pF. Find $x$.
+= 105
+~ $C=\dfrac{K\varepsilon_0A}{d}$.
+> $C'=15\times\dfrac{3.5}{2}=26.25$ pF $=\dfrac{105}{4}$ pF.
+! Doubling the gap halves the capacitance.
+@ p2301242-22|Moving charges and magnetism
+A right-angled triangular loop with sides 5 cm, 12 cm and 13 cm carries 2 A. A uniform field of 0.75 T is parallel to the current in the 13 cm side. The force on the 5 cm side is $\dfrac{x}{130}$ N. Find $x$.
+= 9
+~ $F=BIl\sin\theta$, where $\theta$ is the angle between the side and the field.
+> The angle between the 5 cm and 13 cm sides has $\sin\theta=\dfrac{12}{13}$.
+> $F=0.75\times2\times0.05\times\dfrac{12}{13}=\dfrac{0.9}{13}=\dfrac{9}{130}$ N.
+! The sine is $\dfrac{12}{13}$, the side opposite that angle over the hypotenuse.
+@ p2301242-23|Mechanical properties of fluids
+A sphere of radius 1 mm and density 10.5 g/cc falls in glycerine of density 1.5 g/cc. At constant velocity the viscous force on it is $3696\times10^{-x}$ N. Find $x$. $\left(g=9.8\text{ m/s}^2,\ \pi=\dfrac{22}{7}\right)$
+= 7
+~ At terminal velocity, viscous force = weight − upthrust.
+> $F=\dfrac43\pi r^3(\rho-\sigma)g=\dfrac43\times\dfrac{22}{7}\times10^{-9}\times9000\times9.8$.
+> $F=3.696\times10^{-4}$ N $=3696\times10^{-7}$ N.
+! There is no need for the viscosity or the speed.
+@ p2301242-24|Oscillations
+A mass $m$ on a spring oscillates with period 1 s. When the mass is increased by 3 kg the period increases by 1 s. Find $m$ in kg.
+= 1
+~ $T\propto\sqrt m$.
+> The period becomes 2 s, so the mass becomes 4 times as large.
+> $m+3=4m$ gives $m=1$.
+! The period increases by 1 s, so it is 2 s.
+@ c2301242-1|Atomic structure
+The number of s-electrons in a singly positive ion with 55 protons is
+- $8$
+- $12$
+- $9$
+- $10$
+= 4
+~ The ion is $\mathrm{Cs^+}$, with the configuration of xenon.
+> Xenon has 1s, 2s, 3s, 4s and 5s filled.
+> $5\times2=10$.
+! The 6s electron is lost in forming the ion.
+@ c2301242-2|Chemical bonding
+The numbers of unpaired electrons in the highest occupied molecular orbitals of $\mathrm{N_2}$, $\mathrm{N_2^+}$, $\mathrm{O_2}$ and $\mathrm{O_2^+}$ are, in order,
+- 0, 1, 2, 1
+- 2, 1, 2, 1
+- 0, 1, 0, 1
+- 2, 1, 0, 1
+= 1
+~ Write the last filled level of each species.
+> $\mathrm{N_2}$: $\sigma2p^2$, 0. $\mathrm{N_2^+}$: $\sigma2p^1$, 1.
+> $\mathrm{O_2}$: $\pi^*2p^2$, one in each orbital, 2. $\mathrm{O_2^+}$: $\pi^*2p^1$, 1.
+! By Hund's rule the two $\pi^*$ electrons of $\mathrm{O_2}$ stay unpaired.
+@ c2301242-3|Aromatic compounds
+Assertion (A): Benzene is more stable than the hypothetical cyclohexatriene.
+Reason (R): The delocalised π electron cloud is attracted more strongly by the nuclei of the carbon atoms than an electron cloud localised between two carbon atoms.
+- Both are true, but R does not explain A
+- A is false but R is true
+- A is true but R is false
+- Both are true and R explains A
+= 4
+~ Delocalisation lowers the energy of the π electrons.
+> In benzene each π electron is attracted by all six carbon nuclei.
+> This makes benzene more stable than a ring with three separate double bonds.
+! The extra stability is the resonance energy, about 150 kJ/mol.
+@ c2301242-4|d- and f-block elements
+Which of $\mathrm{A.\ Sm^{2+}}$, $\mathrm{B.\ Ce^{2+}}$, $\mathrm{C.\ Ce^{4+}}$, $\mathrm{D.\ Tb^{4+}}$ are good oxidising agents?
+- C only
+- C and D only
+- A and B only
+- D only
+= 2
+~ The common and most stable state of lanthanoids is +3.
+> Ions in the +4 state gain an electron to become +3, so they oxidise other species.
+> Ions in the +2 state lose an electron, so they are reducing agents.
+! $\mathrm{Ce^{4+}}$ is $4f^0$, but it is still a strong oxidising agent in water.
+@ c2301242-5|Chemical kinetics
+For the decomposition of a gas at 25 °C, the initial pressures 50, 100, 200 and 400 mm Hg give relative half-lives 4, 2, 1 and 0.5. The order of the reaction is
+- $1$
+- $0.5$
+- $0$
+- $2$
+= 4
+~ $t_{1/2}\propto p_0^{1-n}$.
+> Doubling the pressure halves the half-life, so $1-n=-1$.
+> $n=2$.
+! For a first order reaction the half-life would not change.
+@ c2301242-6|Coordination compounds
+The hybridisation and magnetic nature of cobalt in $\mathrm{[Co(NH_3)_6]^{3+}}$ are
+- $sp^3d^2$, paramagnetic
+- $d^2sp^3$, paramagnetic
+- $d^2sp^3$, diamagnetic
+- $sp^3d^2$, diamagnetic
+= 3
+~ $\mathrm{Co^{3+}}$ is $d^6$, and ammonia makes the electrons pair up here.
+> All six d electrons are paired in three orbitals.
+> Two inner d orbitals are free for bonding: $d^2sp^3$.
+> No unpaired electrons, so it is diamagnetic.
+! $\mathrm{[CoF_6]^{3-}}$ is different: it is $sp^3d^2$ and paramagnetic.
+@ c2301242-7|d- and f-block elements
+Filter paper dipped in $\mathrm{K_2Cr_2O_7}$ and dilute $\mathrm{H_2SO_4}$ turns green in
+- sulphur dioxide
+- sulphur trioxide
+- carbon dioxide
+- oxygen
+= 1
+~ Orange dichromate turns green when it is reduced to $\mathrm{Cr^{3+}}$.
+> $\mathrm{Cr_2O_7^{2-}+3SO_2+2H^+\rightarrow2Cr^{3+}+3SO_4^{2-}+H_2O}$.
+> $\mathrm{SO_3}$, $\mathrm{CO_2}$ and $\mathrm{O_2}$ cannot reduce it.
+! In $\mathrm{SO_3}$ sulphur is already +6, so it cannot be oxidised.
+@ c2301242-8|Coordination compounds
+Which of these cannot be explained by crystal field theory?
+- The magnetic properties of complexes
+- The order of ligands in the spectrochemical series
+- The colour of complexes
+- The stability of complexes
+= 2
+~ The theory treats ligands as point charges.
+> As point charges, anions should split the d orbitals the most.
+> But anionic ligands are at the weak end of the series, and neutral CO is at the strong end.
+! Colour and magnetism are the main successes of the theory.
+@ c2301242-9|Amines
+Statement I: Pure aniline and other arylamines are usually colourless.
+Statement II: Arylamines become coloured on storage because of atmospheric reduction.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Air contains oxygen, which oxidises.
+> Pure arylamines are colourless, so I is true.
+> They darken because of atmospheric oxidation, so II is false.
+! Only one word in statement II is wrong: reduction.
+@ c2301242-10|Redox reactions
+In which reaction is $\mathrm{H_2O_2}$ a reducing agent?
+- $\mathrm{PbS+4H_2O_2\rightarrow PbSO_4+4H_2O}$
+- $\mathrm{2Fe^{2+}+H_2O_2\rightarrow2Fe^{3+}+2OH^-}$
+- $\mathrm{HOCl+H_2O_2\rightarrow H_3O^++Cl^-+O_2}$
+- $\mathrm{Mn^{2+}+H_2O_2\rightarrow Mn^{4+}+2OH^-}$
+= 3
+~ When $\mathrm{H_2O_2}$ reduces something, it forms $\mathrm{O_2}$.
+> In HOCl, Cl goes from +1 to $-1$, so it is reduced.
+> In the other reactions S, Fe and Mn are oxidised.
+! Look at the other reactant to decide the role of $\mathrm{H_2O_2}$.
+@ c2301242-11|d- and f-block elements
+Which metal is extracted from its ore by oxidation followed by reduction?
+- Ag
+- Cu
+- Fe
+- Al
+= 1
+~ Silver is leached with cyanide in the presence of air.
+> Oxidation: $\mathrm{4Ag+8CN^-+2H_2O+O_2\rightarrow4[Ag(CN)_2]^-+4OH^-}$.
+> Reduction by zinc: $\mathrm{2[Ag(CN)_2]^-+Zn\rightarrow[Zn(CN)_4]^{2-}+2Ag}$.
+! Gold is extracted in the same way.
+@ c2301242-12|Periodic properties
+Assertion (A): Beryllium has a less negative reduction potential than the other alkaline earth metals.
+Reason (R): Beryllium has a large hydration energy because $\mathrm{Be^{2+}}$ is small, but its enthalpy of atomisation is relatively large.
+- Both are true and R explains A
+- A is false but R is true
+- Both are true, but R does not explain A
+- A is true but R is false
+= 1
+~ Reduction potential depends on atomisation, ionisation and hydration energies together.
+> The large hydration energy of $\mathrm{Be^{2+}}$ helps the metal to lose electrons.
+> The large atomisation enthalpy works against it, so the potential is less negative.
+! A large hydration energy alone would suggest the opposite.
+@ c2301242-13|p-block elements
+About how does the air used by an average human being compare with the food used?
+- Equal amounts of both
+- More food than air
+- Nearly 15 times more air than food
+- 100 times more air than food
+= 3
+~ This is a fact from the chapter on the environment.
+> An average human needs nearly 12–15 times more air than food.
+> So even small amounts of pollutants in air matter.
+! The comparison is by mass, not by volume.
+@ c2301242-14|Periodic properties
+Which statements about alkali metals are correct?
+A. The standard reduction potentials are in the order Na > Rb > Li.
+B. CsI is highly soluble in water.
+C. Lithium carbonate is very stable to heat.
+D. A concentrated solution of potassium in liquid ammonia is blue and paramagnetic.
+E. All alkali metal hydrides are ionic solids.
+- C and E only
+- A and E only
+- A, B and D only
+- A, B and E only
+= 2
+~ Check each statement against the trend in the group.
+> A: $-2.71>-2.93>-3.04$ V, correct. E: correct.
+> B: CsI has low solubility, as both ions are large. C: $\mathrm{Li_2CO_3}$ decomposes on heating.
+> D: a concentrated solution is bronze coloured and diamagnetic.
+! Only the dilute ammonia solution is blue and paramagnetic.
+@ c2301242-15|Biomolecules
+Match each class of drug with its example.
+A. Antifertility drug, B. Antihistamine, C. Tranquiliser, D. Antibiotic
+I. Norethindrone, II. Seldane, III. Meprobamate, IV. Penicillin
+- A-I, B-II, C-III, D-IV
+- A-I, B-III, C-II, D-IV
+- A-IV, B-III, C-II, D-I
+- A-I, B-IV, C-II, D-III
+= 1
+~ These are standard examples of each class.
+> Norethindrone is a synthetic progesterone. Seldane is terfenadine.
+> Meprobamate relieves tension. Penicillin acts against bacteria.
+! Seldane is an antihistamine, not an antacid.
+@ c2301242-16|Biomolecules
+How many different tripeptides can be made from valine and proline, if each position can hold either amino acid?
+= 8
+~ Each of the three positions has 2 choices.
+> $2^3=8$.
+> The order matters, because a peptide has an N-end and a C-end.
+! Val-Val-Pro and Pro-Val-Val are different.
+@ c2301242-17|Haloalkanes and haloarenes
+Counting stereoisomers, how many monochloro products can form from the chlorination of 2,2,5,5-tetramethylhexane?
+= 3
+~ Count the kinds of hydrogen, then look for a chiral carbon.
+> All six $\mathrm{CH_3}$ groups are equivalent: 1 product, not chiral.
+> The two $\mathrm{CH_2}$ groups are equivalent: 1 structure, with a chiral CHCl carbon, so 2 mirror images.
+> Total 3.
+! The quaternary carbons have no hydrogen to replace.
+@ c2301242-18|p-block elements
+Find the total number of π bonds in one molecule of peroxodisulphuric acid and one molecule of pyrosulphuric acid.
+= 8
+~ Each sulphur atom has two S=O bonds in both acids.
+> $\mathrm{H_2S_2O_8}$: $\mathrm{HO_3S-O-O-SO_3H}$, 4 π bonds.
+> $\mathrm{H_2S_2O_7}$: $\mathrm{HO_3S-O-SO_3H}$, 4 π bonds.
+> Total 8.
+! The bridging oxygen atoms form only single bonds.
+@ c2301242-19|Solutions
+How many of these are concentration terms: mass percent, mole, mole fraction, molarity, ppm, molality?
+= 5
+~ A concentration compares the amount of solute with the amount of solution or solvent.
+> Mass percent, mole fraction, molarity, ppm and molality all do this.
+> Mole is only an amount of substance.
+! ppm is also a concentration term, used for traces.
+@ c2301242-20|Solutions
+Liquids A and B form an ideal solution. The total pressure is 350 mm Hg when $x_A=0.7$ and 410 mm Hg when $x_A=0.2$. Find the vapour pressure of pure A, in mm Hg.
+= 314
+~ Use Raoult's law twice.
+> $0.7p_A+0.3p_B=350$ and $0.2p_A+0.8p_B=410$.
+> Multiply by 8 and 3 and subtract: $5.0\,p_A=2800-1230=1570$.
+> $p_A=314$ mm Hg.
+! The pressure rises with more B, so $p_A$ must be less than 350.
+@ c2301242-21|States of matter
+How many of these are features of physisorption?
+A. It is highly specific.
+B. Its enthalpy of adsorption is high.
+C. It decreases as temperature rises.
+D. It forms a unimolecular layer.
+E. It needs no activation energy.
+= 2
+~ Physisorption is due to weak van der Waals forces.
+> C and E are features of physisorption.
+> A, B and D describe chemisorption.
+! Physisorption can form many layers.
