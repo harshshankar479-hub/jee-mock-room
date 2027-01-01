@@ -1,0 +1,637 @@
+# JEE Main 2026 · 5 Apr, Shift 2
+@ m2604052-1|Trigonometry
+The number of solutions of $\cos\theta\cos\dfrac{5\theta}2=\cos7\theta\cos\dfrac{7\theta}2$ in $[-\pi,\pi]$ is:
+- $17$
+- $19$
+- $21$
+- $23$
+= 2
+~ Turn both products into sums. A common term cancels.
+> $\cos\dfrac{7\theta}2+\cos\dfrac{3\theta}2=\cos\dfrac{21\theta}2+\cos\dfrac{7\theta}2$.
+> So $\cos\dfrac{3\theta}2-\cos\dfrac{21\theta}2=2\sin6\theta\sin\dfrac{9\theta}2=0$.
+> $\theta=\dfrac{k\pi}6$: $13$ values. $\theta=\dfrac{2k\pi}9$: $9$ values.
+> Common: $0,\pm\dfrac{2\pi}3$. Total $13+9-3=19$.
+! Count the shared solutions once only.
+@ m2604052-2|Complex numbers
+$z_1$ and $z_2$ are the roots of $z^2+4z-(1+12i)=0$. Then $|z_1|^2+|z_2|^2$ is:
+- $34$
+- $37$
+- $42$
+- $45$
+= 1
+~ Complete the square and find the square root of a complex number.
+> $(z+2)^2=5+12i=(3+2i)^2$.
+> $z=1+2i$ or $z=-5-2i$.
+> $5+29=34$.
+! The roots are not conjugates, as the constant term is not real.
+@ m2604052-3|Differential equations
+$y(x)$ satisfies $\sqrt{\tan x}\,dy=\left(\sec^3x-y\,(\tan x)^{3/2}\right)dx$ and $y\left(\dfrac\pi4\right)=\dfrac{6\sqrt2}5$. Then $y\left(\dfrac\pi3\right)$ is:
+- $\dfrac85\cdot3^{1/4}$
+- $\dfrac83\cdot3^{1/4}$
+- $\dfrac85\cdot5^{1/4}$
+- $\dfrac75\cdot3^{1/4}$
+= 1
+~ Divide by $\sqrt{\tan x}$ to get a linear equation with integrating factor $\sec x$.
+> $\dfrac{dy}{dx}+y\tan x=\dfrac{\sec^3x}{\sqrt{\tan x}}$, so $\dfrac d{dx}(y\sec x)=\dfrac{\sec^4x}{\sqrt{\tan x}}$.
+> With $t=\tan x$: $y\sec x=2\sqrt t+\dfrac25t^{5/2}+C$.
+> At $\dfrac\pi4$: $\dfrac{12}5=2+\dfrac25+C$, so $C=0$.
+> At $\dfrac\pi3$, $t=\sqrt3$: $2y=3^{1/4}\left(2+\dfrac65\right)$, so $y=\dfrac85\cdot3^{1/4}$.
+! $t^{5/2}=3^{5/4}=3\cdot3^{1/4}$.
+@ m2604052-4|Conic sections
+The directrix of $y^2=8x$ meets the $x$-axis at $A$. $PQ$ is a focal chord, the slope of $PA$ is $\dfrac35$, and the $x$-coordinate of $P$ is more than $1$. The area of triangle $AQP$ is:
+- $40$
+- $\dfrac{69}2$
+- $\dfrac{80}3$
+- $23$
+= 3
+~ Use $P=(2t^2,4t)$. The other end of the focal chord has parameter $-\dfrac1t$.
+> $A=(-2,0)$: $\dfrac{4t}{2t^2+2}=\dfrac35$ gives $3t^2-10t+3=0$, so $t=3$ or $\dfrac13$.
+> $x_P>1$ needs $t=3$: $P=(18,12)$, $Q=\left(\dfrac29,-\dfrac43\right)$.
+> The chord passes through $F(2,0)$ and $AF=4$.
+> Area $=\dfrac12\cdot4\left(12+\dfrac43\right)=\dfrac{80}3$.
+! $t=\frac13$ gives $x_P=\frac29$, which is not allowed.
+@ m2604052-5|Probability
+A team picks A as captain with probability $0.6$ and B with probability $0.4$. It wins with probability $0.8$ under A and $0.7$ under B. The probability that it wins is:
+- $0.76$
+- $0.67$
+- $0.78$
+- $0.87$
+= 1
+~ Use the total probability rule.
+> $0.6\times0.8=0.48$.
+> $0.4\times0.7=0.28$.
+> Sum $=0.76$.
+! Do not take the plain average of $0.8$ and $0.7$.
+@ m2604052-6|Sets and relations
+$A=\{2,3\}$ and $B=\{5,6\}$. The number of relations from $A\times B$ to $A\times B$ is:
+- $2^{12}$
+- $2^{14}$
+- $2^{16}$
+- $2^{18}$
+= 3
+~ A relation from $X$ to $Y$ is any subset of $X\times Y$.
+> $A\times B$ has $4$ elements.
+> $(A\times B)\times(A\times B)$ has $16$, so there are $2^{16}$ relations.
+! The number of functions would be $4^4$, which is different.
+@ m2604052-7|Permutations and combinations
+A bag has $5$ red, $6$ blue and $4$ black balls, all different. In how many ways can $8$ balls be chosen with at least two of each colour?
+- $4250$
+- $3650$
+- $3200$
+- $4100$
+= 4
+~ List the possible numbers (red, blue, black) that add to $8$.
+> $(2,2,4)$: $150$. $(2,4,2)$: $900$. $(4,2,2)$: $450$.
+> $(2,3,3)$: $800$. $(3,2,3)$: $600$. $(3,3,2)$: $1200$.
+> Total $=4100$.
+! Choosing two of each first and then any two more counts the same set many times.
+@ m2604052-8|Vectors
+With $O$ as origin, $\vec{OP}=\vec a$ and $\vec{OQ}=\vec b$. Points $R$ and $M$ satisfy $5\vec{OR}=\vec{OP}$ and $5\vec{RM}=\vec{OQ}$. Then $\vec{PM}$ is:
+- $\dfrac{4\vec b-\vec a}5$
+- $\dfrac{\vec b-4\vec a}5$
+- $\dfrac{5\vec b-\vec a}4$
+- $\dfrac{\vec b-5\vec a}4$
+= 2
+~ Go from $P$ to $M$ by way of $O$ and $R$.
+> $\vec{OM}=\vec{OR}+\vec{RM}=\dfrac{\vec a+\vec b}5$.
+> $\vec{PM}=\vec{OM}-\vec{OP}=\dfrac{\vec b-4\vec a}5$.
+! $\vec{RM}$ starts at $R$, not at $O$.
+@ m2604052-9|Limits and continuity
+Let $f(x)=\displaystyle\lim_{y\to0}\dfrac{\left(1-\cos(xy)\right)\tan(xy)}{y^3}$. The graphs of $y=f(x)$ and $y=\sin x$ meet at how many points?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ Use $1-\cos u\approx\dfrac{u^2}2$ and $\tan u\approx u$.
+> $f(x)=\dfrac{x^2}2\cdot x=\dfrac{x^3}2$.
+> They meet at $x=0$. Just after $0$, $\sin x$ is above $\dfrac{x^3}2$. At $x=\dfrac\pi2$ the cubic is $1.94$, above $1$.
+> So there is one crossing for $x>0$, and by odd symmetry one for $x<0$. Total $3$.
+! Beyond the crossing the cubic is above $1$, so it never meets the sine again.
+@ m2604052-10|Sequences and series
+$A_1,A_2,\dots,A_{49}$ are $49$ arithmetic means between $49$ and $149$. The mean of $A_1$, $A_{25}$, $A_{47}$ and $A_{49}$ is:
+- $110$
+- $120$
+- $130$
+- $140$
+= 1
+~ $49$ means split the gap into $50$ equal steps.
+> $d=\dfrac{149-49}{50}=2$, so $A_k=49+2k$.
+> The four means are $51,99,143,147$.
+> Their mean is $\dfrac{440}4=110$.
+! Divide by $50$, not $49$.
+@ m2604052-11|Sequences and series
+$\alpha,\beta$ are the roots of $x^2-4x+p=0$ and $\gamma,\delta$ are the roots of $x^2-x+q=0$. If $\alpha,\beta,\gamma,\delta$ form a G.P. with positive common ratio, then $p+q$ is:
+- $\dfrac{22}9$
+- $\dfrac{33}9$
+- $\dfrac{21}9$
+- $\dfrac{34}9$
+= 4
+~ Write the four numbers as $\alpha,\alpha r,\alpha r^2,\alpha r^3$.
+> $\alpha(1+r)=4$ and $\alpha r^2(1+r)=1$, so $r=\dfrac12$ and $\alpha=\dfrac83$.
+> $p=\alpha^2r=\dfrac{32}9$ and $q=\alpha^2r^5=\dfrac29$.
+> $p+q=\dfrac{34}9$.
+! $r=-\frac12$ is ruled out by the condition.
+@ m2604052-12|Definite integration
+For every real $a$, the numbers $3^a+3^{-a}$, $f(a)$ and $2^{1+a}+2^{1-a}$ are in A.P. If $\alpha$ is the least value of $f$, then $\displaystyle\int_{\log_e(\alpha-1)}^{\log_e\alpha}\dfrac{dx}{e^{2x}-e^{-2x}}$ is:
+- $\dfrac12\log_e\dfrac43$
+- $\dfrac14\log_e\dfrac43$
+- $\dfrac12\log_e\dfrac98$
+- $\dfrac14\log_e\dfrac98$
+= 2
+~ $f(a)$ is the mean of the other two. Each part is least at $a=0$.
+> $\alpha=\dfrac{2+4}2=3$, so the limits are $\log_e2$ and $\log_e3$.
+> Put $u=e^{2x}$: $\dfrac12\displaystyle\int_4^9\dfrac{du}{u^2-1}=\dfrac14\left[\log_e\dfrac{u-1}{u+1}\right]_4^9$.
+> $=\dfrac14\log_e\dfrac{4/5}{3/5}=\dfrac14\log_e\dfrac43$.
+! With $u=e^{2x}$ the limits become $4$ and $9$.
+@ m2604052-13|Binomial theorem
+The coefficient of $x^2$ in $\left(2x^2+\dfrac1x\right)^{10}$ is:
+- $3360$
+- $2360$
+- $3260$
+- $3380$
+= 1
+~ The general term is ${}^{10}C_r(2x^2)^{10-r}x^{-r}$.
+> Power of $x$: $20-3r=2$, so $r=6$.
+> Coefficient $={}^{10}C_6\cdot2^4=210\times16=3360$.
+! The factor is $2^{10-r}$, not $2^r$.
+@ m2604052-14|Conic sections
+A hyperbola has foci $(3,5)$ and $(3,-4)$. Its eccentricity satisfies $3e^2-11e+6=0$. The length of its latus rectum is:
+- $20$
+- $24$
+- $18$
+- $26$
+= 2
+~ A hyperbola needs $e>1$. Then $2ae$ is the distance between the foci.
+> $(3e-2)(e-3)=0$, so $e=3$.
+> $2a\cdot3=9$ gives $a=\dfrac32$.
+> $b^2=a^2(e^2-1)=\dfrac94\cdot8=18$.
+> Latus rectum $=\dfrac{2b^2}a=24$.
+! $e=\frac23$ belongs to an ellipse.
+@ m2604052-15|Three-dimensional geometry
+The distance from $(a,2,5)$ to the image of $(1,2,7)$ in the line $\dfrac x1=\dfrac{y-1}1=\dfrac{z-2}2$ is $4$. The sum of all possible values of $a$ is:
+- $4$
+- $5$
+- $6$
+- $8$
+= 3
+~ Find the foot of the perpendicular. It is the midpoint of the point and its image.
+> Foot $(t,t+1,2t+2)$: $(t-1)+(t-1)+2(2t-5)=0$, so $t=2$ and the foot is $(2,3,6)$.
+> Image $=(3,4,5)$.
+> $(a-3)^2+4=16$, so $a=3\pm2\sqrt3$.
+> Sum $=6$.
+! Both values of $a$ count.
+@ m2604052-16|Sequences and series
+The sum of the first $10$ terms of $\dfrac1{1+4\cdot1^4}+\dfrac2{1+4\cdot2^4}+\dfrac3{1+4\cdot3^4}+\dots$ is $\dfrac mn$ in lowest terms. Then $m+n$ is:
+- $264$
+- $276$
+- $284$
+- $256$
+= 2
+~ Factorise: $1+4r^4=(2r^2-2r+1)(2r^2+2r+1)$.
+> $\dfrac r{1+4r^4}=\dfrac14\left(\dfrac1{2r^2-2r+1}-\dfrac1{2r^2+2r+1}\right)$.
+> The sum telescopes to $\dfrac14\left(1-\dfrac1{221}\right)=\dfrac{55}{221}$.
+> $m+n=276$.
+! The last factor is $2(100)+20+1=221$.
+@ m2604052-17|Differential equations
+For $x>0$, $f(x)=\displaystyle\int_1^xf(t)\,dt+(1-x)(\log_ex-1)+e$. Then $f(f(1))$ is:
+- $1-e^{2-e}$
+- $1+e^{2+e}$
+- $1+e^e$
+- $1-e^{2+e}$
+= 3
+~ Differentiate to get a linear equation. Putting $x=1$ gives the starting value.
+> $f(1)=e$.
+> $f'=f-(\log_ex-1)+\dfrac{1-x}x=f-\log_ex+\dfrac1x$.
+> $f=\log_ex+Ce^x$ fits, and $f(1)=e$ gives $C=1$.
+> $f(e)=1+e^e$.
+! Differentiate $(1-x)(\log_ex-1)$ as a product.
+@ m2604052-18|Matrices and determinants
+A $3\times3$ matrix $M$ sends $(1,0,0)^T$, $(0,1,0)^T$, $(0,0,1)^T$ to $(1,2,3)^T$, $(0,1,2)^T$, $(-1,1,2)^T$. If $M(x,y,z)^T=(2,4,7)^T$, find $x+y+z$.
+= 3
+~ The images of the unit vectors are the columns of $M$.
+> $x-z=2$, $2x+y+z=4$, $3x+2y+2z=7$.
+> Twice the second minus the third: $x=1$.
+> So $z=-1$ and $y=3$. The sum is $3$.
+! They are columns, not rows.
+@ p2604052-1|Semiconductors
+A p–n junction has a heavily doped p-side and a lightly doped n-side. Its depletion layer:
+- Extends more into the p-side
+- Extends more into the n-side
+- Extends equally into both sides
+- Does not form
+= 2
+~ The uncovered charge on the two sides must be equal: $N_Ax_p=N_Dx_n$.
+> $N_A>N_D$, so $x_n>x_p$.
+> The layer is wider on the lightly doped side, here the n-side.
+! Heavy doping makes the layer thinner on that side.
+@ p2604052-2|Rotational motion
+A wheel starts from rest with constant angular acceleration. It turns through $\theta_1$ in the first $2$ s and $\theta_2$ in the next $2$ s. Then $\dfrac{\theta_2}{\theta_1}$ is:
+- $5$
+- $2$
+- $4$
+- $3$
+= 4
+~ From rest, the angle grows as $t^2$.
+> In $2$ s: $\theta_1=\dfrac12\alpha(4)=2\alpha$.
+> In $4$ s: $8\alpha$, so $\theta_2=6\alpha$.
+> Ratio $=3$.
+! $\theta_2$ is the angle in the second interval only, not the total.
+@ p2604052-3|Dual nature of matter
+An electron enters a medium and its speed falls by $20\%$. Its de Broglie wavelength becomes $\alpha$ times the value in free space. Then $\alpha$ is:
+- $1.25$
+- $1.5$
+- $0.8$
+- $0.125$
+= 1
+~ $\lambda=\dfrac h{mv}$, so wavelength varies inversely with speed.
+> New speed $=0.8v$.
+> $\alpha=\dfrac1{0.8}=1.25$.
+! Slower means a longer de Broglie wavelength. This is the opposite of light entering glass.
+@ p2604052-4|Wave optics
+In Young's experiment the slit separation is $d=5\lambda$ and the screen is at $D=10d$. The greatest intensity on the screen is $I_0$. The intensity directly in front of one slit is:
+- $I_0$
+- $\dfrac{I_0}3$
+- $\dfrac{I_0}2$
+- $\dfrac{I_0}6$
+= 3
+~ That point is at $y=\dfrac d2$ from the centre. The path difference is $\dfrac{yd}D$.
+> $\Delta=\dfrac{d^2}{2D}=\dfrac d{20}=\dfrac\lambda4$.
+> Phase difference $\phi=\dfrac\pi2$.
+> $I=I_0\cos^2\dfrac\pi4=\dfrac{I_0}2$.
+! The intensity uses half the phase difference.
+@ p2604052-5|Rotational motion
+A uniform round body rolls without slipping at speed $v_0$ and climbs an incline to a greatest height $\dfrac{7v_0^2}{10g}$, rolling all the way. The body is a:
+- Solid sphere
+- Ring
+- Disc
+- Hollow sphere
+= 1
+~ All the kinetic energy, both moving and spinning, turns into height.
+> $\dfrac12mv_0^2\left(1+\dfrac{k^2}{R^2}\right)=mg\cdot\dfrac{7v_0^2}{10g}$.
+> $1+\dfrac{k^2}{R^2}=\dfrac75$, so $\dfrac{k^2}{R^2}=\dfrac25$.
+> That is a solid sphere.
+! A hollow sphere has $\frac23$, a disc $\frac12$ and a ring $1$.
+@ p2604052-6|Thermal properties
+Cooling $x$ g of water from $50^\circ$C to $0^\circ$C gives out heat $H$. Turning $(100-x)$ g of water at $50^\circ$C fully into steam at $100^\circ$C needs the same heat $H$. With latent heat $540$ cal/g and specific heat $1$ cal/g °C, $x$ is about:
+- $8$ g
+- $20$ g
+- $92.2$ g
+- $80$ g
+= 3
+~ Write both heats and set them equal. The second has two parts: warming and boiling.
+> $50x=(100-x)(50+540)$.
+> $640x=59000$.
+> $x\approx92.2$ g.
+! Heat the water from $50$ to $100^\circ$C before it boils.
+@ p2604052-7|Mechanical properties of solids
+A rod of volume $V$ and Young's modulus $Y$ is under a longitudinal stress $\tau$ within its elastic limit. The elastic energy stored in it is:
+- $\dfrac{\tau^2V}{2Y}$
+- $\dfrac{\tau V}{2Y}$
+- $\dfrac{\tau V}{2Y^2}$
+- $\dfrac{\tau V^2}{2Y}$
+= 1
+~ Energy per unit volume is $\dfrac12\times$ stress $\times$ strain.
+> Strain $=\dfrac\tau Y$.
+> Energy $=\dfrac12\cdot\tau\cdot\dfrac\tau Y\cdot V=\dfrac{\tau^2V}{2Y}$.
+! Check units: $\frac{\tau^2}Y$ is a pressure, and pressure times volume is energy.
+@ p2604052-8|Gravitation
+The escape speed from the Earth is $v_e$. A planet has half the Earth's radius and the same mean density. Its escape speed is $\dfrac{v_e}N$. Find $N$.
+= 2
+~ Write the mass in terms of density: $M=\dfrac43\pi R^3\rho$.
+> $v=\sqrt{\dfrac{2GM}R}=R\sqrt{\dfrac{8\pi G\rho}3}$.
+> At equal density $v\propto R$, so half the radius gives half the speed: $N=2$.
+! The mass is not the same. It falls to one eighth.
+@ p2604052-9|Mechanical properties of fluids
+Eight small drops of a liquid, each of radius $r$, join to form one drop. The surface tension is $T$. The fall in surface energy is:
+- $32\pi r^2T$
+- $16\pi r^2T$
+- $8\pi r^2T$
+- $6\pi r^2T$
+= 2
+~ The volume stays the same, so find the new radius and compare areas.
+> $R^3=8r^3$, so $R=2r$.
+> Before: $8\times4\pi r^2T=32\pi r^2T$. After: $4\pi(2r)^2T=16\pi r^2T$.
+> Fall $=16\pi r^2T$.
+! A drop has one surface. A bubble has two.
+@ p2604052-10|Electromagnetic waves
+Assertion: electromagnetic radiation falling on a surface exerts a pressure on it.
+Reason: photons have no rest mass.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 2
+~ Radiation pressure comes from the momentum that radiation carries.
+> Radiation of energy $E$ has momentum $\dfrac Ec$. When it is absorbed or reflected, the surface feels a force. The assertion is true.
+> Photons do have zero rest mass, but that is not the cause of the pressure.
+! Zero rest mass does not mean zero momentum.
+@ p2604052-11|Current electricity
+A cell with internal resistance $r$ sends $1$ A through an external $5\ \Omega$ resistor and $2$ A through a $2\ \Omega$ one. Find $r$ in ohms.
+= 1
+~ The e.m.f. is the same both times: $E=I(R+r)$.
+> $1(5+r)=2(2+r)$.
+> $r=1\ \Omega$, and $E=6$ V.
+! The voltage across the cell's ends is not constant. The e.m.f. is.
+@ p2604052-12|Ray optics
+A thin convex lens and a thin concave lens are placed in contact on the same axis. Which statement is correct? The focal lengths are compared by size.
+- The focal length of the pair changes if the lenses are interchanged
+- The pair acts as a convex lens if $f_{convex}>f_{concave}$
+- The pair acts as a concave lens if $f_{concave}>f_{convex}$
+- The pair acts as a convex lens if $f_{convex}<f_{concave}$
+= 4
+~ Powers add: $P=\dfrac1{f_{convex}}-\dfrac1{f_{concave}}$.
+> $P>0$ needs $\dfrac1{f_{convex}}>\dfrac1{f_{concave}}$, that is $f_{convex}<f_{concave}$.
+> The sum does not depend on the order of the lenses.
+! The lens with the shorter focal length is the stronger one.
+@ p2604052-13|Atoms and nuclei
+The atomic mass of ${}^{12}_6\mathrm C$ is $12.0000$ u. Take the mass of a hydrogen atom as $1.0078$ u, the neutron mass as $1.0087$ u and $1$ u $=931.5$ MeV. The binding energy of ${}^{12}_6\mathrm C$ is about:
+- $92.2$ MeV
+- $80.2$ MeV
+- $85.2$ MeV
+- $100.2$ MeV
+= 1
+~ Binding energy is the mass defect times $931.5$ MeV.
+> Parts: $6(1.0078+1.0087)=12.0990$ u.
+> Defect $=0.0990$ u.
+> Energy $=0.0990\times931.5\approx92.2$ MeV.
+! With atomic masses, use hydrogen atoms, not bare protons, so that the electrons cancel.
+@ p2604052-14|Electromagnetic induction
+A metal ring of radius $20$ cm and resistance $2\ \Omega$ lies at right angles to a uniform field $B=(2t^2+2t+3)$ T. With $\pi=\dfrac{22}7$, the induced current at $t=2$ s is about:
+- $0.63$ A
+- $0.063$ A
+- $0.3$ A
+- $6.3$ A
+= 1
+~ The e.m.f. is area times $\dfrac{dB}{dt}$.
+> $\dfrac{dB}{dt}=4t+2=10$ T/s.
+> Area $=\dfrac{22}7\times0.04=0.1257$ m², so the e.m.f. is $1.257$ V.
+> $I=\dfrac{1.257}2\approx0.63$ A.
+! Use the rate of change of $B$, not its value.
+@ p2604052-15|Errors and measurement
+The voltage across a resistor is $(20\pm0.2)$ V and the current through it is $(10\pm0.1)$ A. The greatest error in its resistance, in ohms, is:
+- $0.04$
+- $0.05$
+- $0.06$
+- $0.07$
+= 1
+~ For a quotient the relative errors add.
+> $R=2\ \Omega$.
+> $\dfrac{\Delta R}R=\dfrac{0.2}{20}+\dfrac{0.1}{10}=0.02$.
+> $\Delta R=0.04\ \Omega$.
+! $0.02$ is the relative error. Multiply it by $R$.
+@ p2604052-16|Alternating current
+A series circuit has $R=50\ \Omega$, $L=1.6$ H and $C=40\ \mu$F. At resonance the inductive reactance is:
+- $50\ \Omega$
+- $100\ \Omega$
+- $200\ \Omega$
+- $400\ \Omega$
+= 3
+~ At resonance $\omega=\dfrac1{\sqrt{LC}}$, so $X_L=\sqrt{\dfrac LC}$.
+> $X_L=\sqrt{\dfrac{1.6}{40\times10^{-6}}}=\sqrt{40000}$.
+> $=200\ \Omega$.
+! The resistance does not affect the resonant frequency.
+@ p2604052-17|Units and dimensions
+With $G$ the gravitational constant, $h$ Planck's constant and $c$ the speed of light, $\sqrt{\dfrac{Gh}{c^5}}$ has the dimensions:
+- $[ML^2T^{-1}]$
+- $[M^0L^0T]$
+- $[M^0LT^{-1}]$
+- $[M^0L^0T^{-1}]$
+= 2
+~ Put in the dimensions of each constant.
+> $[G]=[M^{-1}L^3T^{-2}]$ and $[h]=[ML^2T^{-1}]$, so $[Gh]=[L^5T^{-3}]$.
+> Divide by $[c^5]=[L^5T^{-5}]$: $[T^2]$.
+> The square root is $[T]$.
+! Mass cancels between $G$ and $h$.
+@ c2604052-1|Mole concept
+$50$ mL of sulphuric acid, $50\%$ by mass with density $1.3$ g/mL, is added to $20$ g of zinc ($M=65$ g/mol). The volume of hydrogen formed, measured at $22.4$ L/mol, is about:
+- $5.824$ L
+- $7.428$ L
+- $6.892$ L
+- $8.375$ L
+= 3
+~ Find the moles of each reactant. The smaller one limits the reaction.
+> Acid: $50\times1.3\times0.5=32.5$ g, which is $\dfrac{32.5}{98}=0.332$ mol.
+> Zinc: $\dfrac{20}{65}=0.3077$ mol. Zinc runs out first.
+> $\mathrm{H_2}$: $0.3077\times22.4=6.89$ L.
+! The acid is in slight excess. Do not use it for the answer.
+@ c2604052-2|Atomic structure
+Which statements are true?
+(A) Of two orbitals with the same $n+l$, the one with lower $n$ has lower energy.
+(B) The energy of a given orbital, such as $2s$, rises as the atomic number increases.
+(C) A $2p_x$ orbital is smaller than a $3p_x$ orbital.
+(D) None of $5f,\ 6s,\ 4d,\ 5p,\ 5d$ has two radial nodes.
+- A, B and C only
+- A and C only
+- C and D only
+- A only
+= 2
+~ Radial nodes $=n-l-1$. A bigger nuclear charge pulls an orbital to lower energy.
+> A is the $(n+l)$ rule. C: size grows with $n$.
+> B is false: $2s$ in potassium is far lower than in hydrogen.
+> D is false: $5d$ has $5-2-1=2$ radial nodes.
+! Work out the nodes for each orbital before judging D.
+@ c2604052-3|Chemical thermodynamics
+The molar heat capacities at $298$ K and $1$ bar are in the order:
+- $\mathrm{Cu(s)>Br_2(l)>He(g)}$
+- $\mathrm{Br_2(l)>Cu(s)>He(g)}$
+- $\mathrm{He(g)>Br_2(l)>Cu(s)}$
+- $\mathrm{He(g)>Br_2(l)=Cu(s)}$
+= 2
+~ More ways of storing energy means a larger heat capacity.
+> Helium: $\dfrac52R\approx20.8$ J/mol K.
+> Copper: about $3R\approx24.4$ J/mol K.
+> Liquid bromine, a molecular liquid: about $75.7$ J/mol K.
+! This is per mole, not per gram.
+@ c2604052-4|Equilibrium
+For $\mathrm{A(g)\rightleftharpoons B(g)+C(g)}$, start with $a$ mol of A. At equilibrium $(a-x)$ mol of A is left and the total pressure is $p$. Then $K_p$ is:
+- $\dfrac{x^2}{a^2+x^2}\,p$
+- $\dfrac{x^2}{a^2-x^2}\,p$
+- $\dfrac{a+x^2}{x^2}\,p$
+- $\dfrac{a^2-x^2}{x^2}\,p$
+= 2
+~ Use mole fractions to write the partial pressures.
+> Total moles $=a+x$.
+> $p_B=p_C=\dfrac x{a+x}p$ and $p_A=\dfrac{a-x}{a+x}p$.
+> $K_p=\dfrac{x^2p}{(a+x)(a-x)}=\dfrac{x^2}{a^2-x^2}\,p$.
+! The total is $a+x$, not $a$.
+@ c2604052-5|Electrochemistry
+A cell has a zinc rod in $1$ M $\mathrm{ZnSO_4}$ and a silver rod in $\mathrm{AgNO_3}$ of concentration $x$ M. Its e.m.f. is $1.60$ V at $298$ K. Given $E^\circ(\mathrm{Zn^{2+}/Zn})=-0.76$ V, $E^\circ(\mathrm{Ag^+/Ag})=0.80$ V and $\dfrac{2.303RT}F=0.059$ V, $\log x$ is:
+- $\dfrac2{3.9}$
+- $\dfrac4{5.9}$
+- $\dfrac{2.9}2$
+- $\dfrac{5.9}4$
+= 2
+~ Cell reaction: $\mathrm{Zn+2Ag^+\to Zn^{2+}+2Ag}$, with $n=2$.
+> $E^\circ=0.80+0.76=1.56$ V.
+> $1.60=1.56-\dfrac{0.059}2\log\dfrac1{x^2}=1.56+0.059\log x$.
+> $\log x=\dfrac{0.04}{0.059}=\dfrac4{5.9}$.
+! $[\mathrm{Ag^+}]$ is squared, which cancels the $2$ in $\frac{0.059}2$.
+@ c2604052-6|Periodic properties
+Statement I: in each of the four pairs $(\mathrm{Al_2O_3,Cr_2O_3})$, $(\mathrm{Cl_2O_7,Mn_2O_7})$, $(\mathrm{Na_2O,V_2O_3})$ and $(\mathrm{CO,N_2O})$, both oxides have the same nature.
+Statement II: among $\mathrm{Na_2O,Al_2O_3,CO,Cl_2O_7}$, the most basic is $\mathrm{Na_2O}$ and the most acidic is $\mathrm{Cl_2O_7}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Metal oxides become more acidic as the metal's oxidation state rises.
+> $\mathrm{Al_2O_3}$ and $\mathrm{Cr_2O_3}$: amphoteric. $\mathrm{Cl_2O_7}$ and $\mathrm{Mn_2O_7}$: acidic.
+> $\mathrm{Na_2O}$ and $\mathrm{V_2O_3}$: basic. $\mathrm{CO}$ and $\mathrm{N_2O}$: neutral. So I is true.
+> Across a period oxides go from basic to acidic, so II is true.
+! $\mathrm{V_2O_5}$ is amphoteric, but $\mathrm{V_2O_3}$ is basic.
+@ c2604052-7|Coordination compounds
+Statement I: many unpaired electrons in transition metal atoms lead to high enthalpies of atomisation.
+Statement II: the $d$ orbitals split as $d_{xy}=d_{xz}=d_{yz}<d_{x^2-y^2}=d_{z^2}$ in $[\mathrm{Fe(H_2O)_6}]^{3+}$, and as $d_{x^2-y^2}=d_{z^2}=d_{xy}<d_{xz}=d_{yz}$ in $[\mathrm{NiCl_4}]^{2-}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ In a tetrahedral field the splitting is the reverse of the octahedral one: two orbitals below three.
+> Unpaired electrons give strong metallic bonding, so I is true.
+> The octahedral pattern in II is right.
+> For tetrahedral $[\mathrm{NiCl_4}]^{2-}$ it should be $d_{x^2-y^2}=d_{z^2}<d_{xy}=d_{xz}=d_{yz}$. So II is false.
+! $d_{xy}$ always stays with $d_{xz}$ and $d_{yz}$ in these two fields.
+@ c2604052-8|Coordination compounds
+Which statements are correct?
+(A) $[\mathrm{Fe(C_2O_4)_3}]^{3-}$ is more stable than $[\mathrm{Fe(OH)_6}]^{3-}$ and $[\mathrm{Fe(SCN)_6}]^{3-}$.
+(B) $[\mathrm{Cu(NH_3)_4}]^{2+}$ is more stable than $[\mathrm{Cu(en)_2}]^{2+}$.
+(C) Iron is $d^2sp^3$ hybridised in $\mathrm{K_4[Fe(CN)_6]}$.
+(D) $[\mathrm{Fe(NO_2)_3Cl_3}]^{3-}$ can show linkage isomerism.
+(E) $\mathrm{NO_2^-}$ and $\mathrm{SCN^-}$ are not ambidentate.
+- A, B, C, D and E
+- B, C and D only
+- A, C and D only
+- A, B and E only
+= 3
+~ Ligands that form rings with the metal (chelates) give extra stability.
+> A is right: oxalate is a chelating ligand. B is wrong for the same reason, as en chelates and $\mathrm{NH_3}$ does not.
+> C is right: $\mathrm{CN^-}$ is strong and pairs the $3d^6$ electrons.
+> D is right, and E is wrong: $\mathrm{NO_2^-}$ can bind through N or O.
+! D and E contradict each other, so they cannot both be right.
+@ c2604052-9|Hydrocarbons
+The stability order of (A) 2-methylbut-2-ene, (B) cis-but-2-ene, (C) 2,3-dimethylbut-2-ene and (D) propene is:
+- C > A > B > D
+- C > A > D > B
+- B > D > A > C
+- A > C > B > D
+= 1
+~ More alkyl groups on the double bond means more hyperconjugation and more stability.
+> C has $4$ alkyl groups, A has $3$, B has $2$ and D has $1$.
+> Order: C > A > B > D.
+! Cis is less stable than trans, but it still beats an alkene with a single alkyl group.
+@ c2604052-10|Hydrocarbons
+A hydrocarbon of molar mass $72$ g/mol has exactly three primary carbon atoms. It is:
+- 1,1-Dimethylcyclopropane
+- 2,2-Dimethylpropane
+- 2-Methylbutane
+- Pentane
+= 3
+~ $72$ g/mol fits $\mathrm{C_5H_{12}}$. Count the $\mathrm{CH_3}$ groups.
+> Pentane has $2$, 2-methylbutane has $3$ and 2,2-dimethylpropane has $4$.
+> 1,1-Dimethylcyclopropane is $\mathrm{C_5H_{10}}$, with mass $70$.
+! Every $\mathrm{CH_3}$ at the end of a branch is a primary carbon too.
+@ c2604052-11|Aldehydes and ketones
+Statement I: ethanal and semicarbazide, at a suitable pH, give $\mathrm{CH_3CH{=}N{-}NH{-}CONH_2}$.
+Statement II: $\mathrm{C_6H_5CH(OH)OCH_3}$ gives benzaldehyde in dilute acid.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ In semicarbazide only the $\mathrm{NH_2}$ next to NH is a good nucleophile. Hemiacetals break up in acid.
+> I: the end $\mathrm{NH_2}$ of the hydrazine part attacks the C=O group and water is lost. True.
+> II: the compound is a hemiacetal. Dilute acid turns it into benzaldehyde and methanol. True.
+! The $\mathrm{NH_2}$ on the C=O side of semicarbazide does not react, because of resonance.
+@ c2604052-12|Organic analysis
+Statement I: benzamide heated with $\mathrm{Br_2}$ and ethanolic $\mathrm{NaOH}$ gives benzylamine.
+Statement II: nitration of aniline with $\mathrm{HNO_3/H_2SO_4}$ at $288$ K gives more m-nitroaniline than o-nitroaniline.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The Hofmann bromamide reaction removes the carbonyl carbon. In strong acid aniline becomes the anilinium ion.
+> I: benzamide gives aniline, not benzylamine. False.
+> II: the anilinium ion directs to meta. The yields are about $51\%$ para, $47\%$ meta and $2\%$ ortho. True.
+! The amine from the Hofmann reaction has one carbon less than the amide.
+@ c2604052-13|Biomolecules
+Which statement about the tertiary structure of proteins is incorrect?
+- It can be fibrous or globular
+- It is held mainly by hydrogen bonds, disulphide links, van der Waals and electrostatic forces
+- It stays intact when the pH is changed
+- It forms by further folding of the secondary structure
+= 3
+~ A change of pH or temperature disturbs the weak forces and denatures the protein.
+> The globule unfolds and the protein loses its activity, so the structure does not stay intact.
+> The other three statements describe the tertiary structure correctly.
+! Denaturing breaks the secondary and tertiary structures, but the primary structure remains.
+@ c2604052-14|Biomolecules
+Statement I: $\alpha$-D-(+)-glucose and $\beta$-D-(+)-glucose are anomers.
+Statement II: open-chain D-glucose and D-fructose have the same arrangement at C3, C4 and C5.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Anomers differ only at C1. Glucose and fructose differ only at C1 and C2.
+> The $\alpha$ and $\beta$ forms differ in the position of OH at C1. I is true.
+> In the open chains the lower part, C3 to C6, is the same. II is true.
+! This is why both sugars give the same osazone.
+@ c2604052-15|d- and f-block elements
+Filter paper dipped in an acidified solution of X turns green in sulphur dioxide. X is:
+- $\mathrm{KI}$ with starch
+- $\mathrm{KMnO_4}$
+- $\mathrm{Pb(CH_3COO)_2}$
+- $\mathrm{K_2Cr_2O_7}$
+= 4
+~ $\mathrm{SO_2}$ is a reducing agent. Green points to $\mathrm{Cr^{3+}}$.
+> $\mathrm{Cr_2O_7^{2-}+2H^++3SO_2\to2Cr^{3+}+3SO_4^{2-}+H_2O}$.
+> The orange paper turns green.
+! Acidified $\mathrm{KMnO_4}$ would lose its colour, not turn green.
+@ c2604052-16|Coordination compounds
+Find the total number of unpaired electrons in octahedral complexes with these configurations: $d^3$, $d^4$ (low spin), $d^5$ (high spin), $d^6$ (high spin), $d^7$ (low spin).
+= 15
+~ Low spin fills $t_{2g}$ completely first. High spin spreads the electrons out.
+> $d^3$: $3$. $d^4$ low: $t_{2g}^4$, $2$.
+> $d^5$ high: $5$. $d^6$ high: $t_{2g}^4e_g^2$, $4$.
+> $d^7$ low: $t_{2g}^6e_g^1$, $1$.
+> Total $=15$.
+! Low spin $d^4$ has two unpaired electrons, not zero.
+@ c2604052-17|Hydrocarbons
+$\mathrm{RMgI}$ and cold water give a gas of which $1$ g fills $1.4$ dm³ at STP (molar volume $22.4$ dm³). With iodine and $\mathrm{HIO_3}$ this gas gives X, and X with sodium in dry ether gives Y. Find the molar mass of Y in g/mol.
+= 30
+~ The volume of $1$ g gives the molar mass of the gas RH.
+> $M=\dfrac{22.4}{1.4}=16$ g/mol, so the gas is methane.
+> X is $\mathrm{CH_3I}$.
+> The Wurtz reaction joins two methyl groups: Y is ethane, $30$ g/mol.
+! $\mathrm{HIO_3}$ is needed to remove $\mathrm{HI}$, which would reverse the iodination.
+@ c2604052-18|Solutions
+A solution holds $20$ g of haemoglobin in $1$ L at $300$ K. Across a semipermeable membrane from pure water its level settles $80.0$ mm higher. Take density $1000$ kg/m³, $g=10$ m/s² and $R=8.3$ kPa dm³ K⁻¹ mol⁻¹. Find the molar mass of haemoglobin in kg/mol, to the nearest integer.
+= 62
+~ The extra column of liquid balances the osmotic pressure.
+> $\pi=\rho gh=1000\times10\times0.08=800$ Pa $=0.8$ kPa.
+> $M=\dfrac{cRT}\pi=\dfrac{20\times8.3\times300}{0.8}=62250$ g/mol.
+> $=62.25$ kg/mol, which rounds to $62$.
+! Keep the pressure in kPa to match $R$.
+@ c2604052-19|Electrochemistry
+An aqueous solution of MX ($75$ g/mol), $x\%$ by mass with density $1.0$ g/mL, has molar conductivity $123.5$ S cm² mol⁻¹. Its conductance is $1.9\times10^{-3}$ S in a cell of constant $1.3$ cm⁻¹. If $x=y\times10^{-2}$, find $y$.
+= 15
+~ Conductivity is conductance times cell constant. Then $\Lambda_m=\dfrac{1000\,\kappa}c$.
+> $\kappa=1.9\times10^{-3}\times1.3=2.47\times10^{-3}$ S cm⁻¹.
+> $c=\dfrac{2.47}{123.5}=0.02$ mol/L, which is $1.5$ g/L.
+> $1$ L weighs $1000$ g, so $x=0.15\%=15\times10^{-2}$.
+! Per cent means grams in $100$ g, not in $1$ L.
+@ c2604052-20|Alcohols, phenols and ethers
+The acid strength of (A) phenol, (B) p-nitrophenol, (C) ethanol and (D) p-methoxyphenol is in the order:
+- B > A > D > C
+- C > B > A > D
+- B > D > A > C
+- B > A > C > D
+= 1
+~ Groups that pull electrons stabilise the phenoxide ion. Groups that push electrons do the opposite.
+> $\mathrm{NO_2}$ at para makes the phenol much stronger.
+> $\mathrm{OCH_3}$ at para pushes electrons by resonance, so D is weaker than A.
+> Ethanol has no resonance in its anion and is the weakest.
+! Even a phenol with an electron-pushing group is more acidic than an alcohol.
