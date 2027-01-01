@@ -1,0 +1,711 @@
+# JEE Main 2022 · 27 Jun, Shift 1
+@ p2206271-1|Motion in a plane
+A projectile is launched at $20$ m/s at an angle $\alpha$ above the horizontal. After $10$ s its velocity makes an angle $\beta$ with the horizontal. With $g = 10\ \mathrm{m/s^2}$, $\tan\beta$ equals
+- $\tan\alpha+5\sec\alpha$
+- $\tan\alpha-5\sec\alpha$
+- $2\tan\alpha-5\sec\alpha$
+- $2\tan\alpha+5\sec\alpha$
+= 2
+~ The horizontal velocity stays the same and the vertical one changes by $-gt$.
+> $v_x = 20\cos\alpha$ and $v_y = 20\sin\alpha-100$.
+> $\tan\beta = \dfrac{v_y}{v_x} = \tan\alpha-5\sec\alpha$.
+! Adding $gt$ to the upward velocity.
+@ p2206271-2|Motion in a plane
+A girl standing still must tilt her umbrella at $45^\circ$ to the vertical to keep off the rain. When she runs without it at $15\sqrt2$ km/h, the rain hits her head vertically. The speed of the rain relative to her while she runs is
+- $30$ km/h
+- $\dfrac{25}{\sqrt2}$ km/h
+- $\dfrac{30}{\sqrt2}$ km/h
+- $25$ km/h
+= 3
+~ While she runs, the horizontal part of the rain's velocity equals hers.
+> $v\sin45^\circ = 15\sqrt2$, so $v = 30$ km/h relative to the ground.
+> What she sees is the vertical part: $30\cos45^\circ = \dfrac{30}{\sqrt2}$ km/h.
+! Giving $30$ km/h, which is relative to the ground.
+@ p2206271-3|Errors and measurement
+A silver wire has mass $(0.6\pm0.006)$ g, radius $(0.5\pm0.005)$ mm and length $(4\pm0.04)$ cm. The greatest percentage error in its density is
+- $4\%$
+- $3\%$
+- $6\%$
+- $7\%$
+= 1
+~ $\rho = \dfrac m{\pi r^2l}$, so the percentage errors add, with that of $r$ doubled.
+> Each quantity has an error of $1\%$.
+> $1+2\times1+1 = 4\%$.
+! Counting the error of the radius once.
+@ p2206271-4|Conservation of momentum
+Blocks of $10$ kg and $30$ kg lie on the $x$-axis. The $10$ kg block is moved $6$ cm towards the other. To keep the centre of mass where it was, the $30$ kg block must be moved
+- $4$ cm towards the $10$ kg block
+- $2$ cm away from the $10$ kg block
+- $2$ cm towards the $10$ kg block
+- $4$ cm away from the $10$ kg block
+= 3
+~ The centre of mass stays fixed if $m_1\Delta x_1+m_2\Delta x_2 = 0$.
+> $10\times6+30\,\Delta x = 0$.
+> $\Delta x = -2$ cm, which is opposite to the first motion and so towards the $10$ kg block.
+! Moving both blocks in the same direction.
+@ p2206271-5|Current electricity
+A galvanometer of resistance $72\ \Omega$ has a shunt of $8\ \Omega$. What percentage of the total current passes through the galvanometer?
+- $0.1\%$
+- $10\%$
+- $25\%$
+- $0.25\%$
+= 2
+~ The current divides in the inverse ratio of the resistances.
+> $\dfrac{I_g}I = \dfrac8{72+8} = \dfrac1{10}$.
+! Giving the share of the shunt, $90\%$.
+@ p2206271-6|Gravitation
+Statement I: The law of gravitation holds for any pair of bodies in the universe.
+Statement II: A person at the centre of the Earth has zero weight.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Gravitation is universal, and $g$ falls to zero at the centre of the Earth.
+> Newton's law applies to every pair of masses.
+> At the centre the pulls from all sides cancel, so $mg = 0$.
+! Thinking that weight is greatest at the centre.
+@ p2206271-7|Work, energy and power
+A moving particle has a head-on elastic collision with a particle at rest that is $5$ times as heavy. What percentage of its kinetic energy is transferred?
+- $50.0\%$
+- $66.6\%$
+- $55.6\%$
+- $33.3\%$
+= 3
+~ The fraction transferred is $\dfrac{4m_1m_2}{(m_1+m_2)^2}$.
+> $\dfrac{4\times1\times5}{6^2} = \dfrac59$.
+> This is $55.6\%$.
+! Giving the fraction that the first particle keeps, $44.4\%$.
+@ p2206271-8|Mechanical properties of fluids
+A small ball of mass $m$ and density $d_1$ falls through glycerine of density $d_2$ and reaches a constant velocity. The viscous force on it is then
+- $mg\left(1-\dfrac{d_1}{d_2}\right)$
+- $mg\left(1-\dfrac{d_2}{d_1}\right)$
+- $mg\left(\dfrac{d_1}{d_2}-1\right)$
+- $mg\left(\dfrac{d_2}{d_1}-1\right)$
+= 2
+~ At terminal velocity, weight = buoyant force + viscous force.
+> Buoyant force $= \dfrac m{d_1}d_2g$.
+> $F = mg-\dfrac{d_2}{d_1}mg = mg\left(1-\dfrac{d_2}{d_1}\right)$.
+! Turning the density ratio upside down.
+@ p2206271-9|Magnetism and matter
+A paramagnetic material has susceptibility $99$. With $\mu_0 = 4\pi\times10^{-7}$ Wb/(A m), its permeability in Wb/(A m) is
+- $4\pi\times10^{-7}$
+- $4\pi\times10^{-4}$
+- $4\pi\times10^{-5}$
+- $4\pi\times10^{-6}$
+= 3
+~ $\mu = \mu_0(1+\chi)$.
+> $1+99 = 100$.
+> $\mu = 4\pi\times10^{-5}$ Wb/(A m).
+! Using $\chi$ alone for the relative permeability.
+@ p2206271-10|Alternating current
+An alternating current is $I = 5\sin(120\pi t)$ A. How long does it take to rise from zero to its peak?
+- $\dfrac1{60}$ s
+- $60$ s
+- $\dfrac1{120}$ s
+- $\dfrac1{240}$ s
+= 4
+~ The rise from zero to the peak takes a quarter of a period.
+> $T = \dfrac{2\pi}{120\pi} = \dfrac1{60}$ s.
+> $\dfrac T4 = \dfrac1{240}$ s.
+! Giving the whole period.
+@ p2206271-11|Electromagnetic waves
+Match each type of wave with its use or effect.
+(a) Ultraviolet rays, (b) Microwaves, (c) Infrared waves, (d) X-rays
+(i) study of crystal structure, (ii) greenhouse effect, (iii) sterilising surgical instruments, (iv) radar
+- a-iii, b-iv, c-ii, d-i
+- a-iii, b-i, c-ii, d-iv
+- a-iv, b-iii, c-ii, d-i
+- a-iii, b-iv, c-i, d-ii
+= 1
+~ The use follows from the wavelength and energy of the wave.
+> Ultraviolet kills germs, and microwaves make narrow beams for radar.
+> Infrared is trapped by greenhouse gases. X-ray wavelengths match the spacing in crystals.
+! Using X-rays for radar because both detect objects.
+@ p2206271-12|Dual nature of matter
+An $\alpha$ particle and a carbon-12 atom have the same kinetic energy. The ratio of their de Broglie wavelengths, $\lambda_\alpha:\lambda_{\mathrm C}$, is
+- $1:\sqrt3$
+- $\sqrt3:1$
+- $3:1$
+- $2:\sqrt3$
+= 2
+~ $\lambda = \dfrac h{\sqrt{2mK}}$, so $\lambda\propto\dfrac1{\sqrt m}$.
+> $\sqrt{\dfrac{12}4} = \sqrt3$.
+> The ratio is $\sqrt3:1$.
+! Putting the heavier particle's wavelength larger.
+@ p2206271-13|Capacitors
+A charged particle between the plates of a charged, isolated parallel-plate capacitor feels a force of $10$ N. One plate is taken away and the charge on the other does not change. The force on the particle is now
+- $5$ N
+- $10$ N
+- $20$ N
+- zero
+= 1
+~ Each plate gives half of the field between the plates.
+> Between the plates $E = \dfrac\sigma{\varepsilon_0}$, and one plate alone gives $\dfrac\sigma{2\varepsilon_0}$.
+> The force halves to $5$ N.
+! Thinking that the field needs both plates and drops to zero.
+@ p2206271-14|Oscillations
+A particle in simple harmonic motion starts from its mean position. After $3$ s it is first at a displacement of half the amplitude. Its period is
+- $6$ s
+- $8$ s
+- $12$ s
+- $36$ s
+= 4
+~ Use $x = A\sin\omega t$ for a start at the mean position.
+> $\sin(3\omega) = \dfrac12$ gives $3\omega = \dfrac\pi6$.
+> $T = \dfrac{2\pi}\omega = 36$ s.
+! Taking half the amplitude to be reached in one-eighth of a period.
+@ p2206271-15|Waves and sound
+An observer moves towards a source at rest with one-fifth of the speed of sound. The heard frequency is higher by
+- $20\%$
+- $10\%$
+- $5\%$
+- $0\%$
+= 1
+~ For a moving observer, $f' = f\,\dfrac{v+v_o}v$.
+> $f' = f\left(1+\dfrac15\right) = 1.2f$.
+! Using the formula for a moving source, which gives $25\%$.
+@ p2206271-16|Ray optics
+Light goes from air into a medium of refractive index $\sqrt{2n}$. The angle of incidence is twice the angle of refraction. The angle of incidence is
+- $\sin^{-1}(\sqrt n)$
+- $\cos^{-1}\left(\sqrt{\dfrac n2}\right)$
+- $\sin^{-1}(\sqrt{2n})$
+- $2\cos^{-1}\left(\sqrt{\dfrac n2}\right)$
+= 4
+~ Use Snell's law with $i = 2r$.
+> $\sin2r = \sqrt{2n}\sin r$ gives $2\cos r = \sqrt{2n}$.
+> $\cos r = \sqrt{\dfrac n2}$, so $i = 2r = 2\cos^{-1}\sqrt{\dfrac n2}$.
+! Giving $r$ as the answer and not $i$.
+@ p2206271-17|Atoms and nuclei
+A hydrogen atom in its ground state absorbs $10.2$ eV. The angular momentum of its electron rises by ($h = 6.6\times10^{-34}$ J s)
+- $2.10\times10^{-34}$ J s
+- $1.05\times10^{-34}$ J s
+- $3.15\times10^{-34}$ J s
+- $4.2\times10^{-34}$ J s
+= 2
+~ $10.2$ eV takes the electron from $n = 1$ to $n = 2$, and $L = \dfrac{nh}{2\pi}$.
+> $\Delta L = \dfrac h{2\pi}$.
+> $\dfrac{6.6\times10^{-34}}{6.28} = 1.05\times10^{-34}$ J s.
+! Giving the new angular momentum and not the change.
+@ p2206271-18|Kinetic theory
+A mixture of $\mathrm{H_2}$ and $\mathrm{O_2}$ has volume $2000\ \mathrm{cm^3}$, temperature $300$ K, pressure $100$ kPa and mass $0.76$ g. The ratio of moles of $\mathrm{H_2}$ to moles of $\mathrm{O_2}$ is about ($R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$)
+- $\dfrac13$
+- $\dfrac31$
+- $\dfrac1{16}$
+- $\dfrac{16}1$
+= 2
+~ The gas law gives the total moles, and the mass gives a second equation.
+> $n_1+n_2 = \dfrac{10^5\times2\times10^{-3}}{8.3\times300} = 0.08$.
+> $2n_1+32n_2 = 0.76$ gives $n_2 = 0.02$ and $n_1 = 0.06$.
+> The ratio is $3:1$.
+! Giving the ratio of $\mathrm{O_2}$ to $\mathrm{H_2}$.
+@ p2206271-19|Thermodynamics
+A Carnot engine takes heat from a reservoir at $527\ {}^\circ\mathrm C$ and rejects heat to a sink at $200$ K. It does $12000$ kJ of work. The heat taken from the reservoir is $x\times10^6$ J. Find $x$.
+= 16
+~ $W = \eta Q_1$ with $\eta = 1-\dfrac{T_2}{T_1}$.
+> $T_1 = 800$ K, so $\eta = 1-\dfrac{200}{800} = \dfrac34$.
+> $Q_1 = \dfrac{12000}{0.75} = 16000$ kJ $= 16\times10^6$ J.
+! Leaving $527\ {}^\circ\mathrm C$ in Celsius.
+@ p2206271-20|Wave optics
+In Young's experiment the slits are $0.6$ mm apart and the screen is $80$ cm away. The first dark fringe is directly opposite one of the slits. Find the wavelength in nm.
+= 450
+~ The point opposite a slit is $\dfrac d2$ from the centre of the screen.
+> First dark fringe: $y = \dfrac{\lambda D}{2d} = \dfrac d2$, so $\lambda = \dfrac{d^2}D$.
+> $\lambda = \dfrac{(0.6\times10^{-3})^2}{0.8} = 4.5\times10^{-7}$ m $= 450$ nm.
+! Putting the dark fringe at a distance $d$ from the centre.
+@ p2206271-21|Atoms and nuclei
+The electron of $\mathrm{Li^{2+}}$ is raised from the first orbit to the third by light of wavelength $x\times10^{-10}$ m. Find $x$ to the nearest integer. ($hc = 1242$ eV nm, ground state energy of hydrogen $-13.6$ eV)
+= 114
+~ $\Delta E = 13.6Z^2\left(1-\dfrac19\right)$.
+> $\Delta E = 13.6\times9\times\dfrac89 = 108.8$ eV.
+> $\lambda = \dfrac{1242}{108.8} = 11.4$ nm $= 114\times10^{-10}$ m.
+! Forgetting the factor $Z^2 = 9$.
+@ p2206271-22|Current electricity
+A wire of radius $R = 4$ mm carries a uniform current density of $4\times10^6\ \mathrm{A/m^2}$. The current through the part between radial distances $\dfrac R2$ and $R$ is $x\pi$ A. Find $x$.
+= 48
+~ Current = current density × area of the ring.
+> Area $= \pi\left(R^2-\dfrac{R^2}4\right) = \dfrac{3\pi}4\times16\times10^{-6} = 12\pi\times10^{-6}\ \mathrm{m^2}$.
+> $I = 4\times10^6\times12\pi\times10^{-6} = 48\pi$ A.
+! Using a ring of area $\pi\left(\dfrac R2\right)^2$.
+@ p2206271-23|Capacitors
+A $50$ pF capacitor is charged to $100$ V and then connected to an identical uncharged capacitor. Find the electrostatic energy lost, in nJ.
+= 125
+~ The charge is shared equally, so the final energy is half the initial energy.
+> $U_i = \dfrac12\times50\times10^{-12}\times10^4 = 250$ nJ.
+> $U_f = \dfrac{q^2}{2(2C)} = 125$ nJ, so the loss is $125$ nJ.
+! Assuming that energy is conserved because charge is.
+@ p2206271-24|Circular motion
+A wooden bob of mass $50$ g hangs at rest on a $2$ m string. A $75$ g bullet hits it with speed $v$ and comes out with speed $\dfrac v3$. The bob just completes a vertical circle. Find $v$ in m/s. ($g = 10\ \mathrm{m/s^2}$)
+= 10
+~ Conserve momentum in the hit, and use $\sqrt{5gl}$ for the bob.
+> The bob needs $u = \sqrt{5\times10\times2} = 10$ m/s.
+> $75v = 75\times\dfrac v3+50\times10$, so $50v = 500$.
+> $v = 10$ m/s.
+! Using $\sqrt{2gl}$ or $\sqrt{4gl}$ for the speed at the bottom.
+@ c2206271-1|Chemical bonding
+Match each shape with a molecule.
+(A) T-shaped, (B) Trigonal planar, (C) Square planar, (D) See-saw
+(I) $\mathrm{XeF_4}$, (II) $\mathrm{SF_4}$, (III) $\mathrm{ClF_3}$, (IV) $\mathrm{BF_3}$
+- A-I, B-II, C-III, D-IV
+- A-III, B-IV, C-I, D-II
+- A-III, B-IV, C-II, D-I
+- A-IV, B-III, C-I, D-II
+= 2
+~ Count bond pairs and lone pairs on the central atom.
+> $\mathrm{ClF_3}$: 3 bonds and 2 lone pairs, T-shaped. $\mathrm{BF_3}$: 3 bonds, trigonal planar.
+> $\mathrm{XeF_4}$: 4 bonds and 2 lone pairs, square planar. $\mathrm{SF_4}$: 4 bonds and 1 lone pair, see-saw.
+! Giving $\mathrm{SF_4}$ and $\mathrm{XeF_4}$ the same shape because both have four bonds.
+@ c2206271-2|Chemical thermodynamics
+Match the lists.
+(A) Spontaneous process, (B) Process with $\Delta P = 0$ and $\Delta T = 0$, (C) $\Delta H$ of a reaction, (D) Exothermic process
+(I) $\Delta H<0$, (II) $\Delta G_{T, P}<0$, (III) Isothermal and isobaric process, (IV) Bond energies of reactants minus bond energies of products
+- A-III, B-II, C-IV, D-I
+- A-II, B-III, C-IV, D-I
+- A-II, B-III, C-I, D-IV
+- A-II, B-I, C-III, D-IV
+= 2
+~ At constant temperature and pressure, $\Delta G$ decides spontaneity.
+> Spontaneous: $\Delta G<0$. Exothermic: $\Delta H<0$.
+> Breaking bonds takes in energy, so $\Delta H$ = bond energies of reactants − those of products.
+! Linking spontaneous change with $\Delta H<0$.
+@ c2206271-3|Solutions
+Match the lists.
+(A) Lyophilic colloid, (B) Emulsion, (C) Positively charged colloid, (D) Negatively charged colloid
+(I) Liquid-liquid colloid, (II) Protective colloid, (III) $\mathrm{FeCl_3+NaOH}$, (IV) $\mathrm{FeCl_3}$ + hot water
+- A-II, B-I, C-IV, D-III
+- A-III, B-I, C-IV, D-II
+- A-II, B-I, C-III, D-IV
+- A-III, B-II, C-I, D-IV
+= 1
+~ The ion adsorbed on the particles sets the charge of a hydrated ferric oxide sol.
+> In hot water, $\mathrm{Fe^{3+}}$ is adsorbed and the sol is positive.
+> With excess $\mathrm{NaOH}$, $\mathrm{OH^-}$ is adsorbed and the sol is negative.
+> Lyophilic colloids protect lyophobic ones, and an emulsion is liquid in liquid.
+! Swapping the two ferric oxide sols.
+@ c2206271-4|Periodic properties
+Assertion A: The ionic radii of $\mathrm{O^{2-}}$ and $\mathrm{Mg^{2+}}$ are the same.
+Reason R: $\mathrm{O^{2-}}$ and $\mathrm{Mg^{2+}}$ are isoelectronic.
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 4
+~ For ions with equal numbers of electrons, a higher nuclear charge means a smaller ion.
+> Both have $10$ electrons, so R is true.
+> $\mathrm{Mg}$ has $12$ protons and $\mathrm O$ has $8$, so $\mathrm{Mg^{2+}}$ is much smaller. A is false.
+! Assuming that isoelectronic ions have the same size.
+@ c2206271-5|d- and f-block elements
+Match the lists.
+(A) Treatment of gold ore, (B) Leaching of alumina, (C) Froth stabiliser, (D) Blister copper
+(I) Aniline, (II) $\mathrm{NaOH}$, (III) $\mathrm{SO_2}$, (IV) $\mathrm{NaCN}$
+- A-IV, B-III, C-II, D-I
+- A-IV, B-II, C-I, D-III
+- A-III, B-II, C-I, D-IV
+- A-II, B-IV, C-III, D-I
+= 2
+~ Recall the reagent used in each step of metal extraction.
+> Gold is leached with $\mathrm{NaCN}$, and bauxite with $\mathrm{NaOH}$.
+> Aniline stabilises the froth. Blisters on copper form as $\mathrm{SO_2}$ escapes.
+! Taking aniline as the collector instead of the stabiliser.
+@ c2206271-6|p-block elements
+Dilute $\mathrm{H_2SO_4}$ is added to $\mathrm{BaO_2}$. The products are
+- $\mathrm{BaO}$, $\mathrm{SO_2}$ and $\mathrm{H_2O}$
+- $\mathrm{BaHSO_4}$ and $\mathrm{O_2}$
+- $\mathrm{BaSO_4}$, $\mathrm{H_2}$ and $\mathrm{O_2}$
+- $\mathrm{BaSO_4}$ and $\mathrm{H_2O_2}$
+= 4
+~ $\mathrm{BaO_2}$ is a peroxide, so acid sets free hydrogen peroxide.
+> $\mathrm{BaO_2+H_2SO_4\to BaSO_4\downarrow+H_2O_2}$.
+! Treating it as an ordinary oxide, which would give water only.
+@ c2206271-7|p-block elements
+Beryllium chloride reacts with $\mathrm{LiAlH_4}$ to give
+- $\mathrm{Be+Li[AlCl_4]+H_2}$
+- $\mathrm{Be+AlH_3+LiCl+HCl}$
+- $\mathrm{BeH_2+LiCl+AlCl_3}$
+- $\mathrm{BeH_2+Li[AlCl_4]}$
+= 3
+~ $\mathrm{LiAlH_4}$ supplies hydride ions to beryllium.
+> $\mathrm{2BeCl_2+LiAlH_4\to2BeH_2+LiCl+AlCl_3}$.
+> This is the standard way to make $\mathrm{BeH_2}$, as Be does not combine directly with hydrogen.
+! Expecting reduction to beryllium metal.
+@ c2206271-8|p-block elements
+Match each silicon compound with what it is or forms.
+(A) $\mathrm{(CH_3)_4Si}$, (B) $\mathrm{CH_3Si(OH)_3}$, (C) $\mathrm{(CH_3)_2Si(OH)_2}$, (D) $\mathrm{(CH_3)_3SiOH}$
+(I) Chain silicone, (II) Dimeric silicone, (III) Silane, (IV) 2D silicone
+- A-III, B-II, C-I, D-IV
+- A-IV, B-I, C-II, D-III
+- A-II, B-I, C-IV, D-III
+- A-III, B-IV, C-I, D-II
+= 4
+~ The number of $-\mathrm{OH}$ groups sets how many links each silicon can make.
+> No $-\mathrm{OH}$: a silane. One: a dimer.
+> Two: a chain. Three: a cross-linked sheet.
+! Giving the chain to the compound with three $-\mathrm{OH}$ groups.
+@ c2206271-9|p-block elements
+White phosphorus is heated with concentrated $\mathrm{NaOH}$ in an inert atmosphere. The main products are
+- $\mathrm{Na_3P}$ and $\mathrm{H_2O}$
+- $\mathrm{H_3PO}$ and $\mathrm{NaH}$
+- $\mathrm{P(OH)_3}$ and $\mathrm{NaH_2PO_4}$
+- $\mathrm{PH_3}$ and $\mathrm{NaH_2PO_2}$
+= 4
+~ Phosphorus is both oxidised and reduced (disproportionation).
+> $\mathrm{P_4+3NaOH+3H_2O\to PH_3+3NaH_2PO_2}$.
+> P goes from $0$ to $-3$ and to $+1$.
+! Choosing the phosphate, where P would be $+5$.
+@ c2206271-10|Coordination compounds
+Which complex has the largest crystal field stabilisation?
+- $[\mathrm{Ti(H_2O)_6}]^{3+}$
+- $[\mathrm{Co(H_2O)_6}]^{2+}$
+- $[\mathrm{Co(CN)_6}]^{3-}$
+- $[\mathrm{Cu(NH_3)_4}]^{2+}$
+= 3
+~ A strong-field ligand, a high charge on the metal and a full $t_{2g}$ set all raise it.
+> $\mathrm{Co^{3+}}$ with $\mathrm{CN^-}$ is low-spin $t_{2g}^6$, with $-2.4\Delta_o$ and a large $\Delta_o$.
+> The others have weaker ligands or fewer stabilised electrons.
+! Comparing only the oxidation states of the metals.
+@ c2206271-11|Amines
+Statement I: In Hofmann degradation, only an alkyl group, and never an aryl group, can migrate from the carbonyl carbon of the amide to nitrogen.
+Statement II: The group migrates to an electron-deficient atom.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ In this rearrangement the group moves from carbon to an electron-poor nitrogen.
+> Benzamide gives aniline, so a phenyl group migrates too. I is false.
+> Loss of $\mathrm{Br^-}$ leaves the nitrogen short of electrons. II is true.
+! Recalling only the alkyl amide examples.
+@ c2206271-12|Redox reactions
+In the non-stoichiometric oxide $\mathrm{Fe_{0.93}O}$, some $\mathrm{Fe^{2+}}$ ions are replaced by $\mathrm{Fe^{3+}}$ to keep the charge balanced. What percentage of the iron ions is $\mathrm{Fe^{2+}}$? (nearest integer)
+= 85
+~ Balance the charge for one mole of $\mathrm{O^{2-}}$.
+> With $y$ mol of $\mathrm{Fe^{3+}}$: $2(0.93-y)+3y = 2$, so $y = 0.14$.
+> $\mathrm{Fe^{2+}} = 0.79$ mol, and $\dfrac{0.79}{0.93}\times100\approx85\%$.
+! Dividing by $1$ in place of $0.93$.
+@ c2206271-13|Atomic structure
+The uncertainty in the velocity of a particle is $2.4\times10^{-26}$ m/s and in its position $10^{-7}$ m. Taking the least uncertainty product, find its mass in grams, to the nearest integer. ($h = 6.626\times10^{-34}$ J s)
+= 22
+~ $\Delta x\cdot m\Delta v = \dfrac h{4\pi}$.
+> $m = \dfrac{6.626\times10^{-34}}{4\times3.14\times10^{-7}\times2.4\times10^{-26}}$.
+> $m = 0.022$ kg $= 22$ g.
+! Giving the answer in kilograms.
+@ c2206271-14|Solutions
+$2$ g of the same non-volatile non-electrolyte is dissolved in $200$ g of solvent A and in $200$ g of solvent B. The ebullioscopic constants of A and B are in the ratio $1:8$. The elevations of boiling point are in the ratio $1:y$. Find $y$.
+= 8
+~ $\Delta T_b = K_bm$ and the molality is the same in both.
+> $\dfrac{\Delta T_A}{\Delta T_B} = \dfrac{K_A}{K_B} = \dfrac18$.
+> $y = 8$.
+! Turning the ratio upside down.
+@ c2206271-15|Equilibrium
+For $\mathrm{2NOCl(g)\rightleftharpoons2NO(g)+Cl_2(g)}$, $2.0$ mol of $\mathrm{NOCl}$ is put in a $1$ L flask. At equilibrium $[\mathrm{NO}] = 0.4$ mol/L. The equilibrium constant is $x\times10^{-4}$. Find $x$.
+= 125
+~ Find the other concentrations from the equation.
+> $[\mathrm{Cl_2}] = 0.2$ and $[\mathrm{NOCl}] = 2.0-0.4 = 1.6$ mol/L.
+> $K_c = \dfrac{(0.4)^2\times0.2}{(1.6)^2} = 0.0125 = 125\times10^{-4}$.
+! Taking $[\mathrm{Cl_2}]$ equal to $[\mathrm{NO}]$.
+@ c2206271-16|Electrochemistry
+At $25\ {}^\circ\mathrm C$ the limiting molar conductivities of $\mathrm{NaI}$, $\mathrm{NaNO_3}$ and $\mathrm{AgNO_3}$ are $12.7$, $12.0$ and $13.3\ \mathrm{mS\,m^2\,mol^{-1}}$. Find that of $\mathrm{AgI}$ in the same unit.
+= 14
+~ Kohlrausch's law: the ions contribute independently.
+> $\Lambda(\mathrm{AgI}) = \Lambda(\mathrm{AgNO_3})+\Lambda(\mathrm{NaI})-\Lambda(\mathrm{NaNO_3})$.
+> $13.3+12.7-12.0 = 14.0$.
+! Subtracting the wrong salt.
+@ c2206271-17|Chemical kinetics
+For a first-order reaction, $\ln k = 33.24-\dfrac{2.0\times10^4\ \mathrm K}T$. Find the activation energy in kJ/mol. ($R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$)
+= 166
+~ Compare with $\ln k = \ln A-\dfrac{E_a}{RT}$.
+> $E_a = 2.0\times10^4\times8.3 = 1.66\times10^5$ J/mol.
+> $E_a = 166$ kJ/mol.
+! Bringing in the factor $2.303$, which belongs to the $\log_{10}$ form.
+@ c2206271-18|d- and f-block elements
+Acidified $\mathrm{KMnO_4}$ oxidises oxalic acid. Find the spin-only magnetic moment of the manganese product in B.M., to the nearest integer.
+= 6
+~ In acid, $\mathrm{MnO_4^-}$ is reduced to $\mathrm{Mn^{2+}}$.
+> $\mathrm{Mn^{2+}}$ is $3d^5$ with five unpaired electrons.
+> $\mu = \sqrt{5\times7} = 5.92\approx6$ B.M.
+! Taking $\mathrm{MnO_2}$ as the product, which is for neutral or weakly basic solution.
+@ m2206271-1|Complex numbers
+The area of the polygon whose vertices are the non-real roots of $\bar z = iz^2$ is
+- $\dfrac{3\sqrt3}4$
+- $\dfrac{3\sqrt3}2$
+- $\dfrac32$
+- $\dfrac34$
+= 1
+~ Take the modulus first, then multiply by $z$.
+> $|z| = |z|^2$ gives $|z| = 1$ for non-zero $z$.
+> $1 = iz^3$, so $z^3 = -i$. Its three roots are the corners of an equilateral triangle in the unit circle, and none is real.
+> Area $= \dfrac{3\sqrt3}4$.
+! Taking the side of the triangle as $1$.
+@ m2206271-2|Matrices and determinants
+The system $x+2y+z = 2$, $\alpha x+3y-z = \alpha$, $-\alpha x+y+2z = -\alpha$ is inconsistent. Then $\alpha$ equals
+- $\dfrac52$
+- $-\dfrac52$
+- $\dfrac72$
+- $-\dfrac72$
+= 4
+~ An inconsistent system must have determinant zero.
+> $\Delta = 7-2\alpha+4\alpha = 7+2\alpha$, so $\alpha = -\dfrac72$.
+> Then $\dfrac75(\text{eq 1})-\dfrac35(\text{eq 2})$ has the left side of eq 3, but the right sides are $4.9$ and $3.5$, so there is no solution.
+! Making a sign slip in the expansion.
+@ m2206271-3|Sequences and series
+$x = \displaystyle\sum_{n=0}^\infty a^n$, $y = \displaystyle\sum_{n=0}^\infty b^n$, $z = \displaystyle\sum_{n=0}^\infty c^n$, where $a, b, c$ are in A.P., $|a|, |b|, |c|<1$ and $abc\ne0$. Then
+- $x, y, z$ are in A.P.
+- $x, y, z$ are in G.P.
+- $\dfrac1x, \dfrac1y, \dfrac1z$ are in A.P.
+- $\dfrac1x+\dfrac1y+\dfrac1z = 1-(a+b+c)$
+= 3
+~ Each sum is a geometric series, so $\dfrac1x = 1-a$.
+> $1-a, 1-b, 1-c$ are in A.P. when $a, b, c$ are.
+> The sum of the reciprocals is $3-(a+b+c)$, so the last choice fails.
+! Saying that $x, y, z$ themselves are in A.P.
+@ m2206271-4|Differential equations
+The solution of $\dfrac{dy}{dx} = \dfrac{ax-by+a}{bx+cy+a}$ ($a, b, c$ constants, $a\ne0$) is a circle through $(2, 5)$. The shortest distance from $(11, 6)$ to this circle is
+- $10$
+- $8$
+- $7$
+- $5$
+= 2
+~ Cross-multiply and integrate, then ask for a circle.
+> $b(x\,dy+y\,dx)+(cy+a)\,dy = (ax+a)\,dx$. A circle needs $b = 0$ and $c = -a$.
+> $x^2+y^2+2x-2y = k$, and $(2, 5)$ gives $k = 23$. The centre is $(-1, 1)$ and the radius $5$.
+> The distance from $(11, 6)$ to the centre is $13$, so the answer is $13-5 = 8$.
+! Giving the distance to the centre.
+@ m2206271-5|Limits and continuity
+$a$ is an integer and $\displaystyle\lim_{x\to7}\dfrac{18-[1-x]}{[x-3a]}$ exists, where $[t]$ is the greatest integer $\le t$. Then $a$ is
+- $-6$
+- $-2$
+- $2$
+- $6$
+= 1
+~ Work out the two one-sided limits and equate them.
+> $x\to7^-$: $[1-x] = -6$ and $[x-3a] = 6-3a$, which gives $\dfrac{24}{6-3a}$.
+> $x\to7^+$: $[1-x] = -7$ and $[x-3a] = 7-3a$, which gives $\dfrac{25}{7-3a}$.
+> $24(7-3a) = 25(6-3a)$ gives $a = -6$.
+! Swapping the values of $[1-x]$ on the two sides.
+@ m2206271-6|Application of derivatives
+The number of distinct real roots of $x^4-4x+1 = 0$ is
+- $4$
+- $2$
+- $1$
+- $0$
+= 2
+~ Look at the turning points of $f(x) = x^4-4x+1$.
+> $f'(x) = 4(x^3-1)$ is zero only at $x = 1$, where $f = -2$.
+> $f\to\infty$ on both sides, so the curve crosses the axis twice.
+! Assuming that a quartic has four real roots.
+@ m2206271-7|Application of derivatives
+A triangle has sides $10+x^2$, $10+x^2$ and $20-2x^2$. Its area is greatest at $x = k$. Then $3k^2$ equals
+- $5$
+- $8$
+- $10$
+- $12$
+= 3
+~ Find the height of the isosceles triangle on the base $20-2x^2$.
+> Height $= \sqrt{(10+x^2)^2-(10-x^2)^2} = \sqrt{40x^2}$.
+> Area $= \sqrt{40}\,(10x-x^3)$ for $x>0$.
+> The derivative is zero when $3x^2 = 10$.
+! Giving $k^2$ in place of $3k^2$.
+@ m2206271-8|Differential equations
+$\cos^{-1}\dfrac y2 = \log_e\left(\dfrac x5\right)^5$ with $|y|<2$. Then
+- $x^2y''+xy'-25y = 0$
+- $x^2y''-xy'-25y = 0$
+- $x^2y''-xy'+25y = 0$
+- $x^2y''+xy'+25y = 0$
+= 4
+~ Write $y = 2\cos\left(5\ln\dfrac x5\right)$ and differentiate twice.
+> $xy' = -10\sin\left(5\ln\dfrac x5\right)$.
+> Differentiate again: $xy''+y' = -\dfrac{50}x\cos\left(5\ln\dfrac x5\right) = -\dfrac{25y}x$.
+> So $x^2y''+xy'+25y = 0$.
+! Losing the minus sign from the derivative of cosine.
+@ m2206271-9|Indefinite integration
+$\displaystyle\int\dfrac{(x^2+1)e^x}{(x+1)^2}\,dx = f(x)e^x+C$. The value of $\dfrac{d^3f}{dx^3}$ at $x = 1$ is
+- $-\dfrac34$
+- $\dfrac34$
+- $-\dfrac32$
+- $\dfrac32$
+= 2
+~ Look for the form $e^x(f+f')$.
+> $f(x) = \dfrac{x-1}{x+1}$ has $f' = \dfrac2{(x+1)^2}$, and $f+f' = \dfrac{x^2+1}{(x+1)^2}$.
+> $f''' = \dfrac{12}{(x+1)^4}$.
+> At $x = 1$ it is $\dfrac{12}{16} = \dfrac34$.
+! Taking $f$ as the whole fraction in the integral.
+@ m2206271-10|Definite integration
+$\displaystyle\int_{-2}^2\dfrac{|x^3+x|}{e^{x|x|}+1}\,dx$ equals
+- $5e^2$
+- $3e^{-2}$
+- $4$
+- $6$
+= 4
+~ The numerator is even and $x|x|$ is odd. Add the values at $x$ and $-x$.
+> $\dfrac1{e^t+1}+\dfrac1{e^{-t}+1} = 1$.
+> The integral becomes $\displaystyle\int_0^2(x^3+x)\,dx = 4+2 = 6$.
+! Keeping the full range $-2$ to $2$ after adding, which doubles the answer.
+@ m2206271-11|Differential equations
+$\dfrac{dy}{dx}+\dfrac{2^{x-y}(2^y-1)}{2^x-1} = 0$ with $x, y>0$ and $y(1) = 1$. Then $y(2)$ equals
+- $2+\log_23$
+- $2+\log_32$
+- $2-\log_32$
+- $2-\log_23$
+= 4
+~ The variables separate.
+> $\dfrac{2^y\,dy}{2^y-1} = -\dfrac{2^x\,dx}{2^x-1}$ gives $(2^y-1)(2^x-1) = c$.
+> $y(1) = 1$ gives $c = 1$.
+> At $x = 2$: $2^y = \dfrac43$, so $y = 2-\log_23$.
+! Writing $2^{x-y}$ on one side without splitting it.
+@ m2206271-12|Coordinate geometry
+In an isosceles triangle $ABC$ with $AB = AC$, $A$ is $(6, 1)$ and the base $BC$ lies on $2x+y = 4$. $B$ lies on $x+3y = 7$. If $(\alpha, \beta)$ is the centroid, then $15(\alpha+\beta)$ equals
+- $39$
+- $41$
+- $51$
+- $63$
+= 3
+~ The foot of the perpendicular from $A$ is the midpoint $M$ of $BC$.
+> $M = (6, 1)-\dfrac95(2, 1) = \left(\dfrac{12}5, -\dfrac45\right)$.
+> Centroid $= \dfrac{A+2M}3 = \left(\dfrac{18}5, -\dfrac15\right)$.
+> $15\times\dfrac{17}5 = 51$.
+! Dividing the median in the ratio $1:2$ from $A$.
+@ m2206271-13|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2} = 1$ ($a>b$) has eccentricity $\dfrac14$ and passes through $\left(-4\sqrt{\dfrac25}, 3\right)$. Then $a^2+b^2$ equals
+- $29$
+- $31$
+- $32$
+- $34$
+= 2
+~ The eccentricity links $b^2$ with $a^2$.
+> $b^2 = a^2\left(1-\dfrac1{16}\right) = \dfrac{15a^2}{16}$.
+> $\dfrac{32}{5a^2}+\dfrac{9\times16}{15a^2} = \dfrac{16}{a^2} = 1$.
+> $a^2 = 16$ and $b^2 = 15$, which add to $31$.
+! Using $e$ in place of $e^2$.
+@ m2206271-14|Three-dimensional geometry
+The direction cosines $l, m, n$ of two lines satisfy $l+m-n = 0$ and $3l^2+m^2+cnl = 0$. The lines are parallel. The positive value of $c$ is
+- $6$
+- $4$
+- $3$
+- $2$
+= 1
+~ Parallel lines mean that the quadratic in $\dfrac lm$ has equal roots.
+> Put $n = l+m$: $(3+c)l^2+clm+m^2 = 0$.
+> $c^2-4(3+c) = 0$, so $(c-6)(c+2) = 0$.
+> The positive value is $6$.
+! Using the condition for perpendicular lines.
+@ m2206271-15|Vectors
+$\vec a = \hat i+\hat j-\hat k$ and $\vec c = 2\hat i-3\hat j+2\hat k$. How many vectors $\vec b$ satisfy $\vec b\times\vec c = \vec a$ with $|\vec b|\in\{1, 2, \ldots, 10\}$?
+- $0$
+- $1$
+- $2$
+- $3$
+= 1
+~ $\vec b\times\vec c$ must be perpendicular to $\vec c$.
+> $\vec a\cdot\vec c = 2-3-2 = -3\ne0$.
+> So no such $\vec b$ exists.
+! Starting to solve for $\vec b$ without this check.
+@ m2206271-16|Probability
+Five numbers $x_1<x_2<x_3<x_4<x_5$ are picked at random from $1, 2, \ldots, 18$. The probability that $x_2 = 7$ and $x_4 = 11$ is
+- $\dfrac1{136}$
+- $\dfrac1{72}$
+- $\dfrac1{68}$
+- $\dfrac1{34}$
+= 3
+~ Fix $7$ and $11$ and count the choices for the other three.
+> $x_1$: $6$ ways. $x_3\in\{8, 9, 10\}$: $3$ ways. $x_5$: $7$ ways.
+> $\dfrac{6\times3\times7}{{}^{18}C_5} = \dfrac{126}{8568} = \dfrac1{68}$.
+! Letting $x_3$ be any number from $7$ to $11$.
+@ m2206271-17|Probability
+$X$ is binomial with $n = 7$, and $P(X = 3) = 5P(X = 4)$. The sum of the mean and variance of $X$ is
+- $\dfrac{105}{16}$
+- $\dfrac7{16}$
+- $\dfrac{77}{36}$
+- $\dfrac{49}{16}$
+= 3
+~ ${}^7C_3 = {}^7C_4$, so the ratio depends only on $p$ and $q$.
+> $q = 5p$, so $p = \dfrac16$.
+> Mean $= \dfrac76$ and variance $= \dfrac{35}{36}$.
+> The sum is $\dfrac{77}{36}$.
+! Writing $p = 5q$.
+@ m2206271-18|Trigonometry
+$\cos\dfrac{2\pi}7+\cos\dfrac{4\pi}7+\cos\dfrac{6\pi}7$ equals
+- $-1$
+- $-\dfrac12$
+- $-\dfrac13$
+- $-\dfrac14$
+= 2
+~ The seven seventh roots of unity add to zero.
+> Their real parts: $1+2\left(\cos\dfrac{2\pi}7+\cos\dfrac{4\pi}7+\cos\dfrac{6\pi}7\right) = 0$.
+> The sum is $-\dfrac12$.
+! Forgetting the root $1$ itself.
+@ m2206271-19|Inverse trigonometric functions
+$\sin^{-1}\left(\sin\dfrac{2\pi}3\right)+\cos^{-1}\left(\cos\dfrac{7\pi}6\right)+\tan^{-1}\left(\tan\dfrac{3\pi}4\right)$ equals
+- $\dfrac{11\pi}{12}$
+- $\dfrac{17\pi}{12}$
+- $\dfrac{31\pi}{12}$
+- $-\dfrac{3\pi}4$
+= 1
+~ Bring each angle into the principal range.
+> $\dfrac{2\pi}3\to\dfrac\pi3$, $\dfrac{7\pi}6\to\dfrac{5\pi}6$, $\dfrac{3\pi}4\to-\dfrac\pi4$.
+> $\dfrac{4\pi+10\pi-3\pi}{12} = \dfrac{11\pi}{12}$.
+! Cancelling the functions directly, which gives $\dfrac{31\pi}{12}$.
+@ m2206271-20|Logic
+$(\sim(p\land q))\lor q$ is equivalent to
+- $q\to(p\land q)$
+- $p\to q$
+- $p\to(p\to q)$
+- $p\to(p\lor q)$
+= 4
+~ Simplify with De Morgan's law.
+> $(\sim p)\lor(\sim q)\lor q$ is always true.
+> Of the choices, only $p\to(p\lor q)$ is always true.
+! Stopping at $(\sim p)\lor q$ by dropping $\sim q$.
+@ m2206271-21|Matrices and determinants
+$\operatorname{adj}(\operatorname{adj}A) = \begin{bmatrix}14&28&-14\\-14&14&28\\28&-14&14\end{bmatrix}$ for a $3\times3$ matrix $A$. Find the positive value of $|A|$.
+= 14
+~ For order $3$, $|\operatorname{adj}(\operatorname{adj}A)| = |A|^4$.
+> Take $14$ from each row: $14^3\begin{vmatrix}1&2&-1\\-1&1&2\\2&-1&1\end{vmatrix} = 14^3\times14$.
+> $|A|^4 = 14^4$, so $|A| = 14$.
+! Using the power $2$, which is for a single adjoint.
+@ m2206271-22|Permutations and combinations
+Sixteen cubes, $11$ identical blue ones and $5$ identical red ones, are placed in a row. Between any two red cubes there must be at least $2$ blue cubes. In how many ways can this be done?
+= 56
+~ Put the required blue cubes in first, then share out the rest.
+> The $4$ gaps between red cubes need $8$ blue cubes, so $3$ are left.
+> These go freely into $6$ places ($4$ gaps and $2$ ends): ${}^{3+5}C_5 = 56$.
+! Forgetting the two ends of the row.
+@ m2206271-23|Binomial theorem
+In $\left(\dfrac{\sqrt x}{5^{1/4}}+\dfrac{\sqrt5}{x^{1/3}}\right)^{60}$ the coefficient of $x^{10}$ is $5^k\cdot l$, with $l$ a natural number not divisible by $5$. Find $k$.
+= 5
+~ Find the term, then count the factors of $5$ in it, including those in the binomial coefficient.
+> The power of $x$ is $\dfrac{60-r}2-\dfrac r3 = 10$, so $r = 24$.
+> The powers of $5$ outside ${}^{60}C_{24}$ give $-\dfrac{36}4+\dfrac{24}2 = 3$.
+> ${}^{60}C_{24}$ has $14-4-8 = 2$ factors of $5$. So $k = 5$.
+! Missing the factors of $5$ in ${}^{60}C_{24}$.
+@ m2206271-24|Sequences and series
+The sum of the first ten terms of $\dfrac15+\dfrac2{65}+\dfrac3{325}+\dfrac4{1025}+\dfrac5{2501}+\cdots$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 276
+~ The $n$th term is $\dfrac n{4n^4+1}$, and the denominator factorises.
+> $4n^4+1 = (2n^2-2n+1)(2n^2+2n+1)$.
+> The term is $\dfrac14\left(\dfrac1{2n^2-2n+1}-\dfrac1{2n^2+2n+1}\right)$, so the sum telescopes.
+> Sum $= \dfrac14\left(1-\dfrac1{221}\right) = \dfrac{55}{221}$, and $55+221 = 276$.
+! Not spotting the pattern $4n^4+1$.
+@ m2206271-25|Circles
+A rectangle inscribed in a circle has one side with end points $(1, 2)$ and $(3, 6)$. A diameter of the circle lies along $2x-y+4 = 0$. Find the area of the rectangle.
+= 16
+~ The side is parallel to the given diameter.
+> The side lies on $2x-y = 0$ and has length $\sqrt{4+16} = 2\sqrt5$.
+> It is $\dfrac4{\sqrt5}$ from the diameter, so the other side is $\dfrac8{\sqrt5}$.
+> Area $= 2\sqrt5\times\dfrac8{\sqrt5} = 16$.
+! Using half the width of the rectangle.
+@ m2206271-26|Conic sections
+A circle of radius $2$ passes through the vertex and the focus of $y^2 = 2x$ and touches $y = \left(x-\dfrac14\right)^2+\alpha$, $\alpha>0$. Find $(4\alpha-8)^2$.
+= 63
+~ The centre lies on the perpendicular bisector of the line from the vertex to the focus.
+> The vertex is $(0, 0)$ and the focus $\left(\dfrac12, 0\right)$, so the centre is $\left(\dfrac14, k\right)$ with $k^2 = 4-\dfrac1{16} = \dfrac{63}{16}$.
+> By symmetry the curves touch at the vertex of the second parabola, which is the top of the circle: $\alpha = 2+k$.
+> $4\alpha-8 = 4k$, and $16k^2 = 63$.
+! Taking the focus at $\left(2, 0\right)$.
+@ m2206271-27|Three-dimensional geometry
+The mirror image of $(a, b, c)$ in the plane $3x-4y+12z+19 = 0$ is $(a-6, \beta, \gamma)$. If $a+b+c = 5$, find $7\beta-9\gamma$.
+= 137
+~ The shift from a point to its image is parallel to the normal $(3, -4, 12)$.
+> The $x$ shift of $-6$ means a factor $-2$, so $\beta = b+8$ and $\gamma = c-24$.
+> $\dfrac{2(3a-4b+12c+19)}{169} = 2$ gives $3a-4b+12c = 150$. With $a = 5-b-c$, $7b-9c = -135$.
+> $7\beta-9\gamma = -135+56+216 = 137$.
+! Leaving out the factor $2$ in the image formula.
