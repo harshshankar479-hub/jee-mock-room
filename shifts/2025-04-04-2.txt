@@ -1,0 +1,680 @@
+# JEE Main 2025 · 4 Apr, Shift 2
+@ m2504042-1|Application of derivatives
+For $a>0$, let $f(x)=6x^3-45ax^2+108a^2x+1$. It has a local maximum at $x_1$ and a local minimum at $x_2$, and $x_1x_2=54$. Find $a+x_1+x_2$.
+- $15$
+- $18$
+- $24$
+- $13$
+= 2
+~ Both points are roots of $f'(x)=0$, so write them in terms of $a$.
+> $f'(x)=18(x^2-5ax+6a^2)=18(x-2a)(x-3a)$.
+> So $x_1=2a$, $x_2=3a$ and $6a^2=54$, which gives $a=3$.
+> $a+x_1+x_2=3+6+9=18$.
+! Do not forget to add $a$ itself at the end.
+@ m2504042-2|Application of derivatives
+Let $f$ be differentiable with $f(2)=1$ and $f'(2)=4$, and let $e^{\alpha}=\lim\limits_{x\to0}\left(f(2+x)\right)^{3/x}$. In how many points does the curve $y=4x^3-4x^2-4(\alpha-7)x-\alpha$ meet the $x$-axis?
+- $2$
+- $1$
+- $0$
+- $3$
+= 1
+~ The limit is of the form $1^\infty$. Once $\alpha$ is known, factor the cubic.
+> $\alpha=\lim\limits_{x\to0}\dfrac{3\,(f(2+x)-1)}{x}=3f'(2)=12$.
+> The cubic becomes $4x^3-4x^2-20x-12=4(x^3-x^2-5x-3)$.
+> It factors as $4(x-3)(x+1)^2$, so it meets the axis at $x=3$ and $x=-1$.
+> That is $2$ points.
+! The repeated root $x=-1$ is one point, not two.
+@ m2504042-3|Inverse trigonometric functions
+Find the sum of the infinite series $\cot^{-1}\dfrac74+\cot^{-1}\dfrac{19}4+\cot^{-1}\dfrac{39}4+\cot^{-1}\dfrac{67}4+\cdots$
+- $\tan^{-1}\dfrac12$
+- $\tan^{-1}2$
+- $\dfrac{\pi}4$
+- $\dfrac{\pi}2$
+= 2
+~ Write each term as a difference of two inverse tangents so that the sum telescopes.
+> The $n$th term is $\cot^{-1}\left(n^2+\dfrac34\right)=\tan^{-1}\dfrac1{1+\left(n^2-\frac14\right)}$.
+> Since $n^2-\frac14=\left(n+\frac12\right)\left(n-\frac12\right)$, it equals $\tan^{-1}\left(n+\frac12\right)-\tan^{-1}\left(n-\frac12\right)$.
+> The sum is $\dfrac{\pi}2-\tan^{-1}\dfrac12=\tan^{-1}2$.
+! The first lower term $\tan^{-1}\frac12$ does not cancel.
+@ m2504042-4|Sets and relations
+On $A=\{-3,-2,-1,0,1,2,3\}$ define $xRy$ if and only if $2x-y\in\{0,1\}$. Let $l$ be the number of elements of $R$. Let $m$ and $n$ be the least numbers of pairs to be added to $R$ to make it reflexive and symmetric respectively. Find $l+m+n$.
+- $18$
+- $17$
+- $15$
+- $16$
+= 2
+~ List the pairs, then see which diagonal pairs and which reversed pairs are missing.
+> $y=2x$ gives $(-1,-2),(0,0),(1,2)$.
+> $y=2x-1$ gives $(-1,-3),(0,-1),(1,1),(2,3)$. So $l=7$.
+> Only $(0,0)$ and $(1,1)$ of the $7$ diagonal pairs are present, so $m=5$.
+> The $5$ other pairs have no reversed partner in $R$, so $n=5$.
+> $l+m+n=17$.
+! $(1,1)$ comes from $2x-y=1$. Missing it makes $m=6$.
+@ m2504042-5|Complex numbers
+Let $\omega_1=(8+i)\sin\theta+(7+4i)\cos\theta$ and $\omega_2=(1+8i)\sin\theta+(4+7i)\cos\theta$, with $\omega_1\omega_2=\alpha+i\beta$ for real $\alpha,\beta$. If $p$ and $q$ are the greatest and least values of $\alpha+\beta$, find $p+q$.
+- $140$
+- $130$
+- $160$
+- $150$
+= 2
+~ Multiply out. The real part vanishes and the imaginary part depends only on $\sin2\theta$.
+> $(8+i)(1+8i)=65i$ and $(7+4i)(4+7i)=65i$.
+> Cross terms: $(8+i)(4+7i)+(7+4i)(1+8i)=(25+60i)+(-25+60i)=120i$.
+> So $\alpha=0$ and $\beta=65+120\sin\theta\cos\theta=65+60\sin2\theta$.
+> $p=125$, $q=5$ and $p+q=130$.
+! $120\sin\theta\cos\theta$ is $60\sin2\theta$, not $120\sin2\theta$.
+@ m2504042-6|Three-dimensional geometry
+The shortest distance between $\dfrac{x+1}3=\dfrac y4=\dfrac z5$ and $\vec r=(p\hat i+2\hat j+\hat k)+\lambda(2\hat i+3\hat j+4\hat k)$ is $\dfrac1{\sqrt6}$. The two possible values of $p$ are $a$ and $b$, with $a<b$. Find the length of the latus rectum of $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$.
+- $9$
+- $\dfrac32$
+- $\dfrac23$
+- $18$
+= 3
+~ Use the skew-line distance formula to find $p$, then note which axis of the ellipse is longer.
+> $(3,4,5)\times(2,3,4)=(1,-2,1)$, of length $\sqrt6$.
+> The join of the given points is $(p+1,2,1)$, and its dot product with $(1,-2,1)$ is $p-2$.
+> $|p-2|=1$, so $a=1$ and $b=3$.
+> The major axis is along $y$, so the latus rectum is $\dfrac{2a^2}b=\dfrac23$.
+! Here $b>a$, so $\dfrac{2b^2}a=18$ is wrong.
+@ m2504042-7|Conic sections
+The axis of a parabola is the line $y=x$. Its vertex and focus lie in the first quadrant at distances $\sqrt2$ and $2\sqrt2$ from the origin. If $(1,k)$ is on the parabola, a possible value of $k$ is:
+- $4$
+- $9$
+- $3$
+- $8$
+= 2
+~ Find the focus and the directrix, then use the focus-directrix property.
+> The vertex is $(1,1)$ and the focus is $(2,2)$. So the directrix is as far beyond the vertex: $x+y=0$.
+> $(1-2)^2+(k-2)^2=\dfrac{(1+k)^2}2$.
+> This gives $k^2-10k+9=0$, so $k=1$ or $k=9$.
+! The directrix passes through the origin here, because the vertex is midway between it and the focus.
+@ m2504042-8|Area under curves
+A line through $A(-2,0)$ touches the parabola $y^2=x-2$ at a point $B$ in the first quadrant. Find the area enclosed by the line $AB$, the parabola and the $x$-axis.
+- $\dfrac73$
+- $2$
+- $\dfrac83$
+- $3$
+= 3
+~ Find the tangent, then integrate along $y$.
+> Let $B=(2+t^2,t)$. The slope there is $\dfrac1{2t}$, and it also equals $\dfrac t{4+t^2}$.
+> So $2t^2=4+t^2$ and $t=2$. Then $B=(6,2)$ and the line is $x=4y-2$.
+> Area $=\displaystyle\int_0^2\left[(y^2+2)-(4y-2)\right]dy=\dfrac83-8+8=\dfrac83$.
+! Integrating along $x$ needs two parts, because the parabola starts only at $x=2$.
+@ m2504042-9|Conic sections
+The point $P(4,3)$ lies on the hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$. The sum of the focal distances of $P$ is $8\sqrt{\dfrac53}$. If $l$ is the length of the latus rectum and $m$ is the product of the focal distances of $P$, find $9l^2+6m$.
+- $184$
+- $186$
+- $185$
+- $187$
+= 3
+~ The focal distances are $ex_1+a$ and $ex_1-a$.
+> Their sum is $8e$, so $e^2=\dfrac53$ and $b^2=\dfrac23a^2$.
+> $\dfrac{16}{a^2}-\dfrac{27}{2a^2}=1$ gives $a^2=\dfrac52$ and $b^2=\dfrac53$.
+> $l^2=\dfrac{4b^4}{a^2}=\dfrac{40}9$, so $9l^2=40$.
+> $m=16e^2-a^2=\dfrac{80}3-\dfrac52=\dfrac{145}6$, so $6m=145$.
+> The total is $185$.
+! For a hyperbola the difference of the focal distances is $2a$. Their sum is not constant.
+@ m2504042-10|Matrices and determinants
+For $A=\begin{bmatrix}1&0&0\\1&0&1\\0&1&0\end{bmatrix}$ it is true that $A^n=A^{n-2}+A^2-I$ for all $n\ge3$. Find the sum of all the elements of $A^{50}$.
+- $53$
+- $52$
+- $39$
+- $44$
+= 1
+~ Use the relation again and again in steps of two, starting from $A^2$.
+> $A^{50}=A^2+24(A^2-I)=25A^2-24I$.
+> $A^2=\begin{bmatrix}1&0&0\\1&1&0\\1&0&1\end{bmatrix}$, whose elements add up to $5$.
+> The sum is $25\times5-24\times3=125-72=53$.
+! From $A^2$ to $A^{50}$ there are $24$ steps, not $25$.
+@ m2504042-11|Sequences and series
+The sum $\displaystyle\sum_{r=1}^{20}\dfrac{4r}{4+3r^2+r^4}$ equals $\dfrac mn$ in lowest terms. Find $m+n$.
+- $423$
+- $420$
+- $421$
+- $422$
+= 3
+~ Factor the denominator as a difference of squares and split into two parts that cancel.
+> $r^4+3r^2+4=(r^2+2)^2-r^2=(r^2-r+2)(r^2+r+2)$.
+> So each term is $2\left(\dfrac1{r^2-r+2}-\dfrac1{r^2+r+2}\right)$.
+> The sum is $2\left(\dfrac12-\dfrac1{422}\right)=\dfrac{210}{211}$.
+> $m+n=421$.
+! Reduce the fraction fully. $\dfrac{420}{422}$ is not in lowest terms.
+@ m2504042-12|Binomial theorem
+If $\displaystyle\sum_{r=1}^{15}r^2\;{}^{15}C_r=2^m\cdot3^n\cdot5^k$ with natural numbers $m,n,k$, find $m+n+k$.
+- $19$
+- $21$
+- $18$
+- $20$
+= 1
+~ Use $\sum r^2\,{}^nC_r=n(n+1)2^{n-2}$.
+> It comes from writing $r^2=r(r-1)+r$.
+> With $n=15$ the sum is $15\times16\times2^{13}$.
+> That is $2^{17}\cdot3\cdot5$, so $m+n+k=17+1+1=19$.
+! Do not miss the $2^4$ that comes from the factor $16$.
+@ m2504042-13|Conic sections
+For two values of $p$ the line $y=x+p$ touches the ellipse $\dfrac{x^2}{16}+\dfrac{y^2}9=1$. The points of contact are $A$ and $B$. The line $y=x$ cuts the ellipse at $C$ and $D$. Find the area of the quadrilateral with vertices $A,C,B,D$.
+- $36$
+- $24$
+- $48$
+- $20$
+= 2
+~ $AB$ and $CD$ are the diagonals, and both pass through the centre.
+> Tangency needs $p^2=16+9$, so $p=\pm5$. The points of contact are $\left(\mp\dfrac{16}5,\pm\dfrac95\right)$.
+> $y=x$ gives $x^2=\dfrac{144}{25}$, so $C=\left(\dfrac{12}5,\dfrac{12}5\right)$.
+> The triangle from the centre to $A$ and $C$ has area $\dfrac12\cdot\dfrac{12}5\left(\dfrac{16}5+\dfrac95\right)=6$.
+> The quadrilateral is four such triangles: $24$.
+! $C$ and $D$ are not on the tangents. They lie on the parallel line through the centre.
+@ m2504042-14|Sequences and series
+Each of the sets $A$ and $B$ has three numbers in AP with sum $36$. Their common differences are $d$ and $D$, where $D=d+3$ and $d>0$. The products of the elements are $p$ for $A$ and $q$ for $B$. If $\dfrac{p+q}{p-q}=\dfrac{19}5$, find $p-q$.
+- $600$
+- $450$
+- $630$
+- $540$
+= 4
+~ The middle term of each AP is $12$, so the products depend only on the common differences.
+> $p=12(144-d^2)$ and $q=12(144-D^2)$.
+> $\dfrac pq=\dfrac{19+5}{19-5}=\dfrac{12}7$, so $7(144-d^2)=12(144-(d+3)^2)$.
+> This gives $5d^2+72d-612=0$, so $d=6$ and $D=9$.
+> $p-q=12(81-36)=540$.
+! Keep only the positive root for $d$.
+@ m2504042-15|Differential equations
+A curve through $\left(1,\dfrac{\pi}2\right)$ satisfies $x^5\dfrac{dy}{dx}=7x^4\cot y-e^x\,\mathrm{cosec}\,y$ for $x\ge1$. Find $\cos y$ at $x=2$.
+- $\dfrac{2e^2-e}{64}$
+- $\dfrac{2e^2+e}{64}$
+- $\dfrac{2e^2-e}{128}$
+- $\dfrac{2e^2+e}{128}$
+= 3
+~ Put $u=\cos y$. The equation becomes linear in $u$.
+> Multiply by $\sin y$: $x^5\sin y\,\dfrac{dy}{dx}=7x^4\cos y-e^x$, and $\dfrac{du}{dx}=-\sin y\,\dfrac{dy}{dx}$.
+> So $\dfrac{du}{dx}+\dfrac7xu=\dfrac{e^x}{x^5}$, with integrating factor $x^7$.
+> $x^7u=\displaystyle\int x^2e^x\,dx=e^x(x^2-2x+2)+C$.
+> $u(1)=0$ gives $C=-e$. At $x=2$, $128u=2e^2-e$.
+! Do not lose the minus sign in $\dfrac{du}{dx}=-\sin y\,\dfrac{dy}{dx}$.
+@ m2504042-16|Conic sections
+A circle has the same centre as an ellipse and passes through its foci $F_1$ and $F_2$. It cuts the ellipse at four points, one of which is $P$. The area of triangle $PF_1F_2$ is $30$ and the major axis of the ellipse is $17$ units long. Find the distance between the foci.
+- $26$
+- $13$
+- $12$
+- $\dfrac{13}2$
+= 2
+~ $F_1F_2$ is a diameter of the circle, so the angle at $P$ is $90^\circ$.
+> $PF_1+PF_2=17$ and $\frac12PF_1\cdot PF_2=30$, so the product is $60$.
+> $F_1F_2^2=PF_1^2+PF_2^2=17^2-2\times60=169$.
+> $F_1F_2=13$.
+! The distance between the foci is $2c$, not $c$.
+@ m2504042-17|Definite integration
+For $x>0$, $f(x)+2f\left(\dfrac1x\right)=x^2+5$ and $2g(x)-3g\left(\dfrac12\right)=x$. If $\alpha=\displaystyle\int_1^2f(x)\,dx$ and $\beta=\displaystyle\int_1^2g(x)\,dx$, find $9\alpha+\beta$.
+- $1$
+- $0$
+- $10$
+- $11$
+= 4
+~ Replace $x$ by $\frac1x$ to solve for $f$, and put $x=\frac12$ to solve for $g$.
+> Solving the pair: $3f(x)=\dfrac2{x^2}-x^2+5$.
+> $3\alpha=2\cdot\dfrac12-\dfrac73+5=\dfrac{11}3$, so $9\alpha=11$.
+> $x=\frac12$ gives $g\left(\frac12\right)=-\dfrac12$, so $g(x)=\dfrac x2-\dfrac34$.
+> $\beta=\dfrac34-\dfrac34=0$. The total is $11$.
+! $g\left(\frac12\right)$ is a fixed number, so $g$ does not need the $\frac1x$ trick.
+@ m2504042-18|Three-dimensional geometry
+The lines $\dfrac{x-7}1=\dfrac{y-5}0=\dfrac{z-3}{-1}$ and $\dfrac{x-1}3=\dfrac{y+3}4=\dfrac{z+7}5$ meet at $A$. Point $B$ is on the first line and $C$ is on the second, with $AB=AC=\sqrt{15}$. Find the square of the area of triangle $ABC$.
+- $54$
+- $63$
+- $57$
+- $60$
+= 1
+~ The area needs only the two side lengths and the angle between the lines.
+> $\cos\theta=\dfrac{3+0-5}{\sqrt2\sqrt{50}}=-\dfrac15$, so $\sin^2\theta=\dfrac{24}{25}$.
+> Area$^2=\dfrac14\cdot15\cdot15\cdot\dfrac{24}{25}=54$.
+! $\sin\theta$ is the same for the acute and obtuse angle, so the positions of $B$ and $C$ do not matter.
+@ m2504042-19|Statistics
+The numbers $2,3,3,4,5,7,a,b$ have mean $4$ and standard deviation $\sqrt2$. Find the mean deviation about the mode.
+- $1$
+- $\dfrac34$
+- $2$
+- $\dfrac12$
+= 1
+~ Find $a$ and $b$ from the sum and the sum of squares.
+> Sum: $24+a+b=32$, so $a+b=8$.
+> Squares: $112+a^2+b^2=8(2+16)=144$, so $a^2+b^2=32$. Hence $a=b=4$.
+> The mode is $4$. The deviations add to $2+1+1+0+0+0+1+3=8$.
+> Mean deviation $=\dfrac88=1$.
+! Before $a$ and $b$ are found, $3$ looks like the mode. The value $4$ then appears three times.
+@ m2504042-20|Complex numbers
+Let $\alpha$ be a root of $x^2+x+1=0$. If $\displaystyle\sum_{k=1}^{n}\left(\alpha^k+\dfrac1{\alpha^k}\right)^2=20$, find $n$.
+= 11
+~ $\alpha$ is a complex cube root of unity, so the terms repeat every three steps.
+> When $3$ divides $k$ the term is $(1+1)^2=4$. Otherwise it is $(-1)^2=1$.
+> Each block of three adds $1+1+4=6$.
+> $20=3\times6+1+1$, so $n=9+2=11$.
+! Square each bracket first. The bracket $-1$ contributes $+1$.
+@ m2504042-21|Probability
+One card is lost from a pack of $52$. From the other $51$ cards, $n$ cards are drawn and all are spades. The probability that the lost card is a spade is then $\dfrac{11}{50}$. Find $n$.
+= 2
+~ Use Bayes' theorem with two cases for the lost card.
+> Lost card a spade: weight $\dfrac14\cdot{}^{12}C_n$. Not a spade: weight $\dfrac34\cdot{}^{13}C_n$.
+> Since ${}^{13}C_n=\dfrac{13}{13-n}\,{}^{12}C_n$, the probability is $\dfrac{13-n}{(13-n)+39}=\dfrac{13-n}{52-n}$.
+> $\dfrac{13-n}{52-n}=\dfrac{11}{50}$ gives $n=2$.
+! The drawn cards are evidence, so the answer is not simply $\dfrac14$.
+@ m2504042-22|Number theory
+How many pairs $(m,n)$ of two-digit numbers with $m<n$ have greatest common divisor $6$?
+= 64
+~ Write $m=6a$ and $n=6b$ with $a<b$ and $a,b$ coprime.
+> Two-digit multiples of $6$ are $12$ to $96$, so $a$ and $b$ run from $2$ to $16$.
+> For each $b$, the numbers below $b$ that are coprime to it number $\varphi(b)$. One of them is $1$, which is not allowed.
+> Count $=\displaystyle\sum_{b=3}^{16}(\varphi(b)-1)$.
+> $=1+1+3+1+5+3+5+3+9+3+11+5+7+7=64$.
+! $a=1$ gives $m=6$, which is not a two-digit number.
+@ m2504042-23|Vectors
+The sides of triangle $ABC$ are given by the vectors $2\hat i-\hat j+\hat k$, $\hat i-3\hat j-5\hat k$ and $3\hat i-4\hat j-4\hat k$. If $G$ is the centroid, find $6(AG^2+BG^2+CG^2)$.
+= 164
+~ For any triangle, $AG^2+BG^2+CG^2=\dfrac13(a^2+b^2+c^2)$.
+> The squared side lengths are $6$, $35$ and $41$, with sum $82$.
+> $6\times\dfrac{82}3=164$.
+! $AG$ is two-thirds of a median, not the whole median.
+@ p2504042-1|Current electricity
+$n$ identical bulbs each take power $p$ when used alone on the mains. They are now joined in series across the same mains. The total power drawn is:
+- $np$
+- $\dfrac{p}{n^2}$
+- $\dfrac pn$
+- $p$
+= 3
+~ The voltage is fixed, so the power varies as the inverse of the total resistance.
+> One bulb: $p=\dfrac{V^2}R$.
+> In series the resistance is $nR$, so the total power is $\dfrac{V^2}{nR}=\dfrac pn$.
+! $\dfrac p{n^2}$ is the power of one bulb in the chain, not of all of them.
+@ p2504042-2|Thermal properties
+A metal sheet $9$ cm by $4$ cm has mass $0.1$ kg, specific heat $900$ J/kg K and coefficient of linear expansion $3.1\times10^{-5}$ K$^{-1}$. It is given $8.1\times10^2$ J of heat. The increase in its area is about:
+- $2.0\times10^{-6}$ m²
+- $3.0\times10^{-7}$ m²
+- $6.0\times10^{-7}$ m²
+- $4.0\times10^{-7}$ m²
+= 1
+~ Get the temperature rise from the heat, then use $\Delta A=2\alpha A\Delta T$.
+> $\Delta T=\dfrac{810}{0.1\times900}=9$ K.
+> $A=36\times10^{-4}$ m².
+> $\Delta A=2\times3.1\times10^{-5}\times36\times10^{-4}\times9\approx2.0\times10^{-6}$ m².
+! The area coefficient is $2\alpha$, not $\alpha$.
+@ p2504042-3|Atoms and nuclei
+Statement I: Planck's constant and angular momentum have the same dimensions.
+Statement II: In Bohr's model the angular momentum of the electron is a whole-number multiple of $h$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Bohr's rule is $L=\dfrac{nh}{2\pi}$.
+> $h=\dfrac E\nu$ has dimensions $ML^2T^{-1}$, the same as $mvr$. So I is true.
+> The allowed values are multiples of $\dfrac h{2\pi}$, not of $h$. So II is false.
+! The factor $2\pi$ has no dimensions, but it changes the value.
+@ p2504042-4|Mechanical properties of solids
+A vertical rod of length $1$ m and radius $4$ cm is fixed at its lower end. A shearing force of $10^5$ N acts on its top face. The shear modulus is $10^{10}$ N/m². The axis of the rod turns through an angle, in radians, of:
+- $\dfrac1{160\pi}$
+- $\dfrac1{4\pi}$
+- $\dfrac1{40\pi}$
+- $\dfrac1{2\pi}$
+= 1
+~ Shear strain is the angle itself: $\theta=\dfrac F{AG}$.
+> $A=\pi(0.04)^2=16\pi\times10^{-4}$ m².
+> $\theta=\dfrac{10^5}{16\pi\times10^{-4}\times10^{10}}=\dfrac1{160\pi}$.
+! The length is not needed for the angle. It matters only for the sideways shift.
+@ p2504042-5|Electrostatics
+Charge is spread evenly on a ring with centre $O$. $AC$ and $BD$ are two perpendicular diameters. The quarter arc $AB$ alone produces a field of size $E$ at $O$. The field at $O$ due to the half ring $ABC$ has size:
+- $2E$
+- $\sqrt2\,E$
+- $\dfrac E2$
+- zero
+= 2
+~ The half ring is two quarter arcs, so add two equal vectors.
+> The field of a quarter arc points along the line through its middle.
+> For arcs $AB$ and $BC$ these directions are $90^\circ$ apart.
+> The resultant is $\sqrt{E^2+E^2}=\sqrt2\,E$.
+! Fields add as vectors, so the answer is not $2E$.
+@ p2504042-6|Kinetic theory
+A vessel of volume $2V$ holds an ideal gas at $8$ kPa and $1000$ K. Another of volume $V$ holds the same gas at $7$ kPa and $500$ K. A thin tube joins them and both are kept at $600$ K. The final pressure in kPa is:
+- $4.4$
+- $6$
+- $24$
+- $18$
+= 2
+~ The total number of moles does not change.
+> $\dfrac{8\times2V}{1000}+\dfrac{7V}{500}=\dfrac{P\times3V}{600}$.
+> The left side is $0.030V$, so $P=0.030\times200=6$ kPa.
+! Averaging the two pressures ignores the different temperatures.
+@ p2504042-7|Gravitation
+A body rests at a height $3R$ above the Earth's surface, where $R$ is the Earth's radius and $M$ its mass. The least speed it must be given so that it never returns is:
+- $\sqrt{\dfrac{GM}{2R}}$
+- $\sqrt{\dfrac{GM}R}$
+- $\sqrt{\dfrac{3GM}R}$
+- $\sqrt{\dfrac{2GM}R}$
+= 1
+~ The total energy must be zero at its starting distance from the centre.
+> The distance from the centre is $R+3R=4R$.
+> $\dfrac12v^2=\dfrac{GM}{4R}$, so $v=\sqrt{\dfrac{GM}{2R}}$.
+! Use the distance from the centre, $4R$, not the height $3R$.
+@ p2504042-8|Rotational motion
+A wheel rolls without slipping on level ground. The highest point of its rim moves at $8$ m/s. The speed of a rim point at the level of the centre is:
+- $4\sqrt2$ m/s
+- $8$ m/s
+- $4$ m/s
+- $8\sqrt2$ m/s
+= 1
+~ Each rim point has the centre's velocity plus a rotational velocity of equal size.
+> At the top the two add: $2v=8$, so $v=4$ m/s.
+> At the level of the centre they are perpendicular, so the speed is $\sqrt{4^2+4^2}=4\sqrt2$ m/s.
+! $4$ m/s is the speed of the centre only.
+@ p2504042-9|Errors and measurement
+On a travelling microscope, $300$ main-scale divisions measure $15$ cm, and $25$ vernier divisions equal $24$ main-scale divisions. The least count in cm is:
+- $0.001$
+- $0.002$
+- $0.0005$
+- $0.0025$
+= 2
+~ Least count is one main-scale division minus one vernier division.
+> One main-scale division $=\dfrac{15}{300}=0.05$ cm.
+> Least count $=0.05\left(1-\dfrac{24}{25}\right)=0.002$ cm.
+! Divide by the number of vernier divisions, $25$, not by $24$.
+@ p2504042-10|Work, energy and power
+A $25$ kg block is pulled at steady speed along a level floor by a force at $45^\circ$ above the horizontal. The coefficient of friction is $0.25$ and $g=9.8$ m/s². The work done by this force over $5$ m is:
+- $970$ J
+- $735$ J
+- $245$ J
+- $490$ J
+= 3
+~ At steady speed the horizontal part of the pull equals friction. The pull also lightens the block.
+> Let $F\cos45^\circ=F\sin45^\circ=x$. Then $x=0.25(25\times9.8-x)$.
+> $1.25x=61.25$, so $x=49$ N.
+> Work $=x\times5=245$ J.
+! The normal force is $mg-F\sin45^\circ$, not $mg$.
+@ p2504042-11|Wave optics
+Polaroids $P_1$ and $P_2$ are crossed, so no light gets through. A third polaroid $P_3$ is put between them and turned until the transmitted light is brightest. The angle between $P_2$ and $P_3$ is:
+- $\dfrac{\pi}4$
+- $\dfrac{\pi}6$
+- $\dfrac{\pi}8$
+- $\dfrac{\pi}3$
+= 1
+~ Use Malus' law twice and find the largest product.
+> If $P_3$ is at $\theta$ to $P_1$, it is at $90^\circ-\theta$ to $P_2$.
+> $I=\dfrac{I_0}2\cos^2\theta\sin^2\theta=\dfrac{I_0}8\sin^22\theta$.
+> This is greatest at $2\theta=90^\circ$, so the angle is $\dfrac{\pi}4$.
+! Light does pass through crossed polaroids once a third one is placed between them.
+@ p2504042-12|Semiconductors
+An n-type semiconductor in thermal equilibrium has $n_e$ free electrons and $n_h$ holes per unit volume. Consider:
+(A) Holes are the minority carriers.
+(B) The dopant is pentavalent.
+(C) $n_en_h\ne n_i^2$.
+(D) The holes do not come from the donor atoms.
+The correct statements are:
+- A, B and D
+- A, B and C
+- A and C only
+- B, C and D
+= 1
+~ Donor atoms give electrons only. The product of the two concentrations stays at $n_i^2$.
+> Pentavalent donors give extra electrons, so electrons are the majority and holes the minority. A and B are true.
+> In equilibrium $n_en_h=n_i^2$ also holds in a doped crystal, so C is false.
+> Holes come from thermal breaking of bonds, so D is true.
+! Doping changes $n_e$ and $n_h$ separately, but not their product.
+@ p2504042-13|Thermodynamics
+Match each process of an ideal gas with the right form of the first law, where $\Delta W$ is the work done by the gas.
+(A) Isobaric, (B) Isochoric, (C) Adiabatic, (D) Isothermal
+(I) $\Delta Q=\Delta W$, (II) $\Delta Q=\Delta U$, (III) $\Delta Q=0$, (IV) $\Delta Q=\Delta U+P\Delta V$
+- A-IV, B-III, C-II, D-I
+- A-IV, B-I, C-III, D-II
+- A-IV, B-II, C-III, D-I
+- A-II, B-IV, C-III, D-I
+= 3
+~ Start from $\Delta Q=\Delta U+\Delta W$ and drop the part that is zero.
+> Constant pressure: $\Delta W=P\Delta V$, which is IV.
+> Constant volume: $\Delta W=0$, which is II.
+> Adiabatic: no heat flows, which is III.
+> Constant temperature: $\Delta U=0$, which is I.
+! In an isothermal change heat does flow. It is $\Delta U$ that is zero.
+@ p2504042-14|Waves and sound
+A source vibrates as $x=5\cos\left(628t+\dfrac{\pi}2\right)$, with $t$ in seconds. The wave it sends out travels at $300$ m/s. Take $\pi=3.14$. The wavelength is:
+- $5$ m
+- $3$ m
+- $0.5$ m
+- $0.33$ m
+= 2
+~ Read the angular frequency from the equation, then use $\lambda=\dfrac vf$.
+> $f=\dfrac{628}{2\times3.14}=100$ Hz.
+> $\lambda=\dfrac{300}{100}=3$ m.
+! $628$ is the angular frequency, not the frequency.
+@ p2504042-15|Ray optics
+An object stands $30$ cm in front of a convex mirror of focal length $30$ cm. A plane mirror is placed between them, facing the object, so that the images in the two mirrors are at the same place. The distance between the mirrors is:
+- $45$ cm
+- $7.5$ cm
+- $22.5$ cm
+- $15$ cm
+= 2
+~ Find the convex mirror's image. The plane mirror must be midway between the object and that image.
+> $\dfrac1v=\dfrac1{30}+\dfrac1{30}$, so the image is $15$ cm behind the convex mirror.
+> The object and image are $30+15=45$ cm apart, so the plane mirror is $22.5$ cm from the object.
+> The gap between the mirrors is $30-22.5=7.5$ cm.
+! $22.5$ cm is the distance from the object, not from the convex mirror.
+@ p2504042-16|Units and dimensions
+The ratio of electric dipole moment to magnetic dipole moment has dimensions $M^PL^QT^RA^S$. The values of $(P,Q)$ are:
+- $(-1,0)$
+- $(-1,1)$
+- $(1,-1)$
+- $(0,-1)$
+= 4
+~ Write each moment in base units.
+> Electric dipole moment: $qd$, so $[ATL]$.
+> Magnetic dipole moment: $IA$, so $[AL^2]$.
+> The ratio is $[L^{-1}T]$, so $P=0$ and $Q=-1$.
+! The ratio is the inverse of a speed. It is not free of dimensions.
+@ p2504042-17|Rotational motion
+A solid sphere of uniform density spins freely about a diameter with angular speed $\omega_1$. It slowly loses matter from its surface but always stays a sphere of the same density. Take its angular momentum as constant. When the radius has halved, the angular speed is $x\omega_1$. Find $x$.
+= 32
+~ Angular momentum is constant and $I\propto MR^2$, where $M$ also depends on $R$.
+> At fixed density $M\propto R^3$, so $I\propto R^5$.
+> Halving $R$ divides $I$ by $32$.
+> $I\omega$ is constant, so $\omega$ becomes $32\omega_1$.
+! Using $I\propto R^2$ alone gives $4$, because it forgets that the mass falls too.
+@ p2504042-18|Electromagnetic waves
+A medium has relative permeability $\dfrac{10}{\pi}$ and relative permittivity $\dfrac1{0.0885}$. How many times faster is light in vacuum than in this medium? Give the nearest whole number.
+= 6
+~ The ratio is the refractive index $n=\sqrt{\mu_r\varepsilon_r}$.
+> $\mu_r\varepsilon_r=\dfrac{10}{3.14\times0.0885}\approx36$.
+> $n=\sqrt{36}=6$.
+! Do not forget the square root.
+@ p2504042-19|Wave optics
+In a double-slit set-up the slits are $1.5$ mm apart, the screen is $2$ m away and the wavelength is $400$ nm. Exactly $20$ double-slit fringe widths fit inside the central maximum of the single-slit pattern. The width of each slit is $x\times10^{-3}$ cm. Find $x$.
+= 15
+~ Set the width of the central maximum equal to $20$ fringe widths.
+> Central maximum: $\dfrac{2\lambda D}a$. Fringe width: $\dfrac{\lambda D}d$.
+> $\dfrac2a=\dfrac{20}d$, so $a=\dfrac d{10}=0.15$ mm.
+> $0.15$ mm $=15\times10^{-3}$ cm.
+! The central maximum is $\dfrac{2\lambda D}a$ wide, twice the width of the others.
+@ p2504042-20|Alternating current
+A $1$ H inductor and a $100\pi\ \Omega$ resistor are in series across a $50$ Hz supply of rms voltage $100\pi$ V. Find the peak current in amperes.
+= 1
+~ Find the impedance, then multiply the rms current by $\sqrt2$.
+> $X_L=2\pi\times50\times1=100\pi\ \Omega$, equal to $R$.
+> $Z=100\sqrt2\,\pi\ \Omega$, so $I_{rms}=\dfrac1{\sqrt2}$ A.
+> Peak current $=\sqrt2\times\dfrac1{\sqrt2}=1$ A.
+! The peak is asked, so do not stop at $0.71$ A.
+@ c2504042-1|d- and f-block elements
+Which of these comparisons of ionisation enthalpy (the energy to remove one more electron from the ion shown) is wrong?
+- $\mathrm{Mn^{+}<Cr^{+}}$
+- $\mathrm{Mn^{+}<Mn^{2+}}$
+- $\mathrm{Fe^{2+}<Fe^{3+}}$
+- $\mathrm{Mn^{2+}<Fe^{2+}}$
+= 4
+~ It is hard to remove an electron from a half-filled $d^5$ ion.
+> $\mathrm{Cr^+}$ is $3d^5$, while $\mathrm{Mn^+}$ still has a $4s$ electron. So $\mathrm{Mn^+<Cr^+}$ is right.
+> Each next electron from the same metal costs more, so the second and third comparisons are right.
+> $\mathrm{Mn^{2+}}$ is $3d^5$, but $\mathrm{Fe^{2+}}$ is $3d^6$ and reaches $3d^5$ on losing one. So $\mathrm{Mn^{2+}}$ needs more energy than $\mathrm{Fe^{2+}}$.
+! Atomic number alone does not decide the third ionisation enthalpy.
+@ c2504042-2|Aldehydes and ketones
+Which of these give a yellow solid with sodium hypoiodite?
+(A) butan-2-ol, (B) propan-1-ol, (C) butan-2-one, (D) propanal
+- A and B
+- A and C
+- C and D
+- B, C and D
+= 2
+~ The iodoform test needs a $\mathrm{CH_3CO-}$ group, or a $\mathrm{CH_3CH(OH)-}$ group that is oxidised to it.
+> Butan-2-ol has $\mathrm{CH_3CH(OH)-}$, so it responds.
+> Butan-2-one has $\mathrm{CH_3CO-}$, so it responds.
+> Propan-1-ol gives propanal, and propanal is $\mathrm{CH_3CH_2CHO}$. Neither has a $\mathrm{CH_3CO-}$ group.
+! Ethanal is the only aldehyde that gives the test.
+@ c2504042-3|Biomolecules
+A dipeptide gives two amino acids $y$ and $z$ on hydrolysis. With aqueous $\mathrm{HNO_2}$, $y$ gives lactic acid. On heating, two molecules of $z$ lose water and form a ring compound $\mathrm{C_4H_6N_2O_2}$. The dipeptide is made of:
+- valine and glycine
+- alanine and glycine
+- valine and leucine
+- alanine and alanine
+= 2
+~ $\mathrm{HNO_2}$ changes $\mathrm{-NH_2}$ into $\mathrm{-OH}$. Work back from each product.
+> Lactic acid is $\mathrm{CH_3CH(OH)COOH}$, so $y$ is $\mathrm{CH_3CH(NH_2)COOH}$, alanine.
+> $\mathrm{C_4H_6N_2O_2}+2\mathrm{H_2O}=2\,\mathrm{C_2H_5NO_2}$, so $z$ is glycine.
+! Alanine would give a ring compound with six carbon atoms, not four.
+@ c2504042-4|Haloalkanes and haloarenes
+Statement I: Alkyl chlorides react with aqueous KOH by elimination to give alcohols.
+Statement II: With alcoholic KOH, alkyl chlorides lose a $\beta$-hydrogen and give alkenes.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Aqueous KOH mostly substitutes. Alcoholic KOH mostly eliminates.
+> In water, $\mathrm{OH^-}$ acts as a nucleophile and replaces $\mathrm{Cl^-}$. This is substitution, so I is false.
+> In alcohol the alkoxide ion is a strong base. It takes a $\beta$-hydrogen and an alkene forms, so II is true.
+! Statement I names the right product but the wrong type of reaction.
+@ c2504042-5|Organic analysis
+The IUPAC name of $\mathrm{HC\equiv C-CH_2-CH(OH)-CH_2-CH=CH_2}$ is:
+- 4-hydroxyhept-1-en-6-yne
+- 4-hydroxyhept-6-en-1-yne
+- hept-6-en-1-yn-4-ol
+- hept-1-en-6-yn-4-ol
+= 4
+~ The $\mathrm{-OH}$ group is the main group. In a tie, the double bond gets the lower number.
+> The chain has $7$ carbons and $\mathrm{-OH}$ is on C-4 from either end.
+> The multiple bonds are at $1$ and $6$ from either end, so the tie is broken in favour of the double bond.
+> The name is hept-1-en-6-yn-4-ol.
+! An alcohol is named with the ending -ol, not with the prefix hydroxy, when no higher group is present.
+@ c2504042-6|Organic purification
+Match each separation with the best method.
+(A) Aniline from an aniline and water mixture, (B) Glycerol from spent lye, (C) Fractions of crude oil, (D) Chloroform and aniline
+(I) Simple distillation, (II) Fractional distillation, (III) Distillation under reduced pressure, (IV) Steam distillation
+- A-IV, B-III, C-II, D-I
+- A-I, B-II, C-III, D-IV
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-IV, D-III
+= 1
+~ Look at volatility, boiling points and whether the compound breaks down on heating.
+> Aniline is steam volatile and does not mix with water: steam distillation.
+> Glycerol breaks down at its boiling point: reduced pressure.
+> Crude-oil fractions boil close together: fractional distillation.
+> Chloroform ($334$ K) and aniline ($457$ K) boil far apart: simple distillation.
+! Fractional distillation is not needed when the boiling points differ by more than $100$ K.
+@ c2504042-7|Coordination compounds
+Arrange $\mathrm{[FeF_6]^{3-}}$, $\mathrm{[CoF_6]^{3-}}$, $\mathrm{[Ni(CO)_4]}$ and $\mathrm{[Ni(CN)_4]^{2-}}$ by number of unpaired electrons.
+- $\mathrm{[FeF_6]^{3-}>[CoF_6]^{3-}>[Ni(CN)_4]^{2-}>[Ni(CO)_4]}$
+- $\mathrm{[Ni(CN)_4]^{2-}>[FeF_6]^{3-}>[CoF_6]^{3-}>[Ni(CO)_4]}$
+- $\mathrm{[CoF_6]^{3-}>[FeF_6]^{3-}>[Ni(CO)_4]>[Ni(CN)_4]^{2-}}$
+- $\mathrm{[FeF_6]^{3-}>[CoF_6]^{3-}>[Ni(CN)_4]^{2-}=[Ni(CO)_4]}$
+= 4
+~ Fluoride is a weak ligand, while CO and cyanide are strong.
+> $\mathrm{Fe^{3+}}$ is $d^5$, high spin: $5$ unpaired.
+> $\mathrm{Co^{3+}}$ is $d^6$, high spin with fluoride: $4$ unpaired.
+> $\mathrm{Ni(CO)_4}$ is $d^{10}$: $0$. $\mathrm{[Ni(CN)_4]^{2-}}$ is square planar $d^8$: $0$.
+! $\mathrm{Co^{3+}}$ is low spin with most ligands, but not with fluoride.
+@ c2504042-8|Chemical thermodynamics
+One mole of HCl gas dissolves in $10$ mol of water with $\Delta H=-69.01$ kJ, and in $40$ mol of water with $\Delta H=-72.79$ kJ. Which conclusion is right?
+- Dissolving the gas in water absorbs heat.
+- The heat of solution depends on the amount of solvent.
+- Diluting $\mathrm{HCl\cdot10H_2O}$ to $\mathrm{HCl\cdot40H_2O}$ has $\Delta H=+3.78$ kJ/mol.
+- Both values are heats of formation of the HCl solution.
+= 2
+~ Compare the two values. Only the amount of water is different.
+> Both are negative, so heat is given out.
+> They differ because the amount of water differs, so the heat of solution depends on it.
+> Dilution: $-72.79-(-69.01)=-3.78$ kJ/mol, which is negative.
+> Heats of formation would start from $\mathrm{H_2}$ and $\mathrm{Cl_2}$, not from HCl gas.
+! Watch the sign of the heat of dilution.
+@ c2504042-9|Atomic structure
+In a chromium atom ($Z=24$) in its ground state, the numbers of electrons with $l=1$ and $l=2$ are:
+- $12$ and $4$
+- $16$ and $4$
+- $12$ and $5$
+- $16$ and $5$
+= 3
+~ Chromium is an exception: $[\mathrm{Ar}]\,3d^5\,4s^1$.
+> $l=1$ means $p$ electrons: $2p^6$ and $3p^6$, so $12$.
+> $l=2$ means $d$ electrons: $3d^5$, so $5$.
+! Filling as $3d^44s^2$ gives $4$, which is wrong for chromium.
+@ c2504042-10|p-block elements
+Statement I: In each period, the first ionisation enthalpy of the group 14 element is higher than that of the group 13 element.
+Statement II: Group 13 elements generally melt and boil at much higher temperatures than group 14 elements.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Nuclear charge rises across a period, and group 14 elements form stronger bonding networks.
+> From group 13 to group 14 the nuclear charge rises and the size falls, so the ionisation enthalpy rises. I is true.
+> Group 14 atoms use four valence electrons in bonding, so their melting and boiling points are much higher in general. II is false.
+! Boron melts very high, but it is the exception in group 13.
+@ c2504042-11|p-block elements
+Among the group 13 elements, the highest and the lowest first ionisation enthalpies belong, in that order, to:
+- B and Ga
+- B and Tl
+- Tl and B
+- B and In
+= 4
+~ The values do not fall smoothly, because $d$ and $f$ electrons shield poorly.
+> The values in kJ/mol are about B $801$, Al $577$, Ga $579$, In $558$, Tl $589$.
+> The highest is B and the lowest is In.
+! Tl is at the bottom of the group, but its poorly shielding $4f$ electrons raise its value above that of In.
+@ c2504042-12|Chemical kinetics
+A reaction of zero order has a half-life of $1$ h when the starting concentration is $2.0$ mol/L. The time needed for the concentration to fall from $0.50$ to $0.25$ mol/L is:
+- $0.5$ h
+- $4$ h
+- $15$ min
+- $60$ min
+= 3
+~ In a zero-order reaction the concentration falls at a constant rate.
+> In $1$ h it falls by $1.0$ mol/L, so $k=1$ mol L$^{-1}$ h$^{-1}$.
+> $t=\dfrac{0.50-0.25}1=0.25$ h $=15$ min.
+! The half-life is not constant here. That is true only for first order.
+@ c2504042-13|Solutions
+Treat sea water as $6$ M NaCl of density $2$ g/mL. It holds $5.8$ ppm by mass of dissolved oxygen. The molality of oxygen is $x\times10^{-4}$. Find $x$ to the nearest whole number. (NaCl $=58.5$, $\mathrm{O_2}=32$ g/mol.)
+= 2
+~ Molality needs the mass of water, so subtract the salt from the mass of solution.
+> $1$ L of solution has mass $2000$ g and holds $6\times58.5=351$ g NaCl, so there are $1649$ g of water.
+> Oxygen: $2000\times5.8\times10^{-6}=0.0116$ g $=3.625\times10^{-4}$ mol.
+> Molality $=\dfrac{3.625\times10^{-4}}{1.649}\approx2.2\times10^{-4}$, so $x=2$.
+! Do not divide by the mass of the whole solution.
+@ c2504042-14|Mole concept
+How many kilograms of CaO are formed when $150$ kg of limestone that is $75\%$ pure $\mathrm{CaCO_3}$ is fully decomposed by heat? (Ca $=40$, C $=12$, O $=16$.)
+= 63
+~ Find the pure carbonate first. Then $100$ g of $\mathrm{CaCO_3}$ gives $56$ g of CaO.
+> Pure $\mathrm{CaCO_3}=0.75\times150=112.5$ kg.
+> CaO $=112.5\times\dfrac{56}{100}=63$ kg.
+! Using all $150$ kg gives $84$ kg, which ignores the impurity.
+@ c2504042-15|Coordination compounds
+An octahedral complex has the formula $\mathrm{MCl_4\cdot3NH_3}$. With excess $\mathrm{AgNO_3}$, one mole of it gives $x$ mol of AgCl, where $x$ is the number of lone pairs on the central atom of $\mathrm{BrF_5}$. How many geometrical isomers does the complex have?
+= 2
+~ The number of moles of AgCl tells how many chlorides are outside the coordination sphere.
+> Br in $\mathrm{BrF_5}$ has $7$ valence electrons and uses $5$ in bonds, so it has $1$ lone pair and $x=1$.
+> So the complex is $\mathrm{[M(NH_3)_3Cl_3]Cl}$.
+> The type $\mathrm{MA_3B_3}$ has two geometrical isomers, facial and meridional.
+! Count the lone pairs on bromine only, not those on fluorine.
+@ c2504042-16|Electrochemistry
+At infinite dilution the molar conductivity of $\mathrm{NH_4Cl}$ is $185$ S cm² mol$^{-1}$. The ionic values for $\mathrm{OH^-}$ and $\mathrm{Cl^-}$ are $170$ and $70$ in the same unit. A $0.02$ M $\mathrm{NH_4OH}$ solution has molar conductivity $85.5$. Its degree of dissociation is $x\times10^{-1}$. Find $x$.
+= 3
+~ Get the limiting value for $\mathrm{NH_4OH}$ from Kohlrausch's law, then divide.
+> $\Lambda^\circ=185-70+170=285$ S cm² mol$^{-1}$.
+> $\alpha=\dfrac{85.5}{285}=0.3$, so $x=3$.
+! The concentration $0.02$ M is not needed.
+@ c2504042-17|Equilibrium
+What mass of $\mathrm{Mg(OH)_2}$ ($58$ g/mol), in mg, must dissolve in $1.0$ L of water at $298$ K to give pH $10.0$? Assume it dissociates completely. Give the nearest whole number.
+= 3
+~ Turn pH into $[\mathrm{OH^-}]$. Each formula unit gives two hydroxide ions.
+> pOH $=4$, so $[\mathrm{OH^-}]=10^{-4}$ M.
+> Moles of $\mathrm{Mg(OH)_2}=5\times10^{-5}$.
+> Mass $=5\times10^{-5}\times58=2.9\times10^{-3}$ g $\approx3$ mg.
+! Leaving out the factor $2$ gives $6$ mg.
