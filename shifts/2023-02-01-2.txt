@@ -1,0 +1,631 @@
+# JEE Main 2023 · 1 Feb, Shift 2
+@ m2302012-1|Statistics
+$9=x_1<x_2<\dots<x_7$ are in A.P. Their standard deviation is 4 and their mean is $\bar x$. Find $\bar x+x_6$.
+- $18\left(1+\dfrac1{\sqrt3}\right)$
+- $2\left(9+\dfrac8{\sqrt7}\right)$
+- $34$
+- $25$
+= 3
+~ The variance of $n$ terms in A.P. is $\dfrac{d^2(n^2-1)}{12}$.
+> $\dfrac{48d^2}{12}=16$ gives $d=2$.
+> $\bar x=x_4=15$ and $x_6=19$, so the sum is 34.
+! The given 4 is the standard deviation, so the variance is 16.
+@ m2302012-2|Application of derivatives
+$f(x)=|x^2-5x+6|-3x+2$ on $[-1,3]$. Find the sum of its absolute maximum and minimum.
+- $12$
+- $10$
+- $24$
+- $13$
+= 2
+~ Open the modulus at $x=2$ and check each part.
+> On $[-1,2]$: $f=x^2-8x+8$, which falls from $17$ to $-4$.
+> On $[2,3]$: $f=-x^2+2x-4$, which falls from $-4$ to $-7$.
+> Sum $=17-7=10$.
+! $x^2-5x+6$ is negative between 2 and 3.
+@ m2302012-3|Vectors
+$\vec a=5\hat i-\hat j-3\hat k$ and $\vec b=\hat i+3\hat j+5\hat k$. The projection of $\vec a$ on $\vec b$ is
+- $-\dfrac{13}{\sqrt{35}}$, and the projection vector is opposite to $\vec b$
+- $-\dfrac{13}{\sqrt{35}}$, and the projection vector is along $\vec b$
+- $\dfrac{17}{\sqrt{35}}$, and the projection vector is along $\vec b$
+- $-\dfrac{17}{\sqrt{35}}$, and the projection vector is opposite to $\vec b$
+= 1
+~ The projection is $\dfrac{\vec a\cdot\vec b}{|\vec b|}$.
+> $\vec a\cdot\vec b=5-3-15=-13$ and $|\vec b|=\sqrt{35}$.
+> A negative value means the projection vector is opposite to $\vec b$.
+! Divide by $|\vec b|$, not by $|\vec a|$, though here both are $\sqrt{35}$.
+@ m2302012-4|Matrices and determinants
+For the system $\alpha x+y+z=1$, $x+\alpha y+z=1$, $x+y+\alpha z=\beta$, which statement is not correct?
+- It has infinitely many solutions if $\alpha=2$ and $\beta=-1$
+- $x+y+z=\dfrac34$ if $\alpha=2$ and $\beta=1$
+- It has infinitely many solutions if $\alpha=1$ and $\beta=1$
+- It has no solution if $\alpha=-2$ and $\beta=1$
+= 1
+~ The determinant is $(\alpha-1)^2(\alpha+2)$.
+> For $\alpha=2$ it is 4, so the solution is unique for every $\beta$.
+> $\alpha=2,\beta=1$: adding gives $4(x+y+z)=3$, which is right.
+> $\alpha=\beta=1$ gives one plane three times. $\alpha=-2,\beta=1$ gives $0=3$ on adding. Both statements are right.
+! Infinitely many solutions need a zero determinant.
+@ m2302012-5|Differentiation
+$y=x^x$, $x>0$. Find $y''(2)-2y'(2)$.
+- $4(\log_e2)^2-2$
+- $8\log_e2-2$
+- $4(\log_e2)^2+2$
+- $4\log_e2+2$
+= 1
+~ $y'=x^x(1+\log_ex)$.
+> $y''=x^x\left[(1+\log_ex)^2+\dfrac1x\right]$.
+> With $L=\log_e2$: $4(1+L)^2+2-8(1+L)=4L^2-2$.
+! Do not forget the $\dfrac1x$ term in $y''$.
+@ m2302012-6|Definite integration
+$\displaystyle\int_{-\pi/4}^{\pi/4}\dfrac{x+\frac\pi4}{2-\cos2x}\,dx$ equals
+- $\dfrac{\pi^2}{12\sqrt3}$
+- $\dfrac{\pi^2}6$
+- $\dfrac{\pi^2}{3\sqrt3}$
+- $\dfrac{\pi^2}{6\sqrt3}$
+= 4
+~ The part with $x$ is odd, so it gives 0.
+> What is left is $\dfrac\pi2\displaystyle\int_0^{\pi/4}\dfrac{dx}{2-\cos2x}$.
+> With $u=\tan x$ this is $\dfrac\pi2\displaystyle\int_0^1\dfrac{du}{1+3u^2}=\dfrac\pi2\cdot\dfrac1{\sqrt3}\cdot\dfrac\pi3$.
+> $=\dfrac{\pi^2}{6\sqrt3}$.
+! $2-\cos2x=\dfrac{1+3u^2}{1+u^2}$, and $dx=\dfrac{du}{1+u^2}$ cancels the lower part.
+@ m2302012-7|Area under curves
+Find the area of $\{(x,y):x>0,\;xy\le8,\;1\le y\le x^2\}$.
+- $16\log_e2-\dfrac{14}3$
+- $8\log_e2-\dfrac{13}3$
+- $8\log_e2+\dfrac76$
+- $16\log_e2+\dfrac73$
+= 1
+~ The upper curve changes from $y=x^2$ to $y=\dfrac8x$ at $x=2$.
+> $\displaystyle\int_1^2(x^2-1)\,dx=\dfrac43$.
+> $\displaystyle\int_2^8\left(\dfrac8x-1\right)dx=8\log_e4-6$.
+> Total $=16\log_e2-\dfrac{14}3$.
+! The region ends at $x=8$, where $\dfrac8x=1$.
+@ m2302012-8|Quadratic equations
+For how many integers $k$ does $2x^2-8x+k=0$ have one root in $(1,2)$ and the other in $(2,3)$?
+- $2$
+- $0$
+- $1$
+- $3$
+= 3
+~ Look at the signs of $f(x)=2x^2-8x+k$ at 1, 2 and 3.
+> $f(1)=k-6>0$, $f(2)=k-8<0$ and $f(3)=k-6>0$.
+> So $6<k<8$, and only $k=7$ works.
+! The ends are not included, so 6 and 8 fail.
+@ m2302012-9|Matrices and determinants
+$A=\dfrac12\begin{bmatrix}1&\sqrt3\\-\sqrt3&1\end{bmatrix}$. Then
+- $A^{30}-A^{25}=2I$
+- $A^{30}=A^{25}$
+- $A^{30}+A^{25}-A=I$
+- $A^{30}+A^{25}+A=I$
+= 3
+~ $A$ is a rotation matrix through $60^\circ$.
+> $A^6=I$, so $A^{30}=I$ and $A^{25}=A$.
+> Hence $A^{30}+A^{25}-A=I$.
+! $A^3=-I$, so the smallest power that gives $I$ is 6.
+@ m2302012-10|Probability
+Two dice are thrown. $A$: the first number is less than the second. $B$: the first is even and the second is odd. $C$: the first is odd and the second is even. Which is true?
+- $A$ and $B$ are mutually exclusive
+- $A$, $B$ and $C$ have 15, 6 and 6 favourable cases
+- $B$ and $C$ are independent
+- $(A\cup B)\cap C$ has 6 favourable cases
+= 4
+~ $B$ and $C$ cannot happen together, so $(A\cup B)\cap C=A\cap C$.
+> $A\cap C$: $(1,2),(1,4),(1,6),(3,4),(3,6),(5,6)$, which is 6 cases.
+> $n(A)=15$ and $n(B)=n(C)=9$. $(2,3)$ is in both $A$ and $B$.
+! Mutually exclusive events with non-zero chances are never independent.
+@ m2302012-11|Vectors
+$\vec a=2\hat i-7\hat j+5\hat k$, $\vec b=\hat i+\hat k$, $\vec c=\hat i+2\hat j-3\hat k$. If $\vec r\times\vec a=\vec c\times\vec a$ and $\vec r\cdot\vec b=0$, find $|\vec r|$.
+- $\dfrac{11\sqrt2}7$
+- $\dfrac{11}7$
+- $\dfrac{\sqrt{914}}7$
+- $\dfrac{11\sqrt2}5$
+= 1
+~ $(\vec r-\vec c)\times\vec a=\vec0$, so $\vec r=\vec c+\lambda\vec a$.
+> $\vec r\cdot\vec b=-2+7\lambda=0$ gives $\lambda=\dfrac27$.
+> $\vec r=\left(\dfrac{11}7,0,-\dfrac{11}7\right)$ and $|\vec r|=\dfrac{11\sqrt2}7$.
+! Equal cross products do not mean $\vec r=\vec c$.
+@ m2302012-12|Functions
+$f:\mathbb R-\{0,1\}\to\mathbb R$ satisfies $f(x)+f\left(\dfrac1{1-x}\right)=1+x$. Find $f(2)$.
+- $\dfrac73$
+- $\dfrac92$
+- $\dfrac94$
+- $\dfrac74$
+= 3
+~ Put $x=2$ and follow the chain of values until it closes.
+> $x=2$: $f(2)+f(-1)=3$. $x=-1$: $f(-1)+f\left(\dfrac12\right)=0$. $x=\dfrac12$: $f\left(\dfrac12\right)+f(2)=\dfrac32$.
+> $2f(2)=3-0+\dfrac32$, so $f(2)=\dfrac94$.
+! Three equations are needed, because the chain has three values.
+@ m2302012-13|Three-dimensional geometry
+A plane $P$ passes through the line of intersection of $2x+3y-z=2$ and $x+2y+3z=6$ and is perpendicular to $2x+y-z+1=0$. If $d$ is the distance of $P$ from $(-7,1,1)$, find $d^2$.
+- $\dfrac{25}{83}$
+- $\dfrac{250}{83}$
+- $\dfrac{15}{53}$
+- $\dfrac{250}{82}$
+= 2
+~ Write the family of planes and use the perpendicular condition.
+> Normal $(2+\lambda,3+2\lambda,-1+3\lambda)$ with $(2,1,-1)$: $8+\lambda=0$, so $\lambda=-8$.
+> $P$: $6x+13y+25z=46$.
+> $d^2=\dfrac{(-42+13+25-46)^2}{36+169+625}=\dfrac{2500}{830}=\dfrac{250}{83}$.
+! Keep the constant terms $-2$ and $-6$ when forming the family.
+@ m2302012-14|Conic sections
+$P(x_0,y_0)$ is the point of $3x^2-4y^2=36$ nearest to the line $3x+2y=1$. Find $\sqrt2(y_0-x_0)$.
+- $-9$
+- $3$
+- $9$
+- $-3$
+= 1
+~ At the nearest point the tangent is parallel to the line.
+> Slope $\dfrac{3x}{4y}=-\dfrac32$ gives $x=-2y$.
+> $12y^2-4y^2=36$ gives $y=\pm\dfrac3{\sqrt2}$. The point $\left(\dfrac6{\sqrt2},-\dfrac3{\sqrt2}\right)$ is nearer.
+> $\sqrt2(y_0-x_0)=-3-6=-9$.
+! Compare both points: $3x+2y$ is $\pm6\sqrt2$, and $+6\sqrt2$ is closer to 1.
+@ m2302012-15|Logic
+Which is a tautology?
+- $p\vee(p\wedge q)$
+- $(p\wedge(p\to q))\to\sim q$
+- $(p\wedge q)\to(\sim p\to q)$
+- $p\to(p\wedge(p\to q))$
+= 3
+~ An implication is false only for true $\to$ false.
+> $\sim p\to q$ is $p\vee q$, which is true whenever $p\wedge q$ is true.
+> The others fail: $p=F$ for $p\vee(p\wedge q)$, $p=q=T$ for the one ending in $\sim q$, and $p=T,q=F$ for the last.
+! Test the cases that make the left side true.
+@ m2302012-16|Sequences and series
+$\displaystyle\sum_{n=1}^\infty\dfrac{2n^2+3n+4}{(2n)!}$ equals
+- $\dfrac{11e}2+\dfrac7{2e}-4$
+- $\dfrac{11e}2+\dfrac7{2e}$
+- $\dfrac{13e}4+\dfrac5{4e}-4$
+- $\dfrac{13e}4+\dfrac5{4e}$
+= 3
+~ Write the top as $\dfrac12(2n)(2n-1)+2(2n)+4$.
+> The sums are $\dfrac12\cosh1+2\sinh1+4(\cosh1-1)$.
+> $=\dfrac92\cdot\dfrac{e+e^{-1}}2+(e-e^{-1})-4=\dfrac{13e}4+\dfrac5{4e}-4$.
+! The sum of $\dfrac1{(2n)!}$ starts from $n=1$, so subtract 1.
+@ m2302012-17|Conic sections
+Find the length of the focal chord of $y^2=8x+4y+4$ that meets the $x$-axis at $x=3$.
+= 16
+~ Write the parabola in standard form and find the slope of the chord.
+> $(y-2)^2=8(x+1)$ has focus $(1,2)$ and $4a=8$.
+> The chord through $(1,2)$ and $(3,0)$ has slope $-1$, so $\theta=135^\circ$.
+> Length $=\dfrac{4a}{\sin^2\theta}=\dfrac8{1/2}=16$.
+! Shift the vertex: the focus is not $(2,0)$.
+@ m2302012-18|Definite integration
+$\displaystyle\int_0^\pi\dfrac{5^{\cos x}(1+\cos x\cos3x+\cos^2x+\cos^3x\cos3x)}{1+5^{\cos x}}\,dx=\dfrac{k\pi}{16}$. Find $k$.
+= 13
+~ Replace $x$ by $\pi-x$ and add.
+> The bracket does not change, and the two fractions add to 1, so $2I=\displaystyle\int_0^\pi(1+\cos x\cos3x)(1+\cos^2x)\,dx$.
+> The integrals of $1$, $\cos^2x$, $\cos x\cos3x$ and $\cos^3x\cos3x$ are $\pi$, $\dfrac\pi2$, $0$ and $\dfrac\pi8$.
+> $I=\dfrac{13\pi}{16}$, so $k=13$.
+! $\cos^3x=\dfrac{3\cos x+\cos3x}4$, so its product with $\cos3x$ does not integrate to 0.
+@ m2302012-19|Sequences and series
+Find the sum of the terms common to the three progressions $3,7,11,\dots,399$; $2,5,8,\dots,359$; and $2,7,12,\dots,197$.
+= 321
+~ Common terms repeat with the LCM of 4, 3 and 5, which is 60.
+> The first number that is 3 mod 4, 2 mod 3 and 2 mod 5 is 47.
+> Up to 197 the common terms are 47, 107, 167.
+> Sum $=321$.
+! The shortest progression ends at 197, so it sets the limit.
+@ m2302012-20|Permutations and combinations
+How many integer solutions does $x+y+z=21$ have with $x\ge1$, $y\ge3$, $z\ge4$?
+= 105
+~ Remove the least values first.
+> $x'+y'+z'=21-8=13$ with non-negative integers.
+> The number is ${}^{15}C_2=105$.
+! After the shift zero is allowed, so use ${}^{n+2}C_2$.
+@ m2302012-21|Binomial theorem
+The term free of $x$ in $\left(x^{2/3}+\dfrac\alpha{x^3}\right)^{22}$ is $7315$. Find $|\alpha|$.
+= 1
+~ Find $r$ from the power of $x$.
+> $\dfrac23(22-r)-3r=0$ gives $r=4$.
+> ${}^{22}C_4\alpha^4=7315\alpha^4=7315$, so $|\alpha|=1$.
+! $\alpha$ may be $1$ or $-1$, so the modulus is asked.
+@ m2302012-22|Permutations and combinations
+How many 6-digit numbers made only from the digits 4, 5 and 9 are divisible by 6?
+= 81
+~ The last digit must be even, and the digit sum must be a multiple of 3.
+> The last digit is 4.
+> The digits leave remainders 1, 2 and 0 on division by 3. For any choice of the other four digits, exactly one value of the fifth works.
+> $3^4=81$.
+! Repetition is allowed, and not every digit must be used.
+@ m2302012-23|Three-dimensional geometry
+$A(-3,-6,1)$ and $B(2,4,-3)$ are joined, and $AB$ meets the plane $8x+y+2z=0$ at $C$. The perpendicular from $C$ to the line $\dfrac{1-x}1=\dfrac{y+4}2=\dfrac{z+2}3$ has direction ratios $a,b,c$, where $|a|,|b|,|c|$ are coprime integers. Find $|a+b+c|$.
+= 10
+~ Find $C$ from the ratio, then the foot of the perpendicular.
+> The plane expression is $-28$ at $A$ and $14$ at $B$, so $AC:CB=2:1$ and $C=\left(\dfrac13,\dfrac23,-\dfrac53\right)$.
+> Foot $(1-t,-4+2t,-2+3t)$: perpendicular to $(-1,2,3)$ gives $14t=11$.
+> The direction is $(-1,-26,17)$, and $|-1-26+17|=10$.
+! The line has $1-x$, so its direction is $(-1,2,3)$.
+@ m2302012-24|Three-dimensional geometry
+The plane $\alpha x+\beta y+\gamma z=1$ passes through $(3,-2,5)$ and is perpendicular to the line joining $(1,2,3)$ and $(-2,3,5)$. Find $\alpha\beta\gamma$.
+= 6
+~ The normal is along the joining line.
+> The direction is $(-3,1,2)$.
+> $3x-y-2z=9+2-10=1$, so $(\alpha,\beta,\gamma)=(3,-1,-2)$.
+> The product is 6.
+! Scale the equation so that the right side is exactly 1.
+@ m2302012-25|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ has a directrix $x=8$ with focus $(2,0)$. The tangent at a point $P$ in the first quadrant passes through $(0,4\sqrt3)$ and meets the $x$-axis at $Q$. Find $(3PQ)^2$.
+= 39
+~ Use $\dfrac ae=8$ and $ae=2$.
+> $a^2=16$ and $b^2=16-4=12$.
+> Tangent $\dfrac{xx_1}{16}+\dfrac{yy_1}{12}=1$ through $(0,4\sqrt3)$: $y_1=\sqrt3$, $x_1=2\sqrt3$, and $Q=\left(\dfrac8{\sqrt3},0\right)$.
+> $PQ^2=\dfrac43+3=\dfrac{13}3$, so $(3PQ)^2=39$.
+! $(3PQ)^2=9PQ^2$, not $3PQ^2$.
+@ p2302012-1|Current electricity
+Assertion: To measure the potential difference across a $600\ \Omega$ resistor, a voltmeter of resistance $1000\ \Omega$ is better than one of $4000\ \Omega$. Reason: A voltmeter of higher resistance draws less current.
+- Both are true but the reason does not explain the assertion
+- Both are true and the reason explains the assertion
+- The assertion is false, the reason is true
+- The assertion is true, the reason is false
+= 3
+~ A good voltmeter should change the circuit as little as possible.
+> The $4000\ \Omega$ meter draws less current, so it is the better one.
+> The assertion is false and the reason is true.
+! An ideal voltmeter has infinite resistance. An ideal ammeter has zero.
+@ p2302012-2|Gravitation
+The escape velocities of planets $A$ and $B$ are in the ratio $1:2$ and their radii are in the ratio $1:3$. Find $\dfrac{g_A}{g_B}$.
+- $\dfrac32$
+- $\dfrac23$
+- $\dfrac34$
+- $\dfrac43$
+= 3
+~ $v_e=\sqrt{2gR}$, so $g\propto\dfrac{v_e^2}R$.
+> $\dfrac{g_A}{g_B}=\dfrac14\times3=\dfrac34$.
+! Square the ratio of the speeds.
+@ p2302012-3|Electromagnetic waves
+In an electromagnetic wave, the ratio of the average electric energy density to the average total energy density is
+- $2$
+- $3$
+- $\dfrac12$
+- $1$
+= 3
+~ The electric and magnetic parts are equal.
+> $u_E=u_B$, so $\dfrac{u_E}{u_E+u_B}=\dfrac12$.
+! The ratio asked is with the total, not with the magnetic part.
+@ p2302012-4|Current electricity
+A uniform wire of total resistance $R$ is bent into a regular polygon of $n$ sides. The resistance between two neighbouring corners is
+- $\dfrac{(n-1)R}{2n-1}$
+- $\dfrac{(n-1)R}n$
+- $\dfrac{n^2R}{n-1}$
+- $\dfrac{(n-1)R}{n^2}$
+= 4
+~ One side is in parallel with the other $n-1$ sides.
+> Each side has resistance $\dfrac Rn$.
+> $R_{eq}=\dfrac{\frac Rn\cdot\frac{(n-1)R}n}R=\dfrac{(n-1)R}{n^2}$.
+! The two branches add up to the whole wire, $R$.
+@ p2302012-5|Electrostatics
+Assertion: A hollow and a solid metal sphere of the same radius are at the same potential, and the solid one has less charge. Reason: The capacitance of a metal sphere depends on its radius.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 4
+~ All the charge of a conductor stays on its outer surface.
+> $C=4\pi\varepsilon_0R$ is the same for both.
+> $Q=CV$ is then the same, so the assertion is false.
+! The metal inside does not hold any charge.
+@ p2302012-6|Units and dimensions
+If the speed of light $c$, the gravitational constant $G$ and Planck's constant $h$ are taken as fundamental units, mass has the dimensions
+- $[hcG^{-1}]$
+- $[h^{-1/2}c^{1/2}G^{1/2}]$
+- $[h^{1/2}c^{1/2}G^{-1/2}]$
+- $[h^{1/2}c^{-1/2}G]$
+= 3
+~ Look for a product in which length and time cancel.
+> $hc$ has the dimensions $ML^3T^{-2}$ and $G$ has $M^{-1}L^3T^{-2}$.
+> Dividing them leaves $M^2$.
+> So mass is $\sqrt{\dfrac{hc}G}$.
+! $\dfrac{hc}G$ is mass squared, so take the square root.
+@ p2302012-7|Mechanical properties of solids
+A steel wire is 6 m long with cross-section 3 mm$^2$ and $Y=2\times10^{11}$ N/m$^2$. It hangs on a planet where $g$ is one fourth of its value on Earth, and carries a 4 kg block. Its extension is ($g_{Earth}=10$ m/s$^2$)
+- $0.1$ cm
+- $1$ mm
+- $1$ cm
+- $0.1$ mm
+= 4
+~ $\Delta L=\dfrac{FL}{AY}$ with the planet's $g$.
+> $F=4\times2.5=10$ N.
+> $\Delta L=\dfrac{10\times6}{3\times10^{-6}\times2\times10^{11}}=10^{-4}$ m $=0.1$ mm.
+! $1\ \mathrm{mm}^2=10^{-6}\ \mathrm{m}^2$.
+@ p2302012-8|Semiconductors
+Choose the correct statement about a Zener diode.
+- It works as a voltage regulator in reverse bias and like a simple p-n junction diode in forward bias
+- It works as a voltage regulator in both forward and reverse bias
+- It works as a voltage regulator only in forward bias
+- It works as a voltage regulator in forward bias and like a simple p-n junction diode in reverse bias
+= 1
+~ The breakdown voltage of a Zener diode hardly changes with current.
+> That breakdown happens in reverse bias, so this is where it regulates.
+> In forward bias it conducts like any diode.
+! In a regulator circuit the Zener is always joined in reverse.
+@ p2302012-9|Ray optics
+Two objects are 15 cm and 25 cm in front of a concave mirror of radius of curvature 40 cm. The distance between their images is
+- $40$ cm
+- $160$ cm
+- $60$ cm
+- $100$ cm
+= 2
+~ The focal length is 20 cm, so one object is inside the focus and the other outside.
+> $u=-15$: $\dfrac1v=-\dfrac1{20}+\dfrac1{15}=\dfrac1{60}$, so the image is 60 cm behind the mirror.
+> $u=-25$: $\dfrac1v=-\dfrac1{20}+\dfrac1{25}=-\dfrac1{100}$, so the image is 100 cm in front.
+> The distance is 160 cm.
+! The images are on opposite sides, so add the distances.
+@ p2302012-10|Motion in a plane
+For a projectile fired from the ground at an angle, which is true at the highest point?
+- The kinetic energy is zero
+- The horizontal component of velocity is zero
+- The vertical component of momentum is greatest
+- The gravitational potential energy is greatest
+= 4
+~ Only the vertical velocity becomes zero at the top.
+> The horizontal velocity does not change, so the kinetic energy is not zero.
+> The height is greatest, so the potential energy is greatest.
+! The kinetic energy is least at the top, but not zero.
+@ p2302012-11|Dual nature of matter
+A metal has threshold frequency $f_0$. Light of frequency $2f_0$ gives a maximum photoelectron speed $v_1$, and light of $5f_0$ gives $v_2$. Find $\dfrac{v_1}{v_2}$.
+- $\dfrac18$
+- $\dfrac14$
+- $\dfrac1{16}$
+- $\dfrac12$
+= 4
+~ $\dfrac12mv^2=h(f-f_0)$.
+> $\dfrac{v_1^2}{v_2^2}=\dfrac{2f_0-f_0}{5f_0-f_0}=\dfrac14$.
+> $\dfrac{v_1}{v_2}=\dfrac12$.
+! Subtract $f_0$ before taking the ratio.
+@ p2302012-12|Atoms and nuclei
+An electron in a hydrogen-like atom with $Z=4$ goes from the 4th to the 2nd energy state. The energy released is ($Rch=13.6$ eV)
+- $40.8$ eV
+- $3.4$ eV
+- $10.5$ eV
+- $13.6$ eV
+= 1
+~ $E=13.6Z^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$ eV.
+> $E=13.6\times16\times\left(\dfrac14-\dfrac1{16}\right)=13.6\times3=40.8$ eV.
+! Use $Z^2=16$, not $Z$.
+@ p2302012-13|Waves and sound
+A modulating signal of amplitude $X$ volts is used with a carrier of amplitude $Y$ volts in case 1, and with a carrier of $2Y$ volts in case 2. The ratio of the modulation indices (case 1 to case 2) is
+- $2:1$
+- $1:2$
+- $1:1$
+- $4:1$
+= 1
+~ The modulation index is $\dfrac{A_m}{A_c}$.
+> $\mu_1=\dfrac XY$ and $\mu_2=\dfrac X{2Y}$.
+> The ratio is $2:1$.
+! A larger carrier makes the index smaller.
+@ p2302012-14|Thermodynamics
+A Carnot engine has efficiency $\dfrac13$. When the cold reservoir is made hotter by $x$, the efficiency becomes $\dfrac16$. The hot reservoir is at $99^\circ$C. Find $x$.
+- $62$ K
+- $16.5$ K
+- $33$ K
+- $66$ K
+= 1
+~ $\eta=1-\dfrac{T_C}{T_H}$ with kelvin temperatures.
+> $T_H=372$ K, so at first $T_C=\dfrac23\times372=248$ K.
+> Later $T_C=\dfrac56\times372=310$ K, so $x=62$ K.
+! Using $99$ in place of $372$ gives $16.5$, which is wrong.
+@ p2302012-15|Electromagnetic induction
+A square coil of area 70 cm$^2$ and 600 turns turns at 500 revolutions per minute in a field of 0.4 Wb/m$^2$ perpendicular to its axis. Find the emf, in volts, when its plane makes $60^\circ$ with the field. ($\pi=\dfrac{22}7$)
+= 44
+~ $\varepsilon=NBA\omega\sin\theta$, where $\theta$ is between the normal and the field.
+> $\omega=\dfrac{2\pi\times500}{60}=\dfrac{1100}{21}$ rad/s.
+> The normal makes $30^\circ$ with the field.
+> $\varepsilon=600\times0.4\times70\times10^{-4}\times\dfrac{1100}{21}\times\dfrac12=44$ V.
+! $60^\circ$ is the angle of the plane, not of the normal.
+@ p2302012-16|Atoms and nuclei
+Nucleus $A$ has $Z=17$ with equal numbers of protons and neutrons, and a binding energy of 1.2 MeV per nucleon. Nucleus $B$ has $Z=12$ and 26 nucleons, and 1.8 MeV per nucleon. By how many MeV is the binding energy of $B$ more than that of $A$?
+= 6
+~ The total binding energy is the value per nucleon times the number of nucleons.
+> $A$: $34\times1.2=40.8$ MeV.
+> $B$: $26\times1.8=46.8$ MeV.
+> The difference is 6 MeV.
+! $A$ has 34 nucleons, not 17.
+@ p2302012-17|Rotational motion
+A uniform disc has mass $M$ and radius $R$. Its moment of inertia about an axis normal to it through a point on its edge is $\dfrac x2MR^2$. Find $x$.
+= 3
+~ Use the perpendicular axis theorem and then the parallel axis theorem.
+> About the centre, normal to the disc: $2\times\dfrac{MR^2}4=\dfrac{MR^2}2$.
+> At the edge: $\dfrac{MR^2}2+MR^2=\dfrac32MR^2$.
+! Shift from the axis through the centre that is parallel to the new one.
+@ p2302012-18|Mechanical properties of fluids
+A tank has cross-section 750 cm$^2$ and a tap of area 500 mm$^2$. Water leaves the tap at 30 cm/s. The water level falls at $x\times10^{-3}$ m/s. Find $x$.
+= 2
+~ The volume leaving per second equals the volume lost from the tank.
+> $500\times10^{-6}\times0.3=1.5\times10^{-4}$ m$^3$/s.
+> $\dfrac{1.5\times10^{-4}}{750\times10^{-4}}=2\times10^{-3}$ m/s.
+! Change cm$^2$ and mm$^2$ to m$^2$ with care.
+@ p2302012-19|Work, energy and power
+A force $F=(5+3y^2)$ N acts along the $y$-axis. Find the work done, in joules, from $y=2$ m to $y=5$ m.
+= 132
+~ Integrate the force over the displacement.
+> $W=\left[5y+y^3\right]_2^5=(25+125)-(10+8)=132$ J.
+! Subtract the value at $y=2$.
+@ p2302012-20|Motion in a straight line
+A train at 20 m/s stops exactly at a station if the brakes are applied 500 m before it. If they are applied at half that distance with the same retardation, the train passes the station at $\sqrt x$ m/s. Find $x$.
+= 200
+~ With constant retardation the drop in $v^2$ is proportional to the distance.
+> Over 500 m, $v^2$ drops by 400. Over 250 m it drops by 200.
+> $v^2=400-200=200$.
+! Half the distance does not give half the speed.
+@ p2302012-21|Electrostatics
+A cube $0\le x,y,z\le a$ with $a=2$ cm is in a field $\vec E=E_0x\,\hat i$, where $E_0=4\times10^4$ N C$^{-1}$ m$^{-1}$. The charge inside it is $Q\times10^{-14}$ C. Find $Q$. ($\varepsilon_0=9\times10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$)
+= 288
+~ Flux passes only through the face $x=a$, because the field is zero at $x=0$.
+> $\phi=E_0a\cdot a^2=E_0a^3$.
+> $q=\varepsilon_0E_0a^3=9\times10^{-12}\times4\times10^4\times8\times10^{-6}=288\times10^{-14}$ C.
+! The field is along $x$, so the other four faces have no flux.
+@ c2302012-1|Chemical bonding
+Compared with $\mathrm{F_2O_2}$, the O–O bond in $\mathrm{H_2O_2}$ is $X$, and the O–H bond in $\mathrm{H_2O_2}$ is $Y$ than the O–F bond in $\mathrm{F_2O_2}$. $X$ and $Y$ are
+- shorter, shorter
+- shorter, longer
+- longer, shorter
+- longer, longer
+= 3
+~ Fluorine pulls electrons away from the oxygen atoms.
+> This lowers the repulsion between lone pairs on the oxygens, so the O–O bond in $\mathrm{F_2O_2}$ is short (about 122 pm, against 148 pm in $\mathrm{H_2O_2}$).
+> Hydrogen is much smaller than fluorine, so O–H is shorter than O–F.
+! The O–O bond in $\mathrm{F_2O_2}$ is almost a double bond.
+@ c2302012-2|Organic analysis
+Statement I: Sulphanilic acid gives the esterification test for a carboxyl group. Statement II: Sulphanilic acid gives a red colour in Lassaigne's test for extra elements.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Write the formula: $\mathrm{H_2N{-}C_6H_4{-}SO_3H}$.
+> It has no carboxyl group, so I is false.
+> It has both N and S, so the sodium extract has $\mathrm{SCN^-}$, which gives a blood red colour with $\mathrm{Fe^{3+}}$. II is true.
+! The "acid" in the name is a sulphonic acid.
+@ c2302012-3|d- and f-block elements
+Which element is not present in the complex salt of Nessler's reagent?
+- iodine
+- oxygen
+- mercury
+- potassium
+= 2
+~ Recall the formula of the salt.
+> It is $\mathrm{K_2[HgI_4]}$, used in alkaline solution.
+> It has potassium, mercury and iodine only.
+! The reagent tests for ammonia, but has no nitrogen in it.
+@ c2302012-4|d- and f-block elements
+Assertion: In water $\mathrm{Cu^{2+}}$ is more stable than $\mathrm{Cu^+}$. Reason: The hydration enthalpy of $\mathrm{Cu^{2+}}$ is much more negative than that of $\mathrm{Cu^+}$.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Compare the cost of removing the second electron with the gain from hydration.
+> $\mathrm{Cu^{2+}}$ is small and has a double charge, so it gives out much more energy on hydration.
+> This more than pays for the second ionisation enthalpy, so $\mathrm{Cu^+}$ changes to $\mathrm{Cu^{2+}}$ and $\mathrm{Cu}$ in water.
+! $3d^{10}$ makes $\mathrm{Cu^+}$ stable in the gas phase, not in water.
+@ c2302012-5|Periodic properties
+Which set contains only isoelectronic ions?
+- $\mathrm{N^{3-},\ O^{2-},\ F^-,\ S^{2-}}$
+- $\mathrm{K^+,\ Cl^-,\ Ca^{2+},\ Sc^{3+}}$
+- $\mathrm{Ba^{2+},\ Sr^{2+},\ K^+,\ Ca^{2+}}$
+- $\mathrm{Li^+,\ Na^+,\ Mg^{2+},\ Ca^{2+}}$
+= 2
+~ Count the electrons in each ion.
+> $\mathrm{K^+}$, $\mathrm{Cl^-}$, $\mathrm{Ca^{2+}}$ and $\mathrm{Sc^{3+}}$ all have 18.
+> In the first three ions with nitrogen the count is 10, but $\mathrm{S^{2-}}$ has 18.
+! Ions of one group have the same charge, not the same number of electrons.
+@ c2302012-6|Periodic properties
+Which relation between electron gain enthalpies (with sign) is not correct?
+- $\Delta_{eg}H(\mathrm{Cl})<\Delta_{eg}H(\mathrm F)$
+- $\Delta_{eg}H(\mathrm I)<\Delta_{eg}H(\mathrm{At})$
+- $\Delta_{eg}H(\mathrm{Te})<\Delta_{eg}H(\mathrm{Po})$
+- $\Delta_{eg}H(\mathrm{Se})<\Delta_{eg}H(\mathrm S)$
+= 4
+~ The values become less negative down a group, except at the top element.
+> S is $-200$ and Se is $-195$ kJ/mol, so Se is greater than S.
+> Cl ($-349$) is below F ($-328$), and the other two follow the trend.
+! A smaller value here means a more negative one.
+@ c2302012-7|Mole concept
+Assertion: The concentration of a $\mathrm{KOH}$ solution should be checked before it is used in volumetric analysis. Reason: On standing, $\mathrm{KOH}$ solution absorbs $\mathrm{CO_2}$ from the air.
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true but the reason does not explain the assertion
+- Both are true and the reason explains the assertion
+= 4
+~ $\mathrm{KOH}$ is a strong base and $\mathrm{CO_2}$ is acidic.
+> $\mathrm{2KOH+CO_2\rightarrow K_2CO_3+H_2O}$ lowers the concentration of $\mathrm{KOH}$.
+> So the solution must be standardised again before use.
+! This is why $\mathrm{KOH}$ is not a primary standard.
+@ c2302012-8|Coordination compounds
+Which complex ion has two isomers?
+- $\mathrm{[Co(H_2O)_6]^{3+}}$
+- $\mathrm{[Co(NH_3)_5(H_2O)]^{3+}}$
+- $\mathrm{[Co(NH_3)_5NO_2]^{2+}}$
+- $\mathrm{[Co(NH_3)_5Cl]^{2+}}$
+= 3
+~ Look for a ligand that can join through two different atoms.
+> $\mathrm{NO_2^-}$ can join through N or through O, which gives linkage isomers.
+> The other ions have only one form each.
+! $\mathrm{MA_5B}$ has no geometrical isomers.
+@ c2302012-9|p-block elements
+Which industrial activity adds least to global warming?
+- steel manufacturing
+- cement manufacturing
+- industrial production of urea
+- electricity from thermal power plants
+= 3
+~ Look for the process that uses up $\mathrm{CO_2}$.
+> Urea is made from $\mathrm{NH_3}$ and $\mathrm{CO_2}$, so it takes in $\mathrm{CO_2}$.
+> The others release large amounts of $\mathrm{CO_2}$.
+! Cement releases $\mathrm{CO_2}$ from limestone as well as from fuel.
+@ c2302012-10|p-block elements
+Which is the starting material for making $\mathrm{D_2O_2}$?
+- 2-ethylanthraquinol
+- $\mathrm{BaO_2}$
+- $\mathrm{K_2S_2O_8}$
+- $\mathrm{BaO}$
+= 3
+~ The peroxodisulphate is hydrolysed with heavy water.
+> $\mathrm{K_2S_2O_8+2D_2O\rightarrow2KDSO_4+D_2O_2}$.
+! 2-Ethylanthraquinol is used to make ordinary $\mathrm{H_2O_2}$ in industry.
+@ c2302012-11|p-block elements
+The correct order of bond enthalpy is
+- $\mathrm{C{-}C>Si{-}Si>Ge{-}Ge>Sn{-}Sn}$
+- $\mathrm{C{-}C>Si{-}Si>Sn{-}Sn>Ge{-}Ge}$
+- $\mathrm{Si{-}Si>C{-}C>Ge{-}Ge>Sn{-}Sn}$
+- $\mathrm{Si{-}Si>C{-}C>Sn{-}Sn>Ge{-}Ge}$
+= 1
+~ Larger atoms overlap less well.
+> The atomic size grows from C to Sn, so the bond gets longer and weaker.
+> The NCERT values are 348, 297, 260 and 240 kJ/mol.
+! This order is the reason why catenation falls down the group.
+@ c2302012-12|d- and f-block elements
+How many of these are present in copper matte? $\mathrm{CuCO_3,\ Cu_2S,\ Cu_2O,\ FeO}$
+= 1
+~ Copper matte is mostly a mixture of two sulphides.
+> It has $\mathrm{Cu_2S}$ and $\mathrm{FeS}$.
+> From the list, only $\mathrm{Cu_2S}$ is there.
+! $\mathrm{FeO}$ goes into the slag as $\mathrm{FeSiO_3}$.
+@ c2302012-13|Solutions
+5 g of acetic acid in 500 mL of water is 20% dissociated. The depression of freezing point is $x\times10^{-3}\ ^\circ$C. Find $x$. ($K_f=1.86$ K kg mol$^{-1}$, density of water 1 g/cm$^3$, C = 12, H = 1, O = 16)
+= 372
+~ $\Delta T_f=iK_fm$ with $i=1+\alpha$.
+> $m=\dfrac{5/60}{0.5}=\dfrac16$ mol/kg.
+> $\Delta T_f=1.2\times1.86\times\dfrac16=0.372$.
+! Acetic acid gives 2 ions, so $i=1+0.2$.
+@ c2302012-14|Chemical thermodynamics
+0.3 g of ethane is burnt in a bomb calorimeter at $27^\circ$C, and the temperature rises by $0.5^\circ$C. The heat capacity of the calorimeter is 20 kJ/K. Find the heat released at constant pressure in kJ per mole of ethane, to the nearest integer. ($R=8.3$ J K$^{-1}$ mol$^{-1}$, C = 12, H = 1, water forms as a liquid)
+= 1006
+~ A bomb calorimeter gives $\Delta U$. Change it to $\Delta H$ with $\Delta n_gRT$.
+> Moles $=0.01$ and heat $=20\times0.5=10$ kJ, so $\Delta U=-1000$ kJ/mol.
+> $\mathrm{C_2H_6(g)+\tfrac72O_2(g)\rightarrow2CO_2(g)+3H_2O(l)}$ has $\Delta n_g=-2.5$.
+> $\Delta H=-1000-2.5\times8.3\times300\times10^{-3}=-1006.2$ kJ/mol.
+! Liquid water is not counted in $\Delta n_g$.
+@ c2302012-15|Solutions
+A solution of $\mathrm{Br_2}$ in $\mathrm{CCl_4}$ is 10% (v/v). Its molality is $x\times10^{-2}$. Find $x$ to the nearest integer. (Molar mass of $\mathrm{Br_2}$ = 160, densities: $\mathrm{Br_2}$ 3.2 g/cm$^3$, $\mathrm{CCl_4}$ 1.6 g/cm$^3$)
+= 139
+~ Take 10 mL of bromine and 90 mL of $\mathrm{CCl_4}$.
+> Bromine: 32 g $=0.2$ mol. $\mathrm{CCl_4}$: $90\times1.6=144$ g.
+> Molality $=\dfrac{0.2}{0.144}=1.389\approx139\times10^{-2}$.
+! Divide by the mass of the solvent only.
+@ c2302012-16|Coordination compounds
+Find the spin-only magnetic moment of $\mathrm{[Mn(H_2O)_6]^{2+}}$ in B.M., to the nearest integer.
+= 6
+~ Water is a weak field ligand.
+> $\mathrm{Mn^{2+}}$ is $3d^5$ with 5 unpaired electrons.
+> $\mu=\sqrt{5\times7}=5.92\approx6$.
+! The number of unpaired electrons is 5, but the moment is not 5.
+@ c2302012-17|Chemical kinetics
+A zero order reaction $A\to B$ has a half-life of 50 min. Find the time in minutes for $[A]$ to fall to one fourth of its first value.
+= 75
+~ In a zero order reaction the concentration falls at a steady rate.
+> Half of it goes in 50 min, so three fourths go in 75 min.
+! For first order it would be two half-lives, 100 min.
+@ c2302012-18|Biomolecules
+How many of these are tranquilizers? Chlordiazepoxide, Veronal, Valium, Salvarsan
+= 3
+~ Recall the use of each drug.
+> Chlordiazepoxide, Veronal and Valium act on the nervous system and are tranquilizers.
+> Salvarsan is an antimicrobial drug for syphilis.
+! Veronal is a barbiturate. These also count as tranquilizers.
+@ c2302012-19|States of matter
+A metal has fcc and bcc forms with unit cell edges 2.0 Å and 2.5 Å. Find the ratio of their densities, fcc to bcc, to the nearest integer.
+= 4
+~ Density is $\dfrac{ZM}{N_Aa^3}$.
+> $\dfrac{d_{fcc}}{d_{bcc}}=\dfrac42\times\left(\dfrac{2.5}{2.0}\right)^3=2\times1.953=3.9\approx4$.
+! The edge is cubed, and the larger edge lowers the density.
