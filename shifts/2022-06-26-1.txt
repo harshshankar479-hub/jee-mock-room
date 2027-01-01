@@ -1,0 +1,669 @@
+# JEE Main 2022 · 26 Jun, Shift 1
+@ p2206261-1|Units and dimensions
+$P = \dfrac\alpha\beta\log_e\!\left(\dfrac{kt}{\beta x}\right)$ has no dimensions. Here $x$ is a distance, $k$ the Boltzmann constant and $t$ a temperature. The dimensions of $\alpha$ are
+- $[\mathrm{M^0L^{-1}T^0}]$
+- $[\mathrm{ML^0T^{-2}}]$
+- $[\mathrm{MLT^{-2}}]$
+- $[\mathrm{ML^2T^{-2}}]$
+= 3
+~ The argument of a logarithm has no dimensions, and $kt$ is an energy.
+> $[\beta] = \dfrac{[\text{energy}]}{[\text{length}]} = [\mathrm{MLT^{-2}}]$.
+> $P$ has no dimensions, so $[\alpha] = [\beta]$.
+! Giving the dimensions of $kt$.
+@ p2206261-2|Laws of motion
+A person standing in a lift feels lighter than usual when the lift moves
+- up with constant acceleration
+- down with constant acceleration
+- up with constant velocity
+- down with constant velocity
+= 2
+~ The apparent weight is the normal force from the floor.
+> Accelerating down: $N = m(g-a)<mg$.
+> At constant velocity $N = mg$, and accelerating up $N>mg$.
+! Linking loss of weight to moving down instead of accelerating down.
+@ p2206261-3|Motion in a straight line
+A body is thrown straight up. Which quantity is zero at its highest point?
+- Momentum
+- Potential energy
+- Acceleration
+- Force
+= 1
+~ The velocity is zero for an instant at the top.
+> $p = mv = 0$.
+> Gravity still acts, so the force and acceleration are not zero, and the potential energy is greatest.
+! Taking the acceleration as zero because the velocity is.
+@ p2206261-4|Rotational motion
+A thin ring of mass $M$ and radius $R$ spins at $2$ rad/s about its axis through the centre, at right angles to its plane. Two small bodies, each of mass $m$, are gently fixed at opposite ends of a diameter. The new angular speed in rad/s is
+- $\dfrac M{M+m}$
+- $\dfrac{M+2m}{2M}$
+- $\dfrac{2M}{M+2m}$
+- $\dfrac{2(M+2m)}M$
+= 3
+~ No external torque acts, so the angular momentum stays the same.
+> $MR^2\times2 = (M+2m)R^2\,\omega$.
+> $\omega = \dfrac{2M}{M+2m}$.
+! Adding only one of the two masses.
+@ p2206261-5|Thermodynamics
+A Carnot engine works between the steam point and the ice point. Its efficiency is about
+- $26.81\%$
+- $37.81\%$
+- $47.81\%$
+- $57.81\%$
+= 1
+~ $\eta = 1-\dfrac{T_2}{T_1}$ with temperatures in kelvin.
+> $\eta = 1-\dfrac{273}{373} = \dfrac{100}{373}$.
+> $\eta\approx26.81\%$.
+! Using Celsius temperatures, which would give $100\%$.
+@ p2206261-6|Oscillations
+A simple pendulum in a lift at rest has period $T$. The lift now accelerates upward at $\dfrac g6$. The new period is
+- $\sqrt{\dfrac65}\,T$
+- $\sqrt{\dfrac56}\,T$
+- $\sqrt{\dfrac67}\,T$
+- $\sqrt{\dfrac76}\,T$
+= 3
+~ In the lift the effective gravity is $g+a$.
+> $g' = \dfrac{7g}6$.
+> $T' = T\sqrt{\dfrac g{g'}} = \sqrt{\dfrac67}\,T$.
+! Using $g-a$, which is for downward acceleration.
+@ p2206261-7|Thermodynamics
+An insulated vessel holds an ideal gas of molar mass $M$ with $\gamma = 1.4$. It moves with speed $v$ and is suddenly stopped. All the kinetic energy of the gas goes into heating it. The rise in temperature is
+- $\dfrac{Mv^2}{7R}$
+- $\dfrac{Mv^2}{5R}$
+- $\dfrac{2Mv^2}{7R}$
+- $\dfrac{7Mv^2}{5R}$
+= 2
+~ The ordered kinetic energy becomes internal energy at constant volume.
+> Per mole: $\dfrac12Mv^2 = \dfrac R{\gamma-1}\Delta T = \dfrac{5R}2\Delta T$.
+> $\Delta T = \dfrac{Mv^2}{5R}$.
+! Using $C_p$ in place of $C_V$.
+@ p2206261-8|Capacitors
+A capacitor $C_1$ is charged to a potential $V$ and the battery is removed. It is then connected across an uncharged capacitor $C_2$. The final charge on $C_2$ is
+- $\dfrac{C_1C_2V}{C_1+C_2}$
+- $\dfrac{(C_1+C_2)V}{C_1C_2}$
+- $(C_1+C_2)V$
+- $(C_1-C_2)V$
+= 1
+~ Charge flows until both capacitors have the same potential.
+> Common potential: $V' = \dfrac{C_1V}{C_1+C_2}$.
+> $q_2 = C_2V' = \dfrac{C_1C_2V}{C_1+C_2}$.
+! Keeping the potential at $V$ after the battery is gone.
+@ p2206261-9|Electrostatics
+Assertion A: Molecules of non-polar materials have no permanent dipole moment.
+Reason R: When a non-polar material is placed in an electric field, the centres of positive and negative charge in each molecule coincide.
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 3
+~ The centres coincide without a field, and a field pulls them apart.
+> With no field the centres coincide, so there is no permanent dipole. A is true.
+> In a field the charges shift in opposite ways and a dipole is induced. R is false.
+! Missing that R speaks of the material in a field.
+@ p2206261-10|Electromagnetic induction
+The flux through a coil of resistance $5\ \Omega$ is $\phi = (5t^3+4t^2+2t-5)$ Wb, with $t$ in seconds. The size of the induced current at $t = 2$ s is
+- $15.6$ A
+- $16.6$ A
+- $17.6$ A
+- $18.6$ A
+= 1
+~ $|e| = \dfrac{d\phi}{dt}$ and $i = \dfrac{|e|}R$.
+> $\dfrac{d\phi}{dt} = 15t^2+8t+2 = 60+16+2 = 78$ V.
+> $i = \dfrac{78}5 = 15.6$ A.
+! Putting $t = 2$ into $\phi$ and not into its derivative.
+@ p2206261-11|Current electricity
+An aluminium wire is stretched until it is $0.4\%$ longer. Its resistance rises by about
+- $0.4\%$
+- $0.2\%$
+- $0.8\%$
+- $0.6\%$
+= 3
+~ The volume is fixed, so $R\propto l^2$.
+> $\dfrac{\Delta R}R = 2\dfrac{\Delta l}l$.
+> $2\times0.4\% = 0.8\%$.
+! Forgetting that the wire also gets thinner.
+@ p2206261-12|Moving charges and magnetism
+A proton and an alpha particle enter a uniform magnetic field at right angles to it with the same velocity. The ratio of the radii of their paths, alpha to proton, is
+- $1:4$
+- $4:1$
+- $2:1$
+- $1:2$
+= 3
+~ $r = \dfrac{mv}{qB}$, so $r\propto\dfrac mq$.
+> Alpha: $\dfrac{4m}{2e}$. Proton: $\dfrac me$.
+> The ratio is $2:1$.
+! Giving the ratio of proton to alpha.
+@ p2206261-13|Electromagnetic waves
+In a vacuum, $\vec E = -301.6\sin(kz-\omega t)\,\hat i+452.4\sin(kz-\omega t)\,\hat j$ V/m. The magnetic field intensity $\vec H$ in A/m is ($c = 3\times10^8$ m/s, $\mu_0 = 4\pi\times10^{-7}\ \mathrm{N\,A^{-2}}$)
+- $0.8\sin(kz-\omega t)\,\hat j+0.8\sin(kz-\omega t)\,\hat i$
+- $10^{-6}\sin(kz-\omega t)\,\hat j+1.5\times10^{-6}\sin(kz-\omega t)\,\hat i$
+- $-0.8\sin(kz-\omega t)\,\hat j-1.2\sin(kz-\omega t)\,\hat i$
+- $-10^{-6}\sin(kz-\omega t)\,\hat j-1.5\times10^{-6}\sin(kz-\omega t)\,\hat i$
+= 3
+~ $\vec H = \dfrac{\hat k\times\vec E}{\mu_0c}$ for a wave along $+z$, and $\mu_0c\approx377\ \Omega$.
+> $\hat k\times\hat i = \hat j$ gives $-\dfrac{301.6}{377} = -0.8$ along $\hat j$.
+> $\hat k\times\hat j = -\hat i$ gives $-\dfrac{452.4}{377} = -1.2$ along $\hat i$.
+! Giving $\vec B$, which has the $10^{-6}$ values.
+@ p2206261-14|Dual nature of matter
+An electron (speed $v$, kinetic energy $E_e$, momentum $p_e$) and a photon (speed $c$, energy $E_{ph}$, momentum $p_{ph}$) have the same de Broglie wavelength. Treat the electron as non-relativistic. Which is correct?
+- $\dfrac{E_e}{E_{ph}} = \dfrac{2c}v$
+- $\dfrac{E_e}{E_{ph}} = \dfrac v{2c}$
+- $\dfrac{p_e}{p_{ph}} = \dfrac{2c}v$
+- $\dfrac{p_e}{p_{ph}} = \dfrac v{2c}$
+= 2
+~ The same wavelength means the same momentum $p$.
+> $E_e = \dfrac12pv$ and $E_{ph} = pc$.
+> $\dfrac{E_e}{E_{ph}} = \dfrac v{2c}$, while $\dfrac{p_e}{p_{ph}} = 1$.
+! Using $E = pc$ for the electron.
+@ p2206261-15|Atoms and nuclei
+${}^{238}_{92}\mathrm U$ decays in steps to ${}^{206}_{82}\mathrm{Pb}$. How many $\alpha$ and $\beta^-$ particles are given out?
+- $3\alpha$ and $5\beta$
+- $6\alpha$ and $4\beta$
+- $4\alpha$ and $5\beta$
+- $8\alpha$ and $6\beta$
+= 4
+~ Only $\alpha$ decay changes the mass number.
+> $\dfrac{238-206}4 = 8$ alpha particles.
+> Charge: $92-16+n_\beta = 82$, so $n_\beta = 6$.
+! Finding the $\beta$ count from the mass number.
+@ p2206261-16|Motion in a plane
+A jet flies level at $200$ m/s and passes directly over a gun. At that moment the gun fires at $400$ m/s at an angle $\theta$ to the horizontal, and the shell hits the jet. Find $\theta$ in degrees.
+= 60
+~ To hit the jet, the shell must keep the same horizontal velocity.
+> $400\cos\theta = 200$.
+> $\cos\theta = \dfrac12$, so $\theta = 60^\circ$.
+! Matching the vertical component with the jet's speed.
+@ p2206261-17|Motion in a straight line
+A $0.5$ kg ball is dropped from a height of $10$ m. At what height above the ground, in metres, is its speed numerically equal to $g$? ($g = 10\ \mathrm{m/s^2}$)
+= 5
+~ Use $v^2 = 2gs$ for the distance fallen.
+> $100 = 20s$, so $s = 5$ m.
+> Height $= 10-5 = 5$ m.
+! Reading $s$ as the height above the ground. Here the two happen to be equal.
+@ p2206261-18|Mechanical properties of solids
+A hanging wire stretches by $10^{-4}$ m under its load on Earth. On another planet, the same wire with the same load stretches by $6\times10^{-5}$ m. Find $g$ on that planet in $\mathrm{m/s^2}$. (On Earth $g = 10\ \mathrm{m/s^2}$)
+= 6
+~ The extension is proportional to the weight hung, so to $g$.
+> $\dfrac{g'}{10} = \dfrac{6\times10^{-5}}{10^{-4}} = 0.6$.
+> $g' = 6\ \mathrm{m/s^2}$.
+! Turning the ratio upside down.
+@ p2206261-19|Electromagnetic induction
+A coil of resistance $10\ \Omega$ and inductance $20$ mH carries a steady current from a $20$ V battery. When the switch is opened, the current falls to zero in $100\ \mathrm{\mu s}$. Find the average induced emf in volts.
+= 400
+~ $e = L\dfrac{\Delta i}{\Delta t}$.
+> The steady current is $\dfrac{20}{10} = 2$ A.
+> $e = \dfrac{20\times10^{-3}\times2}{100\times10^{-6}} = 400$ V.
+! Using the battery voltage as the induced emf.
+@ p2206261-20|Errors and measurement
+On vernier callipers, each centimetre of the main scale has $20$ equal divisions. Ten vernier divisions equal nine main scale divisions. Find the vernier constant in units of $10^{-2}$ mm.
+= 5
+~ Vernier constant = 1 main scale division − 1 vernier division.
+> 1 MSD $= \dfrac{10}{20} = 0.5$ mm.
+> VC $= 0.5\left(1-\dfrac9{10}\right) = 0.05$ mm $= 5\times10^{-2}$ mm.
+! Taking one main scale division as $1$ mm.
+@ c2206261-1|Mole concept
+Concentrated hydrochloric acid is $35\%$ $\mathrm{HCl}$ by mass and has density $1.46$ g/mL. Its molarity is (Cl $= 35.5$, H $= 1$)
+- $10.2$ M
+- $12.5$ M
+- $14.0$ M
+- $18.2$ M
+= 3
+~ Find the mass of $\mathrm{HCl}$ in one litre.
+> One litre weighs $1460$ g and holds $0.35\times1460 = 511$ g of $\mathrm{HCl}$.
+> $\dfrac{511}{36.5} = 14.0$ M.
+! Leaving out the density.
+@ c2206261-2|Atomic structure
+$r_3$ and $r_4$ are the radii of the third and fourth Bohr orbits of hydrogen. Then
+- $r_4 = \dfrac9{16}r_3$
+- $r_4 = \dfrac{16}9r_3$
+- $r_4 = \dfrac34r_3$
+- $r_4 = \dfrac43r_3$
+= 2
+~ $r_n\propto n^2$.
+> $\dfrac{r_4}{r_3} = \dfrac{4^2}{3^2} = \dfrac{16}9$.
+! Using $r\propto n$.
+@ c2206261-3|Chemical bonding
+Which order of increasing bond order is correct?
+- $\mathrm{O_2^{2-}<O_2^-<O_2<O_2^+}$
+- $\mathrm{O_2^-<O_2^{2-}<O_2<O_2^+}$
+- $\mathrm{O_2^-<O_2^{2-}<O_2^+<O_2}$
+- $\mathrm{O_2^-<O_2^+<O_2^{2-}<O_2}$
+= 1
+~ Each extra electron goes into a $\pi^*$ orbital and lowers the bond order by $\dfrac12$.
+> $\mathrm{O_2^+}$: $2.5$, $\mathrm{O_2}$: $2$, $\mathrm{O_2^-}$: $1.5$, $\mathrm{O_2^{2-}}$: $1$.
+! Thinking that losing an electron always weakens the bond.
+@ c2206261-4|Electrochemistry
+Four half cells A, B, C and D have $\left(\dfrac{\partial E}{\partial T}\right)_P$ equal to $1\times10^{-4}$, $2\times10^{-4}$, $0.1\times10^{-4}$ and $0.2\times10^{-4}$ in the same units. Which one makes the best reference electrode?
+- A
+- B
+- C
+- D
+= 3
+~ A reference electrode should keep a nearly constant potential.
+> The smallest temperature coefficient means the least change with temperature.
+> That is C, with $0.1\times10^{-4}$.
+! Choosing the largest coefficient.
+@ c2206261-5|p-block elements
+The stability of the $+1$ oxidation state in group 13 follows the order
+- $\mathrm{Al<Ga<In<Tl}$
+- $\mathrm{Tl<In<Ga<Al}$
+- $\mathrm{Al<Ga<Tl<In}$
+- $\mathrm{Al<Tl<Ga<In}$
+= 1
+~ The inert pair effect grows down the group.
+> The $ns^2$ pair takes part in bonding less and less from Al to Tl.
+> So $+1$ is most stable for thallium.
+! Giving the order for the $+3$ state.
+@ c2206261-6|Chemical thermodynamics
+Statement I: In an Ellingham diagram, a metal oxide with a higher $\Delta G^\circ$ of formation is more stable than one with a lower $\Delta G^\circ$.
+Statement II: A metal whose line lies lower in the diagram can reduce the oxide of a metal whose line lies higher.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A more negative $\Delta G^\circ$ of formation means a more stable oxide.
+> The oxide with the lower $\Delta G^\circ$ is the more stable one, so I is false.
+> The lower metal forms the more stable oxide, so the overall $\Delta G^\circ$ of the reduction is negative. II is true.
+! Reading "higher" on the diagram as "more stable".
+@ c2206261-7|p-block elements
+Electrolysis of acidified sulphate solution gives $\mathrm{HO_3SOOSO_3H}$, and its hydrolysis gives $\mathrm{H_2SO_4}$ and a compound A. The dihedral angle of A in the solid state at $110$ K is
+- $104^\circ$
+- $111.5^\circ$
+- $90.2^\circ$
+- $111.0^\circ$
+= 3
+~ Hydrolysis of peroxodisulphuric acid gives $\mathrm{H_2O_2}$.
+> $\mathrm{H_2S_2O_8+2H_2O\to2H_2SO_4+H_2O_2}$.
+> The dihedral angle of $\mathrm{H_2O_2}$ is $111.5^\circ$ in the gas and $90.2^\circ$ in the solid, where hydrogen bonds change it.
+! Giving the gas-phase value.
+@ c2206261-8|Periodic properties
+The order of melting points is
+- $\mathrm{Be>Mg>Ca>Sr}$
+- $\mathrm{Sr>Ca>Mg>Be}$
+- $\mathrm{Be>Ca>Mg>Sr}$
+- $\mathrm{Be>Ca>Sr>Mg}$
+= 4
+~ The melting points of group 2 do not change regularly, because the crystal structures differ.
+> In kelvin: Be $1560$, Ca $1124$, Sr $1062$, Mg $924$.
+> Magnesium is the lowest of these.
+! Assuming a steady fall down the group.
+@ c2206261-9|p-block elements
+The order of melting points of the hydrides of group 16 is
+- $\mathrm{H_2S<H_2Se<H_2Te<H_2O}$
+- $\mathrm{H_2O<H_2S<H_2Se<H_2Te}$
+- $\mathrm{H_2S<H_2Te<H_2Se<H_2O}$
+- $\mathrm{H_2Se<H_2S<H_2Te<H_2O}$
+= 1
+~ Water has strong hydrogen bonds. In the others, van der Waals forces grow with size.
+> From $\mathrm{H_2S}$ to $\mathrm{H_2Te}$ the melting point rises with molar mass.
+> $\mathrm{H_2O}$ is the highest because of hydrogen bonding.
+! Going by molar mass alone and putting water first.
+@ c2206261-10|Organic analysis
+Statement I: If an organic compound has both nitrogen and sulphur, sodium thiocyanate can form in Lassaigne's test.
+Statement II: With excess sodium, the thiocyanate breaks down into sodium cyanide and sodium sulphide.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The amount of sodium decides which salts are found in the extract.
+> $\mathrm{Na+C+N+S\to NaSCN}$, which gives a blood-red colour with $\mathrm{Fe^{3+}}$.
+> $\mathrm{NaSCN+2Na\to NaCN+Na_2S}$ with excess sodium.
+! Thinking that $\mathrm{NaCN}$ and $\mathrm{Na_2S}$ can never form together.
+@ c2206261-11|Chemical thermodynamics
+Methanol burns as $\mathrm{CH_3OH(l)+\frac32O_2(g)\to CO_2(g)+2H_2O(l)}$. In a bomb calorimeter at $27\ {}^\circ\mathrm C$ it gives out $726$ kJ/mol. The enthalpy of combustion is $-x$ kJ/mol. Find $x$ to the nearest integer. ($R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$)
+= 727
+~ A bomb calorimeter gives $\Delta U$, and $\Delta H = \Delta U+\Delta n_gRT$.
+> $\Delta n_g = 1-1.5 = -0.5$.
+> $\Delta H = -726-0.5\times8.3\times300\times10^{-3} = -727.2$ kJ/mol.
+! Counting liquid water in $\Delta n_g$.
+@ c2206261-12|Solutions
+A solution of $\mathrm{KCl}$ that is $0.5\%$ by mass freezes at $-0.24\ {}^\circ\mathrm C$. Find the percentage dissociation of $\mathrm{KCl}$ to the nearest integer. ($K_f = 1.80\ \mathrm{K\,kg\,mol^{-1}}$, $M = 74.6$ g/mol)
+= 98
+~ $\Delta T_f = iK_fm$ and $i = 1+\alpha$.
+> $m = \dfrac{0.5\times1000}{74.6\times99.5} = 0.0674$ mol/kg.
+> $i = \dfrac{0.24}{1.80\times0.0674} = 1.98$.
+> $\alpha\approx0.98$, which is $98\%$.
+! Taking $100$ g of water in place of $99.5$ g.
+@ c2206261-13|Equilibrium
+$25$ mL of $0.1$ M $\mathrm{NaOH}$ is added to $50$ mL of $0.1$ M acetic acid ($\mathrm pK_a = 4.76$). The pH is $x\times10^{-2}$. Find $x$.
+= 476
+~ Half of the acid is neutralised, which leaves a buffer.
+> Acid left: $5-2.5 = 2.5$ mmol. Salt formed: $2.5$ mmol.
+> $\mathrm{pH} = \mathrm pK_a+\log1 = 4.76$.
+! Treating it as the equivalence point.
+@ c2206261-14|Chemical kinetics
+A flask holds equal moles of A and B. Both decay by first-order reactions, with half-lives of $100$ s for A and $50$ s for B. After how many seconds is $[\mathrm A] = 4[\mathrm B]$?
+= 200
+~ Each concentration halves once in every half-life.
+> $\left(\dfrac12\right)^{t/100} = 4\left(\dfrac12\right)^{t/50}$.
+> $\dfrac t{50}-\dfrac t{100} = 2$, so $t = 200$ s.
+! Putting the factor $4$ on the wrong side.
+@ c2206261-15|States of matter
+$2.0$ g of hydrogen gas is adsorbed on $2.5$ g of platinum powder at $300$ K and $1$ bar. Find the volume of gas adsorbed per gram of platinum, in mL. ($R = 0.083\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}$)
+= 9960
+~ Find the gas volume from $pV = nRT$, then divide by the mass of the solid.
+> $n = 1$ mol, so $V = 0.083\times300 = 24.9$ L.
+> $\dfrac{24900}{2.5} = 9960$ mL per gram.
+! Dividing by the mass of hydrogen.
+@ c2206261-16|d- and f-block elements
+Take the most basic oxide among $\mathrm{V_2O_3}$, $\mathrm{V_2O_4}$ and $\mathrm{V_2O_5}$. Find the spin-only magnetic moment of its vanadium ion in B.M., to the nearest integer.
+= 3
+~ The lower the oxidation state, the more basic the oxide.
+> $\mathrm{V_2O_3}$ is the most basic. $\mathrm{V^{3+}}$ is $3d^2$.
+> $\mu = \sqrt{2\times4} = 2.83\approx3$ B.M.
+! Choosing $\mathrm{V_2O_5}$, which is mainly acidic.
+@ c2206261-17|Coordination compounds
+Among $\mathrm{CoCl_3\cdot4NH_3}$, $\mathrm{NiCl_2\cdot6H_2O}$ and $\mathrm{PtCl_4\cdot2HCl}$ (all octahedral), one gives $2$ mol of $\mathrm{AgCl}$ per mole with excess $\mathrm{AgNO_3}$. Find its spin-only magnetic moment in B.M., to the nearest integer.
+= 3
+~ Write each one as a complex with six ligands and count the free chloride ions.
+> $[\mathrm{Co(NH_3)_4Cl_2}]\mathrm{Cl}$ gives $1$, $[\mathrm{Ni(H_2O)_6}]\mathrm{Cl_2}$ gives $2$, $\mathrm{H_2[PtCl_6]}$ gives $0$.
+> $\mathrm{Ni^{2+}}$ is $3d^8$ with two unpaired electrons: $\mu = \sqrt8 = 2.83\approx3$.
+! Counting all the chlorine atoms in the formula.
+@ c2206261-18|Organic purification
+Complete combustion of $0.30$ g of an organic compound gives $0.20$ g of $\mathrm{CO_2}$ and $0.10$ g of $\mathrm{H_2O}$. Find the percentage of carbon to the nearest integer.
+= 18
+~ Every $44$ g of $\mathrm{CO_2}$ holds $12$ g of carbon.
+> Carbon $= \dfrac{12}{44}\times0.20 = 0.0545$ g.
+> $\dfrac{0.0545}{0.30}\times100 = 18.2\%$.
+! Using the mass of $\mathrm{CO_2}$ itself as carbon.
+@ c2206261-19|Alcohols, phenols and ethers
+With dilute $\mathrm{HNO_3}$, compound P gives two isomers, one with an intramolecular and the other with intermolecular hydrogen bonds. With concentrated $\mathrm{HNO_3}$, P gives a yellow, strongly acidic compound C. How many oxygen atoms are in one molecule of C?
+= 7
+~ P is phenol, whose ortho and para nitro products fit the clues.
+> o-Nitrophenol has the intramolecular hydrogen bond, and p-nitrophenol the intermolecular one.
+> C is picric acid, 2,4,6-trinitrophenol: $1+3\times2 = 7$ oxygen atoms.
+! Leaving out the oxygen of the $-\mathrm{OH}$ group.
+@ m2206261-1|Functions
+Let $f(x) = \dfrac{x-1}{x+1}$ with $x\ne0, \pm1$, $f_1 = f$ and $f_{n+1}(x) = f(f_n(x))$. Then $f_6(6)+f_7(7)$ equals
+- $\dfrac76$
+- $-\dfrac32$
+- $\dfrac7{12}$
+- $-\dfrac{11}{12}$
+= 2
+~ Work out the first few iterates and look for a cycle.
+> $f_2(x) = -\dfrac1x$, so $f_4(x) = x$ and the cycle length is $4$.
+> $f_6(6) = f_2(6) = -\dfrac16$.
+> $f_7(7) = f_3(7) = \dfrac{1+7}{1-7} = -\dfrac43$. The sum is $-\dfrac32$.
+! Taking the cycle length as $2$.
+@ m2206261-2|Complex numbers
+$A = \left\{z: \left|\dfrac{z+1}{z-1}\right|<1\right\}$ and $B = \left\{z: \arg\dfrac{z-1}{z+1} = \dfrac{2\pi}3\right\}$. Then $A\cap B$ is
+- part of a circle with centre $\left(0, -\dfrac1{\sqrt3}\right)$, in the second and third quadrants only
+- part of a circle with centre $\left(0, -\dfrac1{\sqrt3}\right)$, in the second quadrant only
+- the empty set
+- part of a circle of radius $\dfrac2{\sqrt3}$, in the third quadrant only
+= 2
+~ $A$ is a half-plane and $B$ is an arc of a circle.
+> $|z+1|<|z-1|$ means $\operatorname{Re}z<0$.
+> $B$ is the arc above the real axis on which the chord from $-1$ to $1$ subtends $120^\circ$. Its centre is $\left(0, -\dfrac1{\sqrt3}\right)$.
+> The part with $\operatorname{Re}z<0$ is in the second quadrant.
+! Taking the whole circle and not only the arc above the axis.
+@ m2206261-3|Matrices and determinants
+$A$ is an invertible $3\times3$ matrix with $|\operatorname{adj}(24A)| = |\operatorname{adj}(3\operatorname{adj}(2A))|$. Then $|A|^2$ equals
+- $6^6$
+- $2^{12}$
+- $2^6$
+- $1$
+= 3
+~ For order $3$, $|\operatorname{adj}X| = |X|^2$ and $|kX| = k^3|X|$.
+> $|24A|^2 = |3\operatorname{adj}(2A)|^2$, so $24^3|A| = \pm3^3\left(2^3|A|\right)^2$.
+> $|A| = \pm\dfrac{24^3}{27\times64} = \pm8$.
+> $|A|^2 = 64 = 2^6$.
+! Taking $k$ out of the determinant only once.
+@ m2206261-4|Matrices and determinants
+For which $(a, b)$ has the system $3x-2y+z = b$, $5x-8y+9z = 3$, $2x+y+az = -1$ no solution?
+- $\left(3, \dfrac13\right)$
+- $\left(-3, \dfrac13\right)$
+- $\left(-3, -\dfrac13\right)$
+- $\left(3, -\dfrac13\right)$
+= 3
+~ The determinant must be zero and the equations must disagree.
+> The determinant is $-14a-42$, so $a = -3$.
+> Then $\dfrac32(\text{eq 1})-\dfrac12(\text{eq 2})$ has the left side of eq 3.
+> They agree only if $\dfrac32b-\dfrac32 = -1$, that is $b = \dfrac13$. So $b = -\dfrac13$ gives no solution.
+! Choosing $b = \dfrac13$, which gives infinitely many solutions.
+@ m2206261-5|Number theory
+The remainder when $2021^{2023}$ is divided by $7$ is
+- $1$
+- $2$
+- $5$
+- $6$
+= 3
+~ Reduce the base modulo $7$ and use $a^6\equiv1$.
+> $2021 = 7\times288+5$.
+> $2023 = 6\times337+1$, so the power reduces to $5^1$.
+> The remainder is $5$.
+! Reducing the exponent modulo $7$ in place of $6$.
+@ m2206261-6|Limits and continuity
+$\displaystyle\lim_{x\to\frac1{\sqrt2}}\dfrac{\sin(\cos^{-1}x)-x}{1-\tan(\cos^{-1}x)}$ equals
+- $\sqrt2$
+- $-\sqrt2$
+- $\dfrac1{\sqrt2}$
+- $-\dfrac1{\sqrt2}$
+= 4
+~ Put $x = \cos\theta$, so that $\theta\to\dfrac\pi4$.
+> $\dfrac{\sin\theta-\cos\theta}{1-\tan\theta} = \dfrac{\cos\theta(\sin\theta-\cos\theta)}{\cos\theta-\sin\theta} = -\cos\theta$.
+> The limit is $-\dfrac1{\sqrt2}$.
+! Losing the minus sign when cancelling.
+@ m2206261-7|Differentiation
+$f(x) = -|x+3|$ for $x<0$ and $e^x$ for $x\ge0$. $g(x) = x^2+k_1x$ for $x<0$ and $4x+k_2$ for $x\ge0$. $g\circ f$ is differentiable at $x = 0$. Then $(g\circ f)(-4)+(g\circ f)(4)$ equals
+- $4(e^4+1)$
+- $2(2e^4+1)$
+- $4e^4$
+- $2(2e^4-1)$
+= 4
+~ Match the value and the slope of $g\circ f$ on the two sides of $0$.
+> Left: $f = -(x+3)$ is negative, so $g\circ f = (x+3)^2-k_1(x+3)$. Right: $4e^x+k_2$.
+> Slopes: $6-k_1 = 4$, so $k_1 = 2$. Values: $9-6 = 4+k_2$, so $k_2 = -1$.
+> $(g\circ f)(-4) = g(-1) = -1$ and $(g\circ f)(4) = 4e^4-1$. The sum is $2(2e^4-1)$.
+! Using $4x+k_2$ for negative values of $f$.
+@ m2206261-8|Application of derivatives
+Find the sum of the absolute maximum and absolute minimum of $f(x) = |3x-x^2+2|-x$ on $[-1, 2]$.
+- $\dfrac{\sqrt{17}+3}2$
+- $\dfrac{\sqrt{17}+5}2$
+- $5$
+- $\dfrac{9-\sqrt{17}}2$
+= 1
+~ Split at the zero of $3x-x^2+2$ inside the interval, $x_0 = \dfrac{3-\sqrt{17}}2$.
+> For $x\le x_0$: $f = x^2-4x-2$, which falls from $f(-1) = 3$ to $f(x_0) = -x_0$.
+> For $x\ge x_0$: $f = 2+2x-x^2$, which has its greatest value $f(1) = 3$, and $f(2) = 2$.
+> Max $3$, min $\dfrac{\sqrt{17}-3}2$. The sum is $\dfrac{\sqrt{17}+3}2$.
+! Missing the corner at $x_0$.
+@ m2206261-9|Application of derivatives
+$S$ is the set of natural numbers $n$ for which the line $\dfrac xa+\dfrac yb = 2$ touches $\left(\dfrac xa\right)^n+\left(\dfrac yb\right)^n = 2$ at $(a, b)$, $ab\ne0$. Then
+- $S$ is empty
+- $S$ has one element
+- $S$ is the set of even natural numbers
+- $S$ is the set of all natural numbers
+= 4
+~ Find the slope of the curve at $(a, b)$.
+> $\dfrac na\left(\dfrac xa\right)^{n-1}+\dfrac nb\left(\dfrac yb\right)^{n-1}y' = 0$ gives $y' = -\dfrac ba$ at $(a, b)$ for every $n$.
+> The line also passes through $(a, b)$ with slope $-\dfrac ba$.
+! Expecting the slope to depend on $n$.
+@ m2206261-10|Coordinate geometry
+$R$ is $(3, 7)$. $P$ and $Q$ lie on $x+y = 5$ so that triangle $PQR$ is equilateral. Its area is
+- $\dfrac{25}{4\sqrt3}$
+- $\dfrac{25\sqrt3}2$
+- $\dfrac{25}{\sqrt3}$
+- $\dfrac{25}{2\sqrt3}$
+= 4
+~ The height $h$ is the distance from $R$ to the line, and the area is $\dfrac{h^2}{\sqrt3}$.
+> $h = \dfrac{|3+7-5|}{\sqrt2} = \dfrac5{\sqrt2}$.
+> Area $= \dfrac{25}{2\sqrt3}$.
+! Using $h$ as the side.
+@ m2206261-11|Circles
+A circle passes through $A(2, -1)$ and $B(3, 4)$, and $AB$ is not a diameter. Its centre lies on $(x-5)^2+(y-1)^2 = \dfrac{13}2$. Its radius squared is
+- $32$
+- $\dfrac{65}2$
+- $\dfrac{61}2$
+- $30$
+= 2
+~ The centre also lies on the perpendicular bisector of $AB$.
+> The bisector is $x+5y = 10$, so $x-5 = -5(y-1)$.
+> $26(y-1)^2 = \dfrac{13}2$ gives $y = \dfrac32$ or $\dfrac12$.
+> $y = \dfrac32$ is the midpoint of $AB$, so the centre is $\left(\dfrac{15}2, \dfrac12\right)$ and $r^2 = \dfrac{121}4+\dfrac94 = \dfrac{65}2$.
+! Keeping the midpoint as the centre.
+@ m2206261-12|Conic sections
+The normal to $y^2 = 6x$ at $P$ passes through $(5, -8)$. The tangent at $P$ meets the directrix at $Q$. The ordinate of $Q$ is
+- $-3$
+- $-\dfrac94$
+- $-\dfrac52$
+- $-2$
+= 2
+~ Use $P = (at^2, 2at)$ with $a = \dfrac32$.
+> The normal $y = -tx+2at+at^3$ through $(5, -8)$ gives $3t^3-4t+16 = 0$, so $t = -2$.
+> The tangent $ty = x+at^2$ becomes $-2y = x+6$.
+> At $x = -\dfrac32$, $y = -\dfrac94$.
+! Using $a = 6$.
+@ m2206261-13|Three-dimensional geometry
+$l_1$: $\dfrac{x-2}3 = \dfrac{y+1}{-2}, z = 2$ is perpendicular to $l_2$: $\dfrac{x-1}1 = \dfrac{2y+3}\alpha = \dfrac{z+5}2$. The angle between $l_2$ and $l_3$: $\dfrac{1-x}3 = \dfrac{2y-1}{-4} = \dfrac z4$ is
+- $\cos^{-1}\dfrac{2}{\sqrt{29}}$
+- $\sec^{-1}\dfrac{29}4$
+- $\cos^{-1}\dfrac2{29}$
+- $\cos^{-1}\dfrac{8}{29}$
+= 2
+~ Write each line in standard form before reading its direction.
+> $l_2$ has direction $\left(1, \dfrac\alpha2, 2\right)$. $3-\alpha = 0$ gives $\alpha = 3$, so the direction is $(2, 3, 4)$.
+> $l_3$ has direction $(-3, -2, 4)$.
+> $\cos\theta = \dfrac{-6-6+16}{29} = \dfrac4{29}$, so $\theta = \sec^{-1}\dfrac{29}4$.
+! Reading $3$ and $-4$ straight from $l_3$ without fixing $1-x$ and $2y-1$.
+@ m2206261-14|Three-dimensional geometry
+The plane $2x+3y+z+20 = 0$ is turned through a right angle about its line of intersection with $x-3y+5z = 8$. $(a, b, c)$ is the mirror image of $\left(2, -\dfrac12, 2\right)$ in the new plane. Then
+- $\dfrac a8 = \dfrac b5 = \dfrac c{-4}$
+- $\dfrac a4 = \dfrac b5 = \dfrac c{-2}$
+- $\dfrac a8 = \dfrac b{-5} = \dfrac c4$
+- $\dfrac a4 = \dfrac b5 = \dfrac c2$
+= 1
+~ The new plane belongs to the family through the line and is perpendicular to the old plane.
+> $(2+\lambda, 3-3\lambda, 1+5\lambda)\cdot(2, 3, 1) = 14-2\lambda = 0$, so $\lambda = 7$ and the plane is $x-2y+4z = 4$.
+> The image is $\left(2, -\dfrac12, 2\right)-\dfrac{2\times7}{21}(1, -2, 4)$.
+> This is $\left(\dfrac43, \dfrac56, -\dfrac23\right)$, in the ratio $8:5:-4$.
+! Dropping the factor $2$ and finding the foot of the perpendicular.
+@ m2206261-15|Vectors
+$\vec a\cdot\vec b = 1$, $\vec b\cdot\vec c = 2$ and $\vec c\cdot\vec a = 3$. The scalar triple product of $\vec a\times(\vec b\times\vec c)$, $\vec b\times(\vec c\times\vec a)$ and $\vec c\times(\vec b\times\vec a)$ is
+- $0$
+- $-6\,\vec a\cdot(\vec b\times\vec c)$
+- $12\,\vec c\cdot(\vec a\times\vec b)$
+- $-12\,\vec b\cdot(\vec c\times\vec a)$
+= 1
+~ Expand each one with $\vec u\times(\vec v\times\vec w) = (\vec u\cdot\vec w)\vec v-(\vec u\cdot\vec v)\vec w$.
+> They are $3\vec b-\vec c$, $\vec c-2\vec a$ and $3\vec b-2\vec a$.
+> The third is the sum of the first two, so they are coplanar and the product is $0$.
+! Reading the third vector as $\vec c\times(\vec a\times\vec b)$, without noticing that the sign changes.
+@ m2206261-16|Probability
+A biased coin is tossed $5$ times. The chance of exactly $4$ heads equals the chance of $5$ heads. The probability of at most two heads is
+- $\dfrac{275}{6^5}$
+- $\dfrac{36}{5^4}$
+- $\dfrac{181}{5^5}$
+- $\dfrac{46}{6^4}$
+= 4
+~ Use the binomial distribution to find $p$ first.
+> $5p^4q = p^5$ gives $p = 5q$, so $q = \dfrac16$ and $p = \dfrac56$.
+> $P(X\le2) = \dfrac{1+5\times5+10\times25}{6^5} = \dfrac{276}{6^5} = \dfrac{46}{6^4}$.
+! Leaving out the case of no heads.
+@ m2206261-17|Statistics
+The numbers $a, b, 8, 5, 10$ have mean $6$ and variance $6.8$. If $M$ is their mean deviation about the mean, then $25M$ equals
+- $60$
+- $55$
+- $50$
+- $45$
+= 1
+~ The mean gives $a+b$ and the variance gives $a^2+b^2$.
+> $a+b = 7$, and $a^2+b^2 = 5(36+6.8)-189 = 25$, so the numbers are $3$ and $4$.
+> $M = \dfrac{3+2+2+1+4}5 = \dfrac{12}5$.
+> $25M = 60$.
+! Keeping the signs of the deviations, which makes the sum zero.
+@ m2206261-18|Inverse trigonometric functions
+The range of $f(x) = 2\cos^{-1}x+4\cot^{-1}x-3x^2-2x+10$ on $[-1, 1]$ is $[a, b]$. Then $4a-b$ equals
+- $11$
+- $11-\pi$
+- $11+\pi$
+- $15-\pi$
+= 2
+~ Show that $f$ is decreasing, so the end values give the range.
+> $f'(x) = -\dfrac2{\sqrt{1-x^2}}-\dfrac4{1+x^2}-6x-2$. The first two terms add to $-4$ or less, so with $x>-1$ we get $f'(x)<0$.
+> $b = f(-1) = 2\pi+3\pi+9 = 5\pi+9$ and $a = f(1) = \pi+5$.
+> $4a-b = 11-\pi$.
+! Taking $\cot^{-1}(-1)$ as $-\dfrac\pi4$.
+@ m2206261-19|Logic
+$\Delta$ and $\nabla$ are each $\land$ or $\lor$, and $p\,\nabla\,q\Rightarrow((p\,\Delta\,q)\,\nabla\,r)$ is a tautology. Then $(p\,\nabla\,q)\,\Delta\,r$ is equivalent to
+- $(p\,\Delta\,r)\lor q$
+- $(p\,\Delta\,r)\land q$
+- $(p\land r)\,\Delta\,q$
+- $(p\,\nabla\,r)\land q$
+= 1
+~ Test the four choices of the two operators.
+> If $\nabla$ is $\land$, false $r$ breaks the implication. If $\nabla$ is $\lor$ and $\Delta$ is $\land$, $p$ true with $q, r$ false breaks it.
+> So both are $\lor$, and the expression is $p\lor q\lor r$.
+> $(p\,\Delta\,r)\lor q$ is the same.
+! Stopping after finding $\nabla$ and not fixing $\Delta$.
+@ m2206261-20|Quadratic equations
+Find the sum of the cubes of all the roots of $x^4-3x^3-2x^2+3x+1 = 0$.
+= 36
+~ Use Newton's sums with $e_1 = 3$, $e_2 = -2$, $e_3 = -3$.
+> $p_1 = 3$ and $p_2 = 9+4 = 13$.
+> $p_3 = e_1p_2-e_2p_1+3e_3 = 39+6-9 = 36$.
+! Taking $e_3 = 3$. The coefficient of $x$ is $-e_3$.
+@ m2206261-21|Permutations and combinations
+From $10$ boys and $5$ girls, a group of $3$ boys and $3$ girls is chosen. Two of the boys, $B_1$ and $B_2$, must not both be in the group. In how many ways can this be done?
+= 1120
+~ Count all the choices of boys and remove those with both $B_1$ and $B_2$.
+> Boys: ${}^{10}C_3-{}^8C_1 = 120-8 = 112$.
+> Girls: ${}^5C_3 = 10$.
+> $112\times10 = 1120$.
+! Leaving out both boys always, which also removes the groups with just one of them.
+@ m2206261-22|Conic sections
+The common tangents of $4(x^2+y^2) = 9$ and $y^2 = 4x$ meet at $Q$. An ellipse centred at the origin $O$ has semi-minor axis $OQ$ and semi-major axis $6$. If $e$ is its eccentricity and $l$ the length of its latus rectum, find $\dfrac l{e^2}$.
+= 4
+~ A tangent to the parabola, $y = mx+\dfrac1m$, must be $\dfrac32$ from the origin.
+> $\dfrac1{m^2} = \dfrac94(1+m^2)$ gives $m^2 = \dfrac13$, so $Q = \left(-\dfrac1{m^2}, 0\right) = (-3, 0)$.
+> $b = 3$, $a = 6$: $l = \dfrac{2b^2}a = 3$ and $e^2 = \dfrac34$.
+> $\dfrac l{e^2} = 4$.
+! Taking the radius of the circle as $3$.
+@ m2206261-23|Definite integration
+$f(x)$ is the greatest of $|x+1|, |x+2|, |x+3|, |x+4|, |x+5|$. Find $\displaystyle\int_{-6}^0f(x)\,dx$.
+= 21
+~ The greatest distance is always to one of the end points $-1$ or $-5$.
+> For $x\le-3$, $f = -(x+1)$. For $x\ge-3$, $f = x+5$.
+> By symmetry about $-3$, each half gives $\dfrac{2+5}2\times3 = 10.5$.
+> The total is $21$.
+! Using $|x+5|$ over the whole interval.
+@ m2206261-24|Differential equations
+The solution of $(4+x^2)\,dy-2x(x^2+3y+4)\,dx = 0$ passes through the origin. Find $y(2)$.
+= 12
+~ It is linear in $y$ with integrating factor $(4+x^2)^{-3}$.
+> $\dfrac{dy}{dx}-\dfrac{6x}{4+x^2}y = 2x$.
+> $\dfrac y{(4+x^2)^3} = -\dfrac1{2(4+x^2)^2}+c$, and $y(0) = 0$ gives $c = \dfrac1{32}$.
+> $y(2) = \dfrac{512}{32}-\dfrac82 = 12$.
+! Missing that $x^2+4$ divides out to leave $2x$.
+@ m2206261-25|Trigonometry
+$\sin^2(10^\circ)\sin(20^\circ)\sin(40^\circ)\sin(50^\circ)\sin(70^\circ) = \alpha-\dfrac1{16}\sin(10^\circ)$, where $\alpha$ is rational. Find $16+\alpha^{-1}$.
+= 80
+~ Use $\sin10^\circ\sin50^\circ\sin70^\circ = \dfrac18$.
+> What is left is $\sin10^\circ\sin20^\circ\sin40^\circ = \dfrac12\sin10^\circ\left(\cos20^\circ-\dfrac12\right)$.
+> This equals $\dfrac18-\dfrac12\sin10^\circ$.
+> So $\alpha = \dfrac1{64}$ and $16+64 = 80$.
+! Using up both factors $\sin10^\circ$ in the first product.
+@ m2206261-26|Number theory
+$A$ is the set of natural numbers $n$ with $\mathrm{HCF}(n, 45) = 1$, and $B = \{2k: 1\le k\le100\}$. Find the sum of all the elements of $A\cap B$.
+= 5264
+~ Remove the multiples of $3$ and $5$ from the even numbers up to $200$.
+> All: $2\times5050 = 10100$.
+> Multiples of $6$: $6\times561 = 3366$. Multiples of $10$: $10\times210 = 2100$. Multiples of $30$: $30\times21 = 630$.
+> $10100-3366-2100+630 = 5264$.
+! Forgetting to add back the multiples of $30$.
+@ m2206261-27|Definite integration
+Find $\dfrac{48}{\pi^4}\displaystyle\int_0^\pi\left(\dfrac{3\pi x^2}2-x^3\right)\dfrac{\sin x}{1+\cos^2x}\,dx$.
+= 6
+~ Replace $x$ by $\pi-x$ and add the two forms.
+> $h(x) = \dfrac{3\pi x^2}2-x^3$ satisfies $h(x)+h(\pi-x) = \dfrac{\pi^3}2$.
+> So the integral is $\dfrac{\pi^3}4\displaystyle\int_0^\pi\dfrac{\sin x}{1+\cos^2x}\,dx = \dfrac{\pi^3}4\cdot\dfrac\pi2 = \dfrac{\pi^4}8$.
+> The value is $\dfrac{48}8 = 6$.
+! Integrating by parts term by term, which is very long.
+@ m2206261-28|Sequences and series
+$A = \displaystyle\sum_{i=1}^{10}\sum_{j=1}^{10}\min\{i, j\}$ and $B = \displaystyle\sum_{i=1}^{10}\sum_{j=1}^{10}\max\{i, j\}$. Find $A+B$.
+= 1100
+~ For any two numbers, $\min+\max = i+j$.
+> $A+B = \displaystyle\sum_i\sum_j(i+j) = 2\times10\times55$.
+> $A+B = 1100$.
+! Working out the two sums separately and making a slip.
