@@ -1,0 +1,709 @@
+# JEE Main 2022 · 27 Jul, Shift 1
+@ m2207271-1|Sets and relations
+On the real numbers let $a\,R_1\,b$ when $ab\ge0$ and $a\,R_2\,b$ when $a\ge b$. Then
+- $R_1$ is an equivalence relation but $R_2$ is not
+- $R_2$ is an equivalence relation but $R_1$ is not
+- both are equivalence relations
+- neither is an equivalence relation
+= 4
+~ One failing property is enough to rule a relation out.
+> $R_1$: $(-1)R_1\,0$ and $0\,R_1\,1$, but $(-1)(1)<0$. It is not transitive.
+> $R_2$: $2\ge1$ but $1\ge2$ is false. It is not symmetric.
+! Forgetting to test zero in $R_1$.
+@ m2207271-2|Complex numbers
+For complex $z$ let $v = |z|^2+|z-3|^2+|z-6i|^2$. Its least value $v_0$ is at $z = z_0$. Find $|2z_0^2-\bar z_0^{\,3}+3|^2+v_0^2$.
+- $1000$
+- $1024$
+- $1105$
+- $1196$
+= 1
+~ The sum of squared distances is least at the centroid of the three points.
+> $z_0 = 1+2i$ and $v_0 = 5+8+17 = 30$.
+> $z_0^2 = -3+4i$ and $\bar z_0^{\,3} = -11+2i$, so the bracket is $8+6i$.
+> $100+900 = 1000$.
+! Using $z_0^3$ in place of $\bar z_0^{\,3}$.
+@ m2207271-3|Matrices and determinants
+Let $A = \begin{bmatrix}1&2\\-2&-5\end{bmatrix}$. If $\alpha A^2+\beta A = 2I$, find $\alpha+\beta$.
+- $-10$
+- $-6$
+- $6$
+- $10$
+= 4
+~ Use the characteristic equation $A^2-(\operatorname{tr}A)A+|A|I = 0$.
+> The trace is $-4$ and $|A| = -1$, so $A^2+4A = I$.
+> Double it: $2A^2+8A = 2I$, so $\alpha+\beta = 10$.
+! Taking the determinant as $-9$ by a sign slip.
+@ m2207271-4|Number theory
+Find the remainder when $2021^{2022}+2022^{2021}$ is divided by $7$.
+- $0$
+- $1$
+- $2$
+- $6$
+= 1
+~ Reduce the bases: $2021\equiv5$ and $2022\equiv-1$ modulo $7$.
+> $5^6\equiv1$ and $2022$ is a multiple of $6$, so the first term is $1$.
+> $(-1)^{2021} = -1$.
+> The sum is $0$.
+! Treating $(-1)^{2021}$ as $+1$.
+@ m2207271-5|Sequences and series
+In an AP of natural numbers the sums of the first $5$ and first $9$ terms are in the ratio $5:17$, and $110<a_{15}<120$. Find the sum of the first $10$ terms.
+- $290$
+- $380$
+- $460$
+- $510$
+= 2
+~ The ratio links $a$ and $d$, and the range then fixes $a$.
+> $\dfrac{5(a+2d)}{9(a+4d)} = \dfrac5{17}$ gives $d = 4a$.
+> $a_{15} = 57a$, so $a = 2$ and $d = 8$.
+> $S_{10} = 5(4+72) = 380$.
+! Using $15d$ in $a_{15}$.
+@ m2207271-6|Limits and continuity
+Let $f(x) = \alpha\sin\dfrac{\pi[x]}2+[2-x]$, with $[t]$ the greatest integer not above $t$. If $\displaystyle\lim_{x\to1}f(x)$ exists, find $\displaystyle\int_0^4f(x)\,dx$.
+- $-1$
+- $-2$
+- $1$
+- $2$
+= 2
+~ Match the two one-sided limits to find $\alpha$, then integrate over unit steps.
+> From the left: $0+1 = 1$. From the right: $\alpha+0$. So $\alpha = 1$.
+> The values on the four unit steps are $0+1$, $1+0$, $0-1$ and $-1-2$.
+> The sum is $1+1-1-3 = -2$.
+! Taking $[2-x]$ as $1$ just to the right of $1$.
+@ m2207271-7|Definite integration
+Let $I = \displaystyle\int_{\pi/4}^{\pi/3}\dfrac{8\sin x-\sin2x}x\,dx$. Then
+- $\dfrac\pi2<I<\dfrac{3\pi}4$
+- $\dfrac\pi5<I<\dfrac{5\pi}{12}$
+- $\dfrac{5\pi}{12}<I<\dfrac{\sqrt3}3\pi$
+- $\dfrac{3\pi}4<I<\pi$
+= 3
+~ The integrand falls slowly on this short range, so bound it by its end values.
+> At $x = \dfrac\pi4$ it is about $5.93$ and at $x = \dfrac\pi3$ about $5.79$.
+> The width is $\dfrac\pi{12}\approx0.262$, so $I$ is between about $1.51$ and $1.56$.
+> $\dfrac{5\pi}{12}\approx1.31$ and $\dfrac{\sqrt3}3\pi\approx1.81$, so $I$ lies between them. It is below $\dfrac\pi2\approx1.57$.
+! Guessing without working out the decimal values.
+@ m2207271-8|Area under curves
+Find the area of the smaller region enclosed by $y^2 = 8x+4$ and $x^2+y^2+4\sqrt3x-4 = 0$.
+- $\dfrac13(2-12\sqrt3+8\pi)$
+- $\dfrac13(2-12\sqrt3+6\pi)$
+- $\dfrac13(4-12\sqrt3+8\pi)$
+- $\dfrac13(4-12\sqrt3+6\pi)$
+= 3
+~ The circle has centre $(-2\sqrt3,0)$ and radius $4$. Integrate along $y$.
+> The curves meet at $(0,2)$ and $(0,-2)$.
+> Area $= \displaystyle\int_{-2}^2\left(\sqrt{16-y^2}-2\sqrt3-\dfrac{y^2-4}8\right)dy$.
+> $= \left(4\sqrt3+\dfrac{8\pi}3\right)-8\sqrt3+\dfrac43 = \dfrac13(4-12\sqrt3+8\pi)$.
+! Leaving out the part between the parabola and the $y$-axis.
+@ m2207271-9|Differential equations
+$y_1(x)$ and $y_2(x)$ both satisfy $\dfrac{dy}{dx} = x+y$, with $y_1(0) = 0$ and $y_2(0) = 1$. At how many points do the two curves meet?
+- $0$
+- $1$
+- $2$
+- $3$
+= 1
+~ Look at the difference of the two solutions.
+> If $w = y_2-y_1$, then $w' = w$ and $w(0) = 1$.
+> $w = e^x$, which is never zero, so the curves never meet.
+! Assuming that two exponential curves must cross somewhere.
+@ m2207271-10|Probability
+A five-digit number is picked at random. The probability that it is a multiple of $7$ but not of $5$ is $p$. Find $9p$.
+- $1.0146$
+- $1.2085$
+- $1.0285$
+- $1.1521$
+= 3
+~ Count the multiples of $7$, then remove the multiples of $35$.
+> Multiples of $7$: $14285-1428 = 12857$.
+> Multiples of $35$: $2857-285 = 2572$.
+> $9p = 9\times\dfrac{10285}{90000} = 1.0285$.
+! Forgetting to leave out numbers below $10000$.
+@ m2207271-11|Coordinate geometry
+Triangle $ABC$ has $A(1,1)$, $B(-4,3)$ and $C(-2,-5)$. A point $P$ on $BC$ makes the area of $APB$ to the area of $ABC$ equal to $4:7$. Find the area enclosed by $AP$, $AC$ and the $x$-axis.
+- $\dfrac14$
+- $\dfrac34$
+- $\dfrac12$
+- $1$
+= 3
+~ The two triangles have the same height from $A$, so $BP:BC = 4:7$.
+> $P = \left(-\dfrac{20}7,-\dfrac{11}7\right)$, and $AP$ has slope $\dfrac23$. It meets the $x$-axis at $x = -\dfrac12$.
+> $AC$ has slope $2$ and meets the $x$-axis at $x = \dfrac12$.
+> Area $= \dfrac12\times1\times1 = \dfrac12$.
+! Taking $BP:PC = 4:7$.
+@ m2207271-12|Circles
+The circle $x^2+y^2-2gx+6y-19c = 0$ passes through $(6,1)$ and its centre lies on $x-2cy = 8$. Find the length it cuts on the $x$-axis.
+- $\sqrt{11}$
+- $4$
+- $3$
+- $2\sqrt{23}$
+= 4
+~ The centre is $(g,-3)$, which gives two equations for $g$ and $c$.
+> $g+6c = 8$ and $43-12g-19c = 0$ give $c = 1$, $g = 2$.
+> On $y = 0$: $x^2-4x-19 = 0$, whose roots differ by $\sqrt{16+76} = 2\sqrt{23}$.
+! Using $c$ in place of $-19c$ as the constant term.
+@ m2207271-13|Application of derivatives
+Let $f(x) = \displaystyle\int_0^x(5-|t-3|)\,dt$ for $x>4$ and $f(x) = x^2+bx$ for $x\le4$. If $f$ is continuous at $4$, which statement is not true?
+- $f$ is not differentiable at $x = 4$
+- $f'(3)+f'(5) = \dfrac{35}4$
+- $f$ is increasing in $\left(-\infty,\dfrac18\right)\cup(8,\infty)$
+- $f$ has a local minimum at $x = \dfrac18$
+= 3
+~ Find $b$ from continuity and then study $f'$ on each side.
+> For $x>4$, $f(x) = 8x-\dfrac{x^2}2-9$, so $f(4) = 15$ and $b = -\dfrac14$.
+> $f'(x) = 2x-\dfrac14$ on the left. It is negative for $x<\dfrac18$, so $f$ falls there.
+> $f'(4^-) = \dfrac{31}4$ but $f'(4^+) = 4$, and $f'(3)+f'(5) = \dfrac{23}4+3 = \dfrac{35}4$. The other three are true.
+! Using $8-x$ for the integrand before $t = 3$.
+@ m2207271-14|Conic sections
+The tangent to $y^2 = 8x$ at $(a,b)$ passes through the centre of $x^2+y^2-10x-14y+65 = 0$. $A$ is the product of all possible $a$ and $B$ is the product of all possible $b$. Find $A+B$.
+- $0$
+- $25$
+- $40$
+- $65$
+= 4
+~ Use the point $(2t^2,4t)$, where the tangent is $ty = x+2t^2$.
+> The centre is $(5,7)$: $2t^2-7t+5 = 0$, so $t = 1,\dfrac52$.
+> $a = 2,\dfrac{25}2$, so $A = 25$. $b = 4, 10$, so $B = 40$.
+> $A+B = 65$.
+! Using the wrong sign for the coordinates of the centre.
+@ m2207271-15|Vectors
+Let $\vec a = 2\hat i-\hat j+5\hat k$ and $\vec b = p\hat i+q\hat j+2\hat k$. If $\left((\vec a\times\vec b)\times\hat i\right)\cdot\hat k = \dfrac{23}2$, find $|\vec b\times2\hat j|$.
+- $4$
+- $5$
+- $\sqrt{21}$
+- $\sqrt{17}$
+= 2
+~ For any $\vec v$, $(\vec v\times\hat i)\cdot\hat k = -v_y$.
+> The $y$ part of $\vec a\times\vec b$ is $5p-4$, so $4-5p = \dfrac{23}2$ and $p = -\dfrac32$.
+> $|\vec b\times2\hat j| = 2\sqrt{p^2+4} = 2\times\dfrac52 = 5$.
+! Trying to find $q$, which is not needed.
+@ m2207271-16|Trigonometry
+A vertical tower has height $2h$. From a point $P$ on the ground the point at height $h$ on the tower is seen at elevation $2\alpha$. After walking $\sqrt7h$ straight away from the tower, the top is seen at elevation $\alpha$. Find $\tan\alpha$.
+- $\sqrt5-2$
+- $\sqrt3-1$
+- $\sqrt7-2$
+- $\sqrt7-\sqrt3$
+= 3
+~ Write both distances with $t = \tan\alpha$ and $\tan2\alpha = \dfrac{2t}{1-t^2}$.
+> Start: $\dfrac{h(1-t^2)}{2t}$. End: $\dfrac{2h}t$. The difference is $\sqrt7h$.
+> This gives $t^2-2\sqrt7t+3 = 0$, so $t = \sqrt7\pm2$.
+> $2\alpha<90^\circ$ needs $t<1$, so $t = \sqrt7-2$.
+! Keeping the root $\sqrt7+2$.
+@ m2207271-17|Logic
+$(p\wedge r)\Leftrightarrow(p\wedge\sim q)$ is equivalent to $\sim p$ when $r$ is
+- $p$
+- $\sim p$
+- $q$
+- $\sim q$
+= 3
+~ When $p$ is false, both sides are false and the statement is true.
+> When $p$ is true it becomes $r\Leftrightarrow\sim q$, which must always be false.
+> So $r$ must be $q$.
+! Choosing $\sim q$, which makes it always true.
+@ m2207271-18|Three-dimensional geometry
+The planes $2x+ky-5z = 1$ and $3kx-ky+z = 5$, with $k<3$, are perpendicular. A plane $P$ through their line of intersection cuts a unit intercept on the positive $x$-axis. Find its intercept on the $y$-axis.
+- $\dfrac1{11}$
+- $\dfrac5{11}$
+- $6$
+- $7$
+= 4
+~ The dot product of the normals is zero. Then use the family of planes.
+> $6k-k^2-5 = 0$ gives $k = 1$, as $k<3$.
+> The plane $(2x+y-5z-1)+t(3x-y+z-5) = 0$ holds at $(1,0,0)$: $1-2t = 0$, so $t = \dfrac12$.
+> It becomes $7x+y-9z = 7$, with $y$-intercept $7$.
+! Using $k = 5$.
+@ m2207271-19|Statistics
+Ten observations were found to have mean $15$ and variance $15$, but one observation, $15$, had been taken as $25$. Find the correct standard deviation.
+= 2
+~ Correct the sum and the sum of squares.
+> Sum: $150-10 = 140$, so the mean is $14$.
+> Sum of squares: $10(15+225)-625+225 = 2000$.
+> Variance $= 200-196 = 4$, so the standard deviation is $2$.
+! Giving the variance.
+@ m2207271-20|Conic sections
+The ellipse $E: \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2} = 1$ passes through the vertices of $H: \dfrac{x^2}{49}-\dfrac{y^2}{64} = -1$. The major and minor axes of $E$ lie along the transverse and conjugate axes of $H$. The product of the two eccentricities is $\dfrac12$. If $l$ is the latus rectum of $E$, find $113\,l$.
+= 1552
+~ The transverse axis of $H$ is along $y$, so $b$ is the larger half axis of $E$.
+> The vertices of $H$ are $(0,\pm8)$, so $b = 8$. $e_H = \dfrac{\sqrt{113}}8$ and $e_E = \dfrac4{\sqrt{113}}$.
+> $a^2 = 64\left(1-\dfrac{16}{113}\right) = \dfrac{64\times97}{113}$.
+> $l = \dfrac{2a^2}b = \dfrac{16\times97}{113}$, so $113\,l = 1552$.
+! Treating $a$ as the larger half axis.
+@ m2207271-21|Differential equations
+For $0<x<\sqrt{\dfrac\pi2}$ the curve $y(x)$ satisfies $\sin(2x^2)\log_e(\tan x^2)\,dy+\left(4xy-4\sqrt2\,x\sin\left(x^2-\dfrac\pi4\right)\right)dx = 0$ and passes through $\left(\sqrt{\dfrac\pi6},1\right)$. Find $\left|y\left(\sqrt{\dfrac\pi3}\right)\right|$.
+= 1
+~ The derivative of $\log_e(\tan x^2)$ is $\dfrac{4x}{\sin2x^2}$, so the left side is an exact derivative.
+> $\dfrac d{dx}\left[y\log_e(\tan x^2)\right] = \dfrac{4x(\sin x^2-\cos x^2)}{\sin2x^2}$.
+> With $s = \sin x^2+\cos x^2$, the right side integrates to $-\log_e\dfrac{s-1}{s+1}$, and $s$ is the same at $x^2 = \dfrac\pi6$ and $\dfrac\pi3$.
+> So $y\log_e(\tan x^2)$ is equal at both points: $y\log_e\sqrt3 = -\log_e\sqrt3$ and $y = -1$.
+! Losing the minus sign of $\log_e\tan\dfrac\pi6$ and then the absolute value.
+@ m2207271-22|Quadratic equations
+Let $f(x) = 2x^2-x-1$ and let $S$ be the set of integers $n$ with $|f(n)|\le800$. Find $\displaystyle\sum_{n\in S}f(n)$.
+= 10620
+~ Find the range of $n$, then add with standard sums.
+> $f(20) = 779$, $f(21) = 860$, $f(-19) = 740$, $f(-20) = 819$. So $n$ runs from $-19$ to $20$, which is $40$ values.
+> $\sum n^2 = 2470+2870 = 5340$ and $\sum n = 20$.
+> $2(5340)-20-40 = 10620$.
+! Counting $39$ values by leaving out $0$.
+@ m2207271-23|Matrices and determinants
+How many $3\times3$ matrices $A$ with entries from $\{-1,0,1\}$ have the trace of $A^TA$ equal to $6$?
+= 5376
+~ The trace of $A^TA$ is the sum of the squares of all nine entries.
+> So exactly $6$ entries are non-zero.
+> ${}^9C_6\times2^6 = 84\times64 = 5376$.
+! Forgetting that each non-zero entry has two choices of sign.
+@ m2207271-24|Conic sections
+The ellipse $x^2+4y^2+2x+8y-\lambda = 0$ has latus rectum $4$ and major axis of length $l$. Find $\lambda+l$.
+= 75
+~ Complete the squares first.
+> $(x+1)^2+4(y+1)^2 = \lambda+5$, so $a^2 = \lambda+5$ and $b^2 = \dfrac{a^2}4$.
+> Latus rectum $= \dfrac{2b^2}a = \dfrac a2 = 4$, so $a = 8$.
+> $\lambda = 59$ and $l = 16$, which add to $75$.
+! Taking $l = a$ instead of $2a$.
+@ m2207271-25|Complex numbers
+Let $S$ be the set of complex $z$ with $z^2+\bar z = 0$. Find $\displaystyle\sum_{z\in S}(\operatorname{Re}z+\operatorname{Im}z)$.
+= 0
+~ Put $z = x+iy$ and compare real and imaginary parts.
+> $x^2-y^2+x = 0$ and $y(2x-1) = 0$.
+> The solutions are $0,\ -1,\ \dfrac12\pm\dfrac{\sqrt3}2i$.
+> The real parts add to $0$ and so do the imaginary parts.
+! Missing the solution $z = 0$ or $z = -1$.
+@ m2207271-26|Application of derivatives
+On the curve $y^5-9xy+2x = 0$, $M$ points have a tangent parallel to the $x$-axis and $N$ points have a tangent parallel to the $y$-axis. Find $M+N$.
+= 2
+~ Write $x = \dfrac{y^5}{9y-2}$ and differentiate with respect to $y$.
+> $\dfrac{dx}{dy} = \dfrac{y^4(36y-10)}{(9y-2)^2}$, which is $0$ at $y = 0$ and $y = \dfrac5{18}$. So $N = 2$.
+> A horizontal tangent would need $y = \dfrac29$, where no point of the curve exists. So $M = 0$.
+! Missing the origin.
+@ p2207271-1|Errors and measurement
+Mass, length and time are each measured with $5\%$ accuracy. What is the accuracy of a torque found from them?
+- $15\%$
+- $25\%$
+- $75\%$
+- $5\%$
+= 2
+~ Torque has dimensions $[ML^2T^{-2}]$.
+> The errors add with the size of each power: $5+2(5)+2(5)$.
+> $= 25\%$.
+! Subtracting the error of time because its power is negative.
+@ p2207271-2|Conservation of momentum
+Sand falls from rest at $0.5$ kg/s onto a belt moving at $5$ m/s. What power is needed to keep the belt at the same speed?
+- $1.25$ W
+- $2.5$ W
+- $6.25$ W
+- $12.5$ W
+= 4
+~ The belt must give momentum to the sand: $F = v\dfrac{dm}{dt}$.
+> $F = 5\times0.5 = 2.5$ N.
+> $P = Fv = 12.5$ W.
+! Using only the kinetic energy gained, $6.25$ W. The same amount is lost to friction as the sand slips.
+@ p2207271-3|Laws of motion
+A bag is dropped gently on a belt moving at $2$ m/s. The coefficient of friction is $0.4$. How far does the bag slip along the belt? ($g = 10\ \mathrm{m/s^2}$)
+- $2$ m
+- $0.5$ m
+- $3.2$ m
+- $0.8$ m
+= 2
+~ Seen from the belt, the bag starts at $2$ m/s and friction stops it.
+> $a = \mu g = 4\ \mathrm{m/s^2}$.
+> Distance $= \dfrac{v^2}{2a} = \dfrac48 = 0.5$ m.
+! Using $\mu = 0.4$ as the acceleration.
+@ p2207271-4|Mechanical properties of fluids
+Two upright cylinders, each of cross-section $16\ \mathrm{cm^2}$, hold water to heights $100$ cm and $150$ cm. They are joined at the bottom and the levels become equal. Find the work done by gravity. ($g = 10\ \mathrm{m/s^2}$)
+- $0.25$ J
+- $1$ J
+- $8$ J
+- $12$ J
+= 2
+~ The result is the same as moving a $25$ cm column of water down by $25$ cm.
+> Mass moved $= 10^3\times16\times10^{-4}\times0.25 = 0.4$ kg.
+> $W = 0.4\times10\times0.25 = 1$ J.
+! Moving the full $50$ cm of extra water.
+@ p2207271-5|Gravitation
+Satellites A and B have masses in the ratio $4:3$ and circular orbits of radii $3r$ and $4r$. Find the ratio of their total mechanical energies.
+- $9:16$
+- $16:9$
+- $1:1$
+- $4:3$
+= 2
+~ $E = -\dfrac{GMm}{2r}\propto\dfrac mr$.
+> $\dfrac43:\dfrac34 = 16:9$.
+! Multiplying the mass by the radius.
+@ p2207271-6|Heat transfer
+Which of these are correct?
+A. When a small temperature difference between a liquid and its surroundings is doubled, the rate of heat loss doubles.
+B. Two like bodies with equal surface areas at $10\ {}^\circ\mathrm C$ and $20\ {}^\circ\mathrm C$ radiate in the ratio $1:1.15$.
+C. A Carnot engine working between $100$ K and $400$ K has an efficiency of $75\%$.
+D. When a small temperature difference is made $4$ times as large, the rate of heat loss doubles.
+- A, B and C only
+- A and B only
+- A and C only
+- B, C and D only
+= 1
+~ Use Newton's law of cooling, Stefan's law and the Carnot formula.
+> The cooling rate is proportional to the small difference, so A is right and D is wrong.
+> $\left(\dfrac{293}{283}\right)^4\approx1.15$, so B is right.
+> $1-\dfrac{100}{400} = 75\%$, so C is right.
+! Using Celsius temperatures in Stefan's law.
+@ p2207271-7|Kinetic theory
+Two vessels of equal volume hold the same gas at the same temperature, with molecules in the ratio $1:4$. Which are correct?
+A. The rms speeds are equal.
+B. The pressures are in the ratio $1:4$.
+C. The pressures are in the ratio $1:1$.
+D. The rms speeds are in the ratio $1:4$.
+- A and C only
+- B and D only
+- A and B only
+- C and D only
+= 3
+~ The rms speed depends on $T$ and the molar mass. The pressure depends on the number of molecules too.
+> Same gas and temperature: equal rms speeds, so A is right.
+> $P = \dfrac{NkT}V\propto N$, so B is right.
+! Thinking that equal temperature means equal pressure.
+@ p2207271-8|Oscillations
+Two fixed charges $Q$ are $2a$ apart. A charge $q_0$ of the same sign and mass $m$ sits midway and is moved slightly along the line joining them. Find the period of its oscillation.
+- $\sqrt{\dfrac{4\pi^3\varepsilon_0ma^3}{q_0Q}}$
+- $\sqrt{\dfrac{q_0Q}{4\pi^3\varepsilon_0ma^3}}$
+- $\sqrt{\dfrac{2\pi^2\varepsilon_0ma^3}{q_0Q}}$
+- $\sqrt{\dfrac{8\pi^3\varepsilon_0ma^3}{q_0Q}}$
+= 1
+~ Find the restoring force for a small shift $x$.
+> $F = \dfrac{Qq_0}{4\pi\varepsilon_0}\left[\dfrac1{(a-x)^2}-\dfrac1{(a+x)^2}\right]\approx\dfrac{Qq_0}{\pi\varepsilon_0a^3}x$.
+> $T = 2\pi\sqrt{\dfrac mk} = \sqrt{\dfrac{4\pi^3\varepsilon_0ma^3}{q_0Q}}$.
+! Counting the force of only one charge.
+@ p2207271-9|Current electricity
+Two cells of equal emf with internal resistances $r_1>r_2$ are joined in series to a resistance $R$. The potential difference across the first cell is zero. Find $R$.
+- $r_1-r_2$
+- $\dfrac{r_1r_2}{r_1+r_2}$
+- $\dfrac{r_1+r_2}2$
+- $r_2-r_1$
+= 1
+~ Zero terminal voltage means $E = Ir_1$.
+> $I = \dfrac{2E}{R+r_1+r_2} = \dfrac E{r_1}$.
+> $R = r_1-r_2$.
+! Setting the voltage across the second cell to zero.
+@ p2207271-10|Alternating current
+A steady current of $4$ A flows in $3\ \Omega$ and an alternating current of peak value $4$ A flows in $2\ \Omega$. Find the ratio of the heats produced in the same time.
+- $3:2$
+- $3:1$
+- $3:4$
+- $4:3$
+= 2
+~ For the alternating current use the rms value.
+> Steady: $16\times3 = 48$.
+> Alternating: $\left(\dfrac4{\sqrt2}\right)^2\times2 = 16$.
+> The ratio is $3:1$.
+! Using the peak value for the alternating current.
+@ p2207271-11|Electromagnetic waves
+In a light wave along $x$, $E_y = 900\sin\omega\left(t-\dfrac xc\right)$. A charge moves along $y$ at $3\times10^7$ m/s. Find the ratio of the electric force to the magnetic force on it. ($c = 3\times10^8$ m/s)
+- $1:1$
+- $1:10$
+- $10:1$
+- $1:2$
+= 3
+~ $\dfrac{qE}{qvB} = \dfrac cv$, as $E = cB$.
+> The charge moves along $y$ and $\vec B$ is along $z$, so they are perpendicular.
+> $\dfrac{3\times10^8}{3\times10^7} = 10$.
+! Turning the ratio upside down.
+@ p2207271-12|Ray optics
+A microscope in air is then immersed in oil of refractive index $2$. For the same light, its resolving power becomes
+- $\dfrac14$ of its value in air
+- twice its value in air
+- four times its value in air
+- $\dfrac12$ of its value in air
+= 2
+~ Resolving power $= \dfrac{2n\sin\theta}{1.22\lambda}$, with $\lambda$ the wavelength in air.
+> It is proportional to $n$, so it doubles.
+! Counting both $n$ and a shorter wavelength, which gives four times.
+@ p2207271-13|Magnetism and matter
+Two bar magnets swing in the Earth's field with periods $3$ s and $4$ s. Their moments of inertia are in the ratio $3:2$. Find the ratio of their magnetic moments.
+- $2:1$
+- $8:3$
+- $1:3$
+- $27:16$
+= 2
+~ $T = 2\pi\sqrt{\dfrac I{MB}}$, so $M\propto\dfrac I{T^2}$.
+> $\dfrac{M_1}{M_2} = \dfrac32\times\dfrac{16}9 = \dfrac83$.
+! Using the ratio of periods without squaring.
+@ p2207271-14|Magnetism and matter
+In a vertical plane at $45^\circ$ to the magnetic meridian, a magnet makes $60^\circ$ with the horizontal. Find the true angle of dip.
+- $\tan^{-1}\sqrt{\dfrac32}$
+- $\tan^{-1}\sqrt6$
+- $\tan^{-1}\sqrt{\dfrac23}$
+- $\tan^{-1}\sqrt{\dfrac12}$
+= 1
+~ In such a plane only the part $H\cos45^\circ$ of the horizontal field acts.
+> $\tan60^\circ = \dfrac V{H\cos45^\circ} = \dfrac{\tan\delta}{\cos45^\circ}$.
+> $\tan\delta = \dfrac{\sqrt3}{\sqrt2}$.
+! Dividing by $\cos45^\circ$ instead of multiplying, which gives $\sqrt6$.
+@ p2207271-15|Atoms and nuclei
+The activity of a sample falls to $\dfrac1{16}$ of its first value in $30$ years. Find the half-life.
+- $9.5$ years
+- $8.5$ years
+- $7.5$ years
+- $10.5$ years
+= 3
+~ $\dfrac1{16} = \left(\dfrac12\right)^4$, so four half-lives have passed.
+> $\dfrac{30}4 = 7.5$ years.
+! Dividing by $16$.
+@ p2207271-16|Experimental skills
+A vernier caliper has a main scale division of $1$ mm, and $10$ vernier divisions equal $9$ main scale divisions. With the jaws closed, the vernier zero is to the right of the main zero and its 4th division coincides. With a ball in the jaws, the vernier zero lies between $4.1$ cm and $4.2$ cm and the 6th division coincides. Find the diameter in units of $10^{-2}$ cm.
+= 412
+~ The least count is $0.01$ cm. The zero error here is positive and must be subtracted.
+> Zero error $= +0.04$ cm.
+> Reading $= 4.1+0.06 = 4.16$ cm.
+> Diameter $= 4.16-0.04 = 4.12$ cm.
+! Adding the zero error.
+@ p2207271-17|Wave optics
+Beams of intensity $I$ and $4I$ interfere. The phase difference is $\dfrac\pi2$ at A and $\dfrac\pi3$ at B. The intensities at A and B differ by $xI$. Find $x$.
+= 2
+~ $I_R = I_1+I_2+2\sqrt{I_1I_2}\cos\phi$.
+> At A: $5I$. At B: $5I+4I\times\dfrac12 = 7I$.
+> The difference is $2I$.
+! Adding amplitudes without the phase.
+@ p2207271-18|Current electricity
+A copper wire of area $2.0\ \mathrm{mm^2}$ and resistivity $1.7\times10^{-8}\ \Omega$ m carries $1$ A. The electric force on a moving electron in it is $x\times10^{-23}$ N. Find $x$. ($e = 1.6\times10^{-19}$ C)
+= 136
+~ The field in the wire is $E = \rho J = \dfrac{\rho I}A$.
+> $E = \dfrac{1.7\times10^{-8}}{2\times10^{-6}} = 8.5\times10^{-3}$ V/m.
+> $F = eE = 1.36\times10^{-21}$ N $= 136\times10^{-23}$ N.
+! Changing $\mathrm{mm^2}$ to $\mathrm{m^2}$ with the wrong power.
+@ p2207271-19|Electrostatics
+A long cylinder has uniform charge density $\rho$. Find the electric field, in V/m, inside it at a distance $\dfrac{2\varepsilon_0}\rho$ metres from its axis.
+= 1
+~ Use Gauss's law on a coaxial cylinder of radius $r$.
+> $E\cdot2\pi rl = \dfrac{\rho\pi r^2l}{\varepsilon_0}$, so $E = \dfrac{\rho r}{2\varepsilon_0}$.
+> With $r = \dfrac{2\varepsilon_0}\rho$, $E = 1$ V/m.
+! Using $\dfrac{\rho r}{3\varepsilon_0}$, which is for a sphere.
+@ p2207271-20|Oscillations
+A $0.9$ kg mass on a horizontal spring oscillates with amplitude $A_1$. As it passes the mean position, a $124$ g mass is placed on it and the two move together with amplitude $A_2$. If $\dfrac{A_1}{A_2} = \dfrac\alpha{\alpha-1}$, find $\alpha$.
+= 16
+~ Momentum is conserved at the mean position, where the speed is $A\omega$.
+> $MA_1\sqrt{\dfrac kM} = (M+m)A_2\sqrt{\dfrac k{M+m}}$.
+> $\dfrac{A_1}{A_2} = \sqrt{\dfrac{1.024}{0.9}} = \sqrt{\dfrac{256}{225}} = \dfrac{16}{15}$.
+! Assuming that energy is conserved, which would make the amplitudes equal.
+@ p2207271-21|Mechanical properties of solids
+A square aluminium slab of side $60$ cm and thickness $15$ cm has its lower edge fixed. A shearing force of $18.0\times10^4$ N acts on its narrow upper face. Find the shift of the upper edge in $\mathrm{\mu m}$. (Shear modulus $25\times10^9\ \mathrm{N/m^2}$)
+= 48
+~ $\Delta x = \dfrac{FL}{A\eta}$, where $A$ is the narrow face.
+> $A = 0.6\times0.15 = 0.09\ \mathrm{m^2}$, so the stress is $2\times10^6\ \mathrm{N/m^2}$.
+> $\Delta x = \dfrac{2\times10^6}{25\times10^9}\times0.6 = 48\times10^{-6}$ m.
+! Using the large square face as the area.
+@ p2207271-22|Rotational motion
+A pulley of radius $1.5$ m and moment of inertia $4.5\ \mathrm{kg\,m^2}$ starts from rest under a tangential force $F = (12t-3t^2)$ N. It makes $\dfrac K\pi$ turns before its direction of motion reverses. Find $K$.
+= 18
+~ The direction reverses when the angular velocity comes back to zero.
+> $\alpha = \dfrac{1.5(12t-3t^2)}{4.5} = 4t-t^2$, so $\omega = 2t^2-\dfrac{t^3}3$, which is zero at $t = 6$ s.
+> $\theta = \dfrac{2t^3}3-\dfrac{t^4}{12} = 144-108 = 36$ rad.
+> Turns $= \dfrac{36}{2\pi} = \dfrac{18}\pi$.
+! Stopping at $t = 4$ s, when only the force reverses.
+@ p2207271-23|Motion in a plane
+One ball is thrown straight up and another is thrown at an angle $\theta$ to the vertical. Both stay in the air for the same time. Their greatest heights are in the ratio $1:x$. Find $x$.
+= 1
+~ The time in the air and the greatest height both depend only on the vertical speed.
+> Equal times mean equal vertical speeds.
+> So the heights are equal and $x = 1$. The masses do not matter.
+! Bringing in the angle or the masses.
+@ c2207271-1|Solutions
+A $250$ g solution of D-glucose in water contains $10.8\%$ carbon by mass. Its molality is nearest to
+- $1.03$
+- $2.06$
+- $3.09$
+- $5.40$
+= 2
+~ All the carbon comes from glucose, $\mathrm{C_6H_{12}O_6}$.
+> Carbon: $27$ g $= 2.25$ mol, so glucose is $0.375$ mol $= 67.5$ g.
+> Water: $182.5$ g.
+> Molality $= \dfrac{0.375}{0.1825}\approx2.06$.
+! Dividing by the mass of the solution.
+@ c2207271-2|d- and f-block elements
+Statement I: $\mathrm{O_2}$, $\mathrm{Cu^{2+}}$ and $\mathrm{Fe^{3+}}$ are weakly attracted by a magnetic field and are magnetised along it.
+Statement II: NaCl and $\mathrm{H_2O}$ are weakly magnetised against the field.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Unpaired electrons make a substance paramagnetic. If all are paired it is diamagnetic.
+> $\mathrm{O_2}$ has $2$, $\mathrm{Cu^{2+}}$ has $1$ and $\mathrm{Fe^{3+}}$ has $5$ unpaired electrons.
+> NaCl and $\mathrm{H_2O}$ have none.
+! Forgetting that $\mathrm{O_2}$ has unpaired electrons.
+@ c2207271-3|Atomic structure
+Assertion A: the 2s orbital of hydrogen has a higher energy than the 2s orbital of lithium.
+Reason R: the energy of orbitals in the same subshell falls as the atomic number rises.
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 1
+~ A larger nuclear charge holds the electron more tightly.
+> So the 2s level of Li ($Z = 3$) lies lower than that of H ($Z = 1$).
+> R states the general rule behind A.
+! Thinking that a bigger atom must have higher orbitals.
+@ c2207271-4|Solutions
+A $2\%$ solution of solute A in water boils at the same temperature as an $8\%$ solution of solute B in water. Neither is volatile. For dilute solutions the molar masses are related by
+- $M_A = 4M_B$
+- $M_B = 4M_A$
+- $M_A = 8M_B$
+- $M_B = 8M_A$
+= 2
+~ Equal boiling points mean equal molalities.
+> $\dfrac2{M_A}\approx\dfrac8{M_B}$ for dilute solutions.
+> $M_B = 4M_A$.
+! Turning the relation upside down.
+@ c2207271-5|Periodic properties
+Which statement about first ionisation enthalpy is wrong?
+- That of K is less than those of Na and Li
+- Xe does not have the lowest value in its group
+- The element with $Z = 37$ has a lower value than the one with $Z = 38$
+- Ga has a higher value than the element with $Z = 30$
+= 4
+~ Zn has a full $3d^{10}4s^2$ set, while Ga loses a single $4p$ electron.
+> Zn: $906$ kJ/mol. Ga: $579$ kJ/mol. So the last statement is wrong.
+> Values fall down group 1, Rn is below Xe, and Rb is lower than Sr.
+! Assuming that values always rise across a period.
+@ c2207271-6|d- and f-block elements
+How many $\mathrm{Mn{=}O}$ bonds are there in $\mathrm{Mn_2O_7}$?
+- $4$
+- $5$
+- $6$
+- $3$
+= 3
+~ The structure is $\mathrm{O_3Mn-O-MnO_3}$.
+> One oxygen is a bridge with single bonds.
+> Each Mn has three double bonds to oxygen, so there are $6$.
+! Counting all seven oxygens.
+@ c2207271-7|Aromatic compounds
+Assertion A: [6]annulene, [8]annulene and cis-[10]annulene are aromatic, not aromatic and aromatic, in that order.
+Reason R: an aromatic system must be planar.
+- Both are correct and R explains A
+- Both are correct but R does not explain A
+- A is correct but R is not
+- A is not correct but R is correct
+= 4
+~ Having $(4n+2)$ $\pi$ electrons is not enough. The ring must also be flat.
+> cis-[10]annulene has $10$ $\pi$ electrons, but angle strain stops it from being flat.
+> So it is not aromatic. A is wrong and R is right.
+! Applying Huckel's count alone.
+@ c2207271-8|Biomolecules
+Warming a sugar X with acid slowly gives furfural, which gives a coloured product with resorcinol. X is an
+- aldopentose
+- aldotetrose
+- oxalic acid
+- ketotetrose
+= 1
+~ Furfural has five carbon atoms.
+> A pentose loses three water molecules to give furfural.
+> Aldoses react slowly in this test and ketoses react fast. So X is an aldopentose.
+! Choosing a four-carbon sugar.
+@ c2207271-9|Organic analysis
+In the Carius method $0.45$ g of an organic compound gives $0.36$ g of AgBr. Find the percentage of bromine. (AgBr $= 188$, Br $= 80$)
+- $34.04\%$
+- $40.04\%$
+- $36.03\%$
+- $38.04\%$
+= 1
+~ Percentage $= \dfrac{80}{188}\times\dfrac{\text{mass of AgBr}}{\text{mass of compound}}\times100$.
+> $= \dfrac{80}{188}\times\dfrac{0.36}{0.45}\times100$.
+> $= 34.04\%$.
+! Using $108$, the molar mass of silver.
+@ c2207271-10|Amines
+Match List I with List II.
+A. Benzenesulphonyl chloride, B. Hoffmann bromamide reaction, C. Carbylamine reaction, D. Hoffmann orientation
+I. Test for primary amines, II. Anti-Saytzeff, III. Hinsberg reagent, IV. Goes through an isocyanate
+- A-IV, B-III, C-II, D-I
+- A-IV, B-II, C-I, D-III
+- A-III, B-IV, C-I, D-II
+- A-IV, B-III, C-I, D-II
+= 3
+~ Link each name with its reaction.
+> Benzenesulphonyl chloride is Hinsberg's reagent. The bromamide reaction goes through $\mathrm{RNCO}$.
+> Only primary amines give the foul-smelling isocyanide. Hoffmann orientation gives the less substituted alkene.
+! Mixing up the two Hoffmann entries.
+@ c2207271-11|p-block elements
+Statement I: $\mathrm{H_2O_2}$ can act as an oxidising agent in both acidic and basic solution.
+Statement II: at $298$ K, $\mathrm{H_2O_2}$ is less dense than $\mathrm{D_2O}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Oxygen in $\mathrm{H_2O_2}$ is $-1$, so it can go down to $-2$ in either medium.
+> I is true.
+> The densities are about $1.44$ and $1.11\ \mathrm{g/cm^3}$, so II is false.
+! Assuming that heavy water is the denser one.
+@ c2207271-12|p-block elements
+Statement I: the chlorides of Be and Al have Cl bridges, dissolve in organic solvents and act as Lewis bases.
+Statement II: the hydroxides of Be and Al dissolve in excess alkali to give beryllate and aluminate ions.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Be and Al have a diagonal relationship.
+> Their chlorides are short of electrons, so they are Lewis acids. I is false.
+> Their hydroxides are amphoteric and dissolve in alkali. II is true.
+! Missing the single wrong word, "bases", in a long statement.
+@ c2207271-13|p-block elements
+Which oxoacid of phosphorus has the most oxygen atoms in its formula?
+- Pyrophosphorous acid
+- Hypophosphoric acid
+- Phosphoric acid
+- Pyrophosphoric acid
+= 4
+~ Write the four formulas.
+> $\mathrm{H_4P_2O_5}$, $\mathrm{H_4P_2O_6}$, $\mathrm{H_3PO_4}$, $\mathrm{H_4P_2O_7}$.
+> The last has $7$ oxygen atoms.
+! Mixing up the prefixes pyro and hypo.
+@ c2207271-14|Redox reactions
+$20$ mL of $0.02$ M $\mathrm{K_2Cr_2O_7}$ reacts exactly with $10$ mL of an acidic $\mathrm{Fe^{2+}}$ solution. The molarity of $\mathrm{Fe^{2+}}$ is $x\times10^{-2}$ M. Find $x$.
+= 24
+~ One dichromate ion oxidises six $\mathrm{Fe^{2+}}$ ions.
+> $\mathrm{Fe^{2+}}$: $6\times20\times0.02 = 2.4$ mmol.
+> Molarity $= \dfrac{2.4}{10} = 0.24$ M.
+! Using $3$ electrons, which is for one Cr atom.
+@ c2207271-15|Chemical bonding
+How many of these oxides are paramagnetic: $\mathrm{Na_2O, KO_2, NO_2, N_2O, ClO_2, NO, SO_2, Cl_2O}$?
+= 4
+~ An odd number of electrons means at least one is unpaired.
+> $\mathrm{NO}$, $\mathrm{NO_2}$ and $\mathrm{ClO_2}$ are odd-electron molecules.
+> $\mathrm{KO_2}$ has the superoxide ion $\mathrm{O_2^-}$ with one unpaired electron.
+> The count is $4$.
+! Missing $\mathrm{KO_2}$.
+@ c2207271-16|Chemical thermodynamics
+An ideal gas has $C_p = 20.785\ \mathrm{J\,K^{-1}\,mol^{-1}}$. Its internal energy rises by $5000$ J on heating from $300$ K to $500$ K. Find the number of moles to the nearest whole number. ($R = 8.314\ \mathrm{J\,K^{-1}\,mol^{-1}}$)
+= 2
+~ $\Delta U = nC_V\Delta T$ with $C_V = C_p-R$.
+> $C_V = 12.471\ \mathrm{J\,K^{-1}\,mol^{-1}}$.
+> $n = \dfrac{5000}{12.471\times200}\approx2$.
+! Using $C_p$ in place of $C_V$.
+@ c2207271-17|Chemical bonding
+Among $\mathrm{CN^-}$, $\mathrm{NO^+}$, $\mathrm{O_2}$, $\mathrm{O_2^+}$ and $\mathrm{O_2^{2+}}$, how many share the same bond order?
+= 3
+~ Species with the same number of electrons here have the same bond order.
+> $\mathrm{CN^-}$, $\mathrm{NO^+}$ and $\mathrm{O_2^{2+}}$ each have $14$ electrons and bond order $3$.
+> $\mathrm{O_2}$ has $2$ and $\mathrm{O_2^+}$ has $2.5$.
+! Giving $\mathrm{O_2^{2+}}$ a lower bond order than $\mathrm{O_2}$. The electrons lost are antibonding.
+@ c2207271-18|Equilibrium
+At $310$ K the solubility of $\mathrm{CaF_2}$ is $2.34\times10^{-3}$ g per $100$ mL. Its solubility product is $x\times10^{-12}\ \mathrm{M^3}$. Find $x$. (Molar mass $78$ g/mol)
+= 108
+~ $K_{sp} = s(2s)^2 = 4s^3$.
+> $s = \dfrac{2.34\times10^{-2}}{78} = 3\times10^{-4}$ M.
+> $K_{sp} = 4\times27\times10^{-12} = 108\times10^{-12}$.
+! Forgetting to change $100$ mL to $1$ L.
+@ c2207271-19|Coordination compounds
+A solution of $\mathrm{CoCl_3(NH_3)_4}$ conducts like a 1:1 electrolyte. What is the primary valency of cobalt in it?
+= 3
+~ The primary valency is the oxidation state of the metal.
+> The compound is $[\mathrm{Co(NH_3)_4Cl_2}]\mathrm{Cl}$.
+> Three $\mathrm{Cl^-}$ ions balance cobalt, so it is $+3$.
+! Giving $1$, the number of chloride ions set free.
+@ c2207271-20|Redox reactions
+Oxalic acid is titrated with $\mathrm{KMnO_4}$ in acid. By how much does the oxidation number of carbon change?
+= 1
+~ Oxalic acid is oxidised to $\mathrm{CO_2}$.
+> In $\mathrm{H_2C_2O_4}$ carbon is $+3$. In $\mathrm{CO_2}$ it is $+4$.
+> The change is $1$.
+! Giving $2$, the change for the whole molecule.
+@ c2207271-21|Organic purification
+A mixture of two enantiomers has a specific rotation of $+12.6^\circ$. The pure $(+)$ form has $+30^\circ$. Find the optical purity in percent.
+= 42
+~ Optical purity $= \dfrac{\text{rotation of the mixture}}{\text{rotation of the pure form}}\times100$.
+> $\dfrac{12.6}{30}\times100 = 42\%$.
+! Giving $71\%$, which is the share of the $(+)$ form.
