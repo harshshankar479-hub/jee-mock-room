@@ -1,0 +1,613 @@
+# JEE Main 2025 · 8 Apr, Shift 2
+@ p2504082-1|Electrostatics
+Assertion: no work is done when a test charge is carried between two points inside a uniformly charged spherical shell, whatever the path. Reason: the potential inside such a shell is the same everywhere and equals its surface value. Choose the correct statement.
+- The assertion is false, the reason is true
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+= 2
+~ Work done on a charge in an electrostatic field is $q\,\Delta V$.
+> Inside the shell $E = 0$, so the potential does not change from point to point. It equals $\dfrac{kQ}{R}$, the surface value.
+> Between any two inside points $\Delta V = 0$, so $W = q\,\Delta V = 0$ for every path.
+> The reason is exactly why the assertion holds.
+! Zero field does not mean zero potential. The potential is constant, not zero.
+@ p2504082-2|Thermal properties
+Water falls through $200$ m into a pool. If all the energy stays in the water as heat, what is its rise in temperature? Take $g = 10\ \mathrm{m/s^2}$ and $c = 4200$ J/(kg K).
+- $0.48$ K
+- $0.36$ K
+- $0.14$ K
+- $0.23$ K
+= 1
+~ The lost potential energy $mgh$ becomes heat $mc\,\Delta T$, and the mass cancels.
+> $mgh = mc\,\Delta T$, so $\Delta T = \dfrac{gh}{c}$.
+> $\Delta T = \dfrac{10\times200}{4200} = 0.476 \approx 0.48$ K.
+! Using $c$ in calories per gram without converting. Everything here must be in SI units.
+@ p2504082-3|Electrostatics
+Two metal spheres of radii $R$ and $3R$ carry the same surface charge density. They are touched together and then separated. Find the ratio of the new surface charge density of the small sphere to that of the big one.
+- $9$
+- $\dfrac13$
+- $\dfrac19$
+- $3$
+= 4
+~ After contact the two conductors have the same potential.
+> Equal potential gives $\dfrac{kQ_1}{R} = \dfrac{kQ_2}{3R}$, so $Q_1 : Q_2 = 1 : 3$.
+> $\sigma = \dfrac{Q}{4\pi r^2}$, so $\dfrac{\sigma_1}{\sigma_2} = \dfrac{Q_1}{Q_2}\cdot\dfrac{(3R)^2}{R^2} = \dfrac13\times9 = 3$.
+! The starting densities do not matter. Charge flows until the potentials, not the densities, are equal.
+@ p2504082-4|Laws of motion
+A $2$ kg body enters a region with velocity $(3\hat i + 4\hat j)$ m/s. There a constant force of $6$ N acts on it along $+z$. It leaves after $\dfrac53$ s. Find its velocity on leaving, in m/s.
+- $3\hat i + 4\hat j - 5\hat k$
+- $3\hat i + 4\hat j + 5\hat k$
+- $3\hat i + 4\hat j + \sqrt5\,\hat k$
+- $4\hat i + 3\hat j + 5\hat k$
+= 2
+~ A force along $z$ changes only the $z$ component of velocity.
+> $a_z = \dfrac{6}{2} = 3\ \mathrm{m/s^2}$.
+> $v_z = 0 + 3\times\dfrac53 = 5$ m/s.
+> The $x$ and $y$ components stay at $3$ and $4$, so $\vec v = 3\hat i + 4\hat j + 5\hat k$.
+! Adding the gain in $z$ to the speed $5$ m/s as a number. The two are at right angles, so add them as vectors.
+@ p2504082-5|Waves and sound
+Two strings of the same material are under the same tension. Their radii are $R$ and $\dfrac R2$, and transverse waves travel on them at $v_1$ and $v_2$. Find $\dfrac{v_2}{v_1}$.
+- $4$
+- $\sqrt2$
+- $8$
+- $2$
+= 4
+~ $v = \sqrt{\dfrac{T}{\mu}}$, and the mass per unit length is $\mu = \rho\pi r^2$.
+> So $v = \dfrac1r\sqrt{\dfrac{T}{\pi\rho}}$, which means $v \propto \dfrac1r$.
+> $\dfrac{v_2}{v_1} = \dfrac{R}{R/2} = 2$.
+! Taking $\mu \propto r$ gives $\sqrt2$. Area depends on $r^2$.
+@ p2504082-6|Wave optics
+In Young's experiment with white light, one slit is covered by a red filter and the other by a green filter. What appears on the screen?
+- Alternate red and green fringes
+- Fringes that are green at the centre and red at the edges
+- Two separate fringe patterns, one red and one green
+- No interference fringes
+= 4
+~ Steady fringes need coherent light from the two slits, so the frequencies must match.
+> One slit sends out only red light and the other only green.
+> The two have different frequencies, so their phase difference changes very fast and no steady pattern forms.
+> Each colour comes from just one slit, so neither colour can make double-slit fringes by itself.
+! A separate red pattern would need red light from both slits.
+@ p2504082-7|Motion in a plane
+Two balls of equal mass are thrown with the same speed at different angles. The first rises $8$ times as high as the second. Find the ratio of their times of flight, $T_1 : T_2$.
+- $2 : 1$
+- $\sqrt2 : 1$
+- $4 : 1$
+- $2\sqrt2 : 1$
+= 4
+~ Height and time of flight both depend only on the vertical velocity $u_y$.
+> $H = \dfrac{u_y^2}{2g}$ and $T = \dfrac{2u_y}{g}$, so $H = \dfrac{gT^2}{8}$.
+> Hence $T \propto \sqrt H$ and $\dfrac{T_1}{T_2} = \sqrt8 = 2\sqrt2$.
+! There is no need to find the angles. Going through $\sin\theta$ only adds work.
+@ p2504082-8|Electrostatics
+A long straight wire with $2$ nC of charge per metre passes through two opposite corners (the ends of a body diagonal) of a closed cube of side $\sqrt3$ cm. Find the electric flux through the cube in $\mathrm{N\,m^2\,C^{-1}}$. Take $\dfrac{1}{4\pi\varepsilon_0} = 9\times10^9$ SI units.
+- $2.16\pi$
+- $0.72\pi$
+- $6.48\pi$
+- $1.44\pi$
+= 1
+~ By Gauss's law only the charge inside matters, and that is $\lambda$ times the length of wire inside.
+> Body diagonal $= \sqrt3\times\sqrt3 = 3$ cm $= 0.03$ m.
+> $q = 2\times10^{-9}\times0.03 = 6\times10^{-11}$ C.
+> $\phi = \dfrac{q}{\varepsilon_0} = 4\pi\times9\times10^9\times6\times10^{-11} = 2.16\pi$.
+! Using the side, or the face diagonal, as the length of wire inside.
+@ p2504082-9|Ray optics
+A convex lens of focal length $30$ cm touches a concave lens of focal length $20$ cm. An object is $20$ cm to the left of the pair. How far from the lenses is the image?
+- $\dfrac{60}{7}$ cm
+- $30$ cm
+- $15$ cm
+- $45$ cm
+= 3
+~ Replace the pair by one lens with $\dfrac1f = \dfrac1{f_1} + \dfrac1{f_2}$.
+> $\dfrac1f = \dfrac1{30} - \dfrac1{20} = -\dfrac1{60}$, so $f = -60$ cm.
+> $\dfrac1v = \dfrac1f + \dfrac1u = -\dfrac1{60} - \dfrac1{20} = -\dfrac{4}{60}$.
+> $v = -15$ cm: a virtual image $15$ cm from the lenses, on the object's side.
+! Forgetting the sign of the concave lens, which would turn the pair into a converging lens.
+@ p2504082-10|Oscillations
+A $2$ kg block on a smooth table is fixed to a light spring of natural length $2$ m and force constant $200$ N/m. The other end is fixed to a wall. The block is pushed in until the spring is $1$ m long and then let go. Find its speed in m/s when it is $x$ metres from the wall ($x \le 2$).
+- $10\sqrt{1-(2-x)^2}$
+- $10\,[1-(2-x)]^{3/2}$
+- $10\,[1-(2-x)^2]$
+- $10\,[1-(2-x)^2]^2$
+= 1
+~ Energy is conserved: the spring energy lost becomes kinetic energy.
+> At the start the compression is $1$ m. At distance $x$ it is $(2-x)$ m.
+> $\dfrac12(200)(1)^2 = \dfrac12(200)(2-x)^2 + \dfrac12(2)v^2$.
+> $v^2 = 100\left[1-(2-x)^2\right]$, so $v = 10\sqrt{1-(2-x)^2}$.
+! Using $x$ itself as the compression. The compression is the natural length minus the present length.
+@ p2504082-11|Errors and measurement
+$Q = X^{-2}\,Y^{3/2}\,Z^{-2/5}$. The fractional errors in $X$, $Y$ and $Z$ are $0.1$, $0.2$ and $0.5$, and they are independent. What is the largest fractional error in $Q$?
+- $0.7$
+- $0.1$
+- $0.8$
+- $0.6$
+= 1
+~ For a product of powers, add each fractional error times the size of its power.
+> $\dfrac{\Delta Q}{Q} = 2(0.1) + \dfrac32(0.2) + \dfrac25(0.5)$.
+> $= 0.2 + 0.3 + 0.2 = 0.7$.
+! Keeping the minus signs of the powers. In the worst case errors add, so use the size of each power.
+@ p2504082-12|Waves and sound
+Two waves, $y_1 = 4\sin(kx-\omega t)$ and $y_2 = 2\sin\left(kx-\omega t+\dfrac{2\pi}{3}\right)$, overlap. Find the amplitude and phase of the resultant.
+- $\sqrt3,\ \dfrac{\pi}{6}$
+- $6,\ \dfrac{\pi}{3}$
+- $2\sqrt3,\ \dfrac{\pi}{6}$
+- $6,\ \dfrac{2\pi}{3}$
+= 3
+~ Add the waves as vectors (phasors) with an angle of $\dfrac{2\pi}{3}$ between them.
+> Along the first phasor: $4 + 2\cos120^\circ = 3$.
+> At right angles to it: $2\sin120^\circ = \sqrt3$.
+> Amplitude $= \sqrt{9+3} = 2\sqrt3$, and $\tan\phi = \dfrac{\sqrt3}{3}$, so $\phi = \dfrac{\pi}{6}$.
+! Adding the amplitudes to get $6$. That works only when the waves are in phase.
+@ p2504082-13|Atoms and nuclei
+A nucleus has mass number $A$ and radius $R$. How does its mass density depend on $A$?
+- It varies as $A^{2/3}$
+- It varies as $A^{1/3}$
+- It varies as $A^3$
+- It does not depend on $A$
+= 4
+~ Nuclear radius follows $R = R_0A^{1/3}$.
+> Mass $\approx Am$, where $m$ is the mass of a nucleon.
+> Volume $= \dfrac43\pi R^3 = \dfrac43\pi R_0^3A$.
+> Density $= \dfrac{3m}{4\pi R_0^3}$, and $A$ cancels.
+! Writing density as proportional to $A$ because the mass is. The volume grows at the same rate.
+@ p2504082-14|Thermodynamics
+A monoatomic gas $\left(\gamma = \dfrac53\right)$ in an insulated container is suddenly squeezed to $\dfrac18$ of its volume. By what factor does its pressure rise?
+- $28$
+- $32$
+- $40$
+- $16$
+= 2
+~ A sudden change in an insulated container is adiabatic, so $PV^\gamma$ stays constant.
+> $\dfrac{P_2}{P_1} = \left(\dfrac{V_1}{V_2}\right)^{\gamma} = 8^{5/3}$.
+> $8^{5/3} = (2^3)^{5/3} = 2^5 = 32$.
+! Using $PV = $ constant gives $8$, but the gas also heats up.
+@ p2504082-15|Mechanical properties of solids
+A wire $3$ m long and $3$ mm in radius stretches by $0.1$ mm under a $50$ kg load. If $g = 3\pi\ \mathrm{m/s^2}$ on this planet, its Young's modulus is $P\times10^{11}\ \mathrm{N/m^2}$. Find $P$.
+- $25$
+- $10$
+- $2.5$
+- $5$
+= 4
+~ $Y = \dfrac{FL}{A\,\Delta L}$.
+> $F = 50\times3\pi = 150\pi$ N and $A = \pi(3\times10^{-3})^2 = 9\pi\times10^{-6}\ \mathrm{m^2}$.
+> $Y = \dfrac{150\pi\times3}{9\pi\times10^{-6}\times10^{-4}} = 5\times10^{11}\ \mathrm{N/m^2}$, so $P = 5$.
+! Leaving the radius or the extension in millimetres.
+@ p2504082-16|Rotational motion
+A thin rod of length $L$ and mass $\lambda$ per unit length is bent into a ring. Find the moment of inertia of the ring about a diameter.
+- $\dfrac{\lambda L^3}{8\pi^2}$
+- $\dfrac{\lambda L^3}{4\pi^2}$
+- $\dfrac{\lambda L^3}{16\pi^2}$
+- $\dfrac{\lambda L^3}{12}$
+= 1
+~ For a ring, $I = \dfrac12MR^2$ about a diameter.
+> $M = \lambda L$ and $2\pi R = L$, so $R = \dfrac{L}{2\pi}$.
+> $I = \dfrac12\cdot\lambda L\cdot\dfrac{L^2}{4\pi^2} = \dfrac{\lambda L^3}{8\pi^2}$.
+! Using $MR^2$, which is for the axis through the centre perpendicular to the ring.
+@ p2504082-17|Mechanical properties of fluids
+A light rigid rod $27$ cm long rests on a wedge. A $200$ g mass hangs from one end, $25$ cm from the wedge, and a cube of side $10$ cm hangs from the other end. Water is raised under the cube, and the rod balances when half the cube is under water. Find the mass of the cube in kg. (Density of water $= 1\ \mathrm{g/cm^3}$.)
+= 3
+~ Balance the moments about the wedge, using the cube's weight less the upthrust.
+> The cube's arm is $27 - 25 = 2$ cm.
+> Upthrust equals the weight of $\dfrac{1000}{2} = 500\ \mathrm{cm^3}$ of water, which is that of $500$ g.
+> $(M - 500)\times2 = 200\times25$, so $M - 500 = 2500$.
+> $M = 3000$ g $= 3$ kg.
+! Leaving out the upthrust gives $2.5$ kg.
+@ p2504082-18|Rotational motion
+A thin $1$ kg disc spins about a diameter at $1800$ rpm. A torque of $25\pi$ N m acts for $40$ s and raises the speed to $2100$ rpm. Find the diameter of the disc in metres.
+= 40
+~ Find the angular acceleration, then $I = \dfrac{\tau}{\alpha}$. About a diameter $I = \dfrac{MR^2}{4}$.
+> $\Delta\omega = 300$ rpm $= 300\times\dfrac{2\pi}{60} = 10\pi$ rad/s.
+> $\alpha = \dfrac{10\pi}{40} = \dfrac{\pi}{4}\ \mathrm{rad/s^2}$.
+> $I = \dfrac{25\pi}{\pi/4} = 100\ \mathrm{kg\,m^2}$.
+> $\dfrac{1\times R^2}{4} = 100$, so $R = 20$ m and the diameter is $40$ m.
+! Using $\dfrac{MR^2}{2}$, which is for the axis perpendicular to the disc.
+@ p2504082-19|Dual nature of matter
+An electron starts from rest near a large non-conducting sheet with uniform negative charge. The rate of change of its de Broglie wavelength varies inversely as the $n$th power of time. Find $n$.
+= 2
+~ The field of a large sheet is uniform, so the electron's momentum grows steadily with time.
+> The force $F = eE$ is constant, so $p = eEt$.
+> $\lambda = \dfrac hp = \dfrac{h}{eE}\cdot\dfrac1t$.
+> $\left|\dfrac{d\lambda}{dt}\right| = \dfrac{h}{eE}\cdot\dfrac{1}{t^2}$, so $n = 2$.
+! Stopping at $\lambda \propto \dfrac1t$. The question asks about the rate of change of $\lambda$.
+@ p2504082-20|Mechanical properties of solids
+When the pressure on a liquid rises from $1$ atm to $5$ atm, its volume falls by $0.8\ \mathrm{cm^3}$. Its bulk modulus is $2$ GPa. Find the initial volume in litres. ($1$ atm $= 10^5$ Pa.)
+= 4
+~ $B = \dfrac{\Delta P}{\Delta V/V}$, where $\Delta P$ is the change in pressure.
+> $\Delta P = 4\times10^5$ Pa.
+> $V = \dfrac{B\,\Delta V}{\Delta P} = \dfrac{2\times10^9\times0.8\times10^{-6}}{4\times10^5} = 4\times10^{-3}\ \mathrm{m^3}$.
+> That is $4$ litres.
+! Using $5$ atm instead of the change of $4$ atm.
+@ c2504082-1|p-block elements
+Statement I: $\mathrm{H_2Se}$ is a stronger acid than $\mathrm{H_2Te}$. Statement II: the bond dissociation enthalpy of $\mathrm{H_2Se}$ is higher than that of $\mathrm{H_2Te}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Down the group the E–H bond gets longer and weaker, so the hydride gives up $\mathrm{H^+}$ more easily.
+> Te is larger than Se, so the H–Te bond is weaker. Statement II is true.
+> A weaker bond makes $\mathrm{H_2Te}$ the stronger acid. Statement I is false.
+! Judging by electronegativity. Down a group, bond strength decides the acidity.
+@ c2504082-2|d- and f-block elements
+Arrange $\mathrm{Cu^+}$, $\mathrm{Cu^{2+}}$, $\mathrm{Cr^{2+}}$ and $\mathrm{Cr^{3+}}$ in decreasing order of spin-only magnetic moment.
+- $\mathrm{Cu^+ > Cu^{2+} > Cr^{3+} > Cr^{2+}}$
+- $\mathrm{Cr^{3+} > Cr^{2+} > Cu^+ > Cu^{2+}}$
+- $\mathrm{Cu^{2+} > Cu^+ > Cr^{2+} > Cr^{3+}}$
+- $\mathrm{Cr^{2+} > Cr^{3+} > Cu^{2+} > Cu^+}$
+= 4
+~ $\mu = \sqrt{n(n+2)}$ BM, so more unpaired electrons mean a larger moment.
+> $\mathrm{Cr^{2+}}$ is $3d^4$: $n = 4$. $\mathrm{Cr^{3+}}$ is $3d^3$: $n = 3$.
+> $\mathrm{Cu^{2+}}$ is $3d^9$: $n = 1$. $\mathrm{Cu^+}$ is $3d^{10}$: $n = 0$.
+> The order is $\mathrm{Cr^{2+} > Cr^{3+} > Cu^{2+} > Cu^+}$.
+! Removing $3d$ electrons before $4s$. The $4s$ electrons leave first.
+@ c2504082-3|Organic analysis
+Match each reagent with what it detects. Reagents: A sodium bicarbonate solution, B neutral ferric chloride, C ceric ammonium nitrate, D cold alkaline $\mathrm{KMnO_4}$. Detects: I unsaturation, II carboxylic acid, III phenolic OH, IV alcoholic OH.
+- A-III, B-III, C-I, D-IV
+- A-III, B-II, C-IV, D-I
+- A-II, B-III, C-IV, D-I
+- A-II, B-IV, C-III, D-I
+= 3
+~ Each reagent gives a visible sign with one functional group.
+> Carboxylic acids release $\mathrm{CO_2}$ from sodium bicarbonate: A-II.
+> Phenols give a coloured complex with neutral $\mathrm{FeCl_3}$: B-III.
+> Alcohols turn ceric ammonium nitrate red: C-IV.
+> A C=C bond removes the purple colour of alkaline $\mathrm{KMnO_4}$ (Baeyer's test): D-I.
+! Most phenols are too weakly acidic to release $\mathrm{CO_2}$ from bicarbonate.
+@ c2504082-4|Coordination compounds
+Statement I: a homoleptic octahedral complex with monodentate ligands has no stereoisomers. Statement II: cisplatin and transplatin are heteroleptic complexes of palladium.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Homoleptic means that all the ligands are the same.
+> In $[\mathrm{MA_6}]$ every arrangement of the six equal ligands looks the same, so there is no stereoisomerism. Statement I is true.
+> Cisplatin and transplatin are $[\mathrm{Pt(NH_3)_2Cl_2}]$. They are heteroleptic, but the metal is platinum. Statement II is false.
+! Reading quickly and missing that the wrong metal is named.
+@ c2504082-5|Organic analysis
+Burning $0.210$ g of a compound of C, H and O gives $0.127$ g of water and $0.307$ g of carbon dioxide. Find the percentages of hydrogen and oxygen, in that order.
+- $6.72,\ 39.87$
+- $6.72,\ 53.41$
+- $7.55,\ 43.85$
+- $53.41,\ 39.6$
+= 2
+~ Hydrogen comes from the water, carbon from the $\mathrm{CO_2}$, and oxygen is the rest.
+> $\%\mathrm H = \dfrac{2}{18}\times\dfrac{0.127}{0.210}\times100 = 6.72$.
+> $\%\mathrm C = \dfrac{12}{44}\times\dfrac{0.307}{0.210}\times100 = 39.87$.
+> $\%\mathrm O = 100 - 6.72 - 39.87 = 53.41$.
+! Giving $39.87$ as oxygen. That is the carbon percentage.
+@ c2504082-6|Solutions
+A $0.1$ m solution of a weak monobasic acid HA freezes $0.20$ K lower than water. Take molality as equal to molarity and $K_f = 1.8\ \mathrm{K\,kg\,mol^{-1}}$. Find $K_a$.
+- $1.1\times10^{-2}$
+- $1.38\times10^{-3}$
+- $1.90\times10^{-3}$
+- $1.89\times10^{-1}$
+= 2
+~ The freezing point gives $i = 1+\alpha$, and then $K_a = \dfrac{C\alpha^2}{1-\alpha}$.
+> $i = \dfrac{0.20}{1.8\times0.1} = 1.11$, so $\alpha = 0.11$.
+> $K_a = \dfrac{0.1\times(0.111)^2}{1-0.111} \approx 1.39\times10^{-3}$.
+> The closest value is $1.38\times10^{-3}$.
+! Using $C\alpha$ in place of $C\alpha^2$ gives $1.1\times10^{-2}$.
+@ c2504082-7|Organic analysis
+Match the species. A carbocation, B carbon free radical, C nucleophile, D electrophile. With: I gives a pair of electrons, II takes a pair of electrons, III $sp^2$ carbon with an empty $p$ orbital, IV $sp^2$ or $sp^3$ carbon with one unpaired electron.
+- A-III, B-III, C-I, D-IV
+- A-III, B-IV, C-II, D-I
+- A-IV, B-II, C-III, D-I
+- A-III, B-IV, C-I, D-II
+= 4
+~ Count the electrons around the carbon, and ask who gives the pair.
+> A carbocation has three bonds and an empty $p$ orbital: A-III.
+> A free radical has one unpaired electron: B-IV.
+> A nucleophile gives an electron pair and an electrophile takes one: C-I, D-II.
+! Swapping nucleophile and electrophile. "Nucleophile" means nucleus-loving, so it is the electron-rich one.
+@ c2504082-8|Chemical kinetics
+In a first-order reaction the concentration falls to $\dfrac14$ of its starting value in time $t_1$ and to $\dfrac18$ in time $t_2$. Find $\dfrac{t_1}{t_2}$.
+- $\dfrac43$
+- $\dfrac34$
+- $\dfrac23$
+- $\dfrac32$
+= 3
+~ Count half-lives: each one halves the concentration.
+> $\dfrac14 = \left(\dfrac12\right)^2$, so $t_1 = 2\,t_{1/2}$.
+> $\dfrac18 = \left(\dfrac12\right)^3$, so $t_2 = 3\,t_{1/2}$.
+> $\dfrac{t_1}{t_2} = \dfrac23$.
+! Reading "falls to $\frac14$" as "falls by $\frac14$".
+@ c2504082-9|Coordination compounds
+Match each complex with its shape and magnetic moment. A $[\mathrm{Ni(CO)_4}]$, B $[\mathrm{Ni(CN)_4}]^{2-}$, C $[\mathrm{NiCl_4}]^{2-}$, D $[\mathrm{MnBr_4}]^{2-}$. With: I tetrahedral, $2.8$ BM; II square planar, $0$ BM; III tetrahedral, $0$ BM; IV tetrahedral, $5.9$ BM.
+- A-I, B-II, C-III, D-IV
+- A-III, B-II, C-I, D-IV
+- A-III, B-IV, C-II, D-I
+- A-IV, B-I, C-III, D-II
+= 2
+~ Find the oxidation state and $d$ count, then ask whether the ligand pairs the electrons.
+> $[\mathrm{Ni(CO)_4}]$: Ni(0), $3d^{10}$ after pairing, $sp^3$, no unpaired electrons. A-III.
+> $[\mathrm{Ni(CN)_4}]^{2-}$: $3d^8$ with a strong ligand, $dsp^2$, no unpaired electrons. B-II.
+> $[\mathrm{NiCl_4}]^{2-}$: $3d^8$ with a weak ligand, $sp^3$, 2 unpaired electrons, $2.8$ BM. C-I.
+> $[\mathrm{MnBr_4}]^{2-}$: $3d^5$, 5 unpaired electrons, $5.9$ BM. D-IV.
+! Taking nickel as $+2$ in the carbonyl. CO is neutral, so nickel is $0$ there.
+@ c2504082-10|Atomic structure
+For the neutral atom with $Z = 9$, consider: A. five electrons can have $m_s = +\frac12$ and four $m_s = -\frac12$. B. the $p_z$ orbital must be the one holding a single electron. C. the last electron enters an orbital with $n = 2$, $l = 1$. D. the angular nodes of all its occupied orbitals add up to $1$. Which are correct?
+- A and B only
+- A, C and D only
+- C and D only
+- A and C only
+= 4
+~ The configuration is $1s^2\,2s^2\,2p^5$. An orbital has $l$ angular nodes.
+> Four orbitals are full and one holds a single electron, so the spins split $5$ and $4$. A is correct.
+> The three $2p$ orbitals have equal energy, so the single electron need not be in $p_z$. B is wrong.
+> The last electron is in $2p$: $n = 2$, $l = 1$. C is correct.
+> Each of the three $2p$ orbitals has one angular node, so the total is $3$. D is wrong.
+! Counting one angular node for the whole $2p$ set instead of one for each orbital.
+@ c2504082-11|Coordination compounds
+How many of these have $sp^3d^2$ hybridisation: $[\mathrm{Co(NH_3)_6}]^{3+}$, $\mathrm{SF_6}$, $[\mathrm{CrF_6}]^{3-}$, $[\mathrm{CoF_6}]^{3-}$, $[\mathrm{Mn(CN)_6}]^{3-}$, $[\mathrm{MnCl_6}]^{3-}$?
+- $3$
+- $4$
+- $6$
+- $5$
+= 1
+~ If two inner $3d$ orbitals are free, the metal uses $d^2sp^3$. If not, it uses the outer $4d$ orbitals.
+> $\mathrm{SF_6}$: sulphur uses $3s$, $3p$ and $3d$, so $sp^3d^2$.
+> $[\mathrm{CoF_6}]^{3-}$ ($d^6$) and $[\mathrm{MnCl_6}]^{3-}$ ($d^4$) have weak ligands that do not pair the electrons, so $sp^3d^2$.
+> $[\mathrm{Co(NH_3)_6}]^{3+}$ and $[\mathrm{Mn(CN)_6}]^{3-}$ pair up, so $d^2sp^3$.
+> $[\mathrm{CrF_6}]^{3-}$ is $d^3$ and always has two empty $3d$ orbitals, so $d^2sp^3$. The count is $3$.
+! Calling every fluoride complex outer orbital. A $d^3$ ion has free inner orbitals with any ligand.
+@ c2504082-12|Solutions
+Which mixture does not form a minimum-boiling azeotrope?
+- $\mathrm{CS_2}$ and $\mathrm{CH_3COCH_3}$
+- $\mathrm{H_2O}$ and $\mathrm{CH_3COC_2H_5}$
+- $\mathrm{C_6H_5OH}$ and $\mathrm{C_6H_5NH_2}$
+- $\mathrm{CH_3OH}$ and $\mathrm{CHCl_3}$
+= 3
+~ Minimum-boiling azeotropes come from a positive deviation, where unlike molecules attract each other less than like ones.
+> Phenol and aniline form strong hydrogen bonds with each other.
+> That lowers the vapour pressure, so the deviation is negative and the boiling point goes up.
+> The other three pairs deviate positively.
+! Mixing up the two links. Positive deviation means higher vapour pressure, so a lower boiling point.
+@ c2504082-13|Periodic properties
+Which atomic number belongs to the element with the lowest first ionisation enthalpy?
+- $87$
+- $19$
+- $32$
+- $35$
+= 1
+~ Ionisation enthalpy is lowest at the bottom left of the periodic table.
+> $87$ is francium, $19$ is potassium, $32$ is germanium and $35$ is bromine.
+> The two alkali metals are lower than Ge and Br. Francium is far below potassium in the group.
+> So the element with $Z = 87$ has the lowest value.
+! Forgetting that a large atom with many inner shells holds its outer electron weakly, however big its nuclear charge.
+@ c2504082-14|Mole concept
+Excess silver nitrate added to $20$ mL of sodium iodide solution gives $4.74$ g of silver iodide. Find the molarity of the sodium iodide to the nearest integer. (Ag $= 108$, I $= 127$.)
+= 1
+~ Each mole of NaI gives one mole of AgI.
+> Molar mass of AgI $= 108 + 127 = 235$ g/mol.
+> Moles of AgI $= \dfrac{4.74}{235} = 0.0202$.
+> Molarity $= \dfrac{0.0202}{0.020} \approx 1$ M.
+! Dividing by the molar mass of NaI ($150$). The mass given is that of AgI.
+@ c2504082-15|Equilibrium
+For $\mathrm{H_2O(g) \rightleftharpoons H_2(g) + \tfrac12O_2(g)}$ at $2300$ K, $K_p = 8.0\times10^{-3}$. The total pressure at equilibrium is $1$ bar. Taking the degree of dissociation $\alpha$ as small compared with $1$, find $\alpha\times10^2$ to the nearest integer.
+= 5
+~ For small $\alpha$ the total pressure is nearly all water vapour.
+> $P_{\mathrm{H_2}} \approx \alpha$, $P_{\mathrm{O_2}} \approx \dfrac{\alpha}{2}$ and $P_{\mathrm{H_2O}} \approx 1$ bar.
+> $K_p = \alpha\left(\dfrac{\alpha}{2}\right)^{1/2} = \dfrac{\alpha^{3/2}}{\sqrt2} = 8\times10^{-3}$.
+> $\alpha^{3/2} = 1.13\times10^{-2}$, so $\alpha = 0.0504$ and $\alpha\times10^2 \approx 5$.
+! Writing $P_{\mathrm{O_2}} = \alpha$. Only half a mole of oxygen forms for each mole of water.
+@ c2504082-16|Atomic structure
+The electron in the first orbit of hydrogen has energy $-13.6$ eV. Find the size of the energy, in eV, of the electron in the first excited state of $\mathrm{Be^{3+}}$, to the nearest integer.
+= 54
+~ For a one-electron ion, $E_n = -13.6\,\dfrac{Z^2}{n^2}$ eV.
+> Beryllium has $Z = 4$, and the first excited state is $n = 2$.
+> $|E| = 13.6\times\dfrac{16}{4} = 54.4$ eV, which rounds to $54$.
+! Using $n = 1$ for the first excited state, which gives $217.6$ eV.
+@ c2504082-17|Electrochemistry
+For $\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \to 2Cr^{3+} + 7H_2O}$, $E^\circ = 1.33$ V and $\dfrac{[\mathrm{Cr^{3+}}]^2}{[\mathrm{Cr_2O_7^{2-}}]} = 10^{-6}$. At what pH is the half-cell potential zero? Take $\dfrac{2.303RT}{F} = 0.059$ V and round to the nearest integer.
+= 10
+~ Use the Nernst equation with $n = 6$ and $[\mathrm{H^+}]^{14}$ in the quotient.
+> $0 = 1.33 - \dfrac{0.059}{6}\log\dfrac{[\mathrm{Cr^{3+}}]^2}{[\mathrm{Cr_2O_7^{2-}}][\mathrm{H^+}]^{14}}$.
+> The log equals $\dfrac{1.33\times6}{0.059} = 135.3$.
+> The log is also $-6 + 14\,\mathrm{pH}$, so $14\,\mathrm{pH} = 141.3$.
+> $\mathrm{pH} = 10.09 \approx 10$.
+! Leaving out the power $14$ on $[\mathrm{H^+}]$.
+@ m2504082-1|Sequences and series
+Given $\dfrac1{1^4}+\dfrac1{2^4}+\dfrac1{3^4}+\cdots = \dfrac{\pi^4}{90}$, let $\alpha$ be the sum of the terms with odd denominators $1^4, 3^4, 5^4, \ldots$ and $\beta$ the sum of those with even denominators $2^4, 4^4, 6^4, \ldots$. Find $\dfrac{\alpha}{\beta}$.
+- $23$
+- $15$
+- $14$
+- $18$
+= 2
+~ The even part is a scaled copy of the whole series.
+> Let $S$ be the full sum. Taking out $\dfrac1{2^4}$ from each even term gives $\beta = \dfrac{S}{16}$.
+> $\alpha = S - \beta = \dfrac{15S}{16}$.
+> $\dfrac\alpha\beta = 15$.
+! Working with $\pi^4$ throughout. The value of $S$ cancels.
+@ m2504082-2|Conic sections
+The ellipse $3x^2 + py^2 = 4$ passes through the centre $C$ of the circle $x^2+y^2-2x-4y-11 = 0$ of radius $r$. If $f_1$ and $f_2$ are the focal distances of $C$ on the ellipse, find $6f_1f_2 - r$.
+- $70$
+- $68$
+- $78$
+- $74$
+= 1
+~ When the major axis is along $y$, the focal distances are $a \pm ey$, so their product is $a^2 - e^2y^2$.
+> $C = (1,2)$ and $r = \sqrt{1+4+11} = 4$.
+> $3 + 4p = 4$ gives $p = \dfrac14$, so the ellipse is $\dfrac{x^2}{4/3} + \dfrac{y^2}{16} = 1$.
+> $a^2 = 16$ and $e^2 = 1 - \dfrac{4/3}{16} = \dfrac{11}{12}$.
+> $f_1f_2 = 16 - \dfrac{11}{12}\times4 = \dfrac{37}{3}$, so $6f_1f_2 - r = 74 - 4 = 70$.
+! Taking the major axis along $x$. The bigger denominator is under $y^2$.
+@ m2504082-3|Definite integration
+For a positive function $f$, let $I_1 = \displaystyle\int_{-1/2}^{1}2x\,f\big(2x(1-2x)\big)\,dx$ and $I_2 = \displaystyle\int_{-1}^{2}f\big(x(1-x)\big)\,dx$. Find $\dfrac{I_2}{I_1}$.
+- $4$
+- $6$
+- $12$
+- $9$
+= 1
+~ Put $t = 2x$, then use $\displaystyle\int_a^b g(t)\,dt = \int_a^b g(a+b-t)\,dt$.
+> $t = 2x$ gives $I_1 = \dfrac12\displaystyle\int_{-1}^{2}t\,f\big(t(1-t)\big)\,dt$.
+> Replacing $t$ by $1-t$ leaves $t(1-t)$ the same, so $I_1 = \dfrac12\displaystyle\int_{-1}^{2}(1-t)f\big(t(1-t)\big)\,dt$.
+> Adding, $2I_1 = \dfrac12I_2$, so $\dfrac{I_2}{I_1} = 4$.
+! Forgetting the $\dfrac12$ from $dx = \dfrac{dt}{2}$, which gives $2$.
+@ m2504082-4|Matrices and determinants
+Let $A = \begin{bmatrix}2 & 2+p & 2+p+q\\ 4 & 6+2p & 8+3p+2q\\ 6 & 12+3p & 20+6p+3q\end{bmatrix}$. If $\det\big(\mathrm{adj}(\mathrm{adj}(3A))\big) = 2^m\cdot3^n$ with $m, n$ natural numbers, find $m+n$.
+- $22$
+- $26$
+- $20$
+- $24$
+= 4
+~ For a $3\times3$ matrix, $|\mathrm{adj}(\mathrm{adj}\,B)| = |B|^{4}$.
+> $R_2 \to R_2 - 2R_1$ gives $(0,\ 2,\ 4+p)$. $R_3 \to R_3 - 3R_1$ gives $(0,\ 6,\ 14+3p)$.
+> $|A| = 2\big[2(14+3p) - 6(4+p)\big] = 2\times4 = 8$.
+> $|3A| = 27\times8 = 2^3\cdot3^3$.
+> Its fourth power is $2^{12}\cdot3^{12}$, so $m+n = 24$.
+! Writing $|3A| = 3|A|$. Each of the three rows gives a factor of $3$.
+@ m2504082-5|Binomial theorem
+How many terms in the expansion of $\left(5^{1/2}+7^{1/8}\right)^{1016}$ are integers?
+- $130$
+- $128$
+- $127$
+- $129$
+= 2
+~ A term is an integer only when both powers are whole numbers.
+> $T_{r+1} = {}^{1016}C_r\,5^{(1016-r)/2}\,7^{r/8}$.
+> $r$ must be a multiple of $8$. Then $1016 - r$ is even, so the other power is whole too.
+> $r = 0, 8, 16, \ldots, 1016$ gives $\dfrac{1016}{8}+1 = 128$ terms.
+! Leaving out $r = 0$ gives $127$.
+@ m2504082-6|Inverse trigonometric functions
+Find $\cot^{-1}\!\left(\dfrac{\sqrt{1+\tan^22}-1}{\tan2}\right) - \cot^{-1}\!\left(\dfrac{\sqrt{1+\tan^2\frac12}+1}{\tan\frac12}\right)$, with angles in radians.
+- $\pi - \dfrac54$
+- $\pi - \dfrac32$
+- $\pi + \dfrac32$
+- $\pi + \dfrac52$
+= 1
+~ $\sqrt{1+\tan^2\theta} = |\sec\theta|$, and $\cos2$ is negative because $2$ radians is in the second quadrant.
+> First part: $\dfrac{-\sec2-1}{\tan2} = -\dfrac{1+\cos2}{\sin2} = -\cot1$.
+> $\cot^{-1}(-\cot1) = \pi - 1$.
+> Second part: $\dfrac{\sec\frac12+1}{\tan\frac12} = \dfrac{1+\cos\frac12}{\sin\frac12} = \cot\dfrac14$, which gives $\dfrac14$.
+> The difference is $\pi - 1 - \dfrac14 = \pi - \dfrac54$.
+! Writing $\sqrt{1+\tan^22} = \sec2$. A square root cannot be negative.
+@ m2504082-7|Limits and continuity
+Statement I: $\displaystyle\lim_{x\to0}\dfrac{\tan^{-1}x + \log_e\sqrt{\frac{1+x}{1-x}} - 2x}{x^5} = \dfrac25$. Statement II: $\displaystyle\lim_{x\to1}x^{\frac{2}{1-x}} = \dfrac1{e^2}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Use series for the first limit and the $1^\infty$ rule for the second.
+> $\tan^{-1}x = x - \dfrac{x^3}3 + \dfrac{x^5}5 - \cdots$ and $\dfrac12\ln\dfrac{1+x}{1-x} = x + \dfrac{x^3}3 + \dfrac{x^5}5 + \cdots$.
+> Their sum minus $2x$ is $\dfrac{2x^5}{5} + \cdots$, so the limit is $\dfrac25$. Statement I is true.
+> For II, the limit is $e^L$ with $L = \displaystyle\lim_{x\to1}\dfrac{2(x-1)}{1-x} = -2$. Statement II is true.
+! Stopping the series at $x^3$. Those terms cancel, so the $x^5$ terms are needed.
+@ m2504082-8|Coordinate geometry
+A square $OABC$ of side $a$ has one vertex at the origin $O$. Its diagonals lie along $(\sqrt3+1)x+(\sqrt3-1)y = 0$ and $(\sqrt3-1)x-(\sqrt3+1)y+8\sqrt3 = 0$. Find $a^2$.
+- $24$
+- $32$
+- $48$
+- $16$
+= 3
+~ The distance from $O$ to the diagonal that misses it is half the length of a diagonal, $\dfrac{a}{\sqrt2}$.
+> The first line passes through $O$, so the second is the diagonal $AC$.
+> $(\sqrt3-1)^2 + (\sqrt3+1)^2 = 8$, so the distance from $O$ is $\dfrac{8\sqrt3}{\sqrt8} = 2\sqrt6$.
+> $\dfrac{a}{\sqrt2} = 2\sqrt6$, so $a^2 = 2\times24 = 48$.
+! Taking the distance as the side of the square gives $24$.
+@ m2504082-9|Three-dimensional geometry
+The shortest distance between $\dfrac{x-1}{2}=\dfrac{y-2}{3}=\dfrac{z-3}{4}$ and $\dfrac{x-\lambda}{3}=\dfrac{y-4}{4}=\dfrac{z-5}{5}$ is $\dfrac1{\sqrt6}$ when $\lambda = \lambda_1$ or $\lambda_2$. Find the radius of the circle through $(0,0)$, $(\lambda_1,\lambda_2)$ and $(\lambda_2,\lambda_1)$.
+- $4$
+- $3$
+- $\dfrac{\sqrt2}{3}$
+- $\dfrac{5\sqrt2}{3}$
+= 4
+~ The shortest distance is $\dfrac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> $\vec b_1\times\vec b_2 = (2,3,4)\times(3,4,5) = (-1,2,-1)$, of length $\sqrt6$.
+> $(\lambda-1,2,2)\cdot(-1,2,-1) = 3-\lambda$, so $|3-\lambda| = 1$ and $\lambda = 2, 4$.
+> Put $(2,4)$ and $(4,2)$ in $x^2+y^2+Dx+Ey = 0$: $D = E = -\dfrac{10}{3}$.
+> The centre is $\left(\dfrac53,\dfrac53\right)$, and the radius is $\dfrac{5\sqrt2}{3}$.
+! Taking the segment between the two points as a diameter. The angle at the origin is not $90^\circ$.
+@ m2504082-10|Sets and relations
+On $A = \{0,1,2,3,4,5\}$, let $(x,y)\in R$ exactly when $\max\{x,y\}$ is $3$ or $4$. Statement I: $R$ has $18$ elements. Statement II: $R$ is symmetric, but neither reflexive nor transitive.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The number of pairs of whole numbers from $0$ with maximum $k$ is $(k+1)^2 - k^2 = 2k+1$.
+> Maximum $3$ gives $7$ pairs and maximum $4$ gives $9$, so $R$ has $16$ elements. Statement I is false.
+> $\max\{x,y\} = \max\{y,x\}$, so $R$ is symmetric. $(0,0)\notin R$, so it is not reflexive.
+> $(0,3)$ and $(3,0)$ are in $R$ but $(0,0)$ is not, so it is not transitive. Statement II is true.
+! Counting $(3,3)$ and $(4,4)$ twice gives $18$.
+@ m2504082-11|Probability
+$P(A) = 0.7$, $P(B) = 0.4$ and $P(A\cap\overline B) = 0.5$. Find $P\big(B \mid A\cup\overline B\big)$.
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac13$
+- $\dfrac16$
+= 2
+~ $B\cap(A\cup\overline B)$ is just $A\cap B$.
+> $P(A\cap B) = 0.7 - 0.5 = 0.2$.
+> $P(A\cup\overline B) = 0.7 + 0.6 - 0.5 = 0.8$.
+> The answer is $\dfrac{0.2}{0.8} = \dfrac14$.
+! Treating $A$ and $B$ as independent. Here $P(A)P(B) = 0.28$, not $0.2$.
+@ m2504082-12|Coordinate geometry
+A line through $P(a,0)$ makes an acute angle $\alpha$ with the positive $x$-axis. It is turned clockwise about $P$ by $\dfrac\alpha2$. The new line has slope $2-\sqrt3$ and is $\dfrac1{\sqrt2}$ from the origin. Find $3a^2\tan^2\alpha - 2\sqrt3$.
+- $4$
+- $5$
+- $8$
+- $6$
+= 1
+~ $2-\sqrt3 = \tan15^\circ$.
+> The new angle is $\alpha - \dfrac\alpha2 = \dfrac\alpha2 = 15^\circ$, so $\alpha = 30^\circ$.
+> The distance from $O$ to the line through $(a,0)$ at $15^\circ$ is $|a|\sin15^\circ = \dfrac1{\sqrt2}$.
+> $a^2 = \dfrac{1}{2\sin^215^\circ} = \dfrac{1}{1-\cos30^\circ} = 4+2\sqrt3$.
+> $3a^2\times\dfrac13 - 2\sqrt3 = 4$.
+! Using $\tan15^\circ$ instead of $\sin15^\circ$ for the perpendicular distance.
+@ m2504082-13|Differential equations
+Let $f(x) = x-1$ and $g(x) = e^x$. If $\dfrac{dy}{dx} = e^{-2\sqrt x}\,g\big(f(f(x))\big) - \dfrac{y}{\sqrt x}$ and $y(0) = 0$, find $y(1)$.
+- $\dfrac{2e-1}{e^3}$
+- $\dfrac{1-e^2}{e^4}$
+- $\dfrac{e-1}{e^4}$
+- $\dfrac{1-e^3}{e^4}$
+= 3
+~ This is a linear equation with integrating factor $e^{\int dx/\sqrt x} = e^{2\sqrt x}$.
+> $f(f(x)) = x-2$, so $\dfrac{dy}{dx} + \dfrac{y}{\sqrt x} = e^{-2\sqrt x}e^{x-2}$.
+> Multiply by $e^{2\sqrt x}$ and integrate: $y\,e^{2\sqrt x} = e^{x-2} + C$.
+> $y(0) = 0$ gives $C = -e^{-2}$.
+> $y(1) = \dfrac{e^{-1}-e^{-2}}{e^2} = \dfrac{e-1}{e^4}$.
+! Dropping the constant. At $x = 0$ the right side is $e^{-2}$, not $0$.
+@ m2504082-14|Permutations and combinations
+Of $12$ points in a plane, $5$ lie on one line, and no other three are in a line. How many triangles can be drawn with these points as vertices?
+- $210$
+- $200$
+- $230$
+- $220$
+= 1
+~ Count all sets of three points and remove the sets that lie on the line.
+> All choices: ${}^{12}C_3 = 220$.
+> Choices on the line: ${}^5C_3 = 10$.
+> Triangles: $220 - 10 = 210$.
+! Removing only one set. Every three of the five points fail to make a triangle.
+@ m2504082-15|Vectors
+$\vec a = \hat i+2\hat j+\hat k$ and $\vec b = 2\hat i+\hat j-\hat k$. Which unit vector lies in the plane of $\vec a$ and $\vec b$ and is perpendicular to $\vec a$?
+- $\dfrac1{\sqrt3}(\hat i-\hat j+\hat k)$
+- $\dfrac1{\sqrt2}(-\hat i+\hat k)$
+- $\dfrac1{\sqrt5}(\hat j-2\hat k)$
+- $\dfrac1{\sqrt3}(-\hat i+\hat j-\hat k)$
+= 2
+~ Take away from $\vec b$ its part along $\vec a$. What is left is in the plane and perpendicular to $\vec a$.
+> $\vec a\cdot\vec b = 2+2-1 = 3$ and $|\vec a|^2 = 6$.
+> $\vec b - \dfrac36\vec a = \dfrac32\hat i - \dfrac32\hat k$.
+> This is along $\pm(\hat i-\hat k)$, so the unit vector is $\dfrac1{\sqrt2}(-\hat i+\hat k)$.
+! Checking only $\hat c\cdot\vec a = 0$. Other vectors can pass that and still lie outside the plane.
+@ m2504082-16|Conic sections
+A circle touches the $x$-axis at $(a,0)$ with $a<0$, and also touches the parabola $y^2 = 9x$ at $(4,6)$. Find its radius.
+= 30
+~ The centre lies on the normal to the parabola at $(4,6)$, and its height above the $x$-axis is $r$.
+> $2yy' = 9$, so the tangent slope at $(4,6)$ is $\dfrac34$ and the normal is along $(-3,4)$.
+> The centre is $\left(4-\dfrac{3r}5,\ 6+\dfrac{4r}5\right)$ or the point on the other side.
+> Height equals $r$: $6+\dfrac{4r}5 = r$ gives $r = 30$ and $a = 4-18 = -14$, which is negative.
+> The other side gives $r = \dfrac{10}3$ and $a = 6$, which is not allowed.
+! Stopping at $r = \dfrac{10}3$ without checking that $a<0$.
+@ m2504082-17|Number theory
+Find the product of the last two digits of $1919^{1919}$.
+= 63
+~ Work with remainders on division by $100$, where $1919$ leaves $19$.
+> $19^2 = 361$ leaves $61$. $19^4$ leaves $21$, $19^8$ leaves $41$, and $19^{10}$ leaves the last two digits of $41\times61 = 2501$, which is $1$.
+> $1919 = 10\times191 + 9$, so we need the last two digits of $19^9$.
+> $19^9 = 19^8\times19$ leaves the last two digits of $41\times19 = 779$, which are $79$.
+> The product is $7\times9 = 63$.
+! Giving the remainder $79$ as the answer, or adding the digits instead of multiplying them.
