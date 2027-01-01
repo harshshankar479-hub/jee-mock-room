@@ -1,0 +1,420 @@
+# JEE Main 2026 · 6 Apr, Shift 2
+@ m2604062-1|Area under curves
+Find the area of the region $x^2-8x\le y\le-x$.
+- $\dfrac{343}6$
+- $\dfrac{241}6$
+- $\dfrac{221}6$
+- $\dfrac{323}6$
+= 1
+~ Find where the parabola meets the line, then integrate line minus parabola.
+> $x^2-8x=-x$ gives $x=0$ and $x=7$.
+> Area $=\displaystyle\int_0^7(7x-x^2)\,dx=\dfrac{7^3}6=\dfrac{343}6$.
+! The line is above the parabola here, even though both are below the $x$-axis.
+@ m2604062-2|Sequences and series
+Find the sum of the first ten terms of $1+\dfrac12(1^2+2^2)+\dfrac13(1^2+2^2+3^2)+\cdots$
+- $\dfrac{313}2$
+- $\dfrac{315}2$
+- $313$
+- $315$
+= 2
+~ The $n$th term is $\dfrac1n$ times the sum of the first $n$ squares.
+> $T_n=\dfrac{(n+1)(2n+1)}6=\dfrac{2n^2+3n+1}6$.
+> For $n=1$ to 10: $\sum n^2=385$ and $\sum n=55$.
+> Sum $=\dfrac{770+165+10}6=\dfrac{945}6=\dfrac{315}2$.
+! The constant 1 in $T_n$ adds up to 10, not 1.
+@ m2604062-3|Matrices and determinants
+$A=\begin{bmatrix}1&0&0\\3&1&0\\3&3&1\end{bmatrix}$ and $B=[b_{ij}]=A^{99}-I$. Find $\dfrac{b_{31}+b_{32}}{b_{21}}$.
+- $147$
+- $149$
+- $160$
+- $159$
+= 2
+~ Write $A=I+N$ with $N^3=0$, so the binomial expansion stops early.
+> $A^{99}=I+99N+\dfrac{99\times98}2N^2$.
+> $N^2$ has only one non-zero entry, 9, in row 3, column 1.
+> $b_{21}=b_{32}=297$ and $b_{31}=297+4851\times9$.
+> The ratio is $1+1+\dfrac{4851\times9}{297}=2+147=149$.
+! Leaving out the $N^2$ term gives 2.
+@ p2604062-1|Moving charges and magnetism
+A galvanometer becomes an ammeter of range 500 mA with a $2\ \Omega$ shunt, and a voltmeter of range 10 V with $470\ \Omega$ in series. Its resistance is
+- $30\ \Omega$
+- $50\ \Omega$
+- $10\ \Omega$
+- $100\ \Omega$
+= 2
+~ Write the full-scale current $I_g$ from both uses.
+> Ammeter: $I_gG=(0.5-I_g)2$, so $I_g(G+2)=1$.
+> Voltmeter: $I_g(G+470)=10$.
+> Dividing: $G+470=10G+20$, so $G=50\ \Omega$.
+! The shunt carries $0.5-I_g$, not the full 0.5 A.
+@ p2604062-2|Electrostatics
+The potential in a region is $V=5(x^2-y^2)$ in SI units. The electric field at $(2,3)$ is
+- $-20\hat i+30\hat j$
+- $20\hat i+30\hat j$
+- $30\hat i-20\hat j$
+- $30\hat i+20\hat j$
+= 1
+~ The field is minus the gradient of the potential.
+> $E_x=-\dfrac{\partial V}{\partial x}=-10x=-20$.
+> $E_y=-\dfrac{\partial V}{\partial y}=10y=30$.
+! The $y$ term already has a minus sign, so $E_y$ is positive.
+@ p2604062-3|Ray optics
+An equilateral prism has a minimum deviation of $30^\circ$. Its refractive index is
+- $\sqrt2$
+- $\sqrt{\dfrac32}$
+- $2$
+- $4$
+= 1
+~ Use $\mu=\dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$.
+> $\mu=\dfrac{\sin45^\circ}{\sin30^\circ}$.
+> This is $\sqrt2$.
+! Halve the sum $A+\delta_m$ before taking the sine.
+@ p2604062-4|Atoms and nuclei
+The binding energy per nucleon is 1.1 MeV for $\mathrm{{}^2_1H}$ and 7.2 MeV for $\mathrm{{}^4_2He}$. The energy released in $\mathrm{{}^2_1H+{}^2_1H\to{}^4_2He}$ is
+- $24.4$ MeV
+- $6.2$ MeV
+- $6.1$ MeV
+- $8$ MeV
+= 1
+~ Energy released is the total binding energy after minus that before.
+> After: $4\times7.2=28.8$ MeV.
+> Before: $2\times2\times1.1=4.4$ MeV.
+> Released: 24.4 MeV.
+! 6.1 MeV is the gain per nucleon. Multiply by the 4 nucleons.
+@ p2604062-5|Electromagnetic induction
+A square loop of side 2 cm has its normal at $60^\circ$ to a magnetic field $B=0.4\sin(300t)$ T. The greatest induced emf is
+- $24$ mV
+- $36$ mV
+- $48$ mV
+- $16$ mV
+= 1
+~ Differentiate the flux $\phi=BA\cos60^\circ$.
+> The greatest value of $\dfrac{dB}{dt}$ is $0.4\times300=120$ T/s.
+> $A=4\times10^{-4}\ \mathrm{m^2}$.
+> Emf $=120\times4\times10^{-4}\times\dfrac12=24$ mV.
+! Leaving out $\cos60^\circ$ gives 48 mV.
+@ p2604062-6|Dual nature of matter
+A charged particle accelerated from rest through $V_1$ has de Broglie wavelength $\lambda_1$, and through $V_2$ it has $\lambda_2=\dfrac32\lambda_1$. Find $\dfrac{V_1}{V_2}$.
+- $\dfrac94$
+- $\dfrac49$
+- $\dfrac23$
+- $\dfrac32$
+= 1
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$, so $V\propto\dfrac1{\lambda^2}$.
+> $\dfrac{V_1}{V_2}=\left(\dfrac{\lambda_2}{\lambda_1}\right)^2=\dfrac94$.
+! The longer wavelength goes with the smaller voltage.
+@ p2604062-7|Rotational motion
+A solid sphere A of mass $5m$ and a hollow sphere B of mass $2m$ have the same radius and roll without slipping on a rough floor. The same horizontal force $F$ acts tangentially at the top of each. Find $\dfrac{a_A}{a_B}$.
+- $\dfrac5{17}$
+- $\dfrac{10}{21}$
+- $\dfrac35$
+- $\dfrac27$
+= 2
+~ Take torques about the contact point: $F(2R)=(I+MR^2)\dfrac aR$.
+> A: $2F=\dfrac75(5m)a_A$, so $a_A=\dfrac{2F}{7m}$.
+> B: $2F=\dfrac53(2m)a_B$, so $a_B=\dfrac{3F}{5m}$.
+> The ratio is $\dfrac27\times\dfrac53=\dfrac{10}{21}$.
+! A hollow sphere has $I=\dfrac23MR^2$, not $\dfrac25MR^2$.
+@ p2604062-8|Capacitors
+A conducting sphere of capacitance 100 pF at 100 V is touched to an identical uncharged sphere. The energy lost is $\alpha\times10^{-7}$ J. Find $\alpha$.
+- $2.5$
+- $25$
+- $1$
+- $10$
+= 1
+~ The charge is shared equally, so the energy falls to half.
+> Start: $\dfrac12\times10^{-10}\times10^4=5\times10^{-7}$ J.
+> End: each has half the charge and a quarter of the energy, so $2.5\times10^{-7}$ J in all.
+> Lost: $2.5\times10^{-7}$ J.
+! Charge is conserved here, but energy is not.
+@ p2604062-9|Laws of motion
+A block slides from rest down a smooth $45^\circ$ incline in time $t$, and down a rough one of the same angle and length in time $2t$. The coefficient of friction is $\dfrac\alpha{100}$. Find $\alpha$.
+= 75
+~ For the same distance from rest, $a\propto\dfrac1{t^2}$.
+> The rough acceleration is a quarter of the smooth one.
+> $g(\sin45^\circ-\mu\cos45^\circ)=\dfrac14g\sin45^\circ$.
+> $1-\mu=\dfrac14$, so $\mu=0.75$ and $\alpha=75$.
+! Twice the time means a quarter of the acceleration, not half.
+@ p2604062-10|Thermodynamics
+An insulated cylinder is divided into two equal parts, each of volume $V_0$, by an insulating piston that moves freely. Both parts hold the same gas $(\gamma=1.5)$ at pressure $P_0$. The left part is heated slowly until its pressure is $\dfrac{27}8P_0$. The volume of the right part is then
+- $\dfrac49V_0$
+- $\dfrac23V_0$
+- $\dfrac8{27}V_0$
+- $\dfrac9{16}V_0$
+= 1
+~ The piston moves freely, so the pressures stay equal. The right part is compressed adiabatically.
+> $P_0V_0^{1.5}=\dfrac{27}8P_0V^{1.5}$.
+> $\left(\dfrac V{V_0}\right)^{3/2}=\dfrac8{27}$.
+> $\dfrac V{V_0}=\left(\dfrac8{27}\right)^{2/3}=\dfrac49$.
+! $\dfrac8{27}$ would hold at constant temperature. The right part gets hotter.
+@ p2604062-11|Oscillations
+A 200 g mass hung from a spring stretches it by 2 mm at equilibrium. Its angular frequency of oscillation and the energy stored in the spring at equilibrium are $(g=10\ \mathrm{m/s^2})$
+- $2$ rad/s, $50\sqrt2$ mJ
+- $50\sqrt2$ rad/s, $2$ mJ
+- $100\sqrt2$ rad/s, $4$ mJ
+- $25\sqrt2$ rad/s, $1$ mJ
+= 2
+~ The equilibrium extension gives $k=\dfrac{mg}x$.
+> $k=\dfrac2{0.002}=1000$ N/m.
+> $\omega=\sqrt{\dfrac{1000}{0.2}}=\sqrt{5000}=50\sqrt2$ rad/s.
+> $U=\dfrac12\times1000\times(0.002)^2=2\times10^{-3}$ J.
+! The stored energy is $\dfrac12mgx$, half of the loss in gravitational energy.
+@ p2604062-12|Electromagnetic waves
+A plane electromagnetic wave has angular frequency $\omega$, propagation vector $\vec k$ and electric field $\vec E$. Its magnetic field is
+- $\omega(\vec k\times\vec E)$
+- $\omega(\vec E\times\vec k)$
+- $\dfrac1\omega(\vec k\times\vec E)$
+- $\dfrac1\omega(\vec E\times\vec k)$
+= 3
+~ $\vec E\times\vec B$ must point along $\vec k$, and $B=\dfrac Ec$.
+> $\dfrac k\omega=\dfrac1c$, so $\dfrac{kE}\omega$ has the right size.
+> With $\vec k$ along $x$ and $\vec E$ along $y$, $\vec k\times\vec E$ is along $z$, and $\hat y\times\hat z=\hat x$. The direction is right.
+! $\vec E\times\vec k$ gives the opposite direction.
+@ p2604062-13|Wave optics
+In a double slit experiment with light of 6000 Å, each slit alone gives intensity $I_0$ on the screen. At a point P the intensity is also $I_0$. The smallest path difference at P is
+- $1000$ Å
+- $2000$ Å
+- $3000$ Å
+- $5000$ Å
+= 2
+~ $I=4I_0\cos^2\dfrac\phi2$.
+> $\cos^2\dfrac\phi2=\dfrac14$, so $\phi=\dfrac{2\pi}3$.
+> Path difference $=\dfrac\lambda{2\pi}\cdot\dfrac{2\pi}3=\dfrac\lambda3=2000$ Å.
+! $\phi=\dfrac\pi3$ comes from forgetting the half angle.
+@ p2604062-14|Kinetic theory
+2 mol of a monoatomic gas at temperature $T$ is mixed with 6 mol of another monoatomic gas at $2T$, with no loss of heat. The final temperature is
+- $\dfrac{7T}4$
+- $\dfrac{3T}4$
+- $T$
+- $7T$
+= 1
+~ The total internal energy is conserved, and $C_V$ is the same for both.
+> $2T+6(2T)=8T_f$.
+> $T_f=\dfrac{14T}8=\dfrac{7T}4$.
+! The answer must lie between $T$ and $2T$, nearer to $2T$.
+@ p2604062-15|Errors and measurement
+The diameter of a sphere is measured with an error of 2%. Find the percentage error in its volume.
+= 6
+~ $V\propto d^3$, so the percentage error is multiplied by 3.
+> $\dfrac{\Delta V}V=3\dfrac{\Delta d}d=3\times2\%=6\%$.
+! Constants such as $\dfrac\pi6$ add no error.
+@ p2604062-16|Ray optics
+A concave mirror has focal length 10 cm. Two positions of an object give an image of twice its size. Find the distance between these positions in cm.
+= 10
+~ One image is real $(m=-2)$ and the other virtual $(m=+2)$.
+> $m=\dfrac f{f-u}$ with $f=-10$ cm.
+> $m=-2$ gives $u=-15$ cm. $m=+2$ gives $u=-5$ cm.
+> They are 10 cm apart.
+! Using only the real image misses the position between the focus and the mirror.
+@ p2604062-17|Work, energy and power
+A 1 kg block moves along the $x$-axis with speed $v=2x^2$ in SI units. The work done on it from $x=0$ to $x=5$ m is
+- $0$
+- $1250$ J
+- $1000$ J
+- $750$ J
+= 2
+~ The total work equals the change in kinetic energy.
+> At $x=5$ m, $v=50$ m/s. At $x=0$, $v=0$.
+> $W=\dfrac12\times1\times50^2=1250$ J.
+! The force is not constant, so force times distance cannot be used directly.
+@ p2604062-18|Conservation of momentum
+Two particles of equal mass start with velocities $4\hat i$ and $4\hat j$ m/s. The first has constant acceleration $(6\hat i+6\hat j)\ \mathrm{m/s^2}$ and the second has none. Their centre of mass moves along
+- a straight line
+- a circle
+- a parabola
+- an ellipse
+= 1
+~ Find the velocity and acceleration of the centre of mass and compare their directions.
+> $\vec v_{cm}=2\hat i+2\hat j$ at the start.
+> $\vec a_{cm}=3\hat i+3\hat j$.
+> The two are parallel, so the path is a straight line.
+! Constant acceleration gives a parabola only when it is not along the starting velocity.
+@ c2604062-1|Chemical thermodynamics
+$\mathrm{X_2Y_4(g)\rightleftharpoons2XY_2(g)}$ is 75% dissociated at 600 K and a total pressure of 1 bar. Find the magnitude of $\Delta G^\circ$ in kJ/mol, to the nearest integer. $(R=8.314\ \mathrm{J\,K^{-1}mol^{-1}})$
+= 8
+~ For this type of dissociation $K_p=\dfrac{4\alpha^2}{1-\alpha^2}P$.
+> $K_p=\dfrac{4\times0.5625}{0.4375}=5.14$.
+> $\Delta G^\circ=-RT\ln K_p=-8.314\times600\times1.638=-8170$ J/mol.
+> The magnitude is 8 to the nearest integer.
+! The total number of moles changes to $1+\alpha$, which must be used for the partial pressures.
+@ c2604062-2|Atomic structure
+The electron in a hydrogen-like species has a total energy of $-54.4$ eV. Possible values of $n$ and $Z$ are
+- $n=1$, $Z=2$
+- $n=2$, $Z=2$
+- $n=2$, $Z=1$
+- $n=1$, $Z=1$
+= 1
+~ $E=-13.6\dfrac{Z^2}{n^2}$ eV.
+> $\dfrac{Z^2}{n^2}=\dfrac{54.4}{13.6}=4$, so $\dfrac Zn=2$.
+> This fits $Z=2$, $n=1$: $\mathrm{He^+}$ in its ground state.
+! $n=2$, $Z=1$ gives $-3.4$ eV, the inverse ratio.
+@ c2604062-3|Atomic structure
+The first Bohr radius of hydrogen is 52.9 pm. A hydrogen-like species has an orbit of radius 70.53 pm. The species and orbit are
+- $\mathrm{Li^{2+}}$, $n=3$
+- $\mathrm{Li^{2+}}$, $n=2$
+- $\mathrm{He^+}$, $n=3$
+- $\mathrm{He^+}$, $n=2$
+= 2
+~ $r=52.9\dfrac{n^2}Z$ pm.
+> $\dfrac{n^2}Z=\dfrac{70.53}{52.9}=1.333=\dfrac43$.
+> So $n=2$ and $Z=3$, which is $\mathrm{Li^{2+}}$.
+! The radius goes with $n^2$, while the energy goes with $\dfrac1{n^2}$.
+@ c2604062-4|Redox reactions
+500 mL of 0.2 M $\mathrm{MnO_4^-}$ is treated with 500 mL of 1.5 M $\mathrm{KI}$ in a basic medium. The iodine set free needs 300 mL of $x$ M sodium thiosulphate. Find $x$. (Take the product as $\mathrm{MnO_2}$ and the iodide as oxidised only to $\mathrm{I_2}$.)
+= 1
+~ In a basic medium Mn goes from +7 to +4, a gain of 3 electrons.
+> $\mathrm{MnO_4^-}$: 0.1 mol, which takes 0.3 mol of electrons. The 0.75 mol of $\mathrm{I^-}$ is in excess.
+> $\mathrm{I_2}$ formed: 0.15 mol.
+> $\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$ needs 0.30 mol in 0.300 L, so $x=1$.
+! The 5-electron change belongs to an acidic medium.
+@ c2604062-5|Chemical bonding
+Statement I: Exactly three of $\mathrm{SO_2}$, $\mathrm{SO_3}$, $\mathrm{H_2S}$ and $\mathrm{SF_4}$ have no more than an octet around sulphur in their usual structures with S=O double bonds. Statement II: In only one of the sets [$\mathrm{SF_4,BrF_5,ClF_3}$], [$\mathrm{NH_3,BrF_5,SF_4}$], [$\mathrm{H_2O,IF_5,XeF_4}$] does every central atom have exactly one lone pair.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Count the electrons around sulphur, then count lone pairs on each central atom.
+> With double bonds S has 10 electrons in $\mathrm{SO_2}$, 12 in $\mathrm{SO_3}$ and 10 in $\mathrm{SF_4}$. Only $\mathrm{H_2S}$ has 8. I is false.
+> Lone pairs: 1, 1, 2 in the first set, 1, 1, 1 in the next and 2, 1, 2 in the last. II is true.
+! $\mathrm{ClF_3}$ has two lone pairs, not one.
+@ c2604062-6|Periodic properties
+Which comparisons of ionisation enthalpy are right? (A) $IE_1$: Cr > Mn (B) $IE_2$: Cr < Mn (C) $IE_1$: Cr < Mn (D) $IE_2$: Cr > Mn
+- A and B
+- B and C
+- C and D
+- A and D
+= 3
+~ Cr is $3d^54s^1$ and Mn is $3d^54s^2$.
+> The first electron leaves Cr more easily: 653 against 717 kJ/mol.
+> The second must come from the half-filled $3d^5$ of $\mathrm{Cr^+}$, but from $4s^1$ of $\mathrm{Mn^+}$: 1592 against 1509 kJ/mol.
+> So C and D are right.
+! The order turns round between the first and the second ionisation.
+@ c2604062-7|p-block elements
+A nitrogen compound X with fresh $\mathrm{FeSO_4}$ solution and dilute $\mathrm{H_2SO_4}$ gives the brown ring complex Y. X and Y are
+- $\mathrm{NO}$ and $[\mathrm{Fe(H_2O)_5(NO)}]\mathrm{SO_4}$
+- $\mathrm{N_2O}$ and $[\mathrm{Fe(H_2O)_5(N_2O)}]\mathrm{SO_4}$
+- $\mathrm{NO_2}$ and $[\mathrm{Fe(H_2O)_5(NO_2)}]\mathrm{SO_4}$
+- $\mathrm{N_2O_4}$ and $[\mathrm{Fe(H_2O)_5(N_2O_4)}]\mathrm{SO_4}$
+= 1
+~ The brown colour comes from nitric oxide bound to iron.
+> In the nitrate test $\mathrm{Fe^{2+}}$ first reduces nitrate to $\mathrm{NO}$.
+> $\mathrm{[Fe(H_2O)_6]^{2+}+NO\to[Fe(H_2O)_5(NO)]^{2+}+H_2O}$.
+! $\mathrm{NO_2}$ is a brown gas, but it is not what forms the ring.
+@ c2604062-8|Chemical bonding
+Statement I: The bond angles are in the order $\mathrm{OF_2<H_2O<OCl_2}$. Statement II: $\mathrm{SiF_4}$, $\mathrm{SnF_4}$ and $\mathrm{PbF_4}$ are all ionic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The angle depends on how close the bond pairs are to oxygen and on the size of the outer atoms.
+> The angles are about $103^\circ$, $104.5^\circ$ and $111^\circ$. I is true.
+> $\mathrm{SnF_4}$ and $\mathrm{PbF_4}$ are ionic, but $\mathrm{SiF_4}$ is a covalent gas. II is false.
+! Fluorides are not always ionic. Small $\mathrm{Si^{4+}}$ would pull the electrons too strongly.
+@ c2604062-9|Coordination compounds
+Which are right? (A) $[\mathrm{Ni(NH_3)_6}]^{2+}$ is $sp^3d^2$, octahedral and paramagnetic. (B) $[\mathrm{Ni(CO)_4}]$ is $sp^3$, tetrahedral and paramagnetic. (C) $[\mathrm{Ni(CN)_4}]^{2-}$ is $dsp^2$, square planar and diamagnetic. (D) $[\mathrm{NiCl_4}]^{2-}$ is $sp^3$, tetrahedral and paramagnetic.
+- A, B and D only
+- B, C and D only
+- A, C and D only
+- A, B and C only
+= 3
+~ Find the $d$ electrons first: $\mathrm{Ni^{2+}}$ is $3d^8$, and nickel in the carbonyl is $3d^{10}$.
+> A and D keep two unpaired electrons, so both are paramagnetic.
+> $\mathrm{CN^-}$ pairs the electrons and frees a $d$ orbital: $dsp^2$, diamagnetic. C is right.
+> $\mathrm{Ni(CO)_4}$ has no unpaired electron, so B is wrong.
+! Tetrahedral does not always mean paramagnetic.
+@ c2604062-10|Periodic properties
+Leaving out the noble gases, in a period the element at the far left has the ____ ionisation enthalpy and the element at the far right has the ____ magnitude of electron gain enthalpy.
+- lowest, lowest
+- lowest, highest
+- highest, highest
+- highest, lowest
+= 2
+~ The effective nuclear charge grows from left to right.
+> Alkali metals hold their outer electron most weakly: lowest ionisation enthalpy.
+> Halogens need just one electron to fill the shell, so they release the most energy on gaining it.
+! Noble gases are left out because their electron gain enthalpy is positive.
+@ c2604062-11|Coordination compounds
+100 mL of 0.05 M tetraaquadichloridochromium(III) chloride is treated with excess $\mathrm{AgNO_3}$. The $\mathrm{AgCl}$ formed is $x\times10^{-3}$ mol. Find $x$.
+= 5
+~ Only the chloride outside the coordination sphere is precipitated.
+> The complex is $[\mathrm{Cr(H_2O)_4Cl_2}]\mathrm{Cl}$, with one free chloride.
+> Moles $=0.1\times0.05=5\times10^{-3}$.
+! Counting all three chlorides gives 15.
+@ c2604062-12|Hydrocarbons
+1 mol of an alkane X needs 8 mol of $\mathrm{O_2}$ for complete combustion, and X gives only one product on monobromination. How many primary carbon atoms does X have?
+= 4
+~ Find the formula first, then the isomer in which all hydrogens are alike.
+> $\mathrm{C}_n\mathrm{H}_{2n+2}$ needs $\dfrac{3n+1}2$ mol of $\mathrm{O_2}$, so $n=5$.
+> Only 2,2-dimethylpropane has all 12 hydrogens alike.
+> It has 4 $\mathrm{CH_3}$ groups, so 4 primary carbons.
+! The central carbon is quaternary and is not counted.
+@ c2604062-13|Organic purification
+Statement I: Sugar and common salt can be separated with ethanol because of their different solubility in it. Statement II: Rose essence is taken from petals by steam distillation, since it is volatile in steam and does not mix with water.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Each method uses a property in which the two substances differ.
+> Sugar dissolves in hot ethanol, while ionic $\mathrm{NaCl}$ hardly dissolves. I is true.
+> The oils of the petals pass over with steam below $100{}^\circ\mathrm{C}$ and then separate from the water. II is true.
+! Water would not separate sugar from salt, since both dissolve in it.
+@ c2604062-14|Alcohols, phenols and ethers
+Statement I: $\mathrm{C_6H_5{-}O{-}CH_2C_6H_5}$ heated with $\mathrm{HI}$ gives benzyl alcohol and iodobenzene. Statement II: In this reaction the $\mathrm{O{-}CH_2}$ bond breaks.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The bond from oxygen to the benzene ring has some double bond character and does not break.
+> After protonation, iodide attacks the benzyl carbon and the $\mathrm{O{-}CH_2}$ bond breaks. II is true.
+> The products are phenol and benzyl iodide. I is false.
+! An aryl ether never gives iodobenzene with $\mathrm{HI}$.
+@ c2604062-15|Equilibrium
+A weak electrolyte $\mathrm{A}_x\mathrm{B}_y$ of concentration $C$ has dissociation constant $K$. When its degree of dissociation $\alpha$ is small, $\alpha$ equals
+- $\left(\dfrac K{C^{x+y-1}x^xy^y}\right)^{\frac1{x+y}}$
+- $\left(\dfrac{KC^{x+y-1}}{x^xy^y}\right)^{\frac1{x+y}}$
+- $\left(\dfrac{Kx^xy^y}{C^{x+y-1}}\right)^{\frac1{x+y}}$
+- $\left(KC^{x+y-1}x^xy^y\right)^{x+y}$
+= 1
+~ Each formula unit gives $x$ ions of one kind and $y$ of the other.
+> The concentrations are $xC\alpha$, $yC\alpha$ and $C(1-\alpha)\approx C$.
+> $K=\dfrac{(xC\alpha)^x(yC\alpha)^y}C=x^xy^yC^{x+y-1}\alpha^{x+y}$.
+> Solve for $\alpha$.
+! For $x=y=1$ it must become $\alpha=\sqrt{\dfrac KC}$. This is a quick check.
+@ c2604062-16|Chemical bonding
+In which molecule is the bond order between oxygen and the other atom the greatest?
+- $\mathrm{F_2O}$
+- $\mathrm{CO}$
+- $\mathrm{H_2O}$
+- $\mathrm{CO_2}$
+= 2
+~ Draw the Lewis structures and count shared pairs.
+> $\mathrm{F_2O}$ and $\mathrm{H_2O}$ have single bonds, and $\mathrm{CO_2}$ has double bonds.
+> $\mathrm{CO}$ has a triple bond, of bond order 3.
+! In $\mathrm{CO}$ one of the three shared pairs comes wholly from oxygen.
+@ c2604062-17|Chemical kinetics
+A rate constant follows $k=Ae^{-2800\,\mathrm K/T}$. The activation energy is about $(R=8.314\ \mathrm{J\,K^{-1}mol^{-1}})$
+- $23.28$ kJ/mol
+- $56$ kJ/mol
+- $232.8$ kJ/mol
+- $5600$ kJ/mol
+= 1
+~ Compare with $k=Ae^{-E_a/RT}$.
+> $\dfrac{E_a}R=2800$ K.
+> $E_a=2800\times8.314=23280$ J/mol $=23.28$ kJ/mol.
+! The result comes out in joules. Divide by 1000 for kilojoules.
+@ c2604062-18|Aldehydes and ketones
+A straight-chain $\mathrm{C_4H_9Br}$ with alcoholic $\mathrm{KOH}$ gives A. A with $\mathrm{Br_2/CCl_4}$ gives B. B with alcoholic $\mathrm{KOH}$ and then $\mathrm{NaNH_2}$ gives the alkyne C. C with dilute $\mathrm{H_2SO_4/HgSO_4}$ gives D. Which test confirms the functional group in D?
+- Haloform test
+- Benedict's test
+- Lucas test
+- Tollens' test
+= 1
+~ Water adds to a butyne to give a ketone.
+> A is a butene, B a dibromobutane and C a butyne.
+> Hydration of either but-1-yne or but-2-yne gives butan-2-one, $\mathrm{CH_3COCH_2CH_3}$.
+> Its $\mathrm{CH_3CO{-}}$ group gives the haloform test.
+! Only ethyne gives an aldehyde on hydration. Benedict's and Tollens' tests are for aldehydes.
