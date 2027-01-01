@@ -1,0 +1,742 @@
+# JEE Main 2022 · 26 Jun, Shift 2
+@ m2206262-1|Functions
+$f:\mathbb R\to\mathbb R$, $f(x)=x-1$ and $g:\mathbb R-\{1,-1\}\to\mathbb R$, $g(x)=\dfrac{x^2}{x^2-1}$. The function $f\circ g$ is
+- one-one but not onto
+- onto but not one-one
+- both one-one and onto
+- neither one-one nor onto
+= 4
+~ Simplify first: $f(g(x))=\dfrac{x^2}{x^2-1}-1=\dfrac1{x^2-1}$.
+> It is even, so $x$ and $-x$ give the same value. It is not one-one.
+> It is never 0, so it is not onto.
+! The codomain is all of $\mathbb R$, so one missing value is enough.
+@ m2206262-2|Matrices and determinants
+$ax+y+z=5$, $x+2y+3z=4$, $x+3y+5z=b$ has infinitely many solutions. Find $(a,b)$.
+- $(1,-3)$
+- $(-1,3)$
+- $(1,3)$
+- $(-1,-3)$
+= 3
+~ One equation must be a combination of the other two.
+> The determinant is $a-1=0$, so $a=1$.
+> Then the third row is twice the second minus the first, so $b=2(4)-5=3$.
+! A zero determinant alone could also mean no solution, so check $b$.
+@ m2206262-3|Sequences and series
+$A=\displaystyle\sum_{n=1}^\infty\dfrac1{(3+(-1)^n)^n}$ and $B=\displaystyle\sum_{n=1}^\infty\dfrac{(-1)^n}{(3+(-1)^n)^n}$. Find $\dfrac AB$.
+- $\dfrac{11}9$
+- $1$
+- $-\dfrac{11}9$
+- $-\dfrac{11}3$
+= 3
+~ Split into odd $n$, where the base is 2, and even $n$, where it is 4.
+> Odd terms: $\dfrac12+\dfrac1{2^3}+\dots=\dfrac23$. Even terms: $\dfrac1{4^2}+\dfrac1{4^4}+\dots=\dfrac1{15}$.
+> $A=\dfrac23+\dfrac1{15}=\dfrac{11}{15}$ and $B=-\dfrac23+\dfrac1{15}=-\dfrac9{15}$.
+> $\dfrac AB=-\dfrac{11}9$.
+! The common ratios are $\dfrac14$ and $\dfrac1{16}$.
+@ m2206262-4|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\dfrac{\cos(\sin x)-\cos x}{x^4}$.
+- $\dfrac13$
+- $\dfrac14$
+- $\dfrac16$
+- $\dfrac1{12}$
+= 3
+~ Expand both cosines up to $x^4$.
+> The $x^4$ terms of the two cosines are equal and cancel, which leaves $\dfrac{x^2-\sin^2x}2$.
+> $\sin^2x=x^2-\dfrac{x^4}3+\dots$, so this is $\dfrac{x^4}6$.
+> The limit is $\dfrac16$.
+! Replacing $\sin x$ by $x$ at once gives 0, which is wrong.
+@ m2206262-5|Limits and continuity
+$f(x)=\min\{1,\ 1+x\sin x\}$ on $[0,2\pi]$. It is not differentiable at $m$ points and not continuous at $n$ points of $(0,2\pi)$. Find $(m,n)$.
+- $(2,0)$
+- $(1,0)$
+- $(1,1)$
+- $(2,1)$
+= 2
+~ The sign of $\sin x$ decides which value is smaller.
+> $f=1$ on $[0,\pi]$ and $f=1+x\sin x$ on $[\pi,2\pi]$.
+> At $\pi$ both give 1, so $f$ is continuous.
+> The slopes there are 0 and $\pi\cos\pi=-\pi$, so there is one corner.
+! Continuity at the joint does not make the slopes equal.
+@ m2206262-6|Area under curves
+Find the area bounded by $y^2=8x$ and $y^2=16(3-x)$.
+- $\dfrac{32}3$
+- $\dfrac{40}3$
+- $16$
+- $19$
+= 3
+~ Integrate along $y$, because both curves give $x$ in terms of $y^2$.
+> They meet where $\dfrac{y^2}8=3-\dfrac{y^2}{16}$, so $y=\pm4$.
+> Area $=2\displaystyle\int_0^4\left(3-\dfrac{3y^2}{16}\right)dy=2(12-4)=16$.
+! Integrating along $x$ needs two separate parts.
+@ m2206262-7|Indefinite integration
+$\displaystyle\int\dfrac1x\sqrt{\dfrac{1-x}{1+x}}\,dx=g(x)+C$ with $g(1)=0$. Find $g\left(\dfrac12\right)$.
+- $\ln\dfrac{\sqrt3-1}{\sqrt3+1}+\dfrac\pi3$
+- $\ln\dfrac{\sqrt3+1}{\sqrt3-1}+\dfrac\pi3$
+- $\ln\dfrac{\sqrt3+1}{\sqrt3-1}-\dfrac\pi3$
+- $\dfrac12\ln\dfrac{\sqrt3-1}{\sqrt3+1}-\dfrac\pi6$
+= 1
+~ Multiply inside the root by $\dfrac{1-x}{1-x}$ and split.
+> The integrand is $\dfrac1{x\sqrt{1-x^2}}-\dfrac1{\sqrt{1-x^2}}$.
+> $g(x)=\ln\dfrac{1-\sqrt{1-x^2}}x-\sin^{-1}x+\dfrac\pi2$, which is 0 at $x=1$.
+> $g\left(\dfrac12\right)=\ln(2-\sqrt3)-\dfrac\pi6+\dfrac\pi2$, and $2-\sqrt3=\dfrac{\sqrt3-1}{\sqrt3+1}$.
+! Use $g(1)=0$ to fix the constant $\dfrac\pi2$.
+@ m2206262-8|Differential equations
+$x\dfrac{dy}{dx}+2y=xe^x$ with $y(1)=0$, and $z(x)=x^2y(x)-e^x$. Find the local maximum value of $z$, taken as a function on all reals.
+- $1-e$
+- $0$
+- $\dfrac12$
+- $\dfrac4e-e$
+= 4
+~ The left side times $x$ is $\dfrac d{dx}(x^2y)$.
+> $x^2y=\displaystyle\int x^2e^xdx=e^x(x^2-2x+2)-e$.
+> $z=e^x(x-1)^2-e$ and $z'=e^x(x^2-1)$.
+> $z'$ changes from $+$ to $-$ at $x=-1$, where $z=\dfrac4e-e$.
+! $x=1$ gives the local minimum, $-e$.
+@ m2206262-9|Differential equations
+$\dfrac{dy}{dx}+e^x(x^2-2)y=(x^2-2x)(x^2-2)e^{2x}$ with $y(0)=0$. Find $y(2)$.
+- $-1$
+- $1$
+- $0$
+- $e$
+= 3
+~ Let $u=e^x(x^2-2x)$. Then $u'=e^x(x^2-2)$.
+> The equation becomes $\dfrac{dy}{du}+y=u$.
+> $y=u-1+Ce^{-u}$. At $x=0$, $u=0$ and $y=0$, so $C=1$.
+> At $x=2$, $u=0$ again, so $y=0$.
+! There is no need to expand the integrating factor.
+@ m2206262-10|Conic sections
+$m$ is the slope of a common tangent of $\dfrac{x^2}{16}+\dfrac{y^2}9=1$ and $x^2+y^2=12$. Find $12m^2$.
+- $6$
+- $9$
+- $10$
+- $12$
+= 2
+~ Write the tangency condition of $y=mx+c$ for both curves.
+> $c^2=16m^2+9$ and $c^2=12(1+m^2)$.
+> $4m^2=3$, so $12m^2=9$.
+! For the circle, $c^2=r^2(1+m^2)$, and $r^2=12$ here.
+@ m2206262-11|Conic sections
+The midpoint of $(4,3)$ and a moving point of $x^2+2y^2=4$ traces an ellipse. Its eccentricity is
+- $\dfrac{\sqrt3}2$
+- $\dfrac1{2\sqrt2}$
+- $\dfrac1{\sqrt2}$
+- $\dfrac12$
+= 3
+~ The midpoints make a half-size copy of the ellipse, so the eccentricity stays the same.
+> $\dfrac{x^2}4+\dfrac{y^2}2=1$ has $e^2=1-\dfrac24=\dfrac12$.
+> $e=\dfrac1{\sqrt2}$.
+! A change of size or position never changes the eccentricity.
+@ m2206262-12|Conic sections
+The normal to $\dfrac{x^2}{a^2}-\dfrac{y^2}9=1$ at $(8,3\sqrt3)$ passes through
+- $(15,-2\sqrt3)$
+- $(9,2\sqrt3)$
+- $(-1,9\sqrt3)$
+- $(-1,6\sqrt3)$
+= 3
+~ Find $a^2$ from the point, then use $\dfrac{a^2x}{x_1}+\dfrac{b^2y}{y_1}=a^2+b^2$.
+> $\dfrac{64}{a^2}-3=1$, so $a^2=16$.
+> The normal is $2x+\sqrt3y=25$.
+> $(-1,9\sqrt3)$ gives $-2+27=25$.
+! For a hyperbola the normal has $a^2+b^2$ on the right, not $a^2-b^2$.
+@ m2206262-13|Three-dimensional geometry
+The plane $2x+y-5z=0$ is turned through $\dfrac\pi2$ about its line of intersection with $3x-y+4z-7=0$. The new plane passes through
+- $(2,-2,0)$
+- $(-2,2,0)$
+- $(1,0,2)$
+- $(-1,0,-2)$
+= 3
+~ The new plane is in the family through that line and is perpendicular to the first plane.
+> $(2+3\lambda)x+(1-\lambda)y+(-5+4\lambda)z-7\lambda=0$.
+> Perpendicular: $2(2+3\lambda)+(1-\lambda)-5(-5+4\lambda)=0$, so $\lambda=2$.
+> $8x-y+3z=14$, and $(1,0,2)$ gives $8+6=14$.
+! The constant term also changes with $\lambda$.
+@ m2206262-14|Three-dimensional geometry
+The lines $\vec r=(\hat i-\hat j+\hat k)+\lambda(3\hat j-\hat k)$ and $\vec r=(\alpha\hat i-\hat j)+\mu(2\hat i-3\hat k)$ are coplanar. Find the distance of $(\alpha,0,0)$ from the plane that contains them.
+- $\dfrac29$
+- $\dfrac2{11}$
+- $\dfrac4{11}$
+- $2$
+= 2
+~ The normal of the plane is the cross product of the two directions.
+> $(0,3,-1)\times(2,0,-3)=(-9,-2,-6)$, so the plane is $9x+2y+6z=13$ through $(1,-1,1)$.
+> $(\alpha,-1,0)$ is on it: $9\alpha-2=13$, so $\alpha=\dfrac53$.
+> Distance $=\dfrac{|15-13|}{\sqrt{81+4+36}}=\dfrac2{11}$.
+! $(\alpha,0,0)$ itself is not on the plane.
+@ m2206262-15|Vectors
+$\vec a=\hat i+\hat j+2\hat k$, $\vec b=2\hat i-3\hat j+\hat k$ and $\vec c=\hat i-\hat j+\hat k$. $\vec v$ is in the plane of $\vec a$ and $\vec b$, its projection on $\vec c$ is $\dfrac2{\sqrt3}$ and $\vec v\cdot\hat j=7$. Find $\vec v\cdot(\hat i+\hat k)$.
+- $6$
+- $7$
+- $8$
+- $9$
+= 4
+~ Write $\vec v=x\vec a+y\vec b$ and find $x$ and $y$.
+> $\vec v\cdot\vec c=2$ gives $2x+6y=2$.
+> $\vec v\cdot\hat j=7$ gives $x-3y=7$. So $x=4$ and $y=-1$.
+> $\vec v=2\hat i+7\hat j+7\hat k$, and the answer is $2+7=9$.
+! The projection divides by $|\vec c|=\sqrt3$, so $\vec v\cdot\vec c=2$.
+@ m2206262-16|Statistics
+50 observations have mean 15 and standard deviation 2. One of them was wrong. The correct and the wrong values add up to 70, and the correct mean is 16. Find the correct variance.
+- $10$
+- $36$
+- $43$
+- $60$
+= 3
+~ Correct $\sum x$ and $\sum x^2$ separately.
+> The sum rises from 750 to 800, so correct minus wrong is 50. The values are 60 and 10.
+> Old $\sum x^2=50(4+225)=11450$. New: $11450-100+3600=14950$.
+> Variance $=299-256=43$.
+! Use the new mean 16 in the last step.
+@ m2206262-17|Trigonometry
+Find $16\sin20^\circ\sin40^\circ\sin80^\circ$.
+- $\sqrt3$
+- $2\sqrt3$
+- $3$
+- $4\sqrt3$
+= 2
+~ $\sin\theta\sin(60^\circ-\theta)\sin(60^\circ+\theta)=\dfrac14\sin3\theta$.
+> With $\theta=20^\circ$ the product is $\dfrac14\sin60^\circ=\dfrac{\sqrt3}8$.
+> $16\times\dfrac{\sqrt3}8=2\sqrt3$.
+! The factor in the identity is $\dfrac14$.
+@ m2206262-18|Inverse trigonometric functions
+Find the principal value of $\cos^{-1}\left(\dfrac3{10}\cos\left(\tan^{-1}\dfrac43\right)+\dfrac25\sin\left(\tan^{-1}\dfrac43\right)\right)$.
+- $0$
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+- $\dfrac\pi6$
+= 3
+~ If $\tan\theta=\dfrac43$, then $\cos\theta=\dfrac35$ and $\sin\theta=\dfrac45$.
+> $\dfrac3{10}\cdot\dfrac35+\dfrac25\cdot\dfrac45=\dfrac9{50}+\dfrac{16}{50}=\dfrac12$.
+> $\cos^{-1}\dfrac12=\dfrac\pi3$.
+! $\cos^{-1}\dfrac12$ is $60^\circ$, not $30^\circ$.
+@ m2206262-19|Logic
+For which $r$ is $(r\vee\sim p)\Rightarrow((p\wedge q)\vee r)$ a tautology?
+- $p$
+- $q$
+- $\sim p$
+- $\sim q$
+= 3
+~ Look for a row that makes the left side true and the right side false.
+> With $r=\sim p$, a true left side means $\sim p$ is true, so the right side is true as well.
+> $r=p$ and $r=q$ fail when $p$ and $q$ are both false. $r=\sim q$ fails when $p$ is false and $q$ is true.
+! Test the false rows first, because one of them settles the choice.
+@ m2206262-20|Differentiation
+$f:\mathbb R\to\mathbb R$ satisfies $f(x+y)=2^xf(y)+4^yf(x)$ for all $x,y$, and $f(2)=3$. Find $14\cdot\dfrac{f'(4)}{f'(2)}$.
+= 248
+~ Exchange $x$ and $y$ and compare.
+> $2^xf(y)+4^yf(x)=2^yf(x)+4^xf(y)$ gives $\dfrac{f(x)}{4^x-2^x}=\dfrac{f(y)}{4^y-2^y}=k$.
+> $f'(x)=k\ln2\,(2\cdot4^x-2^x)$.
+> $\dfrac{f'(4)}{f'(2)}=\dfrac{512-16}{32-4}=\dfrac{496}{28}$, and 14 times this is 248.
+! The constant $k$ cancels, so $f(2)=3$ is not needed for the ratio.
+@ m2206262-21|Quadratic equations
+$p,q$ are real with $p+q=3$ and $p^4+q^4=369$. Find $\left(\dfrac1p+\dfrac1q\right)^{-2}$.
+= 4
+~ Let $t=pq$ and write $p^4+q^4$ with $p+q$ and $t$.
+> $(9-2t)^2-2t^2=369$ gives $t^2-18t-144=0$, so $t=24$ or $-6$.
+> Real $p,q$ need $t\le\dfrac94$, so $t=-6$.
+> $\left(\dfrac{pq}{p+q}\right)^2=(-2)^2=4$.
+! $t=24$ gives complex numbers.
+@ m2206262-22|Complex numbers
+$z^2+z+1=0$. Find $\left|\displaystyle\sum_{n=1}^{15}\left(z^n+(-1)^n\dfrac1{z^n}\right)^2\right|$.
+= 2
+~ $z$ is a complex cube root of unity. Expand the square.
+> Each term is $z^{2n}+z^{-2n}+2(-1)^n$.
+> The sums of $z^{2n}$ and $z^{-2n}$ over 15 terms are 0.
+> $2\sum(-1)^n=-2$, so the modulus is 2.
+! There are 15 terms, an odd number, so one $-1$ is left over.
+@ m2206262-23|Matrices and determinants
+$X=\begin{bmatrix}0&1&0\\0&0&1\\0&0&0\end{bmatrix}$, $Y=\alpha I+\beta X+\gamma X^2$ and $Y^{-1}=\begin{bmatrix}\frac15&-\frac25&\frac15\\0&\frac15&-\frac25\\0&0&\frac15\end{bmatrix}$. Find $(\alpha-\beta+\gamma)^2$.
+= 100
+~ $X^3=0$, so these matrices multiply like polynomials in $X$ cut off after $X^2$.
+> $Y^{-1}=\dfrac15(I-2X+X^2)=\dfrac15(I-X)^2$.
+> $Y=5(I-X)^{-2}=5(I+2X+3X^2)$.
+> $(5-10+15)^2=100$.
+! $(I-X)^{-1}=I+X+X^2$ is exact here, because $X^3=0$.
+@ m2206262-24|Number theory
+How many 3-digit numbers have a greatest common divisor of 2 with 36?
+= 150
+~ The number must be even but not divisible by 4 or by 3.
+> Numbers of the form $4k+2$ from 102 to 998: 225.
+> Those divisible by 3 as well have the form $12k+6$, from 102 to 990: 75.
+> $225-75=150$.
+! Being even is not enough. A multiple of 4 would give a divisor of at least 4.
+@ m2206262-25|Binomial theorem
+${}^{40}C_0+{}^{41}C_1+{}^{42}C_2+\dots+{}^{60}C_{20}=\dfrac mn\,{}^{60}C_{20}$ with $m,n$ coprime. Find $m+n$.
+= 102
+~ Use ${}^nC_r+{}^nC_{r-1}={}^{n+1}C_r$ again and again.
+> Replace ${}^{40}C_0$ by ${}^{41}C_0$. The sum then folds up to ${}^{61}C_{20}$.
+> ${}^{61}C_{20}=\dfrac{61}{41}\,{}^{60}C_{20}$.
+> $61+41=102$.
+! $\dfrac{{}^{61}C_{20}}{{}^{60}C_{20}}=\dfrac{61}{61-20}$.
+@ m2206262-26|Sequences and series
+$a_1>0$ and $a_1,\dots,a_5$ are in G.P. with $a_2+a_4=2a_3+1$ and $3a_2+a_3=2a_4$. Find $a_2+a_4+2a_5$.
+= 40
+~ Divide the second equation by $a_2$ to get the common ratio.
+> $3+r=2r^2$ gives $r=\dfrac32$ or $-1$.
+> $r=-1$ would make $a_1$ negative, so $r=\dfrac32$.
+> $a_2\left(1+\dfrac94-3\right)=1$ gives $a_2=4$. Then $a_4=9$ and $a_5=13.5$.
+> $4+9+27=40$.
+! Check $r=-1$ with the condition $a_1>0$ before rejecting it.
+@ m2206262-27|Definite integration
+Find $\dfrac{24}\pi\displaystyle\int_0^{\sqrt2}\dfrac{2-x^2}{(2+x^2)\sqrt{4+x^4}}\,dx$.
+= 3
+~ Divide the top and bottom by $x^2$ and put $t=x+\dfrac2x$.
+> $dt=\left(1-\dfrac2{x^2}\right)dx$ and $x^2+\dfrac4{x^2}=t^2-4$.
+> The integral becomes $\displaystyle\int_{2\sqrt2}^\infty\dfrac{dt}{t\sqrt{t^2-4}}=\dfrac12\left[\sec^{-1}\dfrac t2\right]_{2\sqrt2}^{\infty}$.
+> This is $\dfrac12\left(\dfrac\pi2-\dfrac\pi4\right)=\dfrac\pi8$, and $\dfrac{24}\pi\times\dfrac\pi8=3$.
+! As $x\to0$, $t\to\infty$, so the limits change places.
+@ m2206262-28|Conic sections
+$L_1$ is a tangent to $\dfrac{x^2}{16}-\dfrac{y^2}4=1$ and $L_2$ is the line through the origin perpendicular to $L_1$. Their meeting point traces $(x^2+y^2)^2=\alpha x^2+\beta y^2$. Find $\alpha+\beta$.
+= 12
+~ The meeting point $(h,k)$ is the foot of the perpendicular from the origin to the tangent.
+> The tangent is $hx+ky=h^2+k^2$.
+> A line $lx+my=n$ touches the hyperbola if $n^2=16l^2-4m^2$.
+> $(h^2+k^2)^2=16h^2-4k^2$, so $\alpha+\beta=12$.
+! $\beta$ is negative for a hyperbola.
+@ m2206262-29|Probability
+A 6-digit number is made at random using only the digits 1 and 8. The probability that it is a multiple of 21 is $p$. Find $96p$.
+= 33
+~ Test divisibility by 7 and by 3 separately.
+> $8$ and $1$ leave the same remainder with 7, and 111111 is a multiple of 7. So every such number is.
+> With $b$ eights the digit sum is $6+7b$, so 3 divides the number when $b=0,3,6$.
+> Count: $1+20+1=22$ of 64, and $96\times\dfrac{22}{64}=33$.
+! Do not miss the cases of no eights and six eights.
+@ p2206262-1|Units and dimensions
+The dimensions of mutual inductance are
+- $[ML^2T^{-2}A^{-1}]$
+- $[ML^2T^{-3}A^{-1}]$
+- $[ML^2T^{-2}A^{-2}]$
+- $[ML^2T^{-3}A^{-2}]$
+= 3
+~ The energy stored is $\dfrac12LI^2$, and $M$ has the same dimensions as $L$.
+> $\dfrac{ML^2T^{-2}}{A^2}=[ML^2T^{-2}A^{-2}]$.
+! $[ML^2T^{-2}A^{-1}]$ is magnetic flux.
+@ p2206262-2|Rotational motion
+A solid sphere rolls on a level floor without slipping. The ratio of its rotational kinetic energy to its total kinetic energy is
+- $\dfrac25$
+- $\dfrac27$
+- $\dfrac15$
+- $\dfrac7{10}$
+= 2
+~ With $v=\omega R$, compare the two parts of the energy.
+> Rotational: $\dfrac12\cdot\dfrac25mv^2=\dfrac15mv^2$.
+> Total: $\dfrac12mv^2+\dfrac15mv^2=\dfrac7{10}mv^2$.
+> The ratio is $\dfrac27$.
+! $\dfrac25$ is the ratio of rotational to translational energy.
+@ p2206262-3|Gravitation
+I: The acceleration due to gravity keeps the same size when one goes from a pole to the equator.
+II: At the equator it points towards the centre of the Earth.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The Earth spins and is flatter at the poles.
+> $g$ is greatest at the poles and least at the equator, so I is false.
+> At the equator the centrifugal effect is along the same line as gravity, so $g$ still points to the centre. II is true.
+! Away from the poles and the equator, $g$ does not point exactly to the centre.
+@ p2206262-4|Mechanical properties of fluids
+For a fluid of density $\rho$ and viscosity $\eta$ moving at speed $v$ in a pipe of diameter $d$, the Reynolds number is
+- $\dfrac{\eta d}{\rho v}$
+- $\dfrac{\rho v}{\eta d}$
+- $\dfrac{\rho vd}\eta$
+- $\dfrac\eta{\rho vd}$
+= 3
+~ It compares inertial forces with viscous forces and has no unit.
+> $\dfrac{\rho v^2}{\eta v/d}=\dfrac{\rho vd}\eta$.
+! A more viscous fluid has a smaller Reynolds number.
+@ p2206262-5|Kinetic theory
+A flask at $27^\circ$C holds argon and oxygen in the mass ratio $3:2$. The ratio of the average translational kinetic energy per molecule of argon to that of oxygen is
+- $3:2$
+- $9:4$
+- $2:3$
+- $1:1$
+= 4
+~ The average translational kinetic energy is $\dfrac32kT$ for any gas.
+> Both gases are at the same temperature, so the ratio is $1:1$.
+! The masses affect the speeds, not this energy.
+@ p2206262-6|Electrostatics
+64 equal charged drops, each of radius 0.02 m and charge 5 μC, join into one drop. The ratio of the surface charge density of the big drop to that of a small one is
+- $1:4$
+- $4:1$
+- $1:8$
+- $8:1$
+= 2
+~ The volume and the charge are both conserved.
+> $R^3=64r^3$, so $R=4r$.
+> $\dfrac{\sigma'}\sigma=\dfrac{64}{4^2}=4$.
+! The charge grows 64 times but the area only 16 times.
+@ p2206262-7|Magnetism and matter
+A bar magnet of moment $2.0\times10^5$ J/T lies along a uniform field of $14\times10^{-5}$ T. The work needed to turn it slowly through $60^\circ$ is
+- $14$ J
+- $8.4$ J
+- $4$ J
+- $1.4$ J
+= 1
+~ $W=MB(\cos\theta_1-\cos\theta_2)$.
+> $MB=28$ J.
+> $W=28(1-0.5)=14$ J.
+! It starts along the field, so $\theta_1=0$.
+@ p2206262-8|Electromagnetic induction
+A 1 m rod turns at 5 rad/s about one end in the vertical east-west plane. The horizontal field of the Earth is $0.2\times10^{-4}$ T. The emf between its ends is
+- $5$ μV
+- $50$ μV
+- $5$ mV
+- $50$ mV
+= 2
+~ The horizontal field points north, so it is perpendicular to the plane of rotation.
+> $\varepsilon=\dfrac12B\omega l^2=\dfrac12(0.2\times10^{-4})(5)(1)=5\times10^{-5}$ V $=50$ μV.
+! Points along the rod have different speeds, which gives the factor $\dfrac12$.
+@ p2206262-9|Electromagnetic waves
+Which order shows rising wavelength?
+- visible, X-rays, gamma rays, microwaves
+- gamma rays, X-rays, visible, microwaves
+- X-rays, gamma rays, visible, microwaves
+- microwaves, visible, gamma rays, X-rays
+= 2
+~ Gamma rays have the greatest frequency, so the shortest wavelength.
+> Gamma rays are below about $10^{-11}$ m, X-rays near $10^{-10}$ m, visible light near $5\times10^{-7}$ m and microwaves above 1 mm.
+! The order of frequency is the reverse.
+@ p2206262-10|Wave optics
+Light of wavelength 670 nm from a galaxy is seen on Earth as 670.7 nm. The galaxy moves away at about
+- $3\times10^8$ m/s
+- $3\times10^{10}$ m/s
+- $3.13\times10^5$ m/s
+- $4.48\times10^5$ m/s
+= 3
+~ For speeds well below $c$, $\dfrac{\Delta\lambda}\lambda=\dfrac vc$.
+> $v=3\times10^8\times\dfrac{0.7}{670}=3.13\times10^5$ m/s.
+! A longer wavelength means that the source moves away.
+@ p2206262-11|Dual nature of matter
+Light of 4500 Å falls on a metal. The fastest electrons move at right angles to a 2 mT field in a circle of radius 2 mm. The work function is nearly
+- $1.36$ eV
+- $1.69$ eV
+- $2.78$ eV
+- $2.23$ eV
+= 1
+~ Get the kinetic energy from the circle, then use Einstein's equation.
+> $K=\dfrac{(eBr)^2}{2m}=\dfrac{(6.4\times10^{-25})^2}{2\times9.1\times10^{-31}}=2.25\times10^{-19}$ J $=1.4$ eV.
+> Photon energy: $\dfrac{12400}{4500}=2.76$ eV.
+> $\phi=2.76-1.40=1.36$ eV.
+! $2.76$ eV is the photon energy, not the work function.
+@ p2206262-12|Atoms and nuclei
+A nucleus can decay in two ways, with half-lives 3.0 h and 4.5 h. The effective half-life is
+- $3.75$ h
+- $0.56$ h
+- $0.26$ h
+- $1.80$ h
+= 4
+~ The decay constants add, so the reciprocals of the half-lives add.
+> $T=\dfrac{3.0\times4.5}{3.0+4.5}=1.8$ h.
+! The result must be smaller than both half-lives.
+@ p2206262-13|Semiconductors
+In a transistor oscillator, positive feedback means that
+- an outside input is needed to keep the output going
+- a part of the output power is returned to the input in phase
+- feedback is possible only through an LR network
+- the base-collector junction is forward biased
+= 2
+~ An oscillator feeds itself.
+> The returned part makes up for the losses, so the oscillation goes on with no outside signal.
+! An amplifier needs an outside input. An oscillator does not.
+@ p2206262-14|Electromagnetic waves
+The carrier $40\sin(10\times10^6\pi t)$ is amplitude-modulated by the signal $20\sin(1000\pi t)$. The amplitude of the component of lowest frequency in the modulated wave is
+- $0.5$
+- $0.25$
+- $20$
+- $10$
+= 4
+~ The modulated wave has the carrier and two sidebands.
+> The modulation index is $\mu=\dfrac{20}{40}=0.5$.
+> The lower sideband has the lowest frequency, and its amplitude is $\dfrac{\mu A_c}2=\dfrac{0.5\times40}2=10$.
+! The signal frequency itself is not in the modulated wave.
+@ p2206262-15|Motion in a straight line
+A ball is thrown straight up at 50 m/s at $t=0$. A second ball is thrown up from the same point at the same speed at $t=2$ s. At what time $t$, in seconds, do they meet? ($g=10$ m/s²)
+= 6
+~ Set the two heights equal.
+> $50t-5t^2=50(t-2)-5(t-2)^2$.
+> This gives $20t=120$, so $t=6$ s.
+! The time is counted from the first throw. The second ball has then moved for 4 s.
+@ p2206262-16|Conservation of momentum
+A batsman hits a 0.4 kg ball straight back to the bowler without changing its speed of 15 m/s. Find the size of the impulse in N s.
+= 12
+~ The impulse is the change in momentum, and the direction reverses.
+> $0.4\times(15+15)=12$ N s.
+! The speed does not change, but the velocity does.
+@ p2206262-17|Laws of motion
+Ten balls of 2 kg each are joined in a row by a light string and slide over the smooth edge of a table. At the moment the 6th ball has just left the table, find the tension between the 7th and 8th balls in newtons. ($g=10$ m/s²)
+= 36
+~ Six balls hang, and all ten move with the same acceleration.
+> $a=\dfrac{6\times2\times10}{20}=6$ m/s².
+> The string between the 7th and 8th balls pulls balls 8, 9 and 10: $T=3\times2\times6=36$ N.
+! The 7th ball is ahead of this part of the string, so it is not pulled by it.
+@ p2206262-18|Thermal properties
+A gas geyser heats 2.0 kg of water per minute from $30^\circ$C to $70^\circ$C. The heat of combustion of the gas is $8\times10^3$ J/g and water has 4.2 J/(g °C). Find the rate of use of gas in g/min.
+= 42
+~ The heat given by the gas equals the heat taken by the water.
+> Heat per minute: $2000\times4.2\times40=3.36\times10^5$ J.
+> $\dfrac{3.36\times10^5}{8\times10^3}=42$ g/min.
+! Change 2.0 kg to 2000 g before using the given units.
+@ p2206262-19|Thermodynamics
+A heat engine takes 300 J per cycle from a hot reservoir and gives 180 J to a cold one at 324 K. Find the least possible temperature of the hot reservoir in kelvin.
+= 540
+~ The efficiency cannot be more than that of a Carnot engine.
+> In the limit, $\dfrac{T_h}{324}=\dfrac{300}{180}$.
+> $T_h=540$ K.
+! A real engine with this efficiency would need a hotter reservoir.
+@ p2206262-20|Waves and sound
+20 tuning forks are arranged by rising frequency. Each gives 4 beats per second with the one before it. The last has twice the frequency of the first. Find the frequency of the last fork in Hz.
+= 152
+~ The frequencies are in A.P. with common difference 4.
+> $f+19\times4=2f$, so $f=76$ Hz.
+> The last is 152 Hz.
+! 20 forks have 19 gaps.
+@ p2206262-21|Moving charges and magnetism
+Two parallel straight wires, each 10 cm long and carrying 5 A, push each other with $10^{-5}$ N. Treating them by the long-wire formula, find their separation in cm.
+= 5
+~ $F=\dfrac{\mu_0I_1I_2l}{2\pi d}$.
+> $d=\dfrac{2\times10^{-7}\times25\times0.1}{10^{-5}}=0.05$ m $=5$ cm.
+! Use the length in metres, 0.1 m.
+@ p2206262-22|Ray optics
+A small bulb is at the bottom of a tank with water to a depth of $\sqrt7$ m ($n=\dfrac43$). Light comes out through an area of $x\pi$ m² of the surface. Find $x$.
+= 9
+~ Light leaves only inside the critical angle.
+> $\sin C=\dfrac34$, so $\tan C=\dfrac3{\sqrt7}$.
+> $r=\sqrt7\tan C=3$ m, and the area is $9\pi$ m².
+! Use $\tan C$ for the radius, not $\sin C$.
+@ p2206262-23|Experimental skills
+The main scale of a travelling microscope has 40 divisions per cm. 50 vernier divisions equal 49 main scale divisions. Its least count is $x\times10^{-6}$ m. Find $x$.
+= 5
+~ Least count = one main division minus one vernier division.
+> One main division is $\dfrac1{40}=0.025$ cm.
+> Least count $=\dfrac{0.025}{50}=5\times10^{-4}$ cm $=5\times10^{-6}$ m.
+! Convert from cm to m at the end.
+@ p2206262-24|Dual nature of matter
+Light of 6630 Å gives a stopping potential of 0.42 V. The threshold frequency is $x\times10^{13}$ Hz. Find $x$ to the nearest integer. ($h=6.63\times10^{-34}$ J s, $e=1.6\times10^{-19}$ C)
+= 35
+~ $h\nu_0=h\nu-eV_s$.
+> $\nu=\dfrac{3\times10^8}{6630\times10^{-10}}=45.2\times10^{13}$ Hz.
+> $\dfrac{eV_s}h=\dfrac{0.42\times1.6\times10^{-19}}{6.63\times10^{-34}}=10.1\times10^{13}$ Hz.
+> $\nu_0=35.1\times10^{13}$ Hz.
+! Subtract the part that goes into kinetic energy. $\nu$ itself is not the threshold.
+@ c2206262-1|Atomic structure
+How many radial and angular nodes does a $4d$ orbital have, in that order?
+- $1$ and $2$
+- $3$ and $2$
+- $1$ and $0$
+- $2$ and $1$
+= 1
+~ Radial nodes $=n-l-1$ and angular nodes $=l$.
+> For $4d$, $l=2$: radial nodes $=4-2-1=1$.
+> Angular nodes $=2$.
+! The total is $n-1=3$, which is a quick check.
+@ c2206262-2|Biomolecules
+Match the enzyme with the change it causes. A: invertase; B: zymase; C: diastase; D: maltase. (i) starch to maltose; (ii) maltose to glucose; (iii) glucose to ethanol; (iv) cane sugar to glucose and fructose.
+- A-iii, B-iv, C-ii, D-i
+- A-iii, B-ii, C-i, D-iv
+- A-iv, B-iii, C-i, D-ii
+- A-iv, B-ii, C-iii, D-i
+= 3
+~ Most of these enzymes are named after what they act on.
+> Invertase inverts cane sugar, and maltase splits maltose.
+> Diastase breaks starch to maltose, and zymase ferments glucose to ethanol.
+! Diastase stops at maltose. Maltase is needed to reach glucose.
+@ c2206262-3|Periodic properties
+Which element is a metalloid?
+- $\mathrm{Sc}$
+- $\mathrm{Pb}$
+- $\mathrm{Bi}$
+- $\mathrm{Te}$
+= 4
+~ Metalloids lie along the zig-zag line of the p-block.
+> B, Si, Ge, As, Sb and Te are on it.
+> Sc is a d-block metal. Pb and Bi are p-block metals.
+! Bi is below Sb in group 15 and is a metal.
+@ c2206262-4|p-block elements
+What does a depressant do in froth flotation?
+- It stops one component of the ore from coming to the froth
+- It reduces the use of oil
+- It makes the froth stable
+- It makes the mineral particles harder to wet
+= 1
+~ Depressants separate two sulphide ores from each other.
+> For example, NaCN keeps ZnS in the water while PbS goes to the froth.
+! Collectors make the particles harder to wet, and froth stabilisers keep the froth.
+@ c2206262-5|p-block elements
+Boiling removes temporary hardness by turning $\mathrm{Ca(HCO_3)_2}$ and $\mathrm{Mg(HCO_3)_2}$ into
+- $\mathrm{CaCO_3}$ and $\mathrm{Mg(OH)_2}$
+- $\mathrm{CaCO_3}$ and $\mathrm{MgCO_3}$
+- $\mathrm{Ca(OH)_2}$ and $\mathrm{MgCO_3}$
+- $\mathrm{Ca(OH)_2}$ and $\mathrm{Mg(OH)_2}$
+= 1
+~ The less soluble compound of each metal comes down.
+> $\mathrm{Ca(HCO_3)_2\to CaCO_3+H_2O+CO_2}$.
+> $\mathrm{Mg(HCO_3)_2\to Mg(OH)_2+2CO_2}$.
+! $\mathrm{Mg(OH)_2}$ is less soluble than $\mathrm{MgCO_3}$.
+@ c2206262-6|Atomic structure
+Which s-block element cannot be confirmed by a flame test?
+- $\mathrm{Li}$
+- $\mathrm{Na}$
+- $\mathrm{Rb}$
+- $\mathrm{Be}$
+= 4
+~ The flame must have enough energy to excite an outer electron.
+> Be holds its electrons very tightly, so a flame does not excite them.
+> Li gives crimson, Na yellow and Rb red-violet.
+! Magnesium gives no flame colour for the same reason.
+@ c2206262-7|p-block elements
+Which oxide has an odd electron on nitrogen?
+- $\mathrm{N_2O}$
+- $\mathrm{NO_2}$
+- $\mathrm{N_2O_3}$
+- $\mathrm{N_2O_5}$
+= 2
+~ Count the valence electrons. An odd total means an unpaired electron.
+> $\mathrm{NO_2}$: $5+12=17$, which is odd.
+> The others have even totals.
+! $\mathrm{NO_2}$ pairs up this electron by forming $\mathrm{N_2O_4}$.
+@ c2206262-8|Redox reactions
+Which is a disproportionation reaction?
+- $\mathrm{3MnO_4^{2-}+4H^+\to2MnO_4^-+MnO_2+2H_2O}$
+- $\mathrm{MnO_4^-+4H^++3e^-\to MnO_2+2H_2O}$
+- $\mathrm{10I^-+2MnO_4^-+16H^+\to2Mn^{2+}+8H_2O+5I_2}$
+- $\mathrm{8MnO_4^-+3S_2O_3^{2-}+H_2O\to8MnO_2+6SO_4^{2-}+2OH^-}$
+= 1
+~ One element in one oxidation state must go both up and down.
+> In manganate, Mn is $+6$. It goes to $+7$ in $\mathrm{MnO_4^-}$ and to $+4$ in $\mathrm{MnO_2}$.
+> In the others, different elements are oxidised and reduced.
+! A half-reaction with electrons is not a complete redox reaction.
+@ c2206262-9|d- and f-block elements
+Which lanthanoid leaves the $+3$ state most easily?
+- $\mathrm{Ce}$ (58)
+- $\mathrm{La}$ (57)
+- $\mathrm{Lu}$ (71)
+- $\mathrm{Gd}$ (64)
+= 1
+~ Empty, half-filled and full $4f$ shells are stable.
+> $\mathrm{Ce^{4+}}$ has the empty shell $4f^0$, so Ce goes to $+4$ easily.
+> $\mathrm{La^{3+}}$ ($4f^0$), $\mathrm{Gd^{3+}}$ ($4f^7$) and $\mathrm{Lu^{3+}}$ ($4f^{14}$) are already stable.
+! $\mathrm{Ce^{4+}}$ is a strong oxidising agent, but it does form.
+@ c2206262-10|Solutions
+Water samples have these BOD values: A 3 ppm, B 18 ppm, C 21 ppm, D 4 ppm. Which are highly polluted with organic waste?
+- A and B
+- A and D
+- B and C
+- B and D
+= 3
+~ A high BOD means that bacteria need much oxygen to break down the waste.
+> Clean water has a BOD below 5 ppm. Highly polluted water has 17 ppm or more.
+> B and C are above 17 ppm.
+! A low BOD means clean water, not polluted water.
+@ c2206262-11|Haloalkanes and haloarenes
+Which order of nucleophilic strength is correct?
+- $\mathrm{F^->OH^-}$
+- $\mathrm{H_2O>OH^-}$
+- $\mathrm{ROH>RO^-}$
+- $\mathrm{NH_2^->NH_3}$
+= 4
+~ With the same donor atom, the negative ion is the stronger nucleophile.
+> $\mathrm{NH_2^-}$ gives its electrons more easily than $\mathrm{NH_3}$.
+> $\mathrm{OH^->H_2O}$ and $\mathrm{RO^->ROH}$ for the same reason, and $\mathrm{OH^->F^-}$ because O is less electronegative.
+! Across a period, nucleophilic strength falls as electronegativity rises.
+@ c2206262-12|Aldehydes and ketones
+Which reagent oxidises toluene to benzaldehyde?
+- $\mathrm{CrO_3}$ in acetic acid, then $\mathrm{H_3O^+}$
+- $\mathrm{CrO_3}$ in acetic anhydride, then $\mathrm{H_3O^+}$
+- $\mathrm{KMnO_4}$ and HCl, then $\mathrm{H_3O^+}$
+- CO and HCl with anhydrous $\mathrm{AlCl_3}$
+= 2
+~ The aldehyde must be protected from more oxidation.
+> Acetic anhydride traps it as the diacetate $\mathrm{C_6H_5CH(OCOCH_3)_2}$.
+> Hydrolysis then gives benzaldehyde.
+! CO and HCl put a CHO group on a benzene ring. They do not oxidise a methyl group.
+@ c2206262-13|Amines
+Which statement about p-toluenesulphonyl chloride is wrong?
+- It can be used as Hinsberg's reagent
+- It can tell primary amines from secondary amines
+- Its product with a secondary amine dissolves in alkali
+- It does not react in this way with tertiary amines
+= 3
+~ The product dissolves in alkali only if the nitrogen still holds a hydrogen.
+> A primary amine gives $\mathrm{ArSO_2NHR}$, whose NH is acidic, so it dissolves.
+> A secondary amine gives $\mathrm{ArSO_2NR_2}$ with no NH, so it does not dissolve.
+! The strongly electron-pulling $\mathrm{SO_2}$ group makes the NH acidic.
+@ c2206262-14|Biomolecules
+Which water-soluble vitamin is not easily passed out of the body?
+- Vitamin $\mathrm{B_2}$
+- Vitamin $\mathrm{B_1}$
+- Vitamin $\mathrm{B_6}$
+- Vitamin $\mathrm{B_{12}}$
+= 4
+~ The body stores one of the B vitamins in the liver.
+> Vitamin $\mathrm{B_{12}}$ is stored. The others leave in urine and must be taken regularly.
+! Fat-soluble vitamins (A, D, E, K) are also stored, but they are not water-soluble.
+@ c2206262-15|Mole concept
+100 g of methane burns with 208 g of oxygen to give $\mathrm{CO_2}$ and water. How many grams of $\mathrm{CO_2}$ form?
+= 143
+~ Find the limiting reagent of $\mathrm{CH_4+2O_2\to CO_2+2H_2O}$.
+> Methane: 6.25 mol, which needs 12.5 mol of $\mathrm{O_2}$. Only $\dfrac{208}{32}=6.5$ mol is there.
+> $\mathrm{CO_2}$ formed: $\dfrac{6.5}2=3.25$ mol, which is $3.25\times44=143$ g.
+! Oxygen runs out first, so do not use the moles of methane.
+@ c2206262-16|Mole concept
+In a solid, $A$ is in ccp positions and $B$ fills all octahedral sites. Two $A$ atoms at the centres of opposite faces of the unit cell are removed. The formula is then $A_xB_y$ in simplest whole numbers. Find $x$.
+= 3
+~ A face-centre atom counts as $\dfrac12$ for the cell.
+> $A$: $4-2\times\dfrac12=3$. $B$: 4.
+> The formula is $A_3B_4$.
+! Removing two face atoms takes away only one atom per cell.
+@ c2206262-17|Chemical bonding
+In how many of $\mathrm{SF_4,\ XeF_4,\ CF_4,\ H_2O}$ does the central atom have two lone pairs?
+= 2
+~ Lone pairs = half of (valence electrons minus bonds formed).
+> $\mathrm{SF_4}$: 1. $\mathrm{XeF_4}$: 2. $\mathrm{CF_4}$: 0. $\mathrm{H_2O}$: 2.
+! Count lone pairs on the central atom only, not those on fluorine.
+@ c2206262-18|Chemical thermodynamics
+The enthalpy of vaporisation of water at 373 K and 1 bar is 41.1 kJ/mol. Taking steam as an ideal gas, find the internal energy of vaporisation in kJ/mol, to the nearest integer. ($R=8.31$ J K⁻¹ mol⁻¹)
+= 38
+~ $\Delta U=\Delta H-\Delta n_gRT$.
+> $\Delta n_g=1$ and $RT=8.31\times373=3.1$ kJ/mol.
+> $41.1-3.1=38.0$ kJ/mol.
+! Part of the heat does the work of pushing back the air, so $\Delta U<\Delta H$.
+@ c2206262-19|Solutions
+2.0 g of a protein of molar mass 60 kg/mol is dissolved in 200 mL of water at $27^\circ$C. Find the osmotic pressure in pascal. ($R=0.083$ L bar mol⁻¹ K⁻¹)
+= 415
+~ $\pi=cRT$.
+> $c=\dfrac{2.0/60000}{0.2}=1.667\times10^{-4}$ M.
+> $\pi=1.667\times10^{-4}\times0.083\times300=4.15\times10^{-3}$ bar $=415$ Pa.
+! 1 bar is $10^5$ Pa.
+@ c2206262-20|Equilibrium
+At 300 K and a total pressure of 1 atm, 40% of HI is decomposed at equilibrium. Find $\Delta G^\circ$ in J for $\mathrm{HI\rightleftharpoons\frac12H_2+\frac12I_2}$, to the nearest integer. ($R=8.31$ J K⁻¹ mol⁻¹, $\ln10=2.3$, $\log3=0.477$)
+= 2735
+~ Find $K$ for the reaction as written, then use $\Delta G^\circ=-RT\ln K$.
+> From 1 mol of HI: 0.6 mol HI, 0.2 mol $\mathrm{H_2}$ and 0.2 mol $\mathrm{I_2}$.
+> $K=\dfrac{\sqrt{0.2\times0.2}}{0.6}=\dfrac13$.
+> $\Delta G^\circ=8.31\times300\times2.3\times0.477=2735$ J.
+! Writing the reaction with 2 HI squares $K$ and doubles $\Delta G^\circ$.
+@ c2206262-21|Electrochemistry
+For $\mathrm{Cu(s)+Sn^{2+}(0.001\ M)\to Cu^{2+}(0.01\ M)+Sn(s)}$ at 298 K, $\Delta G=x\times10^{-1}$ kJ/mol. Find $x$ to the nearest integer. ($E^\circ_{Cu^{2+}/Cu}=0.34$ V, $E^\circ_{Sn^{2+}/Sn}=-0.14$ V, $F=96500$ C/mol, $\dfrac{2.303RT}F=0.059$ V)
+= 983
+~ Find the emf with the Nernst equation, then use $\Delta G=-nFE$.
+> $E^\circ=-0.14-0.34=-0.48$ V.
+> $E=-0.48-\dfrac{0.059}2\log\dfrac{0.01}{0.001}=-0.5095$ V.
+> $\Delta G=2\times96500\times0.5095=98.3$ kJ/mol, so $x=983$.
+! A positive $\Delta G$ is right here. Copper does not reduce $\mathrm{Sn^{2+}}$ by itself.
+@ c2206262-22|Chemical kinetics
+A catalyst lowers the activation energy by 10 kJ/mol at 300 K, and the pre-exponential factor does not change. The ratio of the rate constants with and without the catalyst is $e^x$. Find $x$ to the nearest integer. ($R=8.31$ J K⁻¹ mol⁻¹)
+= 4
+~ From $k=Ae^{-E_a/RT}$, the ratio is $e^{\Delta E_a/RT}$.
+> $x=\dfrac{10000}{8.31\times300}=4.01$.
+! Change kJ to J before dividing by $RT$.
+@ c2206262-23|Coordination compounds
+$\mathrm{[Co(H_2O)_6]^{2+}}$ reacts with excess ammonia in the presence of oxygen to give a diamagnetic complex. How many electrons are in its $t_{2g}$ orbitals?
+= 6
+~ Oxygen oxidises cobalt to $+3$ when ammonia is present.
+> The product is $\mathrm{[Co(NH_3)_6]^{3+}}$, a $d^6$ complex.
+> It is diamagnetic, so all six electrons are in $t_{2g}$.
+! $\mathrm{Co^{2+}}$ is $d^7$, which can never be diamagnetic.
+@ c2206262-24|Mole concept
+How many moles of methane must burn completely to give 81 g of water? Give the answer as $x\times10^{-2}$ mol and find $x$.
+= 225
+~ One mole of methane gives two moles of water.
+> $\dfrac{81}{18}=4.5$ mol of water.
+> Methane: 2.25 mol $=225\times10^{-2}$ mol.
+! Divide by 2, because each $\mathrm{CH_4}$ gives 2 $\mathrm{H_2O}$.
