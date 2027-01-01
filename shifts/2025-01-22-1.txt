@@ -1,0 +1,403 @@
+# JEE Main 2025 · 22 Jan, Shift 1
+@ p25-1|Units and dimensions
+Find the dimensions of $\dfrac{B}{\mu_0}$, where $B$ is magnetic field and $\mu_0$ is the permeability of free space.
+- $[AL]$
+- $[AL^{-1}]$
+- $[MAL]$
+- $[MALT^{-1}]$
+= 2
+~ Do not expand $B$ and $\mu_0$ separately. Find a formula where $B/\mu_0$ appears as a unit on its own.
+> For a long solenoid, $B = \mu_0 n I$, so $\dfrac{B}{\mu_0} = nI$.
+> $n$ is the number of turns per unit length, so its dimension is $[L^{-1}]$. Current $I$ has dimension $[A]$.
+> Therefore $\left[\dfrac{B}{\mu_0}\right] = [A L^{-1}]$. This quantity is the magnetising field $H$, measured in A/m.
+! Working out $[B]=[MT^{-2}A^{-1}]$ and $[\mu_0]=[MLT^{-2}A^{-2}]$ gives the same result but costs more time and invites sign slips in the exponents.
+@ p25-2|Gravitation
+A uniform solid sphere of mass $M$ and radius $R$ exerts a force $F$ on a point mass placed outside it. A concentric sphere of mass $\dfrac{M}{7}$ is now removed from it. What is the new force on the point mass?
+- $\dfrac{F}{7}$
+- $\dfrac{6F}{7}$
+- $\dfrac{5F}{7}$
+- $\dfrac{3F}{7}$
+= 2
+~ Any spherically symmetric body attracts an outside point as if all its mass sat at its centre (shell theorem).
+> Initially $F = \dfrac{GMm}{r^2}$, where $r$ is the distance from the centre.
+> The removed part is concentric, so what is left is still spherically symmetric with the same centre. Its mass is $M - \dfrac{M}{7} = \dfrac{6M}{7}$.
+> The distance $r$ has not changed, so $F' = \dfrac{G(6M/7)m}{r^2} = \dfrac{6F}{7}$.
+! If the cavity were off-centre you could not do this. You would subtract the cavity's force using its own distance from the point mass.
+@ p25-3|Rotational motion
+A solid sphere has mass $M$ and radius $R$. A spherical cavity of radius $\dfrac{R}{2}$ is carved out of it, with the cavity's centre away from the sphere's centre. Find the moment of inertia of the remaining body about the axis passing through both centres.
+- $\dfrac{31MR^2}{48}$
+- $\dfrac{31MR^2}{80}$
+- $\dfrac{13MR^2}{32}$
+- $\dfrac{21MR^2}{32}$
+= 2
+~ Moment of inertia adds up, so $I_{\text{left}} = I_{\text{full}} - I_{\text{removed}}$, with both taken about the same axis.
+> Full sphere about a diameter: $I_1 = \dfrac{2}{5}MR^2$.
+> Mass goes as volume, so the removed mass is $m = M\left(\dfrac{1}{2}\right)^3 = \dfrac{M}{8}$.
+> The axis passes through the cavity's centre too, so it is also a diameter of the cavity. No parallel-axis term is needed: $I_2 = \dfrac{2}{5}\cdot\dfrac{M}{8}\cdot\dfrac{R^2}{4} = \dfrac{MR^2}{80}$.
+> $I = \dfrac{2}{5}MR^2 - \dfrac{1}{80}MR^2 = \dfrac{32-1}{80}MR^2 = \dfrac{31}{80}MR^2$.
+! Adding $md^2$ for the cavity is the usual error. It is needed only when the axis misses the cavity's centre.
+@ p25-4|Atoms and nuclei
+The radius of the ground-state orbit of hydrogen is $a_0$. The radius of the electron's orbit in the third excited state of $\mathrm{He^+}$ is $a$. Find $\dfrac{a_0}{a}$.
+- $\dfrac{1}{2}$
+- $\dfrac{1}{4}$
+- $\dfrac{1}{16}$
+- $\dfrac{1}{8}$
+= 4
+~ Bohr radius for a one-electron species: $r_n = a_0\dfrac{n^2}{Z}$.
+> The ground state is $n=1$, the first excited state is $n=2$, so the third excited state is $n=4$.
+> For $\mathrm{He^+}$, $Z=2$, so $a = a_0\cdot\dfrac{4^2}{2} = 8a_0$.
+> Hence $\dfrac{a_0}{a} = \dfrac{1}{8}$.
+! Taking the third excited state as $n=3$ gives $2/9$. Always add one: the $k$th excited state is $n=k+1$.
+@ p25-5|Thermal properties
+How much heat is needed to turn $10^{-3}$ kg of ice at $-10^\circ$C into steam at $110^\circ$C? Take specific heats of ice and steam as $0.5$ cal/g°C, water as $1$ cal/g°C, latent heat of fusion $80$ cal/g and of vaporisation $540$ cal/g.
+- 730 cal
+- 900 cal
+- 1210 cal
+- 870 cal
+= 1
+~ Break the journey at each phase change: warm, melt, warm, boil, warm.
+> Mass is $10^{-3}$ kg $= 1$ g.
+> Ice from $-10$ to $0^\circ$C: $1\times0.5\times10 = 5$ cal. Melting: $1\times80 = 80$ cal.
+> Water from $0$ to $100^\circ$C: $1\times1\times100 = 100$ cal. Boiling: $1\times540 = 540$ cal.
+> Steam from $100$ to $110^\circ$C: $1\times0.5\times10 = 5$ cal.
+> Total $= 5+80+100+540+5 = 730$ cal.
+! Forgetting the two small 5 cal terms gives 720. Notice that boiling takes about three quarters of all the heat.
+@ p25-6|Waves and sound
+The ninth harmonic of a closed organ pipe is in unison with the fourth harmonic of an open organ pipe. The closed pipe is $10$ cm long. How long is the open pipe?
+- $15$ cm
+- $\dfrac{100}{9}$ cm
+- $\dfrac{110}{7}$ cm
+- $\dfrac{80}{9}$ cm
+= 4
+~ Closed pipe: $f_n = \dfrac{nv}{4L}$ with $n$ odd. Open pipe: $f_n = \dfrac{nv}{2L}$ with any $n$.
+> Closed pipe, ninth harmonic ($n=9$, allowed because it is odd): $f = \dfrac{9v}{4L_c} = \dfrac{9v}{40}$.
+> Open pipe, fourth harmonic: $f = \dfrac{4v}{2L_o} = \dfrac{2v}{L_o}$.
+> Equate them: $\dfrac{9v}{40} = \dfrac{2v}{L_o}$, so $L_o = \dfrac{80}{9}$ cm $\approx 8.9$ cm.
+! "Ninth harmonic" means $n=9$. It is not the ninth overtone, which for a closed pipe would be $n=19$.
+@ p25-7|Capacitors
+A capacitor is charged by a battery to charge $Q_1$. The battery is then disconnected and a dielectric of constant $K$ is inserted, after which the charge is $Q_2$. Find $\dfrac{Q_1}{Q_2}$.
+- $1$
+- $\dfrac12$
+- $2$
+- $\dfrac23$
+= 1
+~ Once the battery is disconnected the plates are isolated, so charge has nowhere to go.
+> Free charge on isolated plates is conserved, so $Q_2 = Q_1$ and the ratio is $1$.
+> What does change: $C \to KC$, $V = Q/C \to V/K$, field $E \to E/K$, and stored energy $U = \dfrac{Q^2}{2C} \to U/K$.
+> If the battery had stayed connected, $V$ would be fixed and the charge would become $KQ_1$.
+! First ask "is the battery still connected?". That decides whether $Q$ or $V$ is constant.
+@ p25-8|Wave optics
+An entire Young's double-slit apparatus is immersed in a transparent liquid of refractive index $\mu > 1$. The fringe width:
+- increases
+- decreases
+- is unchanged
+- may increase or decrease
+= 2
+~ Fringe width $\beta = \dfrac{\lambda D}{d}$ depends on the wavelength in the medium where the light travels.
+> In the liquid, frequency stays the same but speed falls to $c/\mu$, so $\lambda' = \dfrac{\lambda}{\mu}$.
+> $D$ and $d$ are fixed by the apparatus.
+> $\beta' = \dfrac{\lambda D}{\mu d} = \dfrac{\beta}{\mu} < \beta$. The fringes crowd together.
+! Do not confuse this with placing a thin sheet over one slit, which shifts the pattern but leaves the fringe width unchanged.
+@ p25-9|Heat transfer
+Two spherical black bodies have radii $0.8$ m and $0.2$ m and temperatures $400$ K and $800$ K respectively. The ratio of their rates of heat loss by radiation is:
+- 8
+- 4
+- 2
+- 1
+= 4
+~ Stefan's law: $P = \sigma A T^4$, and for a sphere $A \propto r^2$.
+> $\dfrac{P_1}{P_2} = \left(\dfrac{r_1}{r_2}\right)^2\left(\dfrac{T_1}{T_2}\right)^4$.
+> $= \left(\dfrac{0.8}{0.2}\right)^2\left(\dfrac{400}{800}\right)^4 = 16\times\dfrac{1}{16} = 1$.
+> Four times the radius exactly balances half the temperature.
+! If the question asked for the rate of cooling $dT/dt$, you would also divide by mass times specific heat, which brings in $r^3$.
+@ p25-10|Dual nature of matter
+Light of wavelength $550$ nm falls on cerium (work function $1.9$ eV) and lithium (work function $2.5$ eV). Photoelectrons are emitted from:
+- cerium only
+- lithium only
+- both
+- neither
+= 1
+~ Emission needs photon energy $\ge$ work function. Use $E(\text{eV}) = \dfrac{1240}{\lambda(\text{nm})}$.
+> $E = \dfrac{1240}{550} \approx 2.25$ eV.
+> Cerium: $2.25 > 1.9$, so electrons are emitted, with maximum kinetic energy about $0.35$ eV.
+> Lithium: $2.25 < 2.5$, so none are emitted.
+! Raising the intensity would not help lithium. More photons arrive, but each one still has only 2.25 eV.
+@ c25-1|Coordination compounds
+What are the oxidation state of the metal and the shape of $[\mathrm{NiCl_4}]^{2-}$?
+- $+2$, tetrahedral
+- $+2$, square planar
+- $+4$, tetrahedral
+- $+4$, square planar
+= 1
+~ Balance the charge to get the oxidation state, then use ligand strength to get the shape.
+> Charge: $x + 4(-1) = -2$, so $x=+2$.
+> $\mathrm{Ni^{2+}}$ is $3d^8$. $\mathrm{Cl^-}$ is a weak-field ligand and cannot pair the two unpaired electrons.
+> With no empty $3d$ orbital, nickel uses $4s$ and $4p$: $sp^3$ hybridisation, tetrahedral, paramagnetic with 2 unpaired electrons.
+! $[\mathrm{Ni(CN)_4}]^{2-}$ is square planar because $\mathrm{CN^-}$ is strong-field. The two are often set against each other.
+@ c25-2|Periodic properties
+The correct decreasing order of electronegativity is:
+- F > Cl > I > Br
+- Cl > F > Br > I
+- F > Cl > Br > I
+- Br > F > I > Cl
+= 3
+~ Down a group, atomic size and shielding increase, so the nucleus attracts bonding electrons less strongly.
+> Pauling values: F $4.0$, Cl $3.2$, Br $3.0$, I $2.7$.
+> The order is therefore F > Cl > Br > I, with no exception in this group.
+! The exception you may be thinking of is electron gain enthalpy, where Cl is more negative than F because fluorine is so small.
+@ c25-3|Periodic properties
+Which of these ions is the largest: $\mathrm{Al^{3+}}$, $\mathrm{Mg^{2+}}$, $\mathrm{F^-}$ or $\mathrm{Na^+}$?
+- $\mathrm{Al^{3+}}$
+- $\mathrm{Mg^{2+}}$
+- $\mathrm{F^-}$
+- $\mathrm{Na^+}$
+= 3
+~ All four are isoelectronic with 10 electrons. For isoelectronic species, fewer protons means a larger ion.
+> Nuclear charges: F $9$, Na $11$, Mg $12$, Al $13$.
+> The same 10 electrons are held least tightly by fluorine's 9 protons.
+> Size order: $\mathrm{F^- > Na^+ > Mg^{2+} > Al^{3+}}$.
+! Do not use the periodic trend for neutral atoms here. Count the electrons first.
+@ c25-4|Equilibrium
+For $\mathrm{CO_2(g) + C(s) \rightleftharpoons 2CO(g)}$, the vessel initially holds $\mathrm{CO_2}$ at $0.6$ atm with excess carbon. At equilibrium the total pressure is $0.8$ atm. Find $K_p$ in atm.
+- 0.4
+- 0.2
+- 0.6
+- 0.8
+= 1
+~ Solids do not appear in $K_p$. Use the total pressure to find how far the reaction went.
+> Let $x$ atm of $\mathrm{CO_2}$ react. Then $p_{\mathrm{CO_2}} = 0.6-x$ and $p_{\mathrm{CO}} = 2x$.
+> Total: $0.6 - x + 2x = 0.8$, so $x = 0.2$.
+> $p_{\mathrm{CO_2}} = 0.4$ atm and $p_{\mathrm{CO}} = 0.4$ atm.
+> $K_p = \dfrac{p_{\mathrm{CO}}^2}{p_{\mathrm{CO_2}}} = \dfrac{(0.4)^2}{0.4} = 0.4$ atm.
+! Forgetting the stoichiometric 2 in $p_{\mathrm{CO}} = 2x$ makes the total pressure constant, which would contradict the data.
+@ c25-5|Biomolecules
+Which of these acids is vitamin C?
+- Adipic acid
+- Ascorbic acid
+- Saccharic acid
+- Aspartic acid
+= 2
+~ A recall question. Vitamin C is ascorbic acid, and the name comes from "anti-scurvy".
+> Ascorbic acid is water-soluble, acts as an antioxidant, and its deficiency causes scurvy.
+> The others: adipic acid is the monomer used for nylon-6,6. Saccharic acid is glucose oxidised at both ends by nitric acid. Aspartic acid is an acidic amino acid.
+! Vitamin C is acidic without having a $-\mathrm{COOH}$ group. Its acidity comes from an enediol system.
+@ c25-6|Atomic structure
+The de Broglie wavelength of the electron in the third excited state of $\mathrm{He^+}$ is about:
+- $6.64$ Å
+- $1.66$ Å
+- $3.32$ Å
+- $13.28$ Å
+= 1
+~ In a Bohr orbit a whole number of waves fits the circumference: $2\pi r_n = n\lambda$.
+> The third excited state is $n=4$, and $Z=2$.
+> $r_4 = 0.529\times\dfrac{16}{2} = 4.23$ Å.
+> $\lambda = \dfrac{2\pi r}{n} = \dfrac{2\times3.14\times4.23}{4} \approx 6.64$ Å.
+> Shortcut: $\lambda = 2\pi a_0\dfrac nZ = 3.32\times\dfrac42 = 6.64$ Å.
+! $3.32$ Å is the value for hydrogen's ground state, and $13.28$ Å is what you get if you forget $Z$.
+@ c25-7|d- and f-block elements
+Which of these ions have the $4f^7$ configuration? (a) $\mathrm{Eu^{3+}}$ (b) $\mathrm{Eu^{2+}}$ (c) $\mathrm{Gd^{3+}}$ (d) $\mathrm{Tb^{3+}}$ (e) $\mathrm{Sm^{2+}}$
+- (a) and (b)
+- (b) and (c)
+- (b) and (d)
+- (c) and (e)
+= 2
+~ Lanthanoids lose their $6s$ electrons first, then $5d$, then $4f$. Count what is left.
+> Eu ($Z=63$) is $[\mathrm{Xe}]4f^76s^2$. So $\mathrm{Eu^{2+}}$ is $4f^7$ and $\mathrm{Eu^{3+}}$ is $4f^6$.
+> Gd ($Z=64$) is $[\mathrm{Xe}]4f^75d^16s^2$. So $\mathrm{Gd^{3+}}$ is $4f^7$.
+> Tb ($Z=65$) is $4f^96s^2$, so $\mathrm{Tb^{3+}}$ is $4f^8$. Sm ($Z=62$) is $4f^66s^2$, so $\mathrm{Sm^{2+}}$ is $4f^6$.
+> Only (b) and (c) are $4f^7$.
+! Quick count for a $+3$ lanthanoid ion: the number of $f$ electrons is $Z-57$.
+@ c25-8|Equilibrium
+Solid $\mathrm{NH_4COONH_2}$ decomposes: $\mathrm{NH_4COONH_2(s) \rightleftharpoons 2NH_3(g) + CO_2(g)}$. At equilibrium the partial pressure of $\mathrm{CO_2}$ is $0.4$ atm and the total pressure is $1$ atm. Find $K_p$ in atm³.
+- 0.027
+- 0.064
+- 0.144
+- 0.216
+= 3
+~ Only the gases count: $K_p = p_{\mathrm{NH_3}}^2\cdot p_{\mathrm{CO_2}}$.
+> $p_{\mathrm{NH_3}} = 1 - 0.4 = 0.6$ atm.
+> $K_p = (0.6)^2(0.4) = 0.36\times0.4 = 0.144$ atm³.
+! The pressures are not in the ratio $2:1$, so the vessel did not start with the solid alone. Use the given values and do not assume $p_{\mathrm{NH_3}} = 2p_{\mathrm{CO_2}}$.
+@ c25-9|Mole concept
+$\mathrm{CO_2}$ is passed through $0.1$ M $\mathrm{Ca(OH)_2}$ until exactly half of the $\mathrm{Ca(OH)_2}$ has reacted. The excess needs $40$ mL of $0.1$ M HCl for neutralisation. The initial volume of the $\mathrm{Ca(OH)_2}$ solution was:
+- 40 mL
+- 20 mL
+- 80 mL
+- 50 mL
+= 1
+~ Work back from the HCl to the leftover base, then double it.
+> HCl used: $40\times0.1 = 4$ mmol.
+> $\mathrm{Ca(OH)_2 + 2HCl \to CaCl_2 + 2H_2O}$, so leftover $\mathrm{Ca(OH)_2} = \dfrac42 = 2$ mmol.
+> This is the unreacted half, so the initial amount was $4$ mmol.
+> Volume $= \dfrac{4\text{ mmol}}{0.1\text{ M}} = 40$ mL.
+! $\mathrm{Ca(OH)_2}$ gives two $\mathrm{OH^-}$. Using a 1:1 ratio with HCl doubles the answer to 80 mL.
+@ c25-10|Organic analysis
+In a Carius estimation, $180$ mg of an organic compound gave $143.5$ mg of AgCl. Find the percentage of chlorine in the compound, to the nearest integer. (Atomic masses: Ag $108$, Cl $35.5$)
+= 20
+~ Every chlorine atom in the compound ends up in one AgCl.
+> Molar mass of AgCl $= 108+35.5 = 143.5$, so $143.5$ mg is exactly $1$ mmol.
+> Chlorine present $= 1$ mmol $= 35.5$ mg.
+> $\%\,\mathrm{Cl} = \dfrac{35.5}{180}\times100 = 19.7 \approx 20$.
+! The answer is asked to the nearest integer. Typing 19.7 would be marked wrong.
+@ c25-11|Electrochemistry
+A current of $2$ A flows through molten $\mathrm{AlCl_3}$ for $30$ minutes. Find the mass of aluminium deposited, in mg, to the nearest integer. (Al $=27$, $F = 96500$ C/mol)
+= 336
+~ Faraday's first law: moles of electrons $= \dfrac{It}{F}$, and $\mathrm{Al^{3+}}$ needs 3 electrons.
+> Charge: $Q = 2\times30\times60 = 3600$ C.
+> $m = \dfrac{Q}{F}\times\dfrac{27}{3} = \dfrac{3600}{96500}\times9$.
+> $= 0.3358$ g $\approx 336$ mg.
+! Two slips to avoid: leaving time in minutes, and forgetting to divide by 3.
+@ m25-1|Three-dimensional geometry
+The shortest distance between the lines $\dfrac{x-1}{2} = \dfrac{y-2}{3} = \dfrac{z-1}{4}$ and $\dfrac{x+2}{7} = \dfrac{y-2}{8} = \dfrac{z+1}{2}$ is:
+- $\dfrac{88}{\sqrt{1277}}$
+- $\dfrac{78}{\sqrt{1277}}$
+- $\dfrac{66}{\sqrt{1277}}$
+- $\dfrac{55}{\sqrt{1277}}$
+= 1
+~ For skew lines, $d = \dfrac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> Points: $\vec a_1 = (1,2,1)$ and $\vec a_2 = (-2,2,-1)$, so $\vec a_2-\vec a_1 = (-3,0,-2)$.
+> Directions: $\vec b_1 = (2,3,4)$ and $\vec b_2 = (7,8,2)$.
+> $\vec b_1\times\vec b_2 = (3\cdot2-4\cdot8,\ 4\cdot7-2\cdot2,\ 2\cdot8-3\cdot7) = (-26,\,24,\,-5)$.
+> Magnitude: $\sqrt{676+576+25} = \sqrt{1277}$. Dot product: $(-3)(-26)+0+(-2)(-5) = 88$.
+> $d = \dfrac{88}{\sqrt{1277}}$.
+! $x+2$ means the point has $x=-2$. Sign errors when reading points off the symmetric form are the main risk.
+@ m25-2|Probability
+A bag has $6$ white and $4$ black balls. Two are drawn at random without replacement. The probability that both are white is:
+- $\dfrac12$
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac14$
+= 2
+~ Count favourable selections over all selections, or multiply step by step.
+> Selections: $\dfrac{^6C_2}{^{10}C_2} = \dfrac{15}{45} = \dfrac13$.
+> Check by steps: $\dfrac{6}{10}\times\dfrac59 = \dfrac{30}{90} = \dfrac13$.
+! With replacement it would be $\left(\tfrac{6}{10}\right)^2 = 0.36$. "Two are drawn" together means no replacement.
+@ m25-3|Sets and relations
+The number of non-empty equivalence relations on the set $\{1,2,3\}$ is:
+- 4
+- 5
+- 6
+- 8
+= 2
+~ Every equivalence relation corresponds to exactly one way of splitting the set into groups (a partition).
+> One group: $\{1,2,3\}$. That is $1$ way.
+> Two groups: a pair and a single. Choose the single in $3$ ways.
+> Three groups: $\{1\},\{2\},\{3\}$. That is $1$ way.
+> Total $= 1+3+1 = 5$, the third Bell number.
+! Listing ordered pairs by hand is slow and easy to miscount. Think in partitions. For a 4-element set the count is 15.
+@ m25-4|Differential equations
+Let $x=x(y)$ solve $y^2\,dx + \left(x - \dfrac1y\right)dy = 0$ with $x(1)=1$. Then $x\!\left(\dfrac12\right)$ equals:
+- $2-e$
+- $3-e$
+- $5-e$
+- $7-e$
+= 2
+~ It is not linear in $y$, but it is linear in $x$. Treat $x$ as the function of $y$.
+> Divide by $y^2\,dy$: $\dfrac{dx}{dy} + \dfrac{x}{y^2} = \dfrac1{y^3}$.
+> Integrating factor: $e^{\int dy/y^2} = e^{-1/y}$.
+> So $x\,e^{-1/y} = \displaystyle\int\frac{e^{-1/y}}{y^3}\,dy$. Put $u = \dfrac1y$: the integral becomes $-\displaystyle\int ue^{-u}du = (u+1)e^{-u}+C$.
+> Hence $x = 1+\dfrac1y + Ce^{1/y}$.
+> $x(1)=1$ gives $2 + Ce = 1$, so $C=-\dfrac1e$.
+> $x\!\left(\tfrac12\right) = 1+2-\dfrac{e^2}{e} = 3-e$.
+! If $x$ and $y$ are not obviously separable, check linearity in both variables before trying anything else.
+@ m25-5|Binomial theorem
+The coefficient of $x^{2012}$ in $(1-x)^{2008}(1+x+x^2)^{2007}$ is:
+- 0
+- 1
+- 2
+- 3
+= 1
+~ Use $(1-x)(1+x+x^2) = 1-x^3$ to collapse the product.
+> $(1-x)^{2008}(1+x+x^2)^{2007} = (1-x)\,(1-x^3)^{2007}$.
+> $(1-x^3)^{2007}$ contains only powers $x^{3k}$.
+> Multiplying by $(1-x)$ gives powers of the form $3k$ and $3k+1$ only.
+> $2012 = 3\times670+2$, which is of the form $3k+2$. No such term exists, so the coefficient is $0$.
+! No binomial coefficient needs calculating. With huge exponents, look for an identity first.
+@ m25-6|Sets and relations
+Let $B$ be the set of fractions $\dfrac mn$ with $m<n$, $m,n\in\{1,2,\dots,10\}$ and $\gcd(m,n)=1$. The number of elements of $B$ is:
+- 30
+- 31
+- 28
+- 29
+= 2
+~ For each denominator $n$, the number of valid $m$ is Euler's function $\phi(n)$.
+> $\phi(2)=1,\ \phi(3)=2,\ \phi(4)=2,\ \phi(5)=4,\ \phi(6)=2$.
+> $\phi(7)=6,\ \phi(8)=4,\ \phi(9)=6,\ \phi(10)=4$.
+> Sum: $1+2+2+4+2+6+4+6+4 = 31$.
+> Since every fraction is in lowest terms, no two are equal.
+! $n=1$ gives nothing, because $m<1$ is impossible.
+@ m25-7|Permutations and combinations
+Five different letters of the English alphabet are arranged in a row so that the middle letter is M. The number of arrangements is:
+- $^{26}C_5\cdot5!$
+- $^{25}C_4\cdot4!$
+- $^{26}C_4\cdot4!$
+- $^{25}C_5\cdot5!$
+= 2
+~ Fix the restricted position first, then fill the rest.
+> M takes the third place in $1$ way.
+> The other four places need 4 different letters from the remaining 25: $^{25}C_4$ ways to choose.
+> Those four can be arranged in $4!$ ways. Total $= {}^{25}C_4\cdot4!$.
+! A related version asks for the letters in alphabetical order. Then you choose 2 from the 12 letters before M and 2 from the 13 after: $^{12}C_2\cdot{}^{13}C_2 = 5148$.
+@ m25-8|Probability
+A fair coin is tossed three times. Let $X$ be the number of times a tail follows a head. If $\mu$ and $\sigma^2$ are the mean and variance of $X$, then $64(\mu+\sigma^2)$ equals:
+- 48
+- 64
+- 132
+- 128
+= 1
+~ With only 8 outcomes, list them and read off $X$.
+> "HT" in consecutive tosses appears once in HHT, HTH, HTT and THT. It is absent from HHH, THH, TTH and TTT.
+> So $P(X=1) = \dfrac48 = \dfrac12$ and $P(X=0) = \dfrac12$.
+> $\mu = \dfrac12$. Since $X^2 = X$, $E(X^2) = \dfrac12$ and $\sigma^2 = \dfrac12-\dfrac14 = \dfrac14$.
+> $64\left(\dfrac12+\dfrac14\right) = 48$.
+! $X$ cannot be 2 in three tosses, since two HT pairs need at least four.
+@ m25-9|Application of derivatives
+Let $f''(x)>0$ for all real $x$, and let $g(x) = 3f\!\left(\dfrac x3\right) + f(3-x)$. If $g$ is decreasing on $(0,\alpha)$ and increasing after that, then $\alpha$ is:
+- $\dfrac74$
+- $\dfrac23$
+- $\dfrac94$
+- $\dfrac73$
+= 3
+~ $f''>0$ means $f'$ is increasing, so comparing values of $f'$ is the same as comparing their inputs.
+> $g'(x) = 3\cdot\dfrac13f'\!\left(\dfrac x3\right) - f'(3-x) = f'\!\left(\dfrac x3\right) - f'(3-x)$.
+> $g$ decreases when $f'\!\left(\dfrac x3\right) < f'(3-x)$.
+> Because $f'$ is increasing, this means $\dfrac x3 < 3-x$.
+> $\dfrac{4x}{3} < 3$, so $x<\dfrac94$ and $\alpha = \dfrac94$.
+! Do not forget the minus sign from differentiating $f(3-x)$.
+@ m25-10|Conic sections
+A hyperbola has foci $(1,14)$ and $(1,-12)$ and passes through $(1,6)$. The length of its latus rectum is:
+- $\dfrac{144}{5}$
+- $50$
+- $\dfrac{288}{5}$
+- $100$
+= 3
+~ The foci share an $x$-coordinate, so the transverse axis is vertical. The point $(1,6)$ lies on that axis, so it is a vertex.
+> Centre: midpoint of the foci, $(1,1)$. Distance to a focus: $c = 13$.
+> Distance from centre to vertex $(1,6)$: $a = 5$.
+> $b^2 = c^2-a^2 = 169-25 = 144$.
+> Latus rectum $= \dfrac{2b^2}{a} = \dfrac{288}{5}$.
+! For an ellipse it is $b^2 = a^2-c^2$. Mixing the two up is the common error.
+@ m25-11|Sequences and series
+In an increasing geometric progression of positive terms, $a_1a_5 = 28$ and $a_2+a_4 = 29$. Then $a_6$ equals:
+- 635
+- 784
+- 872
+- 898
+= 2
+~ In a GP, terms equidistant from the ends have equal products: $a_1a_5 = a_2a_4$.
+> So $a_2a_4 = 28$ and $a_2+a_4 = 29$. They are roots of $t^2-29t+28 = 0$, giving $1$ and $28$.
+> The GP increases, so $a_2 = 1$ and $a_4 = 28$.
+> $r^2 = \dfrac{a_4}{a_2} = 28$.
+> $a_6 = a_4r^2 = 28\times28 = 784$.
+! There is no need to find $r=\sqrt{28}$ or $a_1$. Jump by $r^2$ from $a_4$ to $a_6$.
+@ m25-12|Matrices and determinants
+$A$ is a $3\times3$ matrix with $\det A = -2$. If $\det\big(3\,\mathrm{adj}(-6\,\mathrm{adj}(3A))\big) = 2^n\cdot3^m$, find $4m+2n$.
+= 104
+~ For a $3\times3$ matrix: $|kA| = k^3|A|$ and $|\mathrm{adj}\,A| = |A|^2$. Work from the inside out.
+> $|3A| = 27(-2) = -54$.
+> $|\mathrm{adj}(3A)| = 54^2 = 2^2\cdot3^6$.
+> $|-6\,\mathrm{adj}(3A)| = -216\cdot2^2\cdot3^6 = -2^3\cdot3^3\cdot2^2\cdot3^6 = -2^5\cdot3^9$.
+> Its adjoint has determinant $(2^5\cdot3^9)^2 = 2^{10}\cdot3^{18}$.
+> Multiplying the matrix by 3 multiplies the determinant by $27$: $2^{10}\cdot3^{21}$.
+> $n=10$ and $m=21$, so $4m+2n = 84+20 = 104$.
+! A scalar comes out of a $3\times3$ determinant cubed. Taking it out once is the classic slip.

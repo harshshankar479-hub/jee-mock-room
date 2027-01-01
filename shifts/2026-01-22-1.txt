@@ -1,0 +1,149 @@
+# JEE Main 2026 · 22 Jan, Shift 1
+@ p26-1|Motion in a plane
+A projectile is launched at $60^\circ$ above the horizontal. Its speed is $20$ m/s at the moment its direction makes $45^\circ$ with the horizontal. Its initial speed is:
+- $20\sqrt2$ m/s
+- $40$ m/s
+- $20\sqrt3$ m/s
+- $40\sqrt2$ m/s
+= 1
+~ With no air resistance, the horizontal velocity never changes during flight.
+> Initially the horizontal component is $u\cos60^\circ = \dfrac u2$.
+> Later it is $20\cos45^\circ = \dfrac{20}{\sqrt2} = 10\sqrt2$.
+> Equate: $\dfrac u2 = 10\sqrt2$, so $u = 20\sqrt2 \approx 28.3$ m/s.
+! You do not need time or height. Whenever a projectile question gives two directions, compare horizontal components first.
+@ p26-2|Ray optics
+Light passes through an equilateral prism of refractive index $\sqrt2$ and emerges grazing the second face. The angle of refraction at the first face is about:
+- $15^\circ$
+- $40^\circ$
+- $20^\circ$
+- $30^\circ$
+= 1
+~ Grazing emergence means the ray hits the second face at exactly the critical angle. For a prism, $r_1 + r_2 = A$.
+> Critical angle: $\sin r_2 = \dfrac1\mu = \dfrac1{\sqrt2}$, so $r_2 = 45^\circ$.
+> An equilateral prism has $A = 60^\circ$.
+> $r_1 = A - r_2 = 60^\circ - 45^\circ = 15^\circ$.
+! The option $30^\circ$ is $r_1$ at minimum deviation, a different situation.
+@ p26-3|Mechanical properties of fluids
+Statement I: The pressure of a fluid is exerted only on the solid surfaces in contact with it.
+Statement II: The excess potential energy of molecules at a liquid's surface gives rise to surface tension.
+- Both are false
+- I is true, II is false
+- Both are true
+- I is false, II is true
+= 4
+~ Pressure exists at every point of a fluid. Surface tension comes from molecules at the surface lacking neighbours above.
+> Statement I is false. Any layer inside the fluid feels pressure from neighbouring layers, not just the container walls. That is why $P = P_0+\rho gh$ holds at interior points.
+> Statement II is true. A surface molecule has fewer attracting neighbours, so its potential energy is higher than in the bulk. The liquid lowers its energy by shrinking its surface, which we observe as surface tension.
+! Watch for the word "only" in statement questions. It is often what makes the statement false.
+@ p26-4|Thermodynamics
+In a reversible adiabatic change, the volume of an ideal gas becomes $8$ times and its temperature becomes $\dfrac14$ of the original. The gas could be:
+- He
+- $\mathrm{O_2}$
+- $\mathrm{CO_2}$
+- $\mathrm{NH_3}$
+= 1
+~ For an adiabatic process $TV^{\gamma-1}$ is constant. Find $\gamma$ and match it to the type of gas.
+> $T_1V_1^{\gamma-1} = \dfrac{T_1}{4}(8V_1)^{\gamma-1}$, so $8^{\gamma-1} = 4$.
+> In powers of 2: $3(\gamma-1) = 2$, so $\gamma = \dfrac53$.
+> $\gamma = 5/3$ is a monatomic gas. Helium is the only one listed.
+! Diatomic $\mathrm{O_2}$ has $\gamma = 7/5$. $\mathrm{CO_2}$ and $\mathrm{NH_3}$ have lower values still.
+@ p26-5|Gravitation
+The escape velocity from planet A is $10$ km/s. Planet B has $10\%$ of A's density and $10\%$ of A's radius. The escape velocity from B, in m/s, is:
+- $1000\sqrt2$
+- $1000$
+- $200\sqrt5$
+- $100\sqrt{10}$
+= 4
+~ Write escape velocity in terms of density, since that is what you are given: $v_e = \sqrt{\dfrac{2GM}{R}} = R\sqrt{\dfrac{8\pi G\rho}{3}}$.
+> So $v_e \propto R\sqrt\rho$.
+> $\dfrac{v_B}{v_A} = 0.1\times\sqrt{0.1} = \dfrac{1}{10\sqrt{10}}$.
+> $v_B = \dfrac{10000}{10\sqrt{10}} = \dfrac{1000}{\sqrt{10}} = 100\sqrt{10} \approx 316$ m/s.
+! Using $v\propto\sqrt{M/R}$ and forgetting that $M$ also depends on $R^3$ gives a wrong ratio.
+@ p26-6|Units and dimensions
+Match each quantity with its dimensions.
+A. Spring constant, B. Thermal conductivity, C. Boltzmann constant, D. Inductive reactance.
+I. $[ML^2T^{-2}K^{-1}]$, II. $[MT^{-2}]$, III. $[ML^2T^{-3}A^{-2}]$, IV. $[MLT^{-3}K^{-1}]$
+- A-II, B-IV, C-I, D-III
+- A-I, B-IV, C-II, D-III
+- A-II, B-I, C-IV, D-III
+- A-III, B-II, C-IV, D-I
+= 1
+~ Get each from one defining equation, and start with the easiest to eliminate options quickly.
+> Spring constant $k = F/x$: $[MLT^{-2}]/[L] = [MT^{-2}]$, so A-II. Only two options survive.
+> Boltzmann constant: $E \sim k_BT$, so $[ML^2T^{-2}K^{-1}]$, giving C-I. That already settles the answer.
+> Check B: $\dfrac{dQ}{dt} = \kappa A\dfrac{dT}{dx}$ gives $\kappa = \dfrac{[ML^2T^{-3}][L]}{[L^2][K]} = [MLT^{-3}K^{-1}]$, so B-IV.
+> Check D: reactance is in ohms, $V/I = \dfrac{[ML^2T^{-3}A^{-1}]}{[A]} = [ML^2T^{-3}A^{-2}]$, so D-III.
+! In matching questions, work out only as many pairs as you need to isolate one option.
+@ p26-7|Electrostatics
+An electric field is $\vec E = Ax\,\hat i + By\,\hat j$ with $A = 10$ V/m² and $B = 5$ V/m². The potential at $(10, 20)$ m is $500$ V. The potential at the origin is:
+- 1000 V
+- 500 V
+- 2000 V
+- 0
+= 3
+~ $V_{\text{origin}} - V_{P} = \displaystyle\int_O^P\vec E\cdot d\vec r$. The potential falls as you move along the field.
+> $\displaystyle\int_0^{10}10x\,dx = 5(10)^2 = 500$ V.
+> $\displaystyle\int_0^{20}5y\,dy = \tfrac52(20)^2 = 1000$ V.
+> $V_O - 500 = 1500$, so $V_O = 2000$ V.
+! A sign slip gives $500-1500 = -1000$ V. Sanity check: the field points away from the origin, so the origin must be at the higher potential.
+@ p26-8|Electrostatics
+A pendulum bob of mass $m$ and charge $q$ hangs in a uniform horizontal electric field $E$. The tension in the string at equilibrium is:
+- $\sqrt{m^2g^2 - q^2E^2}$
+- $\sqrt{m^2g^2 + q^2E^2}$
+- $mg + qE$
+- $mg - qE$
+= 2
+~ At equilibrium the tension balances the resultant of weight and electric force, which are perpendicular.
+> Vertical: $T\cos\theta = mg$. Horizontal: $T\sin\theta = qE$.
+> Square and add: $T^2 = m^2g^2 + q^2E^2$.
+> $T = \sqrt{m^2g^2+q^2E^2}$, and the string settles at $\tan\theta = \dfrac{qE}{mg}$.
+! $mg \pm qE$ applies only when the field is vertical.
+@ p26-9|Rotational motion
+A solid sphere of mass $5$ kg and radius $10$ cm touches another solid sphere of mass $10$ kg and radius $20$ cm. Find the moment of inertia of the pair about their common tangent at the point of contact, in kg m².
+- 0.18
+- 0.63
+- 0.72
+- 0.36
+= 2
+~ A tangent is at distance $R$ from the centre, so by the parallel-axis theorem $I = \tfrac25MR^2 + MR^2 = \tfrac75MR^2$.
+> First sphere: $\tfrac75\times5\times(0.1)^2 = \tfrac75\times0.05 = 0.07$.
+> Second sphere: $\tfrac75\times10\times(0.2)^2 = \tfrac75\times0.4 = 0.56$.
+> Total $= 0.07+0.56 = 0.63$ kg m².
+! Using $\tfrac25MR^2$ alone gives $0.18$, which is offered as an option.
+@ p26-10|Atoms and nuclei
+A particle of mass $15.348$ amu is broken into four helium nuclei of mass $4.002$ amu each by absorbing a photon. Taking $1$ amu $= 1.66\times10^{-27}$ kg, $h = 6.6\times10^{-34}$ J s and $c = 3\times10^8$ m/s, the minimum photon frequency in kHz is:
+- $9\times10^{19}$
+- $9\times10^{20}$
+- $14.94\times10^{20}$
+- $14.94\times10^{19}$
+= 4
+~ The products are heavier than the original, so the photon must supply the missing mass-energy: $h\nu = \Delta m\,c^2$.
+> $\Delta m = 4(4.002) - 15.348 = 16.008 - 15.348 = 0.66$ amu.
+> $\Delta m\,c^2 = 0.66\times1.66\times10^{-27}\times9\times10^{16} = 9.86\times10^{-11}$ J.
+> $\nu = \dfrac{9.86\times10^{-11}}{6.6\times10^{-34}} = 1.494\times10^{23}$ Hz.
+> In kHz, divide by $10^3$: $1.494\times10^{20} = 14.94\times10^{19}$ kHz.
+! The question asks for kHz. Notice too that $0.66/6.6$ cancels neatly, which tells you not to multiply everything out.
+@ p26-11|Rotational motion
+Two discs are made of the same material. Their radii are in the ratio $\dfrac{R_1}{R_2} = 2$ and their moments of inertia about their central axes are equal. Their thicknesses satisfy $\dfrac{T_1}{T_2} = \dfrac1\alpha$. Find $\alpha$.
+= 16
+~ Mass is not given, so write it using density: $M = \rho\pi R^2T$.
+> $I = \tfrac12MR^2 = \tfrac12\rho\pi R^4T$.
+> Equal $I$ and equal $\rho$ give $R_1^4T_1 = R_2^4T_2$.
+> $\dfrac{T_1}{T_2} = \left(\dfrac{R_2}{R_1}\right)^4 = \dfrac1{16}$, so $\alpha = 16$.
+! Treating the masses as equal gives 4. Same material means same density, not same mass.
+@ p26-12|Ray optics
+Parallel light in air ($n=1$) strikes a convex spherical glass surface ($n=1.5$) of radius of curvature $50$ cm. Find the distance, in cm, of the point of convergence from the centre of curvature.
+= 100
+~ Single refracting surface: $\dfrac{n_2}{v} - \dfrac{n_1}{u} = \dfrac{n_2-n_1}{R}$.
+> Parallel light means $u = -\infty$, so $\dfrac{1.5}{v} = \dfrac{0.5}{50}$.
+> $v = 150$ cm from the pole, inside the glass.
+> The centre of curvature is $50$ cm from the pole on the same side, so the distance is $150-50 = 100$ cm.
+! Answering 150 is the trap. That is measured from the pole, and the question asks from the centre of curvature.
+@ p26-13|Electromagnetic waves
+In a non-magnetic medium a plane wave has $E_y = 20\sin(3\times10^6x - 4.5\times10^{14}t)$ V/m. Find the dielectric constant of the medium.
+= 4
+~ Wave speed is $v = \dfrac{\omega}{k}$, and for a non-magnetic medium $n = \sqrt{\varepsilon_r}$.
+> $v = \dfrac{4.5\times10^{14}}{3\times10^6} = 1.5\times10^8$ m/s.
+> $n = \dfrac cv = \dfrac{3\times10^8}{1.5\times10^8} = 2$.
+> $\varepsilon_r = n^2 = 4$.
+! The dielectric constant is $n^2$, not $n$. "Non-magnetic" tells you $\mu_r = 1$.

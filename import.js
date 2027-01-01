@@ -57,7 +57,7 @@ const toBlob = async p => { if (p.kind === 'img') { const i = await createImageB
 let D = null, job = null; // D is the draft being prepared: {step, files, pages, title, ...}
 const blank = () => ({ step: 'pick', title: '', dur: 180, neg: true, qs: [], note: '', ex: 'jee', pos: 4, negm: -1 });
 // Give every question the marks of the chosen exam, block by block within its subject
-function setMarks() { const x = EX[D.ex]; if (!x) { D.qs.forEach(q => q.mk = [D.pos || 4, -Math.abs(D.negm || 0), q.t === 'multi' ? 'adv' : undefined].filter(v => v !== undefined)); return; } const left = x.b.map(b => b[1]); D.qs.forEach(q => { const of = f => x.b.findIndex((b, i) => b[0] === q.s && f(b, i)); let i = of((b, i) => b[2] === q.t && left[i] > 0); if (i < 0) i = of(b => b[2] === q.t); if (i < 0) i = of(() => true); if (i < 0) i = 0; left[i]--; const b = x.b[i]; q.mk = q.t === 'multi' ? [b[3], b[4], b[5] || 'adv'] : [b[3], b[4]]; }); }
+function setMarks() { const x = EX[D.ex]; if (!x) { D.qs.forEach(q => q.mk = [D.pos || 4, -Math.abs(D.negm || 0), q.t === 'multi' ? 'adv' : undefined].filter(v => v !== undefined)); return; } blockMarks(x, D.qs).forEach((k, i) => D.qs[i].mk = k); }
 const exSel = id => `<select id="${id}">${Object.entries(EX).map(([k, x]) => `<option value="${k}" ${D.ex === k ? 'selected' : ''}>${x.n}</option>`).join('')}<option value="custom" ${D.ex === 'custom' ? 'selected' : ''}>Another exam, set it myself</option></select>`;
 function renderImport() {
   D ||= ls('draft') || blank(); const el = $('#v-import'), h = t => `<section class="in">${t}</section>`;

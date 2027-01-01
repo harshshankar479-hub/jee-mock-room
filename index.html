@@ -33,7 +33,7 @@ section.in{padding-top:clamp(26px,4vw,48px);padding-bottom:clamp(26px,4vw,48px)}
 <header id="top"><div class="in"><b>JEE mock room</b><nav aria-label="Main"><a href="#home">Test</a><a href="#papers">Papers</a><a href="#bank">Questions</a><a href="#import">Upload</a><a href="#mistakes">Mistakes</a><a href="#progress">Progress</a></nav></div></header>
 <main id="main">
 <div id="v-home" class="view">
-<div id="hero"><div class="in"><div><h1>Fill the bubbles. Sit a past-year JEE Main test.</h1><p>349 real questions from 2019 to 2026 papers, shift by shift, each with a full worked solution. Practise for BITSAT, NEET and other exams too, or upload your own paper.</p><div id="resume" hidden></div></div>
+<div id="hero"><div class="in"><div><h1>Fill the bubbles. Sit a past-year JEE Main test.</h1><p><span id="qn">349</span> real questions from 2019 to 2026 papers, shift by shift, each with a full worked solution. Practise for BITSAT, NEET and other exams too, or upload your own paper.</p><p id="lost" class="warn" hidden></p><div id="resume" hidden></div></div>
 <div class="omr" id="omr"><div class="strip"></div><div id="cfg"></div><div class="row foot"><span id="cfgsum" class="small"></span><button class="pen" id="start">Start the test</button></div></div></div></div>
 <section class="in"><h2>Ready-made tests</h2><div class="cards" id="presets"></div></section>
 <section class="in" id="exams" style="padding-top:0"></section>
@@ -71,5 +71,5 @@ footer.end{background:var(--field);border-top:1.5px solid var(--line);padding:22
 <footer class="end"><div class="in"><p>Questions are based on papers and recalled questions shared publicly after each shift. They are reworded and checked by solving, and some answer options were written for this site. Exam patterns follow the 2026 exams. Not affiliated with NTA or any exam body. Check the current bulletin for this year's pattern.</p></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
-<script src="bank.js"></script><script src="app.js"></script><script src="import.js"></script><script>boot()</script>
+<script src="shifts.js"></script><script src="bank.js"></script><script src="app.js"></script><script src="import.js"></script><script>boot()</script>
 </body></html>

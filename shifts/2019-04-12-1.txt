@@ -1,0 +1,481 @@
+# JEE Main 2019 · 12 Apr, Shift 1
+@ p39-1|Motion in a plane
+A shell fired at a fixed speed can hit a target at range $R$ by two paths, with flight times $t_1$ and $t_2$. Then $t_1t_2$ equals:
+- $\dfrac{2R}g$
+- $\dfrac Rg$
+- $\dfrac R{2g}$
+- $\dfrac{4R}g$
+= 1
+~ The two launch angles are complementary.
+> $t_1=\dfrac{2u\sin\theta}g,\ t_2=\dfrac{2u\cos\theta}g$.
+> $t_1t_2=\dfrac{2}{g}\cdot\dfrac{u^2\sin2\theta}g=\dfrac{2R}g$.
+! Keep the factor 2 from $\sin2\theta=2\sin\theta\cos\theta$.
+@ p39-4|Moving charges and magnetism
+A charged ring of radius $10$ cm spins at $40\pi$ rad/s about its axis. The field at its centre is $3.8\times10^{-9}$ T. With $\mu_0=4\pi\times10^{-7}$ SI units, the charge on it is about:
+- $3\times10^{-5}$ C
+- $4\times10^{-5}$ C
+- $2\times10^{-6}$ C
+- $7\times10^{-6}$ C
+= 1
+~ A spinning ring of charge is a current loop with $I=\dfrac{q\omega}{2\pi}$.
+> $B=\dfrac{\mu_0I}{2R}=\dfrac{\mu_0q\omega}{4\pi R}$.
+> $q=\dfrac{3.8\times10^{-9}\times0.1}{10^{-7}\times40\pi}\approx3\times10^{-5}$ C.
+! $\dfrac{\mu_0}{4\pi}=10^{-7}$ makes the arithmetic short.
+@ p39-8|Wave optics
+A film of refractive index $\mu$ covers one slit in Young's experiment. The central maximum moves by exactly one fringe width. The film's thickness is:
+- $\dfrac\lambda{\mu-1}$
+- $\dfrac{2\lambda}{\mu-1}$
+- $\dfrac\lambda{2(\mu-1)}$
+- $\dfrac\lambda{2\mu-1}$
+= 1
+~ The film adds an optical path of $(\mu-1)t$.
+> A shift of one fringe means an extra path of one wavelength.
+> $(\mu-1)t=\lambda$.
+! Use $(\mu-1)t$, not $\mu t$: the film replaces an equal thickness of air.
+@ p39-9|Wave optics
+A microscope objective has numerical aperture $1.25$. For light of wavelength $5000$ Å, the least separation it can resolve is about:
+- $0.24\,\mu$m
+- $0.12\,\mu$m
+- $0.38\,\mu$m
+- $0.48\,\mu$m
+= 1
+~ For a microscope, $d_{\min}=\dfrac{0.61\lambda}{\mathrm{NA}}$.
+> $\dfrac{0.61\times0.5}{1.25}=0.244\,\mu$m.
+! $1.22\lambda/D$ is for telescopes.
+@ p39-11|Motion in a plane
+A ball follows $y=2x-9x^2$ (SI units, $g=10$ m/s²). Its launch angle $\theta_0$ and speed $v_0$ are:
+- $\cos^{-1}\dfrac1{\sqrt5}$, $\dfrac53$ m/s
+- $\sin^{-1}\dfrac1{\sqrt5}$, $\dfrac53$ m/s
+- $\cos^{-1}\dfrac2{\sqrt5}$, $\dfrac35$ m/s
+- $\sin^{-1}\dfrac2{\sqrt5}$, $\dfrac35$ m/s
+= 1
+~ Compare with $y=x\tan\theta-\dfrac{gx^2}{2v^2\cos^2\theta}$.
+> $\tan\theta_0=2$, so $\cos\theta_0=\dfrac1{\sqrt5}$.
+> $\dfrac{10}{2v_0^2\cdot\frac15}=9$ gives $v_0^2=\dfrac{25}9$.
+! $\cos^2\theta=\dfrac15$ sits in the denominator of a denominator.
+@ p39-12|Work, energy and power
+A person of mass $M$ on a swing of length $L$ has angular amplitude $\theta_0$. Standing up at the lowest point raises the centre of mass by $\ell\ (\ell\ll L)$. The work done is close to:
+- $Mg\ell(1+\theta_0^2)$
+- $Mg\ell$
+- $Mg\ell(1-\theta_0^2)$
+- $Mg\ell\left(1+\dfrac{\theta_0^2}2\right)$
+= 1
+~ The work raises the centre of mass and also speeds it up, because angular momentum about the pivot is conserved.
+> At the lowest point $v^2=2gL(1-\cos\theta_0)\approx gL\theta_0^2$.
+> $v'=\dfrac{vL}{L-\ell}$, so the kinetic energy rises by about $\tfrac12Mv^2\cdot\dfrac{2\ell}L=Mg\ell\theta_0^2$.
+> Total: $Mg\ell+Mg\ell\theta_0^2$.
+! $Mg\ell$ alone ignores the gain in speed.
+@ p39-13|Electrostatics
+A point dipole $\vec p=-p_0\hat x$ is at the origin. At distance $d$ on the $y$-axis the potential $V$ and field $\vec E$ are:
+- $0,\ \dfrac{p_0\hat x}{4\pi\varepsilon_0d^3}$
+- $0,\ -\dfrac{p_0\hat x}{4\pi\varepsilon_0d^3}$
+- $\dfrac{p_0}{4\pi\varepsilon_0d^2},\ \dfrac{p_0\hat x}{4\pi\varepsilon_0d^3}$
+- $0,\ \dfrac{p_0\hat x}{2\pi\varepsilon_0d^3}$
+= 1
+~ The $y$-axis is the equatorial line of this dipole.
+> On it $V=0$ and $\vec E=-\dfrac{\vec p}{4\pi\varepsilon_0d^3}$.
+> With $\vec p=-p_0\hat x$, the field is along $+\hat x$.
+! Two minus signs combine here: one from the formula and one from $\vec p$.
+@ p39-18|Electromagnetic waves
+An EM wave has $\vec E=E_0\hat n\sin[\omega t+(6y-8z)]$. It travels along:
+- $\dfrac{-3\hat j+4\hat k}5$
+- $\dfrac{3\hat j-4\hat k}5$
+- $\dfrac{4\hat j-3\hat k}5$
+- $\dfrac{-4\hat j+3\hat k}5$
+= 1
+~ Write the phase as $\omega t-\vec k\cdot\vec r$.
+> $\vec k\cdot\vec r=-6y+8z$, so $\vec k=-6\hat j+8\hat k$ with size $10$.
+> The unit vector is $\dfrac{-3\hat j+4\hat k}5$.
+! A plus sign before the space part means travel in the opposite direction.
+@ p39-19|Thermal properties
+A brass wire of radius $1$ mm and length $0.2$ m hangs at $40^\circ$C. A mass $M$ is attached, and on cooling to $20^\circ$C the wire returns to $0.2$ m. Find $M$ in kg to the nearest integer. ($\alpha=10^{-5}/^\circ$C, $Y=10^{11}$ N/m², $g=10$ m/s²)
+= 6
+~ The stretch due to the load equals the shrinkage due to cooling.
+> $\dfrac{Mg}{AY}=\alpha\Delta T$.
+> $M=\dfrac{\pi\times10^{-6}\times10^{11}\times10^{-5}\times20}{10}=2\pi\approx6.28$ kg.
+! The length cancels, so it is not needed.
+@ p39-22|Kinetic theory
+Two moles of helium are mixed with three moles of hydrogen (rigid molecules). With $R=8.3$ J/mol K, the molar specific heat at constant volume is, in J/mol K:
+- 17.4
+- 21.6
+- 15.7
+- 19.7
+= 1
+~ Average $C_v$ by moles.
+> He: $\tfrac32R$. Rigid $\mathrm{H_2}$: $\tfrac52R$.
+> $C_v=\dfrac{2(1.5)+3(2.5)}5R=2.1R=17.4$.
+! Average the heat capacities and not the values of $\gamma$.
+@ p39-23|Units and dimensions
+Which combination has the dimensions of electrical resistance?
+- $\sqrt{\dfrac{\mu_0}{\varepsilon_0}}$
+- $\sqrt{\dfrac{\varepsilon_0}{\mu_0}}$
+- $\dfrac{\mu_0}{\varepsilon_0}$
+- $\dfrac1{\sqrt{\mu_0\varepsilon_0}}$
+= 1
+~ This is the impedance of free space, about $377\,\Omega$.
+> $[\mu_0]=$ H/m and $[\varepsilon_0]=$ F/m, so $\dfrac{\mu_0}{\varepsilon_0}$ has units H/F.
+> $\sqrt{L/C}$ has the units of ohms, as in an LC circuit.
+! $\dfrac1{\sqrt{\mu_0\varepsilon_0}}$ is the speed of light.
+@ p39-24|Thermal properties
+$M_1$ g of ice at $-10^\circ$C (specific heat $0.5$ cal/g°C) is mixed with $M_2$ g of water at $50^\circ$C. The result is all water at $0^\circ$C. The latent heat of ice in cal/g is:
+- $\dfrac{50M_2}{M_1}-5$
+- $\dfrac{50M_2}{M_1}$
+- $\dfrac{5M_2}{M_1}-5$
+- $\dfrac{5M_1}{M_2}-50$
+= 1
+~ Heat lost by the water equals heat gained by the ice.
+> Ice: $M_1(0.5)(10)+M_1L=5M_1+M_1L$. Water: $50M_2$.
+> $L=\dfrac{50M_2}{M_1}-5$.
+! Warming the ice to $0^\circ$C comes before melting it.
+@ p39-25|Conservation of momentum
+A $50$ kg man and his $20$ kg son stand facing each other on a frictionless floor. They push apart so that the son moves at $0.70$ m/s relative to the man. The man's speed over the floor is:
+- $0.20$ m/s
+- $0.28$ m/s
+- $0.47$ m/s
+- $0.14$ m/s
+= 1
+~ Total momentum stays zero, and the relative speed is the sum of the two speeds.
+> $50v_m=20v_s$ and $v_m+v_s=0.70$.
+> $v_s=2.5v_m$, so $3.5v_m=0.70$ and $v_m=0.20$ m/s.
+! $0.70$ m/s is not the son's speed over the floor.
+@ p39-27|Atoms and nuclei
+An excited $\mathrm{He^+}$ ion emits photons of $108.5$ nm and then $30.4$ nm to reach the ground state. Find the starting quantum number. Use $E=\dfrac{1240\text{ eV}}{\lambda(\text{nm})}$.
+= 5
+~ Add the photon energies and compare with $54.4\left(1-\dfrac1{n^2}\right)$ eV.
+> $\dfrac{1240}{108.5}=11.4$ eV and $\dfrac{1240}{30.4}=40.8$ eV. Total: $52.2$ eV.
+> $\dfrac1{n^2}=1-\dfrac{52.2}{54.4}\approx0.04$, so $n=5$.
+! Use $13.6Z^2=54.4$ eV, not $13.6$ eV.
+@ c39-2|Solutions
+The mole fraction of the solvent in an aqueous solution is $0.8$. Its molality is:
+- $13.88$ mol/kg
+- $1.388$ mol/kg
+- $13.88\times10^{-2}$ mol/kg
+- $13.88\times10^{-3}$ mol/kg
+= 1
+~ Take one mole of solution in total.
+> Solute: $0.2$ mol. Water: $0.8\times18=14.4$ g.
+> $m=\dfrac{0.2}{0.0144}=13.88$ mol/kg.
+! The $0.8$ is the solvent, not the solute.
+@ c39-3|Biomolecules
+Glucose and galactose have the same configuration at every carbon except:
+- C-4
+- C-2
+- C-3
+- C-5
+= 1
+~ They are epimers: they differ at just one chiral centre.
+> Glucose and galactose differ at C-4.
+> Glucose and mannose differ at C-2.
+! Do not mix up these two standard pairs.
+@ c39-4|Equilibrium
+The $K_{sp}$ of $\mathrm{Al(OH)_3}$ is $2.4\times10^{-24}$. Its molar solubility in $0.2$ M NaOH is:
+- $3\times10^{-22}$
+- $3\times10^{-19}$
+- $12\times10^{-21}$
+- $12\times10^{-23}$
+= 1
+~ The common ion fixes $[\mathrm{OH^-}]$ at $0.2$ M.
+> $K_{sp}=s(0.2)^3$.
+> $s=\dfrac{2.4\times10^{-24}}{8\times10^{-3}}=3\times10^{-22}$ M.
+! Cube the hydroxide concentration.
+@ c39-6|Biomolecules
+Which statement about RNA is not true?
+- It always has a double-stranded $\alpha$-helix structure
+- It controls the synthesis of proteins
+- It is found in the nucleus of the cell
+- It usually does not replicate
+= 1
+~ RNA is normally a single strand.
+> The double helix is the structure of DNA. RNA may fold back on itself in places, but it is not a double helix throughout.
+> The other three statements are standard facts about RNA.
+! Watch for "not true" in the question.
+@ c39-7|Chemical thermodynamics
+The enthalpy of sublimation of iodine is $24$ cal/g at $200^\circ$C. The specific heats of solid and vapour are $0.055$ and $0.031$ cal/g K. Find the enthalpy of sublimation at $250^\circ$C in cal/g.
+= 22.8
+~ Kirchhoff's relation: $\Delta H_2=\Delta H_1+\Delta C_p(T_2-T_1)$.
+> $\Delta C_p=0.031-0.055=-0.024$.
+> $24-0.024\times50=22.8$.
+! $\Delta C_p$ is product minus reactant, so vapour minus solid.
+@ c39-9|Organic analysis
+An organic compound is fused with sodium peroxide and boiled with nitric acid. Ammonium molybdate then gives a yellow precipitate. The element present is:
+- phosphorus
+- sulphur
+- nitrogen
+- fluorine
+= 1
+~ This is the standard test for phosphorus.
+> Sodium peroxide oxidises phosphorus to phosphate.
+> Phosphate with ammonium molybdate gives yellow ammonium phosphomolybdate, $\mathrm{(NH_4)_3PO_4\cdot12MoO_3}$.
+! Sulphur is tested by barium chloride, which gives a white precipitate.
+@ c39-11|Chemical thermodynamics
+An ideal gas expands from $1$ L to $10$ L against a constant external pressure of $1$ bar. The work done on the gas in kJ is:
+- $-0.9$
+- $-9.0$
+- $-2.0$
+- $+10.0$
+= 1
+~ $w=-P_{ext}\Delta V$ for an irreversible expansion.
+> $w=-1\times9=-9$ L bar.
+> $1$ L bar $=100$ J, so $w=-900$ J $=-0.9$ kJ.
+! Forgetting the conversion gives $-9$.
+@ c39-12|Hydrocarbons
+Propene reacts with chlorine in water. The main product is:
+- $\mathrm{CH_3CH(OH)CH_2Cl}$
+- $\mathrm{CH_3CHClCH_2OH}$
+- $\mathrm{CH_3CHClCH_2Cl}$
+- $\mathrm{CH_3CH(OH)CH_2OH}$
+= 1
+~ Chlorine forms a cyclic chloronium ion. Water then attacks the carbon that carries more positive charge.
+> That is the more substituted carbon, C2, so OH ends up there.
+> Cl stays on C1, giving 1-chloropropan-2-ol.
+! Water is in large excess, so the chlorohydrin wins over the dichloride.
+@ c39-13|Chemical kinetics
+For $x\mathrm A\to y\mathrm B$, $\log_{10}\left[-\dfrac{d[\mathrm A]}{dt}\right]=\log_{10}\left[\dfrac{d[\mathrm B]}{dt}\right]+0.3010$. A and B can be:
+- $\mathrm{C_2H_4}$ and $\mathrm{C_4H_8}$
+- $\mathrm{N_2O_4}$ and $\mathrm{NO_2}$
+- $\mathrm{C_2H_2}$ and $\mathrm{C_6H_6}$
+- $n$-butane and isobutane
+= 1
+~ $0.3010=\log2$, so A disappears twice as fast as B forms.
+> $\dfrac xy=2$, so the reaction is $\mathrm{2A\to B}$.
+> $\mathrm{2C_2H_4\to C_4H_8}$ fits.
+! $\mathrm{N_2O_4\to2NO_2}$ has the ratio the other way round.
+@ c39-16|Periodic properties
+For the element with $Z=15$, the group number, number of valence electrons and valency are:
+- 15, 5 and 3
+- 16, 6 and 3
+- 15, 6 and 2
+- 16, 5 and 2
+= 1
+~ Write the configuration: $[\mathrm{Ne}]3s^23p^3$.
+> This is phosphorus, in group 15 with $5$ valence electrons.
+> It needs three more for an octet, so its usual valency is $3$.
+! Group number for $p$-block elements is $10$ plus the valence electrons.
+@ c39-18|Mole concept
+$5$ mol of $\mathrm{AB_2}$ has mass $125\times10^{-3}$ kg and $10$ mol of $\mathrm{A_2B_2}$ has mass $300\times10^{-3}$ kg. The molar masses of A and B in kg/mol are:
+- $5\times10^{-3}$ and $10\times10^{-3}$
+- $10\times10^{-3}$ and $5\times10^{-3}$
+- $25\times10^{-3}$ and $50\times10^{-3}$
+- $50\times10^{-3}$ and $25\times10^{-3}$
+= 1
+~ Find each molar mass, then solve two equations.
+> $A+2B=25$ and $2A+2B=30$ (in g/mol).
+> Subtract: $A=5$, so $B=10$.
+! Divide by the number of moles first.
+@ c39-22|Electrochemistry
+Standard potentials: $\mathrm{Co^{3+}/Co^{2+}}$ $+1.81$ V, $\mathrm{Pb^{4+}/Pb^{2+}}$ $+1.67$ V, $\mathrm{Ce^{4+}/Ce^{3+}}$ $+1.61$ V, $\mathrm{Bi^{3+}/Bi}$ $+0.20$ V. The increasing order of oxidising power is:
+- $\mathrm{Bi^{3+}<Ce^{4+}<Pb^{4+}<Co^{3+}}$
+- $\mathrm{Co^{3+}<Pb^{4+}<Ce^{4+}<Bi^{3+}}$
+- $\mathrm{Ce^{4+}<Pb^{4+}<Bi^{3+}<Co^{3+}}$
+- $\mathrm{Bi^{3+}<Pb^{4+}<Ce^{4+}<Co^{3+}}$
+= 1
+~ The higher the reduction potential, the stronger the oxidising agent.
+> Order of potentials: $0.20<1.61<1.67<1.81$.
+! Check whether the question wants increasing or decreasing order.
+@ m39-1|Indefinite integration
+$\displaystyle\int\frac{2x^3-1}{x^4+x}dx$ equals:
+- $\ln\left|\dfrac{x^3+1}x\right|+C$
+- $\ln\left|\dfrac{x^3+1}{x^2}\right|+C$
+- $\dfrac12\ln\left|\dfrac{x^3+1}{x}\right|+C$
+- $\ln\left|\dfrac{x}{x^3+1}\right|+C$
+= 1
+~ Divide top and bottom by $x^2$ so that the top is the derivative of the bottom.
+> $\displaystyle\int\frac{2x-\frac1{x^2}}{x^2+\frac1x}dx=\ln\left|x^2+\frac1x\right|+C$.
+> $x^2+\dfrac1x=\dfrac{x^3+1}x$.
+! Partial fractions also work but take much longer.
+@ m39-2|Functions
+Let $f(x)=\sqrt x$, $g(x)=\tan x$ and $h(x)=\dfrac{1-x^2}{1+x^2}$. If $\phi(x)=h(f(g(x)))$, then $\phi\!\left(\dfrac\pi3\right)$ is:
+- $\tan\dfrac{11\pi}{12}$
+- $\tan\dfrac\pi{12}$
+- $\tan\dfrac{5\pi}{12}$
+- $\tan\dfrac{7\pi}{12}$
+= 1
+~ Simplify the composition before putting in the value.
+> $\phi(x)=\dfrac{1-\tan x}{1+\tan x}=\tan\left(\dfrac\pi4-x\right)$.
+> $\tan\left(-\dfrac\pi{12}\right)=\tan\left(\pi-\dfrac\pi{12}\right)=\tan\dfrac{11\pi}{12}$.
+! The value is negative, which rules out $\tan\dfrac\pi{12}$.
+@ m39-3|Definite integration
+If $\displaystyle\int_0^{\pi/2}\frac{\cot x}{\cot x+\operatorname{cosec}x}dx=m(\pi+n)$, find $mn$.
+= -1
+~ Turn everything into sine and cosine.
+> The integrand is $\dfrac{\cos x}{1+\cos x}=1-\dfrac12\sec^2\dfrac x2$.
+> The integral is $\dfrac\pi2-1=\dfrac12(\pi-2)$.
+> $m=\dfrac12,\ n=-2$, so $mn=-1$.
+! $n$ carries its sign: it is $-2$.
+@ m39-4|Sequences and series
+$\alpha,\beta$ are the roots of $375x^2-25x-2=0$. Then $\displaystyle\sum_{r=1}^\infty\alpha^r+\sum_{r=1}^\infty\beta^r$ equals:
+- $\dfrac1{12}$
+- $\dfrac{21}{346}$
+- $\dfrac{29}{358}$
+- $\dfrac7{116}$
+= 1
+~ Both roots are small, so these are infinite GPs. Use the sum and product of the roots.
+> $\dfrac\alpha{1-\alpha}+\dfrac\beta{1-\beta}=\dfrac{S-2P}{1-S+P}$.
+> $S=\dfrac{25}{375}$ and $P=-\dfrac2{375}$, giving $\dfrac{29}{348}=\dfrac1{12}$.
+! The sums start at $r=1$, so the first term is $\alpha$, not 1.
+@ m39-5|Complex numbers
+The equation $|z-i|=|z-1|$ represents:
+- the line through the origin with slope $1$
+- the line through the origin with slope $-1$
+- a circle of radius $1$
+- a circle of radius $\dfrac12$
+= 1
+~ Points equidistant from two fixed points lie on their perpendicular bisector.
+> The points are $(0,1)$ and $(1,0)$.
+> The bisector is $y=x$.
+! The line joining the two points has slope $-1$. The bisector is perpendicular to it.
+@ m39-6|Differentiation
+If $e^y+xy=e$, the ordered pair $\left(\dfrac{dy}{dx},\dfrac{d^2y}{dx^2}\right)$ at $x=0$ is:
+- $\left(-\dfrac1e,\dfrac1{e^2}\right)$
+- $\left(\dfrac1e,\dfrac1{e^2}\right)$
+- $\left(-\dfrac1e,-\dfrac1{e^2}\right)$
+- $\left(\dfrac1e,-\dfrac1{e^2}\right)$
+= 1
+~ Differentiate implicitly twice and put in $x=0$, $y=1$.
+> $e^yy'+y+xy'=0$ gives $y'=-\dfrac1e$.
+> $e^yy''+e^y(y')^2+2y'+xy''=0$ gives $ey''+\dfrac1e-\dfrac2e=0$, so $y''=\dfrac1{e^2}$.
+! Find $y$ at $x=0$ first: $e^y=e$ gives $y=1$.
+@ m39-7|Permutations and combinations
+In how many ways can $10$ objects be chosen from $31$, of which $10$ are identical and $21$ are distinct?
+- $2^{20}$
+- $2^{20}-1$
+- $2^{20}+1$
+- $2^{21}$
+= 1
+~ Choose how many distinct objects to take. The rest are filled with identical ones in one way.
+> Number of ways: $\displaystyle\sum_{k=0}^{10}{}^{21}C_k$.
+> That is exactly half of all $2^{21}$ subsets, because $21$ is odd. So $2^{20}$.
+! Identical objects give one way for each count, not $^{10}C_r$.
+@ m39-8|Application of derivatives
+Let $m$ be the least $k$ for which $f(x)=x\sqrt{kx-x^2}$ is increasing on $[0,3]$, and let $M$ be the maximum of $f$ on $[0,3]$ when $k=m$. Then $(m,M)$ is:
+- $(4,3\sqrt3)$
+- $(4,3\sqrt2)$
+- $(3,3\sqrt3)$
+- $(5,3\sqrt6)$
+= 1
+~ Find where $f'\ge0$ over the whole interval.
+> $f'(x)=\dfrac{3kx-4x^2}{2\sqrt{kx-x^2}}\ge0$ needs $k\ge\dfrac{4x}3$ for all $x\le3$.
+> So $m=4$. Since $f$ increases, $M=f(3)=3\sqrt{12-9}=3\sqrt3$.
+! The condition must hold at the worst point, $x=3$.
+@ m39-9|Circles
+Circles of radii $5$ cm and $12$ cm cut each other at $90^\circ$. The length of their common chord in cm is:
+- $\dfrac{120}{13}$
+- $\dfrac{60}{13}$
+- $\dfrac{13}2$
+- $\dfrac{13}5$
+= 1
+~ The radii to an intersection point are perpendicular, so the centres and that point form a right triangle.
+> Distance between centres: $13$.
+> Half the chord is the height to the hypotenuse: $\dfrac{5\times12}{13}=\dfrac{60}{13}$. Double it.
+! $\dfrac{60}{13}$ is only half of the chord.
+@ m39-10|Binomial theorem
+Find the coefficient of $x^{18}$ in $(1+x)(1-x)^{10}(1+x+x^2)^9$.
+= 84
+~ Combine $(1-x)^9(1+x+x^2)^9=(1-x^3)^9$.
+> The product is $(1-x^2)(1-x^3)^9$.
+> $x^{18}$ from $(1-x^3)^9$: $^9C_6=84$. The other part needs $x^{16}$, which is not a multiple of 3.
+! Pair one factor $(1-x)$ with $(1+x)$ and keep nine for the cube.
+@ m39-12|Area under curves
+The area of $\{(x,y):y^2\le4x,\ x+y\le1,\ x\ge0,\ y\ge0\}$ is $a\sqrt2+b$. Find $a-b$.
+= 6
+~ The boundary is the parabola up to where it meets the line, then the line.
+> $(1-x)^2=4x$ gives $x_0=3-2\sqrt2=(\sqrt2-1)^2$.
+> Area: $\dfrac43(\sqrt2-1)^3+\dfrac12(1-x_0)^2=\dfrac43(5\sqrt2-7)+2(3-2\sqrt2)$.
+> $=\dfrac83\sqrt2-\dfrac{10}3$, so $a-b=\dfrac83+\dfrac{10}3=6$.
+! $x_0$ is a perfect square, which makes $x_0^{3/2}$ easy.
+@ m39-13|Statistics
+Ten observations: the first four have mean $11$, the other six have mean $16$, and the sum of all squares is $2000$. Find the standard deviation.
+= 2
+~ $\sigma^2=\dfrac{\sum x^2}n-\bar x^2$.
+> Mean: $\dfrac{44+96}{10}=14$.
+> $\sigma^2=200-196=4$, so $\sigma=2$.
+! Take the square root at the end.
+@ m39-14|Matrices and determinants
+$A$ is symmetric, $B$ is skew-symmetric and $A+B=\begin{bmatrix}2&3\\5&-1\end{bmatrix}$. Then $AB$ is:
+- $\begin{bmatrix}4&-2\\-1&-4\end{bmatrix}$
+- $\begin{bmatrix}4&-2\\1&-4\end{bmatrix}$
+- $\begin{bmatrix}-4&2\\1&4\end{bmatrix}$
+- $\begin{bmatrix}-4&-2\\-1&4\end{bmatrix}$
+= 1
+~ Any square matrix $X$ splits as $\dfrac{X+X^T}2+\dfrac{X-X^T}2$.
+> $A=\begin{bmatrix}2&4\\4&-1\end{bmatrix}$ and $B=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$.
+> Multiply: $AB=\begin{bmatrix}4&-2\\-1&-4\end{bmatrix}$.
+! Check that $A+B$ gives the original before multiplying.
+@ m39-15|Vectors
+Let $\vec a=3\hat i+2\hat j+2\hat k$ and $\vec b=\hat i+2\hat j-2\hat k$. A vector of size $12$ perpendicular to both $\vec a+\vec b$ and $\vec a-\vec b$ is:
+- $4(2\hat i-2\hat j-\hat k)$
+- $4(2\hat i+2\hat j+\hat k)$
+- $4(2\hat i+2\hat j-\hat k)$
+- $4(-2\hat i-2\hat j+\hat k)$
+= 1
+~ It is along the cross product of the two vectors.
+> $\vec a+\vec b=(4,4,0)$ and $\vec a-\vec b=(2,0,4)$.
+> Cross product: $(16,-16,-8)=8(2,-2,-1)$. The vector $(2,-2,-1)$ has size $3$, so multiply it by $4$.
+! You can also test the options: each dot product must be zero.
+@ m39-16|Matrices and determinants
+$B=\begin{bmatrix}5&2\alpha&1\\0&2&1\\\alpha&3&-1\end{bmatrix}$ is the inverse of a $3\times3$ matrix $A$. Find the sum of all $\alpha$ for which $\det A+1=0$.
+= 1
+~ $\det B=\dfrac1{\det A}$.
+> $\det A=-1$ means $\det B=-1$.
+> $\det B=2\alpha^2-2\alpha-25$. So $\alpha^2-\alpha-12=0$.
+> The sum of roots is $1$.
+! You do not need the roots, only their sum.
+@ m39-17|Application of derivatives
+The top of a $2$ m ladder slides down a wall at $25$ cm/s. When the top is $1$ m above the floor, the foot slides away at:
+- $\dfrac{25}{\sqrt3}$ cm/s
+- $25\sqrt3$ cm/s
+- $25$ cm/s
+- $\dfrac{25}3$ cm/s
+= 1
+~ Differentiate $x^2+y^2=4$ with respect to time.
+> $x\dfrac{dx}{dt}=-y\dfrac{dy}{dt}$.
+> At $y=1$, $x=\sqrt3$: $\dfrac{dx}{dt}=\dfrac{1\times25}{\sqrt3}$ cm/s.
+! Only the ratio $\dfrac yx$ matters, so metres and centimetres do not clash.
+@ m39-18|Trigonometry
+The graph of $y=\sin x\sin(x+2)-\sin^2(x+1)$ is a straight line lying in:
+- the third and fourth quadrants only
+- the first, second and fourth quadrants
+- the first, third and fourth quadrants
+- the second and third quadrants only
+= 1
+~ Use $\sin(A-B)\sin(A+B)=\sin^2A-\sin^2B$ with $A=x+1$, $B=1$.
+> $\sin x\sin(x+2)=\sin^2(x+1)-\sin^21$.
+> $y=-\sin^21$, a horizontal line below the $x$-axis.
+! The $1$ and $2$ are in radians.
+@ m39-19|Sequences and series
+$S_n$ is the sum of the first $n$ terms of an AP. If $S_4=16$ and $S_6=-48$, find $S_{10}$.
+= -320
+~ Write two equations in $a$ and $d$.
+> $2a+3d=8$ and $2a+5d=-16$.
+> $d=-12$, $a=22$.
+> $S_{10}=5(44-108)=-320$.
+! Divide $S_6=3(2a+5d)$ by 3, not by 6.
+@ m39-20|Limits and continuity
+$f$ is continuously differentiable with $f(2)=6$ and $f'(2)=\dfrac1{48}$. If $\displaystyle\int_6^{f(x)}4t^3dt=(x-2)g(x)$, find $\displaystyle\lim_{x\to2}g(x)$.
+= 18
+~ The limit is a $\frac00$ form, so use L'Hôpital's rule with Leibniz' rule.
+> $\lim g(x)=\lim\dfrac{4f(x)^3f'(x)}1$.
+> $=4\times216\times\dfrac1{48}=18$.
+! Do not forget the factor $f'(x)$ from the upper limit.
+@ m39-21|Inverse trigonometric functions
+$\sin^{-1}\dfrac{12}{13}-\sin^{-1}\dfrac35$ equals:
+- $\dfrac\pi2-\sin^{-1}\dfrac{56}{65}$
+- $\pi-\sin^{-1}\dfrac{63}{65}$
+- $\dfrac\pi2-\cos^{-1}\dfrac9{65}$
+- $\pi-\cos^{-1}\dfrac{33}{65}$
+= 1
+~ Take the sine of the difference, then rewrite it.
+> $\sin(A-B)=\dfrac{12}{13}\cdot\dfrac45-\dfrac5{13}\cdot\dfrac35=\dfrac{33}{65}$.
+> So $\cos(A-B)=\dfrac{56}{65}$ and $A-B=\cos^{-1}\dfrac{56}{65}=\dfrac\pi2-\sin^{-1}\dfrac{56}{65}$.
+! The direct answer $\sin^{-1}\dfrac{33}{65}$ is not listed, so convert it.
+@ m39-22|Probability
+Three of the six vertices of a regular hexagon are chosen at random. The probability that they form an equilateral triangle is:
+- $\dfrac1{10}$
+- $\dfrac15$
+- $\dfrac3{10}$
+- $\dfrac3{20}$
+= 1
+~ Count the equilateral triangles directly.
+> Taking alternate vertices gives $2$ triangles.
+> Total choices: $^6C_3=20$. Probability: $\dfrac2{20}=\dfrac1{10}$.
+! There are two such triangles, not one.

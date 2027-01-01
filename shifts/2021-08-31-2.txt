@@ -1,0 +1,400 @@
+# JEE Main 2021 · 31 Aug, Shift 2
+@ p41-1|Mechanical properties of solids
+Four identical hollow steel columns hold up a $50\times10^3$ kg structure. Each has inner radius $50$ cm and outer radius $100$ cm. With $Y=2.0\times10^{11}$ Pa and $g=9.8$ m/s², the compressive strain in each is:
+- $2.60\times10^{-7}$
+- $1.04\times10^{-6}$
+- $1.87\times10^{-3}$
+- $7.07\times10^{-4}$
+= 1
+~ Strain is stress divided by $Y$, and each column takes a quarter of the load.
+> Load on each: $\dfrac{50\times10^3\times9.8}4=1.225\times10^5$ N.
+> Area: $\pi(1^2-0.5^2)=2.36$ m².
+> Strain: $\dfrac{1.225\times10^5}{2.36\times2\times10^{11}}=2.6\times10^{-7}$.
+! Forgetting to divide by four gives the value $1.04\times10^{-6}$.
+@ p41-2|Moving charges and magnetism
+A current of $1.5$ A flows clockwise round an equilateral triangle of side $9$ cm. The field at its centroid is:
+- $3\times10^{-5}$ T, into the plane
+- $3\times10^{-5}$ T, out of the plane
+- $3\times10^{-7}$ T, into the plane
+- $2\sqrt3\times10^{-5}$ T, out of the plane
+= 1
+~ Add the equal fields of three finite wires.
+> Distance to each side: $r=\dfrac{9}{2\sqrt3}=2.6$ cm. Each side subtends $60^\circ$ on either side.
+> $B=3\times\dfrac{\mu_0I}{4\pi r}(2\sin60^\circ)=3\times10^{-5}$ T.
+> Clockwise current gives a field into the plane.
+! Use the distance to the side, not to the vertex.
+@ p41-3|Rotational motion
+Two solid spheres, each of mass $1.5$ kg and radius $50$ cm, are fixed to the ends of a light rod with their centres $5$ m apart. Find the moment of inertia in kg m² about the axis through the rod's midpoint and perpendicular to it.
+= 19.05
+~ Use the parallel-axis theorem for each sphere.
+> Each: $\dfrac25(1.5)(0.25)+1.5(2.5)^2=0.15+9.375=9.525$.
+> Two spheres: $19.05$.
+! The distance to the axis is $2.5$ m, half the separation.
+@ p41-4|Vectors
+$\vec P\perp\vec Q$. Forces $\vec P+\vec Q$ and $\vec P-\vec Q$ have resultant $\sqrt{3(P^2+Q^2)}$ when the angle between them is $\theta_1$ and $\sqrt{2(P^2+Q^2)}$ when it is $\theta_2$.
+Statement I: $\theta_1<\theta_2$. Statement II: $\theta_1=60^\circ$ and $\theta_2=90^\circ$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Both forces have the same size, $s=\sqrt{P^2+Q^2}$, because $\vec P\perp\vec Q$.
+> $R^2=2s^2(1+\cos\theta)$.
+> $R^2=3s^2$ gives $\cos\theta_1=\dfrac12$ and $\theta_1=60^\circ$. $R^2=2s^2$ gives $\theta_2=90^\circ$.
+> Both statements hold.
+! A larger angle always means a smaller resultant.
+@ p41-5|Atoms and nuclei
+A free electron of energy $2.6$ eV is captured by $\mathrm{H^+}$, forming hydrogen in the first excited state and a photon. With $h=6.6\times10^{-34}$ J s, the photon's frequency is:
+- $1.45\times10^{15}$ Hz
+- $1.45\times10^{9}$ Hz
+- $0.19\times10^{15}$ Hz
+- $9\times10^{27}$ Hz
+= 1
+~ The photon takes the electron's kinetic energy plus the binding energy of the level.
+> First excited state: $-3.4$ eV.
+> Photon energy: $2.6+3.4=6.0$ eV.
+> $\nu=\dfrac{6\times1.6\times10^{-19}}{6.6\times10^{-34}}=1.45\times10^{15}$ Hz.
+! Subtracting ($3.4-2.6=0.8$ eV) gives the value $0.19\times10^{15}$ Hz.
+@ p41-6|Heat transfer
+The space between concentric shells of radii $r_1<r_2$ is filled with material of conductivity $K$. The shells are at $\theta_1<\theta_2$. The radial rate of heat flow is:
+- $\dfrac{4\pi Kr_1r_2(\theta_2-\theta_1)}{r_2-r_1}$
+- $\dfrac{\pi Kr_1r_2(\theta_2-\theta_1)}{r_2-r_1}$
+- $\dfrac{K(\theta_2-\theta_1)}{r_2-r_1}$
+- $\dfrac{K(\theta_2-\theta_1)(r_2-r_1)}{4\pi r_1r_2}$
+= 1
+~ The area changes with radius, so add up the thermal resistance of thin shells.
+> $R=\displaystyle\int_{r_1}^{r_2}\frac{dr}{4\pi Kr^2}=\frac1{4\pi K}\left(\frac1{r_1}-\frac1{r_2}\right)$.
+> Rate $=\dfrac{\theta_2-\theta_1}R$.
+! $\dfrac{KA\Delta\theta}d$ works only when the area is constant.
+@ p41-7|Dual nature of matter
+Two ideal gases, one of electrons and one of protons, have the same temperature and number of particles. The ratio of the position uncertainty of an electron to that of a proton is proportional to:
+- $\sqrt{\dfrac{m_p}{m_e}}$
+- $\sqrt{\dfrac{m_e}{m_p}}$
+- $\dfrac{m_p}{m_e}$
+- $\left(\dfrac{m_p}{m_e}\right)^{3/2}$
+= 1
+~ $\Delta x\sim\dfrac\hbar{\Delta p}$, and the spread in momentum is of the order of the thermal momentum.
+> At one temperature $p\sim\sqrt{3mk_BT}$, so $p\propto\sqrt m$.
+> $\dfrac{\Delta x_e}{\Delta x_p}=\dfrac{p_p}{p_e}=\sqrt{\dfrac{m_p}{m_e}}$.
+! The lighter particle is the more spread out.
+@ p41-8|Oscillations
+A pendulum has period $T$ in air. It is placed in a liquid whose density is $\dfrac14$ of the bob's, and its thread is made longer by $\dfrac13$. Ignoring drag, the new period is:
+- $\dfrac43T$
+- $T$
+- $\dfrac34T$
+- $\dfrac32T$
+= 1
+~ Buoyancy reduces the effective gravity.
+> $g'=g\left(1-\dfrac14\right)=\dfrac34g$ and $l'=\dfrac43l$.
+> $T'=T\sqrt{\dfrac{4/3}{3/4}}=\dfrac43T$.
+! Both changes make the period longer.
+@ p41-10|Units and dimensions
+If velocity $V$, time $T$ and force $F$ are the base quantities, the dimensions of mass are:
+- $[FTV^{-1}]$
+- $[FT^{-1}V^{-1}]$
+- $[FT^2V]$
+- $[FVT^{-1}]$
+= 1
+~ Start from $F=ma$.
+> $a=\dfrac VT$, so $m=\dfrac{FT}V$.
+! Impulse $FT=mV$ gives this at once.
+@ p41-11|Electromagnetic waves
+In an EM wave, $\vec B=B_0\dfrac{\hat i+\hat j}{\sqrt2}\cos(kz-\omega t)$. At $t=0$, charges $4\pi$ C at $z=\dfrac\pi k$ and $2\pi$ C at $z=\dfrac{3\pi}k$ both move with velocity $0.5c\,\hat i$. The ratio of the forces on them is:
+- $2:1$
+- $1:2$
+- $2\sqrt2:1$
+- $\sqrt2:1$
+= 1
+~ Compare the fields at the two points first.
+> $\cos\pi=\cos3\pi=-1$, so both charges feel the same $\vec E$ and $\vec B$.
+> The velocities are equal too, so force is proportional to charge: $4\pi:2\pi=2:1$.
+! There is no need to work out $\vec E$ or any cross product.
+@ p41-14|Kinetic theory
+A mixture of hydrogen and oxygen has volume $500$ cm³, temperature $300$ K, pressure $400$ kPa and mass $0.76$ g. The ratio of the mass of oxygen to that of hydrogen is:
+- $16:3$
+- $3:16$
+- $8:3$
+- $3:8$
+= 1
+~ The gas law gives the total moles and the mass gives a second equation.
+> $n=\dfrac{4\times10^5\times5\times10^{-4}}{8.3\times300}\approx0.08$.
+> $a+b=0.08$ and $2a+32b=0.76$ give $b=0.02$ and $a=0.06$.
+> Masses: $0.64$ g and $0.12$ g, a ratio of $16:3$.
+! The ratio of moles is $1:3$. The question wants masses.
+@ p41-19|Gravitation
+For $r<R$, the ratio of the acceleration due to gravity at depth $r$ to that at height $r$, with $R$ the Earth's radius, is:
+- $1+\dfrac rR-\dfrac{r^2}{R^2}-\dfrac{r^3}{R^3}$
+- $1+\dfrac rR+\dfrac{r^2}{R^2}+\dfrac{r^3}{R^3}$
+- $1-\dfrac rR-\dfrac{r^2}{R^2}-\dfrac{r^3}{R^3}$
+- $1+\dfrac rR-\dfrac{r^2}{R^2}+\dfrac{r^3}{R^3}$
+= 1
+~ Use the exact forms, because $r$ is not small.
+> Depth: $g\left(1-\dfrac rR\right)$. Height: $\dfrac g{(1+r/R)^2}$.
+> Ratio: $\left(1-\dfrac rR\right)\left(1+\dfrac rR\right)^2$. Expand it.
+! $g(1-2h/R)$ holds only for small heights.
+@ p41-20|Capacitors
+A $200\,\mu$F capacitor is connected to a $200$ V battery. A dielectric with $\kappa=2$ is inserted while the battery stays connected. Find the change in stored energy in joules.
+= 4
+~ The voltage is fixed, so use $U=\tfrac12CV^2$.
+> Before: $\tfrac12(200\times10^{-6})(4\times10^4)=4$ J.
+> The capacitance doubles, so the energy becomes $8$ J. The change is $4$ J.
+! With the battery disconnected, the energy would halve instead.
+@ p41-21|Magnetism and matter
+A solenoid has $1000$ turns per metre and carries $0.75$ A. The relative permeability of its core is raised from $500$ to $750$. The fractional change in the core's magnetic moment is about $\dfrac x{499}$. Find $x$.
+= 250
+~ The magnetisation is $M=(\mu_r-1)H$, and $H$ does not change.
+> Before: $499H$. After: $749H$.
+> Fractional change: $\dfrac{749-499}{499}=\dfrac{250}{499}$.
+! Use $\mu_r-1$, not $\mu_r$.
+@ p41-23|Wave optics
+In Young's experiment $d=0.3$ mm and $D=1.5$ m. The fourth bright fringes on the two sides of the centre are $2.4$ cm apart. The frequency of the light is $x\times10^{14}$ Hz. Find $x$.
+= 5
+~ The distance covers eight fringe widths.
+> $\beta=\dfrac{2.4}8=0.3$ cm.
+> $\lambda=\dfrac{\beta d}D=\dfrac{3\times10^{-3}\times3\times10^{-4}}{1.5}=6\times10^{-7}$ m.
+> $\nu=\dfrac c\lambda=5\times10^{14}$ Hz.
+! Four fringes on each side make eight, not four.
+@ p41-24|Errors and measurement
+On a vernier calliper, $10$ vernier divisions equal $9$ main divisions of $1$ mm. For a spherical bob the main scale reads $10$ mm and the $8$th vernier line coincides. The zero error is $+0.04$ cm. The bob's radius is $x\times10^{-2}$ cm. Find $x$.
+= 52
+~ True reading $=$ main $+$ vernier $-$ zero error.
+> Least count: $0.1$ mm. Reading: $10+0.8=10.8$ mm.
+> Corrected: $10.8-0.4=10.4$ mm.
+> Radius: $5.2$ mm $=52\times10^{-2}$ cm.
+! Subtract a positive zero error, and halve the diameter.
+@ p41-25|Thermodynamics
+A gas with $\gamma=1.5$ is compressed adiabatically from $1200$ cm³ to $300$ cm³, starting at $200$ kPa. Find the size of the work done, in joules.
+= 480
+~ For an adiabatic change $|W|=\dfrac{|P_2V_2-P_1V_1|}{\gamma-1}$.
+> $P_2=200\times4^{1.5}=1600$ kPa.
+> $P_1V_1=240$ J and $P_2V_2=480$ J.
+> $|W|=\dfrac{240}{0.5}=480$ J.
+! $4^{1.5}=8$, not 6.
+@ p41-28|Current electricity
+A resistor gives out $192$ J in $1$ s with a current of $4$ A. Find the heat in joules given out in $5$ s when the current is doubled.
+= 3840
+~ $H=I^2Rt$.
+> Doubling the current makes the rate four times as large: $768$ J/s.
+> In $5$ s: $3840$ J.
+! You do not need to find $R$, though it is $12\,\Omega$.
+@ c41-9|Coordination compounds
+The spin-only magnetic moment of $[\mathrm{Fe(CO)_4(C_2O_4)}]^+$ in BM is:
+- $1.73$
+- $5.92$
+- $0$
+- $3.87$
+= 1
+~ Find the oxidation state, then decide the spin.
+> $x+0-2=+1$, so iron is $+3$, which is $3d^5$.
+> CO is a strong-field ligand, so the complex is low spin with one unpaired electron.
+> $\mu=\sqrt{1\times3}=1.73$ BM.
+! Oxalate has charge $-2$.
+@ c41-15|Solutions
+$1.22$ g of an organic acid dissolved in $100$ g of acetone ($K_b=1.7$) raises its boiling point by $0.17^\circ$C. The same mass in $100$ g of benzene ($K_b=2.6$) forms dimers completely. The rise in benzene is $x\times10^{-2}{}^\circ$C. Find $x$.
+= 13
+~ The acetone result gives the molality. Dimerising halves the number of particles.
+> Molality: $\dfrac{0.17}{1.7}=0.1$ mol/kg. It is the same in benzene.
+> $\Delta T_b=\dfrac12\times2.6\times0.1=0.13=13\times10^{-2}$.
+! For complete dimerisation $i=\frac12$.
+@ c41-16|Atomic structure
+Find the magnetic quantum number of the outermost electron of $\mathrm{Zn^+}$.
+= 0
+~ Write the configuration of the ion.
+> Zn is $[\mathrm{Ar}]3d^{10}4s^2$, so $\mathrm{Zn^+}$ is $[\mathrm{Ar}]3d^{10}4s^1$.
+> A $4s$ electron has $l=0$, so $m_l=0$.
+! The electron lost is from $4s$, not $3d$.
+@ c41-17|Equilibrium
+$50$ mL of $1$ M HCl is mixed with $30$ mL of $1$ M NaOH. The pH is $x\times10^{-4}$. Find $x$. ($\log2.5=0.3979$)
+= 6021
+~ Find the acid left over and use the total volume.
+> Left: $50-30=20$ mmol in $80$ mL, so $[\mathrm{H^+}]=0.25$ M.
+> $\mathrm{pH}=-\log0.25=1-0.3979=0.6021$.
+! Divide by $80$ mL, not $50$ mL.
+@ c41-18|Chemical kinetics
+For a reaction, $\log_{10}k=20.35-\dfrac{2.47\times10^3}T$. Find the activation energy in kJ/mol to the nearest integer. ($R=8.314$ J/mol K)
+= 47
+~ Compare with $\log k=\log A-\dfrac{E_a}{2.303RT}$.
+> $E_a=2.47\times10^3\times2.303\times8.314=47290$ J/mol.
+> That is about $47$ kJ/mol.
+! Leave out 2.303 only if the equation uses $\ln k$.
+@ c41-19|Mole concept
+$20.0$ g of $\mathrm{Na_2O}$ is dissolved to make $500$ mL of NaOH solution. Its concentration is $x\times10^{-1}$ M. Find $x$ to the nearest integer. (Na $=23$, O $=16$)
+= 13
+~ $\mathrm{Na_2O+H_2O\to2NaOH}$.
+> Moles of oxide: $\dfrac{20}{62}=0.3226$. Moles of NaOH: $0.645$.
+> Concentration: $\dfrac{0.645}{0.5}=1.29$ M $=12.9\times10^{-1}$.
+! Each mole of oxide gives two moles of NaOH.
+@ c41-20|Chemical bonding
+Find the number of unpaired electrons in $\mathrm{O_2^{2-}}$ by molecular orbital theory.
+= 0
+~ Count the electrons in the antibonding $\pi^*$ orbitals.
+> $\mathrm{O_2}$ has two unpaired electrons in two $\pi^*$ orbitals.
+> Two extra electrons fill both, so none are unpaired.
+! The superoxide ion $\mathrm{O_2^-}$ has one.
+@ c41-21|Organic analysis
+In Dumas' method, $\mathrm{C_2H_7N}$ is heated with CuO by the general equation $\mathrm{C_xH_yN_z}+\left(2x+\dfrac y2\right)\mathrm{CuO}\to x\mathrm{CO_2}+\dfrac y2\mathrm{H_2O}+\cdots$. Find $y$.
+= 7
+~ $y$ is simply the number of hydrogen atoms in the molecule.
+> $\mathrm{C_2H_7N}$ has $x=2$, $y=7$ and $z=1$.
+> Check: $\dfrac72$ water molecules hold $7$ hydrogen atoms.
+! The coefficient of water is $\dfrac y2$, not $y$.
+@ m41-3|Probability
+Let $S=\{1,2,3,4,5,6\}$. The probability that a randomly chosen onto function $g:S\to S$ satisfies $g(3)=2g(1)$ is:
+- $\dfrac1{10}$
+- $\dfrac1{15}$
+- $\dfrac1{30}$
+- $\dfrac15$
+= 1
+~ An onto function from a finite set to itself is a permutation, so there are $6!$.
+> $(g(1),g(3))$ can be $(1,2)$, $(2,4)$ or $(3,6)$.
+> The rest can be arranged in $4!$ ways: $\dfrac{3\cdot4!}{6!}=\dfrac1{10}$.
+! $g(1)=4$ would need $g(3)=8$, which is not in $S$.
+@ m41-4|Functions
+$f:\mathbb N\to\mathbb N$ satisfies $f(m+n)=f(m)+f(n)$ and $f(6)=18$. Find $f(2)\cdot f(3)$.
+= 54
+~ The rule gives $f(n)=nf(1)$.
+> $6f(1)=18$, so $f(1)=3$.
+> $f(2)f(3)=6\times9=54$.
+! Do not confuse this with $f(m)f(n)$, which gives powers.
+@ m41-5|Limits and continuity
+Let $\alpha=\displaystyle\lim_{x\to\pi/4}\frac{\tan^3x-\tan x}{\cos\left(x+\frac\pi4\right)}$ and $\beta=\displaystyle\lim_{x\to0}(\cos x)^{\cot x}$. If they are the roots of $ax^2+bx-4=0$, then $(a,b)$ is:
+- $(1,3)$
+- $(1,-3)$
+- $(-1,3)$
+- $(-1,-3)$
+= 1
+~ Put $x=\dfrac\pi4+h$ in the first. Use the $1^\infty$ rule in the second.
+> $\tan x(\tan^2x-1)\approx4h$ and $\cos\left(\dfrac\pi2+h\right)\approx-h$, so $\alpha=-4$.
+> $\beta=e^{\lim\cot x(\cos x-1)}=e^0=1$.
+> Product: $-\dfrac4a=-4$, so $a=1$. Sum: $-b=-3$, so $b=3$.
+! The sum of the roots is $-\dfrac ba$. Watch the sign.
+@ m41-6|Conic sections
+The locus of the midpoints of segments from $(-3,-5)$ to points on $\dfrac{x^2}4+\dfrac{y^2}9=1$ is:
+- $36x^2+16y^2+108x+80y+145=0$
+- $36x^2+16y^2+90x+56y+145=0$
+- $9x^2+4y^2+18x+8y+145=0$
+- $36x^2+16y^2+72x+32y+145=0$
+= 1
+~ Write the ellipse point in terms of the midpoint $(h,k)$.
+> The point is $(2h+3,2k+5)$.
+> $\dfrac{(2h+3)^2}4+\dfrac{(2k+5)^2}9=1$. Multiply by $36$ and expand.
+! The signs change: $x=2h-(-3)=2h+3$.
+@ m41-9|Logarithms
+The sum of the roots of $x+1-2\log_2(3+2^x)+2\log_4(10-2^{-x})=0$ is:
+- $\log_211$
+- $\log_213$
+- $\log_214$
+- $\log_212$
+= 1
+~ Write everything in base 2 and put $t=2^x$.
+> $2\log_4N=\log_2N$, so $2^{x+1}(10-2^{-x})=(3+2^x)^2$.
+> $20t-2=9+6t+t^2$, so $t^2-14t+11=0$.
+> Product of the values of $t$: $2^{x_1+x_2}=11$.
+! The product of the $t$ values gives the sum of the $x$ values.
+@ m41-10|Complex numbers
+If $\dfrac{z-i}{z-1}$ is purely imaginary, the least value of $|z-(3+3i)|$ is:
+- $2\sqrt2$
+- $3\sqrt2$
+- $6\sqrt2$
+- $2\sqrt2-1$
+= 1
+~ A purely imaginary ratio means a right angle at $z$. So $z$ lies on the circle with diameter from $i$ to $1$.
+> Centre $\left(\dfrac12,\dfrac12\right)$, radius $\dfrac1{\sqrt2}$.
+> Distance from $(3,3)$ to the centre: $\dfrac5{\sqrt2}$.
+> Least distance: $\dfrac5{\sqrt2}-\dfrac1{\sqrt2}=2\sqrt2$.
+! Subtract the radius from the distance to the centre.
+@ m41-11|Sequences and series
+For an AP, $\dfrac{S_{10}}{S_p}=\dfrac{100}{p^2}$ with $p\ne10$. Then $\dfrac{a_{11}}{a_{10}}$ is:
+- $\dfrac{21}{19}$
+- $\dfrac{19}{21}$
+- $\dfrac{121}{100}$
+- $\dfrac{100}{121}$
+= 1
+~ $S_n\propto n^2$ means $a_n\propto2n-1$.
+> $\dfrac{2a+9d}{2a+(p-1)d}=\dfrac{10}p$ gives $d=2a$ for $p\neq10$.
+> $a_n=a(2n-1)$, so $\dfrac{a_{11}}{a_{10}}=\dfrac{21}{19}$.
+! $\dfrac{121}{100}$ is the ratio of the sums.
+@ m41-12|Coordinate geometry
+The points $(\alpha,\beta)$ for which the triangle with $(5,6)$ and $(3,2)$ has area $12$ form a set $A$. The least length of a segment from the origin to a point of $A$ is:
+- $\dfrac8{\sqrt5}$
+- $\dfrac{16}{\sqrt5}$
+- $\dfrac4{\sqrt5}$
+- $\dfrac{12}{\sqrt5}$
+= 1
+~ A fixed base and area mean a fixed height. So $A$ is a pair of lines parallel to the base.
+> Base: $\sqrt{20}$ along $2x-y-4=0$. Height: $\dfrac{24}{2\sqrt5}=\dfrac{12}{\sqrt5}$.
+> The origin is $\dfrac4{\sqrt5}$ from the base line, so the distances to the two lines are $\dfrac8{\sqrt5}$ and $\dfrac{16}{\sqrt5}$.
+! There are two lines. Pick the one on the origin's side.
+@ m41-13|Definite integration
+With $[x]$ the greatest integer function, $\pi^2\displaystyle\int_0^2\sin\frac{\pi x}2\,(x-[x])^{[x]}dx$ equals:
+- $4(\pi-1)$
+- $4(\pi+1)$
+- $2(\pi-1)$
+- $2(\pi+1)$
+= 1
+~ Split at $x=1$, where $[x]$ changes.
+> On $(0,1)$ the power is $0$: $\displaystyle\int_0^1\sin\frac{\pi x}2dx=\frac2\pi$.
+> On $(1,2)$ put $u=x-1$: $\displaystyle\int_0^1u\cos\frac{\pi u}2du=\frac2\pi-\frac4{\pi^2}$.
+> Total times $\pi^2$: $4\pi-4$.
+! Anything to the power $0$ is $1$, so the first part is not zero.
+@ m41-14|Statistics
+Seven observations have mean $8$ and variance $16$. Two of them are $6$ and $8$. The variance of the other five is:
+- $\dfrac{536}{25}$
+- $\dfrac{134}5$
+- $\dfrac{92}5$
+- $\dfrac{112}5$
+= 1
+~ Recover $\sum x$ and $\sum x^2$, then remove the two known values.
+> $\sum x=56$ and $\sum x^2=7(16+64)=560$.
+> Other five: sum $42$, squares $560-100=460$.
+> Variance: $\dfrac{460}5-\left(\dfrac{42}5\right)^2=92-70.56=21.44=\dfrac{536}{25}$.
+! Use the new mean, $8.4$, for the five.
+@ m41-15|Binomial theorem
+The coefficient of $a^7b^8$ in $(a+2b+4ab)^{10}$ is $K\cdot2^{16}$. Find $K$.
+= 315
+~ Use the multinomial theorem with powers $i,j,k$ for $a$, $2b$ and $4ab$.
+> $i+j+k=10$, $i+k=7$, $j+k=8$ give $k=5,\ j=3,\ i=2$.
+> Coefficient: $\dfrac{10!}{2!\,3!\,5!}\cdot2^3\cdot4^5=2520\cdot2^{13}$.
+> $2520=315\cdot2^3$, so it is $315\cdot2^{16}$ and $K=315$.
+! Three equations fix a single term, so there is nothing to add.
+@ m41-16|Number theory
+How many four-digit numbers are multiples of neither $7$ nor $3$?
+= 5143
+~ Inclusion–exclusion on $9000$ numbers.
+> Multiples of $7$: $1428-142=1286$. Of $3$: $3000$. Of $21$: $476-47=429$.
+> Multiples of at least one: $1286+3000-429=3857$.
+> $9000-3857=5143$.
+! Count up to 9999 and subtract the count up to 999.
+@ m41-17|Indefinite integration
+If $\displaystyle\int\frac{\sin x}{\sin^3x+\cos^3x}dx=\alpha\ln|1+\tan x|+\beta\ln|1-\tan x+\tan^2x|+\gamma\tan^{-1}\frac{2\tan x-1}{\sqrt3}+C$, find $18(\alpha+\beta+\gamma^2)$.
+= 3
+~ Divide by $\cos^3x$ and put $t=\tan x$.
+> The integral becomes $\displaystyle\int\frac{t}{1+t^3}dt=\int\left[\frac{-1/3}{1+t}+\frac{(t+1)/3}{t^2-t+1}\right]dt$.
+> This gives $\alpha=-\dfrac13$, $\beta=\dfrac16$ and $\gamma=\dfrac1{\sqrt3}$.
+> $18\left(-\dfrac13+\dfrac16+\dfrac13\right)=3$.
+! Split $t+1$ as $\frac12(2t-1)+\frac32$ to separate the logarithm from the arctangent.
+@ m41-18|Matrices and determinants
+How many matrices $A=\begin{bmatrix}a&b\\0&d\end{bmatrix}$ with $a,b,d\in\{-1,0,1\}$ satisfy $(I-A)^3=I-A^3$?
+= 8
+~ $I$ commutes with $A$, so expand as usual.
+> $I-3A+3A^2-A^3=I-A^3$ gives $A^2=A$.
+> So $a^2=a$, $d^2=d$ and $b(a+d)=b$. Hence $a,d\in\{0,1\}$.
+> If $a+d=1$: $2$ choices of $(a,d)$ and $3$ of $b$, making $6$. Otherwise $b=0$: $2$ more.
+> Total: $8$.
+! $A^2=A$ does not force $A$ to be $0$ or $I$.
+@ m41-19|Area under curves
+The line $y=mx$ bisects the area bounded by $x=0$, $y=0$, $x=\dfrac32$ and $y=1+4x-x^2$. Find $12m$.
+= 26
+~ The part under the line is a triangle.
+> Total area: $\displaystyle\int_0^{3/2}(1+4x-x^2)dx=\frac32+\frac92-\frac98=\frac{39}8$.
+> Triangle: $\dfrac12\cdot\dfrac32\cdot\dfrac{3m}2=\dfrac{9m}8$.
+> $\dfrac{9m}8=\dfrac{39}{16}$, so $m=\dfrac{13}6$ and $12m=26$.
+! Check that the line stays below the curve: at $x=1.5$ they are at $3.25$ and $4.75$.
+@ m41-20|Application of derivatives
+A cubic $f$ has $f(1)=-10$, $f(-1)=6$, a local minimum at $x=1$, and $f'$ has a local minimum at $x=-1$. Find $f(3)$.
+= 22
+~ A local minimum of $f'$ at $-1$ means $f''(x)=k(x+1)$. Integrate back.
+> $f'(x)=\dfrac k2(x+1)^2+c$, and $f'(1)=0$ gives $c=-2k$.
+> $f(x)=\dfrac k6(x+1)^3-2kx+e$. The two values give $k=6$ and $e=-6$.
+> $f(3)=64-36-6=22$.
+! Starting from $ax^3+bx^2+cx+d$ works but needs four equations.
