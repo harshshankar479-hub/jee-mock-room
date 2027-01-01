@@ -1,0 +1,777 @@
+# JEE Main 2024 · 29 Jan, Shift 1
+@ m2401291-1|Sequences and series
+A geometric progression has $64$ terms. The sum of all its terms is $7$ times the sum of the terms in the odd places. Find the common ratio.
+- $7$
+- $4$
+- $5$
+- $6$
+= 4
+~ Each term in an even place is $r$ times the term just before it.
+> Let the odd-place terms add to $S$. The even-place terms then add to $rS$.
+> $S+rS = 7S$, so $1+r = 7$.
+> $r = 6$.
+! Taking $r = 7$ by comparing the even-place sum with the total.
+@ m2401291-2|Sequences and series
+In an arithmetic progression with common difference $d$, the sixth term is $2$. For which $d$ does the product $a_1a_4a_5$ have a local maximum?
+- $\dfrac32$
+- $\dfrac85$
+- $\dfrac23$
+- $\dfrac58$
+= 2
+~ Write all three terms using $a_6 = 2$, then differentiate with respect to $d$.
+> $a_1a_4a_5 = (2-5d)(2-2d)(2-d) = 8-32d+34d^2-10d^3$.
+> The derivative is $-2(15d^2-34d+16)$, which is zero at $d = \dfrac23$ and $d = \dfrac85$.
+> The second derivative is $68-60d$. It is negative at $d = \dfrac85$, so the maximum is there.
+! Choosing $d = \dfrac23$, which gives the local minimum.
+@ m2401291-3|Functions
+$f(x) = 2+2x$ for $-1\le x<0$ and $f(x) = 1-\dfrac x3$ for $0\le x\le3$. Also $g(x) = -x$ for $-3\le x\le0$ and $g(x) = x$ for $0<x\le1$. Find the range of $f(g(x))$.
+- $(0,1]$
+- $[0,3)$
+- $[0,1]$
+- $[0,1)$
+= 3
+~ Find the values $g$ can take first, then see which piece of $f$ they use.
+> $g(x) = |x|$ on $[-3,1]$, so $g$ takes every value in $[0,3]$.
+> Only the piece $f(t) = 1-\dfrac t3$ is used.
+> As $t$ goes from $0$ to $3$, this falls from $1$ to $0$, and both ends are reached. The range is $[0,1]$.
+! Using the piece $2+2x$, although $g$ is never negative.
+@ m2401291-4|Probability
+A fair die is rolled again and again until a $2$ shows. Find the probability that this takes an even number of rolls.
+- $\dfrac56$
+- $\dfrac16$
+- $\dfrac5{11}$
+- $\dfrac6{11}$
+= 3
+~ The chances for rolls $2, 4, 6, \dots$ form a geometric series.
+> The first $2$ comes on roll $2$ with chance $\dfrac56\cdot\dfrac16 = \dfrac5{36}$.
+> Each further pair of rolls multiplies this by $\dfrac{25}{36}$.
+> The sum is $\dfrac{5/36}{1-25/36} = \dfrac5{11}$.
+! Giving $\dfrac6{11}$, which is the chance of an odd number of rolls.
+@ m2401291-5|Complex numbers
+$z = \dfrac12-2i$ and $|z+1| = \alpha z+\beta(1+i)$, where $\alpha$ and $\beta$ are real. Find $\alpha+\beta$.
+- $-4$
+- $3$
+- $2$
+- $-1$
+= 2
+~ The left side is real, so the imaginary part on the right must be zero.
+> $|z+1| = \left|\dfrac32-2i\right| = \dfrac52$.
+> Imaginary part: $-2\alpha+\beta = 0$, so $\beta = 2\alpha$.
+> Real part: $\dfrac\alpha2+\beta = \dfrac52$, so $\alpha = 1$ and $\beta = 2$. The sum is $3$.
+! Equating only the real parts, which leaves two unknowns in one equation.
+@ m2401291-6|Limits and continuity
+Find $\displaystyle\lim_{x\to\pi/2}\dfrac1{\left(x-\frac\pi2\right)^2}\int_{x^3}^{(\pi/2)^3}\cos\left(t^{1/3}\right)dt$.
+- $\dfrac{3\pi}8$
+- $\dfrac{3\pi^2}4$
+- $\dfrac{3\pi^2}8$
+- $\dfrac{3\pi}4$
+= 3
+~ This is a $\dfrac00$ form, so use L'Hospital's rule with the Leibniz rule.
+> The derivative of the integral is $-\cos x\cdot3x^2$.
+> The limit becomes $\displaystyle\lim_{x\to\pi/2}\dfrac{-3x^2\cos x}{2\left(x-\frac\pi2\right)}$.
+> Near $\dfrac\pi2$, $\cos x\approx-\left(x-\dfrac\pi2\right)$, so the limit is $\dfrac32\cdot\dfrac{\pi^2}4 = \dfrac{3\pi^2}8$.
+! Forgetting the factor $3x^2$ that comes from the lower limit $x^3$.
+@ m2401291-7|Coordinate geometry
+In triangle $ABC$ the vertex $A$ is $(4,6)$, the internal bisector of angle $B$ lies along $y = x$, side $AC$ lies along $2x-y = 2$, and $BC = 2AB$. If $B = (\alpha,\beta)$, find $\alpha+2\beta$.
+- $42$
+- $39$
+- $48$
+- $45$
+= 1
+~ The bisector cuts $AC$ in the ratio $AB:BC$, and the mirror image of $A$ in the bisector lies on $BC$.
+> $y = x$ meets $AC$ at $D(2,2)$. Since $AD:DC = 1:2$, $C = (-2,-6)$.
+> The mirror image of $A$ in $y = x$ is $(6,4)$, which lies on $BC$.
+> Line $BC$ has slope $\dfrac{4+6}{6+2} = \dfrac54$. It meets $y = x$ where $x-4 = \dfrac54(x-6)$, so $x = 14$.
+> $B = (14,14)$ and $\alpha+2\beta = 42$.
+! Taking $D$ as the mid-point of $AC$.
+@ m2401291-8|Vectors
+$\vec a,\vec b,\vec c$ are non-zero vectors, and $\vec b$ and $\vec c$ are not collinear. $\vec a+5\vec b$ is collinear with $\vec c$, and $\vec b+6\vec c$ is collinear with $\vec a$. If $\vec a+\alpha\vec b+\beta\vec c = \vec0$, find $\alpha+\beta$.
+- $35$
+- $30$
+- $-30$
+- $-25$
+= 1
+~ Write both collinear conditions with unknown multipliers and compare the parts along $\vec b$ and $\vec c$.
+> $\vec a = \lambda\vec c-5\vec b$ and $\vec b+6\vec c = \mu\vec a = \mu\lambda\vec c-5\mu\vec b$.
+> So $-5\mu = 1$ and $\mu\lambda = 6$, which give $\mu = -\dfrac15$ and $\lambda = -30$.
+> $\vec a+5\vec b+30\vec c = \vec0$, so $\alpha+\beta = 35$.
+! Losing the minus sign of $\lambda$ when moving the term to the other side.
+@ m2401291-9|Coordinate geometry
+A triangle has vertices $A(a,-2)$, $B(a,6)$ and $C\left(\dfrac a4,-2\right)$, and its circumcentre is $\left(5,\dfrac a4\right)$. Find the sum of its circumradius, area and perimeter.
+- $60$
+- $53$
+- $62$
+- $30$
+= 2
+~ The angle at $A$ is a right angle, so the circumcentre is the mid-point of $BC$.
+> The mid-point of $BC$ is $\left(\dfrac{5a}8,2\right)$. It equals $\left(5,\dfrac a4\right)$ when $a = 8$.
+> The legs are $AB = 8$ and $AC = 6$, so $BC = 10$.
+> Circumradius $5$, area $24$ and perimeter $24$ add to $53$.
+! Using the full hypotenuse $10$ as the circumradius.
+@ m2401291-10|Indefinite integration
+For $0<x<\dfrac\pi2$, $y(x) = \displaystyle\int\dfrac{\operatorname{cosec}x+\sin x}{\operatorname{cosec}x\sec x+\tan x\sin^2x}\,dx$ and $y\to0$ as $x\to\dfrac\pi2$. Find $y\left(\dfrac\pi4\right)$.
+- $\tan^{-1}\dfrac1{\sqrt2}$
+- $\dfrac12\tan^{-1}\dfrac1{\sqrt2}$
+- $-\dfrac1{\sqrt2}\tan^{-1}\dfrac1{\sqrt2}$
+- $\dfrac1{\sqrt2}\tan^{-1}\left(-\dfrac12\right)$
+= 4
+~ Multiply top and bottom by $\sin x$ and put $u = \sin x$.
+> The integrand becomes $\dfrac{(1+\sin^2x)\cos x}{1+\sin^4x}$, so $y = \displaystyle\int\dfrac{1+u^2}{1+u^4}\,du$.
+> Dividing by $u^2$ gives $y = \dfrac1{\sqrt2}\tan^{-1}\left(\dfrac{u-\frac1u}{\sqrt2}\right)+C$. As $u\to1$, $y\to0$, so $C = 0$.
+> At $u = \dfrac1{\sqrt2}$, $u-\dfrac1u = -\dfrac1{\sqrt2}$, so $y = \dfrac1{\sqrt2}\tan^{-1}\left(-\dfrac12\right)$.
+! Dropping the minus sign: $u-\dfrac1u$ is negative for $0<u<1$.
+@ m2401291-11|Trigonometry
+$\alpha$ lies in $\left(-\dfrac\pi2,\dfrac\pi2\right)$ and satisfies $4\cos\alpha+5\sin\alpha = 1$. Find $\tan\alpha$.
+- $\dfrac{10-\sqrt{10}}6$
+- $\dfrac{10-\sqrt{10}}{12}$
+- $\dfrac{\sqrt{10}-10}{12}$
+- $\dfrac{\sqrt{10}-10}6$
+= 3
+~ Divide by $\cos\alpha$, square, and then check the sign.
+> $4+5t = \sec\alpha$ with $t = \tan\alpha$. Squaring: $16+40t+25t^2 = 1+t^2$.
+> $24t^2+40t+15 = 0$, so $t = \dfrac{-10\pm\sqrt{10}}{12}$.
+> $\sec\alpha>0$ here, so $4+5t>0$. Only $t = \dfrac{\sqrt{10}-10}{12}$ passes.
+! Keeping the extra root that squaring brings in.
+@ m2401291-12|Differential equations
+$f(0) = 0$ and $f(x)\sin2x+\sin x-(1+\cos^2x)f'(x) = 0$. Find $f\left(\dfrac\pi2\right)$.
+- $1$
+- $0$
+- $-1$
+- $2$
+= 1
+~ The derivative of $1+\cos^2x$ is $-\sin2x$, so the equation is an exact derivative.
+> $(1+\cos^2x)f'-f\sin2x = \sin x$ is the same as $\dfrac d{dx}\left[(1+\cos^2x)f\right] = \sin x$.
+> $(1+\cos^2x)f = C-\cos x$, and $f(0) = 0$ gives $C = 1$.
+> At $x = \dfrac\pi2$: $f = 1$.
+! Leaving out the constant of integration.
+@ m2401291-13|Vectors
+$O$ is the origin, $\vec{OA} = 2\hat i+2\hat j+\hat k$ and $\vec{OB} = 2\hat i+4\hat j+4\hat k$. The internal bisector of angle $AOB$ meets $AB$ at $C$. Find the length $OC$.
+- $\dfrac23\sqrt{31}$
+- $\dfrac23\sqrt{34}$
+- $\dfrac34\sqrt{34}$
+- $\dfrac32\sqrt{31}$
+= 2
+~ The bisector divides $AB$ in the ratio $OA:OB$.
+> $OA = 3$ and $OB = 6$, so $AC:CB = 1:2$.
+> $\vec{OC} = \dfrac{2\vec{OA}+\vec{OB}}3 = \dfrac{6\hat i+8\hat j+6\hat k}3$.
+> $OC = \dfrac{\sqrt{136}}3 = \dfrac23\sqrt{34}$.
+! Giving the weight $2$ to $\vec{OB}$ instead of $\vec{OA}$.
+@ m2401291-14|Application of derivatives
+Let $f(x) = 4\sqrt2x^3-3\sqrt2x-1$ on $\left[\dfrac12,1\right]$.
+Statement I: the graph of $f$ meets the $x$-axis at exactly one point.
+Statement II: the graph of $f$ meets the $x$-axis at $x = \cos\dfrac\pi{12}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Put $x = \cos\theta$ and use $\cos3\theta = 4\cos^3\theta-3\cos\theta$.
+> $f'(x) = 3\sqrt2(4x^2-1)\ge0$ on the interval, so $f$ only rises.
+> $f\left(\dfrac12\right) = -\sqrt2-1<0$ and $f(1) = \sqrt2-1>0$, so there is exactly one zero.
+> With $x = \cos\theta$, $\sqrt2\cos3\theta = 1$ gives $3\theta = \dfrac\pi4$, so $x = \cos\dfrac\pi{12}$. Both are true.
+! Expecting three zeros because $f$ is a cubic.
+@ m2401291-15|Matrices and determinants
+$A = \begin{bmatrix}1&0&0\\0&\alpha&\beta\\0&\beta&\alpha\end{bmatrix}$, where $\alpha,\beta$ are integers, and $|2A|^3 = 2^{21}$. Which of these can be $\alpha$?
+- $3$
+- $5$
+- $17$
+- $9$
+= 2
+~ For a $3\times3$ matrix, $|2A| = 8|A|$.
+> $|2A| = 2^7$, so $|A| = 2^4 = 16$.
+> $|A| = \alpha^2-\beta^2 = 16$.
+> $\alpha = 5$ gives $\beta^2 = 9$. The values $3, 17, 9$ give $\beta^2 = -7, 273, 65$, which are not squares.
+! Writing $|2A| = 2|A|$.
+@ m2401291-16|Sets and relations
+On $\mathbb Z\times\mathbb Z$, $(a,b)\,R\,(c,d)$ means that $ad-bc$ is divisible by $5$. Then $R$ is
+- reflexive and symmetric but not transitive
+- reflexive but neither symmetric nor transitive
+- an equivalence relation
+- reflexive and transitive but not symmetric
+= 1
+~ Test transitivity with the pair $(0,0)$, which is related to everything.
+> $ab-ba = 0$, so $R$ is reflexive.
+> Swapping the pairs only changes the sign of $ad-bc$, so $R$ is symmetric.
+> $(1,0)R(0,0)$ and $(0,0)R(0,1)$, but for $(1,0)$ and $(0,1)$ the value is $1$. So $R$ is not transitive.
+! Treating it as equality of the fractions $\dfrac ab$ and $\dfrac cd$, and forgetting pairs with zeros.
+@ m2401291-17|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\left(\dfrac{x^2\cos x}{1+\pi^x}+\dfrac{1+\sin^2x}{1+e^{\sin^{2023}x}}\right)dx = \dfrac\pi4(\pi+a)-2$. Find $a$.
+- $3$
+- $-\dfrac32$
+- $2$
+- $\dfrac32$
+= 1
+~ Add the integrand at $x$ and $-x$. For odd $h$, $\dfrac1{1+e^h}+\dfrac1{1+e^{-h}} = 1$.
+> The integral becomes $\displaystyle\int_0^{\pi/2}(x^2\cos x+1+\sin^2x)\,dx$.
+> $\displaystyle\int_0^{\pi/2}x^2\cos x\,dx = \dfrac{\pi^2}4-2$, and $\displaystyle\int_0^{\pi/2}(1+\sin^2x)\,dx = \dfrac{3\pi}4$.
+> The total is $\dfrac\pi4(\pi+3)-2$, so $a = 3$.
+! Doubling the integral over $\left[0,\dfrac\pi2\right]$ as if the integrand were even.
+@ m2401291-18|Differentiation
+$f(x) = \dfrac{(2^x+2^{-x})\tan x\sqrt{\tan^{-1}(x^2-x+1)}}{(7x^2+3x+1)^3}$. Find $f'(0)$.
+- $\pi$
+- $0$
+- $\sqrt\pi$
+- $\dfrac\pi2$
+= 3
+~ $f(x) = \tan x\cdot g(x)$ and $\tan0 = 0$, so $f'(0) = g(0)$.
+> By the product rule, $f'(0) = \sec^20\cdot g(0)+\tan0\cdot g'(0) = g(0)$.
+> $g(0) = \dfrac{2\sqrt{\tan^{-1}1}}1 = 2\sqrt{\dfrac\pi4}$.
+> $f'(0) = \sqrt\pi$.
+! Differentiating every factor, when most of the terms vanish at $x = 0$.
+@ m2401291-19|Matrices and determinants
+$A$ is a square matrix with $AA^T = I$. Simplify $\dfrac12A\left[(A+A^T)^2+(A-A^T)^2\right]$.
+- $A^2+I$
+- $A^3+I$
+- $A^2+A^T$
+- $A^3+A^T$
+= 4
+~ The cross terms cancel when the two squares are added.
+> $(A+A^T)^2+(A-A^T)^2 = 2\left[A^2+(A^T)^2\right]$.
+> The expression is $A^3+A(A^T)^2$.
+> $A(A^T)^2 = (AA^T)A^T = A^T$, so the result is $A^3+A^T$.
+! Writing $A(A^T)^2 = I$.
+@ m2401291-20|Circles
+Two diameters of a circle lie along $2x-3y = 5$ and $3x-4y = 7$. The line through $\left(-\dfrac{22}7,-4\right)$ and $\left(-\dfrac17,3\right)$ touches the circle at $P(\alpha,\beta)$. Find $17\beta-\alpha$.
+= 2
+~ $P$ is the foot of the perpendicular from the centre to the tangent.
+> The diameters meet at the centre $(1,-1)$.
+> The line has slope $\dfrac73$ and equation $7x-3y+10 = 0$.
+> At the centre $7x-3y+10 = 20$, so $P = \left(1-\dfrac{7\cdot20}{58},\,-1+\dfrac{3\cdot20}{58}\right) = \left(-\dfrac{41}{29},\dfrac1{29}\right)$.
+> $17\beta-\alpha = \dfrac{17+41}{29} = 2$.
+! Looking for the radius first. It is not needed.
+@ m2401291-21|Permutations and combinations
+All arrangements of the letters of GTWENTY are listed as in a dictionary. Find the position of GTWENTY.
+= 553
+~ Count the words that come before it, one place at a time, and divide by $2!$ while both T's are still free.
+> In order the letters are E, G, N, T, T, W, Y. Words starting with E: $\dfrac{6!}{2!} = 360$.
+> Starting G, then E or N: $2\times\dfrac{5!}{2!} = 120$.
+> Starting GT, then E, N or T: $3\times4! = 72$. The next letters E, N, T, Y are already in order.
+> The position is $360+120+72+1 = 553$.
+! Dividing by $2!$ after one T has been used.
+@ m2401291-22|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $x^2-x+2 = 0$ with $\operatorname{Im}\alpha>\operatorname{Im}\beta$. Find $\alpha^6+\alpha^4+\beta^4-5\alpha^2$.
+= 13
+~ Lower the powers with $\alpha^2 = \alpha-2$.
+> $\alpha^4 = (\alpha-2)^2 = \alpha^2-4\alpha+4 = -3\alpha+2$.
+> $\alpha^6 = \alpha^4\alpha^2 = (-3\alpha+2)(\alpha-2) = -3\alpha^2+8\alpha-4 = 5\alpha+2$.
+> The sum is $(5\alpha+2)+(-3\alpha+2)+(-3\beta+2)-5(\alpha-2) = 16-3(\alpha+\beta) = 13$.
+! Solving for the complex roots and raising them to the sixth power by hand.
+@ m2401291-23|Functions
+$f(x) = 2^x-x^2$ for real $x$. The curves $y = f(x)$ and $y = f'(x)$ cut the $x$-axis at $m$ and $n$ points. Find $m+n$.
+= 5
+~ Count where $2^x$ meets $x^2$, and where $2^x\ln2$ meets the line $2x$.
+> $2^x = x^2$ at $x = 2$, at $x = 4$ and once for negative $x$ (near $-0.77$), so $m = 3$.
+> $f'(x) = 2^x\ln2-2x$ is positive at $0$, negative at $2$ and positive at $4$.
+> $2^x\ln2$ is convex, so a line meets it at most twice: $n = 2$. The sum is $5$.
+! Missing the negative solution of $2^x = x^2$.
+@ m2401291-24|Conic sections
+The curves $x^2+y^2 = 4b$ and $\dfrac{x^2}{16}+\dfrac{y^2}{b^2} = 1$, with $b\ne4$, meet at four points that all lie on $y^2 = 3x^2$. Find $3\sqrt3$ times the area of the rectangle with these points as corners.
+= 432
+~ Put $y^2 = 3x^2$ in both curves to find $b$.
+> The circle gives $4x^2 = 4b$, so $x^2 = b$ and $y^2 = 3b$.
+> The ellipse gives $\dfrac b{16}+\dfrac3b = 1$, so $b^2-16b+48 = 0$ and $b = 12$, since $b\ne4$.
+> $x = \pm\sqrt{12}$ and $y = \pm6$. The area is $4\cdot\sqrt{12}\cdot6 = 48\sqrt3$.
+> $3\sqrt3\cdot48\sqrt3 = 432$.
+! Taking the area as $xy$ instead of $4xy$.
+@ m2401291-25|Differential equations
+A curve through $(1,1)$ satisfies $(1+y^2)(1+\ln x)\,dx+x\,dy = 0$ for $x>0$. If $y(e) = \dfrac{\alpha-\tan\frac32}{\beta+\tan\frac32}$, find $\alpha+2\beta$.
+= 3
+~ Separate the variables.
+> $\dfrac{dy}{1+y^2} = -\dfrac{1+\ln x}x\,dx$, so $\tan^{-1}y = C-\ln x-\dfrac{(\ln x)^2}2$.
+> $(1,1)$ gives $C = \dfrac\pi4$. At $x = e$, $\tan^{-1}y = \dfrac\pi4-\dfrac32$.
+> $y(e) = \dfrac{1-\tan\frac32}{1+\tan\frac32}$, so $\alpha = \beta = 1$ and the answer is $3$.
+! Integrating $\dfrac{\ln x}x$ as $\ln x$ instead of $\dfrac{(\ln x)^2}2$.
+@ m2401291-26|Statistics
+The ten values $65, 68, 58, 44, 48, 45, 60, \alpha, \beta, 60$ have mean $56$ and variance $66.2$. Find $\alpha^2+\beta^2$.
+= 6344
+~ Variance plus the square of the mean is the mean of the squares.
+> The sum of all ten squares is $10(56^2+66.2) = 32022$.
+> The eight known squares add to $25678$.
+> $\alpha^2+\beta^2 = 32022-25678 = 6344$.
+! Using $66.2$ as the standard deviation.
+@ m2401291-27|Area under curves
+The line $5x-y = 13$ cuts the circle $x^2+y^2 = 169$. The smaller part has area $\dfrac{\pi\alpha}{2\beta}-\dfrac{65}2+\dfrac\alpha\beta\sin^{-1}\dfrac{12}{13}$, with $\alpha,\beta$ coprime. Find $\alpha+\beta$.
+= 171
+~ The smaller part is a sector minus a triangle.
+> The line meets the circle at $(0,-13)$ and $(5,12)$.
+> The angle between these radii is $\dfrac\pi2+\sin^{-1}\dfrac{12}{13}$, so the sector is $\dfrac{169}2\left(\dfrac\pi2+\sin^{-1}\dfrac{12}{13}\right)$.
+> The triangle is $\dfrac12\cdot13\cdot5 = \dfrac{65}2$.
+> So $\dfrac\alpha\beta = \dfrac{169}2$ and $\alpha+\beta = 171$.
+! Using $\sin^{-1}\dfrac{12}{13}$ as the whole angle and missing the extra $\dfrac\pi2$.
+@ m2401291-28|Binomial theorem
+$\dfrac{{}^{11}C_1}2+\dfrac{{}^{11}C_2}3+\dots+\dfrac{{}^{11}C_9}{10} = \dfrac nm$ in lowest terms. Find $n+m$.
+= 2041
+~ Use $\dfrac{{}^{11}C_r}{r+1} = \dfrac{{}^{12}C_{r+1}}{12}$.
+> The sum is $\dfrac1{12}\left({}^{12}C_2+{}^{12}C_3+\dots+{}^{12}C_{10}\right)$.
+> $= \dfrac{2^{12}-2(1+12)}{12} = \dfrac{4070}{12} = \dfrac{2035}6$.
+> $n+m = 2035+6 = 2041$.
+! Leaving out only ${}^{12}C_0$ and ${}^{12}C_{12}$, and not ${}^{12}C_1$ and ${}^{12}C_{11}$.
+@ p2401291-1|Current electricity
+The current in a wire grows with time as $I = I_0+\beta t$, where $I_0 = 20$ A and $\beta = 3$ A/s. How much charge crosses a section of the wire in the first $20$ s?
+- $80$ C
+- $1000$ C
+- $800$ C
+- $1600$ C
+= 2
+~ Charge is the integral of current over time.
+> $q = \displaystyle\int_0^{20}(20+3t)\,dt$.
+> $q = 400+\dfrac32\cdot400 = 1000$ C.
+! Multiplying the final current $80$ A by $20$ s.
+@ p2401291-2|Mechanical properties of fluids
+Statement I: if a capillary tube is dipped first in cold water and then in hot water, the rise is smaller in the hot water.
+Statement II: if a capillary tube is dipped first in cold water and then in hot water, the rise is smaller in the cold water.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The rise is $h = \dfrac{2T\cos\theta}{\rho gr}$, and surface tension $T$ falls as water gets hotter.
+> Heating lowers $T$ clearly, while the density changes only a little.
+> So $h$ is smaller in hot water. I is true and II is false.
+! Thinking that hot water climbs higher because it is less dense.
+@ p2401291-3|Ray optics
+A convex mirror has radius of curvature $30$ cm. The image of an object is half the size of the object. Where is the object, with distances measured along the incident light taken as positive?
+- $-15$ cm
+- $45$ cm
+- $-45$ cm
+- $15$ cm
+= 1
+~ Use $m = \dfrac f{f-u}$ with $f = +15$ cm.
+> A convex mirror gives an upright image of a real object, so $m = +\dfrac12$.
+> $\dfrac12 = \dfrac{15}{15-u}$, so $15-u = 30$.
+> $u = -15$ cm.
+! Using $f = 30$ cm, or a negative focal length.
+@ p2401291-4|Electrostatics
+A charge $5Q$ is at $(3a,0)$ and a charge $-2Q$ is at $(-5a,0)$. Find the electric flux through a sphere of radius $4a$ centred at the origin.
+- $\dfrac{2Q}{\varepsilon_0}$
+- $\dfrac{5Q}{\varepsilon_0}$
+- $\dfrac{7Q}{\varepsilon_0}$
+- $\dfrac{3Q}{\varepsilon_0}$
+= 2
+~ By Gauss's law only the charge inside the sphere counts.
+> $5Q$ is $3a$ from the centre, so it is inside.
+> $-2Q$ is $5a$ from the centre, so it is outside and gives no net flux.
+> The flux is $\dfrac{5Q}{\varepsilon_0}$.
+! Adding both charges to get $\dfrac{3Q}{\varepsilon_0}$.
+@ p2401291-5|Motion in a straight line
+A body starts from rest with constant acceleration. It covers $S_1$ in the first $(p-1)$ seconds and $S_2$ in the first $p$ seconds. In how many seconds from the start does it cover $S_1+S_2$?
+- $2p+1$
+- $\sqrt{2p^2-2p+1}$
+- $2p-1$
+- $2p^2-2p+1$
+= 2
+~ From rest, distance is proportional to the square of the time.
+> $S_1 = \dfrac12a(p-1)^2$ and $S_2 = \dfrac12ap^2$.
+> $\dfrac12at^2 = \dfrac12a\left[(p-1)^2+p^2\right]$.
+> $t = \sqrt{2p^2-2p+1}$.
+! Adding the times instead of the distances.
+@ p2401291-6|Work, energy and power
+The potential energy of a particle is $U = 2x^2+3y^3+2z$ joule, with $x,y,z$ in metres. Find the size of the $x$-component of the force at $(1,2,3)$ m.
+- $2$ N
+- $6$ N
+- $4$ N
+- $8$ N
+= 3
+~ $F_x = -\dfrac{\partial U}{\partial x}$.
+> $F_x = -4x$.
+> At $x = 1$ m the size is $4$ N.
+! Putting in the values of $y$ and $z$ as well. They do not affect $F_x$.
+@ p2401291-7|Errors and measurement
+$V = (200\pm5)$ V and $I = (20\pm0.2)$ A are measured for a resistor. Find the percentage error in $R = \dfrac VI$.
+- $3.5\%$
+- $7\%$
+- $3\%$
+- $5.5\%$
+= 1
+~ Relative errors add in a quotient.
+> $\dfrac5{200} = 2.5\%$ and $\dfrac{0.2}{20} = 1\%$.
+> The total is $3.5\%$.
+! Subtracting the errors because the quantities are divided.
+@ p2401291-8|Work, energy and power
+A $100$ kg block is slid $10$ m along a horizontal floor with coefficient of friction $0.4$. Find the work done against friction. ($g = 10$ m/s²)
+- $4200$ J
+- $3900$ J
+- $4000$ J
+- $4500$ J
+= 3
+~ On a level floor the friction force is $\mu mg$.
+> $f = 0.4\times100\times10 = 400$ N.
+> $W = 400\times10 = 4000$ J.
+! Forgetting $g$ and using the mass as the normal force.
+@ p2401291-9|Circular motion
+Two particles of equal mass move in circles with radii in the ratio $3:4$. The same centripetal force acts on both. Find the ratio of their speeds.
+- $\sqrt3:2$
+- $1:\sqrt3$
+- $\sqrt3:1$
+- $2:\sqrt3$
+= 1
+~ With $F = \dfrac{mv^2}r$ and equal $F$ and $m$, $v^2\propto r$.
+> $\dfrac{v_1}{v_2} = \sqrt{\dfrac34}$.
+> The ratio is $\sqrt3:2$.
+! Using $v\propto r$, which holds for equal angular speed.
+@ p2401291-10|Moving charges and magnetism
+A galvanometer of resistance $10\ \Omega$ shows full deflection at $3$ mA. What shunt turns it into an ammeter reading up to $8$ A?
+- $3\times10^{-3}\ \Omega$
+- $4.85\times10^{-3}\ \Omega$
+- $3.75\times10^{-3}\ \Omega$
+- $2.75\times10^{-3}\ \Omega$
+= 3
+~ The shunt and the coil have the same potential difference.
+> $(8-0.003)S = 0.003\times10$.
+> $S\approx\dfrac{0.03}8 = 3.75\times10^{-3}\ \Omega$.
+! Connecting the small resistance in series, which is the way to a voltmeter.
+@ p2401291-11|Dual nature of matter
+An electron moving at $25\%$ of the speed of light has the same de Broglie wavelength as a photon. Taking the electron's kinetic energy as $\dfrac12mv^2$, find the ratio of its kinetic energy to the photon's energy.
+- $\dfrac11$
+- $\dfrac18$
+- $\dfrac81$
+- $\dfrac14$
+= 2
+~ Equal wavelengths mean equal momenta.
+> The electron has $K = \dfrac{pv}2$ and the photon has $E = pc$.
+> $\dfrac KE = \dfrac v{2c} = \dfrac{0.25}2 = \dfrac18$.
+! Losing the factor $2$ and giving $\dfrac14$.
+@ p2401291-12|Moving charges and magnetism
+A galvanometer's deflection drops from $25$ divisions to $5$ divisions when a $24\ \Omega$ shunt is joined across it, with the main current unchanged. Find the resistance of its coil.
+- $12\ \Omega$
+- $96\ \Omega$
+- $48\ \Omega$
+- $100\ \Omega$
+= 2
+~ Deflection is proportional to the current through the coil.
+> The coil now carries $\dfrac5{25} = \dfrac15$ of the current and the shunt carries $\dfrac45$.
+> $\dfrac15G = \dfrac45\times24$, so $G = 96\ \Omega$.
+! Using $G = 5\times24$. The shunt carries four parts, not five.
+@ p2401291-13|Ray optics
+A biconvex lens of refractive index $1.5$ has focal length $20$ cm in air. Find its focal length in a liquid of refractive index $1.6$.
+- $-16$ cm
+- $-160$ cm
+- $+160$ cm
+- $+16$ cm
+= 2
+~ Write the lens maker's formula in air and in the liquid and divide.
+> In air: $\dfrac1{20} = 0.5K$, so $K = \dfrac1{10}$.
+> In the liquid: $\dfrac1f = \left(\dfrac{1.5}{1.6}-1\right)\dfrac1{10} = -\dfrac1{160}$.
+> $f = -160$ cm, so the lens now spreads light.
+! Losing the sign. The liquid is denser than the glass, so the lens becomes diverging.
+@ p2401291-14|Gravitation
+A body weighs the same at a height $h$ above the Earth's surface as at a depth $h$ below it. Find $h$ in terms of the Earth's radius $R$, without assuming that $h$ is small.
+- $(\sqrt5-1)R$
+- $\dfrac{\sqrt3R-R}2$
+- $\dfrac R2$
+- $\dfrac{\sqrt5R-R}2$
+= 4
+~ Set $\dfrac g{(1+h/R)^2} = g\left(1-\dfrac hR\right)$.
+> With $x = \dfrac hR$: $(1-x)(1+x)^2 = 1$.
+> This becomes $x^2+x-1 = 0$, after dropping $x = 0$.
+> $x = \dfrac{\sqrt5-1}2$, so $h = \dfrac{\sqrt5R-R}2$.
+! Using the approximation $g\left(1-\dfrac{2h}R\right)$, which is only for small $h$.
+@ p2401291-15|Alternating current
+A $100\ \mu$F capacitor charged to $12$ V is joined across a $6.4$ mH inductor of no resistance. Find the largest current.
+- $3.2$ A
+- $1.5$ A
+- $2.0$ A
+- $1.2$ A
+= 2
+~ All the energy of the capacitor passes to the inductor: $\dfrac12CV^2 = \dfrac12LI^2$.
+> $I = V\sqrt{\dfrac CL} = 12\sqrt{\dfrac{100\times10^{-6}}{6.4\times10^{-3}}}$.
+> $I = 12\times0.125 = 1.5$ A.
+! Turning the ratio upside down inside the root.
+@ p2401291-16|Kinetic theory
+Two vessels of equal volume are at the same temperature. Vessel $A$ holds $1$ g of hydrogen and vessel $B$ holds $1$ g of oxygen. Find $P_A:P_B$.
+- $16$
+- $8$
+- $4$
+- $32$
+= 1
+~ At the same $V$ and $T$, pressure is proportional to the number of moles.
+> Hydrogen: $\dfrac12$ mol. Oxygen: $\dfrac1{32}$ mol.
+> The ratio is $\dfrac{1/2}{1/32} = 16$.
+! Using the atomic mass $1$ for hydrogen gas.
+@ p2401291-17|Atoms and nuclei
+A hydrogen atom at rest drops from $n = 2$ to $n = 1$ and gives out a photon. Its recoil speed is $\dfrac x5$ m/s. Find $x$. (Mass of the atom $= 1.6\times10^{-27}$ kg, $e = 1.6\times10^{-19}$ C, $c = 3\times10^8$ m/s)
+= 17
+~ The atom recoils with the momentum of the photon, $\dfrac Ec$.
+> $E = 13.6-3.4 = 10.2$ eV.
+> $v = \dfrac E{mc} = \dfrac{10.2\times1.6\times10^{-19}}{1.6\times10^{-27}\times3\times10^8} = 3.4$ m/s.
+> $\dfrac x5 = 3.4$, so $x = 17$.
+! Giving the whole photon energy to the atom as kinetic energy.
+@ p2401291-18|Motion in a plane
+A ball rolls off the top of a staircase with horizontal speed $u$. Each step is $0.1$ m high and $0.1$ m wide. The least $u$ for which the ball first lands on the fifth step is $\sqrt x$ m/s. Find $x$. ($g = 10$ m/s²)
+= 2
+~ To reach step 5 the ball must just clear the outer edge of step 4.
+> That edge is $0.4$ m down and $0.4$ m out.
+> $0.4 = \dfrac12\cdot10t^2$ gives $t = \sqrt{0.08}$ s.
+> $u^2 = \dfrac{0.16}{0.08} = 2$, so $x = 2$.
+! Using $0.5$ m for both distances, which gives the speed needed to clear step 5.
+@ p2401291-19|Electromagnetic induction
+A square loop of side $10$ cm stands vertically in the east-west plane. A uniform horizontal field of $0.20$ T points north-east. It falls steadily to zero in $1$ s. The induced emf is $\sqrt x\times10^{-3}$ V. Find $x$.
+= 2
+~ The normal to the loop points north, at $45^\circ$ to the field.
+> $\Phi = BA\cos45^\circ = 0.20\times0.01\times\dfrac1{\sqrt2} = \sqrt2\times10^{-3}$ Wb.
+> This goes to zero in $1$ s, so the emf is $\sqrt2\times10^{-3}$ V and $x = 2$.
+! Taking the field as perpendicular to the loop.
+@ p2401291-20|Rotational motion
+A solid cylinder rolls without slipping down a $60^\circ$ incline. Its acceleration is $\dfrac x{\sqrt3}$ m/s². Find $x$. ($g = 10$ m/s²)
+= 10
+~ For rolling, $a = \dfrac{g\sin\theta}{1+I/(mr^2)}$.
+> For a solid cylinder $\dfrac I{mr^2} = \dfrac12$, so $a = \dfrac23g\sin60^\circ$.
+> $a = \dfrac23\cdot10\cdot\dfrac{\sqrt3}2 = \dfrac{10}{\sqrt3}$, so $x = 10$.
+! Using $g\sin\theta$, which is for sliding without friction.
+@ p2401291-21|Magnetism and matter
+The magnetic potential at a point on the axis of a short dipole, $20$ cm from its centre, is $1.5\times10^{-5}$ T m. Find the magnetic moment in A m². $\left(\dfrac{\mu_0}{4\pi} = 10^{-7}\text{ T m/A}\right)$
+= 6
+~ On the axis the potential is $V = \dfrac{\mu_0}{4\pi}\dfrac M{r^2}$.
+> $M = \dfrac{1.5\times10^{-5}\times(0.2)^2}{10^{-7}}$.
+> $M = 6$ A m².
+! Using $r^3$, which belongs to the field and not the potential.
+@ p2401291-22|Capacitors
+A uniform $16\ \Omega$ wire is bent into a square $ABCD$. A $9$ V battery of internal resistance $1\ \Omega$ is joined across side $AB$, and a $4\ \mu$F capacitor across the diagonal $AC$. In the steady state the capacitor stores $\dfrac x2\ \mu$J. Find $x$.
+= 81
+~ No steady current flows through the capacitor, so first solve the circuit without it.
+> Each side is $4\ \Omega$. Between $A$ and $B$ there are $4\ \Omega$ and $12\ \Omega$ in parallel, which is $3\ \Omega$.
+> The battery gives $\dfrac9{3+1} = \dfrac94$ A, so $V_{AB} = \dfrac{27}4$ V.
+> $AC$ takes two of the three sides in the long path: $V_{AC} = \dfrac23\cdot\dfrac{27}4 = 4.5$ V.
+> $\dfrac12\cdot4\cdot4.5^2 = 40.5\ \mu$J, so $x = 81$.
+! Ignoring the internal resistance and taking $9$ V across $AB$.
+@ p2401291-23|Oscillations
+At some moment a particle in simple harmonic motion is at one-third of its amplitude. The ratio of its total energy to its kinetic energy is then $\dfrac x8$. Find $x$.
+= 9
+~ $E\propto A^2$ and $K\propto A^2-y^2$.
+> $\dfrac EK = \dfrac{A^2}{A^2-A^2/9} = \dfrac98$.
+> $x = 9$.
+! Finding the ratio of total to potential energy, which is $9$ itself.
+@ p2401291-24|Electrostatics
+An electron is $1$ m from a large plane sheet of uniform charge density $+\sigma$ and is moving straight away from it at $1$ m/s. It hits the sheet $1$ s later. If $\sigma = \alpha\dfrac{m\varepsilon_0}e$ in SI units, find $\alpha$. ($m$ and $e$ are the mass and charge of the electron.)
+= 8
+~ The sheet pulls the electron back with constant acceleration $\dfrac{\sigma e}{2\varepsilon_0m}$.
+> Taking away from the sheet as positive: $-1 = 1\cdot1-\dfrac12a\cdot1^2$, so $a = 4$ m/s².
+> $\dfrac{\sigma e}{2\varepsilon_0m} = 4$ gives $\sigma = \dfrac{8m\varepsilon_0}e$.
+> $\alpha = 8$.
+! Using $\dfrac\sigma{\varepsilon_0}$, the field near a conductor, for the sheet.
+@ p2401291-25|Mechanical properties of fluids
+In a wind tunnel, air flows at $70$ m/s over a model wing and at $65$ m/s under it. The wing area is $2$ m² and air density is $1.2$ kg/m³. Find the lift in newtons.
+= 810
+~ Use Bernoulli's equation between the two faces.
+> $\Delta P = \dfrac12\rho(v_1^2-v_2^2) = 0.6(4900-4225) = 405$ Pa.
+> Lift $= 405\times2 = 810$ N.
+! Using $(70-65)^2$ in place of $70^2-65^2$.
+@ c2401291-1|Periodic properties
+Assertion: the first ionisation enthalpy decreases across a period.
+Reason: across a period the growing nuclear charge outweighs the shielding.
+- Both are true and the reason explains the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+- Both are true but the reason does not explain the assertion
+= 3
+~ A stronger net pull on the outer electrons makes them harder to remove.
+> Electrons enter the same shell across a period, so shielding grows little. The reason is true.
+> So ionisation enthalpy generally increases across a period. The assertion is false.
+! Mixing up the trend across a period with the trend down a group.
+@ c2401291-2|Coordination compounds
+Match each substance with its metal. A: Ziegler catalyst, B: blood pigment, C: Wilkinson catalyst, D: vitamin $\mathrm{B_{12}}$. I: Rhodium, II: Cobalt, III: Iron, IV: Titanium.
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-IV, D-I
+- A-I, B-II, C-III, D-IV
+- A-IV, B-III, C-I, D-II
+= 4
+~ Recall the metal at the centre of each one.
+> The Ziegler catalyst uses $\mathrm{TiCl_4}$ with $\mathrm{Al(C_2H_5)_3}$, and haemoglobin has iron.
+> The Wilkinson catalyst is $[\mathrm{RhCl(PPh_3)_3}]$, and vitamin $\mathrm{B_{12}}$ has cobalt.
+! Swapping rhodium and cobalt.
+@ c2401291-3|d- and f-block elements
+In the test for chromate, an acidified solution shaken with amyl alcohol and $\mathrm{H_2O_2}$ gives a blue organic layer of $\mathrm{CrO_5}$. What is the oxidation state of chromium in it?
+- $+6$
+- $+5$
+- $+10$
+- $+3$
+= 1
+~ $\mathrm{CrO_5}$ has peroxide oxygens.
+> It has one $\mathrm{Cr{=}O}$ oxygen ($-2$) and two peroxide groups, which are four oxygens at $-1$.
+> $x-2-4 = 0$, so $x = +6$.
+! Taking every oxygen as $-2$, which gives the impossible value $+10$.
+@ c2401291-4|Aromatic compounds
+The energy gap between the actual structure of a compound and its most stable resonance structure is called
+- electromeric energy
+- resonance energy
+- ionisation energy
+- hyperconjugation energy
+= 2
+~ The real molecule is a hybrid that is more stable than any single structure drawn for it.
+> The extra stability, measured from the most stable contributing structure, is the resonance energy.
+! Measuring from the least stable structure.
+@ c2401291-5|p-block elements
+Statement I: the electronegativity of group 14 elements falls gradually from Si to Pb.
+Statement II: group 14 has non-metallic, metallic and metalloid elements.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ After carbon, the electronegativities in this group are almost the same.
+> Si, Ge and Sn are about $1.8$ and Pb is about $1.9$, so there is no gradual fall. I is false.
+> C is a non-metal, Si and Ge are metalloids, and Sn and Pb are metals. II is true.
+! Applying the usual fall down a group without checking the values.
+@ c2401291-6|Atomic structure
+Which set $(n,l,m,s)$ fits the valence electron of rubidium ($Z = 37$)?
+- $\left(5,0,0,+\dfrac12\right)$
+- $\left(5,0,1,+\dfrac12\right)$
+- $\left(5,1,0,+\dfrac12\right)$
+- $\left(5,1,1,+\dfrac12\right)$
+= 1
+~ Rubidium is $[\mathrm{Kr}]\,5s^1$.
+> $5s$ means $n = 5$ and $l = 0$.
+> With $l = 0$, only $m = 0$ is allowed.
+! Allowing $m = 1$ for an $s$ electron.
+@ c2401291-7|Organic analysis
+The sodium fusion extract of an organic compound gives a blood red colour with $\mathrm{FeSO_4}$ and concentrated $\mathrm{H_2SO_4}$. The compound contains
+- Br
+- N
+- N and S
+- S
+= 3
+~ The red colour comes from iron(III) thiocyanate.
+> When N and S are both present, the fusion gives $\mathrm{NaSCN}$.
+> $\mathrm{Fe^{3+}+SCN^-\to[Fe(SCN)]^{2+}}$, which is blood red.
+! Giving N alone. That gives Prussian blue.
+@ c2401291-8|p-block elements
+Which mineral is paired with the wrong formula?
+- Fluorspar: $\mathrm{BF_3}$
+- Cryolite: $\mathrm{Na_3AlF_6}$
+- Fluorapatite: $\mathrm{3Ca_3(PO_4)_2\cdot CaF_2}$
+- Carnallite: $\mathrm{KCl\cdot MgCl_2\cdot6H_2O}$
+= 1
+~ Fluorspar is the main ore of fluorine.
+> Fluorspar is $\mathrm{CaF_2}$, not $\mathrm{BF_3}$.
+> The other three formulas are right.
+! Doubting carnallite because it has no fluorine.
+@ c2401291-9|Chemical bonding
+The interaction between a $\pi$ bond and the lone pair on an adjacent atom is an example of
+- hyperconjugation
+- the inductive effect
+- the electromeric effect
+- the resonance effect
+= 4
+~ A lone pair next to a $\pi$ bond is conjugated with it.
+> The lone pair spreads into the $\pi$ system, as in $\mathrm{CH_2{=}CH{-}\ddot OH}$.
+> This spreading is resonance, also called the mesomeric effect.
+! Choosing hyperconjugation, which needs $\sigma$ electrons of a $\mathrm{C{-}H}$ bond.
+@ c2401291-10|d- and f-block elements
+Heating $\mathrm{KMnO_4}$ at $513$ K gives oxygen along with
+- $\mathrm{MnO_2}$ and $\mathrm{K_2O_2}$
+- $\mathrm{K_2MnO_4}$ and $\mathrm{Mn}$
+- $\mathrm{Mn}$ and $\mathrm{KO_2}$
+- $\mathrm{K_2MnO_4}$ and $\mathrm{MnO_2}$
+= 4
+~ Mn(VII) breaks down partly to Mn(VI) and partly to Mn(IV).
+> $\mathrm{2KMnO_4\to K_2MnO_4+MnO_2+O_2}$.
+! Expecting manganese metal, which needs a much stronger reduction.
+@ c2401291-11|Coordination compounds
+Which carbonyl has CO groups that bridge two metal atoms?
+- $[\mathrm{Co_2(CO)_8}]$
+- $[\mathrm{Mn_2(CO)_{10}}]$
+- $[\mathrm{Os_3(CO)_{12}}]$
+- $[\mathrm{Ru_3(CO)_{12}}]$
+= 1
+~ Recall the solid-state structure of each carbonyl.
+> $[\mathrm{Co_2(CO)_8}]$ has two bridging CO groups and a $\mathrm{Co{-}Co}$ bond.
+> In the other three, every CO is terminal and only metal-metal bonds join the metals.
+! Assuming that every carbonyl with more than one metal has bridges.
+@ c2401291-12|Biomolecules
+Complete hydrolysis of proteins gives which type of amino acids?
+- $\beta$
+- $\alpha$
+- $\delta$
+- $\gamma$
+= 2
+~ In proteins the amino and acid groups sit on the same carbon.
+> The peptide bonds join $\alpha$-amino acids, so hydrolysis gives back $\alpha$-amino acids.
+! Mixing this up with the $\beta$ in $\beta$-pleated sheet, which describes shape.
+@ c2401291-13|Redox reactions
+Chlorine reacts with alkali as $a\,\mathrm{Cl_2}+b\,\mathrm{OH^-}\to c\,\mathrm{ClO^-}+d\,\mathrm{Cl^-}+e\,\mathrm{H_2O}$. In lowest terms, $a,b,c,d$ are
+- $1,2,1,1$
+- $2,2,1,3$
+- $3,4,4,2$
+- $2,4,1,3$
+= 1
+~ One chlorine atom goes up by one and the other goes down by one.
+> $0\to+1$ in $\mathrm{ClO^-}$ and $0\to-1$ in $\mathrm{Cl^-}$, so $c = d = 1$ and $a = 1$.
+> The charge is $-2$ on the right, so $b = 2$, and then $e = 1$.
+! Using the hot alkali reaction, which gives $\mathrm{ClO_3^-}$.
+@ c2401291-14|d- and f-block elements
+In neutral or faintly alkaline solution, $\mathrm{MnO_4^-}$ oxidises $\mathrm{I^-}$ to
+- $\mathrm{IO_4^-}$
+- $\mathrm{IO^-}$
+- $\mathrm{I_2}$
+- $\mathrm{IO_3^-}$
+= 4
+~ The product depends on the medium.
+> $\mathrm{2MnO_4^-+H_2O+I^-\to2MnO_2+2OH^-+IO_3^-}$.
+> The product is iodate.
+! Giving $\mathrm{I_2}$, which forms in acidic solution.
+@ c2401291-15|Chemical bonding
+How many of these have exactly one lone pair on the central atom: $\mathrm{O_3, H_2O, SF_4, ClF_3, NH_3, BrF_5, XeF_4}$?
+= 4
+~ Take the electrons of the central atom used in bonds away from its valence electrons.
+> One lone pair: $\mathrm{O_3}$, $\mathrm{SF_4}$, $\mathrm{NH_3}$ and $\mathrm{BrF_5}$.
+> Two lone pairs: $\mathrm{H_2O}$, $\mathrm{ClF_3}$ and $\mathrm{XeF_4}$.
+> The count is $4$.
+! Leaving out ozone. Its central oxygen has one lone pair.
+@ c2401291-16|Electrochemistry
+A current of $0.015$ A flows for $15$ minutes through $\mathrm{ZnSO_4}$ solution. The zinc deposited is $n\times10^{-4}$ g. Find $n$ to the nearest integer. (Zn $= 65.4$, $F = 96500$ C/mol)
+= 46
+~ Depositing one mole of zinc needs $2F$.
+> $Q = 0.015\times900 = 13.5$ C.
+> $m = \dfrac{13.5}{2\times96500}\times65.4 = 45.75\times10^{-4}$ g.
+> To the nearest integer, $n = 46$.
+! Leaving the time in minutes.
+@ c2401291-17|Chemical kinetics
+A reaction in three steps has overall rate constant $K = \dfrac{K_1K_2}{K_3}$. The activation energies of the steps are $40$, $50$ and $60$ kJ/mol. Find the overall activation energy in kJ/mol.
+= 30
+~ Put the Arrhenius form in for each constant. The exponents add and subtract.
+> $E_a = E_1+E_2-E_3$.
+> $E_a = 40+50-60 = 30$ kJ/mol.
+! Multiplying and dividing the energies in the same way as the constants.
+@ c2401291-18|Equilibrium
+For $\mathrm{N_2O_4(g)\rightleftharpoons2NO_2(g)}$ at $300$ K, $K_p = 0.492$ atm. Then $K_c = x\times10^{-2}$ mol/L. Find $x$. ($R = 0.082$ L atm K⁻¹ mol⁻¹)
+= 2
+~ $K_p = K_c(RT)^{\Delta n}$ with $\Delta n = 1$.
+> $RT = 0.082\times300 = 24.6$.
+> $K_c = \dfrac{0.492}{24.6} = 0.02 = 2\times10^{-2}$.
+! Multiplying by $RT$ instead of dividing.
+@ c2401291-19|Solutions
+A sulphuric acid solution is $31.4\%$ by mass with density $1.25$ g/mL. Find its molarity to the nearest integer. (Molar mass $98$ g/mol)
+= 4
+~ Work with one litre of solution.
+> One litre has mass $1250$ g and holds $0.314\times1250 = 392.5$ g of acid.
+> $M = \dfrac{392.5}{98}\approx4.0$.
+! Dividing by the density instead of multiplying.
+@ c2401291-20|Solutions
+The osmotic pressure of a dilute solution is $7\times10^5$ Pa at $273$ K. At $283$ K it is $n\times10^4$ Pa. Find $n$ to the nearest integer.
+= 73
+~ For a fixed concentration, osmotic pressure is proportional to absolute temperature.
+> $\pi_2 = 7\times10^5\times\dfrac{283}{273} = 7.256\times10^5$ Pa.
+> This is $72.56\times10^4$ Pa, so $n = 73$.
+! Using temperatures in Celsius.
+@ c2401291-21|Chemical bonding
+How many of these are paramagnetic with bond order exactly one: $\mathrm{H_2, He_2^+, O_2^+, N_2^{2-}, O_2^{2-}, F_2, Ne_2^+, B_2}$?
+= 1
+~ Find the bond order from the molecular orbitals, then look for unpaired electrons.
+> Bond order $1$: $\mathrm{H_2}$, $\mathrm{O_2^{2-}}$, $\mathrm{F_2}$ and $\mathrm{B_2}$.
+> The first three have all electrons paired. $\mathrm{B_2}$ has two unpaired $\pi$ electrons.
+> $\mathrm{He_2^+}$ and $\mathrm{Ne_2^+}$ have bond order $0.5$, $\mathrm{O_2^+}$ has $2.5$ and $\mathrm{N_2^{2-}}$ has $2$. The count is $1$.
+! Filling $\sigma_{2p}$ before $\pi_{2p}$ in $\mathrm{B_2}$, which makes it look diamagnetic.
+@ c2401291-22|Aldehydes and ketones
+How many of these give a positive Fehling's test: benzaldehyde, acetaldehyde, acetone, acetophenone, methanal, 4-nitrobenzaldehyde, cyclohexanecarbaldehyde?
+= 3
+~ Aliphatic aldehydes reduce Fehling's solution. Ketones and aromatic aldehydes do not.
+> Positive: acetaldehyde, methanal and cyclohexanecarbaldehyde.
+> Benzaldehyde and 4-nitrobenzaldehyde are aromatic aldehydes, and acetone and acetophenone are ketones.
+! Counting cyclohexanecarbaldehyde as aromatic because it has a ring.
+@ c2401291-23|Hydrocarbons
+But-2-ene is treated with ozone and then with zinc and water, giving product $P$. How many oxygen atoms does one molecule of $P$ have?
+= 1
+~ Ozonolysis splits the double bond and puts one oxygen on each carbon.
+> $\mathrm{CH_3CH{=}CHCH_3\to2\,CH_3CHO}$.
+> Ethanal has one oxygen atom.
+! Giving ethanoic acid. Zinc stops the aldehyde from being oxidised.
