@@ -1,0 +1,699 @@
+# JEE Main 2023 · 25 Jan, Shift 2
+@ m2301252-1|Conic sections
+Two sides of a triangle lie along $x = 0$ and $y = 3$. The third side is a variable tangent to $y^2 = 6x$. Find the locus of the circumcentre.
+- $4y^2-18y+3x+18 = 0$
+- $4y^2-18y-3x+18 = 0$
+- $4y^2+18y+3x+18 = 0$
+- $4y^2-18y-3x-18 = 0$
+= 1
+~ The triangle has a right angle at $(0,3)$, so the circumcentre is the mid-point of the third side.
+> The tangent is $y = mx+\dfrac3{2m}$. Put $c = \dfrac3{2m}$, so $\dfrac1m = \dfrac{2c}3$.
+> Its ends are $(0,c)$ and $\left(\dfrac{2c(3-c)}3,3\right)$.
+> For the mid-point $(h,k)$: $c = 2k-3$ and $3h = c(3-c) = (2k-3)(6-2k)$.
+> So $3h = -4k^2+18k-18$, which is $4y^2-18y+3x+18 = 0$.
+! Using $a = 6$ instead of $\dfrac32$ in the tangent.
+@ m2301252-2|Three-dimensional geometry
+$(\alpha,\beta,\gamma)$ is the foot of the perpendicular from $(2,0,5)$ to the line $\dfrac{x+1}2 = \dfrac{y-1}5 = \dfrac{z+1}{-1}$. Which of these is not correct?
+- $\dfrac\gamma\alpha = \dfrac58$
+- $\dfrac\beta\gamma = -5$
+- $\dfrac{\alpha\beta}\gamma = \dfrac4{15}$
+- $\dfrac\alpha\beta = -8$
+= 2
+~ Take a general point of the line and make the joining vector perpendicular to the line.
+> Point: $(2t-1,5t+1,-t-1)$.
+> $2(2t-3)+5(5t+1)-(-t-6) = 30t+5 = 0$, so $t = -\dfrac16$.
+> The foot is $\left(-\dfrac43,\dfrac16,-\dfrac56\right)$.
+> $\dfrac\beta\gamma = -\dfrac15$, not $-5$. The other three hold.
+! Picking a correct relation because the word "not" was missed.
+@ m2301252-3|Functions
+How many functions $f:\{1,2,3,4\}\to\{a\in\mathbb Z:|a|\le8\}$ satisfy $f(n)+\dfrac1nf(n+1) = 1$ for $n = 1,2,3$?
+- $2$
+- $1$
+- $4$
+- $3$
+= 1
+~ Write every value in terms of $f(1)$ and check the limits.
+> Let $f(1) = k$. Then $f(2) = 1-k$, $f(3) = 2k$ and $f(4) = 3-6k$.
+> $|3-6k|\le8$ gives $-\dfrac56\le k\le\dfrac{11}6$.
+> So $k = 0$ or $1$, and both work for the other values. There are $2$ functions.
+! Checking only the limits on $f(2)$ and $f(3)$.
+@ m2301252-4|Probability
+$N$ is the sum of the numbers on two fair dice. The probability that $N-2$, $\sqrt{3N}$, $N+2$ are in geometric progression is $\dfrac k{48}$. Find $k$.
+- $16$
+- $2$
+- $8$
+- $4$
+= 4
+~ The square of the middle term equals the product of the other two.
+> $3N = N^2-4$, so $(N-4)(N+1) = 0$ and $N = 4$.
+> A sum of $4$ has $3$ outcomes, so the probability is $\dfrac3{36} = \dfrac4{48}$.
+> $k = 4$.
+! Writing the probability over $36$ and giving $k = 3$.
+@ m2301252-5|Matrices and determinants
+$A$ is a symmetric and $B$, $C$ are skew-symmetric $3\times3$ matrices.
+Statement I: $A^{13}B^{26}-B^{26}A^{13}$ is symmetric.
+Statement II: $A^{26}C^{13}-C^{13}A^{26}$ is symmetric.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Take the transpose of each. An even power of a skew matrix is symmetric, and an odd power is skew.
+> I: the transpose is $B^{26}A^{13}-A^{13}B^{26}$, which is the negative. So it is skew-symmetric.
+> II: $(C^{13})^T = -C^{13}$, so the transpose is $-C^{13}A^{26}+A^{26}C^{13}$, the same matrix. So it is symmetric.
+! Forgetting that the transpose reverses the order of a product.
+@ m2301252-6|Three-dimensional geometry
+Find the shortest distance between the lines $x+1 = 2y = -12z$ and $x = y+2 = 6z-6$.
+- $\dfrac32$
+- $3$
+- $2$
+- $\dfrac52$
+= 3
+~ Put both lines in symmetric form first.
+> Line 1: point $(-1,0,0)$, direction $(12,6,-1)$. Line 2: point $(0,-2,1)$, direction $(6,6,1)$.
+> The cross product is $(12,-18,36) = 6(2,-3,6)$.
+> The joining vector is $(1,-2,1)$. Distance $= \dfrac{2+6+6}7 = 2$.
+! Reading the directions as $(1,2,-12)$ straight from the equations.
+@ m2301252-7|Area under curves
+$T$ and $C$ are the transverse and conjugate axes of $16x^2-y^2+64x+4y+44 = 0$. Find the area above $x^2 = y+4$, below $T$ and to the right of $C$.
+- $4\sqrt6+\dfrac{44}3$
+- $4\sqrt6-\dfrac{28}3$
+- $4\sqrt6+\dfrac{28}3$
+- $4\sqrt6-\dfrac{44}3$
+= 3
+~ Complete squares to find the two axes.
+> $16(x+2)^2-(y-2)^2 = 16$. So $T$ is $y = 2$ and $C$ is $x = -2$.
+> The parabola $y = x^2-4$ meets $y = 2$ at $x = \sqrt6$.
+> Area $= \displaystyle\int_{-2}^{\sqrt6}(6-x^2)\,dx = 4\sqrt6+12-\dfrac83 = 4\sqrt6+\dfrac{28}3$.
+! Swapping the axes. The $x^2$ term is the positive one, so the transverse axis is horizontal.
+@ m2301252-8|Application of derivatives
+$f(x) = 2x^3+(2p-7)x^2+3(2p-9)x-6$ has a maximum at some negative $x$ and a minimum at some positive $x$. Find all such $p$.
+- $\left(\dfrac92,\infty\right)$
+- $\left(0,\dfrac92\right)$
+- $\left(-\dfrac92,\dfrac92\right)$
+- $\left(-\infty,\dfrac92\right)$
+= 4
+~ $f'$ must have one negative root and one positive root.
+> $f'(x) = 6x^2+2(2p-7)x+3(2p-9)$.
+> The roots have opposite signs exactly when their product is negative: $2p-9<0$.
+> So $p<\dfrac92$.
+! Adding a separate condition on the discriminant. A negative product already makes it positive.
+@ m2301252-9|Complex numbers
+$z\ne-i$ and $\left|\dfrac{z-2i}{z+i}\right| = 2$. Then $z$ lies on a circle of radius $2$ with centre
+- $(2,0)$
+- $(0,2)$
+- $(0,0)$
+- $(0,-2)$
+= 4
+~ Put $z = x+iy$ and square both sides.
+> $x^2+(y-2)^2 = 4x^2+4(y+1)^2$.
+> $3x^2+3y^2+12y = 0$, so $x^2+(y+2)^2 = 4$.
+> The centre is $(0,-2)$.
+! Not squaring the $2$ on the right.
+@ m2301252-10|Definite integration
+Find $16\displaystyle\int_1^2\dfrac{dx}{x^3(x^2+2)^2}$.
+- $\dfrac{11}6+\ln4$
+- $\dfrac{11}{12}+\ln4$
+- $\dfrac{11}6-\ln4$
+- $\dfrac{11}{12}-\ln4$
+= 3
+~ Put $t = 1+\dfrac2{x^2}$, so that $x^2+2 = x^2t$.
+> $dt = -\dfrac4{x^3}dx$ and $\dfrac1{x^4} = \dfrac{(t-1)^2}4$.
+> The integral becomes $16\cdot\dfrac14\cdot\dfrac14\displaystyle\int_{3/2}^3\dfrac{(t-1)^2}{t^2}\,dt = \int_{3/2}^3\left(1-\dfrac2t+\dfrac1{t^2}\right)dt$.
+> $= \dfrac32-2\ln2+\dfrac13 = \dfrac{11}6-\ln4$.
+! Not changing the limits to $3$ and $\dfrac32$.
+@ m2301252-11|Functions
+$f(x) = \log_{\sqrt m}\left\{\sqrt2(\sin x-\cos x)+m-2\right\}$ has range $[0,2]$. Find $m$.
+- $3$
+- $5$
+- $4$
+- $2$
+= 2
+~ $\sqrt2(\sin x-\cos x)$ runs over $[-2,2]$.
+> The bracket runs from $m-4$ to $m$.
+> The top value is $\log_{\sqrt m}m = 2$, as needed.
+> The lowest value is $0$, so $m-4 = 1$ and $m = 5$.
+! Taking the range of $\sqrt2(\sin x-\cos x)$ as $[-\sqrt2,\sqrt2]$.
+@ m2301252-12|Permutations and combinations
+How many numbers between $5000$ and $10000$ can be made from the digits $1, 3, 5, 7, 9$ without repeating a digit?
+- $72$
+- $120$
+- $6$
+- $12$
+= 1
+~ The number has four digits and must start with $5$, $7$ or $9$.
+> First digit: $3$ ways.
+> The other three places: $4\times3\times2 = 24$ ways.
+> Total $= 72$.
+! Letting any of the five digits come first.
+@ m2301252-13|Differential equations
+$\dfrac{dy}{dt}+\alpha y = \gamma e^{-\beta t}$ with $\alpha,\beta,\gamma>0$. Find $\displaystyle\lim_{t\to\infty}y(t)$.
+- is $-1$
+- is $0$
+- is $1$
+- does not exist
+= 2
+~ Solve the linear equation with integrating factor $e^{\alpha t}$.
+> If $\alpha\ne\beta$, $y = \dfrac\gamma{\alpha-\beta}e^{-\beta t}+Ce^{-\alpha t}$.
+> If $\alpha = \beta$, $y = (\gamma t+C)e^{-\alpha t}$.
+> Both go to $0$.
+! Overlooking the case $\alpha = \beta$, though the limit is still $0$.
+@ m2301252-14|Matrices and determinants
+$A = \dfrac1{\sqrt{10}}\begin{bmatrix}1&3\\-3&1\end{bmatrix}$, $B = \begin{bmatrix}1&-i\\0&1\end{bmatrix}$ and $M = A^TBA$. Find the inverse of $AM^{2023}A^T$.
+- $\begin{bmatrix}1&-2023i\\0&1\end{bmatrix}$
+- $\begin{bmatrix}1&0\\2023i&1\end{bmatrix}$
+- $\begin{bmatrix}1&2023i\\0&1\end{bmatrix}$
+- $\begin{bmatrix}1&0\\-2023i&1\end{bmatrix}$
+= 3
+~ $AA^T = I$, so the product collapses to a power of $B$.
+> $M^{2023} = A^TB^{2023}A$, so $AM^{2023}A^T = B^{2023}$.
+> $B^{2023} = \begin{bmatrix}1&-2023i\\0&1\end{bmatrix}$.
+> Its inverse has $+2023i$ in the same place.
+! Stopping at $B^{2023}$ and forgetting the inverse.
+@ m2301252-15|Binomial theorem
+Find $\displaystyle\sum_{k=0}^6{}^{51-k}C_3$.
+- ${}^{51}C_3-{}^{45}C_3$
+- ${}^{52}C_4-{}^{45}C_4$
+- ${}^{52}C_3-{}^{45}C_3$
+- ${}^{51}C_4-{}^{45}C_4$
+= 2
+~ Use ${}^nC_3 = {}^{n+1}C_4-{}^nC_4$ and let the sum telescope.
+> The sum is ${}^{45}C_3+{}^{46}C_3+\dots+{}^{51}C_3$.
+> Each term is a difference, and the middle parts cancel.
+> What is left is ${}^{52}C_4-{}^{45}C_4$.
+! Ending with ${}^{51}C_4$ instead of ${}^{52}C_4$.
+@ m2301252-16|Functions
+$f(x) = 2x^n+\lambda$, where $n$ is a natural number, $f(4) = 133$ and $f(5) = 255$. Find the sum of all positive divisors of $f(3)-f(2)$.
+- $59$
+- $60$
+- $61$
+- $58$
+= 2
+~ Subtract to remove $\lambda$ and find $n$.
+> $2(5^n-4^n) = 122$, so $5^n-4^n = 61$ and $n = 3$.
+> $f(3)-f(2) = 2(27-8) = 38$.
+> Divisors: $1+2+19+38 = 60$.
+! Leaving out $1$ or the number itself.
+@ m2301252-17|Sets and relations
+$\Delta$ and $\nabla$ are chosen from $\wedge$ and $\vee$ so that $(p\to q)\,\Delta\,(p\,\nabla\,q)$ is a tautology. Then
+- $\Delta = \wedge,\ \nabla = \wedge$
+- $\Delta = \vee,\ \nabla = \vee$
+- $\Delta = \vee,\ \nabla = \wedge$
+- $\Delta = \wedge,\ \nabla = \vee$
+= 2
+~ $p\to q$ is $\sim p\vee q$.
+> With $\vee$ in both places: $\sim p\vee q\vee p\vee q$, which is always true.
+> With $\Delta = \vee$, $\nabla = \wedge$ the statement fails for $p$ true, $q$ false. With $\Delta = \wedge$ it also fails there, because $p\to q$ is false.
+! Testing only the row where $p$ and $q$ are both true.
+@ m2301252-18|Vectors
+$\vec a = -\hat i-\hat j+\hat k$, $\vec a\cdot\vec b = 1$ and $\vec a\times\vec b = \hat i-\hat j$. Find $\vec a-6\vec b$.
+- $3(\hat i-\hat j-\hat k)$
+- $3(\hat i-\hat j+\hat k)$
+- $3(\hat i+\hat j-\hat k)$
+- $3(\hat i+\hat j+\hat k)$
+= 4
+~ Use $\vec a\times(\vec a\times\vec b) = (\vec a\cdot\vec b)\vec a-|\vec a|^2\vec b$.
+> $\vec a\times(\hat i-\hat j) = \hat i+\hat j+2\hat k$.
+> So $3\vec b = \vec a-(\hat i+\hat j+2\hat k) = -2\hat i-2\hat j-\hat k$.
+> $\vec a-6\vec b = (-1+4)\hat i+(-1+4)\hat j+(1+2)\hat k = 3(\hat i+\hat j+\hat k)$.
+! A sign slip in the triple product.
+@ m2301252-19|Probability
+$25\%$ of a population are smokers. A smoker is $27$ times as likely to get lung cancer as a non-smoker. A person with lung cancer is a smoker with probability $\dfrac k{10}$. Find $k$.
+= 9
+~ Use Bayes' theorem. Let a non-smoker's chance be $x$.
+> Smoker with cancer: $\dfrac14\cdot27x$. Non-smoker with cancer: $\dfrac34x$.
+> $P = \dfrac{27}{27+3} = \dfrac9{10}$.
+> $k = 9$.
+! Ignoring the share of smokers and giving $\dfrac{27}{28}$.
+@ m2301252-20|Number theory
+A triangle is formed by the two axes and the line $3x+4y = 60$. How many points $(a,b)$ lie strictly inside it with $a$ an integer and $b$ a multiple of $a$?
+= 31
+~ Put $b = ka$ with $a,k\ge1$ and count the values that keep $3a+4ka<60$.
+> The condition is $a(3+4k)<60$.
+> $a = 1$: $k\le14$. $a = 2$: $k\le6$. $a = 3$: $k\le4$. $a = 4$: $k\le2$.
+> $a = 5$: $4k<9$, so $k\le2$. $a = 6, 7, 8$: $k\le1$ each. $a\ge9$: none.
+> The total is $14+6+4+2+2+3 = 31$.
+! Including points on the line itself, such as $a = 4$, $k = 3$.
+@ m2301252-21|Number theory
+Find the remainder when $2023^{2023}$ is divided by $35$.
+= 7
+~ $2023 = 7\times17^2$, so the remainder is a multiple of $7$. Work out the remainder on division by $5$.
+> $2023\equiv3$ on division by $5$, and $3^4\equiv1$.
+> $2023 = 4\cdot505+3$, so the power leaves $3^3 = 27\equiv2$.
+> The multiple of $7$ below $35$ that leaves $2$ on division by $5$ is $7$.
+! Using Fermat's theorem for $7$, which does not apply because $7$ divides $2023$.
+@ m2301252-22|Definite integration
+$\displaystyle\int_{1/3}^3|\ln x|\,dx = \dfrac mn\ln\left(\dfrac{n^2}e\right)$, where $m$ and $n$ are coprime natural numbers. Find $m^2+n^2-5$.
+= 20
+~ $\ln x$ is negative below $1$, so split the integral there.
+> $\displaystyle\int_1^3\ln x\,dx = 3\ln3-2$ and $-\displaystyle\int_{1/3}^1\ln x\,dx = \dfrac23-\dfrac13\ln3$.
+> The sum is $\dfrac83\ln3-\dfrac43 = \dfrac43(\ln9-1) = \dfrac43\ln\dfrac9e$.
+> $m = 4$, $n = 3$, so the value is $16+9-5 = 20$.
+! Ignoring the modulus on $\left[\dfrac13,1\right]$.
+@ m2301252-23|Permutations and combinations
+There are $7$ red apples, $5$ white apples and $8$ oranges, all different. In how many ways can $5$ fruits be chosen with at least $2$ oranges, at least one red apple and at least one white apple?
+= 6860
+~ Split by the number of oranges, which is $2$ or $3$.
+> Two oranges: ${}^8C_2\left({}^7C_2\cdot5+7\cdot{}^5C_2\right) = 28(105+70) = 4900$.
+> Three oranges: ${}^8C_3\cdot7\cdot5 = 1960$.
+> The total is $6860$.
+! Choosing the required fruits first and then any two more, which counts some choices again.
+@ m2301252-24|Sequences and series
+$a,b>0$. $a, b, \dfrac1{18}$ are in geometric progression, and $\dfrac1a, 10, \dfrac1b$ are in arithmetic progression. Find $16a+12b$.
+= 3
+~ Turn both conditions into equations in $b$.
+> $b^2 = \dfrac a{18}$, so $a = 18b^2$. Also $\dfrac1a+\dfrac1b = 20$.
+> $1+18b = 360b^2$, so $(12b-1)(30b+1) = 0$ and $b = \dfrac1{12}$.
+> $a = \dfrac18$, so $16a+12b = 2+1 = 3$.
+! Writing $\dfrac1a+\dfrac1b = 10$.
+@ m2301252-25|Three-dimensional geometry
+$\alpha$ is the shortest distance between the line through $(1,2,3)$ and $(2,3,4)$ and the line $\dfrac{x-1}2 = \dfrac{y+1}{-1} = \dfrac{z-2}0$. Find $28\alpha^2$.
+= 18
+~ Use the cross product of the two directions.
+> The directions are $(1,1,1)$ and $(2,-1,0)$, with cross product $(1,2,-3)$.
+> The joining vector is $(1,2,3)-(1,-1,2) = (0,3,1)$.
+> $\alpha = \dfrac{|6-3|}{\sqrt{14}}$, so $28\alpha^2 = 28\cdot\dfrac9{14} = 18$.
+! Thinking that the $0$ in the denominator makes the line invalid. It only means $z = 2$.
+@ m2301252-26|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $x^2+\sqrt[4]{60}\,x+a = 0$ and $\alpha^4+\beta^4 = -30$. Find the product of all possible values of $a$.
+= 45
+~ Write $\alpha^4+\beta^4$ using the sum and product of the roots.
+> $\alpha^2+\beta^2 = \sqrt{60}-2a$.
+> $\alpha^4+\beta^4 = (\sqrt{60}-2a)^2-2a^2 = 2a^2-4\sqrt{60}a+60$.
+> $2a^2-4\sqrt{60}a+90 = 0$, so the product of the values of $a$ is $45$.
+! Finding each value of $a$. Only the product is needed.
+@ m2301252-27|Trigonometry
+In $[-\pi,\pi]$, $\cos2\theta\cos\dfrac\theta2 = \cos3\theta\cos\dfrac{9\theta}2$ has $m$ positive and $n$ negative solutions. Find $mn$.
+= 25
+~ Change both products to sums.
+> $\cos\dfrac{5\theta}2+\cos\dfrac{3\theta}2 = \cos\dfrac{15\theta}2+\cos\dfrac{3\theta}2$.
+> $\cos\dfrac{15\theta}2 = \cos\dfrac{5\theta}2$ gives $5\theta = 2k\pi$ or $10\theta = 2k\pi$, so $\theta = \dfrac{k\pi}5$.
+> Positive: $\dfrac\pi5,\dots,\pi$, which is $5$ values. Negative: also $5$. So $mn = 25$.
+! Counting $\theta = 0$, or leaving out the ends $\pm\pi$.
+@ p2301252-1|Ray optics
+A plane mirror forms an image of a real object in front of it. Which words describe the image: (A) real, (B) erect, (C) smaller than the object, (D) laterally inverted?
+- B and C only
+- A, C and D only
+- B and D only
+- A and D only
+= 3
+~ Recall how a plane mirror works.
+> The image is virtual, upright and the same size as the object.
+> Left and right look swapped. So B and D are right.
+! Calling the image real because it is seen clearly.
+@ p2301252-2|Oscillations
+A particle in simple harmonic motion between $x = -A$ and $x = +A$ takes $2$ s to go from $x = 0$ to $x = \dfrac A2$. How long does it take from $x = \dfrac A2$ to $x = A$?
+- $1.5$ s
+- $3$ s
+- $4$ s
+- $2$ s
+= 3
+~ Use $x = A\sin\omega t$.
+> $\sin\omega t = \dfrac12$ gives $t = \dfrac T{12} = 2$ s, so $T = 24$ s.
+> From $0$ to $A$ takes $\dfrac T4 = 6$ s.
+> The remaining time is $6-2 = 4$ s.
+! Assuming equal times for equal distances.
+@ p2301252-3|Motion in a straight line
+A particle moves so that $x = 4t^2$ in SI units. Find its velocity at $t = 5$ s.
+- $8$ m/s
+- $20$ m/s
+- $25$ m/s
+- $40$ m/s
+= 4
+~ Velocity is $\dfrac{dx}{dt}$.
+> $v = 8t$.
+> At $t = 5$ s, $v = 40$ m/s.
+! Giving the average velocity $\dfrac xt = 20$ m/s.
+@ p2301252-4|Thermodynamics
+Match. A: isothermal, B: adiabatic, C: isochoric, D: isobaric. I: work done by the gas lowers its internal energy, II: internal energy does not change, III: part of the heat raises the internal energy and part does work, IV: no work is done.
+- A-I, B-II, C-IV, D-III
+- A-II, B-I, C-IV, D-III
+- A-I, B-II, C-III, D-IV
+- A-II, B-I, C-III, D-IV
+= 2
+~ Apply $Q = \Delta U+W$ to an ideal gas in each process.
+> Isothermal: $\Delta U = 0$. Adiabatic: $Q = 0$, so $W = -\Delta U$.
+> Isochoric: $W = 0$. Isobaric: heat goes to both $\Delta U$ and $W$.
+! Swapping isothermal and adiabatic.
+@ p2301252-5|Electromagnetic induction
+A wire $1$ m long moves at $8$ m/s at right angles to a field of $2$ T and to its own length. Find the induced emf.
+- $20$ V
+- $16$ V
+- $8$ V
+- $12$ V
+= 2
+~ $\varepsilon = Blv$ when all three are perpendicular.
+> $\varepsilon = 2\times1\times8 = 16$ V.
+! Dividing by the length.
+@ p2301252-6|Laws of motion
+A block is on a rough $45^\circ$ incline. The force along the incline that just pushes it up is twice the force that just stops it from sliding down. Find the coefficient of friction.
+- $0.50$
+- $0.33$
+- $0.25$
+- $0.60$
+= 2
+~ Friction acts down the incline in the first case and up the incline in the second.
+> $mg(\sin\theta+\mu\cos\theta) = 2mg(\sin\theta-\mu\cos\theta)$.
+> At $45^\circ$: $1+\mu = 2-2\mu$.
+> $\mu = \dfrac13\approx0.33$.
+! Keeping friction in the same direction in both cases.
+@ p2301252-7|Electromagnetic waves
+Match each law with its equation. A: Gauss's law for electricity, B: Faraday's law, C: Gauss's law for magnetism, D: Ampere-Maxwell law. I: $\oint\vec E\cdot d\vec l = -\dfrac{d\Phi_B}{dt}$, II: $\oint\vec B\cdot d\vec A = 0$, III: $\oint\vec B\cdot d\vec l = \mu_0i_c+\mu_0\varepsilon_0\dfrac{d\Phi_E}{dt}$, IV: $\oint\vec E\cdot d\vec A = \dfrac q{\varepsilon_0}$.
+- A-I, B-II, C-III, D-IV
+- A-IV, B-I, C-II, D-III
+- A-III, B-IV, C-I, D-II
+- A-II, B-III, C-IV, D-I
+= 2
+~ Gauss's laws use closed surfaces, and the other two use closed loops.
+> Charge gives electric flux (IV), and there are no magnetic charges (II).
+> A changing magnetic flux gives an electric field (I). Current and changing electric flux give a magnetic field (III).
+! Mixing up the surface integrals with the line integrals.
+@ p2301252-8|Gravitation
+Which statements about planets moving round the Sun are right? (A) The force on a planet varies inversely as the square of its distance. (B) The force varies inversely as the product of the masses. (C) The centripetal force points away from the Sun. (D) The square of the period is proportional to the cube of the semi-major axis.
+- A and D only
+- B and C only
+- A and C only
+- C and D only
+= 1
+~ Use Newton's law of gravitation and Kepler's third law.
+> $F = \dfrac{GMm}{r^2}$, so A is right and B is wrong.
+> The force points towards the Sun, so C is wrong. D is Kepler's third law.
+! Thinking that the force acts outwards because the planet does not fall in.
+@ p2301252-9|Motion in a plane
+Two projectiles are fired at the same speed at angles $\alpha$ and $\beta$ with $\alpha+\beta = 90^\circ$. Find the ratio of their horizontal ranges.
+- $1:2$
+- $4:1$
+- $2:1$
+- $1:1$
+= 4
+~ $R = \dfrac{u^2\sin2\theta}g$.
+> $\sin2\beta = \sin(180^\circ-2\alpha) = \sin2\alpha$.
+> The ranges are equal.
+! Thinking that the steeper shot must fall short.
+@ p2301252-10|Electrostatics
+A charge of $10\ \mu$C is at the origin. Where on the $x$-axis should a charge of $40\ \mu$C be put so that the field is zero at $x = 2$ cm?
+- $x = -4$ cm
+- $x = 4$ cm
+- $x = 8$ cm
+- $x = 6$ cm
+= 4
+~ Like charges cancel only at a point between them.
+> The second charge is at distance $d$ beyond $x = 2$ cm, with $\dfrac{10}{2^2} = \dfrac{40}{d^2}$.
+> $d = 4$ cm.
+> Its position is $2+4 = 6$ cm.
+! Giving the distance $4$ cm as the position.
+@ p2301252-11|Current electricity
+A wire of resistance $5\ \Omega$ is stretched to five times its length, with its volume unchanged. Find the new resistance.
+- $125\ \Omega$
+- $5\ \Omega$
+- $25\ \Omega$
+- $625\ \Omega$
+= 1
+~ With fixed volume, $R\propto l^2$.
+> The length is $5$ times as large and the area is one-fifth.
+> $R = 25\times5 = 125\ \Omega$.
+! Changing the length but not the area, which gives $25\ \Omega$.
+@ p2301252-12|Units and dimensions
+Match. A: Young's modulus, B: coefficient of viscosity, C: Planck's constant, D: work function. I: $[\mathrm{ML^{-1}T^{-1}}]$, II: $[\mathrm{ML^2T^{-1}}]$, III: $[\mathrm{ML^{-1}T^{-2}}]$, IV: $[\mathrm{ML^2T^{-2}}]$.
+- A-I, B-III, C-IV, D-II
+- A-I, B-II, C-III, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-I, C-II, D-IV
+= 4
+~ Use one simple formula for each.
+> Young's modulus is a pressure: $[\mathrm{ML^{-1}T^{-2}}]$. Viscosity is pressure times time: $[\mathrm{ML^{-1}T^{-1}}]$.
+> Planck's constant is energy times time: $[\mathrm{ML^2T^{-1}}]$. Work function is an energy: $[\mathrm{ML^2T^{-2}}]$.
+! Mixing up viscosity and Young's modulus, which differ by one power of T.
+@ p2301252-13|Semiconductors
+Statement I: silicon doped with boron is p-type, and silicon doped with arsenic is n-type.
+Statement II: if a p-type and an n-type piece are joined and an ammeter is connected across them, it shows a current without any battery.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Count the valence electrons of the dopant, then think about equilibrium in a junction.
+> Boron has three valence electrons and gives holes. Arsenic has five and gives free electrons. I is true.
+> In an unbiased junction the diffusion and drift currents cancel, so the ammeter reads zero. II is false.
+! Treating the barrier potential as a battery.
+@ p2301252-14|Kinetic theory
+A diatomic gas has one vibrational mode active besides translation and rotation. Find its molar heat capacity at constant volume.
+- $\dfrac32R$
+- $\dfrac72R$
+- $\dfrac92R$
+- $\dfrac52R$
+= 2
+~ Each degree of freedom gives $\dfrac R2$, and a vibrational mode counts twice.
+> Translation $3$, rotation $2$, vibration $2$: the total is $7$.
+> $C_v = \dfrac72R$.
+! Counting the vibrational mode once, which gives $3R$.
+@ p2301252-15|Gravitation
+A body of mass $m$ is lifted from the Earth's surface to a height equal to twice the Earth's radius $R$. Find the rise in its potential energy.
+- $\dfrac{mgR}2$
+- $3mgR$
+- $\dfrac{2mgR}3$
+- $\dfrac{mgR}3$
+= 3
+~ Use $U = -\dfrac{GMm}r$ and $GM = gR^2$.
+> At the start $r = R$, and at the end $r = 3R$.
+> $\Delta U = mgR\left(1-\dfrac13\right) = \dfrac23mgR$.
+! Using $mgh = 2mgR$, which needs $g$ to be constant.
+@ p2301252-16|Dual nature of matter
+Statement I: the stopping potential does not depend on the power of the light source.
+Statement II: for a given metal, the largest kinetic energy of the photoelectrons depends on the wavelength of the light.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Einstein's equation is $eV_0 = K_{max} = \dfrac{hc}\lambda-\phi$.
+> There is no power or intensity in it, so I is true.
+> $K_{max}$ changes with $\lambda$, so II is true.
+! Thinking that a stronger source gives faster electrons. It gives more of them.
+@ p2301252-17|Electromagnetic waves
+Match each layer with its rough height. A: troposphere, B: E layer, C: F2 layer, D: D layer. I: $65$ to $75$ km, II: $300$ km, III: $10$ km, IV: $100$ km.
+- A-III, B-IV, C-II, D-I
+- A-I, B-II, C-IV, D-III
+- A-III, B-II, C-I, D-IV
+- A-I, B-IV, C-III, D-II
+= 1
+~ The layers D, E, F come in this order going up.
+> The troposphere reaches about $10$ km.
+> D is at $65$ to $75$ km, E at about $100$ km and F2 at about $300$ km in the day.
+! Putting the D layer above the E layer.
+@ p2301252-18|Moving charges and magnetism
+Two long parallel wires $7$ cm apart carry $8$ A and $15$ A in opposite directions. $P$ is at equal distances from the wires, and the lines from $P$ to the wires are at right angles. The field at $P$ is $n\times10^{-6}$ T. Find $n$. ($\sqrt2 = 1.4$)
+= 68
+~ The two fields at $P$ are perpendicular to each other, because each is perpendicular to its own line.
+> The distance is $r = \dfrac7{\sqrt2}$ cm from each wire.
+> $B = \dfrac{\mu_0}{2\pi r}\sqrt{8^2+15^2} = \dfrac{2\times10^{-7}\times17\times1.4}{0.07}$.
+> $B = 68\times10^{-6}$ T.
+! Adding the fields as numbers, with $8+15$ in place of $17$.
+@ p2301252-19|Ray optics
+An object is in front of a convex lens of focal length $10$ cm. A plane mirror stands $20$ cm behind the lens. The final image formed by the mirror, from light passing once through the lens, is $5$ cm behind the mirror. How far is the object from the lens, in cm?
+= 30
+~ The image in the mirror is as far behind it as the lens image is in front of it.
+> The lens image is $5$ cm in front of the mirror, so $v = 20-5 = 15$ cm.
+> $\dfrac1{15}+\dfrac1{|u|} = \dfrac1{10}$.
+> $|u| = 30$ cm.
+! Using $v = 25$ cm by adding the $5$ cm.
+@ p2301252-20|Alternating current
+A series circuit on a $220$ V, $50$ Hz supply has $R = 80\ \Omega$, $X_L = 70\ \Omega$ and $X_C = 130\ \Omega$. Its power factor is $\dfrac x{10}$. Find $x$.
+= 8
+~ Power factor $= \dfrac RZ$.
+> $Z = \sqrt{80^2+(130-70)^2} = 100\ \Omega$.
+> Power factor $= 0.8$, so $x = 8$.
+! Adding $X_L$ and $X_C$ instead of subtracting.
+@ p2301252-21|Rotational motion
+A solid sphere of mass $5$ kg and a disc of mass $4$ kg have the same radius. The ratio of the moment of inertia of the disc about a tangent in its plane to that of the sphere about a tangent is $\dfrac x7$. Find $x$.
+= 5
+~ Use the parallel axis theorem for both.
+> Disc: $\dfrac14MR^2+MR^2 = \dfrac54\cdot4R^2 = 5R^2$.
+> Sphere: $\dfrac25MR^2+MR^2 = \dfrac75\cdot5R^2 = 7R^2$.
+> The ratio is $\dfrac57$, so $x = 5$.
+! Using $\dfrac32MR^2$, which is for a tangent perpendicular to the plane of the disc.
+@ p2301252-22|Conservation of momentum
+A $1$ kg body hits a stationary $3$ kg body head-on in an elastic collision. The lighter body comes back at $2$ m/s. Find its speed before the collision in m/s.
+= 4
+~ For a target at rest, $v_1 = \dfrac{m_1-m_2}{m_1+m_2}u$.
+> $v_1 = \dfrac{1-3}4u = -\dfrac u2$.
+> $\dfrac u2 = 2$, so $u = 4$ m/s.
+! Forgetting that the lighter body reverses, which breaks the signs.
+@ p2301252-23|Mechanical properties of fluids
+A spherical drop breaks into $1000$ equal drops with no loss of liquid. The ratio of the final to the initial surface energy is $\dfrac{10}x$. Find $x$.
+= 1
+~ Surface energy is surface tension times area.
+> Equal volume gives $r = \dfrac R{10}$.
+> Area ratio $= \dfrac{1000\,r^2}{R^2} = \dfrac{1000}{100} = 10$.
+> $\dfrac{10}x = 10$, so $x = 1$.
+! Keeping the total area fixed in place of the volume.
+@ p2301252-24|Atoms and nuclei
+A nucleus at rest breaks into two nuclei with speeds in the ratio $3:2$. Their radii are in the ratio $\left(\dfrac x3\right)^{1/3}$. Find $x$.
+= 2
+~ The momenta are equal and opposite, and $R\propto A^{1/3}$.
+> Masses are in the inverse ratio of speeds: $2:3$.
+> The radii are in the ratio $\left(\dfrac23\right)^{1/3}$, so $x = 2$.
+! Taking the masses in the ratio $3:2$.
+@ p2301252-25|Waves and sound
+A train blows a $320$ Hz whistle and moves at $66$ m/s towards a person at rest. Sound travels at $330$ m/s. What frequency in Hz does the person hear?
+= 400
+~ For a source coming nearer, $f' = f\dfrac v{v-v_s}$.
+> $f' = 320\times\dfrac{330}{264} = 400$ Hz.
+! Using $\dfrac{v+v_s}v$, which is for a moving listener and gives $384$ Hz.
+@ c2301252-1|Equilibrium
+The concentration of $\mathrm{H^+}$ in a solution is made $1000$ times as large. How does the pH change?
+- It falls by $3$
+- It falls by $2$
+- It rises by $2$
+- It rises by $1000$
+= 1
+~ $\mathrm{pH} = -\log[\mathrm{H^+}]$.
+> New pH $= -\log(1000[\mathrm{H^+}]) = \mathrm{pH}-3$.
+! Saying that the pH rises with the acid concentration.
+@ c2301252-2|Amines
+Match each amine with its $pK_b$. A: aniline, B: ethanamine, C: N-ethylethanamine, D: N,N-diethylethanamine. I: $3.25$, II: $3.00$, III: $9.38$, IV: $3.29$.
+- A-III, B-IV, C-II, D-I
+- A-III, B-II, C-IV, D-I
+- A-I, B-IV, C-II, D-III
+- A-III, B-II, C-I, D-IV
+= 1
+~ A stronger base has a smaller $pK_b$.
+> Aniline is much weaker, as its lone pair spreads into the ring: $9.38$.
+> In water the order for ethyl amines is secondary, tertiary, primary: $3.00$, $3.25$, $3.29$.
+! Giving the tertiary amine the lowest $pK_b$. That is its order in the gas phase.
+@ c2301252-3|Haloalkanes and haloarenes
+A compound $\mathrm{C_4H_8DBr}$ has two chiral carbons. Which one is it?
+- 2-bromo-1-deuterobutane
+- 2-bromo-2-deuterobutane
+- 2-bromo-3-deuterobutane
+- 2-bromo-1-deutero-2-methylpropane
+= 3
+~ Deuterium counts as a group different from hydrogen.
+> In $\mathrm{CH_3{-}CHBr{-}CHD{-}CH_3}$, $\mathrm{C_2}$ has H, Br, $\mathrm{CH_3}$ and CHDCH$_3$, and $\mathrm{C_3}$ has H, D, $\mathrm{CH_3}$ and CHBrCH$_3$.
+> Both are chiral. The first two compounds have one chiral carbon each, and the last has none.
+! Treating D and H as the same.
+@ c2301252-4|Organic analysis
+Match each pair with its type of isomerism. A: propan-1-amine and N-methylethanamine, B: hexan-2-one and hexan-3-one, C: ethanamide and hydroxyethanimine, D: o-nitrophenol and p-nitrophenol. I: metamers, II: position isomers, III: functional isomers, IV: tautomers.
+- A-II, B-III, C-I, D-IV
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-IV, B-III, C-I, D-II
+= 2
+~ Look at what differs in each pair.
+> A is a primary and a secondary amine: functional isomers. B has different alkyl groups on the two sides of $\mathrm{C{=}O}$: metamers.
+> C differs by the shift of a hydrogen: tautomers. D has the same groups at different places on the ring: position isomers.
+! Calling A metamers. Primary and secondary amines count as different functional groups.
+@ c2301252-5|p-block elements
+Which statements are right? (A) Ammonium salts in the air cause haze. (B) Ozone forms when oxygen meets chlorine radicals. (C) Polychlorinated biphenyls are used as cleansing solvents. (D) Blue baby syndrome comes from too much sulphate in drinking water.
+- B and C only
+- A and C only
+- A and D only
+- A, B and C only
+= 2
+~ These are facts from environmental chemistry.
+> Ammonium salts form a haze of fine particles, and PCBs are used as cleansing solvents. A and C are right.
+> Chlorine radicals destroy ozone, so B is wrong.
+> Blue baby syndrome comes from too much nitrate, so D is wrong.
+! Mixing up nitrate and sulphate.
+@ c2301252-6|Coordination compounds
+Match each complex with the wavelength it absorbs. A: $[\mathrm{CoCl(NH_3)_5}]^{2+}$, B: $[\mathrm{Co(NH_3)_6}]^{3+}$, C: $[\mathrm{Co(CN)_6}]^{3-}$, D: $[\mathrm{Cu(H_2O)_4}]^{2+}$. I: $310$ nm, II: $475$ nm, III: $535$ nm, IV: $600$ nm.
+- A-III, B-II, C-I, D-IV
+- A-II, B-III, C-IV, D-I
+- A-IV, B-I, C-III, D-II
+- A-III, B-I, C-II, D-IV
+= 1
+~ A stronger ligand gives a larger splitting, so a shorter wavelength is absorbed.
+> For $\mathrm{Co^{3+}}$, splitting grows when $\mathrm{Cl^-}$ is replaced by $\mathrm{NH_3}$ and then by $\mathrm{CN^-}$: $535$, $475$, $310$ nm.
+> The blue $\mathrm{Cu^{2+}}$ complex absorbs at $600$ nm.
+! Matching a strong field with a long wavelength.
+@ c2301252-7|Organic analysis
+A chloride salt with dilute $\mathrm{HNO_3}$ and $\mathrm{AgNO_3}$ gives a curdy white solid A. A dissolves in $\mathrm{NH_4OH}$ to give a clear solution of B. A and B are
+- $\mathrm{H[AgCl_3]}$ and $\mathrm{(NH_4)[Ag(OH)_2]}$
+- $\mathrm{H[AgCl_3]}$ and $\mathrm{[Ag(NH_3)_2]Cl}$
+- $\mathrm{AgCl}$ and $\mathrm{[Ag(NH_3)_2]Cl}$
+- $\mathrm{AgCl}$ and $\mathrm{(NH_4)[Ag(OH)_2]}$
+= 3
+~ This is the silver nitrate test for chloride.
+> $\mathrm{Ag^++Cl^-\to AgCl}$, a curdy white solid.
+> $\mathrm{AgCl+2NH_3\to[Ag(NH_3)_2]Cl}$, which is soluble.
+! Thinking that $\mathrm{OH^-}$ is the ligand. It is ammonia.
+@ c2301252-8|Biomolecules
+Assertion: butylated hydroxyanisole added to butter makes it keep longer.
+Reason: butylated hydroxyanisole reacts with oxygen more readily than the food does.
+- The assertion is true but the reason is false
+- Both are true but the reason does not explain the assertion
+- The assertion is false but the reason is true
+- Both are true and the reason explains the assertion
+= 4
+~ Butylated hydroxyanisole is an antioxidant.
+> It reacts with oxygen before the fat can.
+> So the butter turns rancid more slowly, which is what the reason says.
+! Taking it for a preservative that kills microbes, like sodium benzoate.
+@ c2301252-9|Redox reactions
+Potassium dichromate acts as an oxidising agent in acid. How does the oxidation state of chromium change?
+- $+6$ to $+3$
+- $+6$ to $+2$
+- $+3$ to $+1$
+- $+2$ to $+1$
+= 1
+~ The oxidising agent is itself reduced.
+> In $\mathrm{Cr_2O_7^{2-}}$, $2x-14 = -2$, so $x = +6$.
+> $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$, so chromium ends at $+3$.
+! Giving $6$ electrons per chromium atom. There are $3$ per atom.
+@ c2301252-10|Electrochemistry
+Which alkali metal is the weakest reducing agent in water?
+- Rb
+- Na
+- Li
+- K
+= 2
+~ Compare the standard electrode potentials.
+> Li is $-3.04$ V, K is $-2.93$ V, Rb is about $-2.93$ V and Na is $-2.71$ V.
+> Na has the least negative value, so it is the weakest.
+! Choosing Li from its ionisation enthalpy. Its very large hydration enthalpy makes it the strongest.
+@ c2301252-11|Hydrocarbons
+Match each polymer with its use. A: glyptal, B: neoprene, C: acrilan, D: low density polythene. I: flexible pipes, II: synthetic wool, III: paints and lacquers, IV: gaskets.
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+- A-III, B-II, C-IV, D-I
+- A-III, B-IV, C-I, D-II
+= 2
+~ Recall the nature of each polymer.
+> Glyptal is a polyester for paints, and neoprene is a synthetic rubber for gaskets.
+> Acrilan is polyacrylonitrile, a substitute for wool. Low density polythene is flexible and is used for pipes.
+! Mixing up neoprene with a fibre.
+@ c2301252-12|d- and f-block elements
+Statement I: in froth flotation, the rotating paddle drives air out of the slurry.
+Statement II: iron pyrites is usually avoided as a source of iron for environmental reasons.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The froth needs air.
+> The paddle stirs the mixture and draws air in to make froth. I is false.
+> Roasting $\mathrm{FeS_2}$ gives a lot of $\mathrm{SO_2}$, which pollutes the air. II is true.
+! Missing the words "out of" in the first statement.
+@ c2301252-13|Periodic properties
+Which is the correct order of metallic character?
+- $\mathrm{Be<Si<Mg<K}$
+- $\mathrm{K<Mg<Be<Si}$
+- $\mathrm{Be<Si<K<Mg}$
+- $\mathrm{Si<Be<Mg<K}$
+= 4
+~ Metallic character grows down a group and falls across a period.
+> K is the most metallic. Mg is below Be in group 2, so $\mathrm{Be<Mg}$.
+> Si is a metalloid, so it comes lowest.
+! Placing Si above Be because it is in a later period.
+@ c2301252-14|Atomic structure
+Assertion: alkali metals and their salts give a characteristic colour to a reducing flame.
+Reason: alkali metals can be detected by flame tests.
+- The assertion is false but the reason is true
+- Both are true but the reason does not explain the assertion
+- Both are true and the reason explains the assertion
+- The assertion is true but the reason is false
+= 1
+~ The flame test uses the hot, non-luminous oxidising flame.
+> Heat excites the outer electron, and light in the visible region is given out as it falls back.
+> The colour is seen in an oxidising flame, so the assertion is false. The reason is true.
+! Reading the assertion quickly and missing the word "reducing".
