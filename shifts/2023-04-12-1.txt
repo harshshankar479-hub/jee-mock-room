@@ -1,0 +1,728 @@
+# JEE Main 2023 · 12 Apr, Shift 1
+@ m2304121-1|Statistics
+Two fair dice show $\alpha$ and $\beta$. The variance of $\alpha-\beta$ is $\dfrac pq$ in lowest terms. Find the sum of the positive divisors of $p$.
+- $31$
+- $36$
+- $48$
+- $72$
+= 3
+~ For independent variables, the variance of a difference is the sum of the variances.
+> One die has variance $\dfrac{6^2-1}{12}=\dfrac{35}{12}$.
+> The variance of $\alpha-\beta$ is $\dfrac{35}6$, so $p=35$.
+> The divisors add to $1+5+7+35=48$.
+! Variances add even for a difference. They do not cancel.
+@ m2304121-2|Matrices and determinants
+$A=\begin{bmatrix}1&\frac1{51}\\0&1\end{bmatrix}$ and $B=\begin{bmatrix}1&2\\-1&-1\end{bmatrix}A\begin{bmatrix}-1&-2\\1&1\end{bmatrix}$. Find the sum of all the entries of $B+B^2+\dots+B^{50}$.
+- $50$
+- $75$
+- $100$
+- $125$
+= 3
+~ The two outer matrices are inverses of each other, so $B^n=CA^nC^{-1}$.
+> $A^n=I+\dfrac n{51}E$, where $E=\begin{bmatrix}0&1\\0&0\end{bmatrix}$.
+> $CEC^{-1}=\begin{bmatrix}1&1\\-1&-1\end{bmatrix}$, whose entries add to 0.
+> So the entries of each $B^n$ add to those of $I$, which is 2. The total is $50\times2=100$.
+! Check that the product of the outer matrices is $I$ before using this.
+@ m2304121-3|Differential equations
+$y(x)>0$ satisfies $(1+x^2)\,dy=y(x-y)\,dx$ with $y(0)=1$, and $y(2\sqrt2)=\beta$. Then $\dfrac3\beta$ equals
+- $1+\ln(3+2\sqrt2)$
+- $\ln(3+2\sqrt2)-2$
+- $\ln(3+2\sqrt2)$
+- $1+\ln(5+\sqrt2)$
+= 1
+~ This is a Bernoulli equation. Put $v=\dfrac1y$.
+> It becomes $\dfrac{dv}{dx}+\dfrac x{1+x^2}v=\dfrac1{1+x^2}$, with integrating factor $\sqrt{1+x^2}$.
+> $v\sqrt{1+x^2}=\ln\left(x+\sqrt{1+x^2}\right)+C$, and $v(0)=1$ gives $C=1$.
+> At $x=2\sqrt2$: $\dfrac3\beta=\ln(2\sqrt2+3)+1$.
+! Use $y(0)=1$ after changing to $v$, and do not drop the constant.
+@ m2304121-4|Three-dimensional geometry
+The line $l_1:\dfrac{x+5}3=\dfrac{y+4}1=\dfrac{z-\alpha}{-2}$ is coplanar with the line in which the planes $3x+2y+z-2=0$ and $x-3y+2z-13=0$ meet. $P(a,b,c)$ is the point of $l_1$ nearest to $Q(-4,-3,2)$. Find $|a|+|b|+|c|$.
+- $8$
+- $10$
+- $12$
+- $14$
+= 2
+~ Some plane through the second line contains $l_1$. That fixes $\alpha$.
+> Take $(3x+2y+z-2)+\lambda(x-3y+2z-13)=0$. Its normal is perpendicular to $(3,1,-2)$: $9-4\lambda=0$, so $\lambda=\dfrac94$.
+> The point $(-5,-4,\alpha)$ lies on it: $(\alpha-25)+\dfrac94(2\alpha-6)=0$, so $\alpha=7$.
+> A point of $l_1$ is $(-5+3t,-4+t,7-2t)$. $QP$ perpendicular to $l_1$ gives $14t-14=0$, so $t=1$ and $P=(-2,-3,5)$.
+> The sum is $2+3+5=10$.
+! The two lines are coplanar but need not be parallel.
+@ m2304121-5|Permutations and combinations
+How many five-digit numbers greater than 40000 and divisible by 5 can be made from the digits 0, 1, 3, 5, 7, 9 without repeating a digit?
+- $120$
+- $132$
+- $72$
+- $96$
+= 1
+~ The last digit is 0 or 5 and the first digit is 5, 7 or 9. Take the two cases for the last digit.
+> Last digit 0: the first digit has 3 choices and the other places $4\times3\times2$, so 72.
+> Last digit 5: the first digit is 7 or 9, so $2\times24=48$.
+> The total is $120$.
+! When 5 is the last digit it cannot also be the first.
+@ m2304121-6|Complex numbers
+$z_0=\dfrac12(1+3i)$ is the centre of a circle of radius 1, and $z_1=1+i$. A point $z_2$ outside the circle satisfies $|z_1-z_0||z_2-z_0|=1$, and $z_0,z_1,z_2$ lie on one line. The smaller value of $|z_2|^2$ is
+- $\dfrac32$
+- $\dfrac52$
+- $\dfrac72$
+- $\dfrac{13}2$
+= 2
+~ Find the distance of $z_2$ from $z_0$, then go that far along the line both ways.
+> $z_1-z_0=\dfrac12(1-i)$ has size $\dfrac1{\sqrt2}$, so $|z_2-z_0|=\sqrt2$.
+> $z_2=z_0\pm(1-i)$, which is $\dfrac32+\dfrac i2$ or $-\dfrac12+\dfrac{5i}2$.
+> $|z_2|^2=\dfrac52$ or $\dfrac{13}2$. The smaller is $\dfrac52$.
+! $z_2$ may be on either side of $z_0$, so check both points.
+@ m2304121-7|Coordinate geometry
+For $0<\theta<\dfrac\pi2$ the axes cut a segment from the line $x\cos\theta+y\sin\theta=7$. The point $\left(\alpha,\dfrac{7\sqrt3}3\right)$ is on the locus of the midpoints of these segments. Find $\alpha$.
+- $-7$
+- $-7\sqrt3$
+- $7$
+- $7\sqrt3$
+= 3
+~ Write the midpoint in terms of $\theta$ and remove $\theta$.
+> The midpoint is $x=\dfrac7{2\cos\theta}$, $y=\dfrac7{2\sin\theta}$, so $\dfrac1{x^2}+\dfrac1{y^2}=\dfrac4{49}$.
+> $y^2=\dfrac{49}3$ gives $\dfrac1{\alpha^2}=\dfrac4{49}-\dfrac3{49}=\dfrac1{49}$.
+> $\theta$ is acute, so $\alpha>0$ and $\alpha=7$.
+! $-7$ satisfies the equation, but the midpoint has positive coordinates here.
+@ m2304121-8|Complex numbers
+$\alpha$ and $\beta$ are the roots of $x^2+\sqrt6x+3=0$. Find $\dfrac{\alpha^{23}+\beta^{23}+\alpha^{14}+\beta^{14}}{\alpha^{15}+\beta^{15}+\alpha^{10}+\beta^{10}}$.
+- $9$
+- $12$
+- $81$
+- $729$
+= 3
+~ The roots are $\sqrt3e^{\pm3\pi i/4}$, so $\alpha^n+\beta^n=2\cdot3^{n/2}\cos\dfrac{3n\pi}4$.
+> For $n=14$ and $n=10$ the cosine is 0.
+> For $n=23$ and $n=15$ the cosine is $-\dfrac1{\sqrt2}$ in both cases.
+> The ratio is $3^{23/2-15/2}=3^4=81$.
+! Reduce the angles by multiples of $2\pi$ with care: $\dfrac{69\pi}4$ and $\dfrac{45\pi}4$ have the same cosine.
+@ m2304121-9|Conic sections
+$PQ$ and $RS$ are perpendicular chords of $9x^2+4y^2=36$, both passing through the origin. $\dfrac1{PQ^2}+\dfrac1{RS^2}=\dfrac pq$ in lowest terms. Find $p+q$.
+- $137$
+- $143$
+- $147$
+- $157$
+= 4
+~ For perpendicular directions from the centre, $\dfrac1{r_1^2}+\dfrac1{r_2^2}$ is constant.
+> With $\dfrac{x^2}4+\dfrac{y^2}9=1$, $\dfrac1{r^2}=\dfrac{\cos^2\theta}4+\dfrac{\sin^2\theta}9$.
+> Adding the value for $\theta+90^\circ$: $\dfrac1{r_1^2}+\dfrac1{r_2^2}=\dfrac14+\dfrac19=\dfrac{13}{36}$.
+> $PQ=2r_1$ and $RS=2r_2$, so the sum is $\dfrac{13}{144}$ and $p+q=157$.
+! The chords are twice the distances from the centre, which brings in a factor $\dfrac14$.
+@ m2304121-10|Application of derivatives
+The greatest value of $f(x)=\left(\dfrac{\sqrt{3e}}{2\sin x}\right)^{\sin^2x}$ for $0<x<\dfrac\pi2$ is $\dfrac ke$. Find $\left(\dfrac ke\right)^8+\dfrac{k^8}{e^5}+k^8$.
+- $e^5+e^6+e^{11}$
+- $e^3+e^6+e^{10}$
+- $e^3+e^5+e^{11}$
+- $e^3+e^6+e^{11}$
+= 4
+~ Put $s=\sin x$ and take logarithms: $\ln f=s^2\left(\ln\dfrac{\sqrt{3e}}2-\ln s\right)$.
+> The derivative in $s$ is zero when $2\left(\ln\dfrac{\sqrt{3e}}2-\ln s\right)=1$, so $s=\dfrac{\sqrt3}2$.
+> There $f=\left(\sqrt e\right)^{3/4}=e^{3/8}$.
+> $\left(\dfrac ke\right)^8=e^3$, $k^8=e^{11}$ and $\dfrac{k^8}{e^5}=e^6$.
+! $k=e\cdot e^{3/8}=e^{11/8}$, not $e^{3/8}$.
+@ m2304121-11|Area under curves
+Find the area enclosed by $y=x^3$ and the tangent to it at $(-1,-1)$.
+- $\dfrac{19}4$
+- $\dfrac{23}4$
+- $\dfrac{27}4$
+- $\dfrac{31}4$
+= 3
+~ Find where the tangent meets the curve again.
+> The tangent is $y=3x+2$. $x^3-3x-2=(x+1)^2(x-2)$, so they meet again at $x=2$.
+> Area $=\displaystyle\int_{-1}^2(3x+2-x^3)\,dx=\left[\dfrac{3x^2}2+2x-\dfrac{x^4}4\right]_{-1}^2$.
+> $=6-\left(-\dfrac34\right)=\dfrac{27}4$.
+! Between $-1$ and 2 the tangent is above the curve.
+@ m2304121-12|Binomial theorem
+$\dfrac{{}^nC_n}{n+1}+\dfrac{{}^nC_{n-1}}n+\dots+\dfrac{{}^nC_1}2+{}^nC_0=\dfrac{1023}{10}$. Find $n$.
+- $9$
+- $6$
+- $7$
+- $8$
+= 1
+~ Integrate $(1+x)^n$ from 0 to 1.
+> The left side is $\displaystyle\sum\dfrac{{}^nC_r}{r+1}=\dfrac{2^{n+1}-1}{n+1}$.
+> $\dfrac{1023}{10}=\dfrac{2^{10}-1}{10}$, so $n+1=10$ and $n=9$.
+! The power of 2 is $n+1$, not $n$.
+@ m2304121-13|Sequences and series
+For every $n$, $a_1+a_2+\dots+a_n=\dfrac{n^2+3n}{(n+1)(n+2)}$. If $28\displaystyle\sum_{k=1}^{10}\dfrac1{a_k}$ is the product of the first $m$ prime numbers, find $m$.
+- $5$
+- $6$
+- $7$
+- $8$
+= 2
+~ $a_n=S_n-S_{n-1}$.
+> $S_n=1-\dfrac2{(n+1)(n+2)}$, so $a_n=\dfrac2{n(n+1)}-\dfrac2{(n+1)(n+2)}=\dfrac4{n(n+1)(n+2)}$.
+> $\displaystyle\sum_{k=1}^{10}\dfrac{k(k+1)(k+2)}4=\dfrac14\cdot\dfrac{10\cdot11\cdot12\cdot13}4=\dfrac{2145}2$.
+> $28\times\dfrac{2145}2=30030=2\cdot3\cdot5\cdot7\cdot11\cdot13$, so $m=6$.
+! Check $a_1=S_1=\dfrac23$ to be sure of the formula for $a_n$.
+@ m2304121-14|Vectors
+$a,b,c$ are different real numbers, none equal to 1. The vectors $a\hat i+\hat j+\hat k$, $\hat i+b\hat j+\hat k$ and $\hat i+\hat j+c\hat k$ are coplanar. Find $\dfrac1{1-a}+\dfrac1{1-b}+\dfrac1{1-c}$.
+- $-1$
+- $1$
+- $-2$
+- $2$
+= 2
+~ The scalar triple product is zero.
+> In the determinant take row 1 from rows 2 and 3: $\begin{vmatrix}a&1&1\\1-a&b-1&0\\1-a&0&c-1\end{vmatrix}=0$.
+> Expanding: $a(1-b)(1-c)+(1-a)(1-c)+(1-a)(1-b)=0$.
+> Divide by $(1-a)(1-b)(1-c)$: $\dfrac a{1-a}+\dfrac1{1-b}+\dfrac1{1-c}=0$. Since $\dfrac a{1-a}=\dfrac1{1-a}-1$, the sum is 1.
+! The division is allowed only because none of them is 1.
+@ m2304121-15|Binomial theorem
+Find the sum of the coefficients of the first 50 terms of $(1-x)^{100}$.
+- ${}^{99}C_{49}$
+- ${}^{101}C_{50}$
+- $-{}^{99}C_{49}$
+- $-{}^{101}C_{50}$
+= 3
+~ There are 101 terms. The first 50 and the last 50 have equal sums.
+> At $x=1$ all the coefficients add to 0, so $2S+{}^{100}C_{50}=0$.
+> $S=-\dfrac12{}^{100}C_{50}=-{}^{99}C_{49}$.
+! The middle term has a plus sign, so $S$ is negative.
+@ m2304121-16|Three-dimensional geometry
+The plane $4x-y+z=10$ is turned through $\dfrac\pi2$ about the line where it meets $x+y-z=4$. If $\alpha$ is the distance of $(2,3,-4)$ from the plane in its new position, find $35\alpha$.
+- $85$
+- $90$
+- $105$
+- $126$
+= 4
+~ The new plane contains the same line and is perpendicular to the old plane.
+> It is $(4x-y+z-10)+\lambda(x+y-z-4)=0$.
+> Perpendicular: $4(4+\lambda)-(\lambda-1)+(1-\lambda)=0$, so $\lambda=-9$.
+> The plane is $5x+10y-10z=26$, and $\alpha=\dfrac{|10+30+40-26|}{15}=\dfrac{18}5$.
+> $35\alpha=126$.
+! The constants must also be combined: $10+4\lambda=-26$.
+@ m2304121-17|Trigonometry
+In triangle $ABC$, $\cos A+2\cos B+\cos C=2$, $AB=3$ and $BC=7$. Find $\cos A-\cos C$.
+- $-\dfrac{10}7$
+- $\dfrac{10}7$
+- $\dfrac57$
+- $-\dfrac57$
+= 1
+~ The condition means that the sides $a,b,c$ are in A.P.
+> $\cos A+\cos C=2(1-\cos B)$ gives $2\sin\dfrac B2\cos\dfrac{A-C}2=4\sin^2\dfrac B2$, so $\cos\dfrac{A-C}2=2\sin\dfrac B2$, which is $a+c=2b$.
+> $a=7$ and $c=3$, so $b=5$.
+> $\cos A=\dfrac{25+9-49}{30}=-\dfrac12$ and $\cos C=\dfrac{49+25-9}{70}=\dfrac{13}{14}$.
+> The difference is $-\dfrac{10}7$.
+! $AB$ is the side opposite $C$, so $c=3$.
+@ m2304121-18|Matrices and determinants
+$D_k=\begin{vmatrix}1&2k&2k-1\\n&n^2+n+2&n^2\\n&n^2+n&n^2+n+2\end{vmatrix}$ and $\displaystyle\sum_{k=1}^nD_k=96$. Find $n$.
+= 6
+~ Only the first row depends on $k$, so add inside it.
+> The first row becomes $n,\ n^2+n,\ n^2$.
+> Take it from the other rows: they become $0,2,0$ and $0,0,n+2$.
+> The determinant is $2n(n+2)=96$, so $n(n+2)=48$ and $n=6$.
+! $\sum(2k-1)=n^2$ and $\sum2k=n(n+1)$.
+@ m2304121-19|Circles
+Two circles in the first quadrant, of radii $r_1$ and $r_2$, touch both axes. Each cuts a chord of length 2 on the line $x+y=2$. Find $r_1^2+r_2^2-r_1r_2$.
+= 7
+~ The centre is $(r,r)$. Use half the chord and the distance from the centre.
+> The distance is $\dfrac{|2r-2|}{\sqrt2}$, so $r^2-2(r-1)^2=1$.
+> $r^2-4r+3=0$ gives $r=1$ and $r=3$.
+> $1+9-3=7$.
+! Half the chord is 1, not 2.
+@ m2304121-20|Probability
+A fair die has $n>1$ faces numbered 1 to $n$. It is rolled until a number less than $n$ shows. If the mean number of rolls is $\dfrac n9$, find $n$.
+= 10
+~ The mean number of trials up to the first success is $\dfrac1p$.
+> $p=\dfrac{n-1}n$, so the mean is $\dfrac n{n-1}$.
+> $\dfrac n{n-1}=\dfrac n9$ gives $n=10$.
+! Success means any face other than $n$.
+@ m2304121-21|Definite integration
+$\displaystyle\int_{-0.15}^{0.15}\left|100x^2-1\right|dx=\dfrac k{3000}$. Find $k$.
+= 575
+~ The expression inside changes sign at $x=\pm0.1$, and the integrand is even.
+> $\displaystyle\int_0^{0.1}(1-100x^2)\,dx=\dfrac1{15}$.
+> $\displaystyle\int_{0.1}^{0.15}(100x^2-1)\,dx=\dfrac{100}3(0.003375-0.001)-0.05=\dfrac7{240}$.
+> The integral is $2\left(\dfrac1{15}+\dfrac7{240}\right)=\dfrac{23}{120}=\dfrac{575}{3000}$.
+! Without splitting at 0.1, the two parts cancel in part.
+@ m2304121-22|Sets and relations
+How many relations on $\{1,2,3\}$ contain $(1,2)$ and $(2,3)$ and are reflexive and transitive but not symmetric?
+= 3
+~ List what is forced, then see which pairs can be added.
+> Forced: $(1,1),(2,2),(3,3),(1,2),(2,3)$, and by transitivity $(1,3)$. This is the first relation.
+> Adding only $(2,1)$ works, and adding only $(3,2)$ works.
+> Adding $(3,1)$, or both $(2,1)$ and $(3,2)$, forces all nine pairs, and that relation is symmetric.
+> So there are 3.
+! Check transitivity again after adding each pair.
+@ m2304121-23|Limits and continuity
+$[x]$ is the greatest integer not more than $x$, and $f(x)=|[x]|+\sqrt{x-[x]}$. At how many points of $(-2,1)$ is $f$ discontinuous?
+= 2
+~ A break can happen only at integers, here $-1$ and 0.
+> At $x=-1$: the left limit is $2+1=3$ and the value is 1.
+> At $x=0$: the left limit is $1+1=2$ and the value is 0.
+> Both are breaks, so the answer is 2.
+! Just left of an integer, $\sqrt{x-[x]}$ tends to 1, not to 0.
+@ m2304121-24|Sequences and series
+Five positive numbers in G.P. have mean $\dfrac{31}{10}$ and variance $\dfrac mn$ in lowest terms. The mean of their reciprocals is $\dfrac{31}{40}$. Find $m+n$.
+- $209$
+- $211$
+- $113$
+- $429$
+= 2
+~ For a G.P. the sum divided by the sum of reciprocals is the square of the middle term.
+> $a_3^2=\dfrac{31/10}{31/40}=4$, so $a_3=2$.
+> $2\left(\dfrac1{r^2}+\dfrac1r+1+r+r^2\right)=\dfrac{31}2$ gives $r+\dfrac1r=\dfrac52$. The numbers are $\dfrac12,1,2,4,8$.
+> Variance $=\dfrac{85.25}5-9.61=7.44=\dfrac{186}{25}$, so $m+n=211$.
+! $r=2$ and $r=\dfrac12$ give the same five numbers.
+@ m2304121-25|Indefinite integration
+$I(x)=\displaystyle\int\sqrt{\dfrac{x+7}x}\,dx$ with $I(9)=12+7\ln7$. If $I(1)=\alpha+7\ln(1+2\sqrt2)$, find $\alpha^4$.
+= 64
+~ Put $x=t^2$.
+> $I=2\displaystyle\int\sqrt{t^2+7}\,dt=\sqrt{x(x+7)}+7\ln\left(\sqrt x+\sqrt{x+7}\right)+C$.
+> At $x=9$ this is $12+7\ln7+C$, so $C=0$.
+> At $x=1$: $\sqrt8+7\ln(1+2\sqrt2)$, so $\alpha=\sqrt8$ and $\alpha^4=64$.
+! Find the constant from $I(9)$ before using $x=1$.
+@ m2304121-26|Three-dimensional geometry
+The plane $x+3y-2z+6=0$ cuts the axes at $A$, $B$ and $C$. The orthocentre of triangle $ABC$ is $\left(\alpha,\beta,\dfrac67\right)$. Find $98(\alpha+\beta)^2$.
+= 288
+~ The orthocentre of this triangle is the foot of the perpendicular from the origin to the plane.
+> The foot is $-\dfrac6{14}(1,3,-2)=\left(-\dfrac37,-\dfrac97,\dfrac67\right)$, which matches the given $z$.
+> $\alpha+\beta=-\dfrac{12}7$.
+> $98\times\dfrac{144}{49}=288$.
+! Do not mix this up with the centroid, which is $\left(-2,-\dfrac23,1\right)$.
+@ p2304121-1|Ray optics
+An air bubble is inside an ice cube of side 24 cm. Seen from one face it appears 12 cm deep. Seen from the opposite face it appears 4 cm deep. The refractive index of the ice is
+- $\dfrac43$
+- $\dfrac32$
+- $\dfrac23$
+- $\dfrac65$
+= 2
+~ Real depth is $\mu$ times the apparent depth, and the two real depths add to the side.
+> $12\mu+4\mu=24$.
+> $\mu=\dfrac32$.
+! The two apparent depths add to less than the side of the cube.
+@ p2304121-2|Gravitation
+Satellites $A$ and $B$ move in the same orbit, and the mass of $A$ is twice that of $B$. Which quantity is the same for both?
+- potential energy
+- total energy
+- kinetic energy
+- speed
+= 4
+~ $v=\sqrt{\dfrac{GM}r}$ has no mass of the satellite in it.
+> The radius is the same, so the speeds are equal.
+> Each of the energies is proportional to the mass of the satellite.
+! Equal speeds do not mean equal kinetic energies.
+@ p2304121-3|Semiconductors
+In a transistor in common-emitter mode, the collector current rises from 5 mA to 16 mA when the base current goes from 100 μA to 200 μA. The current gain is
+- $110$
+- $0.9$
+- $210$
+- $9$
+= 1
+~ The gain is the change in collector current divided by the change in base current.
+> $\beta=\dfrac{11\times10^{-3}}{100\times10^{-6}}=110$.
+! Use the changes in the currents, not the currents themselves.
+@ p2304121-4|Kinetic theory
+At 27 °C the rms speed of chlorine molecules is 490 m/s. Take the molar masses of Ar and $\mathrm{Cl_2}$ as 39.9 and 70.9 g/mol. The rms speed of argon at the same temperature is closest to
+- $751.7$ m/s
+- $451.7$ m/s
+- $651.7$ m/s
+- $551.7$ m/s
+= 3
+~ At a fixed temperature $v_{rms}\propto\dfrac1{\sqrt M}$.
+> $v=490\sqrt{\dfrac{70.9}{39.9}}\approx490\times1.33\approx652$ m/s.
+! Argon is lighter than $\mathrm{Cl_2}$, so it must be faster.
+@ p2304121-5|Dual nature of matter
+A proton and an $\alpha$-particle start from rest and are accelerated through 2 V and 4 V. The ratio of their de Broglie wavelengths, proton to $\alpha$-particle, is
+- $4:1$
+- $2:1$
+- $8:1$
+- $16:1$
+= 1
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> The ratio is $\sqrt{\dfrac{4m\cdot2e\cdot4}{m\cdot e\cdot2}}=\sqrt{16}=4$.
+! The $\alpha$-particle has 4 times the mass and 2 times the charge of a proton.
+@ p2304121-6|Magnetism and matter
+Statement I: the diamagnetism of a substance depends on temperature.
+Statement II: the magnetic moment induced in a diamagnetic sample always points opposite to the applied field.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Diamagnetism comes from the change that the field causes in the orbital motion of electrons.
+> It does not depend on lining up of moments, so heat has almost no effect on it. Statement I is false.
+> The induced moment opposes the field, so Statement II is true.
+! It is paramagnetism that gets weaker as the temperature rises.
+@ p2304121-7|Current electricity
+A wire of resistance $160\ \Omega$ is melted and made into a new wire of one-fourth its length. The new resistance is
+- $10\ \Omega$
+- $640\ \Omega$
+- $40\ \Omega$
+- $16\ \Omega$
+= 1
+~ The volume is fixed, so $R=\dfrac{\rho l}A=\dfrac{\rho l^2}V\propto l^2$.
+> $160\times\left(\dfrac14\right)^2=10\ \Omega$.
+! The area becomes 4 times as large, so dividing by 4 once is not enough.
+@ p2304121-8|Units and dimensions
+The dimensions of spring constant, angular speed, angular momentum and moment of inertia, in that order, are
+- $[MT^{-2}],\ [T^{-1}],\ [ML^2T^{-1}],\ [ML^2]$
+- $[ML^2T^{-1}],\ [T^{-1}],\ [ML^2],\ [MT^{-2}]$
+- $[MT^{-2}],\ [ML^2],\ [T^{-1}],\ [ML^2T^{-1}]$
+- $[T^{-1}],\ [ML^2],\ [MT^{-2}],\ [ML^2T^{-1}]$
+= 1
+~ Use a defining formula for each.
+> $k=\dfrac Fx$: $\dfrac{[MLT^{-2}]}{[L]}=[MT^{-2}]$. $\omega$: $[T^{-1}]$.
+> $I=mr^2$: $[ML^2]$. $L=I\omega$: $[ML^2T^{-1}]$.
+! An angle has no dimensions, so angular speed is just $[T^{-1}]$.
+@ p2304121-9|Laws of motion
+Forces of 10 N, 8 N and 6 N keep a 5 kg particle at rest. The 8 N and 6 N forces are perpendicular. If the 10 N force is removed, the acceleration is
+- $2\ \mathrm{m/s^2}$
+- $0.5\ \mathrm{m/s^2}$
+- $4.8\ \mathrm{m/s^2}$
+- $7\ \mathrm{m/s^2}$
+= 1
+~ The other two forces balanced the 10 N force, so their resultant is 10 N.
+> $\sqrt{8^2+6^2}=10$ N.
+> $a=\dfrac{10}5=2\ \mathrm{m/s^2}$.
+! Perpendicular forces do not simply add to 14 N.
+@ p2304121-10|Thermal properties
+A body cools from 80 °C to 60 °C in 5 minutes in a room at 20 °C. Using the average-temperature form of Newton's law of cooling, the time to cool from 60 °C to 40 °C is
+- $500$ s
+- $300$ s
+- $450$ s
+- $420$ s
+= 1
+~ Rate of cooling $=k$(average temperature $-$ room temperature).
+> First: $\dfrac{20}5=k(70-20)$, so $k=0.08$ per minute.
+> Then: $\dfrac{20}t=0.08(50-20)=2.4$, so $t=\dfrac{25}3$ min $=500$ s.
+! The fall in temperature is the same, but the body now cools more slowly.
+@ p2304121-11|Thermodynamics
+A real engine works between the boiling point and the freezing point of water. Which of these are right?
+(A) Its efficiency is more than 27%.
+(B) Its efficiency is less than that of a Carnot engine between the same temperatures.
+(C) Its efficiency is exactly 27%.
+(D) Its efficiency is less than 27%.
+- B and C only
+- B and D only
+- A and B only
+- B, C and D only
+= 2
+~ The Carnot efficiency is the upper limit for these temperatures.
+> $\eta=1-\dfrac{273}{373}=0.268$, that is 26.8%.
+> A real engine has less than this, so B and D are right.
+! Use kelvin. In Celsius the formula would give 100%.
+@ p2304121-12|Work, energy and power
+Statement I: a truck and a car with equal kinetic energies, stopped by equal braking forces, cover equal distances before stopping.
+Statement II: a car going east turns north without a change in speed, so its acceleration is zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Use the work-energy theorem for the first, and the vector nature of velocity for the second.
+> $Fd=KE$, so equal $KE$ and equal $F$ give equal $d$. Statement I is true.
+> The direction of the velocity changes, so there is an acceleration. Statement II is false.
+! The masses do not matter in Statement I.
+@ p2304121-13|Oscillations
+In simple harmonic motion, when the displacement is half the amplitude, the ratio of potential energy to kinetic energy is
+- $1:1$
+- $2:1$
+- $1:4$
+- $1:3$
+= 4
+~ $PE=\dfrac12kx^2$ and $KE=\dfrac12k(A^2-x^2)$.
+> With $x=\dfrac A2$, $PE:KE=\dfrac14:\dfrac34=1:3$.
+! $1:4$ is the ratio of potential energy to total energy.
+@ p2304121-14|Motion in a straight line
+A ball is thrown straight up at 150 m/s, with $g=10\ \mathrm{m/s^2}$. The ratio of its speed after 3 s to its speed after 5 s is $\dfrac{x+1}x$. Find $x$.
+- $6$
+- $5$
+- $-5$
+- $10$
+= 2
+~ Use $v=u-gt$.
+> $v_3=120$ m/s and $v_5=100$ m/s.
+> $\dfrac{120}{100}=\dfrac65$, so $x=5$.
+! The top is reached only at 15 s, so the ball is still rising at both times.
+@ p2304121-15|Electrostatics
+Assertion: if an electric dipole of moment $30\times10^{-5}$ C m is inside a closed surface, the net flux out of the surface is zero.
+Reason: an electric dipole is made of two equal and opposite charges.
+- Both are true, and the reason explains the assertion
+- The assertion is true, the reason is false
+- Both are true, but the reason does not explain the assertion
+- The assertion is false, the reason is true
+= 1
+~ By Gauss's law the flux depends only on the net charge inside.
+> The two charges of the dipole add to zero.
+> So the flux is zero, and the reason is exactly why.
+! Zero flux does not mean that the field is zero on the surface.
+@ p2304121-16|Electromagnetic waves
+Assertion: the waves used in optical communication have longer wavelengths than the microwaves used in radar.
+Reason: infrared waves are more energetic than microwaves.
+- The assertion is false, the reason is true
+- The assertion is true, the reason is false
+- Both are true, but the reason does not explain the assertion
+- Both are true, and the reason explains the assertion
+= 1
+~ Optical communication uses infrared and visible light.
+> These have much shorter wavelengths than microwaves, so the assertion is false.
+> A shorter wavelength means a greater photon energy, so the reason is true.
+! Energy and wavelength change in opposite ways.
+@ p2304121-17|Atoms and nuclei
+A beam of 12.5 eV electrons hits hydrogen gas at room temperature. How many different spectral lines can the gas give out?
+- $2$
+- $1$
+- $3$
+- $4$
+= 3
+~ Find the highest level that 12.5 eV can reach from the ground state.
+> $E_3-E_1=13.6\left(1-\dfrac19\right)=12.09$ eV, and $E_4-E_1=12.75$ eV.
+> So the highest level is $n=3$.
+> The lines are $3\to2$, $3\to1$ and $2\to1$.
+! An electron can give up part of its energy, so 12.5 eV need not match a gap exactly.
+@ p2304121-18|Gravitation
+A planet has 16 times the mass and 4 times the radius of the Earth. The ratio of its escape velocity to that of the Earth is
+- $4:1$
+- $2:1$
+- $1:\sqrt2$
+- $1:4$
+= 2
+~ $v_e=\sqrt{\dfrac{2GM}R}$.
+> The ratio is $\sqrt{\dfrac{16}4}=2$.
+! Do not forget the square root.
+@ p2304121-19|Alternating current
+Statement I: in a series LCR circuit, as the source frequency is raised, the current first grows to a maximum and then falls.
+Statement II: at resonance the power factor of this circuit is 1.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The impedance is least at resonance, where $X_L=X_C$.
+> Below and above that frequency the impedance is greater, so the current has a single peak. Statement I is true.
+> At resonance $Z=R$, so $\cos\phi=\dfrac RZ=1$. Statement II is true.
+! A power factor of 1 holds only at resonance.
+@ p2304121-20|Waves and sound
+The first three resonance frequencies of an organ pipe are as $1:3:5$. Its fifth harmonic is 405 Hz, and the speed of sound is 324 m/s. Find the length of the pipe in metres.
+= 1
+~ The ratio $1:3:5$ means that the pipe is closed at one end.
+> The fifth harmonic is $\dfrac{5v}{4L}=405$.
+> $L=\dfrac{5\times324}{4\times405}=1$ m.
+! The fifth harmonic is 5 times the lowest frequency. It is the third resonance, not the fifth.
+@ p2304121-21|Rotational motion
+A thin spherical shell rolls without slipping. Its rotational kinetic energy is $\dfrac x5$ of its total kinetic energy. Find $x$.
+= 2
+~ For a thin shell $I=\dfrac23MR^2$.
+> Rotational energy is $\dfrac12\cdot\dfrac23Mv^2=\dfrac13Mv^2$. Translational energy is $\dfrac12Mv^2$.
+> The fraction is $\dfrac{1/3}{5/6}=\dfrac25$, so $x=2$.
+! $\dfrac25MR^2$ is for a solid sphere.
+@ p2304121-22|Work, energy and power
+A 500 kg bus moves at a steady 80 km/h for 4 km on a level rough road. The coefficient of friction is 0.04 and $g=9.8\ \mathrm{m/s^2}$. Find the work done by the engine in kJ.
+= 784
+~ At steady speed the engine's force equals friction.
+> $f=\mu mg=0.04\times500\times9.8=196$ N.
+> $W=196\times4000=784000$ J $=784$ kJ.
+! The speed is not needed.
+@ p2304121-23|Atoms and nuclei
+${}^{238}_{92}\mathrm U\to{}^{234}_{90}\mathrm{Th}+{}^4_2\mathrm{He}+Q$. The atomic masses are 238.05060 u, 234.04360 u and 4.00260 u, and 1 u = 931.5 MeV/$c^2$. Find $Q$ in MeV to the nearest integer.
+= 4
+~ $Q$ is the loss of mass times 931.5 MeV.
+> $\Delta m=238.05060-234.04360-4.00260=0.00440$ u.
+> $Q=0.0044\times931.5=4.1$ MeV, which is 4 to the nearest integer.
+! Keep all five decimal places, since the difference is very small.
+@ p2304121-24|Current electricity
+With a fixed voltage across it, a conductor carries 2 A at 0 °C and 1.2 A at 100 °C. Its current at 50 °C is how many times $10^2$ mA?
+= 15
+~ At fixed voltage $I\propto\dfrac1R$, and the resistance grows linearly with temperature.
+> $\dfrac{R_{100}}{R_0}=\dfrac2{1.2}=\dfrac53$, so $\dfrac{R_{50}}{R_0}=1+\dfrac12\cdot\dfrac23=\dfrac43$.
+> $I=\dfrac2{4/3}=1.5$ A $=15\times10^2$ mA.
+! It is the resistance, not the current, that changes linearly. The average current 1.6 A is wrong.
+@ p2304121-25|Ray optics
+Two convex lenses, each of focal length 20 cm, are 60 cm apart on the same axis. Light from a very distant object reaches the first lens. How far from the first lens, in cm, is the final image?
+= 100
+~ The image made by the first lens is the object for the second.
+> The first image is 20 cm behind the first lens, so it is 40 cm in front of the second.
+> For the second lens $u=-40=-2f$, so $v=40$ cm.
+> Distance from the first lens: $60+40=100$ cm.
+! The question asks for the distance from the first lens, not from the second.
+@ p2304121-26|Mechanical properties of fluids
+Glycerine of density $1.25\times10^3\ \mathrm{kg/m^3}$ flows steadily through a level conical pipe with end areas $10\ \mathrm{cm^2}$ and $5\ \mathrm{cm^2}$. The pressure drop along it is $3\ \mathrm{N/m^2}$. Treating the flow as ideal, the flow rate is $x\times10^{-5}\ \mathrm{m^3/s}$. Find $x$.
+= 4
+~ Use continuity and then Bernoulli's equation.
+> $v_2=2v_1$, so $\Delta P=\dfrac12\rho(4v_1^2-v_1^2)=\dfrac32\rho v_1^2$.
+> $3=1.5\times1250\,v_1^2$ gives $v_1=0.04$ m/s.
+> $Q=10\times10^{-4}\times0.04=4\times10^{-5}\ \mathrm{m^3/s}$.
+! Use the area that goes with the speed: $v_1$ is at the wide end.
+@ p2304121-27|Electrostatics
+64 equal drops, each at a potential of 10 mV, join to form one big drop. Find its potential in mV.
+= 160
+~ Charge and volume are both conserved.
+> $Q=64q$, and $R=64^{1/3}r=4r$.
+> $V=\dfrac{kQ}R=\dfrac{64}4\times10=160$ mV.
+! The radius grows as the cube root of the number of drops.
+@ c2304121-1|Hydrocarbons
+Hex-2-ene is treated with ozone and then with $\mathrm{H_2O_2}$. The products are
+- butanoic acid and acetaldehyde
+- butanal and acetic acid
+- butanoic acid and acetic acid
+- butanal and acetaldehyde
+= 3
+~ $\mathrm{H_2O_2}$ gives an oxidative work-up, so any aldehyde formed becomes an acid.
+> The $\mathrm{C=C}$ bond of $\mathrm{CH_3CH=CHCH_2CH_2CH_3}$ breaks into pieces of 2 and 4 carbons.
+> These end as $\mathrm{CH_3COOH}$ and $\mathrm{CH_3CH_2CH_2COOH}$.
+! Zn and water would stop at the aldehydes.
+@ c2304121-2|Chemical bonding
+$\mathrm{B_2H_6}$, HF, $\mathrm{CH_4}$ and $\mathrm{MgH_2}$ are, in that order, which kinds of hydride?
+- electron-rich, electron-deficient, electron-precise, saline
+- electron-deficient, electron-rich, saline, electron-precise
+- electron-precise, electron-rich, electron-deficient, saline
+- electron-deficient, electron-rich, electron-precise, saline
+= 4
+~ Compare the electrons present with those needed for normal bonds.
+> $\mathrm{B_2H_6}$ has too few electrons. HF has lone pairs left over, so it is electron-rich.
+> $\mathrm{CH_4}$ has exactly enough, and $\mathrm{MgH_2}$ is classed with the hydrides of $s$-block metals.
+! Group 15 to 17 hydrides are electron-rich because of their lone pairs.
+@ c2304121-3|p-block elements
+Statement I: $\mathrm{SbCl_5}$ is more covalent than $\mathrm{SbCl_3}$.
+Statement II: the higher oxides of halogens also tend to be more stable than the lower ones.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A higher oxidation state has more polarising power.
+> $\mathrm{Sb^{5+}}$ would polarise chloride more than $\mathrm{Sb^{3+}}$, so $\mathrm{SbCl_5}$ is more covalent.
+> Among halogen oxides the higher ones are, as a rule, more stable than the lower ones.
+! Covalent character grows with the oxidation state, not with ease of forming the ion.
+@ c2304121-4|Periodic properties
+The correct order of density of these alkali metals is
+- Na < Rb < K < Cs
+- K < Na < Rb < Cs
+- K < Cs < Na < Rb
+- Na < K < Cs < Rb
+= 2
+~ Density rises down the group in general, but potassium is an exception.
+> From Na to K the volume grows more than the mass, so K is lighter than Na for the same volume.
+> The values are about 0.86, 0.97, 1.53 and $1.90\ \mathrm{g/cm^3}$ for K, Na, Rb, Cs.
+! Potassium is less dense than sodium.
+@ c2304121-5|d- and f-block elements
+Assertion: $5f$ electrons can take part in bonding to a far greater extent than $4f$ electrons.
+Reason: $5f$ orbitals are not as buried as $4f$ orbitals.
+- The assertion is true, the reason is false
+- Both are true, but the reason does not explain the assertion
+- Both are true, and the reason explains the assertion
+- The assertion is false, the reason is true
+= 3
+~ An orbital can bond only if it reaches far enough from the nucleus.
+> $4f$ orbitals lie deep inside the atom. $5f$ orbitals extend further out.
+> So $5f$ electrons are easier to use in bonding, and actinoids show more oxidation states.
+! Both are inner orbitals. The point is how deep they lie.
+@ c2304121-6|p-block elements
+Statement I: boron is extremely hard, which shows that it has a high lattice energy.
+Statement II: boron has the highest melting point and boiling point in its group.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Boron forms a strong covalent network, unlike the metals below it.
+> The $\mathrm{B_{12}}$ units are joined by strong bonds, so the crystal is very hard.
+> Breaking this network needs much heat, so its melting and boiling points are the highest in group 13.
+! Gallium has the lowest melting point of the group. Boron has the highest.
+@ c2304121-7|States of matter
+The critical temperatures of gases A, B, C and D are 5.3 K, 33.2 K, 126.0 K and 154.3 K. The order in which they are adsorbed on charcoal, most first, is
+- C > D > B > A
+- C > B > D > A
+- D > C > B > A
+- D > C > A > B
+= 3
+~ A gas with a higher critical temperature has stronger forces between its molecules.
+> Such a gas is easier to liquefy and is adsorbed more.
+> The order follows the critical temperature: D > C > B > A.
+! A low critical temperature means weak attraction and little adsorption.
+@ c2304121-8|Coordination compounds
+The crystal field stabilisation energies of $\mathrm{[Cu(NH_3)_6]^{2+}}$, $\mathrm{[Ti(H_2O)_6]^{3+}}$, $\mathrm{[Fe(CN)_6]^{3-}}$ and $\mathrm{[NiF_6]^{4-}}$, in that order and in units of $\Delta_o$ (without pairing energy), are
+- $-0.6,\ -0.4,\ -2.0,\ -1.2$
+- $-1.2,\ -0.4,\ -0.6,\ -2.0$
+- $-2.0,\ -1.2,\ -0.6,\ -0.4$
+- $-0.6,\ -2.0,\ -0.4,\ -1.2$
+= 1
+~ CFSE $=(-0.4\,n_{t_{2g}}+0.6\,n_{e_g})\Delta_o$.
+> $\mathrm{Cu^{2+}}$, $d^9$: $t_{2g}^6e_g^3$ gives $-0.6$. $\mathrm{Ti^{3+}}$, $d^1$: $-0.4$.
+> $\mathrm{Fe^{3+}}$, $d^5$ with the strong ligand $\mathrm{CN^-}$: $t_{2g}^5$ gives $-2.0$.
+> $\mathrm{Ni^{2+}}$, $d^8$: $t_{2g}^6e_g^2$ gives $-1.2$.
+! With a weak ligand $d^5$ would give 0, so the strength of $\mathrm{CN^-}$ matters.
+@ c2304121-9|Chemical bonding
+Which species has the same bond order and the same magnetic behaviour as the acetylide ion $\mathrm{C_2^{2-}}$?
+- $\mathrm{O_2^-}$
+- $\mathrm{O_2^+}$
+- $\mathrm{N_2^+}$
+- $\mathrm{NO^+}$
+= 4
+~ Count the electrons. Ions of this kind with 14 electrons have bond order 3 and no unpaired electron.
+> $\mathrm{C_2^{2-}}$ has $12+2=14$ electrons.
+> $\mathrm{NO^+}$ has $7+8-1=14$ electrons. The others have 17, 15 and 13, and each has an unpaired electron.
+! $\mathrm{N_2}$ would match, but $\mathrm{N_2^+}$ does not.
+@ c2304121-10|Mole concept
+A chloride of a metal M has 55.0% chlorine by mass. 100 mL of its vapour at STP weighs 0.57 g. The formula of the chloride is (Cl = 35.5)
+- $\mathrm{MCl_3}$
+- $\mathrm{MCl_2}$
+- $\mathrm{MCl}$
+- $\mathrm{MCl_4}$
+= 2
+~ Find the molar mass from the vapour, then the mass of chlorine in one mole.
+> $M=\dfrac{0.57}{100}\times22400\approx128$ g/mol.
+> Chlorine: $0.55\times128\approx70$ g, which is 2 mol of Cl atoms.
+> The formula is $\mathrm{MCl_2}$.
+! Divide by 35.5 for chlorine atoms, not by 71.
+@ c2304121-11|Electrochemistry
+About the lead storage battery, which of these are right?
+(A) On charging, $\mathrm{PbSO_4}$ on the anode changes to $\mathrm{PbO_2}$.
+(B) On charging, $\mathrm{PbSO_4}$ on the cathode changes to $\mathrm{PbO_2}$.
+(C) The anode is a lead grid packed with $\mathrm{PbO_2}$.
+(D) The electrolyte is 38% sulphuric acid by mass.
+(Anode and cathode are named as when the battery gives current.)
+- B, C and D only
+- A, B and D only
+- B and C only
+- B and D only
+= 4
+~ While it gives current, the anode is lead and the cathode is a grid packed with $\mathrm{PbO_2}$. Charging reverses both reactions.
+> On charging, $\mathrm{PbSO_4}$ becomes Pb at the anode and $\mathrm{PbO_2}$ at the cathode. So B is right and A is wrong.
+> C describes the cathode, so it is wrong. D is right.
+! Both electrodes carry $\mathrm{PbSO_4}$ after use, but each goes back to its own starting material.
+@ c2304121-12|Chemical kinetics
+$\mathrm{2NO+Br_2\to2NOBr}$ goes by a fast equilibrium $\mathrm{NO+Br_2\rightleftharpoons NOBr_2}$, followed by the slow step $\mathrm{NOBr_2+NO\to2NOBr}$. Find the overall order of the reaction.
+= 3
+~ The slow step fixes the rate, and the intermediate is removed by using the equilibrium.
+> Rate $=k_2[\mathrm{NOBr_2}][\mathrm{NO}]$ and $[\mathrm{NOBr_2}]=K[\mathrm{NO}][\mathrm{Br_2}]$.
+> Rate $=k_2K[\mathrm{NO}]^2[\mathrm{Br_2}]$, so the order is 3.
+! The slow step alone seems to give order 2, but it contains an intermediate.
+@ c2304121-13|Solutions
+In a 1.0 molal solution of $\mathrm{MgCl_2}$ in water at 38 °C, 80% of the salt is dissociated. Pure water has a vapour pressure of 50 mm Hg at this temperature. Find the vapour pressure of the solution in mm Hg, to the nearest integer.
+= 48
+~ Use the van't Hoff factor in the law for lowering of vapour pressure.
+> $i=1+2(0.8)=2.6$.
+> 1 kg of water is 55.5 mol, so the mole fraction of particles is $\dfrac{2.6}{2.6+55.5}=0.0447$.
+> $p=50(1-0.0447)=47.8\approx48$ mm Hg.
+! $\mathrm{MgCl_2}$ gives three ions, so $i=1+2\alpha$.
+@ c2304121-14|Biomolecules
+How many $sp^2$ hybridised carbon atoms are there in the peptide alanyl-glycyl-phenylalanyl-isoleucine?
+= 10
+~ Count the carbonyl carbons and the aromatic carbons.
+> There are 3 peptide $\mathrm{C=O}$ groups and one $\mathrm{-COOH}$ at the end: 4 carbons.
+> The ring in phenylalanine has 6.
+> The total is 10.
+! Do not miss the free acid group at the end of the chain.
+@ c2304121-15|Kinetic theory
+The rms speed of gas X (molar mass 40 g/mol) at 600 K equals the most probable speed of gas Y at 90 K. Find the molar mass of Y in g/mol.
+= 4
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$ and $v_{mp}=\sqrt{\dfrac{2RT}M}$.
+> $\dfrac{3\times600}{40}=\dfrac{2\times90}M$.
+> $45=\dfrac{180}M$, so $M=4$ g/mol.
+! The factors 3 and 2 are different for the two speeds.
+@ c2304121-16|Atomic structure
+The work functions in eV are Li 2.42, Na 2.3, K 2.25, Mg 3.7, Cu 4.8 and Ag 4.3. How many of these metals give out electrons in light of wavelength 400 nm? ($h=6.6\times10^{-34}$ J s, $c=3\times10^8$ m/s, $e=1.6\times10^{-19}$ C)
+= 3
+~ A metal emits electrons if the photon energy is more than its work function.
+> $E=\dfrac{6.6\times10^{-34}\times3\times10^8}{400\times10^{-9}\times1.6\times10^{-19}}=3.1$ eV.
+> Li, Na and K have smaller work functions, so the answer is 3.
+! Mg at 3.7 eV is above the photon energy.
+@ c2304121-17|Equilibrium
+1 L of an HCl solution has pH 1. How many mL of water must be added to bring the pH to 2?
+= 9000
+~ The number of moles of $\mathrm{H^+}$ stays the same.
+> $0.1\times1=0.01\times V$, so $V=10$ L.
+> Water added: $10-1=9$ L $=9000$ mL.
+! The final volume is 10 L. The water added is 9 L.
