@@ -1,0 +1,705 @@
+# JEE Main 2026 · 22 Jan, Shift 2
+@ m2601222-1|Coordinate geometry
+Statement I: A triangle with vertices $A(5,-1)$, $B(-2,3)$ and orthocentre $(0,0)$ has its third vertex at $(-4,-7)$. Statement II: If $2a$, $b$, $c$ are positive and in arithmetic progression, all the lines $ax+by+c=0$ pass through $(2,-2)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Test the vertex with perpendicular lines through the orthocentre. Turn the progression into a condition on $a,b,c$.
+> With $C(-4,-7)$: $\vec{OC}\cdot\vec{BA}=(-4)(7)+(-7)(-4)=0$ and $\vec{OA}\cdot\vec{CB}=(5)(2)+(-1)(10)=0$. Both altitudes pass through the origin, so I is true.
+> $2b=2a+c$ gives $2a-2b+c=0$, so $(2,-2)$ satisfies every line. II is true.
+! Here the first term is $2a$, not $a$. With $a,b,c$ in progression the fixed point would be $(1,-2)$.
+@ m2601222-2|Probability
+A fair die shows $n$. The system $x-ny+z=6$, $x+(n-2)y+(n+1)z=8$, $(n-1)y+z=1$ has a unique solution with probability $\dfrac k6$. Find $k$ plus the sum of all such values of $n$.
+- $21$
+- $24$
+- $20$
+- $22$
+= 4
+~ A unique solution needs a non-zero determinant.
+> The determinant is $[(n-2)-(n+1)(n-1)]+n+(n-1)=-(n-1)(n-2)$.
+> It is zero only for $n=1$ and $n=2$. So $n=3,4,5,6$ and $k=4$.
+> $4+(3+4+5+6)=22$.
+! The sum is of the values of $n$ that work, not of those that fail.
+@ m2601222-3|Functions
+The domain of $f(x)=\log_3\log_5\left(7-\log_2(x^2-10x+85)\right)+\sin^{-1}\left(\dfrac{3x-7}{17-x}\right)$ is $(\alpha,\beta]$. Find $\alpha+\beta$.
+- $9$
+- $12$
+- $8$
+- $10$
+= 1
+~ The inner log must be more than 0, so its argument must be more than 1.
+> $7-\log_2(x^2-10x+85)>1$ gives $x^2-10x+85<64$, so $3<x<7$.
+> $|3x-7|\le17-x$ gives $-5\le x\le6$.
+> Together $3<x\le6$, and $\alpha+\beta=9$.
+! It is not enough for $7-\log_2(\cdot)$ to be positive. Its log to base 5 must be positive too.
+@ m2601222-4|Limits and continuity
+Let $f(x)=\min\{\sqrt2x,x^2\}$, and let $S$ be the set of points in $(-2,2)$ where $g(x)=x[x^2]$ is discontinuous, $[\cdot]$ being the greatest integer function. Find the sum of $f(x)$ over $S$.
+- $2-\sqrt2$
+- $1-\sqrt2$
+- $2\sqrt6-3\sqrt2$
+- $\sqrt6-2\sqrt2$
+= 2
+~ $[x^2]$ jumps where $x^2$ is a positive integer. At $x=0$ there is no jump.
+> In $(-2,2)$: $S=\{\pm1,\pm\sqrt2,\pm\sqrt3\}$.
+> For $x<0$, $f=\sqrt2x$: the values are $-\sqrt2,-2,-\sqrt6$.
+> For $x>0$: $f(1)=1$, $f(\sqrt2)=2$, and $f(\sqrt3)=\sqrt6$ since $\sqrt6<3$.
+> The sum is $1-\sqrt2$.
+! For $x>\sqrt2$ the smaller one is $\sqrt2x$, not $x^2$.
+@ m2601222-5|Statistics
+The mean deviation about the median of $k,2k,3k,\ldots,1000k$ is 500 $(k>0)$. Find $k^2$.
+- $4$
+- $16$
+- $1$
+- $9$
+= 1
+~ The data are symmetric about the median $500.5k$.
+> The deviations are $0.5k,1.5k,\ldots,499.5k$, each twice.
+> Their mean is $250k$.
+> $250k=500$ gives $k=2$ and $k^2=4$.
+! The mean deviation is $\dfrac{1000k}4$, not half the range.
+@ m2601222-6|Conic sections
+$P(10,2\sqrt{15})$ lies on the hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ with foci $S$ and $S'$. Its latus rectum has length 8. Find the square of the area of triangle $PSS'$.
+- $4200$
+- $900$
+- $1462$
+- $2700$
+= 4
+~ Two conditions give $a$ and $b$. The triangle has base $2c$ and height $2\sqrt{15}$.
+> $\dfrac{2b^2}a=8$ gives $b^2=4a$.
+> $\dfrac{100}{a^2}-\dfrac{60}{4a}=1$ gives $a^2+15a-100=0$, so $a=5$ and $b^2=20$.
+> $c^2=45$. Area $=\dfrac12(2c)(2\sqrt{15})=2c\sqrt{15}$.
+> Its square is $4\times45\times15=2700$.
+! For a hyperbola $c^2=a^2+b^2$.
+@ m2601222-7|Area under curves
+Find the area of the region where $4x^2+y^2\le8$ and $y^2\le4x$.
+- $\dfrac\pi2+2$
+- $\pi+4$
+- $\pi+\dfrac23$
+- $\dfrac\pi2+\dfrac13$
+= 3
+~ The parabola bounds the region up to the point where the curves meet, and the ellipse bounds it after that.
+> $4x^2+4x=8$ gives $x=1$.
+> Parabola part: $2\displaystyle\int_0^12\sqrt x\,dx=\dfrac83$.
+> Ellipse part: $2\displaystyle\int_1^{\sqrt2}2\sqrt{2-x^2}\,dx=4\left(\dfrac\pi4-\dfrac12\right)=\pi-2$.
+> The total is $\pi+\dfrac23$.
+! Double the area above the $x$-axis, since the region is symmetric about it.
+@ m2601222-8|Conic sections
+$S$ is the locus of the midpoints of chords of $y^2=4x$ through the origin $O$. For a point $P$ on $S$, find the locus of the point dividing $OP$ internally in the ratio $3:1$.
+- $3y^2=2x$
+- $3x^2=2y$
+- $2y^2=3x$
+- $2x^2=3y$
+= 3
+~ Both steps only scale the curve about the origin.
+> If $(h,k)$ is the midpoint, $(2h,2k)$ is on the parabola: $4k^2=8h$. So $S$ is $y^2=2x$.
+> The dividing point is $\dfrac34P$, so $P=\dfrac43(x,y)$.
+> $\dfrac{16y^2}9=\dfrac{8x}3$ gives $2y^2=3x$.
+! The ratio $3:1$ from $O$ gives $\dfrac34$ of $OP$, not $\dfrac13$.
+@ m2601222-9|Matrices and determinants
+$X=\begin{bmatrix}x\\y\\z\end{bmatrix}$ satisfies $AX=B$, where $\mathrm{adj}A=\begin{bmatrix}4&2&2\\-5&0&5\\1&-2&3\end{bmatrix}$ and $B=\begin{bmatrix}4\\0\\2\end{bmatrix}$. Find $|x+y+z|$.
+- $1$
+- $\dfrac32$
+- $3$
+- $2$
+= 4
+~ $X=\dfrac{(\mathrm{adj}A)B}{|A|}$ and $|\mathrm{adj}A|=|A|^2$.
+> $|\mathrm{adj}A|=4(10)-2(-20)+2(10)=100$, so $|A|=\pm10$.
+> $(\mathrm{adj}A)B=\begin{bmatrix}20\\-10\\10\end{bmatrix}$, whose entries add to 20.
+> $|x+y+z|=\dfrac{20}{10}=2$.
+! The sign of $|A|$ is not known, which is why the absolute value is asked.
+@ m2601222-10|Quadratic equations
+The roots $\alpha,\beta$ of $12x^2-20x+3\lambda=0$, with $\lambda$ an integer, satisfy $\dfrac12\le|\beta-\alpha|\le\dfrac32$. Find the sum of all possible values of $\lambda$.
+- $1$
+- $6$
+- $4$
+- $3$
+= 4
+~ Use $(\beta-\alpha)^2=(\alpha+\beta)^2-4\alpha\beta$.
+> $(\beta-\alpha)^2=\dfrac{25}9-\lambda$.
+> $\dfrac14\le\dfrac{25}9-\lambda\le\dfrac94$ gives $\dfrac{19}{36}\le\lambda\le\dfrac{91}{36}$.
+> So $\lambda=1,2$ and the sum is 3.
+! Square the limits as well: $\dfrac14$ and $\dfrac94$.
+@ m2601222-11|Binomial theorem
+Let $C_r$ be the coefficient of $x^r$ in $(1+x)^n$ and $P_n=C_0-C_1+\dfrac{2^2}3C_2-\dfrac{2^3}4C_3+\cdots+\dfrac{(-2)^n}{n+1}C_n$. Find $\displaystyle\sum_{n=1}^{25}\dfrac1{P_{2n}}$.
+- $650$
+- $525$
+- $675$
+- $580$
+= 3
+~ Dividing by $r+1$ comes from integrating $x^r$ from 0 to 1.
+> $P_n=\displaystyle\int_0^1(1-2x)^n\,dx=\dfrac{1-(-1)^{n+1}}{2(n+1)}$.
+> For an even index this is $P_{2n}=\dfrac1{2n+1}$.
+> $\displaystyle\sum_{n=1}^{25}(2n+1)=650+25=675$.
+! $P_n$ is 0 for odd $n$, so only even indices can appear below.
+@ m2601222-12|Sets and relations
+How many pairs of integers $(x,y)$ satisfy $4x^2+y^2<52$?
+- $67$
+- $89$
+- $86$
+- $77$
+= 4
+~ Fix $x$ and count the integers $y$ with $y^2<52-4x^2$.
+> $x=0$: $|y|\le7$, 15 values. $x=\pm1$: $y^2<48$, $|y|\le6$, 13 each.
+> $x=\pm2$: $y^2<36$, $|y|\le5$, 11 each. $x=\pm3$: $y^2<16$, $|y|\le3$, 7 each.
+> Total $=15+26+22+14=77$.
+! The inequality is strict, so $y=\pm6$ with $x=\pm2$ and $y=\pm4$ with $x=\pm3$ are left out.
+@ m2601222-13|Functions
+For $f(x)=[x]^2-[x+3]-3$, with $[\cdot]$ the greatest integer function, which statement is right?
+- $f(x)>0$ only for $x\in[4,\infty)$
+- $f(x)<0$ only for $x\in[-1,3)$
+- $\displaystyle\int_0^2f(x)\,dx=-6$
+- $f(x)=0$ for only finitely many $x$
+= 2
+~ Put $n=[x]$. Then $f=n^2-n-6=(n-3)(n+2)$.
+> $f<0$ for $-2<n<3$, so $n=-1,0,1,2$ and $x\in[-1,3)$. This is right.
+> $f>0$ also for $n\le-3$. $f=0$ on the whole intervals $[-2,-1)$ and $[3,4)$.
+> On $[0,1)$ and $[1,2)$ $f=-6$, so the integral is $-12$.
+! $[x+3]=[x]+3$, so the constant becomes $-6$, not 0.
+@ m2601222-14|Complex numbers
+Let $S=\{z\in\mathbb C:4z^2+\bar z=0\}$. Find $\displaystyle\sum_{z\in S}|z|^2$.
+- $\dfrac1{16}$
+- $\dfrac3{16}$
+- $\dfrac5{64}$
+- $\dfrac7{64}$
+= 2
+~ Compare moduli first, then multiply by $z$ to get a cubic.
+> $4|z|^2=|z|$ gives $|z|=0$ or $|z|=\dfrac14$.
+> For $|z|=\dfrac14$: $4z^3=-|z|^2=-\dfrac1{16}$, which has 3 different roots.
+> The sum is $0+3\times\dfrac1{16}=\dfrac3{16}$.
+! An equation with $\bar z$ can have more roots than its degree. Here there are 4.
+@ m2601222-15|Vectors
+Let $\vec a=2\hat i-\hat j+\hat k$, $\vec b=\lambda\hat j+2\hat k$ with $\lambda\in\mathbb Z$, and $\vec c=\vec a\times\vec b$ with $|\vec c|=\sqrt{53}$. $\vec d$ has length 2 and lies in the $yz$-plane. The greatest possible value of $(\vec c\cdot\vec d)^2$ is
+- $26$
+- $208$
+- $104$
+- $52$
+= 2
+~ Only the part of $\vec c$ in the $yz$-plane matters for $\vec c\cdot\vec d$.
+> $\vec c=(-2-\lambda)\hat i-4\hat j+2\lambda\hat k$.
+> $(\lambda+2)^2+16+4\lambda^2=53$ gives $5\lambda^2+4\lambda-33=0$, whose integer root is $\lambda=-3$.
+> The $yz$ part of $\vec c$ is $-4\hat j-6\hat k$, with squared length 52.
+> The greatest value is $52\times2^2=208$.
+! Using $|\vec c|^2=53$ gives 212, but $\vec d$ has no $x$-component.
+@ m2601222-16|Differential equations
+For $x>0$, $16\sqrt x\,\sqrt{9+\sqrt x}\left(4+\sqrt{9+\sqrt x}\right)\cos y\,dy=(1+2\sin y)\,dx$. If $y(256)=\dfrac\pi2$ and $y(49)=\alpha$, find $2\sin\alpha$.
+- $2(\sqrt2-1)$
+- $\sqrt2-1$
+- $2\sqrt2-1$
+- $3(\sqrt2-1)$
+= 3
+~ Separate the variables and put $u=4+\sqrt{9+\sqrt x}$.
+> $du=\dfrac{dx}{4\sqrt x\sqrt{9+\sqrt x}}$, so $\dfrac{\cos y\,dy}{1+2\sin y}=\dfrac{du}{4u}$.
+> Integrating: $\dfrac12\ln(1+2\sin y)=\dfrac14\ln u+C$, so $(1+2\sin y)^2=Ku$.
+> At $x=256$: $u=9$ and $1+2\sin y=3$, so $K=1$.
+> At $x=49$: $u=8$, so $1+2\sin\alpha=2\sqrt2$.
+! Take $\sqrt x$ first: $\sqrt{9+\sqrt{49}}=4$, not $\sqrt{58}$.
+@ m2601222-17|Limits and continuity
+If $\displaystyle\lim_{x\to0}\dfrac{e^{(a-1)x}+2\cos bx+(c-2)e^{-x}}{x\cos x-\log_e(1+x)}=2$, find $a^2+b^2+c^2$.
+- $3$
+- $7$
+- $5$
+- $9$
+= 2
+~ The bottom behaves like $\dfrac{x^2}2$, so the constant and $x$ terms on top must vanish.
+> Constant: $1+2+c-2=0$ gives $c=-1$.
+> Coefficient of $x$: $(a-1)-(c-2)=0$ gives $a=-2$.
+> Coefficient of $x^2$: $\dfrac92-b^2-\dfrac32=3-b^2$. The limit is $2(3-b^2)=2$, so $b^2=2$.
+> The sum is $4+2+1=7$.
+! $x-\log_e(1+x)$ starts with $+\dfrac{x^2}2$.
+@ m2601222-18|Sequences and series
+For natural numbers $x,y$: $f(x+y)=f(x)f(y)$ with $f(1)=7$, and $g(x+y)=g(xy)$ with $g(1)=1$. If $\displaystyle\sum_{x=1}^n\dfrac{f(x)}{g(x)}=19607$, find $n$.
+- $5$
+- $4$
+- $6$
+- $7$
+= 1
+~ $f$ is a power function of 7, and $g$ turns out to be constant.
+> $f(x)=7^x$. Putting $y=1$: $g(x+1)=g(x)$, so $g(x)=1$ always.
+> $\dfrac{7(7^n-1)}6=19607$ gives $7^n=16807=7^5$.
+> $n=5$.
+! The sum starts at $x=1$, so the first term is 7, not 1.
+@ m2601222-19|Three-dimensional geometry
+The line $L:\dfrac{x+1}2=\dfrac{y+1}3=\dfrac{z+3}6$ meets the line $\dfrac{x+1}2=\dfrac{y+1}3,\ z=9$ at $Q$. Two points $(a,b,c)$ of $L$ are at distance 7 from $Q$. Find the sum of $a+b+c$ over both points.
+- $34$
+- $40$
+- $6$
+- $28$
+= 1
+~ The direction $(2,3,6)$ has length 7, so moving 7 units changes the parameter by 1.
+> On $L$: $(-1+2t,-1+3t,-3+6t)$. $z=9$ gives $t=2$ and $Q=(3,5,9)$.
+> The two points have $t=1$ and $t=3$: $(1,2,3)$ and $(5,8,15)$.
+> The sums are 6 and 28, which add to 34.
+! There are two such points, one on each side of $Q$.
+@ m2601222-20|Conic sections
+$S$ and $S'$ are the foci of $\dfrac{x^2}{25}+\dfrac{y^2}9=1$, and $P(\alpha,\beta)$ is a point on it in the first quadrant with $SP^2+S'P^2-SP\cdot S'P=37$. Find $\alpha^2+\beta^2$.
+- $17$
+- $13$
+- $15$
+- $11$
+= 2
+~ $SP+S'P=10$, so the condition gives the product.
+> $100-3\,SP\cdot S'P=37$ gives $SP\cdot S'P=21$.
+> The product is also $25-e^2\alpha^2$ with $e^2=\dfrac{16}{25}$, so $\alpha^2=\dfrac{25}4$.
+> $\beta^2=9\left(1-\dfrac14\right)=\dfrac{27}4$, and the sum is 13.
+! $SP^2+S'P^2=(SP+S'P)^2-2SP\cdot S'P$. With the extra product taken away it becomes 3 times.
+@ m2601222-21|Sequences and series
+$a<b<c$ are in arithmetic progression with $a+b+c=1$, and $a^2,2b^2,c^2$ are in geometric progression. Find $9(a^2+b^2+c^2)$.
+= 9
+~ Put $a=b-d$, $c=b+d$, so $b=\dfrac13$.
+> $(2b^2)^2=a^2c^2$ gives $ac=\pm2b^2$, so $b^2-d^2=\pm2b^2$.
+> The plus sign gives $d^2=-b^2$, which is impossible. So $d^2=3b^2$.
+> $a^2+b^2+c^2=3b^2+2d^2=9b^2=1$, and the answer is 9.
+! Taking only $ac=+2b^2$ gives no real answer. $a$ is negative here.
+@ m2601222-22|Permutations and combinations
+How many subsets of $\{1,2,\ldots,11\}$ have at least two elements and an even product?
+= 1979
+~ The product is even when at least one element is even. Count the subsets with no even element and take them away.
+> All subsets: $2^{11}=2048$. Subsets of the 6 odd numbers: $2^6=64$.
+> $2048-64=1984$ have an even element.
+> Five of these have only one element: $\{2\},\{4\},\{6\},\{8\},\{10\}$. $1984-5=1979$.
+! The empty set is already removed with the 64.
+@ m2601222-23|Trigonometry
+$\cos(\alpha+\beta)=-\dfrac1{10}$ and $\sin(\alpha-\beta)=\dfrac38$, with $0<\alpha<\dfrac\pi3$ and $0<\beta<\dfrac\pi4$. If $\tan2\alpha=\dfrac{3(1-r\sqrt5)}{\sqrt{11}(s+\sqrt5)}$ with $r,s\in\mathbb N$, find $r+s$.
+= 20
+~ $2\alpha=(\alpha+\beta)+(\alpha-\beta)$.
+> $\tan(\alpha+\beta)=-3\sqrt{11}$ and $\tan(\alpha-\beta)=\dfrac3{\sqrt{55}}$.
+> $\tan2\alpha=\dfrac{-3\sqrt{11}+\frac3{\sqrt{55}}}{1+\frac{9\sqrt{11}}{\sqrt{55}}}$.
+> Multiply top and bottom by $\sqrt{55}$: $\dfrac{3(1-11\sqrt5)}{\sqrt{11}(\sqrt5+9)}$.
+> $r=11$, $s=9$ and the sum is 20.
+! $\alpha+\beta$ is in the second quadrant, so its tangent is negative.
+@ m2601222-24|Definite integration
+Let $\alpha=\displaystyle\int_0^{64}\left(x^{1/3}-[x^{1/3}]\right)dx$, where $[\cdot]$ is the greatest integer function. Find $\dfrac1\pi\displaystyle\int_0^{\alpha\pi}\dfrac{\sin^2t}{\sin^6t+\cos^6t}\,dt$.
+= 36
+~ Find $\alpha$ by splitting at the cubes. Then use the period $\pi$ and the swap of sine and cosine.
+> $\displaystyle\int_0^{64}x^{1/3}dx=192$. The integer part gives $1(7)+2(19)+3(37)=156$. So $\alpha=36$.
+> Over one period, $\sin^2t$ can be replaced by $\dfrac12$, and $\sin^6t+\cos^6t=1-\dfrac34\sin^22t$.
+> $\dfrac12\displaystyle\int_0^\pi\dfrac{dt}{1-\frac34\sin^22t}=\dfrac12\cdot\dfrac{\pi}{\sqrt{1/4}}=\pi$.
+> 36 periods give $36\pi$, so the answer is 36.
+! The formula $\displaystyle\int_0^\pi\dfrac{dt}{1-k\sin^22t}=\dfrac\pi{\sqrt{1-k}}$ needs the square root.
+@ m2601222-25|Vectors
+Let $\vec a=\sqrt2\hat i-\hat j+\lambda\hat k$ with $\lambda>0$ and $\vec b=-\lambda^2\hat i+4\sqrt2\hat j+4\sqrt2\hat k$. The angle between $\vec a$ and $\vec b$ is obtuse, and $\vec a$ makes an angle between $\dfrac\pi6$ and $\dfrac\pi2$ with the positive $z$-axis. The possible values of $\lambda$ form $(\alpha,\beta)-\{\gamma\}$. Find $\alpha+\beta+\gamma$.
+= 5
+~ Turn each condition on an angle into an inequality in $\lambda$.
+> $\vec a\cdot\vec b=-\sqrt2(\lambda^2-4\lambda+4)<0$ holds for every $\lambda\ne2$.
+> $0<\dfrac\lambda{\sqrt{3+\lambda^2}}<\dfrac{\sqrt3}2$ gives $4\lambda^2<9+3\lambda^2$, so $0<\lambda<3$.
+> The set is $(0,3)-\{2\}$ and the sum is 5.
+! At $\lambda=2$ the vectors are perpendicular, so this value is removed.
+@ p2601222-1|Wave optics
+In single-slit diffraction, which statements about the width of the central maximum are right? (A) It increases with wavelength at fixed slit width. (B) It increases when the wavelength decreases at fixed slit width. (C) It increases when the slit width decreases at fixed wavelength. (D) It increases with slit width at fixed wavelength.
+- A and D only
+- B and C only
+- A and C only
+- B and D only
+= 3
+~ The width of the central maximum is $\dfrac{2\lambda D}a$.
+> It is proportional to $\lambda$, so A is right and B is wrong.
+> It is inversely proportional to the slit width $a$, so C is right and D is wrong.
+! A narrower slit spreads the light more, not less.
+@ p2601222-2|Waves and sound
+The 6th and 3rd harmonics of an open organ pipe differ in frequency by 2200 Hz. With the speed of sound 330 m/s, the length of the pipe is
+- $200$ mm
+- $225$ mm
+- $250$ mm
+- $275$ mm
+= 2
+~ An open pipe has all harmonics, $\nu_n=\dfrac{nv}{2L}$.
+> $\nu_6-\nu_3=\dfrac{3v}{2L}=2200$.
+> $L=\dfrac{3\times330}{2\times2200}=0.225$ m $=225$ mm.
+! An open pipe has $2L$ in the formula. $4L$ is for a pipe closed at one end.
+@ p2601222-3|Work, energy and power
+Statement I: The work done by a conservative force $\vec F$ from $r_1$ to $r_2$ is $-\displaystyle\int_{r_1}^{r_2}\vec F\cdot d\vec r$. Statement II: An object can go between two points by many paths, so the work done by a conservative force depends on the path.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Work is always $+\displaystyle\int\vec F\cdot d\vec r$. For a conservative force it depends only on the end points.
+> With the minus sign the integral gives the change in potential energy, not the work. I is false.
+> The work is the same along every path. II is false.
+! $W=-\Delta U$. The minus sign belongs with $\Delta U$.
+@ p2601222-4|Dual nature of matter
+Light just frees electrons, with zero kinetic energy, from a surface of work function $110\times10^{-20}$ J. With $h=6.63\times10^{-34}$ J s, the angular frequency of the light is
+- $1.66\times10^{16}$ rad/s
+- $1.04\times10^{13}$ rad/s
+- $1.66\times10^{15}$ rad/s
+- $1.04\times10^{16}$ rad/s
+= 4
+~ All the photon energy goes into the work function: $\phi=h\nu=\dfrac{h\omega}{2\pi}$.
+> $\nu=\dfrac{110\times10^{-20}}{6.63\times10^{-34}}=1.66\times10^{15}$ Hz.
+> $\omega=2\pi\nu=1.04\times10^{16}$ rad/s.
+! $1.66\times10^{15}$ is the frequency. Angular frequency is $2\pi$ times larger.
+@ p2601222-5|Atomic structure
+The shortest wavelength of the Lyman series is 91 nm. The difference between the longest wavelengths of the Paschen and Balmer series is nearly
+- $1784$ nm
+- $1217$ nm
+- $1875$ nm
+- $1550$ nm
+= 2
+~ The Lyman limit gives $\dfrac1R=91$ nm. The longest wavelength of a series comes from the nearest upper level.
+> Paschen, $4\to3$: $\lambda=\dfrac{91}{\frac19-\frac1{16}}=\dfrac{144}7\times91=1872$ nm.
+> Balmer, $3\to2$: $\lambda=\dfrac{36}5\times91=655$ nm.
+> The difference is about 1217 nm.
+! The longest wavelength goes with the smallest energy gap, not with the series limit.
+@ p2601222-6|Current electricity
+A line of total resistance $2\ \Omega$ delivers 1 kW at 250 V. The efficiency of transmission is
+- $92.5\%$
+- $96.9\%$
+- $86.5\%$
+- $100\%$
+= 2
+~ Efficiency is the power delivered divided by the power sent.
+> $I=\dfrac{1000}{250}=4$ A, and the loss is $I^2R=32$ W.
+> Efficiency $=\dfrac{1000}{1032}=96.9\%$.
+! The power sent is 1032 W, not 1000 W. Using $\dfrac{968}{1000}$ gives 96.8%.
+@ p2601222-7|Ray optics
+Light has wavelength 540 nm in water, of refractive index $\dfrac43$. Its wavelength in a medium of refractive index $\dfrac32$ is
+- $480$ nm
+- $840$ nm
+- $380$ nm
+- $540$ nm
+= 1
+~ The frequency does not change, so $\mu\lambda$ is the same in every medium.
+> $\dfrac43\times540=720$ nm is the wavelength in vacuum.
+> $\lambda=\dfrac{720}{1.5}=480$ nm.
+! 540 nm is not the vacuum value.
+@ p2601222-8|Rotational motion
+Statement I: The total kinetic energy of a system of particles is the sum of the kinetic energies of all its particles. Statement II: It is also the kinetic energy of the centre of mass motion plus the kinetic energy of the particles relative to the centre of mass.
+- Both are true
+- Both are false
+- I is false, II is true
+- I is true, II is false
+= 1
+~ Write each velocity as $\vec v_i=\vec v_{cm}+\vec u_i$.
+> I is the definition.
+> $\sum\dfrac12m_iv_i^2=\dfrac12Mv_{cm}^2+\sum\dfrac12m_iu_i^2+\vec v_{cm}\cdot\sum m_i\vec u_i$.
+> The last sum is zero, which gives II.
+! The cross term vanishes only for the centre of mass, not for any other point.
+@ p2601222-9|Electrostatics
+Equal positive charges $q$ sit at the five vertices of a regular pentagon, each at distance $r$ from its centre $O$. The potential $V$ and the size of the field $E$ at $O$ are
+- $V=0$, $E=0$
+- $V=\dfrac{5q}{4\pi\varepsilon_0r}$, $E=\dfrac{5q}{4\pi\varepsilon_0r^2}$
+- $V=\dfrac{5q}{4\pi\varepsilon_0r}$, $E=0$
+- $V=0$, $E=\dfrac{5q}{4\pi\varepsilon_0r^2}$
+= 3
+~ Potentials add as numbers, and fields add as vectors.
+> All five potentials are equal and positive: $V=\dfrac{5q}{4\pi\varepsilon_0r}$.
+> The five field vectors are equal in size and $72^\circ$ apart, so they close up and add to zero.
+! Zero field does not mean zero potential.
+@ p2601222-10|Kinetic theory
+Two boxes hold ideal gases A and B at the same temperature, pressure and number density. A molecule of A has half the diameter and four times the mass of a molecule of B. If the collision frequency in B is $32\times10^8\ \mathrm{s^{-1}}$, in A it is
+- $2\times10^8\ \mathrm{s^{-1}}$
+- $32\times10^8\ \mathrm{s^{-1}}$
+- $4\times10^8\ \mathrm{s^{-1}}$
+- $8\times10^8\ \mathrm{s^{-1}}$
+= 3
+~ Collision frequency is $\sqrt2\pi d^2n\bar v$ with $\bar v\propto\dfrac1{\sqrt m}$.
+> $d^2$ gives a factor of $\dfrac14$.
+> The mass gives a factor of $\dfrac12$.
+> $32\times10^8\times\dfrac18=4\times10^8\ \mathrm{s^{-1}}$.
+! The diameter enters as a square.
+@ p2601222-11|Gravitation
+Statement I: The period of a satellite moving very close to the Earth's surface depends on the density of the Earth. Statement II: This period is $T=2\pi\sqrt{\dfrac{R_e}g}$.
+- I is true, II is false
+- Both are true
+- I is false, II is true
+- Both are false
+= 2
+~ Close to the surface gravity $mg$ supplies the centripetal force.
+> $mg=m\omega^2R_e$ gives $T=2\pi\sqrt{\dfrac{R_e}g}$. II is true.
+> With $g=\dfrac43\pi G\rho R_e$, $T=\sqrt{\dfrac{3\pi}{G\rho}}$. I is true.
+! The period depends on density alone. The radius cancels.
+@ p2601222-12|Experimental skills
+To find the focal length of a concave mirror by the parallax method, the object pin must be placed
+- at any point beyond F
+- between F and C only
+- beyond C only
+- between P and F only
+= 1
+~ The image pin has to sit at the image, so the image must be real.
+> A concave mirror gives a real image for every object position beyond F.
+> Between P and F the image is virtual and lies behind the mirror.
+! C is not a limit. Object positions on both sides of C work.
+@ p2601222-13|Mechanical properties of fluids
+Water rises to a height $h$ in a capillary. If the radius of the tube, the density and the surface tension of the liquid each fall by 1%, $h$ changes by
+- $-1\%$
+- $-3\%$
+- $+1\%$
+- $+3\%$
+= 3
+~ $h=\dfrac{2T\cos\theta}{r\rho g}$. For small changes the percentages add with their powers.
+> $\dfrac{\Delta h}h=\dfrac{\Delta T}T-\dfrac{\Delta r}r-\dfrac{\Delta\rho}\rho$.
+> $-1+1+1=+1\%$.
+! This is a real change, not an error estimate, so keep the signs.
+@ p2601222-14|Electromagnetic waves
+A laser beam has intensity $4.0\times10^{14}\ \mathrm{W/m^2}$. The amplitude of its magnetic field is $(\varepsilon_0=8.85\times10^{-12}$ SI units, $c=3\times10^8$ m/s$)$
+- $18.3$ T
+- $1.83$ T
+- $5.5$ T
+- $2.0$ T
+= 2
+~ $I=\dfrac12\varepsilon_0cE_0^2$ and $B_0=\dfrac{E_0}c$.
+> $E_0=\sqrt{\dfrac{2\times4\times10^{14}}{8.85\times10^{-12}\times3\times10^8}}=5.49\times10^8$ V/m.
+> $B_0=\dfrac{5.49\times10^8}{3\times10^8}=1.83$ T.
+! Without the $\dfrac12$ you get the rms value, 1.29 T.
+@ p2601222-15|Electrostatics
+Three identical small charged water drops join to form one drop. The ratio of the potential of one small drop to that of the large drop is
+- $1:2^{2/3}$
+- $1:3^{1/3}$
+- $1:3^{2/3}$
+- $3^{2/3}:1$
+= 3
+~ Charge adds and volume adds, and $V\propto\dfrac qr$.
+> The large drop has charge $3q$ and radius $3^{1/3}r$.
+> Its potential is $\dfrac3{3^{1/3}}=3^{2/3}$ times that of a small drop.
+! The radius grows as the cube root of the number of drops.
+@ p2601222-16|Units and dimensions
+With $\varepsilon_0$ the permittivity of free space, $E$ an electric field and $t$ time, the SI unit of $\dfrac{\varepsilon_0E}t$ is
+- A/m
+- A m²
+- A/m²
+- A m
+= 3
+~ $\varepsilon_0E$ is a surface charge density, in $\mathrm{C/m^2}$.
+> Dividing by time: $\mathrm{C\,m^{-2}s^{-1}}=\mathrm{A/m^2}$.
+> This is the displacement current density.
+! Multiplying by an area would give amperes. Here there is no area.
+@ p2601222-17|Capacitors
+A $10\ \mu\mathrm F$ capacitor is charged to 6.0 V and disconnected. It is then joined across an uncharged $20\ \mu\mathrm F$ capacitor. The final charge on the $20\ \mu\mathrm F$ capacitor is $\alpha\times10^{-5}$ C. Find $\alpha$.
+= 4
+~ Charge is conserved, and the two end at the same voltage.
+> The charge is $60\ \mu\mathrm C$, so $V=\dfrac{60}{30}=2$ V.
+> $Q=20\times2=40\ \mu\mathrm C=4\times10^{-5}$ C.
+! The charge is shared in the ratio of the capacitances, not equally.
+@ p2601222-18|Electromagnetic induction
+A circular conducting loop turns about a diameter at 100 rad/s in a field of 0.5 T perpendicular to the axis. When the normal to the loop makes $30^\circ$ with the field, the induced emf is 15.4 mV. Find the radius in mm. $\left(\pi=\dfrac{22}7\right)$
+= 14
+~ The flux is $BA\cos\theta$, so the emf is $BA\omega\sin\theta$.
+> $0.5\times A\times100\times0.5=15.4\times10^{-3}$ gives $A=6.16\times10^{-4}\ \mathrm{m^2}$.
+> $r^2=\dfrac{6.16\times10^{-4}\times7}{22}=1.96\times10^{-4}\ \mathrm{m^2}$.
+> $r=1.4\times10^{-2}$ m $=14$ mm.
+! $\theta$ is the angle with the normal. The emf is greatest when the flux is zero.
+@ p2601222-19|Current electricity
+A conductor 2 m long with cross-section $0.2\ \mathrm{mm^2}$ carries 1.6 A when joined to a 2 V battery. It has $5\times10^{28}$ free electrons per $\mathrm{m^3}$. The electron mobility is $\alpha\times10^{-3}\ \mathrm{m^2V^{-1}s^{-1}}$. Find $\alpha$. ($e=1.6\times10^{-19}$ C)
+= 1
+~ Mobility is drift speed divided by field.
+> $v_d=\dfrac I{neA}=\dfrac{1.6}{5\times10^{28}\times1.6\times10^{-19}\times2\times10^{-7}}=10^{-3}$ m/s.
+> $E=\dfrac Vl=1$ V/m.
+> The mobility is $1\times10^{-3}\ \mathrm{m^2V^{-1}s^{-1}}$.
+! $0.2\ \mathrm{mm^2}$ is $2\times10^{-7}\ \mathrm{m^2}$.
+@ p2601222-20|Rotational motion
+Masses $m$ and $2m$ hang from a light string over a uniform disc pulley of mass $30m$ and radius 0.1 m. The string does not slip. The $2m$ mass is released from rest. Find its speed in m/s after it has fallen 3.6 m. $(g=10\ \mathrm{m/s^2})$
+= 2
+~ The pulley adds $\dfrac I{r^2}=\dfrac{30m}2=15m$ to the moving mass.
+> $a=\dfrac{(2m-m)g}{3m+15m}=\dfrac g{18}$.
+> $v^2=2\times\dfrac{10}{18}\times3.6=4$.
+> $v=2$ m/s.
+! The radius cancels for a disc, so 0.1 m is not needed.
+@ p2601222-21|Kinetic theory
+Gas in an insulated cylinder occupies $60\ \mathrm{cm^3}$ at $27{}^\circ\mathrm{C}$ and 2 atm. It is compressed to $20\ \mathrm{cm^3}$ and its temperature becomes $77{}^\circ\mathrm{C}$. Find the final pressure in atm.
+= 7
+~ The amount of gas is fixed, so $\dfrac{PV}T$ is constant.
+> $P_2=P_1\cdot\dfrac{V_1}{V_2}\cdot\dfrac{T_2}{T_1}=2\times3\times\dfrac{350}{300}$.
+> $P_2=7$ atm.
+! Temperatures must be in kelvin: 300 K and 350 K.
+@ c2601222-1|Coordination compounds
+$[\mathrm{Ni(PPh_3)_2Cl_2}]$ is paramagnetic. Which statements about it are NOT correct? (A) It shows geometrical isomerism. (B) It is white. (C) Its spin-only magnetic moment is 2.84 BM. (D) The crystal field stabilisation energy of Ni is $-0.8\Delta_o$. (E) Its ligands are arranged as in $\mathrm{Ni(CO)_4}$.
+- C, D and E only
+- A and B only
+- A, B and D only
+- C and D only
+= 3
+~ A paramagnetic $d^8$ complex with four ligands is tetrahedral.
+> A tetrahedral complex of this kind has no cis-trans isomers, so A is wrong. Unpaired $d$ electrons give it a colour, so B is wrong.
+> With $e^4t_2^4$ there are 2 unpaired electrons, 2.84 BM. C is right. $\mathrm{Ni(CO)_4}$ is also tetrahedral, so E is right.
+> The stabilisation energy is $4(-0.6)+4(0.4)=-0.8\Delta_t$, not in $\Delta_o$. D is wrong.
+! The number 0.8 in D is right, but the splitting is the tetrahedral one.
+@ c2601222-2|Periodic properties
+Statement I: The first ionisation enthalpy of Cr is lower than that of Mn. Statement II: The second and third ionisation enthalpies of Cr are both higher than those of Mn.
+- Both are true
+- I is true, II is false
+- I is false, II is true
+- Both are false
+= 2
+~ Look at the configuration from which each electron is removed.
+> Cr is $3d^54s^1$ and Mn is $3d^54s^2$. The values are 653 and 717 kJ/mol, so I is true.
+> Second: $\mathrm{Cr^+}$ is a stable $3d^5$, so its value (1592) is above that of Mn (1509).
+> Third: $\mathrm{Mn^{2+}}$ is the stable $3d^5$, so Mn (about 3260) is above Cr (about 2990). II is false.
+! II joins two claims. One of them being right is not enough.
+@ c2601222-3|Solutions
+100 g of 98% (w/w) $\mathrm{H_2SO_4}$ is mixed with 100 g of 49% (w/w) $\mathrm{H_2SO_4}$. The mole fraction of $\mathrm{H_2SO_4}$ in the mixture is
+- $0.337$
+- $0.1$
+- $0.9$
+- $0.663$
+= 1
+~ Add the masses of acid and water separately, then change to moles.
+> Acid: $98+49=147$ g $=1.5$ mol.
+> Water: $2+51=53$ g $=2.944$ mol.
+> Mole fraction $=\dfrac{1.5}{4.444}=0.337$.
+! 0.663 is the mole fraction of water.
+@ c2601222-4|Aldehydes and ketones
+Compound A, $\mathrm{C_8H_8O_2}$, gives a single product by cross aldol condensation with acetophenone. With concentrated $\mathrm{NaOH}$ it gives two products, one of them a substituted benzyl alcohol. A is
+- 4-methylbenzoic acid
+- 2-hydroxyacetophenone
+- 4-hydroxyphenylethanal
+- 4-methoxybenzaldehyde
+= 4
+~ The reaction with concentrated $\mathrm{NaOH}$ is the Cannizzaro reaction, so A is an aldehyde with no α-hydrogen.
+> 4-Methoxybenzaldehyde is $\mathrm{C_8H_8O_2}$ and has no α-hydrogen.
+> It cannot condense with itself, so only one cross aldol product forms with acetophenone.
+> The Cannizzaro reaction gives 4-methoxybenzyl alcohol and 4-methoxybenzoate.
+! 4-Hydroxyphenylethanal has α-hydrogens, so it would undergo aldol reactions instead.
+@ c2601222-5|Chemical kinetics
+Which statements about the Arrhenius equation are right? (A) $e^{-E_a/RT}$ is the fraction of molecules with energy less than $E_a$. (B) At a given temperature, a lower $E_a$ means a faster reaction (same $A$). (C) For many reactions a rise of about $10{}^\circ\mathrm{C}$ doubles the rate. (D) The plot of $\log_{10}k$ against $\dfrac1T$ is a line of slope $-\dfrac{E_a}R$.
+- A and C only
+- B and D only
+- A and B only
+- B and C only
+= 4
+~ Start from $k=Ae^{-E_a/RT}$ and take logs with care.
+> The factor is the fraction with energy equal to or more than $E_a$, so A is wrong.
+> B follows from the equation, and C is the usual rule of thumb.
+> With $\log_{10}$ the slope is $-\dfrac{E_a}{2.303R}$, so D is wrong.
+! $-\dfrac{E_a}R$ is the slope for $\ln k$.
+@ c2601222-6|Equilibrium
+Which mixture is a buffer of pH 9.25? ($\mathrm{p}K_b$ of $\mathrm{NH_4OH}$ is 4.75.)
+- 0.5 L of 0.2 M $\mathrm{NH_4OH}$ + 0.5 L of 0.1 M $\mathrm{HCl}$
+- 1 L of 0.4 M $\mathrm{NH_4OH}$ + 1 L of 0.1 M $\mathrm{HCl}$
+- 0.4 L of 0.2 M $\mathrm{NH_4OH}$ + 1 L of 0.1 M $\mathrm{HCl}$
+- 0.2 L of 0.5 M $\mathrm{NH_4OH}$ + 0.5 L of 0.2 M $\mathrm{HCl}$
+= 1
+~ pH 9.25 means $\mathrm{pOH}=4.75=\mathrm{p}K_b$, so base and salt must be equal in amount.
+> The acid must neutralise exactly half of the base.
+> 0.1 mol of base with 0.05 mol of $\mathrm{HCl}$ leaves 0.05 mol base and 0.05 mol salt. This fits.
+> In the others the amounts are 0.4 and 0.1 mol, 0.08 and 0.1 mol, and 0.1 and 0.1 mol.
+! Compare moles, not concentrations, since the volumes differ.
+@ c2601222-7|Chemical bonding
+Among $\mathrm{H_2S}$, $\mathrm{H_2O}$, $\mathrm{NF_3}$, $\mathrm{NH_3}$ and $\mathrm{CHCl_3}$, how many lone pairs are on the central atom of the molecule with the smallest dipole moment?
+- $1$
+- $0$
+- $3$
+- $2$
+= 1
+~ In $\mathrm{NF_3}$ the lone pair moment opposes the N–F bond moments.
+> The dipole moments are about: $\mathrm{H_2O}$ 1.85 D, $\mathrm{NH_3}$ 1.47 D, $\mathrm{CHCl_3}$ 1.04 D, $\mathrm{H_2S}$ 0.95 D, $\mathrm{NF_3}$ 0.23 D.
+> $\mathrm{NF_3}$ has the smallest. Its nitrogen has 1 lone pair.
+! In $\mathrm{NH_3}$ the bond moments point towards nitrogen and add to the lone pair moment.
+@ c2601222-8|p-block elements
+Statement I: X and Y are the most and the least electronegative of N, P, As and Sb; the oxide $\mathrm{X_2O_3}$ is acidic and $\mathrm{Y_2O_3}$ is amphoteric. Statement II: $\mathrm{BCl_3}$ is covalent and gives both $[\mathrm{B(OH)_4}]^-$ and $[\mathrm{B(H_2O)_6}]^{3+}$ in water.
+- I is true, II is false
+- Both are true
+- I is false, II is true
+- Both are false
+= 1
+~ Oxides become less acidic down the group. Boron can hold at most four bond pairs.
+> X is N and Y is Sb. $\mathrm{N_2O_3}$ is acidic and $\mathrm{Sb_2O_3}$ is amphoteric. I is true.
+> Boron has no $2d$ orbitals, so it cannot bond to six water molecules. II is false.
+! $[\mathrm{Al(H_2O)_6}]^{3+}$ exists, since aluminium can have a coordination number of 6.
+@ c2601222-9|Electrochemistry
+Standard reduction potentials: $\mathrm{Al^{3+}/Al}$ −1.66 V, $\mathrm{Cr^{3+}/Cr}$ −0.74 V, $\mathrm{Fe^{3+}/Fe^{2+}}$ +0.77 V, $\mathrm{Co^{3+}/Co^{2+}}$ +1.81 V. The order of decreasing reducing power is
+- $\mathrm{Cr>Fe^{2+}>Al>Co^{2+}}$
+- $\mathrm{Al>Cr>Co^{2+}>Fe^{2+}}$
+- $\mathrm{Al>Cr>Fe^{2+}>Co^{2+}}$
+- $\mathrm{Al>Fe^{2+}>Cr>Co^{2+}}$
+= 3
+~ The lower the reduction potential of a couple, the better its reduced form is as a reducing agent.
+> The potentials rise in the order Al, Cr, $\mathrm{Fe^{2+}}$, $\mathrm{Co^{2+}}$.
+> The reducing power falls in the same order.
+! A high positive value means the oxidised form, here $\mathrm{Co^{3+}}$, is a strong oxidising agent.
+@ c2601222-10|Mole concept
+For $\mathrm{A+2B\to AB_2}$, 36.0 g of A (60 g/mol) and 56.0 g of B (80 g/mol) are mixed. Which are right? (A) A is the limiting reagent. (B) 77.0 g of $\mathrm{AB_2}$ forms. (C) The molar mass of $\mathrm{AB_2}$ is 140 g/mol. (D) 15.0 g of A is left over.
+- A and B only
+- A and C only
+- B and D only
+- C and D only
+= 3
+~ Change masses to moles and compare with the 1 : 2 ratio.
+> A: 0.6 mol. B: 0.7 mol. 0.6 mol of A would need 1.2 mol of B, so B is limiting.
+> 0.35 mol of $\mathrm{AB_2}$ forms, of molar mass $60+160=220$ g/mol: 77.0 g.
+> A left: $0.6-0.35=0.25$ mol $=15.0$ g.
+! There are more moles of B than of A, yet B runs out first.
+@ c2601222-11|Organic analysis
+In Kjeldahl's method, the ammonia from 1 g of a compound neutralises 15 mL of 1 M $\mathrm{H_2SO_4}$. The percentage of nitrogen is
+- $21$
+- $42$
+- $0.21$
+- $0.42$
+= 2
+~ Each mole of $\mathrm{H_2SO_4}$ neutralises 2 moles of $\mathrm{NH_3}$.
+> 15 mmol of acid neutralises 30 mmol of $\mathrm{NH_3}$.
+> Nitrogen: $0.030\times14=0.42$ g in 1 g, or 42%.
+! Taking a 1 : 1 ratio gives 21%.
+@ c2601222-12|Atomic structure
+The photon of the first (lowest energy) Balmer line of hydrogen has energy $x$ J. The energy of the second Balmer line in J is
+- $\dfrac x{1.35}$
+- $x^2$
+- $1.35x$
+- $2x$
+= 3
+~ The first Balmer line is $3\to2$ and the second is $4\to2$.
+> $E_1\propto\dfrac14-\dfrac19=\dfrac5{36}$ and $E_2\propto\dfrac14-\dfrac1{16}=\dfrac3{16}$.
+> $\dfrac{E_2}{E_1}=\dfrac3{16}\times\dfrac{36}5=1.35$.
+! The second line has more energy, so dividing by 1.35 is the wrong way round.
+@ c2601222-13|Mole concept
+Which statements about primary standards in volumetric analysis are right? (A) Some hydrated salts can be used. (B) The substance should not react with air. (C) Its reaction with the analyte should be instantaneous and stoichiometric. (D) It should not dissolve in water. (E) It should have a low molar mass.
+- A, B and C only
+- A, B, C and E only
+- A, B and E only
+- D and E only
+= 1
+~ A primary standard must be easy to weigh exactly and must stay unchanged.
+> Oxalic acid dihydrate and Mohr's salt are hydrated primary standards, so A is right. B and C are requirements.
+> It must dissolve easily in water, so D is wrong.
+> A high molar mass is better, because the error in weighing is then smaller. E is wrong.
+! Sodium hydroxide fails on B, since it takes up water and carbon dioxide from the air.
+@ c2601222-14|Periodic properties
+Statement I: The first ionisation enthalpies are in the order $\mathrm{C<O<N<F}$. Statement II: The electron gain enthalpies are in the order of magnitude $\mathrm{S>Se>Te>Po>O}$.
+- I is false, II is true
+- Both are true
+- Both are false
+- I is true, II is false
+= 2
+~ Each order has one exception: N above O, and O at the bottom of its group.
+> Ionisation: 1086, 1314, 1402 and 1681 kJ/mol. The half-filled $2p^3$ of N puts it above O. I is true.
+> Electron gain: 200, 195, 190, 174 and 141 kJ/mol. Oxygen is so small that the added electron is strongly repelled. II is true.
+! Oxygen has the smallest magnitude in its group, not the largest.
+@ c2601222-15|Chemical thermodynamics
+For lithium fluoride the data in kJ/mol are: sublimation of Li 155, dissociation of $\mathrm{F_2}$ 150, ionisation of Li 520, electron gain of F −313, formation of $\mathrm{LiF}$ −594. Find the magnitude of the lattice enthalpy in kJ/mol.
+= 1031
+~ Use the Born-Haber cycle. Only half a mole of $\mathrm{F_2}$ is needed.
+> $-594=155+\dfrac{150}2+520-313-U$.
+> $-594=437-U$.
+> $U=1031$ kJ/mol.
+! Using the full 150 kJ/mol gives 1106.
+@ c2601222-16|Chemical kinetics
+For $\mathrm{A\to B}$, $\log_{10}k=14.34-\dfrac{1.5\times10^4}{T}$ with $T$ in kelvin. The activation energy of $\mathrm{C\to D}$ is one fifth of that of $\mathrm{A\to B}$. Find it in kJ/mol, to the nearest integer. $(R=8.314\ \mathrm{J\,K^{-1}mol^{-1}})$
+= 57
+~ Compare with $\log_{10}k=\log_{10}A-\dfrac{E_a}{2.303RT}$.
+> $E_a=1.5\times10^4\times2.303\times8.314=287.2\times10^3$ J/mol.
+> One fifth of this is $57.4$ kJ/mol, or 57 to the nearest integer.
+! Leaving out 2.303 gives 25.
+@ c2601222-17|d- and f-block elements
+How many of these are mixed oxides, with the metal in two oxidation states? $\mathrm{Ti_2O_3}$, $\mathrm{V_2O_4}$, $\mathrm{Cr_2O_3}$, $\mathrm{Mn_3O_4}$, $\mathrm{Fe_3O_4}$, $\mathrm{Fe_2O_3}$, $\mathrm{Co_3O_4}$
+= 3
+~ Oxides of the type $\mathrm{M_3O_4}$ are $\mathrm{MO\cdot M_2O_3}$.
+> $\mathrm{Mn_3O_4}$, $\mathrm{Fe_3O_4}$ and $\mathrm{Co_3O_4}$ hold the metal in the +2 and +3 states.
+> In $\mathrm{Ti_2O_3}$, $\mathrm{Cr_2O_3}$ and $\mathrm{Fe_2O_3}$ it is all +3, and in $\mathrm{V_2O_4}$ it is all +4.
+! An average oxidation state of $\dfrac83$ is the sign of a mixed oxide.
+@ c2601222-18|Electrochemistry
+In the cell $\mathrm{Pt\,|\,O_2(1\ bar)\,|\,HCl(aq)\,||\,M^{2+}(1.0\ M)\,|\,M(s)}$, find the pH above which oxygen starts to form at the anode. $E^\circ(\mathrm{M^{2+}/M})=0.994$ V, $E^\circ(\mathrm{O_2/H_2O})=1.23$ V, $\dfrac{2.303RT}F=0.059$ V.
+= 4
+~ The reaction runs when the cell emf is positive. The oxygen electrode potential falls as the pH rises.
+> $E(\mathrm{O_2/H_2O})=1.23-0.059\,\mathrm{pH}$.
+> $E_{cell}=0.994-1.23+0.059\,\mathrm{pH}>0$.
+> $\mathrm{pH}>\dfrac{0.236}{0.059}=4$.
+! The reaction uses 4 electrons and 4 protons, so the factor is 0.059 per pH unit.
+@ c2601222-19|Organic analysis
+Benzoylation of 5.8 g of aniline gives benzanilide in 82% yield. Find its mass in g, to the nearest integer. (H = 1, C = 12, N = 14, O = 16)
+= 10
+~ One mole of aniline (93 g) gives one mole of benzanilide, $\mathrm{C_6H_5CONHC_6H_5}$ (197 g).
+> Moles of aniline: $\dfrac{5.8}{93}=0.0624$.
+> Full yield: $0.0624\times197=12.29$ g.
+> At 82%: $10.07$ g, which rounds to 10.
+! Use the yield on the mass of product, after changing aniline to moles.
