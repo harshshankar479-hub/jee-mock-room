@@ -1,0 +1,431 @@
+# JEE Main 2026 · 24 Jan, Shift 1
+@ m2601241-1|Trigonometry
+The value of $\dfrac{\sqrt3\,\mathrm{cosec}\,20^\circ-\sec20^\circ}{\cos20^\circ\cos40^\circ\cos60^\circ\cos80^\circ}$ is
+- $12$
+- $16$
+- $64$
+- $32$
+= 3
+~ Simplify the numerator and the denominator separately.
+> Numerator: $\dfrac{\sqrt3\cos20^\circ-\sin20^\circ}{\sin20^\circ\cos20^\circ}=\dfrac{2\sin40^\circ}{\frac12\sin40^\circ}=4$.
+> Denominator: $\cos20^\circ\cos40^\circ\cos80^\circ=\dfrac18$ and $\cos60^\circ=\dfrac12$, so it is $\dfrac1{16}$.
+> The value is $4\times16=64$.
+! Do not forget the factor $\cos60^\circ$.
+@ m2601241-2|Quadratic equations
+The number of real solutions of $x|x-4|+|x-1|-2=0$ is
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ Remove the moduli on $x<1$, $1\le x<4$ and $x\ge4$.
+> $x<1$: $x^2-3x+1=0$ gives $x=\dfrac{3-\sqrt5}{2}\approx0.38$, which is valid.
+> $1\le x<4$: $x^2-5x+3=0$ gives $0.70$ and $4.30$, both outside the interval.
+> $x\ge4$: $x^2-3x-3=0$ gives $3.79$, outside the interval.
+> So there is 1 solution.
+! Check every root against its own interval.
+@ m2601241-3|Trigonometry
+If $\cot x=\dfrac{5}{12}$ and $x\in\left(\pi,\dfrac{3\pi}{2}\right)$, then $\sin7x\left(\cos\dfrac{13x}{2}+\sin\dfrac{13x}{2}\right)+\cos7x\left(\cos\dfrac{13x}{2}-\sin\dfrac{13x}{2}\right)$ is
+- $\dfrac{1}{\sqrt{13}}$
+- $-\dfrac{1}{\sqrt{13}}$
+- $\dfrac{5}{\sqrt{13}}$
+- $-\dfrac{5}{\sqrt{13}}$
+= 1
+~ Group the terms into the formulas for $\sin(A-B)$ and $\cos(A-B)$.
+> The expression is $\sin\left(7x-\dfrac{13x}{2}\right)+\cos\left(7x-\dfrac{13x}{2}\right)=\sin\dfrac x2+\cos\dfrac x2$.
+> Its square is $1+\sin x=1-\dfrac{12}{13}=\dfrac{1}{13}$.
+> $\dfrac x2$ is between $\dfrac\pi2$ and $\dfrac{3\pi}{4}$, where the sine is larger in size than the cosine. So the value is $+\dfrac{1}{\sqrt{13}}$.
+! $x$ is in the third quadrant, so $\sin x$ is negative.
+@ m2601241-4|Statistics
+Ten observations have mean 10 and variance 2. One observation $\alpha$ is replaced by $\beta$, and the mean becomes 10.1 and the variance 1.99. Then $\alpha+\beta$ is
+- $10$
+- $20$
+- $1$
+- $2$
+= 2
+~ Find $\beta-\alpha$ from the sum and $\beta^2-\alpha^2$ from the sum of squares.
+> Sum: $100\to101$, so $\beta-\alpha=1$.
+> Sum of squares: $10(2+100)=1020$ and $10(1.99+102.01)=1040$, so $\beta^2-\alpha^2=20$.
+> $\alpha+\beta=\dfrac{20}{1}=20$.
+! $10.1^2=102.01$. Use the new mean for the new variance.
+@ m2601241-5|Sequences and series
+An A.P. $a_1,a_2,\dots,a_n$ has $a_1>0$, $a_2-a_1=-\dfrac34$, $a_n=\dfrac{a_1}{4}$ and $\displaystyle\sum_{i=1}^na_i=\dfrac{525}{2}$. Then $\displaystyle\sum_{i=1}^{17}a_i$ is
+- $276$
+- $238$
+- $189$
+- $258$
+= 2
+~ The last term gives $a_1$ in terms of $n$. The sum then gives $n$.
+> $a_1-\dfrac34(n-1)=\dfrac{a_1}{4}$ gives $a_1=n-1$.
+> $\dfrac n2\cdot\dfrac{5a_1}{4}=\dfrac{525}{2}$ gives $n(n-1)=420$, so $n=21$ and $a_1=20$.
+> $S_{17}=\dfrac{17}{2}\left(40-16\times\dfrac34\right)=238$.
+! For 17 terms there are 16 common differences.
+@ m2601241-6|Indefinite integration
+$F(t)=\displaystyle\int\dfrac{1-\sin(\ln t)}{1-\cos(\ln t)}\,dt$ and $F(e^{\pi/2})=-e^{\pi/2}$. Then $F(e^{\pi/4})$ is
+- $(-1-\sqrt2)e^{\pi/4}$
+- $(1-\sqrt2)e^{\pi/4}$
+- $(1+\sqrt2)e^{\pi/4}$
+- $(-2-\sqrt2)e^{\pi/4}$
+= 1
+~ Put $t=e^u$ and look for the form $e^u(g+g')$.
+> $\dfrac{1-\sin u}{1-\cos u}=\dfrac12\mathrm{cosec}^2\dfrac u2-\cot\dfrac u2$.
+> With $g=-\cot\dfrac u2$, $g'=\dfrac12\mathrm{cosec}^2\dfrac u2$. So $F=-e^u\cot\dfrac u2+C$.
+> The given value makes $C=0$.
+> At $u=\dfrac\pi4$: $\cot\dfrac\pi8=1+\sqrt2$, so $F=-(1+\sqrt2)e^{\pi/4}$.
+! $\cot\dfrac\pi8=\sqrt2+1$ and $\tan\dfrac\pi8=\sqrt2-1$.
+@ m2601241-7|Sequences and series
+$P_n$ is the product of the first $n$ terms of the G.P. $729,81,9,1,\dots$ If $\displaystyle\sum_{n=1}^{40}(P_n)^{1/n}=\dfrac{3^\alpha-1}{2\times3^\beta}$, then $\alpha+\beta$ is
+- $73$
+- $75$
+- $76$
+- $81$
+= 1
+~ $(P_n)^{1/n}$ is the geometric mean of the first $n$ terms.
+> $P_n=729^n\cdot9^{-n(n-1)/2}$, so $(P_n)^{1/n}=3^6\cdot3^{-(n-1)}=3^{7-n}$.
+> This is a G.P. with first term $3^6$ and ratio $\dfrac13$.
+> Sum $=\dfrac{3^7}{2}\left(1-3^{-40}\right)=\dfrac{3^{40}-1}{2\times3^{33}}$.
+> $\alpha+\beta=40+33=73$.
+! Take the $n$th root before adding.
+@ m2601241-8|Permutations and combinations
+The number of $3\times2$ matrices $A$ with entries from $\{-2,-1,0,1,2\}$ such that the trace of $AA^T$ is 5 is
+- $120$
+- $312$
+- $192$
+- $126$
+= 2
+~ The trace of $AA^T$ is the sum of the squares of all 6 entries.
+> The squares can be 0, 1 or 4, and must add to 5.
+> One entry $\pm2$ and one $\pm1$: $6\times5\times2\times2=120$.
+> Five entries $\pm1$ and one 0: $6\times2^5=192$.
+> Total $=312$.
+! Count both signs for each non-zero entry.
+@ m2601241-9|Circles
+A circle of radius 4 passes through $A(-\sqrt2\alpha,0)$, $B(0,\sqrt3\beta)$ and the origin $O$. The centroid of triangle $OAB$ moves on a circle of radius
+- $\dfrac23$
+- $\dfrac83$
+- $\dfrac43$
+- $\dfrac{11}{3}$
+= 2
+~ The angle at $O$ is $90^\circ$, so $AB$ is a diameter.
+> $2\alpha^2+3\beta^2=8^2=64$.
+> Centroid: $x=-\dfrac{\sqrt2\alpha}{3}$, $y=\dfrac{\sqrt3\beta}{3}$.
+> $x^2+y^2=\dfrac{64}{9}$, so the radius is $\dfrac83$.
+! $AB$ is the diameter, 8, not the radius.
+@ m2601241-10|Complex numbers
+The sum of $|z|^2$ over all $z$ that satisfy both $\left|\dfrac{z-6i}{z-2i}\right|=1$ and $\left|\dfrac{z-8+2i}{z+2i}\right|=\dfrac35$ is
+- $398$
+- $385$
+- $413$
+- $433$
+= 2
+~ The first condition is a perpendicular bisector. Put it into the second.
+> $z$ is equally far from $6i$ and $2i$, so $y=4$.
+> $25[(x-8)^2+36]=9[x^2+36]$ gives $x^2-25x+136=0$, so $x=8$ or $17$.
+> $|z|^2=64+16=80$ and $289+16=305$. The sum is 385.
+! Square the ratio: use 25 and 9.
+@ m2601241-11|Binomial theorem
+$S=\dfrac{1}{25!}+\dfrac{1}{3!\,23!}+\dfrac{1}{5!\,21!}+\cdots$ up to 13 terms. If $13S=\dfrac{2^\alpha}{\beta!}$ with $\alpha,\beta\in\mathbb N$, find $\alpha+\beta$.
+= 49
+~ In each term the factorials add to 26. Multiply and divide by $26!$.
+> $S=\dfrac{1}{26!}\left({}^{26}C_1+{}^{26}C_3+\cdots+{}^{26}C_{25}\right)=\dfrac{2^{25}}{26!}$.
+> $13S=\dfrac{13\times2^{25}}{26\times25!}=\dfrac{2^{24}}{25!}$.
+> $\alpha+\beta=24+25=49$.
+! The odd binomial coefficients add to $2^{n-1}$, not $2^n$.
+@ m2601241-12|Area under curves
+In the first quadrant, $A_1$ is the area enclosed by $y=x^2+2$, $x+y=8$ and the y-axis. $A_2$ is the area enclosed by $y=x^2+2$, $y^2=x$, $x=2$ and the y-axis. Then $A_1-A_2$ is
+- $\dfrac{4+8\sqrt2}{3}$
+- $\dfrac{2+4\sqrt2}{3}$
+- $\dfrac{8+2\sqrt2}{3}$
+- $\dfrac{8-2\sqrt2}{3}$
+= 2
+~ Both regions run from $x=0$ to $x=2$.
+> $x^2+2=8-x$ gives $x=2$. $A_1=\displaystyle\int_0^2(6-x-x^2)\,dx=\dfrac{22}{3}$.
+> $A_2=\displaystyle\int_0^2(x^2+2-\sqrt x)\,dx=\dfrac{20}{3}-\dfrac{4\sqrt2}{3}$.
+> $A_1-A_2=\dfrac{2+4\sqrt2}{3}$.
+! In the first quadrant $y^2=x$ means $y=\sqrt x$.
+@ m2601241-13|Limits and continuity
+$f(x)=\dfrac{e^x(\tan x-x)+\ln(\sec x+\tan x)-x}{\tan x-x}$ for $x\ne0$ is continuous at $x=0$. Then $f(0)$ is
+- $\dfrac32$
+- $1$
+- $\dfrac12$
+- $2$
+= 1
+~ Split the fraction. The first part is just $e^x$.
+> $f(x)=e^x+\dfrac{\ln(\sec x+\tan x)-x}{\tan x-x}$.
+> By L'Hospital's rule the second part tends to $\lim\dfrac{\sec x-1}{\sec^2x-1}=\lim\dfrac{1}{\sec x+1}=\dfrac12$.
+> $f(0)=1+\dfrac12=\dfrac32$.
+! $\dfrac{d}{dx}\ln(\sec x+\tan x)=\sec x$.
+@ m2601241-14|Conic sections
+Two ellipses, each with its major axis along the x-axis and centre at the origin, have eccentricity $\dfrac45$. Their latus recta $l_1$ and $l_2$ satisfy $2l_1^2=9l_2$, and the distance between the foci of the first is 8. The distance between the foci of the second is
+- $\dfrac{32}{5}$
+- $\dfrac{16}{5}$
+- $\dfrac85$
+- $\dfrac45$
+= 1
+~ Latus rectum $=2a(1-e^2)$.
+> First ellipse: $2a\cdot\dfrac45=8$, so $a=5$ and $l_1=10\times\dfrac{9}{25}=\dfrac{18}{5}$.
+> $l_2=\dfrac{2l_1^2}{9}=\dfrac{72}{25}$, so $2A\times\dfrac{9}{25}=\dfrac{72}{25}$ and $A=4$.
+> Distance between the foci $=2\times4\times\dfrac45=\dfrac{32}{5}$.
+! Square $l_1$, not $l_2$.
+@ m2601241-15|Probability
+In a lot of 100 bulbs, 10 are defective. Bulbs are drawn 8 times, one at a time with replacement. The probability that exactly 7 draws give a defective bulb is $\dfrac{K}{10^8}$. Then $K$ is
+- $69$
+- $72$
+- $75$
+- $96$
+= 2
+~ This is a binomial distribution with $n=8$ and $p=\dfrac1{10}$.
+> $P(X=7)={}^8C_7\left(\dfrac1{10}\right)^7\left(\dfrac9{10}\right)=\dfrac{72}{10^8}$.
+! At least 7 would add the case of all 8 and give 73.
+@ m2601241-16|Permutations and combinations
+How many numbers strictly between 5000 and 9000 can be formed from the digits 0, 1, 2, 5, 9, with repetition allowed, so that they are divisible by 3?
+- $31$
+- $42$
+- $48$
+- $52$
+= 2
+~ The first digit must be 5. The digit sum must be a multiple of 3.
+> The other three digits must have a sum that leaves remainder 1.
+> By remainder: 0 has $\{0,9\}$, 1 has $\{1\}$, 2 has $\{2,5\}$.
+> Remainder patterns: $(0,0,1)$: $3\times4=12$. $(0,2,2)$: $3\times8=24$. $(1,1,2)$: $3\times2=6$.
+> Total $=42$.
+! A first digit 9 gives numbers of 9000 or more.
+@ p2601241-1|Oscillations
+A spring of force constant 15 N/m is cut into two pieces with lengths in the ratio $3:1$. The force constant of the smaller piece is
+- 45 N/m
+- 60 N/m
+- 15 N/m
+- 30 N/m
+= 2
+~ For pieces of the same spring, force constant × length is constant.
+> The smaller piece has $\dfrac14$ of the length.
+> $k'=4\times15=60$ N/m.
+! The larger piece has 20 N/m. A shorter spring is stiffer.
+@ p2601241-2|Electromagnetic waves
+Match the waves with how they are produced.
+A. X-rays, B. Infrared rays, C. Microwaves, D. Radio waves
+I. Hot bodies and molecules, II. Oscillating current in an antenna, III. Magnetron, IV. Fast electrons hitting a metal plate
+- A-I, B-IV, C-III, D-II
+- A-IV, B-I, C-III, D-II
+- A-IV, B-I, C-II, D-III
+- A-IV, B-III, C-I, D-II
+= 2
+~ Link each wave with its usual source.
+> X-ray tube: fast electrons stopped by a metal. Infrared: hot bodies.
+> Microwaves: magnetron, as in an oven. Radio waves: antenna currents.
+! Microwaves and radio waves are both used for communication, but their sources differ.
+@ p2601241-3|Atoms and nuclei
+In a hydrogen-like atom the speeds of the electron in two orbits are in the ratio $3:2$. The ratio of the magnitudes of its energies in these orbits is
+- $5:3$
+- $2:1$
+- $9:4$
+- $2:3$
+= 3
+~ In a Bohr orbit the total energy equals minus the kinetic energy.
+> $|E|=\dfrac12mv^2$.
+> Ratio $=\left(\dfrac32\right)^2=\dfrac94$.
+! Square the ratio of speeds.
+@ p2601241-4|Oscillations
+A cylinder of mass $M$ and cross-section $A$ floats upright in a liquid of density $\rho$. It is pushed down a little and released. The period of its oscillations is
+- $2\pi\sqrt{\dfrac{M}{\rho Ag}}$
+- $2\pi\sqrt{\dfrac{\rho Ag}{M}}$
+- $\pi\sqrt{\dfrac{\rho Ag}{M}}$
+- $\pi\sqrt{\dfrac{M}{\rho Ag}}$
+= 1
+~ The extra upthrust acts as a restoring force proportional to the displacement.
+> Pushed down by $x$, the extra upthrust is $\rho Agx$, so $k=\rho Ag$.
+> $T=2\pi\sqrt{\dfrac Mk}=2\pi\sqrt{\dfrac{M}{\rho Ag}}$.
+! Check units: a larger mass must give a longer period.
+@ p2601241-5|Electrostatics
+Charges $+2q$, $+2q$ and $-4q$ are at $(0,-3a)$, $(2a,0)$ and $(-2a,0)$. The dipole moment of the system is
+- $6qa\,\hat i+12qa\,\hat j$
+- $12qa\,\hat i+6qa\,\hat j$
+- $12qa\,\hat i-6qa\,\hat j$
+- $6qa\,\hat i-12qa\,\hat j$
+= 3
+~ For a system with zero net charge, $\vec p=\sum q_i\vec r_i$.
+> $x$: $2q(2a)+(-4q)(-2a)=12qa$.
+> $y$: $2q(-3a)=-6qa$.
+> $\vec p=12qa\,\hat i-6qa\,\hat j$.
+! A negative charge on the negative side gives a positive term.
+@ p2601241-6|Magnetism and matter
+A magnetic dipole at $30^\circ$ to a uniform field of 800 gauss feels a torque of $16\times10^{-3}$ N m. The work needed to turn it slowly from stable to unstable equilibrium is
+- $5\times10^{-3}$ J
+- $7.6\times10^{-3}$ J
+- $24.5\times10^{-3}$ J
+- $64\times10^{-3}$ J
+= 4
+~ The torque gives $MB$. The work from $0^\circ$ to $180^\circ$ is $2MB$.
+> $MB\sin30^\circ=16\times10^{-3}$, so $MB=32\times10^{-3}$ J.
+> $W=2MB=64\times10^{-3}$ J.
+! The value of the field is not needed.
+@ p2601241-7|Atoms and nuclei
+Statement I: The binding energy per nucleon always increases with mass number.
+Statement II: Two light nuclei can fuse and release energy because the binding energy per nucleon is low for very light nuclei and rises with mass number there.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Recall the curve: it rises, is highest near iron, and then falls slowly.
+> It falls after about $A=56$, so I is false.
+> In the region of light nuclei, the product of fusion has a higher binding energy per nucleon. The difference is released, so II is true.
+! The fall at large $A$ is what makes fission possible.
+@ p2601241-8|Units and dimensions
+Match each quantity with its dimensions.
+A. Magnetic flux, B. Magnetic permeability, C. Magnetic induction, D. Self-inductance
+I. $[ML^2T^{-2}A^{-2}]$, II. $[ML^2T^{-2}A^{-1}]$, III. $[MLT^{-2}A^{-2}]$, IV. $[MT^{-2}A^{-1}]$
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-I, D-IV
+- A-IV, B-III, C-I, D-II
+- A-I, B-II, C-III, D-IV
+= 1
+~ Start with $B$ from $F=BIl$ and build the others.
+> $B=\dfrac{F}{Il}$: $[MT^{-2}A^{-1}]$. Flux $=BA$: $[ML^2T^{-2}A^{-1}]$.
+> Self-inductance = flux ÷ current: $[ML^2T^{-2}A^{-2}]$.
+> Permeability $=\dfrac{B\times\text{length}}{\text{current}}$: $[MLT^{-2}A^{-2}]$.
+! Flux and inductance differ only in the power of current.
+@ p2601241-9|Atoms and nuclei
+In a hydrogen-like atom the electron's speed is $3\times10^5$ m/s in the $n$th orbit and $2.5\times10^5$ m/s in the $m$th orbit. The ratio of the radius of the $m$th orbit to that of the $n$th is
+- $\dfrac{25}{36}$
+- $\dfrac{36}{35}$
+- $\dfrac{25}{40}$
+- $\dfrac{36}{25}$
+= 4
+~ In the Bohr model $v\propto\dfrac1n$ and $r\propto n^2$, so $r\propto\dfrac{1}{v^2}$.
+> $\dfrac{r_m}{r_n}=\left(\dfrac{3}{2.5}\right)^2=\dfrac{36}{25}$.
+! The slower electron is in the larger orbit, so the ratio is more than 1.
+@ p2601241-10|Electrostatics
+The potential in a region depends on the distance $r$ from the origin as $V=ar^3+b$, with $a,b$ constant (SI units). The charge inside a sphere of radius 1 m centred at the origin is $-\alpha(\pi a\varepsilon_0)$. Find $\alpha$.
+= 12
+~ Get the field from $E=-\dfrac{dV}{dr}$ and use Gauss's law.
+> $E=-3ar^2$, which is $-3a$ at $r=1$.
+> $Q=\varepsilon_0E(4\pi r^2)=-12\pi a\varepsilon_0$.
+> So $\alpha=12$.
+! The constant $b$ does not affect the field.
+@ c2601241-1|Coordination compounds
+Which species has 3 unpaired electrons?
+- $\mathrm{V_2O_5}$
+- $\mathrm{[TiF_6]^{3-}}$
+- $\mathrm{[CoF_6]^{4-}}$
+- $\mathrm{[Fe(CN)_6]^{3-}}$
+= 3
+~ Find the d count, then check whether the ligand is weak or strong.
+> $\mathrm{V^{5+}}$, $d^0$: 0. $\mathrm{Ti^{3+}}$, $d^1$: 1. $\mathrm{Fe^{3+}}$, low spin $d^5$: 1.
+> $\mathrm{Co^{2+}}$, $d^7$ with weak fluoride: $t_{2g}^5e_g^2$, 3 unpaired.
+! In $\mathrm{[CoF_6]^{4-}}$ cobalt is +2. In $\mathrm{[CoF_6]^{3-}}$ it is +3.
+@ c2601241-2|Solutions
+100 mL of a solution has 0.3 g of A (molar mass 30) and 0.9 g of B (molar mass 90), both non-electrolytes. Find its osmotic pressure at 300 K in atm, to the nearest integer. ($R=0.0821$ L atm K⁻¹ mol⁻¹)
+= 5
+~ Osmotic pressure depends on the total moles of solute.
+> Moles $=0.01+0.01=0.02$.
+> $\pi=\dfrac{0.02}{0.1}\times0.0821\times300=4.93\approx5$ atm.
+! Add the moles, not the masses.
+@ c2601241-3|Redox reactions
+Acidified $\mathrm{K_2Cr_2O_7}$ oxidises $\mathrm{I^-}$ to $\mathrm{I_2}$ and $\mathrm{S^{2-}}$ to S. If $x$ moles of electrons are given up per mole of $\mathrm{I_2}$ formed and $y$ moles per mole of S formed, then $x+y$ is
+- $12$
+- $9$
+- $4$
+- $6$
+= 3
+~ Write the oxidation half-reactions only.
+> $\mathrm{2I^-\rightarrow I_2+2e^-}$, so $x=2$.
+> $\mathrm{S^{2-}\rightarrow S+2e^-}$, so $y=2$.
+> $x+y=4$.
+! Dichromate takes 6 electrons, but the question asks per mole of product formed.
+@ c2601241-4|Chemical bonding
+Match each species with its hybridisation and shape.
+A. $\mathrm{IF_3}$, B. $\mathrm{IF_5}$, C. $\mathrm{IF_7}$, D. $\mathrm{ClO_4^-}$
+I. $sp^3d^3$, pentagonal bipyramidal, II. $sp^3d$, T-shaped, III. $sp^3$, tetrahedral, IV. $sp^3d^2$, square pyramidal
+- A-I, B-II, C-III, D-IV
+- A-II, B-I, C-IV, D-III
+- A-II, B-IV, C-I, D-III
+- A-II, B-III, C-IV, D-I
+= 3
+~ Add the σ bonds and lone pairs on the central atom.
+> $\mathrm{IF_3}$: $3+2=5$. $\mathrm{IF_5}$: $5+1=6$. $\mathrm{IF_7}$: $7+0=7$. $\mathrm{ClO_4^-}$: $4+0=4$.
+> These give $sp^3d$, $sp^3d^2$, $sp^3d^3$ and $sp^3$.
+! The shape leaves out the lone pairs, but the hybridisation counts them.
+@ c2601241-5|Periodic properties
+Statement I: The atomic radius of an element is always larger than its ionic radius.
+Statement II: The order of metallic character is K > Mg > Al > B.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Cations are smaller than their atoms, but anions are larger.
+> For example $\mathrm{Cl^-}$ is larger than Cl, so I is false.
+> Metallic character falls across a period and rises down a group, so II is true.
+! The word always makes statement I false.
+@ c2601241-6|Chemical thermodynamics
+Match each process of an ideal gas with the work $w$ done on it.
+A. Free expansion, B. Reversible isothermal, C. Irreversible isothermal, D. Reversible adiabatic
+I. $-P_{ex}\Delta V$, II. $nC_v\Delta T$, III. $0$, IV. $-nRT\ln\dfrac{V_f}{V_i}$
+- A-I, B-IV, C-III, D-II
+- A-III, B-IV, C-I, D-II
+- A-IV, B-III, C-II, D-I
+- A-II, B-I, C-III, D-IV
+= 2
+~ Ask for each process what opposes the gas and whether heat is exchanged.
+> Free expansion: $P_{ex}=0$, so $w=0$.
+> Reversible isothermal: IV. Irreversible isothermal against constant pressure: I.
+> Adiabatic: $q=0$, so $w=\Delta U=nC_v\Delta T$.
+! $\Delta U=nC_v\Delta T$ holds for all processes of an ideal gas, but it equals $w$ only when $q=0$.
+@ c2601241-7|Solutions
+0.3 g of A (molar mass 60) and 0.9 g of B (molar mass 180), both non-volatile non-electrolytes, are dissolved in 100 mL of water. The elevation of boiling point is ($K_b=0.52$ K kg mol⁻¹)
+- 0.52 K
+- 0.052 K
+- 0.026 K
+- 0.083 K
+= 2
+~ Add the moles of both solutes and divide by the mass of water in kg.
+> Moles $=0.005+0.005=0.01$.
+> Molality $=\dfrac{0.01}{0.1}=0.1$.
+> $\Delta T_b=0.52\times0.1=0.052$ K.
+! 0.026 K is the effect of one solute only.
+@ c2601241-8|Equilibrium
+A solution has two cations $\mathrm{X^{2+}}$ and $\mathrm{Y^{2+}}$ of Group IV, each at 0.1 M. $\mathrm{H_2S}$ is passed through it. $K_{sp}$ of XS is $1\times10^{-27}$ and of YS is $2\times10^{-27}$. The least $[\mathrm{S^{2-}}]$, in mol/L, needed to start precipitating YS is
+- $2\times10^{-26}$
+- $1\times10^{-26}$
+- $3.2\times10^{-14}$
+- $0.1$
+= 1
+~ Precipitation starts when the ionic product equals $K_{sp}$.
+> $[\mathrm{S^{2-}}]=\dfrac{2\times10^{-27}}{0.1}=2\times10^{-26}$ M.
+! $1\times10^{-26}$ M starts the precipitation of XS, not YS.
+@ c2601241-9|Coordination compounds
+The hybridisation and spin-only magnetic moment of cobalt in $\mathrm{[Co(CO)_6]Cl_3}$ are
+- $d^2sp^3$, 0 BM
+- $sp^3d^2$, 4.90 BM
+- $d^2sp^3$, 4.90 BM
+- $sp^3d^2$, 0 BM
+= 1
+~ CO is a very strong field ligand.
+> Cobalt is +3, which is $d^6$.
+> All six electrons pair up in $t_{2g}$, and two inner d orbitals are free: $d^2sp^3$.
+> With no unpaired electrons the moment is 0.
+! Three chloride ions are outside the bracket, so they only set the charge.
+@ c2601241-10|Atomic structure
+In hydrogen, the lowest-energy line of the Balmer series has energy $L$ eV and the lowest-energy line of the Lyman series has energy $yL$ eV. Find $10y$.
+= 54
+~ The lowest-energy line of a series comes from the next higher level.
+> Balmer, $3\to2$: $13.6\left(\dfrac14-\dfrac19\right)=13.6\times\dfrac{5}{36}$.
+> Lyman, $2\to1$: $13.6\times\dfrac34$.
+> $y=\dfrac34\times\dfrac{36}{5}=5.4$, so $10y=54$.
+! Lowest energy means longest wavelength, not the series limit.
+@ c2601241-11|Organic analysis
+0.5 g of an organic compound gives 34 mL of $\mathrm{N_2}$ collected over water at 300 K and 715 mm Hg. Aqueous tension is 15 mm Hg. Find the percentage of nitrogen, to the nearest integer. ($R=0.0821$ L atm K⁻¹ mol⁻¹)
+= 7
+~ Correct the pressure for water vapour, then use the gas equation.
+> Pressure of $\mathrm{N_2}=700$ mm Hg.
+> $n=\dfrac{(700/760)\times0.034}{0.0821\times300}=1.27\times10^{-3}$ mol.
+> Mass $=28n=0.0356$ g, which is $7.1\%$ of 0.5 g.
+! Subtract the aqueous tension first.
+@ c2601241-12|Chemical kinetics
+A catalyst lowers the activation energy of a reaction by 10 kJ/mol at 300 K. Find $\log\dfrac{k_{cat}}{k_{uncat}}$ to the nearest integer. ($R=8$ J K⁻¹ mol⁻¹, $\ln x=2.3\log x$)
+= 2
+~ Divide the two Arrhenius equations. $A$ cancels.
+> $\ln\dfrac{k_{cat}}{k_{uncat}}=\dfrac{10000}{8\times300}=4.17$.
+> $\log\dfrac{k_{cat}}{k_{uncat}}=\dfrac{4.17}{2.3}=1.81\approx2$.
+! Change kJ to J.
