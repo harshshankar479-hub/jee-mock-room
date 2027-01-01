@@ -1,0 +1,496 @@
+# JEE Main 2023 · 11 Apr, Shift 1
+@ m2304111-1|Statistics
+$x_1,x_2,\dots,x_{100}$ are in A.P. with $x_1=2$ and mean $200$. If $y_i=i(x_i-i)$, find the mean of $y_1,\dots,y_{100}$.
+- $10051.50$
+- $10100$
+- $10101.50$
+- $10049.50$
+= 4
+~ Find the common difference from the mean, then sum $y_i$ with the standard formulas.
+> $\dfrac{2+x_{100}}2=200$ gives $x_{100}=398$ and $d=4$, so $x_i=4i-2$.
+> $y_i=i(3i-2)=3i^2-2i$.
+> $\displaystyle\sum y_i=3(338350)-2(5050)=1004950$, so the mean is $10049.50$.
+! There are 99 steps, not 100, from $x_1$ to $x_{100}$.
+@ m2304111-2|Trigonometry
+How many $\theta\in[0,2\pi]$ satisfy $3\cos^4\theta-5\cos^2\theta-2\sin^6\theta+2=0$?
+- $10$
+- $9$
+- $8$
+- $12$
+= 2
+~ Put $t=\cos^2\theta$ and factor.
+> $3t^2-5t-2(1-t)^3+2=2t^3-3t^2+t=t(2t-1)(t-1)$.
+> $t=0$: 2 values. $t=\dfrac12$: 4 values. $t=1$: $0,\pi,2\pi$, which is 3 values.
+> Total 9.
+! Both ends 0 and $2\pi$ are in the interval.
+@ m2304111-3|Definite integration
+$\displaystyle\int_{-\log_e2}^{\log_e2}e^x\log_e\left(e^x+\sqrt{1+e^{2x}}\right)dx$ equals
+- $\log_e\left(\dfrac{\sqrt2(2+\sqrt5)^2}{\sqrt{1+\sqrt5}}\right)-\dfrac{\sqrt5}2$
+- $\log_e\left(\dfrac{\sqrt2(2+\sqrt5)^2}{\sqrt{1+\sqrt5}}\right)+\dfrac{\sqrt5}2$
+- $\log_e\left(\dfrac{(2+\sqrt5)^2}{\sqrt{1+\sqrt5}}\right)-\dfrac{\sqrt5}2$
+- $\log_e\left(\dfrac{2(2+\sqrt5)^2}{\sqrt{1+\sqrt5}}\right)+\dfrac{\sqrt5}2$
+= 1
+~ Put $t=e^x$ and integrate by parts.
+> The integral is $\displaystyle\int_{1/2}^2\log_e(t+\sqrt{1+t^2})\,dt=\left[t\log_e(t+\sqrt{1+t^2})-\sqrt{1+t^2}\right]_{1/2}^2$.
+> At 2: $2\log_e(2+\sqrt5)-\sqrt5$. At $\dfrac12$: $\dfrac12\log_e\dfrac{1+\sqrt5}2-\dfrac{\sqrt5}2$.
+> The difference is $\log_e\dfrac{\sqrt2(2+\sqrt5)^2}{\sqrt{1+\sqrt5}}-\dfrac{\sqrt5}2$.
+! $e^{-\log_e2}=\dfrac12$, not $-2$.
+@ m2304111-4|Probability
+A $2\times2$ matrix is made with entries from $\{0,1,2\}$, all matrices being equally likely. The probability that it is invertible is
+- $\dfrac{16}{27}$
+- $\dfrac{50}{81}$
+- $\dfrac{47}{81}$
+- $\dfrac{49}{81}$
+= 2
+~ Count the singular ones, for which $ad=bc$.
+> A product of two entries is $0$ in 5 ways, $1$ in 1 way, $2$ in 2 ways and $4$ in 1 way.
+> Singular matrices: $5^2+1^2+2^2+1^2=31$.
+> Probability $=\dfrac{81-31}{81}=\dfrac{50}{81}$.
+! The product 0 comes from 5 pairs, not 4.
+@ m2304111-5|Matrices and determinants
+$A$ is a real $2\times2$ matrix with $A^T=\alpha A+I$, where $\alpha\in\mathbb R-\{-1,1\}$. If $\det(A^2-A)=4$, the sum of all possible values of $\alpha$ is
+- $0$
+- $\dfrac52$
+- $2$
+- $\dfrac32$
+= 2
+~ Take the transpose once more to find $A$.
+> $A=\alpha A^T+I=\alpha^2A+(\alpha+1)I$, so $A=\dfrac1{1-\alpha}I=\lambda I$.
+> $(\lambda^2-\lambda)^2=4$. Only $\lambda^2-\lambda=2$ has real roots: $\lambda=2,-1$.
+> $\alpha=1-\dfrac1\lambda=\dfrac12,\;2$, and the sum is $\dfrac52$.
+! For a $2\times2$ matrix $\det(kI)=k^2$, not $k$.
+@ m2304111-6|Permutations and combinations
+How many ordered triplets $(x,y,z)$ of distinct non-negative integers satisfy $x+y+z=15$?
+- $136$
+- $114$
+- $80$
+- $92$
+= 2
+~ Count all solutions and remove those with equal numbers.
+> All: ${}^{17}C_2=136$.
+> $x=y$ gives $2x+z=15$, which has 8 solutions, one of them $(5,5,5)$.
+> With repetition: $3\times7+1=22$. So $136-22=114$.
+! $(5,5,5)$ must be removed once only.
+@ m2304111-7|Statistics
+Sets $A$ and $B$ have 5 elements each. Their means are 5 and 8 and their variances are 12 and 20. A set $C$ of 10 elements is made by subtracting 3 from each element of $A$ and adding 2 to each element of $B$. The sum of the mean and variance of $C$ is
+- $36$
+- $40$
+- $32$
+- $38$
+= 4
+~ A shift changes the mean but not the variance. Then combine the two groups.
+> New means: 2 and 10. The combined mean is 6.
+> Variance $=\dfrac{12+20}2+\dfrac{(2-6)^2+(10-6)^2}2=16+16=32$.
+> Sum $=38$.
+! The combined variance also includes the spread between the two means.
+@ m2304111-8|Area under curves
+Find the area of $\{(x,y):x^2+(y-2)^2\le4,\;x^2\ge2y\}$.
+- $\dfrac83$
+- $2\pi-\dfrac{16}3$
+- $\pi-\dfrac83$
+- $\pi$
+= 2
+~ Find where the curves meet, then use the symmetry about the $y$-axis.
+> $2y+(y-2)^2=4$ gives $y=0,2$, so they meet at $(0,0)$ and $(\pm2,2)$.
+> One side: quarter circle minus the part inside the parabola $=\pi-\displaystyle\int_0^2\sqrt{2y}\,dy=\pi-\dfrac83$.
+> Both sides: $2\pi-\dfrac{16}3$.
+! The region has two equal parts, so double the area.
+@ m2304111-9|Complex numbers
+$w_1$ is obtained by turning $z_1=5+4i$ about the origin by $90^\circ$ anticlockwise, and $w_2$ by turning $z_2=3+5i$ by $90^\circ$ clockwise. The principal argument of $w_1-w_2$ is
+- $\pi-\tan^{-1}\dfrac89$
+- $-\pi+\tan^{-1}\dfrac89$
+- $\pi-\tan^{-1}\dfrac{33}5$
+- $-\pi+\tan^{-1}\dfrac{33}5$
+= 1
+~ Multiply by $i$ for anticlockwise and by $-i$ for clockwise.
+> $w_1=-4+5i$ and $w_2=5-3i$.
+> $w_1-w_2=-9+8i$, which is in the second quadrant.
+> The argument is $\pi-\tan^{-1}\dfrac89$.
+! $\tan^{-1}\left(-\dfrac89\right)$ alone points to the fourth quadrant.
+@ m2304111-10|Three-dimensional geometry
+The plane through $(-2,3,5)$ perpendicular to both $2x+4y+5z=8$ and $3x-2y+3z=5$ is $\alpha x+\beta y+\gamma z+97=0$. Find $\alpha+\beta+\gamma$.
+- $15$
+- $18$
+- $17$
+- $16$
+= 1
+~ The normal is the cross product of the two given normals.
+> $(2,4,5)\times(3,-2,3)=(22,9,-16)$.
+> At $(-2,3,5)$: $-44+27-80=-97$, so the plane is $22x+9y-16z+97=0$.
+> Sum $=22+9-16=15$.
+! Match the constant $97$ with its sign before reading the coefficients.
+@ m2304111-11|Sets and relations
+48 medals were given in event $A$, 25 in event $B$ and 18 in event $C$, to 60 men in all. Five men got medals in all three events. How many got medals in exactly two?
+- $15$
+- $9$
+- $21$
+- $10$
+= 3
+~ Let $a$ men have exactly one medal and $b$ exactly two.
+> Men: $a+b+5=60$. Medals: $a+2b+15=91$.
+> Subtracting: $b+10=31$, so $b=21$.
+! Men with three medals count three times in the number of medals.
+@ m2304111-12|Binomial theorem
+How many terms of $\left(3^{1/2}+5^{1/4}\right)^{680}$ are integers?
+- $171$
+- $160$
+- $150$
+- $180$
+= 1
+~ The powers of 3 and of 5 must both be whole numbers.
+> Term: ${}^{680}C_r\,3^{(680-r)/2}\,5^{r/4}$.
+> $r$ must be a multiple of 4, and then $680-r$ is even.
+> $r=0,4,\dots,680$ gives 171 values.
+! Count $r=0$ too.
+@ m2304111-13|Logic
+For how many ordered triplets of truth values $(p,q,r)$ is $\big((p\vee q)\wedge(p\vee r)\big)\Rightarrow(q\vee r)$ true?
+- $7$
+- $8$
+- $6$
+- $5$
+= 1
+~ An implication is false only when the left side is true and the right side is false.
+> $q\vee r$ is false only when $q=r=F$.
+> Then the left side becomes $p$, so it is false only for $(T,F,F)$.
+> $8-1=7$.
+! Count the one false case instead of writing the whole table.
+@ m2304111-14|Sequences and series
+$S=109+\dfrac{108}5+\dfrac{107}{5^2}+\dots+\dfrac2{5^{107}}+\dfrac1{5^{108}}$. Find $16S-(25)^{-54}$.
+- $2185$
+- $2175$
+- $2095$
+- $2105$
+= 2
+~ This is an arithmetico-geometric series. Subtract $\dfrac S5$ from $S$.
+> $\dfrac{4S}5=109-\left(\dfrac15+\dfrac1{5^2}+\dots+\dfrac1{5^{109}}\right)=109-\dfrac14\left(1-\dfrac1{5^{109}}\right)$.
+> Multiply by 20: $16S=2180-5+\dfrac1{5^{108}}=2175+25^{-54}$.
+> The answer is $2175$.
+! The last subtracted term is $\dfrac1{5^{109}}$, which leaves the small extra part.
+@ m2304111-15|Permutations and combinations
+Five students have one fixed seat each. In how many ways can they sit so that no one is in his own seat?
+- $44$
+- $120$
+- $60$
+- $48$
+= 1
+~ This is the number of derangements of 5 things.
+> $D_5=5!\left(1-1+\dfrac12-\dfrac16+\dfrac1{24}-\dfrac1{120}\right)$.
+> $=60-20+5-1=44$.
+! $4^5$ or $4\times4!$ does not work, because the choices depend on each other.
+@ p2304111-1|Gravitation
+Planets $A$ and $B$ have radii $R$ and $4R$ and densities $\rho$ and $\dfrac\rho3$. Find $g_A:g_B$ at their surfaces.
+- $1:16$
+- $3:16$
+- $3:4$
+- $4:3$
+= 3
+~ $g=\dfrac43\pi G\rho R$, so $g\propto\rho R$.
+> $\dfrac{g_A}{g_B}=\dfrac{\rho R}{\frac\rho3\cdot4R}=\dfrac34$.
+! $g\propto\dfrac1{R^2}$ holds only for equal masses.
+@ p2304111-2|Circular motion
+A coin on a rotating horizontal table just slips when it is 1 cm from the centre. If the angular velocity is halved, it just slips at a distance of
+- $6$ cm
+- $4$ cm
+- $2$ cm
+- $1$ cm
+= 2
+~ At slipping $\mu mg=m\omega^2r$, so $\omega^2r$ is constant.
+> $\omega$ becomes half, so $\omega^2$ becomes one fourth.
+> $r=4$ cm.
+! The distance depends on the square of $\omega$.
+@ p2304111-3|Kinetic theory
+Three vessels of equal volume, at the same temperature and pressure, hold neon, chlorine and uranium hexafluoride. Their rms speeds satisfy
+- $v_{\mathrm{Ne}}>v_{\mathrm{Cl_2}}>v_{\mathrm{UF_6}}$
+- $v_{\mathrm{Cl_2}}<v_{\mathrm{UF_6}}<v_{\mathrm{Ne}}$
+- $v_{\mathrm{Ne}}<v_{\mathrm{Cl_2}}<v_{\mathrm{UF_6}}$
+- $v_{\mathrm{Ne}}=v_{\mathrm{Cl_2}}=v_{\mathrm{UF_6}}$
+= 1
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$ depends only on $T$ and $M$.
+> Molar masses: Ne 20, $\mathrm{Cl_2}$ 71, $\mathrm{UF_6}$ 352.
+> The lighter gas is faster.
+! The number of atoms in a molecule does not enter the formula.
+@ p2304111-4|Atoms and nuclei
+Samples $A$ and $B$ start with equal numbers of atoms. The half-life of $A$ equals the mean life of $B$. Then
+- $\lambda_A=2\lambda_B$
+- $\lambda_A=\lambda_B$
+- $\lambda_A\ln2=\lambda_B$
+- $\lambda_A=\lambda_B\ln2$
+= 4
+~ Half-life is $\dfrac{\ln2}\lambda$ and mean life is $\dfrac1\lambda$.
+> $\dfrac{\ln2}{\lambda_A}=\dfrac1{\lambda_B}$.
+> $\lambda_A=\lambda_B\ln2$.
+! Mean life is longer than half-life for the same substance.
+@ p2304111-5|Electromagnetic waves
+A transmitting antenna is at the surface of the Earth. The least height of a receiver for line-of-sight communication over 4 km is $x\times10^{-2}$ m. Find $x$. ($R=6400$ km)
+- $125$
+- $12.5$
+- $1250$
+- $1.25$
+= 1
+~ $d=\sqrt{2Rh}$ for one raised antenna.
+> $h=\dfrac{d^2}{2R}=\dfrac{16\times10^6}{2\times6.4\times10^6}=1.25$ m.
+> $1.25$ m $=125\times10^{-2}$ m.
+! Only the receiver has height, so there is one term in $d$.
+@ p2304111-6|Electromagnetic waves
+The electric field of a plane electromagnetic wave is $E=20\sin\omega\left(t-\dfrac xc\right)\hat j$ N/C. The energy in a volume of $5\times10^{-4}$ m$^3$ is ($\varepsilon_0=8.85\times10^{-12}$ C$^2$ N$^{-1}$ m$^{-2}$)
+- $8.85\times10^{-13}$ J
+- $17.7\times10^{-13}$ J
+- $8.85\times10^{-10}$ J
+- $28.5\times10^{-13}$ J
+= 1
+~ The average total energy density is $\dfrac12\varepsilon_0E_0^2$.
+> $u=\dfrac12\times8.85\times10^{-12}\times400=1.77\times10^{-9}$ J/m$^3$.
+> Energy $=1.77\times10^{-9}\times5\times10^{-4}=8.85\times10^{-13}$ J.
+! $\dfrac12\varepsilon_0E_0^2$ already includes the magnetic part.
+@ p2304111-7|Current electricity
+Two identical heater filaments are joined in parallel, and then in series, across the same voltage. The ratio of heat produced in the same time (parallel to series) is
+- $1:2$
+- $4:1$
+- $1:4$
+- $2:1$
+= 2
+~ At a fixed voltage $H=\dfrac{V^2t}{R_{eq}}$.
+> Parallel: $\dfrac R2$. Series: $2R$.
+> The ratio is $\dfrac{2R}{R/2}=4:1$.
+! Heat is inversely proportional to the resistance when the voltage is fixed.
+@ p2304111-8|Capacitors
+A 2 F capacitor charged to $V$ stores energy $E_1$. It is then joined in parallel to an identical uncharged capacitor, and the pair stores $E_2$. Find $E_2:E_1$.
+- $2:3$
+- $1:2$
+- $1:4$
+- $2:1$
+= 2
+~ Charge is conserved and the capacitance doubles.
+> $E=\dfrac{Q^2}{2C}$, with the same $Q$ and $2C$ in place of $C$.
+> $E_2:E_1=1:2$.
+! The lost half turns into heat. Energy is not conserved in the capacitors.
+@ p2304111-9|Conservation of momentum
+An average force of 125 N is needed to hold a machine gun steady. Each bullet has mass 10 g and speed 250 m/s. How many bullets are fired per second?
+- $25$
+- $5$
+- $100$
+- $50$
+= 4
+~ Force equals the momentum given to the bullets per second.
+> Each bullet carries $0.01\times250=2.5$ kg m/s.
+> $n=\dfrac{125}{2.5}=50$.
+! Change grams to kilograms.
+@ p2304111-10|Oscillations
+The graph of kinetic energy of a particle in SHM against its displacement $x$, from the mean position to the extreme position, is part of
+- a parabola
+- a straight line
+- a rectangular hyperbola
+- a sine curve
+= 1
+~ Write the kinetic energy in terms of $x$.
+> $K=\dfrac12m\omega^2(A^2-x^2)$.
+> This is a quadratic in $x$, so the graph is a parabola.
+! Against time the graph is a sine-squared curve, but the question is about displacement.
+@ p2304111-11|Ray optics
+The critical angle for light going from a denser medium into a rarer one is $45^\circ$. The speed of light in the rarer medium is $3\times10^8$ m/s. Its speed in the denser medium is
+- $2.12\times10^8$ m/s
+- $5\times10^8$ m/s
+- $3.12\times10^7$ m/s
+- $4.24\times10^8$ m/s
+= 1
+~ $\sin C=\dfrac{v_{denser}}{v_{rarer}}$.
+> $v=3\times10^8\times\sin45^\circ=2.12\times10^8$ m/s.
+! Light is slower in the denser medium, so the answer must be below $3\times10^8$ m/s.
+@ p2304111-12|Thermodynamics
+1 kg of water at $100^\circ$C turns to steam at $100^\circ$C at a pressure of $10^5$ Pa. The volume changes from $1.00\times10^{-3}$ m$^3$ to $1.671$ m$^3$. If the latent heat is 2257 kJ/kg, the change in internal energy is about
+- $2476$ kJ
+- $2426$ kJ
+- $2090$ kJ
+- $2257$ kJ
+= 3
+~ Use $\Delta U=Q-W$.
+> $W=10^5\times(1.671-0.001)=1.67\times10^5$ J $=167$ kJ.
+> $\Delta U=2257-167=2090$ kJ.
+! The temperature is constant, but $\Delta U$ is not zero, because the phase changes.
+@ p2304111-13|Ray optics
+A convex lens of refractive index 1.8 has both surfaces of radius 20 cm. It is put in a liquid of refractive index 1.5. The ratio of its power in air to its power in the liquid, with power taken as $\dfrac1f$, is
+- $4$
+- $3$
+- $1.5$
+- $2$
+= 1
+~ $\dfrac1f=\left(\dfrac{\mu_l}{\mu_m}-1\right)\left(\dfrac1{R_1}-\dfrac1{R_2}\right)$.
+> In air the factor is $0.8$. In the liquid it is $\dfrac{1.8}{1.5}-1=0.2$.
+> The ratio is $4$.
+! Use the relative refractive index in the liquid, not the difference of the two.
+@ p2304111-14|Work, energy and power
+A force $F=(2+3x)\,\hat i$ N acts on a particle along the $x$-axis. Find the work done from $x=0$ to $x=4$ m.
+- $32$ J
+- $24$ J
+- $40$ J
+- $16$ J
+= 1
+~ The force varies, so integrate.
+> $W=\displaystyle\int_0^4(2+3x)\,dx=8+\dfrac32\times16=32$ J.
+! Multiplying the final force 14 N by 4 m gives too much.
+@ p2304111-15|Rotational motion
+A solid sphere of mass 500 g and radius 5 cm turns about its diameter at 10 rad/s. Its moment of inertia about a tangent is $x\times10^{-2}$ times its angular momentum about the diameter, in SI units. Find $x$.
+- $25$
+- $35$
+- $45$
+- $50$
+= 2
+~ Write both quantities in terms of $MR^2$.
+> $I_t=\dfrac25MR^2+MR^2=\dfrac75MR^2$.
+> $L=\dfrac25MR^2\times10=4MR^2$.
+> $\dfrac{I_t}L=\dfrac7{20}=35\times10^{-2}$.
+! Use the parallel axis theorem for the tangent.
+@ p2304111-16|Waves and sound
+A wave is $Y=10^{-2}\sin2\pi\left(160t-0.5x+\dfrac\pi4\right)$ with $x,Y$ in metres and $t$ in seconds. Its speed in km/h is
+- $1152$
+- $1000$
+- $800$
+- $1200$
+= 1
+~ Speed is the coefficient of $t$ divided by the coefficient of $x$.
+> $v=\dfrac{160}{0.5}=320$ m/s.
+> $320\times3.6=1152$ km/h.
+! The answer is asked in km/h.
+@ p2304111-17|Motion in a plane
+A projectile fired at $30^\circ$ to the ground is at the same height at $t=3$ s and $t=5$ s. Its speed of projection, in m/s, is ($g=10$ m/s$^2$)
+- $70$
+- $75$
+- $80$
+- $85$
+= 3
+~ The highest point is midway in time between two equal heights.
+> Time to the top $=\dfrac{3+5}2=4$ s.
+> $u\sin30^\circ=10\times4$, so $u=80$ m/s.
+! The total time of flight is $3+5=8$ s, not 5 s.
+@ c2304111-1|Coordination compounds
+Which complex can have a meridional isomer?
+- $\mathrm{[Co(en)_3]Cl_3}$
+- $\mathrm{[Pt(NH_3)_2Cl_2]}$
+- $\mathrm{[Co(en)_2Cl_2]^+}$
+- $\mathrm{[Co(NH_3)_3(NO_2)_3]}$
+= 4
+~ Facial and meridional forms need an octahedral complex of type $\mathrm{MA_3B_3}$.
+> Only $\mathrm{[Co(NH_3)_3(NO_2)_3]}$ has three ligands of each of two kinds.
+! $\mathrm{MA_4B_2}$ and $\mathrm{M(AA)_2B_2}$ show cis and trans forms instead.
+@ c2304111-2|p-block elements
+Match: A. K, B. KCl, C. KOH, D. Li, with I. thermonuclear reactions, II. fertiliser, III. sodium-potassium pump, IV. absorber of $\mathrm{CO_2}$.
+- A-III, B-II, C-IV, D-I
+- A-IV, B-II, C-I, D-III
+- A-IV, B-III, C-I, D-II
+- A-III, B-IV, C-II, D-I
+= 1
+~ Recall one use of each.
+> Potassium ions work in the cell pump and KCl is a fertiliser.
+> KOH absorbs $\mathrm{CO_2}$, and lithium is used to make tritium for thermonuclear reactions.
+! KOH is a base and $\mathrm{CO_2}$ is acidic, which fixes that pair.
+@ c2304111-3|Hydrocarbons
+A linear, closely packed polymer $X$ is made at low pressure with triethylaluminium and $\mathrm{TiCl_4}$. $X$ is
+- polyacrylonitrile
+- polyethylene terephthalate
+- low-density polyethylene
+- high-density polyethylene
+= 4
+~ The catalyst given is the Ziegler–Natta catalyst.
+> It gives linear chains at about 6 to 7 atm.
+> Linear chains pack closely, which gives high density.
+! Low-density polyethylene is made at high pressure and has branched chains.
+@ c2304111-4|Periodic properties
+The correct increasing order of first ionisation enthalpy is
+- $\mathrm{Li<Be<B<C<O<N<F}$
+- $\mathrm{Li<B<Be<C<N<O<F}$
+- $\mathrm{B<Li<Be<C<O<N<F}$
+- $\mathrm{Li<B<Be<C<O<N<F}$
+= 4
+~ The value rises along the period, with two exceptions.
+> Be has a full $2s^2$, so it is above B.
+> N has a half-filled $2p^3$, so it is above O.
+! Both exceptions must be right at the same time.
+@ c2304111-5|Solutions
+Statement I: Water with a BOD of 4 ppm and dissolved oxygen of 8 ppm is of good quality. Statement II: Water with 5 ppm each of zinc and nitrate is of good quality.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Compare with the accepted limits.
+> Clean water has a BOD below 5 ppm, and cold water holds up to about 10 ppm of oxygen, so I is true.
+> The limits are 5 ppm for zinc and 50 ppm for nitrate, so II is true.
+! High BOD means polluted water, but high dissolved oxygen means good water.
+@ c2304111-6|Atomic structure
+Assertion: Photoelectrons come out as soon as light of frequency above the threshold falls on a metal. Reason: When a photon of any energy strikes an electron, its energy is passed to the electron and the electron is ejected.
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+= 1
+~ Emission needs $h\nu$ at least equal to the work function.
+> There is no time lag above the threshold frequency, so the assertion is true.
+> A photon of any energy will not do, so the reason is false.
+! Look for words such as "any" in the reason.
+@ c2304111-7|Chemical thermodynamics
+A solid rocket fuel contains $\mathrm{Fe_2O_3}$ and $\mathrm{Al}$ in the molar ratio $1:2$. $\Delta H_f(\mathrm{Al_2O_3})=-1700$ kJ/mol and $\Delta H_f(\mathrm{Fe_2O_3})=-840$ kJ/mol. Find the heat evolved per gram of mixture in kJ, to the nearest integer. (Fe = 56, Al = 27, O = 16)
+- $2$
+- $3$
+- $4$
+- $5$
+= 3
+~ $\mathrm{Fe_2O_3+2Al\rightarrow Al_2O_3+2Fe}$.
+> $\Delta H=-1700+840=-860$ kJ.
+> Mass $=160+54=214$ g, so the heat is $\dfrac{860}{214}=4.02$ kJ per gram.
+! Divide by the mass of the whole mixture, not of one substance.
+@ c2304111-8|Chemical kinetics
+$\mathrm{KClO_3+6FeSO_4+3H_2SO_4\rightarrow KCl+3Fe_2(SO_4)_3+3H_2O}$. The concentration of $\mathrm{FeSO_4}$ falls from 10 M to 8.8 M in half an hour. The rate of formation of $\mathrm{Fe_2(SO_4)_3}$, in $10^{-6}$ mol L$^{-1}$ s$^{-1}$, is about
+- $333$
+- $334$
+- $335$
+- $336$
+= 1
+~ Divide each rate by its coefficient in the equation.
+> $-\dfrac{\Delta[\mathrm{FeSO_4}]}{\Delta t}=\dfrac{1.2}{1800}=6.67\times10^{-4}$.
+> The product forms at half this rate: $3.33\times10^{-4}=333\times10^{-6}$.
+! The ratio of coefficients is $3:6$, so halve the rate.
+@ c2304111-9|Solutions
+A 0.004 M solution of $\mathrm{K_2SO_4}$ is isotonic with a 0.01 M solution of glucose. The percentage dissociation of $\mathrm{K_2SO_4}$ is
+- $70$
+- $75$
+- $80$
+- $85$
+= 2
+~ Isotonic solutions have equal $iC$.
+> $i=\dfrac{0.01}{0.004}=2.5$.
+> $\mathrm{K_2SO_4}$ gives 3 ions, so $1+2\alpha=2.5$ and $\alpha=0.75$.
+! Use $n-1=2$ for three ions.
+@ c2304111-10|Coordination compounds
+The ratio of the spin-only magnetic moments of $\mathrm{[Cr(CN)_6]^{3-}}$ and $\mathrm{[Cr(H_2O)_6]^{3+}}$ is
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ Count the unpaired electrons of $\mathrm{Cr^{3+}}$.
+> $\mathrm{Cr^{3+}}$ is $3d^3$, so the three electrons are in separate $t_{2g}$ orbitals in both.
+> Both have 3 unpaired electrons, and the ratio is 1.
+! Strong and weak ligands make a difference only from $d^4$ to $d^7$.
+@ c2304111-11|Electrochemistry
+$E^\circ(\mathrm{Pb^{2+}/Pb})=m$ and $E^\circ(\mathrm{Pb^{4+}/Pb})=n$. If $E^\circ(\mathrm{Pb^{2+}/Pb^{4+}})=m-xn$, find $x$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ Add $\Delta G^\circ=-nFE^\circ$ values, not potentials.
+> $\mathrm{Pb^{4+}+4e^-\rightarrow Pb}$: $-4Fn$. $\mathrm{Pb^{2+}+2e^-\rightarrow Pb}$: $-2Fm$.
+> $\mathrm{Pb^{4+}+2e^-\rightarrow Pb^{2+}}$: $-4Fn+2Fm=-2FE$, so $E=2n-m$.
+> The reverse is $m-2n$, so $x=2$.
+! Potentials can be added only when the numbers of electrons are equal.
+@ c2304111-12|Solutions
+200 g of a 25% (by mass) sugar solution is mixed with 500 g of a 40% (by mass) sugar solution. The mass percentage of the mixture, to the nearest integer, is
+- $35$
+- $36$
+- $37$
+- $38$
+= 2
+~ Add the masses of sugar and the total masses.
+> Sugar: $50+200=250$ g. Total: 700 g.
+> $\dfrac{250}{700}\times100=35.7\approx36$.
+! The simple mean $32.5\%$ is wrong, because the amounts are different.
