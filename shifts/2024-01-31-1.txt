@@ -1,0 +1,773 @@
+# JEE Main 2024 · 31 Jan, Shift 1
+@ m2401311-1|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{e^{2|\sin x|}-2|\sin x|-1}{x^2}$:
+- does not exist
+- equals $2$
+- equals $1$
+- equals $-1$
+= 2
+~ Put $u=2|\sin x|$ and use $e^u-u-1\approx\dfrac{u^2}2$.
+> As $x\to0$, $\dfrac{e^u-u-1}{u^2}\to\dfrac12$.
+> $\dfrac{u^2}{x^2}=\dfrac{4\sin^2x}{x^2}\to4$.
+> The limit is $\dfrac12\times4=2$.
+! The modulus disappears on squaring, so the two sides agree and the limit exists.
+@ m2401311-2|Inverse trigonometric functions
+For non-zero $\alpha,\beta,\gamma$, $\sin^{-1}\alpha+\sin^{-1}\beta+\sin^{-1}\gamma=\pi$ and $(\alpha+\beta+\gamma)(\alpha+\beta-\gamma)=3\alpha\beta$. Then $\gamma$ is:
+- $\dfrac{\sqrt3}2$
+- $\dfrac1{\sqrt2}$
+- $\dfrac{\sqrt3-1}{2\sqrt2}$
+- $\sqrt3$
+= 1
+~ The three angles add to $\pi$, so $\alpha,\beta,\gamma$ behave like the sides of a triangle with those angles.
+> The condition gives $\alpha^2+\beta^2-\gamma^2=\alpha\beta$.
+> By the cosine rule, $\cos C=\dfrac{\alpha\beta}{2\alpha\beta}=\dfrac12$, so $C=60^\circ$.
+> $\gamma=\sin60^\circ=\dfrac{\sqrt3}2$.
+! $\sqrt3$ cannot be a sine, so it can be ruled out at once.
+@ m2401311-3|Quadratic equations
+The number of positive integers $a$ for which $\dfrac{ax^2+2(a+1)x+9a+4}{x^2-8x+32}<0$ for all real $x$ is:
+- $1$
+- $0$
+- infinite
+- $3$
+= 2
+~ The denominator is always positive, so the numerator must be negative for every $x$.
+> Denominator: $64-128<0$, so it has no real roots and stays positive.
+> A quadratic is negative for all $x$ only if its leading coefficient is negative.
+> So $a<0$, and no positive integer works.
+! For positive $a$ the numerator is large and positive for large $x$.
+@ m2401311-4|Coordinate geometry
+$A(\alpha,\beta)$, $B(1,0)$, $C(\gamma,\delta)$ and $D(1,2)$ are the vertices, in order, of a parallelogram $ABCD$. Then $2(\alpha+\beta+\gamma+\delta)$ is:
+- $10$
+- $5$
+- $12$
+- $8$
+= 4
+~ The diagonals of a parallelogram bisect each other.
+> Midpoint of $BD$ is $(1,1)$.
+> So $\alpha+\gamma=2$ and $\beta+\delta=2$.
+> $2(2+2)=8$.
+! You do not need the separate coordinates of $A$ and $C$.
+@ m2401311-5|Quadratic equations
+Let $0<c<b<a$, and let $\alpha\ne1$ be a root of $(a+b-2c)x^2+(b+c-2a)x+(c+a-2b)=0$.
+Statement I: If $\alpha\in(-1,0)$, then $b$ cannot be the geometric mean of $a$ and $c$.
+Statement II: If $\alpha\in(0,1)$, then $b$ may be the geometric mean of $a$ and $c$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The coefficients add to zero, so 1 is a root and the other root is the product of the roots.
+> $\alpha=\dfrac{c+a-2b}{a+b-2c}$, and the denominator is positive.
+> If $\alpha<0$, then $b>\dfrac{a+c}2$, which is more than $\sqrt{ac}$. So $b$ is not the G.M.
+> If $\alpha>0$, then $b<\dfrac{a+c}2$, so $b=\sqrt{ac}$ is possible.
+! Compare $b$ with the arithmetic mean first. The G.M. is always below it here.
+@ m2401311-6|Differential equations
+For $x\in\left(0,\dfrac\pi2\right)$, $\dfrac{dy}{dx}=\dfrac{\tan x+y}{\sin x(\sec x-\sin x\tan x)}$ and $y\left(\dfrac\pi4\right)=2$. Then $y\left(\dfrac\pi3\right)$ is:
+- $\sqrt3\left(2+\ln\sqrt3\right)$
+- $\dfrac{\sqrt3}2(2+\ln3)$
+- $\sqrt3(1+2\ln3)$
+- $\sqrt3(2+\ln3)$
+= 1
+~ Simplify the denominator first. The equation is linear in $y$.
+> $\sec x-\sin x\tan x=\dfrac{1-\sin^2x}{\cos x}=\cos x$.
+> So $y'-\dfrac y{\sin x\cos x}=\sec^2x$, with integrating factor $\cot x$.
+> $(y\cot x)'=\dfrac1{\sin x\cos x}$, so $y\cot x=\ln\tan x+2$.
+> At $\dfrac\pi3$: $y=\sqrt3\left(2+\ln\sqrt3\right)$.
+! $\tan\dfrac\pi3=\sqrt3$, so the log is $\ln\sqrt3$ and not $\ln3$.
+@ m2401311-7|Probability
+Three rotten apples are mixed with $15$ good ones. Two apples are drawn at random together. The variance of the number of rotten apples drawn is:
+- $\dfrac{37}{153}$
+- $\dfrac{57}{153}$
+- $\dfrac{47}{153}$
+- $\dfrac{40}{153}$
+= 4
+~ Find the probabilities of 1 and 2 rotten apples, then use $E(X^2)-E(X)^2$.
+> ${}^{18}C_2=153$. $P(1)=\dfrac{45}{153}$ and $P(2)=\dfrac3{153}$.
+> $E(X)=\dfrac{51}{153}=\dfrac13$ and $E(X^2)=\dfrac{57}{153}$.
+> Variance $=\dfrac{57}{153}-\dfrac19=\dfrac{57-17}{153}=\dfrac{40}{153}$.
+! $\dfrac{57}{153}$ is $E(X^2)$, not the variance.
+@ m2401311-8|Vectors
+Let $\vec a=3\hat i+\hat j-2\hat k$, $\vec b=4\hat i+\hat j+7\hat k$ and $\vec c=\hat i-3\hat j+4\hat k$. If $\vec p\times\vec b=\vec c\times\vec b$ and $\vec p\cdot\vec a=0$, then $\vec p\cdot(\hat i-\hat j-\hat k)$ is:
+- $24$
+- $36$
+- $28$
+- $32$
+= 4
+~ $(\vec p-\vec c)\times\vec b=\vec0$, so $\vec p=\vec c+\lambda\vec b$.
+> $\vec c\cdot\vec a=3-3-8=-8$ and $\vec b\cdot\vec a=12+1-14=-1$.
+> $-8-\lambda=0$ gives $\lambda=-8$.
+> $\vec p=-31\hat i-11\hat j-52\hat k$.
+> The product is $-31+11+52=32$.
+! Do not cancel $\vec b$ to get $\vec p=\vec c$. That does not satisfy $\vec p\cdot\vec a=0$.
+@ m2401311-9|Sequences and series
+The sum of the first $10$ terms of $\dfrac1{1-3\cdot1^2+1^4}+\dfrac2{1-3\cdot2^2+2^4}+\dfrac3{1-3\cdot3^2+3^4}+\cdots$ is:
+- $\dfrac{45}{109}$
+- $-\dfrac{45}{109}$
+- $\dfrac{55}{109}$
+- $-\dfrac{55}{109}$
+= 4
+~ Factor the denominator as a difference of squares, and the sum telescopes.
+> $n^4-3n^2+1=(n^2-1)^2-n^2=(n^2-n-1)(n^2+n-1)$.
+> Each term is $\dfrac12\left(\dfrac1{n^2-n-1}-\dfrac1{n^2+n-1}\right)$.
+> Sum $=\dfrac12\left(\dfrac1{-1}-\dfrac1{109}\right)=-\dfrac{55}{109}$.
+! The first bracket at $n=1$ is $-1$, which makes the sum negative.
+@ m2401311-10|Probability
+A box has $10$ red, $30$ white, $20$ blue and $15$ orange balls. Two balls are drawn one after the other with replacement. The probability that the first is red and the second is white is:
+- $\dfrac2{25}$
+- $\dfrac4{25}$
+- $\dfrac23$
+- $\dfrac4{75}$
+= 4
+~ With replacement the draws are independent, so multiply.
+> Total balls $=75$.
+> $\dfrac{10}{75}\times\dfrac{30}{75}=\dfrac2{15}\times\dfrac25=\dfrac4{75}$.
+! The order is fixed, so do not multiply by 2.
+@ m2401311-11|Three-dimensional geometry
+A line passes through $P(5,-4,3)$ and is perpendicular to both $\vec r=(-3\hat i+2\hat k)+\lambda(2\hat i+3\hat j+5\hat k)$ and $\vec r=(\hat i-2\hat j+\hat k)+\mu(-\hat i+3\hat j+2\hat k)$. The distance of $(0,2,-2)$ from this line is:
+- $\sqrt{86}$
+- $\sqrt{20}$
+- $\sqrt{54}$
+- $\sqrt{74}$
+= 4
+~ The line's direction is the cross product of the two given directions.
+> $(2,3,5)\times(-1,3,2)=(-9,-9,9)$, along $(1,1,-1)$.
+> $\vec{PQ}=(-5,6,-5)$, with $|\vec{PQ}|^2=86$.
+> Its part along the line is $\dfrac{-5+6+5}{\sqrt3}=\dfrac6{\sqrt3}$, whose square is $12$.
+> Distance $=\sqrt{86-12}=\sqrt{74}$.
+! $\sqrt{86}$ is the distance to $P$, not to the line.
+@ m2401311-12|Matrices and determinants
+The system $x-2y+z=-4$, $2x+\alpha y+3z=5$, $3x-y+\beta z=3$ has infinitely many solutions. Then $12\alpha+13\beta$ is:
+- $60$
+- $64$
+- $54$
+- $58$
+= 4
+~ The third equation must be a combination of the first two: $p(\text{first})+q(\text{second})$.
+> $x$: $p+2q=3$. Constants: $-4p+5q=3$. So $q=\dfrac{15}{13}$, $p=\dfrac9{13}$.
+> $y$: $-2p+\alpha q=-1$ gives $\alpha=\dfrac13$.
+> $z$: $\beta=p+3q=\dfrac{54}{13}$.
+> $12\alpha+13\beta=4+54=58$.
+! Use the constants too. Making only $D=0$ leaves $\alpha$ and $\beta$ undecided.
+@ m2401311-13|Limits and continuity
+$g$ is a linear function. $f(x)=g(x)$ for $x\le0$ and $f(x)=\left(\dfrac{1+x}{2+x}\right)^{1/x}$ for $x>0$. $f$ is continuous at $0$ and $f'(1)=f(-1)$. Then $g(3)$ is:
+- $\dfrac13\ln\left(\dfrac4{9e^{1/3}}\right)$
+- $\dfrac13\ln\dfrac49+1$
+- $\ln\dfrac49-1$
+- $\ln\left(\dfrac4{9e^{1/3}}\right)$
+= 4
+~ Continuity fixes $g(0)$ and the derivative condition fixes the slope.
+> As $x\to0^+$, the base tends to $\dfrac12$ and the power to infinity, so $f\to0$. Hence $g(x)=mx$.
+> $\ln f=\dfrac1x\ln\dfrac{1+x}{2+x}$, so $\dfrac{f'(1)}{f(1)}=-\ln\dfrac23+\dfrac12-\dfrac13$, with $f(1)=\dfrac23$.
+> $f'(1)=\dfrac23\left(\dfrac16-\ln\dfrac23\right)=f(-1)=-m$.
+> $g(3)=3m=2\ln\dfrac23-\dfrac13=\ln\left(\dfrac4{9e^{1/3}}\right)$.
+! $f(-1)=g(-1)=-m$, with a minus sign.
+@ m2401311-14|Area under curves
+The area of the region $\left\{(x,y):y^2\le4x,\ x<4,\ \dfrac{xy(x-1)(x-2)}{(x-3)(x-4)}>0,\ x\ne3\right\}$ is:
+- $\dfrac{16}3$
+- $\dfrac{64}3$
+- $\dfrac83$
+- $\dfrac{32}3$
+= 4
+~ For each $x$ the inequality only decides the sign of $y$. The parabola is symmetric, so either sign gives the same width.
+> For $0<x<1$ and $2<x<3$ we need $y>0$. For $1<x<2$ and $3<x<4$ we need $y<0$.
+> In each case half of the parabola's width is used.
+> Area $=\displaystyle\int_0^42\sqrt x\,dx=\dfrac43\times8=\dfrac{32}3$.
+! The full parabola area up to $x=4$ is $\dfrac{64}3$. Only half of it counts.
+@ m2401311-15|Differential equations
+For $x,y>0$, the curve through $(e,1)$ that satisfies $y\dfrac{dx}{dy}=x(\ln x-\ln y+1)$ is:
+- $\left|\ln\dfrac yx\right|=x$
+- $\left|\ln\dfrac yx\right|=y^2$
+- $\left|\ln\dfrac xy\right|=y$
+- $2\left|\ln\dfrac xy\right|=y+1$
+= 3
+~ The equation is homogeneous, so put $x=vy$.
+> $v+y\dfrac{dv}{dy}=v(\ln v+1)$, so $\dfrac{dv}{v\ln v}=\dfrac{dy}y$.
+> $\ln|\ln v|=\ln y+c$, so $\left|\ln\dfrac xy\right|=ky$.
+> At $(e,1)$: $1=k$. So $\left|\ln\dfrac xy\right|=y$.
+! Here $x$ depends on $y$, so substitute for $x$ and not for $y$.
+@ m2401311-16|Matrices and determinants
+Let $f(x)=\begin{vmatrix}x^3&2x^2+1&1+3x\\3x^2+2&2x&x^3+6\\x^3-x&4&x^2-2\end{vmatrix}$. Then $2f(0)+f'(0)$ is:
+- $48$
+- $24$
+- $42$
+- $18$
+= 3
+~ Differentiate the determinant one row at a time and put $x=0$.
+> $f(0)=\begin{vmatrix}0&1&1\\2&0&6\\0&4&-2\end{vmatrix}=4+8=12$.
+> Derivative rows at 0: $(0,0,3)$, $(0,2,0)$, $(-1,0,0)$.
+> The three determinants are $24$, $0$ and $-6$, so $f'(0)=18$.
+> $2(12)+18=42$.
+! Put $x=0$ only after differentiating a row, never before.
+@ m2401311-17|Circles
+A diameter of $x^2+y^2-10x+4y+13=0$ is a chord of a circle $C$. The centre of $C$ is the meeting point of $2x+3y=12$ and $3x-2y=5$. The radius of $C$ is:
+- $\sqrt{20}$
+- $4$
+- $6$
+- $3\sqrt2$
+= 3
+~ The line joining the centres is perpendicular to the chord at its midpoint.
+> Given circle: centre $(5,-2)$, radius $\sqrt{25+4-13}=4$.
+> Centre of $C$: $(3,2)$.
+> Distance between the centres: $\sqrt{4+16}=\sqrt{20}$.
+> Radius of $C=\sqrt{20+16}=6$.
+! The half-chord is the radius $4$, not the diameter $8$.
+@ m2401311-18|Complex numbers
+Let $\alpha$ be the number of real solutions of $|1-i|^x=2^x$. Let $\beta=\dfrac{|z|}{\arg z}$, where $z=\dfrac\pi4(1+i)^4\left(\dfrac{1-\sqrt\pi\,i}{\sqrt\pi+i}+\dfrac{\sqrt\pi-i}{1+\sqrt\pi\,i}\right)$. Find the distance of $(\alpha,\beta)$ from the line $4x-3y=7$.
+= 3
+~ Both fractions reduce to $-i$.
+> $2^{x/2}=2^x$ only at $x=0$, so $\alpha=1$.
+> $(\sqrt\pi+i)(-i)=1-\sqrt\pi\,i$ and $(1+\sqrt\pi\,i)(-i)=\sqrt\pi-i$.
+> $(1+i)^4=-4$, so $z=\dfrac\pi4(-4)(-2i)=2\pi i$.
+> $\beta=\dfrac{2\pi}{\pi/2}=4$. Distance $=\dfrac{|4-12-7|}5=3$.
+! $\arg z$ is $\dfrac\pi2$ here, since $z$ is on the positive imaginary axis.
+@ m2401311-19|Binomial theorem
+Find the sum of the coefficients of $x^3$ and $x^{-13}$ in $(1+x)(1-x^2)\left(1+\dfrac3x+\dfrac3{x^2}+\dfrac1{x^3}\right)^5$.
+= 118
+~ The last bracket is $\left(1+\dfrac1x\right)^3$, so everything becomes powers of $1+x$.
+> The product is $\dfrac{(1-x)(1+x)^{17}}{x^{15}}$.
+> $x^3$ needs $x^{18}$ on top: coefficient $-1$.
+> $x^{-13}$ needs $x^2$ on top: ${}^{17}C_2-17=136-17=119$.
+> Sum $=118$.
+! Keep the factor $1-x$. It changes both coefficients.
+@ m2401311-20|Vectors
+$|\vec a|=1$, $|\vec b|=4$, $\vec a\cdot\vec b=2$ and $\vec c=2(\vec a\times\vec b)-3\vec b$. If $\alpha$ is the angle between $\vec b$ and $\vec c$, find $192\sin^2\alpha$.
+= 48
+~ $\vec a\times\vec b$ is perpendicular to $\vec b$, so the two parts of $\vec c$ are perpendicular.
+> $|\vec a\times\vec b|^2=16-4=12$.
+> $|\vec c|^2=4(12)+9(16)=192$.
+> The part of $\vec c$ perpendicular to $\vec b$ has square $48$, so $\sin^2\alpha=\dfrac{48}{192}$.
+> $192\sin^2\alpha=48$.
+! Use $|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2$. There is no need for the angle itself.
+@ m2401311-21|Definite integration
+If $525\displaystyle\int_0^{\pi/2}\sin2x\,\cos^{\frac{11}2}x\left(1+\cos^{\frac52}x\right)^{\frac12}dx=n\sqrt2-64$, find $n$.
+= 176
+~ Put $c=\cos x$, then $u=1+c^{5/2}$.
+> The integral is $2\displaystyle\int_0^1c^{\frac{13}2}\sqrt{1+c^{5/2}}\,dc$, and $du=\dfrac52c^{3/2}dc$.
+> It becomes $\dfrac45\displaystyle\int_1^2(u-1)^2\sqrt u\,du=\dfrac45\left[\dfrac27u^{7/2}-\dfrac45u^{5/2}+\dfrac23u^{3/2}\right]_1^2$.
+> The bracket is $\dfrac{44\sqrt2-16}{105}$.
+> Multiply by $525\times\dfrac45=420$: $176\sqrt2-64$.
+! Write $c^{13/2}$ as $c^5\cdot c^{3/2}$ so that $c^5=(u-1)^2$.
+@ m2401311-22|Application of derivatives
+For $x>-1$ let $f(x)=\displaystyle\int_{-1}^x(e^t-1)^{11}(2t-1)^5(t-2)^7(t-3)^{12}(2t-10)^{61}dt$. Let $p$ be the sum of the squares of the points of local maximum and $q$ the sum of the points of local minimum. Find $p^2+2q$.
+= 27
+~ $f'$ is the integrand. Track its sign changes. An even power gives no sign change.
+> Sign changes are at $0,\dfrac12,2,5$, but not at $3$.
+> For $x>5$, $f'>0$. Moving left the signs go: $-$ on $(2,5)$, $+$ on $\left(\dfrac12,2\right)$, $-$ on $\left(0,\dfrac12\right)$, $+$ on $(-1,0)$.
+> Maxima at $0$ and $2$: $p=4$. Minima at $\dfrac12$ and $5$: $q=\dfrac{11}2$.
+> $p^2+2q=16+11=27$.
+! $x=3$ makes $f'=0$ but is neither a maximum nor a minimum.
+@ m2401311-23|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ ($a>b$) has foci $(\pm5,0)$ and latus rectum $\sqrt{50}$. Find the square of the eccentricity of the hyperbola $\dfrac{x^2}{b^2}-\dfrac{y^2}{a^2b^2}=1$.
+= 51
+~ Find $a^2$ and $b^2$ for the ellipse. For the hyperbola, $e^2=1+\dfrac{a^2b^2}{b^2}$.
+> $\dfrac{2b^2}a=5\sqrt2$ and $a^2-b^2=25$.
+> $a^2-\dfrac5{\sqrt2}a-25=0$ gives $a=5\sqrt2$, so $a^2=50$ and $b^2=25$.
+> $e^2=1+a^2=51$.
+! In the hyperbola, the denominator of $y^2$ is $a^2b^2$. It is not $b^2$.
+@ m2401311-24|Permutations and combinations
+How many different 4-letter arrangements can be made with the letters of the word DISTRIBUTION?
+= 3734
+~ The letters are I three times, T twice, and D, S, R, B, U, O, N once each. Split by the pattern of repeats.
+> All different: ${}^9P_4=3024$.
+> One pair and two others: $2\times{}^8C_2\times\dfrac{4!}{2!}=672$.
+> Two pairs (I, I, T, T): $\dfrac{4!}{2!2!}=6$.
+> Three I's and one other: $8\times4=32$.
+> Total $=3734$.
+! With a pair of I's, T can still appear once among the other two letters.
+@ m2401311-25|Definite integration
+Let $f(x)=\dfrac{4^x}{4^x+2}$, $M=\displaystyle\int_{f(a)}^{f(1-a)}x\sin^4(x(1-x))\,dx$ and $N=\displaystyle\int_{f(a)}^{f(1-a)}\sin^4(x(1-x))\,dx$, with $a\ne\dfrac12$. If $\alpha M=\beta N$ for natural numbers $\alpha,\beta$, find the least value of $\alpha^2+\beta^2$.
+= 5
+~ $f(a)+f(1-a)=1$, so replacing $x$ by $1-x$ keeps the limits.
+> $M=\displaystyle\int(1-x)\sin^4(x(1-x))\,dx=N-M$.
+> So $2M=N$, which gives $\alpha:\beta=2:1$.
+> The least value is $4+1=5$.
+! The sum of the limits must be 1 for this. Check $f(a)+f(1-a)$ first.
+@ p2401311-1|Gravitation
+Four equal masses $m$ are at the corners of a square. The net gravitational force on each is $\left(\dfrac{2\sqrt2+1}{32}\right)\dfrac{Gm^2}{L^2}$. The side of the square is:
+- $\dfrac L2$
+- $4L$
+- $3L$
+- $2L$
+= 2
+~ Add the two side forces as vectors, then add the diagonal force, which is along the same line.
+> For side $a$: $F=\dfrac{Gm^2}{a^2}\left(\sqrt2+\dfrac12\right)=\dfrac{Gm^2}{a^2}\cdot\dfrac{2\sqrt2+1}2$.
+> Compare: $2a^2=32L^2$, so $a=4L$.
+! The diagonal mass is at $\sqrt2a$, so its force is half of a side force.
+@ p2401311-2|Electrostatics
+Charges $q$ and $3q$ are a distance $r$ apart in air. The electric field is zero at a distance $x$ from $q$, on the line joining them. Then $x$ is:
+- $\dfrac{1+\sqrt3}r$
+- $\dfrac r{3(1+\sqrt3)}$
+- $\dfrac r{1+\sqrt3}$
+- $r(1+\sqrt3)$
+= 3
+~ For like charges the zero-field point is between them, nearer the smaller charge.
+> $\dfrac q{x^2}=\dfrac{3q}{(r-x)^2}$.
+> $r-x=\sqrt3x$, so $x=\dfrac r{1+\sqrt3}$.
+! Take the square root of the charge ratio. Using 3 itself gives $\dfrac r4$.
+@ p2401311-3|Motion in a straight line
+A particle's time and position are related by $t=\alpha x^2+\beta x$. In terms of its speed $v$, its acceleration is:
+- $-2\alpha v^3$
+- $-5\alpha v^5$
+- $-3\alpha v^2$
+- $-4\alpha v^4$
+= 1
+~ Differentiate $t$ with respect to $x$ to get $\dfrac1v$.
+> $\dfrac1v=2\alpha x+\beta$.
+> Differentiate with respect to time: $-\dfrac1{v^2}a=2\alpha v$.
+> $a=-2\alpha v^3$.
+! On the right side, $\dfrac{dx}{dt}=v$ gives an extra factor of $v$.
+@ p2401311-4|Conservation of momentum
+A gun of mass $M_1$, free to recoil, fires a shell of mass $M_2$ horizontally. Just after firing, the ratio of the kinetic energy of the gun to that of the shell is:
+- $\dfrac{M_1}{M_1+M_2}$
+- $\dfrac{M_2}{M_1}$
+- $\dfrac{M_2}{M_1+M_2}$
+- $\dfrac{M_1}{M_2}$
+= 2
+~ The two momenta are equal in size, and $K=\dfrac{p^2}{2m}$.
+> At the same $p$, $K\propto\dfrac1m$.
+> $\dfrac{K_{gun}}{K_{shell}}=\dfrac{M_2}{M_1}$.
+! The lighter body takes more of the energy.
+@ p2401311-5|Kinetic theory
+At a given temperature, which quantity has the same average value for the translational motion of the molecules of all ideal gases?
+- kinetic energy
+- momentum
+- mass
+- speed
+= 1
+~ The average translational kinetic energy is $\dfrac32kT$.
+> It depends only on $T$, not on the mass of the molecule.
+> Speed and momentum both depend on the mass.
+! Lighter molecules are faster, so the speeds are not equal.
+@ p2401311-6|Dual nature of matter
+The stopping potential for a metal is $8$ V with light of wavelength $\lambda$ and $2$ V with light of wavelength $3\lambda$. The threshold wavelength is:
+- $5\lambda$
+- $3\lambda$
+- $9\lambda$
+- $4.5\lambda$
+= 3
+~ Use $eV_0=\dfrac{hc}\lambda-\phi$ twice and subtract.
+> $\dfrac{hc}\lambda\left(1-\dfrac13\right)=6$ eV, so $\dfrac{hc}\lambda=9$ eV.
+> $\phi=9-8=1$ eV.
+> $\lambda_0=\dfrac{hc}\phi=9\lambda$.
+! Stopping potential is not proportional to $\dfrac1\lambda$. The work function must be included.
+@ p2401311-7|Ray optics
+The refractive index of a prism of apex angle $A$ is $\cot\dfrac A2$. Its angle of minimum deviation is:
+- $180^\circ-A$
+- $180^\circ-3A$
+- $180^\circ-4A$
+- $180^\circ-2A$
+= 4
+~ Use $\mu=\dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$.
+> $\cot\dfrac A2=\dfrac{\cos\frac A2}{\sin\frac A2}$, so $\sin\dfrac{A+\delta_m}2=\cos\dfrac A2=\sin\left(90^\circ-\dfrac A2\right)$.
+> $A+\delta_m=180^\circ-A$, so $\delta_m=180^\circ-2A$.
+! Subtract $A$ at the end. $180^\circ-A$ is $A+\delta_m$.
+@ p2401311-8|Waves and sound
+The fundamental frequency of a closed organ pipe equals the first overtone of an open pipe $60$ cm long. The length of the closed pipe is:
+- $60$ cm
+- $45$ cm
+- $30$ cm
+- $15$ cm
+= 4
+~ Closed pipe: $f=\dfrac v{4L}$. The first overtone of an open pipe is its second harmonic.
+> Open pipe: $\dfrac{2v}{2\times60}=\dfrac v{60}$.
+> $\dfrac v{4L}=\dfrac v{60}$, so $L=15$ cm.
+! Using the fundamental of the open pipe gives $30$ cm.
+@ p2401311-9|Atoms and nuclei
+The first line of the Lyman series of hydrogen has wavelength $\lambda$. The second line of the same series has wavelength:
+- $\dfrac{27}{32}\lambda$
+- $\dfrac{32}{27}\lambda$
+- $\dfrac{27}5\lambda$
+- $\dfrac5{27}\lambda$
+= 1
+~ The Lyman lines end at $n=1$: first from $n=2$, second from $n=3$.
+> $\dfrac1\lambda=\dfrac34R$ and $\dfrac1{\lambda_2}=\dfrac89R$.
+> $\dfrac{\lambda_2}\lambda=\dfrac34\times\dfrac98=\dfrac{27}{32}$.
+! The second line has more energy, so its wavelength must be shorter than $\lambda$.
+@ p2401311-10|Electromagnetic induction
+A coil of diameter $0.02$ m has its plane perpendicular to a magnetic field. The field falls steadily from $5000$ T to $3000$ T in $2$ s and the induced emf is $22$ V. Taking $\pi=\dfrac{22}7$, the number of turns is:
+- $7$
+- $70$
+- $35$
+- $140$
+= 2
+~ $\varepsilon=NA\dfrac{\Delta B}{\Delta t}$.
+> $A=\pi(0.01)^2=\dfrac{22}7\times10^{-4}$ m².
+> $\dfrac{\Delta B}{\Delta t}=1000$ T/s.
+> $N=\dfrac{22}{\frac{22}7\times10^{-4}\times1000}=70$.
+! Halve the diameter before squaring.
+@ p2401311-11|Circular motion
+A coin is placed on a disc at a distance $r$ from its centre. The coefficient of friction is $\mu$. The greatest angular speed of the disc for which the coin does not slip is:
+- $\dfrac{\mu g}r$
+- $\sqrt{\dfrac r{\mu g}}$
+- $\sqrt{\dfrac{\mu g}r}$
+- $\dfrac\mu{\sqrt{rg}}$
+= 3
+~ Friction supplies the centripetal force, and its limit is $\mu mg$.
+> $m\omega^2r=\mu mg$.
+> $\omega=\sqrt{\dfrac{\mu g}r}$.
+! The mass cancels, so a heavier coin slips at the same speed.
+@ p2401311-12|Current electricity
+Two conductors have the same resistance at $0^\circ$C and temperature coefficients $\alpha_1$ and $\alpha_2$. The temperature coefficients of their series and parallel combinations are about:
+- $\alpha_1+\alpha_2,\ \dfrac{\alpha_1+\alpha_2}2$
+- $\dfrac{\alpha_1+\alpha_2}2,\ \dfrac{\alpha_1+\alpha_2}2$
+- $\alpha_1+\alpha_2,\ \dfrac{\alpha_1\alpha_2}{\alpha_1+\alpha_2}$
+- $\dfrac{\alpha_1+\alpha_2}2,\ \alpha_1+\alpha_2$
+= 2
+~ Write each resistance as $R(1+\alpha T)$ and keep only terms of first order in $\alpha$.
+> Series: $2R\left(1+\dfrac{\alpha_1+\alpha_2}2T\right)$.
+> Parallel: $\dfrac1{R_p}\approx\dfrac1R\left(2-(\alpha_1+\alpha_2)T\right)$, so $R_p\approx\dfrac R2\left(1+\dfrac{\alpha_1+\alpha_2}2T\right)$.
+> Both are the average.
+! Temperature coefficients do not combine like resistances.
+@ p2401311-13|Errors and measurement
+The length and the diameter of a wire are each measured with an error of $0.1\%$. The greatest percentage error in its calculated resistance, with the resistivity exactly known, is:
+- $0.2\%$
+- $0.3\%$
+- $0.1\%$
+- $0.4\%$
+= 2
+~ $R=\dfrac{4\rho L}{\pi d^2}$, so the diameter error counts twice.
+> $\dfrac{\Delta R}R=\dfrac{\Delta L}L+2\dfrac{\Delta d}d$.
+> $0.1+2(0.1)=0.3\%$.
+! Errors add even though $d$ is in the denominator.
+@ p2401311-14|Units and dimensions
+A force is $F=ax^2+bt^{1/2}$, where $x$ is distance and $t$ is time. The dimensions of $\dfrac{b^2}a$ are:
+- $[ML^3T^{-3}]$
+- $[MLT^{-2}]$
+- $[ML^{-1}T^{-1}]$
+- $[ML^2T^{-3}]$
+= 1
+~ Each term must have the dimensions of force.
+> $[a]=\dfrac{[MLT^{-2}]}{[L^2]}=[ML^{-1}T^{-2}]$.
+> $[b^2]=\dfrac{[M^2L^2T^{-4}]}{[T]}=[M^2L^2T^{-5}]$.
+> $\left[\dfrac{b^2}a\right]=[ML^3T^{-3}]$.
+! Squaring $b$ also squares $t^{1/2}$ to $t$.
+@ p2401311-15|Electromagnetic waves
+The electric field of a plane electromagnetic wave has amplitude $50$ V/m. With $\varepsilon_0=8.85\times10^{-12}$ C²/N m², the total average energy density in J/m³ is:
+- $1.106\times10^{-8}$
+- $4.425\times10^{-8}$
+- $2.212\times10^{-8}$
+- $2.212\times10^{-10}$
+= 1
+~ The electric and magnetic parts are equal, and the total average is $\dfrac12\varepsilon_0E_0^2$.
+> $\dfrac12\times8.85\times10^{-12}\times2500=1.106\times10^{-8}$ J/m³.
+! $\varepsilon_0E_0^2$ is the peak value. Averaging over a cycle halves it.
+@ p2401311-16|Rotational motion
+A solid disc of mass $50$ kg rolls without slipping on a level floor, with its centre moving at $0.4$ m/s. Find the size of the work needed to stop it, in joules.
+= 6
+~ The work equals the total kinetic energy, both moving and spinning.
+> $K=\dfrac12mv^2\left(1+\dfrac12\right)=\dfrac34mv^2$.
+> $K=0.75\times50\times0.16=6$ J.
+! $\dfrac12mv^2$ alone gives 4 J and leaves out the rotation.
+@ p2401311-17|Moving charges and magnetism
+A particle of charge $e$ moves with velocity $\vec u=3\hat i+5\hat j$ m/s in the field $\vec B=B_0\hat i+2B_0\hat j$ T. The force on it is $\vec F=5e\,\hat k$ N. Find $B_0$ in tesla.
+= 5
+~ $\vec F=q\,\vec u\times\vec B$.
+> $\vec u\times\vec B=(3\times2B_0-5\times B_0)\hat k=B_0\hat k$.
+> $eB_0=5e$, so $B_0=5$ T.
+! Take the components in the right order: $u_xB_y-u_yB_x$.
+@ p2401311-18|Capacitors
+A parallel plate capacitor with plates $5$ mm apart stays connected to a battery. A dielectric sheet $2$ mm thick is placed between the plates, and the battery supplies $25\%$ more charge than before. Find the dielectric constant of the sheet.
+= 2
+~ At fixed voltage the charge is proportional to the capacitance, so $C'=1.25C$.
+> $\dfrac5{5-2+\frac2K}=1.25$.
+> $3+\dfrac2K=4$, so $K=2$.
+! The sheet does not fill the gap, so $K$ is not $1.25$.
+@ p2401311-19|Mechanical properties of solids
+The volume of a rubber ball falls by $0.02\%$ when it is taken deep into the sea. The bulk modulus of rubber is $9\times10^8$ N/m², the density of sea water is $10^3$ kg/m³ and $g=10$ m/s². Find the depth in metres.
+= 18
+~ The extra pressure $\rho gh$ equals $B\dfrac{\Delta V}V$.
+> $\Delta P=9\times10^8\times2\times10^{-4}=1.8\times10^5$ Pa.
+> $h=\dfrac{1.8\times10^5}{10^4}=18$ m.
+! $0.02\%$ is $2\times10^{-4}$, not $2\times10^{-2}$.
+@ p2401311-20|Motion in a plane
+A body falls freely from a height $H$ and hits a small smooth incline at a height $h$ above the ground. The collision is elastic and the velocity just after it is horizontal. Find $\dfrac Hh$ for the total time to the ground to be greatest.
+= 2
+~ After the collision the vertical motion starts again from rest at height $h$.
+> $T=\sqrt{\dfrac{2(H-h)}g}+\sqrt{\dfrac{2h}g}$.
+> $\dfrac{dT}{dh}=0$ when $H-h=h$.
+> So $\dfrac Hh=2$.
+! The horizontal speed does not affect the time of fall.
+@ p2401311-21|Oscillations
+A particle in SHM has amplitude $A$. When its displacement is $\dfrac{2A}3$ its speed is suddenly tripled. The new amplitude is $\dfrac{nA}3$. Find $n$.
+= 7
+~ The position and $\omega$ do not change at that instant. Use $v^2=\omega^2(A^2-x^2)$ before and after.
+> Before: $v^2=\omega^2A^2\left(1-\dfrac49\right)=\dfrac59\omega^2A^2$.
+> After: $9v^2=5\omega^2A^2=\omega^2\left(A'^2-\dfrac49A^2\right)$.
+> $A'^2=\dfrac{49}9A^2$, so $A'=\dfrac{7A}3$.
+! The amplitude does not triple, because only the speed has tripled.
+@ p2401311-22|Atoms and nuclei
+The mass defect in a nuclear reaction is $0.4$ g. The energy released is $n\times10^7$ kWh. With $c=3\times10^8$ m/s, find $n$.
+= 1
+~ $E=\Delta mc^2$, and $1$ kWh $=3.6\times10^6$ J.
+> $E=4\times10^{-4}\times9\times10^{16}=3.6\times10^{13}$ J.
+> $\dfrac{3.6\times10^{13}}{3.6\times10^6}=10^7$ kWh, so $n=1$.
+! Change grams to kilograms first.
+@ p2401311-23|Electromagnetic induction
+A small square loop of side $\ell$ lies at the centre of a large square loop of side $L$ in the same plane, with $L\gg\ell$. In SI units $L=\ell^2$. Their mutual inductance is $\sqrt x\times10^{-7}$ H. Find $x$.
+= 128
+~ The field of the large loop is nearly uniform over the small one.
+> Field at the centre of a square of side $L$: $B=\dfrac{2\sqrt2\mu_0I}{\pi L}$.
+> $M=\dfrac{B\ell^2}I=\dfrac{2\sqrt2\mu_0\ell^2}{\pi L}=\dfrac{2\sqrt2\mu_0}\pi$, since $\ell^2=L$.
+> $M=8\sqrt2\times10^{-7}=\sqrt{128}\times10^{-7}$ H.
+! Use the field of the large loop and the area of the small one.
+@ p2401311-24|Wave optics
+Two light waves have intensities in the ratio $1:9$. Overlapping incoherently they give intensity $I_1$. Overlapping coherently with a phase difference of $60^\circ$ they give $I_2$. If $\dfrac{I_1}{I_2}=\dfrac{10}x$, find $x$.
+= 13
+~ Incoherent intensities simply add. Coherent ones have the extra term $2\sqrt{I_aI_b}\cos\phi$.
+> $I_1=I+9I=10I$.
+> $I_2=10I+2\times3I\times\dfrac12=13I$.
+> $x=13$.
+! Use the square root of the product, $3I$, in the interference term.
+@ c2401311-1|Biomolecules
+Match the reagent used on glucose with the result.
+(A) $\mathrm{NaHCO_3}$, heat, (B) $\mathrm{HNO_3}$, (C) HI, heat, (D) bromine water
+(I) gluconic acid, (II) no reaction, (III) n-hexane, (IV) saccharic acid
+- A-IV, B-I, C-III, D-II
+- A-II, B-IV, C-III, D-I
+- A-III, B-II, C-I, D-IV
+- A-I, B-IV, C-III, D-II
+= 2
+~ A mild oxidant changes only the CHO group. A strong one also changes the end $\mathrm{CH_2OH}$.
+> Glucose has no acid group, so $\mathrm{NaHCO_3}$ does not react.
+> $\mathrm{HNO_3}$ oxidises both ends to saccharic acid.
+> HI on long heating reduces it to n-hexane.
+> Bromine water oxidises only CHO, giving gluconic acid.
+! Gluconic acid has one COOH group. Saccharic acid has two.
+@ c2401311-2|p-block elements
+Which pair contains only amphoteric oxides?
+- $\mathrm{GeO,\ GeO_2}$
+- $\mathrm{SiO_2,\ GeO_2}$
+- $\mathrm{SnO_2,\ PbO_2}$
+- $\mathrm{SnO_2,\ CO}$
+= 3
+~ Down group 14 the dioxides change from acidic to amphoteric.
+> $\mathrm{SiO_2}$ and $\mathrm{GeO_2}$ are acidic.
+> $\mathrm{SnO_2}$ and $\mathrm{PbO_2}$ are amphoteric.
+> CO is neutral.
+! Having both a metal and oxygen does not make an oxide amphoteric.
+@ c2401311-3|Organic analysis
+Which of these compounds is white?
+- ammonium sulphide
+- lead sulphate
+- lead iodide
+- ammonium arsinomolybdate
+= 2
+~ These colours are used in salt analysis.
+> Lead sulphate is a white precipitate.
+> Lead iodide and ammonium arsinomolybdate are both yellow.
+> Ammonium sulphide is yellow in the form used in the laboratory.
+! Lead iodide is the bright yellow one. Do not mix it up with the sulphate.
+@ c2401311-4|p-block elements
+Statement I: Noble gases have very high boiling points.
+Statement II: Their atoms are held by strong dispersion forces, so they turn to liquid only at very low temperatures.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Noble gases are single atoms held only by weak dispersion forces.
+> Weak forces mean low boiling points, so Statement I is false.
+> They do liquefy only at very low temperatures, but the cause is weak forces and not strong ones. Statement II is false.
+! Hard to liquefy means a low boiling point.
+@ c2401311-5|Organic analysis
+A species in which a carbon atom has only six valence electrons and acts as an electrophile is a:
+- carbon free radical
+- carbanion
+- carbocation
+- pentavalent carbon
+= 3
+~ Count the electrons round the carbon: three bonds give six.
+> A carbocation has three bonds, no lone pair and a positive charge, so it seeks electrons.
+> A free radical has seven electrons and a carbanion has eight.
+! A radical is also short of electrons, but it has seven and not six.
+@ c2401311-6|Solutions
+Which mixture shows a positive deviation from Raoult's law?
+- $\mathrm{(CH_3)_2CO+C_6H_5NH_2}$
+- $\mathrm{CHCl_3+C_6H_6}$
+- $\mathrm{CHCl_3+(CH_3)_2CO}$
+- $\mathrm{(CH_3)_2CO+CS_2}$
+= 4
+~ Positive deviation happens when the new attractions are weaker than those in the pure liquids.
+> Acetone molecules attract each other by dipoles. $\mathrm{CS_2}$ molecules get between them and weaken this.
+> Acetone with aniline, and acetone with chloroform, form hydrogen bonds, which give negative deviation.
+> Chloroform with benzene also shows negative deviation.
+! New hydrogen bonds between the two liquids always point to negative deviation.
+@ c2401311-7|Coordination compounds
+Which statements are correct?
+(A) Crystal field theory explains the strength of anionic ligands well.
+(B) Valence bond theory gives no quantitative account of the kinetic stability of complexes.
+(C) $\mathrm{[Ni(CN)_4]^{2-}}$ has $dsp^2$ hybridisation.
+(D) cis-$\mathrm{[PtCl_2(en)_2]^{2+}}$ has only one isomer.
+- A and D only
+- A and C only
+- B and D only
+- B and C only
+= 4
+~ Recall the limits of each theory, and check symmetry for optical isomers.
+> A is wrong: as point charges anions should be the strongest ligands, yet many are weak.
+> B is correct: it is a known limit of valence bond theory.
+> C is correct: the complex is square planar and diamagnetic.
+> D is wrong: the cis form has two optical isomers.
+! Cis complexes with two chelate rings have no plane of symmetry.
+@ c2401311-8|Haloalkanes and haloarenes
+1-Bromopropane is heated with alcoholic KOH to give A. A with HBr gives B. B heated with alcoholic KOH gives C. C is:
+- propan-1-ol
+- propene
+- propyne
+- propan-2-ol
+= 2
+~ Alcoholic KOH removes HBr. HBr adds by Markovnikov's rule.
+> A is propene.
+> B is 2-bromopropane.
+> Removing HBr from it gives propene again.
+! Aqueous KOH would give an alcohol. Alcoholic KOH gives an alkene.
+@ c2401311-9|Electrochemistry
+Which of these does not affect the conductance of an electrolyte solution?
+- nature of the electrolyte
+- nature of the electrode
+- concentration of the electrolyte
+- nature of the solvent
+= 2
+~ Conduction in the solution depends on the ions and how easily they move.
+> The electrolyte and its concentration set the number and type of ions.
+> The solvent sets the viscosity and the degree of ionisation.
+> The electrode material has no part in this.
+! The electrode matters for the products of electrolysis, not for the conductance of the solution.
+@ c2401311-10|Chemical kinetics
+A gas decomposes by first order kinetics as $\mathrm{A(g)\to B(g)+C(g)}$. The initial pressure is $P_i$ and the total pressure at time $t$ is $P_t$. The rate constant is:
+- $\dfrac{2.303}t\log\dfrac{P_i}{2P_i-P_t}$
+- $\dfrac{2.303}t\log\dfrac{2P_i}{2P_i-P_t}$
+- $\dfrac{2.303}t\log\dfrac{2P_i-P_t}{P_i}$
+- $\dfrac{2.303}t\log\dfrac{P_i}{P_i-P_t}$
+= 1
+~ Find the pressure of A left at time $t$ from the total pressure.
+> If $x$ of A has reacted, $P_t=P_i-x+x+x=P_i+x$.
+> $P_A=P_i-x=2P_i-P_t$.
+> $k=\dfrac{2.303}t\log\dfrac{P_i}{2P_i-P_t}$.
+! $P_t$ is the total pressure, not the pressure of A.
+@ c2401311-11|Chemical bonding
+For atomic orbitals to combine into molecular orbitals, which conditions must hold?
+(A) They have the same or nearly the same energy.
+(B) They overlap as little as possible.
+(C) They have the same symmetry about the molecular axis.
+(D) They have different symmetry about the molecular axis.
+- A, B and C only
+- A and C only
+- B and C only
+- B and D only
+= 2
+~ The LCAO method needs similar energy, the right symmetry and large overlap.
+> A and C are two of these conditions.
+> B is wrong, because the overlap must be as large as possible.
+> D contradicts C.
+! For example, $2p_z$ and $2p_x$ have the same energy but do not combine, as their symmetry differs.
+@ c2401311-12|d- and f-block elements
+Which statements are correct?
+(A) The chromate ion is square planar.
+(B) Dichromates are made from chromates.
+(C) The green manganate ion is diamagnetic.
+(D) Dark green $\mathrm{K_2MnO_4}$ disproportionates in neutral or acidic medium to give permanganate.
+(E) The ionic character of the oxides falls as the oxidation number of the metal rises.
+- B, C and D only
+- A, D and E only
+- A, B and C only
+- B, D and E only
+= 4
+~ Chromate and manganate are both tetrahedral. Count the d electrons for magnetism.
+> A is wrong: chromate is tetrahedral.
+> B is correct: acid changes chromate to dichromate.
+> C is wrong: $\mathrm{MnO_4^{2-}}$ has one d electron, so it is paramagnetic.
+> D and E are correct.
+! Permanganate is diamagnetic. Manganate is not.
+@ c2401311-13|Organic purification
+Match the method with the mixture or substance it is used for.
+(A) Distillation, (B) Fractional distillation, (C) Steam distillation, (D) Distillation under reduced pressure
+(I) glycerol from spent-lye, (II) aniline and water, (III) crude oil fractions, (IV) chloroform and aniline
+- A-IV, B-I, C-II, D-III
+- A-IV, B-III, C-II, D-I
+- A-I, B-III, C-IV, D-II
+- A-II, B-III, C-I, D-IV
+= 2
+~ Choose by boiling points: far apart, close together, steam volatile, or decomposing before boiling.
+> Chloroform and aniline boil far apart, so simple distillation works.
+> Crude oil fractions need fractional distillation.
+> Aniline is steam volatile and does not mix with water.
+> Glycerol breaks down near its boiling point, so the pressure is reduced.
+! Steam distillation needs a substance that does not mix with water.
+@ c2401311-14|Alcohols, phenols and ethers
+Assertion: $\mathrm{p}K_a$ of phenol is $10.0$ and that of ethanol is $15.9$.
+Reason: Ethanol is a stronger acid than phenol.
+- Assertion is true, Reason is false
+- Assertion is false, Reason is true
+- Both are true, and the Reason explains the Assertion
+- Both are true, but the Reason does not explain the Assertion
+= 1
+~ A smaller $\mathrm pK_a$ means a stronger acid.
+> The values given are correct.
+> Phenol has the smaller value, so phenol is the stronger acid. Its phenoxide ion is stabilised by resonance.
+! A large $\mathrm pK_a$ means a weak acid.
+@ c2401311-15|Periodic properties
+Arrange Ar, Br, F and S from the most negative electron gain enthalpy to the least negative (or positive).
+- F, Br, S, Ar
+- Ar, S, Br, F
+- Ar, Br, S, F
+- S, F, Br, Ar
+= 1
+~ Halogens release the most energy. Noble gases need energy to take an electron.
+> F and Br are about $-328$ and $-325$ kJ/mol.
+> S is about $-200$ kJ/mol.
+> Ar has a positive value.
+! Only Cl is more negative than F. Br is slightly less.
+@ c2401311-16|Chemical thermodynamics
+For $\mathrm{\tfrac32O_2(g)\rightleftharpoons O_3(g)}$, $K_p=2.47\times10^{-29}$ at $298$ K. Find $\Delta_rG^\circ$ in kJ/mol to the nearest integer. ($R=8.314$ J/mol K)
+= 163
+~ $\Delta G^\circ=-RT\ln K$.
+> $\ln K=2.303\log(2.47\times10^{-29})=2.303\times(-28.607)=-65.88$.
+> $\Delta G^\circ=8.314\times298\times65.88=1.632\times10^5$ J/mol.
+> This is about $163$ kJ/mol.
+! A very small $K$ must give a large positive $\Delta G^\circ$.
+@ c2401311-17|Atomic structure
+Light of wavelength $242$ nm is just enough to ionise a sodium atom. Find the ionisation energy of sodium in kJ/mol, to the nearest integer. ($h=6.626\times10^{-34}$ J s, $c=3\times10^8$ m/s, $N_A=6.022\times10^{23}$)
+= 495
+~ One photon ionises one atom, so multiply the photon energy by $N_A$.
+> $E=\dfrac{6.626\times10^{-34}\times3\times10^8}{242\times10^{-9}}=8.214\times10^{-19}$ J.
+> Per mole: $8.214\times10^{-19}\times6.022\times10^{23}=4.947\times10^5$ J.
+> This is $495$ kJ/mol.
+! The question asks for a mole of atoms, not for one atom.
+@ c2401311-18|Hydrocarbons
+A solution containing both $\mathrm{CH_3COONa}$ and $\mathrm{C_2H_5COONa}$ is electrolysed. How many different alkanes can form by Kolbe coupling?
+= 3
+~ Each carboxylate gives an alkyl radical, and the radicals join in every possible pair.
+> The radicals are $\mathrm{CH_3}$ and $\mathrm{C_2H_5}$.
+> The products are ethane, propane and butane.
+! Do not forget the cross product, propane.
+@ c2401311-19|Coordination compounds
+The spin-only magnetic moment of $\mathrm{[Ni(NH_3)_6]^{2+}}$ is $x\times10^{-1}$ BM. Find $x$ to the nearest integer. ($\mathrm{Ni}$: $Z=28$)
+= 28
+~ $\mathrm{Ni^{2+}}$ is $3d^8$. In an octahedral field it always has two unpaired electrons.
+> Configuration: $t_{2g}^6e_g^2$.
+> $\mu=\sqrt{2(2+2)}=2.83$ BM.
+> $x=28$.
+! Even a strong ligand cannot pair the two $e_g$ electrons in an octahedral $d^8$ ion.
+@ c2401311-20|Electrochemistry
+One faraday of charge passed through $\mathrm{CuSO_4}$ solution deposits $x\times10^{-1}$ gram atom of copper. Find $x$.
+= 5
+~ Each $\mathrm{Cu^{2+}}$ ion needs two electrons.
+> One mole of electrons deposits $\dfrac12$ mol of Cu.
+> $0.5=5\times10^{-1}$, so $x=5$.
+! One faraday gives one equivalent, which is half a mole for copper.
+@ c2401311-21|Mole concept
+Burning $x\times10^{-2}$ mol of methane completely gives $22$ g of $\mathrm{CO_2}$. Find $x$.
+= 50
+~ One mole of $\mathrm{CH_4}$ gives one mole of $\mathrm{CO_2}$.
+> Moles of $\mathrm{CO_2}=\dfrac{22}{44}=0.5$.
+> $0.5=50\times10^{-2}$, so $x=50$.
+! Read the power of ten in the question with care.
+@ c2401311-22|Chemical bonding
+In how many of these does the central atom use $sp^3$ hybrid orbitals? $\mathrm{NH_3}$, $\mathrm{SO_2}$, $\mathrm{SiO_2}$, $\mathrm{BeCl_2}$, $\mathrm{CO_2}$, $\mathrm{H_2O}$, $\mathrm{CH_4}$, $\mathrm{BF_3}$ (take $\mathrm{BeCl_2}$ as a gas-phase molecule)
+= 4
+~ Count bond pairs and lone pairs on the central atom. Four means $sp^3$.
+> $\mathrm{NH_3}$, $\mathrm{H_2O}$ and $\mathrm{CH_4}$ each have four.
+> In $\mathrm{SiO_2}$ each Si is bonded to four O atoms in a network.
+> $\mathrm{SO_2}$ and $\mathrm{BF_3}$ are $sp^2$. $\mathrm{BeCl_2}$ and $\mathrm{CO_2}$ are $sp$.
+! $\mathrm{SiO_2}$ is not like $\mathrm{CO_2}$. It is a giant network, not a small linear molecule.
