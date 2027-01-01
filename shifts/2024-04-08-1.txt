@@ -1,0 +1,432 @@
+# JEE Main 2024 · 8 Apr, Shift 1
+@ m2404081-1|Logarithms
+Find the sum of the real solutions of $8^{2x}-16\cdot8^x+48=0$.
+- $1+\log_68$
+- $1+\log_86$
+- $\log_86$
+- $16$
+= 2
+~ Put $t=8^x$ to get a quadratic.
+> $t^2-16t+48=0$ gives $t=12$ or $t=4$.
+> The sum is $\log_812+\log_84=\log_848$.
+> $\log_848=\log_88+\log_86=1+\log_86$.
+! 16 is the sum of the values of $t$, not of $x$.
+@ m2404081-2|Application of derivatives
+On $[0,\pi]$ the function $f(x)=\cos x-x+1$ is
+- increasing on $(0,\pi)$
+- decreasing on $(0,\pi)$
+- increasing on $\left(0,\dfrac\pi2\right)$ and decreasing on $\left(\dfrac\pi2,\pi\right)$
+- decreasing on $\left(0,\dfrac\pi2\right)$ and increasing on $\left(\dfrac\pi2,\pi\right)$
+= 2
+~ Look at the sign of the derivative.
+> $f'(x)=-\sin x-1$.
+> On $(0,\pi)$, $\sin x>0$, so $f'(x)<0$ throughout.
+! $\cos x$ changes sign at $\dfrac\pi2$, but the derivative uses $\sin x$.
+@ m2404081-3|Application of derivatives
+Let $M$ and $m$ be the greatest and least values of $f(x)=\cos x-x+1$ on $[0,\pi]$. Find $M-m$.
+- $\pi$
+- $\pi+1$
+- $\pi+2$
+- $2\pi$
+= 3
+~ $f'(x)=-\sin x-1<0$ inside the interval, so the extreme values are at the ends.
+> $M=f(0)=2$.
+> $m=f(\pi)=-1-\pi+1=-\pi$.
+> $M-m=\pi+2$.
+! $m$ is negative, so subtracting it adds $\pi$.
+@ m2404081-4|Circles
+The circles $(x-\alpha)^2+(y-\beta)^2=r_1^2$ and $(x-6)^2+\left(y-\dfrac{15}2\right)^2=r_2^2$ touch at $(6,6)$, which divides the line from the first centre to the other internally in the ratio $2:1$. Find $(\alpha+\beta)+4(r_1^2+r_2^2)$.
+- $54$
+- $36$
+- $18$
+- $17$
+= 1
+~ The section formula gives the first centre. The radii are its distances to $(6,6)$.
+> $\dfrac{2(6)+\alpha}3=6$ and $\dfrac{2\left(\frac{15}2\right)+\beta}3=6$ give $\alpha=6$, $\beta=3$.
+> $r_1=3$ and $r_2=\dfrac32$.
+> $9+4\left(9+\dfrac94\right)=9+45=54$.
+! The ratio $2:1$ is from the first centre, so the 2 multiplies the other centre.
+@ m2404081-5|Area under curves
+Find the area between $y=\min\{\sin x,\cos x\}$ and the $x$-axis for $-\pi\le x\le\pi$.
+- $4$
+- $8$
+- $2-2\sqrt2$
+- $5-2\sqrt2$
+= 1
+~ The curves cross at $-\dfrac{3\pi}4$ and $\dfrac\pi4$. Parts below the axis count as positive area.
+> $-\pi$ to $-\dfrac{3\pi}4$: the lower curve is $\cos x$, area $\dfrac1{\sqrt2}$.
+> $-\dfrac{3\pi}4$ to 0: the lower curve is $\sin x$, area $1+\dfrac1{\sqrt2}$. From 0 to $\dfrac\pi4$ it is still $\sin x$, area $1-\dfrac1{\sqrt2}$.
+> $\dfrac\pi4$ to $\pi$: $\cos x$, area $\left(1-\dfrac1{\sqrt2}\right)+1$.
+> The total is 4.
+! Integrating without the modulus lets the parts below the axis cancel the others.
+@ m2404081-6|Permutations and combinations
+How many three-digit numbers, not divisible by 3, can be made from the digits 2, 3, 4, 5, 7 without repeating a digit?
+= 36
+~ Count all the numbers and take away those whose digits add to a multiple of 3.
+> All: $5\times4\times3=60$.
+> Digit sets with sum divisible by 3: $\{2,3,4\}$, $\{2,3,7\}$, $\{3,4,5\}$, $\{3,5,7\}$. Each gives 6 numbers, so 24.
+> $60-24=36$.
+! Check the remainders: 2 and 5 leave 2, 4 and 7 leave 1, and 3 leaves 0. So each set needs one of each kind.
+@ m2404081-7|Permutations and combinations
+How many three-digit numbers, not divisible by 3, can be made from the digits 0, 2, 4, 6, 7 without repeating a digit?
+- $20$
+- $24$
+- $28$
+- $30$
+= 3
+~ The first digit cannot be 0. Then remove the multiples of 3.
+> All: $4\times4\times3=48$.
+> Sets with sum divisible by 3: $\{0,2,4\}$ and $\{0,2,7\}$ give 4 numbers each, $\{2,4,6\}$ and $\{2,6,7\}$ give 6 each. That is 20.
+> $48-20=28$.
+! A set with 0 gives only 4 three-digit numbers, not 6.
+@ m2404081-8|Application of derivatives
+How many critical points does $f(x)=(2x-3)^{2/3}(x+2)$ have?
+= 2
+~ A critical point is where the derivative is zero or does not exist.
+> $f'(x)=\dfrac{4(x+2)+3(2x-3)}{3(2x-3)^{1/3}}=\dfrac{10x-1}{3(2x-3)^{1/3}}$.
+> $f'=0$ at $x=\dfrac1{10}$. $f'$ does not exist at $x=\dfrac32$, where $f$ is defined.
+> So there are 2.
+! The point where the derivative does not exist also counts.
+@ m2404081-9|Probability
+Two positive numbers $a,b$ have sum 24, $a$ being equally likely to be anywhere between 0 and 24. The probability that their product is at least $\dfrac34$ of its greatest possible value is $\dfrac mn$ in lowest terms. Find $n-m$.
+- $1$
+- $3$
+- $5$
+- $7$
+= 1
+~ The greatest product is $12\times12=144$.
+> $a(24-a)\ge108$ gives $a^2-24a+108\le0$.
+> $(a-6)(a-18)\le0$, so $6\le a\le18$.
+> Probability $=\dfrac{12}{24}=\dfrac12$ and $n-m=1$.
+! The numbers are not restricted to integers, so use lengths and not counts.
+@ m2404081-10|Trigonometry
+If $\sin x=-\dfrac35$ with $\pi<x<\dfrac{3\pi}2$, find $80(\tan^2x-\cos x)$.
+- $109$
+- $108$
+- $9$
+- $8$
+= 1
+~ In the third quadrant cosine is negative and tangent is positive.
+> $\cos x=-\dfrac45$ and $\tan x=\dfrac34$.
+> $80\left(\dfrac9{16}+\dfrac45\right)=45+64=109$.
+! With the wrong sign for $\cos x$ the result is $-19$.
+@ p2404081-1|Mechanical properties of fluids
+For steady flow of an ideal fluid of density $\rho$, Bernoulli's equation is
+- $P+\rho gh+\dfrac12\rho v^2=$ constant
+- $P+\dfrac12\rho gh+\dfrac12\rho v^2=$ constant
+- $P+\rho gh+\rho v^2=$ constant
+- $P+\dfrac12\rho gh+\rho v^2=$ constant
+= 1
+~ The equation says that the energy per unit volume is the same along a streamline.
+> Potential energy per unit volume is $\rho gh$.
+> Kinetic energy per unit volume is $\dfrac12\rho v^2$, and $P$ is the pressure energy.
+! Only the kinetic term has the factor $\dfrac12$.
+@ p2404081-2|Alternating current
+In a series LCR circuit with a fixed supply, $R$ and $(X_L-X_C)$ are both halved. If the current amplitude was $I_1$, it becomes
+- $2I_1$
+- $0$
+- $\dfrac{I_1}2$
+- $I_1$
+= 1
+~ The impedance is $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+> Halving both parts halves $Z$.
+> $I=\dfrac{V_0}Z$ doubles.
+! The phase angle does not change, since the ratio of the two parts is the same.
+@ p2404081-3|Circular motion
+The second hand of a clock is 75 cm long and the minute hand 60 cm. In 30 minutes, the distance covered by the tip of the second hand is $x$ times that covered by the tip of the minute hand. Find $x$.
+= 75
+~ Count the turns each hand makes.
+> The second hand makes 30 turns: $30\times2\pi\times75$ cm.
+> The minute hand makes half a turn: $\pi\times60$ cm.
+> The ratio is $\dfrac{4500}{60}=75$.
+! The ratio of turns is 60, and the lengths also matter.
+@ p2404081-4|Ray optics
+The critical angle for a pair of media is $45^\circ$. The ratio of the refractive index of the rarer medium to that of the denser one is
+- $1:\sqrt3$
+- $1:\sqrt2$
+- $1:2$
+- $2:1$
+= 2
+~ At the critical angle $\sin\theta_c=\dfrac{\mu_r}{\mu_d}$.
+> $\sin45^\circ=\dfrac1{\sqrt2}$.
+> The ratio is $1:\sqrt2$.
+! The rarer medium has the smaller index, so the ratio must be less than 1.
+@ p2404081-5|Laws of motion
+A 150 g ball moving at 20 m/s is caught in 0.1 s. The average force on the hands is
+- $40$ N
+- $60$ N
+- $20$ N
+- $30$ N
+= 4
+~ Force is the change in momentum divided by the time.
+> $\Delta p=0.15\times20=3$ kg m/s.
+> $F=\dfrac3{0.1}=30$ N.
+! The ball stops and does not bounce back, so do not double the momentum.
+@ p2404081-6|Work, energy and power
+An electron and a proton have equal kinetic energy. With $m_e=9.1\times10^{-31}$ kg and $m_p=1.67\times10^{-27}$ kg, the ratio of the electron's momentum to the proton's is about
+- $1.67\times10^{-3}$
+- $1.33\times10^{-2}$
+- $1.23\times10^{-2}$
+- $2.33\times10^{-2}$
+= 4
+~ $p=\sqrt{2mK}$, so at equal energy $p\propto\sqrt m$.
+> $\dfrac{p_e}{p_p}=\sqrt{\dfrac{9.1\times10^{-31}}{1.67\times10^{-27}}}=\sqrt{5.45\times10^{-4}}$.
+> This is $2.33\times10^{-2}$.
+! Do not forget the square root.
+@ p2404081-7|Waves and sound
+An open pipe and a closed pipe have the same length. The ratio of the frequency of the 7th overtone of the open pipe to that of the closed pipe is
+- $\dfrac{15}{16}$
+- $\dfrac{16}{15}$
+- $\dfrac{14}{15}$
+- $\dfrac{13}{14}$
+= 2
+~ The open pipe has all harmonics, and the closed pipe only the odd ones.
+> Open: the 7th overtone is the 8th harmonic, $\dfrac{8v}{2L}=\dfrac{16v}{4L}$.
+> Closed: the 7th overtone is the 15th harmonic, $\dfrac{15v}{4L}$.
+> The ratio is $\dfrac{16}{15}$.
+! The 7th overtone is not the 7th harmonic.
+@ p2404081-8|Gravitation
+Two planets of masses $m_1$ and $m_2$ move in circles around the same star. Their angular momenta are in the ratio $3:1$. Their periods $\dfrac{T_1}{T_2}$ are in the ratio
+- $27\left(\dfrac{m_2}{m_1}\right)^3$
+- $\dfrac1{27}\left(\dfrac{m_2}{m_1}\right)^3$
+- $3\left(\dfrac{m_2}{m_1}\right)^3$
+- $27\left(\dfrac{m_1}{m_2}\right)^3$
+= 1
+~ For a circular orbit $L=m\sqrt{GMr}$ and $T\propto r^{3/2}$.
+> $\sqrt{\dfrac{r_1}{r_2}}=\dfrac{L_1}{L_2}\cdot\dfrac{m_2}{m_1}=\dfrac{3m_2}{m_1}$.
+> $\dfrac{T_1}{T_2}=\left(\sqrt{\dfrac{r_1}{r_2}}\right)^3=27\left(\dfrac{m_2}{m_1}\right)^3$.
+! $T$ depends on the cube of $\sqrt r$, so the factor 3 is also cubed.
+@ p2404081-9|Magnetism and matter
+Which statement about paramagnetic substances is NOT right?
+- They are strongly attracted by a magnetic field
+- Their susceptibility is small and positive
+- Their atomic moments tend to line up with the field
+- Their susceptibility falls as the temperature rises
+= 1
+~ Paramagnetism is a weak effect.
+> Strong attraction is the mark of ferromagnetic substances.
+> Paramagnetic ones are attracted only weakly, with a small positive susceptibility that varies as $\dfrac1T$.
+! Paramagnetic and ferromagnetic substances are both attracted. The difference is in strength.
+@ p2404081-10|Rotational motion
+If the Earth shrank so that its radius became $\dfrac34$ of the present value, with its mass unchanged, a day would last
+- 13 h 30 min
+- 13 h 20 min
+- 18 h
+- 16 h 10 min
+= 1
+~ Angular momentum is conserved and $I\propto R^2$.
+> $\dfrac{R^2}T$ stays constant, so $T'=24\times\dfrac9{16}=13.5$ h.
+> This is 13 h 30 min.
+! Using $R$ and not $R^2$ gives 18 h.
+@ p2404081-11|Electromagnetic waves
+Light of intensity $360\ \mathrm{W/cm^2}$ falls normally on a perfectly absorbing surface and exerts an average force of $2.4\times10^{-4}$ N. The area of the surface is
+- $0.02\ \mathrm{m^2}$
+- $0.2\ \mathrm{m^2}$
+- $2\ \mathrm{m^2}$
+- $20\ \mathrm{m^2}$
+= 1
+~ For a perfect absorber $F=\dfrac{IA}c$.
+> $I=360\times10^4\ \mathrm{W/m^2}$.
+> $A=\dfrac{2.4\times10^{-4}\times3\times10^8}{3.6\times10^6}=0.02\ \mathrm{m^2}$.
+! $1\ \mathrm{W/cm^2}=10^4\ \mathrm{W/m^2}$.
+@ p2404081-12|Experimental skills
+The diameter of an 8.635 g sphere is measured with vernier callipers in which 10 vernier divisions equal 9 main scale divisions of 1 mm each. The main scale reads 2 cm and the 2nd vernier division lines up. The density of the sphere is about
+- $2.2\ \mathrm{g/cm^3}$
+- $2.0\ \mathrm{g/cm^3}$
+- $2.5\ \mathrm{g/cm^3}$
+- $1.75\ \mathrm{g/cm^3}$
+= 2
+~ The least count is 0.1 mm, so the vernier adds 0.2 mm.
+> Diameter $=2.02$ cm and radius $=1.01$ cm.
+> Volume $=\dfrac43\pi(1.01)^3=4.316\ \mathrm{cm^3}$.
+> Density $=\dfrac{8.635}{4.316}=2.0\ \mathrm{g/cm^3}$.
+! Use the radius in the volume formula, not the diameter.
+@ p2404081-13|Work, energy and power
+Bodies of mass 400 g, 1.2 kg and 1.6 kg have equal momenta. Their kinetic energies are in the ratio
+- $1:3:4$
+- $4:3:1$
+- $12:4:3$
+- $3:4:12$
+= 3
+~ $K=\dfrac{p^2}{2m}$, so at equal momentum $K\propto\dfrac1m$.
+> The masses are in the ratio $1:3:4$.
+> $1:\dfrac13:\dfrac14=12:4:3$.
+! The lightest body has the most kinetic energy.
+@ p2404081-14|Work, energy and power
+Bodies of mass 400 g, 1.2 kg and 1.6 kg have equal kinetic energies. Their momenta are in the ratio
+- $1:\sqrt5:2$
+- $1:\sqrt3:5$
+- $1:\sqrt3:2$
+- $1:\sqrt3:3$
+= 3
+~ $p=\sqrt{2mK}$, so at equal energy $p\propto\sqrt m$.
+> The masses are in the ratio $1:3:4$.
+> The momenta are in the ratio $1:\sqrt3:2$.
+! Here the heaviest body has the most momentum.
+@ p2404081-15|Wave optics
+Light of wavelength 6000 pm falls on a slit 3 mm wide. The angular position of the 2nd minimum is $N\times10^{-6}$ rad. Find $N$.
+= 4
+~ Minima of a single slit are at $a\sin\theta=n\lambda$.
+> $\theta\approx\dfrac{2\lambda}a=\dfrac{2\times6\times10^{-9}}{3\times10^{-3}}$.
+> This is $4\times10^{-6}$ rad.
+! 6000 pm is $6\times10^{-9}$ m. Do not read it as 6000 Å.
+@ p2404081-16|Wave optics
+Light of wavelength 600 nm falls normally on a slit 0.03 cm wide. At the second minimum the angle $\theta$ satisfies $\sin\theta=$
+- $0.004$
+- $0.001$
+- $0.002$
+- $0.003$
+= 1
+~ The $n$th minimum is at $a\sin\theta=n\lambda$.
+> $\sin\theta=\dfrac{2\times600\times10^{-9}}{3\times10^{-4}}=4\times10^{-3}$.
+! $\left(n+\dfrac12\right)\lambda$ gives the secondary maxima, not the minima.
+@ p2404081-17|Kinetic theory
+The molar heat capacities at constant volume of a monoatomic and a rigid diatomic gas are in the ratio $\dfrac ab$ in lowest terms. Find $a+b$.
+= 8
+~ $C_V=\dfrac f2R$ with $f$ the number of degrees of freedom.
+> $f=3$ for the monoatomic gas and 5 for the diatomic gas.
+> The ratio is $\dfrac35$, so $a+b=8$.
+! $\dfrac57$ is the ratio of the values of $C_P$.
+@ p2404081-18|Current electricity
+A conductor has resistance $10\ \Omega$ at $0{}^\circ\mathrm{C}$ and $10.2\ \Omega$ at $100{}^\circ\mathrm{C}$. At what temperature is it $10.95\ \Omega$?
+- $234$ K
+- $500$ K
+- $748$ K
+- $900$ K
+= 3
+~ The resistance rises in proportion to the temperature in Celsius.
+> It rises by $0.2\ \Omega$ for every $100{}^\circ\mathrm{C}$.
+> A rise of $0.95\ \Omega$ needs $475{}^\circ\mathrm{C}$.
+> $475+273=748$ K.
+! The answer is asked in kelvin.
+@ p2404081-19|Electrostatics
+Two charged conducting spheres of radii $a$ and $b$, far apart, are joined by a thin wire. The ratio of their charges is
+- $\dfrac ab$
+- $\dfrac ba$
+- $ab$
+- $\dfrac{a^2}{b^2}$
+= 1
+~ Charge flows until the potentials are equal.
+> $\dfrac{kQ_a}a=\dfrac{kQ_b}b$.
+> $\dfrac{Q_a}{Q_b}=\dfrac ab$.
+! $\dfrac ba$ is the ratio of the surface charge densities.
+@ c2404081-1|d- and f-block elements
+$[\mathrm{Fe(H_2O)_6}]^{2+}$ and $[\mathrm{Cu(H_2O)_6}]^{2+}$ are, in that order,
+- diamagnetic and diamagnetic
+- paramagnetic and paramagnetic
+- diamagnetic and paramagnetic
+- paramagnetic and diamagnetic
+= 2
+~ Water is a weak field ligand. Look for unpaired electrons.
+> $\mathrm{Fe^{2+}}$ is $3d^6$ with 4 unpaired electrons in a weak field.
+> $\mathrm{Cu^{2+}}$ is $3d^9$, which always has 1 unpaired electron.
+! $3d^6$ is diamagnetic only with strong field ligands such as $\mathrm{CN^-}$.
+@ c2404081-2|p-block elements
+Statement I: The stability of the +1 oxidation state increases in the order $\mathrm{Ga<In<Tl}$. Statement II: The stability of the +1 state increases down group 13 because of the inert pair effect.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Down the group the $ns^2$ pair takes less and less part in bonding.
+> The inner $d$ and $f$ electrons shield poorly, so the $ns^2$ pair is held tightly in heavy atoms.
+> Thallium is therefore most stable as $\mathrm{Tl^+}$. Both statements are true.
+! For aluminium and gallium +3 is the common state.
+@ c2404081-3|Coordination compounds
+One mole of $\mathrm{CoCl_3\cdot}x\mathrm{NH_3}$, in which cobalt is six-coordinate, gives two moles of $\mathrm{AgCl}$ with excess $\mathrm{AgNO_3}$. The oxidation state of Co plus $x$ equals
+- $7$
+- $8$
+- $9$
+- $10$
+= 2
+~ Two chlorides are outside the coordination sphere, so one is inside.
+> The six places hold 1 chloride and 5 ammonia molecules: $[\mathrm{Co(NH_3)_5Cl}]\mathrm{Cl_2}$.
+> $x=5$ and cobalt is +3, so the sum is 8.
+! The chloride bound to cobalt does not react with silver nitrate.
+@ c2404081-4|Equilibrium
+$\mathrm{X\rightleftharpoons Y}$, $\mathrm{Y\rightleftharpoons Z}$ and $\mathrm{Z\rightleftharpoons W}$ have equilibrium constants 1, 2 and 4. For $\mathrm{X\rightleftharpoons W}$ it is
+- $12$
+- $8$
+- $2$
+- $4$
+= 2
+~ When reactions are added, their equilibrium constants are multiplied.
+> $\dfrac{[\mathrm W]}{[\mathrm X]}=\dfrac{[\mathrm Y]}{[\mathrm X]}\cdot\dfrac{[\mathrm Z]}{[\mathrm Y]}\cdot\dfrac{[\mathrm W]}{[\mathrm Z]}$.
+> $K=1\times2\times4=8$.
+! Adding the constants gives 7, which has no meaning here.
+@ c2404081-5|Organic analysis
+Which compound does not react with Hinsberg's reagent in the test for amines?
+- $\mathrm{CH_3CH_2NH_2}$
+- $\mathrm{CH_3CONH_2}$
+- $\mathrm{CH_3NHCH_3}$
+- $\mathrm{C_6H_5NH_2}$
+= 2
+~ The reagent, benzenesulphonyl chloride, needs a nucleophilic nitrogen with an N–H bond.
+> In ethanamide the lone pair on nitrogen is spread onto the C=O group, so it is a very weak nucleophile.
+> The other three are primary or secondary amines and react.
+! An N–H bond alone is not enough. The lone pair must be free.
+@ c2404081-6|Mole concept
+Find the mass of $\mathrm{O_2}$ in g needed to burn 900 g of glucose completely.
+= 960
+~ $\mathrm{C_6H_{12}O_6+6O_2\to6CO_2+6H_2O}$.
+> $\dfrac{900}{180}=5$ mol of glucose.
+> It needs 30 mol of $\mathrm{O_2}$, which is $30\times32=960$ g.
+! Use 32 g/mol for $\mathrm{O_2}$, not 16.
+@ c2404081-7|Solutions
+10 g of a salt $\mathrm{AB_2}$ (200 g/mol) in 100 g of water boils at $100.52{}^\circ\mathrm{C}$. With $K_b=0.52\ \mathrm{K\,kg\,mol^{-1}}$ and pure water boiling at $100{}^\circ\mathrm{C}$, the degree of dissociation is
+- $0.5$
+- $1$
+- $0.25$
+- $0.75$
+= 1
+~ Find the van't Hoff factor from the rise in boiling point.
+> Molality $=\dfrac{10/200}{0.1}=0.5$ mol/kg.
+> $0.52=i\times0.52\times0.5$ gives $i=2$.
+> $\mathrm{AB_2}$ gives 3 ions, so $1+2\alpha=2$ and $\alpha=0.5$.
+! $i=2$ does not mean complete dissociation here. That would need $i=3$.
+@ c2404081-8|p-block elements
+Which halogen does not disproportionate?
+- $\mathrm{F_2}$
+- $\mathrm{Cl_2}$
+- $\mathrm{Br_2}$
+- $\mathrm{I_2}$
+= 1
+~ In disproportionation one element goes to both a higher and a lower oxidation state.
+> Fluorine is the most electronegative element, so it has no positive oxidation state.
+> The other three disproportionate in alkali.
+! Fluorine does react with alkali, but only as an oxidising agent.
+@ c2404081-9|Chemical bonding
+Which pair of shapes is right?
+- $\mathrm{NH_3}$ pyramidal, $\mathrm{CH_4}$ square pyramidal
+- $\mathrm{BrF_5}$ square pyramidal, $\mathrm{CH_4}$ tetrahedral
+- $\mathrm{PCl_5}$ trigonal pyramidal, $\mathrm{BrF_5}$ octahedral
+- $\mathrm{NH_3}$ pyramidal, $\mathrm{BrF_5}$ tetrahedral
+= 2
+~ Count bond pairs and lone pairs on the central atom.
+> $\mathrm{BrF_5}$ has 5 bond pairs and 1 lone pair: square pyramidal.
+> $\mathrm{CH_4}$ has 4 bond pairs: tetrahedral.
+> $\mathrm{PCl_5}$ is trigonal bipyramidal and $\mathrm{NH_3}$ is pyramidal.
+! The electron pairs of $\mathrm{BrF_5}$ are octahedral, but its shape leaves out the lone pair.
+@ c2404081-10|Atomic structure
+The frequency of radiation of wavelength 3 pm is
+- $10^{19}\ \mathrm{s^{-1}}$
+- $10^{20}\ \mathrm{s^{-1}}$
+- $10^{21}\ \mathrm{s^{-1}}$
+- $10^{18}\ \mathrm{s^{-1}}$
+= 2
+~ $\nu=\dfrac c\lambda$.
+> $\lambda=3\times10^{-12}$ m.
+> $\nu=\dfrac{3\times10^8}{3\times10^{-12}}=10^{20}\ \mathrm{s^{-1}}$.
+! Pico is $10^{-12}$, and nano is $10^{-9}$.
+@ c2404081-11|Organic analysis
+Match the species from qualitative analysis with their colours. (A) $[\mathrm{Fe(SCN)}]^{2+}$ (B) $[\mathrm{Fe(CN)_5NOS}]^{4-}$ (C) $\mathrm{Fe_4[Fe(CN)_6]_3\cdot}x\mathrm{H_2O}$ (D) $\mathrm{(NH_4)_3PO_4\cdot12MoO_3}$. (I) Yellow (II) Blood red (III) Prussian blue (IV) Violet
+- A-II, B-III, C-IV, D-I
+- A-II, B-IV, C-III, D-I
+- A-I, B-III, C-IV, D-II
+- A-III, B-I, C-II, D-IV
+= 2
+~ These are the final products of the tests on sodium fusion extract.
+> Thiocyanate with iron(III) gives blood red: nitrogen and sulphur both present.
+> Sulphide with nitroprusside gives violet. Cyanide gives Prussian blue.
+> Phosphate with ammonium molybdate gives a yellow precipitate.
+! Blood red and Prussian blue both come from iron. The ligand decides the colour.
