@@ -1,0 +1,723 @@
+# JEE Main 2024 · 27 Jan, Shift 2
+@ m2401272-1|Inverse trigonometric functions
+How many positive real $x$ satisfy $\tan^{-1}x+\tan^{-1}2x=\dfrac\pi4$?
+- more than $2$
+- $1$
+- $2$
+- $0$
+= 2
+~ Take the tangent of both sides and keep only the positive root.
+> $\dfrac{3x}{1-2x^2}=1$ gives $2x^2+3x-1=0$.
+> $x=\dfrac{-3\pm\sqrt{17}}4$, and only $\dfrac{\sqrt{17}-3}4\approx0.28$ is positive.
+> Here $2x^2<1$, so the formula is valid and there is 1 solution.
+! The negative root makes the left side negative, so it must be dropped.
+@ m2401272-2|Vectors
+$A(2,2,1)$, $B(1,2,2)$ and $C(2,1,2)$ are the vertices of a triangle. $l_1,l_2,l_3$ are the distances of its orthocentre from $AB$, $BC$ and $CA$. Find $l_1^2+l_2^2+l_3^2$.
+- $\dfrac15$
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac13$
+= 2
+~ Check the side lengths: the triangle is equilateral.
+> $AB=BC=CA=\sqrt2$, so the orthocentre is also the incentre.
+> Inradius $=\dfrac{\sqrt2}{2\sqrt3}=\dfrac1{\sqrt6}$.
+> The sum is $3\times\dfrac16=\dfrac12$.
+! Use the inradius (one third of the height), not the circumradius.
+@ m2401272-3|Limits and continuity
+$f(x)=\dfrac x2+\dfrac2x$ on $(0,2)$. Let $g(x)=\min\{f(t):0<t\le x\}$ for $0<x\le1$ and $g(x)=\dfrac32+x$ for $1<x<2$. Then $g$ is
+- continuous but not differentiable at $x=1$
+- not continuous for all $x\in(0,2)$
+- neither continuous nor differentiable at $x=1$
+- continuous and differentiable on $(0,2)$
+= 1
+~ $f$ is decreasing on $(0,2)$, so its least value on $(0,x]$ is $f(x)$.
+> So $g(x)=\dfrac x2+\dfrac2x$ on $(0,1]$ and $g(1)=\dfrac52$.
+> The right limit is $\dfrac32+1=\dfrac52$, so $g$ is continuous.
+> Left derivative $=\dfrac12-2=-\dfrac32$, right derivative $=1$, so it is not differentiable at 1.
+! Equal limits give continuity only. The slopes must be compared separately.
+@ m2401272-4|Probability
+An urn has 6 white and 9 black balls. Four balls are drawn, and then four more, without replacement. Find the probability that the first four are all white and the next four are all black.
+- $\dfrac5{256}$
+- $\dfrac2{715}$
+- $\dfrac3{715}$
+- $\dfrac3{256}$
+= 3
+~ Multiply the chance of the first draw by the chance of the second draw given the first.
+> First: $\dfrac{{}^6C_4}{{}^{15}C_4}=\dfrac{15}{1365}=\dfrac1{91}$.
+> Second, from 11 balls: $\dfrac{{}^9C_4}{{}^{11}C_4}=\dfrac{126}{330}=\dfrac{21}{55}$.
+> Product $=\dfrac3{715}$.
+! After the first draw only 11 balls are left.
+@ m2401272-5|Three-dimensional geometry
+$(\alpha,\beta,\gamma)$ is the image of $(1,0,7)$ in the line $\dfrac x1=\dfrac{y-1}2=\dfrac{z-2}3$. A line through $(\alpha,\beta,\gamma)$ makes $\dfrac{2\pi}3$ with the $y$-axis, $\dfrac{3\pi}4$ with the $z$-axis and an acute angle with the $x$-axis. Which point lies on it?
+- $(1,-2,1+\sqrt2)$
+- $(2,1,2-\sqrt2)$
+- $(3,4,3-2\sqrt2)$
+- $(3,-4,3+2\sqrt2)$
+= 3
+~ Find the foot of the perpendicular, then the image, then the direction cosines.
+> Foot $(t,1+2t,2+3t)$: $(t-1)+2(1+2t)+3(3t-5)=0$ gives $t=1$, so the foot is $(1,3,5)$ and the image is $(1,6,3)$.
+> $m=-\dfrac12$, $n=-\dfrac1{\sqrt2}$, so $l=\dfrac12$.
+> The line is $(1+k,\;6-k,\;3-\sqrt2k)$, and $k=2$ gives $(3,4,3-2\sqrt2)$.
+! The angle with the $x$-axis is acute, so $l=+\dfrac12$.
+@ m2401272-6|Sets and relations
+Sets $A$ and $B$ have $m$ and $n$ elements. $A$ has 56 more subsets than $B$. Find the distance of $P(m,n)$ from $Q(-2,-3)$.
+- $10$
+- $6$
+- $4$
+- $8$
+= 1
+~ Solve $2^m-2^n=56$ in whole numbers.
+> $2^n(2^{m-n}-1)=8\times7$, so $n=3$ and $m=6$.
+> Distance $=\sqrt{8^2+6^2}=10$.
+! $2^n$ is the even part 8, and the odd part 7 gives $m-n=3$.
+@ m2401272-7|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2-x-1=0$ and $S_n=2023\alpha^n+2024\beta^n$. Then
+- $S_{12}=S_1+S_{10}$
+- $2S_{11}=S_{12}+S_{10}$
+- $S_{11}=S_{10}+S_{12}$
+- $S_{12}=S_{11}+S_{10}$
+= 4
+~ Each root satisfies $x^n=x^{n-1}+x^{n-2}$.
+> Multiply $\alpha^2=\alpha+1$ by $2023\alpha^{10}$ and $\beta^2=\beta+1$ by $2024\beta^{10}$.
+> Adding gives $S_{12}=S_{11}+S_{10}$.
+! The different multipliers 2023 and 2024 do not change the relation.
+@ m2401272-8|Conic sections
+$e_1$ is the eccentricity of $\dfrac{x^2}{16}-\dfrac{y^2}9=1$. The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ ($a>b$) passes through the foci of this hyperbola, and its eccentricity $e_2$ satisfies $e_1e_2=1$. Find the length of the chord of the ellipse parallel to the $x$-axis through $(0,2)$.
+- $4\sqrt5$
+- $\dfrac{8\sqrt5}3$
+- $\dfrac{10\sqrt5}3$
+- $3\sqrt5$
+= 3
+~ The foci of the hyperbola give $a$, and $e_2$ gives $b$.
+> $e_1=\dfrac54$ and the foci are $(\pm5,0)$, so $a=5$ and $e_2=\dfrac45$, which gives $b=3$.
+> At $y=2$: $x=\pm5\sqrt{1-\dfrac49}=\pm\dfrac{5\sqrt5}3$.
+> Length $=\dfrac{10\sqrt5}3$.
+! The chord is twice the value of $x$.
+@ m2401272-9|Sequences and series
+Find the 20th term from the end of the progression $20,\;19\dfrac14,\;18\dfrac12,\;17\dfrac34,\;\dots,\;-129\dfrac14$.
+- $-118$
+- $-115$
+- $-110$
+- $-100$
+= 2
+~ Read the progression backwards: it starts at the last term with the opposite common difference.
+> The common difference is $-\dfrac34$.
+> 20th from the end $=-129.25+19\times0.75=-115$.
+! Use 19 steps, not 20.
+@ m2401272-10|Functions
+$f(x)=\dfrac{2x+3}{2x+1}$ for $x\ne-\dfrac12$ and $g(x)=\dfrac{|x|+1}{2x+5}$ for $x\ne-\dfrac52$. The domain of $f(g(x))$ is
+- $\mathbb R-\left\{-\dfrac52\right\}$
+- $\mathbb R$
+- $\mathbb R-\left\{-\dfrac74\right\}$
+- $\mathbb R-\left\{-\dfrac52,-\dfrac74\right\}$
+= 1
+~ We need $x\ne-\dfrac52$ and $g(x)\ne-\dfrac12$.
+> $g(x)=-\dfrac12$ means $2|x|+2=-2x-5$.
+> For $x\ge0$: $x=-\dfrac74$, which is not allowed. For $x<0$: $2=-5$, impossible.
+> So only $-\dfrac52$ is left out.
+! $x=-\dfrac74$ comes from the case $x\ge0$, so it is not a solution.
+@ m2401272-11|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{3+\alpha\sin x+\beta\cos x+\log_e(1-x)}{3\tan^2x}=\dfrac13$. Find $2\alpha-\beta$.
+- $2$
+- $7$
+- $5$
+- $1$
+= 3
+~ Expand up to $x^2$. The constant and the $x$ term must vanish.
+> Constant: $3+\beta=0$. Coefficient of $x$: $\alpha-1=0$.
+> Coefficient of $x^2$: $-\dfrac\beta2-\dfrac12=1$, and $\dfrac13$ is confirmed.
+> $2\alpha-\beta=2+3=5$.
+! $\log_e(1-x)=-x-\dfrac{x^2}2-\dots$: both terms are negative.
+@ m2401272-12|Differential equations
+$(x^2-4)\,dy=(y^2-3y)\,dx$ for $x>2$, $y(4)=\dfrac32$, and the slope of the curve is never zero. Find $y(10)$.
+- $\dfrac3{1+8^{1/4}}$
+- $\dfrac3{1+2\sqrt2}$
+- $\dfrac3{1-2\sqrt2}$
+- $\dfrac3{1-8^{1/4}}$
+= 1
+~ Separate the variables and use partial fractions on both sides.
+> $\dfrac13\ln\left|\dfrac{y-3}y\right|=\dfrac14\ln\dfrac{x-2}{x+2}+C$.
+> At $x=4$: $0=\dfrac14\ln\dfrac13+C$, so $C=\dfrac14\ln3$.
+> At $x=10$: $\ln\dfrac{3-y}y=\dfrac34\ln\left(\dfrac23\cdot3\right)=\dfrac34\ln2$, so $y=\dfrac3{1+8^{1/4}}$.
+! $y$ stays between 0 and 3, so the modulus opens as $3-y$.
+@ m2401272-13|Trigonometry
+$2\tan^2\theta-5\sec\theta=1$ has exactly 7 solutions in $\left[0,\dfrac{n\pi}2\right]$, and $n$ is the least such natural number. Find $\displaystyle\sum_{k=1}^n\dfrac k{2^k}$.
+- $\dfrac{2^{14}-14}{2^{15}}$
+- $\dfrac{2^{14}-15}{2^{13}}$
+- $\dfrac{2^{15}-15}{2^{14}}$
+- $1-\dfrac{15}{2^{13}}$
+= 2
+~ Solve for $\sec\theta$, count the solutions, then sum the series.
+> $2\sec^2\theta-5\sec\theta-3=0$ gives $\sec\theta=3$ (the value $-\dfrac12$ is impossible).
+> There are 2 solutions in each $2\pi$. The 7th lies in $\left(6\pi,\dfrac{13\pi}2\right)$, so $n=13$.
+> $\displaystyle\sum_{k=1}^n\dfrac k{2^k}=2-\dfrac{n+2}{2^n}=2-\dfrac{15}{2^{13}}=\dfrac{2^{14}-15}{2^{13}}$.
+! $\cos\theta=\dfrac13$ has solutions in the 1st and 4th quadrants only.
+@ m2401272-14|Application of derivatives
+$g(x)=3f\left(\dfrac x3\right)+f(3-x)$ with $f''(x)>0$ on $(0,3)$. $g$ decreases on $(0,\alpha)$ and increases on $(\alpha,3)$. Find $8\alpha$.
+- $24$
+- $0$
+- $18$
+- $20$
+= 3
+~ $f'$ is increasing, so comparing its values is the same as comparing the inputs.
+> $g'(x)=f'\left(\dfrac x3\right)-f'(3-x)$.
+> This is zero when $\dfrac x3=3-x$, so $x=\dfrac94$.
+> $8\alpha=18$.
+! The factor 3 cancels with the $\dfrac13$ from the chain rule.
+@ m2401272-15|Coordinate geometry
+$R$ is the region between $3x-y+1=0$ and $x+2y-5=0$ that contains the origin. Find all $a$ for which $(a^2,a+1)$ is inside $R$.
+- $(-3,-1)\cup\left(-\dfrac13,1\right)$
+- $(-3,0)\cup\left(-\dfrac13,1\right)$
+- $(-3,0)\cup\left(\dfrac13,1\right)$
+- $(-3,-1)\cup\left(\dfrac13,1\right)$
+= 3
+~ The point must be on the same side of each line as the origin.
+> $3a^2-(a+1)+1>0$ gives $a(3a-1)>0$, so $a<0$ or $a>\dfrac13$.
+> $a^2+2(a+1)-5<0$ gives $(a+3)(a-1)<0$, so $-3<a<1$.
+> Together: $(-3,0)\cup\left(\dfrac13,1\right)$.
+! Put the origin into each line first to get the right sign.
+@ m2401272-16|Permutations and combinations
+Let $\alpha=\dfrac{(4!)!}{(4!)^{3!}}$ and $\beta=\dfrac{(5!)!}{(5!)^{4!}}$. Then
+- $\alpha\in\mathbb N$ and $\beta\notin\mathbb N$
+- $\alpha\notin\mathbb N$ and $\beta\in\mathbb N$
+- $\alpha\in\mathbb N$ and $\beta\in\mathbb N$
+- $\alpha\notin\mathbb N$ and $\beta\notin\mathbb N$
+= 3
+~ Each number counts the ways to put different things into labelled groups of equal size.
+> $\alpha=\dfrac{24!}{(4!)^6}$: ways to put 24 things into 6 labelled groups of 4.
+> $\beta=\dfrac{120!}{(5!)^{24}}$: ways to put 120 things into 24 labelled groups of 5.
+> A count is a whole number, so both are natural.
+! $3!=6$ and $4!=24$ are exactly the numbers of groups needed.
+@ m2401272-17|Indefinite integration
+$\displaystyle\int\dfrac{x^8-x^2}{(x^{12}+3x^6+1)\tan^{-1}\left(x^3+\dfrac1{x^3}\right)}\,dx$ equals ($C$ is a constant)
+- $\dfrac13\log_e\left|\tan^{-1}\left(x^3+\dfrac1{x^3}\right)\right|+C$
+- $\dfrac12\log_e\left|\tan^{-1}\left(x^3+\dfrac1{x^3}\right)\right|+C$
+- $\log_e\left|\tan^{-1}\left(x^3+\dfrac1{x^3}\right)\right|+C$
+- $3\log_e\left|\tan^{-1}\left(x^3+\dfrac1{x^3}\right)\right|+C$
+= 1
+~ Put $u=\tan^{-1}\left(x^3+\dfrac1{x^3}\right)$.
+> $1+\left(x^3+\dfrac1{x^3}\right)^2=\dfrac{x^{12}+3x^6+1}{x^6}$.
+> $\dfrac{du}{dx}=\dfrac{3x^2-3x^{-4}}{1+(x^3+x^{-3})^2}=\dfrac{3(x^8-x^2)}{x^{12}+3x^6+1}$.
+> The integral is $\dfrac13\displaystyle\int\dfrac{du}u$.
+! Do not lose the factor 3 from the derivative of $x^3$.
+@ m2401272-18|Definite integration
+For $0<a<1$, $\displaystyle\int_0^\pi\dfrac{dx}{1-2a\cos x+a^2}$ equals
+- $\dfrac{\pi^2}{\pi+a^2}$
+- $\dfrac{\pi^2}{\pi-a^2}$
+- $\dfrac\pi{1-a^2}$
+- $\dfrac\pi{1+a^2}$
+= 3
+~ Use $\displaystyle\int_0^\pi\dfrac{dx}{p-q\cos x}=\dfrac\pi{\sqrt{p^2-q^2}}$ for $p>|q|$.
+> $p=1+a^2$ and $q=2a$.
+> $p^2-q^2=(1-a^2)^2$, so the value is $\dfrac\pi{1-a^2}$.
+! As $a<1$, the square root is $1-a^2$ and not $a^2-1$.
+@ m2401272-19|Vectors
+$A(2,-3,3)$, $B(2,2,3)$ and $C(-1,1,3)$. The bisector of angle $BAC$ meets $BC$ at $D$, and $AD=l$. Find $2l^2$.
+- $49$
+- $42$
+- $50$
+- $45$
+= 4
+~ Compare $AB$ and $AC$: if they are equal, $D$ is the midpoint of $BC$.
+> $AB=5$ and $AC=\sqrt{9+16}=5$.
+> $D=\left(\dfrac12,\dfrac32,3\right)$ and $l^2=\dfrac94+\dfrac{81}4=\dfrac{45}2$.
+> $2l^2=45$.
+! In general $D$ divides $BC$ in the ratio $AB:AC$. It is the midpoint only because the sides are equal.
+@ m2401272-20|Statistics
+15 observations have mean 12 and standard deviation 3. One value was read as 10 in place of 12. If $\mu$ and $\sigma^2$ are the correct mean and variance, find $15(\mu+\mu^2+\sigma^2)$.
+= 2521
+~ $15\mu$ is the correct sum and $15(\mu^2+\sigma^2)$ is the correct sum of squares.
+> Correct sum: $180-10+12=182$.
+> Sum of squares: $15(9+144)=2295$, corrected to $2295-100+144=2339$.
+> Total $=182+2339=2521$.
+! There is no need to find $\mu$ and $\sigma^2$ separately, which avoids fractions.
+@ m2401272-21|Binomial theorem
+Find the coefficient of $x^{2012}$ in $(1-x)^{2008}(1+x+x^2)^{2007}$.
+= 0
+~ Use $(1-x)(1+x+x^2)=1-x^3$.
+> The product is $(1-x)(1-x^3)^{2007}$.
+> Its powers are of the form $3k$ or $3k+1$.
+> $2012=3\times670+2$, so the coefficient is 0.
+! One factor $(1-x)$ is left over, because the powers are 2008 and 2007.
+@ m2401272-22|Area under curves
+$A$ is the area of the region $0\le y\le\min\{2x,\;6x-x^2\}$. Find $12A$.
+= 304
+~ The line is lower up to $x=4$, and the parabola is lower after that.
+> $2x=6x-x^2$ at $x=4$.
+> $A=\displaystyle\int_0^42x\,dx+\int_4^6(6x-x^2)\,dx=16+\dfrac{28}3=\dfrac{76}3$.
+> $12A=304$.
+! The parabola meets the $x$-axis at 6, so the region ends there.
+@ m2401272-23|Coordinate geometry
+The lines $2x-y+3=0$, $6x+3y+1=0$ and $\alpha x+2y-2=0$ do not form a triangle. $p$ is the sum of the squares of all such real $\alpha$. Find the greatest integer not more than $p$.
+= 32
+~ No triangle forms if two lines are parallel or if all three meet at a point.
+> Parallel to the first: $\alpha=-4$. Parallel to the second: $\alpha=4$.
+> The first two meet at $\left(-\dfrac56,\dfrac43\right)$, so $-\dfrac{5\alpha}6+\dfrac83-2=0$ and $\alpha=\dfrac45$.
+> $p=16+16+0.64=32.64$.
+! Do not forget the case where the three lines are concurrent.
+@ m2401272-24|Matrices and determinants
+$A$ is a $2\times2$ real matrix and the roots of $|A-xI|=0$ are $-1$ and $3$. Find the trace of $A^2$.
+= 10
+~ The trace of $A^2$ is the sum of the squares of the eigenvalues.
+> $(-1)^2+3^2=10$.
+> Check: $(\mathrm{tr}A)^2-2|A|=4+6=10$.
+! The trace of $A^2$ is not the square of the trace of $A$.
+@ m2401272-25|Circles
+The circle $(x-\alpha)^2+(y-\beta)^2=50$ with $\alpha,\beta>0$ touches $x+y=0$ at $P$, and $OP=4\sqrt2$ where $O$ is the origin. Find $(\alpha+\beta)^2$.
+= 100
+~ The distance of the centre from a tangent is the radius.
+> $\dfrac{|\alpha+\beta|}{\sqrt2}=\sqrt{50}$.
+> $(\alpha+\beta)^2=100$.
+! $OP$ is needed only to find $\alpha$ and $\beta$ separately.
+@ m2401272-26|Differential equations
+The curve through $(2,1)$ with $\dfrac{dy}{dx}=\dfrac{x+y-2}{x-y}$ is $\tan^{-1}\left(\dfrac{y-1}{x-1}\right)-\dfrac1\beta\log_e\left(\alpha+\left(\dfrac{y-1}{x-1}\right)^2\right)=\log_e|x-1|$. Find $5\beta+\alpha$.
+= 11
+~ Shift the origin to $(1,1)$ to make the equation homogeneous.
+> With $X=x-1$, $Y=y-1=vX$: $v+X\dfrac{dv}{dX}=\dfrac{1+v}{1-v}$, so $\dfrac{1-v}{1+v^2}\,dv=\dfrac{dX}X$.
+> $\tan^{-1}v-\dfrac12\log_e(1+v^2)=\log_e|X|+C$, and $(2,1)$ gives $C=0$.
+> $\alpha=1$, $\beta=2$, so $5\beta+\alpha=11$.
+! Find the point where both $x+y-2$ and $x-y$ are zero before shifting.
+@ p2401272-1|Circular motion
+A ball on a thread swings in a vertical plane. Its acceleration has the same size at the extreme position and at the lowest position. The angle of the thread with the vertical at the extreme position is
+- $\tan^{-1}\sqrt2$
+- $2\tan^{-1}\dfrac12$
+- $\tan^{-1}\dfrac12$
+- $2\tan^{-1}\dfrac1{\sqrt5}$
+= 2
+~ At the extreme only the tangential part exists. At the lowest point only the centripetal part exists.
+> Extreme: $a=g\sin\theta$. Lowest: $a=\dfrac{v^2}l=2g(1-\cos\theta)$.
+> $\sin\theta=2(1-\cos\theta)$ gives $\tan\dfrac\theta2=\dfrac12$.
+> $\theta=2\tan^{-1}\dfrac12$.
+! The speed is zero at the extreme, so there is no centripetal part there.
+@ p2401272-2|Laws of motion
+Statement I: The limiting force of static friction depends on the area of contact and not on the materials. Statement II: The force of kinetic friction does not depend on the area of contact and depends on the materials.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Friction depends on the normal force and on the nature of the surfaces.
+> $f=\mu N$, and $\mu$ depends on the two materials, not on the area.
+> So Statement I is false and Statement II is true.
+! A larger area lowers the pressure, but the friction force stays the same.
+@ p2401272-3|Alternating current
+A transformer has 230 V, 50 Hz at its primary, and its turns ratio (primary to secondary) is $10:1$. A $46\ \Omega$ load is joined to the secondary. Find the power used in the load.
+- $12.5$ W
+- $10.0$ W
+- $11.5$ W
+- $12.0$ W
+= 3
+~ Find the secondary voltage first.
+> $V_s=\dfrac{230}{10}=23$ V.
+> $P=\dfrac{23^2}{46}=11.5$ W.
+! The load sees 23 V, not 230 V.
+@ p2401272-4|Rotational motion
+A uniform iron bar of weight 12 kg has one end on the ground and the other on a man's shoulder. It makes $60^\circ$ with the horizontal, and the man supports it with a vertical force. What weight does he feel?
+- $6$ kg
+- $12$ kg
+- $3$ kg
+- $6\sqrt3$ kg
+= 1
+~ Take torques about the end on the ground.
+> $N\,L\cos60^\circ=12\times\dfrac L2\cos60^\circ$.
+> $N=6$ kg-wt.
+! Both forces are vertical, so the angle cancels.
+@ p2401272-5|Gravitation
+Assertion: The angular velocity of the Moon about the Earth is greater than that of the Earth about the Sun. Reason: The Moon takes less time to go round the Earth than the Earth takes to go round the Sun.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Use $\omega=\dfrac{2\pi}T$.
+> The Moon takes about 27 days and the Earth about 365 days.
+> A smaller $T$ means a larger $\omega$, so the reason explains the assertion.
+! Do not mix up angular speed with linear speed: the Earth's linear speed is the larger one.
+@ p2401272-6|Atoms and nuclei
+The atomic masses are ${}^{12}\mathrm C=12.000000$ u and ${}^{13}\mathrm C=13.003354$ u, and the neutron mass is $1.008665$ u. The energy needed to remove a neutron from ${}^{13}\mathrm C$ is about
+- $62.5$ MeV
+- $6.25$ MeV
+- $4.95$ MeV
+- $49.5$ MeV
+= 3
+~ The energy equals the increase in mass times $931.5$ MeV per u.
+> $\Delta m=12.000000+1.008665-13.003354=0.005311$ u.
+> $E=0.005311\times931.5\approx4.95$ MeV.
+! Keep all the decimal places, because the difference is small.
+@ p2401272-7|Dual nature of matter
+The work function of a metal is 6.63 eV. Its threshold frequency is ($h=6.63\times10^{-34}$ J s)
+- $1.9\times10^{15}$ Hz
+- $1.6\times10^{15}$ Hz
+- $2\times10^{16}$ Hz
+- $1.2\times10^{15}$ Hz
+= 2
+~ $\phi=h\nu_0$, with the work function in joules.
+> $\nu_0=\dfrac{6.63\times1.6\times10^{-19}}{6.63\times10^{-34}}=1.6\times10^{15}$ Hz.
+! Change eV to J before dividing by $h$.
+@ p2401272-8|Thermodynamics
+In an adiabatic process the pressure of a gas is proportional to the cube of its absolute temperature. Find $\dfrac{C_p}{C_v}$.
+- $\dfrac53$
+- $\dfrac32$
+- $\dfrac75$
+- $\dfrac97$
+= 2
+~ In an adiabatic process $P\propto T^{\gamma/(\gamma-1)}$.
+> $\dfrac\gamma{\gamma-1}=3$.
+> $\gamma=3\gamma-3$, so $\gamma=\dfrac32$.
+! The power is $\dfrac\gamma{\gamma-1}$, not $\gamma$.
+@ p2401272-9|Work, energy and power
+A bullet loses one third of its speed after going 4 cm into a fixed target. It goes a further $D\times10^{-3}$ m before it stops, under the same constant retardation. Find $D$.
+= 32
+~ With constant retardation the distance is proportional to the drop in $v^2$.
+> First part: $v^2-\dfrac49v^2=\dfrac59v^2$ over 4 cm.
+> The remaining $\dfrac49v^2$ needs $4\times\dfrac45=3.2$ cm $=32\times10^{-3}$ m.
+! The speed left is two thirds, so $\dfrac49$ of the energy is left.
+@ p2401272-10|Units and dimensions
+In $\left(P+\dfrac a{V^2}\right)(V-b)=RT$, the dimensions of $\dfrac a{b^2}$ are the same as those of
+- $PV$
+- $R$
+- $RT$
+- $P$
+= 4
+~ Only quantities with the same dimensions can be added.
+> $a$ has the dimensions of $PV^2$, and $b$ has those of $V$.
+> So $\dfrac a{b^2}$ has the dimensions of $P$.
+! $\dfrac ab$ would have the dimensions of $PV$.
+@ p2401272-11|Electrostatics
+Assertion: The electric field does no work when a positive charge moves on an equipotential surface. Reason: Electric field lines are always perpendicular to equipotential surfaces.
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true and the reason explains the assertion
+= 4
+~ Work is $q\vec E\cdot d\vec l$.
+> $\vec E$ is perpendicular to every small step on the surface, so $\vec E\cdot d\vec l=0$.
+> Hence the work is zero, and the reason is the cause.
+! The field itself need not be zero on the surface.
+@ p2401272-12|Wave optics
+A polaroid is turned between two fixed crossed polaroids. The light coming out of the last one is brightest when the axis of the middle one makes this angle with the axis of the first:
+- $60^\circ$
+- $30^\circ$
+- $90^\circ$
+- $45^\circ$
+= 4
+~ Use Malus's law twice.
+> $I=\dfrac{I_0}2\cos^2\theta\cos^2(90^\circ-\theta)=\dfrac{I_0}8\sin^22\theta$.
+> This is greatest at $2\theta=90^\circ$, so $\theta=45^\circ$.
+! At $0^\circ$ and $90^\circ$ no light comes out at all.
+@ p2401272-13|Kinetic theory
+Find the total kinetic energy of 1 mole of oxygen at $27^\circ$C. ($R=8.31$ J mol$^{-1}$ K$^{-1}$, no vibration)
+- $6232.5$ J
+- $6845.5$ J
+- $5942.0$ J
+- $5670.5$ J
+= 1
+~ A diatomic gas has 5 degrees of freedom.
+> $E=\dfrac52RT=\dfrac52\times8.31\times300=6232.5$ J.
+! $\dfrac32RT$ gives only the translational part.
+@ p2401272-14|Moving charges and magnetism
+A current of $200\ \mu$A turns the coil of a galvanometer through $60^\circ$. What current turns it through $\dfrac\pi{10}$ rad?
+- $30\ \mu$A
+- $120\ \mu$A
+- $60\ \mu$A
+- $180\ \mu$A
+= 3
+~ The deflection is proportional to the current.
+> $\dfrac\pi{10}$ rad $=18^\circ$.
+> $I=200\times\dfrac{18}{60}=60\ \mu$A.
+! Put both angles in the same unit.
+@ p2401272-15|Current electricity
+The specific resistance of a wire is found with a Wheatstone bridge as $S_1=\dfrac{X\pi r^2}L$, where $X$ is the resistance, $L$ the length and $r$ the radius of the wire. If a wire of double the length is used, the specific resistance will be
+- $\dfrac{S_1}4$
+- $2S_1$
+- $\dfrac{S_1}2$
+- $S_1$
+= 4
+~ Specific resistance is a property of the material.
+> Doubling $L$ doubles $X$, so $\dfrac XL$ does not change.
+> The value is still $S_1$.
+! The resistance changes with length, but the resistivity does not.
+@ p2401272-16|Waves and sound
+A closed organ pipe of length 150 cm and an open organ pipe of length 350 cm, both in their fundamental mode, give 7 beats per second together. Find the speed of sound in m/s.
+= 294
+~ Closed pipe: $\dfrac v{4L}$. Open pipe: $\dfrac v{2L}$.
+> $f_1=\dfrac v6$ and $f_2=\dfrac v7$.
+> $\dfrac v6-\dfrac v7=\dfrac v{42}=7$, so $v=294$ m/s.
+! The closed pipe has the higher frequency here, because it is much shorter.
+@ p2401272-17|Alternating current
+A series circuit has $L=\dfrac{100}\pi$ mH, $C=\dfrac{10^{-3}}\pi$ F and $R=10\ \Omega$ on a 220 V, 50 Hz supply. Find its power factor.
+= 1
+~ Compare the two reactances.
+> $X_L=100\pi\times\dfrac{0.1}\pi=10\ \Omega$.
+> $X_C=\dfrac1{100\pi\times10^{-3}/\pi}=10\ \Omega$.
+> The circuit is at resonance, so $\cos\phi=1$.
+! The supply voltage is not needed.
+@ p2401272-18|Electrostatics
+Charges $-4\ \mu$C at $(1,0,4)$ m and $+4\ \mu$C at $(2,-1,5)$ m are in a field $\vec E=0.20\,\hat i$ V/cm. The torque on them has size $8\sqrt\alpha\times10^{-5}$ N m. Find $\alpha$.
+= 2
+~ $\vec p$ points from the negative to the positive charge, and $\vec\tau=\vec p\times\vec E$.
+> $\vec p=4\times10^{-6}(1,-1,1)$ C m and $E=20$ V/m.
+> $|(1,-1,1)\times\hat i|=\sqrt2$.
+> $\tau=4\times10^{-6}\times20\times\sqrt2=8\sqrt2\times10^{-5}$ N m, so $\alpha=2$.
+! Change V/cm to V/m.
+@ p2401272-19|Motion in a straight line
+A body falls freely from rest. It covers the 80 m from $A$ to $B$ in 2 s. How far, in metres, is $A$ below the starting point? ($g=10$ m/s$^2$)
+= 45
+~ Find the speed at $A$.
+> $80=2u+\dfrac12\times10\times4$ gives $u=30$ m/s.
+> $h=\dfrac{u^2}{2g}=\dfrac{900}{20}=45$ m.
+! The body is already moving at $A$.
+@ p2401272-20|Electrostatics
+Find the potential at the surface of a nucleus with $Z=50$ and radius $9\times10^{-13}$ cm, in units of $10^6$ V. ($e=1.6\times10^{-19}$ C)
+= 8
+~ Use $V=\dfrac{kZe}R$.
+> $V=\dfrac{9\times10^9\times50\times1.6\times10^{-19}}{9\times10^{-15}}=8\times10^6$ V.
+! The radius is in centimetres: $9\times10^{-13}$ cm $=9\times10^{-15}$ m.
+@ p2401272-21|Wave optics
+Light of wavelength 5000 Å falls normally on a slit 0.001 mm wide. Find the angle of the first minimum in degrees.
+= 30
+~ The first minimum is at $a\sin\theta=\lambda$.
+> $\sin\theta=\dfrac{5\times10^{-7}}{10^{-6}}=\dfrac12$.
+> $\theta=30^\circ$.
+! The angle is large, so $\sin\theta\approx\theta$ cannot be used.
+@ p2401272-22|Mechanical properties of fluids
+A gauge on a closed water pipe reads $4.5\times10^4$ N/m$^2$. When the valve is opened it falls to $2.0\times10^4$ N/m$^2$. The speed of the water is $\sqrt V$ m/s. Find $V$.
+= 50
+~ The drop in pressure becomes kinetic energy per unit volume.
+> $\dfrac12\rho v^2=2.5\times10^4$ with $\rho=1000$ kg/m$^3$.
+> $v^2=50$, so $V=50$.
+! The answer is $v^2$, not $v$.
+@ p2401272-23|Atoms and nuclei
+The longest wavelength in the Paschen series of hydrogen is $\dfrac\alpha{7R}$, where $R$ is the Rydberg constant. Find $\alpha$.
+= 144
+~ The longest wavelength comes from the smallest jump, $n=4$ to $n=3$.
+> $\dfrac1\lambda=R\left(\dfrac19-\dfrac1{16}\right)=\dfrac{7R}{144}$.
+> $\lambda=\dfrac{144}{7R}$.
+! The jump from infinity gives the shortest wavelength.
+@ c2401272-1|d- and f-block elements
+Which pair is not correct?
+- Photography: $\mathrm{AgBr}$
+- Making polythene: $\mathrm{TiCl_4}$ with $\mathrm{Al(CH_3)_3}$
+- Haber process: iron
+- Wacker process: $\mathrm{PtCl_2}$
+= 4
+~ Recall the catalyst of each process.
+> The Wacker process turns ethene into ethanal with $\mathrm{PdCl_2}$, not $\mathrm{PtCl_2}$.
+> The other three pairs are right.
+! Palladium and platinum are easy to mix up.
+@ c2401272-2|p-block elements
+Statement I: Oxygen shows only the $-2$ oxidation state. Statement II: Going down group 16, the $+4$ state becomes less stable and the $+6$ state more stable.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Recall the compounds of oxygen, and the inert pair effect.
+> Oxygen is $-1$ in $\mathrm{H_2O_2}$ and $+2$ in $\mathrm{OF_2}$, so I is false.
+> Down the group the inert pair effect makes $+4$ more stable and $+6$ less stable, so II is false.
+! $-2$ is the most common state of oxygen, not the only one.
+@ c2401272-3|Organic purification
+A substance is volatile in steam and does not mix with water. The best way to purify it is
+- fractional distillation
+- fractional distillation under reduced pressure
+- simple distillation
+- steam distillation
+= 4
+~ The two given properties are exactly what steam distillation needs.
+> Steam carries the vapour over below its normal boiling point.
+> The liquid then separates from water as its own layer.
+! Distillation under reduced pressure is for liquids that break down near their boiling point.
+@ c2401272-4|Biomolecules
+Boiling makes egg white coagulate. Which structure of the protein stays intact?
+- primary
+- secondary
+- tertiary
+- quaternary
+= 1
+~ Denaturation breaks weak forces, not peptide bonds.
+> Heat breaks the hydrogen bonds that hold the higher structures.
+> The sequence of amino acids, which is the primary structure, is not changed.
+! Denaturation is not hydrolysis.
+@ c2401272-5|Amines
+$\mathrm{Cl(CH_2)_4Cl}$ reacts with excess $\mathrm{NH_3}$ to give a salt $A$. $A$ with $\mathrm{NaOH}$ gives $B$, water and $\mathrm{NaCl}$. $B$ is
+- $\mathrm{HO(CH_2)_4OH}$
+- $\mathrm{H_2N(CH_2)_4NH_2}$
+- $\mathrm{[H_3N(CH_2)_4NH_3]Cl_2}$
+- $\mathrm{H_2N(CH_2)_4Cl}$
+= 2
+~ Ammonia replaces chlorine, and the base frees the amine from its salt.
+> $A$ is $\mathrm{[H_3N(CH_2)_4NH_3]Cl_2}$.
+> $\mathrm{NaOH}$ removes one proton from each end and gives $\mathrm{H_2N(CH_2)_4NH_2}$.
+! Both ends react, because ammonia is in excess.
+@ c2401272-6|Chemical bonding
+In which species is the central atom $d^2sp^3$ hybridised?
+- $\mathrm{[Co(NH_3)_6]^{3+}}$
+- $\mathrm{SF_6}$
+- $\mathrm{BrF_5}$
+- $\mathrm{[PtCl_4]^{2-}}$
+= 1
+~ $d^2sp^3$ uses inner $d$ orbitals, and $sp^3d^2$ uses outer ones.
+> $\mathrm{Co^{3+}}$ is $3d^6$. With $\mathrm{NH_3}$ the electrons pair up and two $3d$ orbitals are free, so it is $d^2sp^3$.
+> $\mathrm{SF_6}$ and $\mathrm{BrF_5}$ are $sp^3d^2$, and $\mathrm{[PtCl_4]^{2-}}$ is $dsp^2$.
+! An octahedral shape alone does not tell inner from outer $d$ orbitals.
+@ c2401272-7|Organic analysis
+A phenolic group is identified by a positive
+- Lucas test
+- carbylamine test
+- phthalein test
+- Tollens' test
+= 3
+~ Match each test with its functional group.
+> Phenol with phthalic anhydride and conc. $\mathrm{H_2SO_4}$ gives phenolphthalein, which is pink in alkali.
+> Lucas is for alcohols, carbylamine for primary amines and Tollens' for aldehydes.
+! The Lucas test needs an alcohol carbon, so phenols do not give it.
+@ c2401272-8|Electrochemistry
+Which statement about the rusting of iron is not correct?
+- A tin coating stops rusting even when the coating is peeling off
+- Rusting does not take place when the pH is above 9 to 10
+- Dissolved acidic oxides such as $\mathrm{SO_2}$ and $\mathrm{NO_2}$ speed up rusting
+- Rusting works as an electrochemical cell on the surface of iron
+= 1
+~ Compare the electrode potentials of tin and iron.
+> Tin is less reactive than iron, so once the coating breaks, iron acts as the anode and rusts faster.
+> The other statements are correct.
+! Zinc protects iron even when scratched. Tin does not.
+@ c2401272-9|Redox reactions
+Which ion cannot act as an oxidising agent?
+- $\mathrm{MnO_4^-}$
+- $\mathrm{SO_4^{2-}}$
+- $\mathrm{N^{3-}}$
+- $\mathrm{BrO_3^-}$
+= 3
+~ An element in its lowest oxidation state cannot be reduced further.
+> Nitrogen is $-3$ in $\mathrm{N^{3-}}$, which is its lowest state.
+> In the others the central atom is in a high state and can be reduced.
+! Such an ion can act only as a reducing agent.
+@ c2401272-10|d- and f-block elements
+Statement I: The formation of $\mathrm{Ce^{4+}}$ is favoured by its noble gas configuration. Statement II: $\mathrm{Ce^{4+}}$ is a strong oxidant and goes back to the common $+3$ state.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Write the configuration of $\mathrm{Ce^{4+}}$ and recall the common state of lanthanoids.
+> $\mathrm{Ce}$ is $[\mathrm{Xe}]4f^15d^16s^2$, so $\mathrm{Ce^{4+}}$ is $[\mathrm{Xe}]$.
+> Its $E^\circ$ for $\mathrm{Ce^{4+}/Ce^{3+}}$ is about $+1.74$ V, so it is easily reduced to $+3$.
+! A noble gas configuration does not stop it from being a strong oxidant.
+@ c2401272-11|d- and f-block elements
+In which set do all the atoms have a completely filled $d^{10}$ shell in the ground state?
+- $\mathrm{Co,\ Ni,\ Fe,\ Cr}$
+- $\mathrm{Cu,\ Zn,\ Cd,\ Ag}$
+- $\mathrm{Pd,\ Ni,\ Fe,\ Cr}$
+- $\mathrm{Ni,\ Cr,\ Fe,\ Cu}$
+= 2
+~ Write the outer configurations.
+> $\mathrm{Cu}$: $3d^{10}4s^1$, $\mathrm{Zn}$: $3d^{10}4s^2$, $\mathrm{Ag}$: $4d^{10}5s^1$, $\mathrm{Cd}$: $4d^{10}5s^2$.
+> $\mathrm{Fe}$ ($3d^6$), $\mathrm{Co}$, $\mathrm{Ni}$ and $\mathrm{Cr}$ do not have $d^{10}$.
+! $\mathrm{Pd}$ is $4d^{10}$, but the other atoms in its set are not.
+@ c2401272-12|Hydrocarbons
+Which statement about the conformations of ethane is not correct?
+- It has infinitely many conformations
+- The dihedral angle in the staggered form is $60^\circ$
+- The eclipsed form is the most stable
+- Its conformations change into one another
+= 3
+~ Compare the torsional strain of the two extreme forms.
+> In the staggered form the C–H bonds are as far apart as possible, so it is the most stable.
+> The eclipsed form has the highest energy.
+! The energy gap is only about 12.5 kJ/mol, so the forms interchange at room temperature.
+@ c2401272-13|Solutions
+Which quantity changes with temperature?
+- mole fraction
+- mass percentage
+- molarity
+- molality
+= 3
+~ Look for the quantity that uses volume.
+> Molarity is moles per litre of solution, and the volume changes with temperature.
+> The others use only mass and moles.
+! Molality uses the mass of the solvent, so it does not change.
+@ c2401272-14|Aldehydes and ketones
+The molecular formula of the second member of the series of monocarboxylic acids is
+- $\mathrm{C_2H_2O_2}$
+- $\mathrm{CH_2O}$
+- $\mathrm{C_2H_4O_2}$
+- $\mathrm{C_3H_6O_2}$
+= 3
+~ The general formula is $\mathrm{C_nH_{2n}O_2}$, starting from $n=1$.
+> The first member is $\mathrm{HCOOH}$.
+> The second is $\mathrm{CH_3COOH}$, which is $\mathrm{C_2H_4O_2}$.
+! The series starts with one carbon, not two.
+@ c2401272-15|p-block elements
+1 mole of $\mathrm{PbS}$ is oxidised to $\mathrm{PbSO_4}$ by $X$ moles of $\mathrm{O_3}$, and $Y$ moles of $\mathrm{O_2}$ are formed. Find $X+Y$.
+= 8
+~ Each $\mathrm{O_3}$ gives one O atom and leaves one $\mathrm{O_2}$.
+> $\mathrm{PbS+4O_3\rightarrow PbSO_4+4O_2}$.
+> $X+Y=4+4=8$.
+! Four O atoms are needed to change sulphide into sulphate.
+@ c2401272-16|Coordination compounds
+Find the spin-only magnetic moment, in B.M., of the square planar complex $\mathrm{[Pt(NH_3)_2Cl(NH_2CH_3)]Cl}$.
+= 0
+~ Find the number of $d$ electrons of platinum.
+> Platinum is $+2$, so it is $5d^8$.
+> In a square planar $d^8$ complex all the electrons are paired, so $\mu=0$.
+! The chloride outside the bracket also counts when you find the oxidation state.
+@ c2401272-17|Haloalkanes and haloarenes
+How many of these have a chiral carbon? (a) $\mathrm{CH_3CH_2CH(NO_2)COOH}$, (b) $\mathrm{CH_3CH_2CHBrCH_2CH_3}$, (c) $\mathrm{CH_3CH(I)CH_2NO_2}$, (d) $\mathrm{CH_3CH_2CH(OH)CH_2OH}$
+= 3
+~ A chiral carbon has four different groups.
+> In (a), (c) and (d) the CH carbon has four different groups.
+> In (b) it has two ethyl groups, so it is not chiral.
+! Compare the whole groups, not only the atoms joined to the carbon.
+@ c2401272-18|Chemical kinetics
+The time for 99.9% completion of a first order reaction is how many times its half-life? Give the nearest integer.
+= 10
+~ For a first order reaction $t=\dfrac{2.303}k\log\dfrac{a}{a-x}$.
+> $t_{99.9\%}=\dfrac{2.303\times3}k=\dfrac{6.909}k$ and $t_{1/2}=\dfrac{0.693}k$.
+> The ratio is $9.97\approx10$.
+! What is left is 0.1%, so the log is of 1000.
+@ c2401272-19|Electrochemistry
+A hydrogen electrode is in a solution of pH 3 at $25^\circ$C, with $\mathrm{H_2}$ at 1 bar. Its potential is $-n\times10^{-2}$ V. Find $n$ to the nearest integer. ($\dfrac{2.303RT}F=0.059$ V)
+= 18
+~ For this electrode $E=-0.059\,\mathrm{pH}$.
+> $E=-0.059\times3=-0.177$ V $=-17.7\times10^{-2}$ V.
+> The nearest integer is 18.
+! The potential is zero only when the pH is 0.
+@ c2401272-20|Chemical bonding
+How many of these molecules are non-polar? $\mathrm{HF,\ H_2O,\ SO_2,\ H_2,\ CO_2,\ CH_4,\ NH_3,\ HCl,\ CHCl_3,\ BF_3}$
+= 4
+~ A molecule is non-polar if its bond dipoles are zero or cancel by symmetry.
+> $\mathrm{H_2}$ has no bond dipole.
+> $\mathrm{CO_2}$ (linear), $\mathrm{CH_4}$ (tetrahedral) and $\mathrm{BF_3}$ (planar) are symmetrical.
+> That makes 4.
+! $\mathrm{SO_2}$ is bent, so it is polar, unlike $\mathrm{CO_2}$.
+@ c2401272-21|Mole concept
+9.3 g of aniline reacts completely with excess acetic anhydride. The mass of acetanilide formed is $x\times10^{-1}$ g. Find $x$. (N = 14, O = 16, C = 12, H = 1)
+= 135
+~ One mole of aniline gives one mole of acetanilide.
+> Aniline has molar mass 93, so 9.3 g is 0.1 mol.
+> Acetanilide, $\mathrm{C_8H_9NO}$, has molar mass 135, so 13.5 g forms.
+> $13.5=135\times10^{-1}$.
+! Only one hydrogen of the $\mathrm{NH_2}$ group is replaced.
+@ c2401272-22|Solutions
+84 g of $\mathrm{NaOH}$ (40 g/mol) is used to make a 3 M solution. Its volume is $x\times10^{-1}$ dm$^3$. Find $x$.
+= 7
+~ Volume is moles divided by molarity.
+> Moles $=\dfrac{84}{40}=2.1$.
+> $V=\dfrac{2.1}3=0.7$ dm$^3$ $=7\times10^{-1}$ dm$^3$.
+! The answer is the multiplier of $10^{-1}$, not the volume itself.
+@ c2401272-23|Periodic properties
+How many of these ions have a noble gas configuration? $\mathrm{Sr^{2+}}$ (38), $\mathrm{Cs^+}$ (55), $\mathrm{La^{2+}}$ (57), $\mathrm{Pb^{2+}}$ (82), $\mathrm{Yb^{2+}}$ (70), $\mathrm{Fe^{2+}}$ (26)
+= 2
+~ Count the electrons of each ion.
+> $\mathrm{Sr^{2+}}$ has 36 (Kr) and $\mathrm{Cs^+}$ has 54 (Xe).
+> $\mathrm{La^{2+}}$ has 55, $\mathrm{Pb^{2+}}$ 80, $\mathrm{Yb^{2+}}$ 68 and $\mathrm{Fe^{2+}}$ 24, and none of these is a noble gas number.
+! $\mathrm{Yb^{2+}}$ has a full $4f$ shell, but that is not a noble gas configuration.
+@ c2401272-24|Chemical thermodynamics
+For $\mathrm{M\rightarrow N}$ at 400 K, $\Delta H^\circ=77.2$ kJ/mol and $\Delta S^\circ=122$ J/(mol K). $\log_{10}K=-x\times10^{-1}$. Find $x$ to the nearest integer. ($R=8.314$ J mol$^{-1}$ K$^{-1}$)
+= 37
+~ Use $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ=-2.303RT\log K$.
+> $\Delta G^\circ=77200-400\times122=28400$ J/mol.
+> $\log K=-\dfrac{28400}{2.303\times8.314\times400}=-3.71$.
+> This is $-37.1\times10^{-1}$, so $x=37$.
+! Put $\Delta H^\circ$ in joules before subtracting.
