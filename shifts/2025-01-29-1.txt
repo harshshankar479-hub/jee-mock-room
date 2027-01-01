@@ -1,0 +1,657 @@
+# JEE Main 2025 · 29 Jan, Shift 1
+@ m2501291-1|Circles
+The line $x+y=1$ cuts the circle $x^2+y^2=4$ at $A$ and $B$. The line through the midpoint of $AB$ perpendicular to $AB$ cuts the circle at $C$ and $D$. Find the area of the quadrilateral $ADBC$.
+- $3\sqrt7$
+- $2\sqrt{14}$
+- $5\sqrt7$
+- $\sqrt{14}$
+= 2
+~ The perpendicular bisector of a chord passes through the centre, so $CD$ is a diameter.
+> The distance of the line from the centre is $\dfrac1{\sqrt2}$.
+> $AB=2\sqrt{4-\dfrac12}=\sqrt{14}$ and $CD=4$.
+> The diagonals are perpendicular, so the area is $\dfrac12\cdot\sqrt{14}\cdot4=2\sqrt{14}$.
+! Area is half the product of perpendicular diagonals. Do not drop the half.
+@ m2501291-2|Matrices and determinants
+Let $f(x)=\begin{vmatrix}1+\sin^2x&\cos^2x&4\sin4x\\\sin^2x&1+\cos^2x&4\sin4x\\\sin^2x&\cos^2x&1+4\sin4x\end{vmatrix}$. If $M$ and $m$ are its greatest and least values, find $M^4-m^4$.
+- $1280$
+- $1295$
+- $1040$
+- $1215$
+= 1
+~ The matrix is the identity plus a matrix with three equal rows, so its determinant is $1$ plus the sum of a row.
+> Subtract the third row from the first two, then expand.
+> $f(x)=1+\sin^2x+\cos^2x+4\sin4x=2+4\sin4x$.
+> $M=6$ and $m=-2$.
+> $M^4-m^4=1296-16=1280$.
+! $m^4=(-2)^4=16$ is positive, so it is subtracted.
+@ m2501291-3|Conic sections
+Two parabolas have the same focus $(4,3)$. The directrix of one is the $x$-axis and that of the other is the $y$-axis. They meet at $A$ and $B$. Find $(AB)^2$.
+- $192$
+- $384$
+- $96$
+- $392$
+= 1
+~ A common point is equally far from the focus and from both axes, so $|x|=|y|$.
+> With $y=x$: $(x-4)^2+(x-3)^2=x^2$, so $x^2-14x+25=0$.
+> With $y=-x$ the equation is $x^2-2x+25=0$, which has no real root.
+> $(x_1-x_2)^2=14^2-100=96$.
+> $AB$ lies along $y=x$, so $(AB)^2=2\times96=192$.
+! $96$ is only the square of the difference in $x$.
+@ m2501291-4|Coordinate geometry
+The sides of a triangle lie along $7x-6y+3=0$, $x+2y-31=0$ and $9x-2y-19=0$. The image of its centroid in the line $3x+6y-53=0$ is $(h,k)$. Find $h^2+k^2+hk$.
+- $37$
+- $47$
+- $40$
+- $36$
+= 1
+~ Find the vertices, then the centroid, then reflect it.
+> The vertices are $(9,11)$, $(3,4)$ and $(5,13)$, so the centroid is $\left(\dfrac{17}3,\dfrac{28}3\right)$.
+> Putting it in the line gives $17+56-53=20$, and $3^2+6^2=45$.
+> $(h,k)=\left(\dfrac{17}3,\dfrac{28}3\right)-\dfrac{2\times20}{45}(3,6)=(3,4)$.
+> $9+16+12=37$.
+! Without the factor $2$ you get the foot of the perpendicular, not the image.
+@ m2501291-5|Vectors
+Let $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=3\hat i-5\hat j+\hat k$. A vector $\vec c$ satisfies $\vec a\times\vec c=\vec c\times\vec b$ and $(\vec a+\vec c)\cdot(\vec b+\vec c)=168$. Find the greatest value of $|\vec c|^2$.
+- $77$
+- $462$
+- $308$
+- $154$
+= 3
+~ The first condition says $\vec c$ is parallel to $\vec a+\vec b$.
+> $(\vec a+\vec b)\times\vec c=\vec0$, so $\vec c=\lambda(5\hat i-6\hat j+4\hat k)$, and $|\vec a+\vec b|^2=77$.
+> $\vec a\cdot\vec b=6+5+3=14$.
+> $14+77\lambda+77\lambda^2=168$ gives $\lambda^2+\lambda-2=0$, so $\lambda=1$ or $-2$.
+> The greatest $|\vec c|^2$ is $4\times77=308$.
+! $\vec c\times\vec b=-\vec b\times\vec c$. Missing this sign gives $\vec a-\vec b$.
+@ m2501291-6|Permutations and combinations
+How many seven-digit numbers use only the digits $1$, $2$ and $3$ and have digit sum $11$?
+- $158$
+- $173$
+- $164$
+- $161$
+= 4
+~ Start from seven $1$s, which add up to $7$. Share out the extra $4$.
+> Four $2$s and three $1$s: ${}^7C_4=35$.
+> One $3$, two $2$s and four $1$s: $\dfrac{7!}{1!\,2!\,4!}=105$.
+> Two $3$s and five $1$s: ${}^7C_2=21$.
+> Total $=161$.
+! No digit can rise by more than $2$, so plain stars and bars counts too many.
+@ m2501291-7|Binomial theorem
+Find the least $n$ for which the expansion of $\left(\sqrt[3]7+\sqrt[12]{11}\right)^n$ has $183$ integer terms.
+- $2184$
+- $2148$
+- $2172$
+- $2196$
+= 1
+~ A term is an integer only when both powers are whole numbers.
+> The general term is ${}^nC_r\,7^{(n-r)/3}\,11^{r/12}$.
+> So $r$ is a multiple of $12$, and then $n$ must be a multiple of $3$.
+> $r=0,12,24,\ldots$ gives $183$ values, so the last is $r=182\times12=2184$.
+> The least $n$ is $2184$, which is a multiple of $3$.
+! The count starts at $r=0$, so use $182$ steps, not $183$.
+@ m2501291-8|Quadratic equations
+How many real values of $x$ satisfy $\left(\dfrac9x-\dfrac9{\sqrt x}+2\right)\left(\dfrac2x-\dfrac7{\sqrt x}+3\right)=0$?
+- $2$
+- $4$
+- $1$
+- $3$
+= 2
+~ Put $t=\dfrac1{\sqrt x}>0$ and factor each bracket.
+> $9t^2-9t+2=(3t-1)(3t-2)$ gives $t=\dfrac13,\dfrac23$.
+> $2t^2-7t+3=(2t-1)(t-3)$ gives $t=\dfrac12,3$.
+> All four are positive and different, so there are $4$ values of $x$.
+! Check that each $t$ is positive before counting it.
+@ m2501291-9|Sets and relations
+On $\left[0,\dfrac{\pi}2\right)$ define $xRy$ if and only if $\sec^2x-\tan^2y=1$. Then $R$ is:
+- an equivalence relation
+- reflexive and transitive but not symmetric
+- reflexive and symmetric but not transitive
+- reflexive only
+= 1
+~ Use $\sec^2x=1+\tan^2x$ to simplify the rule.
+> The rule becomes $\tan^2x=\tan^2y$.
+> On this interval $\tan$ is non-negative and increasing, so $x=y$.
+> Equality is reflexive, symmetric and transitive.
+! The rule looks unsymmetric only until it is simplified.
+@ m2501291-10|Conic sections
+The ellipses $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ and $\dfrac{x^2}{A^2}+\dfrac{y^2}{B^2}=1$ $(A<B)$ both have eccentricity $\dfrac1{\sqrt3}$. The product of the lengths of their latus recta is $\dfrac{32}{\sqrt3}$, and the foci of the first are $4$ apart. Find the area of the quadrilateral formed by their four common points.
+- $6\sqrt6$
+- $\dfrac{18\sqrt6}5$
+- $\dfrac{12\sqrt6}5$
+- $\dfrac{24\sqrt6}5$
+= 4
+~ Find both ellipses. By symmetry the common points form a rectangle.
+> $2ae=4$ gives $a^2=12$ and $b^2=12\left(1-\dfrac13\right)=8$. Its latus rectum is $\dfrac{2b^2}a=\dfrac8{\sqrt3}$.
+> So the other latus rectum is $4=\dfrac{2A^2}B=\dfrac43B$, which gives $B=3$ and $A^2=6$.
+> Solving $\dfrac{x^2}{12}+\dfrac{y^2}8=1$ and $\dfrac{x^2}6+\dfrac{y^2}9=1$: $x^2=\dfrac65$, $y^2=\dfrac{36}5$.
+> Area $=4|xy|=4\cdot\dfrac{6\sqrt6}5=\dfrac{24\sqrt6}5$.
+! For the second ellipse the major axis is along $y$, so its latus rectum is $\dfrac{2A^2}B$.
+@ m2501291-11|Sequences and series
+An AP of positive integers has first three terms adding to $54$. The sum of its first $20$ terms lies strictly between $1600$ and $1800$. Find the $11$th term.
+- $84$
+- $122$
+- $90$
+- $108$
+= 3
+~ The first condition fixes $a+d$. The range then allows only one whole number $d$.
+> $3a+3d=54$, so $a+d=18$.
+> $S_{20}=10(2a+19d)=10(36+17d)$, so $124<17d<144$ and $d=8$.
+> $a=10$, and the $11$th term is $10+80=90$.
+! The $11$th term is $a+10d$, not $a+11d$.
+@ m2501291-12|Three-dimensional geometry
+Let $\vec a=\hat i+2\hat j+\hat k$ and $\vec b=2\hat i+7\hat j+3\hat k$. The lines $\vec r=(-\hat i+2\hat j+\hat k)+\lambda\vec a$ and $\vec r=(\hat j+\hat k)+\mu\vec b$ meet at $P$. The line through $P$ parallel to $\vec a+\vec b$ also passes through:
+- $(8,26,12)$
+- $(2,8,5)$
+- $(-1,-1,1)$
+- $(5,17,4)$
+= 1
+~ Find $P$, then test points of the form $P+t(\vec a+\vec b)$.
+> Comparing $z$: $\lambda=3\mu$. Comparing $x$: $-1+\lambda=2\mu$. So $\mu=1$, $\lambda=3$.
+> $P=(2,8,4)$, and $y$ agrees: $2+6=1+7$.
+> $\vec a+\vec b=(3,9,4)$. With $t=2$ the point is $(8,26,12)$.
+! $(5,17,4)$ matches $t=1$ in $x$ and $y$, but $z$ should be $8$.
+@ m2501291-13|Sequences and series
+Find $\lim\limits_{n\to\infty}\displaystyle\sum_{k=1}^n\dfrac{k^3+6k^2+11k+5}{(k+3)!}$.
+- $\dfrac43$
+- $2$
+- $\dfrac73$
+- $\dfrac53$
+= 4
+~ The numerator is one less than $(k+1)(k+2)(k+3)$, so the sum telescopes.
+> $(k+1)(k+2)(k+3)=k^3+6k^2+11k+6$.
+> So each term is $\dfrac1{k!}-\dfrac1{(k+3)!}$.
+> What survives is $\dfrac1{1!}+\dfrac1{2!}+\dfrac1{3!}=\dfrac53$.
+! The gap is three places, so three terms survive, not one.
+@ m2501291-14|Definite integration
+Evaluate $80\displaystyle\int_0^{\pi/4}\dfrac{\sin\theta+\cos\theta}{9+16\sin2\theta}\,d\theta$.
+- $3\ln4$
+- $6\ln4$
+- $4\ln3$
+- $2\ln3$
+= 3
+~ Put $t=\sin\theta-\cos\theta$. Then $dt$ is the numerator.
+> $\sin2\theta=1-t^2$, so the denominator is $25-16t^2$. The limits are $-1$ and $0$.
+> $\displaystyle\int_{-1}^0\dfrac{dt}{25-16t^2}=\dfrac1{40}\left[\ln\dfrac{5+4t}{5-4t}\right]_{-1}^0=\dfrac{\ln9}{40}$.
+> Multiply by $80$: $2\ln9=4\ln3$.
+! $t^2=1-\sin2\theta$. Writing $1+\sin2\theta$ belongs to the other substitution.
+@ m2501291-15|Three-dimensional geometry
+Line $L_1$ is $\dfrac{x-1}1=\dfrac{y-2}{-1}=\dfrac{z-1}2$ and $L_2$ is $\dfrac{x+1}{-1}=\dfrac{y-2}2=\dfrac z1$. A line $L_3$ through $(\alpha,\beta,\gamma)$ is perpendicular to both and meets $L_1$. Find $|5\alpha-11\beta-8\gamma|$.
+- $18$
+- $16$
+- $25$
+- $20$
+= 3
+~ Write a general point of $L_3$ from a point on $L_1$ and the cross product direction.
+> $(1,-1,2)\times(-1,2,1)=(-5,-3,1)$.
+> $(\alpha,\beta,\gamma)=(1+t-5s,\;2-t-3s,\;1+2t+s)$.
+> $5\alpha-11\beta-8\gamma=(5-22-8)+t(5+11-16)+s(-25+33-8)=-25$.
+> The modulus is $25$.
+! You do not need to find $t$ or $s$. Both cancel.
+@ m2501291-16|Statistics
+Ten observations satisfy $\sum(x_i-2)=30$ and $\sum(x_i-\beta)^2=98$ with $\beta>2$. Their variance is $\dfrac45$. If $\mu$ and $\sigma^2$ are the mean and variance of $2(x_i-1)+4\beta$, find $\dfrac{\beta\mu}{\sigma^2}$.
+- $100$
+- $110$
+- $120$
+- $90$
+= 1
+~ Use $\sum(x_i-\beta)^2=n\left[\text{variance}+(\bar x-\beta)^2\right]$.
+> $\sum x_i=50$, so $\bar x=5$.
+> $98=10\left[0.8+(5-\beta)^2\right]$, so $\beta=8$ or $2$. Since $\beta>2$, $\beta=8$.
+> $\mu=2(5-1)+32=40$ and $\sigma^2=4\times\dfrac45=\dfrac{16}5$.
+> $\dfrac{8\times40}{16/5}=100$.
+! Adding a constant does not change the variance, but multiplying by $2$ makes it $4$ times as large.
+@ m2501291-17|Complex numbers
+If $|z_1-(8+2i)|\le1$ and $|z_2-(2-6i)|\le2$, the least value of $|z_1-z_2|$ is:
+- $3$
+- $7$
+- $13$
+- $10$
+= 2
+~ The two conditions are discs. The least distance is the gap between them.
+> The centres $(8,2)$ and $(2,-6)$ are $\sqrt{36+64}=10$ apart.
+> Subtract both radii: $10-1-2=7$.
+! $13$ is the greatest distance.
+@ m2501291-18|Matrices and determinants
+Let $A=[a_{ij}]=\begin{bmatrix}\log_5128&\log_45\\\log_58&\log_425\end{bmatrix}$ and let $A_{ij}$ be the cofactor of $a_{ij}$. Define $C_{ij}=\displaystyle\sum_{k=1}^2a_{ik}A_{jk}$ and $C=[C_{ij}]$. Find $8|C|$.
+- $262$
+- $288$
+- $242$
+- $222$
+= 3
+~ A row times its own cofactors gives $|A|$, and times another row's cofactors gives $0$.
+> So $C=|A|\,I$ and $|C|=|A|^2$.
+> $|A|=7\log_52\cdot2\log_45-\log_45\cdot3\log_52=11\log_52\log_45=\dfrac{11}2$.
+> $8|C|=8\cdot\dfrac{121}4=242$.
+! For a $2\times2$ matrix $|C|=|A|^2$, not $|A|$.
+@ m2501291-19|Differential equations
+A differentiable function $f:(0,\infty)\to\mathbb R$ satisfies $\displaystyle\int_0^1f(\lambda x)\,d\lambda=a\,f(x)$ for a constant $a\ne0$. If $f(1)=1$ and $f(16)=\dfrac18$, find $16-f'\left(\dfrac1{16}\right)$.
+= 112
+~ Put $u=\lambda x$ and differentiate. This shows that $f$ is a power of $x$.
+> $\displaystyle\int_0^xf(u)\,du=a\,x\,f(x)$, so $f=a f+a x f'$ and $\dfrac{f'}f=\dfrac{1-a}{ax}$.
+> So $f(x)=x^c$, using $f(1)=1$. Then $16^c=\dfrac18$ gives $c=-\dfrac34$.
+> $f'\left(\dfrac1{16}\right)=-\dfrac34\cdot16^{7/4}=-\dfrac34\cdot128=-96$.
+> $16+96=112$.
+! $f'$ is negative, so subtracting it adds $96$.
+@ m2501291-20|Matrices and determinants
+Let $A=\begin{bmatrix}2&-1\\1&0\end{bmatrix}$. How many integers $m$ satisfy $A^{m^2}+A^m=3I-A^{-6}$?
+= 2
+~ Write $A=I+N$ with $N^2=O$. Then $A^n=I+nN$ for every integer $n$.
+> $N=\begin{bmatrix}1&-1\\1&-1\end{bmatrix}$ and $N^2=O$.
+> Left side: $2I+(m^2+m)N$. Right side: $3I-(I-6N)=2I+6N$.
+> $m^2+m=6$ gives $m=2$ or $m=-3$.
+> So there are $2$ integers.
+! $A^{-6}=I-6N$, so the sign changes when it is subtracted.
+@ m2501291-21|Limits and continuity
+Let $[t]$ be the greatest integer not exceeding $t$. Find the least natural number $p$ for which $\lim\limits_{x\to0^+}\left(x\left(\left[\dfrac1x\right]+\left[\dfrac2x\right]+\cdots+\left[\dfrac px\right]\right)-x^2\left(\left[\dfrac1{x^2}\right]+\left[\dfrac{2^2}{x^2}\right]+\cdots+\left[\dfrac{9^2}{x^2}\right]\right)\right)\ge1$.
+= 24
+~ As $x\to0^+$, $x\left[\dfrac kx\right]\to k$, because the part cut off is less than $x$.
+> The first bracket tends to $1+2+\cdots+p=\dfrac{p(p+1)}2$.
+> The second tends to $1^2+2^2+\cdots+9^2=285$.
+> So $p(p+1)\ge572$. Now $23\times24=552$ and $24\times25=600$.
+> The least $p$ is $24$.
+! The sum of squares stops at $9$. It does not depend on $p$.
+@ m2501291-22|Permutations and combinations
+Six-letter words, with or without meaning, are made from the letters of MATHS. Letters may repeat, but every letter that is used must appear at least twice. How many such words are there?
+= 1405
+~ Split $6$ into parts of size at least $2$, by the number of different letters used.
+> One letter: $5$ words.
+> Two letters, as $4+2$, $2+4$ or $3+3$: ${}^5C_2(15+15+20)=500$.
+> Three letters, each twice: ${}^5C_3\cdot\dfrac{6!}{2!\,2!\,2!}=10\times90=900$.
+> Total $=1405$.
+! Do not leave out the five words made of a single letter.
+@ m2501291-23|Inverse trigonometric functions
+Let $S$ be the set of $x$ with $\cos^{-1}x=\pi+\sin^{-1}x+\sin^{-1}(2x+1)$. Find $\displaystyle\sum_{x\in S}(2x-1)^2$.
+= 5
+~ Use $\cos^{-1}x=\dfrac{\pi}2-\sin^{-1}x$, take the sine, then check each root.
+> $\sin^{-1}(2x+1)=-\dfrac{\pi}2-2\sin^{-1}x$.
+> So $2x+1=-\cos(2\sin^{-1}x)=2x^2-1$, that is $x^2-x-1=0$.
+> Only $x=\dfrac{1-\sqrt5}2\approx-0.618$ is in range, and it satisfies the equation.
+> $(2x-1)^2=(-\sqrt5)^2=5$.
+! $\dfrac{1+\sqrt5}2$ is more than $1$, so it must be rejected.
+@ p2501291-1|Motion in a plane
+Two bodies are thrown from one point at the same speed, at angles $45^\circ-\alpha$ and $45^\circ+\alpha$ to the horizontal. The ratio of their greatest heights, in that order, is:
+- $\dfrac{1-\tan\alpha}{1+\tan\alpha}$
+- $\dfrac{1+\sin\alpha}{1-\sin\alpha}$
+- $\dfrac{1-\sin2\alpha}{1+\sin2\alpha}$
+- $\dfrac{1+\sin2\alpha}{1-\sin2\alpha}$
+= 3
+~ Height varies as $\sin^2\theta$, and $\sin^2\theta=\dfrac{1-\cos2\theta}2$.
+> $\cos(90^\circ-2\alpha)=\sin2\alpha$ and $\cos(90^\circ+2\alpha)=-\sin2\alpha$.
+> The ratio is $\dfrac{1-\sin2\alpha}{1+\sin2\alpha}$.
+! The lower angle gives the lower height, so the ratio must be less than $1$.
+@ p2501291-2|Units and dimensions
+Which pair of quantities does not have the same dimensions?
+- torque and energy
+- surface tension and impulse
+- angular momentum and Planck's constant
+- pressure and Young's modulus
+= 2
+~ Write each in base units.
+> Torque and energy: both $ML^2T^{-2}$.
+> Angular momentum and $h$: both $ML^2T^{-1}$. Pressure and Young's modulus: both $ML^{-1}T^{-2}$.
+> Surface tension is $MT^{-2}$, but impulse is $MLT^{-1}$.
+! Torque and energy share dimensions even though they are different quantities.
+@ p2501291-3|Oscillations
+Statement I: A simple pendulum swings with a longer period on a mountain top than at its foot.
+Statement II: The period of a simple pendulum gets shorter as $g$ increases.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Use $T=2\pi\sqrt{\dfrac lg}$.
+> A larger $g$ gives a smaller $T$, so II is true.
+> $g$ is smaller on the mountain top, so $T$ is longer there. I is true too.
+! $g$ falls with height, so a pendulum clock loses time on a mountain.
+@ p2501291-4|Units and dimensions
+The speed of a particle is $v=At^2+\dfrac{Bt}{C+t}$, where $t$ is time. The dimensions of $ABC$ are:
+- $L^2T^{-3}$
+- $LT^{-3}$
+- $LT^{-2}$
+- $L^2T^{-2}$
+= 1
+~ Every added term must be a speed, and $C$ must be a time.
+> $[A]=LT^{-1}/T^2=LT^{-3}$.
+> $[C]=T$. Then $\dfrac t{C+t}$ has no dimensions, so $[B]=LT^{-1}$.
+> $[ABC]=LT^{-3}\cdot LT^{-1}\cdot T=L^2T^{-3}$.
+! $B$ is a speed, not an acceleration, because the $t$ above is cancelled by $C+t$.
+@ p2501291-5|Electromagnetic induction
+Coils $1$ and $2$ lie close together and carry changing currents $I_1$ and $I_2$, whose fluxes help each other. $L_1$ is the self-inductance of coil $1$ and $M_{12}$ the mutual inductance. The emf induced in coil $1$ is:
+- $-L_1\dfrac{dI_1}{dt}+M_{12}\dfrac{dI_2}{dt}$
+- $-L_1\dfrac{dI_1}{dt}-M_{12}\dfrac{dI_1}{dt}$
+- $-L_1\dfrac{dI_1}{dt}-M_{12}\dfrac{dI_2}{dt}$
+- $-L_1\dfrac{dI_2}{dt}-M_{12}\dfrac{dI_1}{dt}$
+= 3
+~ The flux through coil $1$ comes from its own current and from the other coil's current.
+> $\Phi_1=L_1I_1+M_{12}I_2$.
+> $\varepsilon_1=-\dfrac{d\Phi_1}{dt}=-L_1\dfrac{dI_1}{dt}-M_{12}\dfrac{dI_2}{dt}$.
+! The mutual term uses the current in the other coil.
+@ p2501291-6|Moving charges and magnetism
+A long straight wire of radius $a$ carries a current spread evenly over its cross-section. Its magnetic field is half of the greatest value at two distances from the axis, one inside and one outside. They are:
+- $\dfrac a4$ and $\dfrac{3a}2$
+- $\dfrac a2$ and $2a$
+- $\dfrac a2$ and $3a$
+- $\dfrac a4$ and $2a$
+= 2
+~ The field is greatest at the surface. It grows as $r$ inside and falls as $\dfrac1r$ outside.
+> Inside: $\dfrac B{B_{max}}=\dfrac ra=\dfrac12$, so $r=\dfrac a2$.
+> Outside: $\dfrac B{B_{max}}=\dfrac ar=\dfrac12$, so $r=2a$.
+! On the axis the field is zero, not greatest.
+@ p2501291-7|Conservation of momentum
+A bob of mass $m$ on a string of length $R$ is let go from $60^\circ$ to the vertical. At its lowest point it hits a body of mass $\dfrac m2$ at rest on a smooth table. The collision is elastic. The bob's speed just after is:
+- $\dfrac13\sqrt{Rg}$
+- $\sqrt{Rg}$
+- $\dfrac43\sqrt{Rg}$
+- $\dfrac23\sqrt{Rg}$
+= 1
+~ Use energy for the swing, then the elastic collision formula.
+> The bob falls $R(1-\cos60^\circ)=\dfrac R2$, so $u=\sqrt{Rg}$.
+> $v_1=\dfrac{m-\frac m2}{m+\frac m2}\,u=\dfrac u3=\dfrac13\sqrt{Rg}$.
+! $\dfrac43\sqrt{Rg}$ is the speed of the other body.
+@ p2501291-8|Dual nature of matter
+Statement I: A large enough negative potential on the collector stops the photoelectric current.
+Statement II: The stopping potential changes linearly with the frequency of the light.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Photoelectrons have a greatest kinetic energy, $eV_0=h\nu-\phi$.
+> Once the collector is at $-V_0$ or lower, even the fastest electrons turn back. I is true.
+> $V_0=\dfrac he\nu-\dfrac{\phi}e$ is a straight line in $\nu$. II is true.
+! Linear does not mean proportional. The line does not pass through the origin.
+@ p2501291-9|Electromagnetic induction
+A coil of $N$ turns and area $A$ spins at angular speed $\omega$ in a uniform field $B$, about an axis perpendicular to $B$. At the moment when $B$ lies in the plane of the coil, the flux through a turn and the size of the emf are:
+- $AB$ and $0$
+- $0$ and $NAB\omega$
+- $0$ and $0$
+- $AB$ and $NAB\omega$
+= 2
+~ $\phi=AB\cos\omega t$ and $\varepsilon=NAB\omega\sin\omega t$, with the angle taken from the normal.
+> When $B$ lies in the plane, it is at $90^\circ$ to the normal.
+> So $\phi=0$ and $\varepsilon=NAB\omega$, its greatest value.
+! Zero flux does not mean zero emf. The emf depends on how fast the flux changes.
+@ p2501291-10|Mechanical properties of solids
+Water has bulk modulus $2\times10^9$ N/m² and density $10^3$ kg/m³. Take $g=10$ m/s². At a depth of $2.5$ km in the sea, the fractional compression of water is:
+- $1.75\%$
+- $1.0\%$
+- $1.5\%$
+- $1.25\%$
+= 4
+~ Fractional compression is the extra pressure divided by the bulk modulus.
+> $\Delta P=\rho gh=10^3\times10\times2500=2.5\times10^7$ N/m².
+> $\dfrac{\Delta V}V=\dfrac{2.5\times10^7}{2\times10^9}=0.0125=1.25\%$.
+! Convert km to m before using $\rho gh$.
+@ p2501291-11|Circular motion
+A body tied to a string of length $R$ moves in a vertical circle. Its speed at the top is $n\sqrt{gR}$ with $n\ge1$. The ratio of its kinetic energy at the bottom to that at the top is:
+- $\dfrac n{n+4}$
+- $\dfrac{n+4}n$
+- $\dfrac{n^2}{n^2+4}$
+- $\dfrac{n^2+4}{n^2}$
+= 4
+~ Energy is conserved, and the height difference is $2R$.
+> $K_{top}=\dfrac12mn^2gR$.
+> $K_{bottom}=K_{top}+2mgR=\dfrac12mgR(n^2+4)$.
+> The ratio is $\dfrac{n^2+4}{n^2}$.
+! The speed is squared, so $n^2$ appears, not $n$.
+@ p2501291-12|Electrostatics
+Match each electric field with its size. $\sigma$ is the surface charge density and $r$ a distance.
+(A) inside a uniformly charged thin shell, (B) near an infinite charged sheet, (C) outside a uniformly charged shell of radius $R$, (D) between two large parallel sheets with charges $+\sigma$ and $-\sigma$
+(I) $\dfrac{\sigma}{\varepsilon_0}$, (II) $\dfrac{\sigma}{2\varepsilon_0}$, (III) $0$, (IV) $\dfrac{\sigma R^2}{\varepsilon_0r^2}$
+- A-IV, B-I, C-III, D-II
+- A-IV, B-II, C-III, D-I
+- A-II, B-I, C-IV, D-III
+- A-III, B-II, C-IV, D-I
+= 4
+~ Use Gauss's law for each case.
+> Inside a shell there is no enclosed charge: $0$.
+> One sheet gives $\dfrac{\sigma}{2\varepsilon_0}$ on each side.
+> Outside a shell: $\dfrac{4\pi R^2\sigma}{4\pi\varepsilon_0r^2}=\dfrac{\sigma R^2}{\varepsilon_0r^2}$.
+> Between opposite sheets the two fields add to $\dfrac{\sigma}{\varepsilon_0}$.
+! Near one sheet the field is $\dfrac{\sigma}{2\varepsilon_0}$. The value $\dfrac{\sigma}{\varepsilon_0}$ is for a pair.
+@ p2501291-13|Thermodynamics
+For a fixed amount of an ideal gas, the work done in an adiabatic process depends only on the change in its:
+- pressure
+- specific heat
+- volume
+- temperature
+= 4
+~ With no heat exchanged, the work equals the fall in internal energy.
+> $W=-\Delta U=-nC_V\Delta T$.
+> For an ideal gas $U$ depends on temperature alone, so $W$ depends only on $\Delta T$.
+! Volume does change, but the change in volume alone does not fix the work.
+@ p2501291-14|Electromagnetic waves
+Statement I: Electromagnetic waves carry energy but no momentum.
+Statement II: The rest mass of a photon is zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A photon of energy $E$ has momentum $p=\dfrac Ec$ even though its rest mass is zero.
+> Light pushes on a surface, which shows that it carries momentum. I is false.
+> A photon always moves at speed $c$, so its rest mass is zero. II is true.
+! Zero rest mass does not mean zero momentum. $p=mv$ does not apply to photons.
+@ p2501291-15|Rotational motion
+A force $\vec F=\hat i-\hat j+\hat k$ N acts at the point $(1,1,1)$ m. Find the size of the $z$-component of its torque about the origin, in N m.
+= 2
+~ The $z$-component of $\vec r\times\vec F$ is $xF_y-yF_x$.
+> $\tau_z=(1)(-1)-(1)(1)=-2$ N m.
+> Its size is $2$ N m.
+! The $z$ coordinate and $F_z$ do not enter $\tau_z$.
+@ p2501291-16|Kinetic theory
+A gas in a vessel of fixed volume is at $27^\circ$C. To what temperature in $^\circ$C must it be heated for its pressure to double?
+= 327
+~ At constant volume the pressure is proportional to the absolute temperature.
+> $T_1=300$ K, so $T_2=600$ K.
+> $600-273=327^\circ$C.
+! Doubling $27^\circ$C to $54^\circ$C is wrong. Use kelvin.
+@ p2501291-17|Mechanical properties of fluids
+A hydraulic lift has an input piston of area $6$ cm² and an output piston of area $1500$ cm². A force of $100$ N on the input raises the output piston by $20$ cm. Find the work done, in kJ.
+= 5
+~ Pressure is the same throughout, so the output force is larger in the ratio of the areas.
+> Output force $=100\times\dfrac{1500}6=25000$ N.
+> Work $=25000\times0.20=5000$ J $=5$ kJ.
+! $100$ N moves through a much larger distance, so $100\times0.20$ is not the work.
+@ p2501291-18|Motion in a plane
+A boat heads downstream at $27$ km/h relative to the water, and the river flows at $9$ km/h. A man on the boat throws a ball straight up, as he sees it, at $10$ m/s. With $g=10$ m/s², find the range of the ball in cm as seen from the bank.
+= 2000
+~ Seen from the bank, the ball keeps the boat's horizontal speed while it is in the air.
+> Boat speed $=27+9=36$ km/h $=10$ m/s.
+> Time in the air $=\dfrac{2\times10}{10}=2$ s.
+> Range $=10\times2=20$ m $=2000$ cm.
+! The man sees the ball come straight back down. Only the observer on the bank sees a range.
+@ c2501291-1|p-block elements
+Standard reduction potentials: $\mathrm{Sn^{4+}/Sn^{2+}}=+1.15$ V, $\mathrm{Tl^{3+}/Tl}=+1.26$ V, $\mathrm{Al^{3+}/Al}=-1.66$ V, $\mathrm{Pb^{4+}/Pb^{2+}}=+1.67$ V. The strongest oxidising ion is:
+- $\mathrm{Sn^{4+}}$
+- $\mathrm{Tl^{3+}}$
+- $\mathrm{Al^{3+}}$
+- $\mathrm{Pb^{4+}}$
+= 4
+~ The best oxidising agent is the one most easily reduced, with the highest reduction potential.
+> The highest value is $+1.67$ V, for $\mathrm{Pb^{4+}}$.
+> This fits the inert pair effect: lead prefers the $+2$ state.
+! $\mathrm{Al^{3+}}$ has the lowest potential, so Al metal is a strong reducing agent.
+@ c2501291-2|Electrochemistry
+As the concentration $c$ of a weak electrolyte increases from very low values, its molar conductivity plotted against $\sqrt c$:
+- falls slightly along a straight line
+- rises slightly along a straight line
+- rises sharply
+- falls sharply
+= 4
+~ Molar conductivity of a weak electrolyte depends mainly on its degree of dissociation.
+> Near zero concentration almost every molecule is dissociated, so the value is high.
+> Adding more electrolyte makes the degree of dissociation drop quickly, so the curve falls steeply.
+! The gentle straight line belongs to strong electrolytes.
+@ c2501291-3|Equilibrium
+For $\mathrm{AB_2(g)\rightleftharpoons AB(g)+\tfrac12B_2(g)}$ the degree of dissociation $x$ is very small. In terms of $K_p$ and the total pressure $p$, $x$ is:
+- $\left(\dfrac{2K_p}p\right)^{1/3}$
+- $\left(\dfrac{2K_p}p\right)^{1/2}$
+- $\left(\dfrac{2K_p^2}p\right)^{1/3}$
+- $\dfrac{K_p}p$
+= 3
+~ Write partial pressures and use $1\pm x\approx1$.
+> $p_{AB}\approx xp$, $p_{B_2}\approx\dfrac x2p$ and $p_{AB_2}\approx p$.
+> $K_p=\dfrac{xp\left(\frac{xp}2\right)^{1/2}}p=\dfrac{x^{3/2}p^{1/2}}{\sqrt2}$.
+> Squaring: $x^3=\dfrac{2K_p^2}p$.
+! The coefficient $\frac12$ becomes a power in $K_p$. Do not forget it.
+@ c2501291-4|Mole concept
+Which of these statements are right?
+(A) Weight is the amount of matter in a body.
+(B) Mass is the pull of gravity on a body.
+(C) Volume is the space a substance takes up.
+(D) Celsius temperatures can be below zero, but kelvin temperatures cannot be negative.
+(E) Precision is how close repeated readings are to each other.
+- B, C and D
+- A, B and C
+- A, D and E
+- C, D and E
+= 4
+~ Mass and weight have been swapped in A and B.
+> Mass is the amount of matter and weight is the force of gravity. So A and B are wrong.
+> C, D and E are the usual definitions.
+! Precision compares readings with each other. Accuracy compares them with the true value.
+@ c2501291-5|Coordination compounds
+Arrange by increasing crystal field stabilisation in terms of $\Delta_o$ alone: (I) $\mathrm{[Mn(CN)_6]^{3-}}$, (II) $\mathrm{[Co(CN)_6]^{4-}}$, (III) $\mathrm{[Fe(CN)_6]^{4-}}$, (IV) $\mathrm{[Fe(CN)_6]^{3-}}$.
+- II < III < I < IV
+- IV < III < II < I
+- I < II < IV < III
+- III < II < IV < I
+= 3
+~ Cyanide is a strong ligand, so fill $t_{2g}$ first. Each $t_{2g}$ electron gives $-0.4\Delta_o$ and each $e_g$ electron $+0.6\Delta_o$.
+> (I) $d^4$: $4\times0.4=1.6$. (II) $d^7$: $6\times0.4-0.6=1.8$.
+> (III) $d^6$: $2.4$. (IV) $d^5$: $2.0$.
+> The order is I < II < IV < III.
+! Find the metal's oxidation state first. Cobalt here is $+2$, not $+3$.
+@ c2501291-6|Coordination compounds
+Match each complex with its hybridisation and magnetic nature.
+(A) $\mathrm{[MnBr_4]^{2-}}$, (B) $\mathrm{[FeF_6]^{3-}}$, (C) $\mathrm{[Co(C_2O_4)_3]^{3-}}$, (D) $\mathrm{[Ni(CO)_4]}$
+(I) $d^2sp^3$, diamagnetic, (II) $sp^3d^2$, paramagnetic, (III) $sp^3$, diamagnetic, (IV) $sp^3$, paramagnetic
+- A-III, B-II, C-I, D-IV
+- A-III, B-I, C-II, D-IV
+- A-IV, B-I, C-II, D-III
+- A-IV, B-II, C-I, D-III
+= 4
+~ Find the $d$ count and decide whether the ligand pairs up the electrons.
+> $\mathrm{Mn^{2+}}$, $d^5$, tetrahedral with weak bromide: $sp^3$, paramagnetic.
+> $\mathrm{Fe^{3+}}$, $d^5$, weak fluoride: $sp^3d^2$, paramagnetic.
+> $\mathrm{Co^{3+}}$, $d^6$, paired with oxalate: $d^2sp^3$, diamagnetic.
+> Ni(0), $d^{10}$: $sp^3$, diamagnetic.
+! Nickel in $\mathrm{Ni(CO)_4}$ is in oxidation state $0$, so it is $d^{10}$.
+@ c2501291-7|Electrochemistry
+For the cell $\mathrm{Mg\,|\,Mg^{2+}(aq)\,||\,Ag^+(aq)\,|\,Ag}$ the Nernst equation is:
+- $E=E^\circ-\dfrac{RT}{2F}\ln\dfrac{[\mathrm{Ag^+}]}{[\mathrm{Mg^{2+}}]}$
+- $E=E^\circ-\dfrac{RT}{2F}\ln\dfrac{[\mathrm{Mg^{2+}}]}{[\mathrm{Ag^+}]^2}$
+- $E=E^\circ-\dfrac{RT}{2F}\ln\dfrac{[\mathrm{Mg^{2+}}]}{[\mathrm{Ag^+}]}$
+- $E=E^\circ-\dfrac{RT}{2F}\ln\dfrac{[\mathrm{Ag^+}]^2}{[\mathrm{Mg^{2+}}]}$
+= 2
+~ Write the balanced cell reaction first, then the reaction quotient.
+> $\mathrm{Mg+2Ag^+\to Mg^{2+}+2Ag}$, with $n=2$.
+> $Q=\dfrac{[\mathrm{Mg^{2+}}]}{[\mathrm{Ag^+}]^2}$ and $E=E^\circ-\dfrac{RT}{nF}\ln Q$.
+! Two silver ions are used for each magnesium atom, so $[\mathrm{Ag^+}]$ is squared.
+@ c2501291-8|d- and f-block elements
+Which set gives the right order of melting points?
+- Fe < Mn, Ru < Tc, Re < Os
+- Mn < Fe, Tc < Ru, Re < Os
+- Mn < Fe, Tc < Ru, Os < Re
+- Fe < Mn, Ru < Tc, Os < Re
+= 3
+~ In the $3d$ and $4d$ rows the group 7 metal melts below the group 8 metal. The $5d$ row does not follow this.
+> Mn melts at about $1519$ K and Fe at about $1811$ K.
+> Tc melts at about $2430$ K and Ru at about $2607$ K.
+> Re melts at about $3459$ K and Os at about $3306$ K.
+! Rhenium has one of the highest melting points of all metals, next only to tungsten.
+@ c2501291-9|Solutions
+$1.24$ g of $\mathrm{AX_2}$ ($124$ g/mol) in $1$ kg of water boils at $100.0156^\circ$C. $25.4$ g of $\mathrm{AY_2}$ ($250$ g/mol) in $2$ kg of water boils at $100.0260^\circ$C. $K_b$ of water is $0.52$ K kg/mol. Then:
+- neither compound ionises
+- both ionise completely
+- $\mathrm{AX_2}$ does not ionise and $\mathrm{AY_2}$ ionises completely
+- $\mathrm{AX_2}$ ionises completely and $\mathrm{AY_2}$ does not ionise
+= 4
+~ Find $i=\dfrac{\Delta T_b}{K_bm}$ for each. Complete ionisation gives $i=3$.
+> $\mathrm{AX_2}$: $m=0.01$, so $i=\dfrac{0.0156}{0.0052}=3$.
+> $\mathrm{AY_2}$: $m=\dfrac{25.4}{250\times2}\approx0.051$, so $i=\dfrac{0.0260}{0.0264}\approx1$.
+! $\mathrm{AY_2}$ is in $2$ kg of water, so halve the moles to get the molality.
+@ c2501291-10|Chemical kinetics
+A reaction follows this path: $\mathrm{A_2\rightleftharpoons2A}$ (fast), $\mathrm{A+B_2\to AB+B}$ (slow), $\mathrm{A+B\to AB}$ (fast). Its overall order is:
+- $1.5$
+- $3$
+- $2.5$
+- $2$
+= 1
+~ The slow step fixes the rate. Replace the intermediate A using the fast equilibrium.
+> Rate $=k_2[\mathrm A][\mathrm{B_2}]$.
+> $[\mathrm A]=\sqrt{K[\mathrm{A_2}]}$.
+> Rate $=k_2\sqrt K\,[\mathrm{A_2}]^{1/2}[\mathrm{B_2}]$, so the order is $\dfrac12+1=1.5$.
+! Order $2$ is wrong, because A is an intermediate and cannot stay in the rate law.
+@ c2501291-11|Atomic structure
+The de Broglie wavelength of the electron in the second Bohr orbit of hydrogen, with $a_0$ the first orbit's radius, is:
+- $2\pi a_0$
+- $4\pi a_0$
+- $8\pi a_0$
+- $\dfrac{4a_0}{\pi}$
+= 2
+~ A whole number $n$ of wavelengths fits round the $n$th orbit.
+> $n\lambda=2\pi r_n$ with $r_n=n^2a_0$.
+> $\lambda=2\pi na_0=4\pi a_0$ for $n=2$.
+! $8\pi a_0$ is the length of the whole orbit, which holds two wavelengths.
+@ c2501291-12|Periodic properties
+Element E has ionisation enthalpy $374$ kJ/mol. The electron gain enthalpies of A, B, C and D are $-328$, $-349$, $-325$ and $-295$ kJ/mol. The ionic character of their compounds with E follows:
+- EB > EA > EC > ED
+- ED > EC > EA > EB
+- EA > EB > EC > ED
+- ED > EC > EB > EA
+= 1
+~ E loses its electron at the same cost each time, so the electron gain enthalpy decides.
+> The more energy the non-metal gives out on gaining an electron, the more easily an ionic bond forms.
+> The sizes are $349>328>325>295$, so B > A > C > D.
+! Compare how negative the values are. $-349$ is the most favourable.
+@ c2501291-13|Biomolecules
+Match each polysaccharide with its linkage and source.
+(A) Amylose, (B) Cellulose, (C) Glycogen, (D) Amylopectin
+(I) $\beta$-C1–C4, plant, (II) $\alpha$-C1–C4 and $\alpha$-C1–C6, animal, (III) $\alpha$-C1–C4 and $\alpha$-C1–C6, plant, (IV) $\alpha$-C1–C4 only, plant
+- A-III, B-II, C-I, D-IV
+- A-IV, B-I, C-II, D-III
+- A-II, B-III, C-I, D-IV
+- A-IV, B-I, C-III, D-II
+= 2
+~ Branched chains need C1–C6 links. Only glycogen comes from animals.
+> Amylose is an unbranched chain with $\alpha$-C1–C4 links.
+> Cellulose has $\beta$-C1–C4 links.
+> Glycogen is branched and is the store of glucose in animals.
+> Amylopectin is branched and is a part of plant starch.
+! Glycogen and amylopectin have the same kinds of link. The source tells them apart.
+@ c2501291-14|Periodic properties
+Statement I: The radii increase in the order $\mathrm{Mg^{2+}<Na^+<F^-<O^{2-}}$.
+Statement II: The size of the electron gain enthalpy falls in the order $\mathrm{Cl>F>Br>I}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ For ions with equal electrons, more protons mean a smaller ion. Fluorine is an exception in group 17.
+> All four ions have $10$ electrons. The nuclear charges are $12,11,9,8$, so the radii rise in the order given.
+> Fluorine is so small that the added electron is strongly repelled, so Cl releases more energy than F.
+! F is the most electronegative, but Cl has the most negative electron gain enthalpy.
+@ c2501291-15|d- and f-block elements
+Chromite ore $\mathrm{FeCr_2O_4}$ is fused with $\mathrm{Na_2CO_3}$ in air. Find the molar mass in g/mol of the product that does not dissolve in water. (Fe $=56$, Cr $=52$, Na $=23$, O $=16$.)
+= 160
+~ Chromium forms soluble sodium chromate, and iron is left as its oxide.
+> $\mathrm{4FeCr_2O_4+8Na_2CO_3+7O_2\to8Na_2CrO_4+2Fe_2O_3+8CO_2}$.
+> The insoluble product is $\mathrm{Fe_2O_3}$: $2\times56+3\times16=160$ g/mol.
+! Iron is oxidised to $+3$, so the solid is $\mathrm{Fe_2O_3}$, not FeO.
+@ c2501291-16|Chemical bonding
+Find the total number of $\sigma$ and $\pi$ bonds in a molecule of hexa-1,3-dien-5-yne.
+= 15
+~ Draw it out as $\mathrm{CH_2{=}CH{-}CH{=}CH{-}C{\equiv}CH}$ and count.
+> $\sigma$ bonds: $5$ C–C and $6$ C–H, so $11$.
+> $\pi$ bonds: one in each double bond and two in the triple bond, so $4$.
+> Total $=15$.
+! A triple bond has one $\sigma$ and two $\pi$ bonds.
+@ c2501291-17|Solutions
+A solute $\mathrm{A_2B}$ is $30\%$ ionised in water. Its van 't Hoff factor is $x\times10^{-1}$. Find $x$.
+= 16
+~ Use $i=1+(n-1)\alpha$, where $n$ is the number of ions per formula unit.
+> $\mathrm{A_2B\to2A^++B^{2-}}$, so $n=3$.
+> $i=1+2\times0.3=1.6=16\times10^{-1}$.
+! Using $n=2$ gives $1.3$, which misses one ion.
