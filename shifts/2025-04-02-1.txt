@@ -1,0 +1,475 @@
+# JEE Main 2025 · 2 Apr, Shift 1
+@ m2504021-1|Number theory
+What is the largest natural number $n$ for which $3^n$ divides $50!$?
+- $21$
+- $22$
+- $23$
+- $25$
+= 2
+~ Count the multiples of 3, then the extra factors from 9 and 27.
+> $\left\lfloor\dfrac{50}{3}\right\rfloor=16$, $\left\lfloor\dfrac{50}{9}\right\rfloor=5$, $\left\lfloor\dfrac{50}{27}\right\rfloor=1$.
+> $n=16+5+1=22$.
+! Stopping after the multiples of 3 and 9 misses the third factor in 27.
+@ m2504021-2|Permutations and combinations
+Sequences of ten terms are formed using only 0, 1 and 2. How many of them have exactly five 1s and exactly three 2s?
+- $360$
+- $45$
+- $2520$
+- $1820$
+= 3
+~ The other two terms must be 0, so this is an arrangement of ten objects with repeats.
+> There are five 1s, three 2s and two 0s.
+> Number $=\dfrac{10!}{5!\,3!\,2!}=\dfrac{3628800}{1440}=2520$.
+! A sequence may start with 0. It is not a ten-digit number.
+@ m2504021-3|Trigonometry
+How many solutions does $2\sqrt2\cos^2\theta+(2-\sqrt6)\cos\theta-\sqrt3=0$ have in $[-2\pi,2\pi]$?
+- $12$
+- $6$
+- $8$
+- $10$
+= 3
+~ Factor the quadratic in $\cos\theta$, then count solutions over two full turns.
+> It factors as $(2\cos\theta-\sqrt3)(\sqrt2\cos\theta+1)=0$.
+> So $\cos\theta=\dfrac{\sqrt3}{2}$ or $\cos\theta=-\dfrac{1}{\sqrt2}$.
+> Each value is taken twice per turn, so 4 times in $[-2\pi,2\pi]$. Total 8.
+! The interval has length $4\pi$. Counting only $[0,2\pi]$ gives 4.
+@ m2504021-4|Application of derivatives
+For $a>0$, $f(x)=2x^3-9ax^2+12a^2x+1$ has a local maximum at $x=p$ and a local minimum at $x=q$, with $p^2=q$. Find $f(3)$.
+- $55$
+- $10$
+- $23$
+- $37$
+= 4
+~ Find the critical points in terms of $a$, then use $p^2=q$.
+> $f'(x)=6x^2-18ax+12a^2=6(x-a)(x-2a)$.
+> The leading coefficient is positive, so the maximum is at the smaller root: $p=a$, $q=2a$.
+> $a^2=2a$ gives $a=2$. So $f(x)=2x^3-18x^2+48x+1$.
+> $f(3)=54-162+144+1=37$.
+! Taking $p=2a$ and $q=a$ gives $a=\dfrac14$. For a positive cubic, the maximum comes first.
+@ m2504021-5|Vectors
+A non-zero vector $\vec a$ has equal projections on $2\hat i-\hat j+2\hat k$, $\hat i+2\hat j-2\hat k$ and $\hat k$. A unit vector along $\vec a$ is
+- $\dfrac{1}{\sqrt{155}}(7\hat i+9\hat j+5\hat k)$
+- $\dfrac{1}{\sqrt{155}}(7\hat i+9\hat j-5\hat k)$
+- $\dfrac{1}{\sqrt{155}}(7\hat i-9\hat j+5\hat k)$
+- $\dfrac{1}{\sqrt{155}}(-7\hat i+9\hat j+5\hat k)$
+= 1
+~ The projection of $\vec a$ on $\vec v$ is $\dfrac{\vec a\cdot\vec v}{|\vec v|}$. The three vectors have lengths 3, 3 and 1.
+> With $\vec a=(x,y,z)$: $\dfrac{2x-y+2z}{3}=z$ and $\dfrac{x+2y-2z}{3}=z$.
+> So $2x-y=z$ and $x+2y=5z$, which give $x=\dfrac{7z}{5}$ and $y=\dfrac{9z}{5}$.
+> $\vec a$ is along $(7,9,5)$, whose length is $\sqrt{49+81+25}=\sqrt{155}$.
+! Equating the dot products without dividing by the lengths 3, 3 and 1 gives a different direction.
+@ m2504021-6|Sets and relations
+On the set of all functions $f:\mathbb Z\to\mathbb Z$, define $f\,R\,g$ when $f(0)=g(1)$ and $f(1)=g(0)$. Then $R$ is
+- symmetric and transitive but not reflexive
+- symmetric but neither reflexive nor transitive
+- reflexive but neither symmetric nor transitive
+- transitive but neither reflexive nor symmetric
+= 2
+~ The relation swaps the values at 0 and 1. Swapping twice brings them back.
+> Reflexive would need $f(0)=f(1)$ for every $f$, which fails for $f(x)=x$.
+> Exchanging $f$ and $g$ gives the same two conditions, so $R$ is symmetric.
+> If $f\,R\,g$ and $g\,R\,h$, then $f(0)=g(1)=h(0)$ and $f(1)=h(1)$. This is not the condition for $f\,R\,h$ unless $f(0)=f(1)$. So $R$ is not transitive.
+! One pair of functions that happens to work proves nothing. A single counterexample is enough to reject a property.
+@ m2504021-7|Conic sections
+$P$ is a point on the ellipse $\dfrac{x^2}{18}+\dfrac{y^2}{9}=1$ with foci $S$ and $S'$. Find the sum of the least and greatest values of $SP\cdot S'P$.
+- $3(1+\sqrt2)$
+- $3(6+\sqrt2)$
+- $9$
+- $27$
+= 4
+~ The focal distances are $a+ex$ and $a-ex$, so their product is $a^2-e^2x^2$.
+> $a^2=18$ and $e^2=1-\dfrac{9}{18}=\dfrac12$, so the product is $18-\dfrac{x^2}{2}$.
+> Here $0\le x^2\le18$. The greatest value is 18 (at $x=0$) and the least is 9 (at $x^2=18$).
+> The sum is 27.
+! The product is greatest at the ends of the minor axis, not at the ends of the major axis.
+@ m2504021-8|Three-dimensional geometry
+Points $Q$ and $R$ lie on the line $\dfrac{x+3}{5}=\dfrac{y-1}{2}=\dfrac{z+4}{3}$ with $QR=5$, and $P$ is $(0,2,3)$. The area of triangle $PQR$ is
+- $\dfrac{5\sqrt{21}}{2}$
+- $5\sqrt{21}$
+- $\dfrac{2\sqrt{21}}{5}$
+- $\dfrac{21\sqrt2}{5}$
+= 1
+~ The height of the triangle is the distance from $P$ to the line.
+> Take $A(-3,1,-4)$ on the line. Then $\vec{AP}=(3,1,7)$ and the direction is $\vec d=(5,2,3)$.
+> $\vec{AP}\times\vec d=(-11,26,1)$, with squared length $121+676+1=798$.
+> Distance $=\sqrt{\dfrac{798}{38}}=\sqrt{21}$.
+> Area $=\dfrac12\times5\times\sqrt{21}=\dfrac{5\sqrt{21}}{2}$.
+! Dividing by $|\vec d|^2$ instead of $|\vec d|$ when finding the distance is a common slip.
+@ m2504021-9|Three-dimensional geometry
+In a tetrahedron $ABCD$ the edges $AB$, $AC$ and $AD$ are perpendicular to one another. The areas of triangles $ABC$, $ACD$ and $ADB$ are 5, 6 and 7 square units. The area of triangle $BCD$ in square units is
+- $\sqrt{110}$
+- $18$
+- $\sqrt{18}$
+- $\dfrac{\sqrt{110}}{2}$
+= 1
+~ For three perpendicular edges at a vertex, the square of the slant face's area is the sum of the squares of the other three areas.
+> Let $AB=p$, $AC=q$, $AD=r$ along the axes. Then $\vec{BC}\times\vec{BD}$ has components $qr$, $rp$, $pq$.
+> So $[BCD]^2=\dfrac14(p^2q^2+q^2r^2+r^2p^2)=[ABC]^2+[ACD]^2+[ADB]^2$.
+> $[BCD]=\sqrt{25+36+49}=\sqrt{110}$.
+! Adding the areas directly gives 18. It is the squares that add.
+@ m2504021-10|Conic sections
+A focal chord $PQ$ of $y^2=4x$ makes $60^\circ$ with the positive x-axis, and $P$ is in the first quadrant. $S$ is the focus. The circle with $PS$ as diameter touches the y-axis at $(0,\alpha)$. Find $5\alpha^2$.
+- $15$
+- $25$
+- $30$
+- $20$
+= 1
+~ A circle on a focal radius as diameter always touches the tangent at the vertex. The contact height equals the height of its centre.
+> The focus is $(1,0)$ and the chord is $y=\sqrt3(x-1)$.
+> Substituting: $3(x-1)^2=4x$, so $3x^2-10x+3=0$ and $x=3$ or $\dfrac13$. In the first quadrant, $P=(3,2\sqrt3)$.
+> The centre is the midpoint of $PS$, $(2,\sqrt3)$, and the radius is 2, so the circle does touch $x=0$, at $(0,\sqrt3)$.
+> $5\alpha^2=15$.
+! $x=\dfrac13$ gives a negative $y$ on this chord. That point is $Q$, not $P$.
+@ m2504021-11|Probability
+Three distinct numbers are picked at random from $\{1,2,\dots,40\}$. The probability that, in increasing order, they form a G.P. is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 2477
+~ Write the terms as $kp^2,\,kpq,\,kq^2$ with $p<q$ having no common factor. Each triple comes from exactly one such choice.
+> The largest term needs $kq^2\le40$, so the number of triples for each pair $(p,q)$ is $\left\lfloor\dfrac{40}{q^2}\right\rfloor$.
+> $q=2$: 1 value of $p$, 10 each, so 10. $q=3$: 2 values, 4 each, so 8. $q=4$: $p=1,3$, 2 each, so 4.
+> $q=5$: 4 values, 1 each, so 4. $q=6$: $p=1,5$, 1 each, so 2. Total 28.
+> Probability $=\dfrac{28}{{}^{40}C_3}=\dfrac{28}{9880}=\dfrac{7}{2470}$, so $m+n=2477$.
+! Counting only whole-number ratios misses triples such as $4,6,9$.
+@ m2504021-12|Circles
+Two circles pass through $(-9,4)$ and touch both lines $x+y=3$ and $x-y=3$. Find the absolute difference of the squares of their radii.
+- $768$
+- $550$
+- $860$
+- $999$
+= 1
+~ The centres lie on an angle bisector of the two lines. Here it is the x-axis, since the point is to the left of where the lines meet.
+> The lines meet at $(3,0)$ and the bisectors are $y=0$ and $x=3$. Take the centre as $(h,0)$.
+> Distance to a line: $r^2=\dfrac{(h-3)^2}{2}$. Distance to the point: $r^2=(h+9)^2+16$.
+> Equating: $h^2+42h+185=0$, so $h=-5$ or $h=-37$.
+> $r^2=32$ and $r^2=800$. The difference is 768.
+! A centre on $x=3$ leads to $k^2-16k+320=0$, which has no real roots. Those circles do not exist.
+@ m2504021-13|Differential equations
+$f:\mathbb R\to\mathbb R$ is an increasing odd function with $f''(x)=f(x)$, $f(0)=0$ and $f'(0)=3$. Find $9f(\ln3)$.
+= 36
+~ The general solution of $f''=f$ is $Ae^x+Be^{-x}$. The two conditions fix $A$ and $B$.
+> $f(0)=0$ gives $A+B=0$. $f'(0)=3$ gives $A-B=3$. So $A=\dfrac32$, $B=-\dfrac32$.
+> $f(x)=\dfrac32\left(e^x-e^{-x}\right)$.
+> $f(\ln3)=\dfrac32\left(3-\dfrac13\right)=4$, so $9f(\ln3)=36$.
+! Using $\sin$ and $\cos$ solves $f''=-f$, not $f''=f$.
+@ p2504021-1|Wave optics
+The wavefronts of a plane wave are the planes $x+y+z=$ constant. What angle does the direction of propagation make with the x-axis?
+- $\cos^{-1}\dfrac{1}{\sqrt3}$
+- $\cos^{-1}\dfrac13$
+- $\cos^{-1}\dfrac{1}{\sqrt2}$
+- $\cos^{-1}\sqrt{\dfrac23}$
+= 1
+~ A wave travels along the normal to its wavefronts.
+> The normal to $x+y+z=c$ is $\hat i+\hat j+\hat k$, of length $\sqrt3$.
+> The cosine of its angle with the x-axis is $\dfrac{1}{\sqrt3}$.
+! Forgetting to divide by the length of the normal gives a cosine of 1.
+@ p2504021-2|Rotational motion
+A light cord is wound on the rim of a frictionless wheel of mass 10 kg and radius 10 cm. Treat all the mass as being at the rim. The wheel starts from rest and the cord is pulled with a steady force of 20 N. What is its angular velocity when 1 m of cord has unwound?
+- $20$ rad/s
+- $30$ rad/s
+- $10$ rad/s
+- $0$ rad/s
+= 1
+~ The work done by the pull becomes rotational kinetic energy.
+> Work $=20\times1=20$ J.
+> $I=MR^2=10\times0.1^2=0.1\ \mathrm{kg\,m^2}$.
+> $\dfrac12(0.1)\omega^2=20$, so $\omega^2=400$ and $\omega=20$ rad/s.
+! Using $\dfrac12MR^2$ is for a uniform disc. Here the mass is at the rim.
+@ p2504021-3|Motion in a plane
+A river flows from west to east at 9 km/h. A boat that can go at 27 km/h in still water heads at $150^\circ$ to the direction of flow and crosses in half a minute. How wide is the river?
+- $300$ m
+- $112.5$ m
+- $75$ m
+- $112.5\sqrt3$ m
+= 2
+~ Only the velocity component across the river matters for the width.
+> Component across $=27\sin150^\circ=13.5$ km/h $=3.75$ m/s.
+> Width $=3.75\times30=112.5$ m.
+! The river's speed changes the drift along the bank, not the crossing. It plays no part here.
+@ p2504021-4|Electrostatics
+A charge $+q$ is at the origin and $+9q$ is at $(d,0,0)$. At which point between them is the electric field zero?
+- $\left(\dfrac{4d}{3},0,0\right)$
+- $\left(\dfrac d4,0,0\right)$
+- $\left(\dfrac{3d}{4},0,0\right)$
+- $\left(\dfrac d3,0,0\right)$
+= 2
+~ The two fields oppose each other between like charges. Set their sizes equal.
+> $\dfrac{q}{x^2}=\dfrac{9q}{(d-x)^2}$, so $d-x=3x$.
+> $x=\dfrac d4$.
+! The null point is nearer the smaller charge. $\dfrac{3d}{4}$ is the distance from the larger one.
+@ p2504021-5|Current electricity
+A 4.2 V battery is rated at 5800 mAh. How much energy does it store when fully charged?
+- $43.8$ kJ
+- $48.7$ kJ
+- $87.7$ kJ
+- $24.4$ kJ
+= 3
+~ The rating is a charge. Energy is charge times voltage.
+> $Q=5.8\ \mathrm{A}\times3600\ \mathrm{s}=20880$ C.
+> $E=QV=20880\times4.2=87696$ J $\approx87.7$ kJ.
+! A factor of $\dfrac12$ belongs to capacitors. A battery's voltage stays nearly constant.
+@ p2504021-6|Oscillations
+Two simple harmonic motions along the same line, $x_1=\sqrt7\sin5t$ cm and $x_2=2\sqrt7\sin\left(5t+\dfrac{\pi}{3}\right)$ cm, are superposed. The greatest acceleration of the resultant motion is $n\times10^{-2}\ \mathrm{m/s^2}$. Then $n$ is
+- $175$
+- $25\sqrt7$
+- $5\sqrt7$
+- $125$
+= 1
+~ Combine the amplitudes as vectors, then use $a_{max}=\omega^2A$.
+> $A=\sqrt{7+28+2\cdot\sqrt7\cdot2\sqrt7\cdot\cos60^\circ}=\sqrt{49}=7$ cm.
+> $a_{max}=5^2\times7=175\ \mathrm{cm/s^2}=175\times10^{-2}\ \mathrm{m/s^2}$.
+! Adding the amplitudes directly to get $3\sqrt7$ ignores the phase difference.
+@ p2504021-7|Magnetism and matter
+How is the magnetic susceptibility $\chi$ of a material related to its permeability $\mu$? ($\mu_0$ is the permeability of free space and $\mu_r$ the relative permeability.)
+- $\chi=\dfrac{\mu}{\mu_0}-1$
+- $\chi=\dfrac{\mu+1}{\mu_0}$
+- $\chi=\mu_r+1$
+- $\chi=1-\dfrac{\mu}{\mu_0}$
+= 1
+~ Inside a material, $B=\mu_0(H+M)$ and $M=\chi H$.
+> So $B=\mu_0(1+\chi)H=\mu H$, which gives $\mu=\mu_0(1+\chi)$.
+> $\chi=\dfrac{\mu}{\mu_0}-1=\mu_r-1$.
+! Check with vacuum: $\mu=\mu_0$ must give $\chi=0$.
+@ p2504021-8|Experimental skills
+A 5 V Zener diode regulates a 25 V supply through a 400 Ω series resistor. The Zener current is 4 times the load current. Find the load current and the load resistance.
+- 20 mA, 250 Ω
+- 10 A, 0.5 Ω
+- 0.02 mA, 250 Ω
+- 10 mA, 500 Ω
+= 4
+~ The Zener holds the load at 5 V, so the series resistor drops the rest.
+> Series current $=\dfrac{25-5}{400}=50$ mA.
+> $I_Z+I_L=5I_L=50$ mA, so $I_L=10$ mA.
+> $R_L=\dfrac{5}{0.01}=500\ \Omega$.
+! Giving the whole 50 mA to the Zener leaves out the load's share.
+@ p2504021-9|Thermodynamics
+Which statement is true for an adiabatic process in an ideal gas?
+- The molar heat capacity is infinite
+- The work done by the gas equals the increase in its internal energy
+- The molar heat capacity is zero
+- The internal energy falls as the temperature rises
+= 3
+~ In an adiabatic process no heat is exchanged, yet the temperature changes.
+> $C=\dfrac{\Delta Q}{n\Delta T}$. With $\Delta Q=0$ and $\Delta T\ne0$, $C=0$.
+> The first law gives $W=-\Delta U$: work done by the gas equals the decrease in internal energy.
+> For an ideal gas, internal energy rises with temperature.
+! Infinite molar heat capacity belongs to an isothermal process, where $\Delta T=0$.
+@ p2504021-10|Moving charges and magnetism
+A circular coil of radius $R$ carries a current. The field is $B_1$ at its centre and $B_2$ on its axis at a distance $x$ from the centre, where $x:R=3:4$. Find $B_2:B_1$.
+- $4:5$
+- $16:25$
+- $64:125$
+- $25:16$
+= 3
+~ On the axis, $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$.
+> $\dfrac{B_2}{B_1}=\dfrac{R^3}{(R^2+x^2)^{3/2}}$.
+> With $R=4$ and $x=3$: $\dfrac{4^3}{5^3}=\dfrac{64}{125}$.
+! The power is $\dfrac32$, not 1. Using 1 gives $16:25$.
+@ p2504021-11|Rotational motion
+A thin uniform rod has moment of inertia $\alpha$ about the axis through its centre and perpendicular to it. It is cut into two equal halves, which are joined at their midpoints to form a symmetric cross. The moment of inertia of the cross about the axis through its centre and perpendicular to its plane is
+- $\alpha$
+- $\dfrac\alpha4$
+- $\dfrac\alpha8$
+- $\dfrac\alpha2$
+= 2
+~ Each half has half the mass and half the length, and the axis passes through the middle of both.
+> $\alpha=\dfrac{ML^2}{12}$.
+> Each half: $\dfrac{1}{12}\cdot\dfrac M2\cdot\left(\dfrac L2\right)^2=\dfrac\alpha8$.
+> Two halves: $\dfrac\alpha4$.
+! Stopping at $\dfrac\alpha8$ counts only one half.
+@ p2504021-12|Dual nature of matter
+Light of wavelength $\lambda$ falls on a metal plate of work function $\phi$. An electron leaves point A normal to the plate with the greatest possible kinetic energy, enters a uniform magnetic field $B$ perpendicular to its velocity, and returns to the plate at point C. The distance AC is
+- $\dfrac{\sqrt{2m(hc/\lambda-\phi)}}{eB}$
+- $\dfrac{m(hc/\lambda-\phi)}{eB}$
+- $\dfrac{\sqrt{8m(hc/\lambda-\phi)}}{eB}$
+- $\dfrac{2m(hc/\lambda-\phi)}{eB}$
+= 3
+~ The electron moves in a semicircle, so AC is the diameter of its path.
+> Greatest kinetic energy: $K=\dfrac{hc}{\lambda}-\phi$. Momentum: $p=\sqrt{2mK}$.
+> Radius: $r=\dfrac{p}{eB}=\dfrac{\sqrt{2mK}}{eB}$.
+> $AC=2r=\dfrac{2\sqrt{2mK}}{eB}=\dfrac{\sqrt{8mK}}{eB}$.
+! The radius is also among the choices. The question asks for the full distance between the two points.
+@ p2504021-13|Mechanical properties of fluids
+A 6 m tall vessel is divided into two by a vertical partition. A small hinged door of area $100\ \mathrm{cm^2}$ is in the partition at a depth of 3 m. One side is filled with water and the other with a liquid of density $1.5\times10^3\ \mathrm{kg/m^3}$, both to the top. What force keeps the door closed? ($g=10\ \mathrm{m/s^2}$)
+- $150$ N
+- $200$ N
+- $100$ N
+- $250$ N
+= 1
+~ The force needed is the pressure difference across the door times its area.
+> $\Delta p=(1500-1000)\times10\times3=1.5\times10^4$ Pa.
+> $F=1.5\times10^4\times100\times10^{-4}=150$ N.
+! Use the depth of the door, 3 m, and not the full height of 6 m.
+@ p2504021-14|Mechanical properties of solids
+A steel wire 2 m long has Young's modulus $2.0\times10^{11}\ \mathrm{N/m^2}$ and Poisson's ratio 0.2. When stretched, its transverse strain is $10^{-3}$. The elastic energy stored per unit volume is $n\times10^5\ \mathrm{J/m^3}$. Find $n$.
+= 25
+~ Poisson's ratio gives the longitudinal strain. Energy density is $\dfrac12Y(\text{strain})^2$.
+> Longitudinal strain $=\dfrac{10^{-3}}{0.2}=5\times10^{-3}$.
+> $u=\dfrac12\times2\times10^{11}\times(5\times10^{-3})^2=2.5\times10^6\ \mathrm{J/m^3}$.
+> This is $25\times10^5\ \mathrm{J/m^3}$, so $n=25$.
+! Using the transverse strain in the energy formula makes the answer 25 times too small.
+@ p2504021-15|Wave optics
+Light of wavelength 628 nm passes through a single slit. The angle between the second minimum on one side of the centre and the third minimum on the other side is $30^\circ$. Using the small-angle approximation and $\pi=3.14$, the slit width is
+- $2\ \mu$m
+- $8\ \mu$m
+- $6\ \mu$m
+- $4\ \mu$m
+= 3
+~ The $n$th minimum is at $\theta\approx\dfrac{n\lambda}{a}$. Minima on opposite sides have angles that add.
+> Total angle $=\dfrac{2\lambda}{a}+\dfrac{3\lambda}{a}=\dfrac{5\lambda}{a}$.
+> $30^\circ=\dfrac{3.14}{6}$ rad, so $a=\dfrac{5\times0.628\times6}{3.14}=6\ \mu$m.
+! Subtracting the two angles is right only when both minima are on the same side.
+@ p2504021-16|Kinetic theory
+Gas A is monatomic. Each molecule of gas B has 3 translational and 3 rotational degrees of freedom and 1 vibrational mode. If $\dfrac{\gamma_A}{\gamma_B}=1+\dfrac1n$, the value of $n$ is
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ One vibrational mode counts as 2 degrees of freedom, kinetic and potential.
+> $\gamma_A=1+\dfrac23=\dfrac53$.
+> For B, $f=3+3+2=8$, so $\gamma_B=1+\dfrac28=\dfrac54$.
+> $\dfrac{\gamma_A}{\gamma_B}=\dfrac53\cdot\dfrac45=\dfrac43=1+\dfrac13$, so $n=3$.
+! Counting the vibrational mode once gives $f=7$, and $n$ is then not a whole number.
+@ p2504021-17|Motion in a straight line
+A body covers a distance $x$ at a uniform 5 m/s and then a distance $\dfrac{3x}{2}$ at a uniform speed $v_2$. Its average velocity over the whole path, along a straight line, is $\dfrac{50}{7}$ m/s. Find $v_2$.
+- $10$ m/s
+- $12$ m/s
+- $15$ m/s
+- $18$ m/s
+= 1
+~ Average velocity is total distance over total time.
+> Total time $=\dfrac{5x/2}{50/7}=\dfrac{7x}{20}$.
+> Time for the first part $=\dfrac x5=\dfrac{4x}{20}$, so the second part takes $\dfrac{3x}{20}$.
+> $v_2=\dfrac{3x/2}{3x/20}=10$ m/s.
+! Averaging the two speeds works only when equal times are spent at each.
+@ c2504021-1|Hydrocarbons
+A is an optically active bromide, $\mathrm{C_4H_9Br}$. Hot alcoholic KOH turns it into the major alkene B. B adds $\mathrm{Br_2}$ to give C, and C with excess $\mathrm{NaNH_2}$ gives D. D reacts with one mole of water ($\mathrm{HgSO_4}$, dilute acid, 333 K) to give E. Name E.
+- But-2-yne
+- Butan-2-ol
+- Butan-2-one
+- Butanal
+= 3
+~ The only optically active $\mathrm{C_4H_9Br}$ is 2-bromobutane. Follow it step by step.
+> Elimination gives mainly but-2-ene, the more substituted alkene (B).
+> Bromine adds to give 2,3-dibromobutane (C). Losing two HBr gives but-2-yne (D).
+> Adding water to but-2-yne gives an enol, which changes to the ketone $\mathrm{CH_3COCH_2CH_3}$, butan-2-one (E).
+! Stopping at the enol suggests an alcohol. An enol quickly turns into the carbonyl compound.
+@ c2504021-2|Periodic properties
+Which of these properties do not change regularly from fluorine to iodine: (A) covalent radius, (B) electron gain enthalpy, (C) ionic radius, (D) first ionisation enthalpy?
+- B and D only
+- A and C only
+- B only
+- A, B, C and D
+= 3
+~ Fluorine is so small that an added electron is strongly repelled. This upsets one trend.
+> Covalent and ionic radii rise steadily down the group. First ionisation enthalpy falls steadily.
+> The size of the electron gain enthalpy is greatest for chlorine, not fluorine: $\mathrm{Cl>F>Br>I}$.
+> So only B is irregular.
+! Fluorine is the most electronegative element, but electronegativity and electron gain enthalpy are not the same thing.
+@ c2504021-3|Atomic structure
+$r_n$ is the radius of the $n$th Bohr orbit of hydrogen. Which relation is wrong?
+- $r_3=9r_1$
+- $r_8=4r_4$
+- $r_6=3r_4$
+- $r_4=4r_2$
+= 3
+~ $r_n$ is proportional to $n^2$.
+> $\dfrac{r_3}{r_1}=9$, $\dfrac{r_8}{r_4}=\dfrac{64}{16}=4$ and $\dfrac{r_4}{r_2}=\dfrac{16}{4}=4$ are all right.
+> $\dfrac{r_6}{r_4}=\dfrac{36}{16}=2.25$, not 3. So $r_6=3r_4$ is wrong.
+! The question asks for the wrong relation. Do not stop at the first right one.
+@ c2504021-4|Solutions
+An ideal solution of 1 mol of volatile A and 3 mol of volatile B has a vapour pressure of 500 mm Hg. Pure A has a vapour pressure of 200 mm Hg. Give the vapour pressure of pure B and the less volatile component.
+- 1400 mm Hg, A
+- 1400 mm Hg, B
+- 600 mm Hg, A
+- 600 mm Hg, B
+= 3
+~ Raoult's law: $p=x_Ap_A^\circ+x_Bp_B^\circ$. The component with the lower vapour pressure is less volatile.
+> $500=\dfrac14(200)+\dfrac34p_B^\circ$.
+> $\dfrac34p_B^\circ=450$, so $p_B^\circ=600$ mm Hg.
+> Pure A has the lower vapour pressure, so A is less volatile.
+! Higher vapour pressure means more volatile, not less.
+@ c2504021-5|Mole concept
+250 mL of 0.76 M HCl is added to 1000 g of $\mathrm{CaCO_3}$. What mass of $\mathrm{CaCl_2}$ forms? (Molar mass of $\mathrm{CaCl_2}=111$ g/mol)
+- $3.908$ g
+- $2.636$ g
+- $10.545$ g
+- $5.272$ g
+= 3
+~ Find the limiting reagent, then use $\mathrm{CaCO_3+2HCl\to CaCl_2+H_2O+CO_2}$.
+> Moles of HCl $=0.25\times0.76=0.19$. Moles of $\mathrm{CaCO_3}=10$, a large excess.
+> Moles of $\mathrm{CaCl_2}=\dfrac{0.19}{2}=0.095$.
+> Mass $=0.095\times111=10.545$ g.
+! Two moles of HCl are needed for each mole of $\mathrm{CaCl_2}$. Missing this doubles the answer.
+@ c2504021-6|Aldehydes and ketones
+Consider two statements about vanillin (4-hydroxy-3-methoxybenzaldehyde).
+I: It reacts with NaOH and also with Tollens' reagent.
+II: It undergoes self-aldol condensation easily.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Look at the functional groups: a phenolic OH and an aldehyde joined directly to the ring.
+> The phenolic OH is acidic, so it reacts with NaOH. The aldehyde group reduces Tollens' reagent. I is true.
+> An aldol reaction needs an $\alpha$-hydrogen. The CHO group is on a ring carbon that has no hydrogen, so II is false.
+! Ring hydrogens are not $\alpha$-hydrogens of the aldehyde.
+@ c2504021-7|Biomolecules
+Which statement about amino acids is correct?
+- All natural amino acids except glycine have exactly one chiral centre
+- All natural amino acids are optically active
+- Glutamic acid is the only amino acid with a COOH group in its side chain
+- Cysteine dimerises easily because of its free SH group
+= 4
+~ Test each statement against known exceptions.
+> Isoleucine and threonine have two chiral centres, so the one about a single centre is wrong.
+> Glycine is not optically active.
+> Aspartic acid also has a COOH group in its side chain.
+> Two cysteine units join through a disulphide bond to form cystine, so this statement is correct.
+! Glycine is the exception everyone remembers. Isoleucine and threonine are easy to forget.
+@ c2504021-8|p-block elements
+Consider two statements.
+I: The metallic radius of Al is less than that of Ga.
+II: The ionic radius of $\mathrm{Al^{3+}}$ is less than that of $\mathrm{Ga^{3+}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Gallium comes just after the ten $3d$ elements, and $3d$ electrons shield the nucleus poorly.
+> The metallic radii are about 143 pm for Al and 135 pm for Ga. So I is false.
+> The ionic radii are about 53.5 pm for $\mathrm{Al^{3+}}$ and 62 pm for $\mathrm{Ga^{3+}}$. So II is true.
+! The irregularity is in the atomic radii only. The $3+$ ions follow the usual order down the group.
+@ c2504021-9|Coordination compounds
+Consider two statements about octahedral complexes.
+I: High-spin complexes have high values of $\Delta_o$.
+II: Low-spin complexes form when $\Delta_o$ is high.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Compare the splitting $\Delta_o$ with the pairing energy $P$.
+> If $\Delta_o<P$, electrons go into $e_g$ before pairing, which gives a high-spin complex. So I is false.
+> If $\Delta_o>P$, electrons pair in $t_{2g}$ first, which gives a low-spin complex. So II is true.
+! "High spin" refers to unpaired electrons, not to a high splitting energy.
+@ c2504021-10|Mole concept
+1.0 g of an organic compound containing C, H and O burns completely to give 1.46 g of $\mathrm{CO_2}$ and 0.567 g of $\mathrm{H_2O}$. Its empirical formula mass is ($\mathrm{C}=12$, $\mathrm{H}=1$, $\mathrm{O}=16$)
+- $30$
+- $45$
+- $60$
+- $15$
+= 1
+~ Find moles of C and H from the products. Oxygen is what is left of the mass.
+> C: $\dfrac{1.46}{44}=0.0332$ mol, which is 0.398 g.
+> H: $\dfrac{2\times0.567}{18}=0.063$ mol, which is 0.063 g.
+> O: $1-0.398-0.063=0.539$ g, which is 0.0337 mol.
+> The ratio is $1:2:1$, so the empirical formula is $\mathrm{CH_2O}$, of mass 30.
+! Each water molecule has two hydrogen atoms. Missing the 2 gives CHO.
+@ c2504021-11|d- and f-block elements
+Of Mn, Cr, Co and Fe, let M be the metal with the highest $E^\circ(\mathrm{M^{3+}/M^{2+}})$. How many electrons are in the $e_g$ orbitals of $\mathrm{[M(CN)_6]^{4-}}$?
+= 1
+~ Identify the metal from the standard potentials, then fill the orbitals for a strong-field ligand.
+> The values in volts are about: Cr $-0.41$, Fe $+0.77$, Mn $+1.57$, Co $+1.97$. So M is Co.
+> In $\mathrm{[Co(CN)_6]^{4-}}$ cobalt is $+2$, which is $d^7$.
+> $\mathrm{CN^-}$ is a strong-field ligand, so the filling is $t_{2g}^6e_g^1$. The answer is 1.
+! Mn has a high value because of stable $d^5$ $\mathrm{Mn^{2+}}$, but the value for Co is higher still.
