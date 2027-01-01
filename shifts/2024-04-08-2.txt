@@ -1,0 +1,750 @@
+# JEE Main 2024 · 8 Apr, Shift 2
+@ p2404082-1|Units and dimensions
+Find the dimensions of $\varepsilon_0E^2$, where $E$ is electric field.
+- $[M^{-1}L^{-3}T^4A^2]$
+- $[ML^2T^{-2}]$
+- $[M^0L^{-2}TA]$
+- $[ML^{-1}T^{-2}]$
+= 4
+~ $\dfrac12\varepsilon_0E^2$ is the energy stored per unit volume of an electric field.
+> Energy per volume $= \dfrac{ML^2T^{-2}}{L^3}$.
+> This is $[ML^{-1}T^{-2}]$.
+! Giving the dimensions of energy. It is energy per unit volume.
+@ p2404082-2|Motion in a plane
+At what angle must a body be thrown from level ground so that its range equals its greatest height?
+- $\tan^{-1}(4)$
+- $\tan^{-1}\left(\dfrac14\right)$
+- $\tan^{-1}\left(\dfrac12\right)$
+- $\tan^{-1}(2)$
+= 1
+~ Dividing the formulas gives $\dfrac HR = \dfrac{\tan\theta}{4}$.
+> $H = \dfrac{u^2\sin^2\theta}{2g}$ and $R = \dfrac{2u^2\sin\theta\cos\theta}{g}$.
+> $H = R$ gives $\tan\theta = 4$.
+! Turning the relation over and getting $\dfrac14$.
+@ p2404082-3|Laws of motion
+A body takes $n$ times as long to slide down a rough $45^\circ$ incline as down a smooth one of the same length. Find the coefficient of kinetic friction.
+- $\sqrt{1-\dfrac{1}{n^2}}$
+- $1-n^2$
+- $1-\dfrac{1}{n^2}$
+- $\sqrt{1-n^2}$
+= 3
+~ For equal distances from rest, $at^2$ is the same.
+> Smooth: $a_1 = \dfrac{g}{\sqrt2}$. Rough: $a_2 = \dfrac{g}{\sqrt2}(1-\mu)$.
+> $\dfrac{a_1}{a_2} = n^2$, so $1-\mu = \dfrac{1}{n^2}$.
+> $\mu = 1-\dfrac{1}{n^2}$.
+! Taking the ratio of accelerations as $n$ and not $n^2$.
+@ p2404082-4|Rotational motion
+A disc of mass $M$ and radius $R$ spins about its axis at $\omega$. A disc of mass $\dfrac M2$ and the same radius, at rest, is put on it along the same axis. Find the new angular speed.
+- $\dfrac32\omega$
+- $\dfrac54\omega$
+- $\dfrac23\omega$
+- $\dfrac45\omega$
+= 3
+~ No outside torque acts, so angular momentum stays the same.
+> $\dfrac{MR^2}{2}\omega = \left(\dfrac{MR^2}{2}+\dfrac{MR^2}{4}\right)\omega'$.
+> $\omega' = \dfrac{1/2}{3/4}\omega = \dfrac23\omega$.
+! Conserving kinetic energy. Some is lost as the discs rub together.
+@ p2404082-5|Gravitation
+Satellites A and B move round a planet in circular orbits of radii $4R$ and $R$. The speed of A is $3v$. Find the speed of B.
+- $3v$
+- $6v$
+- $\dfrac43v$
+- $12v$
+= 2
+~ Orbital speed is $\sqrt{\dfrac{GM}{r}}$, so it varies as $\dfrac{1}{\sqrt r}$.
+> $\dfrac{v_B}{v_A} = \sqrt{\dfrac{4R}{R}} = 2$.
+> $v_B = 2\times3v = 6v$.
+! Using $v\propto\dfrac1r$, which gives $12v$.
+@ p2404082-6|Thermodynamics
+A diatomic gas with $\gamma = 1.4$ expands at constant pressure and does $100$ J of work. Find the heat given to it.
+- $250$ J
+- $150$ J
+- $350$ J
+- $490$ J
+= 3
+~ At constant pressure $W = nR\,\Delta T$ and $Q = nC_P\,\Delta T$.
+> $C_P = \dfrac{\gamma R}{\gamma-1} = \dfrac72R$.
+> $Q = \dfrac72W = 350$ J.
+! Giving the change in internal energy, $250$ J.
+@ p2404082-7|Waves and sound
+A wave is $y = 2\cos2\pi(330t-x)$ in SI units. Find its frequency.
+- $330$ Hz
+- $660$ Hz
+- $340$ Hz
+- $165$ Hz
+= 1
+~ Compare with $y = A\cos2\pi\left(ft-\dfrac x\lambda\right)$.
+> The number that multiplies $t$ inside $2\pi(\ldots)$ is the frequency.
+> $f = 330$ Hz.
+! Reading $2\pi\times330$ as the frequency. That is the angular frequency.
+@ p2404082-8|Capacitors
+An air capacitor has plates $0.6$ cm apart. A dielectric slab of the same area and thickness $0.6$ cm is put in, and one plate must be moved out by $0.2$ cm to keep the capacitance the same. Find the dielectric constant.
+- $1$
+- $1.33$
+- $0.66$
+- $1.50$
+= 4
+~ A slab of thickness $t$ acts like an air gap of $\dfrac tK$.
+> The new gap is $0.8$ cm: a $0.6$ cm slab and $0.2$ cm of air.
+> $0.2+\dfrac{0.6}{K} = 0.6$.
+> $K = \dfrac{0.6}{0.4} = 1.5$.
+! Dividing the whole gap by $K$.
+@ p2404082-9|Current electricity
+An electric kettle boils some water in $20$ minutes. To boil it in $15$ minutes on the same supply, the length of its heating wire should be
+- made $\dfrac34$ of its first value
+- made $\dfrac43$ of its first value
+- made $\dfrac12$ of its first value
+- made $\dfrac{9}{16}$ of its first value
+= 1
+~ The heat $\dfrac{V^2t}{R}$ must stay the same, and $R\propto$ length.
+> So $t\propto R\propto l$.
+> $\dfrac{l'}{l} = \dfrac{15}{20} = \dfrac34$.
+! Using $I^2Rt$ with a fixed current. Here the voltage is fixed.
+@ p2404082-10|Moving charges and magnetism
+A long straight wire of radius $a$ carries a current spread evenly over its cross-section. Find the ratio of the magnetic field at distance $\dfrac a2$ from the axis to that at $2a$.
+- $1:4$
+- $1:1$
+- $3:4$
+- $4:1$
+= 2
+~ Inside, $B\propto r$. Outside, $B\propto\dfrac1r$.
+> Let the field at the surface be $B_0$.
+> At $\dfrac a2$: $\dfrac{B_0}{2}$. At $2a$: $\dfrac{B_0}{2}$.
+> The ratio is $1:1$.
+! Using the outside formula for the inside point.
+@ p2404082-11|Alternating current
+A coil with no resistance is in series with $90\ \Omega$ across a $120$ V, $60$ Hz supply. A voltmeter across the resistor reads $36$ V. Find the inductance of the coil.
+- $0.286$ H
+- $0.76$ H
+- $2.86$ H
+- $0.91$ H
+= 2
+~ The voltages of the resistor and the coil are $90^\circ$ apart, so $V^2 = V_R^2+V_L^2$.
+> $I = \dfrac{36}{90} = 0.4$ A.
+> $V_L = \sqrt{120^2-36^2} = 114.5$ V, so $X_L = \dfrac{114.5}{0.4} = 286\ \Omega$.
+> $L = \dfrac{286}{2\pi\times60} = 0.76$ H.
+! Taking $V_L = 120-36 = 84$ V.
+@ p2404082-12|Dual nature of matter
+A proton and an electron have equal de Broglie wavelengths. How do their kinetic energies compare?
+- $K_p > K_e$
+- $K_p < K_e$
+- $K_p = K_e$
+- $K_p = K_e^2$
+= 2
+~ Equal wavelengths mean equal momenta, and $K = \dfrac{p^2}{2m}$.
+> With the same $p$, $K\propto\dfrac1m$.
+> The proton is heavier, so $K_p < K_e$.
+! Thinking the heavier particle must have more energy.
+@ p2404082-13|Atoms and nuclei
+The nucleus $^{12}_{5}\mathrm{B}$ has mass $M_0$. The proton and neutron masses are $M_p$ and $M_n$. Find its binding energy.
+- $(M_0-5M_p)c^2$
+- $(5M_p+7M_n-M_0)c^2$
+- $(M_0-12M_n)c^2$
+- $(M_0-5M_p-7M_n)c^2$
+= 2
+~ Binding energy is the mass lost when separate nucleons join, times $c^2$.
+> There are $5$ protons and $12-5 = 7$ neutrons.
+> $\Delta m = 5M_p+7M_n-M_0$, so the energy is $(5M_p+7M_n-M_0)c^2$.
+! Taking away in the wrong order, which makes it negative.
+@ p2404082-14|Atoms and nuclei
+In the fission $^{236}_{92}\mathrm{X}\to{}^{141}_{56}\mathrm{Y}+{}^{92}_{36}\mathrm{Z}+3R$, what is $R$?
+- Electron
+- Neutron
+- Gamma ray
+- Proton
+= 2
+~ Balance the mass number and the charge.
+> Mass: $236-141-92 = 3$, so each $R$ has mass number $1$.
+> Charge: $92-56-36 = 0$, so each $R$ has no charge.
+> $R$ is a neutron.
+! Checking only the mass number, which also fits a proton.
+@ p2404082-15|Errors and measurement
+A vernier callipers has a least count of $\dfrac{1}{20N}$ cm and a main scale division of $1$ mm. How many main scale divisions equal $N$ vernier divisions?
+- $2N-1$
+- $\dfrac{2N-1}{2N}$
+- $\dfrac{2N-1}{2}$
+- $\dfrac{2N-1}{20N}$
+= 3
+~ Least count $=$ one main scale division $-$ one vernier division.
+> $\dfrac{1}{20N}$ cm $= \dfrac{1}{2N}$ mm, which is $\dfrac{1}{2N}$ of a main scale division.
+> One vernier division $= 1-\dfrac{1}{2N} = \dfrac{2N-1}{2N}$ main scale divisions.
+> $N$ of them make $\dfrac{2N-1}{2}$.
+! Leaving the least count in cm beside a division in mm.
+@ p2404082-16|Errors and measurement
+A screw gauge has a pitch of $1$ mm and $100$ circular divisions, and its zero error is $+5$ divisions. With a wire between the jaws, $4$ main scale divisions show and the $60$th circular division is on the line. Find the diameter of the wire.
+- $3.35$ mm
+- $4.65$ mm
+- $4.55$ mm
+- $4.60$ mm
+= 3
+~ A positive zero error is subtracted from the reading.
+> Least count $= 0.01$ mm, so the reading is $4+0.60 = 4.60$ mm.
+> Zero error $= 0.05$ mm.
+> Diameter $= 4.55$ mm.
+! Adding the positive zero error.
+@ p2404082-17|Motion in a plane
+A body thrown level at speed $v$ from height $H$ lands $100$ m away. Another body of twice the mass is thrown level at $\dfrac v2$ from height $4H$. How far away does it land, in metres?
+= 100
+~ Distance $= v\sqrt{\dfrac{2H}{g}}$, and mass does not matter.
+> The speed is halved.
+> Four times the height doubles the time of fall.
+> The distance stays $100$ m.
+! Bringing in the mass.
+@ p2404082-18|Mechanical properties of fluids
+Liquid droplets of radius $0.01$ mm fall at a terminal speed of $10$ cm/s. Eight of them join into one drop. Find its terminal speed in cm/s.
+= 40
+~ Terminal speed varies as the square of the radius.
+> Equal volume: $R^3 = 8r^3$, so $R = 2r$.
+> $v' = 2^2\times10 = 40$ cm/s.
+! Using $v\propto r$, which gives $20$.
+@ p2404082-19|Oscillations
+A $0.2$ kg body in simple harmonic motion has frequency $\dfrac{25}{\pi}$ Hz. At $x = 0.04$ m its kinetic energy is $0.5$ J and its potential energy is $0.4$ J. Find the amplitude in cm.
+= 6
+~ The total energy is $\dfrac12m\omega^2A^2$.
+> $\omega = 2\pi\times\dfrac{25}{\pi} = 50$ rad/s.
+> $0.9 = \dfrac12\times0.2\times2500\times A^2 = 250A^2$.
+> $A^2 = 0.0036$, so $A = 0.06$ m $= 6$ cm.
+! Using only the kinetic energy as the total.
+@ p2404082-20|Magnetism and matter
+A bar magnet has a coercivity of $5\times10^3$ A/m. It is put in a solenoid $30$ cm long with $150$ turns. What current in amperes removes its magnetism?
+= 10
+~ The solenoid must give $H = nI$ equal to the coercivity.
+> $n = \dfrac{150}{0.30} = 500$ turns per metre.
+> $I = \dfrac{5000}{500} = 10$ A.
+! Multiplying by $\mu_0$. Coercivity is given as $H$, not $B$.
+@ p2404082-21|Alternating current
+A supply $E = 110\sqrt2\sin100t$ volts is joined to a $2\ \mathrm{\mu F}$ capacitor. Find the rms current in mA.
+= 22
+~ $I_{rms} = E_{rms}\,\omega C$.
+> $E_{rms} = 110$ V and $\omega = 100$ rad/s.
+> $I = 110\times100\times2\times10^{-6} = 0.022$ A $= 22$ mA.
+! Reading $100$ as the frequency and multiplying by $2\pi$.
+@ p2404082-22|Wave optics
+Two slits $1$ mm apart send light of $500$ nm to a screen $1$ m away. Ten of the double-slit bright fringes just fit in the central maximum of the single-slit pattern. Each slit is $x\times10^{-4}$ m wide. Find $x$.
+= 2
+~ The width of the central maximum, $\dfrac{2\lambda D}{a}$, equals ten fringe widths.
+> $\dfrac{2\lambda D}{a} = 10\,\dfrac{\lambda D}{d}$.
+> $a = \dfrac d5 = 0.2$ mm $= 2\times10^{-4}$ m, so $x = 2$.
+! Using half the central maximum, $\dfrac{\lambda D}{a}$.
+@ c2404082-1|Periodic properties
+Which statements are right? (A) Non-metals are more electronegative than metals. (B) Non-metals have lower ionisation enthalpies than metals. (C) Compounds of very reactive metals with very reactive non-metals are usually ionic. (D) Non-metal oxides are usually basic. (E) Metal oxides are usually acidic or neutral.
+- B and D only
+- A and C only
+- D and E only
+- B and E only
+= 2
+~ Non-metals hold and attract electrons strongly, and metals give them up.
+> A is right. B is wrong, because non-metals have higher ionisation enthalpies.
+> C is right: electrons pass from the metal to the non-metal.
+> Non-metal oxides are usually acidic and metal oxides usually basic, so D and E are wrong.
+! Swapping the nature of the two kinds of oxide.
+@ c2404082-2|Chemical bonding
+$\psi_A$ and $\psi_B$ are the wave functions of two atomic orbitals. Which combination gives the $\sigma^*$ molecular orbital?
+- $\psi_A+2\psi_B$
+- $\psi_A-\psi_B$
+- $\psi_A+\psi_B$
+- $\psi_A-2\psi_B$
+= 2
+~ An antibonding orbital comes from subtracting the two wave functions.
+> $\psi_A+\psi_B$ builds up electron density between the nuclei and gives $\sigma$.
+> $\psi_A-\psi_B$ has a node between the nuclei and gives $\sigma^*$.
+! Mixing up the star. It marks the antibonding orbital.
+@ c2404082-3|Equilibrium
+In which medium does the change $\mathrm{Cr_2O_7^{2-}\rightleftharpoons2CrO_4^{2-}}$ shift to the right?
+- Acidic
+- Basic
+- Neutral
+- Weakly acidic
+= 2
+~ Write the full equation: $\mathrm{Cr_2O_7^{2-}+2OH^-\rightleftharpoons2CrO_4^{2-}+H_2O}$.
+> Hydroxide ions are on the left, so adding base pushes it to the right.
+> The colour goes from orange to yellow.
+! Remembering it the wrong way round. Acid gives the dichromate.
+@ c2404082-4|Equilibrium
+Statement I: a buffer is a mixture of a salt and an acid or base in any amounts at all. Statement II: blood is buffered by the pair $\mathrm{H_2CO_3/HCO_3^-}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A buffer needs a weak acid and its salt, or a weak base and its salt, in comparable amounts.
+> If one part is far larger than the other, the mixture cannot resist a change in pH. I is false.
+> Carbonic acid and hydrogencarbonate keep blood near pH $7.4$. II is true.
+! Accepting any salt and acid. A strong acid with its salt is not a buffer of this kind.
+@ c2404082-5|Organic analysis
+Statement I: Kjeldahl's method can be used to find nitrogen in pyridine. Statement II: in Kjeldahl's method the nitrogen of pyridine is easily turned into ammonium sulphate.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Kjeldahl's method fails for nitrogen in a ring and in nitro and azo groups.
+> In pyridine the nitrogen is part of the aromatic ring.
+> Hot sulphuric acid does not turn it into ammonium sulphate, so both statements are false.
+! Thinking the method works for every nitrogen compound. Dumas' method is the general one.
+@ c2404082-6|Organic analysis
+To test for phosphorus, a compound is heated with an oxidising agent, and the product is boiled with nitric acid and treated with ammonium molybdate. What is the yellow precipitate?
+- $\mathrm{Na_3PO_4\cdot12MoO_3}$
+- $\mathrm{(NH_4)_3PO_4\cdot12MoO_3}$
+- $\mathrm{MoPO_4\cdot21NH_4NO_3}$
+- $\mathrm{(NH_4)_3PO_4\cdot12(NH_4)_2MoO_4}$
+= 2
+~ The oxidising agent turns phosphorus into phosphate, which forms ammonium phosphomolybdate.
+> $\mathrm{PO_4^{3-}}$ with ammonium molybdate in nitric acid gives $\mathrm{(NH_4)_3PO_4\cdot12MoO_3}$.
+> It is a canary yellow solid.
+! Writing molybdate in place of $\mathrm{MoO_3}$ in the formula.
+@ c2404082-7|Electrochemistry
+Which cell has the reaction $\mathrm{\frac12H_2(g)+AgCl(s)\to H^+(aq)+Cl^-(aq)+Ag(s)}$?
+- $\mathrm{Ag\,|\,AgCl(s)\,|\,KCl\,|\,AgNO_3\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,HCl\,|\,AgCl(s)\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,KCl\,|\,AgCl(s)\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,HCl\,|\,AgNO_3\,|\,Ag}$
+= 2
+~ Split the reaction into oxidation at the anode and reduction at the cathode.
+> Anode: $\mathrm{\frac12H_2\to H^++e^-}$, a hydrogen electrode in acid.
+> Cathode: $\mathrm{AgCl+e^-\to Ag+Cl^-}$, a silver-silver chloride electrode.
+> The solution holds $\mathrm{H^+}$ and $\mathrm{Cl^-}$, so it is HCl.
+! Choosing the cell with $\mathrm{AgNO_3}$. There $\mathrm{Ag^+}$ is reduced, not AgCl.
+@ c2404082-8|Chemical kinetics
+In $\mathrm{A\xrightarrow{k_1}B\xrightarrow{k_2}C}$ both steps are first order. Find $[\mathrm B]$ when its net rate of formation is zero.
+- $(k_1+k_2)[\mathrm A]$
+- $\dfrac{k_1}{k_2}[\mathrm A]$
+- $(k_1-k_2)[\mathrm A]$
+- $k_1k_2[\mathrm A]$
+= 2
+~ B is made in the first step and used in the second.
+> $\dfrac{d[\mathrm B]}{dt} = k_1[\mathrm A]-k_2[\mathrm B] = 0$.
+> $[\mathrm B] = \dfrac{k_1}{k_2}[\mathrm A]$.
+! Turning the ratio over. A faster second step leaves less B.
+@ c2404082-9|p-block elements
+Which statements about group $15$ are wrong? (A) Nitrogen gas is unreactive at room temperature. (B) The common oxidation states are $-3$, $+3$ and $+5$. (C) Nitrogen is special in forming $p\pi$-$p\pi$ bonds with itself and other small atoms. (D) The $+5$ state becomes more stable down the group. (E) The greatest covalency of nitrogen is $6$.
+- A, C and E only
+- B, D and E only
+- D and E only
+- A, B and D only
+= 3
+~ Use the inert pair effect for (D) and the lack of $d$ orbitals in nitrogen for (E).
+> A, B and C are true. The triple bond makes $\mathrm{N_2}$ unreactive.
+> Down the group the $+5$ state becomes less stable, so D is wrong.
+> Nitrogen has only four orbitals in its outer shell, so its greatest covalency is $4$: E is wrong.
+! Forgetting that the inert pair effect favours $+3$ for the heavier members.
+@ c2404082-10|d- and f-block elements
+Statement I: fusing $\mathrm{MnO_2}$ with KOH and an oxidising agent gives dark green $\mathrm{K_2MnO_4}$. Statement II: manganate ion is oxidised by electrolysis in alkaline medium to permanganate ion.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ These are the two steps in making potassium permanganate.
+> $\mathrm{2MnO_2+4KOH+O_2\to2K_2MnO_4+2H_2O}$ gives green manganate.
+> Electrolysis then takes one electron from $\mathrm{MnO_4^{2-}}$ to give purple $\mathrm{MnO_4^-}$.
+! Mixing up the colours. Manganate is green and permanganate is purple.
+@ c2404082-11|Haloalkanes and haloarenes
+Statement I: $\mathrm{S_N2}$ reactions are stereospecific and give only one stereoisomer from one starting isomer. Statement II: $\mathrm{S_N1}$ reactions at a chiral carbon generally give racemic products.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Look at the path of the nucleophile.
+> In $\mathrm{S_N2}$ it attacks only from the back, so the configuration is always turned over.
+> In $\mathrm{S_N1}$ the flat carbocation can be attacked from both faces, which gives both mirror images.
+> Both statements are true.
+! Thinking $\mathrm{S_N2}$ keeps the configuration.
+@ c2404082-12|Alcohols, phenols and ethers
+Which compound reacts readily with dilute aqueous NaOH?
+- $\mathrm{C_2H_5OH}$
+- $\mathrm{C_6H_5OH}$
+- $\mathrm{C_6H_5CH_2OH}$
+- $\mathrm{(CH_3)_3COH}$
+= 2
+~ The compound must be a stronger acid than water.
+> Phenol is, because the charge on phenoxide spreads into the ring.
+> Alcohols, including benzyl alcohol, are weaker acids than water or about as weak, so they do not react.
+! Choosing benzyl alcohol. Its OH is not joined directly to the ring.
+@ c2404082-13|Amines
+Statement I: aniline, diphenylamine and triphenylamine all react with $p$-toluenesulphonyl chloride. Statement II: all the products of these reactions dissolve in aqueous NaOH.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ The reagent replaces a hydrogen on nitrogen, and the product dissolves in alkali only if it still has an N–H.
+> Triphenylamine has no N–H, so it does not react. I is false.
+> The product from diphenylamine has no N–H left, so it is not acidic and does not dissolve. II is false.
+! Forgetting that only the product from a primary amine dissolves in alkali.
+@ c2404082-14|Atomic structure
+Light has a wavelength of $5800$ Å. Its wave number is $x\times10\ \mathrm{cm^{-1}}$. Find $x$ to the nearest whole number.
+= 1724
+~ Wave number is $\dfrac1\lambda$ with $\lambda$ in cm.
+> $5800$ Å $= 5.8\times10^{-5}$ cm.
+> $\dfrac{1}{5.8\times10^{-5}} = 17241\ \mathrm{cm^{-1}}$.
+> $x = 1724$.
+! Using $1$ Å $= 10^{-10}$ cm. It is $10^{-8}$ cm.
+@ c2404082-15|Chemical bonding
+How many of $\mathrm{C_2}$, $\mathrm{O_2}$, $\mathrm{Be_2}$, $\mathrm{Li_2}$, $\mathrm{Ne_2}$, $\mathrm{N_2}$ and $\mathrm{He_2}$ have a bond order of $2$?
+= 2
+~ Bond order $= \dfrac12$(bonding electrons $-$ antibonding electrons).
+> $\mathrm{C_2}$: $2$. $\mathrm{O_2}$: $2$.
+> $\mathrm{N_2}$: $3$. $\mathrm{Li_2}$: $1$.
+> $\mathrm{Be_2}$, $\mathrm{Ne_2}$ and $\mathrm{He_2}$: $0$. So the count is $2$.
+! Giving $\mathrm{C_2}$ a bond order of $4$ from its Lewis structure.
+@ c2404082-16|Chemical thermodynamics
+The enthalpy of vaporisation of water at $1$ bar and $100\ ^\circ$C is $40.79$ kJ/mol. Find the change in internal energy for one mole in kJ, to the nearest whole number. ($R = 8.3$ J/(K mol), steam is ideal.)
+= 38
+~ $\Delta H = \Delta U+\Delta n_g\,RT$ with $\Delta n_g = 1$.
+> $RT = 8.3\times10^{-3}\times373 = 3.10$ kJ/mol.
+> $\Delta U = 40.79-3.10 = 37.69\approx38$ kJ.
+! Adding $RT$ in place of subtracting it.
+@ c2404082-17|Solutions
+A solution has $1$ mole of ethanol in $9$ moles of water. Find the mass percentage of ethanol to the nearest whole number. (Molar masses $46$ and $18$ g/mol.)
+= 22
+~ Turn the moles into masses first.
+> Ethanol: $46$ g. Water: $9\times18 = 162$ g.
+> $\dfrac{46}{208}\times100 = 22.1\approx22\%$.
+! Giving the mole percentage, $10$.
+@ c2404082-18|Solutions
+An aqueous urea solution is $4.44$ molal. The mole fraction of urea is $x\times10^{-3}$. Find $x$ to the nearest whole number.
+= 74
+~ Take $1$ kg of water, which is $55.56$ moles.
+> Mole fraction $= \dfrac{4.44}{4.44+55.56} = \dfrac{4.44}{60}$.
+> $= 0.074 = 74\times10^{-3}$.
+! Dividing by $55.56$ only, which gives $80$.
+@ c2404082-19|Coordination compounds
+Find the total number of unpaired electrons in $\mathrm{[Co(NH_3)_6]^{3+}}$ and $\mathrm{[NiCl_4]^{2-}}$.
+= 2
+~ Find the $d$ electrons and whether the ligand pairs them.
+> $\mathrm{Co^{3+}}$ is $3d^6$, and $\mathrm{NH_3}$ pairs all of them: $0$ unpaired.
+> $\mathrm{Ni^{2+}}$ is $3d^8$ in a tetrahedral field of weak $\mathrm{Cl^-}$: $2$ unpaired.
+> The total is $2$.
+! Taking the cobalt complex as high spin, with $4$ unpaired electrons.
+@ c2404082-20|Aldehydes and ketones
+Two moles of benzaldehyde and one mole of acetone are heated with aqueous NaOH. How many $\pi$ bonds are in the main product?
+= 9
+~ Both ends of acetone condense with benzaldehyde and lose water.
+> The product is $\mathrm{C_6H_5CH{=}CH{-}CO{-}CH{=}CHC_6H_5}$.
+> Two rings give $6$, two C=C bonds give $2$, and C=O gives $1$.
+> The total is $9$.
+! Stopping after one condensation, which gives $5$.
+@ c2404082-21|Biomolecules
+How many carbon atoms are in one molecule of the amino acid tyrosine?
+= 9
+~ Tyrosine is phenylalanine with an OH group on the ring.
+> The ring has $6$ carbons, and the side chain $\mathrm{CH_2}$ has $1$.
+> The $\mathrm{CH(NH_2)}$ and COOH carbons add $2$. The total is $9$ ($\mathrm{C_9H_{11}NO_3}$).
+! Forgetting the $\mathrm{CH_2}$ between the ring and the $\alpha$-carbon.
+@ m2404082-1|Complex numbers
+Find the sum of all $\theta\in[-\pi,2\pi]$ for which $\dfrac{1+i\cos\theta}{1-2i\cos\theta}$ is purely imaginary.
+- $3\pi$
+- $2\pi$
+- $5\pi$
+- $4\pi$
+= 1
+~ Multiply by the conjugate of the bottom and set the real part to zero.
+> Real part: $1-2\cos^2\theta = 0$, so $\cos\theta = \pm\dfrac{1}{\sqrt2}$.
+> $\theta = -\dfrac{3\pi}{4},-\dfrac\pi4,\dfrac\pi4,\dfrac{3\pi}{4},\dfrac{5\pi}{4},\dfrac{7\pi}{4}$.
+> The first four add to $0$, and the last two add to $3\pi$.
+! Leaving out the negative angles or the values with $\cos\theta<0$.
+@ m2404082-2|Permutations and combinations
+In how many ways can five letters, not all necessarily different, be selected from the word MATHEMATICS?
+- $179$
+- $177$
+- $181$
+- $175$
+= 1
+~ M, A and T appear twice, and H, E, I, C and S once. Sort by the number of pairs.
+> All different: ${}^{8}C_5 = 56$.
+> One pair: $3\times{}^{7}C_3 = 105$.
+> Two pairs: ${}^{3}C_2\times{}^{6}C_1 = 18$.
+> The total is $179$.
+! Arranging the letters. Only the selection is asked.
+@ m2404082-3|Sequences and series
+In an increasing G.P. of positive terms, the second and sixth terms add to $\dfrac{70}{3}$, and the product of the third and fifth is $49$. Find the sum of the fourth, sixth and eighth terms.
+- $96$
+- $91$
+- $84$
+- $78$
+= 2
+~ The product of the third and fifth terms is the square of the fourth.
+> $T_4 = 7$.
+> $7\left(r^2+\dfrac{1}{r^2}\right) = \dfrac{70}{3}$, so $r^2 = 3$ (the G.P. is increasing).
+> $T_4+T_6+T_8 = 7(1+3+9) = 91$.
+! Taking $r^2 = \dfrac13$, which makes the terms fall.
+@ m2404082-4|Binomial theorem
+The term without $x$ in $\left(\sqrt a\,x^2+\dfrac{1}{2x^3}\right)^{10}$ is $105$. Find $a^2$.
+- $2$
+- $4$
+- $6$
+- $9$
+= 2
+~ Find which term has power zero of $x$.
+> Power of $x$: $2(10-r)-3r = 0$, so $r = 4$.
+> Term: ${}^{10}C_4(\sqrt a)^6\left(\dfrac12\right)^4 = \dfrac{210a^3}{16} = 105$.
+> $a^3 = 8$, so $a = 2$ and $a^2 = 4$.
+! Stopping at $a = 2$.
+@ m2404082-5|Trigonometry
+$\dfrac{3\cos36^\circ+5\sin18^\circ}{5\cos36^\circ-3\sin18^\circ} = \dfrac{a\sqrt5-b}{c}$ with natural numbers $a,b,c$ and $\gcd(a,c) = 1$. Find $a+b+c$.
+- $40$
+- $52$
+- $50$
+- $54$
+= 2
+~ $\cos36^\circ = \dfrac{\sqrt5+1}{4}$ and $\sin18^\circ = \dfrac{\sqrt5-1}{4}$.
+> Top: $\dfrac{8\sqrt5-2}{4}$. Bottom: $\dfrac{2\sqrt5+8}{4}$. The ratio is $\dfrac{4\sqrt5-1}{\sqrt5+4}$.
+> Multiplying by $4-\sqrt5$: $\dfrac{17\sqrt5-24}{11}$.
+> $a+b+c = 17+24+11 = 52$.
+! Swapping the two standard values.
+@ m2404082-6|Coordinate geometry
+The image of $(-4,5)$ in the line $x+2y = 2$ lies on $(x+4)^2+(y-3)^2 = r^2$ with $r>0$. Find $r$.
+- $2$
+- $3$
+- $1$
+- $4$
+= 1
+~ The image is $(x_1,y_1)-\dfrac{2(ax_1+by_1+c)}{a^2+b^2}(a,b)$.
+> $-4+10-2 = 4$, so the image is $(-4,5)-\dfrac85(1,2) = \left(-\dfrac{28}{5},\dfrac95\right)$.
+> $r^2 = \left(-\dfrac85\right)^2+\left(-\dfrac65\right)^2 = 4$.
+> $r = 2$.
+! Using the foot of the perpendicular in place of the image.
+@ m2404082-7|Coordinate geometry
+The segment joining $(5,2)$ and $(2,a)$ makes an angle of $\dfrac\pi4$ at the origin. Find the absolute value of the product of all possible values of $a$.
+- $6$
+- $8$
+- $2$
+- $4$
+= 4
+~ Use the angle between the lines from the origin, with slopes $\dfrac25$ and $\dfrac a2$.
+> $\left|\dfrac{\frac a2-\frac25}{1+\frac a5}\right| = 1$, so $5a-4 = \pm(10+2a)$.
+> $a = \dfrac{14}{3}$ or $a = -\dfrac67$.
+> The product is $-4$, and its absolute value is $4$.
+! Taking only the positive sign.
+@ m2404082-8|Sets and relations
+$A = \{2,3,6,8,9,11\}$ and $B = \{1,4,5,10,15\}$. On $A\times B$, $(a,b)\,R\,(c,d)$ means that $3ad-7bc$ is even. Then $R$ is
+- an equivalence relation
+- reflexive and symmetric but not transitive
+- transitive but not symmetric
+- reflexive but not symmetric
+= 2
+~ $3ad-7bc$ is even exactly when $ad$ and $bc$ are both even or both odd.
+> Reflexive: $3ab-7ba = -4ab$ is even. Symmetric: swapping the pairs swaps $ad$ and $bc$.
+> Not transitive: $(2,1)\,R\,(2,4)$ and $(2,4)\,R\,(3,1)$ hold, but for $(2,1)$ and $(3,1)$, $3(2)(1)-7(1)(3) = -15$ is odd.
+! Assuming that every parity rule is transitive. A pair of two even numbers is related to everything.
+@ m2404082-9|Matrices and determinants
+$\begin{vmatrix}\alpha&b&c\\a&\beta&c\\a&b&\gamma\end{vmatrix} = 0$ with $\alpha\ne a$, $\beta\ne b$, $\gamma\ne c$. Find $\dfrac{a}{\alpha-a}+\dfrac{b}{\beta-b}+\dfrac{\gamma}{\gamma-c}$.
+- $3$
+- $0$
+- $1$
+- $2$
+= 2
+~ Subtract rows to make zeros, then divide by $(\alpha-a)(\beta-b)(\gamma-c)$.
+> $R_1\to R_1-R_2$ and $R_2\to R_2-R_3$ give rows $(\alpha-a,\,b-\beta,\,0)$, $(0,\,\beta-b,\,c-\gamma)$, $(a,b,\gamma)$.
+> Expanding: $(\alpha-a)(\beta-b)\gamma+b(\alpha-a)(\gamma-c)+a(\beta-b)(\gamma-c) = 0$.
+> Dividing, $\dfrac{\gamma}{\gamma-c}+\dfrac{b}{\beta-b}+\dfrac{a}{\alpha-a} = 0$.
+! Missing that the last top is $\gamma$, not $c$.
+@ m2404082-10|Matrices and determinants
+The equations $x+4y-z = \lambda$, $7x+9y+\mu z = -3$ and $5x+y+2z = -1$ have infinitely many solutions. Find $2\mu+3\lambda$.
+- $3$
+- $-3$
+- $-2$
+- $2$
+= 2
+~ The second equation must be a combination of the other two.
+> Say it is $p$ times the first plus $q$ times the third: $p+5q = 7$ and $4p+q = 9$, so $p = 2$, $q = 1$.
+> $\mu = -2+2 = 0$.
+> $-3 = 2\lambda-1$, so $\lambda = -1$.
+> $2\mu+3\lambda = -3$.
+! Using only the zero determinant, which gives $\mu$ but not $\lambda$.
+@ m2404082-11|Functions
+For $a>0$, $f(x) = -a$ on $[-a,0]$ and $f(x) = x+a$ on $(0,a]$. Let $g(x) = \dfrac{f(x)-|f(x)|}{2}$, taken as a function from $[-a,a]$ to $[-a,a]$. Then $g$ is
+- neither one-one nor onto
+- onto but not one-one
+- both one-one and onto
+- one-one but not onto
+= 1
+~ $\dfrac{f-|f|}{2}$ keeps the negative values of $f$ and makes the positive ones zero.
+> On $[-a,0]$, $g = -a$. On $(0,a]$, $f>0$, so $g = 0$.
+> $g$ takes only two values, $-a$ and $0$, each many times.
+> So it is neither one-one nor onto.
+! Mixing it up with $\dfrac{f+|f|}{2}$, which keeps the positive part.
+@ m2404082-12|Limits and continuity
+For $a,b>0$, $f(x) = \dfrac{\tan((a+1)x)+b\tan x}{x}$ for $x<0$, $f(0) = 3$, and $f(x) = \dfrac{\sqrt{ax+b^2x^2}-\sqrt{ax}}{b\sqrt a\,x\sqrt x}$ for $x>0$. If $f$ is continuous at $0$, find $\dfrac ba$.
+- $6$
+- $4$
+- $5$
+- $8$
+= 1
+~ Both one-sided limits must be $3$. For the right side, multiply by the conjugate.
+> Right side: $\dfrac{b^2x^2}{b\sqrt a\,x\sqrt x\left(\sqrt{ax+b^2x^2}+\sqrt{ax}\right)}\to\dfrac{b}{2a}$.
+> $\dfrac{b}{2a} = 3$, so $\dfrac ba = 6$.
+> The left limit gives $a+1+b = 3$, which then fixes $a$ and $b$ separately.
+! Trying to get the ratio from the left limit, which gives only the sum.
+@ m2404082-13|Application of derivatives
+For $a>0$, $f(x) = 2x^3-9ax^2+12a^2x+1$ has a local maximum at $x = \alpha$ and a local minimum at $x = \alpha^2$. Which equation has roots $\alpha$ and $\alpha^2$?
+- $x^2-6x+8 = 0$
+- $x^2+6x+8 = 0$
+- $8x^2+6x-1 = 0$
+- $8x^2-6x+1 = 0$
+= 1
+~ $f'(x) = 6(x-a)(x-2a)$.
+> The leading coefficient is positive, so the maximum is at $a$ and the minimum is at $2a$.
+> $2a = a^2$ gives $a = 2$, so the roots are $2$ and $4$.
+> The equation is $x^2-6x+8 = 0$.
+! Swapping the maximum and the minimum, which gives $a = \dfrac12$.
+@ m2404082-14|Definite integration
+$\displaystyle\int_{\alpha}^{\ln4}\dfrac{dx}{\sqrt{e^x-1}} = \dfrac\pi6$. Which equation has roots $e^{\alpha}$ and $e^{-\alpha}$?
+- $x^2+2x-8 = 0$
+- $x^2-2x-8 = 0$
+- $2x^2-5x+2 = 0$
+- $2x^2-5x-2 = 0$
+= 3
+~ Put $t = \sqrt{e^x-1}$, which turns the integral into $2\tan^{-1}t$.
+> $2\left[\dfrac\pi3-\tan^{-1}\sqrt{e^{\alpha}-1}\right] = \dfrac\pi6$.
+> $\tan^{-1}\sqrt{e^{\alpha}-1} = \dfrac\pi4$, so $e^{\alpha} = 2$.
+> The roots are $2$ and $\dfrac12$: $2x^2-5x+2 = 0$.
+! Losing the factor $2$ in front of $\tan^{-1}$.
+@ m2404082-15|Area under curves
+Find the area in the first quadrant that is inside $x^2+y^2 = 8$ and outside $y^2 = 2x$ (on the side of the $y$-axis).
+- $\dfrac\pi2-\dfrac13$
+- $\pi-\dfrac13$
+- $\dfrac\pi2-\dfrac23$
+- $\pi-\dfrac23$
+= 4
+~ The curves meet at $(2,2)$. Take the circle minus the parabola from $x = 0$ to $2$.
+> $\displaystyle\int_0^2\sqrt{8-x^2}\,dx = \left[\dfrac x2\sqrt{8-x^2}+4\sin^{-1}\dfrac{x}{2\sqrt2}\right]_0^2 = 2+\pi$.
+> $\displaystyle\int_0^2\sqrt{2x}\,dx = \dfrac83$.
+> Area $= \pi+2-\dfrac83 = \pi-\dfrac23$.
+! Finding the area inside both curves instead.
+@ m2404082-16|Differential equations
+$\sec y\,\dfrac{dy}{dx}+2x\sin y = x^3\cos y$ and $y(1) = 0$. Find $y(\sqrt3)$.
+- $\dfrac\pi3$
+- $\dfrac\pi6$
+- $\dfrac{\pi}{12}$
+- $\dfrac\pi4$
+= 4
+~ Divide by $\cos y$ and put $u = \tan y$.
+> $\dfrac{du}{dx}+2xu = x^3$, with integrating factor $e^{x^2}$.
+> $u = \dfrac{x^2-1}{2}+Ce^{-x^2}$, and $u(1) = 0$ gives $C = 0$.
+> $u(\sqrt3) = 1$, so $y = \dfrac\pi4$.
+! Writing $\displaystyle\int x^3e^{x^2}dx$ as $\dfrac{x^2e^{x^2}}{2}$ and missing $-\dfrac12e^{x^2}$.
+@ m2404082-17|Vectors
+$\vec a = 4\hat i-\hat j+\hat k$ and $\vec b = 11\hat i-\hat j+\hat k$. Vector $\vec c$ satisfies $(\vec a+\vec b)\times\vec c = \vec c\times(-2\vec a+3\vec b)$ and $(2\vec a+3\vec b)\cdot\vec c = 1670$. Find $|\vec c|^2$.
+- $1609$
+- $1618$
+- $1600$
+- $1627$
+= 2
+~ Move everything to one side: a zero cross product means parallel vectors.
+> $(\vec a+\vec b-2\vec a+3\vec b)\times\vec c = \vec0$, so $\vec c = \lambda(4\vec b-\vec a) = \lambda(40,-3,3)$.
+> $2\vec a+3\vec b = (41,-5,5)$, and the dot product is $1670\lambda$, so $\lambda = 1$.
+> $|\vec c|^2 = 1600+9+9 = 1618$.
+! Missing the sign change in $\vec c\times\vec u = -\vec u\times\vec c$.
+@ m2404082-18|Vectors
+$\vec a = \hat i+2\hat j+3\hat k$, $\vec b = 2\hat i+3\hat j-5\hat k$ and $\vec c = 3\hat i-\hat j+\lambda\hat k$. $\vec r$ is the unit vector along $\vec b+\vec c$, and $\vec r\cdot\vec a = 3$. Find $3\lambda$.
+- $21$
+- $30$
+- $25$
+- $27$
+= 3
+~ Write $\vec r\cdot\vec a$ as $\dfrac{(\vec b+\vec c)\cdot\vec a}{|\vec b+\vec c|}$.
+> $\vec b+\vec c = (5,2,\lambda-5)$, with dot product $3\lambda-6$ with $\vec a$.
+> $3\lambda-6 = 3\sqrt{29+(\lambda-5)^2}$, so $(\lambda-2)^2 = \lambda^2-10\lambda+54$.
+> $6\lambda = 50$, so $3\lambda = 25$.
+! Forgetting to divide by the length of $\vec b+\vec c$.
+@ m2404082-19|Three-dimensional geometry
+The lines $\dfrac{x-\lambda}{2} = \dfrac{y-4}{3} = \dfrac{z-3}{4}$ and $\dfrac{x-2}{4} = \dfrac{y-4}{6} = \dfrac{z-7}{8}$ are $\dfrac{13}{\sqrt{29}}$ apart. Which is a possible value of $\lambda$?
+- $-1$
+- $-\dfrac{13}{25}$
+- $\dfrac{13}{25}$
+- $1$
+= 4
+~ The lines are parallel, so the distance is $\dfrac{|\vec u\times\vec d|}{|\vec d|}$ with $\vec d = (2,3,4)$.
+> $\vec u = (2-\lambda,0,4)$ and $\vec u\times\vec d = (-12,\ 4\lambda,\ 6-3\lambda)$.
+> $144+16\lambda^2+(6-3\lambda)^2 = 169$, so $25\lambda^2-36\lambda+11 = 0$.
+> $\lambda = 1$ or $\dfrac{11}{25}$.
+! Using the formula for skew lines, which gives $\dfrac00$ here.
+@ m2404082-20|Probability
+Bag X has $5$ one-rupee and $4$ five-rupee coins, Y has $4$ and $5$, and Z has $3$ and $6$. A bag is chosen at random and a coin drawn from it is a one-rupee coin. Find the probability that it came from Y.
+- $\dfrac14$
+- $\dfrac12$
+- $\dfrac{5}{12}$
+- $\dfrac13$
+= 4
+~ Each bag has nine coins and the same chance, so only the counts of one-rupee coins matter.
+> The one-rupee coins are $5$, $4$ and $3$, in all $12$.
+> The probability is $\dfrac{4}{12} = \dfrac13$.
+! Giving $\dfrac49$, the chance of a one-rupee coin from Y.
+@ m2404082-21|Quadratic equations
+Find the number of different real roots of $|x+1||x+3|-4|x+2|+5 = 0$.
+= 2
+~ Put $t = x+2$, so $|x+1||x+3| = |t^2-1|$.
+> $|t|\ge1$: $t^2-4|t|+4 = 0$, so $|t| = 2$ and $t = \pm2$.
+> $|t|<1$: $t^2+4|t|-6 = 0$, so $|t| = \sqrt{10}-2 = 1.16$, which is not less than $1$.
+> There are $2$ roots, $x = 0$ and $x = -4$.
+! Keeping the roots of the second case without checking them.
+@ m2404082-22|Coordinate geometry
+A ray through $(3,10)$ is reflected by the line $2x+y = 6$ and then passes through $(7,2)$. The first ray is along $ax+by+1 = 0$. Find $a^2+b^2+3ab$.
+= 1
+~ The first ray, extended, passes through the image of $(7,2)$ in the mirror line.
+> $2(7)+2-6 = 10$, so the image is $(7,2)-\dfrac{20}{5}(2,1) = (-1,-2)$.
+> The line through $(3,10)$ and $(-1,-2)$ has slope $3$: $3x-y+1 = 0$.
+> $a = 3$, $b = -1$, and $9+1-9 = 1$.
+! Joining the two given points directly.
+@ m2404082-23|Conic sections
+$S$ is the focus of $\dfrac{x^2}{3}-\dfrac{y^2}{5} = 1$ on the positive $x$-axis. A circle with centre $A(\sqrt6,\sqrt5)$ passes through $S$, and $SAB$ is its diameter. $O$ is the origin. Find the square of the area of triangle $OSB$.
+= 40
+~ $A$ is the midpoint of $SB$, so $B$ is twice as high above the $x$-axis as $A$.
+> $c^2 = 3+5 = 8$, so $S = (2\sqrt2,0)$.
+> The height of $B$ is $2\sqrt5$.
+> Area $= \dfrac12\times2\sqrt2\times2\sqrt5 = 2\sqrt{10}$, and its square is $40$.
+! Using the height of $A$ in place of that of $B$.
+@ m2404082-24|Limits and continuity
+$\alpha = \displaystyle\lim_{x\to0^+}\dfrac{e^{\sqrt{\tan x}}-e^{\sqrt x}}{\sqrt{\tan x}-\sqrt x}$ and $\beta = \displaystyle\lim_{x\to0}(1+\sin x)^{\frac12\cot x}$ are the roots of $ax^2+bx-\sqrt e = 0$. Find $12\ln(a+b)$.
+= 6
+~ The first limit is a derivative of $e^u$ at $u = 0$, and the second has the form $1^\infty$.
+> $\alpha = e^0 = 1$.
+> $\beta = e^{\lim\frac12\sin x\cot x} = e^{1/2} = \sqrt e$.
+> Since $x = 1$ is a root, $a+b = \sqrt e$.
+> $12\ln\sqrt e = 6$.
+! Solving for $a$ and $b$ separately. The root $1$ gives $a+b$ at once.
+@ m2404082-25|Statistics
+Natural numbers $a<b<c$ with $9$ and $25$ have mean $18$, mean deviation about the mean $4$ and variance $\dfrac{136}{5}$. Find $2a+b-c$.
+= 33
+~ Work with the deviations from $18$.
+> $9$ and $25$ have deviations $-9$ and $7$, so the other three add to $2$.
+> Sum of sizes: $20-16 = 4$. Sum of squares: $136-81-49 = 6$.
+> The deviations are $-1,1,2$, so $a,b,c = 17,19,20$.
+> $2a+b-c = 34+19-20 = 33$.
+! Using the numbers themselves, which makes the algebra long.
+@ m2404082-26|Application of derivatives
+Find the largest area of a rectangle with one side on $x = 24$ and two corners on $y^2 = 2x$, lying inside the region bounded by them.
+= 128
+~ Let the corners on the curve be $\left(\dfrac{y^2}{2},\pm y\right)$.
+> Area $= 2y\left(24-\dfrac{y^2}{2}\right) = 48y-y^3$.
+> The derivative $48-3y^2$ is zero at $y = 4$.
+> Area $= 192-64 = 128$.
+! Using $y$ as the full height in place of $2y$.
+@ m2404082-27|Indefinite integration
+$\displaystyle\int\dfrac{dx}{\sqrt[5]{(x-1)^4(x+3)^6}} = A\left(\dfrac{\alpha x-1}{\beta x+3}\right)^B+C$. Find $\alpha+\beta+20AB$.
+= 7
+~ The powers add to $\dfrac{10}{5} = 2$, so put $u = \dfrac{x-1}{x+3}$.
+> $du = \dfrac{4}{(x+3)^2}dx$, and the integrand is $\dfrac{u^{-4/5}}{(x+3)^2}$.
+> The integral is $\dfrac14\displaystyle\int u^{-4/5}du = \dfrac54u^{1/5}+C$.
+> $\alpha = \beta = 1$ and $AB = \dfrac14$, so the value is $2+5 = 7$.
+! Losing the factor $\dfrac14$ from $du$.
+@ m2404082-28|Differential equations
+The solution of $x\,dy-y\,dx+xy(x\,dy+y\,dx) = 0$ with $y(1) = 2$ is $\alpha|x| = |y|\,e^{xy-\beta}$, where $\alpha$ and $\beta$ are natural numbers. Find $\alpha+\beta$.
+= 4
+~ Divide by $xy$ to get exact derivatives.
+> $\dfrac{dy}{y}-\dfrac{dx}{x}+d(xy) = 0$, so $\ln\left|\dfrac yx\right|+xy = c$.
+> At $(1,2)$: $c = \ln2+2$.
+> So $|y|\,e^{xy} = 2e^2|x|$, which is $2|x| = |y|\,e^{xy-2}$.
+> $\alpha+\beta = 4$.
+! Forgetting that $x\,dy+y\,dx = d(xy)$.
+@ m2404082-29|Three-dimensional geometry
+$(\alpha,\beta,\gamma)$ is the image of $(1,6,4)$ in the line $\dfrac x1 = \dfrac{y-1}{2} = \dfrac{z-2}{3}$. Find $2\alpha+\beta+\gamma$.
+= 11
+~ The foot of the perpendicular is the midpoint of the point and its image.
+> For $(t,\ 1+2t,\ 2+3t)$: $(t-1)+2(2t-5)+3(3t-2) = 0$, so $t = \dfrac{17}{14}$.
+> The image is $\left(2t-1,\ 4t-4,\ 6t\right)$.
+> $2\alpha+\beta+\gamma = 4t-2+4t-4+6t = 14t-6 = 11$.
+! Doubling the foot without subtracting the first point.
