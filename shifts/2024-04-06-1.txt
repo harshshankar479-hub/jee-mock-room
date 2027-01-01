@@ -1,0 +1,670 @@
+# JEE Main 2024 · 6 Apr, Shift 1
+@ m2404061-1|Circles
+A circle is inscribed in an equilateral triangle of side $12$. A square inscribed in this circle has area $m$ and perimeter $n$. Find $m+n^2$.
+- $396$
+- $408$
+- $312$
+- $414$
+= 2
+~ Go from the triangle to the inradius, then to the diagonal of the square.
+> Inradius $= \dfrac{12}{2\sqrt3} = 2\sqrt3$, so the square's diagonal is $4\sqrt3$.
+> Side $= \dfrac{4\sqrt3}{\sqrt2} = 2\sqrt6$, so $m = 24$ and $n = 8\sqrt6$.
+> $m+n^2 = 24+384 = 408$.
+! Using the circumradius $4\sqrt3$ instead of the inradius.
+@ m2404061-2|Coordinate geometry
+A line with positive slope passes through $(4,-9)$ and cuts the axes at $A$ and $B$. Find the least value of $OA+OB$, where $O$ is the origin.
+- $25$
+- $30$
+- $15$
+- $10$
+= 1
+~ Write both intercepts in terms of the slope $m$ and use AM-GM.
+> $y+9 = m(x-4)$ cuts the axes at $x = 4+\dfrac9m$ and $y = -(9+4m)$.
+> $OA+OB = 13+\dfrac9m+4m$.
+> $\dfrac9m+4m\ge2\sqrt{36} = 12$, so the least value is $25$, at $m = \dfrac32$.
+! Adding the signed intercepts. Lengths are positive.
+@ m2404061-3|Sets and relations
+How many integers from $100$ to $700$, both included, are divisible by neither $3$ nor $4$?
+- $300$
+- $280$
+- $310$
+- $290$
+= 1
+~ Take away the multiples of $3$ or $4$ using inclusion and exclusion.
+> There are $601$ integers.
+> Multiples of $3$: $233-33 = 200$. Of $4$: $175-24 = 151$. Of $12$: $58-8 = 50$.
+> Multiples of $3$ or $4$: $200+151-50 = 301$.
+> $601-301 = 300$.
+! Counting $700-100 = 600$ integers, or losing $100$, which is a multiple of $4$.
+@ m2404061-4|Vectors
+Find the area of the quadrilateral with vertices, in order, $A(3,1,-1)$, $B\left(\dfrac53,\dfrac73,\dfrac13\right)$, $C(2,2,1)$ and $D\left(\dfrac{10}3,\dfrac23,-\dfrac13\right)$.
+- $\dfrac{4\sqrt2}3$
+- $\dfrac{5\sqrt2}3$
+- $2\sqrt2$
+- $\dfrac{2\sqrt2}3$
+= 1
+~ The area is half the size of the cross product of the diagonals.
+> $\vec{AC} = (-1,1,2)$ and $\vec{BD} = \left(\dfrac53,-\dfrac53,-\dfrac23\right)$.
+> $\vec{AC}\times\vec{BD} = \left(\dfrac83,\dfrac83,0\right)$, of size $\dfrac{8\sqrt2}3$.
+> Area $= \dfrac{4\sqrt2}3$.
+! Forgetting the factor $\dfrac12$.
+@ m2404061-5|Sets and relations
+On $X = \{1,2,\dots,20\}$, $R_1 = \{(x,y):2x-3y = 2\}$ and $R_2 = \{(x,y):-5x+4y = 0\}$. At least $M$ pairs must be added to $R_1$, and at least $N$ to $R_2$, to make each one symmetric. Find $M+N$.
+- $8$
+- $16$
+- $12$
+- $10$
+= 4
+~ List the pairs. Each pair whose reverse is missing needs one more pair.
+> $R_1$: $(4,2),(7,4),(10,6),(13,8),(16,10),(19,12)$. No reverse is present, so $M = 6$.
+> $R_2$: $(4,5),(8,10),(12,15),(16,20)$. No reverse is present, so $N = 4$.
+> $M+N = 10$.
+! Going past $20$, or including $(1,0)$, which is not in $X\times X$.
+@ m2404061-6|Area under curves
+$A$ is the area of the region enclosed by $y = 3x$, $2y = 27-3x$ and $y = 3x-x\sqrt x$. Find $10A$.
+- $184$
+- $154$
+- $172$
+- $162$
+= 4
+~ The curve is the lower boundary. The upper boundary changes from one line to the other where the lines meet.
+> The lines meet at $x = 3$. The curve meets $y = 3x$ at $x = 0$ and $2y = 27-3x$ at $x = 9$.
+> From $0$ to $3$ the gap is $x^{3/2}$. From $3$ to $9$ it is $\dfrac{27}2-\dfrac{9x}2+x^{3/2}$.
+> $A = \displaystyle\int_0^9x^{3/2}dx+\int_3^9\left(\dfrac{27}2-\dfrac{9x}2\right)dx = \dfrac{486}5+81-162 = \dfrac{81}5$.
+> $10A = 162$.
+! Using one upper line for the whole region.
+@ m2404061-7|Differentiation
+$f(x) = x^3\sin\dfrac1x$ for $x\ne0$ and $f(0) = 0$. Which is true?
+- $f''(0) = 1$
+- $f''\left(\dfrac2\pi\right) = \dfrac{24-\pi^2}{2\pi}$
+- $f''\left(\dfrac2\pi\right) = \dfrac{12-\pi^2}{2\pi}$
+- $f''(0) = 0$
+= 2
+~ Differentiate twice for $x\ne0$, and check $x = 0$ from the definition.
+> $f'(x) = 3x^2\sin\dfrac1x-x\cos\dfrac1x$.
+> $f''(x) = \left(6x-\dfrac1x\right)\sin\dfrac1x-4\cos\dfrac1x$.
+> At $x = \dfrac2\pi$: $\sin\dfrac\pi2 = 1$ and $\cos\dfrac\pi2 = 0$, so $f'' = \dfrac{12}\pi-\dfrac\pi2 = \dfrac{24-\pi^2}{2\pi}$.
+> At $0$, $\dfrac{f'(x)}x = 3x\sin\dfrac1x-\cos\dfrac1x$ has no limit, so $f''(0)$ does not exist.
+! Assuming $f''(0) = 0$ because $f'(0) = 0$.
+@ m2404061-8|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-3}2 = \dfrac{y+15}{-7} = \dfrac{z-9}5$ and $\dfrac{x+1}2 = \dfrac{y-1}1 = \dfrac{z-9}{-3}$.
+- $6\sqrt3$
+- $4\sqrt3$
+- $5\sqrt3$
+- $8\sqrt3$
+= 2
+~ Project the join of one point on each line on the common normal.
+> $(2,-7,5)\times(2,1,-3) = (16,16,16)$, which is along $(1,1,1)$.
+> The join of $(3,-15,9)$ and $(-1,1,9)$ is $(-4,16,0)$.
+> Distance $= \dfrac{|-4+16+0|}{\sqrt3} = 4\sqrt3$.
+! Reading the point as $(3,15,9)$. The term $y+15$ means $y = -15$.
+@ m2404061-9|Quadratic equations
+$\alpha$ and $\beta$ are the distinct roots of $x^2-(t^2-5t+6)x+1 = 0$, $t\in\mathbb R$, and $a_n = \alpha^n+\beta^n$. Find the least value of $\dfrac{a_{2023}+a_{2025}}{a_{2024}}$.
+- $\dfrac14$
+- $-\dfrac12$
+- $-\dfrac14$
+- $\dfrac12$
+= 3
+~ The roots satisfy the equation, so the powers follow a recurrence.
+> Multiply $x^2+1 = (t^2-5t+6)x$ by $x^{2023}$ for each root and add: $a_{2025}+a_{2023} = (t^2-5t+6)\,a_{2024}$.
+> The ratio is $t^2-5t+6 = \left(t-\dfrac52\right)^2-\dfrac14$.
+> The least value is $-\dfrac14$.
+! Trying to find $\alpha$ and $\beta$.
+@ m2404061-10|Matrices and determinants
+$A_r = \begin{vmatrix}r&1&\frac{n^2}2+\alpha\\2r&2&n^2-\beta\\3r-2&3&\frac{n(3n-1)}2\end{vmatrix}$. Find $2A_{10}-A_8$.
+- $4\alpha+2\beta$
+- $2\alpha+4\beta$
+- $2n$
+- $0$
+= 1
+~ Only the first column holds $r$, so the two determinants join into one.
+> $2\times$ (column for $10$) $-$ (column for $8$) $= (12,24,34)$.
+> Take $R_2\to R_2-2R_1$. The second row becomes $\left(0,\ 0,\ -2\alpha-\beta\right)$.
+> Expand along it: $-(-2\alpha-\beta)(12\cdot3-1\cdot34) = 2(2\alpha+\beta) = 4\alpha+2\beta$.
+! Losing the minus sign of the cofactor in row $2$, column $3$.
+@ m2404061-11|Definite integration
+Find $\displaystyle\int_0^{\pi/4}\dfrac{\cos^2x\,\sin^2x}{(\cos^3x+\sin^3x)^2}\,dx$.
+- $\dfrac1{12}$
+- $\dfrac19$
+- $\dfrac16$
+- $\dfrac13$
+= 3
+~ Divide top and bottom by $\cos^6x$ to bring in $\tan x$.
+> The integrand becomes $\dfrac{\tan^2x\sec^2x}{(1+\tan^3x)^2}$.
+> With $u = 1+\tan^3x$, $du = 3\tan^2x\sec^2x\,dx$ and $u$ goes from $1$ to $2$.
+> $\dfrac13\displaystyle\int_1^2\dfrac{du}{u^2} = \dfrac13\cdot\dfrac12 = \dfrac16$.
+! Dropping the factor $\dfrac13$.
+@ m2404061-12|Statistics
+The mean and standard deviation of $20$ observations were found to be $10$ and $2$. Later it was seen that one value, $12$, had been taken as $8$. Find the correct standard deviation.
+- $\sqrt{3.86}$
+- $1.8$
+- $\sqrt{3.96}$
+- $1.94$
+= 3
+~ Correct $\sum x$ and $\sum x^2$, then find the variance again.
+> $\sum x = 200-8+12 = 204$, so the mean is $10.2$.
+> $\sum x^2 = 20(4+100)-64+144 = 2160$.
+> Variance $= 108-10.2^2 = 3.96$, so the standard deviation is $\sqrt{3.96}$.
+! Keeping the old mean $10$.
+@ m2404061-13|Differential equations
+$(1+x^2)\dfrac{dy}{dx}+y = e^{\tan^{-1}x}$ and $y(1) = 0$. Find $y(0)$.
+- $\dfrac14\left(e^{\pi/2}-1\right)$
+- $\dfrac12\left(1-e^{\pi/2}\right)$
+- $\dfrac14\left(1-e^{\pi/2}\right)$
+- $\dfrac12\left(e^{\pi/2}-1\right)$
+= 2
+~ It is linear in $y$, and $t = \tan^{-1}x$ makes it simple.
+> With $t = \tan^{-1}x$: $\dfrac{dy}{dt}+y = e^t$, so $y\,e^t = \dfrac{e^{2t}}2+c$.
+> $y = 0$ at $t = \dfrac\pi4$ gives $c = -\dfrac{e^{\pi/2}}2$.
+> At $t = 0$: $y = \dfrac12\left(1-e^{\pi/2}\right)$.
+! Putting $t = 1$ instead of $\dfrac\pi4$ when $x = 1$.
+@ m2404061-14|Permutations and combinations
+Triangles are made from the vertices of a regular octagon. How many have no side in common with the octagon?
+- $24$
+- $56$
+- $16$
+- $48$
+= 3
+~ Take all triangles and remove those with one or two sides of the octagon.
+> All triangles: ${}^8C_3 = 56$.
+> With two sides of the octagon: $8$. With exactly one side: $8\times4 = 32$.
+> $56-8-32 = 16$.
+! Taking $8\times6 = 48$ for one side. This counts triangles with two sides twice.
+@ m2404061-15|Functions
+$f:\mathbb R\to\mathbb R$, $f(x) = \dfrac{x^2+2x-15}{x^2-4x+9}$. The function is
+- both one-one and onto
+- onto but not one-one
+- neither one-one nor onto
+- one-one but not onto
+= 3
+~ Look at the zeros for one-one, and at whether $f$ is bounded for onto.
+> $x^2+2x-15 = (x+5)(x-3)$, so $f(-5) = f(3) = 0$ and $f$ is not one-one.
+> The denominator is $(x-2)^2+5\ge5$, so $f$ is continuous everywhere, and $f\to1$ as $x\to\pm\infty$.
+> So $f$ is bounded and cannot take every real value. It is not onto.
+! Thinking that a ratio of two quadratics takes all real values.
+@ m2404061-16|Application of derivatives
+On which interval is $f(x) = x^x$, $x>0$, increasing?
+- $\left(0,\dfrac1e\right]$
+- $\left[\dfrac1{e^2},1\right)$
+- $(0,\infty)$
+- $\left[\dfrac1e,\infty\right)$
+= 4
+~ Take the log before differentiating.
+> $\ln f = x\ln x$, so $f'(x) = x^x(1+\ln x)$.
+> $x^x>0$, so $f'\ge0$ when $\ln x\ge-1$.
+> This is $x\ge\dfrac1e$.
+! Differentiating as $x\cdot x^{x-1}$. The power is not constant.
+@ m2404061-17|Probability
+Plant $A$ makes $60\%$ of a company's goods and plant $B$ makes $40\%$. Of these, $80\%$ from $A$ and $90\%$ from $B$ are of standard quality. An item picked at random is of standard quality, and $p$ is the probability that it came from $B$. Find $126p$.
+- $54$
+- $64$
+- $66$
+- $56$
+= 1
+~ Use Bayes' theorem.
+> Standard from $A$: $0.6\times0.8 = 0.48$. Standard from $B$: $0.4\times0.9 = 0.36$.
+> $p = \dfrac{0.36}{0.84} = \dfrac37$.
+> $126p = 54$.
+! Giving $0.36$ as $p$ without dividing by the total.
+@ m2404061-18|Complex numbers
+$x_1,x_2,x_3,x_4$ are the roots of $4x^4+8x^3-17x^2-12x+9 = 0$, and $(4+x_1^2)(4+x_2^2)(4+x_3^2)(4+x_4^2) = \dfrac{125}{16}m$. Find $m$.
+= 221
+~ $4+x^2 = (2i-x)(-2i-x)$, so the product comes from the values of the polynomial at $\pm2i$.
+> With $P(x) = 4\prod(x-x_k)$, the product is $\dfrac{P(2i)\,P(-2i)}{16} = \dfrac{|P(2i)|^2}{16}$.
+> $P(2i) = 64-64i+68-24i+9 = 141-88i$.
+> $141^2+88^2 = 27625$, so $\dfrac{27625}{16} = \dfrac{125}{16}m$ and $m = 221$.
+! Forgetting the leading coefficient $4$, which gives the factor $16$.
+@ m2404061-19|Conic sections
+A conic $C$ passes through $(4,-2)$. At each point $P(x,y)$ of $C$ with $x\ge3$, the slope of the tangent is half the slope of the line joining $P$ to $(3,-5)$. The distance of the point $(7,1)$ of $C$ from its focus is $d$. Find $12d$.
+= 75
+~ The slope condition is a differential equation that separates.
+> $\dfrac{dy}{dx} = \dfrac{y+5}{2(x-3)}$ gives $(y+5)^2 = k(x-3)$.
+> $(4,-2)$ gives $k = 9$: a parabola with vertex $(3,-5)$ and $a = \dfrac94$.
+> Focal distance of $(7,1)$: $(7-3)+\dfrac94 = \dfrac{25}4$.
+> $12d = 75$.
+! Using $7+a$. The distance is measured from the vertex at $x = 3$.
+@ m2404061-20|Binomial theorem
+In the expansion of $(x+y)^n$, the second, third and fourth terms are $135$, $30$ and $\dfrac{10}3$. Find $6(n^3+x^2+y)$.
+= 806
+~ Ratios of neighbouring terms leave only $n$ and $\dfrac yx$.
+> $\dfrac{T_3}{T_2} = \dfrac{n-1}2\cdot\dfrac yx = \dfrac29$ and $\dfrac{T_4}{T_3} = \dfrac{n-2}3\cdot\dfrac yx = \dfrac19$.
+> Dividing: $\dfrac{3(n-1)}{2(n-2)} = 2$, so $n = 5$ and $\dfrac yx = \dfrac19$.
+> $T_2 = 5x^4y = \dfrac{5x^5}9 = 135$, so $x = 3$ and $y = \dfrac13$.
+> $6\left(125+9+\dfrac13\right) = 806$.
+! Taking the second term as ${}^nC_2x^{n-2}y^2$.
+@ m2404061-21|Matrices and determinants
+$\alpha\beta\gamma = 45$, and $x(\alpha,1,2)+y(1,\beta,2)+z(2,3,\gamma) = (0,0,0)$ for some $x,y,z$ with $xyz\ne0$. Find $6\alpha+4\beta+\gamma$.
+= 55
+~ A solution that is not all zero needs the determinant of the three vectors to be $0$.
+> $\begin{vmatrix}\alpha&1&2\\1&\beta&2\\2&3&\gamma\end{vmatrix} = \alpha(\beta\gamma-6)-(\gamma-4)+2(3-2\beta) = 0$.
+> $\alpha\beta\gamma-6\alpha-4\beta-\gamma+10 = 0$.
+> $6\alpha+4\beta+\gamma = 45+10 = 55$.
+! Trying to find $\alpha,\beta,\gamma$ one by one. Only the combination is fixed.
+@ m2404061-22|Three-dimensional geometry
+$Q$ is the foot of the perpendicular from $R(1,7,6)$ to the line through $(2,-5,11)$ and $(-6,7,-5)$. Find the distance of $Q$ from $P(10,-2,-1)$.
+= 13
+~ Write a point of the line with a parameter and make $RQ$ perpendicular to the line.
+> The direction is $(-8,12,-16)$, or $(2,-3,4)$, so $Q = (2+2t,-5-3t,11+4t)$.
+> $\vec{RQ}\cdot(2,-3,4) = 2(1+2t)-3(-12-3t)+4(5+4t) = 58+29t = 0$, so $t = -2$.
+> $Q = (-2,1,3)$ and $PQ = \sqrt{12^2+3^2+4^2} = 13$.
+! Finding $RQ$ instead of $PQ$.
+@ m2404061-23|Sequences and series
+$T_1 = 6$ and $T_r = 3T_{r-1}+6^r$ for $r\ge2$. The sum of the first $n$ terms is $\dfrac15\left(n^2-12n+39\right)\left(4\cdot6^n-5\cdot3^n+1\right)$. Find $n$.
+= 6
+~ Solve the recurrence, add the terms, and compare with the given form.
+> Dividing by $3^r$: $\dfrac{T_r}{3^r} = \dfrac{T_{r-1}}{3^{r-1}}+2^r$, so $T_r = 2\cdot6^r-2\cdot3^r$.
+> Sum $= \dfrac{12}5(6^n-1)-3(3^n-1) = \dfrac35\left(4\cdot6^n-5\cdot3^n+1\right)$.
+> So $n^2-12n+39 = 3$, or $(n-6)^2 = 0$, and $n = 6$.
+! Treating the terms as a geometric progression with ratio $3$.
+@ m2404061-24|Inverse trigonometric functions
+$n\in\mathbb N$ and $\cot^{-1}3+\cot^{-1}4+\cot^{-1}5+\cot^{-1}n = \dfrac\pi4$. Find $n$.
+= 47
+~ Change each to $\tan^{-1}$ of the reciprocal and add two at a time.
+> $\tan^{-1}\dfrac13+\tan^{-1}\dfrac14 = \tan^{-1}\dfrac7{11}$.
+> Adding $\tan^{-1}\dfrac15$: $\tan^{-1}\dfrac{35+11}{55-7} = \tan^{-1}\dfrac{23}{24}$.
+> $\dfrac1n = \tan\left(\dfrac\pi4-\tan^{-1}\dfrac{23}{24}\right) = \dfrac{1-\frac{23}{24}}{1+\frac{23}{24}} = \dfrac1{47}$.
+! Adding the cotangents directly.
+@ m2404061-25|Definite integration
+$r_k = \dfrac{\int_0^1(1-x^7)^k\,dx}{\int_0^1(1-x^7)^{k+1}\,dx}$ for $k\in\mathbb N$. Find $\displaystyle\sum_{k=1}^{10}\dfrac1{7(r_k-1)}$.
+= 65
+~ Integration by parts links one integral to the next.
+> Let $I_k = \displaystyle\int_0^1(1-x^7)^k\,dx$. By parts, $I_{k+1} = 7(k+1)\displaystyle\int_0^1x^7(1-x^7)^k\,dx = 7(k+1)(I_k-I_{k+1})$.
+> So $r_k = 1+\dfrac1{7(k+1)}$ and $\dfrac1{7(r_k-1)} = k+1$.
+> The sum is $2+3+\cdots+11 = 65$.
+! Using $k$ in place of $k+1$, which gives $55$.
+@ m2404061-26|Vectors
+$\vec a = 2\hat i-3\hat j+4\hat k$, $\vec b = 3\hat i+4\hat j-5\hat k$, and $\vec c$ satisfies $\vec a\times(\vec b+\vec c)+\vec b\times\vec c = \hat i+8\hat j+13\hat k$ with $\vec a\cdot\vec c = 13$. Find $24-\vec b\cdot\vec c$.
+= 46
+~ Collect $\vec c$ into one cross product, then cross with $\vec a$.
+> $\vec a\times\vec b = (-1,22,17)$, so $(\vec a+\vec b)\times\vec c = (2,-14,-4)$, with $\vec a+\vec b = (5,1,-1)$.
+> Crossing with $\vec a$: $(\vec a+\vec b)(\vec a\cdot\vec c)-\vec c\,\big(\vec a\cdot(\vec a+\vec b)\big) = (68,16,-22)$.
+> $(65,13,-13)-3\vec c = (68,16,-22)$, so $\vec c = (-1,-1,3)$.
+> $\vec b\cdot\vec c = -22$ and $24+22 = 46$.
+! Changing the order of a cross product without changing its sign.
+@ m2404061-27|Conic sections
+Lines $L_1$ and $L_2$ through $P(0,1)$ touch the parabola $9x^2+12x+18y-14 = 0$. $Q$ on $L_1$ and $R$ on $L_2$ are such that triangle $PQR$ is isosceles with base $QR$. $m_1$ and $m_2$ are the possible slopes of $QR$. Find $16(m_1^2+m_2^2)$.
+= 68
+~ The base of an isosceles triangle is parallel to one of the two angle bisectors of its equal sides.
+> Put $y = 1+mx$: $9x^2+(12+18m)x+4 = 0$. Tangency needs $(12+18m)^2 = 144$, so $m = 0$ or $-\dfrac43$.
+> A bisector of slope $t$ satisfies $\dfrac{2t}{1-t^2} = -\dfrac43$, or $2t^2-3t-2 = 0$.
+> $t = 2$ or $-\dfrac12$, and these are also the slopes of $QR$.
+> $16\left(4+\dfrac14\right) = 68$.
+! Keeping only one bisector. The equal sides can make either angle between the lines.
+@ p2404061-1|Work, energy and power
+A $50\ \mathrm g$ bullet hits a plywood sheet at $100\ \mathrm{m/s}$ and comes out at $40\ \mathrm{m/s}$. What percentage of its kinetic energy is lost?
+- $32\%$
+- $44\%$
+- $16\%$
+- $84\%$
+= 4
+~ Kinetic energy goes as $v^2$, and the mass cancels.
+> Fraction left $= \left(\dfrac{40}{100}\right)^2 = 0.16$.
+> Lost: $1-0.16 = 0.84$, which is $84\%$.
+! Giving $16\%$, which is the part that is left.
+@ p2404061-2|Thermodynamics
+One mole of a real gas obeys $PV^2 = RT$. Its molar heat capacity at constant pressure is
+- $C_V+R$
+- $\dfrac R3+C_V$
+- $R$
+- $C_V+\dfrac R{2V}$
+= 4
+~ At constant pressure, heat supplied $= C_V\,dT+P\,dV$.
+> At constant $P$: $2PV\,dV = R\,dT$, so $P\,dV = \dfrac{R}{2V}\,dT$.
+> $C_P = C_V+P\dfrac{dV}{dT} = C_V+\dfrac R{2V}$.
+! Using $C_P-C_V = R$, which needs $PV = RT$.
+@ p2404061-3|Electromagnetic waves
+An electromagnetic wave travels at $1.5\times10^8\ \mathrm{m/s}$ in a medium of relative permeability $2.0$. Find the relative permittivity.
+- $5$
+- $4$
+- $1$
+- $2$
+= 4
+~ $v = \dfrac c{\sqrt{\mu_r\varepsilon_r}}$.
+> $\sqrt{\mu_r\varepsilon_r} = \dfrac{3\times10^8}{1.5\times10^8} = 2$, so $\mu_r\varepsilon_r = 4$.
+> $\varepsilon_r = \dfrac42 = 2$.
+! Forgetting to square the ratio of speeds.
+@ p2404061-4|Errors and measurement
+The spring constant is found from $T = 2\pi\sqrt{\dfrac mk}$. The time period is measured with a $2\%$ positive error and the mass with a $1\%$ negative error. The percentage error in the spring constant is, in size,
+- $3\%$
+- $1\%$
+- $4\%$
+- $5\%$
+= 4
+~ The errors have known signs, so add them with signs.
+> $k = \dfrac{4\pi^2m}{T^2}$, so $\dfrac{\Delta k}k = \dfrac{\Delta m}m-2\,\dfrac{\Delta T}T$.
+> $= -1\%-4\% = -5\%$, which is $5\%$ in size.
+! Using $T$ once. It is squared, so its error counts twice.
+@ p2404061-5|Laws of motion
+Masses $m_1$ and $m_2$ ($m_2>m_1$) hang from a light string over a smooth light pulley. The acceleration is $\dfrac g{\sqrt2}$. Find $\dfrac{m_1}{m_2}$.
+- $\dfrac{\sqrt2-1}{\sqrt2+1}$
+- $\dfrac{1+\sqrt5}{\sqrt5-1}$
+- $\dfrac{1+\sqrt5}{\sqrt2-1}$
+- $\dfrac{\sqrt3+1}{\sqrt2-1}$
+= 1
+~ For this pulley, $a = \dfrac{(m_2-m_1)g}{m_1+m_2}$.
+> $\sqrt2(m_2-m_1) = m_1+m_2$.
+> $m_2(\sqrt2-1) = m_1(\sqrt2+1)$, so $\dfrac{m_1}{m_2} = \dfrac{\sqrt2-1}{\sqrt2+1}$.
+! Giving the inverse ratio. As $m_1<m_2$, the answer must be below $1$.
+@ p2404061-6|Gravitation
+What is the least kinetic energy needed to send a mass $m$ from the Earth's surface to infinity? Here $R_E$ is the Earth's radius and $g$ the acceleration due to gravity at the surface.
+- $2mgR_E$
+- $mgR_E$
+- $\dfrac12mgR_E$
+- $4mgR_E$
+= 2
+~ The total energy must reach zero.
+> $K-\dfrac{GMm}{R_E} = 0$.
+> $GM = gR_E^2$, so $K = mgR_E$.
+! Giving $\dfrac12mgR_E$, the kinetic energy of an orbit close to the surface.
+@ p2404061-7|Dual nature of matter
+Which of these cannot be explained by the wave nature of light: reflection, diffraction, photoelectric effect, interference, polarization?
+- Polarization only
+- Photoelectric effect only
+- Diffraction and interference only
+- Reflection and photoelectric effect only
+= 2
+~ Waves give their energy bit by bit and everywhere. Photons give it all at once.
+> Reflection, diffraction, interference and polarization all follow from wave theory.
+> The threshold frequency and instant emission in the photoelectric effect need photons.
+! Counting reflection as well. Huygens' construction explains it.
+@ p2404061-8|Work, energy and power
+Particles $A$, $B$, $C$ and $D$ have masses $\dfrac m2$, $m$, $2m$ and $4m$ and the same momentum. Which has the greatest kinetic energy?
+- $D$
+- $C$
+- $A$
+- $B$
+= 3
+~ $K = \dfrac{p^2}{2m}$.
+> With equal $p$, $K$ is inversely proportional to the mass.
+> The lightest particle, $A$, has the most.
+! Using $K = \dfrac12mv^2$ as if the speeds were equal.
+@ p2404061-9|Dual nature of matter
+Photons of energy $2.48\ \mathrm{eV}$ fall on a photosensitive surface and the stopping potential is $0.5\ \mathrm V$. Find the work function.
+- $0.5\ \mathrm{eV}$
+- $1.68\ \mathrm{eV}$
+- $2.48\ \mathrm{eV}$
+- $1.98\ \mathrm{eV}$
+= 4
+~ Photon energy $=$ work function $+$ greatest kinetic energy.
+> Greatest kinetic energy $= eV_0 = 0.5\ \mathrm{eV}$.
+> $\phi = 2.48-0.5 = 1.98\ \mathrm{eV}$.
+! Adding $0.5\ \mathrm{eV}$ instead of subtracting it.
+@ p2404061-10|Errors and measurement
+A screw gauge has a pitch of $1\ \mathrm{mm}$ and $100$ circular divisions. For a wire, the main scale shows $1\ \mathrm{mm}$ and the circular scale shows $42$ divisions. There is no zero error. The diameter is $\dfrac x{50}\ \mathrm{mm}$. Find $x$.
+- $142$
+- $71$
+- $42$
+- $21$
+= 2
+~ Reading $=$ main scale $+$ divisions $\times$ least count.
+> Least count $= \dfrac1{100} = 0.01\ \mathrm{mm}$.
+> Diameter $= 1+42\times0.01 = 1.42\ \mathrm{mm} = \dfrac{71}{50}\ \mathrm{mm}$.
+! Writing $142$, which would go with $\dfrac x{100}$.
+@ p2404061-11|Alternating current
+I: In a series LCR circuit the current is greatest at resonance.
+II: With the same source and the same resistance, the current in a purely resistive circuit can never be less than in a series LCR circuit.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Compare the impedances.
+> $Z = \sqrt{R^2+(X_L-X_C)^2}$ is least, equal to $R$, at resonance. So I is true.
+> A purely resistive circuit always has $Z = R$, the least value, so its current is never smaller. II is true.
+! Thinking that resonance can push the current above $\dfrac VR$.
+@ p2404061-12|Electrostatics
+A thin spherical shell of radius $R$ has uniform surface charge density $\sigma$. Find the electric field just outside its surface.
+- $\dfrac\sigma{\varepsilon_0R}$
+- $\dfrac\sigma{2\varepsilon_0}$
+- $\dfrac\sigma{\varepsilon_0}$
+- $\dfrac\sigma{4\varepsilon_0}$
+= 3
+~ From outside, a shell acts like a point charge at its centre.
+> $q = 4\pi R^2\sigma$.
+> $E = \dfrac q{4\pi\varepsilon_0R^2} = \dfrac\sigma{\varepsilon_0}$.
+! Using $\dfrac\sigma{2\varepsilon_0}$, the field of an infinite plane sheet.
+@ p2404061-13|Moving charges and magnetism
+A wire element of length $1\ \mathrm{cm}$ along the $x$-axis at the origin carries $10\ \mathrm A$. Find the field it makes at a point on the $y$-axis $0.5\ \mathrm m$ away.
+- $4\times10^{-8}\ \mathrm T$
+- $8\times10^{-8}\ \mathrm T$
+- $12\times10^{-8}\ \mathrm T$
+- $10\times10^{-8}\ \mathrm T$
+= 1
+~ Use the Biot-Savart law with $\theta = 90^\circ$.
+> $dB = \dfrac{\mu_0}{4\pi}\cdot\dfrac{I\,\Delta x\sin90^\circ}{r^2} = 10^{-7}\times\dfrac{10\times10^{-2}}{0.25}$.
+> $= 4\times10^{-8}\ \mathrm T$.
+! Using $r$ instead of $r^2$.
+@ p2404061-14|Mechanical properties of fluids
+A small ball of mass $m$ and density $\rho$ falls in a viscous liquid of density $\rho_0$. After some time its speed is constant. The viscous force on it is then
+- $mg\left(\dfrac{\rho_0}\rho-1\right)$
+- $mg\left(1+\dfrac\rho{\rho_0}\right)$
+- $mg(1-\rho\rho_0)$
+- $mg\left(1-\dfrac{\rho_0}\rho\right)$
+= 4
+~ At constant speed the forces balance.
+> Upthrust $= \dfrac m\rho\,\rho_0g$.
+> Viscous force $= mg-\dfrac{m\rho_0g}\rho = mg\left(1-\dfrac{\rho_0}\rho\right)$.
+! Leaving out the upthrust and giving $mg$.
+@ p2404061-15|Motion in a straight line
+A train starts from rest, speeds up uniformly to $80\ \mathrm{km/h}$ in time $t$, and then keeps this speed for a time $3t$. Find its average speed.
+- $80\ \mathrm{km/h}$
+- $70\ \mathrm{km/h}$
+- $30\ \mathrm{km/h}$
+- $40\ \mathrm{km/h}$
+= 2
+~ Average speed is total distance over total time.
+> Distance $= \dfrac12(80)t+80(3t) = 280t$.
+> Average $= \dfrac{280t}{4t} = 70\ \mathrm{km/h}$.
+! Averaging $40$ and $80$ as if the two times were equal.
+@ p2404061-16|Kinetic theory
+A vessel holds a mixture of helium and oxygen. Find the ratio of the rms speed of helium to that of oxygen.
+- $\dfrac1{\sqrt{32}}$
+- $2\sqrt2$
+- $\dfrac14$
+- $\dfrac1{2\sqrt2}$
+= 2
+~ At the same temperature, $v_{rms}\propto\dfrac1{\sqrt M}$.
+> $\dfrac{v_{He}}{v_{O_2}} = \sqrt{\dfrac{32}4} = \sqrt8 = 2\sqrt2$.
+! Inverting the ratio. The lighter gas is faster.
+@ p2404061-17|Atoms and nuclei
+For hydrogen, find the ratio of the shortest wavelength of the Balmer series to the shortest wavelength of the Lyman series.
+- $4:1$
+- $1:2$
+- $1:4$
+- $2:1$
+= 1
+~ The shortest wavelength of a series comes from $n_2 = \infty$.
+> $\dfrac1\lambda = \dfrac R{n_1^2}$, so $\lambda = \dfrac{n_1^2}R$.
+> Balmer: $\dfrac4R$. Lyman: $\dfrac1R$. The ratio is $4:1$.
+! Using $n_2 = n_1+1$, which gives the longest wavelength.
+@ p2404061-18|Mechanical properties of fluids
+$1000$ small equal drops join to make one big drop. The ratio of the total surface energy of the $1000$ drops to that of the big drop is $\dfrac{10}x$. Find $x$.
+= 1
+~ The volume stays the same, and surface energy goes as the area.
+> $R^3 = 1000r^3$, so $R = 10r$.
+> Ratio $= \dfrac{1000\,r^2}{(10r)^2} = 10 = \dfrac{10}1$.
+> $x = 1$.
+! Comparing one small drop with the big one.
+@ p2404061-19|Rotational motion
+Suppose the Earth shrank to $\dfrac34$ of its present radius with no change of mass. A day would then last $x$ hours $30$ minutes. Find $x$.
+= 13
+~ No outside torque acts, so angular momentum is conserved.
+> $I\omega$ is constant and $I\propto R^2$, so $T\propto R^2$.
+> $T = 24\times\dfrac9{16} = 13.5$ hours, which is $13$ hours $30$ minutes.
+! Using $T\propto R$, which gives $18$ hours.
+@ p2404061-20|Oscillations
+A particle in simple harmonic motion has amplitude $0.06\ \mathrm m$ and time period $3.14\ \mathrm s$. Find its greatest speed in $\mathrm{cm/s}$. (Take $\pi = 3.14$.)
+= 12
+~ $v_{max} = A\omega$.
+> $\omega = \dfrac{2\pi}T = 2\ \mathrm{rad/s}$.
+> $v_{max} = 6\times2 = 12\ \mathrm{cm/s}$.
+! Leaving the answer in $\mathrm{m/s}$.
+@ p2404061-21|Atoms and nuclei
+The ground state energy of a hydrogen atom is $E$. In an excited state the electron's orbit has radius $8.48\ \text{Å}$ and the energy is $\dfrac Ex$. Find $x$. (Bohr radius $= 0.53\ \text{Å}$.)
+= 16
+~ $r_n = n^2a_0$ and $E_n = \dfrac E{n^2}$.
+> $n^2 = \dfrac{8.48}{0.53} = 16$.
+> $E_n = \dfrac E{16}$, so $x = 16$.
+! Giving $n = 4$ instead of $n^2$.
+@ p2404061-22|Vectors
+$\vec A = -x\hat i-6\hat j-2\hat k$, $\vec B = -\hat i+4\hat j+3\hat k$ and $\vec C = -8\hat i-\hat j+3\hat k$ satisfy $\vec A\cdot(\vec B\times\vec C) = 0$. Find $x$.
+= 4
+~ The triple product is a determinant.
+> $\vec B\times\vec C = (15,-21,33)$.
+> $\vec A\cdot(\vec B\times\vec C) = -15x+126-66 = 0$, so $x = 4$.
+! Getting the sign of the $\hat j$ part of the cross product wrong.
+@ p2404061-23|Ray optics
+A prism has refractive index $\sqrt3$, and its angle of minimum deviation equals the angle of the prism. Find the prism angle in degrees.
+= 60
+~ Use $\mu = \dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$ with $\delta_m = A$.
+> $\sqrt3 = \dfrac{\sin A}{\sin\frac A2} = 2\cos\dfrac A2$.
+> $\cos\dfrac A2 = \dfrac{\sqrt3}2$, so $\dfrac A2 = 30^\circ$ and $A = 60^\circ$.
+! Stopping at $30^\circ$, which is $\dfrac A2$.
+@ p2404061-24|Current electricity
+A wire of resistance $R$ and radius $r$ is stretched until its radius is $\dfrac r2$. Its resistance is now $xR$. Find $x$.
+= 16
+~ The volume stays the same, so the length changes too.
+> The area becomes $\dfrac14$, so the length becomes $4$ times.
+> Resistance $\propto\dfrac lA$: it becomes $4\times4 = 16$ times.
+! Changing only the area, which gives $4$.
+@ p2404061-25|Alternating current
+A coil draws $5\ \mathrm A$ from a $100\ \mathrm V$ dc supply. With an ac supply of peak voltage $200\ \mathrm V$ its inductive reactance is $20\sqrt3\ \Omega$. Find the average power used in the ac case, in watts.
+= 250
+~ The dc supply gives the resistance, and only the resistance uses power.
+> $R = \dfrac{100}5 = 20\ \Omega$, so $Z = \sqrt{20^2+(20\sqrt3)^2} = 40\ \Omega$.
+> Peak current $= \dfrac{200}{40} = 5\ \mathrm A$.
+> $P = \dfrac12I_0^2R = \dfrac12\times25\times20 = 250\ \mathrm W$.
+! Treating $200\ \mathrm V$ as the rms value, which gives $500\ \mathrm W$.
+@ p2404061-26|Moving charges and magnetism
+A coil of $200$ turns and area $2.5\times10^{-4}\ \mathrm{m^2}$ carries $100\ \mu\mathrm A$ in a field of $1\ \mathrm T$. Its magnetic moment is along the field. How much work, in $\mu\mathrm J$, is needed to turn it through $90^\circ$?
+= 5
+~ $W = MB(\cos\theta_1-\cos\theta_2)$.
+> $M = NIA = 200\times10^{-4}\times2.5\times10^{-4} = 5\times10^{-6}\ \mathrm{A\,m^2}$.
+> $W = MB(1-0) = 5\times10^{-6}\ \mathrm J = 5\ \mu\mathrm J$.
+! Using $2MB$, which is the work for $180^\circ$.
+@ c2404061-1|Mole concept
+A $2.21\ \mathrm g$ mixture of $\mathrm{CaCO_3}$ and $\mathrm{MgCO_3}$ is heated strongly until $1.152\ \mathrm g$ of solid is left. Find the masses in the mixture. (Molar masses: $\mathrm{CaCO_3} = 100$, $\mathrm{MgCO_3} = 84\ \mathrm{g/mol}$.)
+- $1.187\ \mathrm g$ $\mathrm{CaCO_3}$ and $1.023\ \mathrm g$ $\mathrm{MgCO_3}$
+- $1.023\ \mathrm g$ $\mathrm{CaCO_3}$ and $1.023\ \mathrm g$ $\mathrm{MgCO_3}$
+- $1.187\ \mathrm g$ $\mathrm{CaCO_3}$ and $1.187\ \mathrm g$ $\mathrm{MgCO_3}$
+- $1.023\ \mathrm g$ $\mathrm{CaCO_3}$ and $1.187\ \mathrm g$ $\mathrm{MgCO_3}$
+= 1
+~ Both carbonates lose $\mathrm{CO_2}$ and leave $\mathrm{CaO}$ and $\mathrm{MgO}$.
+> Let there be $a\ \mathrm g$ of $\mathrm{CaCO_3}$. The oxides weigh $\dfrac{56}{100}a+\dfrac{40}{84}(2.21-a) = 1.152$.
+> $0.0838a = 0.0996$, so $a\approx1.19\ \mathrm g$.
+> $\mathrm{MgCO_3}$: $2.21-1.19\approx1.02\ \mathrm g$.
+! Picking a pair that does not add up to $2.21\ \mathrm g$.
+@ c2404061-2|Mole concept
+Arrange by total number of atoms: (A) $2\ \mathrm{mol}$ of cyclohexane, (B) $684\ \mathrm g$ of sucrose, (C) $90.8\ \mathrm L$ of $\mathrm{H_2}$ at STP. (Molar volume $= 22.7\ \mathrm{L/mol}$; molar mass of sucrose $= 342\ \mathrm{g/mol}$.)
+- C > A > B
+- C > B > A
+- B > C > A
+- B > A > C
+= 4
+~ Moles of atoms $=$ moles of molecules $\times$ atoms in a molecule.
+> A: $\mathrm{C_6H_{12}}$ has $18$ atoms, so $2\times18 = 36$ mol.
+> B: $2$ mol of $\mathrm{C_{12}H_{22}O_{11}}$ with $45$ atoms gives $90$ mol.
+> C: $4$ mol of $\mathrm{H_2}$ gives $8$ mol.
+! Comparing moles of molecules only, which puts $\mathrm{H_2}$ first.
+@ c2404061-3|Mole concept
+What mass of iron is changed to $\mathrm{Fe_3O_4}$ by $18\ \mathrm g$ of steam? (Atomic masses: H $= 1$, O $= 16$, Fe $= 56$.)
+- $2.1\ \mathrm g$
+- $4.2\ \mathrm g$
+- $21\ \mathrm g$
+- $42\ \mathrm g$
+= 4
+~ Balance the equation first.
+> $\mathrm{3Fe+4H_2O\rightarrow Fe_3O_4+4H_2}$.
+> $18\ \mathrm g$ of steam is $1$ mol, which uses $\dfrac34$ mol of Fe.
+> $\dfrac34\times56 = 42\ \mathrm g$.
+! Taking one mole of iron for one mole of steam.
+@ c2404061-4|d- and f-block elements
+How many of these are not lanthanoids: Eu, Cm, Er, Tb, Yb, Lu?
+- $3$
+- $4$
+- $1$
+- $5$
+= 3
+~ Lanthanoids run from Ce ($58$) to Lu ($71$).
+> Eu ($63$), Tb ($65$), Er ($68$), Yb ($70$) and Lu ($71$) are lanthanoids.
+> Cm ($96$) is curium, an actinoid. So the count is $1$.
+! Leaving out Lu, which is the last lanthanoid.
+@ c2404061-5|Equilibrium
+For $\mathrm{H_2(g)+I_2(g)\rightleftharpoons2HI(g)}$ at a certain temperature, the equilibrium mixture has equal numbers of molecules of $\mathrm{H_2}$, $\mathrm{I_2}$ and $\mathrm{HI}$. $K_p = x\times10^{-1}$. Find $x$.
+- $2$
+- $1$
+- $10$
+- $0.01$
+= 3
+~ There is no change in the number of gas moles, so $K_p$ depends only on the mole ratio.
+> $K_p = \dfrac{n_{HI}^2}{n_{H_2}n_{I_2}} = \dfrac{n^2}{n\cdot n} = 1$.
+> $1 = 10\times10^{-1}$, so $x = 10$.
+! Giving $1$, which is $K_p$ and not $x$.
+@ c2404061-6|Coordination compounds
+Arrange by the wavenumber of light absorbed: (A) $\mathrm{[CoCl(NH_3)_5]^{2+}}$, (B) $\mathrm{[Co(CN)_6]^{3-}}$, (C) $\mathrm{[Co(NH_3)_5(H_2O)]^{3+}}$, (D) $\mathrm{[Cu(H_2O)_4]^{2+}}$.
+- B > C > A > D
+- D > A > C > B
+- B > A > C > D
+- C > B > A > D
+= 1
+~ A larger crystal field splitting means a larger wavenumber.
+> Among the cobalt(III) complexes, field strength goes $\mathrm{CN^-}>\mathrm{H_2O}>\mathrm{Cl^-}$ for the ligand that differs, so B > C > A.
+> The copper(II) ion has a lower charge and weak water ligands, so its splitting is least. It absorbs near $600\ \mathrm{nm}$.
+> So B > C > A > D.
+! Giving the order of wavelength, which is the reverse.
+@ c2404061-7|Solutions
+A $3$ molal solution of NaOH has density $1.12\ \mathrm{g/mL}$. Find its molarity. (Molar mass of NaOH $= 40\ \mathrm{g/mol}$.)
+- $3.5$
+- $3$
+- $3.8$
+- $2.8$
+= 2
+~ Start from $1\ \mathrm{kg}$ of water and find the volume of the whole solution.
+> Mass of solution $= 1000+3\times40 = 1120\ \mathrm g$.
+> Volume $= \dfrac{1120}{1.12} = 1000\ \mathrm{mL}$.
+> Molarity $= \dfrac3{1} = 3\ \mathrm M$.
+! Using $1000\ \mathrm g$ as the mass of the solution.
+@ c2404061-8|Chemical bonding
+Match each species with its shape. Species: (A) $\mathrm{SF_4}$, (B) $\mathrm{BrF_3}$, (C) $\mathrm{BrO_3^-}$, (D) $\mathrm{NH_4^+}$. Shapes: (I) tetrahedral, (II) pyramidal, (III) see-saw, (IV) bent T.
+- A-III, B-IV, C-II, D-I
+- A-IV, B-III, C-II, D-I
+- A-III, B-IV, C-I, D-II
+- A-II, B-IV, C-III, D-I
+= 1
+~ Count bond pairs and lone pairs on the central atom.
+> $\mathrm{SF_4}$: $4$ bond pairs and $1$ lone pair, see-saw.
+> $\mathrm{BrF_3}$: $3$ bond pairs and $2$ lone pairs, bent T.
+> $\mathrm{BrO_3^-}$: three oxygens and $1$ lone pair, pyramidal. $\mathrm{NH_4^+}$: no lone pair, tetrahedral.
+! Ignoring the lone pair in $\mathrm{SF_4}$ and calling it tetrahedral.
+@ c2404061-9|Haloalkanes and haloarenes
+Match each compound with its use. Compounds: (A) iodoform, (B) carbon tetrachloride, (C) CFC, (D) DDT. Uses: (I) fire extinguisher, (II) insecticide, (III) antiseptic, (IV) refrigerant.
+- A-III, B-I, C-IV, D-II
+- A-I, B-III, C-IV, D-II
+- A-III, B-II, C-IV, D-I
+- A-II, B-I, C-III, D-IV
+= 1
+~ These are the standard uses of polyhalogen compounds.
+> Iodoform sets free iodine, which is antiseptic.
+> $\mathrm{CCl_4}$ was used in fire extinguishers, and CFCs (freons) as refrigerants.
+> DDT is an insecticide.
+! Exchanging $\mathrm{CCl_4}$ and CFC.
+@ c2404061-10|Chemical kinetics
+For a first-order reaction, the time for $99.9\%$ completion is how many times the time for $90\%$ completion?
+= 3
+~ $t = \dfrac{2.303}k\log\dfrac{[A]_0}{[A]}$.
+> $99.9\%$ done: $\dfrac{[A]_0}{[A]} = 1000$, so the log is $3$.
+> $90\%$ done: $\dfrac{[A]_0}{[A]} = 10$, so the log is $1$.
+> The ratio is $3$.
+! Dividing $99.9$ by $90$.
+@ c2404061-11|Organic analysis
+In the analysis of cations, match each ion with its group reagent. Ions: (A) $\mathrm{Mn^{2+}}$, (B) $\mathrm{Pb^{2+}}$, (C) $\mathrm{Al^{3+}}$, (D) $\mathrm{Sr^{2+}}$. Reagents: (I) $\mathrm{H_2S}$ with dilute HCl, (II) $\mathrm{(NH_4)_2CO_3}$ with $\mathrm{NH_4OH}$, (III) $\mathrm{NH_4OH}$ with $\mathrm{NH_4Cl}$, (IV) $\mathrm{H_2S}$ with $\mathrm{NH_4OH}$ and $\mathrm{NH_4Cl}$.
+- A-IV, B-I, C-III, D-II
+- A-I, B-IV, C-III, D-II
+- A-IV, B-I, C-II, D-III
+- A-III, B-I, C-IV, D-II
+= 1
+~ Each group reagent keeps the ion concentration just high enough to bring down its own group.
+> $\mathrm{Pb^{2+}}$ is in group II: its sulphide is so insoluble that it forms even in acid.
+> $\mathrm{Al^{3+}}$ is in group III, as $\mathrm{Al(OH)_3}$.
+> $\mathrm{Mn^{2+}}$ is in group IV: MnS needs a basic solution. $\mathrm{Sr^{2+}}$ is in group V, as $\mathrm{SrCO_3}$.
+! Exchanging the two $\mathrm{H_2S}$ reagents.
