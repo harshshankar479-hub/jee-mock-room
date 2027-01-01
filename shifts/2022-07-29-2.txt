@@ -1,0 +1,768 @@
+# JEE Main 2022 · 29 Jul, Shift 2
+@ m2207292-1|Complex numbers
+$z$ is a non-zero complex number with $\left|z-\dfrac1z\right| = 2$. Find the largest value of $|z|$.
+- $\sqrt2$
+- $1$
+- $\sqrt2-1$
+- $\sqrt2+1$
+= 4
+~ Use $\left|z-\dfrac1z\right|\ge|z|-\dfrac1{|z|}$.
+> With $r = |z|$: $r-\dfrac1r\le2$, so $r^2-2r-1\le0$.
+> $r\le1+\sqrt2$.
+> $z = 1+\sqrt2$ gives $z-\dfrac1z = 2$, so this value is reached.
+! Not checking that the bound can be reached.
+@ m2207292-2|Matrices and determinants
+Which matrix cannot be obtained from $\begin{bmatrix}-1&2\\1&-1\end{bmatrix}$ by a single elementary row operation?
+- $\begin{bmatrix}0&1\\1&-1\end{bmatrix}$
+- $\begin{bmatrix}1&-1\\-1&2\end{bmatrix}$
+- $\begin{bmatrix}-1&2\\-2&7\end{bmatrix}$
+- $\begin{bmatrix}-1&2\\-1&3\end{bmatrix}$
+= 3
+~ Look at which row has changed and try to write it as the old row plus a multiple of the other.
+> $R_1\to R_1+R_2$ gives $(0,1)$, a swap gives the one starting $(1,-1)$, and $R_2\to R_2+2R_1$ gives $(-1,3)$.
+> For $(-2,7)$: $1-k = -2$ gives $k = 3$, but then $-1+2k = 5$, not $7$. It is not a multiple of $(1,-1)$ either.
+! Checking only the first number in the changed row.
+@ m2207292-3|Matrices and determinants
+The equations $x+y+z = 6$, $2x+5y+\alpha z = \beta$ and $x+2y+3z = 14$ have infinitely many solutions. Find $\alpha+\beta$.
+- $8$
+- $36$
+- $44$
+- $48$
+= 3
+~ The second equation must be a combination of the other two.
+> $p+q = 2$ and $p+2q = 5$ give $q = 3$, $p = -1$.
+> $\alpha = -1+9 = 8$ and $\beta = -6+42 = 36$.
+> $\alpha+\beta = 44$.
+! Giving $\alpha$ alone.
+@ m2207292-4|Limits and continuity
+$f(x) = \dfrac{\ln(1+5x)-\ln(1+\alpha x)}x$ for $x\ne0$ and $f(0) = 10$. $f$ is continuous at $0$. Find $\alpha$.
+- $10$
+- $-10$
+- $5$
+- $-5$
+= 4
+~ $\dfrac{\ln(1+kx)}x\to k$ as $x\to0$.
+> The limit is $5-\alpha$.
+> $5-\alpha = 10$, so $\alpha = -5$.
+! Adding the two limits instead of subtracting.
+@ m2207292-5|Definite integration
+$[t]$ is the greatest integer not more than $t$. Find $\displaystyle\int_0^1\left[2x-|3x^2-5x+2|+1\right]dx$.
+- $\dfrac{\sqrt{37}+\sqrt{13}-4}6$
+- $\dfrac{\sqrt{37}-\sqrt{13}-4}6$
+- $\dfrac{-\sqrt{37}-\sqrt{13}+4}6$
+- $\dfrac{-\sqrt{37}+\sqrt{13}+4}6$
+= 1
+~ $3x^2-5x+2 = (3x-2)(x-1)$ changes sign at $x = \dfrac23$. Find where the inside passes each integer.
+> On $\left[0,\dfrac23\right]$ the inside is $-3x^2+7x-1$, which rises from $-1$ to $\dfrac73$. It is $0$ at $x_1 = \dfrac{7-\sqrt{37}}6$, $1$ at $\dfrac13$ and $2$ at $x_2 = \dfrac{7-\sqrt{13}}6$.
+> On $\left[\dfrac23,1\right)$ it is $3x^2-3x+3$, between $\dfrac73$ and $3$, so its integer part is $2$.
+> The integral is $-x_1+\left(x_2-\dfrac13\right)+2(1-x_2) = \dfrac53-x_1-x_2 = \dfrac{\sqrt{37}+\sqrt{13}-4}6$.
+! Taking $[t] = 0$ for $t$ between $-1$ and $0$. It is $-1$.
+@ m2207292-6|Indefinite integration
+$I(x) = \displaystyle\int\dfrac{\sec^2x-2022}{\sin^{2022}x}\,dx$ and $I\left(\dfrac\pi4\right) = 2^{1011}$. Then
+- $3^{1010}I\left(\dfrac\pi3\right)-I\left(\dfrac\pi6\right) = 0$
+- $3^{1010}I\left(\dfrac\pi6\right)-I\left(\dfrac\pi3\right) = 0$
+- $3^{1011}I\left(\dfrac\pi3\right)-I\left(\dfrac\pi6\right) = 0$
+- $3^{1011}I\left(\dfrac\pi6\right)-I\left(\dfrac\pi3\right) = 0$
+= 1
+~ Integrate the $\sec^2x$ part by parts. The other part then cancels.
+> $I(x) = \dfrac{\tan x}{\sin^{2022}x}+C$, and $I\left(\dfrac\pi4\right) = 2^{1011}$ gives $C = 0$.
+> $I\left(\dfrac\pi3\right) = \sqrt3\cdot\dfrac{4^{1011}}{3^{1011}}$ and $I\left(\dfrac\pi6\right) = \dfrac{4^{1011}}{\sqrt3}$.
+> $3^{1010}I\left(\dfrac\pi3\right) = \dfrac{4^{1011}}{\sqrt3} = I\left(\dfrac\pi6\right)$.
+! Dropping the $\sqrt3$ from $\tan\dfrac\pi3$, which shifts the power of $3$.
+@ m2207292-7|Differential equations
+The solution curve of $\dfrac{dy}{dx} = \dfrac{x+y-2}{x-y}$ passes through $(2,1)$ and $(k+1,2)$ with $k>0$. Then
+- $2\tan^{-1}\dfrac1k = \ln(k^2+1)$
+- $\tan^{-1}\dfrac1k = \ln(k^2+1)$
+- $2\tan^{-1}\dfrac1{k+1} = \ln(k^2+2k+2)$
+- $2\tan^{-1}\dfrac1k = \ln\dfrac{k^2+1}{k^2}$
+= 1
+~ Shift the origin to $(1,1)$ to make the equation homogeneous.
+> With $X = x-1$, $Y = y-1$: $\dfrac{dY}{dX} = \dfrac{X+Y}{X-Y}$.
+> Putting $Y = vX$ gives $\tan^{-1}\dfrac YX = \dfrac12\ln(X^2+Y^2)+C$.
+> $(X,Y) = (1,0)$ gives $C = 0$.
+> At $(k,1)$: $2\tan^{-1}\dfrac1k = \ln(k^2+1)$.
+! Putting $(2,1)$ and $(k+1,2)$ into the shifted equation without shifting them.
+@ m2207292-8|Coordinate geometry
+A triangle has vertices $A(\alpha,-2)$, $B(\alpha,6)$ and $C\left(\dfrac\alpha4,-2\right)$, and its circumcentre is $\left(5,\dfrac\alpha4\right)$. Which statement is not correct?
+- The area is $24$
+- The perimeter is $25$
+- The circumradius is $5$
+- The inradius is $2$
+= 2
+~ The triangle has a right angle at $A$, so the circumcentre is the mid-point of $BC$.
+> $\dfrac{5\alpha}8 = 5$ gives $\alpha = 8$.
+> The sides are $8$, $6$ and $10$, so the perimeter is $24$, not $25$.
+> Area $= 24$, circumradius $= 5$ and inradius $= \dfrac{24}{12} = 2$ are right.
+! Choosing a true statement by missing the word "not".
+@ m2207292-9|Probability
+Bag I has $3$ red, $4$ black and $3$ white balls. Bag II has $2$ red, $5$ black and $2$ white balls. One ball is moved from I to II, and then a ball drawn from II is black. Find the probability that the moved ball was red.
+- $\dfrac49$
+- $\dfrac5{18}$
+- $\dfrac16$
+- $\dfrac3{10}$
+= 2
+~ Use Bayes' theorem over the colour of the moved ball. Bag II then has $10$ balls.
+> Red: $\dfrac3{10}\cdot\dfrac5{10} = \dfrac{15}{100}$. Black: $\dfrac4{10}\cdot\dfrac6{10} = \dfrac{24}{100}$. White: $\dfrac{15}{100}$.
+> $P = \dfrac{15}{15+24+15} = \dfrac5{18}$.
+! Forgetting that Bag II gains a black ball when a black ball is moved.
+@ m2207292-10|Vectors
+$\vec a,\vec b,\vec c$ lie in one plane and make equal angles with one another, with $|\vec a||\vec b||\vec c| = 14$. Also $(\vec a\times\vec b)\cdot(\vec b\times\vec c)+(\vec b\times\vec c)\cdot(\vec c\times\vec a)+(\vec c\times\vec a)\cdot(\vec a\times\vec b) = 168$. Find $|\vec a|+|\vec b|+|\vec c|$.
+- $10$
+- $14$
+- $16$
+- $18$
+= 3
+~ Equal angles in a plane mean $120^\circ$ each, and the three cross products point the same way.
+> $(\vec a\times\vec b)\cdot(\vec b\times\vec c) = |\vec a||\vec b|^2|\vec c|\sin^2120^\circ = \dfrac34|\vec a||\vec b|^2|\vec c|$.
+> The sum is $\dfrac34\cdot14(|\vec a|+|\vec b|+|\vec c|) = 168$.
+> So the sum of the lengths is $16$.
+! Using $60^\circ$ angles with mixed directions, which changes the signs.
+@ m2207292-11|Inverse trigonometric functions
+Find the domain of $f(x) = \sin^{-1}\left(\dfrac{x^2-3x+2}{x^2+2x+7}\right)$.
+- $[1,\infty)$
+- $[-1,2]$
+- $[-1,\infty)$
+- $(-\infty,2]$
+= 3
+~ The fraction must lie between $-1$ and $1$. Its denominator is always positive.
+> $x^2-3x+2\le x^2+2x+7$ gives $x\ge-1$.
+> $x^2-3x+2\ge-(x^2+2x+7)$ gives $2x^2-x+9\ge0$, which is always true.
+> The domain is $[-1,\infty)$.
+! Checking only that the fraction is positive.
+@ m2207292-12|Sequences and series
+$a_0 = a_1 = 0$ and $a_{n+2} = 3a_{n+1}-2a_n+1$ for $n\ge0$. Find $a_{25}a_{23}-2a_{25}a_{22}-2a_{23}a_{24}+4a_{22}a_{24}$.
+- $483$
+- $528$
+- $575$
+- $624$
+= 2
+~ The expression factors as $(a_{25}-2a_{24})(a_{23}-2a_{22})$.
+> Let $b_n = a_{n+1}-2a_n$. The rule gives $b_{n+1} = b_n+1$, and $b_0 = 0$, so $b_n = n$.
+> The expression is $b_{24}b_{22} = 24\times22 = 528$.
+! Using $25\times23$, which is off by one in each factor.
+@ m2207292-13|Sequences and series
+Find $\displaystyle\sum_{r=1}^{20}(r^2+1)\,r!$.
+- $22!-21!$
+- $22!-2(21!)$
+- $21!-2(20!)$
+- $21!-20!$
+= 2
+~ Write each term as a difference that telescopes.
+> $(r^2+1)r! = r(r+1)!-(r-1)r!$.
+> The sum is $20\cdot21!-0$.
+> $20\cdot21! = 22\cdot21!-2\cdot21! = 22!-2(21!)$.
+! Writing $r^2+1$ as $(r+1)^2$ and losing the $-2r$.
+@ m2207292-14|Trigonometry
+How many real $x$ satisfy $2\cos\left(\dfrac{x^2+x}6\right) = 4^x+4^{-x}$?
+- $1$
+- $3$
+- $0$
+- infinitely many
+= 1
+~ Compare the largest value on the left with the smallest on the right.
+> The left side is at most $2$. By AM-GM the right side is at least $2$, with equality only at $x = 0$.
+> At $x = 0$ the left side is $2\cos0 = 2$.
+> So $x = 0$ is the only solution.
+! Deciding that there is no solution without testing $x = 0$.
+@ m2207292-15|Three-dimensional geometry
+$Q$ is the foot of the perpendicular from $P(1,2,3)$ to the plane $x+2y+z = 14$. $R$ is a point of the plane with $\angle PRQ = 60^\circ$. Find the area of triangle $PQR$.
+- $\dfrac{\sqrt3}2$
+- $\sqrt3$
+- $2\sqrt3$
+- $3$
+= 2
+~ The triangle has a right angle at $Q$.
+> $PQ = \dfrac{|1+4+3-14|}{\sqrt6} = \sqrt6$.
+> $QR = \dfrac{\sqrt6}{\tan60^\circ} = \sqrt2$.
+> Area $= \dfrac12\cdot\sqrt6\cdot\sqrt2 = \sqrt3$.
+! Using $\sin60^\circ$ with $PQ$ as the hypotenuse. The hypotenuse is $PR$.
+@ m2207292-16|Vectors
+The points $(2,3,9)$, $(5,2,1)$, $(1,\lambda,8)$ and $(\lambda,2,3)$ lie in one plane. Find the product of all possible values of $\lambda$.
+- $\dfrac{21}2$
+- $\dfrac{59}8$
+- $\dfrac{57}8$
+- $\dfrac{95}8$
+= 4
+~ The determinant of the three edges from $(2,3,9)$ is zero.
+> The edges are $(3,-1,-8)$, $(-1,\lambda-3,-1)$ and $(\lambda-2,-1,-6)$.
+> The determinant simplifies to $8\lambda^2-57\lambda+95 = 0$.
+> The product of the roots is $\dfrac{95}8$. The discriminant $57^2-4\cdot8\cdot95 = 209$ is positive, so both roots are real.
+! Giving the sum of the roots, $\dfrac{57}8$.
+@ m2207292-17|Sets and relations
+The statement $(p\Rightarrow q)\vee(p\Rightarrow r)$ is not equivalent to
+- $(p\wedge\sim r)\Rightarrow q$
+- $(\sim q)\Rightarrow((\sim r)\vee p)$
+- $p\Rightarrow(q\vee r)$
+- $(p\wedge\sim q)\Rightarrow r$
+= 2
+~ Write the statement as $\sim p\vee q\vee r$.
+> $(p\wedge\sim r)\Rightarrow q$, $p\Rightarrow(q\vee r)$ and $(p\wedge\sim q)\Rightarrow r$ all become $\sim p\vee q\vee r$.
+> $(\sim q)\Rightarrow(\sim r\vee p)$ becomes $q\vee\sim r\vee p$, which is different.
+! Losing a negation when an implication is rewritten.
+@ m2207292-18|Quadratic equations
+$\alpha>\beta$ are the roots of $x^2-x-4 = 0$ and $P_n = \alpha^n-\beta^n$. Find $\dfrac{P_{15}P_{16}-P_{14}P_{16}-P_{15}^2+P_{14}P_{15}}{P_{13}P_{14}}$.
+= 16
+~ From the equation, $P_{n+2}-P_{n+1} = 4P_n$.
+> The top factors as $(P_{15}-P_{14})(P_{16}-P_{15})$.
+> $P_{15}-P_{14} = 4P_{13}$ and $P_{16}-P_{15} = 4P_{14}$.
+> The value is $16$.
+! Trying to work out the powers of $\alpha$ and $\beta$.
+@ m2207292-19|Matrices and determinants
+$X = \begin{bmatrix}1\\1\\1\end{bmatrix}$ and $A = \begin{bmatrix}-1&2&3\\0&1&6\\0&0&-1\end{bmatrix}$. For which natural number $k$ is $X^TA^kX = 33$?
+= 10
+~ $X^TA^kX$ is the sum of all entries of $A^k$. Find $A^2$ first.
+> $A^2 = \begin{bmatrix}1&0&6\\0&1&0\\0&0&1\end{bmatrix}$, so $A^{2m}$ has $6m$ in the corner and entry sum $3+6m$.
+> $3+6m = 33$ gives $m = 5$ and $k = 10$.
+> For odd $k = 2m+1$, $A^{2m}A$ has entry sum $10-6m$, which is never $33$.
+! Stopping at $m = 5$ and giving $k = 5$.
+@ m2207292-20|Permutations and combinations
+How many numbers between $1012$ and $23421$ can be made from the digits $2, 3, 4, 5, 6$ without repetition and are divisible by $55$?
+= 6
+~ The last digit must be $5$, and the rule for $11$ applies to the alternating sums.
+> Four digits $abc5$: $a+c = b+5$ or differs by $11$. With $a,b,c$ from $2,3,4,6$: $b = 3$ with $\{2,6\}$, $b = 4$ with $\{3,6\}$ (sum $9$) and $b = 2$ with $\{3,4\}$ (sum $7$). Each gives $2$ numbers, so $6$.
+> Five digits $abcd5$ use all the digits, with total $20$. The alternating sums must be equal, so $b+d = 10$ and $\{b,d\} = \{4,6\}$. The smallest such number is $24365$, which is over $23421$.
+> The total is $6$.
+! Forgetting to check the five-digit numbers.
+@ m2207292-21|Limits and continuity
+$[t]$ is the greatest integer not more than $t$. At how many points of $(-20,20)$ is $f(x) = 4|2x+3|+9\left[x+\dfrac12\right]-12[x+20]$ not differentiable?
+= 79
+~ List the points where each part breaks, and check for overlap.
+> $[x+20]$ jumps at the $39$ integers from $-19$ to $19$.
+> $\left[x+\dfrac12\right]$ jumps at the $40$ half-integers from $-19.5$ to $19.5$.
+> $|2x+3|$ has a corner at $x = -1.5$, which is already counted. The total is $79$.
+! Counting $x = -1.5$ twice, which gives $80$.
+@ m2207292-22|Circles
+$AB$ is a chord of length $12$ of the circle $(x-2)^2+(y+1)^2 = \dfrac{169}4$. The tangents at $A$ and $B$ meet at $P$. Find five times the distance of $P$ from $AB$.
+= 72
+~ Let $O$ be the centre and $d$ the distance of $AB$ from it. Then $OP = \dfrac{r^2}d$.
+> $r = \dfrac{13}2$ and $d = \sqrt{\dfrac{169}4-36} = \dfrac52$.
+> $OP = \dfrac{169/4}{5/2} = 16.9$, so the distance from $P$ to $AB$ is $16.9-2.5 = 14.4$.
+> Five times this is $72$.
+! Giving $5\,OP$ instead of the distance to the chord.
+@ m2207292-23|Vectors
+$|\vec a+\vec b|^2 = |\vec a|^2+2|\vec b|^2$, $\vec a\cdot\vec b = 3$ and $|\vec a\times\vec b|^2 = 75$. Find $|\vec a|^2$.
+= 14
+~ Use $|\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2 = |\vec a|^2|\vec b|^2$.
+> The first condition gives $2\vec a\cdot\vec b = |\vec b|^2$, so $|\vec b|^2 = 6$.
+> $6|\vec a|^2 = 75+9 = 84$.
+> $|\vec a|^2 = 14$.
+! Subtracting $9$ from $75$ instead of adding.
+@ m2207292-24|Conic sections
+$S$ is the set of points $(x,y)$ with natural number coordinates and $9(x-3)^2+16(y-4)^2\le144$. $T$ is the set of real points with $(x-7)^2+(y-4)^2\le36$. How many points are in $S\cap T$?
+= 27
+~ Put $u = x-3$ and $v = y-4$, and go through the values of $v$.
+> $S$: $\dfrac{u^2}{16}+\dfrac{v^2}9\le1$ with $u\ge-2$, $v\ge-3$. $T$: $(u-4)^2+v^2\le36$.
+> $v = 0$: $u$ from $-2$ to $4$, $7$ points. $v = \pm1$: $u^2\le14.2$ and $u\ge4-\sqrt{35}$, so $u$ from $-1$ to $3$, $5$ points each.
+> $v = \pm2$: $u^2\le8.9$ and $u\ge4-\sqrt{32}$, so $u$ from $-1$ to $2$, $4$ points each. $v = \pm3$: $u = 0$, $1$ point each.
+> The total is $7+10+8+2 = 27$.
+! Including points with $x = 0$ or $x = -1$, which are not natural numbers.
+@ m2207292-25|Probability
+For a binomial distribution the mean and variance add to $82.5$ and have product $1350$. Find the number of trials.
+= 96
+~ The mean and variance are the roots of $t^2-82.5t+1350 = 0$.
+> The roots are $60$ and $22.5$. The variance is smaller, so $np = 60$ and $npq = 22.5$.
+> $q = \dfrac38$ and $p = \dfrac58$.
+> $n = \dfrac{60}{5/8} = 96$.
+! Taking $22.5$ as the mean, which makes $q>1$.
+@ m2207292-26|Binomial theorem
+$\displaystyle\sum_{K=1}^{10}K^2\left({}^{10}C_K\right)^2 = 22000L$. Find $L$.
+= 221
+~ Use $K\,{}^{10}C_K = 10\,{}^9C_{K-1}$.
+> The sum is $100\displaystyle\sum_{j=0}^9\left({}^9C_j\right)^2 = 100\,{}^{18}C_9$.
+> ${}^{18}C_9 = 48620$, so the sum is $4862000$.
+> $L = 221$.
+! Using ${}^{20}C_{10}$ for the sum of squares.
+@ m2207292-27|Application of derivatives
+The tangent to $y = x^3-x^2+x$ at $(a,b)$ is also the tangent to $y = 5x^2+2x-25$ at $(2,-1)$. Find $|2a+9b|$.
+= 195
+~ Find the line from the parabola, then the point on the cubic with the same slope that lies on it.
+> The slope at $x = 2$ is $22$, so the line is $y = 22x-45$.
+> $3a^2-2a+1 = 22$ gives $a = 3$ or $a = -\dfrac73$.
+> At $a = 3$, $b = 21$, and $22\cdot3-45 = 21$, so it lies on the line. The other point does not.
+> $|6+189| = 195$.
+! Accepting $a = -\dfrac73$ because the slope matches.
+@ p2207292-1|Electrostatics
+Two identical metal spheres $A$ and $B$ carry equal charges and repel each other with force $F$. An identical uncharged sphere $C$ touches $A$, then $B$, and is then placed midway between them. Find the net force on $C$.
+- $\dfrac{3F}2$
+- $\dfrac{3F}4$
+- $F$
+- $2F$
+= 2
+~ Follow the charge at each touch. Identical spheres share charge equally.
+> After touching $A$: $A$ and $C$ have $\dfrac q2$. After touching $B$: $B$ and $C$ have $\dfrac{3q}4$.
+> At the mid-point the forces are opposite, so the net force is $\dfrac{k\cdot\frac{3q}4\left(\frac{3q}4-\frac q2\right)}{(r/2)^2}$.
+> $= \dfrac34\cdot\dfrac{kq^2}{r^2} = \dfrac{3F}4$.
+! Forgetting that halving the distance makes the forces $4$ times as large.
+@ p2207292-2|Units and dimensions
+Match. A: torque, B: stress, C: latent heat, D: power. I: N m s⁻¹, II: J kg⁻¹, III: N m, IV: N m⁻².
+- A-III, B-II, C-I, D-IV
+- A-III, B-IV, C-II, D-I
+- A-IV, B-I, C-III, D-II
+- A-II, B-III, C-I, D-IV
+= 2
+~ Use the defining formula of each quantity.
+> Torque is force times distance, and stress is force over area.
+> Latent heat is energy per mass, and power is energy per time, N m s⁻¹.
+! Giving N m to power because it looks like work.
+@ p2207292-3|Capacitors
+Two identical thin metal plates carry charges $q_1$ and $q_2$ with $q_1>q_2$. They are brought together to form a parallel-plate capacitor of capacitance $C$. Find the potential difference between them.
+- $\dfrac{q_1+q_2}C$
+- $\dfrac{q_1-q_2}C$
+- $\dfrac{q_1-q_2}{2C}$
+- $\dfrac{2(q_1-q_2)}C$
+= 3
+~ Only the charges on the facing surfaces make the field between the plates.
+> The facing surfaces carry $\pm\dfrac{q_1-q_2}2$.
+> $V = \dfrac{q_1-q_2}{2C}$.
+! Using the full difference $q_1-q_2$ as the capacitor charge.
+@ p2207292-4|Current electricity
+Assertion: alloys such as constantan and manganin are used to make standard resistance coils.
+Reason: the temperature coefficient of resistance of these alloys is very small.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 1
+~ A standard resistor must keep its value when it warms up.
+> A small temperature coefficient means that the resistance hardly changes.
+> So the reason explains the use.
+! Thinking that only a high resistivity matters.
+@ p2207292-5|Current electricity
+A uniform $1$ m wire is cut into two unequal parts $X$ and $Y$. $X$ is stretched to twice its length to make wire $W$. The resistance of $W$ is twice that of $Y$. Find the ratio of the lengths $X:Y$.
+- $1:4$
+- $1:2$
+- $4:1$
+- $2:1$
+= 2
+~ Doubling the length at fixed volume makes the resistance $4$ times as large.
+> $R_W = 4R_X = 2R_Y$, so $R_X:R_Y = 1:2$.
+> The wire is uniform, so the lengths are in the same ratio, $1:2$.
+! Doubling the resistance instead of taking $4$ times.
+@ p2207292-6|Moving charges and magnetism
+Wire $X$, $50$ cm long and carrying $2$ A, is parallel to a long wire $Y$ carrying $3$ A in the same direction. They are $5$ cm apart. Find the force between them.
+- $1.2\times10^{-5}$ N, attractive
+- $1.2\times10^{-4}$ N, repulsive
+- $1.2\times10^{-4}$ N, attractive
+- $2.4\times10^{-5}$ N, repulsive
+= 1
+~ $F = \dfrac{\mu_0I_1I_2L}{2\pi d}$, where $L$ is the length of the short wire.
+> $F = \dfrac{2\times10^{-7}\times2\times3\times0.5}{0.05}$.
+> $F = 1.2\times10^{-5}$ N. Currents in the same direction attract.
+! Using the rule for charges, where like repels like.
+@ p2207292-7|Motion in a straight line
+A juggler throws balls straight up with the same speed, each one when the ball before it is at its highest point. He throws $n$ balls per second. How high do the balls go?
+- $\dfrac g{2n}$
+- $\dfrac gn$
+- $2gn$
+- $\dfrac g{2n^2}$
+= 4
+~ The time between throws is the time to reach the top.
+> $t = \dfrac1n$.
+> $h = \dfrac12gt^2 = \dfrac g{2n^2}$.
+! Taking $\dfrac1n$ as the full time of flight.
+@ p2207292-8|Alternating current
+An element $X$ on an a.c. supply of peak voltage $100$ V carries a peak current of $5$ A in phase with the voltage. An element $Y$ on the same supply carries the same peak current, but it lags the voltage by $\dfrac\pi2$. $X$ and $Y$ are joined in series to this supply. Find the rms current.
+- $\dfrac{10}{\sqrt2}$ A
+- $\dfrac5{\sqrt2}$ A
+- $5\sqrt2$ A
+- $\dfrac52$ A
+= 4
+~ $X$ is a resistor and $Y$ is an inductor, and both have $20\ \Omega$.
+> $Z = \sqrt{20^2+20^2} = 20\sqrt2\ \Omega$.
+> Peak current $= \dfrac{100}{20\sqrt2} = \dfrac5{\sqrt2}$ A.
+> The rms current is $\dfrac5{\sqrt2}\cdot\dfrac1{\sqrt2} = \dfrac52$ A.
+! Stopping at the peak current.
+@ p2207292-9|Wave optics
+Unpolarised light of intensity $2I_0$ passes through polaroid $P$ and then polaroid $Q$, whose axis is at $30^\circ$ to that of $P$. Find the final intensity.
+- $\dfrac{I_0}4$
+- $\dfrac{I_0}2$
+- $\dfrac{3I_0}4$
+- $\dfrac{3I_0}2$
+= 3
+~ The first polaroid halves unpolarised light. The second follows Malus's law.
+> After $P$: $I_0$.
+> After $Q$: $I_0\cos^230^\circ = \dfrac{3I_0}4$.
+! Forgetting the halving at the first polaroid.
+@ p2207292-10|Dual nature of matter
+An $\alpha$-particle and a proton start from rest and pass through the same potential difference. Find the ratio of their momenta.
+- $\sqrt2:1$
+- $2\sqrt2:1$
+- $4\sqrt2:1$
+- $8:1$
+= 2
+~ $p = \sqrt{2mqV}$.
+> Mass ratio $4$ and charge ratio $2$.
+> $\sqrt{4\times2} = 2\sqrt2$.
+! Leaving out the charge ratio.
+@ p2207292-11|Gravitation
+A $1$ kg body is taken from the Earth's surface to a height of three times the Earth's radius. Find the gain in potential energy. ($g = 10$ m/s², $R = 6400$ km)
+- $48$ MJ
+- $24$ MJ
+- $36$ MJ
+- $12$ MJ
+= 1
+~ $\Delta U = mgR\left(1-\dfrac R{R+h}\right)$.
+> With $h = 3R$: $\Delta U = \dfrac34mgR$.
+> $mgR = 64$ MJ, so $\Delta U = 48$ MJ.
+! Taking the distance from the centre as $3R$ instead of $4R$.
+@ p2207292-12|Motion in a straight line
+A ball is dropped from a height $h$. It takes time $t_1$ for the first half of the distance and $t_2$ for the second half. Then
+- $t_1 = \sqrt2\,t_2$
+- $t_1 = (\sqrt2-1)t_2$
+- $t_2 = (\sqrt2+1)t_1$
+- $t_2 = (\sqrt2-1)t_1$
+= 4
+~ From rest, time is proportional to the square root of the distance.
+> $t_1 = \sqrt{\dfrac hg}$ and the total time is $\sqrt{\dfrac{2h}g} = \sqrt2\,t_1$.
+> $t_2 = (\sqrt2-1)t_1$.
+! Giving the total time as $t_2$.
+@ p2207292-13|Laws of motion
+A $5$ kg block rests on a smooth incline. A light string from it runs parallel to the incline over a smooth pulley at the top and holds a hanging $3$ kg block. The system is at rest. Find the force of the incline on the $5$ kg block. ($g = 10$ m/s²)
+- $30$ N
+- $40$ N
+- $50$ N
+- $60$ N
+= 2
+~ Balance the hanging block first, then the block on the incline.
+> Tension $= 30$ N $= 50\sin\theta$, so $\sin\theta = \dfrac35$ and $\cos\theta = \dfrac45$.
+> $N = 50\cos\theta = 40$ N.
+! Giving $mg = 50$ N as the normal force.
+@ p2207292-14|Work, energy and power
+The momentum of a body is raised by $20\%$. By what percentage does its kinetic energy rise?
+- $36\%$
+- $40\%$
+- $44\%$
+- $48\%$
+= 3
+~ $K = \dfrac{p^2}{2m}$.
+> The factor is $1.2^2 = 1.44$.
+> The rise is $44\%$.
+! Doubling $20\%$, which is only good for small changes.
+@ p2207292-15|Rotational motion
+A force $\vec F = 5\hat i+3\hat j-7\hat k$ acts at the point $2\hat i+2\hat j+\hat k$. Find its torque about the origin.
+- $11\hat i+19\hat j-4\hat k$
+- $-11\hat i+9\hat j-16\hat k$
+- $-17\hat i+19\hat j-4\hat k$
+- $17\hat i+9\hat j+16\hat k$
+= 3
+~ $\vec\tau = \vec r\times\vec F$.
+> $x$: $2(-7)-1\cdot3 = -17$. $y$: $1\cdot5-2(-7) = 19$. $z$: $2\cdot3-2\cdot5 = -4$.
+> $\vec\tau = -17\hat i+19\hat j-4\hat k$.
+! Finding $\vec F\times\vec r$, which reverses every sign.
+@ p2207292-16|Kinetic theory
+Smoke particles of mass $5\times10^{-17}$ kg are in Brownian motion in air at $273$ K. Their rms speed is about ($k = 1.38\times10^{-23}$ J/K)
+- $60$ mm/s
+- $12$ mm/s
+- $15$ mm/s
+- $36$ mm/s
+= 3
+~ $v_{rms} = \sqrt{\dfrac{3kT}m}$ holds for particles in thermal equilibrium with the air.
+> $v = \sqrt{\dfrac{3\times1.38\times10^{-23}\times273}{5\times10^{-17}}} = \sqrt{2.26\times10^{-4}}$.
+> $v\approx0.015$ m/s $= 15$ mm/s.
+! Using the mass of an air molecule.
+@ p2207292-17|Ray optics
+A ray of light in air meets the flat surface of a medium at an angle of incidence of $45^\circ$. In the medium it is turned by $15^\circ$ from its first direction. Find the refractive index.
+- $1.732$
+- $1.333$
+- $1.414$
+- $2.732$
+= 3
+~ The ray bends towards the normal, so $r = 45^\circ-15^\circ$.
+> $r = 30^\circ$.
+> $n = \dfrac{\sin45^\circ}{\sin30^\circ} = \sqrt2 = 1.414$.
+! Taking $15^\circ$ itself as the angle of refraction.
+@ p2207292-18|Atoms and nuclei
+Which statements about nuclei are right? (A) The volume is proportional to the mass number. (B) The volume does not depend on the mass number. (C) The density is proportional to the mass number. (D) The density is proportional to the cube root of the mass number. (E) The density does not depend on the mass number.
+- A and D only
+- A and E only
+- B and E only
+- A and C only
+= 2
+~ The radius is $R = R_0A^{1/3}$.
+> Volume $\propto R^3\propto A$, so A is right.
+> Density is mass over volume, and $A$ cancels, so E is right.
+! Thinking that heavier nuclei must be denser.
+@ p2207292-19|Magnetism and matter
+At a place the vertical part of the Earth's magnetic field is $6\times10^{-5}$ T and the angle of dip is $37^\circ$. Find the total field. $\left(\tan37^\circ = \dfrac34\right)$
+- $8\times10^{-5}$ T
+- $6\times10^{-5}$ T
+- $5\times10^{-4}$ T
+- $1\times10^{-4}$ T
+= 4
+~ The vertical part is $B\sin\delta$.
+> $\tan37^\circ = \dfrac34$ gives $\sin37^\circ = \dfrac35$.
+> $B = \dfrac{6\times10^{-5}}{0.6} = 1\times10^{-4}$ T.
+! Giving the horizontal part, which is $8\times10^{-5}$ T.
+@ p2207292-20|Mechanical properties of fluids
+A $50$ cm tube closed at both ends is full of a liquid of total mass $250$ g. It turns in a horizontal plane about one end at $x\sqrt F$ rad/s, where $F$ newton is the force of the liquid on the far end. Find $x$.
+= 4
+~ The far end supplies the centripetal force for the whole liquid, whose centre of mass is at $\dfrac L2$.
+> $F = m\omega^2\dfrac L2 = 0.25\times\omega^2\times0.25 = \dfrac{\omega^2}{16}$.
+> $\omega = 4\sqrt F$, so $x = 4$.
+! Using $L$ instead of $\dfrac L2$.
+@ p2207292-21|Electromagnetic waves
+A $110$ W bulb turns about $10\%$ of its power into visible light, spread equally in all directions. The average visible intensity at $1$ m is higher than at $5$ m by $a\times10^{-2}$ W/m². Find $a$ to the nearest integer.
+= 84
+~ Intensity at distance $r$ is $\dfrac P{4\pi r^2}$ with $P = 11$ W.
+> $I_1-I_5 = \dfrac{11}{4\pi}\left(1-\dfrac1{25}\right)$.
+> $= 0.875\times0.96 = 0.84$ W/m², so $a = 84$.
+! Using the full $110$ W.
+@ p2207292-22|Mechanical properties of solids
+A wire $0.5$ m long with cross-section $10^{-4}$ m² breaks at a stress of $5\times10^8$ N/m². A $10$ kg block tied to its end is whirled in a horizontal circle on a smooth table. Find the greatest possible speed in m/s.
+= 50
+~ The tension supplies the centripetal force, up to the breaking force.
+> Breaking force $= 5\times10^8\times10^{-4} = 5\times10^4$ N.
+> $\dfrac{10v^2}{0.5} = 5\times10^4$, so $v^2 = 2500$ and $v = 50$ m/s.
+! Forgetting to take the square root.
+@ p2207292-23|Mechanical properties of fluids
+A $0.3$ g ball of density $8$ g/cc falls through glycerine of density $1.3$ g/cc and reaches constant speed. The viscous force on it is $x\times10^{-4}$ N. Find $x$ to the nearest integer. ($g = 10$ m/s²)
+= 25
+~ Viscous force = weight $-$ buoyancy.
+> Weight $= 3\times10^{-3}$ N.
+> Viscous force $= 3\times10^{-3}\left(1-\dfrac{1.3}8\right) = 2.51\times10^{-3}$ N.
+> So $x = 25$.
+! Ignoring buoyancy, which gives $30$.
+@ p2207292-24|Mechanical properties of solids
+Transverse waves travel at $60$ m/s along a stretched string $50$ cm long with mass $10$ g, cross-section $2.0$ mm² and Young's modulus $1.2\times10^{11}$ N/m². Its extension is $x\times10^{-5}$ m. Find $x$.
+= 15
+~ Get the tension from the wave speed, then use Young's modulus.
+> $T = \mu v^2 = \dfrac{0.01}{0.5}\times3600 = 72$ N.
+> $\Delta l = \dfrac{Tl}{AY} = \dfrac{72\times0.5}{2\times10^{-6}\times1.2\times10^{11}} = 15\times10^{-5}$ m.
+! Using the total mass in place of the mass per unit length.
+@ p2207292-25|Oscillations
+The bob of a simple pendulum has relative density $5$, and its period in air is $10$ s. In water its period becomes $5\sqrt x$ s. Find $x$.
+= 5
+~ Buoyancy lowers the effective $g$.
+> $g' = g\left(1-\dfrac15\right) = \dfrac45g$.
+> $T' = 10\sqrt{\dfrac54} = 5\sqrt5$ s, so $x = 5$.
+! Thinking that the period depends on the mass of the bob.
+@ p2207292-26|Semiconductors
+An $8$ V Zener diode with a series resistor $R$ is connected to a $20$ V supply. The Zener current must not exceed $25$ mA, with no load connected. Find the least $R$ in ohms.
+= 480
+~ The resistor takes the voltage that the diode does not.
+> The voltage across $R$ is $20-8 = 12$ V.
+> $R = \dfrac{12}{25\times10^{-3}} = 480\ \Omega$.
+! Using the full $20$ V across $R$, which gives $800\ \Omega$.
+@ p2207292-27|Alternating current
+A $500\ \mu$F capacitor is charged to $100$ V and then joined to a $50$ mH inductor of no resistance. Find the largest current in amperes.
+= 10
+~ The energy moves between capacitor and inductor: $\dfrac12CV^2 = \dfrac12LI^2$.
+> $I = 100\sqrt{\dfrac{500\times10^{-6}}{50\times10^{-3}}} = 100\times0.1$.
+> $I = 10$ A.
+! Dividing $100$ V by a resistance, when there is none.
+@ p2207292-28|Atoms and nuclei
+Two radioactive samples $A$ and $B$ have decay constants $25\lambda$ and $16\lambda$ and start with equal numbers of nuclei. After a time $\dfrac1{a\lambda}$ the ratio of the nuclei of $B$ to those of $A$ is $e$. Find $a$.
+= 9
+~ $\dfrac{N_B}{N_A} = e^{(25\lambda-16\lambda)t}$.
+> $9\lambda t = 1$.
+> $t = \dfrac1{9\lambda}$, so $a = 9$.
+! Adding the decay constants.
+@ c2207292-1|Mole concept
+$\mathrm{4HNO_3+3KCl\to Cl_2+NOCl+2H_2O+3KNO_3}$. What mass of $\mathrm{HNO_3}$ is needed to make $110.0$ g of $\mathrm{KNO_3}$? (H $= 1$, N $= 14$, O $= 16$, K $= 39$)
+- $32.2$ g
+- $69.4$ g
+- $91.5$ g
+- $162.5$ g
+= 3
+~ Four moles of $\mathrm{HNO_3}$ give three moles of $\mathrm{KNO_3}$.
+> $\mathrm{KNO_3}$: $\dfrac{110}{101} = 1.089$ mol.
+> $\mathrm{HNO_3}$: $\dfrac43\times1.089 = 1.452$ mol.
+> Mass $= 1.452\times63 = 91.5$ g.
+! Using a $1:1$ ratio, which gives $68.6$ g.
+@ c2207292-2|Atomic structure
+Four electrons have $(n,l)$ values A: $(3,2)$, B: $(4,1)$, C: $(4,2)$, D: $(3,1)$. Arrange them in increasing order of energy in a many-electron atom.
+- $\mathrm{D<B<A<C}$
+- $\mathrm{D<A<B<C}$
+- $\mathrm{A<D<B<C}$
+- $\mathrm{B<D<A<C}$
+= 2
+~ Use the $(n+l)$ rule. For equal sums, the smaller $n$ has lower energy.
+> $n+l$: A $= 5$, B $= 5$, C $= 6$, D $= 4$.
+> A and B tie, and A has the smaller $n$. So $\mathrm{D<A<B<C}$.
+! Putting $4p$ below $3d$ when the sums are equal.
+@ c2207292-3|Chemical thermodynamics
+Burning one mole of carbon to $\mathrm{CO_2}$ releases $400$ kJ, and to $\mathrm{CO}$ releases $100$ kJ. $0.6$ kg of coal that is $60\%$ carbon burns so that $60\%$ of the carbon becomes $\mathrm{CO}$ and the rest $\mathrm{CO_2}$. Find the heat released.
+- $1600$ kJ
+- $3200$ kJ
+- $4400$ kJ
+- $6600$ kJ
+= 4
+~ Find the moles of carbon and split them.
+> Carbon: $0.6\times600 = 360$ g $= 30$ mol.
+> $18$ mol to $\mathrm{CO}$: $1800$ kJ. $12$ mol to $\mathrm{CO_2}$: $4800$ kJ.
+> The total is $6600$ kJ.
+! Taking all $600$ g as carbon.
+@ c2207292-4|Equilibrium
+$200$ mL of $0.01$ M $\mathrm{HCl}$ is mixed with $400$ mL of $0.01$ M $\mathrm{H_2SO_4}$. Find the pH, with both acids fully ionised. ($\log2 = 0.30$, $\log3 = 0.48$)
+- $1.14$
+- $1.78$
+- $2.34$
+- $3.02$
+= 2
+~ Add the millimoles of $\mathrm{H^+}$ and divide by the total volume.
+> $\mathrm{HCl}$ gives $2$ mmol and $\mathrm{H_2SO_4}$ gives $2\times4 = 8$ mmol.
+> $[\mathrm{H^+}] = \dfrac{10}{600} = \dfrac1{60}$ M.
+> $\mathrm{pH} = \log60 = 1.78$.
+! Counting one $\mathrm{H^+}$ per $\mathrm{H_2SO_4}$.
+@ c2207292-5|d- and f-block elements
+In purifying tin by liquation, the metal is
+- reacted with acid
+- dissolved in water
+- melted and made to flow down a sloping surface
+- fused with $\mathrm{NaOH}$
+= 3
+~ Liquation suits a metal that melts at a low temperature.
+> Tin melts at $232^\circ$C and flows down the sloping hearth.
+> Impurities with higher melting points stay behind.
+! Confusing it with leaching, which uses a chemical solution.
+@ c2207292-6|p-block elements
+Statement I: stannane is a molecular hydride.
+Statement II: stannane is a planar molecule.
+- Both are true
+- Both are false
+- I is true, II is false
+- I is false, II is true
+= 3
+~ Stannane is $\mathrm{SnH_4}$, like methane.
+> It has covalent molecules, so it is a molecular hydride. I is true.
+> Tin has four bond pairs and no lone pair, so the shape is tetrahedral. II is false.
+! Calling it ionic because tin is a metal.
+@ c2207292-7|d- and f-block elements
+Which ion has the lowest enthalpy of hydration in size?
+- $\mathrm{Cr^{2+}}$
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{Fe^{2+}}$
+- $\mathrm{Co^{2+}}$
+= 2
+~ Extra stability from crystal field splitting adds to the hydration enthalpy.
+> $\mathrm{Mn^{2+}}$ is high spin $d^5$ in water, so its crystal field stabilisation is zero.
+> The others all gain some, so $\mathrm{Mn^{2+}}$ has the lowest value.
+! Expecting a smooth rise across the series from size alone.
+@ c2207292-8|Coordination compounds
+Which octahedral copper(II) complex shows the greatest Jahn-Teller distortion? (en = ethane-1,2-diamine)
+- $[\mathrm{Cu(H_2O)_6}]\mathrm{SO_4}$
+- $[\mathrm{Cu(en)(H_2O)_4}]\mathrm{SO_4}$
+- cis-$[\mathrm{Cu(en)_2Cl_2}]$
+- trans-$[\mathrm{Cu(en)_2Cl_2}]$
+= 4
+~ The $d^9$ ion is drawn out along one axis, which is easiest when two weak ligands lie opposite each other.
+> In the trans isomer both $\mathrm{Cl^-}$ ligands are on one axis and the strong en ligands hold the plane.
+> So the axial bonds become much longer than the others.
+! Choosing the cis isomer, where the chelate rings resist the stretching.
+@ c2207292-9|Hydrocarbons
+Ethanol is heated with concentrated $\mathrm{H_2SO_4}$, and the gas formed is passed into cold dilute alkaline $\mathrm{KMnO_4}$. What forms?
+- methanal
+- methanoic acid
+- ethane-1,2-diol
+- ethanoic acid
+= 3
+~ The gas is an alkene, and Baeyer's reagent adds two OH groups to it.
+> $\mathrm{C_2H_5OH\to CH_2{=}CH_2+H_2O}$.
+> Cold dilute alkaline permanganate gives $\mathrm{HOCH_2CH_2OH}$.
+! Breaking the $\mathrm{C{=}C}$ bond, which needs hot, strong permanganate.
+@ c2207292-10|Biomolecules
+Assertion: amylose is insoluble in water.
+Reason: amylose is a long linear molecule with more than $200$ glucose units.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 4
+~ Starch has two parts, and they behave differently in water.
+> Amylose is the water-soluble part, so the assertion is false.
+> It is a long unbranched chain of $200$ to $1000$ glucose units, so the reason is true.
+! Mixing it up with amylopectin, which is insoluble and branched.
+@ c2207292-11|Equilibrium
+Ethanoic acid is titrated with $\mathrm{NaOH}$. Which indicator, a weak acid that is ionised in basic solution, changes colour near the equivalence point?
+- methyl orange
+- methyl red
+- phenolphthalein
+- Eriochrome Black T
+= 3
+~ A weak acid and a strong base have a basic equivalence point.
+> Sodium ethanoate is hydrolysed, so the pH at equivalence is above $7$.
+> Phenolphthalein changes between about pH $8$ and $10$.
+! Choosing methyl orange, which changes in acidic solution.
+@ c2207292-12|States of matter
+The critical temperatures are He $5.2$ K, $\mathrm{CH_4}$ $190$ K, $\mathrm{CO_2}$ $304.2$ K and $\mathrm{NH_3}$ $405.5$ K. Which gas is adsorbed least on a given mass of charcoal?
+- He
+- $\mathrm{CH_4}$
+- $\mathrm{CO_2}$
+- $\mathrm{NH_3}$
+= 1
+~ A gas that is easy to liquefy is adsorbed more.
+> A high critical temperature means strong forces between molecules.
+> Helium has the lowest value, so it is adsorbed least.
+! Choosing ammonia because its molecules prefer one another.
+@ c2207292-13|p-block elements
+What is added to Portland cement to slow down its setting?
+- $\mathrm{CaSO_4\cdot\frac12H_2O}$
+- $\mathrm{CaSO_4\cdot2H_2O}$
+- $\mathrm{CaSO_4}$
+- $\mathrm{CaCO_3}$
+= 2
+~ A small amount of gypsum is mixed with the clinker.
+> Gypsum is $\mathrm{CaSO_4\cdot2H_2O}$.
+> It slows the setting, so the cement has time to harden well.
+! Choosing plaster of Paris, $\mathrm{CaSO_4\cdot\frac12H_2O}$.
+@ c2207292-14|Organic analysis
+$\mathrm{CoO}$ heated in a borax bead on a platinum loop gives a blue bead. The blue colour is due to
+- $\mathrm{B_2O_3}$
+- $\mathrm{Co(BO_2)_2}$
+- $\mathrm{CoB_4O_7}$
+- $\mathrm{Co[B_4O_5(OH)_4]}$
+= 2
+~ Hot borax gives $\mathrm{B_2O_3}$, which joins with metal oxides to form metaborates.
+> $\mathrm{Na_2B_4O_7\to2NaBO_2+B_2O_3}$.
+> $\mathrm{CoO+B_2O_3\to Co(BO_2)_2}$, which is blue.
+! Giving the tetraborate because borax itself is a tetraborate.
+@ c2207292-15|Biomolecules
+Which of these is not a natural polymer?
+- protein
+- rayon
+- starch
+- rubber
+= 2
+~ A semi-synthetic polymer is made by changing a natural one.
+> Protein, starch and rubber occur in nature.
+> Rayon is made by treating cellulose chemically, so it is semi-synthetic.
+! Calling rayon natural because it starts from cellulose.
+@ c2207292-16|Coordination compounds
+In $\mathrm{Na[Co(bpy)Cl_4]}$, add the oxidation state of cobalt to its coordination number. (bpy = 2,2'-bipyridine)
+- $3$
+- $6$
+- $9$
+- $5$
+= 3
+~ bpy is neutral and bidentate.
+> Oxidation state: $x-4 = -1$, so $x = +3$.
+> Coordination number: $2+4 = 6$.
+> The sum is $9$.
+! Counting bpy as one donor.
+@ c2207292-17|p-block elements
+Which acid has an $\mathrm{O{-}O}$ bond?
+- $\mathrm{H_2SO_4}$
+- $\mathrm{H_2S_2O_8}$
+- $\mathrm{H_2S_2O_7}$
+- $\mathrm{H_2SO_3}$
+= 2
+~ Look for a peroxo acid.
+> $\mathrm{H_2S_2O_8}$ is peroxodisulphuric acid, $\mathrm{HO_3S{-}O{-}O{-}SO_3H}$.
+> $\mathrm{H_2S_2O_7}$ has an $\mathrm{S{-}O{-}S}$ link instead.
+! Choosing $\mathrm{H_2S_2O_7}$.
+@ c2207292-18|Chemical bonding
+How many of these have $sp^3d^2$ hybridisation at the central atom: $\mathrm{BrF_5, [ICl_4]^-, ICl_3, ICl_5, SF_6, PCl_5}$?
+= 4
+~ Six electron pairs around the central atom mean $sp^3d^2$.
+> $\mathrm{BrF_5}$ and $\mathrm{ICl_5}$: $5$ bonds and $1$ lone pair. $[\mathrm{ICl_4}]^-$: $4$ bonds and $2$ lone pairs. $\mathrm{SF_6}$: $6$ bonds.
+> $\mathrm{ICl_3}$ and $\mathrm{PCl_5}$ have five pairs, so they are $sp^3d$.
+> The count is $4$.
+! Leaving out species with lone pairs.
+@ c2207292-19|States of matter
+A vessel holds $x$ g of $\mathrm{O_2}$ and $200$ g of Ne. The total pressure is $25$ bar and the partial pressure of Ne is $20$ bar. Find $x$. (Ne $= 20$, O $= 16$)
+= 80
+~ Partial pressures are in the ratio of moles.
+> Ne: $\dfrac{200}{20} = 10$ mol at $20$ bar.
+> $\mathrm{O_2}$: $5$ bar, so $2.5$ mol.
+> $x = 2.5\times32 = 80$ g.
+! Using the ratio of masses.
