@@ -1,0 +1,513 @@
+# JEE Main 2026 · 21 Jan, Shift 2
+@ m2601212-1|Sets and relations
+On $A=\{2,3,5,7,9\}$, $x\,R\,y$ when $2x\le3y$. $R$ has $l$ elements, and $m$ is the least number of elements to add to make it symmetric. Find $l+m$.
+- $23$
+- $21$
+- $25$
+- $27$
+= 3
+~ For each $x$ count the values $y\ge\dfrac{2x}3$. Then look for pairs whose reverse is missing.
+> $x=2,3,5,7,9$ give 5, 5, 3, 3, 2 values of $y$, so $l=18$.
+> Pairs with no reverse: $(2,5),(2,7),(2,9),(3,5),(3,7),(3,9),(5,9)$, so $m=7$.
+> $l+m=25$.
+! $(7,5)$ is in $R$ because $14\le15$, and $(9,7)$ because $18\le21$.
+@ m2601212-2|Complex numbers
+Among all $z$ with $|z-5|\le3$, take the one with the greatest positive principal argument. Find $34\left|\dfrac{5z-12}{5iz+16}\right|^2$.
+- $12$
+- $16$
+- $26$
+- $20$
+= 4
+~ The greatest argument occurs where a line from the origin touches the circle.
+> The tangent has length $\sqrt{25-9}=4$ and makes an angle with $\sin\theta=\dfrac35$. So $z=4\left(\dfrac45+\dfrac35i\right)$ and $5z=16+12i$.
+> $|5z-12|^2=|4+12i|^2=160$.
+> $5iz+16=16i-12+16=4+16i$, with squared modulus 272.
+> $34\times\dfrac{160}{272}=20$.
+! $z$ is not the top of the circle, $5+3i$, whose argument is smaller.
+@ m2601212-3|Quadratic equations
+The roots $\alpha,\beta$ of $x^2+2ax+(3a+10)=0$ satisfy $\alpha<1<\beta$. The set of possible values of $a$ is
+- $\left(-\infty,-\dfrac{11}5\right)\cup(5,\infty)$
+- $(-\infty,-3)$
+- $(-\infty,-2)\cup(5,\infty)$
+- $\left(-\infty,-\dfrac{11}5\right)$
+= 4
+~ The parabola opens upwards, so 1 lies between the roots exactly when $f(1)<0$.
+> $f(1)=1+2a+3a+10<0$.
+> $a<-\dfrac{11}5$.
+! $f(1)<0$ already makes the roots real. For $a>5$ they are real too, but both are negative.
+@ m2601212-4|Conic sections
+The line $ax+4y=\sqrt7$ touches the ellipse $3x^2+4y^2=1$ at a point $P$ in the first quadrant. One of the focal distances of $P$ is
+- $\dfrac1{\sqrt3}+\dfrac1{2\sqrt5}$
+- $\dfrac1{\sqrt3}+\dfrac1{2\sqrt7}$
+- $\dfrac1{\sqrt3}-\dfrac1{2\sqrt5}$
+- $\dfrac1{\sqrt3}-\dfrac1{2\sqrt{11}}$
+= 2
+~ Compare the line with the tangent $3x_1x+4y_1y=1$ at $P(x_1,y_1)$.
+> $4y_1=\dfrac4{\sqrt7}$ gives $y_1=\dfrac1{\sqrt7}$.
+> $3x_1^2=1-\dfrac47$ gives $x_1=\dfrac1{\sqrt7}$.
+> The semi-major axis is $\dfrac1{\sqrt3}$ and $e^2=1-\dfrac{1/4}{1/3}=\dfrac14$.
+> The focal distances are $\dfrac1{\sqrt3}\pm\dfrac1{2\sqrt7}$.
+! The focal distance is $a\pm ex_1$. Do not forget $e=\dfrac12$.
+@ m2601212-5|Sets and relations
+Let $A=\{x:|x^2-10|\le6\}$ and $B=\{x:|x-2|>1\}$ in $\mathbb R$. Which is right?
+- $A-B=[2,3)$
+- $A\cap B=[-4,-2]\cup[3,4]$
+- $B-A=(-\infty,-4)\cup(-2,1)\cup(4,\infty)$
+- $A\cup B=(-\infty,1]\cup(2,\infty)$
+= 3
+~ Write both sets as intervals and watch the end points.
+> $4\le x^2\le16$ gives $A=[-4,-2]\cup[2,4]$.
+> $B=(-\infty,1)\cup(3,\infty)$.
+> $B-A=(-\infty,-4)\cup(-2,1)\cup(4,\infty)$.
+> The others fail at end points: $A-B=[2,3]$, $A\cap B=[-4,-2]\cup(3,4]$ and $A\cup B=(-\infty,1)\cup[2,\infty)$.
+! 3 is not in $B$, since $|3-2|=1$ is not more than 1.
+@ m2601212-6|Differentiation
+$f(x)=x^3+x^2f'(1)+2xf''(2)+f'''(3)$ for all real $x$. Find $f'(5)$.
+- $\dfrac{62}5$
+- $\dfrac{657}5$
+- $\dfrac{215}5$
+- $\dfrac{117}5$
+= 4
+~ $f'(1)=a$ and $f''(2)=b$ are constants. Differentiate and solve for them.
+> $f'(x)=3x^2+2ax+2b$ and $f''(x)=6x+2a$.
+> $a=3+2a+2b$ and $b=12+2a$ give $5a=-27$. So $a=-\dfrac{27}5$ and $b=\dfrac65$.
+> $f'(5)=75+10a+2b=75-54+\dfrac{12}5=\dfrac{117}5$.
+! The term $2xf''(2)$ has derivative $2f''(2)$, because $f''(2)$ is a constant.
+@ m2601212-7|Three-dimensional geometry
+$L_1$ passes through $(2,6,7)$ parallel to $-3\hat i+2\hat j+4\hat k$, and $L_2$ passes through $(4,3,5)$ parallel to $2\hat i+\hat j+3\hat k$. A line parallel to $-3\hat i+5\hat j+16\hat k$ meets $L_1$ at $C$ and $L_2$ at $D$. Find $|\vec{CD}|^2$.
+- $290$
+- $89$
+- $312$
+- $171$
+= 1
+~ Write $C$ and $D$ with parameters $s,t$ and set $\vec{CD}=k(-3,5,16)$.
+> $C=(2-3s,6+2s,7+4s)$ and $D=(4+2t,3+t,5+3t)$.
+> $\vec{CD}=(2+2t+3s,\,-3+t-2s,\,-2+3t-4s)$.
+> Solving gives $s=-3$, $t=2$, $k=1$, so $\vec{CD}=(-3,5,16)$.
+> $|\vec{CD}|^2=9+25+256=290$.
+! There are three unknowns. Do not assume $k=1$ without checking.
+@ m2601212-8|Differential equations
+$\sec x\,\dfrac{dy}{dx}-2y=2+3\sin x$ on $\left(-\dfrac\pi2,\dfrac\pi2\right)$ with $y(0)=-\dfrac74$. Find $y\left(\dfrac\pi6\right)$.
+- $-\dfrac52$
+- $-\dfrac54$
+- $-3\sqrt2-7$
+- $-3\sqrt3-7$
+= 1
+~ Put $u=\sin x$. Then $\sec x\,\dfrac{dy}{dx}=\dfrac{dy}{du}$.
+> $\dfrac{dy}{du}-2y=2+3u$ has the solution $y=-\dfrac32u-\dfrac74+Ce^{2u}$.
+> $y=-\dfrac74$ at $u=0$ gives $C=0$.
+> At $u=\dfrac12$: $y=-\dfrac34-\dfrac74=-\dfrac52$.
+! The exponential term drops out only because of this starting value.
+@ m2601212-9|Area under curves
+The area of $\{(x,y):1-2x\le y\le4-x^2,\ x\ge0,\ y\ge0\}$ is $\dfrac\alpha\beta$ in lowest terms. Find $\alpha+\beta$.
+- $67$
+- $85$
+- $91$
+- $73$
+= 4
+~ Take the area under the parabola in the first quadrant and remove the triangle under the line.
+> $\displaystyle\int_0^2(4-x^2)\,dx=\dfrac{16}3$.
+> The line cuts off a triangle with sides 1 and $\dfrac12$, of area $\dfrac14$.
+> Area $=\dfrac{16}3-\dfrac14=\dfrac{61}{12}$, and $61+12=73$.
+! For $x>\dfrac12$ the line is below the $x$-axis, so $y\ge0$ takes over.
+@ m2601212-10|Sequences and series
+$a_1,\dfrac{a_2}2,\dfrac{a_3}{2^2},\ldots,\dfrac{a_{10}}{2^9}$ is a geometric progression with ratio $\dfrac1{\sqrt2}$, and $a_1+a_2+\cdots+a_{10}=62$. Find $a_1$.
+- $2-\sqrt2$
+- $2(2-\sqrt2)$
+- $\sqrt2-1$
+- $2(\sqrt2-1)$
+= 4
+~ Find the ratio of the sequence $a_k$ itself.
+> $\dfrac{a_{k+1}}{a_k}=2\times\dfrac1{\sqrt2}=\sqrt2$.
+> $a_1\dfrac{(\sqrt2)^{10}-1}{\sqrt2-1}=\dfrac{31a_1}{\sqrt2-1}=62$.
+> $a_1=2(\sqrt2-1)$.
+! The ratio $\dfrac1{\sqrt2}$ belongs to the terms after division, not to $a_k$.
+@ m2601212-11|Application of derivatives
+$f$ is twice differentiable on $\mathbb R$ with $f''(x)>0$ for all $x$ and $f'(a-1)=0$. Let $g(x)=f(\tan^2x-2\tan x+a)$ for $0<x<\dfrac\pi2$. Statement I: $g$ is increasing on $\left(0,\dfrac\pi4\right)$. Statement II: $g$ is decreasing on $\left(\dfrac\pi4,\dfrac\pi2\right)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Write the inside as $(\tan x-1)^2+(a-1)$, which is never less than $a-1$.
+> $f'$ is increasing and zero at $a-1$, so $f$ increases on $[a-1,\infty)$.
+> So $g$ goes up and down with $(\tan x-1)^2$.
+> This falls on $\left(0,\dfrac\pi4\right)$ and rises on $\left(\dfrac\pi4,\dfrac\pi2\right)$. Both statements are false.
+! Find the sign of $f'$ first. Without it the behaviour of the inside tells nothing.
+@ m2601212-12|Matrices and determinants
+$A=\begin{bmatrix}3&-4\\1&-1\end{bmatrix}$ and $B=\begin{bmatrix}-29&49\\-13&18\end{bmatrix}$. Which $x,y$ satisfy $(A^{15}+B)\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}0\\0\end{bmatrix}$?
+- $x=16,\ y=3$
+- $x=18,\ y=11$
+- $x=5,\ y=7$
+- $x=11,\ y=2$
+= 4
+~ $A=I+N$ with $N=\begin{bmatrix}2&-4\\1&-2\end{bmatrix}$ and $N^2=0$.
+> $A^{15}=I+15N=\begin{bmatrix}31&-60\\15&-29\end{bmatrix}$.
+> $A^{15}+B=\begin{bmatrix}2&-11\\2&-11\end{bmatrix}$.
+> $2x=11y$, which fits $x=11$, $y=2$.
+! Check that $N^2=0$ before using the short form.
+@ m2601212-13|Conic sections
+One end of a focal chord of $y^2=16x$ is $(16,16)$. A point $P(\alpha,\beta)$ divides this chord internally in the ratio $5:2$. The least possible value of $\alpha+\beta$ is
+- $5$
+- $7$
+- $16$
+- $22$
+= 2
+~ For a focal chord $t_1t_2=-1$. The ratio can be taken from either end.
+> $(4t^2,8t)=(16,16)$ gives $t=2$, so the other end has $t=-\dfrac12$: $(1,-4)$.
+> Near $(1,-4)$: $\left(\dfrac{37}7,\dfrac{12}7\right)$, sum 7.
+> Near $(16,16)$: $\left(\dfrac{82}7,\dfrac{72}7\right)$, sum 22.
+> The least is 7.
+! The question does not say which end the ratio starts from, so check both.
+@ m2601212-14|Conic sections
+$P$ is a point on $y^2=12x$ with vertex $O$, and $A$ is a point on the $x$-axis with $\angle OPA=90^\circ$. The locus of the centroid of triangle $OPA$ is
+- $y^2-4x+8=0$
+- $y^2-6x+4=0$
+- $y^2-9x+6=0$
+- $y^2-2x+8=0$
+= 4
+~ Use $P(3t^2,6t)$ and the perpendicular slopes of $OP$ and $PA$.
+> $OP$ has slope $\dfrac2t$, so $PA$ has slope $-\dfrac t2$ and $A=(3t^2+12,0)$.
+> The centroid is $(2t^2+4,\,2t)$.
+> With $y=2t$: $x=\dfrac{y^2}2+4$, so $y^2-2x+8=0$.
+! The right angle is at $P$, not at $O$.
+@ m2601212-15|Quadratic equations
+For a positive integer $n$, the roots of $x(x+2)+(x+2)(x+4)+\cdots+(x+2n-2)(x+2n)=\dfrac{8n}3$ are two consecutive even integers. Find $n$.
+- $9$
+- $3$
+- $12$
+- $6$
+= 2
+~ Each product is $(x+2k-1)^2-1$. Collect the sum about the middle value $x+n$.
+> $n(x+n)^2+\dfrac{n(n^2-1)}3-n=\dfrac{8n}3$.
+> $(x+n)^2=\dfrac{12-n^2}3$.
+> Roots 2 apart need $(x+n)^2=1$, so $n^2=9$ and $n=3$. The roots are $-4$ and $-2$.
+! Check that the roots are even: with $n=3$ they are.
+@ m2601212-16|Probability
+$X$ takes the values 0, 1, 2, 3 with probabilities $\dfrac{2a+1}{30},\dfrac{8a-1}{30},\dfrac{4a+1}{30},b$. Its mean $\mu$ and standard deviation $\sigma$ satisfy $\sigma^2+\mu^2=2$. Find $\dfrac ab$.
+- $12$
+- $3$
+- $60$
+- $30$
+= 3
+~ $\sigma^2+\mu^2=E(X^2)$. Use this with the total probability.
+> Total: $\dfrac{14a+1}{30}+b=1$.
+> $E(X^2)=\dfrac{(8a-1)+4(4a+1)}{30}+9b=2$.
+> Solving: $a=2$, $b=\dfrac1{30}$.
+> $\dfrac ab=60$.
+! There is no need to find $\mu$ and $\sigma$ separately.
+@ m2601212-17|Three-dimensional geometry
+A line $L$ through $(-3,5,2)$ makes equal angles with the positive axes. The distance of $(-2,r,1)$ from $L$ is $\sqrt{\dfrac{14}3}$. Find the sum of all possible values of $r$.
+- $16$
+- $12$
+- $10$
+- $6$
+= 3
+~ The direction is $(1,1,1)$. Distance squared is $|\vec v|^2$ minus the squared projection.
+> $\vec v=(1,r-5,-1)$. Put $s=r-5$.
+> $2+s^2-\dfrac{s^2}3=\dfrac{14}3$ gives $s^2=4$.
+> $r=7$ or $3$, with sum 10.
+! Divide the squared dot product by $|(1,1,1)|^2=3$.
+@ m2601212-18|Number theory
+What is the largest natural number $n$ for which $7^n$ divides $101!$?
+- $15$
+- $19$
+- $16$
+- $18$
+= 3
+~ Count the multiples of 7, then the extra factors from multiples of 49.
+> $\left\lfloor\dfrac{101}7\right\rfloor=14$ and $\left\lfloor\dfrac{101}{49}\right\rfloor=2$.
+> $n=14+2=16$.
+! 49 and 98 each give two factors of 7.
+@ m2601212-19|Vectors
+In triangle $ABC$, $\vec p=\vec{BC}$, $\vec q=\vec{CA}$ and $\vec r=\vec{BA}$, with $|\vec p|=2\sqrt3$, $|\vec q|=2$ and $\cos C=-\dfrac1{\sqrt3}$. Find $|\vec p\times(\vec q-3\vec r)|^2+3|\vec r|^2$.
+- $340$
+- $220$
+- $200$
+- $410$
+= 3
+~ $\vec r=\vec p+\vec q$, which leaves only $\vec p\times\vec q$.
+> $\vec p\times(\vec q-3\vec p-3\vec q)=-2\,\vec p\times\vec q$.
+> $|\vec p\times\vec q|^2=12\times4\times\left(1-\dfrac13\right)=32$, so the first part is 128.
+> By the cosine rule $|\vec r|^2=12+4-2(2\sqrt3)(2)\left(-\dfrac1{\sqrt3}\right)=24$, so the other part is 72.
+> The total is 200.
+! The angle between $\vec{BC}$ and $\vec{CA}$ is $\pi-C$, not $C$.
+@ m2601212-20|Matrices and determinants
+The system $3x+y+4z=3$, $2x+\alpha y-z=-3$, $x+2y+z=4$ has no solution. Find $\alpha$.
+- $19$
+- $13$
+- $4$
+- $23$
+= 1
+~ The determinant must be zero and the equations must disagree.
+> $3(\alpha+2)-1(2+1)+4(4-\alpha)=19-\alpha$, so $\alpha=19$.
+> Then the last left side is $\dfrac3{11}$ of the first plus $\dfrac1{11}$ of the next. The same mix of constants gives $\dfrac6{11}\ne4$.
+> So there is no solution.
+! A zero determinant could also mean infinitely many solutions, so check the constants.
+@ m2601212-21|Inverse trigonometric functions
+For $x\in\left[-\dfrac{\sqrt3}2,\dfrac1{\sqrt2}\right]$ the greatest value of $(\sin^{-1}x)^2+(\cos^{-1}x)^2$ is $\dfrac mn\pi^2$ in lowest terms. Find $m+n$.
+= 65
+~ With $s=\sin^{-1}x$ the expression is $2s^2-\pi s+\dfrac{\pi^2}4$, a parabola with its lowest point at $s=\dfrac\pi4$.
+> $s$ runs from $-\dfrac\pi3$ to $\dfrac\pi4$, so the greatest value is at $s=-\dfrac\pi3$.
+> $\left(\dfrac\pi3\right)^2+\left(\dfrac{5\pi}6\right)^2=\dfrac{4+25}{36}\pi^2=\dfrac{29}{36}\pi^2$.
+> $m+n=65$.
+! For negative $x$, $\cos^{-1}x$ is more than $\dfrac\pi2$.
+@ m2601212-22|Binomial theorem
+$\left(\dfrac1{{}^{15}C_0}+\dfrac1{{}^{15}C_1}\right)\left(\dfrac1{{}^{15}C_1}+\dfrac1{{}^{15}C_2}\right)\cdots\left(\dfrac1{{}^{15}C_{12}}+\dfrac1{{}^{15}C_{13}}\right)=\dfrac{\alpha^{13}}{{}^{14}C_0\,{}^{14}C_1\cdots{}^{14}C_{12}}$. Find $30\alpha$.
+= 32
+~ Simplify one bracket in general.
+> $\dfrac1{{}^{15}C_k}+\dfrac1{{}^{15}C_{k+1}}=\dfrac{{}^{16}C_{k+1}}{{}^{15}C_k\,{}^{15}C_{k+1}}=\dfrac{16}{15}\cdot\dfrac1{{}^{14}C_k}$.
+> There are 13 brackets, so $\alpha=\dfrac{16}{15}$.
+> $30\alpha=32$.
+! Test the rule with $k=0$: $1+\dfrac1{15}=\dfrac{16}{15}$.
+@ m2601212-23|Limits and continuity
+With $[\cdot]$ the greatest integer function, let $f(x)=\displaystyle\lim_{n\to\infty}\dfrac1{n^3}\sum_{k=1}^n\left[\dfrac{k^2}{3^x}\right]$. Find $12\displaystyle\sum_{j=1}^\infty f(j)$.
+= 2
+~ Removing the brackets changes each term by less than 1, which does not matter after dividing by $n^3$.
+> $f(x)=\dfrac1{3^x}\displaystyle\lim_{n\to\infty}\dfrac{\sum k^2}{n^3}=\dfrac1{3\cdot3^x}$.
+> $\displaystyle\sum_{j\ge1}\dfrac1{3^j}=\dfrac12$, so the sum of $f(j)$ is $\dfrac16$.
+> 12 times this is 2.
+! $\sum k^2\approx\dfrac{n^3}3$, which gives the extra factor $\dfrac13$.
+@ m2601212-24|Coordinate geometry
+$P$ is on $x^2+y^2=4$ and $Q$ is on $5x+y+2=0$, and $x-y+1=0$ is the perpendicular bisector of $PQ$. Find 13 times the sum of the $x$-coordinates of all such points $P$.
+= 2
+~ $Q$ is the mirror image of $P$ in $y=x+1$. Reflecting swaps the roles of $x$ and $y$ with a shift.
+> The image of $(x,y)$ is $(y-1,x+1)$.
+> Put it in the line: $5(y-1)+(x+1)+2=0$, so $x+5y=2$.
+> With the circle: $25x^2+(2-x)^2=100$, so $26x^2-4x-96=0$.
+> The sum of the roots is $\dfrac4{26}=\dfrac2{13}$, and the answer is 2.
+! Reflect $P$ onto the line of $Q$, not onto the mirror line itself.
+@ m2601212-25|Definite integration
+If $\displaystyle\int_0^14\cot^{-1}(1-2x+4x^2)\,dx=a\tan^{-1}2-b\log_e5$ with $a,b\in\mathbb N$, find $2a+b$.
+= 9
+~ $1-2x+4x^2=1+2x(2x-1)$, which splits the inverse tangent into a difference.
+> The integrand is $4\left[\tan^{-1}2x-\tan^{-1}(2x-1)\right]$.
+> $\displaystyle\int_0^1\tan^{-1}(2x-1)\,dx=0$ by symmetry about $x=\dfrac12$.
+> $4\displaystyle\int_0^1\tan^{-1}2x\,dx=4\tan^{-1}2-\log_e5$.
+> $a=4$, $b=1$, and $2a+b=9$.
+! $\displaystyle\int\tan^{-1}u\,du=u\tan^{-1}u-\dfrac12\log_e(1+u^2)$, and $du=2dx$.
+@ p2601212-1|Electrostatics
+Two identical metal spheres of radius $R$, mass $m$ and charge $Q$ have their centres $4R$ apart. Each is pushed towards the other with speed $u$. With $k=\dfrac1{4\pi\varepsilon_0}$ and $kQ^2>Gm^2$, treating the charges and masses as if at the centres, the least $u$ for them to just touch is
+- $\sqrt{\dfrac{kQ^2}{4mR}\left(1-\dfrac{Gm^2}{kQ^2}\right)}$
+- $\sqrt{\dfrac{kQ^2}{2mR}\left(1-\dfrac{Gm^2}{kQ^2}\right)}$
+- $\sqrt{\dfrac{kQ^2}{2mR}\left(1-\dfrac{Gm^2}{2kQ^2}\right)}$
+- $\sqrt{\dfrac{kQ^2}{4mR}\left(1+\dfrac{Gm^2}{kQ^2}\right)}$
+= 1
+~ Energy is conserved, and both are at rest when they just touch, with centres $2R$ apart.
+> $2\cdot\dfrac12mu^2+\dfrac{kQ^2-Gm^2}{4R}=\dfrac{kQ^2-Gm^2}{2R}$.
+> $mu^2=\dfrac{kQ^2-Gm^2}{4R}$.
+> $u=\sqrt{\dfrac{kQ^2}{4mR}\left(1-\dfrac{Gm^2}{kQ^2}\right)}$.
+! Both spheres move, so there are two kinetic energy terms.
+@ p2601212-2|Mechanical properties of fluids
+Two liquids of equal density and surface tensions $T_1,T_2$ rise to heights $h_1,h_2$ in capillaries of radii $r_1>r_2$, with the same angle of contact. Which set is possible?
+- $h_1>h_2$ and $T_1<T_2$
+- $h_1=h_2$ and $T_1=T_2$
+- $h_1<h_2$ and $T_1=T_2$
+- $h_1>h_2$ and $T_1=T_2$
+= 3
+~ $h=\dfrac{2T\cos\theta}{r\rho g}$, so $h\propto\dfrac Tr$.
+> With $T_1=T_2$ the wider tube has the smaller rise, so $h_1<h_2$.
+> $h_1\ge h_2$ would need $T_1>T_2$.
+! The narrower tube gives the greater rise.
+@ p2601212-3|Errors and measurement
+The sum of 52.01 m, 153.2 m and 0.123 m, to the right number of significant figures, is
+- $205.33$ m
+- $205.333$ m
+- $205$ m
+- $205.3$ m
+= 4
+~ A sum keeps as many decimal places as the least precise number.
+> The plain sum is 205.333 m.
+> 153.2 m has one decimal place, so the result is 205.3 m.
+! Count decimal places for sums, not significant figures.
+@ p2601212-4|Rotational motion
+Two cars A and B, each of mass $10^3$ kg, move the same way on parallel tracks 10 m apart at 72 km/h and 36 km/h. The size of the angular momentum of A about B in J s is
+- $3\times10^5$
+- $10^5$
+- $3.6\times10^5$
+- $2\times10^5$
+= 2
+~ Use the velocity of A relative to B and the distance between the tracks.
+> Relative speed: $20-10=10$ m/s.
+> $L=mvd=10^3\times10\times10=10^5$ J s.
+! Using the ground speed 20 m/s gives $2\times10^5$.
+@ p2601212-5|Atomic structure
+In a Bohr atom the electron has energy $0.04E_g$, where $E_g$ is its ground state energy. If its angular momentum is $L$, find $\dfrac{2\pi L}h$.
+- $4$
+- $6$
+- $5$
+- $2$
+= 3
+~ $E_n=\dfrac{E_g}{n^2}$ and $L=\dfrac{nh}{2\pi}$.
+> $\dfrac1{n^2}=0.04=\dfrac1{25}$, so $n=5$.
+> $\dfrac{2\pi L}h=n=5$.
+! The asked quantity is just the quantum number $n$.
+@ p2601212-6|Wave optics
+Statement I: In a double slit experiment the angular separation of the fringes grows as the screen is moved away from the slits. Statement II: The angular separation grows when the light is replaced by light of longer wavelength.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The angular separation is $\dfrac\lambda d$.
+> It does not contain the screen distance $D$. I is false.
+> It is proportional to $\lambda$. II is true.
+! The linear fringe width $\dfrac{\lambda D}d$ does grow with $D$.
+@ p2601212-7|Oscillations
+The kinetic energy of a simple harmonic oscillator varies with angular frequency 176 rad/s. The frequency of the oscillator in Hz is $\left(\pi=\dfrac{22}7\right)$
+- $28$
+- $176$
+- $14$
+- $88$
+= 3
+~ Kinetic energy varies twice as fast as the displacement.
+> The oscillator has $\omega=88$ rad/s.
+> $f=\dfrac{88\times7}{2\times22}=14$ Hz.
+! 28 Hz is the frequency of the energy, not of the oscillator.
+@ p2601212-8|Work, energy and power
+A 2 kg body moves as $x=t^2+t+1$ in SI units. The work done on it from $t=2$ s to $t=3$ s is
+- $42$ J
+- $24$ J
+- $12$ J
+- $49$ J
+= 2
+~ The work done equals the gain in kinetic energy.
+> $v=2t+1$: 5 m/s at 2 s and 7 m/s at 3 s.
+> $W=\dfrac12\times2(49-25)=24$ J.
+! As a check, $F=4$ N over the distance $13-7=6$ m gives 24 J.
+@ p2601212-9|Circular motion
+A hollow drum of radius $R$ spins about its vertical axis. A body inside stays against its wall without slipping down, the coefficient of friction being $\mu$. The least angular speed is
+- $\sqrt{\dfrac{\mu g}R}$
+- $\sqrt{\dfrac g{\mu R}}$
+- $\sqrt{\dfrac{2g}{\mu R}}$
+- $\sqrt{\dfrac g{2\mu R}}$
+= 2
+~ The wall gives the centripetal force, and friction holds the weight.
+> $N=m\omega^2R$.
+> $\mu N\ge mg$ gives $\omega^2\ge\dfrac g{\mu R}$.
+! A smaller $\mu$ needs a faster spin, so $\mu$ must be in the denominator.
+@ p2601212-10|Alternating current
+A capacitor $C$ charged to $V_0$ is disconnected and joined across an inductor $L$ at $t=0$. The first time at which 25% of the initial energy is in the inductor is
+- $\pi\sqrt{\dfrac{LC}2}$
+- $\dfrac{\pi\sqrt{LC}}6$
+- $\dfrac{\pi\sqrt{LC}}3$
+- $\dfrac{\pi\sqrt{LC}}2$
+= 2
+~ The current is $i_0\sin\omega t$, so the inductor's share of the energy is $\sin^2\omega t$.
+> $\sin^2\omega t=\dfrac14$ gives $\omega t=\dfrac\pi6$.
+> $t=\dfrac{\pi\sqrt{LC}}6$.
+! $\dfrac\pi3$ is when 75% of the energy is in the inductor.
+@ p2601212-11|Errors and measurement
+The viscosity $\eta$ of a liquid is found from the terminal speed $v_0$ of a sphere of radius $r$. Ignoring errors in the densities and $g$, the greatest fractional error in $\eta$ is
+- $2\left(\dfrac{\Delta r}r-\dfrac{\Delta v_0}{v_0}\right)$
+- $2\left(\dfrac{\Delta r}r+\dfrac{\Delta v_0}{v_0}\right)$
+- $\dfrac{2\Delta r}r+\dfrac{\Delta v_0}{v_0}$
+- $\dfrac{2\Delta r}r-\dfrac{\Delta v_0}{v_0}$
+= 3
+~ $v_0=\dfrac{2r^2(\sigma-\rho)g}{9\eta}$, so $\eta\propto\dfrac{r^2}{v_0}$.
+> The power 2 of $r$ doubles its fractional error.
+> For the greatest error all parts add: $\dfrac{2\Delta r}r+\dfrac{\Delta v_0}{v_0}$.
+! A quantity in the denominator still adds to the greatest error.
+@ p2601212-12|Motion in a plane
+A river 200 m wide flows at 18 km/h. A boat that does 36 km/h in still water crosses and comes back in the least time. The time taken and the drift along the bank are
+- $20$ s, $100$ m
+- $40$ s, $100$ m
+- $40$ s, $0$
+- $40$ s, $200$ m
+= 4
+~ The least time needs the boat to point straight across on both trips.
+> Each crossing takes $\dfrac{200}{10}=20$ s, so 40 s in all.
+> The river carries it at 5 m/s all this time: $5\times40=200$ m.
+! The drift is downstream on both trips, so the two parts add and do not cancel.
+@ p2601212-13|Kinetic theory
+The rms speed of $\mathrm{O_2}$ at $47{}^\circ\mathrm{C}$ equals that of $\mathrm{H_2}$ at
+- $-20{}^\circ\mathrm{C}$
+- $-253{}^\circ\mathrm{C}$
+- $-235{}^\circ\mathrm{C}$
+- $-100{}^\circ\mathrm{C}$
+= 2
+~ Equal rms speeds need equal $\dfrac TM$.
+> $\dfrac{320}{32}=\dfrac T2$, so $T=20$ K.
+> $20-273=-253{}^\circ\mathrm{C}$.
+! Work in kelvin and change back only at the end.
+@ p2601212-14|Current electricity
+A battery of emf $E$ and internal resistance $r$ is joined to a resistor $R$. The power in $R$ is greatest when
+- $R=r$
+- $R=\dfrac r2$
+- $R=\sqrt2\,r$
+- $R=2r$
+= 1
+~ $P=\dfrac{E^2R}{(R+r)^2}$.
+> $(R+r)^2=(R-r)^2+4Rr$, so $P=\dfrac{E^2}{\frac{(R-r)^2}R+4r}$.
+> This is greatest when $R=r$.
+! At this point the efficiency is only 50%.
+@ p2601212-15|Rotational motion
+A pulley is made of a thin rim of mass $M$ and two rods along its diameters, each of mass $M$ and as long as the diameter. Blocks of mass $M$ and $m$ $(M>m)$ hang from a light string over it. The string does not slip. The acceleration of the blocks is
+- $\dfrac{(M-m)g}{\frac{13}6M+m}$
+- $\dfrac{(M-m)g}{\frac83M+m}$
+- $\dfrac{(M-m)g}{2M+m}$
+- $\dfrac{(M-m)g}{M+m}$
+= 2
+~ $a=\dfrac{(M-m)g}{M+m+\frac I{R^2}}$.
+> Rim: $MR^2$. Each rod: $\dfrac{M(2R)^2}{12}=\dfrac{MR^2}3$.
+> $I=\dfrac53MR^2$.
+> The denominator is $M+m+\dfrac53M=\dfrac83M+m$.
+! The rod has length $2R$, not $R$.
+@ p2601212-16|Electromagnetic waves
+An electromagnetic wave of frequency 100 MHz is in a medium of conductivity 10 mho/m and permittivity $\varepsilon_0$. Find the ratio of the greatest conduction current density to the greatest displacement current density. $\left(\dfrac1{4\pi\varepsilon_0}=9\times10^9\text{ SI units}\right)$
+= 1800
+~ The densities are $\sigma E$ and $\varepsilon_0\dfrac{\partial E}{\partial t}$, so their greatest values are $\sigma E_0$ and $\varepsilon_0\omega E_0$.
+> Ratio $=\dfrac\sigma{2\pi f\varepsilon_0}=\dfrac{2\sigma}f\cdot\dfrac1{4\pi\varepsilon_0}$.
+> $\dfrac{2\times10}{10^8}\times9\times10^9=1800$.
+! Use $\omega=2\pi f$, not $f$.
+@ p2601212-17|Thermodynamics
+A diatomic gas $(\gamma=1.4)$ does 100 J of work as it expands at constant pressure. Find the heat given to it in J.
+= 350
+~ At constant pressure $\dfrac QW=\dfrac{C_p}R=\dfrac\gamma{\gamma-1}$.
+> $\dfrac{1.4}{0.4}=3.5$.
+> $Q=350$ J.
+! 250 J goes into internal energy. The work must be added to it.
+@ p2601212-18|Wave optics
+In a double slit experiment the slits are 0.4 mm apart and the screen is 1 m away. A transparent sheet 20 μm thick in front of one slit moves the central fringe by 20 mm. The refractive index of the sheet is $\dfrac\alpha{10}$. Find $\alpha$.
+= 14
+~ The sheet adds a path $(\mu-1)t$, and the fringe moves by $\dfrac{(\mu-1)tD}d$.
+> $\mu-1=\dfrac{20\times10^{-3}\times0.4\times10^{-3}}{20\times10^{-6}\times1}=0.4$.
+> $\mu=1.4$ and $\alpha=14$.
+! The added path is $(\mu-1)t$, not $\mu t$.
+@ p2601212-19|Dual nature of matter
+A particle of charge $3\times10^{-19}$ C and mass $6\times10^{-27}$ kg is accelerated from rest through 1.21 V. Its de Broglie wavelength is $\alpha\times10^{-12}$ m. Find $\alpha$. $(h=6.6\times10^{-34}\ \mathrm{J\,s})$
+= 10
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> $2mqV=2\times6\times10^{-27}\times3\times10^{-19}\times1.21=4.356\times10^{-45}$.
+> The momentum is $6.6\times10^{-23}$ kg m/s.
+> $\lambda=10^{-11}$ m $=10\times10^{-12}$ m.
+! Write $4.356\times10^{-45}$ as $43.56\times10^{-46}$ before taking the root.
+@ p2601212-20|Mechanical properties of fluids
+A metal ball of radius 6 mm falls through a viscous fluid at a terminal speed of 20 cm/s. Find the terminal speed in cm/s of a ball of the same metal with radius 3 mm in the same fluid.
+= 5
+~ Terminal speed is proportional to the square of the radius.
+> The radius is halved, so the speed is a quarter.
+> $\dfrac{20}4=5$ cm/s.
+! It is not proportional to the radius. That would give 10 cm/s.
+@ c2601212-1|Mole concept
+8.74 g of $\mathrm{MnO_2}$ (87.4 g/mol) reacts fully with excess $\mathrm{HCl}$. The mass of $\mathrm{Cl_2}$ formed is (Cl = 35.5)
+- $7.1$ g
+- $17.1$ g
+- $14.2$ g
+- $3.55$ g
+= 1
+~ Write the balanced equation: $\mathrm{MnO_2+4HCl\to MnCl_2+Cl_2+2H_2O}$.
+> Moles of $\mathrm{MnO_2}=\dfrac{8.74}{87.4}=0.1$.
+> This gives 0.1 mol of $\mathrm{Cl_2}$, which is 7.1 g.
+! Only half of the chloride in $\mathrm{HCl}$ is oxidised. The rest stays in $\mathrm{MnCl_2}$.
+@ c2601212-2|Mole concept
+How many significant figures should the sum $0.153+153.2+153.2$ have?
+- $3$
+- $4$
+- $5$
+- $6$
+= 2
+~ The sum is rounded to the fewest decimal places among the numbers.
+> The plain sum is 306.553.
+> With one decimal place it is 306.6, which has 4 significant figures.
+! Three figures in 0.153 do not limit the sum to three.
