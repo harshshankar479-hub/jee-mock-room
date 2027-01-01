@@ -1,0 +1,704 @@
+# JEE Main 2023 · 8 Apr, Shift 1
+@ m2304081-1|Permutations and combinations
+How many arrangements of the letters of INDEPENDENCE keep all the vowels together?
+- $16800$
+- $15800$
+- $17900$
+- $14800$
+= 1
+~ Treat the five vowels as one block, then arrange inside the block.
+> The vowels are I, E, E, E, E. The consonants are N, N, N, D, D, P, C.
+> The block and $7$ consonants: $\dfrac{8!}{3!\,2!} = 3360$ ways.
+> Inside the block: $\dfrac{5!}{4!} = 5$ ways. Total $= 16800$.
+! Forgetting to divide for the repeated N and D.
+@ m2304081-2|Differentiation
+Let $f(x) = \dfrac{\sin x+\cos x-\sqrt2}{\sin x-\cos x}$ for $x\in[0,\pi]$, $x\ne\dfrac\pi4$. Find $f\left(\dfrac{7\pi}{12}\right)f''\left(\dfrac{7\pi}{12}\right)$.
+- $-\dfrac23$
+- $-\dfrac1{3\sqrt3}$
+- $\dfrac2{3\sqrt3}$
+- $\dfrac29$
+= 4
+~ Put $u = x-\dfrac\pi4$. The function becomes $\dfrac{\cos u-1}{\sin u} = -\tan\dfrac u2$.
+> At $x = \dfrac{7\pi}{12}$, $u = \dfrac\pi3$ and $f = -\dfrac1{\sqrt3}$.
+> $f'' = -\dfrac12\sec^2\dfrac u2\tan\dfrac u2 = -\dfrac12\cdot\dfrac43\cdot\dfrac1{\sqrt3} = -\dfrac2{3\sqrt3}$.
+> The product is $\dfrac29$.
+! Differentiating the quotient directly and losing a sign.
+@ m2304081-3|Matrices and determinants
+Let $A = \begin{bmatrix}2&1&0\\1&2&-1\\0&-1&2\end{bmatrix}$. If $|\operatorname{adj}(\operatorname{adj}(\operatorname{adj}(2A)))| = 16^n$, find $n$.
+- $10$
+- $8$
+- $12$
+- $9$
+= 1
+~ For a $3\times3$ matrix $|\operatorname{adj}M| = |M|^2$, so three adjoints give $|M|^8$.
+> $|A| = 2(4-1)-1(2) = 4$.
+> $|2A| = 8\times4 = 2^5$.
+> $(2^5)^8 = 2^{40} = 16^{10}$.
+! Writing $|2A| = 2|A|$.
+@ m2304081-4|Limits and continuity
+Evaluate $\displaystyle\lim_{x\to0}\dfrac{1-\cos^23x}{\cos^34x}\cdot\dfrac{\sin^34x}{(\log_e(2x+1))^5}$.
+- $9$
+- $15$
+- $18$
+- $24$
+= 3
+~ Replace each small factor by its leading term.
+> $1-\cos^23x = \sin^23x\approx9x^2$ and $\sin^34x\approx64x^3$.
+> $(\log_e(1+2x))^5\approx32x^5$, and $\cos^34x\to1$.
+> Limit $= \dfrac{9\times64}{32} = 18$.
+! Writing $1-\cos^23x\approx\dfrac{9x^2}2$. That is for $1-\cos3x$.
+@ m2304081-5|Probability
+A factory makes $50\%$ of its items as type A, $30\%$ as type B and the rest as type C. The defect rates are $4\%$, $3\%$ and $2\%$. An item picked at random is defective. Find the probability that it is of type C.
+- $\dfrac4{33}$
+- $\dfrac1{33}$
+- $\dfrac2{33}$
+- $\dfrac9{33}$
+= 1
+~ Use Bayes' theorem.
+> Defective share: $0.5\times4+0.3\times3+0.2\times2 = 3.3$ per cent.
+> The share from C is $0.4$ per cent.
+> $P = \dfrac{0.4}{3.3} = \dfrac4{33}$.
+! Giving $0.02$, the defect rate of C itself.
+@ m2304081-6|Permutations and combinations
+In how many ways can $7$ boys and $5$ girls sit round a circular table with no two girls next to each other?
+- $126(5!)^2$
+- $720(5!)$
+- $720(6!)$
+- $720$
+= 1
+~ Seat the boys first, then put the girls in the gaps.
+> Boys round a table: $6!$ ways, which makes $7$ gaps.
+> Girls in different gaps: ${}^7P_5 = 21\times5!$.
+> Total $= 720\times21\times5! = 126(5!)^2$.
+! Using $7!$ for the boys. Round a table it is $6!$.
+@ m2304081-7|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-4}4 = \dfrac{y+2}5 = \dfrac{z+3}3$ and $\dfrac{x-1}3 = \dfrac{y-3}4 = \dfrac{z-4}2$.
+- $3\sqrt6$
+- $6\sqrt2$
+- $6\sqrt3$
+- $2\sqrt6$
+= 1
+~ Distance $= \dfrac{|(\vec a_1-\vec a_2)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> $(4,5,3)\times(3,4,2) = (-2,1,1)$.
+> $\vec a_1-\vec a_2 = (3,-5,-7)$, and the dot product is $-18$.
+> Distance $= \dfrac{18}{\sqrt6} = 3\sqrt6$.
+! Reading the point on the first line as $(4,2,3)$.
+@ m2304081-8|Conic sections
+The line $y = mx+c$ cuts $y^2 = 20x$ at $P$ and $Q$, and $R$ is the focus. The centroid of triangle $PQR$ is $(10,10)$. If $c-m = 6$, find $PQ^2$.
+- $296$
+- $325$
+- $317$
+- $346$
+= 2
+~ The centroid gives the sum of the $y$ values of $P$ and $Q$, and so the slope.
+> $y_1+y_2 = 30$ and also $\dfrac{20}m$, so $m = \dfrac23$ and $c = \dfrac{20}3$.
+> Then $y^2-30y+200 = 0$, so $y = 10, 20$ and the points are $(5,10)$ and $(20,20)$.
+> $PQ^2 = 15^2+10^2 = 325$.
+! Leaving out the focus $(5,0)$ from the centroid sum.
+@ m2304081-9|Area under curves
+Find the area of $\{(x,y): x^2\le y\le8-x^2,\ y\le7\}$.
+- $18$
+- $20$
+- $21$
+- $24$
+= 2
+~ Integrate along $y$, changing the curve at $y = 4$, where the two parabolas meet.
+> From $0$ to $4$: $\displaystyle\int2\sqrt y\,dy = \dfrac{32}3$.
+> From $4$ to $7$: $\displaystyle\int2\sqrt{8-y}\,dy = \dfrac43(8-1) = \dfrac{28}3$.
+> Total $= 20$.
+! Ignoring the cut at $y = 7$, which gives $\dfrac{64}3$.
+@ m2304081-10|Coordinate geometry
+The lines $4x+3y = 69$, $4y-3x = 17$ and $x+7y = 61$ form a triangle with circumcentre $(\alpha,\beta)$. Find $(\alpha-\beta)^2+\alpha+\beta$.
+- $15$
+- $16$
+- $17$
+- $18$
+= 3
+~ The first two lines are perpendicular, so the circumcentre is the midpoint of the hypotenuse.
+> The ends of the hypotenuse on $x+7y = 61$ are $(12,7)$ and $(5,8)$.
+> The midpoint is $\left(\dfrac{17}2,\dfrac{15}2\right)$.
+> $(1)^2+16 = 17$.
+! Not spotting the right angle and working with perpendicular bisectors.
+@ m2304081-11|Indefinite integration
+Let $I(x) = \displaystyle\int\dfrac{x+1}{x(1+xe^x)^2}\,dx$ for $x>0$, with $\displaystyle\lim_{x\to\infty}I(x) = 0$. Find $I(1)$.
+- $\dfrac{e+2}{e+1}-\log_e(e+1)$
+- $\dfrac{e+2}{e+1}+\log_e(e+1)$
+- $\dfrac{e+1}{e+2}-\log_e(e+1)$
+- $\dfrac{e+1}{e+2}+\log_e(e+1)$
+= 1
+~ Put $t = xe^x$, so $dt = (x+1)e^x\,dx$.
+> $I = \displaystyle\int\dfrac{dt}{t(1+t)^2} = \log_e\dfrac t{1+t}+\dfrac1{1+t}+C$.
+> As $x\to\infty$ both terms go to $0$, so $C = 0$.
+> $I(1) = \log_e\dfrac e{1+e}+\dfrac1{1+e} = \dfrac{e+2}{e+1}-\log_e(e+1)$.
+! Forgetting to multiply the top and bottom by $e^x$ before substituting.
+@ m2304081-12|Quadratic equations
+The roots $\alpha,\beta,\gamma$ of $x^3+bx+c = 0$ satisfy $\beta\gamma = 1 = -\alpha$. Find $b^3+2c^3-3\alpha^3-6\beta^3-8\gamma^3$.
+- $\dfrac{169}8$
+- $\dfrac{155}8$
+- $19$
+- $28$
+= 3
+~ Find $b$ and $c$ from the roots, then get each cube from the equation.
+> $\alpha\beta\gamma = -1 = -c$, so $c = 1$. Putting $x = -1$ gives $b = 0$.
+> The equation is $x^3 = -1$, so every root has cube $-1$.
+> $0+2+3+6+8 = 19$.
+! Solving for $\beta$ and $\gamma$ separately, which is not needed.
+@ m2304081-13|Sets and relations
+$|A| = 5$ and $|B| = 2$. How many subsets of $A\times B$ have at least $3$ and at most $6$ elements?
+- $752$
+- $772$
+- $792$
+- $782$
+= 3
+~ $A\times B$ has $10$ elements, so add binomial coefficients.
+> ${}^{10}C_3+{}^{10}C_4+{}^{10}C_5+{}^{10}C_6$.
+> $= 120+210+252+210 = 792$.
+! Using $7$ elements by adding $5$ and $2$.
+@ m2304081-14|Sequences and series
+Let $S_K = \dfrac{1+2+\dots+K}K$ and $\displaystyle\sum_{j=1}^nS_j^2 = \dfrac nA(Bn^2+Cn+D)$, where $A, B, C, D$ are natural numbers and $A$ is as small as possible. Which is correct?
+- $A+B+C+D$ is divisible by $5$
+- $A+B$ is divisible by $D$
+- $A+B = 5(D-C)$
+- $A+C+D$ is not divisible by $B$
+= 2
+~ $S_K = \dfrac{K+1}2$, so the sum is a quarter of a sum of squares.
+> $\displaystyle\sum_{j=1}^n\dfrac{(j+1)^2}4 = \dfrac14\left[\dfrac{(n+1)(n+2)(2n+3)}6-1\right] = \dfrac n{24}(2n^2+9n+13)$.
+> $A = 24$, $B = 2$, $C = 9$, $D = 13$.
+> $A+B = 26$ is divisible by $13$.
+! Forgetting to subtract $1^2$ when shifting the sum.
+@ m2304081-15|Matrices and determinants
+Let $P = \begin{bmatrix}\frac{\sqrt3}2&\frac12\\-\frac12&\frac{\sqrt3}2\end{bmatrix}$, $A = \begin{bmatrix}1&1\\0&1\end{bmatrix}$ and $Q = PAP^T$. If $P^TQ^{2007}P = \begin{bmatrix}a&b\\c&d\end{bmatrix}$, find $2a+b-3c-4d$.
+- $2004$
+- $2005$
+- $2006$
+- $2007$
+= 2
+~ $P$ is orthogonal, so $P^TP = I$ and the product collapses.
+> $Q^{2007} = PA^{2007}P^T$, so $P^TQ^{2007}P = A^{2007}$.
+> $A^{2007} = \begin{bmatrix}1&2007\\0&1\end{bmatrix}$.
+> $2+2007-0-4 = 2005$.
+! Trying to multiply out $Q$.
+@ m2304081-16|Complex numbers
+$z = \alpha+i\beta$ satisfies $|z+2| = z+4(1+i)$. Then $\alpha+\beta$ and $\alpha\beta$ are the roots of
+- $x^2+3x-4 = 0$
+- $x^2+7x+12 = 0$
+- $x^2+2x-3 = 0$
+- $x^2+x-12 = 0$
+= 2
+~ The left side is real, so the imaginary part of the right side is zero.
+> $\beta+4 = 0$, so $\beta = -4$.
+> $(\alpha+2)^2+16 = (\alpha+4)^2$ gives $\alpha = 1$.
+> The sum is $-3$ and the product is $-4$. As roots they add to $-7$ and multiply to $12$.
+> So the equation is $x^2+7x+12 = 0$.
+! Using $-3$ and $-4$ as the sum and product of the roots, when they are the roots.
+@ m2304081-17|Binomial theorem
+Three consecutive terms of $(1+x)^n$ have coefficients in the ratio $1:5:20$. Find the coefficient of the fourth term of the expansion.
+- $3654$
+- $3658$
+- $3600$
+- $1000$
+= 1
+~ Use the ratio $\dfrac{{}^nC_{r+1}}{{}^nC_r} = \dfrac{n-r}{r+1}$ twice.
+> $\dfrac{n-r+1}r = 5$ and $\dfrac{n-r}{r+1} = 4$ give $r = 5$ and $n = 29$.
+> The fourth term has coefficient ${}^{29}C_3 = 3654$.
+! Using ${}^{29}C_4$ for the fourth term.
+@ m2304081-18|Three-dimensional geometry
+A plane contains the line $x+2y+3z-4 = 0 = 2x+y-z+5$ and is perpendicular to the plane $\vec r = (\hat i-\hat j)+\lambda(\hat i+\hat j+\hat k)+\mu(\hat i-2\hat j+3\hat k)$. Its equation is $ax+by+cz = 4$. Find $a-b+c$.
+- $18$
+- $20$
+- $22$
+- $24$
+= 3
+~ Use the family of planes through the line, then set the dot product of the normals to zero.
+> The second plane has normal $(1,1,1)\times(1,-2,3) = (5,-2,-3)$.
+> The family has normal $(1+2t,\ 2+t,\ 3-t)$. The dot product is $-8+11t = 0$, so $t = \dfrac8{11}$.
+> The plane is $27x+30y+25z = 4$, so $a-b+c = 22$.
+! Dropping the constant terms when combining the two planes.
+@ m2304081-19|Logic
+The negation of $(p\Rightarrow q)\Rightarrow(q\Rightarrow p)$ is
+- $p\vee(\sim q)$
+- $(\sim p)\vee q$
+- $q\wedge(\sim p)$
+- $(\sim q)\wedge p$
+= 3
+~ The negation of $X\Rightarrow Y$ is $X\wedge\sim Y$.
+> $\sim(q\Rightarrow p) = q\wedge\sim p$.
+> When $q$ is true and $p$ is false, $p\Rightarrow q$ is already true.
+> So the result is $q\wedge(\sim p)$.
+! Negating an implication as $\sim X\Rightarrow\sim Y$.
+@ m2304081-20|Definite integration
+With $[t]$ the greatest integer not above $t$, find $\dfrac2\pi\displaystyle\int_{\pi/6}^{5\pi/6}\left(8[\operatorname{cosec}x]-5[\cot x]\right)dx$.
+= 14
+~ Split the range where each greatest integer changes.
+> $[\operatorname{cosec}x] = 1$ throughout, which gives $8\times\dfrac{2\pi}3 = \dfrac{16\pi}3$.
+> $[\cot x]$ is $1, 0, -1, -2$ on lengths $\dfrac\pi{12},\dfrac\pi4,\dfrac\pi4,\dfrac\pi{12}$, so its integral is $-\dfrac\pi3$.
+> Total $= \dfrac2\pi\left(\dfrac{16\pi}3+\dfrac{5\pi}3\right) = 14$.
+! Taking $[\cot x] = 0$ when $-1<\cot x<0$. It is $-1$.
+@ m2304081-21|Sets and relations
+On $A = \{0,3,4,6,7,8,9,10\}$ let $R$ be the set of pairs $(x,y)$ for which $x-y$ is an odd positive integer or $x-y = 2$. What is the least number of pairs to add to make $R$ symmetric?
+= 19
+~ In every pair of $R$ we have $x>y$, so no pair has its reverse in $R$. Each pair needs one more.
+> Odd differences: even numbers $\{0,4,6,8,10\}$ with odd numbers $\{3,7,9\}$ give $5\times3 = 15$ pairs.
+> Difference $2$: $(6,4),(8,6),(10,8),(9,7)$ give $4$ pairs.
+> $15+4 = 19$ pairs must be added.
+! Missing the pair $(9,7)$.
+@ m2304081-22|Statistics
+The eight numbers $x, y, 10, 12, 6, 12, 4, 8$ have mean $9$ and variance $9.25$. If $x>y$, find $3x-2y$.
+- $25$
+- $1$
+- $24$
+- $13$
+= 1
+~ The mean gives $x+y$ and the variance gives $x^2+y^2$.
+> $x+y = 72-52 = 20$.
+> $x^2+y^2 = 8(9.25+81)-504 = 218$.
+> So $x = 13$ and $y = 7$, and $3x-2y = 25$.
+! Swapping $x$ and $y$.
+@ m2304081-23|Vectors
+Let $\vec a = 6\hat i+9\hat j+12\hat k$ and $\vec b = \alpha\hat i+11\hat j-2\hat k$. A vector $\vec c$ satisfies $\vec a\times\vec c = \vec a\times\vec b$, $\vec a\cdot\vec c = -12$ and $\vec c\cdot(\hat i-2\hat j+\hat k) = 5$. Find $\vec c\cdot(\hat i+\hat j+\hat k)$.
+= 11
+~ The cross product condition means $\vec c = \vec b+t\vec a$.
+> $\vec a\cdot(\hat i-2\hat j+\hat k) = 0$, so $\alpha-22-2 = 5$ and $\alpha = 29$.
+> $\vec a\cdot\vec c = 174+99-24+261t = -12$ gives $t = -1$.
+> $\vec c = (23,2,-14)$, and the sum is $11$.
+! Cancelling $\vec a$ and writing $\vec c = \vec b$.
+@ m2304081-24|Application of derivatives
+For which $n$ is $a_n = \dfrac{n^3}{n^4+147}$ the greatest term of the sequence, $n = 1, 2, 3,\dots$?
+= 5
+~ Treat $n$ as a real number, find the peak, then compare the whole numbers on each side.
+> The derivative of $\dfrac{x^3}{x^4+147}$ is zero at $x^4 = 441$, so $x\approx4.58$.
+> $a_4 = \dfrac{64}{403}\approx0.1588$ and $a_5 = \dfrac{125}{772}\approx0.1619$.
+> The greatest term is at $n = 5$.
+! Rounding without comparing the two terms.
+@ m2304081-25|Binomial theorem
+Let $\alpha$ be the constant term in $\left(3x^2-\dfrac1{2x^5}\right)^7$. Find the greatest integer not above $\alpha$.
+= 1275
+~ In the general term set the power of $x$ to zero.
+> The power is $2(7-r)-5r = 0$, so $r = 2$.
+> $\alpha = {}^7C_2\cdot3^5\cdot\dfrac14 = \dfrac{21\times243}4 = 1275.75$.
+> The greatest integer is $1275$.
+! Rounding up to $1276$.
+@ m2304081-26|Circles
+The circle $x^2+y^2-4x-2y = \alpha-5$ is reflected in the line $y = 2x+1$. Its image is $5x^2+5y^2-10fx-10gy+36 = 0$, with radius $r$. Find $\alpha+r$.
+= 2
+~ A reflection keeps the radius and moves only the centre.
+> The circle has centre $(2,1)$ and $r^2 = 5+\alpha-5 = \alpha$.
+> The image of $(2,1)$ in the line is $\left(-\dfrac65,\dfrac{13}5\right) = (f,g)$.
+> $r^2 = f^2+g^2-\dfrac{36}5 = \dfrac{41}5-\dfrac{36}5 = 1$, so $\alpha = 1$, $r = 1$ and the sum is $2$.
+! Forgetting to divide the image equation by $5$.
+@ m2304081-27|Number theory
+Find the largest natural number $n$ such that $3^n$ divides $66!$.
+= 31
+~ Count the multiples of $3$, $9$, $27$ and so on.
+> $\left[\dfrac{66}3\right]+\left[\dfrac{66}9\right]+\left[\dfrac{66}{27}\right] = 22+7+2$.
+> $n = 31$.
+! Counting only the multiples of $3$.
+@ p2304081-1|Mechanical properties of fluids
+An air bubble of volume $1\ \mathrm{cm^3}$ rises from a depth of $40$ m in a lake to the surface at constant temperature. Find its volume at the surface. (Air pressure $10^5$ Pa, $g = 10\ \mathrm{m/s^2}$)
+- $5\ \mathrm{cm^3}$
+- $2\ \mathrm{cm^3}$
+- $4\ \mathrm{cm^3}$
+- $3\ \mathrm{cm^3}$
+= 1
+~ $PV$ stays constant, with the pressure of the air included.
+> Pressure at $40$ m: $10^5+10^3\times10\times40 = 5\times10^5$ Pa.
+> The pressure falls to $\dfrac15$, so the volume becomes $5\ \mathrm{cm^3}$.
+! Leaving out the air pressure, which gives $4$.
+@ p2304081-2|Ray optics
+Why does a reflecting telescope have a secondary mirror?
+- To make chromatic aberration zero
+- To remove spherical aberration
+- To reduce the problem of mechanical support
+- To bring the eyepiece outside the tube
+= 4
+~ The main mirror forms its image inside the tube, where an observer would block the light.
+> The secondary mirror sends the light out, so the eyepiece can sit outside the tube.
+> Chromatic aberration is already absent because the main part is a mirror.
+! Giving an advantage of the main mirror instead of the use of the secondary one.
+@ p2304081-3|Electromagnetic induction
+Some galvanometers have a fixed core of a non-magnetic metal. What does the core do?
+- It lets the coil swing for longer
+- It gives a large deflecting torque
+- It makes the field radial
+- It brings the coil to rest quickly
+= 4
+~ A metal core moving relative to the field has eddy currents in it.
+> The swinging coil induces eddy currents in the metal core.
+> These oppose the motion and stop the coil quickly. This is electromagnetic damping.
+! Choosing the radial field. That needs a soft iron core, which is magnetic.
+@ p2304081-4|Gravitation
+A satellite in a circular orbit has total energy $E$.
+Statement I: its potential energy is $\dfrac E2$.
+Statement II: its kinetic energy is half the size of $E$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ $K = \dfrac{GMm}{2r}$, $U = -\dfrac{GMm}r$ and $E = -\dfrac{GMm}{2r}$.
+> $U = 2E$, so I is false.
+> $K = |E|$, so II is false.
+! Turning round the relation $E = \dfrac U2$.
+@ p2304081-5|Units and dimensions
+What are the dimensions of $\dfrac1{\mu_0\varepsilon_0}$?
+- $\dfrac LT$
+- $\dfrac TL$
+- $\dfrac{L^2}{T^2}$
+- $\dfrac{T^2}{L^2}$
+= 3
+~ The speed of light is $c = \dfrac1{\sqrt{\mu_0\varepsilon_0}}$.
+> So $\dfrac1{\mu_0\varepsilon_0} = c^2$.
+> Its dimensions are $\dfrac{L^2}{T^2}$.
+! Forgetting the square root in the formula for $c$.
+@ p2304081-6|Thermodynamics
+Statement I: when heat is added to a system, its temperature must rise.
+Statement II: when a gas does positive work by pressure, its volume must increase.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Heat can go into work or a change of state. Work done by pressure is $\int P\,dV$.
+> In an isothermal expansion or in melting, heat is added at constant temperature, so I is false.
+> $\int P\,dV>0$ needs an increase in volume, so II is true.
+! Treating heat and temperature as the same thing.
+@ p2304081-7|Moving charges and magnetism
+A charged particle enters a uniform magnetic field with velocity components both along and perpendicular to the field. Its path is
+- a helix with its axis along the field
+- a straight line along the field
+- a circle
+- a helix with its axis perpendicular to the field
+= 1
+~ The field acts only on the perpendicular part of the velocity.
+> The perpendicular part gives a circle round the field direction.
+> The part along the field does not change and carries the particle forward, so the path is a helix along $\vec B$.
+! Forgetting the part of the velocity along the field.
+@ p2304081-8|Vectors
+Forces of sizes $A$ and $\dfrac A2$ act at right angles. Find the size of their resultant.
+- $\dfrac A2$
+- $\dfrac{\sqrt5A}2$
+- $\dfrac{3A}2$
+- $\dfrac{5A}2$
+= 2
+~ For perpendicular vectors use Pythagoras.
+> $R = \sqrt{A^2+\dfrac{A^2}4}$.
+> $R = \dfrac{\sqrt5A}2$.
+! Adding the sizes directly.
+@ p2304081-9|Laws of motion
+A $500$ g particle has velocity $(2t\,\hat i+3t^2\,\hat j)$ m/s. At $t = 1$ s the force on it is $(\hat i+x\hat j)$ N. Find $x$.
+- $6$
+- $4$
+- $3$
+- $2$
+= 3
+~ Differentiate the velocity and multiply by the mass.
+> $\vec a = 2\hat i+6t\,\hat j$, which is $2\hat i+6\hat j$ at $t = 1$ s.
+> $\vec F = 0.5\vec a = \hat i+3\hat j$, so $x = 3$.
+! Forgetting to change grams to kilograms.
+@ p2304081-10|Errors and measurement
+A cylinder has mass $(0.4\pm0.01)$ g, radius $(6\pm0.03)$ m and height $(8\pm0.04)$ m. Find the largest percentage error in its density.
+- $1\%$
+- $4\%$
+- $8\%$
+- $7\%$
+= 2
+~ $\rho = \dfrac m{\pi r^2h}$, so the radius error counts twice.
+> Mass: $2.5\%$. Radius: $2\times0.5\% = 1\%$. Height: $0.5\%$.
+> Total $= 4\%$.
+! Counting the radius error only once.
+@ p2304081-11|Motion in a plane
+Two projectiles are fired at $40$ m/s and $30^\circ$, and at $60$ m/s and $60^\circ$, to the horizontal. Find the ratio of their ranges.
+- $4:9$
+- $2:3$
+- $4:3\sqrt3$
+- $9:4$
+= 1
+~ $R = \dfrac{u^2\sin2\theta}g$.
+> $\sin60^\circ = \sin120^\circ$, so only $u^2$ matters.
+> $40^2:60^2 = 4:9$.
+! Using $\sin\theta$ in place of $\sin2\theta$.
+@ p2304081-12|Mechanical properties of solids
+An aluminium rod has Young's modulus $7.0\times10^{10}\ \mathrm{N/m^2}$ and is strained by $0.04\%$. Find the energy stored per unit volume in $\mathrm{J/m^3}$.
+- $2800$
+- $5600$
+- $8400$
+- $11200$
+= 2
+~ Energy per unit volume $= \dfrac12Y(\text{strain})^2$.
+> Strain $= 4\times10^{-4}$.
+> $\dfrac12\times7\times10^{10}\times16\times10^{-8} = 5600$.
+! Leaving out the $\dfrac12$.
+@ p2304081-13|Gravitation
+A body weighs $400$ N on the Earth's surface. What does it weigh at a depth of half the Earth's radius? Take the Earth's density as uniform.
+- $300$ N
+- $200$ N
+- $100$ N
+- Zero
+= 2
+~ Inside a uniform Earth, $g_d = g\left(1-\dfrac dR\right)$.
+> $d = \dfrac R2$ gives $g_d = \dfrac g2$.
+> The weight is $200$ N.
+! Using the inverse-square law, which holds only outside.
+@ p2304081-14|Dual nature of matter
+A proton and an electron have the same de Broglie wavelength. Take $m_p = 1849\,m_e$. Find the ratio of their momenta.
+- $1:1$
+- $1:43$
+- $1:1849$
+- $43:1$
+= 1
+~ $\lambda = \dfrac hp$ involves only the momentum.
+> Equal wavelengths mean equal momenta, so the ratio is $1:1$. The masses are not needed.
+! Using $\sqrt{1849} = 43$, which applies when the kinetic energies are equal.
+@ p2304081-15|Waves and sound
+A train moves at $10$ m/s towards a platform and sounds a $400$ Hz horn. Sound travels at $310$ m/s. What frequency is heard on the platform?
+- $405$ Hz
+- $425$ Hz
+- $380$ Hz
+- $413$ Hz
+= 4
+~ For a source moving towards a still listener, $f' = f\dfrac v{v-v_s}$.
+> $f' = 400\times\dfrac{310}{300}$.
+> $f'\approx413$ Hz.
+! Putting $v+v_s$ on the bottom, which is for a source moving away.
+@ p2304081-16|Moving charges and magnetism
+The magnetic intensity at the centre of a long solenoid is $1.6\times10^3$ A/m. It has $8$ turns per cm. Find the current in amperes.
+= 2
+~ Inside a long solenoid $H = nI$.
+> $n = 800$ turns per metre.
+> $I = \dfrac{1600}{800} = 2$ A.
+! Using $8$ turns per metre.
+@ p2304081-17|Waves and sound
+An organ pipe open at both ends is $40$ cm long. Sound travels at $360$ m/s. Find the frequency of the second harmonic in Hz.
+= 900
+~ An open pipe has frequencies $f_n = \dfrac{nv}{2L}$.
+> $f_2 = \dfrac{2\times360}{2\times0.4} = 900$ Hz.
+! Giving the fundamental, $450$ Hz.
+@ p2304081-18|Current electricity
+A wire of cross-section $25.0\ \mathrm{mm^2}$ carries $2$ A. It has $2.0\times10^{28}$ free electrons per $\mathrm{m^3}$. Find the drift speed in units of $10^{-6}$ m/s. ($e = 1.6\times10^{-19}$ C)
+= 25
+~ $v_d = \dfrac I{neA}$.
+> $neA = 2\times10^{28}\times1.6\times10^{-19}\times25\times10^{-6} = 8\times10^4$.
+> $v_d = \dfrac2{8\times10^4} = 25\times10^{-6}$ m/s.
+! Changing $\mathrm{mm^2}$ to $\mathrm{m^2}$ with $10^{-3}$.
+@ p2304081-19|Atoms and nuclei
+A nucleus of mass number $242$ with binding energy $7.6$ MeV per nucleon splits into two nuclei of mass number $121$, each with $8.1$ MeV per nucleon. Find the total gain in binding energy in MeV.
+= 121
+~ The number of nucleons is the same before and after.
+> The gain per nucleon is $0.5$ MeV.
+> $242\times0.5 = 121$ MeV.
+! Counting only one of the two pieces.
+@ p2304081-20|Work, energy and power
+The momentum of a body is raised by $50\%$. By what percentage does its kinetic energy rise?
+= 125
+~ $K = \dfrac{p^2}{2m}$.
+> $K$ becomes $1.5^2 = 2.25$ times as large.
+> The rise is $125\%$.
+! Giving $225\%$, which is the new value and not the rise.
+@ p2304081-21|Electrostatics
+A dipole of moment $6.0\times10^{-6}$ C m lies along a uniform field of $1.5\times10^3$ N/C. Find the work, in mJ, needed to turn it through $180^\circ$.
+= 18
+~ $W = pE(\cos\theta_1-\cos\theta_2)$.
+> $W = 2pE = 2\times6\times10^{-6}\times1.5\times10^3$.
+> $W = 18\times10^{-3}$ J $= 18$ mJ.
+! Giving $pE = 9$ mJ.
+@ p2304081-22|Ray optics
+Two upright plane mirrors A and B face each other $10$ cm apart. A point object is $2$ cm from A. How far behind A, in cm, is the second nearest image?
+= 18
+~ The image in B acts as an object for A.
+> The nearest image is $2$ cm behind A.
+> The object is $8$ cm from B, so its image is $8$ cm behind B, which is $18$ cm from A.
+> A forms an image of that $18$ cm behind itself.
+! Giving $8$ cm, the distance of the first image in B from B.
+@ p2304081-23|Mechanical properties of fluids
+An air bubble of diameter $6$ mm rises steadily at $0.35$ cm/s through a liquid of density $1750\ \mathrm{kg/m^3}$. Ignore the density of air and take $g = 10\ \mathrm{m/s^2}$. Find the viscosity in Pa s.
+= 10
+~ At steady speed the upthrust equals the viscous drag: $v = \dfrac{2r^2\rho g}{9\eta}$.
+> $\eta = \dfrac{2\times(3\times10^{-3})^2\times1750\times10}{9\times3.5\times10^{-3}}$.
+> $\eta = 10$ Pa s.
+! Using the diameter as the radius.
+@ p2304081-24|Alternating current
+An LC circuit has $L = 75$ mH and $C = 1.2\ \mathrm{\mu F}$. The greatest charge on the capacitor is $2.7\ \mathrm{\mu C}$. Find the greatest current in mA.
+= 9
+~ $I_{max} = \omega Q_{max} = \dfrac{Q_{max}}{\sqrt{LC}}$.
+> $\sqrt{LC} = \sqrt{9\times10^{-8}} = 3\times10^{-4}$ s.
+> $I = \dfrac{2.7\times10^{-6}}{3\times10^{-4}} = 9\times10^{-3}$ A.
+! Forgetting the square root.
+@ p2304081-25|Rotational motion
+The moment of inertia of a thin semicircular ring of mass $M$ and radius $R$, about an axis through the centre of the circle and perpendicular to its plane, is $\dfrac1xMR^2$. Find $x$.
+= 1
+~ Every part of the ring is at the same distance $R$ from the axis.
+> $I = \sum mR^2 = MR^2$.
+> So $x = 1$.
+! Halving the result because it is half a ring. $M$ is already the mass of the half ring.
+@ c2304081-1|Alcohols, phenols and ethers
+Assertion A: butan-1-ol boils at a higher temperature than ethoxyethane.
+Reason R: strong hydrogen bonding holds the alcohol molecules together.
+- Both are true and R explains A
+- A is true but R is false
+- Both are true but R does not explain A
+- A is false but R is true
+= 1
+~ The two compounds are isomers, so the difference comes from the forces between molecules.
+> The $\mathrm{OH}$ group of butan-1-ol forms hydrogen bonds between molecules.
+> Ethoxyethane has no such H atom, so it boils far lower. R explains A.
+! Comparing molar masses, which are equal here.
+@ c2304081-2|Coordination compounds
+Which complex is octahedral, diamagnetic and the most stable?
+- $\mathrm{K_3[Co(CN)_6]}$
+- $\mathrm{[Ni(NH_3)_6]Cl_2}$
+- $\mathrm{Na_3[CoCl_6]}$
+- $\mathrm{[Co(H_2O)_6]Cl_2}$
+= 1
+~ Look for a $d^6$ ion with a strong-field ligand.
+> $\mathrm{Co^{3+}}$ with $\mathrm{CN^-}$ is $t_{2g}^6$, with all electrons paired and a large stabilisation.
+> $\mathrm{Ni^{2+}}$ ($d^8$) and $\mathrm{Co^{2+}}$ ($d^7$) have unpaired electrons, and $\mathrm{Cl^-}$ is a weak ligand.
+! Forgetting that an octahedral $d^8$ ion always has two unpaired electrons.
+@ c2304081-3|Periodic properties
+Which is the correct order of electronegativity?
+- $\mathrm{B>C>S>At}$
+- $\mathrm{S>C>B>At}$
+- $\mathrm{C>B>S>At}$
+- $\mathrm{S>C>At>B}$
+= 4
+~ Use the Pauling values.
+> S $2.58$, C $2.55$, At $2.2$, B $2.04$.
+> So the order is S, C, At, B.
+! Placing At last because it is at the bottom of its group.
+@ c2304081-4|Coordination compounds
+Arrange $[\mathrm{Fe(CN)_6}]^{3-}$, $[\mathrm{CoF_6}]^{3-}$, $[\mathrm{MnBr_4}]^{2-}$ and $[\mathrm{Mn(CN)_6}]^{3-}$ by spin-only magnetic moment.
+- $[\mathrm{Fe(CN)_6}]^{3-}<[\mathrm{CoF_6}]^{3-}<[\mathrm{MnBr_4}]^{2-}<[\mathrm{Mn(CN)_6}]^{3-}$
+- $[\mathrm{Fe(CN)_6}]^{3-}<[\mathrm{Mn(CN)_6}]^{3-}<[\mathrm{CoF_6}]^{3-}<[\mathrm{MnBr_4}]^{2-}$
+- $[\mathrm{CoF_6}]^{3-}<[\mathrm{MnBr_4}]^{2-}<[\mathrm{Fe(CN)_6}]^{3-}<[\mathrm{Mn(CN)_6}]^{3-}$
+- $[\mathrm{MnBr_4}]^{2-}<[\mathrm{CoF_6}]^{3-}<[\mathrm{Fe(CN)_6}]^{3-}<[\mathrm{Mn(CN)_6}]^{3-}$
+= 2
+~ Count unpaired electrons: $\mathrm{CN^-}$ gives low spin, while halide ions give high spin.
+> $[\mathrm{Fe(CN)_6}]^{3-}$: $t_{2g}^5$, $1$. $[\mathrm{Mn(CN)_6}]^{3-}$: $t_{2g}^4$, $2$.
+> $[\mathrm{CoF_6}]^{3-}$: $d^6$ high spin, $4$. $[\mathrm{MnBr_4}]^{2-}$: $d^5$, $5$.
+! Treating the cyanide complexes as high spin.
+@ c2304081-5|Redox reactions
+In $\mathrm{2IO_3^-+xI^-+12H^+\to6I_2+6H_2O}$, find $x$.
+- $2$
+- $10$
+- $6$
+- $12$
+= 2
+~ Balance the iodine atoms and check the charge.
+> Iodine: $2+x = 12$, so $x = 10$.
+> Charge: $-2-10+12 = 0$, which matches the right side.
+! Balancing only oxygen and hydrogen.
+@ c2304081-6|d- and f-block elements
+In $\mathrm{2Cu^{2+}+4X^-\to Cu_2X_2+X_2}$, which halogen $\mathrm{X_2}$ is formed?
+- $\mathrm{Cl_2}$
+- $\mathrm{Br_2}$
+- $\mathrm{I_2}$
+- Any halogen
+= 3
+~ $\mathrm{Cu^{2+}}$ is a mild oxidising agent, so the halide must be easy to oxidise.
+> $\mathrm{I^-}$ is the strongest reducing agent of the three.
+> It reduces $\mathrm{Cu^{2+}}$ to $\mathrm{Cu_2I_2}$ and becomes $\mathrm{I_2}$.
+! Thinking that the most reactive halogen forms most easily.
+@ c2304081-7|d- and f-block elements
+The number of $d$ electrons on chromium in chromyl chloride is the same as in
+- $\mathrm{Mn(VII)}$
+- $\mathrm{Fe(III)}$
+- $\mathrm{V(IV)}$
+- $\mathrm{Ti(III)}$
+= 1
+~ Find the oxidation state of Cr in $\mathrm{CrO_2Cl_2}$.
+> $x-4-2 = 0$, so Cr is $+6$, which is $3d^0$.
+> $\mathrm{Mn(VII)}$ is also $3d^0$. The others are $d^5$, $d^1$ and $d^1$.
+! Using the $d$ count of a neutral chromium atom.
+@ c2304081-8|Electrochemistry
+Which cell has the reaction $\mathrm{\frac12H_2(g)+AgCl(s)\to H^+(aq)+Cl^-(aq)+Ag(s)}$?
+- $\mathrm{Ag\,|\,AgCl(s)\,|\,KCl\,||\,AgNO_3\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,HCl\,||\,AgNO_3\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,HCl\,||\,AgCl(s)\,|\,Ag}$
+- $\mathrm{Pt\,|\,H_2(g)\,|\,KCl\,||\,AgCl(s)\,|\,Ag}$
+= 3
+~ Write the half that is oxidised on the left and the half that is reduced on the right.
+> $\mathrm{H_2}$ is oxidised to $\mathrm{H^+}$, so the left side is $\mathrm{Pt|H_2|HCl}$.
+> Solid $\mathrm{AgCl}$ is reduced to Ag, so the right side is $\mathrm{AgCl|Ag}$.
+! Using $\mathrm{AgNO_3}$, where $\mathrm{Ag^+}$ ions are reduced instead of $\mathrm{AgCl}$.
+@ c2304081-9|Biomolecules
+How many of these amino acids contain sulphur: isoleucine, cysteine, lysine, methionine, glutamic acid?
+= 2
+~ Recall the side chains.
+> Cysteine has an $\mathrm{SH}$ group and methionine has an $\mathrm{SCH_3}$ group.
+> The other three have no sulphur, so the count is $2$.
+! Missing methionine.
+@ c2304081-10|Alcohols, phenols and ethers
+Water gas is enriched with hydrogen and passed over a heated cobalt catalyst at high pressure. What forms?
+- Methanoic acid
+- Methanol
+- Methanal
+- Ethanol
+= 2
+~ Water gas is a mixture of CO and $\mathrm{H_2}$.
+> $\mathrm{CO+2H_2\to CH_3OH}$ over the catalyst.
+! Choosing methanal by adding only one $\mathrm{H_2}$.
+@ c2304081-11|Periodic properties
+Statement I: $\mathrm{Li^+}$ is larger than $\mathrm{Mg^{2+}}$.
+Statement II: lithium and magnesium do not form superoxides.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Lithium and magnesium have a diagonal relationship, so they act alike.
+> The ionic radii are about $76$ pm for $\mathrm{Li^+}$ and $72$ pm for $\mathrm{Mg^{2+}}$.
+> Superoxides need a large cation such as $\mathrm{K^+}$, so neither metal forms one.
+! Assuming $\mathrm{Li^+}$ must be smaller because it is in period 2.
+@ c2304081-12|Chemical bonding
+Which of these raise the covalent character of an ionic bond?
+1. The polarising power of the cation
+2. The ease with which the anion is polarised
+3. The distortion of the anion caused by the cation
+4. The ease with which the cation is polarised
+- 1 and 2 only
+- 2 and 3 only
+- 1, 2 and 3 only
+- 4 only
+= 3
+~ Fajans' rules: a small, highly charged cation pulls on the electron cloud of a large anion.
+> The pulling power of the cation, the softness of the anion and the distortion that results all add covalent character.
+> The cation is the one that distorts, so its own softness does not count.
+! Giving the cation the role of the anion.
+@ c2304081-13|Organic analysis
+$0.5$ g of an organic compound with $60\%$ carbon by mass is burnt completely. What mass of $\mathrm{CO_2}$ forms, in g? Give one decimal place.
+= 1.1
+~ All the carbon ends up in $\mathrm{CO_2}$.
+> Carbon: $0.3$ g.
+> $\mathrm{CO_2}$: $0.3\times\dfrac{44}{12} = 1.1$ g.
+! Using $0.5$ g as the mass of carbon.
+@ c2304081-14|Chemical thermodynamics
+A $60$ W heater runs for $100$ s in a gas in a rigid container with insulating walls. The gas warms by $5\ {}^\circ\mathrm C$. Find the heat capacity of the gas in J/K.
+= 1200
+~ All the electrical energy goes into heating the gas.
+> Energy $= 60\times100 = 6000$ J.
+> $C = \dfrac{6000}5 = 1200$ J/K.
+! Adding $273$ to the temperature change.
+@ c2304081-15|Hydrocarbons
+One mole of hydrocarbon X uses one mole of ozone and gives one mole each of ethanal and propanone. Find the molar mass of X in g/mol.
+= 70
+~ Join the two carbonyl carbons with a double bond in place of the oxygens.
+> $\mathrm{CH_3CH{=}C(CH_3)_2}$, which is $\mathrm{C_5H_{10}}$.
+> Molar mass $= 60+10 = 70$ g/mol.
+! Adding the masses of ethanal and propanone without removing the oxygens.
+@ c2304081-16|Atomic structure
+How many of these statements are wrong?
+A. Line emission spectra help in studying electronic structure.
+B. Atoms in the gas phase emit a continuous spread of wavelengths from red to violet.
+C. An absorption spectrum is like the photographic negative of an emission spectrum.
+D. Helium was discovered in the Sun by spectroscopy.
+= 1
+~ Atoms have fixed energy levels, so they emit only certain wavelengths.
+> B is wrong: gas-phase atoms give separate lines, not a continuous spread.
+> A, C and D are right, so the count is $1$.
+! Marking D as wrong. Helium was seen in sunlight before it was found on Earth.
+@ c2304081-17|p-block elements
+$\mathrm{XeF_4}$ and $\mathrm{SbF_5}$ react to give $[\mathrm{XeF}_m]^{n+}[\mathrm{SbF}_y]^{z-}$. Find $m+n+y+z$.
+= 11
+~ $\mathrm{SbF_5}$ is a strong Lewis acid and takes a fluoride ion.
+> $\mathrm{XeF_4+SbF_5\to[XeF_3]^+[SbF_6]^-}$.
+> $3+1+6+1 = 11$.
+! Moving two fluoride ions instead of one.
