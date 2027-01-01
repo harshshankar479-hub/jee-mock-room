@@ -1,0 +1,377 @@
+# JEE Main 2024 · 6 Apr, Shift 2
+@ m2404062-1|Sequences and series
+The midpoints of the sides of an equilateral triangle are joined to make a second triangle, its midpoints to make a third, and so on without end. $P$ is the sum of all the perimeters and $Q$ the sum of all the areas. Which is true?
+- $P^2 = 36\sqrt3\,Q$
+- $P^2 = 6\sqrt3\,Q$
+- $P = 36\sqrt3\,Q^2$
+- $P^2 = 72\sqrt3\,Q$
+= 1
+~ Each triangle has half the side of the one before, so perimeters have ratio $\dfrac12$ and areas $\dfrac14$.
+> With first side $a$: $P = \dfrac{3a}{1-\frac12} = 6a$.
+> $Q = \dfrac{\frac{\sqrt3}4a^2}{1-\frac14} = \dfrac{a^2}{\sqrt3}$.
+> $P^2 = 36a^2 = 36\sqrt3\,Q$.
+! Using $\dfrac12$ as the ratio of the areas.
+@ m2404062-2|Sets and relations
+On $A = \{1,2,3,4,5\}$, $x\,R\,y$ means $4x\le5y$. $R$ has $n$ elements, and $m$ is the least number of pairs to be added to make it symmetric. Find $m+n$.
+- $24$
+- $23$
+- $25$
+- $26$
+= 3
+~ List the allowed $x$ for each $y$, then find the pairs whose reverse is missing.
+> $x\le\dfrac{5y}4$: for $y = 1,2,3,4,5$ there are $1,2,3,5,5$ values of $x$, so $n = 16$.
+> The pairs $(x,y)$ with $x\le y$ are all in $R$, which makes $15$. The extra one is $(5,4)$.
+> Of the $10$ pairs with $x<y$, only $(4,5)$ has its reverse in $R$, so $m = 9$.
+> $m+n = 25$.
+! Missing that $(5,4)$ is in $R$, because $20\le20$.
+@ m2404062-3|Probability
+Three letters are each posted to one of five addresses at random. Find the probability that they go to exactly two addresses.
+- $\dfrac{12}{25}$
+- $\dfrac{18}{25}$
+- $\dfrac4{25}$
+- $\dfrac6{25}$
+= 1
+~ Choose the two addresses, then count ways to use both.
+> All ways: $5^3 = 125$.
+> Two addresses: ${}^5C_2 = 10$. Ways to send three letters using both: $2^3-2 = 6$.
+> Probability $= \dfrac{60}{125} = \dfrac{12}{25}$.
+! Using $2^3 = 8$, which includes sending all three to one address.
+@ m2404062-4|Coordinate geometry
+A point moves so that its distances from $(2,1)$ and $(1,3)$ are in the ratio $5:4$. Its path is $ax^2+by^2+cxy+dx+ey+170 = 0$. Find $a^2+2b+3c+4d+e$.
+- $5$
+- $27$
+- $37$
+- $437$
+= 3
+~ Square the ratio: $16\,PA^2 = 25\,PB^2$.
+> $16(x^2+y^2-4x-2y+5) = 25(x^2+y^2-2x-6y+10)$.
+> $9x^2+9y^2+14x-118y+170 = 0$.
+> $a = b = 9$, $c = 0$, $d = 14$, $e = -118$.
+> $81+18+0+56-118 = 37$.
+! Forgetting to square $5$ and $4$.
+@ m2404062-5|Limits and continuity
+Find $\displaystyle\lim_{n\to\infty}\dfrac{(1^2-1)(n-1)+(2^2-2)(n-2)+\cdots+\big((n-1)^2-(n-1)\big)\cdot1}{(1^3+2^3+\cdots+n^3)-(1^2+2^2+\cdots+n^2)}$.
+- $\dfrac23$
+- $\dfrac13$
+- $\dfrac34$
+- $\dfrac12$
+= 2
+~ Only the highest power of $n$ counts on top and below.
+> Top: $\displaystyle\sum(k^2-k)(n-k)$ behaves like $n\cdot\dfrac{n^3}3-\dfrac{n^4}4 = \dfrac{n^4}{12}$.
+> Below: $\sum k^3$ behaves like $\dfrac{n^4}4$.
+> The limit is $\dfrac{1/12}{1/4} = \dfrac13$.
+! Dropping $\sum k^3$ on top. It is also of order $n^4$.
+@ m2404062-6|Binomial theorem
+${}^{n+1}C_{r+1} : {}^nC_r : {}^{n-1}C_{r-1} = 55 : 35 : 21$. Find $2n+5r$.
+- $60$
+- $62$
+- $50$
+- $55$
+= 3
+~ ${}^nC_r = \dfrac nr\,{}^{n-1}C_{r-1}$ makes each ratio simple.
+> $\dfrac{n+1}{r+1} = \dfrac{55}{35} = \dfrac{11}7$ and $\dfrac nr = \dfrac{35}{21} = \dfrac53$.
+> $n = \dfrac{5r}3$ gives $7\left(\dfrac{5r}3+1\right) = 11(r+1)$, so $r = 6$ and $n = 10$.
+> $2n+5r = 50$.
+! Expanding all the factorials. The identity gives the ratios at once.
+@ m2404062-7|Sequences and series
+$m$ computers together could finish a job in $17$ days. But $4$ of them fail at the start of the second day, $4$ more at the start of the third, and so on, so the job takes $8$ days longer. Find $m$.
+- $125$
+- $150$
+- $180$
+- $160$
+= 2
+~ Count the work in computer-days. It is the same in both cases.
+> The job needs $17m$ computer-days and now lasts $25$ days.
+> $m+(m-4)+\cdots+(m-96) = 25m-4\times300 = 25m-1200$.
+> $25m-1200 = 17m$, so $m = 150$.
+! Using $8$ days as the total time instead of the extra time.
+@ m2404062-8|Trigonometry
+In triangle $ABC$, $AB = 9$, $BC = 7$ and $AC = 8$. Find $\cos3C$.
+- $-\dfrac{262}{343}$
+- $\dfrac{181}{247}$
+- $\dfrac{81}{93}$
+- $-\dfrac{283}{285}$
+= 1
+~ Find $\cos C$ from the cosine rule, then use $\cos3C = 4\cos^3C-3\cos C$.
+> $\cos C = \dfrac{7^2+8^2-9^2}{2\times7\times8} = \dfrac{32}{112} = \dfrac27$.
+> $\cos3C = \dfrac{32}{343}-\dfrac67 = \dfrac{32-294}{343} = -\dfrac{262}{343}$.
+! Using the wrong side. $AB$ is opposite $C$.
+@ m2404062-9|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $x^2-\sqrt2x-8 = 0$ and $A_n = \alpha^n+\beta^n$. Find $\dfrac{A_{10}-\sqrt2A_9}{2A_8}$.
+= 4
+~ Each root satisfies $x^2-\sqrt2x = 8$.
+> Multiply by $x^8$ and add for both roots: $A_{10}-\sqrt2A_9 = 8A_8$.
+> The value is $\dfrac{8A_8}{2A_8} = 4$.
+! Working out the roots and their powers. The equation gives the relation directly.
+@ m2404062-10|Coordinate geometry
+The triangle with vertices $(8,3)$, $(5,1)$ and $(h,k)$ has orthocentre $(6,1)$. Then $(h,k)$ lies on
+- $x^2+y^2 = 64$
+- $x^2+y^2 = 68$
+- $x^2+y^2 = 65$
+- $x^2+y^2 = 71$
+= 2
+~ The line from a vertex to the orthocentre is perpendicular to the opposite side.
+> From $(5,1)$ to $(6,1)$ is horizontal, so the side from $(8,3)$ to $(h,k)$ is vertical: $h = 8$.
+> From $(8,3)$ to $(6,1)$ has slope $1$, so the side from $(5,1)$ to $(8,k)$ has slope $-1$: $k = -2$.
+> $h^2+k^2 = 64+4 = 68$.
+! Pairing an altitude with a side that passes through the same vertex.
+@ m2404062-11|Permutations and combinations
+All arrangements of the letters of NAGPUR are listed as in a dictionary. Which is the $315$th?
+- NRAGPU
+- NRPGUA
+- NPRGUA
+- NRAPGU
+= 4
+~ Count blocks of words by their first letters, in the order A, G, N, P, R, U.
+> Words starting with A or G: $2\times120 = 240$. So we need the $75$th word starting with N.
+> The second letter takes $24$ words each in the order A, G, P, R, U. Three blocks make $72$, so the second letter is R and we need the $3$rd word.
+> After NR the letters are A, G, P, U: AGPU, AGUP, APGU.
+> The word is NRAPGU.
+! Counting from $0$ instead of $1$ in the last step gives the wrong neighbour.
+@ p2404062-1|Laws of motion
+A uniform chain of mass $10$ kg hangs from a branch and holds a $200$ N weight at its lower end. What force does the branch apply on the chain? ($g = 10\ \mathrm{m/s^2}$.)
+- $150$ N
+- $100$ N
+- $200$ N
+- $300$ N
+= 4
+~ The branch supports everything that hangs below it.
+> Weight of the chain: $10\times10 = 100$ N.
+> Total: $100+200 = 300$ N.
+! Ignoring the weight of the chain.
+@ p2404062-2|Work, energy and power
+The kinetic energy of a block becomes $36$ times its first value. By what percentage does its momentum rise?
+- $6\%$
+- $600\%$
+- $60\%$
+- $500\%$
+= 4
+~ $p = \sqrt{2mK}$, so $p\propto\sqrt K$.
+> The momentum becomes $6$ times.
+> The rise is $6p-p = 5p$, which is $500\%$.
+! Giving $600\%$. That is the new value as a percentage of the old.
+@ p2404062-3|Motion in a straight line
+From the top of a building, a ball thrown up reaches the ground in time $T_1$. Another thrown down with the same speed takes $T_2$. How long does a ball dropped from rest take?
+- $\sqrt{T_1T_2}$
+- $\sqrt{T_1^2+T_2^2}$
+- $\sqrt{T_1^2-T_2^2}$
+- $2\sqrt{T_1T_2}$
+= 1
+~ Write the height $h$ of the building for each throw and remove the speed $u$.
+> $h = -uT_1+\dfrac12gT_1^2$ and $h = uT_2+\dfrac12gT_2^2$.
+> Multiply the first by $T_2$ and the second by $T_1$, then add: $h(T_1+T_2) = \dfrac12gT_1T_2(T_1+T_2)$.
+> So $h = \dfrac12gT_1T_2$, and for a dropped ball $h = \dfrac12gT^2$.
+> $T = \sqrt{T_1T_2}$.
+! Taking the ordinary average of the two times.
+@ p2404062-4|Gravitation
+A body weighs $300$ N on the Earth's surface. What does it weigh at a depth $\dfrac R4$, if the Earth has uniform density?
+- $220$ N
+- $225$ N
+- $200$ N
+- $210$ N
+= 2
+~ Inside a uniform Earth, $g_d = g\left(1-\dfrac dR\right)$.
+> Weight $= 300\left(1-\dfrac14\right) = 225$ N.
+! Using the formula for height, where the distance is squared.
+@ p2404062-5|Atoms and nuclei
+Find the longest wavelength of the Paschen series of hydrogen. Take the Rydberg constant as $10^7\ \mathrm{m^{-1}}$.
+- $2.06\ \mu$m
+- $20.6\ \mu$m
+- $4.86\ \mu$m
+- $48.6\ \mu$m
+= 1
+~ The longest wavelength has the least energy, which is the jump $4\to3$.
+> $\dfrac1\lambda = R\left(\dfrac19-\dfrac1{16}\right) = \dfrac{7R}{144}$.
+> $\lambda = \dfrac{144}{7\times10^7} = 2.06\times10^{-6}$ m.
+! Using $n = \infty$, which gives the shortest wavelength.
+@ p2404062-6|Kinetic theory
+What is the greatest possible total energy of $20$ diatomic molecules at temperature $T$, counting translation, rotation and vibration?
+- $35k_BT$
+- $70k_BT$
+- $60k_BT$
+- $30k_BT$
+= 2
+~ Each degree of freedom carries $\dfrac12k_BT$, and one vibration counts as two.
+> Translation gives $3$, rotation $2$ and vibration $2$, so $7$ in all.
+> Energy $= 20\times\dfrac72k_BT = 70k_BT$.
+! Leaving out the vibration gives $50k_BT$.
+@ p2404062-7|Ray optics
+A biconvex lens with radii $15$ cm and $30$ cm has focal length $20$ cm in air. Its refractive index is $\dfrac x2$. Find $x$.
+= 3
+~ Use the lens maker's formula.
+> $\dfrac1{20} = (\mu-1)\left(\dfrac1{15}+\dfrac1{30}\right) = \dfrac{\mu-1}{10}$.
+> $\mu = 1.5 = \dfrac32$, so $x = 3$.
+! Subtracting the two curvatures. For a biconvex lens they add.
+@ c2404062-1|Chemical thermodynamics
+For $\mathrm{2P+Q\to S}$, $\Delta H = 400$ kJ/mol and $\Delta S = 0.2\ \mathrm{kJ\,K^{-1}\,mol^{-1}}$. At what temperature is it at equilibrium?
+- $500$ K
+- $2000$ K
+- $1000$ K
+- $1500$ K
+= 2
+~ At equilibrium $\Delta G = 0$, so $T = \dfrac{\Delta H}{\Delta S}$.
+> $T = \dfrac{400}{0.2} = 2000$ K.
+> Above this temperature the reaction goes forward by itself.
+! Mixing units. Both values here are in kJ.
+@ c2404062-2|Atomic structure
+The total energy of the electron in the first excited state of hydrogen is $-3.4$ eV. Find its kinetic energy.
+- $3.4$ eV
+- $1.7$ eV
+- $6.8$ eV
+- $13.6$ eV
+= 1
+~ In a Bohr orbit, kinetic energy $= -$(total energy).
+> $K = 3.4$ eV.
+> The potential energy is $-6.8$ eV, and the two add to $-3.4$ eV.
+! Giving $6.8$ eV, which is the size of the potential energy.
+@ c2404062-3|Chemical bonding
+In how many of $\mathrm{SiO_2}$, $\mathrm{NH_3}$, $\mathrm{CO_2}$, $\mathrm{SO_2}$, $\mathrm{C_2H_4}$, $\mathrm{C_2H_2}$ and $\mathrm{C_6H_6}$ is the central atom (or carbon) $sp^2$ hybridised?
+- $2$
+- $4$
+- $3$
+- $5$
+= 3
+~ Count sigma bonds and lone pairs: three in all means $sp^2$.
+> $\mathrm{SO_2}$, $\mathrm{C_2H_4}$ and $\mathrm{C_6H_6}$ are $sp^2$.
+> $\mathrm{SiO_2}$ and $\mathrm{NH_3}$ are $sp^3$. $\mathrm{CO_2}$ and $\mathrm{C_2H_2}$ are $sp$.
+! Treating $\mathrm{SiO_2}$ like $\mathrm{CO_2}$. In the solid each Si has four single bonds to oxygen.
+@ c2404062-4|Equilibrium
+Find $\dfrac{K_p}{K_c}$ for $\mathrm{CO(g)+\tfrac12O_2(g)\rightleftharpoons CO_2(g)}$.
+- $\dfrac1{(RT)^{1/2}}$
+- $(RT)^{1/2}$
+- $\dfrac1{RT}$
+- $RT$
+= 1
+~ $K_p = K_c(RT)^{\Delta n}$, with $\Delta n$ counted for gases only.
+> $\Delta n = 1-\left(1+\dfrac12\right) = -\dfrac12$.
+> $\dfrac{K_p}{K_c} = (RT)^{-1/2}$.
+! Taking $\Delta n$ as reactants minus products.
+@ c2404062-5|Hydrocarbons
+Which statement about but-2-ene is wrong?
+- It has two stereoisomers
+- The trans form is more stable than the cis form
+- The trans form has a larger dipole moment than the cis form
+- The trans form melts at a higher temperature than the cis form
+= 3
+~ Compare the symmetry of the two forms.
+> In the trans form the two C–$\mathrm{CH_3}$ dipoles cancel, so its dipole moment is zero. In the cis form they do not cancel.
+> The trans form has less crowding, so it is more stable. It also packs better, so it melts higher.
+! Mixing up melting and boiling points. The cis form boils higher because it is polar.
+@ c2404062-6|d- and f-block elements
+Arrange Sc, Ti, V, Cr and Mn by the number of unpaired electrons in the ground state, largest first.
+- Cr > V > Mn > Ti > Sc
+- Mn > Cr > V > Ti > Sc
+- Cr > Mn > V > Ti > Sc
+- Cr > Mn > Ti > V > Sc
+= 3
+~ Write the configurations and remember that chromium is an exception.
+> Cr is $3d^54s^1$: $6$ unpaired. Mn is $3d^54s^2$: $5$.
+> V is $3d^3$: $3$. Ti is $3d^2$: $2$. Sc is $3d^1$: $1$.
+! Writing Cr as $3d^44s^2$, which gives only $4$.
+@ c2404062-7|Organic analysis
+Which anion gives with $\mathrm{AgNO_3}$ a yellow precipitate that does not dissolve in $\mathrm{NH_4OH}$?
+- $\mathrm{I^-}$
+- $\mathrm{Br^-}$
+- $\mathrm{Cl^-}$
+- $\mathrm{F^-}$
+= 1
+~ Know the colour and solubility of each silver halide.
+> AgCl is white and dissolves in ammonia. AgBr is pale yellow and dissolves slightly.
+> AgI is yellow and does not dissolve. AgF dissolves in water.
+! Choosing bromide. Its precipitate is pale yellow and dissolves a little in ammonia.
+@ c2404062-8|Mole concept
+A $3$ M solution of NaCl has density $1.25$ g/mL. Find its molality. (NaCl $= 58.5$ g/mol.)
+- $2.17$ m
+- $2.79$ m
+- $3.7$ m
+- $3.17$ m
+= 2
+~ Take $1$ L of solution and find the mass of the water in it.
+> Mass of solution $= 1250$ g, and of NaCl $= 3\times58.5 = 175.5$ g.
+> Water $= 1074.5$ g $= 1.0745$ kg.
+> Molality $= \dfrac3{1.0745} = 2.79$ m.
+! Dividing by the mass of the solution instead of the water.
+@ c2404062-9|Chemical bonding
+Statement I: $\mathrm{PCl_5}$ and $\mathrm{BrF_5}$ are both $sp^3d$ hybridised. Statement II: $\mathrm{SF_6}$ and $[\mathrm{Co(NH_3)_6}]^{3+}$ are both $sp^3d^2$ hybridised.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Count lone pairs in $\mathrm{BrF_5}$, and ask which $d$ orbitals cobalt uses.
+> $\mathrm{PCl_5}$ is $sp^3d$, but $\mathrm{BrF_5}$ has five bonds and a lone pair, so it is $sp^3d^2$. Statement I is false.
+> $\mathrm{SF_6}$ is $sp^3d^2$, but in $[\mathrm{Co(NH_3)_6}]^{3+}$ the $3d$ electrons pair up and it is $d^2sp^3$. Statement II is false.
+! Treating $sp^3d^2$ and $d^2sp^3$ as the same. They use outer and inner $d$ orbitals.
+@ c2404062-10|Atomic structure
+Find the shortest wavelength of the Paschen series of hydrogen, where $R$ is the Rydberg constant.
+- $\dfrac9R$
+- $\dfrac{16}R$
+- $\dfrac{144}{7R}$
+- $\dfrac{7R}{144}$
+= 1
+~ The shortest wavelength is the series limit, from $n = \infty$.
+> $\dfrac1\lambda = R\left(\dfrac1{3^2}-0\right) = \dfrac R9$.
+> $\lambda = \dfrac9R$.
+! Using $4\to3$, which gives the longest wavelength $\dfrac{144}{7R}$.
+@ c2404062-11|Biomolecules
+Which statements about enzymes are right? A. They are biological catalysts. B. They are not specific. C. Most are globular proteins. D. An oxidase changes maltose into glucose.
+- A and B
+- B and D
+- A and C
+- C and D
+= 3
+~ An enzyme speeds up one particular reaction on one kind of substrate.
+> A and C are right.
+> Enzymes are highly specific, so B is wrong.
+> Maltase changes maltose into glucose. Oxidases catalyse oxidation, so D is wrong.
+! Not noticing the wrong enzyme name in D.
+@ c2404062-12|Redox reactions
+Match each reaction with its type. A $\mathrm{2Na+2H_2O\to2NaOH+H_2}$, B $\mathrm{N_2+O_2\to2NO}$, C $\mathrm{NO_2}$ giving NO and $\mathrm{NO_3^-}$ in water, D $\mathrm{PbCO_3\to PbO+CO_2}$. Types: P decomposition, Q displacement, R combination, S disproportionation.
+- A-Q, B-S, C-R, D-P
+- A-P, B-R, C-S, D-Q
+- A-Q, B-R, C-S, D-P
+- A-P, B-S, C-R, D-Q
+= 3
+~ Look at how many substances go in and come out, and at the oxidation states.
+> Sodium takes the place of hydrogen: A-Q.
+> Two elements form one compound: B-R.
+> N goes from $+4$ to $+2$ and $+5$: C-S.
+> One compound breaks into two: D-P.
+! Calling C a decomposition. The same element goes both up and down.
+@ c2404062-13|Electrochemistry
+How can a working electrochemical cell be turned into an electrolytic cell?
+- By swapping the electrodes
+- By reversing the ions in the salt bridge
+- By applying an opposite voltage lower than that of the cell
+- By applying an opposite voltage higher than that of the cell
+= 4
+~ The outside voltage must win against the cell's own voltage.
+> If the opposite voltage is lower, the cell still drives the current its own way.
+> If it is equal, no current flows.
+> If it is higher, the current and the reaction reverse, which is electrolysis.
+! Thinking that any opposite voltage reverses the cell.
+@ c2404062-14|p-block elements
+Which statements about group 14 are right? A. The covalent radius falls down the group. B. The strength of $p\pi$–$p\pi$ bonding falls down the group. C. Electronegativity, on the whole, falls from carbon downwards. D. Carbon never shows a negative oxidation state.
+- A, B and C
+- A, B, C and D
+- B and C
+- B, C and D
+= 3
+~ Atoms get larger down the group, and large $p$ orbitals overlap poorly sideways.
+> The radius rises down the group, so A is wrong.
+> Carbon forms strong $\pi$ bonds and the heavier members do not, so B is right.
+> Carbon is the most electronegative, so C is right.
+> Carbon is $-4$ in $\mathrm{CH_4}$, so D is wrong.
+! Forgetting that carbon has negative oxidation states with hydrogen and metals.
+@ c2404062-15|Coordination compounds
+What is the IUPAC name of $[\mathrm{PtBr_2(PPh_3)_2}]$?
+- Dibromidodi(triphenylphosphine)platinum(II)
+- Dibromidobis(triphenylphosphine)platinum(II)
+- Dibromidobis(triphenylphosphine)platinum(IV)
+- Dibromidobis(triphenylphosphine)platinate(II)
+= 2
+~ Ligands come first in alphabetical order, and ligands with complex names take "bis".
+> Two bromides give $-2$ and the phosphines are neutral, so Pt is $+2$.
+> The complex is neutral, so the metal is named platinum and not platinate.
+> The name is dibromidobis(triphenylphosphine)platinum(II).
+! Using "di" before triphenylphosphine. Its name already has a number prefix, so "bis" is needed.
