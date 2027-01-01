@@ -1,0 +1,609 @@
+# JEE Main 2025 · 28 Jan, Shift 1
+@ m2501281-1|Complex numbers
+$O$ is the origin, $A$ is $z_1 = \sqrt3+2\sqrt2\,i$, and $B$ is $z_2$ with $\sqrt3\,|z_2| = |z_1|$ and $\arg z_2 = \arg z_1+\dfrac\pi6$. Which is true of triangle $ABO$?
+- Its area is $\dfrac{11}{\sqrt3}$
+- It is obtuse-angled and isosceles
+- Its area is $\dfrac{11}{4}$
+- It is scalene
+= 2
+~ Two sides and the angle at $O$ are known, so use the cosine rule.
+> $OA^2 = 3+8 = 11$ and $OB^2 = \dfrac{11}{3}$, with angle $30^\circ$ between them.
+> $AB^2 = 11+\dfrac{11}{3}-2\cdot\dfrac{11}{\sqrt3}\cdot\dfrac{\sqrt3}{2} = \dfrac{11}{3}$.
+> So $AB = OB$, the angles at $O$ and $A$ are $30^\circ$, and the angle at $B$ is $120^\circ$.
+! The area is $\dfrac12\cdot OA\cdot OB\cdot\sin30^\circ = \dfrac{11}{4\sqrt3}$. Dropping the $\sqrt3$ gives a wrong match.
+@ m2501281-2|Functions
+$f(x) = (2+3a)x^2+\dfrac{a+2}{a-1}x+b$ with $a \ne 1$, and $f(x+y) = f(x)+f(y)+1-\dfrac27xy$ for all real $x,y$. Find $28\displaystyle\sum_{i=1}^5|f(i)|$.
+- $545$
+- $715$
+- $735$
+- $675$
+= 4
+~ Compare the $xy$ terms and the constants on both sides.
+> The $xy$ term: $2(2+3a) = -\dfrac27$, so $a = -\dfrac57$. Putting $x=y=0$ gives $b = -1$.
+> $\dfrac{a+2}{a-1} = -\dfrac34$, so $f(x) = -\dfrac{x^2}{7}-\dfrac{3x}{4}-1$.
+> $28|f(i)| = 4i^2+21i+28$.
+> The sum is $4(55)+21(15)+28(5) = 220+315+140 = 675$.
+! Taking $2+3a = -\dfrac27$. The expansion of $(x+y)^2$ gives $2xy$.
+@ m2501281-3|Conic sections
+The corners of trapezium $ABCD$ are on $y^2 = 4x$, with $AD$ and $BC$ parallel to the $y$-axis. Diagonal $AC$ passes through $(1,0)$ and has length $\dfrac{25}{4}$. Find the area of the trapezium.
+- $\dfrac{75}{4}$
+- $\dfrac{25}{2}$
+- $\dfrac{125}{8}$
+- $\dfrac{75}{8}$
+= 1
+~ $(1,0)$ is the focus, and a focal chord with ends $t$ and $-\dfrac1t$ has length $\left(t+\dfrac1t\right)^2$.
+> $t+\dfrac1t = \dfrac52$, so $t = 2$. The ends are $(4,4)$ and $\left(\dfrac14,-1\right)$.
+> The parallel sides have lengths $8$ and $2$, and they are $4-\dfrac14 = \dfrac{15}{4}$ apart.
+> Area $= \dfrac12(8+2)\times\dfrac{15}{4} = \dfrac{75}{4}$.
+! Using $4$ and $1$ as the parallel sides. Each side runs from $+y$ to $-y$.
+@ m2501281-4|Application of derivatives
+$f(x) = 1-2x$ for $x<-1$, $\dfrac13(7+2|x|)$ for $-1\le x\le2$, and $\dfrac{11}{18}(x-4)(x-5)$ for $x>2$. Find the sum of all its local minimum values.
+- $\dfrac{157}{72}$
+- $\dfrac{131}{72}$
+- $\dfrac{171}{72}$
+- $\dfrac{167}{72}$
+= 1
+~ Check that the pieces join, then follow where $f$ falls and rises.
+> At $x=-1$ both pieces give $3$, and at $x=2$ both give $\dfrac{11}{3}$, so $f$ is continuous.
+> $f$ falls until $x = 0$ and then rises to $x = 2$: a local minimum of $\dfrac73$.
+> It falls again until $x = \dfrac92$: a local minimum of $\dfrac{11}{18}\left(-\dfrac14\right) = -\dfrac{11}{72}$.
+> The sum is $\dfrac{168}{72}-\dfrac{11}{72} = \dfrac{157}{72}$.
+! Counting $x = -1$. The function is falling on both sides of it.
+@ m2501281-5|Coordinate geometry
+${}^{n}C_{r-1} = 28$, ${}^{n}C_r = 56$ and ${}^{n}C_{r+1} = 70$. A triangle has corners $(4\cos t,4\sin t)$, $(2\sin t,-2\cos t)$ and $(3r-n,\ r^2-n-1)$. Its centroid moves on $(3x-1)^2+(3y)^2 = \alpha$. Find $\alpha$.
+- $6$
+- $18$
+- $8$
+- $20$
+= 4
+~ Find $n$ and $r$ first, then remove $t$ by squaring and adding.
+> $\dfrac{n-r+1}{r} = 2$ and $\dfrac{n-r}{r+1} = \dfrac54$ give $n = 8$, $r = 3$, so the third corner is $(1,0)$.
+> $3x-1 = 4\cos t+2\sin t$ and $3y = 4\sin t-2\cos t$.
+> Squaring and adding: $16+4 = 20$.
+! Losing the cross terms by guesswork. Here they cancel because their signs are opposite.
+@ m2501281-6|Circles
+The circle $x^2+y^2-\alpha x+\beta y+\gamma = 0$ lies below the $x$-axis, touches it at $(a,0)$ with $a>0$, and cuts a length $b$ on the $y$-axis. Find $(2a,b^2)$.
+- $(\gamma,\ \beta^2-4\alpha)$
+- $(\alpha,\ \beta^2+4\gamma)$
+- $(\gamma,\ \beta^2+4\alpha)$
+- $(\alpha,\ \beta^2-4\gamma)$
+= 4
+~ Read the centre from the equation, and find the $y$-intercept by putting $x = 0$.
+> The centre is $\left(\dfrac\alpha2,-\dfrac\beta2\right)$. It is directly below $(a,0)$, so $2a = \alpha$.
+> At $x = 0$: $y^2+\beta y+\gamma = 0$.
+> $b^2 = (y_1-y_2)^2 = \beta^2-4\gamma$.
+! Using $\alpha^2-4\gamma$, which belongs to the $x$-axis. It is zero here because the circle touches that axis.
+@ m2501281-7|Functions
+$f(x) = \dfrac{2^x}{2^x+\sqrt2}$. Find $\displaystyle\sum_{k=1}^{81}f\!\left(\dfrac{k}{82}\right)$.
+- $81\sqrt2$
+- $41$
+- $82$
+- $\dfrac{81}{2}$
+= 4
+~ Pair $x$ with $1-x$.
+> $f(1-x) = \dfrac{2}{2+\sqrt2\cdot2^x} = \dfrac{\sqrt2}{\sqrt2+2^x}$, so $f(x)+f(1-x) = 1$.
+> The terms $k$ and $82-k$ make $40$ pairs, each adding to $1$.
+> The middle term is $f\!\left(\dfrac12\right) = \dfrac12$, so the sum is $\dfrac{81}{2}$.
+! Pairing the middle term with itself and getting $41$.
+@ m2501281-8|Probability
+$k_1$ and $k_2$ are natural numbers chosen at random, so that each remainder on division by $4$ is equally likely. Find the probability that $i^{k_1}+i^{k_2} \ne 0$, where $i = \sqrt{-1}$.
+- $\dfrac12$
+- $\dfrac34$
+- $\dfrac14$
+- $\dfrac23$
+= 2
+~ Powers of $i$ repeat every four, so each of $1,i,-1,-i$ has probability $\dfrac14$.
+> The sum is zero only when $i^{k_2} = -i^{k_1}$.
+> For any $k_1$, this happens with probability $\dfrac14$.
+> The answer is $1-\dfrac14 = \dfrac34$.
+! Giving the probability that the sum is zero.
+@ m2501281-9|Three-dimensional geometry
+The image of $(4,4,3)$ in the line $\dfrac{x-1}{2} = \dfrac{y-2}{1} = \dfrac{z-1}{3}$ is $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+\gamma$.
+- $9$
+- $12$
+- $7$
+- $8$
+= 1
+~ Find the foot of the perpendicular. It is the midpoint of the point and its image.
+> A point on the line is $(1+2t,\ 2+t,\ 1+3t)$.
+> Perpendicular: $2(2t-3)+(t-2)+3(3t-2) = 0$, so $14t = 14$ and $t = 1$.
+> The foot is $(3,3,4)$, so the image is $(6-4,\ 6-4,\ 8-3) = (2,2,5)$.
+> The sum is $9$.
+! Stopping at the foot of the perpendicular, whose sum is $10$.
+@ m2501281-10|Inverse trigonometric functions
+Evaluate $\cos\left(\sin^{-1}\dfrac35+\sin^{-1}\dfrac{5}{13}+\sin^{-1}\dfrac{33}{65}\right)$.
+- $1$
+- $0$
+- $\dfrac{32}{65}$
+- $\dfrac{33}{65}$
+= 2
+~ Join the first two angles and compare with the third.
+> Let $A = \sin^{-1}\dfrac35$ and $B = \sin^{-1}\dfrac{5}{13}$, so $\cos A = \dfrac45$ and $\cos B = \dfrac{12}{13}$.
+> $\cos(A+B) = \dfrac{48-15}{65} = \dfrac{33}{65}$.
+> So $\sin^{-1}\dfrac{33}{65} = \dfrac\pi2-(A+B)$ and the whole angle is $\dfrac\pi2$.
+> Its cosine is $0$.
+! Reading $\dfrac{33}{65}$ as $\sin(A+B)$. That is $\dfrac{56}{65}$.
+@ m2501281-11|Three-dimensional geometry
+$A$ is in the $xy$-plane, equally far from $(0,3,2)$, $(2,0,3)$ and $(0,0,1)$. $B$ is $(1,4,-1)$ and $C$ is $(2,0,-2)$. Statement I: triangle $ABC$ is an isosceles right-angled triangle. Statement II: its area is $\dfrac{9\sqrt2}{2}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Put $A = (x,y,0)$ and use the equal distances.
+> Comparing with $(0,0,1)$: $-6y+13 = 1$ gives $y = 2$, and $-4x+13 = 1$ gives $x = 3$.
+> $\vec{AB} = (-2,2,-1)$ and $\vec{AC} = (-1,-2,-2)$. Both have length $3$, and their dot product is $2-4+2 = 0$.
+> So I is true. The area is $\dfrac12\times3\times3 = \dfrac92$, so II is false.
+! Using the hypotenuse $3\sqrt2$ as one of the two short sides when finding the area.
+@ m2501281-12|Area under curves
+Find the area of the region $0\le y\le2|x|+1$, $0\le y\le x^2+1$, $|x|\le3$.
+- $\dfrac{80}{3}$
+- $\dfrac{64}{3}$
+- $\dfrac{32}{3}$
+- $\dfrac{17}{3}$
+= 2
+~ The region is under the lower of the two curves, and it is the same on both sides of the $y$-axis.
+> For $x\ge0$, $x^2+1\le2x+1$ when $0\le x\le2$.
+> Right half $= \displaystyle\int_0^2(x^2+1)\,dx+\int_2^3(2x+1)\,dx = \dfrac{14}{3}+6 = \dfrac{32}{3}$.
+> The total is $\dfrac{64}{3}$.
+! Forgetting to double for the left half.
+@ m2501281-13|Quadratic equations
+Find the sum of the squares of all the roots of $x^2+|2x-3|-4 = 0$.
+- $3(3-\sqrt2)$
+- $6(3-\sqrt2)$
+- $6(2-\sqrt2)$
+- $3(2-\sqrt2)$
+= 3
+~ Split at $x = \dfrac32$ and keep only the roots that belong to each case.
+> $x\ge\dfrac32$: $x^2+2x-7 = 0$, so $x = -1+2\sqrt2$ (the other root is negative).
+> $x<\dfrac32$: $x^2-2x-1 = 0$, so $x = 1-\sqrt2$ (the other root, $2.41$, is too large).
+> Squares: $(9-4\sqrt2)+(3-2\sqrt2) = 12-6\sqrt2 = 6(2-\sqrt2)$.
+! Keeping all four roots without checking the cases.
+@ m2501281-14|Sequences and series
+$T_r$ is the $r$th term of an A.P. with $T_m = \dfrac{1}{25}$, $T_{25} = \dfrac{1}{20}$ and $20\displaystyle\sum_{r=1}^{25}T_r = 13$. Find $5m\displaystyle\sum_{r=m}^{2m}T_r$.
+- $98$
+- $126$
+- $142$
+- $112$
+= 2
+~ The sum of $25$ terms uses the first and last terms, which gives $T_1$.
+> $\dfrac{25}{2}\left(T_1+\dfrac{1}{20}\right) = \dfrac{13}{20}$, so $T_1 = \dfrac{1}{500}$.
+> $24d = \dfrac{1}{20}-\dfrac{1}{500}$, so $d = \dfrac{1}{500}$ and $T_r = \dfrac{r}{500}$.
+> $T_m = \dfrac{1}{25}$ gives $m = 20$.
+> $\displaystyle\sum_{r=20}^{40}\dfrac{r}{500} = \dfrac{21\times30}{500} = 1.26$, and $5m = 100$, so the value is $126$.
+! Counting $20$ terms from $20$ to $40$. There are $21$.
+@ m2501281-15|Probability
+A box has $3$ defective and $7$ good oranges. Two are drawn at random together, and $x$ is the number of defective ones. Find the variance of $x$.
+- $\dfrac{28}{75}$
+- $\dfrac{18}{25}$
+- $\dfrac{26}{75}$
+- $\dfrac{14}{25}$
+= 1
+~ Write the distribution of $x$ and use $E(x^2)-[E(x)]^2$.
+> $P(0) = \dfrac{21}{45}$, $P(1) = \dfrac{21}{45}$, $P(2) = \dfrac{3}{45}$.
+> $E(x) = \dfrac{27}{45} = \dfrac35$ and $E(x^2) = \dfrac{21+12}{45} = \dfrac{11}{15}$.
+> Variance $= \dfrac{11}{15}-\dfrac{9}{25} = \dfrac{28}{75}$.
+! Using $npq = 0.42$. The oranges are not put back, so it is not binomial.
+@ m2501281-16|Differential equations
+For $x>0$, $\displaystyle\int_0^xt\,f(t)\,dt = x^2f(x)$, and $f(2) = 3$. Find $f(6)$.
+- $1$
+- $3$
+- $6$
+- $2$
+= 1
+~ Differentiate both sides to remove the integral.
+> $x f(x) = 2x f(x)+x^2f'(x)$, so $f'(x) = -\dfrac{f(x)}{x}$.
+> This gives $f(x) = \dfrac Cx$, and $f(2) = 3$ gives $C = 6$.
+> $f(6) = 1$.
+! Forgetting the product rule on $x^2f(x)$.
+@ m2501281-17|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\dfrac{96x^2\cos^2x}{1+e^x}\,dx = \pi(\alpha\pi^2+\beta)$ with integers $\alpha$ and $\beta$. Find $(\alpha+\beta)^2$.
+- $64$
+- $196$
+- $144$
+- $100$
+= 4
+~ For even $g$, $\displaystyle\int_{-a}^{a}\dfrac{g(x)}{1+e^x}\,dx = \int_0^ag(x)\,dx$.
+> The integral is $\displaystyle\int_0^{\pi/2}96x^2\cos^2x\,dx = 48\int_0^{\pi/2}(x^2+x^2\cos2x)\,dx$.
+> $\displaystyle\int_0^{\pi/2}x^2dx = \dfrac{\pi^3}{24}$ and, by parts, $\displaystyle\int_0^{\pi/2}x^2\cos2x\,dx = -\dfrac\pi4$.
+> The value is $2\pi^3-12\pi = \pi(2\pi^2-12)$, so $(\alpha+\beta)^2 = (-10)^2 = 100$.
+! Taking $\beta = +12$, which gives $196$.
+@ m2501281-18|Sequences and series
+$a_0 = 0$, $a_1 = \dfrac12$ and $2a_{n+2} = 5a_{n+1}-3a_n$ for $n\ge0$. Find $\displaystyle\sum_{k=1}^{100}a_k$.
+- $3a_{99}-100$
+- $3a_{100}-100$
+- $3a_{99}+100$
+- $3a_{100}+100$
+= 2
+~ Solve the recurrence through its quadratic $2t^2-5t+3 = 0$.
+> The roots are $1$ and $\dfrac32$, and the first two terms give $a_n = \left(\dfrac32\right)^n-1$.
+> $\displaystyle\sum_{k=1}^{100}\left(\dfrac32\right)^k = 3\left[\left(\dfrac32\right)^{100}-1\right] = 3a_{100}$.
+> Taking away the hundred $1$s gives $3a_{100}-100$.
+! Forgetting that the G.P. starts at $\dfrac32$, not at $1$.
+@ m2501281-19|Permutations and combinations
+Five-digit numbers greater than $50000$ are made from the digits $0$ to $7$, with repeats allowed. In how many is the sum of the first and last digits at most $8$?
+- $4608$
+- $5720$
+- $5719$
+- $4607$
+= 4
+~ Fix the first digit, count the last digits it allows, and let the middle three be free.
+> First digit $5$: last digit $0$ to $3$, $4$ ways. First $6$: $3$ ways. First $7$: $2$ ways. Total $9$.
+> The three middle digits give $8^3 = 512$ ways, so there are $9\times512 = 4608$ numbers.
+> This includes $50000$ itself, which is not greater than $50000$. So the answer is $4607$.
+! Forgetting to remove $50000$.
+@ m2501281-20|Sets and relations
+On the integers, $(x,y)\in R$ when $x+y$ is even. Then $R$ is
+- reflexive and symmetric but not transitive
+- an equivalence relation
+- symmetric and transitive but not reflexive
+- reflexive and transitive but not symmetric
+= 2
+~ $x+y$ is even exactly when $x$ and $y$ are both even or both odd.
+> Reflexive: $x+x = 2x$ is even. Symmetric: $x+y = y+x$.
+> Transitive: if $x+y$ and $y+z$ are even, their sum $x+z+2y$ is even, so $x+z$ is even.
+> All three hold.
+! Testing transitivity with one example only.
+@ m2501281-21|Limits and continuity
+$f(x) = 3x$ for $x<0$, $f(x) = \min\{1+x+[x],\ x+2[x]\}$ for $0\le x\le2$, and $f(x) = 5$ for $x>2$, where $[\,\cdot\,]$ is the greatest integer function. Let $\alpha$ and $\beta$ be the numbers of points where $f$ is not continuous and not differentiable. Find $\alpha+\beta$.
+= 5
+~ Write $f$ without the bracket on each unit interval.
+> $0\le x<1$: $\min\{1+x,x\} = x$. $1\le x<2$: $\min\{2+x,x+2\} = x+2$. At $x = 2$: $\min\{5,6\} = 5$.
+> Breaks: at $x = 1$ it jumps from $1$ to $3$, and at $x = 2$ from $4$ to $5$. So $\alpha = 2$.
+> At $x = 0$ it is continuous, but the slope changes from $3$ to $1$. So it is not differentiable at $0$, $1$ and $2$, and $\beta = 3$.
+> $\alpha+\beta = 5$.
+! Leaving the points of discontinuity out of $\beta$.
+@ m2501281-22|Matrices and determinants
+$S = \{-3,-2,-1,1,2\}$. Among $3\times3$ matrices with entries from $S$, let $S_1$ be the symmetric ones, $S_2$ the skew-symmetric ones and $S_3$ those with trace $0$. If $n(S_1\cup S_2\cup S_3) = 125\alpha$, find $\alpha$.
+= 1613
+~ A skew-symmetric matrix has zeros on its diagonal, and $0$ is not in $S$, so $S_2$ is empty.
+> $n(S_1) = 5^6$: three diagonal entries and three above it.
+> Diagonals with sum $0$: $(1,1,-2)$ in $3$ orders, $(2,-1,-1)$ in $3$ and $(1,2,-3)$ in $6$. That is $12$.
+> $n(S_3) = 12\times5^6$ and $n(S_1\cap S_3) = 12\times5^3$.
+> The union has $5^3(125+1500-12) = 125\times1613$.
+! Forgetting to subtract the matrices that are symmetric and also have trace $0$.
+@ m2501281-23|Binomial theorem
+$\alpha = 1+\displaystyle\sum_{r=1}^{6}(-3)^{r-1}\,{}^{12}C_{2r-1}$. Find the distance of $(12,\sqrt3)$ from the line $\alpha x-\sqrt3\,y+1 = 0$.
+= 5
+~ The sum has odd binomial terms with powers of $-3 = (\sqrt3\,i)^2$, so it comes from $(1+\sqrt3\,i)^{12}$.
+> The imaginary part of $(1+\sqrt3\,i)^{12}$ is $\sqrt3$ times the sum.
+> $(1+\sqrt3\,i)^{12} = 2^{12}(\cos4\pi+i\sin4\pi)$ is real, so the sum is $0$ and $\alpha = 1$.
+> Distance $= \dfrac{|12-3+1|}{\sqrt{1+3}} = 5$.
+! Leaving out the $1$ that stands before the sum.
+@ m2501281-24|Conic sections
+$E_1$ is $\dfrac{x^2}{9}+\dfrac{y^2}{4} = 1$. Ellipses $E_2, E_3,\ldots$ have the same centre and eccentricity, and the minor axis of each $E_i$ is as long as the major axis of $E_{i+1}$. $A_i$ is the area of $E_i$. Find $\dfrac5\pi\displaystyle\sum_{i=1}^{\infty}A_i$.
+= 54
+~ All the ellipses have the same shape, so the areas form a G.P.
+> The same eccentricity means $\dfrac ba = \dfrac23$ every time, and each new $a$ is the old $b$.
+> So lengths shrink by $\dfrac23$ and areas by $\dfrac49$.
+> $A_1 = 6\pi$, so the sum is $\dfrac{6\pi}{1-\frac49} = \dfrac{54\pi}{5}$.
+> The value is $54$.
+! Using $\dfrac23$ as the ratio of the areas.
+@ m2501281-25|Vectors
+$\vec a = \hat i+\hat j+\hat k$, $\vec b = 2\hat i+2\hat j+\hat k$ and $\vec d = \vec a\times\vec b$. Vector $\vec c$ has $\vec a\cdot\vec c = |\vec c|$, $|\vec c-2\vec a|^2 = 8$ and an angle of $\dfrac\pi4$ with $\vec d$. Find $|10-3\,\vec b\cdot\vec c|+|\vec d\times\vec c|^2$.
+= 6
+~ Expand $|\vec c-2\vec a|^2$ to get $|\vec c|$, then use the angle with $\vec d$.
+> $|\vec c|^2-4|\vec c|+12 = 8$, so $|\vec c| = 2$.
+> $\vec d = -\hat i+\hat j$, so $|\vec d\times\vec c|^2 = 2\times4\times\dfrac12 = 4$ and $\vec d\cdot\vec c = \sqrt2\times2\times\dfrac{1}{\sqrt2} = 2$.
+> With $\vec c = (p,q,s)$: $q = p+2$, $s = -2p$ and $6p^2+4p = 0$, so $p = 0$ or $-\dfrac23$.
+> $\vec b\cdot\vec c = 4+2p = 4$ or $\dfrac83$. In both cases $|10-3\,\vec b\cdot\vec c| = 2$.
+> The total is $2+4 = 6$.
+! Assuming there is only one such $\vec c$. There are two, and both give the same value.
+@ p2501281-1|Electrostatics
+Three endless straight wires, each with charge $\lambda$ per metre, lie along the $x$, $y$ and $z$ axes. Which equation describes an equipotential surface?
+- $xyz = $ constant
+- $xy+yz+zx = $ constant
+- $(x^2+y^2)(y^2+z^2)(z^2+x^2) = $ constant
+- $(x+y)(y+z)(z+x) = $ constant
+= 3
+~ The potential of a long wire is $-\dfrac{\lambda}{2\pi\varepsilon_0}\ln r$ plus a constant, where $r$ is the distance from the wire.
+> The distances from the three axes are $\sqrt{y^2+z^2}$, $\sqrt{z^2+x^2}$ and $\sqrt{x^2+y^2}$.
+> Adding the potentials adds the logarithms, which multiplies the distances.
+> So the product of the three distances, and its square, is constant.
+! Using $x$ as the distance from the $x$-axis.
+@ p2501281-2|Waves and sound
+Assertion: sound travels faster in solids than in gases. Reason: gases have a larger bulk modulus than solids. Choose the correct statement.
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+= 1
+~ Speed is $\sqrt{\dfrac{\text{elastic modulus}}{\text{density}}}$.
+> Solids are denser, but their elastic modulus is larger by a far bigger factor, so sound is faster in them.
+> Gases are easy to compress, so their bulk modulus is small. The reason is false.
+! Thinking the lower density of a gas makes sound faster in it.
+@ p2501281-3|Ray optics
+A thin prism of angle $4^\circ$ and refractive index $1.54$ is joined to a thin prism of refractive index $1.72$ so that the pair gives dispersion without deviation. Find the angle of the second prism.
+- $3^\circ$
+- $\dfrac{16}{3}^\circ$
+- $4^\circ$
+- $1.5^\circ$
+= 1
+~ A thin prism deviates light by $(\mu-1)A$. The two deviations must cancel.
+> $(1.54-1)\times4 = (1.72-1)A$.
+> $A = \dfrac{0.54\times4}{0.72} = 3^\circ$.
+! Using $\mu$ in place of $\mu-1$.
+@ p2501281-4|Atoms and nuclei
+Which equation shows the beta decay of a free neutron?
+- $n\to p+e^++\bar\nu$
+- $n\to p+e^++\nu$
+- $n\to p+e^-+\nu$
+- $n\to p+e^-+\bar\nu$
+= 4
+~ Both charge and lepton number must balance.
+> The neutron has no charge, so with a proton there must be an $e^-$.
+> The electron has lepton number $+1$, so an antineutrino, with $-1$, must come with it.
+! Writing a neutrino. That goes with positron emission.
+@ p2501281-5|Thermodynamics
+Carnot engine E works between $473$ K and $273$ K. Engine $E_1$ works between $473$ K and $373$ K, and $E_2$ between $373$ K and $273$ K. Their efficiencies are $\eta_{12}$, $\eta_1$ and $\eta_2$. Which is right?
+- $\eta_{12} = \eta_1\eta_2$
+- $\eta_{12} > \eta_1+\eta_2$
+- $\eta_{12} = \eta_1+\eta_2$
+- $\eta_{12} < \eta_1+\eta_2$
+= 4
+~ $\eta = 1-\dfrac{T_2}{T_1}$ for each engine.
+> $\eta_{12} = \dfrac{200}{473} = 0.423$.
+> $\eta_1 = \dfrac{100}{473} = 0.211$ and $\eta_2 = \dfrac{100}{373} = 0.268$, with sum $0.479$.
+> So $\eta_{12} < \eta_1+\eta_2$.
+! Adding efficiencies. Works add, but the second engine takes in less heat than the first.
+@ p2501281-6|Moving charges and magnetism
+A long straight wire carries current $I$. A particle of mass $m$ and charge $q$ starts at distance $a$ from it with speed $v_0$ along the current. It is pulled towards the wire and turns back at distance $x$. Find $x$.
+- $a\,e^{-4\pi mv_0/(q\mu_0I)}$
+- $a\left[1-\dfrac{mv_0}{2q\mu_0I}\right]$
+- $a\left[1-\dfrac{mv_0}{q\mu_0I}\right]$
+- $\dfrac a2$
+= 1
+~ The magnetic force never changes the speed. At the nearest point the velocity is opposite to the current.
+> Along the wire, $m\dfrac{dv_z}{dt} = qB\dfrac{dr}{dt}$ with $B = \dfrac{\mu_0I}{2\pi r}$.
+> Integrating from $r = a$ to $x$, while $v_z$ goes from $v_0$ to $-v_0$: $-2mv_0 = \dfrac{\mu_0Iq}{2\pi}\ln\dfrac xa$.
+> $x = a\,e^{-4\pi mv_0/(q\mu_0I)}$.
+! Taking $v_z = 0$ at the turning point. There the radial velocity is zero, and $v_z = -v_0$.
+@ p2501281-7|Current electricity
+A wire of resistance $R$ is bent into an equilateral triangle. An identical wire is bent into a square. Resistance is measured between the two ends of one side. Find the ratio for the triangle to the square.
+- $\dfrac89$
+- $\dfrac{27}{32}$
+- $\dfrac{32}{27}$
+- $\dfrac98$
+= 3
+~ One side is in parallel with all the others in series.
+> Triangle: $\dfrac R3$ and $\dfrac{2R}{3}$ in parallel give $\dfrac{2R}{9}$.
+> Square: $\dfrac R4$ and $\dfrac{3R}{4}$ in parallel give $\dfrac{3R}{16}$.
+> The ratio is $\dfrac29\times\dfrac{16}{3} = \dfrac{32}{27}$.
+! Giving each side resistance $R$. The whole wire has resistance $R$.
+@ p2501281-8|Mechanical properties of fluids
+Balls of radius $R$ fall through a liquid to measure its viscosity, and $V$ is the terminal velocity. (A) The graph of $V$ against $R$ is a parabola. (B) Balls of different diameters have the same $V$ in a given liquid. (C) $V$ depends on temperature. (D) The experiment can be used to find the density of the liquid. (E) Giving the ball a starting speed changes the viscosity. Which are right?
+- A, B and E only
+- B, D and E only
+- A, C and D only
+- C, D and E only
+= 3
+~ $V = \dfrac{2R^2(\rho-\sigma)g}{9\eta}$.
+> $V\propto R^2$, so A is right and B is wrong.
+> $\eta$ changes with temperature, so $V$ does too: C is right.
+> If $\eta$ is known, the formula gives the liquid's density $\sigma$: D is right.
+> Viscosity is a property of the liquid, not of the ball's motion: E is wrong.
+! Thinking a starting speed changes the result. The ball still settles to the same $V$.
+@ p2501281-9|Electromagnetic waves
+The wave $E = 100\sin(\omega t-kx)$ N/C carries a certain energy in a cylinder $200$ cm long. Another wave carries the same energy in a cylinder of the same length and half the diameter. Find its electric field in N/C.
+- $400\sin(\omega t-kx)$
+- $200\sin(\omega t-kx)$
+- $50\sin(\omega t-kx)$
+- $25\sin(\omega t-kx)$
+= 2
+~ Energy $= \dfrac12\varepsilon_0E_0^2\times$ volume.
+> Half the diameter gives a quarter of the volume.
+> So $E_0^2$ must be $4$ times as large, and $E_0 = 2\times100 = 200$ N/C.
+! Halving the volume instead of taking a quarter.
+@ p2501281-10|Mechanical properties of fluids
+(A) Surface tension arises because molecules inside the liquid have extra energy compared with those at the surface. (B) The viscosity of liquids rises with temperature. (C) The viscosity of gases rises with temperature. (D) The Reynolds number tells when flow becomes turbulent. (E) In steady flow, streamlines never cross. Which are right?
+- C, D and E only
+- A, D and E only
+- B, C and D only
+- A, B and C only
+= 1
+~ Surface molecules have the extra energy, and liquids and gases change viscosity in opposite ways when heated.
+> A is wrong: it is the surface molecules that have extra energy.
+> B is wrong: liquids get thinner when heated. C is right: faster gas molecules carry more momentum between layers.
+> D is right by definition. E is right because a fluid particle has only one velocity at a point.
+! Treating liquids and gases alike for viscosity.
+@ p2501281-11|Dual nature of matter
+A slow (non-relativistic) proton of mass $m_p$ has the same energy $E$ as a photon. Find the ratio of the proton's de Broglie wavelength to the photon's wavelength.
+- $\dfrac1c\sqrt{\dfrac{E}{m_p}}$
+- $\dfrac1c\sqrt{\dfrac{2E}{m_p}}$
+- $\dfrac{1}{2c}\sqrt{\dfrac{E}{m_p}}$
+- $\dfrac1c\sqrt{\dfrac{E}{2m_p}}$
+= 4
+~ For the proton $\lambda_p = \dfrac{h}{\sqrt{2m_pE}}$, and for the photon $\lambda = \dfrac{hc}{E}$.
+> $\dfrac{\lambda_p}{\lambda} = \dfrac{h}{\sqrt{2m_pE}}\times\dfrac{E}{hc}$.
+> $= \dfrac1c\sqrt{\dfrac{E}{2m_p}}$.
+! Using $E = pc$ for the proton. That holds only for the photon.
+@ p2501281-12|Wave optics
+In a double-slit experiment with light of $600$ nm, the tenth bright fringe is $10$ mm from the central maximum. The light is changed to $660$ nm. Find the new distance of the tenth bright fringe in mm.
+= 11
+~ The position of a bright fringe is $\dfrac{n\lambda D}{d}$, so it varies directly as $\lambda$.
+> $y' = 10\times\dfrac{660}{600} = 11$ mm.
+! Turning the ratio over. A longer wavelength gives wider fringes.
+@ p2501281-13|Units and dimensions
+The ratio of modulus of elasticity to torque has dimensions $[M^aL^bT^c]$ with $b = -3$. Find $c$.
+= 0
+~ Write the dimensions of each and divide.
+> Modulus of elasticity: $ML^{-1}T^{-2}$. Torque: $ML^2T^{-2}$.
+> The ratio is $L^{-3}$, so $a = 0$, $b = -3$ and $c = 0$.
+! Using the dimensions of force for torque.
+@ p2501281-14|Errors and measurement
+A sheet measuring $5$ mm by $2.5$ mm is measured with a screw gauge of pitch $0.75$ mm and $15$ circular divisions. The largest fractional error in its area is $\dfrac{x}{100}$. Find $x$.
+= 3
+~ The error in each length is one least count, and the fractional errors of a product add.
+> Least count $= \dfrac{0.75}{15} = 0.05$ mm.
+> $\dfrac{\Delta A}{A} = \dfrac{0.05}{5}+\dfrac{0.05}{2.5} = 0.01+0.02 = 0.03$.
+> So $x = 3$.
+! Adding the errors themselves instead of the fractional errors.
+@ p2501281-15|Rotational motion
+Two solid iron discs have the same small thickness and radii $R_1$ and $R_2 = 2R_1$. Their moments of inertia about their own axes satisfy $\dfrac{I_1}{I_2} = \dfrac1x$. Find $x$.
+= 16
+~ $I = \dfrac12MR^2$, and the mass itself grows as $R^2$.
+> For the same material and thickness $M\propto R^2$, so $I\propto R^4$.
+> $\dfrac{I_2}{I_1} = 2^4 = 16$.
+! Keeping the mass the same, which gives $4$.
+@ p2501281-16|Rotational motion
+A solid disc, a thin ring and a solid sphere have equal masses. The disc's moment of inertia about a diameter is $2.5$ times that of the ring about a diameter. The sphere has the same radius as the disc, and its moment of inertia about a diameter is $n$ times that of the ring. Find $n$.
+= 4
+~ About a diameter: disc $\dfrac{MR^2}{4}$, ring $\dfrac{Mr^2}{2}$, solid sphere $\dfrac{2MR^2}{5}$.
+> $I_{disc} = 2.5\,I_{ring}$.
+> $\dfrac{I_{sphere}}{I_{disc}} = \dfrac{2/5}{1/4} = \dfrac85$.
+> $n = \dfrac85\times2.5 = 4$.
+! Using $\dfrac12MR^2$ for the disc, which is for the axis through its centre at right angles to it.
+@ c2501281-1|Aldehydes and ketones
+Which reactions are given by acetaldehyde and also by acetone? (A) iodoform reaction (B) Cannizzaro reaction (C) aldol condensation (D) Tollens' test (E) Clemmensen reduction
+- A, B and D only
+- C and E only
+- A, C and E only
+- B, C and D only
+= 3
+~ Both compounds have a $\mathrm{CH_3CO-}$ group and $\alpha$-hydrogen atoms, but only acetaldehyde is an aldehyde.
+> $\mathrm{CH_3CO-}$ gives the iodoform reaction with both.
+> $\alpha$-hydrogen allows aldol condensation and rules out Cannizzaro for both.
+> Tollens' reagent oxidises only the aldehyde.
+> Clemmensen reduction turns C=O into $\mathrm{CH_2}$ in both.
+! Thinking acetaldehyde gives the Cannizzaro reaction. That needs an aldehyde without $\alpha$-hydrogen.
+@ c2501281-2|d- and f-block elements
+Which oxidations can both $\mathrm{K_2Cr_2O_7}$ and $\mathrm{KMnO_4}$ carry out in acidic medium? (A) $\mathrm{I^-\to I_2}$ (B) $\mathrm{S^{2-}\to S}$ (C) $\mathrm{Fe^{2+}\to Fe^{3+}}$ (D) $\mathrm{I^-\to IO_3^-}$ (E) $\mathrm{S_2O_3^{2-}\to SO_4^{2-}}$
+- C, D and E only
+- B, C and D only
+- A, D and E only
+- A, B and C only
+= 4
+~ The last two are reactions of permanganate in neutral or faintly alkaline medium.
+> In acid, both reagents turn iodide into iodine, sulphide into sulphur and $\mathrm{Fe^{2+}}$ into $\mathrm{Fe^{3+}}$.
+> Iodide goes to iodate, and thiosulphate to sulphate, with $\mathrm{KMnO_4}$ in neutral or faintly alkaline solution.
+! Forgetting that the product from iodide depends on the medium.
+@ c2501281-3|Atomic structure
+In an atom with many electrons and no outside electric or magnetic field, which of these orbitals $(n,l,m)$ have equal energy? (A) $(1,0,0)$ (B) $(2,0,0)$ (C) $(2,1,1)$ (D) $(3,2,1)$ (E) $(3,2,0)$
+- B and C only
+- A and B only
+- C and D only
+- D and E only
+= 4
+~ With many electrons the energy depends on both $n$ and $l$, but not on $m$.
+> D and E both have $n = 3$ and $l = 2$: they are two $3d$ orbitals.
+> B and C are $2s$ and $2p$, which have different energies here.
+! Using the hydrogen rule, where all orbitals of one shell have equal energy.
+@ c2501281-4|Equilibrium
+A weak acid HA has degree of dissociation $x$ in its solution. Find $\mathrm{pH}-\mathrm pK_a$.
+- $0$
+- $\log(1+2x)$
+- $\log\dfrac{1-x}{x}$
+- $\log\dfrac{x}{1-x}$
+= 4
+~ $K_a = \dfrac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}$. Take logarithms.
+> $\mathrm{pH} = \mathrm pK_a+\log\dfrac{[\mathrm{A^-}]}{[\mathrm{HA}]}$.
+> $[\mathrm{A^-}] = Cx$ and $[\mathrm{HA}] = C(1-x)$.
+> So $\mathrm{pH}-\mathrm pK_a = \log\dfrac{x}{1-x}$.
+! Turning the ratio over. When $x<\dfrac12$, the pH is below p$K_a$.
+@ c2501281-5|Chemical bonding
+In which pair are both molecules square pyramidal?
+- $\mathrm{BrF_5}$ and $\mathrm{PCl_5}$
+- $\mathrm{SbF_5}$ and $\mathrm{PCl_5}$
+- $\mathrm{SbF_5}$ and $\mathrm{XeOF_4}$
+- $\mathrm{BrF_5}$ and $\mathrm{XeOF_4}$
+= 4
+~ A square pyramid comes from five bonded atoms and one lone pair.
+> Br in $\mathrm{BrF_5}$ has $5$ bonds and $1$ lone pair.
+> Xe in $\mathrm{XeOF_4}$ has $5$ bonded atoms and $1$ lone pair.
+> $\mathrm{PCl_5}$ and $\mathrm{SbF_5}$ have no lone pair and are trigonal bipyramidal.
+! Judging from the formula alone. $\mathrm{BrF_5}$ and $\mathrm{PCl_5}$ look alike but differ in lone pairs.
+@ c2501281-6|Periodic properties
+From In, Tl, Al, Pb, Sn and Ge, take the element with the highest first ionisation enthalpy and the one with the lowest. What are their most stable oxidation states, in that order?
+- $+4$ and $+1$
+- $+1$ and $+4$
+- $+4$ and $+3$
+- $+2$ and $+3$
+= 3
+~ Group $14$ elements have higher values than their group $13$ neighbours, and In has the lowest value in group $13$.
+> Values in kJ/mol: Ge $761$, Pb $715$, Sn $708$, Tl $589$, Al $577$, In $558$.
+> The highest is Ge, which is most stable as $+4$.
+> The lowest is In, which is most stable as $+3$.
+! Choosing Tl as the lowest. Poor shielding by $4f$ electrons raises its value above that of In.
+@ c2501281-7|Redox reactions
+Statement I: oxalic acid is warmed to about $60\ ^\circ$C when titrated with $\mathrm{KMnO_4}$ in dilute $\mathrm{H_2SO_4}$, but ferrous ammonium sulphate is not. Statement II: with oxalic acid, warming starts the reaction and the $\mathrm{MnSO_4}$ formed then acts as a catalyst, while warming $\mathrm{Fe^{2+}}$ lets air oxidise it and causes an error.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The oxalate reaction is slow at room temperature, and the $\mathrm{Fe^{2+}}$ reaction is fast.
+> Warming gets the oxalate reaction going, and $\mathrm{Mn^{2+}}$ then speeds it up (autocatalysis).
+> $\mathrm{Fe^{2+}}$ reacts at once in the cold. If warmed, some of it is oxidised by air and the reading comes out too low.
+> Both statements are true.
+! Thinking heat is needed for every permanganate titration.
+@ c2501281-8|d- and f-block elements
+Which ion gives a violet bead when hot in the borax bead test with a non-luminous flame, and has the same $d$-electron arrangement in octahedral complexes whether the ligand is weak or strong?
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{Cr^{3+}}$
+- $\mathrm{Ni^{2+}}$
+- $\mathrm{Ti^{3+}}$
+= 3
+~ In an octahedral field $d^1$, $d^2$, $d^3$, $d^8$, $d^9$ and $d^{10}$ can be filled in only one way.
+> $\mathrm{Ni^{2+}}$ is $d^8$: always $t_{2g}^6e_g^2$. Its bead is violet when hot and reddish brown when cold.
+> $\mathrm{Mn^{2+}}$ is $d^5$, which can be high spin or low spin, so it depends on the ligand.
+> $\mathrm{Cr^{3+}}$ gives a green bead, and $\mathrm{Ti^{3+}}$ does not give this colour when hot in the non-luminous flame.
+! Picking $\mathrm{Mn^{2+}}$ for its violet bead without checking the $d$-electron condition.
+@ c2501281-9|Solutions
+$1$ g of a non-volatile, non-dissociating solute of molar mass $256$ g/mol in $50$ g of a solvent lowers its freezing point by $0.40$ K. Find $K_f$ in K kg/mol.
+- $3.72$
+- $1.86$
+- $4.43$
+- $5.12$
+= 4
+~ $\Delta T_f = K_fm$, with molality in moles per kilogram of solvent.
+> $m = \dfrac{1/256}{0.050} = 0.0781$ mol/kg.
+> $K_f = \dfrac{0.40}{0.0781} = 5.12$ K kg/mol.
+! Picking $1.86$ from habit. That is the value for water.
+@ c2501281-10|Periodic properties
+Which decreasing order of atomic radius is wrong?
+- $\mathrm{Si > P > Cl > F}$
+- $\mathrm{Be > Mg > Al > Si}$
+- $\mathrm{Al > B > N > F}$
+- $\mathrm{Mg > Al > C > O}$
+= 2
+~ Radius falls across a period and grows down a group.
+> Mg is below Be in group $2$, so Mg is larger. The order that starts with $\mathrm{Be > Mg}$ is wrong.
+> In the other three, each step goes right along a period, up a group, or both, so the radius falls each time.
+! Checking only the last part of a chain. Here $\mathrm{Mg > Al > Si}$ is right, but the first step is not.
+@ c2501281-11|Chemical bonding
+In the most stable structure of $\mathrm{ClF_3}$ there are $n$ lone pairs in equatorial positions. Which ions have $n$ unpaired electrons? (A) $\mathrm{V^{3+}}$ (B) $\mathrm{Ti^{3+}}$ (C) $\mathrm{Cu^{2+}}$ (D) $\mathrm{Ni^{2+}}$ (E) $\mathrm{Ti^{2+}}$
+- A and C only
+- A, D and E only
+- B and D only
+- B and C only
+= 2
+~ In a trigonal bipyramid, lone pairs take the roomier equatorial places.
+> Cl in $\mathrm{ClF_3}$ has $3$ bonds and $2$ lone pairs, both equatorial, so $n = 2$.
+> $\mathrm{V^{3+}}$ ($3d^2$), $\mathrm{Ni^{2+}}$ ($3d^8$) and $\mathrm{Ti^{2+}}$ ($3d^2$) have $2$ unpaired electrons.
+> $\mathrm{Ti^{3+}}$ ($3d^1$) and $\mathrm{Cu^{2+}}$ ($3d^9$) have $1$.
+! Counting $\mathrm{Ni^{2+}}$ as having no unpaired electrons. Eight $d$ electrons in five orbitals leave two unpaired.
+@ c2501281-12|Chemical thermodynamics
+At $298.15$ K the enthalpies of formation are $220.0$ kJ/mol for H(g), $250.0$ kJ/mol for O(g) and $-242.5$ kJ/mol for $\mathrm{H_2O(g)}$. Find the average O–H bond enthalpy in water in kJ/mol, to the nearest whole number.
+= 466
+~ Breaking one $\mathrm{H_2O(g)}$ into atoms breaks two O–H bonds.
+> $\mathrm{H_2O(g)\to2H(g)+O(g)}$.
+> $\Delta H = 2(220.0)+250.0-(-242.5) = 932.5$ kJ/mol.
+> The average for one bond is $\dfrac{932.5}{2} = 466.25\approx466$.
+! Using $220$ only once. It is the value for one mole of H atoms.
+@ c2501281-13|Solutions
+An aqueous solution is $70\%$ by mass in a monobasic acid of molar mass $70$ g/mol. Its density is $1.25$ g/mL. Its molarity is $y\times10^{-1}$ M. Find $y$.
+= 125
+~ Work with $1$ L of solution.
+> Mass of $1$ L $= 1250$ g, of which $0.70\times1250 = 875$ g is acid.
+> Molarity $= \dfrac{875}{70} = 12.5$ M.
+> $12.5 = 125\times10^{-1}$, so $y = 125$.
+! Writing $12.5$ and missing the factor $10^{-1}$.
+@ c2501281-14|Organic analysis
+A compound contains $14.5\%$ C, $1.8\%$ H, $64.46\%$ Cl and the rest oxygen, by mass. Its empirical formula mass is $y\times10^{-1}$ g/mol. Find $y$. (C $= 12$, H $= 1$, O $= 16$, Cl $= 35.5$.)
+= 1655
+~ Divide each percentage by the atomic mass and find the simplest whole-number ratio.
+> O $= 100-14.5-1.8-64.46 = 19.24\%$.
+> Moles: C $1.21$, H $1.80$, Cl $1.82$, O $1.20$.
+> The ratio is $1:1.5:1.5:1 = 2:3:3:2$, so the formula is $\mathrm{C_2H_3Cl_3O_2}$.
+> Mass $= 24+3+106.5+32 = 165.5$, so $y = 1655$.
+! Rounding $1.5$ to $2$. Multiply the whole ratio by $2$ instead.
