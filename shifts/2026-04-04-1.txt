@@ -1,0 +1,625 @@
+# JEE Main 2026 · 4 Apr, Shift 1
+@ m2604041-1|Sequences and series
+An arithmetic progression has first term $\dfrac{10}3$ and its first $30$ terms are non-negative. The sum of these $30$ terms equals the cube of the $30$th term. The common difference is:
+- $\dfrac3{87}$
+- $\dfrac5{87}$
+- $\dfrac7{87}$
+- $\dfrac9{87}$
+= 2
+~ Write the sum with the first and last terms, and solve for the last term $T$.
+> $\dfrac{30}2\left(\dfrac{10}3+T\right)=T^3$, so $T^3-15T-50=0$.
+> $(T-5)(T^2+5T+10)=0$, and the quadratic has no real root, so $T=5$.
+> $29d=5-\dfrac{10}3=\dfrac53$, so $d=\dfrac5{87}$.
+! The $30$th term is $a+29d$, not $a+30d$.
+@ m2604041-2|Differentiation
+A non-constant polynomial satisfies $f(x)=f'(x)\,f''(x)$ and $f(0)=0$. The value of $\displaystyle\int_0^2f(x)\,dx+f'(2)+f''(2)$ is:
+- $\dfrac{14}9$
+- $\dfrac{14}{11}$
+- $\dfrac{11}{14}$
+- $\dfrac9{14}$
+= 1
+~ Compare degrees first: $n=(n-1)+(n-2)$, so $n=3$.
+> Let $f=ax^3+bx^2+cx$. The $x^3$ terms give $a=18a^2$, so $a=\dfrac1{18}$.
+> The $x$ terms give $c=4b^2+6ac$, so $c=6b^2$. The constant gives $2bc=0$. So $b=c=0$.
+> $f=\dfrac{x^3}{18}$: integral $\dfrac29$, $f'(2)=\dfrac23$, $f''(2)=\dfrac23$.
+> Sum $=\dfrac{14}9$.
+! Do not assume $b=c=0$ without checking. The other coefficients show it.
+@ m2604041-3|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|A|=-4$. The determinant of $\mathrm{adj}\left(\left(\mathrm{adj}(2\,\mathrm{adj}A)\right)^{-1}\right)$ is:
+- $\dfrac1{2^{26}}$
+- $\dfrac1{2^{27}}$
+- $\dfrac1{2^{28}}$
+- $\dfrac1{2^{29}}$
+= 3
+~ For order $3$: $|\mathrm{adj}M|=|M|^2$, $|kM|=k^3|M|$ and $|M^{-1}|=\dfrac1{|M|}$. Work from the inside out.
+> $|\mathrm{adj}A|=16$ and $|2\,\mathrm{adj}A|=8\cdot16=2^7$.
+> $|\mathrm{adj}(2\,\mathrm{adj}A)|=2^{14}$, and its inverse has determinant $2^{-14}$.
+> The last adjoint squares it: $2^{-28}$.
+! The number $2$ comes out as $2^3$, not $2$.
+@ m2604041-4|Trigonometry
+Let $A=\dfrac{\sin3^\circ}{\cos9^\circ}+\dfrac{\sin9^\circ}{\cos27^\circ}+\dfrac{\sin27^\circ}{\cos81^\circ}$ and $B=\tan81^\circ-\tan3^\circ$. Then $\dfrac BA$ is:
+- $2$
+- $4$
+- $6$
+- $8$
+= 1
+~ Each term has the form $\dfrac{\sin\theta}{\cos3\theta}=\dfrac12(\tan3\theta-\tan\theta)$.
+> $\tan3\theta-\tan\theta=\dfrac{\sin2\theta}{\cos3\theta\cos\theta}=\dfrac{2\sin\theta}{\cos3\theta}$.
+> The sum telescopes: $A=\dfrac12(\tan81^\circ-\tan3^\circ)$.
+> So $\dfrac BA=2$.
+! Keep the factor $\frac12$.
+@ m2604041-5|Limits and continuity
+At how many points is $f(x)=\min\{2x^2+3,\ 6x\}+|x-1|\cos\left(x^2-\dfrac14\right)$ not differentiable?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ Corners can come only from where the two curves cross and from $|x-1|$.
+> $2x^2+3=6x$ gives $x=\dfrac{3\pm\sqrt3}2$. The slopes $4x$ and $6$ differ there: $2$ corners.
+> At $x=1$ the cosine is $\cos\dfrac34\ne0$, so $|x-1|$ leaves a corner.
+> At the crossing points the other part is smooth, so nothing cancels. Total $3$.
+! If the cosine were zero at $x=1$, that corner would vanish. Check it.
+@ m2604041-6|Matrices and determinants
+How many matrices $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}$ with entries from $\{0,1,2,3,4\}$ satisfy $A^2-4A+3I=O$ and $a+d=4$?
+- $20$
+- $17$
+- $21$
+- $19$
+= 4
+~ By Cayley–Hamilton $A^2-4A+|A|I=O$, so $|A|$ must be $3$.
+> $(a,d)=(1,3)$ or $(3,1)$: $bc=0$, which has $9$ solutions each, so $18$.
+> $(a,d)=(2,2)$: $bc=1$, one solution.
+> $(0,4)$ and $(4,0)$: $bc=-3$, none.
+> Total $19$.
+! $bc=0$ has $9$ solutions from five digits: $5+5-1$.
+@ m2604041-7|Inverse trigonometric functions
+Let $[x]$ be the greatest integer not exceeding $x$. The domain of $\cos^{-1}\left(\dfrac{4x+2[x]}3\right)$ is $[\alpha,\beta]$. Then $12(\alpha+\beta)$ is:
+- $6$
+- $8$
+- $9$
+- $4$
+= 1
+~ Need $-3\le4x+2[x]\le3$. Take each value of $[x]$ in turn.
+> $[x]=0$: $4x\le3$, so $0\le x\le\dfrac34$.
+> $[x]=-1$: $4x\ge-1$, so $-\dfrac14\le x<0$.
+> $[x]=1$ needs $4x\le1$ and $[x]=-2$ needs $4x\ge1$. Both are impossible.
+> Domain $\left[-\dfrac14,\dfrac34\right]$, so $12\cdot\dfrac12=6$.
+! Test each interval against its own range of $x$.
+@ m2604041-8|Differentiation
+If $y=\tan^{-1}\left(\dfrac{3\cos x-4\sin x}{4\cos x+3\sin x}\right)+\tan^{-1}\left(\dfrac x{1+\sqrt{1+x^2}}\right)$, then $\dfrac{dy}{dx}$ at $x=\dfrac{\sqrt3}2$ is:
+- $-\dfrac57$
+- $\dfrac37$
+- $-\dfrac32$
+- $\dfrac57$
+= 1
+~ Simplify both inverse tangents before differentiating.
+> Divide the first by $4\cos x$: it is $\tan^{-1}\dfrac34-x$, with slope $-1$.
+> In the second put $x=\tan t$: it is $\dfrac t2=\dfrac12\tan^{-1}x$, with slope $\dfrac1{2(1+x^2)}$.
+> At $x^2=\dfrac34$: $\dfrac1{2\cdot\frac74}=\dfrac27$.
+> $-1+\dfrac27=-\dfrac57$.
+! $\dfrac{\tan t}{1+\sec t}=\tan\dfrac t2$, not $\tan t$.
+@ m2604041-9|Complex numbers
+A complex number $z$ satisfies $|z+2|=|z-2|$ and $\arg\left(\dfrac{z+3}{z-i}\right)=\dfrac\pi4$. Then $|z|^2$ is:
+- $9$
+- $4$
+- $5$
+- $1$
+= 1
+~ The first condition puts $z$ on the imaginary axis. Put $z=iy$.
+> $\dfrac{3+iy}{i(y-1)}=\dfrac y{y-1}-\dfrac{3i}{y-1}$.
+> Argument $\dfrac\pi4$: both parts are equal and positive, so $y=-3$.
+> Check: $\dfrac{-3}{-4}=\dfrac34$ and $\dfrac{-3}{-4}=\dfrac34$.
+> $|z|^2=9$.
+! Equal parts are not enough. Both must be positive.
+@ m2604041-10|Differential equations
+If $\dfrac{dy}{dx}=(x^2+x+1)(y^2-y+1)$ and $y(0)=\dfrac12$, then $2y(1)-1$ is:
+- $\sqrt3\tan\dfrac{11\sqrt3}{12}$
+- $\sqrt3\tan\dfrac{12\sqrt3}{17}$
+- $\sqrt2\tan\dfrac{11\sqrt3}{12}$
+- $\sqrt2\tan\dfrac{12\sqrt3}{11}$
+= 1
+~ Separate the variables and complete the square in $y$.
+> $\displaystyle\int\dfrac{dy}{\left(y-\frac12\right)^2+\frac34}=\dfrac2{\sqrt3}\tan^{-1}\dfrac{2y-1}{\sqrt3}$.
+> The right side is $\dfrac{x^3}3+\dfrac{x^2}2+x+C$, and $y(0)=\dfrac12$ gives $C=0$.
+> At $x=1$: $\dfrac2{\sqrt3}\tan^{-1}\dfrac{2y-1}{\sqrt3}=\dfrac{11}6$.
+> $2y-1=\sqrt3\tan\dfrac{11\sqrt3}{12}$.
+! Do not lose the factor $\frac2{\sqrt3}$.
+@ m2604041-11|Vectors
+For $R=1,2,\dots,N$ let $\theta_R=\dfrac{(2R-1)\pi}{2N+1}$, $\vec a_R=\tan\theta_R\,\hat i+\hat j$ and $\vec b_R=\hat i-\cot\theta_R\,\hat k$. The value of $\dfrac{\sum|\vec a_R|^2}{\sum|\vec b_R|^2}$ is:
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ The sums are $\sum\sec^2\theta_R$ and $\sum\mathrm{cosec}^2\theta_R$. The ratio is the same for every $N$.
+> The values $\tan^2\theta_R$ are those of $\tan^2\dfrac{k\pi}{2N+1}$, $k=1,\dots,N$.
+> Known sums: $\sum\tan^2=N(2N+1)$ and $\sum\cot^2=\dfrac{N(2N-1)}3$.
+> Adding $N$ to each: $2N(N+1)$ and $\dfrac{2N(N+1)}3$. The ratio is $3$.
+> Quick check with $N=1$: $\theta=60^\circ$, $\dfrac4{4/3}=3$.
+! In the options every value is a number, so testing $N=1$ is a safe and fast way.
+@ m2604041-12|Statistics
+Nine observations are $8,13,a,17,21,51,103,b,67$ with $a>b$. Their mean is $40$, their median is $21$ and their mean deviation about the median is $26$. Then $2a$ is:
+- $130$
+- $131$
+- $51$
+- $40$
+= 2
+~ The mean gives $a+b$. The median shows where $a$ and $b$ lie, and the mean deviation gives $a-b$.
+> $a+b=360-280=80$.
+> For $21$ to be the fifth value, $b\le21\le a$.
+> $\sum|x-21|=9\times26=234$. The known seven give $13+8+4+0+30+82+46=183$.
+> $(a-21)+(21-b)=51$, so $a-b=51$ and $2a=131$.
+! $a$ need not be a whole number.
+@ m2604041-13|Circles
+$P(1,2)$ lies on the circle $x^2+y^2+x-3y=0$. The chords $PR$ and $PS$ are each bisected by the $y$-axis. If the midpoint of $RS$ is $(\alpha,\beta)$, then $6(\alpha+\beta)$ is:
+- $3$
+- $5$
+- $4$
+- $7$
+= 1
+~ If the midpoint has $x=0$, the other end of the chord has $x=-1$.
+> Put $x=-1$: $1+y^2-1-3y=0$, so $y=0$ or $3$.
+> $R$ and $S$ are $(-1,0)$ and $(-1,3)$, with midpoint $\left(-1,\dfrac32\right)$.
+> $6\left(-1+\dfrac32\right)=3$.
+! $\alpha$ is $-1$, not $0$. The $y$-axis holds the midpoints of the chords from $P$.
+@ m2604041-14|Permutations and combinations
+How many functions from $\{1,2,3,4\}$ to $\{a,b,c\}$ are not onto?
+- $48$
+- $45$
+- $51$
+- $35$
+= 2
+~ Subtract the onto functions from all functions.
+> All functions: $3^4=81$.
+> Onto: $3^4-3\cdot2^4+3\cdot1=36$.
+> Not onto: $81-36=45$.
+! $3\cdot2^4=48$ counts the three constant functions twice.
+@ m2604041-15|Permutations and combinations
+Four boys and three girls stand in a row so that the three girls are not all together. The number of arrangements is:
+- $4430$
+- $4445$
+- $4320$
+- $4431$
+= 3
+~ Subtract the arrangements with the three girls in one block.
+> All: $7!=5040$.
+> Girls together: $5!\times3!=720$.
+> $5040-720=4320$.
+! Two girls may still stand side by side. This is not the same as no two girls together.
+@ m2604041-16|Conic sections
+The latus rectum of $y^2=4kx$ is also a latus rectum of the ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ of eccentricity $e$. Then $e^2+2\sqrt2$ is:
+- $2$
+- $3$
+- $4$
+- $\dfrac32$
+= 2
+~ The two curves share a focus and the length of the latus rectum.
+> Focus: $k=ae$. Length: $4k=\dfrac{2b^2}a=2a(1-e^2)$.
+> $2e=1-e^2$, so $e=\sqrt2-1$.
+> $e^2=3-2\sqrt2$, so the value is $3$.
+! Reject $e=-1-\sqrt2$.
+@ m2604041-17|Coordinate geometry
+Lines $L_1:y=x$ and $L_2:y=-3x$ have $L_3$ as the bisector of their obtuse angle. The line $x=-3$ meets $L_1$, $L_2$, $L_3$ at $A$, $B$, $C$. Then $\dfrac{BC^2}{AC^2}$ is:
+- $4$
+- $5$
+- $6$
+- $7$
+= 2
+~ All three lines pass through $O$. A bisector of the angle at $O$ cuts $AB$ in the ratio of the sides.
+> $A=(-3,-3)$ and $B=(-3,9)$.
+> $OA^2=18$ and $OB^2=90$.
+> $\dfrac{BC^2}{AC^2}=\dfrac{OB^2}{OA^2}=5$.
+! Both the inner and the outer bisector divide $AB$ in this ratio, so you need not decide which one is $L_3$.
+@ m2604041-18|Probability
+A fair coin is tossed $8$ times. Let $p$ be the probability of exactly $3$ heads in the first $6$ tosses and exactly $2$ tails in the last $5$ tosses. Find $64p$.
+= 7
+~ Tosses $4,5,6$ belong to both groups. Split by the number $k$ of heads in them.
+> The first three tosses need $3-k$ heads. Tosses $7,8$ need $2-(3-k)=k-1$ tails.
+> $k=1$: $3\cdot3\cdot1=9$. $k=2$: $3\cdot3\cdot2=18$. $k=3$: $1\cdot1\cdot1=1$.
+> $p=\dfrac{28}{256}$, so $64p=7$.
+! The two events are not independent, as they share three tosses.
+@ m2604041-19|Quadratic equations
+The solution set of $|x^2+x-9|=|x|+|x^2-9|$ is $[\alpha,\beta]\cup[\gamma,\infty)$. Then $\alpha^2+\beta^2+\gamma^2$ is:
+- $9$
+- $18$
+- $36$
+- $72$
+= 2
+~ $|u+v|=|u|+|v|$ holds exactly when $uv\ge0$.
+> Here $u=x$ and $v=x^2-9$, so $x(x-3)(x+3)\ge0$.
+> Solution: $[-3,0]\cup[3,\infty)$.
+> $9+0+9=18$.
+! $uv=0$ is allowed, so the end points count.
+@ p2604041-1|Errors and measurement
+The circular scale of a screw gauge has $100$ divisions. Five full turns move the screw $2.5$ mm. The least count in mm is:
+- $1\times10^{-2}$
+- $1\times10^{-3}$
+- $5\times10^{-2}$
+- $5\times10^{-3}$
+= 4
+~ Least count is pitch divided by the number of circular divisions.
+> Pitch $=\dfrac{2.5}5=0.5$ mm.
+> Least count $=\dfrac{0.5}{100}=5\times10^{-3}$ mm.
+! Find the pitch for one turn first.
+@ p2604041-2|Mechanical properties of fluids
+The bulk modulus of water is $2.1\times10^9$ N/m². A pressure rise of $6.3\times10^7$ N/m² lowers its volume by:
+- $2\%$
+- $3\%$
+- $6\%$
+- $4\%$
+= 2
+~ The fractional fall in volume is $\dfrac{\Delta P}B$.
+> $\dfrac{6.3\times10^7}{2.1\times10^9}=0.03$.
+> This is $3\%$.
+! Multiply by $100$ only once.
+@ p2604041-3|Laws of motion
+A block takes $50\%$ longer to slide down a rough $45^\circ$ incline than down a smooth one of the same size. It starts from rest both times. The coefficient of kinetic friction is:
+- $\dfrac34$
+- $\dfrac23$
+- $\dfrac59$
+- $\dfrac49$
+= 3
+~ For the same distance from rest, $a\propto\dfrac1{t^2}$.
+> Smooth: $g\sin45^\circ$. Rough: $g(\sin45^\circ-\mu\cos45^\circ)$.
+> Ratio: $1-\mu=\dfrac1{(1.5)^2}=\dfrac49$.
+> $\mu=\dfrac59$.
+! $50\%$ more time means $t'=\frac32t$.
+@ p2604041-4|Atoms and nuclei
+Two nuclei of mass number $3$ join one of mass number $4$ to form a nucleus of mass number $10$. The binding energies per nucleon are $5.6$, $7.4$ and $6.1$ MeV for $A=3$, $4$ and $10$. The size of the energy change, $|\Delta M|c^2$, in MeV is:
+- $6.9$
+- $7.9$
+- $2.2$
+- $4.3$
+= 3
+~ The energy change is the difference between the total binding energies.
+> Before: $2(3\times5.6)+4\times7.4=33.6+29.6=63.2$ MeV.
+> After: $10\times6.1=61$ MeV.
+> Difference $=2.2$ MeV. The product is less tightly bound, so this energy must be supplied.
+! Multiply each value by the number of nucleons before comparing.
+@ p2604041-5|Rotational motion
+A solid sphere of mass $M$ and radius $R$ is cut in two. The smaller part, of mass $\dfrac M8$, is recast as a solid sphere with moment of inertia $I_1$ about a diameter. The rest is made into a thin disc of radius $2R$ with moment of inertia $I_2$ about a diameter. Then $\dfrac{I_2}{I_1}$ is:
+- $35$
+- $70$
+- $140$
+- $210$
+= 2
+~ The same material means the radius of the small sphere follows from its mass.
+> $r^3=\dfrac{R^3}8$, so $r=\dfrac R2$.
+> $I_1=\dfrac25\cdot\dfrac M8\cdot\dfrac{R^2}4=\dfrac{MR^2}{80}$.
+> $I_2=\dfrac14\cdot\dfrac{7M}8\cdot4R^2=\dfrac78MR^2$.
+> Ratio $=70$.
+! About a diameter a disc has $\frac14mr^2$, not $\frac12mr^2$.
+@ p2604041-6|Motion in a plane
+Two projectiles leave level ground at the same speed, at $15^\circ$ and $30^\circ$ to the horizontal. Their ranges are in the ratio $1:x$. Then $x$ is:
+- $\sqrt2$
+- $\sqrt3$
+- $2\sqrt5$
+- $\dfrac1{\sqrt2}$
+= 2
+~ Range $=\dfrac{u^2\sin2\theta}g$.
+> Ratio $=\sin30^\circ:\sin60^\circ=\dfrac12:\dfrac{\sqrt3}2$.
+> $x=\sqrt3$.
+! Double the angles before taking the sine.
+@ p2604041-7|Wave optics
+Light of wavelength $\lambda$ passes through a slit of width $a$ onto a screen at a large distance $D$. The distance between the first and third minima on one side of the centre is:
+- $\dfrac{D\lambda}a$
+- $\dfrac{1.5D\lambda}a$
+- $\dfrac{2D\lambda}a$
+- $\dfrac{3D\lambda}a$
+= 3
+~ Minima of a single slit lie at $y_n=\dfrac{n\lambda D}a$.
+> $y_3-y_1=\dfrac{(3-1)\lambda D}a=\dfrac{2\lambda D}a$.
+! $n\lambda$ gives minima here, unlike the double slit, where it gives maxima.
+@ p2604041-8|Mechanical properties of solids
+Wire A has length $0.314$ m and Young's modulus $2\times10^{10}$ N/m². Wire B has twice the length and twice the modulus. Both have radius $0.2$ mm. They are joined end to end and hung with $0.8$ kg at the free end. With $g=10$ m/s² and light wires, the total stretch in mm is about:
+- $3$
+- $2$
+- $1.9$
+- $1$
+= 2
+~ Both wires carry the same tension. Add the stretches $\dfrac{FL}{AY}$.
+> $A=\pi(2\times10^{-4})^2=1.256\times10^{-7}$ m².
+> Wire A: $\dfrac{8\times0.314}{1.256\times10^{-7}\times2\times10^{10}}=10^{-3}$ m.
+> Wire B has the same $\dfrac LY$, so it also stretches $1$ mm.
+> Total $2$ mm.
+! In series the full load acts on each wire. Do not share it.
+@ p2604041-9|Kinetic theory
+Two ideal gases at $(P_1,V_1,T_1)$ and $(P_2,V_2,T_2)$ are mixed. The mixture has pressure $P$ and volume $V$. Its temperature is:
+- $\dfrac{T_1+T_2}2$
+- $\dfrac{T_1T_2PV}{T_2P_1V_1+T_1P_2V_2}$
+- $\dfrac{T_2P_1V_1+T_1P_2V_2}{T_1T_2PV}$
+- $\dfrac{|T_1-T_2|}2$
+= 2
+~ The number of moles does not change on mixing.
+> $\dfrac{PV}T=\dfrac{P_1V_1}{T_1}+\dfrac{P_2V_2}{T_2}$.
+> $\dfrac{PV}T=\dfrac{P_1V_1T_2+P_2V_2T_1}{T_1T_2}$.
+> Invert: $T=\dfrac{T_1T_2PV}{T_2P_1V_1+T_1P_2V_2}$.
+! Check the units: one of the choices is the reciprocal of a temperature.
+@ p2604041-10|Kinetic theory
+An ideal gas follows $P=\dfrac{P_0}{1+\left(V_0/V\right)^2}$. Two samples of $2$ moles each are on this curve, A at volume $V_0$ and B at volume $3V_0$. The difference $T_B-T_A$ is:
+- $\dfrac{9P_0V_0}{8R}$
+- $\dfrac{11P_0V_0}{10R}$
+- $\dfrac{7P_0V_0}{6R}$
+- $\dfrac{13P_0V_0}{11R}$
+= 2
+~ Find each pressure from the curve, then use $PV=2RT$.
+> A: $P=\dfrac{P_0}2$, so $T_A=\dfrac{P_0V_0}{4R}$.
+> B: $P=\dfrac9{10}P_0$, so $T_B=\dfrac{27P_0V_0}{20R}$.
+> $T_B-T_A=\dfrac{27-5}{20}\cdot\dfrac{P_0V_0}R=\dfrac{11P_0V_0}{10R}$.
+! There are $2$ moles in each sample.
+@ p2604041-11|Current electricity
+A voltmeter of resistance $x\ \Omega$ reads up to $20$ V. To make it read up to $30$ V, connect:
+- $\dfrac x2\ \Omega$ in series
+- $\dfrac x2\ \Omega$ in parallel
+- $x\ \Omega$ in series
+- $2x\ \Omega$ in parallel
+= 1
+~ At full scale the current stays $\dfrac{20}x$. The extra $10$ V must drop across a series resistor.
+> $\dfrac{20}x\,(x+R)=30$.
+> $R=\dfrac x2$.
+! A parallel resistor extends an ammeter's range, not a voltmeter's.
+@ p2604041-12|Capacitors
+An air capacitor stays joined to a battery while its plates are pulled apart at constant speed. When the gap is $x$, the rate of change of its stored energy varies as $x^\alpha$. Then $\alpha$ is:
+- $-2$
+- $1$
+- $-1$
+- $2$
+= 1
+~ The voltage is fixed, so use $U=\dfrac12CV^2$.
+> $U=\dfrac{\varepsilon_0AV^2}{2x}$.
+> $\dfrac{dU}{dt}=-\dfrac{\varepsilon_0AV^2}{2x^2}\,v$.
+> So it varies as $x^{-2}$.
+! With the battery removed the charge is fixed, and the rate would not depend on $x$.
+@ p2604041-13|Moving charges and magnetism
+A flat coil of $200$ turns is wound evenly from an inner radius of $3$ cm to an outer radius of $6$ cm. It carries $20$ mA. Its magnetic moment is $\alpha\times10^{-2}$ A m². Then $\alpha$ is about:
+- $4.4$
+- $2.64$
+- $3.25$
+- $1.2$
+= 2
+~ Add $I\pi r^2$ over all turns. The turns per unit width are $\dfrac N{b-a}$.
+> $M=\dfrac{NI\pi}{b-a}\displaystyle\int_a^br^2dr=\dfrac{\pi NI}3(a^2+ab+b^2)$.
+> $=\dfrac{\pi\times200\times0.02}3\times63\times10^{-4}=2.64\times10^{-2}$ A m².
+! Using the mean radius $4.5$ cm gives $2.54$, which is only approximate.
+@ p2604041-14|Wave optics
+A telescope just separates two stars $5\times10^{-7}$ rad apart in light of wavelength $500$ nm. The diameter of its objective in cm is:
+- $61$
+- $122$
+- $244$
+- $305$
+= 2
+~ The limit of resolution is $\theta=\dfrac{1.22\lambda}D$.
+> $D=\dfrac{1.22\times5\times10^{-7}}{5\times10^{-7}}=1.22$ m.
+> $=122$ cm.
+! $D$ is the diameter. Half of it is the radius.
+@ p2604041-15|Work, energy and power
+Forces $(2\hat i+3\hat j+4\hat k)$ N and $(3\hat i-\hat j-2\hat k)$ N act together on a $1$ kg block, which moves $25$ m along $3\hat i-4\hat j$. Find the work done by the two forces in joules.
+= 35
+~ Add the forces, then take the dot product with the displacement vector.
+> Net force $=5\hat i+2\hat j+2\hat k$.
+> Displacement $=25\cdot\dfrac{3\hat i-4\hat j}5=15\hat i-20\hat j$.
+> $W=75-40=35$ J.
+! Turn the direction into a unit vector first.
+@ p2604041-16|Mechanical properties of fluids
+A soap solution has surface tension $3.5\times10^{-2}$ N/m. The work needed to blow a bubble from radius $1$ cm to $2$ cm is $\alpha\times10^{-6}$ J. With $\pi=\dfrac{22}7$, find $\alpha$.
+= 264
+~ A bubble has two surfaces, so $W=T\times8\pi(r_2^2-r_1^2)$.
+> $r_2^2-r_1^2=3\times10^{-4}$ m².
+> $W=0.035\times8\times\dfrac{22}7\times3\times10^{-4}=2.64\times10^{-4}$ J.
+> $\alpha=264$.
+! One surface only gives $132$. That is the case of a drop.
+@ p2604041-17|Work, energy and power
+A force $\vec F=(2t\,\hat i+6t^2\,\hat j)$ N acts on a $2$ kg body that starts from rest at $t=0$. Find the power delivered at $t=2$ s in watts.
+= 200
+~ Power is $\vec F\cdot\vec v$. Get the velocity by integrating the acceleration.
+> $\vec a=t\,\hat i+3t^2\,\hat j$, so $\vec v=\dfrac{t^2}2\hat i+t^3\hat j$.
+> At $t=2$: $\vec v=2\hat i+8\hat j$ and $\vec F=4\hat i+24\hat j$.
+> $P=8+192=200$ W.
+! Divide by the mass before integrating.
+@ p2604041-18|Alternating current
+A series $LCR$ circuit has $R=100\ \Omega$ and power factor $0.5$. The inductive and capacitive reactances differ by $\sqrt3\,a\ \Omega$. Find $a$.
+= 100
+~ The power factor is $\cos\phi$, and $\tan\phi=\dfrac{|X_L-X_C|}R$.
+> $\cos\phi=\dfrac12$ gives $\phi=60^\circ$.
+> $|X_L-X_C|=100\sqrt3\ \Omega$, so $a=100$.
+! $\cos\phi=\frac RZ$, so $Z=200\ \Omega$. That is not the difference asked for.
+@ c2604041-1|Atomic structure
+For a hydrogen-like species, the wavenumber of the first Balmer line divided by that of the first Brackett line is:
+- $\dfrac1{0.09}$
+- $\dfrac{0.81}5$
+- $\dfrac5{0.81}$
+- $0.09$
+= 3
+~ $\bar\nu=RZ^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$. The first line has $n_2=n_1+1$.
+> Balmer: $\dfrac14-\dfrac19=\dfrac5{36}$.
+> Brackett: $\dfrac1{16}-\dfrac1{25}=\dfrac9{400}$.
+> Ratio $=\dfrac5{36}\times\dfrac{400}9=\dfrac{500}{81}=\dfrac5{0.81}$.
+! The Brackett series ends at $n=4$. Paschen ends at $3$.
+@ c2604041-2|Chemical kinetics
+For a first order reaction $\mathrm{R\to P}$ with rate constant $k$, the fraction of R that has reacted by time $t$ is:
+- $1-e^{-kt}$
+- $1+e^{-kt}$
+- $1-e^{kt}$
+- $e^{-kt}$
+= 1
+~ First order decay: $[\mathrm R]=[\mathrm R]_0e^{-kt}$.
+> Fraction left: $e^{-kt}$.
+> Fraction reacted: $1-e^{-kt}$.
+! Check at $t=0$: the fraction reacted must be zero.
+@ c2604041-3|Equilibrium
+For $\mathrm{A+B\rightleftharpoons C}$, $K_p=2.7\times10^{-5}$. For $\mathrm{\tfrac13A+\tfrac13B\rightleftharpoons\tfrac13C}$ at the same temperature, $K_p$ is:
+- $3\times10^{-3}$
+- $\dfrac13\times10^{-3}$
+- $9\times10^{-3}$
+- $3\times10^{-2}$
+= 4
+~ Multiplying an equation by $n$ raises $K$ to the power $n$.
+> New $K_p=(2.7\times10^{-5})^{1/3}=(27\times10^{-6})^{1/3}$.
+> $=3\times10^{-2}$.
+! Do not divide $K$ by $3$.
+@ c2604041-4|Mole concept
+A sample of $\mathrm{SO_2}$ occupies $1.479$ L at STP, where the molar volume is $22.7$ L/mol. The number of molecules and the number of moles are about:
+- $3.92\times10^{22}$ and $0.065$
+- $3.92\times10^{23}$ and $0.65$
+- $1.96\times10^{22}$ and $0.033$
+- $1.96\times10^{23}$ and $0.33$
+= 1
+~ Divide the volume by the molar volume, then multiply by Avogadro's number.
+> $n=\dfrac{1.479}{22.7}=0.0652$ mol.
+> $N=0.0652\times6.022\times10^{23}=3.92\times10^{22}$.
+! STP now means $1$ bar and $273.15$ K, so $22.7$ L, not $22.4$ L.
+@ c2604041-5|Chemical thermodynamics
+Statement I: for an ideal gas $C_V$ is always greater than $C_P$.
+Statement II: when heat is given at constant volume, no expansion work is done, so the heat goes into random molecular motion and shows up as a rise in temperature.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ $C_P-C_V=R$ for an ideal gas.
+> So $C_P>C_V$ and I is false.
+> At constant volume $w=0$, so $q=\Delta U$, and the temperature rises. II is true.
+! At constant pressure some heat is used for expansion. That is why $C_P$ is larger.
+@ c2604041-6|Periodic properties
+The ion $\mathrm{X^-}$ has $45$ neutrons and $36$ electrons. The mass number of X, its period, and its physical state at room temperature are:
+- $80$, period $3$, liquid
+- $35$, period $3$, gas
+- $80$, period $4$, liquid
+- $127$, period $5$, solid
+= 3
+~ The ion has one more electron than protons.
+> $Z=36-1=35$, which is bromine.
+> $A=35+45=80$.
+> Bromine is in period $4$ and is a liquid.
+! $36$ is the number of electrons, not the atomic number.
+@ c2604041-7|Atomic structure
+A correct set of quantum numbers $(n,l,m,s)$ for the $19$th electron of a chromium atom is:
+- $3,\ 2,\ 1,\ +\frac12$
+- $4,\ 0,\ 0,\ +\frac12$
+- $2,\ 1,\ 1,\ -\frac12$
+- $3,\ 2,\ 0,\ 0$
+= 2
+~ After the argon core of $18$ electrons, the next one enters $4s$.
+> $4s$ has lower $n+l$ than $3d$: $4$ against $5$.
+> So $n=4$, $l=0$, $m=0$, $s=+\dfrac12$.
+! Spin can only be $+\frac12$ or $-\frac12$, never $0$.
+@ c2604041-8|Coordination compounds
+Match each complex with its spin-only magnetic moment in BM.
+(A) $[\mathrm{Cr(H_2O)_6}]^{3+}$, (B) $[\mathrm{Cu(H_2O)_6}]^{2+}$, (C) $[\mathrm{Mn(H_2O)_6}]^{2+}$, (D) $[\mathrm{Co(H_2O)_6}]^{3+}$
+(P) $1.73$, (Q) $3.87$, (R) $0$, (S) $5.92$
+- A-Q, B-P, C-S, D-R
+- A-P, B-Q, C-S, D-R
+- A-P, B-Q, C-R, D-S
+- A-Q, B-S, C-P, D-R
+= 1
+~ Count unpaired electrons and use $\mu=\sqrt{n(n+2)}$.
+> $\mathrm{Cr^{3+}}$ $d^3$: $3.87$. $\mathrm{Cu^{2+}}$ $d^9$: $1.73$. $\mathrm{Mn^{2+}}$ $d^5$: $5.92$.
+> $\mathrm{Co^{3+}}$ $d^6$ is low spin with water, so its moment is $0$.
+! $\mathrm{Co^{3+}}$ pairs its electrons even with water. Fluoride is the common exception.
+@ c2604041-9|d- and f-block elements
+Which statements are correct?
+(A) The Cr–O–Cr angle in $\mathrm{Cr_2O_7^{2-}}$ is $126^\circ$.
+(B) $\mathrm{Na_2Cr_2O_7}$ is used as a primary standard.
+(C) $\mathrm{K_2Cr_2O_7}$ oxidises $\mathrm{Fe^{2+}}$ to $\mathrm{Fe^{3+}}$ in acid.
+(D) $\mathrm{CrO_4^{2-}}$ and $\mathrm{Cr_2O_7^{2-}}$ change into each other when the pH is changed.
+- A, C and D only
+- B, C and D only
+- A, B and C only
+- A, B and D only
+= 1
+~ A primary standard must be easy to weigh exactly. The sodium salt takes up moisture.
+> B is false: $\mathrm{K_2Cr_2O_7}$ is the primary standard.
+> A is the known bond angle. C is the usual titration reaction.
+> D: acid gives orange dichromate, alkali gives yellow chromate.
+! Potassium and sodium dichromate differ in this use, although their chemistry is alike.
+@ c2604041-10|Haloalkanes and haloarenes
+Match each reaction with its reagent.
+(A) Finkelstein, (B) Swarts, (C) Fittig, (D) Sandmeyer
+(P) $\mathrm{NaI}$ in acetone, (Q) $\mathrm{Na}$ in dry ether, (R) $\mathrm{Cu_2Cl_2/HCl}$, (S) $\mathrm{SbF_3}$
+- A-S, B-Q, C-P, D-R
+- A-P, B-S, C-Q, D-R
+- A-S, B-Q, C-R, D-P
+- A-Q, B-P, C-S, D-R
+= 2
+~ Two are halogen exchanges, one joins rings, and one replaces a diazonium group.
+> Finkelstein makes iodides with $\mathrm{NaI}$. Swarts makes fluorides with metal fluorides.
+> Fittig joins two aryl halides with sodium.
+> Sandmeyer turns a diazonium salt into an aryl chloride with $\mathrm{Cu_2Cl_2}$.
+! Swarts and Finkelstein are easy to swap. Swarts is for fluorine.
+@ c2604041-11|Organic analysis
+The correct order of decreasing electron-withdrawing ($-I$) effect is:
+- $\mathrm{{-}CN>{-}NO_2>{-}I>{-}COOH}$
+- $\mathrm{{-}NO_2>{-}CN>{-}COOH>{-}I}$
+- $\mathrm{{-}COOH>{-}CN>{-}I>{-}NO_2}$
+- $\mathrm{{-}I>{-}COOH>{-}NO_2>{-}CN}$
+= 2
+~ The standard order of the $-I$ effect is $\mathrm{NO_2>CN>COOH>F>Cl>Br>I}$.
+> In $\mathrm{{-}NO_2}$ the nitrogen carries a positive charge, so it pulls most strongly.
+> Iodine is the least electronegative halogen and comes last here.
+! A halogen is not always stronger than a group with multiple bonds.
+@ c2604041-12|Biomolecules
+Statement I: maltose is a non-reducing sugar.
+Statement II: lactose is a reducing sugar.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A disaccharide is reducing if one ring can still open to a free aldehyde group.
+> Maltose is joined C1 to C4, so the second glucose has a free C1. It is reducing, and I is false.
+> Lactose also has a free C1 in its glucose unit. II is true.
+! Sucrose is the non-reducing one: both anomeric carbons are tied up.
+@ c2604041-13|Biomolecules
+Match each amino acid with its one-letter code.
+(A) Arginine, (B) Lysine, (C) Aspartic acid, (D) Glutamic acid
+(P) K, (Q) R, (R) D, (S) E
+- A-P, B-Q, C-R, D-S
+- A-Q, B-P, C-R, D-S
+- A-Q, B-P, C-S, D-R
+- A-R, B-S, C-P, D-Q
+= 2
+~ These four codes do not match the first letters of the names.
+> Arginine is R and lysine is K. Both are basic.
+> Aspartic acid is D and glutamic acid is E. Both are acidic.
+! A stands for alanine, L for leucine and G for glycine.
+@ c2604041-14|Redox reactions
+One mole each of $\mathrm{FeC_2O_4}$, $\mathrm{FeSO_4}$, $\mathrm{Fe_2(C_2O_4)_3}$ and $\mathrm{Fe_2(SO_4)_3}$ is oxidised completely by acidified $\mathrm{KMnO_4}$. How many moles of $\mathrm{KMnO_4}$ are needed in all?
+= 2
+~ Count the electrons lost. $\mathrm{Fe^{2+}}$ gives one and each $\mathrm{C_2O_4^{2-}}$ gives two.
+> $\mathrm{FeC_2O_4}$: $1+2=3$. $\mathrm{FeSO_4}$: $1$.
+> $\mathrm{Fe_2(C_2O_4)_3}$: $3\times2=6$. $\mathrm{Fe_2(SO_4)_3}$: $0$.
+> Total $10$. Each $\mathrm{MnO_4^-}$ takes $5$, so $2$ moles.
+! In $\mathrm{Fe_2(C_2O_4)_3}$ the iron is already $+3$.
+@ c2604041-15|Solutions
+A non-volatile non-electrolyte is dissolved in $40$ g of a solvent. The vapour pressure falls from $760$ to $750$ torr. The boiling point rises from $319.5$ K to $320$ K, and $K_b=0.3$ K kg/mol. Find the number of moles of solvent.
+= 5
+~ The boiling point gives the moles of solute. The vapour pressure then gives the moles of solvent.
+> Molality $=\dfrac{0.5}{0.3}=\dfrac53$ mol/kg, so solute $=\dfrac53\times0.04=\dfrac1{15}$ mol.
+> $\dfrac{p^\circ-p}p=\dfrac{n_2}{n_1}$: $\dfrac{10}{750}=\dfrac1{75}$.
+> $n_1=75\times\dfrac1{15}=5$ mol.
+! Divide by $p$, not $p^\circ$, when you use $\frac{n_2}{n_1}$ exactly.
+@ c2604041-16|Equilibrium
+$5$ mL of $0.1$ M $\mathrm{NH_3}$ is mixed with $250$ mL of $0.1$ M $\mathrm{NH_4Cl}$ at $25^\circ$C. Given $pK_b(\mathrm{NH_3})=4.74$ and $\log5=0.7$, find the pH to two decimal places.
+= 7.56
+~ This is a basic buffer: $pOH=pK_b+\log\dfrac{[\text{salt}]}{[\text{base}]}$.
+> Moles: salt $25$ mmol, base $0.5$ mmol. The ratio is $50$.
+> $\log50=1.7$, so $pOH=6.44$.
+> $pH=14-6.44=7.56$.
+! Use moles in the mixture, not the equal starting concentrations.
+@ c2604041-17|Chemical bonding
+Find the total number of lone pairs and $\sigma$ bond pairs on xenon in $\mathrm{XeO_6^{4-}}$.
+= 6
+~ Each Xe–O link, single or double, has one $\sigma$ bond.
+> Six oxygen atoms give $6$ $\sigma$ bond pairs.
+> Xe is in the $+8$ state, so all eight of its valence electrons are used and there is no lone pair.
+> Total $=6$. The ion is octahedral.
+! Do not count the $\pi$ bonds.
+@ c2604041-18|Organic analysis
+An organic compound contains only C, H and Br. In the Carius method $2$ g of it gives $3.36$ g of $\mathrm{AgBr}$ (molar mass $188$ g/mol). It has $26.7\%$ carbon. Find the number of carbon atoms in its empirical formula.
+= 5
+~ Find the percentage of bromine, take hydrogen by difference, then compare moles.
+> Br: $\dfrac{80}{188}\times\dfrac{3.36}2\times100=71.5\%$. H: $100-26.7-71.5=1.8\%$.
+> Moles in $100$ g: C $2.23$, H $1.8$, Br $0.89$.
+> Ratio $2.5:2:1=5:4:2$, so the formula is $\mathrm{C_5H_4Br_2}$.
+! $2.5$ must not be rounded to $2$ or $3$. Double the whole ratio.

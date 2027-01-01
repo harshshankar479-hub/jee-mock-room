@@ -1,0 +1,460 @@
+# JEE Main 2024 · 9 Apr, Shift 1
+@ m2404091-1|Indefinite integration
+If $\displaystyle\int\dfrac{2-\tan x}{3+\tan x}\,dx=\alpha x+\beta\log_e|3\cos x+\sin x|+C$, then $\alpha+\beta$ is:
+- $1$
+- $\dfrac12$
+- $\dfrac32$
+- $2$
+= 1
+~ Write the top as a mix of the bottom and its derivative.
+> In sines and cosines the integrand is $\dfrac{2\cos x-\sin x}{3\cos x+\sin x}$.
+> Let $2\cos x-\sin x=\alpha(3\cos x+\sin x)+\beta(-3\sin x+\cos x)$.
+> $3\alpha+\beta=2$ and $\alpha-3\beta=-1$, so $\alpha=\beta=\dfrac12$.
+> The sum is $1$.
+! The derivative of $3\cos x+\sin x$ is $-3\sin x+\cos x$. Watch the signs.
+@ m2404091-2|Differentiation
+Let $f(x)=3ax^3+bx^2+cx+41$ with $f(1)=41$, $f'(1)=2$ and $f''(1)=4$. Find $a^2+b^2+c^2$.
+= 8
+~ The three conditions give three linear equations.
+> $3a+b+c=0$, $9a+2b+c=2$, $18a+2b=4$.
+> From the last, $b=2-9a$. Then the first gives $c=6a-2$.
+> The second becomes $9a+4-18a+6a-2=2$, so $a=0$, $b=2$, $c=-2$.
+> $0+4+4=8$.
+! $a=0$ is a valid answer. The cubic term simply drops out.
+@ m2404091-3|Number theory
+Find the remainder when $428^{2024}$ is divided by $21$.
+= 1
+~ Reduce the base first, then look for a power that leaves remainder $1$.
+> $428=21\times20+8$, so the base acts like $8$.
+> $8^2=64=21\times3+1$, so $8^2$ leaves $1$.
+> $8^{2024}=(8^2)^{1012}$ leaves $1$.
+! Do not expand with $428=420+8$ term by term. Only the last term matters.
+@ m2404091-4|Inverse trigonometric functions
+The domain of $\sin^{-1}\left(\dfrac{x-1}{2x+3}\right)$ is $\mathbb R-(\alpha,\beta)$. Find $12\alpha\beta$.
+= 32
+~ Need $|x-1|\le|2x+3|$ with $2x+3\ne0$.
+> Squaring: $(2x+3)^2-(x-1)^2\ge0$, that is $(3x+2)(x+4)\ge0$.
+> So $x\le-4$ or $x\ge-\dfrac23$. The point $x=-\dfrac32$ is already left out.
+> $\alpha\beta=\dfrac83$ and $12\alpha\beta=32$.
+! Do not cross-multiply by $2x+3$ without thinking about its sign.
+@ m2404091-5|Trigonometry
+For $\theta\in[0,2\pi]$ with $\cos\theta\cos(60^\circ-\theta)\cos(60^\circ+\theta)\le\dfrac18$, take the values of $\theta$ at which $\cos3\theta$ is as large as this condition allows. Their sum is:
+- $6\pi$
+- $4\pi$
+- $9\pi$
+- $8\pi$
+= 1
+~ The product is $\dfrac14\cos3\theta$.
+> So $\cos3\theta\le\dfrac12$, and its greatest allowed value is $\dfrac12$.
+> $3\theta=2k\pi\pm\dfrac\pi3$ gives six values: $\dfrac\pi9,\dfrac{5\pi}9,\dfrac{7\pi}9,\dfrac{11\pi}9,\dfrac{13\pi}9,\dfrac{17\pi}9$.
+> Their sum is $\dfrac{54\pi}9=6\pi$.
+! $\cos3\theta=1$ breaks the condition.
+@ m2404091-6|Coordinate geometry
+A line through $(3,5)$ cuts the positive $x$-axis and the positive $y$-axis. Find the least area of the triangle it makes with the axes.
+= 30
+~ Use intercept form with $\dfrac3a+\dfrac5b=1$ and the AM–GM inequality.
+> $1=\dfrac3a+\dfrac5b\ge2\sqrt{\dfrac{15}{ab}}$, so $ab\ge60$.
+> Area $=\dfrac{ab}2\ge30$.
+> Equality at $a=6$, $b=10$.
+! The point $(3,5)$ is then the midpoint of the part cut off by the axes.
+@ m2404091-7|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $x^2+2\sqrt2\,x-1=0$. The equation with roots $\alpha^4+\beta^4$ and $\dfrac1{10}(\alpha^6+\beta^6)$ is:
+- $x^2-195x+9506=0$
+- $x^2-195x+9466=0$
+- $x^2-180x+9506=0$
+- $x^2-190x+9466=0$
+= 1
+~ Build up the power sums from $\alpha+\beta=-2\sqrt2$ and $\alpha\beta=-1$.
+> $\alpha^2+\beta^2=8+2=10$.
+> $\alpha^4+\beta^4=100-2=98$.
+> $\alpha^6+\beta^6=10^3-3(1)(10)=970$, so the other root is $97$.
+> Sum $195$, product $98\times97=9506$.
+! $\alpha\beta=-1$, so $-2\alpha\beta=+2$.
+@ m2404091-8|Circles
+A circle with centre $(\alpha,\beta)$ passes through $(0,0)$ and $(0,1)$ and touches the circle $x^2+y^2=9$. Find $4(\alpha^4+\beta^4)$, as a decimal.
+= 16.25
+~ The circle passes through the centre of the larger one, so it touches from inside and its radius is half of $3$.
+> Distance between centres $=r$ (it passes through the origin) and also $=3-r$. So $r=\dfrac32$.
+> Equal distances from $(0,0)$ and $(0,1)$ give $\beta=\dfrac12$.
+> $\alpha^2=\dfrac94-\dfrac14=2$.
+> $4\left(4+\dfrac1{16}\right)=16.25$.
+! Outside touching is impossible, since the origin is inside the large circle.
+@ m2404091-9|Binomial theorem
+The coefficient of $x^{70}$ in $x^2(1+x)^{98}+x^3(1+x)^{97}+\dots+x^{46}(1+x)^{54}$ is:
+- ${}^{99}C_{68}-{}^{54}C_{23}$
+- ${}^{99}C_{70}-{}^{54}C_{24}$
+- ${}^{100}C_{68}-{}^{54}C_{23}$
+- ${}^{99}C_{68}-{}^{55}C_{24}$
+= 1
+~ The sum is a geometric series with ratio $\dfrac x{1+x}$.
+> There are $45$ terms, and $1-\dfrac x{1+x}=\dfrac1{1+x}$.
+> Sum $=x^2(1+x)^{99}\left[1-\left(\dfrac x{1+x}\right)^{45}\right]=x^2(1+x)^{99}-x^{47}(1+x)^{54}$.
+> Coefficient of $x^{70}$: ${}^{99}C_{68}-{}^{54}C_{23}$.
+! Subtract the powers $2$ and $47$ that stand outside the brackets.
+@ m2404091-10|Conic sections
+Let $f(x)=x^2+9$ and $g(x)=\dfrac x{x-9}$. Put $a=f(g(10))$ and $b=g(f(3))$. The ellipse $\dfrac{x^2}a+\dfrac{y^2}b=1$ has eccentricity $e$ and latus rectum of length $\ell$. Find $8e^2+\ell^2$.
+= 8
+~ Here $a$ and $b$ are the squares of the semi-axes.
+> $g(10)=10$, so $a=109$. $f(3)=18$, so $b=2$.
+> $e^2=1-\dfrac2{109}=\dfrac{107}{109}$.
+> $\ell=\dfrac{2b}{\sqrt a}=\dfrac4{\sqrt{109}}$, so $\ell^2=\dfrac{16}{109}$.
+> $\dfrac{856+16}{109}=8$.
+! The denominators are $a$ and $b$, not $a^2$ and $b^2$.
+@ m2404091-11|Area under curves
+The circle $x^2+y^2=5$ is cut by the parabola $y^2=4x$ into two regions. The area of the smaller one is:
+- $\dfrac23+5\tan^{-1}2$
+- $\dfrac43+5\tan^{-1}2$
+- $\dfrac23+5\tan^{-1}\dfrac12$
+- $\dfrac13+5\tan^{-1}2$
+= 1
+~ The curves meet at $(1,\pm2)$. Split the region at $x=1$.
+> Parabola part: $2\displaystyle\int_0^12\sqrt x\,dx=\dfrac83$.
+> Circle part: $2\displaystyle\int_1^{\sqrt5}\sqrt{5-x^2}\,dx=5\tan^{-1}2-2$.
+> Total $=\dfrac23+5\tan^{-1}2\approx6.2$, less than half of $5\pi\approx15.7$.
+! The sector at the centre has half-angle $\tan^{-1}2$. Take away the triangle.
+@ m2404091-12|Functions
+For natural numbers, $f(m+n)=f(m)+f(n)$ and $f(1)=1$. Find the greatest natural number $\lambda$ for which $\displaystyle\sum_{k=1}^{2022}f(\lambda+k)\le(2022)^2$.
+= 1010
+~ The rule gives $f(n)=n$.
+> $2022\lambda+\dfrac{2022\times2023}2\le2022^2$.
+> $\lambda\le2022-1011.5=1010.5$.
+> The greatest natural number is $1010$.
+! Round down, not to the nearest.
+@ m2404091-13|Differential equations
+The solution of $(x^2+y^2)\,dx=5xy\,dy$ with $y(1)=0$ is:
+- $(x^2-4y^2)^5=x^2$
+- $(x^2-4y^2)^6=x$
+- $(x^2-2y^2)^5=x^2$
+- $(x^2-2y^2)^6=x$
+= 1
+~ The equation is homogeneous. Put $y=vx$.
+> $v+x\dfrac{dv}{dx}=\dfrac{1+v^2}{5v}$, so $\dfrac{5v\,dv}{1-4v^2}=\dfrac{dx}x$.
+> $-\dfrac58\log|1-4v^2|=\log|x|$, with constant $0$ from $v(1)=0$.
+> $(1-4v^2)^5x^8=1$. Put $v=\dfrac yx$: $(x^2-4y^2)^5=x^2$.
+! Multiplying out: $(1-4v^2)^5=\dfrac{(x^2-4y^2)^5}{x^{10}}$.
+@ m2404091-14|Vectors
+In the quadrilateral $OABC$, $\vec{OA}=2\vec a$, $\vec{OB}=6\vec a+2\vec b$ and $\vec{OC}=3\vec b$. The parallelogram with sides $\vec{OA}$ and $\vec{OC}$ has area $15$. Find the area of $OABC$ as a decimal.
+= 27.5
+~ Area of a quadrilateral is half the size of the cross product of its diagonals.
+> $|2\vec a\times3\vec b|=15$, so $|\vec a\times\vec b|=2.5$.
+> Diagonals: $\vec{OB}=6\vec a+2\vec b$ and $\vec{AC}=3\vec b-2\vec a$.
+> $\vec{OB}\times\vec{AC}=(18+4)\,\vec a\times\vec b$.
+> Area $=\dfrac12\times22\times2.5=27.5$.
+! $2\vec b\times(-2\vec a)=+4\,\vec a\times\vec b$. The sign changes twice.
+@ m2404091-15|Complex numbers
+Let $A=\{z:|z-1|\le1\}$ and $B=\{z:|z-5i|\le|z-5|\}$. The sum of $|z|^2$ over all $z=a+ib$ in $A\cap B$ with $a,b$ integers is:
+- $0$
+- $2$
+- $4$
+- $5$
+= 2
+~ $A$ is a disc and $B$ is the half-plane $y\ge x$.
+> Integer points in $A$: $0,\ 1,\ 2,\ 1+i,\ 1-i$.
+> Those with $y\ge x$: $0$ and $1+i$.
+> Sum $=0+2=2$.
+! $B$ holds the points nearer to $5i$, so above the line $y=x$.
+@ m2404091-16|Coordinate geometry
+A ray from $P(1,2)$ is reflected by the $x$-axis at $Q$ and then passes through $R(3,4)$. $S(h,k)$ is the point that makes $PQRS$ a parallelogram. Then $hk^2$ is:
+- $90$
+- $84$
+- $96$
+- $108$
+= 2
+~ The reflected ray seems to come from the mirror image $(1,-2)$ of $P$.
+> Line through $(1,-2)$ and $(3,4)$: slope $3$. It meets $y=0$ at $Q=\left(\dfrac53,0\right)$.
+> In a parallelogram $S=P+R-Q=\left(\dfrac73,6\right)$.
+> $hk^2=\dfrac73\times36=84$.
+! $S$ is opposite $Q$, so use the diagonals $PR$ and $QS$.
+@ p2404091-1|Units and dimensions
+The dimensional formula of latent heat is:
+- $[M^0L^2T^{-1}]$
+- $[M^0L^2T^{-2}]$
+- $[M^0LT^{-2}]$
+- $[M^{-1}L^2T^{-2}]$
+= 2
+~ Latent heat is energy per unit mass.
+> Energy is $[ML^2T^{-2}]$.
+> Divide by mass: $[M^0L^2T^{-2}]$.
+! It has the dimensions of speed squared.
+@ p2404091-2|Work, energy and power
+A particle of mass $m$ moves along a line with speed $v=a\sqrt x$, where $a$ is a constant. The work done on it from $x=0$ to $x=d$ is:
+- $\dfrac12ma^2d$
+- $ma^2d$
+- $\dfrac32ma^2d$
+- $2ma^2d$
+= 1
+~ The work done by the net force equals the change in kinetic energy.
+> At $x=0$, $v=0$.
+> At $x=d$, $v^2=a^2d$.
+> $W=\dfrac12ma^2d$.
+! There is no need to find the force or the time.
+@ p2404091-3|Mechanical properties of solids
+Two people pull the ends of a $2$ m rope with $200$ N each, in opposite directions. Its cross-section is $2$ cm² and Young's modulus is $2\times10^{11}$ N/m². The rope stretches by:
+- $10\ \mu$m
+- $20\ \mu$m
+- $5\ \mu$m
+- $40\ \mu$m
+= 1
+~ The tension in the rope is $200$ N, not $400$ N.
+> $\Delta L=\dfrac{FL}{AY}=\dfrac{200\times2}{2\times10^{-4}\times2\times10^{11}}$.
+> $=10^{-5}$ m $=10\ \mu$m.
+! One person could be replaced by a wall. The tension would be the same.
+@ p2404091-4|Oscillations
+A body in SHM has speed $4$ m/s and acceleration of size $16$ m/s² when it is $2$ m from the mean position. Its amplitude is:
+- $\sqrt{10}$ m
+- $\sqrt6$ m
+- $\sqrt8$ m
+- $\sqrt3$ m
+= 2
+~ The acceleration gives $\omega^2$. The speed then gives the amplitude.
+> $16=\omega^2\times2$, so $\omega^2=8$.
+> $v^2=\omega^2(A^2-x^2)$: $16=8(A^2-4)$.
+> $A^2=6$, so $A=\sqrt6$ m.
+! $16$ is the acceleration at this point, not the greatest one.
+@ p2404091-5|Ray optics
+Statement I: a concave lens forms, on its other side and at twice the focal length, an image of a real object placed at twice the focal length.
+Statement II: the image of a real object in a concave lens is always virtual and erect.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A concave lens spreads the light, so the rays from a real object never meet.
+> The image is always virtual, erect, smaller and on the object's side. II is true.
+> Statement I describes a convex lens, so it is false.
+! Check with the formula: $u=-2f$ with a negative focal length gives $|v|=\frac23f$ on the same side.
+@ p2404091-6|Atoms and nuclei
+The energy equivalent of a mass of $1$ g is about:
+- $8.3\times10^{26}$ MeV
+- $5.6\times10^{26}$ MeV
+- $8.3\times10^{12}$ MeV
+- $5.6\times10^{12}$ MeV
+= 2
+~ Use $E=mc^2$ and change joules to MeV.
+> $E=10^{-3}\times9\times10^{16}=9\times10^{13}$ J.
+> $1$ MeV $=1.6\times10^{-13}$ J, so $E=5.6\times10^{26}$ MeV.
+! Change grams to kilograms first.
+@ p2404091-7|Moving charges and magnetism
+A galvanometer of resistance $200\ \Omega$ shows full deflection at $20\ \mu$A. The shunt that turns it into an ammeter reading up to $20$ mA is:
+- $\dfrac{200}{99}\ \Omega$
+- $\dfrac{200}{999}\ \Omega$
+- $\dfrac{20}{99}\ \Omega$
+- $200\times999\ \Omega$
+= 2
+~ The shunt and the galvanometer have the same voltage: $S(I-I_g)=I_gG$.
+> $\dfrac I{I_g}=\dfrac{20\text{ mA}}{20\ \mu\text A}=1000$.
+> $S=\dfrac G{1000-1}=\dfrac{200}{999}\ \Omega$.
+! A shunt is always much smaller than $G$.
+@ p2404091-8|Motion in a straight line
+A body covers half of its path at $6$ m/s. It covers the other half in two equal time intervals, at $9$ m/s and $15$ m/s. Its average speed for the whole path is:
+- $8.8$ m/s
+- $10$ m/s
+- $9.2$ m/s
+- $8$ m/s
+= 4
+~ Equal times give a simple mean. Equal distances give a harmonic mean.
+> Second half: mean speed $\dfrac{9+15}2=12$ m/s.
+> Whole path: $\dfrac{2\times6\times12}{6+12}=8$ m/s.
+! Do not average $6$, $9$ and $15$.
+@ p2404091-9|Electromagnetic waves
+A plane wave of wavelength $4$ mm travels along $+x$. Its electric field is along $y$ with peak value $60$ V/m. In SI units the magnetic field is:
+- $60\sin\left[\dfrac\pi2(x-3\times10^8t)\right]\hat k$
+- $2\times10^{-7}\sin\left[\dfrac\pi2\times10^3(x-3\times10^8t)\right]\hat k$
+- $60\sin\left[\dfrac\pi2(x-3\times10^8t)\right]\hat i$
+- $2\times10^{-7}\sin\left[\dfrac\pi2(x-3\times10^8t)\right]\hat k$
+= 2
+~ $B_0=\dfrac{E_0}c$, and $\vec E\times\vec B$ must point along the direction of travel.
+> $B_0=\dfrac{60}{3\times10^8}=2\times10^{-7}$ T.
+> $k=\dfrac{2\pi}{4\times10^{-3}}=\dfrac\pi2\times10^3$ m⁻¹.
+> $\hat j\times\hat k=\hat i$, so $\vec B$ is along $z$.
+! Put the wavelength in metres. This brings in the factor $10^3$.
+@ p2404091-10|Dual nature of matter
+A proton, an electron and an alpha particle have the same kinetic energy. Their de Broglie wavelengths are in the order:
+- $\lambda_e>\lambda_p>\lambda_\alpha$
+- $\lambda_\alpha>\lambda_p>\lambda_e$
+- $\lambda_p>\lambda_e>\lambda_\alpha$
+- $\lambda_e>\lambda_\alpha>\lambda_p$
+= 1
+~ $\lambda=\dfrac h{\sqrt{2mK}}$, so at equal energy the lighter particle has the longer wavelength.
+> Masses: electron $<$ proton $<$ alpha particle.
+> So $\lambda_e>\lambda_p>\lambda_\alpha$.
+! The charge does not matter here. It would if the particles had crossed the same voltage.
+@ p2404091-11|Semiconductors
+An LED is made of GaAs with a band gap of $1.42$ eV. The wavelength of the light it gives out is about:
+- $650$ nm
+- $1243$ nm
+- $875$ nm
+- $1400$ nm
+= 3
+~ The photon carries the band gap energy.
+> $\lambda=\dfrac{1242}{1.42}$ nm.
+> $\approx875$ nm, in the infrared.
+! Use $hc=1242$ eV nm to avoid changing units.
+@ c2404091-1|Chemical bonding
+In which pair do both species have $sp^2$ hybridised central atoms?
+- $\mathrm{BF_3,\ NO_2^-}$
+- $\mathrm{BF_3,\ NH_2^-}$
+- $\mathrm{BF_3,\ H_2O}$
+- $\mathrm{H_2O,\ NO_2^-}$
+= 1
+~ Count $\sigma$ bonds plus lone pairs on the central atom. Three means $sp^2$.
+> $\mathrm{BF_3}$: $3+0=3$. $\mathrm{NO_2^-}$: $2+1=3$.
+> $\mathrm{NH_2^-}$ and $\mathrm{H_2O}$: $2+2=4$, so $sp^3$.
+! Count a double bond as one $\sigma$ bond.
+@ c2404091-2|d- and f-block elements
+Which statement about $\mathrm{Cu^{2+}}$ ($3d^9$) and $\mathrm{Cu^+}$ ($3d^{10}$) in water is correct?
+- $\mathrm{Cu^{2+}}$ is more stable
+- $\mathrm{Cu^+}$ is more stable
+- Both are equally stable
+- It depends on the copper salt used
+= 1
+~ The small, doubly charged $\mathrm{Cu^{2+}}$ has a much larger hydration enthalpy.
+> This more than repays the second ionisation enthalpy.
+> So in water $\mathrm{2Cu^+\to Cu^{2+}+Cu}$.
+! A filled $3d^{10}$ shell does not decide stability in solution.
+@ c2404091-3|p-block elements
+The mineral in tooth enamel, before fluoride acts on it, has the formula:
+- $\mathrm{Ca_{10}(PO_4)_6(OH)_2}$
+- $\mathrm{Ca_8(PO_4)_4(OH)_2}$
+- $\mathrm{Ca_6(PO_4)_2(OH)_2}$
+- $\mathrm{Ca_8(PO_4)_6(OH)_2}$
+= 1
+~ It is hydroxyapatite, $\mathrm{3Ca_3(PO_4)_2\cdot Ca(OH)_2}$.
+> Add up the atoms: $\mathrm{Ca}$ $9+1=10$, $\mathrm{PO_4}$ $6$, $\mathrm{OH}$ $2$.
+> Charge check: $+20-18-2=0$.
+! The charges must balance. This removes the other formulas at once.
+@ c2404091-4|Chemical thermodynamics
+Equal volumes of $1$ M $\mathrm{HCl}$ and $1$ M $\mathrm{H_2SO_4}$ are each fully neutralised by dilute $\mathrm{NaOH}$. They give out $x$ and $y$ kcal of heat. Then:
+- $x=y$
+- $x=0.5y$
+- $x=0.4y$
+- $x=2y$
+= 2
+~ The heat comes from $\mathrm{H^++OH^-\to H_2O}$. Count the moles of $\mathrm{H^+}$.
+> The sulphuric acid gives twice as much $\mathrm{H^+}$ as the hydrochloric acid.
+> $y=2x$, so $x=0.5y$.
+! Heat per mole of water is the same for both strong acids. Total heat is not.
+@ c2404091-5|Coordination compounds
+How many of these are ambidentate ligands?
+$\mathrm{NO_2^-,\ CN^-,\ SCN^-,\ H_2O,\ NH_3,\ C_2O_4^{2-}}$
+= 3
+~ An ambidentate ligand has two different donor atoms but uses only one at a time.
+> $\mathrm{NO_2^-}$: N or O. $\mathrm{CN^-}$: C or N. $\mathrm{SCN^-}$: S or N.
+> $\mathrm{H_2O}$ and $\mathrm{NH_3}$ have one donor atom.
+> $\mathrm{C_2O_4^{2-}}$ is bidentate: it uses two O atoms together.
+! Bidentate and ambidentate are different ideas.
+@ c2404091-6|Atomic structure
+Orbitals of a many-electron atom have (i) $n=4,l=0$; (ii) $n=4,l=2$; (iii) $n=4,l=1$; (iv) $n=3,l=2$; (v) $n=3,l=1$. In order of increasing energy they are:
+- v < i < iv < iii < ii
+- v < ii < iv < iii < i
+- iv < i < v < iii < ii
+- v < i < iii < iv < ii
+= 1
+~ Use the $(n+l)$ rule. If two values are equal, the lower $n$ has lower energy.
+> $n+l$: (i) $4$, (ii) $6$, (iii) $5$, (iv) $5$, (v) $4$.
+> At $4$: $3p$ before $4s$. At $5$: $3d$ before $4p$.
+> Order: $3p<4s<3d<4p<4d$.
+! $4s$ comes before $3d$ in this rule.
+@ c2404091-7|d- and f-block elements
+Which of these ions is colourless in solution?
+- $\mathrm{Eu^{3+}}$
+- $\mathrm{Lu^{3+}}$
+- $\mathrm{Nd^{3+}}$
+- $\mathrm{Sm^{3+}}$
+= 2
+~ Lanthanoid ions get their colour from $f$–$f$ transitions, which need a partly filled $4f$ shell.
+> $\mathrm{Lu^{3+}}$ is $4f^{14}$, completely filled.
+> $\mathrm{Eu^{3+}}$ ($4f^6$), $\mathrm{Nd^{3+}}$ ($4f^3$) and $\mathrm{Sm^{3+}}$ ($4f^5$) are partly filled.
+! $\mathrm{La^{3+}}$ ($4f^0$) is colourless for the same kind of reason.
+@ c2404091-8|Chemical bonding
+In which pair does each species have exactly one unpaired electron?
+- $\mathrm{O_2,\ N_2}$
+- $\mathrm{CN^-,\ C_2^{2-}}$
+- $\mathrm{CN^-,\ O_2^-}$
+- $\mathrm{N_2^-,\ O_2^-}$
+= 4
+~ Count the electrons. An odd total always leaves an unpaired one.
+> $\mathrm{N_2^-}$ has $15$: one electron in $\pi^*$.
+> $\mathrm{O_2^-}$ has $17$: three electrons in $\pi^*$, so one is unpaired.
+> $\mathrm{N_2}$, $\mathrm{CN^-}$ and $\mathrm{C_2^{2-}}$ have $14$ and none unpaired. $\mathrm{O_2}$ has two.
+! $\mathrm{O_2}$ has an even number of electrons but is not all paired.
+@ c2404091-9|p-block elements
+Statement I: sulphur exists as $\mathrm{S_8}$ rings, while oxygen exists as $\mathrm{O_2}$.
+Statement II: $p\pi$–$p\pi$ overlap is strong in oxygen but not effective in sulphur.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Small atoms form strong $\pi$ bonds. Larger ones prefer single bonds to many neighbours.
+> The $2p$ orbitals of oxygen overlap well sideways and give O=O.
+> The larger $3p$ orbitals of sulphur overlap poorly, so sulphur forms rings of single bonds.
+! Both rhombic and monoclinic sulphur are made of $\mathrm{S_8}$ rings.
+@ c2404091-10|p-block elements
+Lead sulphide reacts with dilute nitric acid. Which of these does not form?
+- $\mathrm S$
+- $\mathrm{N_2O}$
+- $\mathrm{NO}$
+- $\mathrm{Pb(NO_3)_2}$
+= 2
+~ Dilute nitric acid oxidises sulphide to sulphur and is itself reduced to nitric oxide.
+> $\mathrm{3PbS+8HNO_3\to3Pb(NO_3)_2+3S+2NO+4H_2O}$.
+> So $\mathrm{N_2O}$ is not a product.
+! $\mathrm{N_2O}$ comes from a strong reducing metal such as zinc with dilute nitric acid.
+@ c2404091-11|Mole concept
+Which statement about titrations is wrong?
+- $\mathrm{KMnO_4}$ and $\mathrm{NaOH}$ can serve as secondary standards
+- A primary standard should not change in air
+- The reaction of a primary standard with another substance should not be instantaneous
+- A primary standard should dissolve easily in water
+= 3
+~ A primary standard must be pure, stable, soluble and quick to react in a fixed ratio.
+> The reaction should be fast and complete, so the statement that it should not be instantaneous is wrong.
+> $\mathrm{NaOH}$ takes up moisture and $\mathrm{CO_2}$, and $\mathrm{KMnO_4}$ breaks down slowly. So both are secondary standards.
+! A strong, common reagent is not always a primary standard.
+@ c2404091-12|Coordination compounds
+Statement I: $[\mathrm{Co(en)_2Cl_2}]^+$ has three geometrical isomers.
+Statement II: $[\mathrm{Co(en)_2Cl_2}]^+$ is octahedral.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Each en takes two places, so the cobalt has six donor atoms around it.
+> Six donors give an octahedral shape. II is true.
+> The two Cl can be cis or trans: two geometrical isomers. I is false.
+! The cis form has two optical forms, which makes three stereoisomers in all, but only two are geometrical.
+@ c2404091-13|Biomolecules
+How many of these are essential amino acids?
+Histidine, arginine, lysine, valine, proline, glutamic acid, phenylalanine, tryptophan, glycine
+= 6
+~ Essential amino acids cannot be made in the body and must come from food.
+> Essential: histidine, arginine, lysine, valine, phenylalanine, tryptophan.
+> Not essential: proline, glutamic acid, glycine.
+! NCERT lists histidine and arginine among the essential ones.
+@ c2404091-14|Chemical thermodynamics
+The enthalpy of solution is $-72$ kJ/mol for anhydrous $\mathrm{CuSO_4}$ and $+12$ kJ/mol for $\mathrm{CuSO_4\cdot5H_2O}$. Find the size of the enthalpy of hydration of anhydrous $\mathrm{CuSO_4}$ to the pentahydrate, in kJ/mol.
+= 84
+~ Use Hess's law: dissolving the anhydrous salt equals hydrating it first and then dissolving the hydrate.
+> $-72=\Delta H_{hyd}+12$.
+> $\Delta H_{hyd}=-84$ kJ/mol, so the size is $84$.
+! Subtract with care: $-72-12$, not $-72+12$.
+@ c2404091-15|Electrochemistry
+For $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$, $E^\circ=1.33$ V. The standard reduction potentials in volts are Fe²⁺/Fe $-0.44$, Ni²⁺/Ni $-0.25$, Cr³⁺/Cr $-0.74$, Cu²⁺/Cu $+0.34$, Ag⁺/Ag $+0.80$, Au³⁺/Au $+1.40$. How many of these six metals can acidified dichromate oxidise under standard conditions?
+= 5
+~ Dichromate oxidises a metal if the metal's reduction potential is below $1.33$ V.
+> Fe, Ni, Cr, Cu and Ag all lie below $1.33$ V.
+> Au, at $1.40$ V, does not.
+> The number is $5$.
+! Compare reduction potentials. A lower value means the metal is easier to oxidise.
+@ c2404091-16|Organic purification
+The method chosen to purify an organic compound depends on:
+- The impurity only
+- The nature of the compound and of the impurity present
+- The nature of the compound only
+- Neither the compound nor the impurity
+= 2
+~ A method works by using a difference between the compound and what is mixed with it.
+> Crystallisation needs a difference in solubility, and distillation a difference in boiling point.
+> So both the compound and the impurity matter.
+! Knowing only the compound does not tell you which property will separate it.
