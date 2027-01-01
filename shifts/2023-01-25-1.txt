@@ -1,0 +1,602 @@
+# JEE Main 2023 · 25 Jan, Shift 1
+@ m2301251-1|Probability
+Two numbers add to $66$ and the greatest value of their product is $M$. Let $S=\left\{x\in\mathbb Z:x(66-x)\ge\dfrac59M\right\}$. A number is picked at random from $S$. The probability that it is a multiple of $3$ is:
+- $\dfrac{15}{44}$
+- $\dfrac13$
+- $\dfrac7{22}$
+- $\dfrac12$
+= 2
+~ The product is greatest when the numbers are equal. Then solve the inequality for integers.
+> $M=33^2=1089$ and $\dfrac59M=605$.
+> $x^2-66x+605\le0$ gives $11\le x\le55$: $45$ integers.
+> Multiples of 3 are $12$ to $54$: $15$ of them.
+> Probability $=\dfrac{15}{45}=\dfrac13$.
+! From 11 to 55 there are 45 integers, not 44.
+@ m2301251-2|Differential equations
+$y(x)$ satisfies $\dfrac{dy}{dx}=\dfrac yx\left(1+xy^2(1+\log_ex)\right)$ for $x>0$ and $y(1)=3$. Then $\dfrac{y^2(x)}9$ is:
+- $\dfrac{x^2}{5-2x^3(2+\log_ex^3)}$
+- $\dfrac{x^2}{2x^3(2+\log_ex^3)-3}$
+- $\dfrac{x^2}{3x^3(1+\log_ex^2)-2}$
+- $\dfrac{x^2}{7-3x^3(2+\log_ex^2)}$
+= 1
+~ This is a Bernoulli equation. Put $u=\dfrac1{y^2}$.
+> $u'+\dfrac2xu=-2(1+\log_ex)$, so $(ux^2)'=-2x^2(1+\log_ex)$.
+> $ux^2=C-\dfrac{4x^3}9-\dfrac{2x^3\log_ex}3$, and $u(1)=\dfrac19$ gives $C=\dfrac59$.
+> $\dfrac{x^2}{y^2}=\dfrac{5-4x^3-6x^3\log_ex}9$, which gives $\dfrac{y^2}9=\dfrac{x^2}{5-2x^3(2+\log_ex^3)}$.
+! A quick check: at $x=1$ the answer must be $1$.
+@ m2301251-3|Limits and continuity
+$\displaystyle\lim_{n\to\infty}\dfrac{1+2-3+4+5-6+\cdots+(3n-2)+(3n-1)-3n}{\sqrt{2n^4+4n+3}-\sqrt{n^4+5n+4}}$ equals:
+- $\dfrac{\sqrt2+1}2$
+- $3(\sqrt2+1)$
+- $\dfrac32(\sqrt2+1)$
+- $\dfrac3{2\sqrt2}$
+= 3
+~ Group the top in threes and compare powers of $n$.
+> The $k$th group is $(3k-2)+(3k-1)-3k=3k-3$.
+> Top $=\dfrac{3n(n-1)}2$, and bottom $\approx n^2(\sqrt2-1)$.
+> Limit $=\dfrac3{2(\sqrt2-1)}=\dfrac32(\sqrt2+1)$.
+! There are $n$ groups, not $3n$.
+@ m2301251-4|Circles
+The line $ax+by=0$ ($a\ne b$) meets the circle $x^2+y^2-2x=0$ at $A(\alpha,0)$ and $B(1,\beta)$. The image of the circle with diameter $AB$ in the line $x+y+2=0$ is:
+- $x^2+y^2+5x+5y+12=0$
+- $x^2+y^2+3x+5y+8=0$
+- $x^2+y^2+3x+3y+4=0$
+- $x^2+y^2-5x-5y+12=0$
+= 1
+~ The line passes through the origin, so $A$ is the origin. Reflect the centre and keep the radius.
+> $B=(1,\pm1)$. $(1,-1)$ would need $a=b$, so $B=(1,1)$.
+> The circle on $AB$ has centre $\left(\dfrac12,\dfrac12\right)$ and $r^2=\dfrac12$.
+> The image of the centre is $\left(-\dfrac52,-\dfrac52\right)$.
+> $\left(x+\dfrac52\right)^2+\left(y+\dfrac52\right)^2=\dfrac12$ gives $x^2+y^2+5x+5y+12=0$.
+! The condition $a\ne b$ picks the right point $B$.
+@ m2301251-5|Statistics
+The marks of some students have mean $10$ and variance $4$. One mark is changed from $8$ to $12$, and the mean becomes $10.2$. The new variance is:
+- $4.04$
+- $4.08$
+- $3.96$
+- $3.92$
+= 3
+~ The change in the mean gives the number of students.
+> $\dfrac4n=0.2$, so $n=20$.
+> Old sum of squares: $20(4+100)=2080$. New: $2080-64+144=2160$.
+> New variance $=108-10.2^2=108-104.04=3.96$.
+! Use the new mean in the last step.
+@ m2301251-6|Differentiation
+If $y=(1+x)(1+x^2)(1+x^4)(1+x^8)(1+x^{16})$, then $y'-y''$ at $x=-1$ is:
+- $976$
+- $464$
+- $496$
+- $944$
+= 3
+~ Multiply by $1-x$ to collapse the product.
+> $(1-x)y=1-x^{32}$, and $y(-1)=0$.
+> Differentiate: $(1-x)y'-y=-32x^{31}$. At $-1$: $2y'=32$, so $y'=16$.
+> Again: $(1-x)y''-2y'=-992x^{30}$. At $-1$: $2y''=-960$, so $y''=-480$.
+> $y'-y''=496$.
+! Odd powers of $-1$ are negative and even powers are positive.
+@ m2301251-7|Vectors
+The vector $\vec a=-\hat i+2\hat j+\hat k$ is turned through a right angle in its own plane, passing through the positive $y$-axis on the way, and becomes $\vec b$. The projection of $3\vec a+\sqrt2\vec b$ on $\vec c=5\hat i+4\hat j+3\hat k$ is:
+- $3\sqrt2$
+- $1$
+- $\sqrt6$
+- $2\sqrt3$
+= 1
+~ $\vec b$ lies in the plane of $\vec a$ and $\hat j$, is perpendicular to $\vec a$, and has the same length.
+> Take the part of $\hat j$ perpendicular to $\vec a$: $\hat j-\dfrac26\vec a=\dfrac13(\hat i+\hat j-\hat k)$.
+> With length $\sqrt6$: $\vec b=\sqrt2(\hat i+\hat j-\hat k)$.
+> $3\vec a+\sqrt2\vec b=-\hat i+8\hat j+\hat k$.
+> Projection $=\dfrac{-5+32+3}{\sqrt{50}}=3\sqrt2$.
+! The direction of turning fixes the sign of $\vec b$: its $y$-part must be positive.
+@ m2301251-8|Definite integration
+The least value of $f(x)=\displaystyle\int_0^2e^{|x-t|}\,dt$ is:
+- $2(e-1)$
+- $2e-1$
+- $2$
+- $e(e-1)$
+= 1
+~ For $0\le x\le2$ split the integral at $t=x$.
+> $f(x)=(e^x-1)+(e^{2-x}-1)$.
+> $e^x+e^{2-x}\ge2e$, with equality at $x=1$.
+> Least value $=2e-2$. Outside $[0,2]$ the value is larger.
+! Do not forget the two $-1$ terms.
+@ m2301251-9|Application of derivatives
+On $(-4,4)$, $f(x)=2x^4-18x^2+8x+12$ has a local maximum value $M$. Then $M$ is:
+- $12\sqrt6-\dfrac{33}2$
+- $12\sqrt6-\dfrac{31}2$
+- $18\sqrt6-\dfrac{33}2$
+- $18\sqrt6-\dfrac{31}2$
+= 1
+~ $x=2$ is one root of $f'(x)=0$. The others come from a quadratic.
+> $f'=4(2x^3-9x+2)=4(x-2)(2x^2+4x-1)$.
+> The roots are $2$ and $\dfrac{-2\pm\sqrt6}2$. The middle one, $\dfrac{\sqrt6-2}2$, is the maximum.
+> There $x^2=\dfrac12-2x$, which reduces $f$ to $24x+\dfrac{15}2$.
+> $M=12(\sqrt6-2)+\dfrac{15}2=12\sqrt6-\dfrac{33}2$.
+! The outer two roots are minima, because the leading coefficient is positive.
+@ m2301251-10|Complex numbers
+Let $z_1=2+3i$ and $z_2=3+4i$. The set of $z$ with $|z-z_1|^2-|z-z_2|^2=|z_1-z_2|^2$ is a:
+- straight line whose axis intercepts add to $14$
+- hyperbola with transverse axis $7$
+- straight line whose axis intercepts add to $-18$
+- hyperbola with eccentricity $2$
+= 1
+~ The squares cancel, so the equation is linear.
+> $|z_1-z_2|^2=2$.
+> $(13-4x-6y)-(25-6x-8y)=2$ gives $x+y=7$.
+> The intercepts are $7$ and $7$, with sum $14$.
+! A hyperbola needs the difference of distances, not of their squares.
+@ m2301251-11|Conic sections
+The line $y=mx+c$ with $m>0$ is a common tangent to $x=2y^2$ and $x=1+y^2$. Its distance from $(6,-2\sqrt2)$ is:
+- $\dfrac13$
+- $5$
+- $\dfrac{14}3$
+- $5\sqrt3$
+= 2
+~ Use $c=\dfrac am$ for $y^2=4ax$, with a shift for the second parabola.
+> $y^2=\dfrac x2$: $c=\dfrac1{8m}$. $y^2=x-1$: $c=\dfrac1{4m}-m$.
+> Equal: $m^2=\dfrac18$, so $m=\dfrac1{2\sqrt2}$ and the line is $x-2\sqrt2y+1=0$.
+> Distance $=\dfrac{6+8+1}{\sqrt{1+8}}=5$.
+! For $x=2y^2$, $4a=\dfrac12$, so $a=\dfrac18$.
+@ m2301251-12|Matrices and determinants
+For real $a\ne0$, consider $ax+2ay-3az=1$, $(2a+1)x+(2a+3)y+(a+1)z=2$, $(3a+5)x+(a+5)y+(a+2)z=3$. Let $S_1$ and $S_2$ be the sets of $a$ for which there is one solution and infinitely many solutions. Then:
+- $n(S_1)=2$ and $S_2$ is infinite
+- $S_1$ is infinite and $n(S_2)=2$
+- $S_1=\varnothing$ and $S_2=\mathbb R-\{0\}$
+- $S_1=\mathbb R-\{0\}$ and $S_2=\varnothing$
+= 4
+~ Find the determinant and see whether it can be zero.
+> $D=a(15a^2+31a+37)$.
+> The quadratic has discriminant $961-2220<0$, so it is never zero.
+> $D\ne0$ for all $a\ne0$, so there is always exactly one solution.
+! Show that the quadratic has no real roots. Do not just test a few values.
+@ m2301251-13|Indefinite integration
+Let $f(x)=\displaystyle\int\dfrac{2x}{(x^2+1)(x^2+3)}\,dx$ with $f(3)=\dfrac12(\log_e5-\log_e6)$. Then $f(4)$ is:
+- $\dfrac12(\log_e17-\log_e19)$
+- $\log_e17-\log_e18$
+- $\dfrac12(\log_e19-\log_e17)$
+- $\log_e19-\log_e17$
+= 1
+~ Put $t=x^2$ and use partial fractions.
+> $f(x)=\dfrac12\log_e\dfrac{x^2+1}{x^2+3}+C$.
+> At $x=3$: $\dfrac12\log_e\dfrac{10}{12}$, which matches, so $C=0$.
+> $f(4)=\dfrac12\log_e\dfrac{17}{19}$.
+! Check the constant with the given value before going on.
+@ m2301251-14|Three-dimensional geometry
+The distance of $(4,6,-2)$ from the line through $(-3,2,3)$ with direction ratios $3,3,-1$ is:
+- $3$
+- $\sqrt6$
+- $2\sqrt3$
+- $\sqrt{14}$
+= 4
+~ Use Pythagoras: total distance squared minus the square of the part along the line.
+> Joining vector: $(7,4,-5)$, with square $90$.
+> Part along the line: $\dfrac{21+12+5}{\sqrt{19}}=\dfrac{38}{\sqrt{19}}$, with square $76$.
+> Distance $=\sqrt{90-76}=\sqrt{14}$.
+! Divide by the length of the direction vector.
+@ m2301251-15|Matrices and determinants
+For $x,y,z>1$ let $A=\begin{bmatrix}1&\log_xy&\log_xz\\\log_yx&2&\log_yz\\\log_zx&\log_zy&3\end{bmatrix}$. Then $|\operatorname{adj}(\operatorname{adj}A^2)|$ is:
+- $6^4$
+- $2^8$
+- $4^8$
+- $2^4$
+= 2
+~ For a $3\times3$ matrix $|\operatorname{adj}(\operatorname{adj}B)|=|B|^4$.
+> Writing $\log_xy=\dfrac{\ln y}{\ln x}$ and taking out common factors, $|A|=\begin{vmatrix}1&1&1\\1&2&1\\1&1&3\end{vmatrix}=2$.
+> $|A^2|=4$, and $4^4=2^8$.
+! The power is $(n-1)^2=4$ for a double adjoint.
+@ m2301251-16|Binomial theorem
+Let $a_r$ be the coefficient of $x^{10-r}$ in $(1+x)^{10}$. Then $\displaystyle\sum_{r=1}^{10}r^3\left(\dfrac{a_r}{a_{r-1}}\right)^2$ is:
+- $4895$
+- $1210$
+- $5445$
+- $3025$
+= 2
+~ $\dfrac{{}^nC_r}{{}^nC_{r-1}}=\dfrac{n-r+1}r$.
+> $\dfrac{a_r}{a_{r-1}}=\dfrac{11-r}r$, so each term is $r(11-r)^2$.
+> $\sum(121r-22r^2+r^3)=121(55)-22(385)+3025$.
+> $6655-8470+3025=1210$.
+! Cancel the powers of $r$ first: $r^3\cdot\dfrac1{r^2}=r$.
+@ m2301251-17|Permutations and combinations
+Find the number of non-empty subsets of $\{1,2,3,5,7,10,11\}$ whose sum is divisible by $3$.
+= 43
+~ Sort the numbers by remainder on division by 3.
+> Remainder 0: $\{3\}$. Remainder 1: $\{1,7,10\}$. Remainder 2: $\{2,5,11\}$.
+> If $i$ numbers have remainder 1 and $j$ have remainder 2, we need $i\equiv j\pmod3$.
+> $i=j$: $1+9+9+1=20$. $(0,3)$ and $(3,0)$: $2$. Total $22$.
+> The number 3 may be in or out: $44$. Remove the empty set: $43$.
+! Do not miss the cases with three numbers of one kind and none of the other.
+@ m2301251-18|Functions
+For natural numbers $a,b,c$, $f(x)=ax-3$ and $g(x)=x^b+c$. If $(f\circ g)^{-1}(x)=\left(\dfrac{x-7}2\right)^{1/3}$, find $(f\circ g)(ac)+(g\circ f)(b)$.
+= 2039
+~ Invert the given inverse to get $f\circ g$.
+> $(f\circ g)(x)=2x^3+7$.
+> $a(x^b+c)-3=2x^3+7$ gives $a=2$, $b=3$, $c=5$.
+> $(f\circ g)(10)=2007$. $f(3)=3$ and $g(3)=32$.
+> The sum is $2039$.
+! $(g\circ f)(b)$ means $f$ first, then $g$.
+@ m2301251-19|Conic sections
+A hyperbola has vertices $(\pm6,0)$ and eccentricity $\dfrac{\sqrt5}2$. The normal at a point in the first quadrant is parallel to $\sqrt2x+y=2\sqrt2$. Let $d$ be the length of the normal from that point to the $y$-axis. Find $d^2$.
+= 216
+~ Find $b$, then the point where the normal has slope $-\sqrt2$.
+> $b^2=36\left(\dfrac54-1\right)=9$.
+> At $(6\sec\theta,3\tan\theta)$ the normal has slope $-2\sin\theta$, so $\sin\theta=\dfrac1{\sqrt2}$.
+> The point is $(6\sqrt2,3)$.
+> The normal meets $x=0$ at $y=3+12=15$, so $d^2=72+144=216$.
+! The tangent's slope is $\dfrac1{2\sin\theta}$. Take the negative reciprocal.
+@ m2301251-20|Binomial theorem
+Find the constant term in $\left(2x+\dfrac1{x^7}+3x^2\right)^5$.
+= 1080
+~ Choose the three terms $p,q,r$ times with $p+q+r=5$ and $p-7q+2r=0$.
+> $q=1$ gives $p+r=4$ and $p+2r=7$, so $r=3$, $p=1$.
+> Term: $\dfrac{5!}{1!\,1!\,3!}\times2\times1\times27=20\times54=1080$.
+! Other values of $q$ give no whole number solution.
+@ m2301251-21|Sequences and series
+Three A.P.s have the same common difference $d$ and first terms $A,A+1,A+2$. Let $a,b,c$ be their $7$th, $9$th and $17$th terms in that order. If $\begin{vmatrix}a&7&1\\2b&17&1\\c&17&1\end{vmatrix}+70=0$ and $a=29$, find the sum of the first $20$ terms of the A.P. with first term $c-a-b$ and common difference $\dfrac d{12}$.
+= 495
+~ The determinant simplifies because two entries are equal.
+> Determinant $=10(2b-c)=-70$, so $2b-c=-7$.
+> $2(A+1+8d)-(A+2+16d)=A$, so $A=-7$. Then $a=A+6d=29$ gives $d=6$.
+> $b=42$, $c=91$, so the first term is $20$ and the difference is $\dfrac12$.
+> Sum $=\dfrac{20}2\left(40+\dfrac{19}2\right)=495$.
+! The three terms come from different A.P.s with different first terms.
+@ m2301251-22|Inverse trigonometric functions
+For $-1<x<1$, $x\ne0$, the sum of all solutions of $\tan^{-1}\dfrac{2x}{1-x^2}+\cot^{-1}\dfrac{1-x^2}{2x}=\dfrac\pi3$ is $\alpha-\dfrac4{\sqrt3}$. Find $\alpha$.
+= 2
+~ $\cot^{-1}$ takes values in $(0,\pi)$, so treat positive and negative $x$ separately.
+> $x>0$: $4\tan^{-1}x=\dfrac\pi3$, so $x=\tan15^\circ=2-\sqrt3$.
+> $x<0$: $4\tan^{-1}x+\pi=\dfrac\pi3$, so $x=-\tan30^\circ=-\dfrac1{\sqrt3}$.
+> Sum $=2-\sqrt3-\dfrac1{\sqrt3}=2-\dfrac4{\sqrt3}$.
+! For negative $t$, $\cot^{-1}t=\pi+\tan^{-1}\dfrac1t$.
+@ m2301251-23|Three-dimensional geometry
+A plane $ax+by+cz=65$ contains the line of intersection of $x-2y-z=5$ and $x+y+3z=5$, and is parallel to the line of intersection of $x+y+2z=7$ and $2x+3y+z=2$. Find the distance of $(a,b,c)$ from the plane $2x+2y-z+16=0$.
+= 9
+~ Write the family of planes through the first line, then make its normal perpendicular to the second line.
+> Family: normal $(1+\lambda,\,-2+\lambda,\,-1+3\lambda)$.
+> Second line's direction: $(1,1,2)\times(2,3,1)=(-5,3,1)$.
+> $-5-5\lambda-6+3\lambda-1+3\lambda=0$ gives $\lambda=12$, so the plane is $13x+10y+35z=65$.
+> Distance $=\dfrac{|26+20-35+16|}3=9$.
+! Check that the constant comes out as 65 before reading $a,b,c$.
+@ m2301251-24|Permutations and combinations
+Find the number of ordered pairs $(x,y)$ of different integers from $1$ to $25$ for which $x+y$ is divisible by $5$.
+= 120
+~ For each $x$ the remainder of $y$ is fixed.
+> Each remainder on division by 5 occurs 5 times, so there are $25\times5=125$ pairs.
+> The pairs with $x=y$ need $2x$ divisible by 5: $x=5,10,15,20,25$. That is 5 pairs.
+> $125-5=120$.
+! Remove the pairs with equal numbers.
+@ m2301251-25|Area under curves
+The area enclosed by $2y=5x^2$ and $x^2-y+6=0$ equals the area enclosed by $2y=5x^2$ and $y=\alpha x$, with $\alpha>0$. Find $\alpha^3$.
+= 600
+~ Find the first area as a number and the second in terms of $\alpha$.
+> The curves meet at $x=\pm2$: area $=\displaystyle\int_{-2}^2\left(6-\dfrac32x^2\right)dx=16$.
+> The line meets the parabola at $x=\dfrac{2\alpha}5$: area $=\dfrac{2\alpha^3}{75}$.
+> $\dfrac{2\alpha^3}{75}=16$ gives $\alpha^3=600$.
+! For $y=kx^2$ and $y=\alpha x$ the area is $\dfrac{\alpha^3}{6k^2}$, here with $k=\dfrac52$.
+@ p2301251-1|Dual nature of matter
+Electrons accelerated through $20$ kV have de Broglie wavelength $\lambda_0$. With $40$ kV (ignoring relativity) the wavelength is:
+- $3\lambda_0$
+- $9\lambda_0$
+- $\dfrac{\lambda_0}2$
+- $\dfrac{\lambda_0}{\sqrt2}$
+= 4
+~ $\lambda=\dfrac h{\sqrt{2meV}}$.
+> $\lambda\propto\dfrac1{\sqrt V}$.
+> Doubling $V$ divides the wavelength by $\sqrt2$.
+! The wavelength does not halve. The momentum varies as $\sqrt V$.
+@ p2301251-2|Thermodynamics
+A Carnot engine with its source at $600$ K has efficiency $50\%$. With the sink unchanged, the source temperature needed for $70\%$ is:
+- $360$ K
+- $1000$ K
+- $900$ K
+- $300$ K
+= 2
+~ $\eta=1-\dfrac{T_2}{T_1}$.
+> $T_2=0.5\times600=300$ K.
+> $0.3=\dfrac{300}{T_1}$, so $T_1=1000$ K.
+! Find the sink temperature first. It is the one that stays fixed.
+@ p2301251-3|Oscillations
+A simple pendulum has period $T$ at the Earth's surface. At a height equal to the Earth's radius its period is $xT$. Then $x$ is:
+- $4$
+- $2$
+- $\dfrac12$
+- $\dfrac14$
+= 2
+~ $T=2\pi\sqrt{\dfrac Lg}$, and $g$ falls with height.
+> At height $R$, $g'=\dfrac g4$.
+> The period becomes $\sqrt4=2$ times as long.
+! Weaker gravity means a slower pendulum, so $x>1$.
+@ p2301251-4|Gravitation
+A tunnel is dug along a diameter of the Earth, taken as a uniform sphere of radius $6400$ km. A small particle dropped into it oscillates with a period of about:
+- $24$ hours
+- $1$ hour $24$ minutes
+- $1$ hour $40$ minutes
+- $12$ hours
+= 2
+~ Inside a uniform Earth $g$ is proportional to the distance from the centre, so the motion is SHM.
+> $T=2\pi\sqrt{\dfrac Rg}=2\pi\sqrt{\dfrac{6.4\times10^6}{9.8}}$.
+> $T\approx5080$ s, about $84$ minutes.
+! The particle's mass does not matter.
+@ p2301251-5|Motion in a straight line
+A car covers a distance $x$ at speed $V_1$ and then an equal distance at speed $V_2$ in the same direction. Its average speed is:
+- $\dfrac{V_1V_2}{2(V_1+V_2)}$
+- $\dfrac{V_1+V_2}2$
+- $\dfrac{2x}{V_1+V_2}$
+- $\dfrac{2V_1V_2}{V_1+V_2}$
+= 4
+~ Average speed is total distance divided by total time.
+> Time $=\dfrac x{V_1}+\dfrac x{V_2}$.
+> $\dfrac{2x}{\frac x{V_1}+\frac x{V_2}}=\dfrac{2V_1V_2}{V_1+V_2}$.
+! The simple average is right only for equal times, not equal distances.
+@ p2301251-6|Capacitors
+A parallel plate capacitor has plates of area $40$ cm², $2$ mm apart. Half of the gap is filled by a slab $1$ mm thick of dielectric constant $5$. In SI units its capacitance is:
+- $24\varepsilon_0$
+- $\dfrac3{10}\varepsilon_0$
+- $\dfrac{10}3\varepsilon_0$
+- $10\varepsilon_0$
+= 3
+~ $C=\dfrac{\varepsilon_0A}{d-t+\frac tK}$.
+> Effective gap: $1+\dfrac15=1.2$ mm.
+> $C=\dfrac{40\times10^{-4}}{1.2\times10^{-3}}\varepsilon_0=\dfrac{10}3\varepsilon_0$.
+! $40$ cm² is $40\times10^{-4}$ m².
+@ p2301251-7|Kinetic theory
+The rms speed of gas molecules varies with absolute temperature $T$ as:
+- $T^2$
+- $\dfrac1{\sqrt T}$
+- $\sqrt T$
+- $T$
+= 3
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$.
+> For one gas $M$ is fixed, so $v_{rms}\propto\sqrt T$.
+! The kinetic energy is proportional to $T$. The speed is not.
+@ p2301251-8|Alternating current
+An LC circuit has resonant frequency $\omega_0$. The inductance is changed from $L$ to $2L$ and the capacitance from $C$ to $8C$. The new frequency is $x\omega_0$, where $x$ is:
+- $\dfrac14$
+- $16$
+- $\dfrac1{16}$
+- $4$
+= 1
+~ $\omega=\dfrac1{\sqrt{LC}}$.
+> $LC$ becomes $16$ times as large.
+> $\omega$ becomes $\dfrac1{\sqrt{16}}=\dfrac14$ of its value.
+! Remember the square root.
+@ p2301251-9|Atoms and nuclei
+The ratio of the density of the $\mathrm{{}^{16}O}$ nucleus to that of the $\mathrm{{}^4He}$ nucleus is about:
+- $4:1$
+- $8:1$
+- $1:1$
+- $2:1$
+= 3
+~ The nuclear radius is $R=R_0A^{1/3}$, so the volume is proportional to $A$.
+> The mass is also proportional to $A$.
+> The density is the same for both.
+! A heavier nucleus is larger, not denser.
+@ p2301251-10|Electromagnetic waves
+An electromagnetic wave carries energy along $-z$. At one point and instant its electric field is along $+y$. The magnetic field there is along:
+- $+x$
+- $-x$
+- $-y$
+- $-z$
+= 1
+~ $\vec E\times\vec B$ points in the direction of travel.
+> $\hat j\times\hat i=-\hat k$.
+> So $\vec B$ is along $+x$.
+! $\hat i\times\hat j=+\hat k$. The order matters.
+@ p2301251-11|Moving charges and magnetism
+A solenoid $2$ m long with a diameter of $0.2$ m has $1200$ turns and carries $2$ A. The magnetic intensity $H$ near its centre is:
+- $2.4\times10^3$ A/m
+- $1.2\times10^3$ A/m
+- $1$ A/m
+- $4.2\times10^3$ A/m
+= 2
+~ $H=nI$, with $n$ the number of turns per metre.
+> $n=\dfrac{1200}2=600$ per metre.
+> $H=600\times2=1200$ A/m.
+! Use turns per metre, not the total number of turns.
+@ p2301251-12|Current electricity
+A uniform wire connected to a $3.4$ V battery carries $2$ A. Its mass is $8.92\times10^{-3}$ kg, its density $8.92\times10^3$ kg/m³ and its resistivity $1.7\times10^{-8}\ \Omega$ m. Its length is:
+- $6.8$ m
+- $10$ m
+- $5$ m
+- $100$ m
+= 2
+~ The mass and density give the volume, so $A=\dfrac{\text{volume}}l$.
+> $R=\dfrac{3.4}2=1.7\ \Omega$. Volume $=10^{-6}$ m³.
+> $R=\dfrac{\rho l^2}{\text{volume}}$ gives $l^2=\dfrac{1.7\times10^{-6}}{1.7\times10^{-8}}=100$.
+> $l=10$ m.
+! Take the square root at the end.
+@ p2301251-13|Heat transfer
+A bowl of soup cools from $98^\circ$C to $86^\circ$C in $2$ minutes in a room at $22^\circ$C. Using average temperatures in Newton's law of cooling, the time to cool from $75^\circ$C to $69^\circ$C is:
+- $2$ min
+- $1.4$ min
+- $3$ min
+- $1$ min
+= 2
+~ The rate of cooling is proportional to the average excess over the room temperature.
+> First: $\dfrac{12}2=k(92-22)$, so $k=\dfrac6{70}$.
+> Second: $\dfrac6t=k(72-22)=\dfrac{6\times50}{70}$.
+> $t=1.4$ min.
+! Half the fall does not take half the time, as the soup is now cooler.
+@ p2301251-14|Work, energy and power
+A body at rest on a smooth horizontal plane is pulled by a force of $2$ N. The angle $\theta$ of the force with the horizontal changes with distance as $\theta=kx$. Its kinetic energy is $\dfrac nk\sin\theta$. Find $n$.
+= 2
+~ The work done is the integral of the horizontal part of the force.
+> $K=\displaystyle\int_0^x2\cos(kx)\,dx=\dfrac2k\sin kx$.
+> So $n=2$.
+! The angle changes, so $F\cos\theta\times x$ is not correct.
+@ p2301251-15|Atoms and nuclei
+In hydrogen, a jump from the second excited state to the first excited state gives wavelength $\lambda_0$. A jump from the third excited state to the second orbit gives $\dfrac{20}x\lambda_0$. Find $x$.
+= 27
+~ The second excited state is $n=3$ and the third is $n=4$.
+> $\dfrac1{\lambda_0}=R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}{36}$.
+> $\dfrac1\lambda=R\left(\dfrac14-\dfrac1{16}\right)=\dfrac{3R}{16}$.
+> $\dfrac\lambda{\lambda_0}=\dfrac5{36}\times\dfrac{16}3=\dfrac{20}{27}$.
+! The second orbit is the same as the first excited state.
+@ p2301251-16|Rotational motion
+$I_{CM}$ is the moment of inertia of a disc of radius $R$ about its own axis. $I_{AB}$ is its moment of inertia about a parallel axis at a distance $\dfrac{2R}3$ from the centre. If $I_{AB}:I_{CM}=x:9$, find $x$.
+= 17
+~ Use the parallel axis theorem.
+> $I_{AB}=\dfrac12MR^2+\dfrac49MR^2=\dfrac{17}{18}MR^2$.
+> $\dfrac{I_{AB}}{I_{CM}}=\dfrac{17}{18}\times2=\dfrac{17}9$.
+! Square the distance: $\left(\dfrac23\right)^2=\dfrac49$.
+@ p2301251-17|Waves and sound
+Two points on a $500$ Hz wave differ in phase by $60^\circ$ and are $6.0$ m apart along the direction of travel. Find the speed of the wave in km/s.
+= 18
+~ A phase difference of $360^\circ$ matches one wavelength.
+> $\lambda=6\times\dfrac{360}{60}=36$ m.
+> $v=f\lambda=500\times36=18000$ m/s $=18$ km/s.
+! Take the points as the nearest pair with this phase difference.
+@ p2301251-18|Alternating current
+A series LCR circuit has $C=62.5$ nF and $R=50\ \Omega$. The supply has frequency $2.0$ kHz. Find the inductance in mH that makes the current greatest. (Take $\pi^2=10$)
+= 100
+~ The current is greatest at resonance, where $\omega^2LC=1$.
+> $\omega^2=4\pi^2f^2=40\times4\times10^6=1.6\times10^8$.
+> $L=\dfrac1{1.6\times10^8\times62.5\times10^{-9}}=0.1$ H $=100$ mH.
+! The resistance changes the size of the current but not the resonance condition.
+@ p2301251-19|Vectors
+$\vec P=3\hat i+\sqrt3\hat j+2\hat k$ and $\vec Q=4\hat i+\sqrt3\hat j+2.5\hat k$. The unit vector along $\vec P\times\vec Q$ is $\dfrac1x\left(\sqrt3\hat i+\hat j-2\sqrt3\hat k\right)$. Find $x$.
+= 4
+~ The unit vector has length 1, so $x$ is the length of the bracket.
+> $\vec P\times\vec Q=\dfrac{\sqrt3}2\hat i+\dfrac12\hat j-\sqrt3\hat k$, which is along the bracket.
+> $\sqrt{3+1+12}=4$.
+! Check the middle component's sign: $2\times4-3\times2.5=+0.5$.
+@ c2301251-1|p-block elements
+White phosphorus reacts with thionyl chloride to give a phosphorus compound A. Hydrolysis of A gives a dibasic acid B. A and B are:
+- $\mathrm{P_4O_6}$ and $\mathrm{H_3PO_3}$
+- $\mathrm{PCl_3}$ and $\mathrm{H_3PO_3}$
+- $\mathrm{PCl_5}$ and $\mathrm{H_3PO_4}$
+- $\mathrm{POCl_3}$ and $\mathrm{H_3PO_4}$
+= 2
+~ A dibasic oxoacid of phosphorus has two P–OH groups.
+> $\mathrm{P_4+8SOCl_2\to4PCl_3+4SO_2+2S_2Cl_2}$.
+> $\mathrm{PCl_3+3H_2O\to H_3PO_3+3HCl}$.
+> $\mathrm{H_3PO_3}$ has one P–H and two P–OH groups, so it is dibasic.
+! $\mathrm{H_3PO_4}$ is tribasic.
+@ c2301251-2|Atomic structure
+The radius of the second Bohr orbit of $\mathrm{Li^{2+}}$ is $x$. The radius of the third orbit of $\mathrm{Be^{3+}}$ is:
+- $\dfrac{9x}4$
+- $\dfrac{4x}9$
+- $\dfrac{27x}{16}$
+- $\dfrac{16x}{27}$
+= 3
+~ $r\propto\dfrac{n^2}Z$.
+> $\mathrm{Li^{2+}}$: $\dfrac43$. $\mathrm{Be^{3+}}$: $\dfrac94$.
+> Ratio $=\dfrac94\times\dfrac34=\dfrac{27}{16}$.
+! Both $n$ and $Z$ change here.
+@ c2301251-3|Periodic properties
+The electron gain enthalpies of the noble gases are positive. Their correct order is:
+- $\mathrm{Xe<Kr<Ne<He}$
+- $\mathrm{He<Ne<Kr<Xe}$
+- $\mathrm{He<Xe<Kr<Ne}$
+- $\mathrm{He<Kr<Xe<Ne}$
+= 3
+~ These are values to recall from the NCERT table, in kJ/mol.
+> He $+48$, Xe $+77$, Kr $+96$, Ne $+116$.
+> So $\mathrm{He<Xe<Kr<Ne}$.
+! The order is not regular down the group. Ne has the highest value.
+@ c2301251-4|Amines
+The order of basic strength of the methyl amines and ammonia in water is:
+- $\mathrm{Me_2NH>MeNH_2>Me_3N>NH_3}$
+- $\mathrm{Me_3N>MeNH_2>Me_2NH>NH_3}$
+- $\mathrm{NH_3>Me_3N>MeNH_2>Me_2NH}$
+- $\mathrm{Me_3N>Me_2NH>MeNH_2>NH_3}$
+= 1
+~ In water the inductive effect, hydration of the cation and crowding all act together.
+> Methyl groups push electrons to N, which raises the basic strength.
+> The ion from $\mathrm{Me_3N}$ is poorly hydrated, so it drops to third place.
+> The secondary amine has the best balance.
+! $\mathrm{Me_3N>Me_2NH>MeNH_2>NH_3}$ is the order in the gas phase.
+@ c2301251-5|Mole concept
+A "25 volume" solution of hydrogen peroxide means that $1$ L of it contains about:
+- $250$ g of $\mathrm{H_2O_2}$
+- $75$ g of $\mathrm{H_2O_2}$
+- $25$ g of $\mathrm{H_2O_2}$
+- $25$ g of water
+= 2
+~ $1$ L of the solution gives $25$ L of $\mathrm{O_2}$ at STP.
+> $\mathrm{2H_2O_2\to2H_2O+O_2}$: $68$ g gives $22.7$ L.
+> Mass $=\dfrac{68\times25}{22.7}\approx75$ g.
+! Two moles of peroxide give one mole of oxygen.
+@ c2301251-6|p-block elements
+A compound A reacts with $\mathrm{NH_4Cl}$ to give a gas B. B reacts with water and excess $\mathrm{CO_2}$ to give C. A, B and C are:
+- $\mathrm{CaCl_2,\ NH_3,\ NH_4HCO_3}$
+- $\mathrm{CaCl_2,\ NH_4^+,\ (NH_4)_2CO_3}$
+- $\mathrm{Ca(OH)_2,\ NH_3,\ NH_4HCO_3}$
+- $\mathrm{Ca(OH)_2,\ NH_4^+,\ (NH_4)_2CO_3}$
+= 3
+~ A base drives ammonia out of an ammonium salt. These are steps of the Solvay process.
+> $\mathrm{2NH_4Cl+Ca(OH)_2\to CaCl_2+2NH_3+2H_2O}$.
+> $\mathrm{NH_3+H_2O+CO_2\to NH_4HCO_3}$.
+! $\mathrm{CaCl_2}$ is a product of the first step and not the reagent.
+@ c2301251-7|Equilibrium
+Match the cations with the group reagent used in salt analysis.
+(P) $\mathrm{Pb^{2+},Cu^{2+}}$, (Q) $\mathrm{Al^{3+},Fe^{3+}}$, (R) $\mathrm{Co^{2+},Ni^{2+}}$, (S) $\mathrm{Ba^{2+},Ca^{2+}}$
+(i) $\mathrm{H_2S}$ with dilute HCl, (ii) $\mathrm{(NH_4)_2CO_3}$ with $\mathrm{NH_4OH}$, (iii) $\mathrm{NH_4OH}$ with $\mathrm{NH_4Cl}$, (iv) $\mathrm{H_2S}$ with $\mathrm{NH_4OH}$
+- P-i, Q-iii, R-ii, S-iv
+- P-iv, Q-ii, R-iii, S-i
+- P-iii, Q-i, R-iv, S-ii
+- P-i, Q-iii, R-iv, S-ii
+= 4
+~ The reagents are added in order, and each controls an ion concentration through the common ion effect.
+> Group II: $\mathrm{H_2S}$ in acid gives few $\mathrm{S^{2-}}$ ions, so only PbS and CuS form.
+> Group III: hydroxides of Al and Fe.
+> Group IV: $\mathrm{H_2S}$ in base gives more $\mathrm{S^{2-}}$, so CoS and NiS form.
+> Group V: carbonates of Ba and Ca.
+! Acid lowers the sulphide ion concentration and base raises it.
+@ c2301251-8|Chemical thermodynamics
+$100$ g of glucose gives a body $1800$ kJ of energy. Half of it is used for activity. The rest must be lost by evaporating sweat. The enthalpy of vaporisation of water is $45$ kJ/mol. Find the mass of water lost in grams.
+= 360
+~ Only half the energy goes into evaporation.
+> Energy to lose: $900$ kJ.
+> Water: $\dfrac{900}{45}=20$ mol.
+> Mass $=20\times18=360$ g.
+! The enthalpy is per mole. Multiply by 18 to get grams.
+@ c2301251-9|Equilibrium
+$1$ L of a buffer contains $0.1$ mol of $\mathrm{NH_3}$ and $0.1$ mol of $\mathrm{NH_4Cl}$. $0.02$ mol of HCl is added. The pH is $x\times10^{-3}$. Find $x$. ($\mathrm pK_b=4.745$, $\log2=0.301$, $\log3=0.477$)
+= 9079
+~ HCl turns $\mathrm{NH_3}$ into $\mathrm{NH_4^+}$. Then use the Henderson equation.
+> $\mathrm{NH_3}$: $0.08$ mol. $\mathrm{NH_4^+}$: $0.12$ mol.
+> $\mathrm{pOH}=4.745+\log\dfrac{0.12}{0.08}=4.745+0.176=4.921$.
+> $\mathrm{pH}=14-4.921=9.079$.
+! The equation with $\mathrm pK_b$ gives pOH, not pH.
+@ c2301251-10|d- and f-block elements
+Among the gaseous ions $\mathrm{V^{3+}}$, $\mathrm{Cr^{3+}}$, $\mathrm{Fe^{2+}}$ and $\mathrm{Ni^{3+}}$, how many have the same spin-only magnetic moment as another ion in the list?
+= 2
+~ The same number of unpaired electrons gives the same moment.
+> $\mathrm{V^{3+}}$ $d^2$: 2. $\mathrm{Cr^{3+}}$ $d^3$: 3. $\mathrm{Fe^{2+}}$ $d^6$: 4. $\mathrm{Ni^{3+}}$ $d^7$: 3.
+> $\mathrm{Cr^{3+}}$ and $\mathrm{Ni^{3+}}$ match, so the number is 2.
+! Remove the $4s$ electrons first when making the ions.
+@ c2301251-11|Chemical kinetics
+A first order reaction has a half-life of $30$ min. Find the time in minutes for $75\%$ completion.
+= 60
+~ At $75\%$ completion one quarter is left.
+> $\dfrac14=\left(\dfrac12\right)^2$, so two half-lives pass.
+> Time $=60$ min.
+! $75\%$ completion is not $1.5$ half-lives.
+@ c2301251-12|Chemical bonding
+Find the total number of lone pairs on the three oxygen atoms in the Lewis structure of ozone.
+= 6
+~ Draw $\mathrm{O{=}O{-}O}$ with 18 valence electrons.
+> There are 3 bond pairs, which use 6 electrons.
+> The other 12 electrons make 6 lone pairs: 2, 1 and 3 on the three atoms.
+! The central oxygen has one lone pair too.
+@ c2301251-13|Organic analysis
+In a Carius estimation $0.471$ g of an organic compound gives $1.4439$ g of $\mathrm{BaSO_4}$. Find the percentage of sulphur to the nearest integer. ($\mathrm{Ba}=137$, $\mathrm S=32$, $\mathrm O=16$)
+= 42
+~ $233$ g of $\mathrm{BaSO_4}$ contains $32$ g of sulphur.
+> Sulphur $=\dfrac{32}{233}\times1.4439=0.1983$ g.
+> Percentage $=\dfrac{0.1983}{0.471}\times100=42.1$.
+! Divide by the mass of the compound, not the precipitate.
+@ c2301251-14|Coordination compounds
+How many of these are paramagnetic? $\mathrm{[Ni(CN)_4]^{2-}}$, $\mathrm{[Ni(CO)_4]}$, $\mathrm{[NiCl_4]^{2-}}$, $\mathrm{[Fe(CN)_6]^{3-}}$, $\mathrm{[Cu(NH_3)_4]^{2+}}$, $\mathrm{[Fe(H_2O)_6]^{2+}}$
+= 4
+~ Find the d count and whether the ligand pairs the electrons.
+> $\mathrm{[NiCl_4]^{2-}}$: 2 unpaired. $\mathrm{[Fe(CN)_6]^{3-}}$: 1. $\mathrm{[Cu(NH_3)_4]^{2+}}$: 1. $\mathrm{[Fe(H_2O)_6]^{2+}}$: 4.
+> $\mathrm{[Ni(CN)_4]^{2-}}$ and $\mathrm{[Ni(CO)_4]}$ have all electrons paired.
+> The number is 4.
+! An odd number of d electrons always leaves at least one unpaired.
+@ c2301251-15|Electrochemistry
+For the cell $\mathrm{Pt\,|\,H_2(1\ atm)\,|\,H^+(1\ M)\,||\,Fe^{3+},Fe^{2+}\,|\,Pt}$ at $298$ K, $E_{cell}=0.712$ V. Given $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}})=0.771$ V, find $\dfrac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}]}$ to the nearest integer. (Take $\dfrac{2.303RT}F=0.059$ V)
+= 10
+~ The hydrogen electrode is standard, so the whole change comes from the iron couple.
+> $0.712=0.771-0.059\log\dfrac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}]}$.
+> The log is $1$, so the ratio is $10$.
+! One electron is transferred per iron ion, so $n=1$ in the Nernst equation.
