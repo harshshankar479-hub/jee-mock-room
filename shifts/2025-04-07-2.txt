@@ -1,0 +1,364 @@
+# JEE Main 2025 · 7 Apr, Shift 2
+@ m2504072-1|Probability
+A box has $19$ fair coins and $1$ coin with heads on both sides. A coin is picked at random and tossed, and it shows a head. Find the probability that it is a fair coin.
+- $\dfrac{19}{21}$
+- $\dfrac13$
+- $\dfrac15$
+- $\dfrac16$
+= 1
+~ Bayes' theorem: compare the ways a fair coin gives a head with all the ways to get a head.
+> Fair coin and head: $\dfrac{19}{20}\times\dfrac12 = \dfrac{19}{40}$.
+> Two-headed coin and head: $\dfrac1{20}\times1 = \dfrac2{40}$.
+> Required probability $= \dfrac{19}{19+2} = \dfrac{19}{21}$.
+! Giving $\dfrac{19}{20}$, which ignores that a head was seen.
+@ m2504072-2|Differential equations
+$(1+x^2)\dfrac{dy}{dx}-2xy = (x^4+2x^2+1)\cos x$ and $y(0) = 1$. Find $\displaystyle\int_{-3}^3y\,dx$.
+- $20$
+- $15$
+- $24$
+- $10$
+= 3
+~ Divide by $(1+x^2)^2$. The left side becomes the derivative of $\dfrac y{1+x^2}$.
+> $x^4+2x^2+1 = (1+x^2)^2$, so $\dfrac d{dx}\left(\dfrac y{1+x^2}\right) = \cos x$.
+> $y = (1+x^2)(\sin x+C)$, and $y(0) = 1$ gives $C = 1$.
+> $(1+x^2)\sin x$ is odd, so its integral from $-3$ to $3$ is zero.
+> $\displaystyle\int_{-3}^3(1+x^2)\,dx = 2(3+9) = 24$.
+! Integrating the odd part by parts. Use the symmetry first.
+@ m2504072-3|Coordinate geometry
+The lines $y = x+1$, $y = 4x-8$ and $y = mx+c$ form a triangle with orthocentre $(3,-1)$. Find $m-c$.
+- $0$
+- $1$
+- $-1$
+- $2$
+= 1
+~ Each altitude passes through the orthocentre and is perpendicular to the opposite side.
+> The first two lines meet at $(3,4)$. The altitude from there to $(3,-1)$ is vertical, so the third side is horizontal: $m = 0$.
+> The third side $y = c$ meets $y = x+1$ at $(c-1,c)$.
+> The altitude from that point is perpendicular to $y = 4x-8$, so its slope is $-\dfrac14$: $\dfrac{-1-c}{3-(c-1)} = -\dfrac14$.
+> $4+4c = 4-c$, so $c = 0$ and $m-c = 0$.
+! Mixing the orthocentre with the centroid. Averaging the vertices does not give it.
+@ m2504072-4|Three-dimensional geometry
+From $P(5,1,-3)$, perpendiculars are dropped to the lines $x-1 = y-2 = z$ and $x-2 = y = z-1$, with feet $Q$ and $R$. Find the area of triangle $PQR$.
+- $\dfrac72$
+- $\dfrac{7\sqrt2}2$
+- $\dfrac{7\sqrt3}2$
+- $7$
+= 3
+~ Both lines have direction $(1,1,1)$. Find each foot from a dot product equal to zero.
+> $Q = (1+t,2+t,t)$: $(t-4)+(t+1)+(t+3) = 0$ gives $t = 0$, so $Q = (1,2,0)$.
+> $R = (2+s,s,1+s)$: $(s-3)+(s-1)+(s+4) = 0$ gives $s = 0$, so $R = (2,0,1)$.
+> $\overrightarrow{PQ} = (-4,1,3)$ and $\overrightarrow{PR} = (-3,-1,4)$, with cross product $(7,7,7)$.
+> Area $= \dfrac12\cdot7\sqrt3 = \dfrac{7\sqrt3}2$.
+! Forgetting the $\dfrac12$ in the area of a triangle.
+@ m2504072-5|Probability
+$X$ takes the values $0,1,2,3$ with $P(X=0) = P(X=1)$ and $P(X=2) = P(X=3)$. If $E(X^2) = 2E(X)$, find $P(X=0)$.
+- $\dfrac18$
+- $\dfrac14$
+- $\dfrac12$
+- $\dfrac38$
+= 4
+~ Call the two probabilities $p$ and $q$. The total gives one equation and the expectations the other.
+> $2p+2q = 1$.
+> $E(X) = p+2q+3q = p+5q$ and $E(X^2) = p+4q+9q = p+13q$.
+> $p+13q = 2p+10q$ gives $p = 3q$.
+> $8q = 1$, so $q = \dfrac18$ and $p = \dfrac38$.
+! Squaring the expectation. $E(X^2)$ is not $(E(X))^2$.
+@ m2504072-6|Sets and relations
+$A = \{(\alpha,\beta) : |\alpha-1|\le5,\ |\beta-5|\le6\}$ and $B = \{(\alpha,\beta) : 9(\alpha-2)^2+16(\beta-6)^2\le144\}$, with $\alpha,\beta$ real. Which is true?
+- $A\subset B$
+- $B\subset A$
+- $A = B$
+- Neither contains the other
+= 2
+~ $A$ is a rectangle and $B$ an ellipse with its inside. Compare how far each reaches.
+> $A$: $-4\le\alpha\le6$ and $-1\le\beta\le11$.
+> $B$: $\dfrac{(\alpha-2)^2}{16}+\dfrac{(\beta-6)^2}9\le1$, so $-2\le\alpha\le6$ and $3\le\beta\le9$.
+> Every point of $B$ is in $A$, and $(-4,-1)$ is in $A$ but not in $B$. So $B\subset A$.
+! Comparing only the centres. Check the end points in both directions.
+@ m2504072-7|Conic sections
+The ellipse $\dfrac{x^2}{b^2}+\dfrac{y^2}{25} = 1$ with $|b|<5$ has eccentricity $e_1$, and the hyperbola $\dfrac{x^2}{16}-\dfrac{y^2}{b^2} = 1$ has eccentricity $e_2$. Given $e_1e_2 = 1$, an ellipse with its axes along the coordinate axes passes through all four foci. Find the length of its latus rectum.
+- $\dfrac{16}5$
+- $\dfrac{32}5$
+- $\dfrac85$
+- $\dfrac{64}5$
+= 2
+~ Find $b^2$ from the product of eccentricities, then place the four foci.
+> $\left(1-\dfrac{b^2}{25}\right)\left(1+\dfrac{b^2}{16}\right) = 1$ gives $9b^2-b^4 = 0$, so $b^2 = 9$.
+> Ellipse: $c^2 = 25-9 = 16$, so its foci are $(0,\pm4)$. Hyperbola: $c^2 = 16+9 = 25$, so its foci are $(\pm5,0)$.
+> The new ellipse is $\dfrac{x^2}{25}+\dfrac{y^2}{16} = 1$.
+> Latus rectum $= \dfrac{2\times16}5 = \dfrac{32}5$.
+! Putting the foci of the first ellipse on the $x$-axis. Its major axis is along $y$.
+@ m2504072-8|Functions
+The range of $f(x) = \dfrac{x-5}{x^2-3x+2}$ is $(-\infty,\alpha]\cup[\beta,\infty)$. Find $\alpha^2+\beta^2$.
+= 194
+~ Put $f(x) = y$ and ask when the quadratic in $x$ has real roots.
+> $yx^2-(3y+1)x+(2y+5) = 0$.
+> Discriminant: $(3y+1)^2-4y(2y+5) = y^2-14y+1\ge0$.
+> So $\alpha$ and $\beta$ are the roots of $y^2-14y+1 = 0$.
+> $\alpha^2+\beta^2 = 14^2-2 = 194$.
+! Working out the surds $7\pm4\sqrt3$ and squaring them. The sum and product are enough.
+@ m2504072-9|Limits and continuity
+$f(\theta) = \dfrac{\tan(\tan\theta)-\tan(\sin\theta)}{\tan\theta-\sin\theta}$ for $\theta\ne0$ is continuous at $\theta = 0$. Find $f(0)$.
+= 1
+~ $\tan P-\tan Q = \tan(P-Q)\,(1+\tan P\tan Q)$.
+> With $P = \tan\theta$ and $Q = \sin\theta$, $f(\theta) = \dfrac{\tan(P-Q)}{P-Q}\,(1+\tan P\tan Q)$.
+> As $\theta\to0$, $P-Q\to0$, so the first factor tends to $1$.
+> $\tan P\tan Q\to0$, so the second tends to $1$ and $f(0) = 1$.
+! Using L'Hospital's rule several times. The identity is much quicker.
+@ m2504072-10|Sequences and series
+An A.P. $a_1,a_2,\ldots,a_n$ has sum $700$. Its sixth term is $7$ and the sum of its first seven terms is $7$. Find $a_n$.
+= 64
+~ The sum of the first seven terms is seven times the fourth term.
+> $7a_4 = 7$ gives $a_4 = 1$. With $a_6 = 7$, $2d = 6$ and $d = 3$.
+> $a_1 = 1-9 = -8$.
+> $\dfrac n2(3n-19) = 700$ gives $3n^2-19n-1400 = 0$, so $n = 25$.
+> $a_{25} = -8+24\times3 = 64$.
+! Stopping at $n = 25$. The question asks for the last term.
+@ p2504072-1|Ray optics
+Assertion: the refractive index of glass is greater than that of air. Reason: the optical density of a medium is directly proportional to its mass density.
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+= 1
+~ Optical density is about the speed of light in a medium, not its mass per unit volume.
+> Light is slower in glass than in air, so glass has the larger refractive index. The assertion is true.
+> Turpentine is lighter than water but has a larger refractive index. So the reason is false.
+! Trusting the words "optical density". They do not refer to mass.
+@ p2504072-2|Work, energy and power
+For which of these forces can no potential energy be defined?
+- Gravitational force
+- Restoring force of a spring
+- Friction
+- Electrostatic force
+= 3
+~ Potential energy exists only for conservative forces.
+> The work done by gravity, by a spring and by electrostatic force depends only on the end points.
+> The work done by friction depends on the path, and it does not add to zero round a closed path.
+> So friction has no potential energy.
+! Leaving out the spring force. Its potential energy is $\dfrac12kx^2$.
+@ p2504072-3|Units and dimensions
+Which quantity has the same dimensions as $\sqrt{\dfrac{\mu_0}{\varepsilon_0}}$?
+- Voltage
+- Resistance
+- Inductance
+- Capacitance
+= 2
+~ Use the units: $\mu_0$ in henry per metre and $\varepsilon_0$ in farad per metre.
+> $\dfrac{\mu_0}{\varepsilon_0}$ has the dimensions of $\dfrac LC$.
+> $L = R\times$ time and $C = \dfrac{\text{time}}R$, so $\dfrac LC$ has the dimensions of $R^2$.
+> The square root has the dimensions of resistance. Its value is about $377\ \Omega$.
+! Mixing it with $\dfrac1{\sqrt{\mu_0\varepsilon_0}}$, which is a speed.
+@ p2504072-4|Ray optics
+A convex lens gives a real image with magnification $-\dfrac14$. The object and image are $40$ cm apart. Find the focal length.
+- $14.5$ cm
+- $15$ cm
+- $12.5$ cm
+- $6.4$ cm
+= 4
+~ For a real image the object and image are on opposite sides, so their distances add to $40$ cm.
+> $v = \dfrac u4$ and $u+v = 40$ give $u = 32$ cm and $v = 8$ cm.
+> $f = \dfrac{uv}{u+v} = \dfrac{32\times8}{40} = 6.4$ cm.
+! Subtracting the distances, which is for a virtual image.
+@ p2504072-5|Thermodynamics
+Match each process of an ideal gas with what is true of it. A isothermal, B adiabatic, C isobaric, D isochoric. With: P $W = 0$; Q $\Delta U\ne0$; R $\Delta U = 0$; S heat exchanged $= 0$.
+- A-R; B-Q,S; C-Q; D-P,Q
+- A-R; B-S; C-P; D-Q,S
+- A-Q; B-Q,S; C-P; D-P,Q
+- A-Q; B-P; C-P,Q; D-R
+= 1
+~ For an ideal gas $\Delta U$ depends only on the change in temperature.
+> Isothermal: no change in $T$, so $\Delta U = 0$. A-R.
+> Adiabatic: no heat is exchanged, and the temperature changes. B-Q,S.
+> Isobaric: volume and temperature both change, so $\Delta U\ne0$. C-Q.
+> Isochoric: no change in volume, so $W = 0$, while the temperature changes. D-P,Q.
+! Thinking that no heat means no change in temperature.
+@ p2504072-6|Electrostatics
+Assertion: the metal body of an aircraft protects the people inside from lightning. Reason: the electric field inside a cavity of a conductor is zero in electrostatic equilibrium.
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+- Both are true but the reason does not explain the assertion
+- Both are true and the reason explains the assertion
+= 4
+~ This is electrostatic shielding.
+> The metal body acts as a closed conductor, and charge stays on its outer surface.
+> The field in the space inside is zero, so there is no harmful effect on the passengers.
+> The reason is the cause of the protection.
+! Thinking that the metal protects because it insulates. It works because it conducts.
+@ p2504072-7|Dual nature of matter
+Light of wavelength $\lambda_1$ falls on a metal whose threshold wavelength is $\lambda_0$. Find the de Broglie wavelength of the fastest photoelectrons. ($m$ is the electron's mass.)
+- $\sqrt{\dfrac{h\lambda_0\lambda_1}{2mc(\lambda_0-\lambda_1)}}$
+- $\sqrt{\dfrac{h(\lambda_0-\lambda_1)}{2mc\,\lambda_0\lambda_1}}$
+- $\lambda_0-\lambda_1$
+- $\sqrt{\lambda_0\lambda_1}$
+= 1
+~ Get the greatest kinetic energy from Einstein's equation, then use $\lambda = \dfrac h{\sqrt{2mK}}$.
+> $K = hc\left(\dfrac1{\lambda_1}-\dfrac1{\lambda_0}\right) = \dfrac{hc(\lambda_0-\lambda_1)}{\lambda_0\lambda_1}$.
+> $\lambda = \dfrac h{\sqrt{2mK}} = \sqrt{\dfrac{h^2}{2m}\cdot\dfrac{\lambda_0\lambda_1}{hc(\lambda_0-\lambda_1)}}$.
+> This is $\sqrt{\dfrac{h\lambda_0\lambda_1}{2mc(\lambda_0-\lambda_1)}}$.
+! Subtracting wavelengths directly. It is the energies that subtract.
+@ p2504072-8|Kinetic theory
+Equal masses of helium (molar mass $4$) and argon (molar mass $40$) are at $300$ K. Find the ratio of the total translational kinetic energy of the helium to that of the argon.
+- $10 : 1$
+- $1 : 10$
+- $1 : 1$
+- $2 : 5$
+= 1
+~ The total translational kinetic energy is $\dfrac32nRT$, so it depends on the number of moles.
+> For equal masses $n\propto\dfrac1M$.
+> $\dfrac{n_{\mathrm{He}}}{n_{\mathrm{Ar}}} = \dfrac{40}4 = 10$.
+> The ratio is $10 : 1$.
+! Giving $1 : 1$. That is the ratio for one atom of each, not for equal masses.
+@ p2504072-9|Work, energy and power
+A body of mass $500$ g moves along $x$ with $v = 4\sqrt x$ (SI units). Find the force on it in newtons.
+= 4
+~ $a = v\dfrac{dv}{dx} = \dfrac12\dfrac{d(v^2)}{dx}$.
+> $v^2 = 16x$, so $a = \dfrac12\times16 = 8\ \mathrm{m/s^2}$.
+> $F = 0.5\times8 = 4$ N.
+! Using $a = \dfrac{dv}{dx}$. The derivative must be with respect to time.
+@ p2504072-10|Motion in a plane
+A plane flies level at $100$ m/s at a height of $2$ km and drops an object. How far in front of the point of release, in km, does it land? Take $g = 10\ \mathrm{m/s^2}$ and ignore air resistance.
+= 2
+~ The object keeps the plane's horizontal speed while it falls freely.
+> Time to fall: $t = \sqrt{\dfrac{2h}g} = \sqrt{\dfrac{4000}{10}} = 20$ s.
+> Distance $= 100\times20 = 2000$ m $= 2$ km.
+! Assuming that it drops straight down as seen from the ground.
+@ c2504072-1|Chemical bonding
+What is the hybridisation of xenon in $\mathrm{XeF_4}$?
+- $sp^3d$
+- $sp^3$
+- $sp^3d^2$
+- $sp^3d^3$
+= 3
+~ Add the bond pairs and lone pairs on the central atom.
+> Xenon has $8$ valence electrons. Four go into bonds and the other four make two lone pairs.
+> $4+2 = 6$ electron pairs, so $sp^3d^2$. The shape is square planar.
+! Counting only the bonds gives $sp^3$.
+@ c2504072-2|d- and f-block elements
+Arrange the oxides of vanadium by acidic character.
+- $\mathrm{V_2O_5 > VO_2 > V_2O_3}$
+- $\mathrm{V_2O_3 > VO_2 > V_2O_5}$
+- $\mathrm{V_2O_5 > V_2O_3 > VO_2}$
+- $\mathrm{VO_2 > V_2O_3 > V_2O_5}$
+= 1
+~ For oxides of one metal, a higher oxidation state makes the oxide more acidic.
+> The oxidation states are $+5$ in $\mathrm{V_2O_5}$, $+4$ in $\mathrm{VO_2}$ and $+3$ in $\mathrm{V_2O_3}$.
+> $\mathrm{V_2O_3}$ is basic, while $\mathrm{V_2O_5}$ is mainly acidic.
+! Ordering by the number of oxygen atoms. $\mathrm{VO_2}$ has fewer than $\mathrm{V_2O_3}$ but a higher oxidation state.
+@ c2504072-3|Chemical bonding
+Find the hybridisation of the central atom in $\mathrm{SO_2}$, $\mathrm{N_3^-}$ and $\mathrm{NO_2^-}$, in that order.
+- $sp^2, sp^2, sp^2$
+- $sp^2, sp, sp^2$
+- $sp^3, sp, sp^2$
+- $sp, sp^2, sp^3$
+= 2
+~ Count sigma bonds and lone pairs on the central atom.
+> $\mathrm{SO_2}$: $2$ sigma bonds and $1$ lone pair, $sp^2$.
+> $\mathrm{N_3^-}$: $2$ sigma bonds and no lone pair, $sp$. It is linear.
+> $\mathrm{NO_2^-}$: $2$ sigma bonds and $1$ lone pair, $sp^2$.
+! Giving the middle nitrogen of azide a lone pair.
+@ c2504072-4|Solutions
+A and B form an ideal solution, with $P_A^\circ = 350$ torr and $P_B^\circ = 750$ torr. Their mole fractions are $X_A, X_B$ in the liquid and $Y_A, Y_B$ in the vapour. Which is right?
+- $\dfrac{Y_A}{Y_B} = \dfrac{X_A}{X_B}$
+- $\dfrac{Y_A}{Y_B}<\dfrac{X_A}{X_B}$
+- $\dfrac{Y_A}{Y_B}>\dfrac{X_A}{X_B}$
+- $\dfrac{Y_A}{Y_B} = \dfrac{X_B}{X_A}$
+= 2
+~ The vapour is richer in the more volatile liquid.
+> $Y_A = \dfrac{X_AP_A^\circ}P$ and $Y_B = \dfrac{X_BP_B^\circ}P$.
+> $\dfrac{Y_A}{Y_B} = \dfrac{X_A}{X_B}\cdot\dfrac{350}{750}$.
+> The factor is less than $1$, so $\dfrac{Y_A}{Y_B}<\dfrac{X_A}{X_B}$.
+! Assuming that the vapour has the same composition as the liquid.
+@ c2504072-5|Periodic properties
+Which order of atomic radii is wrong?
+- $r_{\mathrm{Rb}}<r_{\mathrm{Cs}}$
+- $r_{\mathrm{Mg}}<r_{\mathrm{Al}}$
+- $r_{\mathrm{Cl}}<r_{\mathrm{Br}}$
+- $r_{\mathrm K}<r_{\mathrm{Rb}}$
+= 2
+~ Radius grows down a group and shrinks across a period.
+> Mg and Al are in the same period and Al has more nuclear charge, so Al is smaller.
+> The other three compare an element with one below it in its group, and all are right.
+! Forgetting which way the trend goes across a period.
+@ c2504072-6|Solutions
+Match each mixture with its behaviour. A benzene and toluene, B aniline and acetic acid, C water and ethanol, D acetone and chloroform. With: P positive deviation, Q $\Delta V_{\text{mix}} = 0$, R $\Delta H_{\text{mix}}<0$, S forms a minimum-boiling azeotrope.
+- A-Q; B-R; C-P,S; D-R
+- A-S; B-Q,R; C-P,S; D-R
+- A-Q; B-P,S; C-R; D-P
+- A-P,S; B-S; C-P; D-R
+= 1
+~ Compare the attraction between unlike molecules with that between like ones.
+> Benzene and toluene are very alike, so the mixture is ideal: A-Q.
+> Aniline with acetic acid, and acetone with chloroform, attract each other strongly. Heat is given out: B-R and D-R.
+> Water and ethanol deviate positively and form an azeotrope at about $95\%$ ethanol: C-P,S.
+! Expecting a negative deviation for water and ethanol because both form hydrogen bonds.
+@ c2504072-7|Chemical thermodynamics
+Match each process with what stays at zero. A isothermal, B adiabatic, C isobaric, D isochoric. With: I $q = 0$, II $\Delta T = 0$, III $\Delta V = 0$, IV $\Delta P = 0$.
+- A-II, B-I, C-IV, D-III
+- A-I, B-II, C-III, D-IV
+- A-I, B-IV, C-III, D-II
+- A-II, B-I, C-III, D-IV
+= 1
+~ The name of each process says what does not change.
+> "Therm" refers to temperature: A-II. "Bar" refers to pressure: C-IV.
+> "Chor" refers to volume: D-III. Adiabatic means that no heat passes: B-I.
+! Swapping isobaric and isochoric.
+@ c2504072-8|Electrochemistry
+A solution holds equal concentrations of $\mathrm{AgNO_3}$, $\mathrm{Cu(NO_3)_2}$, $\mathrm{Hg(NO_3)_2}$ and $\mathrm{Au(NO_3)_3}$. The reduction potentials are Ag $0.79$ V, Cu $0.34$ V, Hg $0.85$ V and Au $1.4$ V. In what order are the metals deposited at the cathode?
+- Au, Hg, Ag, Cu
+- Au, Hg, Cu, Ag
+- Au, Ag, Hg, Cu
+- Cu, Ag, Hg, Au
+= 1
+~ At the cathode, the ion with the highest reduction potential is reduced first.
+> Arrange the potentials: $1.4>0.85>0.79>0.34$.
+> The order is Au, Hg, Ag, Cu.
+! Reversing the order, which is how the metals would dissolve at an anode.
+@ c2504072-9|Chemical thermodynamics
+The hydration energies of $\mathrm{K^+}$ and $\mathrm{Cl^-}$ are $-x$ and $-y$ kJ/mol. The lattice energy of KCl is $-Z$ kJ/mol. Find the heat of solution of KCl in kJ/mol.
+- $Z-(x+y)$
+- $-Z-(x+y)$
+- $Z+x+y$
+- $-Z+(x+y)$
+= 1
+~ Break the crystal into gas ions, then hydrate the ions.
+> Breaking the lattice takes in $+Z$.
+> Hydrating the ions gives $-x-y$.
+> $\Delta H_{\text{sol}} = Z-(x+y)$.
+! Using the lattice energy with its given sign. It is given for forming the crystal, and here the crystal breaks.
+@ c2504072-10|Biomolecules
+Statement I: complete hydrolysis of proteins gives $\alpha$-amino acids. Statement II: fibrous proteins become soluble in water when they are denatured.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Denaturing unfolds a protein. It does not help the protein dissolve.
+> Proteins are chains of $\alpha$-amino acids joined by peptide bonds, so hydrolysis gives those acids. Statement I is true.
+> Fibrous proteins such as keratin do not dissolve in water, and denaturing does not change this. Denatured globular proteins also turn insoluble. Statement II is false.
+! Mixing up denaturing with hydrolysis. Denaturing leaves the primary structure whole.
+@ c2504072-11|Mole concept
+$174$ g of butane burns in $320$ g of oxygen: $\mathrm{C_4H_{10}+\tfrac{13}2O_2\to4CO_2+5H_2O}$. Find the volume of water formed, in mL, to the nearest integer. (Density of water $= 1$ g/mL.)
+= 138
+~ Find the limiting reagent first.
+> Butane: $\dfrac{174}{58} = 3$ mol, which needs $19.5$ mol of oxygen. Only $\dfrac{320}{32} = 10$ mol is present.
+> Oxygen is limiting: water $= 10\times\dfrac5{6.5} = 7.69$ mol.
+> Mass $= 7.69\times18 = 138.5$ g, or $138.46$ mL, which rounds to $138$.
+! Using the butane gives $270$ mL, but there is not enough oxygen for that.
+@ c2504072-12|Organic analysis
+In the Dumas method $292$ mg of an organic compound gives $50$ mL of nitrogen over water at $300$ K and $715$ mm Hg. The vapour pressure of water is $15$ mm Hg. Find the percentage of nitrogen to the nearest integer.
+= 18
+~ Remove the water vapour pressure, change to STP, then find the mass of nitrogen.
+> Dry nitrogen is at $700$ mm Hg.
+> Volume at STP $= \dfrac{700\times50\times273}{300\times760} = 41.9$ mL.
+> Mass $= \dfrac{28\times41.9}{22400} = 0.0524$ g.
+> Percentage $= \dfrac{0.0524}{0.292}\times100 = 17.9\approx18$.
+! Using $14$ g/mol. The gas collected is $\mathrm{N_2}$.
+@ c2504072-13|Equilibrium
+One litre of a buffer is $0.1$ M in $\mathrm{NH_4Cl}$ and $0.1$ M in $\mathrm{NH_4OH}$. Then $0.05$ mol of HCl is added with no change in volume. The pH falls by $x\times10^{-2}$. Find $x$. (Take $\log3 = 0.48$.)
+= 48
+~ The acid turns $\mathrm{NH_4OH}$ into $\mathrm{NH_4^+}$, and only the ratio of salt to base matters.
+> Before: salt and base are equal, so pOH $=$ p$K_b$.
+> After: base $= 0.05$ mol and salt $= 0.15$ mol, so pOH $=$ p$K_b+\log3$.
+> pOH rises by $0.48$, so pH falls by $0.48 = 48\times10^{-2}$.
+! Changing only one of the two amounts. The base falls and the salt rises by the same number of moles.
