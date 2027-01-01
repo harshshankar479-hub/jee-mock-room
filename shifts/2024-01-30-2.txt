@@ -1,0 +1,716 @@
+# JEE Main 2024 · 30 Jan, Shift 2
+@ m2401302-1|Matrices and determinants
+For the system $x+y+z=5$, $x+2y+\lambda^2z=9$, $x+3y+\lambda z=\mu$, which statement is NOT correct?
+- It has infinitely many solutions if $\lambda=1$ and $\mu=13$
+- It is inconsistent if $\lambda=1$ and $\mu\ne13$
+- It is consistent if $\lambda\ne1$ and $\mu=13$
+- It has a unique solution if $\lambda\ne1$ and $\mu\ne13$
+= 4
+~ Find the values of $\lambda$ that make the determinant zero, and test each of them.
+> The determinant is $1+\lambda-2\lambda^2=(1-\lambda)(1+2\lambda)$, which is 0 at $\lambda=1$ and $\lambda=-\dfrac12$.
+> At $\lambda=1$: $y=4$ and $2y=\mu-5$, so there are infinitely many solutions if $\mu=13$ and none if not.
+> At $\lambda=-\dfrac12$: $y-\dfrac34z=4$ and $2y-\dfrac32z=\mu-5$. This is consistent only if $\mu=13$.
+> So for $\lambda=-\dfrac12$, $\mu\ne13$ there is no solution, and the claim of a unique solution fails.
+! Do not stop at $\lambda=1$. The other root $-\dfrac12$ decides the answer.
+@ m2401302-2|Trigonometry
+If $3\sin(\alpha+\beta)=2\sin(\alpha-\beta)$ and $\tan\alpha=k\tan\beta$ with $\tan\beta\ne0$, then $k$ is
+- $\dfrac23$
+- $-5$
+- $\dfrac32$
+- $5$
+= 2
+~ Expand both sides and divide by $\cos\alpha\cos\beta$.
+> $3(\tan\alpha+\tan\beta)=2(\tan\alpha-\tan\beta)$.
+> $\tan\alpha=-5\tan\beta$, so $k=-5$.
+! Collect the $\tan\beta$ terms with care: $-2-3=-5$.
+@ m2401302-3|Conic sections
+$A(10,0)$ and $B(0,\beta)$ are on $5x+7y=50$, and $P$ divides $AB$ internally in the ratio $7:3$. The line $3x-25=0$ is a directrix of $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$, and the perpendicular from the corresponding focus $S$ on the x-axis passes through $P$. The length of the latus rectum is
+- $\dfrac{25}{3}$
+- $\dfrac{32}{9}$
+- $\dfrac{25}{9}$
+- $\dfrac{32}{5}$
+= 4
+~ The focus has the same $x$-coordinate as $P$. Combine $ae$ with $\dfrac ae$.
+> $B=\left(0,\dfrac{50}{7}\right)$ and $P=(3,5)$, so $ae=3$.
+> $\dfrac ae=\dfrac{25}{3}$, so $a^2=25$ and $b^2=a^2-a^2e^2=25-9=16$.
+> Latus rectum $=\dfrac{2b^2}{a}=\dfrac{32}{5}$.
+! In the ratio $7:3$ from $A$ to $B$, the weight 7 goes with $B$.
+@ m2401302-4|Vectors
+$\vec a=\hat i+\alpha\hat j+\beta\hat k$ with $\alpha,\beta$ real. A vector $\vec b$ makes an angle $\dfrac{\pi}{4}$ with $\vec a$, $|\vec b|^2=6$ and $|\vec a\times\vec b|=3\sqrt2$. Then $(\alpha^2+\beta^2)|\vec a\times\vec b|^2$ is
+- $90$
+- $75$
+- $95$
+- $85$
+= 1
+~ Use $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ to find $|\vec a|$.
+> $3\sqrt2=|\vec a|\cdot\sqrt6\cdot\dfrac{1}{\sqrt2}$, so $|\vec a|=\sqrt6$.
+> $1+\alpha^2+\beta^2=6$ gives $\alpha^2+\beta^2=5$.
+> The value is $5\times18=90$.
+! Subtract the 1 from the $\hat i$ part before you use $\alpha^2+\beta^2$.
+@ m2401302-5|Application of derivatives
+$M$ and $m$ are the greatest and least values of $f(x)=(x+3)^2(x-2)^3$ on $[-4,4]$. Then $M-m$ is
+- $600$
+- $392$
+- $608$
+- $108$
+= 3
+~ Compare the values at the critical points and at the ends.
+> $f'(x)=(x+3)(x-2)^2(5x+5)$, so the critical points are $-3,-1,2$.
+> $f(-3)=0$, $f(-1)=-108$, $f(2)=0$, $f(-4)=-216$, $f(4)=392$.
+> $M-m=392+216=608$.
+! The least value is at the end $x=-4$, not at the local minimum $x=-1$.
+@ m2401302-6|Sequences and series
+Two G.P.s with positive terms have the same first term $a$. The third term of the first and the fifth term of the second are both $b$ ($a\ne b$). The 11th term of the first equals the $p$th term of the second. Then $p$ is
+- $20$
+- $25$
+- $21$
+- $24$
+= 3
+~ Write both common ratios as powers of $\dfrac ba$.
+> $r_1=\left(\dfrac ba\right)^{1/2}$ and $r_2=\left(\dfrac ba\right)^{1/4}$.
+> $a\,r_1^{10}=a\left(\dfrac ba\right)^5$ and $a\,r_2^{p-1}=a\left(\dfrac ba\right)^{(p-1)/4}$.
+> $\dfrac{p-1}{4}=5$, so $p=21$.
+! The $p$th term has power $p-1$, not $p$.
+@ m2401302-7|Coordinate geometry
+Points equidistant from $x+2y+7=0$ and $2x-y+8=0$ lie on $x^2-y^2+2hxy+2gx+2fy+c=0$. Then $g+c+h-f$ is
+- $14$
+- $6$
+- $8$
+- $29$
+= 1
+~ Both lines have the same $\sqrt{a^2+b^2}$, so the locus is $(x+2y+7)^2=(2x-y+8)^2$.
+> Expanding: $-3x^2+3y^2+8xy-18x+44y-15=0$.
+> Dividing by $-3$: $x^2-y^2-\dfrac83xy+6x-\dfrac{44}{3}y+5=0$.
+> $h=-\dfrac43$, $g=3$, $f=-\dfrac{22}{3}$, $c=5$.
+> $g+c+h-f=3+5-\dfrac43+\dfrac{22}{3}=14$.
+! The coefficients are $2h,2g,2f$. Halve them.
+@ m2401302-8|Vectors
+$|\vec b|=1$ and $|\vec b\times\vec a|=2$. Then $|(\vec b\times\vec a)-\vec b|^2$ is
+- $3$
+- $5$
+- $1$
+- $4$
+= 2
+~ $\vec b\times\vec a$ is perpendicular to $\vec b$, so the cross term is zero.
+> $|(\vec b\times\vec a)-\vec b|^2=|\vec b\times\vec a|^2+|\vec b|^2-2(\vec b\times\vec a)\cdot\vec b$.
+> This is $4+1-0=5$.
+! Do not subtract the squares. They add because the vectors are perpendicular.
+@ m2401302-9|Definite integration
+$y=f(x)$ is thrice differentiable on $(-5,5)$. Its tangents at $x=1$ and $x=3$ make angles $\dfrac\pi6$ and $\dfrac\pi4$ with the positive x-axis. If $27\displaystyle\int_1^3\left((f'(t))^2+1\right)f''(t)\,dt=\alpha+\beta\sqrt3$ with $\alpha,\beta$ integers, then $\alpha+\beta$ is
+- $-14$
+- $26$
+- $-16$
+- $36$
+= 2
+~ Put $u=f'(t)$. The limits become the two slopes.
+> $f'(1)=\dfrac{1}{\sqrt3}$ and $f'(3)=1$.
+> $\displaystyle\int_{1/\sqrt3}^1(u^2+1)\,du=\dfrac43-\dfrac{10}{9\sqrt3}=\dfrac43-\dfrac{10\sqrt3}{27}$.
+> Multiplying by 27: $36-10\sqrt3$, so $\alpha+\beta=26$.
+! Change the limits from $t$ to the slopes.
+@ m2401302-10|Conic sections
+$P$ is a first-quadrant point on $\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$. The triangle formed by $P$ and the two foci has area $2\sqrt{13}$. The square of the distance of $P$ from the origin is
+- $18$
+- $26$
+- $22$
+- $24$
+= 3
+~ The base of the triangle is the distance between the foci, and the height is the $y$-coordinate of $P$.
+> $c=\sqrt{9+4}=\sqrt{13}$, so the base is $2\sqrt{13}$.
+> Area $=\sqrt{13}\,y=2\sqrt{13}$ gives $y=2$.
+> $x^2=9\left(1+\dfrac44\right)=18$, so $OP^2=18+4=22$.
+! For a hyperbola $c^2=a^2+b^2$.
+@ m2401302-11|Probability
+Bag A has 3 white and 7 red balls. Bag B has 3 white and 2 red balls. A bag is chosen at random and a ball drawn from it is white. The probability that it came from bag A is
+- $\dfrac14$
+- $\dfrac19$
+- $\dfrac13$
+- $\dfrac{3}{10}$
+= 3
+~ Use Bayes' theorem with equal chances for the bags.
+> $P(W|A)=\dfrac{3}{10}$ and $P(W|B)=\dfrac35=\dfrac{6}{10}$.
+> $P(A|W)=\dfrac{3}{3+6}=\dfrac13$.
+! $\dfrac{3}{10}$ is $P(W|A)$, not $P(A|W)$.
+@ m2401302-12|Definite integration
+$f(x)=ae^{2x}+be^x+cx$ with $f(0)=-1$, $f'(\ln2)=21$ and $\displaystyle\int_0^{\ln4}(f(x)-cx)\,dx=\dfrac{39}{2}$. Then $|a+b+c|$ is
+- $16$
+- $10$
+- $12$
+- $8$
+= 4
+~ Each condition gives one linear equation.
+> $a+b=-1$ and $8a+2b+c=21$.
+> The integral gives $\dfrac{15a}{2}+3b=\dfrac{39}{2}$.
+> So $a=5$, $b=-6$, $c=-7$ and $|a+b+c|=8$.
+! $f'(\ln2)=2a\cdot4+b\cdot2+c$. Do not lose the factor 2.
+@ m2401302-13|Three-dimensional geometry
+$L_1$ has direction $(1,-1,2)$ and $L_2$ has direction $(3,1,p)$. $L_1\perp L_2$, and the line $L_3$ passes through the origin and is perpendicular to both. Which point is on $L_3$?
+- $(-1,7,4)$
+- $(-1,-7,4)$
+- $(1,7,4)$
+- $(1,-7,4)$
+= 1
+~ Find $p$ from the dot product, then take the cross product.
+> $3-1+2p=0$ gives $p=-1$.
+> $(1,-1,2)\times(3,1,-1)=(-1,7,4)$.
+> $L_3$ passes through the origin, so $(-1,7,4)$ is on it.
+! Check your cross product with a dot product: $-1-7+8=0$.
+@ m2401302-14|Definite integration
+$f(x)=x^2+3x+a$ for $x\le1$ and $f(x)=bx+2$ for $x>1$ is differentiable everywhere. Then $\displaystyle\int_{-2}^2f(x)\,dx$ is
+- $15$
+- $\dfrac{19}{6}$
+- $21$
+- $17$
+= 4
+~ Match slope and value at $x=1$, then split the integral there.
+> Slope: $b=2+3=5$. Value: $4+a=7$, so $a=3$.
+> $\displaystyle\int_{-2}^1(x^2+3x+3)\,dx=\dfrac{15}{2}$.
+> $\displaystyle\int_1^2(5x+2)\,dx=\dfrac{19}{2}$. The sum is 17.
+! Use each formula only on its own part of the range.
+@ m2401302-15|Differentiation
+$f:\mathbb R-\{0\}\to\mathbb R$ satisfies $f\left(\dfrac xy\right)=\dfrac{f(x)}{f(y)}$ whenever $f(y)\ne0$, and $f'(1)=2024$. Then
+- $xf'(x)-2024f(x)=0$
+- $xf'(x)+2024f(x)=0$
+- $f(x)+xf'(x)=2024$
+- $xf'(x)-2023f(x)=0$
+= 1
+~ Differentiate the given relation with respect to $x$, then put $y=x$.
+> $\dfrac1yf'\left(\dfrac xy\right)=\dfrac{f'(x)}{f(y)}$.
+> With $y=x$: $\dfrac1xf'(1)=\dfrac{f'(x)}{f(x)}$.
+> So $xf'(x)=2024f(x)$.
+! Treat $y$ as a constant while differentiating. Put $y=x$ only after that.
+@ m2401302-16|Complex numbers
+The number of common roots of $z^{1985}+z^{100}+1=0$ and $z^3+2z^2+2z+1=0$ is
+- $1$
+- $2$
+- $0$
+- $3$
+= 2
+~ Factor the cubic and test its roots in the other equation.
+> $z^3+2z^2+2z+1=(z+1)(z^2+z+1)$, so the roots are $-1,\omega,\omega^2$.
+> $\omega^{1985}+\omega^{100}+1=\omega^2+\omega+1=0$. The same holds for $\omega^2$.
+> At $z=-1$: $-1+1+1=1\ne0$.
+> So there are 2 common roots.
+! $1985=3\times661+2$ and $100=3\times33+1$. Use the remainders.
+@ m2401302-17|Functions
+The domain of $f(x)=\ln\left(\dfrac{2x+3}{4x^2+x-3}\right)+\cos^{-1}\left(\dfrac{2x-1}{x+2}\right)$ is $(\alpha,\beta]$. Then $5\beta-4\alpha$ is
+- $10$
+- $12$
+- $11$
+- $9$
+= 2
+~ Find the set for each part and take the common part.
+> $\dfrac{2x+3}{(4x-3)(x+1)}>0$ gives $-\dfrac32<x<-1$ or $x>\dfrac34$.
+> $|2x-1|\le|x+2|$ gives $3x^2-8x-3\le0$, so $-\dfrac13\le x\le3$.
+> Common part: $\left(\dfrac34,3\right]$. So $5\beta-4\alpha=15-3=12$.
+! Square both sides only in the form $|2x-1|\le|x+2|$. Do not multiply by $x+2$ without checking its sign.
+@ m2401302-18|Definite integration
+Let $f(x)=\dfrac{x}{(1+x^4)^{1/4}}$ and $g(x)=f(f(f(f(x))))$. Then $18\displaystyle\int_0^{\sqrt{2\sqrt5}}x^2g(x)\,dx$ is
+- $33$
+- $36$
+- $42$
+- $39$
+= 4
+~ Each use of $f$ adds 1 to the coefficient of $x^4$ in the bracket.
+> $f(f(x))=\dfrac{x}{(1+2x^4)^{1/4}}$, and so $g(x)=\dfrac{x}{(1+4x^4)^{1/4}}$.
+> Put $u=1+4x^4$: $\displaystyle\int x^3u^{-1/4}dx=\dfrac{1}{12}u^{3/4}$.
+> At the upper limit $x^4=20$, so $u=81$. The value is $18\times\dfrac{27-1}{12}=39$.
+! $\left(\sqrt{2\sqrt5}\right)^4=(2\sqrt5)^2=20$, not 10.
+@ m2401302-19|Differential equations
+At every point $(x,y)$ of a first-quadrant curve $y=Y(x)$, the area enclosed by the tangent and the coordinate axes is $\dfrac{-y^2}{2Y'(x)}+1$. If $Y(1)=1$, find $12Y(2)$.
+= 20
+~ Write the area from the intercepts of the tangent and simplify to a linear equation.
+> The intercepts are $y-xY'$ and $\dfrac{y-xY'}{-Y'}$, so the area is $\dfrac{(y-xY')^2}{-2Y'}$.
+> Equating and simplifying: $x^2Y'-2xy=-2$.
+> $\left(\dfrac{y}{x^2}\right)'=-\dfrac{2}{x^4}$, so $\dfrac{y}{x^2}=\dfrac{2}{3x^3}+\dfrac13$.
+> $Y(2)=4\left(\dfrac1{12}+\dfrac13\right)=\dfrac53$, so $12Y(2)=20$.
+! $Y'$ is negative here, so the area carries $-Y'$ in the denominator.
+@ m2401302-20|Three-dimensional geometry
+A line through $(-1,2,3)$ meets $\dfrac{x-1}{3}=\dfrac{y-2}{2}=\dfrac{z+1}{-2}$ at $M(\alpha,\beta,\gamma)$ and $\dfrac{x+2}{-3}=\dfrac{y-2}{-2}=\dfrac{z-1}{4}$ at $N(a,b,c)$. Find $\dfrac{(\alpha+\beta+\gamma)^2}{(a+b+c)^2}$.
+= 196
+~ Write $M$ and $N$ with parameters and make the vectors from the given point parallel.
+> $M=(3s+1,2s+2,-2s-1)$ and $N=(-3t-2,-2t+2,4t+1)$.
+> The vectors are $(3s+2,2s,-2s-4)$ and $(-3t-1,-2t,4t-2)$. Parallel vectors give $s=2t$ and $s(t-1)=2t$.
+> So $t=2$, $s=4$, $M=(13,10,-9)$ and $N=(-8,-2,9)$.
+> The sums are 14 and $-1$, so the value is 196.
+! Use two different parameters for the two lines.
+@ m2401302-21|Circles
+The circles $x^2+y^2=25$ and $(x-\alpha)^2+y^2=16$, $5<\alpha<9$, meet at a point where the angle between their radii is $\sin^{-1}\left(\dfrac{\sqrt{63}}{8}\right)$. If the common chord has length $\beta$, find $(\alpha\beta)^2$.
+= 1575
+~ Write the area of the triangle made by the centres and an intersection point in two ways.
+> Area $=\dfrac12\times5\times4\times\dfrac{\sqrt{63}}{8}$.
+> Also area $=\dfrac12\times\alpha\times\dfrac\beta2$.
+> So $\alpha\beta=40\times\dfrac{\sqrt{63}}{8}=5\sqrt{63}$ and $(\alpha\beta)^2=1575$.
+! The height of the triangle is half of the chord.
+@ m2401302-22|Binomial theorem
+Let $\alpha=\displaystyle\sum_{k=0}^n\dfrac{({}^nC_k)^2}{k+1}$ and $\beta=\displaystyle\sum_{k=0}^{n-1}\dfrac{{}^nC_k\,{}^nC_{k+1}}{k+2}$. If $5\alpha=6\beta$, find $n$.
+= 10
+~ Use $\dfrac{{}^nC_k}{k+1}=\dfrac{{}^{n+1}C_{k+1}}{n+1}$, then add products of binomial coefficients.
+> $\alpha=\dfrac{1}{n+1}\displaystyle\sum{}^nC_k\,{}^{n+1}C_{k+1}=\dfrac{{}^{2n+1}C_n}{n+1}$.
+> $\beta=\dfrac{1}{n+1}\displaystyle\sum{}^nC_k\,{}^{n+1}C_{k+2}=\dfrac{{}^{2n+1}C_{n-1}}{n+1}$.
+> $\dfrac\beta\alpha=\dfrac{n}{n+2}=\dfrac56$, so $n=10$.
+! The index sum in each product must be constant before you use the Vandermonde sum.
+@ m2401302-23|Sequences and series
+$S_n$ is the sum of the first $n$ terms of $3,7,11,\dots$ If $40<\dfrac{6}{n(n+1)}\displaystyle\sum_{k=1}^nS_k<42$, find $n$.
+= 9
+~ Find $S_k$, sum it, and simplify the whole expression to a linear one.
+> $S_k=2k^2+k$.
+> $\displaystyle\sum S_k=\dfrac{n(n+1)(2n+1)}{3}+\dfrac{n(n+1)}{2}$.
+> The expression is $2(2n+1)+3=4n+5$. Then $40<4n+5<42$ gives $n=9$.
+! The sum is of $S_k$, not of the terms of the A.P.
+@ m2401302-24|Permutations and combinations
+A paper has sections A, B and C with 8, 6 and 6 questions. A student must answer 15 questions with at least 4 from each section. In how many ways can the questions be selected?
+= 11376
+~ List the possible splits $(a,b,c)$ with sum 15, $4\le a\le8$, $4\le b,c\le6$.
+> Splits: $(4,5,6),(4,6,5),(5,4,6),(5,6,4),(5,5,5),(6,4,5),(6,5,4),(7,4,4)$.
+> Counts: $420+420+840+840+2016+2520+2520+1800$.
+> Total $=11376$.
+! Choosing 4 from each section first and then any 3 counts many selections more than once.
+@ m2401302-25|Sets and relations
+How many relations on $\{1,2,3,4\}$ are symmetric but not reflexive?
+= 960
+~ Count all symmetric relations, then remove those that are reflexive too.
+> A symmetric relation is fixed by 4 diagonal pairs and 6 unordered pairs: $2^{10}=1024$.
+> If it is also reflexive, the diagonal is fixed: $2^6=64$.
+> $1024-64=960$.
+! Not reflexive means at least one diagonal pair is missing, not that all are missing.
+@ m2401302-26|Quadratic equations
+Find the number of real solutions of $x\left(x^2+3|x|+5|x-1|+6|x-2|\right)=0$.
+= 1
+~ The bracket is a sum of non-negative terms.
+> The bracket is zero only if $x^2$, $|x|$, $|x-1|$ and $|x-2|$ are all zero, which is impossible.
+> So the only solution is $x=0$.
+! There is no need to open the moduli.
+@ m2401302-27|Area under curves
+Find the area in the first quadrant enclosed by the parabola $(y-2)^2=x-1$, the line $x-2y+4=0$ and the positive coordinate axes.
+= 5
+~ The line touches the parabola. Integrate with respect to $y$.
+> Substituting $x=2y-4$ gives $(y-3)^2=0$, so they touch at $(2,3)$.
+> Area left of the parabola for $0\le y\le3$: $\displaystyle\int_0^3[(y-2)^2+1]\,dy=6$.
+> Area left of the line for $2\le y\le3$: $\displaystyle\int_2^3(2y-4)\,dy=1$.
+> Required area $=6-1=5$.
+! The line meets the y-axis at $y=2$, so subtract only from $y=2$.
+@ m2401302-28|Statistics
+For $x_i$: 0, 1, 5, 6, 10, 12, 17 the frequencies are 3, 2, 3, 2, 6, 3, 3. Find the variance, rounded to two decimal places.
+= 29.09
+~ Variance is the mean of the squares minus the square of the mean.
+> $N=22$ and $\sum f_ix_i=176$, so the mean is 8.
+> $\sum f_ix_i^2=2048$.
+> Variance $=\dfrac{2048}{22}-64=29.09$.
+! Divide by the total frequency 22, not by 7.
+@ p2401302-1|Errors and measurement
+In a travelling microscope 50 vernier divisions equal 49 main scale divisions, and the smallest main scale reading is 0.5 mm. The vernier constant is
+- 0.1 mm
+- 0.1 cm
+- 0.01 cm
+- 0.01 mm
+= 4
+~ Vernier constant = one main scale division − one vernier division.
+> $1\ \text{VSD}=\dfrac{49}{50}$ MSD.
+> Vernier constant $=\dfrac{1}{50}\times0.5$ mm $=0.01$ mm.
+! Check the unit: 0.01 mm is 0.001 cm.
+@ p2401302-2|Dual nature of matter
+In a photoelectric experiment the maximum kinetic energy is plotted against the frequency of light. The slope of the graph is
+- the work function
+- the charge of the electron
+- the ratio of Planck's constant to the electron charge
+- Planck's constant
+= 4
+~ Compare $K_{max}=h\nu-\phi$ with $y=mx+c$.
+> The slope is $h$ and the intercept is $-\phi$.
+! If stopping potential is plotted instead, the slope is $\dfrac he$.
+@ p2401302-3|Atoms and nuclei
+A nucleus of mass $M$ at rest breaks into three daughter nuclei of equal mass moving with equal speeds. If the mass defect is $\Delta M$ (much less than $M$), the speed of each is
+- $c\sqrt{\dfrac{3\Delta M}{M}}$
+- $c\sqrt{\dfrac{\Delta M}{M}}$
+- $c\sqrt{\dfrac{2\Delta M}{M}}$
+- $c\sqrt{\dfrac{\Delta M}{3M}}$
+= 3
+~ The energy $\Delta Mc^2$ becomes the kinetic energy of the three nuclei.
+> $3\times\dfrac12\times\dfrac M3v^2=\Delta Mc^2$.
+> $v=c\sqrt{\dfrac{2\Delta M}{M}}$.
+! Add the kinetic energy of all three nuclei, not just one.
+@ p2401302-4|Atoms and nuclei
+The magnetic moment of the electron in the $n$th Bohr orbit varies as $n^x$. The value of $x$ is
+- $0$
+- $1$
+- $2$
+- $3$
+= 2
+~ Magnetic moment of an orbiting charge is $\dfrac{e}{2m}L$.
+> $L=\dfrac{nh}{2\pi}$.
+> So $\mu=\dfrac{neh}{4\pi m}\propto n$, and $x=1$.
+! The area varies as $n^4$ and the current as $n^{-3}$. The product gives $n$.
+@ p2401302-5|Alternating current
+A voltage $V=220\sin(100\pi t)$ volt is applied to a pure resistance of 50 Ω. The time for the current to rise from half its peak to its peak is
+- 5 ms
+- 3.3 ms
+- 7.2 ms
+- 2.2 ms
+= 2
+~ Find the phase at half peak and at peak.
+> The phase goes from $\dfrac\pi6$ to $\dfrac\pi2$, a change of $\dfrac\pi3$.
+> $t=\dfrac{\pi/3}{100\pi}=\dfrac{1}{300}$ s $=3.3$ ms.
+! Time is not proportional to current. Half the peak is reached after one third of the quarter cycle.
+@ p2401302-6|Laws of motion
+A block rests on a surface whose height is $y=\dfrac{x^2}{4}$ ($x,y$ in metres). If $\mu=0.5$, the greatest height at which it can stay without slipping is
+- $\dfrac14$ m
+- $\dfrac12$ m
+- $\dfrac13$ m
+- $\dfrac34$ m
+= 1
+~ At the limit of slipping, the slope of the surface equals $\mu$.
+> $\dfrac{dy}{dx}=\dfrac x2=0.5$ gives $x=1$ m.
+> $y=\dfrac14$ m.
+! $x=1$ m is the horizontal distance. Put it back to find the height.
+@ p2401302-7|Electromagnetic waves
+Light delivers $6.48\times10^5$ J to a surface that absorbs it completely. The total momentum given to the surface is
+- $2.46\times10^{-3}$ kg m/s
+- $2.16\times10^{-3}$ kg m/s
+- $1.58\times10^{-3}$ kg m/s
+- $4.32\times10^{-3}$ kg m/s
+= 2
+~ For complete absorption $p=\dfrac Uc$.
+> $p=\dfrac{6.48\times10^5}{3\times10^8}=2.16\times10^{-3}$ kg m/s.
+! The factor 2 is only for complete reflection.
+@ p2401302-8|Wave optics
+Unpolarised light of intensity $I_0$ passes through a polaroid A and then a polaroid B, whose axis is at $45^\circ$ to that of A. The intensity of the light that comes out is
+- $\dfrac{I_0}{4}$
+- $I_0$
+- $\dfrac{I_0}{2}$
+- $\dfrac{I_0}{8}$
+= 1
+~ The first polaroid halves the intensity. Malus's law applies at the second.
+> After A: $\dfrac{I_0}{2}$.
+> After B: $\dfrac{I_0}{2}\cos^245^\circ=\dfrac{I_0}{4}$.
+! Do not use Malus's law at the first polaroid, because that light is unpolarised.
+@ p2401302-9|Gravitation
+The escape velocity from the earth is 11.2 km/s. A planet has one third of the earth's radius and one sixth of its mass. Its escape velocity is about
+- 11.2 km/s
+- 8.4 km/s
+- 4.2 km/s
+- 7.9 km/s
+= 4
+~ $v_e=\sqrt{\dfrac{2GM}{R}}$, so only the ratio $\dfrac MR$ matters.
+> $\dfrac{M}{R}$ changes by the factor $\dfrac{1/6}{1/3}=\dfrac12$.
+> $v=\dfrac{11.2}{\sqrt2}\approx7.9$ km/s.
+! Take the square root of the ratio.
+@ p2401302-10|Electrostatics
+A particle of charge $-q$ and mass $m$ moves in a circle of radius $r$ around a long line charge of density $+\lambda$. With $k=\dfrac{1}{4\pi\varepsilon_0}$, its period is
+- $2\pi r\sqrt{\dfrac{2k\lambda q}{m}}$
+- $2\pi r\sqrt{\dfrac{m}{2k\lambda q}}$
+- $\dfrac{1}{2\pi r}\sqrt{\dfrac{m}{2k\lambda q}}$
+- $2\pi\sqrt{\dfrac{mr^3}{2k\lambda q}}$
+= 2
+~ The electric force of the line charge gives the centripetal force.
+> $E=\dfrac{2k\lambda}{r}$, so $\dfrac{2k\lambda q}{r}=\dfrac{mv^2}{r}$ and $v=\sqrt{\dfrac{2k\lambda q}{m}}$.
+> $T=\dfrac{2\pi r}{v}=2\pi r\sqrt{\dfrac{m}{2k\lambda q}}$.
+! The speed does not depend on $r$, so $T\propto r$. This is not Kepler's law.
+@ p2401302-11|Units and dimensions
+A mass is written as $m=kc^PG^{-1/2}h^{1/2}$, where $k$ is a pure number, $c$ the speed of light, $G$ the gravitational constant and $h$ Planck's constant. The value of $P$ is
+- $\dfrac12$
+- $\dfrac13$
+- $2$
+- $-\dfrac13$
+= 1
+~ Compare the powers of length on both sides.
+> $[G]=M^{-1}L^3T^{-2}$, $[h]=ML^2T^{-1}$, $[c]=LT^{-1}$.
+> Length: $0=P-\dfrac32+1$, so $P=\dfrac12$.
+> Time: $0=-P+1-\dfrac12$ gives the same value.
+! Use the time equation as a check.
+@ p2401302-12|Kinetic theory
+3 moles of a monatomic gas $\left(\gamma=\dfrac53\right)$ are mixed with 2 moles of a diatomic gas $\left(\gamma=\dfrac75\right)$. The value of $\gamma$ for the mixture is about
+- 1.75
+- 1.40
+- 1.52
+- 1.35
+= 3
+~ Average $C_V$ by moles, then find $\gamma$. Do not average $\gamma$.
+> $C_V=\dfrac{3\times\frac32R+2\times\frac52R}{5}=1.9R$.
+> $\gamma=\dfrac{1.9+1}{1.9}\approx1.52$.
+! The plain average of the two $\gamma$ values is 1.56, which is wrong.
+@ p2401302-13|Current electricity
+A wire of resistance $R$ joined across a supply $V$ uses power $W$. It is cut into two equal halves, which are joined in parallel across the same supply. The power is now
+- $\dfrac W4$
+- $\dfrac W2$
+- $2W$
+- $4W$
+= 4
+~ At a fixed voltage, power is $\dfrac{V^2}{R}$.
+> Each half has resistance $\dfrac R2$. Two in parallel give $\dfrac R4$.
+> Power $=\dfrac{V^2}{R/4}=4W$.
+! Use $\dfrac{V^2}{R}$, not $I^2R$, because the voltage is the same.
+@ p2401302-14|Electromagnetic induction
+Match the laws with their statements.
+A. Gauss's law, B. Faraday's law, C. Lenz's law, D. Ampere's law
+I. $\displaystyle\oint\vec E\cdot d\vec A=\dfrac{Q}{\varepsilon_0}$, II. $\displaystyle\oint\vec B\cdot d\vec l=\mu_0I$, III. The induced emf opposes the change that causes it, IV. $\displaystyle\oint\vec E\cdot d\vec l=-\dfrac{d\Phi}{dt}$
+- A-I, B-IV, C-III, D-II
+- A-IV, B-I, C-III, D-II
+- A-II, B-III, C-IV, D-I
+- A-I, B-II, C-IV, D-III
+= 1
+~ Look for the source in each equation: charge, changing flux or current.
+> Gauss's law links flux of $E$ to charge: I.
+> Faraday's law gives the emf from changing flux: IV. Lenz's law gives its direction: III.
+> Ampere's law links $B$ around a loop to current: II.
+! Both Faraday's and Ampere's laws have a line integral. Check whether it is of $E$ or $B$.
+@ p2401302-15|Alternating current
+A line supplies a step-down transformer at 2.3 kV. The primary has 3000 turns and carries 5 A. The output is at 230 V and the efficiency is 90%. The output current is
+- 45 A
+- 50 A
+- 60 A
+- 55 A
+= 1
+~ Output power is 90% of input power.
+> Input power $=2300\times5=11500$ W. Output power $=10350$ W.
+> Output current $=\dfrac{10350}{230}=45$ A.
+! 50 A is the value without losses.
+@ p2401302-16|Mechanical properties of fluids
+1000 equal small drops join to form one big drop. The total surface energy of the small drops and the surface energy of the big drop are in the ratio $x:1$. The value of $x$ is
+- $5$
+- $8$
+- $10$
+- $15$
+= 3
+~ The volume stays the same, which gives the radius of the big drop.
+> $R^3=1000r^3$, so $R=10r$.
+> Ratio of areas $=\dfrac{1000\times4\pi r^2}{4\pi(10r)^2}=10$.
+! Surface energy depends on area. The ratio is not 1000.
+@ p2401302-17|Rotational motion
+Two coaxial discs with moments of inertia 4 kg m² and 2 kg m² spin in the same direction at 10 rad/s and 4 rad/s. They are brought into contact face to face. The kinetic energy lost is
+- 20 J
+- 24 J
+- 30 J
+- 18 J
+= 2
+~ The loss is $\dfrac12\dfrac{I_1I_2}{I_1+I_2}(\omega_1-\omega_2)^2$.
+> $\dfrac12\times\dfrac{8}{6}\times6^2=24$ J.
+> Check: $\omega=\dfrac{40+8}{6}=8$ rad/s. Energy goes from $216$ J to $192$ J.
+! Use conservation of angular momentum for the final speed, not the average of the speeds.
+@ p2401302-18|Vectors
+A vector has the same magnitude as $-3\hat i+4\hat j$ and is parallel to $4\hat i+3\hat j$. Its x-component is
+- $1$
+- $2$
+- $3$
+- $4$
+= 4
+~ Multiply the magnitude by the unit vector along the given direction.
+> Magnitude $=5$. Unit vector $=\dfrac{4\hat i+3\hat j}{5}$.
+> The vector is $4\hat i+3\hat j$, so its x-component is 4.
+! Take the magnitude from one vector and the direction from the other.
+@ p2401302-19|Moving charges and magnetism
+A square loop of side 1 m carries 5 A in air. The magnetic field at its centre is $X\sqrt2\times10^{-7}$ T. The value of $X$ is
+- $10$
+- $20$
+- $30$
+- $40$
+= 4
+~ Add the fields of four finite wires, each at distance $\dfrac a2$ from the centre.
+> One side: $\dfrac{\mu_0I}{4\pi(a/2)}(2\sin45^\circ)=10^{-7}\times10\times\sqrt2$ T.
+> Four sides: $40\sqrt2\times10^{-7}$ T, so $X=40$.
+! The distance from the centre to a side is 0.5 m, not 1 m.
+@ p2401302-20|Current electricity
+Resistors of 100 Ω and 200 Ω are in series across a 4 V battery of negligible resistance. A voltmeter joined across the 100 Ω resistor reads 1 V. The resistance of the voltmeter is
+- 100 Ω
+- 200 Ω
+- 300 Ω
+- 400 Ω
+= 2
+~ The 200 Ω resistor then has 3 V across it, which gives the main current.
+> Current $=\dfrac{3}{200}=0.015$ A.
+> Current in the 100 Ω resistor $=\dfrac{1}{100}=0.010$ A, so 0.005 A goes through the voltmeter.
+> Its resistance $=\dfrac{1}{0.005}=200$ Ω.
+! The main current is not $\dfrac{4}{300}$ A once the voltmeter is joined.
+@ p2401302-21|Atoms and nuclei
+Electrons in $\mathrm{He^+}$ ions drop from the fifth excited state to the first excited state by all possible routes. Find the number of spectral lines.
+= 10
+~ Count the pairs of levels from $n=2$ to $n=6$.
+> Fifth excited state is $n=6$ and first excited state is $n=2$.
+> These are 5 levels, so the lines are ${}^5C_2=10$.
+! The $k$th excited state has $n=k+1$.
+@ c2401302-1|Organic purification
+Which method depends on a compound having different solubilities in two immiscible solvents?
+- Column chromatography
+- Sublimation
+- Distillation
+- Differential extraction
+= 4
+~ Extraction moves a compound from one liquid layer to another.
+> The organic compound is more soluble in the organic solvent than in water, so it passes into that layer.
+> The two layers are then separated with a separating funnel.
+! Crystallisation uses solubility in one solvent at different temperatures.
+@ c2401302-2|Alcohols, phenols and ethers
+Phenol is changed to salicylaldehyde with
+- $\mathrm{CO_2}$ and NaOH
+- $\mathrm{CHCl_3}$ and NaOH
+- $\mathrm{CCl_4}$ and NaOH
+- $\mathrm{H_2O}$ and $\mathrm{H^+}$
+= 2
+~ This is the Reimer–Tiemann reaction.
+> $\mathrm{CHCl_3}$ and NaOH form dichlorocarbene, $\mathrm{:CCl_2}$.
+> It attacks the ortho position of phenoxide. Hydrolysis gives the CHO group.
+! $\mathrm{CO_2}$ and $\mathrm{CCl_4}$ lead to salicylic acid, not the aldehyde.
+@ c2401302-3|Aldehydes and ketones
+m-Chlorobenzaldehyde is treated with 50% KOH. The products are
+- m-chlorobenzyl alcohol and potassium m-chlorobenzoate
+- m-hydroxybenzaldehyde and KCl
+- m-chlorobenzoic acid only
+- an aldol and water
+= 1
+~ An aldehyde without an α-hydrogen gives the Cannizzaro reaction in strong alkali.
+> One molecule is oxidised to the acid salt.
+> Another is reduced to the alcohol.
+! Chlorine on the ring is not replaced under these conditions.
+@ c2401302-4|p-block elements
+Assertion (A): $\mathrm{H_2Te}$ is more acidic than $\mathrm{H_2S}$.
+Reason (R): The bond dissociation enthalpy of $\mathrm{H_2Te}$ is lower than that of $\mathrm{H_2S}$.
+- Both are true and R explains A
+- Both are true, but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 1
+~ Down the group the bond to hydrogen gets longer and weaker.
+> A weaker bond gives $\mathrm{H^+}$ more easily.
+> So acidity rises from $\mathrm{H_2O}$ to $\mathrm{H_2Te}$.
+! Do not use electronegativity here. In a group, bond strength decides.
+@ c2401302-5|Amines
+Benzene is treated with conc. $\mathrm{HNO_3}$ and $\mathrm{H_2SO_4}$ to give A. A is treated with Sn and HCl, and then with NaOH, to give B. A and B are
+- nitrobenzene and aniline
+- benzenesulphonic acid and phenol
+- nitrobenzene and phenylhydroxylamine
+- nitrobenzene and chlorobenzene
+= 1
+~ Nitration is followed by reduction in acid.
+> Benzene gives $\mathrm{C_6H_5NO_2}$.
+> Sn and HCl reduce $\mathrm{NO_2}$ to $\mathrm{NH_2}$. NaOH frees aniline from its salt.
+! In acid the reduction goes all the way to the amine.
+@ c2401302-6|Aldehydes and ketones
+The IUPAC name of $\mathrm{CH_3-CH(NH_2)-CH_2-CN}$ is
+- 3-aminobutanenitrile
+- 2-aminopropanenitrile
+- 3-aminopropanenitrile
+- 1-cyanopropan-2-amine
+= 1
+~ The carbon of CN is C1 of the chain.
+> The chain has 4 carbons including the CN carbon: butanenitrile.
+> $\mathrm{NH_2}$ is on C3.
+! A nitrile has higher priority than an amine, so the name ends in nitrile.
+@ c2401302-7|Chemical bonding
+Which of these has a square pyramidal shape?
+- $\mathrm{PCl_5}$
+- $\mathrm{BrF_5}$
+- $\mathrm{PF_5}$
+- $\mathrm{[Ni(CN)_4]^{2-}}$
+= 2
+~ Look for 5 bond pairs and 1 lone pair.
+> Br has 7 valence electrons: 5 are used in bonds and 2 form a lone pair, so the shape is square pyramidal.
+> $\mathrm{PCl_5}$ and $\mathrm{PF_5}$ are trigonal bipyramidal. $\mathrm{[Ni(CN)_4]^{2-}}$ is square planar.
+! Five bonds alone do not decide the shape. Count the lone pairs.
+@ c2401302-8|d- and f-block elements
+The deep colour of $\mathrm{KMnO_4}$ is due to
+- d-d transition
+- metal to ligand charge transfer
+- ligand to metal charge transfer
+- F-centres
+= 3
+~ Mn(VII) has no d electrons, so a d-d transition is impossible.
+> In $\mathrm{MnO_4^-}$, Mn is $3d^0$.
+> Light moves an electron from oxygen to manganese. This is ligand to metal charge transfer.
+! Not every coloured transition metal compound has d-d transitions.
+@ c2401302-9|d- and f-block elements
+Chromyl chloride, $\mathrm{CrO_2Cl_2}$, reacts with NaOH to give A, NaCl and water. A with dilute $\mathrm{H_2SO_4}$ and $\mathrm{H_2O_2}$ gives B, which is blue. A and B are
+- $\mathrm{Na_2CrO_4}$ and $\mathrm{CrO_5}$
+- $\mathrm{CrO_5}$ and $\mathrm{Na_2CrO_4}$
+- $\mathrm{Na_2CrO_4}$ and $\mathrm{CrO_3}$
+- $\mathrm{Na_2Cr_2O_7}$ and $\mathrm{Na_2CrO_4}$
+= 1
+~ These are the last steps of the chromyl chloride test.
+> $\mathrm{CrO_2Cl_2+4NaOH\rightarrow Na_2CrO_4+2NaCl+2H_2O}$.
+> In acid, chromate and $\mathrm{H_2O_2}$ form blue chromium pentoxide, $\mathrm{CrO_5}$.
+! In $\mathrm{CrO_5}$ chromium is still +6, because of the peroxide bonds.
+@ c2401302-10|p-block elements
+The standard reduction potentials of $\mathrm{ClO_4^-}$, $\mathrm{IO_4^-}$ and $\mathrm{BrO_4^-}$ are 1.19 V, 1.65 V and 1.74 V. The order of oxidising power is
+- $\mathrm{ClO_4^->IO_4^->BrO_4^-}$
+- $\mathrm{BrO_4^->IO_4^->ClO_4^-}$
+- $\mathrm{BrO_4^->ClO_4^->IO_4^-}$
+- $\mathrm{IO_4^->BrO_4^->ClO_4^-}$
+= 2
+~ A higher reduction potential means a stronger oxidising agent.
+> $1.74>1.65>1.19$.
+> So the order is perbromate, periodate, perchlorate.
+! The order does not follow the position in the group.
+@ c2401302-11|Solutions
+180 g of each solute is dissolved in the same large mass of water. Which solution has the lowest freezing point? Ignore dimerisation.
+- Glucose ($M=180$)
+- Benzoic acid ($M=122$)
+- Acetic acid ($M=60$)
+- Sucrose ($M=342$)
+= 3
+~ The largest number of moles of particles gives the largest lowering.
+> Moles: glucose 1, benzoic acid 1.5, acetic acid 3, sucrose 0.53.
+> Acetic acid has the most moles and also ionises slightly, so its solution freezes at the lowest temperature.
+! Equal masses are not equal moles.
+@ c2401302-12|Coordination compounds
+In $\mathrm{Mn_2(CO)_{10}}$ the geometry around each manganese atom is
+- octahedral
+- tetrahedral
+- trigonal bipyramidal
+- square planar
+= 1
+~ Count the CO groups on each Mn and add the metal–metal bond.
+> Each Mn has 5 CO ligands.
+> The Mn–Mn bond takes the sixth position, so the geometry is octahedral.
+! The molecule has no bridging CO. Two square pyramidal $\mathrm{Mn(CO)_5}$ units are joined by the Mn–Mn bond.
+@ c2401302-13|Periodic properties
+Statement I: Chemical reactivity increases regularly from group 1 to group 18.
+Statement II: Oxides of group 1 elements are basic and oxides of group 17 elements are acidic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Reactivity is high at both ends of a period and low in the middle.
+> Group 1 metals and group 17 non-metals are very reactive. Group 18 is almost inert. So I is false.
+> Oxides change from basic to acidic across a period, so II is true.
+! Metallic reactivity falls across a period while non-metallic reactivity rises.
+@ c2401302-14|Chemical bonding
+Statement I: The dipole moment of $\mathrm{NF_3}$ is greater than that of $\mathrm{NH_3}$.
+Statement II: In $\mathrm{NH_3}$ the lone pair dipole and the resultant of the bond dipoles are in the same direction, but in $\mathrm{NF_3}$ they are opposite.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Add the lone pair dipole to the resultant of the three bond dipoles.
+> In $\mathrm{NH_3}$ the bond dipoles point towards N and add to the lone pair dipole: 1.47 D.
+> In $\mathrm{NF_3}$ they point towards F and work against it: 0.23 D.
+> So I is false and II is true.
+! Fluorine's high electronegativity does not by itself mean a larger dipole moment.
+@ c2401302-15|Chemical kinetics
+For $\mathrm{2N_2O_5\rightarrow4NO_2+O_2}$, the concentration of $\mathrm{N_2O_5}$ falls from 3 to 2.75 mol L⁻¹ in 30 minutes. The average rate of formation of $\mathrm{NO_2}$ is $x\times10^{-3}$ mol L⁻¹ min⁻¹. Find $x$ to the nearest integer.
+= 17
+~ Use the coefficients to link the two rates.
+> Rate of loss of $\mathrm{N_2O_5}=\dfrac{0.25}{30}=8.33\times10^{-3}$.
+> $\mathrm{NO_2}$ forms twice as fast: $16.7\times10^{-3}\approx17\times10^{-3}$.
+! The ratio is $4:2$, so multiply by 2, not by 4.
+@ c2401302-16|Chemical thermodynamics
+The enthalpies of formation of $\mathrm{Fe_2O_3(s)}$ and $\mathrm{CO(g)}$ are $-822$ and $-110$ kJ/mol. Find $\Delta H$, in kJ, for $\mathrm{3C(s)+Fe_2O_3(s)\rightarrow2Fe(s)+3CO(g)}$.
+= 492
+~ $\Delta H$ is the sum for products minus the sum for reactants.
+> Products: $3(-110)=-330$ kJ. Elements count as zero.
+> $\Delta H=-330-(-822)=492$ kJ.
+! Three moles of CO form, so multiply by 3.
+@ c2401302-17|Equilibrium
+A buffer of pH 4.5 is made from 1 M benzoic acid ($\mathrm{p}K_a=4.20$) and 1 M sodium benzoate. Find the volume of the acid solution, in mL, in 300 mL of buffer. ($\log2=0.3$)
+= 100
+~ Use the Henderson equation to get the ratio of salt to acid.
+> $4.5=4.2+\log\dfrac{[\text{salt}]}{[\text{acid}]}$, so the ratio is 2.
+> Both solutions are 1 M, so the volumes are also in the ratio $2:1$.
+> Acid $=\dfrac{300}{3}=100$ mL.
+! The salt takes the larger volume, 200 mL.
+@ c2401302-18|Coordination compounds
+How many of these are optically active: cis-$\mathrm{[Cr(ox)_2Cl_2]^{3-}}$, $\mathrm{[Co(en)_3]^{3+}}$, cis-$\mathrm{[Pt(en)_2Cl_2]^{2+}}$, trans-$\mathrm{[Cr(ox)_2Cl_2]^{3-}}$?
+= 3
+~ A complex with a plane of symmetry is not optically active.
+> The cis forms of $\mathrm{M(AA)_2X_2}$ and $\mathrm{M(AA)_3}$ have no plane of symmetry, so three are active.
+> The trans form has a plane of symmetry, so it is not active.
+! Check cis and trans separately. They differ in optical activity.
