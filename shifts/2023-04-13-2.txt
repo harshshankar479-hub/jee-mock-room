@@ -1,0 +1,772 @@
+# JEE Main 2023 · 13 Apr, Shift 2
+@ m2304132-1|Sequences and series
+$a_1,a_2,a_3,\dots$ is an increasing G.P. of positive terms. The sum of its 6th and 8th terms is 2 and the product of its 3rd and 5th terms is $\dfrac19$. Then $6(a_2+a_4)(a_4+a_6)$ is
+- $2$
+- $2\sqrt2$
+- $3\sqrt3$
+- $3$
+= 4
+~ The product of the 3rd and 5th terms is the square of the 4th term.
+> $a_4=\dfrac13$.
+> $a_6+a_8=\dfrac13(r^2+r^4)=2$ gives $r^2=2$.
+> $a_2+a_4=\dfrac16+\dfrac13=\dfrac12$ and $a_4+a_6=\dfrac13+\dfrac23=1$.
+> The value is $6\times\dfrac12\times1=3$.
+! $r^2=-3$ is also a root of the quadratic, but it is not possible.
+@ m2304132-2|Vectors
+$|\vec a|=2$, $|\vec b|=3$ and the angle between them is $\dfrac\pi4$. Then $|(\vec a+2\vec b)\times(2\vec a-3\vec b)|^2$ is
+- $441$
+- $882$
+- $482$
+- $841$
+= 2
+~ Expand the cross product. $\vec a\times\vec a$ and $\vec b\times\vec b$ vanish.
+> $(\vec a+2\vec b)\times(2\vec a-3\vec b)=-3\,\vec a\times\vec b+4\,\vec b\times\vec a=-7\,\vec a\times\vec b$.
+> $|\vec a\times\vec b|^2=\left(6\cdot\dfrac{1}{\sqrt2}\right)^2=18$.
+> $49\times18=882$.
+! $\vec b\times\vec a=-\vec a\times\vec b$, so the two terms add up to $-7$.
+@ m2304132-3|Permutations and combinations
+All arrangements of the letters of MONDAY are listed as in a dictionary. The serial number of MONDAY is
+- $324$
+- $326$
+- $327$
+- $328$
+= 3
+~ Count the words that come before it, letter by letter. The order is A, D, M, N, O, Y.
+> Starting with A or D: $2\times5!=240$.
+> M then A, D or N: $3\times4!=72$.
+> MO then A or D: $2\times3!=12$. MON then A: $2!=2$.
+> MOND then A, Y is the word itself. Serial number $=240+72+12+2+1=327$.
+! Add 1 for the word itself.
+@ m2304132-4|Complex numbers
+$S$ is the set of complex numbers with $\bar z=i\left(z^2+\mathrm{Re}(\bar z)\right)$. Then $\displaystyle\sum_{z\in S}|z|^2$ is
+- $\dfrac52$
+- $3$
+- $\dfrac72$
+- $4$
+= 4
+~ Put $z=x+iy$ and compare real and imaginary parts.
+> Real: $x=-2xy$, so $x=0$ or $y=-\dfrac12$. Imaginary: $-y=x^2-y^2+x$.
+> $x=0$ gives $y=0$ or $1$.
+> $y=-\dfrac12$ gives $x^2+x-\dfrac34=0$, so $x=\dfrac12$ or $-\dfrac32$.
+> Sum of $|z|^2=0+1+\dfrac12+\dfrac52=4$.
+! Do not divide by $x$, or you lose $z=i$.
+@ m2304132-5|Limits and continuity
+If $\displaystyle\lim_{x\to0}\dfrac{e^{ax}-\cos(bx)-\frac{cx}{2}e^{-cx}}{1-\cos2x}=17$, then $5a^2+b^2$ is
+- $68$
+- $64$
+- $72$
+- $76$
+= 1
+~ Expand up to $x^2$. The $x$ term in the numerator must vanish.
+> The $x$ term is $a-\dfrac c2=0$, so $c=2a$.
+> The $x^2$ term is $\dfrac{a^2}{2}+\dfrac{b^2}{2}+\dfrac{c^2}{2}$. The denominator behaves like $2x^2$.
+> $\dfrac{a^2+b^2+4a^2}{4}=17$, so $5a^2+b^2=68$.
+! $1-\cos2x\approx2x^2$, not $x^2$.
+@ m2304132-6|Three-dimensional geometry
+Which line is coplanar with $\dfrac{x+3}{-3}=\dfrac{y-1}{1}=\dfrac{z-5}{5}$?
+- $\dfrac{x-1}{-1}=\dfrac{y-2}{2}=\dfrac{z-5}{5}$
+- $\dfrac{x+1}{-1}=\dfrac{y-2}{2}=\dfrac{z-5}{5}$
+- $\dfrac{x+1}{-1}=\dfrac{y-2}{2}=\dfrac{z-5}{4}$
+- $\dfrac{x+1}{1}=\dfrac{y-2}{2}=\dfrac{z-5}{5}$
+= 2
+~ Two lines are coplanar when the determinant of the joining vector and the two directions is zero.
+> For the line through $(-1,2,5)$ with direction $(-1,2,5)$, the joining vector is $(2,1,0)$.
+> $\begin{vmatrix}2&1&0\\-3&1&5\\-1&2&5\end{vmatrix}=2(5-10)-1(-15+5)=0$.
+> The determinant is not zero for the other lines.
+! Take the signs of the point from the equation: $x+1$ means $x=-1$.
+@ m2304132-7|Binomial theorem
+The coefficient of $x^5$ in $\left(2x^3-\dfrac{1}{3x^2}\right)^5$ is
+- $8$
+- $9$
+- $\dfrac{80}{9}$
+- $\dfrac{26}{3}$
+= 3
+~ Find the term number from the power of $x$.
+> The power of $x$ in $T_{r+1}$ is $3(5-r)-2r=15-5r$. It is 5 for $r=2$.
+> Coefficient $={}^5C_2\times2^3\times\dfrac19=\dfrac{80}{9}$.
+! The sign is positive because $r$ is even.
+@ m2304132-8|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2-\sqrt2x+2=0$. Then $\alpha^{14}+\beta^{14}$ is
+- $-256$
+- $-128$
+- $-128\sqrt2$
+- $-256\sqrt2$
+= 2
+~ Use powers that become simple.
+> $x^2+2=\sqrt2x$. Squaring: $x^4+2x^2+4=0$.
+> So $x^6-8=(x^2-2)(x^4+2x^2+4)=0$, and $x^6=8$.
+> $x^{14}=64x^2$, and $\alpha^2+\beta^2=2-4=-2$.
+> The sum is $64\times(-2)=-128$.
+! $\alpha^2+\beta^2$ is negative because the roots are complex.
+@ m2304132-9|Coordinate geometry
+The sides of a triangle are on $15x-y=82$, $6x-5y=-4$ and $9x+4y=17$. If its centroid is $(\alpha,\beta)$, then $\alpha+2\beta$ and $2\alpha-\beta$ are the roots of
+- $x^2-10x+25=0$
+- $x^2-7x+12=0$
+- $x^2-14x+48=0$
+- $x^2-13x+42=0$
+= 4
+~ Find the three vertices and take their average.
+> The vertices are $(6,8)$, $(1,2)$ and $(5,-7)$.
+> The centroid is $(4,1)$.
+> The roots are 6 and 7, so the equation is $x^2-13x+42=0$.
+! Check each vertex in both of its lines before averaging.
+@ m2304132-10|Matrices and determinants
+The system $2x+y-z=5$, $2x-5y+\lambda z=\mu$, $x+2y-5z=7$ has infinitely many solutions. Then $(\lambda+\mu)^2+(\lambda-\mu)^2$ is
+- $904$
+- $912$
+- $916$
+- $920$
+= 3
+~ The second equation must be a combination of the other two.
+> $a(\text{first})+b(\text{third})$: $2a+b=2$ and $a+2b=-5$ give $a=3$, $b=-4$.
+> $\lambda=-3+20=17$ and $\mu=15-28=-13$.
+> The value is $2(\lambda^2+\mu^2)=2(289+169)=916$.
+! Use $(p+q)^2+(p-q)^2=2(p^2+q^2)$ to save work.
+@ m2304132-11|Area under curves
+The area of the region $\{(x,y):x^2\le y\le|x^2-4|,\ y\ge1\}$ is
+- $\dfrac43(4\sqrt2-1)$
+- $\dfrac43(4\sqrt2+1)$
+- $\dfrac34(4\sqrt2-1)$
+- $\dfrac34(4\sqrt2+1)$
+= 1
+~ The region is symmetric about the y-axis. Integrate along $y$.
+> $x^2=4-x^2$ at $y=2$.
+> For $1\le y\le2$ the width is $2\sqrt y$. For $2\le y\le4$ it is $2\sqrt{4-y}$.
+> Area $=\dfrac43(2\sqrt2-1)+\dfrac43(2\sqrt2)=\dfrac43(4\sqrt2-1)$.
+! The condition $y\ge1$ cuts off the bottom of the parabola.
+@ m2304132-12|Definite integration
+The value of $\dfrac{e^{-\pi/4}+\displaystyle\int_0^{\pi/4}e^{-x}\tan^{50}x\,dx}{\displaystyle\int_0^{\pi/4}e^{-x}(\tan^{49}x+\tan^{51}x)\,dx}$ is
+- $25$
+- $49$
+- $50$
+- $51$
+= 3
+~ Integrate $e^{-x}\tan^{50}x$ by parts.
+> $\displaystyle\int_0^{\pi/4}e^{-x}\tan^{50}x\,dx=-e^{-\pi/4}+50\int_0^{\pi/4}e^{-x}\tan^{49}x\sec^2x\,dx$.
+> $\tan^{49}x\sec^2x=\tan^{49}x+\tan^{51}x$.
+> So the numerator is 50 times the denominator.
+! The boundary term cancels the $e^{-\pi/4}$ in the numerator.
+@ m2304132-13|Inverse trigonometric functions
+The range of $f(x)=4\sin^{-1}\left(\dfrac{x^2}{x^2+1}\right)$ is
+- $[0,\pi]$
+- $[0,\pi)$
+- $[0,2\pi]$
+- $[0,2\pi)$
+= 4
+~ Find the range of the fraction first.
+> $\dfrac{x^2}{x^2+1}=1-\dfrac{1}{x^2+1}$ takes values in $[0,1)$.
+> $\sin^{-1}$ of these is in $\left[0,\dfrac\pi2\right)$. Multiply by 4.
+! The fraction never reaches 1, so $2\pi$ is not included.
+@ m2304132-14|Vectors
+In triangle $ABC$, $\overrightarrow{AB}=-2\hat i+\hat j+3\hat k$ and $\overrightarrow{CA}=4\hat i+3\hat j+\delta\hat k$ with $\delta>0$. Its area is $5\sqrt6$. Then $\overrightarrow{CB}\cdot\overrightarrow{CA}$ is
+- $60$
+- $54$
+- $120$
+- $108$
+= 1
+~ The area gives $\delta$. Then $\overrightarrow{CB}=\overrightarrow{CA}+\overrightarrow{AB}$.
+> $\overrightarrow{AB}\times\overrightarrow{CA}=(\delta-9,\,12+2\delta,\,-10)$, and its magnitude is $10\sqrt6$.
+> $(\delta-9)^2+(12+2\delta)^2+100=600$ gives $\delta^2+6\delta-55=0$, so $\delta=5$.
+> $\overrightarrow{CB}=(2,4,8)$ and $\overrightarrow{CB}\cdot\overrightarrow{CA}=8+12+40=60$.
+! The area of the triangle is half the cross product.
+@ m2304132-15|Circles
+A circle of radius $r<8$ has centre $(\alpha,\beta)$. The lines $3x+4y=24$ and $3x-4y=32$ are tangents and $4x+3y=1$ is a normal. Then $\alpha-\beta+r$ is
+- $5$
+- $6$
+- $7$
+- $9$
+= 3
+~ The centre is on the normal and is equally far from both tangents.
+> $4\alpha+3\beta=1$ and $|3\alpha+4\beta-24|=|3\alpha-4\beta-32|=5r$.
+> Equal signs give $\beta=-1$, so $\alpha=1$ and $r=5$.
+> Opposite signs give $\alpha=\dfrac{28}{3}$ and $r>8$, which is rejected.
+> $\alpha-\beta+r=1+1+5=7$.
+! Test both sign cases. The condition $r<8$ picks one.
+@ m2304132-16|Three-dimensional geometry
+A plane passes through $(0,-1,2)$ and $(-1,2,1)$ and is parallel to the line through $(5,1,-7)$ and $(1,-1,-1)$. Which point is on it?
+- $(1,-2,1)$
+- $(-2,5,0)$
+- $(2,0,1)$
+- $(0,5,-2)$
+= 2
+~ The normal is perpendicular to both the joining vector and the line.
+> Vectors in the plane: $(-1,3,-1)$ and $(2,1,-3)$.
+> Their cross product is $(-8,-5,-7)$, so the plane is $8x+5y+7z=9$.
+> $(-2,5,0)$: $-16+25+0=9$.
+! Use the line's direction, not its points. The line need not be in the plane.
+@ m2304132-17|Matrices and determinants
+$A=\begin{bmatrix}1&2&3\\\alpha&3&1\\1&1&2\end{bmatrix}$ and $|A|=2$. If $|2\,\mathrm{adj}(2\,\mathrm{adj}(2A))|=32^n$, then $3n+\alpha$ is
+- $9$
+- $10$
+- $11$
+- $12$
+= 3
+~ For a $3\times3$ matrix, $|kA|=k^3|A|$ and $|\mathrm{adj}A|=|A|^2$.
+> $|A|=-2-\alpha=2$ gives $\alpha=-4$.
+> $|2A|=2^4$, so $|2\,\mathrm{adj}(2A)|=2^3\cdot2^8=2^{11}$.
+> $|2\,\mathrm{adj}(\cdot)|=2^3\cdot2^{22}=2^{25}=32^5$, so $n=5$.
+> $3n+\alpha=11$.
+! Take out the factor $2^3$ every time 2 multiplies a matrix.
+@ m2304132-18|Three-dimensional geometry
+$N$ is the foot of the perpendicular from $P(1,-2,3)$ on the line through $(4,5,8)$ and $(1,-7,5)$. The distance of $N$ from the plane $2x-2y+z+5=0$ is
+- $6$
+- $7$
+- $8$
+- $9$
+= 2
+~ Write a general point on the line and make $PN$ perpendicular to it.
+> The direction is $(1,4,1)$, so a point is $(1+t,-7+4t,5+t)$.
+> $(t,-5+4t,2+t)\cdot(1,4,1)=18t-18=0$, so $t=1$ and $N=(2,-3,6)$.
+> Distance $=\dfrac{4+6+6+5}{3}=7$.
+! Measure from $N$, not from $P$.
+@ m2304132-19|Logic
+The statement $(p\wedge\sim q)\vee(\sim p\wedge q)\vee(\sim q)$ is equivalent to
+- $(\sim p)\vee(\sim q)$
+- $p\vee(\sim q)$
+- $(\sim p)\vee q$
+- $p\vee q$
+= 1
+~ The first part is already contained in $\sim q$.
+> $(p\wedge\sim q)\vee(\sim q)=\;\sim q$.
+> $\sim q\vee(\sim p\wedge q)=(\sim q\vee\sim p)\wedge(\sim q\vee q)=\;\sim p\vee\sim q$.
+! Check with $p,q$ both true: the statement is false there, and only there.
+@ m2304132-20|Probability
+$X\sim B(n,p)$ has mean minus variance equal to 1, and $2P(X=2)=3P(X=1)$. Then $n^2P(X>1)$ is
+- $15$
+- $16$
+- $12$
+- $11$
+= 4
+~ Form two equations in $n$ and $p$.
+> $np-npq=np^2=1$.
+> $n(n-1)p^2q^{n-2}=3npq^{n-1}$ gives $(n-1)p=3q$.
+> Together: $2p^2-3p+1=0$, so $p=\dfrac12$ and $n=4$.
+> $n^2P(X>1)=16\left(1-\dfrac{1+4}{16}\right)=11$.
+! $p=1$ is rejected, since then $n=1$ and the second condition has no meaning.
+@ m2304132-21|Statistics
+The mean and standard deviation of the marks of 10 students were found to be 50 and 12. Later it was seen that two marks, 20 and 25, had been read as 45 and 50. Find the correct variance.
+= 269
+~ Correct the sum and the sum of squares, then find the variance again.
+> Sum $=500-95+45=450$, so the mean is 45.
+> Sum of squares $=10(144+2500)-45^2-50^2+20^2+25^2=22940$.
+> Variance $=2294-2025=269$.
+! Use the corrected mean, 45, in the last step.
+@ m2304132-22|Sets and relations
+On $A=\{-4,-3,-2,0,1,3,4\}$, $R=\{(a,b):b=|a|\text{ or }b^2=a+1\}$. Find the least number of pairs to add to $R$ to make it reflexive and symmetric.
+= 7
+~ List $R$, then add the missing diagonal pairs and the missing reverse pairs.
+> $b=|a|$: $(-4,4),(-3,3),(0,0),(1,1),(3,3),(4,4)$. $b^2=a+1$: $(0,1),(3,-2)$.
+> Missing diagonal pairs: $(-4,-4),(-3,-3),(-2,-2)$.
+> Missing reverse pairs: $(4,-4),(3,-3),(1,0),(-2,3)$.
+> Total 7.
+! $2$ and $-1$ are not in $A$. So $(-2,2)$, $(3,2)$ and $(0,-1)$ do not count.
+@ m2304132-23|Definite integration
+For $n\in\mathbb N$ let $f_n=\displaystyle\int_0^{\pi/2}\left(\sum_{k=1}^n\sin^{k-1}x\right)\left(\sum_{k=1}^n(2k-1)\sin^{k-1}x\right)\cos x\,dx$. Find $f_{21}-f_{20}$.
+= 41
+~ Put $\sin x=t^2$. The product becomes a perfect derivative.
+> With $u=\sin x$, $\cos x\,dx=du=2t\,dt$.
+> Let $g(t)=\displaystyle\sum_{k=1}^nt^{2k-1}$. Then $t\displaystyle\sum t^{2k-2}=g(t)$ and $\displaystyle\sum(2k-1)t^{2k-2}=g'(t)$.
+> $f_n=\displaystyle\int_0^12g(t)g'(t)\,dt=[g(1)]^2=n^2$.
+> $f_{21}-f_{20}=441-400=41$.
+! Look for a function times its derivative before you expand.
+@ m2304132-24|Number theory
+Find the remainder when $7^{103}$ is divided by 17.
+= 12
+~ Use $7^2=49\equiv-2$ and then a power of 2 near 17.
+> $7^{102}=(7^2)^{51}\equiv(-2)^{51}=-2^{51}$.
+> $2^4\equiv-1$, so $2^{48}\equiv1$ and $2^{51}\equiv8$.
+> $7^{103}\equiv-8\times7=-56\equiv12$.
+! A remainder is not negative. Add 68 to $-56$.
+@ m2304132-25|Sequences and series
+Let $f(x)=\displaystyle\sum_{k=1}^{10}kx^k$. If $2f(2)+f'(2)=119\cdot2^n+1$, find $n$.
+= 10
+~ Find the two sums by the usual method for arithmetic-geometric series.
+> $f(2)=\displaystyle\sum k2^k=9\cdot2^{11}+2=18434$.
+> $f'(2)=\displaystyle\sum k^22^{k-1}=83\cdot2^{10}-3=84989$.
+> $2f(2)+f'(2)=121857=119\cdot2^{10}+1$, so $n=10$.
+! In $f'(2)$ the terms are $k^2$ times $2^{k-1}$, not $2^k$.
+@ m2304132-26|Inverse trigonometric functions
+Find the number of solutions of $\sin^{-1}x=2\tan^{-1}x$ in $(-1,1]$.
+= 2
+~ Take the sine of both sides, then check the interval.
+> $x=\dfrac{2x}{1+x^2}$ gives $x=0$ or $x^2=1$.
+> $x=0$ and $x=1$ both work. $x=-1$ is not in the interval.
+! The interval is open at $-1$.
+@ m2304132-27|Differential equations
+For $x>1$, $\dfrac{dy}{dx}+\dfrac{4x}{x^2-1}y=\dfrac{x+2}{(x^2-1)^{5/2}}$ and $y(2)=\dfrac29\ln(2+\sqrt3)$. If $y(\sqrt2)=\alpha\ln(\sqrt\alpha+\beta)+\beta-\sqrt\gamma$ with $\alpha,\beta,\gamma\in\mathbb N$, find $\alpha\beta\gamma$.
+= 6
+~ The integrating factor is $(x^2-1)^2$.
+> $y(x^2-1)^2=\displaystyle\int\dfrac{x+2}{\sqrt{x^2-1}}dx=\sqrt{x^2-1}+2\ln\left(x+\sqrt{x^2-1}\right)+C$.
+> At $x=2$: $2\ln(2+\sqrt3)=\sqrt3+2\ln(2+\sqrt3)+C$, so $C=-\sqrt3$.
+> $y(\sqrt2)=1+2\ln(\sqrt2+1)-\sqrt3$, so $\alpha=2,\beta=1,\gamma=3$.
+> The product is 6.
+! $e^{\int\frac{4x}{x^2-1}dx}=(x^2-1)^2$, because $\displaystyle\int\dfrac{4x}{x^2-1}dx=2\ln(x^2-1)$.
+@ m2304132-28|Sequences and series
+$[x]$ is the greatest integer not more than $x$. Find $[\sqrt1]+[\sqrt2]+[\sqrt3]+\cdots+[\sqrt{120}]$.
+= 825
+~ $[\sqrt n]=k$ for $n$ from $k^2$ to $(k+1)^2-1$, which is $2k+1$ numbers.
+> $120=11^2-1$, so $k$ runs from 1 to 10 in full.
+> Sum $=\displaystyle\sum_{k=1}^{10}k(2k+1)=2(385)+55=825$.
+! There are $2k+1$ numbers in each group, not $2k$.
+@ m2304132-29|Permutations and combinations
+How many 3-digit numbers divisible by 6 can be formed from the digits 1, 2, 3, 4, 5 if digits may repeat?
+= 16
+~ The number must be even and its digit sum must be divisible by 3.
+> Last digit 2: the first two digits have a sum that leaves remainder 1 on division by 3.
+> Last digit 4: their sum leaves remainder 2.
+> Residues of 1 to 5 are 1, 2, 0, 1, 2. Remainder 1 comes from $(0,1),(1,0),(2,2)$: $2+2+4=8$ pairs. Remainder 2 comes from $(0,2),(2,0),(1,1)$: 8 pairs.
+> Total 16.
+! Only one of the five digits is a multiple of 3, so the residues are not equally common.
+@ m2304132-30|Conic sections
+A hyperbola has foci $(\pm2,0)$ and eccentricity $\dfrac32$. At a point in the first quadrant a tangent perpendicular to $2x+3y=6$ is drawn. Its intercepts on the x- and y-axes are $a$ and $b$. Find $|6a|+|5b|$.
+= 12
+~ Use the condition $c^2=A^2m^2-B^2$ for the line $y=mx+c$ to touch the hyperbola.
+> $A=\dfrac43$, $A^2=\dfrac{16}{9}$, $B^2=4-\dfrac{16}{9}=\dfrac{20}{9}$. The slope is $m=\dfrac32$.
+> $c^2=4-\dfrac{20}{9}=\dfrac{16}{9}$. The first-quadrant point needs $c=-\dfrac43$.
+> Intercepts: $a=\dfrac89$, $b=-\dfrac43$.
+> $|6a|+|5b|=\dfrac{16}{3}+\dfrac{20}{3}=12$.
+! Here $a$ and $b$ are intercepts, not the semi-axes.
+@ p2304132-1|Motion in a straight line
+A body moves so that $s=2.5t^2$ (metres, seconds). Its speed at $t=5$ s is
+- 5 m/s
+- 10 m/s
+- 25 m/s
+- 50 m/s
+= 3
+~ Instantaneous speed is the derivative of distance.
+> $v=\dfrac{ds}{dt}=5t$.
+> At $t=5$ s, $v=25$ m/s.
+! $\dfrac st=12.5$ m/s is the average speed.
+@ p2304132-2|Gravitation
+Statement I: If the ratio of mass to radius of a planet increases, the escape velocity from it also increases.
+Statement II: Escape velocity does not depend on the radius of the planet.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Use $v_e=\sqrt{\dfrac{2GM}{R}}$.
+> $v_e$ grows with $\dfrac MR$, so I is true.
+> $R$ appears in the formula, so II is false.
+! It is the mass of the escaping body that does not matter.
+@ p2304132-3|Units and dimensions
+In $\left(X+\dfrac{a}{Y^2}\right)(Y-b)=RT$, $X$ is pressure, $Y$ volume, $R$ the gas constant and $T$ temperature. The quantity $\dfrac ab$ has the dimensions of
+- energy
+- pressure gradient
+- impulse
+- coefficient of viscosity
+= 1
+~ Quantities that are added have the same dimensions.
+> $a$ has the dimensions of $XY^2$, and $b$ of $Y$.
+> $\dfrac ab$ has the dimensions of $XY$, pressure × volume, which is energy.
+! $a$ goes with $Y^2$, not with $Y$.
+@ p2304132-4|Thermodynamics
+A gas at pressure $P_0$ and volume $V_0$ is suddenly compressed to $\dfrac{V_0}{4}$. With $\gamma$ the ratio of specific heats, the final pressure is
+- $P_0$
+- $4P_0$
+- $P_0(4)^\gamma$
+- $P_0(4)^{1/\gamma}$
+= 3
+~ A sudden change is adiabatic.
+> $P_0V_0^\gamma=P\left(\dfrac{V_0}{4}\right)^\gamma$.
+> $P=P_0\,4^\gamma$.
+! $4P_0$ is for a slow, isothermal change.
+@ p2304132-5|Mechanical properties of fluids
+Assertion (A): A sphere of radius $(5\pm0.1)$ mm falls through a liquid. The percentage error in its calculated terminal velocity, due to the radius, is 4%.
+Reason (R): Terminal velocity is inversely proportional to the radius.
+- Both are true and R explains A
+- Both are true, but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 3
+~ Terminal velocity varies as the square of the radius.
+> Error in radius $=\dfrac{0.1}{5}\times100=2\%$.
+> $v\propto r^2$, so the error in $v$ is $2\times2\%=4\%$. A is true and R is false.
+! An inverse relation would give 2%, not 4%.
+@ p2304132-6|Circular motion
+A vehicle of mass 200 kg goes round a level curve of radius 70 m with angular velocity 0.2 rad/s. The centripetal force on it is
+- 560 N
+- 2800 N
+- 14 N
+- 2240 N
+= 1
+~ $F=m\omega^2r$.
+> $F=200\times(0.2)^2\times70=560$ N.
+! Square the angular velocity.
+@ p2304132-7|Gravitation
+Planets A and B have radii $R$ and $4R$ and densities $\rho$ and $\dfrac\rho3$. The ratio $g_A:g_B$ of accelerations due to gravity at their surfaces is
+- $2:1$
+- $2:3$
+- $3:4$
+- $4:3$
+= 3
+~ In terms of density, $g=\dfrac43\pi G\rho R$.
+> $\dfrac{g_A}{g_B}=\dfrac{\rho R}{\frac\rho3\times4R}=\dfrac34$.
+! $g=\dfrac{GM}{R^2}$ still holds, but $M$ depends on $R^3$.
+@ p2304132-8|Electromagnetic waves
+At some instant the electric field of an electromagnetic wave is along $-z$ and the magnetic field is along $+x$. The wave travels along
+- $+y$
+- $-y$
+- $+z$
+- $45^\circ$ from $+y$
+= 2
+~ The wave travels along $\vec E\times\vec B$.
+> $(-\hat k)\times\hat i=-(\hat k\times\hat i)=-\hat j$.
+! The order matters: $\vec B\times\vec E$ gives the opposite direction.
+@ p2304132-9|Wave optics
+In Young's experiment the amplitudes of light from the two slits are in the ratio $2:1$. The ratio of maximum to minimum intensity is
+- $2:1$
+- $9:4$
+- $9:1$
+- $25:9$
+= 3
+~ Add and subtract the amplitudes, then square.
+> $\dfrac{I_{max}}{I_{min}}=\left(\dfrac{2+1}{2-1}\right)^2=9$.
+! The ratio given is of amplitudes, not intensities. Do not take a square root.
+@ p2304132-10|Kinetic theory
+The mean free path of a gas at STP is $1500d$, where $d$ is the molecular diameter. At the same pressure and 373 K it is about
+- $1500d$
+- $750d$
+- $2049d$
+- $1098d$
+= 3
+~ $\lambda=\dfrac{kT}{\sqrt2\pi d^2P}$, so at constant pressure $\lambda\propto T$.
+> $\lambda=1500d\times\dfrac{373}{273}\approx2049d$.
+! Use kelvin: STP is 273 K.
+@ p2304132-11|Electrostatics
+A charge of 10 μC is divided into two parts kept 1 cm apart. The repulsion between them is greatest when the parts are
+- 7 μC, 3 μC
+- 8 μC, 2 μC
+- 5 μC, 5 μC
+- 9 μC, 1 μC
+= 3
+~ The force depends on the product $q(10-q)$.
+> The sum is fixed, so the product is greatest when the parts are equal.
+> $q=5$ μC for each.
+! The distance does not affect how the charge should be divided.
+@ p2304132-12|Alternating current
+Statement I: An AC circuit undergoes electrical resonance if it contains either a capacitor or an inductor.
+Statement II: An AC circuit with a pure capacitor or a pure inductor uses high power because its power factor is not zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Resonance needs $X_L=X_C$. Power is $VI\cos\phi$.
+> Both an inductor and a capacitor are needed for resonance, so I is false.
+> For a pure L or C, $\phi=90^\circ$ and $\cos\phi=0$. The average power is zero, so II is false.
+! A large current does not mean large power if the phase angle is $90^\circ$.
+@ p2304132-13|Dual nature of matter
+Statement I: Out of microwaves, infrared and ultraviolet rays, ultraviolet rays are the most effective for ejecting electrons from a metal.
+Statement II: Above the threshold frequency, the maximum kinetic energy of photoelectrons is inversely proportional to the frequency.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $K_{max}=h\nu-\phi$.
+> Ultraviolet has the highest frequency of the three, so its photons have the most energy. I is true.
+> $K_{max}$ rises with frequency in a straight line, so II is false.
+! The relation is linear, but it is not a direct proportion either, because of $\phi$.
+@ p2304132-14|Moving charges and magnetism
+An electron moves along $+x$ in a magnetic field directed along $-z$. The magnetic force on it is along
+- $\hat j$
+- $-\hat j$
+- $\hat k$
+- $-\hat k$
+= 2
+~ $\vec F=q\,\vec v\times\vec B$, with $q$ negative.
+> $\hat i\times(-\hat k)=\hat j$.
+> The charge is negative, so the force is along $-\hat j$.
+! Reverse the direction for an electron.
+@ p2304132-15|Oscillations
+For $x=A\sin\omega t$, the kinetic and potential energies are equal at a distance from the mean position of
+- $\dfrac A2$
+- $\dfrac{A}{\sqrt2}$
+- $\dfrac{A}{2\sqrt2}$
+- $\dfrac A4$
+= 2
+~ At that point the potential energy is half of the total energy.
+> $\dfrac12kx^2=\dfrac12\cdot\dfrac12kA^2$.
+> $x=\dfrac{A}{\sqrt2}$.
+! Energy varies as $x^2$, so $x=\dfrac A2$ gives one quarter, not half.
+@ p2304132-16|Motion in a straight line
+A passenger in train A, moving at 90 km/h, sees train B, moving the opposite way at 54 km/h, pass in 8 s. The length of train B is
+- 100 m
+- 320 m
+- 200 m
+- 400 m
+= 2
+~ For trains moving in opposite directions the speeds add.
+> Relative speed $=25+15=40$ m/s.
+> Length $=40\times8=320$ m.
+! The passenger is a point, so only the length of B matters.
+@ p2304132-17|Atoms and nuclei
+Assertion (A): Binding energy per nucleon is nearly the same for nuclei with mass number from 30 to 170.
+Reason (R): The nuclear force is short ranged.
+- Both are true and R explains A
+- Both are true, but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 1
+~ A short range means a nucleon is pulled only by its neighbours.
+> In a large enough nucleus, each nucleon has about the same number of neighbours.
+> Adding more nucleons does not change its binding, so the value stays nearly constant.
+! This property is called saturation of the nuclear force.
+@ p2304132-18|Electrostatics
+Charges $q$, $-2q$ and $2q$ are on the x-axis at $x=0$, $x=\dfrac34R$ and $x=R$. With $q=2\times10^{-6}$ C and $R=2$ cm, find the magnitude of the net force on the charge $-2q$, in N. ($k=9\times10^9$)
+= 5440
+~ Both other charges attract $-2q$, in opposite directions.
+> The distances are 1.5 cm from $q$ and 0.5 cm from $2q$.
+> $F_1=\dfrac{9\times10^9\times2\times10^{-6}\times4\times10^{-6}}{(1.5\times10^{-2})^2}=320$ N.
+> $F_2=\dfrac{9\times10^9\times4\times10^{-6}\times4\times10^{-6}}{(0.5\times10^{-2})^2}=5760$ N.
+> Net force $=5760-320=5440$ N.
+! Subtract, because the two pulls are in opposite directions.
+@ p2304132-19|Dual nature of matter
+An atom absorbs a photon of wavelength 500 nm and emits one of 600 nm. The net energy it keeps is $n\times10^{-4}$ eV. Find $n$. ($h=6.6\times10^{-34}$ J s, $c=3\times10^8$ m/s, $e=1.6\times10^{-19}$ C)
+= 4125
+~ Net energy $=hc\left(\dfrac{1}{\lambda_1}-\dfrac{1}{\lambda_2}\right)$.
+> $hc=\dfrac{6.6\times10^{-34}\times3\times10^8}{1.6\times10^{-19}}=1237.5$ eV nm.
+> Net energy $=1237.5\times\dfrac{1}{3000}=0.4125$ eV $=4125\times10^{-4}$ eV.
+! Use the given constants. 1242 eV nm gives a different last figure.
+@ p2304132-20|Rotational motion
+A light rope is wound round a hollow cylinder of mass 5 kg and radius 70 cm and pulled with 52.5 N. Find the angular acceleration, in rad/s².
+= 15
+~ Torque $=I\alpha$, with $I=MR^2$ for a hollow cylinder.
+> $FR=MR^2\alpha$, so $\alpha=\dfrac{F}{MR}$.
+> $\alpha=\dfrac{52.5}{5\times0.7}=15$ rad/s².
+! $\dfrac12MR^2$ is for a solid cylinder.
+@ p2304132-21|Moving charges and magnetism
+A straight horizontal wire of mass 40 g and length 50 cm hangs from two flexible leads in a horizontal field of 0.40 T perpendicular to it. Find the current, in A, that makes the tension in the leads zero. ($g=10$ m/s²)
+= 2
+~ The magnetic force must balance the weight.
+> $BIl=mg$.
+> $I=\dfrac{0.040\times10}{0.40\times0.50}=2$ A.
+! Change grams to kilograms and centimetres to metres.
+@ p2304132-22|Heat transfer
+Plates A and B of equal area and thickness have thermal conductivities 84 and 126 W m⁻¹ K⁻¹. They are in contact. The outer face of A is at 100 °C and that of B at 0 °C. Find the steady temperature of the contact surface, in °C.
+= 40
+~ In the steady state the same heat flows through both plates.
+> $84(100-T)=126(T-0)$.
+> $210T=8400$, so $T=40$.
+! The better conductor has the smaller temperature drop across it.
+@ p2304132-23|Waves and sound
+A sonometer wire has fundamental frequency 30 Hz with a 180 g mass hung from it. With a mass $m$ it is 50 Hz. Find $m$ in grams.
+= 500
+~ For the same wire, $f\propto\sqrt T$ and $T=mg$.
+> $\left(\dfrac{50}{30}\right)^2=\dfrac{m}{180}$.
+> $m=180\times\dfrac{25}{9}=500$ g.
+! Square the frequency ratio.
+@ p2304132-24|Electromagnetic induction
+A coil of 100 turns is wound on a wooden core of cross-section 24 cm². The total resistance of the circuit is 12 Ω. The axial field changes from 1.5 T in one direction to 1.5 T in the opposite direction. Find the charge that flows, in mC.
+= 60
+~ Charge $=\dfrac{N\Delta\Phi}{R}$. It does not depend on the time taken.
+> $\Delta B=1.5-(-1.5)=3$ T.
+> $q=\dfrac{100\times3\times24\times10^{-4}}{12}=0.06$ C $=60$ mC.
+! The field reverses, so the change is 3 T and not zero.
+@ p2304132-25|Ray optics
+A symmetric biconvex lens of focal length 10 cm is cut into two equal parts by a plane perpendicular to its axis. Find the power of each part, in dioptre.
+= 5
+~ Each part has one curved and one flat surface.
+> Power of the whole lens $=\dfrac{1}{0.1}=10$ D.
+> Each curved surface gives half of it, so each part has 5 D.
+! Cutting along the axis would leave the power unchanged.
+@ p2304132-26|Work, energy and power
+A car needs energy $E$ to speed up from rest to $u$. To speed up from $u$ to $2u$ it needs $nE$. Find $n$.
+= 3
+~ The energy needed is the change in kinetic energy.
+> $E=\dfrac12mu^2$.
+> $\dfrac12m(4u^2-u^2)=3E$.
+! Equal steps in speed do not need equal energy.
+@ c2304132-1|Organic analysis
+Which cation is NOT in Group IV of qualitative analysis?
+- $\mathrm{Zn^{2+}}$
+- $\mathrm{Fe^{3+}}$
+- $\mathrm{Ni^{2+}}$
+- $\mathrm{Co^{2+}}$
+= 2
+~ Group IV cations precipitate as sulphides in an ammoniacal medium.
+> Zn, Ni, Co and Mn are in Group IV.
+> $\mathrm{Fe^{3+}}$ precipitates earlier as $\mathrm{Fe(OH)_3}$, in Group III.
+! Group III uses $\mathrm{NH_4OH}$ with $\mathrm{NH_4Cl}$, before $\mathrm{H_2S}$ is passed.
+@ c2304132-2|Coordination compounds
+The number of stereoisomers of $\mathrm{[Cr(ox)_2ClBr]^{3-}}$ is
+- $2$
+- $4$
+- $3$
+- $1$
+= 3
+~ Count the geometrical isomers, then check each for mirror images.
+> Cis: no plane of symmetry, so it exists as a pair of mirror images: 2.
+> Trans: it has a plane of symmetry: 1.
+> Total 3.
+! Do not stop at the two geometrical isomers.
+@ c2304132-3|Biomolecules
+Which amino acid has only one basic functional group?
+- Asparagine
+- Arginine
+- Histidine
+- Lysine
+= 1
+~ Look for a basic group in the side chain, besides the α-amino group.
+> Lysine, arginine and histidine have basic side chains.
+> Asparagine has an amide side chain, which is neutral.
+! An amide nitrogen is not basic, because its lone pair is shared with C=O.
+@ c2304132-4|Coordination compounds
+Which complex is attracted most strongly by a magnetic field?
+- $\mathrm{[Co(en)_3]^{3+}}$
+- $\mathrm{[Co(H_2O)_6]^{2+}}$
+- $\mathrm{[Zn(H_2O)_6]^{2+}}$
+- $\mathrm{[Ni(H_2O)_6]^{2+}}$
+= 2
+~ More unpaired electrons mean a larger magnetic moment.
+> $\mathrm{Co^{3+}}$ with en is low spin $d^6$: 0. $\mathrm{Zn^{2+}}$ is $d^{10}$: 0.
+> $\mathrm{Ni^{2+}}$, $d^8$: 2. $\mathrm{Co^{2+}}$, high spin $d^7$: 3.
+! en is a strong field ligand and water is a weak one.
+@ c2304132-5|Chemical bonding
+Statement I: $\mathrm{SO_2}$ and $\mathrm{H_2O}$ are both V-shaped.
+Statement II: The bond angle of $\mathrm{SO_2}$ is less than that of $\mathrm{H_2O}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Compare the hybridisation of the central atoms.
+> S in $\mathrm{SO_2}$ is $sp^2$ with one lone pair: about $119.5^\circ$.
+> O in $\mathrm{H_2O}$ is $sp^3$ with two lone pairs: $104.5^\circ$.
+> So I is true and II is false.
+! The same shape does not mean the same angle.
+@ c2304132-6|p-block elements
+The covalency and the oxidation state of boron in $\mathrm{[BF_4]^-}$ are
+- 4 and 4
+- 4 and 3
+- 3 and 4
+- 3 and 5
+= 2
+~ Covalency counts bonds. Oxidation state comes from the charge balance.
+> Boron forms 4 bonds, so its covalency is 4.
+> $x+4(-1)=-1$ gives $x=+3$.
+! The fourth bond is a coordinate bond from $\mathrm{F^-}$. It does not change the oxidation state.
+@ c2304132-7|Haloalkanes and haloarenes
+Match each reagent with the product it gives with bromopropane.
+A. KOH (alc.), B. KCN (alc.), C. $\mathrm{AgNO_2}$, D. $\mathrm{CH_3COOAg}$
+I. Nitrile, II. Ester, III. Alkene, IV. Nitroalkane
+- A-IV, B-III, C-II, D-I
+- A-III, B-I, C-IV, D-II
+- A-I, B-III, C-IV, D-II
+- A-I, B-II, C-III, D-IV
+= 2
+~ Decide which atom of the reagent attacks carbon, or whether HBr is removed.
+> Alcoholic KOH removes HBr and gives propene.
+> KCN attacks through carbon: nitrile. $\mathrm{AgNO_2}$ attacks through nitrogen: nitroalkane.
+> Silver acetate gives propyl acetate, an ester.
+! AgCN would give an isocyanide and $\mathrm{KNO_2}$ an alkyl nitrite.
+@ c2304132-8|Periodic properties
+Beryllium fluoride is best prepared by
+- heating Be with $\mathrm{F_2}$
+- heating $\mathrm{(NH_4)_2BeF_4}$
+- heating BeO with C and $\mathrm{F_2}$
+- heating $\mathrm{BeH_2}$ with $\mathrm{F_2}$
+= 2
+~ A clean thermal decomposition avoids fluorine gas.
+> $\mathrm{(NH_4)_2BeF_4\rightarrow BeF_2+2NH_3+2HF}$ on heating.
+> The other products are gases, so pure $\mathrm{BeF_2}$ is left.
+! $\mathrm{BeCl_2}$ is made from BeO, C and $\mathrm{Cl_2}$. Do not mix up the two.
+@ c2304132-9|Chemical kinetics
+Assertion (A): Isotopes of hydrogen have nearly the same chemical properties but react at different rates.
+Reason (R): Isotopes of hydrogen have different bond dissociation enthalpies.
+- Both are true and R explains A
+- Both are true, but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 1
+~ The electronic configuration is the same, but the mass is not.
+> The same configuration gives the same chemical properties.
+> The bond in $\mathrm{D_2}$ is stronger than in $\mathrm{H_2}$, so deuterium reacts more slowly.
+! The difference is large for hydrogen because the masses differ by a factor of 2 or 3.
+@ c2304132-10|Chemical thermodynamics
+Statement I: Ellingham diagrams can be drawn for oxides, sulphides and halides.
+Statement II: For oxides they show $\Delta_fH^\circ$ against $T$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ These diagrams show whether a reduction is possible, which depends on Gibbs energy.
+> They can be drawn for oxides, sulphides and halides, so I is true.
+> The vertical axis is $\Delta_fG^\circ$, not $\Delta_fH^\circ$, so II is false.
+! The slope of a line is $-\Delta S^\circ$, which comes from $\Delta G=\Delta H-T\Delta S$.
+@ c2304132-11|Chemical kinetics
+$\mathrm{A(g)\rightarrow2B(g)+C(g)}$ is a first order reaction. The pressure is 800 mm Hg at the start, when only A is present, and 1600 mm Hg after 10 minutes. Find the total pressure after 30 minutes, in mm Hg.
+= 2200
+~ If $x$ of A reacts, the total pressure is $800+2x$.
+> After 10 minutes $2x=800$, so $x=400$. Half of A has reacted, so $t_{1/2}=10$ min.
+> After 30 minutes, 3 half-lives, A is $100$ and $x=700$.
+> Total $=800+1400=2200$ mm Hg.
+! Doubling of the total pressure does not mean that all of A has reacted.
+@ c2304132-12|Organic analysis
+In the Carius method 0.400 g of a compound gives 0.376 g of AgBr. Find the percentage of bromine. (AgBr $=188$, Br $=80$)
+= 40
+~ All the bromine ends up in AgBr.
+> Mass of Br $=\dfrac{80}{188}\times0.376=0.160$ g.
+> Percentage $=\dfrac{0.160}{0.400}\times100=40$.
+! Divide by the mass of the compound, not of AgBr.
+@ c2304132-13|Redox reactions
+$\mathrm{Cr_2O_7^{2-}+XH^++6Fe^{2+}\rightarrow YCr^{3+}+6Fe^{3+}+ZH_2O}$. Find $X+Y+Z$.
+= 23
+~ Balance Cr, then O with water, then H.
+> 2 Cr gives $Y=2$. 7 O gives $Z=7$. 14 H gives $X=14$.
+> Charge: left $-2+14+12=24$, right $6+18=24$.
+> Sum $=23$.
+! Always check the charge at the end.
+@ c2304132-14|Mole concept
+1 g of a carbonate $\mathrm{M_2CO_3}$ gives 0.01 mol of $\mathrm{CO_2}$ with excess HCl. Find the molar mass of $\mathrm{M_2CO_3}$, in g/mol.
+= 100
+~ One mole of carbonate gives one mole of $\mathrm{CO_2}$.
+> Moles of carbonate $=0.01$.
+> Molar mass $=\dfrac{1}{0.01}=100$ g/mol.
+! The amount of HCl does not matter, since it is in excess.
+@ c2304132-15|Atomic structure
+The orbital angular momentum of an electron in a 3s orbital is $\dfrac{xh}{2\pi}$. Find $x$.
+= 0
+~ Orbital angular momentum is $\sqrt{l(l+1)}\,\dfrac{h}{2\pi}$.
+> For an s orbital $l=0$.
+> So the orbital angular momentum is zero.
+! $\dfrac{nh}{2\pi}$ is Bohr's rule. It is not used for orbitals.
+@ c2304132-16|Solutions
+Salt water has 23% NaCl and 19.5% $\mathrm{MgCl_2}$ by mass, both fully ionised. Find its boiling point in °C, to the nearest integer. ($K_b=0.52$ K kg mol⁻¹, NaCl $=58.5$, $\mathrm{MgCl_2}=95$)
+= 113
+~ Add the moles of particles of both salts and divide by the mass of water.
+> In 100 g of solution, water $=57.5$ g.
+> Particles: $\dfrac{23}{58.5}\times2+\dfrac{19.5}{95}\times3=0.786+0.616=1.402$ mol.
+> Molality $=\dfrac{1.402}{0.0575}=24.4$, so $\Delta T_b=0.52\times24.4=12.7$.
+> Boiling point $\approx113$ °C.
+! Use the mass of water, not the mass of the solution.
+@ c2304132-17|Electrochemistry
+$E^\circ(\mathrm{Cu^{2+}/Cu})=0.34$ V and $K_{sp}$ of $\mathrm{Cu(OH)_2}$ is $1\times10^{-20}$. At pH 14 the reduction potential of the couple is $-x\times10^{-2}$ V. Find $x$. $\left(\dfrac{2.303RT}{F}=0.059\text{ V}\right)$
+= 25
+~ The hydroxide fixes the concentration of $\mathrm{Cu^{2+}}$.
+> At pH 14, $[\mathrm{OH^-}]=1$ M, so $[\mathrm{Cu^{2+}}]=10^{-20}$ M.
+> $E=0.34-\dfrac{0.059}{2}\log10^{20}=0.34-0.59=-0.25$ V.
+! Two electrons are involved, so divide 0.059 by 2.
+@ c2304132-18|Equilibrium
+20 mL of 0.1 M NaOH is added to 50 mL of 0.1 M acetic acid. The pH is $x\times10^{-2}$. Find $x$. ($\mathrm{p}K_a=4.76$, $\log2=0.30$, $\log3=0.48$)
+= 458
+~ Partial neutralisation leaves a buffer.
+> Acid $=5$ mmol, base $=2$ mmol. After reaction: salt 2 mmol, acid 3 mmol.
+> $\mathrm{pH}=4.76+\log\dfrac23=4.76-0.18=4.58$.
+! Subtract the base from the acid before using the ratio.
+@ c2304132-19|p-block elements
+The formula of borax is written as $\mathrm{Na_2B_4O_x(OH)_y\cdot zH_2O}$. Find $x+y+z$.
+= 17
+~ Borax contains the ion $\mathrm{[B_4O_5(OH)_4]^{2-}}$.
+> The correct formula is $\mathrm{Na_2[B_4O_5(OH)_4]\cdot8H_2O}$.
+> $5+4+8=17$.
+! In $\mathrm{Na_2B_4O_7\cdot10H_2O}$, two of the ten water molecules are really in the OH groups.
+@ c2304132-20|States of matter
+Sodium has a body-centred cubic cell of edge 4 Å. Its atomic radius is $x\times10^{-1}$ Å. Find $x$ to the nearest integer.
+= 17
+~ In a bcc cell, atoms touch along the body diagonal.
+> $4r=\sqrt3a$.
+> $r=\dfrac{1.732\times4}{4}=1.732$ Å $\approx17\times10^{-1}$ Å.
+! The face diagonal is used for fcc, not for bcc.
