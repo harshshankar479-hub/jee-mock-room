@@ -1,0 +1,678 @@
+# JEE Main 2023 · 30 Jan, Shift 2
+@ m2301302-1|Inverse trigonometric functions
+Let $a_k = k$ for $k = 1, 2,\dots, 2022$. Find $\displaystyle\sum_{k=1}^{2021}\tan^{-1}\dfrac1{1+a_ka_{k+1}}$.
+- $\cot^{-1}(2022)-\dfrac\pi4$
+- $\tan^{-1}(2021)-\dfrac\pi4$
+- $\tan^{-1}(2022)-\dfrac\pi4$
+- $\dfrac\pi4-\tan^{-1}(2022)$
+= 3
+~ Each term is a difference: $\tan^{-1}\dfrac{(k+1)-k}{1+k(k+1)} = \tan^{-1}(k+1)-\tan^{-1}k$.
+> The sum telescopes to $\tan^{-1}2022-\tan^{-1}1$.
+> This is $\tan^{-1}(2022)-\dfrac\pi4$.
+! Stopping the sum one term early at $2021$.
+@ m2301302-2|Matrices and determinants
+The system $x-y+z = 5$, $2x+2y+\alpha z = 8$, $3x-y+4z = \beta$ has infinitely many solutions. Then $\alpha$ and $\beta$ are the roots of
+- $x^2-18x+56 = 0$
+- $x^2+14x+24 = 0$
+- $x^2-10x+16 = 0$
+- $x^2+18x+56 = 0$
+= 1
+~ The determinant must be zero and the third equation must follow from the first two.
+> The determinant is $8-2\alpha$, so $\alpha = 4$.
+> Third $= 2\times$ first $+\dfrac12\times$ second, so $\beta = 10+4 = 14$.
+> Sum $18$ and product $56$ give $x^2-18x+56 = 0$.
+! Setting only the determinant to zero and ignoring the right-hand sides.
+@ m2301302-3|Number theory
+In how many ways can $a$ be chosen from $\{2,4,6,\dots,100\}$ and $b$ from $\{1,3,5,\dots,99\}$ so that $a+b$ leaves remainder $2$ on division by $23$?
+- $54$
+- $108$
+- $268$
+- $186$
+= 2
+~ $a+b$ is odd, so it can only be $25, 71, 117$ or $163$.
+> For an odd sum $s\le101$ there are $\dfrac{s-1}2$ pairs: $12$ for $25$ and $35$ for $71$.
+> For $s>101$ there are $\dfrac{201-s}2$ pairs: $42$ for $117$ and $19$ for $163$.
+> Total $= 12+35+42+19 = 108$.
+! Including even sums such as $48$ and $94$.
+@ m2301302-4|Statistics
+$a_1, a_2,\dots,a_{100}$ are $100$ consecutive positive integers, and their mean deviation about the mean is $25$. The set of all possible values of $a_1$ is
+- $\{99\}$
+- the empty set
+- $\mathbb N$
+- $\{9\}$
+= 3
+~ Mean deviation does not change when every number is shifted by the same amount.
+> The distances from the mean are $0.5, 1.5,\dots,49.5$, each twice.
+> Their average is $\dfrac{2\times1250}{100} = 25$ for every starting value.
+> So $a_1$ can be any natural number.
+! Trying to solve for $a_1$, which cancels out.
+@ m2301302-5|Sequences and series
+For positive $a, b, c$, the numbers $a^3, b^3, c^3$ are in AP and $\log_ab,\ \log_ca,\ \log_bc$ are in GP. An AP with first term $\dfrac{a+4b+c}3$ and common difference $\dfrac{a-8b+c}{10}$ has sum $-444$ for its first $20$ terms. Find $abc$.
+- $343$
+- $216$
+- $\dfrac{343}8$
+- $\dfrac{125}8$
+= 2
+~ The GP condition, in logs to one base, forces $a = c$.
+> $\left(\dfrac{\ln a}{\ln c}\right)^2 = \dfrac{\ln b}{\ln a}\cdot\dfrac{\ln c}{\ln b} = \dfrac{\ln c}{\ln a}$, so $a = c$. The AP then gives $b = a$.
+> First term $2a$ and common difference $-\dfrac{3a}5$.
+> $S_{20} = 10\left(4a-\dfrac{57a}5\right) = -74a = -444$, so $a = 6$ and $abc = 216$.
+! Using $20d$ in place of $19d$ in the sum.
+@ m2301302-6|Area under curves
+Let $q$ be the largest integer $p$ in $[0,10]$ for which $x^2-px+\dfrac54p = 0$ has rational roots. Find the area of $\{(x,y): 0\le y\le(x-q)^2,\ 0\le x\le q\}$.
+- $\dfrac{125}3$
+- $243$
+- $164$
+- $25$
+= 2
+~ The roots are rational when $p^2-5p$ is a perfect square.
+> $p = 10$ gives $50$, which is not a square. $p = 9$ gives $36$, which is. So $q = 9$.
+> Area $= \displaystyle\int_0^9(x-9)^2dx = \dfrac{9^3}3 = 243$.
+! Stopping at $p = 5$.
+@ m2301302-7|Application of derivatives
+$f(x) = \dfrac{x^3}3+2bx+\dfrac{ax^2}2$ and $g(x) = \dfrac{x^3}3+ax+bx^2$, with $a\ne2b$, have a common extreme point. Find $a+2b+7$.
+- $\dfrac32$
+- $3$
+- $6$
+- $4$
+= 3
+~ At the common point both derivatives are zero, so subtract them.
+> $f' = x^2+ax+2b$ and $g' = x^2+2bx+a$.
+> Their difference is $(a-2b)(x-1) = 0$, so $x = 1$.
+> $1+a+2b = 0$, so $a+2b+7 = 6$.
+! Setting $f = g$ instead of $f' = g' = 0$.
+@ m2301302-8|Conic sections
+The parabolas $ax^2+2bx+cy = 0$ and $dx^2+2ex+fy = 0$ meet on the line $y = 1$. All the constants are positive and $a, b, c$ are in GP. Then
+- $\dfrac da,\dfrac eb,\dfrac fc$ are in AP
+- $\dfrac da,\dfrac eb,\dfrac fc$ are in GP
+- $d, e, f$ are in AP
+- $d, e, f$ are in GP
+= 1
+~ With $y = 1$ and $b^2 = ac$, the first equation has a repeated root.
+> $ax^2+2bx+c = 0$ gives $x = -\dfrac ba$.
+> Put this in the second: $\dfrac{dc}a-\dfrac{2eb}a+f = 0$, using $b^2 = ac$.
+> Divide by $c$ and use $b^2 = ac$: $\dfrac da+\dfrac fc = \dfrac{2e}b$.
+! Assuming that $d, e, f$ must follow the same pattern as $a, b, c$.
+@ m2301302-9|Vectors
+$|\vec a| = 1$, $|\vec b| = 4$, $\vec a\cdot\vec b = 2$ and $\vec c = 2(\vec a\times\vec b)-3\vec b$. Find $\vec b\cdot\vec c$.
+- $-60$
+- $-48$
+- $-84$
+- $-24$
+= 2
+~ $\vec a\times\vec b$ is perpendicular to $\vec b$.
+> $\vec b\cdot\vec c = 0-3|\vec b|^2$.
+> $= -3\times16 = -48$.
+! Working out $|\vec a\times\vec b|$, which is not needed.
+@ m2301302-10|Functions
+Find the range of $f(x) = \sqrt{3-x}+\sqrt{2+x}$.
+- $[2\sqrt2,\sqrt{11}]$
+- $[\sqrt5,\sqrt{10}]$
+- $[\sqrt5,\sqrt{13}]$
+- $[\sqrt2,\sqrt7]$
+= 2
+~ Square the function: $f^2 = 5+2\sqrt{(3-x)(2+x)}$.
+> The product $(3-x)(2+x)$ runs from $0$ at the ends to $\dfrac{25}4$ at $x = \dfrac12$.
+> So $f^2$ runs from $5$ to $10$.
+! Forgetting that the least value is at the ends of the domain.
+@ m2301302-11|Differential equations
+Solve $\dfrac{dy}{dx} = -\dfrac{x^2+3y^2}{3x^2+y^2}$ with $y(1) = 0$.
+- $\log_e|x+y|-\dfrac{xy}{(x+y)^2} = 0$
+- $\log_e|x+y|-\dfrac{2xy}{(x+y)^2} = 0$
+- $\log_e|x+y|+\dfrac{xy}{(x+y)^2} = 0$
+- $\log_e|x+y|+\dfrac{2xy}{(x+y)^2} = 0$
+= 4
+~ The equation is homogeneous, so put $y = vx$.
+> $\dfrac{3+v^2}{(1+v)^3}\,dv = -\dfrac{dx}x$.
+> With $u = 1+v$: $\ln u+\dfrac2u-\dfrac2{u^2} = -\ln x$, where the constant is $0$ as $u = 1$ at $x = 1$.
+> $\ln(ux) = \ln(x+y)$ and $\dfrac{2(u-1)}{u^2} = \dfrac{2xy}{(x+y)^2}$.
+! A sign error when moving $\ln x$ across.
+@ m2301302-12|Binomial theorem
+Let $x = (8\sqrt3+13)^{13}$ and $y = (7\sqrt2+9)^9$, and let $[t]$ be the greatest integer not above $t$. Then
+- $[x]$ is even but $[y]$ is odd
+- $[x]+[y]$ is even
+- $[x]$ and $[y]$ are both odd
+- $[x]$ is odd but $[y]$ is even
+= 2
+~ Subtract the conjugate power, which lies between $0$ and $1$.
+> $(8\sqrt3+13)^{13}-(8\sqrt3-13)^{13}$ is twice an integer, and $0<8\sqrt3-13<1$, so $[x]$ is even.
+> In the same way $0<7\sqrt2-9<1$, so $[y]$ is even.
+> The sum is even.
+! Adding the conjugate. With odd powers that leaves surds.
+@ m2301302-13|Three-dimensional geometry
+A vector $\vec v$ in the first octant makes $60^\circ$ with the $x$-axis, $45^\circ$ with the $y$-axis and an acute angle with the $z$-axis. A plane through $(\sqrt2,-1,1)$ and $(a,b,c)$ is normal to $\vec v$. Then
+- $\sqrt2a-b+c = 1$
+- $a+\sqrt2b+c = 1$
+- $\sqrt2a+b+c = 1$
+- $a+b+\sqrt2c = 1$
+= 2
+~ The squares of the direction cosines add to $1$.
+> $\cos^2\gamma = 1-\dfrac14-\dfrac12 = \dfrac14$, so $\gamma = 60^\circ$.
+> The normal is along $(1,\sqrt2,1)$.
+> The plane is $x+\sqrt2y+z = \sqrt2-\sqrt2+1 = 1$.
+! Putting $\sqrt2$ on the wrong coordinate.
+@ m2301302-14|Three-dimensional geometry
+A plane passes through $(-1,k,0)$, $(2,k,-1)$ and $(1,1,2)$ and is parallel to $\dfrac{x-1}1 = \dfrac{2y+1}2 = \dfrac{z+1}{-1}$. Find $\dfrac{k^2+1}{(k-1)(k-2)}$.
+- $\dfrac{13}6$
+- $\dfrac5{17}$
+- $\dfrac{17}5$
+- $\dfrac6{13}$
+= 1
+~ Two vectors in the plane and the line's direction are coplanar, so their determinant is zero.
+> The line has direction $(1,1,-1)$, after writing $\dfrac{2y+1}2 = \dfrac{y+1/2}1$.
+> $\begin{vmatrix}3&0&-1\\2&1-k&2\\1&1&-1\end{vmatrix} = 2k-10 = 0$, so $k = 5$.
+> $\dfrac{26}{4\times3} = \dfrac{13}6$.
+! Reading the direction as $(1,2,-1)$.
+@ m2301302-15|Definite integration
+Find $\displaystyle\lim_{n\to\infty}\dfrac3n\left\{4+\left(2+\dfrac1n\right)^2+\left(2+\dfrac2n\right)^2+\dots+\left(3-\dfrac1n\right)^2\right\}$.
+- $0$
+- $\dfrac{19}3$
+- $19$
+- $12$
+= 3
+~ This is a Riemann sum with $n$ terms and step $\dfrac1n$.
+> The limit is $3\displaystyle\int_0^1(2+x)^2dx$.
+> $= (2+x)^3\Big|_0^1 = 27-8 = 19$.
+! Dropping the $3$ in front.
+@ m2301302-16|Logic
+P: I have fever. Q: I will not take medicine. R: I will take rest. "If I have fever, then I will take medicine and I will take rest" is equivalent to
+- $(P\vee Q)\wedge(\sim P\vee R)$
+- $(P\vee\sim Q)\wedge(P\vee\sim R)$
+- $(\sim P\vee\sim Q)\wedge(\sim P\vee\sim R)$
+- $(\sim P\vee\sim Q)\wedge(\sim P\vee R)$
+= 4
+~ Taking medicine is $\sim Q$, because $Q$ is the negative statement.
+> The sentence is $P\Rightarrow(\sim Q\wedge R)$.
+> $= \sim P\vee(\sim Q\wedge R) = (\sim P\vee\sim Q)\wedge(\sim P\vee R)$.
+! Reading $Q$ as "I will take medicine".
+@ m2301302-17|Conic sections
+A common tangent to $x^2+y^2 = 8$ and $y^2 = 16x$ touches them at $Q$ and $R$. Find $QR^2$.
+- $76$
+- $81$
+- $72$
+- $64$
+= 3
+~ A tangent to $y^2 = 16x$ is $y = mx+\dfrac4m$. Set its distance from the origin to $\sqrt8$.
+> $\dfrac{16}{m^2} = 8(1+m^2)$ gives $m^2 = 1$. Take $y = x+4$.
+> It touches the parabola at $R = (4,8)$ and the circle at $Q = (-2,2)$.
+> $QR^2 = 36+36 = 72$.
+! Using $a = 16$ instead of $a = 4$.
+@ m2301302-18|Vectors
+Let $\vec a = \lambda\hat i+2\hat j-3\hat k$ and $\vec b = \hat i-\lambda\hat j+2\hat k$. If $\left((\vec a+\vec b)\times(\vec a\times\vec b)\right)\times(\vec a-\vec b) = 8\hat i-40\hat j-24\hat k$, find $|\lambda(\vec a+\vec b)\times(\vec a-\vec b)|^2$.
+- $136$
+- $132$
+- $140$
+- $144$
+= 3
+~ Use the triple product rule to turn the left side into a multiple of $\vec a\times\vec b$.
+> With $|\vec a|^2-|\vec b|^2 = 8$ the left side becomes $8(\vec a\times\vec b)$.
+> So $\vec a\times\vec b = (1,-5,-3)$. It is also $(4-3\lambda,\ -3-2\lambda,\ -\lambda^2-2)$, so $\lambda = 1$.
+> $(\vec a+\vec b)\times(\vec a-\vec b) = -2\,\vec a\times\vec b$, and its square is $4\times35 = 140$.
+! Forgetting the factor $2$ in the last product.
+@ m2301302-19|Matrices and determinants
+$P$ is a real $3\times3$ matrix with $P^T = aP+(a-1)I$, where $a>1$. Then
+- $|\operatorname{adj}P|>1$
+- $|\operatorname{adj}P| = \dfrac12$
+- $P$ is a singular matrix
+- $|\operatorname{adj}P| = 1$
+= 4
+~ Take the transpose of the equation and put it back in.
+> $P = aP^T+(a-1)I = a^2P+(a^2-1)I$.
+> $(1-a^2)P = (a^2-1)I$, so $P = -I$.
+> $|\operatorname{adj}P| = |P|^2 = 1$.
+! Comparing only the diagonal entries.
+@ m2301302-20|Sets and relations
+Let $S = \{1,2,3,4,5,6\}$. How many one-one functions $f$ from $S$ to its power set satisfy $f(n)\subset f(m)$ whenever $n<m$?
+= 3240
+~ The function is a chain of $6$ different nested subsets, so the sizes are six of $0,1,\dots,6$.
+> If size $0$ or $6$ is left out, there are $6! = 720$ chains for each.
+> If one of the sizes $1$ to $5$ is left out, one step adds two elements at once, which gives $\dfrac{6!}2 = 360$ chains for each.
+> Total $= 2\times720+5\times360 = 3240$.
+! Counting only chains that start with the empty set.
+@ m2301302-21|Permutations and combinations
+How many odd seven-digit numbers use all of the digits $1, 2, 2, 2, 3, 3, 5$?
+= 240
+~ Fix the last digit as $1$, $3$ or $5$ and arrange the rest.
+> Last digit $1$ or $5$: $\dfrac{6!}{3!\,2!} = 60$ each.
+> Last digit $3$: $\dfrac{6!}{3!} = 120$.
+> Total $= 60+60+120 = 240$.
+! Dividing by $2!$ for the $3$s after one of them is already placed.
+@ m2301302-22|Area under curves
+$A$ is the area of the region $y\ge x^2$, $y\ge(1-x)^2$, $y\le2x(1-x)$. Find $540A$.
+= 25
+~ The region is symmetric about $x = \dfrac12$.
+> For $x\ge\dfrac12$ the lower curve is $x^2$, which meets $2x(1-x)$ at $x = \dfrac23$.
+> $A = 2\displaystyle\int_{1/2}^{2/3}(2x-3x^2)\,dx = 2\left(\dfrac4{27}-\dfrac18\right) = \dfrac5{108}$.
+> $540A = 25$.
+! Integrating over the full range $0$ to $1$.
+@ m2301302-23|Quadratic equations
+For some $a>0$ the equations $x^2-5ax+1 = 0$ and $x^2-ax-5 = 0$ have a common real root, and $a = \dfrac3{\sqrt{2\beta}}$. Find $\beta$.
+= 13
+~ Subtract the equations to find the common root in terms of $a$.
+> $-4ax+6 = 0$, so $x = \dfrac3{2a}$.
+> Put it in the second: $\dfrac9{4a^2}-\dfrac32-5 = 0$, so $a^2 = \dfrac9{26}$.
+> $a = \dfrac3{\sqrt{26}}$, so $\beta = 13$.
+! Giving $26$ for $\beta$ and missing the factor $2$.
+@ m2301302-24|Circles
+$P(a_1,b_1)$ and $Q(a_2,b_2)$ are two points on a circle with centre $C(\sqrt2,\sqrt3)$. $OC$ is perpendicular to both $CP$ and $CQ$, where $O$ is the origin, and triangle $OCP$ has area $\dfrac{\sqrt{35}}2$. Find $a_1^2+a_2^2+b_1^2+b_2^2$.
+= 24
+~ The required sum is $OP^2+OQ^2$, and both triangles have a right angle at $C$.
+> $OC = \sqrt5$, so $\dfrac12\sqrt5\,r = \dfrac{\sqrt{35}}2$ and $r = \sqrt7$.
+> $OP^2 = OQ^2 = 5+7 = 12$.
+> The sum is $24$.
+! Trying to find the coordinates of $P$ and $Q$.
+@ m2301302-25|Three-dimensional geometry
+A line through $P(2,3,1)$ is parallel to the line $x+3y-2z-2 = 0 = x-y+2z$. Its distance from $(5,3,8)$ is $\alpha$. Find $3\alpha^2$.
+= 158
+~ The direction is the cross product of the two normals.
+> $(1,3,-2)\times(1,-1,2) = (4,-4,-4)$, along $(1,-1,-1)$.
+> From $P$ to the point: $(3,0,7)$, of length squared $58$. Its dot product with the direction is $-4$.
+> $\alpha^2 = 58-\dfrac{16}3 = \dfrac{158}3$, so $3\alpha^2 = 158$.
+! Forgetting to divide by the length squared of the direction, $3$.
+@ m2301302-26|Probability
+A bag has six balls of different colours. Two draws with replacement give the same colour with probability $p$. Four draws with replacement give exactly three of one colour with probability $q$. If $p:q = m:n$ in lowest terms, find $m+n$.
+= 14
+~ Count the colour patterns over all $6^k$ outcomes.
+> $p = \dfrac16$.
+> $q = \dfrac{6\times5\times{}^4C_3}{6^4} = \dfrac{120}{1296} = \dfrac5{54}$.
+> $p:q = 9:5$, so $m+n = 14$.
+! Forgetting to choose which draw has the odd colour.
+@ m2301302-27|Number theory
+The 50th root of $x$ is $12$ and the 50th root of $y$ is $18$. Find the remainder when $x+y$ is divided by $25$.
+= 23
+~ Work with $12^{50}+18^{50}$ modulo $25$, using $a^{20}\equiv1$ when $a$ is not a multiple of $5$.
+> So only $12^{10}+18^{10}$ matters.
+> $12^2\equiv-6$, and $(-6)^5 = -7776\equiv-1$. $18^2 = 324\equiv-1$, and $(-1)^5 = -1$.
+> The sum is $-2\equiv23$.
+! Giving $-2$ as a remainder.
+@ m2301302-28|Sequences and series
+Find the 8th number common to $3, 7, 11, 15, 19,\dots$ and $1, 6, 11, 16, 21,\dots$.
+= 151
+~ The common terms form an AP whose difference is the LCM of $4$ and $5$.
+> The first common term is $11$ and the difference is $20$.
+> 8th term $= 11+7\times20 = 151$.
+! Using $8\times20$ instead of $7\times20$.
+@ p2301302-1|Motion in a straight line
+A vehicle covers $4$ km at $3$ km/h and the next $4$ km at $5$ km/h. Find its average speed.
+- $3.75$ km/h
+- $4.25$ km/h
+- $3.50$ km/h
+- $4.00$ km/h
+= 1
+~ For equal distances, average speed $= \dfrac{2v_1v_2}{v_1+v_2}$.
+> $\dfrac{2\times3\times5}8 = 3.75$ km/h.
+! Taking the plain average, $4$ km/h.
+@ p2301302-2|Units and dimensions
+Match each quantity with its unit.
+A. Torque, B. Energy density, C. Pressure gradient, D. Impulse
+I. $\mathrm{kg\,m^{-1}\,s^{-2}}$, II. $\mathrm{kg\,m\,s^{-1}}$, III. $\mathrm{kg\,m^{-2}\,s^{-2}}$, IV. $\mathrm{kg\,m^2\,s^{-2}}$
+- A-IV, B-I, C-III, D-II
+- A-I, B-IV, C-III, D-II
+- A-IV, B-III, C-I, D-II
+- A-IV, B-I, C-II, D-III
+= 1
+~ Write each quantity as a product or ratio of simpler ones.
+> Torque is force times distance (IV). Energy density has the unit of pressure (I).
+> Pressure gradient is pressure over length (III). Impulse is mass times velocity (II).
+! Mixing up pressure and pressure gradient.
+@ p2301302-3|Gravitation
+A body falls from rest at a height $R$ above the Earth, where $R$ is the Earth's radius. Ignoring air, find its speed at the surface.
+- $\sqrt{gR}$
+- $2\sqrt{gR}$
+- $\sqrt{2gR}$
+- $\sqrt{\dfrac{gR}2}$
+= 1
+~ Use energy conservation with $U = -\dfrac{GMm}r$, as $g$ is not constant over this height.
+> $\dfrac12v^2 = GM\left(\dfrac1R-\dfrac1{2R}\right) = \dfrac{GM}{2R} = \dfrac{gR}2$.
+> $v = \sqrt{gR}$.
+! Using $v = \sqrt{2gh}$ with constant $g$.
+@ p2301302-4|Mechanical properties of solids
+A force stretches a steel wire A by $0.2$ mm. The same force acts on a steel wire B with twice the length and $2.4$ times the diameter. Find the extension of B.
+- $2.77\times10^{-2}$ mm
+- $6.9\times10^{-2}$ mm
+- $6.06\times10^{-2}$ mm
+- $3.0\times10^{-2}$ mm
+= 2
+~ $\Delta l = \dfrac{Fl}{AY}\propto\dfrac l{d^2}$.
+> The extension changes by $\dfrac2{2.4^2} = \dfrac2{5.76}$.
+> $0.2\times0.347\approx6.9\times10^{-2}$ mm.
+! Dividing by $2.4$ instead of $2.4^2$.
+@ p2301302-5|Dual nature of matter
+A proton is accelerated through $2$ V and an alpha particle through $4$ V. Find the ratio of their de Broglie wavelengths.
+- $4:1$
+- $2:1$
+- $1:8$
+- $16:1$
+= 1
+~ $\lambda = \dfrac h{\sqrt{2mqV}}$.
+> For the alpha particle $mqV$ is $4\times2\times2 = 16$ times as large.
+> $\lambda_p:\lambda_\alpha = \sqrt{16}:1 = 4:1$.
+! Forgetting that the alpha particle has charge $2e$.
+@ p2301302-6|Ray optics
+A thin prism of angle $6^\circ$ and refractive index $1.54$ is joined with another of index $1.72$ to give dispersion without average deviation. Find the angle of the second prism.
+- $7.8^\circ$
+- $4.5^\circ$
+- $6^\circ$
+- $1.3^\circ$
+= 2
+~ The deviations $(n-1)A$ of the two prisms must cancel.
+> $6\times0.54 = A\times0.72$.
+> $A = 4.5^\circ$.
+! Using $n$ in place of $n-1$.
+@ p2301302-7|Electromagnetic waves
+A $100$ W point source gives out light with $5\%$ efficiency. What intensity does the electric field part carry at a distance of $5$ m?
+- $\dfrac1{40\pi}\ \mathrm{W/m^2}$
+- $\dfrac1{10\pi}\ \mathrm{W/m^2}$
+- $\dfrac1{20\pi}\ \mathrm{W/m^2}$
+- $\dfrac1{2\pi}\ \mathrm{W/m^2}$
+= 1
+~ The electric and magnetic fields each carry half of the intensity.
+> Light power $= 5$ W, so the total intensity is $\dfrac5{4\pi\times25} = \dfrac1{20\pi}$.
+> The electric part is $\dfrac1{40\pi}\ \mathrm{W/m^2}$.
+! Giving the total intensity.
+@ p2301302-8|Kinetic theory
+A flask holds hydrogen and oxygen in the mass ratio $2:1$ at $27\ {}^\circ\mathrm C$. Find the ratio of the average translational kinetic energy per molecule of hydrogen to that of oxygen.
+- $1:1$
+- $4:1$
+- $1:4$
+- $2:1$
+= 1
+~ The average translational energy per molecule is $\dfrac32kT$.
+> Both gases are at the same temperature.
+> So the ratio is $1:1$. The masses do not matter.
+! Using the mass ratio given.
+@ p2301302-9|Moving charges and magnetism
+Two long parallel sides of a rectangular loop carry the same current. The current in the loop is raised from $I$ to $2I$. Find the ratio of the force per unit length between these sides in the two cases.
+- $1:5$
+- $1:3$
+- $1:2$
+- $1:4$
+= 4
+~ The force per unit length is $\dfrac{\mu_0I_1I_2}{2\pi d}$.
+> Both sides carry the same current, so $f\propto I^2$.
+> The ratio is $1:4$.
+! Doubling only one of the two currents.
+@ p2301302-10|Atoms and nuclei
+Assertion A: the densities of the nuclei of Bi, Fe, Ne, B and Li fall in that order.
+Reason R: the radius of a nucleus is $R = R_0A^{1/3}$, with $R_0$ constant.
+- Both are true and R explains A
+- A is false but R is true
+- Both are true but R does not explain A
+- A is true but R is false
+= 2
+~ Mass grows as $A$ and volume grows as $R^3\propto A$.
+> The density is the same for all nuclei, about $2.3\times10^{17}\ \mathrm{kg/m^3}$, so A is false.
+> R is a true statement, and it shows why A is false.
+! Thinking that heavier nuclei are denser.
+@ p2301302-11|Thermodynamics
+Assertion A: a reversible heat engine has its highest efficiency when the cold reservoir is at $-273\ {}^\circ\mathrm C$.
+Reason R: the efficiency of a Carnot engine depends on both reservoir temperatures, $\eta = 1-\dfrac{T_2}{T_1}$.
+- A is true but R is false
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is false but R is true
+= 2
+~ Put $T_2\to0$ K in the formula.
+> $-273\ {}^\circ\mathrm C$ is $0$ K, and then $\eta = 1$, the largest value possible.
+> This comes straight from R, so R explains A.
+! Using Celsius temperatures in the formula.
+@ p2301302-12|Alternating current
+A rectangular coil of $100$ turns, each of area $14\times10^{-2}\ \mathrm{m^2}$, turns at $360$ rev/min about an axis perpendicular to a field of $3.0$ T. Find the peak emf in volts. $\left(\pi = \frac{22}7\right)$
+= 1584
+~ The peak emf is $NBA\omega$.
+> $\omega = 2\pi\times6 = \dfrac{264}7$ rad/s.
+> $NBA = 100\times3\times0.14 = 42$.
+> $42\times\dfrac{264}7 = 1584$ V.
+! Leaving the speed in rev/min.
+@ p2301302-13|Thermal properties
+A faulty thermometer reads $5\ {}^\circ\mathrm C$ in melting ice and $95\ {}^\circ\mathrm C$ in steam. What is the true temperature in kelvin when it reads $41\ {}^\circ\mathrm C$? (Take $0\ {}^\circ\mathrm C = 273$ K)
+= 313
+~ The fraction of the way between the two fixed points is the same on both scales.
+> $\dfrac{41-5}{95-5} = 0.4$.
+> The true temperature is $40\ {}^\circ\mathrm C = 313$ K.
+! Just subtracting the $5^\circ$ error of the lower point.
+@ p2301302-14|Wave optics
+In a double slit experiment each slit alone gives intensity $I_0$. The intensities at points with path differences $\dfrac\lambda4$ and $\dfrac\lambda3$ are $I_1$ and $I_2$. Find $\dfrac{I_1+I_2}{I_0}$.
+= 3
+~ $I = 4I_0\cos^2\dfrac\phi2$ with $\phi = \dfrac{2\pi}\lambda\times$ path difference.
+> $\dfrac\lambda4$: $\phi = 90^\circ$, so $I_1 = 2I_0$.
+> $\dfrac\lambda3$: $\phi = 120^\circ$, so $I_2 = I_0$.
+> The sum is $3I_0$.
+! Using $\phi$ in place of $\dfrac\phi2$ in the cosine.
+@ p2301302-15|Rotational motion
+A uniform disc of mass $0.5$ kg slides without turning at $18$ m/s on a rough floor with friction coefficient $0.3$. After $2$ s it rolls without slipping. Find its total kinetic energy then, in joules. ($g = 10\ \mathrm{m/s^2}$)
+= 54
+~ Friction slows the centre at $\mu g$. In pure rolling a disc has kinetic energy $\dfrac34mv^2$.
+> $v = 18-0.3\times10\times2 = 12$ m/s.
+> $K = \dfrac34\times0.5\times144 = 54$ J.
+! Giving only the translational part, $36$ J.
+@ p2301302-16|Oscillations
+In an SHM the velocity $v$ and displacement $y$ satisfy $4v^2 = 50-y^2$ in SI units. The period is $\dfrac n7$ s. Find $n$. $\left(\pi = \frac{22}7\right)$
+= 88
+~ Compare with $v^2 = \omega^2(A^2-y^2)$.
+> $v^2 = \dfrac14(50-y^2)$, so $\omega = \dfrac12$ rad/s.
+> $T = 4\pi = \dfrac{88}7$ s, so $n = 88$.
+! Taking $\omega^2 = 4$.
+@ p2301302-17|Work, energy and power
+A body of mass $2$ kg starts from rest and moves in a straight line under a constant power $P$. It covers $\dfrac13\alpha^2\sqrt P$ metres in $4$ s. Find $\alpha$.
+= 4
+~ At constant power, $\dfrac12mv^2 = Pt$.
+> $v = \sqrt{Pt}$ for $m = 2$ kg.
+> Distance $= \sqrt P\cdot\dfrac23\times4^{3/2} = \dfrac{16}3\sqrt P$.
+> $\alpha^2 = 16$, so $\alpha = 4$.
+! Using equations for constant acceleration.
+@ p2301302-18|Circular motion
+A stone on a $180$ cm string makes $28$ turns per minute in a horizontal circle. Its acceleration is $\dfrac{1936}n\ \mathrm{m/s^2}$. Find $n$. $\left(\pi = \frac{22}7\right)$
+= 125
+~ $a = \omega^2r$.
+> $\omega = \dfrac{2\pi\times28}{60} = \dfrac{44}{15}$ rad/s.
+> $a = \dfrac{1936}{225}\times1.8 = \dfrac{1936}{125}$.
+! Leaving the radius in cm.
+@ p2301302-19|Atoms and nuclei
+A nucleus can decay in two ways, with half-lives $5$ minutes and $30$ s. Its effective half-life is $\dfrac\alpha{11}$ s. Find $\alpha$.
+= 300
+~ Decay constants add, so the reciprocals of the half-lives add.
+> $\dfrac1T = \dfrac1{300}+\dfrac1{30} = \dfrac{11}{300}$.
+> $T = \dfrac{300}{11}$ s.
+! Adding the half-lives.
+@ p2301302-20|Dual nature of matter
+An electron accelerated through $V_1$ has de Broglie wavelength $\lambda$. When the voltage is changed to $V_2$ the wavelength rises by $50\%$. Find $\dfrac{V_1}{V_2}$.
+- $3$
+- $\dfrac94$
+- $\dfrac32$
+- $4$
+= 2
+~ $\lambda\propto\dfrac1{\sqrt V}$.
+> $\dfrac{\lambda_2}{\lambda_1} = \dfrac32 = \sqrt{\dfrac{V_1}{V_2}}$.
+> $\dfrac{V_1}{V_2} = \dfrac94$.
+! Forgetting to square the ratio.
+@ c2301302-1|d- and f-block elements
+Nessler's reagent is an alkaline solution of
+- $\mathrm{KHgI_3}$
+- $\mathrm{HgI_2}$
+- $\mathrm{K_2HgI_4}$
+- $\mathrm{KHg_2I_2}$
+= 3
+~ It is used to test for ammonia, and it contains the complex ion $[\mathrm{HgI_4}]^{2-}$.
+> $\mathrm{HgI_2+2KI\to K_2HgI_4}$.
+> Ammonia gives a brown precipitate with it.
+! Choosing $\mathrm{HgI_2}$, which is the red solid it is made from.
+@ c2301302-2|Coordination compounds
+What are the Cl-Co-Cl bond angles in fac-$[\mathrm{Co(NH_3)_3Cl_3}]$?
+- $180^\circ$ only
+- $90^\circ$ only
+- $90^\circ$ and $180^\circ$
+- $90^\circ$ and $120^\circ$
+= 2
+~ In the fac isomer the three like ligands sit at the corners of one face of the octahedron.
+> Any two corners of a face are next to each other, at $90^\circ$.
+> No two Cl atoms are opposite, so there is no $180^\circ$ angle.
+! Mixing it up with the mer isomer, which has both $90^\circ$ and $180^\circ$.
+@ c2301302-3|d- and f-block elements
+$\mathrm{KMnO_4}$ oxidises $\mathrm{I^-}$ in acidic solution and in neutral or faintly alkaline solution. The products of iodide are, in that order,
+- $\mathrm{IO_3^-}$ and $\mathrm{IO_3^-}$
+- $\mathrm{I_2}$ and $\mathrm{IO_3^-}$
+- $\mathrm{I_2}$ and $\mathrm{I_2}$
+- $\mathrm{IO_3^-}$ and $\mathrm{I_2}$
+= 2
+~ The product changes with the medium.
+> Acidic: $\mathrm{10I^-+2MnO_4^-+16H^+\to2Mn^{2+}+8H_2O+5I_2}$.
+> Neutral or faintly alkaline: $\mathrm{2MnO_4^-+H_2O+I^-\to2MnO_2+2OH^-+IO_3^-}$.
+! Assuming that the stronger oxidant, acidic $\mathrm{KMnO_4}$, gives iodate.
+@ c2301302-4|Organic purification
+Match each mixture with the way to separate it.
+A. $\mathrm{CHCl_3+C_6H_5NH_2}$, B. $\mathrm{C_6H_{14}+C_5H_{12}}$, C. $\mathrm{C_6H_5NH_2+H_2O}$, D. organic compound in water
+I. Steam distillation, II. Differential extraction, III. Distillation, IV. Fractional distillation
+- A-IV, B-I, C-III, D-II
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-III, D-IV
+- A-III, B-I, C-IV, D-II
+= 2
+~ The choice depends on how far apart the boiling points are and on solubility.
+> Chloroform and aniline boil far apart: simple distillation.
+> Hexane and pentane boil close together: fractional distillation.
+> Aniline is steam volatile and does not mix with water: steam distillation. A solute in water is taken out with an organic solvent.
+! Swapping simple and fractional distillation.
+@ c2301302-5|Atomic structure
+What is the largest number of electrons that the shell $n = 4$ can hold?
+- $72$
+- $16$
+- $32$
+- $50$
+= 3
+~ A shell holds $2n^2$ electrons.
+> $2\times16 = 32$.
+! Giving $16$, the number of orbitals.
+@ c2301302-6|p-block elements
+For the hydrides $\mathrm{H_2E}$ with $\mathrm E$ = O, S, Se, Te, which is the correct order of E-H bond dissociation energy?
+- $\mathrm{Te>Se>S>O}$
+- $\mathrm{S>O>Se>Te}$
+- $\mathrm{O>S>Te>Se}$
+- $\mathrm{O>S>Se>Te}$
+= 4
+~ The bond gets weaker as the atom E gets larger.
+> Values in kJ/mol: O $463$, S $347$, Se $276$, Te $238$.
+> So the order is $\mathrm{O>S>Se>Te}$.
+! Giving the order of acid strength, which is the reverse.
+@ c2301302-7|Coordination compounds
+$1$ L of $0.02$ M $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Br}$ is mixed with $1$ L of $0.02$ M $[\mathrm{Co(NH_3)_5Br}]\mathrm{SO_4}$, and the mixture is split into two equal parts. One part with excess $\mathrm{AgNO_3}$ gives Y, and the other with excess $\mathrm{BaCl_2}$ gives Z. Find the moles of Y and Z.
+- $0.02$, $0.02$
+- $0.02$, $0.01$
+- $0.01$, $0.01$
+- $0.01$, $0.02$
+= 3
+~ Only ions outside the bracket react.
+> The mixture has $0.02$ mol of free $\mathrm{Br^-}$ and $0.02$ mol of free $\mathrm{SO_4^{2-}}$.
+> Each half has $0.01$ mol of each.
+> Y is $0.01$ mol of AgBr and Z is $0.01$ mol of $\mathrm{BaSO_4}$.
+! Forgetting that the mixture was split in two.
+@ c2301302-8|Atomic structure
+The 2s wave function of hydrogen is proportional to $\left(2-\dfrac r{a_0}\right)e^{-r/2a_0}$. Where is its radial node?
+- $\dfrac{a_0}2$
+- $2a_0$
+- $4a_0$
+- $a_0$
+= 2
+~ At a radial node the wave function is zero at a finite, non-zero $r$.
+> $2-\dfrac r{a_0} = 0$.
+> $r = 2a_0$.
+! Setting the exponential to zero, which happens only at infinity.
+@ c2301302-9|Electrochemistry
+Statement I: in electrolytic refining, the pure metal is the anode and the impure metal is the cathode.
+Statement II: in the Hall-Heroult process, $\mathrm{Na_3AlF_6}$ is added to purified $\mathrm{Al_2O_3}$ to lower its melting point.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The impure metal must dissolve, and dissolving is oxidation, which happens at the anode.
+> So the impure metal is the anode and the pure metal is the cathode. I is false.
+> Cryolite lowers the melting point and makes the melt conduct. II is true.
+! Mixing up the two electrodes.
+@ c2301302-10|Chemical bonding
+The chloride of which metal dissolves in organic solvents?
+- Mg
+- Ca
+- K
+- Be
+= 4
+~ Covalent compounds dissolve in organic solvents.
+> $\mathrm{Be^{2+}}$ is very small, so it strongly polarises $\mathrm{Cl^-}$ and the bond is largely covalent.
+> The other three chlorides are mainly ionic.
+! Choosing Mg because it has the same charge as Be.
+@ c2301302-11|p-block elements
+Which equation shows the thermal decomposition of $\mathrm{LiNO_3}$?
+- $\mathrm{2LiNO_3\to2LiNO_2+O_2}$
+- $\mathrm{4LiNO_3\to2Li_2O+2N_2O_4+O_2}$
+- $\mathrm{2LiNO_3\to2Li+2NO_2+O_2}$
+- $\mathrm{4LiNO_3\to2Li_2O+4NO_2+O_2}$
+= 4
+~ Lithium behaves like magnesium, so its nitrate gives the oxide.
+> $\mathrm{4LiNO_3\to2Li_2O+4NO_2+O_2}$.
+> The nitrates of the other alkali metals give nitrites.
+! Treating it like $\mathrm{NaNO_3}$.
+@ c2301302-12|Chemical bonding
+At room temperature boric acid is a solid but $\mathrm{BF_3}$ is a gas. Why?
+- Boric acid has strong hydrogen bonding
+- Boric acid has strong van der Waals forces
+- $\mathrm{BF_3}$ has strong covalent bonds
+- Boric acid has strong ionic bonds
+= 1
+~ The state depends on forces between molecules, not on bonds inside them.
+> $\mathrm{B(OH)_3}$ molecules form layers held by hydrogen bonds.
+> $\mathrm{BF_3}$ molecules are non-polar and attract each other weakly.
+! Blaming the strong B-F bonds, which are not broken on boiling.
+@ c2301302-13|Mole concept
+Find the strength of a 50 volume solution of $\mathrm{H_2O_2}$ in g/L, to the nearest whole number. (Molar volume $22.7$ L at STP, molar mass $34$ g/mol)
+= 150
+~ 50 volume means that $1$ L of solution gives $50$ L of $\mathrm{O_2}$ at STP.
+> $\mathrm{2H_2O_2\to2H_2O+O_2}$.
+> Moles of $\mathrm{H_2O_2} = 2\times\dfrac{50}{22.7} = 4.405$.
+> Mass $= 4.405\times34\approx150$ g.
+! Missing the factor $2$.
+@ c2301302-14|Biomolecules
+A short open-chain peptide gives $3$ mol of glycine, $2$ mol of leucine and $2$ mol of valine per mole on complete hydrolysis. How many peptide links does it have?
+= 6
+~ An open chain of $n$ amino acids has $n-1$ peptide links.
+> $n = 3+2+2 = 7$.
+> So there are $6$ links.
+! Giving the number of amino acids.
+@ c2301302-15|Chemical kinetics
+A first-order decomposition is $60\%$ complete in $540$ s. How many seconds does $90\%$ take? (Use $\log2 = 0.3$)
+= 1350
+~ $t = \dfrac{2.303}k\log\dfrac{[A]_0}{[A]}$, so times are in the ratio of the logs.
+> For $60\%$: $\log\dfrac{100}{40} = \log2.5 = 1-2(0.3) = 0.4$.
+> For $90\%$: $\log10 = 1$.
+> $t = \dfrac{540}{0.4} = 1350$ s.
+! Using $\log\dfrac{100}{60}$ for $60\%$ decomposition.
+@ c2301302-16|Chemical thermodynamics
+One mole of an ideal gas at $27\ {}^\circ\mathrm C$ expands reversibly and adiabatically, doing $3$ kJ of work. With $C_V = 20\ \mathrm{J\,mol^{-1}\,K^{-1}}$, find the final temperature in kelvin.
+= 150
+~ With no heat, the work comes from the internal energy.
+> $C_V(T_1-T_2) = 3000$, so $T_1-T_2 = 150$ K.
+> $T_2 = 300-150 = 150$ K.
+! Adding the change. An expanding gas cools.
+@ c2301302-17|Electrochemistry
+Find the emf of $\mathrm{X|X^{2+}(0.001\,M)||Y^{2+}(0.01\,M)|Y}$ at $298$ K in units of $10^{-2}$ V. ($E^\circ$ of $\mathrm{X^{2+}/X} = -2.36$ V and of $\mathrm{Y^{2+}/Y} = +0.36$ V; $\frac{2.303RT}F = 0.06$ V)
+= 275
+~ Use the Nernst equation with $n = 2$.
+> $E^\circ = 0.36+2.36 = 2.72$ V.
+> $E = 2.72-\dfrac{0.06}2\log\dfrac{0.001}{0.01} = 2.72+0.03$.
+> $E = 2.75$ V.
+! Turning the concentration ratio upside down.
+@ c2301302-18|Equilibrium
+For $\mathrm{2SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$, $\Delta H = -190$ kJ. How many of these raise the yield of $\mathrm{SO_3}$ at equilibrium: raising the temperature, raising the pressure, adding $\mathrm{SO_2}$, adding $\mathrm{O_2}$, adding a catalyst?
+= 3
+~ Use Le Chatelier's principle.
+> There are fewer gas moles on the right, so more pressure helps. More $\mathrm{SO_2}$ or $\mathrm{O_2}$ also helps.
+> Heat moves an exothermic reaction back, and a catalyst does not shift the equilibrium.
+> The count is $3$.
+! Counting the catalyst, which changes only the speed.
+@ c2301302-19|Solutions
+A lead storage battery has sulphuric acid of $38\%$ by mass with van't Hoff factor $2.67$. At what temperature in kelvin does it freeze, to the nearest whole number? ($K_f = 1.8\ \mathrm{K\,kg\,mol^{-1}}$, freezing point of water $273$ K)
+= 243
+~ $\Delta T_f = iK_fm$, with $m$ per kg of water and not per kg of solution.
+> $m = \dfrac{38/98}{0.062} = 6.25$ mol/kg.
+> $\Delta T_f = 2.67\times1.8\times6.25\approx30$ K.
+> It freezes at $243$ K.
+! Dividing by the mass of the solution.
