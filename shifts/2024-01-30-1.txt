@@ -1,0 +1,505 @@
+# JEE Main 2024 · 30 Jan, Shift 1
+@ m2401301-1|Sequences and series
+In an arithmetic progression the sum of the first $20$ terms is $790$ and of the first $10$ terms is $145$. With $S_n$ the sum of $n$ terms, $S_{15}-S_5$ is:
+- $400$
+- $395$
+- $385$
+- $405$
+= 2
+~ Two sums give two equations in $a$ and $d$.
+> $10(2a+19d)=790$ and $5(2a+9d)=145$, so $2a+19d=79$ and $2a+9d=29$.
+> $d=5$ and $a=-8$.
+> $S_{15}=\dfrac{15}2(-16+70)=405$ and $S_5=\dfrac52(-16+20)=10$.
+> Difference $=395$.
+! $405$ is $S_{15}$ alone.
+@ m2401301-2|Three-dimensional geometry
+The foot of the perpendicular from $(1,2,3)$ to the line $\dfrac{x+1}2=\dfrac{y-2}5=\dfrac{z-4}1$ is $(\alpha,\beta,\gamma)$. Then $\alpha+\beta+\gamma$ is:
+- $6$
+- $5.8$
+- $4.8$
+- $5$
+= 2
+~ Take a general point on the line. The join to the given point must be perpendicular to the line.
+> Point: $(2t-1,\ 5t+2,\ t+4)$.
+> $2(2t-2)+5(5t)+(t+1)=0$, so $t=\dfrac1{10}$.
+> The sum is $8t+5=5.8$.
+! Subtract the given point before taking the dot product.
+@ m2401301-3|Application of derivatives
+Triangle $ABC$ has $A(0,0)$, $B(x,y)$ and $C(-x,y)$ with $y=-2x^2+54x$ and $x,y>0$. Its greatest area is:
+- $5800$
+- $5832$
+- $5942$
+- $6008$
+= 2
+~ The base $BC$ is $2x$ and the height is $y$.
+> Area $=xy=54x^2-2x^3$.
+> Derivative: $108x-6x^2=0$, so $x=18$.
+> Area $=18^2(54-36)=5832$.
+! The area is $xy$, not $\frac12xy$, as the base is $2x$.
+@ m2401301-4|Circles
+The circles $(x+1)^2+(y+2)^2=r^2$ and $x^2+y^2-4x-4y+4=0$ cut each other at two distinct points when:
+- $3<r<7$
+- $5<r<9$
+- $\dfrac12<r<7$
+- $0<r<3$
+= 1
+~ Two circles cut at two points when the distance between centres lies between $|r_1-r_2|$ and $r_1+r_2$.
+> Centres $(-1,-2)$ and $(2,2)$: distance $5$. The second radius is $\sqrt{4+4-4}=2$.
+> $|r-2|<5<r+2$.
+> So $3<r<7$.
+! At $r=3$ or $r=7$ they only touch.
+@ m2401301-5|Conic sections
+In an ellipse the length of the minor axis is half the distance between the foci. Its eccentricity is:
+- $\dfrac2{\sqrt5}$
+- $\dfrac1{\sqrt5}$
+- $\dfrac{\sqrt3}2$
+- $\dfrac2{\sqrt{17}}$
+= 1
+~ Write both lengths in terms of $a$, $b$ and $e$.
+> $2b=\dfrac12(2ae)=ae$.
+> $4b^2=a^2e^2$ and $b^2=a^2(1-e^2)$, so $4-4e^2=e^2$.
+> $e=\dfrac2{\sqrt5}$.
+! Use the full minor axis $2b$ and the full focal distance $2ae$.
+@ m2401301-6|Coordinate geometry
+A line through $(9,0)$ makes $30^\circ$ with the positive $x$-axis. It is turned through $15^\circ$ about $(9,0)$. One possible equation of the new line is:
+- $y=(2+\sqrt3)(x-9)$
+- $y=(2-\sqrt3)(x-9)$
+- $y=2(x-9)$
+- $y=-(x-9)$
+= 2
+~ The new angle is $45^\circ$ or $15^\circ$.
+> At $45^\circ$: $y=x-9$.
+> At $15^\circ$: slope $\tan15^\circ=2-\sqrt3$, so $y=(2-\sqrt3)(x-9)$.
+! $2+\sqrt3$ is $\tan75^\circ$.
+@ m2401301-7|Complex numbers
+A non-zero complex number satisfies $z^2+i\bar z=0$. Then $|z|^2$ is:
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ Take the modulus of both sides of $z^2=-i\bar z$.
+> $|z|^2=|\bar z|=|z|$.
+> $z\ne0$, so $|z|=1$ and $|z|^2=1$.
+! There is no need to find $z$ itself.
+@ m2401301-8|Probability
+$x$ and $y$ are chosen at random, one after the other with repetition allowed, from $\{0,1,2,\dots,10\}$. The probability that $|x-y|>5$ is:
+- $\dfrac{30}{121}$
+- $\dfrac{31}{121}$
+- $\dfrac{62}{121}$
+- $\dfrac{64}{121}$
+= 1
+~ Count ordered pairs by the size of the difference.
+> Difference $d$ occurs in $2(11-d)$ ordered pairs.
+> For $d=6,7,8,9,10$: $2(5+4+3+2+1)=30$.
+> Total pairs $=121$, so the probability is $\dfrac{30}{121}$.
+! A difference of exactly $5$ is not included.
+@ m2401301-9|Binomial theorem
+Find the number of integral terms in the expansion of $\left(7^{1/2}+11^{1/6}\right)^{824}$.
+= 138
+~ The general term is ${}^{824}C_r\,7^{(824-r)/2}\,11^{r/6}$. Both powers must be whole.
+> $r$ must be a multiple of $6$. Then $824-r$ is even too.
+> $r=0,6,\dots,822$.
+> Number of terms $=\dfrac{822}6+1=138$.
+! Count $r=0$ as well.
+@ m2401301-10|Sets and relations
+In a class of $40$ students, $16$ passed Chemistry, $20$ passed Physics and $25$ passed Maths. $15$ passed both Maths and Physics, $15$ both Maths and Chemistry, and $10$ both Physics and Chemistry. Find the greatest possible number who passed all three.
+= 10
+~ The number passing all three cannot exceed any of the pairwise numbers. Then check that this limit can occur.
+> Upper limit: $10$.
+> With $10$: only Chemistry $=16-15-10+10=1$, only Physics $=20-15-10+10=5$, only Maths $=25-15-15+10=5$.
+> Total passing something $=61-40+10=31\le40$. All numbers are valid.
+! Check that no region becomes negative.
+@ m2401301-11|Functions
+Let $A=\{1,2,\dots,7\}$. The number of functions from $A$ to the set of all subsets of $A$ is $m^n$, with $m$ the least possible natural number. Find $m+n$.
+= 51
+~ The power set of $A$ has $2^7$ elements.
+> Number of functions $=(2^7)^7=2^{49}$.
+> $m=2$ and $n=49$, so the sum is $51$.
+! $128^7$ is the same number, but $m$ must be as small as possible.
+@ m2401301-12|Vectors
+$A(2,3,5)$ and $C(-3,4,-2)$ are opposite vertices of a parallelogram $ABCD$, and $\vec{BD}=\hat i+2\hat j+3\hat k$. Its area is:
+- $\dfrac12\sqrt{474}$
+- $\sqrt{474}$
+- $\dfrac12\sqrt{410}$
+- $\dfrac12\sqrt{586}$
+= 1
+~ Area of a parallelogram is half the size of the cross product of its diagonals.
+> $\vec{AC}=-5\hat i+\hat j-7\hat k$.
+> $\vec{AC}\times\vec{BD}=17\hat i+8\hat j-11\hat k$.
+> Size $=\sqrt{289+64+121}=\sqrt{474}$, so the area is $\dfrac12\sqrt{474}$.
+! The factor $\frac12$ is needed with diagonals, but not with sides.
+@ p2401301-1|Moving charges and magnetism
+Two rings of radius $R$ share a centre and lie in planes at right angles. Each carries current $I$. The magnetic field at the centre is:
+- $\dfrac{\mu_0I}{\sqrt2R}$
+- $\dfrac{\mu_0I}{2R}$
+- $\dfrac{\mu_0I}R$
+- $\dfrac{\sqrt2\mu_0I}R$
+= 1
+~ Each ring gives $\dfrac{\mu_0I}{2R}$ along its own axis. The two axes are perpendicular.
+> $B=\sqrt2\times\dfrac{\mu_0I}{2R}$.
+> $=\dfrac{\mu_0I}{\sqrt2R}$.
+! Add them as vectors. The plain sum $\frac{\mu_0I}R$ is wrong.
+@ p2401301-2|Rotational motion
+A particle of mass $m$ is projected at speed $v$ at $30^\circ$ to the horizontal. Its angular momentum about the point of projection, when it is at its highest point, is:
+- $\dfrac{\sqrt3mv^3}{16g}$
+- $\dfrac{3\sqrt3mv^3}{16g}$
+- $\dfrac{\sqrt3mv^3}{8g}$
+- $\dfrac{3\sqrt3mv^3}{8g}$
+= 1
+~ At the top the velocity is horizontal, so $L=m\,v_x\times$ height.
+> $v_x=\dfrac{\sqrt3}2v$.
+> $H=\dfrac{v^2\sin^230^\circ}{2g}=\dfrac{v^2}{8g}$.
+> $L=m\cdot\dfrac{\sqrt3}2v\cdot\dfrac{v^2}{8g}=\dfrac{\sqrt3mv^3}{16g}$.
+! The perpendicular distance is the height, not the full distance to the point of projection.
+@ p2401301-3|Atoms and nuclei
+For the electron in the fifth excited state of hydrogen, the ratio of kinetic energy to potential energy is:
+- $-2$
+- $2$
+- $-\dfrac12$
+- $\dfrac12$
+= 3
+~ In every Bohr orbit, kinetic energy $=-E$ and potential energy $=2E$, where $E$ is the total energy.
+> Ratio $=\dfrac{-E}{2E}=-\dfrac12$.
+> It does not depend on the orbit.
+! The potential energy is negative, so the ratio is negative.
+@ p2401301-4|Work, energy and power
+A ball starts from rest at a height of $1$ m on a smooth curved surface. Its speed when it is at a height of $0.5$ m is ($g=10$ m/s²):
+- $20$ m/s
+- $10$ m/s
+- $\sqrt{10}$ m/s
+- $5$ m/s
+= 3
+~ There is no friction, so the lost potential energy becomes kinetic energy.
+> $\dfrac12v^2=g(1-0.5)=5$.
+> $v=\sqrt{10}$ m/s.
+! Use the fall in height, $0.5$ m.
+@ p2401301-5|Conservation of momentum
+A $100$ g ball is dropped from $10$ m and bounces up to $5$ m. With $g=10$ m/s², the impulse from the ground is:
+- $(\sqrt2-1)$ N s
+- $(\sqrt2+2)$ N s
+- $(2\sqrt2-1)$ N s
+- $(\sqrt2+1)$ N s
+= 4
+~ Impulse is the change in momentum. The velocity reverses, so the speeds add.
+> Speed before: $\sqrt{2\times10\times10}=10\sqrt2$ m/s.
+> Speed after: $\sqrt{2\times10\times5}=10$ m/s.
+> Impulse $=0.1(10\sqrt2+10)=(\sqrt2+1)$ N s.
+! Subtracting the speeds ignores the change of direction.
+@ p2401301-6|Electrostatics
+At an axial point a large distance $r$ from a short electric dipole, the potential varies as:
+- $\dfrac1r$
+- $\dfrac1{r^3}$
+- $\dfrac1{r^2}$
+- $r$
+= 3
+~ The potentials of the two charges nearly cancel, which adds one more power of $r$.
+> $V=\dfrac{p\cos\theta}{4\pi\varepsilon_0r^2}$.
+> On the axis $\cos\theta=\pm1$, so $V\propto\dfrac1{r^2}$.
+! $\frac1{r^3}$ is for the field of a dipole.
+@ p2401301-7|Dual nature of matter
+A material has work function $3$ eV. The longest wavelength that can free electrons from it is about:
+- $2133$ Å
+- $3133$ Å
+- $4133$ Å
+- $313$ Å
+= 3
+~ At the threshold the photon energy equals the work function.
+> $\lambda=\dfrac{hc}\phi=\dfrac{12400}3$ Å.
+> $\approx4133$ Å.
+! $hc=12400$ eV Å, or $1240$ eV nm.
+@ p2401301-8|Moving charges and magnetism
+A long straight wire carries $2$ A at right angles to a uniform field of $3\times10^{-5}$ T. The force on each metre of wire is:
+- $6\times10^{-5}$ N
+- $3\times10^{-4}$ N
+- $1.5\times10^{-5}$ N
+- Zero
+= 1
+~ $F=BIL\sin\theta$ with $\theta=90^\circ$.
+> $\dfrac FL=3\times10^{-5}\times2=6\times10^{-5}$ N/m.
+! The force is zero only when the wire is along the field.
+@ p2401301-9|Mechanical properties of solids
+A wire has Young's modulus $Y$. Another wire of the same material has double the length and half the cross-section. Its Young's modulus is:
+- $Y$
+- $4Y$
+- $\dfrac Y2$
+- $\dfrac Y4$
+= 1
+~ Young's modulus is a property of the material.
+> It does not depend on length or area.
+> So it stays $Y$.
+! What changes is the stretch for a given load. It becomes $4$ times as large.
+@ p2401301-10|Kinetic theory
+At what temperature do hydrogen molecules have the same r.m.s. speed as oxygen molecules at $47^\circ$C?
+- $20^\circ$C
+- $-20^\circ$C
+- $-253^\circ$C
+- $17^\circ$C
+= 3
+~ Equal r.m.s. speeds need equal $\dfrac TM$.
+> $\dfrac T2=\dfrac{320}{32}$.
+> $T=20$ K $=-253^\circ$C.
+! The result $20$ is in kelvin.
+@ p2401301-11|Electromagnetic waves
+A wave in free space has $\vec E=E_0\sin(\omega t-kz)\,\hat i$. Its magnetic field is:
+- $E_0c\sin(\omega t-kz)\,\hat j$
+- $\dfrac{E_0}c\sin(\omega t-kz)\,\hat j$
+- $\dfrac{E_0}c\cos(\omega t-kz)\,\hat i$
+- $\dfrac{E_0}c\sin(\omega t-kz)\,\hat i$
+= 2
+~ $B_0=\dfrac{E_0}c$, in phase with $E$, and $\vec E\times\vec B$ points along the direction of travel.
+> The wave travels along $+z$.
+> $\hat i\times\hat j=\hat k$, so $\vec B$ is along $\hat j$.
+! $\vec B$ cannot be parallel to $\vec E$.
+@ p2401301-12|Gravitation
+A planet has radius $6400$ km. At a point above it the gravitational potential is $-6.4\times10^7$ J/kg and the field is $6.4$ N/kg. The height of the point above the surface is:
+- $3000$ km
+- $6400$ km
+- $3600$ km
+- $9400$ km
+= 3
+~ $|V|=\dfrac{GM}r$ and $g=\dfrac{GM}{r^2}$, so $r=\dfrac{|V|}g$.
+> $r=\dfrac{6.4\times10^7}{6.4}=10^7$ m $=10000$ km.
+> Height $=10000-6400=3600$ km.
+! $r$ is measured from the centre of the planet.
+@ p2401301-13|Current electricity
+A wire has resistance $60\ \Omega$ at $27^\circ$C and temperature coefficient $2\times10^{-4}$ per °C. Joined to $220$ V d.c. it carries $2.75$ A. Its temperature is then about:
+- $1694^\circ$C
+- $1500^\circ$C
+- $1000^\circ$C
+- $1200^\circ$C
+= 1
+~ Find the hot resistance, then use $R=R_0(1+\alpha\Delta T)$.
+> $R=\dfrac{220}{2.75}=80\ \Omega$.
+> $\dfrac{80}{60}=1+2\times10^{-4}\Delta T$, so $\Delta T\approx1667^\circ$C.
+> $T=1667+27=1694^\circ$C.
+! Add the starting temperature at the end.
+@ p2401301-14|Units and dimensions
+Match each quantity with its dimensions.
+(P) Surface tension, (Q) Viscosity, (R) Angular momentum, (S) Rotational kinetic energy
+(1) $[ML^2T^{-2}]$, (2) $[ML^2T^{-1}]$, (3) $[ML^{-1}T^{-1}]$, (4) $[ML^0T^{-2}]$
+- P-1, Q-2, R-3, S-4
+- P-4, Q-3, R-2, S-1
+- P-1, Q-3, R-4, S-2
+- P-4, Q-2, R-1, S-3
+= 2
+~ Use a defining formula for each.
+> Surface tension is force per length: $[MT^{-2}]$.
+> Viscosity is pressure times time: $[ML^{-1}T^{-1}]$.
+> Angular momentum is $mvr$: $[ML^2T^{-1}]$. Energy: $[ML^2T^{-2}]$.
+! Rotational energy has the same dimensions as any other energy.
+@ p2401301-15|Ray optics
+A mirror forms a virtual image twice the size of the object. The object and image are $45$ cm apart. Find the size of the focal length in cm.
+= 30
+~ A virtual image lies behind the mirror, so the two distances add. An enlarged virtual image needs a concave mirror.
+> $|v|=2|u|$ and $|u|+|v|=45$, so $|u|=15$ cm and $|v|=30$ cm.
+> $\dfrac1f=\dfrac1{30}-\dfrac1{15}=-\dfrac1{30}$.
+> $|f|=30$ cm.
+! For a real image the distances would be subtracted.
+@ p2401301-16|Motion in a straight line
+A body moves with constant acceleration. Between times $t$ and $t+1$ s it covers $120$ m, and its velocity rises by $50$ m/s. How far does it go in metres in the next second?
+= 170
+~ With constant acceleration, distances in successive equal intervals differ by $a(\Delta t)^2$.
+> $a=\dfrac{50}1=50$ m/s².
+> Next second: $120+50\times1^2=170$ m.
+! Do not add $\frac12a$. That links a distance to a velocity, not to the next distance.
+@ p2401301-17|Rotational motion
+A uniform disc of mass $5$ kg and radius $2$ m turns freely at $10$ rad/s about its axis. An identical disc at rest is gently placed on it, on the same axis. Friction brings both to a common speed. Find the loss of kinetic energy in joules.
+= 250
+~ Angular momentum is conserved, but kinetic energy is not.
+> $I=\dfrac12\times5\times4=10$ kg m².
+> Common speed: $10\times10=20\omega$, so $\omega=5$ rad/s.
+> Loss $=\dfrac12(10)(100)-\dfrac12(20)(25)=500-250=250$ J.
+! The final moment of inertia includes both discs.
+@ p2401301-18|Atoms and nuclei
+Hydrogen atoms are excited to the level of energy $-0.85$ eV. How many different spectral lines can they give as they return to the ground state?
+= 6
+~ Find $n$ from $E_n=-\dfrac{13.6}{n^2}$ eV, then count pairs of levels.
+> $n^2=\dfrac{13.6}{0.85}=16$, so $n=4$.
+> Lines $=\dfrac{n(n-1)}2=6$.
+! This is for many atoms. One single atom can give at most $3$.
+@ c2401301-1|Aldehydes and ketones
+Benzoyl chloride is treated with hydrogen over palladium on barium sulphate to give benzaldehyde. This reaction is called:
+- Etard reaction
+- Stephen reaction
+- Wolff–Kishner reduction
+- Rosenmund reduction
+= 4
+~ The catalyst is partly poisoned, so the reduction stops at the aldehyde.
+> Acyl chloride $\to$ aldehyde with $\mathrm{H_2,\ Pd/BaSO_4}$ is the Rosenmund reduction.
+> Etard uses chromyl chloride on toluene. Stephen starts from a nitrile.
+> Wolff–Kishner turns C=O into $\mathrm{CH_2}$.
+! Three of these make aldehydes. Look at the starting material.
+@ c2401301-2|Biomolecules
+Which sugar does not reduce Fehling's solution?
+- Lactose
+- Maltose
+- Sucrose
+- Glucose
+= 3
+~ A reducing sugar needs a free anomeric carbon.
+> In sucrose, C1 of glucose is joined to C2 of fructose, so neither is free.
+> Lactose, maltose and glucose each have a free one.
+! Sucrose gives the test only after it has been hydrolysed.
+@ c2401301-3|Organic analysis
+Bromobenzene is treated in order with (i) $\mathrm{Mg}$ in dry ether, (ii) $\mathrm{CO_2}$ then $\mathrm{H^+}$, (iii) $\mathrm{NH_3}$ and heat, (iv) $\mathrm{Br_2}$ and $\mathrm{KOH}$. The final product is:
+- Aniline
+- Benzylamine
+- Benzamide
+- p-Bromobenzoic acid
+= 1
+~ Follow the carbon count: step (ii) adds one carbon and step (iv) removes it.
+> $\mathrm{C_6H_5Br\to C_6H_5MgBr\to C_6H_5COOH}$.
+> With ammonia and heat: benzamide.
+> Hofmann bromamide reaction: $\mathrm{C_6H_5NH_2}$, aniline.
+! The last step does not put bromine on the ring.
+@ c2401301-4|d- and f-block elements
+In which pair are both ions diamagnetic?
+- $\mathrm{Ni^{2+},\ Cu^{2+}}$
+- $\mathrm{Eu^{3+},\ Gd^{3+}}$
+- $\mathrm{Cu^+,\ Zn^{2+}}$
+- $\mathrm{Ce^{4+},\ Pm^{3+}}$
+= 3
+~ A diamagnetic ion has no unpaired electrons.
+> $\mathrm{Cu^+}$ and $\mathrm{Zn^{2+}}$ are both $3d^{10}$.
+> $\mathrm{Ni^{2+}}$ $d^8$, $\mathrm{Cu^{2+}}$ $d^9$, $\mathrm{Gd^{3+}}$ $f^7$ and $\mathrm{Pm^{3+}}$ $f^4$ have unpaired electrons.
+! $\mathrm{Ce^{4+}}$ is diamagnetic, but its partner is not.
+@ c2401301-5|Periodic properties
+The element with the systematic name unununium belongs to group:
+- $11$
+- $12$
+- $6$
+- $14$
+= 1
+~ The name spells the atomic number: un-un-un is $1$-$1$-$1$.
+> $Z=111$, now called roentgenium.
+> Radon is $86$. $111-86=25$. After $7s^2$ and $5f^{14}$, nine more electrons go to the $6d$ series.
+> That is the ninth $d$-block place, group $11$, below gold.
+! Period 7 includes the $14$ actinoid $f$ electrons.
+@ c2401301-6|p-block elements
+In acidified aqueous solution, aluminium chloride forms a complex ion whose shape is:
+- Square planar
+- Octahedral
+- Tetrahedral
+- Square pyramidal
+= 2
+~ Water molecules bind to the small, highly charged $\mathrm{Al^{3+}}$ ion.
+> The ion is $[\mathrm{Al(H_2O)_6}]^{3+}$.
+> Six ligands with $sp^3d^2$ hybridisation give an octahedron.
+! $\mathrm{Al_2Cl_6}$, with tetrahedral aluminium, is the form without water.
+@ c2401301-7|Atomic structure
+Statement I: in a hydrogen atom the $3p$ and $3d$ orbitals are degenerate.
+Statement II: degenerate orbitals have the same energy.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ With only one electron, energy depends on $n$ alone.
+> $3s$, $3p$ and $3d$ have equal energy in hydrogen. I is true.
+> II is the meaning of the word degenerate.
+! In atoms with more than one electron, $3p$ lies below $3d$.
+@ c2401301-8|Hydrocarbons
+Propyne is treated with sodium to give A. A reacts with B to give hex-2-yne. A and B are:
+- $\mathrm{CH_3CH{=}CH_2}$ and $\mathrm{CH_3CH_2Cl}$
+- $\mathrm{CH_3C{\equiv}C^-Na^+}$ and $\mathrm{CH_3CH_2Cl}$
+- $\mathrm{CH_3C{\equiv}C^-Na^+}$ and $\mathrm{CH_3CH_2CH_2Cl}$
+- $\mathrm{CH_3C{\equiv}CCH_3}$ and $\mathrm{CH_3CH_2CH_2Cl}$
+= 3
+~ Sodium removes the acidic hydrogen of a terminal alkyne. The ion then replaces a halide.
+> A is sodium propynide, with $3$ carbons.
+> Hex-2-yne, $\mathrm{CH_3C{\equiv}CCH_2CH_2CH_3}$, has $6$ carbons, so B brings in $3$.
+> B is 1-chloropropane.
+! Use a primary halide. Tertiary ones mostly give elimination.
+@ c2401301-9|Chemical bonding
+Match each molecule with its shape.
+(a) $\mathrm{BrF_5}$, (b) $\mathrm{H_2O}$, (c) $\mathrm{ClF_3}$, (d) $\mathrm{SF_4}$
+(i) See-saw, (ii) T-shape, (iii) Bent, (iv) Square pyramidal
+- a-iv, b-iii, c-ii, d-i
+- a-iv, b-iii, c-i, d-ii
+- a-iii, b-iv, c-ii, d-i
+- a-iii, b-iv, c-i, d-ii
+= 1
+~ Count bond pairs and lone pairs on the central atom.
+> $\mathrm{BrF_5}$: $5$ and $1$, square pyramidal. $\mathrm{H_2O}$: $2$ and $2$, bent.
+> $\mathrm{ClF_3}$: $3$ and $2$, T-shape.
+> $\mathrm{SF_4}$: $4$ and $1$, see-saw.
+! $\mathrm{ClF_3}$ is not trigonal planar: its two lone pairs count.
+@ c2401301-10|p-block elements
+Assertion: in group 15 the covalent radius rises a lot from N to P, but only a little from As to Bi.
+Reason: covalent and ionic radii in a given oxidation state generally increase down a group.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 2
+~ The small rise lower down needs a special cause, not just the general trend.
+> Both statements are correct facts.
+> The small change from As to Bi comes from filled $d$ and $f$ orbitals, which shield the nucleus poorly. The reason does not mention this.
+! A true general trend does not explain why the trend weakens.
+@ c2401301-11|Solutions
+A little naphthalene is dissolved in benzene. The freezing point of the benzene:
+- Increases
+- Decreases
+- Stays the same
+- First decreases, then increases
+= 2
+~ A non-volatile solute lowers the vapour pressure of the solvent.
+> The liquid and the solid solvent then have equal vapour pressure at a lower temperature.
+> So the freezing point falls by $\Delta T_f=K_fm$.
+! The boiling point moves the other way: it rises.
+@ c2401301-12|Organic analysis
+A salt mixture is warmed with dilute sulphuric acid. The gas given off turns lead acetate paper black. The mixture contains:
+- Sulphite
+- Sulphide
+- Sulphate
+- Thiosulphate
+= 2
+~ A black colour on lead acetate paper is $\mathrm{PbS}$, which points to hydrogen sulphide.
+> $\mathrm{S^{2-}+2H^+\to H_2S}$.
+> $\mathrm{(CH_3COO)_2Pb+H_2S\to PbS+2CH_3COOH}$.
+! Sulphite and thiosulphate give $\mathrm{SO_2}$, which turns dichromate paper green instead.
+@ c2401301-13|Redox reactions
+In faintly alkaline solution, permanganate oxidises iodide to iodate and is reduced to $\mathrm{MnO_2}$. Balance the ionic equation with the smallest whole numbers, using $\mathrm{H_2O}$ and $\mathrm{OH^-}$. Find the sum of all the coefficients.
+= 9
+~ Match the electrons: Mn goes from $+7$ to $+4$, and I goes from $-1$ to $+5$.
+> Each Mn gains $3$ and each I loses $6$, so the ratio is $2:1$.
+> $\mathrm{2MnO_4^-+I^-+H_2O\to2MnO_2+IO_3^-+2OH^-}$.
+> Sum $=2+1+1+2+1+2=9$.
+! In acidic solution iodide goes only to iodine. In alkaline solution it goes to iodate.
+@ c2401301-14|Chemical bonding
+What is the greatest number of hybrid orbitals that can form when the $2s$ and $2p$ orbitals of one atom mix?
+= 4
+~ The number of hybrid orbitals equals the number of orbitals mixed.
+> There is one $2s$ and there are three $2p$ orbitals.
+> All four give four $sp^3$ orbitals.
+! There is no $2d$ orbital to add.
+@ c2401301-15|Chemical kinetics
+A first order reaction has rate $0.04$ mol L⁻¹ s⁻¹ at $10$ s and $0.03$ mol L⁻¹ s⁻¹ at $20$ s. Find its half-life in seconds, to the nearest integer.
+= 24
+~ For first order, rate is proportional to concentration, so the rate itself decays with the same $k$.
+> $k=\dfrac1{10}\ln\dfrac{0.04}{0.03}=0.02877$ s⁻¹.
+> $t_{1/2}=\dfrac{0.693}{0.02877}\approx24.1$ s.
+! The time between the two readings is $10$ s, not $20$ s.
+@ c2401301-16|Mole concept
+A silver plate has area $0.05$ cm² and thickness $0.05$ cm. The density of silver is $7.9$ g/cm³ and its molar mass is $108$ g/mol. It holds $x\times10^{19}$ atoms. Find $x$ to the nearest integer.
+= 11
+~ Go from volume to mass to moles to atoms.
+> Volume $=2.5\times10^{-3}$ cm³, mass $=0.01975$ g.
+> Moles $=\dfrac{0.01975}{108}=1.83\times10^{-4}$.
+> Atoms $=1.83\times10^{-4}\times6.022\times10^{23}=1.10\times10^{20}=11\times10^{19}$.
+! Write the result as a multiple of $10^{19}$, not $10^{20}$.
+@ c2401301-17|Mole concept
+What mass of $\mathrm{CH_3COONa}$ (molar mass $82$ g/mol) is needed to make $250$ mL of $0.35$ M solution? Answer in grams, to the nearest integer.
+= 7
+~ Moles are molarity times volume in litres.
+> $0.35\times0.25=0.0875$ mol.
+> $0.0875\times82=7.175$ g, which rounds to $7$.
+! Use the formula mass of the salt without water of crystallisation.
+@ c2401301-18|Equilibrium
+The solubility product of $\mathrm{Mg(OH)_2}$ is $1\times10^{-12}$. At what pH does it begin to precipitate from a $0.01$ M solution of $\mathrm{Mg^{2+}}$ at $25^\circ$C?
+= 9
+~ Precipitation starts when $[\mathrm{Mg^{2+}}][\mathrm{OH^-}]^2$ reaches the solubility product.
+> $[\mathrm{OH^-}]^2=\dfrac{10^{-12}}{10^{-2}}=10^{-10}$.
+> $[\mathrm{OH^-}]=10^{-5}$ M, so pOH $=5$ and pH $=9$.
+! $5$ is the pOH.
