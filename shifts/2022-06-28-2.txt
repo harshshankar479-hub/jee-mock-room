@@ -1,0 +1,736 @@
+# JEE Main 2022 · 28 Jun, Shift 2
+@ m2206282-1|Sets and relations
+On the natural numbers, $R_1=\{(a,b):|a-b|\le13\}$ and $R_2=\{(a,b):|a-b|\ne13\}$. Which are equivalence relations?
+- both
+- neither
+- only $R_1$
+- only $R_2$
+= 2
+~ Both are reflexive and symmetric, so test transitivity.
+> $R_1$: $(1,11)$ and $(11,21)$ are in it, but $(1,21)$ is not, as the gap is 20.
+> $R_2$: $(1,2)$ and $(2,14)$ are in it, but $(1,14)$ is not, as the gap is 13.
+> So neither is transitive.
+! A single counterexample is enough to show that a relation is not transitive.
+@ m2206282-2|Quadratic equations
+$f$ is a quadratic polynomial with $f(-2)+f(3)=0$, and $-1$ is a root of $f(x)=0$. Find the sum of the roots.
+- $\dfrac{11}3$
+- $\dfrac73$
+- $\dfrac{13}3$
+- $\dfrac{14}3$
+= 1
+~ Write $f(x)=a(x+1)(x-r)$.
+> $f(-2)=a(2+r)$ and $f(3)=4a(3-r)$.
+> $2+r+12-4r=0$ gives $r=\dfrac{14}3$.
+> The sum is $-1+\dfrac{14}3=\dfrac{11}3$.
+! $\dfrac{14}3$ is the other root, not the sum.
+@ m2206282-3|Permutations and combinations
+30 identical candies are shared among four children $C_1,C_2,C_3,C_4$. $C_2$ gets from 4 to 7 candies and $C_3$ from 2 to 6. In how many ways can this be done?
+- $205$
+- $615$
+- $510$
+- $430$
+= 4
+~ Fix what $C_2$ and $C_3$ get. The rest is shared between $C_1$ and $C_4$.
+> If $C_2$ and $C_3$ get $b$ and $c$, there are $31-b-c$ ways for the other two.
+> There are $4\times5=20$ pairs $(b,c)$, with average $b=5.5$ and average $c=4$.
+> Total: $20(31-9.5)=430$.
+! $C_1$ and $C_4$ may get nothing, so there are $31-b-c$ ways and not $29-b-c$.
+@ m2206282-4|Binomial theorem
+Find the term free of $x$ in $(1-x^2+3x^3)\left(\dfrac52x^3-\dfrac1{5x^2}\right)^{11}$.
+- $\dfrac7{40}$
+- $\dfrac{33}{200}$
+- $\dfrac{39}{200}$
+- $\dfrac{11}{50}$
+= 2
+~ The power of $x$ in the general term of the second bracket is $33-5r$.
+> We need this to be $0$, $-2$ or $-3$. Only $-2$ is possible, with $r=7$.
+> The term is $-{}^{11}C_7\left(\dfrac52\right)^4\left(-\dfrac15\right)^7=\dfrac{330\times625}{16\times78125}$.
+> $=\dfrac{330}{2000}=\dfrac{33}{200}$.
+! Two minus signs multiply here: one from $-x^2$ and one from the seventh power.
+@ m2206282-5|Sequences and series
+$n$ arithmetic means are put between $a$ and 100. The first and the last mean are in the ratio $1:7$, and $a+n=33$. Find $n$.
+- $21$
+- $22$
+- $23$
+- $24$
+= 3
+~ The common difference is $d=\dfrac{100-a}{n+1}$.
+> $7(a+d)=100-d$, so $7a+8d=100$.
+> With $a=33-n$: $7(33-n)(n+1)+8(67+n)=100(n+1)$, which gives $7n^2-132n-667=0$.
+> $n=\dfrac{132+190}{14}=23$.
+! The last mean is $100-d$, not 100.
+@ m2206282-6|Limits and continuity
+$f(x)=[x]$ for $x<0$ and $|1-x|$ for $x\ge0$. $g(x)=e^x-x$ for $x<0$ and $(x-1)^2-1$ for $x\ge0$. At how many points is $f(g(x))$ discontinuous? ($[x]$ is the greatest integer not more than $x$.)
+- one
+- two
+- three
+- four
+= 2
+~ Find the sign of $g$ on each part.
+> For $x<0$, $g>1$, so $f(g)=e^x-x-1$, which is continuous and tends to 0 at $x=0$.
+> For $0<x<2$, $-1\le g<0$, so $f(g)=-1$. For $x\ge2$, $f(g)=|1-g|$ is continuous. At $x=0$ and $x=2$, $g=0$ and $f(g)=1$.
+> So there are breaks at $x=0$ and at $x=2$.
+! At $x=1$, $g=-1$ and $[g]=-1$, so there is no break there.
+@ m2206282-7|Definite integration
+$f$ is differentiable on the real line with $f\left(\dfrac\pi4\right)=\sqrt2$, $f\left(\dfrac\pi2\right)=0$ and $f'\left(\dfrac\pi2\right)=1$. For $\dfrac\pi4\le x<\dfrac\pi2$ let $g(x)=\displaystyle\int_x^{\pi/4}\left(f'(t)\sec t+\tan t\sec t\,f(t)\right)dt$. Find $\displaystyle\lim_{x\to\pi/2^-}g(x)$.
+- $2$
+- $3$
+- $4$
+- $-3$
+= 2
+~ The integrand is the derivative of $f(t)\sec t$.
+> $g(x)=f\left(\dfrac\pi4\right)\sqrt2-\dfrac{f(x)}{\cos x}=2-\dfrac{f(x)}{\cos x}$.
+> By L'Hospital's rule $\dfrac{f(x)}{\cos x}\to\dfrac{f'(\pi/2)}{-1}=-1$.
+> The limit is $2+1=3$.
+! The derivative of $\cos x$ at $\dfrac\pi2$ is $-1$.
+@ m2206282-8|Definite integration
+$f$ is continuous with $f(x)+f(x+k)=n$ for all real $x$, where $k>0$ and $n$ is a positive integer. $I_1=\displaystyle\int_0^{4nk}f(x)\,dx$ and $I_2=\displaystyle\int_{-k}^{3k}f(x)\,dx$. Then
+- $I_1+2I_2=4nk$
+- $I_1+2I_2=2nk$
+- $I_1+nI_2=4n^2k$
+- $I_1+nI_2=6n^2k$
+= 3
+~ Replacing $x$ by $x+k$ shows that $f$ has period $2k$.
+> Over one period: $\displaystyle\int_0^kf(x)\,dx+\int_0^kf(x+k)\,dx=nk$.
+> $I_1$ covers $2n$ periods: $2n^2k$. $I_2$ covers 2 periods: $2nk$.
+> $I_1+nI_2=4n^2k$.
+! The period is $2k$, not $k$.
+@ m2206282-9|Area under curves
+Find the area between $y=3-\left|x-\dfrac12\right|-|x+1|$ and the $x$-axis.
+- $\dfrac94$
+- $\dfrac{45}{16}$
+- $\dfrac{27}8$
+- $\dfrac{63}{16}$
+= 3
+~ The graph is flat between the two corner points and slopes down outside them.
+> For $-1\le x\le\dfrac12$: $y=\dfrac32$.
+> Outside, $y=0$ at $x=-\dfrac74$ and $x=\dfrac54$.
+> The trapezium has parallel sides 3 and $\dfrac32$ and height $\dfrac32$: area $=\dfrac12\cdot\dfrac92\cdot\dfrac32=\dfrac{27}8$.
+! Outside the corners the slope is $\pm2$, not $\pm1$.
+@ m2206282-10|Differential equations
+$x(y)$ satisfies $2ye^{x/y^2}dx+\left(y^2-4xe^{x/y^2}\right)dy=0$ with $x(1)=0$. Find $x(e)$.
+- $e\ln2$
+- $-e\ln2$
+- $e^2\ln2$
+- $-e^2\ln2$
+= 4
+~ Put $v=\dfrac x{y^2}$, so $dx=y^2dv+2vy\,dy$.
+> The terms with $v\,e^v\,dy$ cancel, and $2ye^vdv+dy=0$ is left.
+> $2e^v=-\ln y+C$, and $v=0$ at $y=1$ gives $C=2$.
+> At $y=e$: $e^v=\dfrac12$, so $x=e^2\ln\dfrac12=-e^2\ln2$.
+! Multiply $v$ by $y^2=e^2$ at the end to get $x$.
+@ m2206282-11|Differential equations
+A curve through $\left(\dfrac\pi4,0\right)$ has slope $2\tan x(\cos x-y)$ at each point. Find $\displaystyle\int_0^{\pi/2}y\,dx$.
+- $(2-\sqrt2)+\dfrac\pi{\sqrt2}$
+- $2-\dfrac\pi{\sqrt2}$
+- $(2+\sqrt2)+\dfrac\pi{\sqrt2}$
+- $2+\dfrac\pi{\sqrt2}$
+= 2
+~ The equation $\dfrac{dy}{dx}+2y\tan x=2\sin x$ has integrating factor $\sec^2x$.
+> $y\sec^2x=2\sec x+C$, and the point gives $C=-2\sqrt2$.
+> $y=2\cos x-2\sqrt2\cos^2x$.
+> The integral is $2-2\sqrt2\cdot\dfrac\pi4=2-\dfrac\pi{\sqrt2}$.
+! $\int_0^{\pi/2}\cos^2x\,dx=\dfrac\pi4$.
+@ m2206282-12|Coordinate geometry
+A line $L_3$ through $P(2,3)$ meets $L_2:-4x+3y=12$ at $A$ and $L_1:2x+5y=10$ at $B$, and $P$ divides $AB$ internally in the ratio $1:3$. Find the area of the triangle formed by $L_1$, $L_2$ and $L_3$.
+- $\dfrac{110}{13}$
+- $\dfrac{132}{13}$
+- $\dfrac{142}{13}$
+- $\dfrac{151}{13}$
+= 2
+~ The ratio gives $3A+B=4P$.
+> With $A=\left(a,\dfrac{12+4a}3\right)$, $B=(8-3a,-4a)$. Since $B$ is on $L_1$, $16-26a=10$ and $a=\dfrac3{13}$.
+> $A=\left(\dfrac3{13},\dfrac{56}{13}\right)$, $B=\left(\dfrac{95}{13},-\dfrac{12}{13}\right)$, and $L_1,L_2$ meet at $\left(-\dfrac{15}{13},\dfrac{32}{13}\right)$.
+> Area $=\dfrac12\cdot\dfrac{|18(-44)-24(110)|}{169}=\dfrac{1716}{169}=\dfrac{132}{13}$.
+! $AP:PB=1:3$ puts the weight 3 on $A$.
+@ m2206282-13|Conic sections
+The hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ ($a,b>0$) has eccentricity $e$ and latus rectum $l$. Its conjugate has $e'$ and $l'$. If $e^2=\dfrac{11}{14}l$ and $(e')^2=\dfrac{11}8l'$, find $77a+44b$.
+- $100$
+- $110$
+- $120$
+- $130$
+= 4
+~ $l=\dfrac{2b^2}a$ and $l'=\dfrac{2a^2}b$.
+> First: $a^2+b^2=\dfrac{11}7ab^2$. Second: $a^2+b^2=\dfrac{11}4a^2b$.
+> Equating: $\dfrac b7=\dfrac a4$, so $b=\dfrac{7a}4$.
+> Then $\dfrac{65}{16}a^2=\dfrac{77}{16}a^3$, so $a=\dfrac{65}{77}$ and $b=\dfrac{65}{44}$. The sum is $130$.
+! $(e')^2=1+\dfrac{a^2}{b^2}$ for the conjugate hyperbola.
+@ m2206282-14|Vectors
+$\vec a=\alpha\hat i+2\hat j-\hat k$ and $\vec b=-2\hat i+\alpha\hat j+\hat k$ with $\alpha$ real. The parallelogram with these as adjacent sides has area $\sqrt{15(\alpha^2+4)}$. Find $2|\vec a|^2+(\vec a\cdot\vec b)|\vec b|^2$.
+- $10$
+- $7$
+- $9$
+- $14$
+= 4
+~ $|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2$.
+> $|\vec a|^2=|\vec b|^2=\alpha^2+5$ and $\vec a\cdot\vec b=-1$.
+> $(\alpha^2+5)^2-1=(\alpha^2+4)(\alpha^2+6)=15(\alpha^2+4)$, so $\alpha^2=9$.
+> $2(14)-14=14$.
+! The dot product is $-2\alpha+2\alpha-1$, which does not depend on $\alpha$.
+@ m2206282-15|Conic sections
+A parabola has vertex $(2,-1)$ and directrix $4x-3y=21$. The length of its latus rectum is
+- $2$
+- $8$
+- $12$
+- $16$
+= 2
+~ The latus rectum is 4 times the distance from the vertex to the directrix.
+> Distance $=\dfrac{|8+3-21|}5=2$.
+> Latus rectum $=8$.
+! The distance from the vertex to the directrix is $a$, not $2a$.
+@ m2206282-16|Three-dimensional geometry
+The plane $ax+by+cz=d$ passes through $(2,3,-5)$ and is perpendicular to both $2x+y-5z=10$ and $3x+5y-7z=12$. $a,b,c,d$ are integers with no common factor and $d>0$. Find $a+7b+c+20d$.
+- $18$
+- $20$
+- $24$
+- $22$
+= 4
+~ The normal is the cross product of the two given normals.
+> $(2,1,-5)\times(3,5,-7)=(18,-1,7)$.
+> At the point: $36-3-35=-2$. For $d>0$ change all signs: $-18x+y-7z=2$.
+> $-18+7-7+40=22$.
+! The condition $d>0$ fixes the signs of $a,b,c$.
+@ m2206282-17|Probability
+A one-one function $f$ from $\{a,b,c,d\}$ to $\{1,2,3,4,5\}$ is chosen at random. The probability that $f(a)+2f(b)-f(c)=f(d)$ is
+- $\dfrac1{24}$
+- $\dfrac1{40}$
+- $\dfrac1{30}$
+- $\dfrac1{20}$
+= 4
+~ Rewrite it as $f(a)+2f(b)=f(c)+f(d)$ and take the cases for $f(b)$. There are $5!=120$ functions.
+> $f(b)=1$: $f(a)+2=f(c)+f(d)$. $f(a)=3$ needs sum 5 from $\{2,4,5\}$: none. $f(a)=4$ needs 6, $f(a)=5$ needs 7 from $\{2,3,4\}$: $3+4$ works. $f(a)=2$ needs 4: none. That gives 2 functions.
+> $f(b)=2$: $f(a)+4$. $f(a)=3$ needs 7 from $\{1,4,5\}$: none. $f(a)=4$ needs 8: $3+5$ works. $f(a)=5$ needs 9 and $f(a)=1$ needs 5: none. That gives 2 functions.
+> $f(b)=3$: $f(a)+6$. $f(a)=1$ needs 7: $2+5$ works. The others fail. That gives 2 functions.
+> $f(b)=4$ needs at least 9 and $f(b)=5$ at least 11: neither is possible. Total 6, so the probability is $\dfrac6{120}=\dfrac1{20}$.
+! Each pair for $f(c),f(d)$ can be placed in two orders.
+@ m2206282-18|Inverse trigonometric functions
+Find $\displaystyle\lim_{n\to\infty}6\tan\left\{\sum_{r=1}^n\tan^{-1}\dfrac1{r^2+3r+3}\right\}$.
+- $1$
+- $2$
+- $3$
+- $6$
+= 3
+~ Write $r^2+3r+3=1+(r+1)(r+2)$.
+> Each term is $\tan^{-1}(r+2)-\tan^{-1}(r+1)$.
+> The sum tends to $\dfrac\pi2-\tan^{-1}2=\tan^{-1}\dfrac12$.
+> $6\times\dfrac12=3$.
+! The first term left over is $\tan^{-1}2$, not $\tan^{-1}1$.
+@ m2206282-19|Vectors
+$\vec a$ is perpendicular to $3\hat i+\dfrac12\hat j+2\hat k$, and $\vec a\times(2\hat i+\hat k)=2\hat i-13\hat j-4\hat k$. Find the projection of $\vec a$ on $2\hat i+2\hat j+\hat k$.
+- $\dfrac13$
+- $1$
+- $\dfrac53$
+- $\dfrac73$
+= 3
+~ Let $\vec a=(x,y,z)$ and compare components.
+> $\vec a\times(2,0,1)=(y,\ 2z-x,\ -2y)$, so $y=2$ and $2z-x=-13$.
+> Perpendicular: $3x+1+2z=0$. Solving, $x=3$ and $z=-5$.
+> Projection $=\dfrac{6+4-5}3=\dfrac53$.
+! Divide by the length of $2\hat i+2\hat j+\hat k$, which is 3.
+@ m2206282-20|Trigonometry
+$\cot\alpha=1$ with $\pi<\alpha<\dfrac{3\pi}2$, and $\sec\beta=-\dfrac53$ with $\dfrac\pi2<\beta<\pi$. The value of $\tan(\alpha+\beta)$ and the quadrant of $\alpha+\beta$ are
+- $-\dfrac17$ and IV
+- $7$ and I
+- $-7$ and IV
+- $\dfrac17$ and I
+= 1
+~ Find both tangents with the right signs.
+> $\tan\alpha=1$ and $\tan\beta=-\dfrac43$.
+> $\tan(\alpha+\beta)=\dfrac{1-\frac43}{1+\frac43}=-\dfrac17$.
+> $\alpha=225^\circ$ and $\beta\approx127^\circ$, so the sum is about $352^\circ$, in quadrant IV.
+! In the second quadrant the tangent is negative.
+@ m2206282-21|Three-dimensional geometry
+$Q$ is the image of $P(1,2,3)$ in the line $\dfrac{x-6}3=\dfrac{y-1}2=\dfrac{z-2}3$. $R(\alpha,\beta,\gamma)$ divides $PQ$ internally in the ratio $1:3$. Find $22(\alpha+\beta+\gamma)$.
+= 125
+~ The foot $F$ of the perpendicular is the midpoint of $PQ$, so $R$ is the midpoint of $PF$.
+> For a point $(6+3t,1+2t,2+3t)$: $3(5+3t)+2(-1+2t)+3(-1+3t)=0$, so $t=-\dfrac5{11}$.
+> The coordinates of $F$ add to $9+8t=\dfrac{59}{11}$, and those of $P$ add to 6.
+> $\alpha+\beta+\gamma=\dfrac12\left(6+\dfrac{59}{11}\right)=\dfrac{125}{22}$, so the answer is 125.
+! $1:3$ on $PQ$ is the same as the midpoint of $PF$. There is no need to find $Q$.
+@ m2206282-22|Statistics
+Seven students have a mean mark of 62 and a variance of 20. A student fails with less than 50 marks. What is the greatest number who can have failed?
+= 0
+~ The squares of the deviations add to $7\times20=140$.
+> A mark below 50 is more than 12 away from the mean, which alone gives more than 144.
+> That is above 140, so no one can have failed.
+! Compare the square of one deviation with the whole sum, not with the variance.
+@ m2206282-23|Circles
+A diameter of $x^2+y^2-2\sqrt2x-6\sqrt2y+14=0$ is a chord of $(x-2\sqrt2)^2+(y-2\sqrt2)^2=r^2$. Find $r^2$.
+= 10
+~ The centre of the first circle is the midpoint of the chord.
+> The first circle has centre $(\sqrt2,3\sqrt2)$ and radius squared $2+18-14=6$.
+> The distance between the centres squared is $2+2=4$.
+> $r^2=4+6=10$.
+! Half the chord is the radius of the first circle.
+@ m2206282-24|Limits and continuity
+$\displaystyle\lim_{x\to1}\dfrac{\sin(3x^2-4x+1)-x^2+1}{2x^3-7x^2+ax+b}=-2$. Find $a-b$.
+= 11
+~ Put $x=1+u$ and expand in powers of $u$.
+> The numerator is $(2u+3u^2)-(2u+u^2)+\dots=2u^2+\dots$
+> So the denominator must start with $u^2$: its value and its derivative at 1 are zero. $a+b=5$ and $6-14+a=0$, so $a=8$, $b=-3$.
+> Then it is $-u^2+\dots$, and the limit is $-2$ as required. $a-b=11$.
+! The terms in $u$ cancel in the numerator, so go up to $u^2$.
+@ m2206282-25|Sequences and series
+For $n=1,2,\dots,50$, $S_n$ is the sum of the infinite G.P. with first term $n^2$ and common ratio $\dfrac1{(n+1)^2}$. Find $\dfrac1{26}+\displaystyle\sum_{n=1}^{50}\left(S_n+\dfrac2{n+1}-n-1\right)$.
+= 41651
+~ Simplify $S_n$ first.
+> $S_n=\dfrac{n^2(n+1)^2}{n(n+2)}=\dfrac{n(n+1)^2}{n+2}=n^2+1-\dfrac2{n+2}$.
+> The bracket is $n^2-n+2\left(\dfrac1{n+1}-\dfrac1{n+2}\right)$.
+> $\displaystyle\sum(n^2-n)=42925-1275=41650$, and the rest is $2\left(\dfrac12-\dfrac1{52}\right)=1-\dfrac1{26}$.
+> The total is $41651$.
+! The fractions do not vanish. They leave $1-\dfrac1{26}$, which the first term completes.
+@ m2206282-26|Matrices and determinants
+The equations $2x-3y=\gamma+5$ and $\alpha x+5y=\beta+1$ have infinitely many solutions. Find $|9\alpha+3\beta+5\gamma|$.
+= 58
+~ The coefficients and constants must be in the same ratio.
+> $\dfrac2\alpha=-\dfrac35$ gives $\alpha=-\dfrac{10}3$.
+> $\dfrac{\gamma+5}{\beta+1}=-\dfrac35$ gives $5\gamma+3\beta=-28$.
+> $|-30-28|=58$.
+! $\beta$ and $\gamma$ cannot be found separately, and there is no need to.
+@ m2206282-27|Matrices and determinants
+$A=\begin{bmatrix}1+i&1\\-i&0\end{bmatrix}$ with $i=\sqrt{-1}$. For how many $n$ in $\{1,2,\dots,100\}$ is $A^n=A$?
+= 25
+~ Find the smallest power that gives the identity.
+> The characteristic equation is $\lambda^2-(1+i)\lambda+i=0$, with roots 1 and $i$.
+> They are different, so $A^4=I$ and no smaller power is $I$.
+> $A^n=A$ when $n-1$ is a multiple of 4: $n=1,5,\dots,97$, which is 25 values.
+! $n=1$ counts as well.
+@ m2206282-28|Complex numbers
+Find the sum of the squares of the moduli of all complex $z$ with $\bar z=iz^2+z^2-z$.
+= 2
+~ Move $z$ to the left: $z+\bar z=(1+i)z^2$. With $z=x+iy$ the left side is $2x$.
+> $z^2=\dfrac{2x}{1+i}=x(1-i)$, so $x^2-y^2=x$ and $2xy=-x$.
+> Either $z=0$, or $y=-\dfrac12$ and $x^2-x-\dfrac14=0$.
+> For the two roots the sum of $x^2$ is $1+\dfrac12=\dfrac32$, and $y^2$ adds $2\times\dfrac14$. The total is 2.
+! $x=0$ leads to $y=0$, which adds nothing.
+@ m2206282-29|Functions
+$S=\{1,2,3,4\}$. How many onto functions $f:S\times S\to S$ have $f(a,b)=f(b,a)\ge a$ for all $(a,b)$ in $S\times S$?
+= 37
+~ The condition for $(a,b)$ and $(b,a)$ together means that $f(a,b)$ is at least the larger of $a$ and $b$.
+> The value 1 can come only from $(1,1)$, so $f(1,1)=1$.
+> The pairs $\{1,2\},\{2,2\}$ take values in $\{2,3,4\}$, the three pairs with larger number 3 take values in $\{3,4\}$, and all with a 4 give 4.
+> With 2 used: $(3^2-2^2)\times2^3=40$. Of these, 3 is missing when the first two are in $\{2,4\}$ with at least one 2, and the rest are 4: 3 cases.
+> $40-3=37$.
+! 4 is always used, since $f(4,4)=4$.
+@ p2206282-1|Units and dimensions
+In two systems of units, velocities are related by $v_2=\dfrac n{m^2}v_1$ and accelerations by $a_2=\dfrac{a_1}{mn}$, where $m,n$ are constants. Lengths and times are related by
+- $L_2=\dfrac{n^3}{m^3}L_1$ and $T_2=\dfrac{n^2}mT_1$
+- $L_1=\dfrac{n^4}{m^2}L_2$ and $T_1=\dfrac{n^2}mT_2$
+- $L_1=\dfrac{n^2}mL_2$ and $T_1=\dfrac{n^4}{m^2}T_2$
+- $L_2=\dfrac{n^2}mL_1$ and $T_2=\dfrac{n^4}{m^2}T_1$
+= 1
+~ Length has the dimensions of $\dfrac{v^2}a$ and time those of $\dfrac va$.
+> $\dfrac{T_2}{T_1}=\dfrac n{m^2}\times mn=\dfrac{n^2}m$.
+> $\dfrac{L_2}{L_1}=\dfrac{n^2}{m^4}\times mn=\dfrac{n^3}{m^3}$.
+! Dividing by $a_2$ multiplies by $mn$.
+@ p2206282-2|Rotational motion
+A wheel has angular acceleration $\alpha=6t^2-2t$ in $\mathrm{rad/s^2}$. At $t=0$ its angular velocity is 10 rad/s and its angular position is 4 rad. Its angular position at time $t$ is
+- $\dfrac34t^4-t^2+10t$
+- $\dfrac{t^4}2-\dfrac{t^3}3+10t+4$
+- $\dfrac{2t^4}3-\dfrac{t^3}6+10t+12$
+- $2t^4-\dfrac{t^3}2+5t+4$
+= 2
+~ Integrate twice and use the starting values.
+> $\omega=2t^3-t^2+10$.
+> $\theta=\dfrac{t^4}2-\dfrac{t^3}3+10t+4$.
+! The equations for constant angular acceleration do not apply.
+@ p2206282-3|Work, energy and power
+A 2 kg block moving at 4 m/s along $x$ enters a rough patch from $x=0.5$ m to $x=1.5$ m. There the retarding force is $F=-kx$ with $k=12$ N/m. Its speed on leaving the patch is
+- $0$
+- $1.5$ m/s
+- $2.0$ m/s
+- $2.5$ m/s
+= 3
+~ The loss of kinetic energy equals the work done against the force.
+> Work $=\displaystyle\int_{0.5}^{1.5}12x\,dx=6(2.25-0.25)=12$ J.
+> $16-\dfrac12(2)v^2=12$, so $v=2$ m/s.
+! The force changes with $x$, so it has to be integrated.
+@ p2206282-4|Rotational motion
+A uniform ladder of length $\sqrt{34}$ m and mass 10 kg leans on a frictionless wall, with its foot on a rough floor 3 m from the wall. $F_w$ is the force of the wall and $F_f$ the total force of the floor on the ladder. With $g=10\ \mathrm{m/s^2}$, $\dfrac{F_w}{F_f}$ is
+- $\dfrac6{\sqrt{110}}$
+- $\dfrac3{\sqrt{113}}$
+- $\dfrac3{\sqrt{109}}$
+- $\dfrac2{\sqrt{109}}$
+= 3
+~ Take torques about the foot, then balance the forces.
+> The top is at height $\sqrt{34-9}=5$ m. $F_w\times5=100\times1.5$, so $F_w=30$ N.
+> The floor gives 100 N up and 30 N towards the wall: $F_f=\sqrt{100^2+30^2}=10\sqrt{109}$ N.
+> The ratio is $\dfrac3{\sqrt{109}}$.
+! $F_f$ includes both the normal force and friction.
+@ p2206282-5|Work, energy and power
+Water falls 40 m over a dam at $9\times10^4$ kg per hour. Half of its potential energy is turned into electrical energy. With $g=10\ \mathrm{m/s^2}$, how many 100 W lamps can it light?
+- $25$
+- $50$
+- $100$
+- $18$
+= 2
+~ Find the power of the falling water.
+> The rate is $\dfrac{9\times10^4}{3600}=25$ kg/s.
+> Power $=25\times10\times40=10^4$ W, and half of it is 5000 W.
+> Number of lamps $=50$.
+! Change the rate from per hour to per second.
+@ p2206282-6|Gravitation
+Two equal point masses a fixed distance apart attract with a force $F$. One-third of one mass is moved to the other. The new force is
+- $\dfrac29F$
+- $\dfrac{16}9F$
+- $\dfrac89F$
+- $F$
+= 3
+~ The force is proportional to the product of the masses.
+> The new masses are $\dfrac23m$ and $\dfrac43m$.
+> Their product is $\dfrac89m^2$.
+! The sum of the masses stays the same, but the product becomes smaller.
+@ p2206282-7|Mechanical properties of fluids
+A water drop of radius 1 μm falls through air of viscosity $1.8\times10^{-5}\ \mathrm{N\,s/m^2}$. Leave out buoyancy. Take the density of water as $1000\ \mathrm{kg/m^3}$ and $g=10\ \mathrm{m/s^2}$. Its terminal velocity is
+- $145.4\times10^{-6}$ m/s
+- $118.0\times10^{-6}$ m/s
+- $132.6\times10^{-6}$ m/s
+- $123.4\times10^{-6}$ m/s
+= 4
+~ At terminal velocity $6\pi\eta rv=\dfrac43\pi r^3\rho g$.
+> $v=\dfrac{2r^2\rho g}{9\eta}=\dfrac{2\times10^{-12}\times10^4}{9\times1.8\times10^{-5}}$.
+> $=1.234\times10^{-4}$ m/s.
+! The speed depends on the square of the radius.
+@ p2206282-8|Thermodynamics
+A gas goes through the cycle $A\to B\to C\to A$. In $AB$ the volume is constant and the gas takes in 40 J of heat. In $BC$ there is no exchange of heat and 50 J of work is done on the gas. In $CA$ the gas gives out 60 J of heat. The work done by the gas in $CA$ is
+- $20$ J
+- $30$ J
+- $-30$ J
+- $-60$ J
+= 2
+~ Over a full cycle the net heat equals the net work.
+> Net heat $=40+0-60=-20$ J.
+> Net work $=0-50+W_{CA}=-20$.
+> $W_{CA}=30$ J.
+! Work done on the gas counts as negative work by the gas.
+@ p2206282-9|Kinetic theory
+The absolute temperature of oxygen gas is doubled and its molecules split into atoms. The rms speed of the atoms, compared with that of the molecules before, is
+- the same
+- doubled
+- halved
+- four times
+= 2
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$.
+> $T$ doubles and $M$ is halved, so $\dfrac TM$ becomes 4 times.
+> The speed doubles.
+! Both changes raise the speed.
+@ p2206282-10|Electrostatics
+Charges $+8\times10^{-6}$ C and $-8\times10^{-6}$ C are a distance $d$ apart. The electric field at the midpoint is $6.4\times10^4$ N/C. Find $d$.
+- $2.0$ m
+- $3.0$ m
+- $1.0$ m
+- $4.0$ m
+= 2
+~ At the midpoint the two fields point the same way.
+> $E=2\times\dfrac{kq}{(d/2)^2}=\dfrac{8kq}{d^2}$.
+> $d^2=\dfrac{8\times9\times10^9\times8\times10^{-6}}{6.4\times10^4}=9$, so $d=3$ m.
+! For equal charges of the same sign the field there would be zero.
+@ p2206282-11|Current electricity
+A wire has resistance $2\ \Omega$ at 10 °C and $3\ \Omega$ at 30 °C. Its temperature coefficient of resistance, referred to 0 °C, is
+- $0.033$ per °C
+- $-0.033$ per °C
+- $0.011$ per °C
+- $0.055$ per °C
+= 1
+~ Use $R=R_0(1+\alpha t)$ at both temperatures.
+> $\dfrac{1+30\alpha}{1+10\alpha}=\dfrac32$.
+> $2+60\alpha=3+30\alpha$, so $\alpha=\dfrac1{30}=0.033$ per °C.
+! Taking $2\ \Omega$ as $R_0$ gives 0.025, which is for a start at 10 °C.
+@ p2206282-12|Magnetism and matter
+A solenoid is filled with a material of magnetic susceptibility $1.2\times10^{-5}$. The fractional increase of the magnetic field inside, compared with air, is
+- $1.2\times10^{-5}$
+- $1.2\times10^{-3}$
+- $1.8\times10^{-3}$
+- $2.4\times10^{-5}$
+= 1
+~ $B=\mu_0(1+\chi)H$.
+> $\dfrac{B-B_0}{B_0}=\chi=1.2\times10^{-5}$.
+! It is $\mu_r=1+\chi$, and the increase is only $\chi$.
+@ p2206282-13|Moving charges and magnetism
+Two long parallel wires 0.20 m apart in vacuum carry equal currents of $x$ ampere in the same direction. They attract with $2\times10^{-6}$ N per metre. $x$ is about
+- $1$
+- $2.4$
+- $1.4$
+- $2$
+= 3
+~ $\dfrac Fl=\dfrac{\mu_0I_1I_2}{2\pi d}$.
+> $2\times10^{-6}=\dfrac{2\times10^{-7}x^2}{0.2}$.
+> $x^2=2$, so $x\approx1.4$.
+! Take the square root at the end.
+@ p2206282-14|Electromagnetic waves
+An electromagnetic wave of wavelength 8 mm travels in vacuum along $+x$. Its electric field is along $y$ with a greatest value of 60 V/m. Its magnetic field, in tesla, is
+- $B_z=2\sin\left[\dfrac\pi4\times10^3(x-3\times10^8t)\right]$
+- $B_z=2\times10^{-7}\sin\left[\dfrac\pi4\times10^3(x-3\times10^8t)\right]$
+- $B_z=60\sin\left[\dfrac\pi4\times10^3(x-3\times10^8t)\right]$
+- $B_z=2\times10^{-7}\sin\left[\dfrac\pi4\times10^4(x-4\times10^8t)\right]$
+= 2
+~ $B_0=\dfrac{E_0}c$ and $k=\dfrac{2\pi}\lambda$.
+> $B_0=\dfrac{60}{3\times10^8}=2\times10^{-7}$ T.
+> $k=\dfrac{2\pi}{8\times10^{-3}}=\dfrac\pi4\times10^3$ per metre, and the speed is $3\times10^8$ m/s.
+! Change the wavelength from mm to m.
+@ p2206282-15|Wave optics
+In Young's experiment with wavelength $\lambda$, a glass plate of refractive index 1.5 and thickness $x\lambda$ is put in front of one slit. The intensity at the place of the old central maximum does not change. The least value of $x$ is
+- $3$
+- $2$
+- $1.5$
+- $0.5$
+= 2
+~ The added path difference must be a whole number of wavelengths.
+> $(1.5-1)x\lambda=\lambda$ for the least case.
+> $x=2$.
+! The added path is $(\mu-1)t$, not $\mu t$.
+@ p2206282-16|Dual nature of matter
+Light of wavelength $\lambda_1$ and $\lambda_2$, with $\lambda_1=3\lambda_2$, falls on the same metal and gives photoelectrons of greatest kinetic energy $K_1$ and $K_2$. Then
+- $K_1>\dfrac{K_2}3$
+- $K_1<\dfrac{K_2}3$
+- $K_1=\dfrac{K_2}3$
+- $K_2=\dfrac{K_1}3$
+= 2
+~ Write Einstein's equation for both.
+> $K_1=\dfrac{hc}{3\lambda_2}-\phi$ and $\dfrac{K_2}3=\dfrac{hc}{3\lambda_2}-\dfrac\phi3$.
+> $\phi>\dfrac\phi3$, so $K_1<\dfrac{K_2}3$.
+! The photon energy is one-third, but the work function is not.
+@ p2206282-17|Atoms and nuclei
+About radioactive decay:
+(A) It is random and spontaneous and depends on physical and chemical conditions.
+(B) The number of undecayed nuclei falls exponentially with time.
+(C) The size of the slope of the graph of $\ln N$ against $t$ is the reciprocal of the mean life.
+(D) The product of the decay constant and the half-life is not constant.
+The correct statements are
+- A and B only
+- B and D only
+- B and C only
+- C and D only
+= 3
+~ Start from $N=N_0e^{-\lambda t}$.
+> This is B. Taking logs, $\ln N=\ln N_0-\lambda t$, and $\lambda=\dfrac1\tau$, which is C.
+> Decay does not depend on physical or chemical conditions, so A is wrong. $\lambda T_{1/2}=\ln2$ is constant, so D is wrong.
+! Half of statement A is right, but the whole statement must be true.
+@ p2206282-18|Errors and measurement
+Four readings with a screw gauge are 1.22, 1.23, 1.19 and 1.20 mm. The percentage error, from the mean absolute error, is $\dfrac x{121}\%$. Find $x$.
+= 150
+~ Find the mean, then the mean of the sizes of the deviations.
+> Mean $=1.21$ mm. Deviations: $0.01,0.02,0.02,0.01$, with mean $0.015$ mm.
+> Percentage error $=\dfrac{0.015}{1.21}\times100=\dfrac{150}{121}\%$.
+! Take the deviations without their signs.
+@ p2206282-19|Semiconductors
+A 10 V supply feeds an 8 V Zener diode through a series resistor of $100\ \Omega$. A variable load is connected across the Zener, which can carry at most 10 mA. Find the ratio of the greatest to the least load resistance for which the load voltage stays at 8 V. (Let the Zener current be able to go down to zero.)
+= 2
+~ The current through the series resistor is fixed, and the Zener and the load share it.
+> $I=\dfrac{10-8}{100}=20$ mA.
+> Zener current 0: load current 20 mA, $R=400\ \Omega$ (least). Zener current 10 mA: load current 10 mA, $R=800\ \Omega$ (greatest).
+> The ratio is 2.
+! The greatest load resistance goes with the greatest Zener current.
+@ p2206282-20|Wave optics
+In Young's experiment the angular width of a fringe in air is $0.35^\circ$. The whole set-up is put into a medium of refractive index $\dfrac75$, and the angular width becomes $\dfrac1\alpha$ degree. Find $\alpha$.
+= 4
+~ The angular width is $\dfrac\lambda d$, and the wavelength falls by the factor $\mu$.
+> $\dfrac{0.35}{1.4}=0.25=\dfrac14$.
+> $\alpha=4$.
+! The distance to the screen does not affect the angular width.
+@ p2206282-21|Capacitors
+A $5\ \mu$F capacitor charged to 30 V is disconnected from the battery and joined across an uncharged $10\ \mu$F capacitor. Find the final charge on the $10\ \mu$F capacitor in μC.
+= 100
+~ The charge is conserved and the final voltages are equal.
+> Total charge $=150\ \mu$C and total capacitance $=15\ \mu$F, so $V=10$ V.
+> Charge on the second $=10\times10=100\ \mu$C.
+! Charge is shared in the ratio of the capacitances, not equally.
+@ p2206282-22|Waves and sound
+A 340 Hz tuning fork is in resonance with the 125 cm air column of a tube closed at its lower end. Water is then slowly poured in. What is the least height of water, in cm, for the next resonance? (Speed of sound 340 m/s)
+= 50
+~ Resonance lengths of a closed tube are odd multiples of $\dfrac\lambda4$.
+> $\lambda=\dfrac{340}{340}=1$ m, so the lengths are 25, 75, 125 cm.
+> The next shorter length is 75 cm, so the water is $125-75=50$ cm high.
+! Lengths next to each other differ by $\dfrac\lambda2$, not by $\dfrac\lambda4$.
+@ p2206282-23|Mechanical properties of fluids
+An ideal liquid of density $750\ \mathrm{kg/m^3}$ flows through a level pipe whose cross-section narrows from $1.2\times10^{-2}\ \mathrm{m^2}$ to half of this. The pressure difference between the two parts is 4500 Pa. The flow rate is how many times $10^{-3}\ \mathrm{m^3/s}$?
+= 24
+~ Combine continuity with Bernoulli's equation.
+> $v_2=2v_1$, so $4500=\dfrac12\times750\times3v_1^2$.
+> $v_1=2$ m/s.
+> $Q=1.2\times10^{-2}\times2=24\times10^{-3}\ \mathrm{m^3/s}$.
+! Use the larger area with the smaller speed.
+@ p2206282-24|Rotational motion
+A uniform disc of mass 4 kg and radius 10 cm turns without friction on a fixed axle. A 2 kg block hangs from a light cord wound on its rim, and the cord does not slip. With $g=10\ \mathrm{m/s^2}$, find the tension in the cord in newtons.
+= 10
+~ Write Newton's law for the block and the torque equation for the disc.
+> $20-T=2a$ and $T=\dfrac12Ma=2a$.
+> $a=5\ \mathrm{m/s^2}$ and $T=10$ N.
+! The tension is not equal to the weight of the block, since the block accelerates.
+@ p2206282-25|Motion in a straight line
+A car covers the first, second and last third of a straight road at $v_1=11$ m/s, $v_2=2v_1$ and $v_3=3v_1$. Find its average velocity in m/s.
+= 18
+~ For equal distances take the harmonic mean.
+> $\dfrac3{\frac1{11}+\frac1{22}+\frac1{33}}=\dfrac{3\times66}{6+3+2}=18$ m/s.
+! The plain average, 22 m/s, is right only for equal times.
+@ c2206282-1|Mole concept
+A compound has 74% carbon, 8.7% hydrogen and 17.3% nitrogen by mass, and its molar mass is 162 g/mol. Its molecular formula is
+- $\mathrm{C_4H_6N_2}$
+- $\mathrm{C_2H_3N}$
+- $\mathrm{C_5H_7N}$
+- $\mathrm{C_{10}H_{14}N_2}$
+= 4
+~ Find the moles of each element in one mole of the compound.
+> C: $\dfrac{0.74\times162}{12}=10$. H: $0.087\times162=14$. N: $\dfrac{0.173\times162}{14}=2$.
+> The formula is $\mathrm{C_{10}H_{14}N_2}$.
+! $\mathrm{C_5H_7N}$ is only the empirical formula.
+@ c2206282-2|Atomic structure
+Which statements about quantum numbers are right?
+(A) $n$ can be $1,2,3,\dots$
+(B) For a given $n$, $l$ can be $0,1,2,\dots,n$.
+(C) For a given $l$, $m_l$ has $2l+1$ values.
+(D) The spin quantum number is $+\dfrac12$ or $-\dfrac12$.
+(E) For $l=5$ there are 9 orbitals.
+- A, B and C only
+- A, C, D and E only
+- A, C and D only
+- A, B, C and D only
+= 3
+~ Check the limits of $l$ and $m_l$.
+> $l$ goes only up to $n-1$, so B is wrong.
+> For $l=5$ there are $2(5)+1=11$ orbitals, so E is wrong. The others are right.
+! 9 orbitals belong to $l=4$.
+@ c2206282-3|Chemical bonding
+In $\mathrm{SF_4}$ the lone pair on sulphur is
+- equatorial, with two lone pair-bond pair repulsions at $90^\circ$
+- equatorial, with three lone pair-bond pair repulsions at $90^\circ$
+- axial, with three lone pair-bond pair repulsions at $90^\circ$
+- axial, with two lone pair-bond pair repulsions at $90^\circ$
+= 1
+~ Five electron pairs form a trigonal bipyramid. The lone pair takes the place with the fewest repulsions at $90^\circ$.
+> An equatorial position has 2 neighbours at $90^\circ$. An axial one has 3.
+> So the lone pair is equatorial, and the molecule is a see-saw.
+! Equatorial pairs are at $120^\circ$ to each other and are not counted at $90^\circ$.
+@ c2206282-4|Equilibrium
+A buffer of propanoic acid and its sodium salt has pH 4. $K_a$ of the acid is $1.3\times10^{-5}$. The ratio $\dfrac{[\mathrm{CH_3CH_2COO^-}]}{[\mathrm{CH_3CH_2COOH}]}$ is
+- $0.03$
+- $0.13$
+- $0.23$
+- $0.33$
+= 2
+~ $K_a=\dfrac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}$.
+> The ratio is $\dfrac{K_a}{[\mathrm{H^+}]}=\dfrac{1.3\times10^{-5}}{10^{-4}}=0.13$.
+! The pH is below $pK_a$, so there must be more acid than salt.
+@ c2206282-5|Periodic properties
+The oxides $\mathrm{Cl_2O_7}$, $\mathrm{Na_2O}$, $\mathrm{Al_2O_3}$ and $\mathrm{N_2O}$ are, in that order,
+- acidic, neutral, amphoteric, basic
+- acidic, basic, amphoteric, neutral
+- basic, acidic, neutral, amphoteric
+- amphoteric, basic, neutral, acidic
+= 2
+~ Oxides go from basic to acidic across a period.
+> $\mathrm{Na_2O}$ is basic, $\mathrm{Al_2O_3}$ is amphoteric and $\mathrm{Cl_2O_7}$ is acidic.
+> $\mathrm{N_2O}$ is one of the few neutral oxides, with NO and CO.
+! Most non-metal oxides are acidic, but $\mathrm{N_2O}$ is not.
+@ c2206282-6|Atomic structure
+The isotopes of hydrogen differ in
+- the number of protons
+- atomic number
+- electronic configuration
+- atomic mass
+= 4
+~ Isotopes have equal numbers of protons and different numbers of neutrons.
+> Protium, deuterium and tritium have 0, 1 and 2 neutrons, so their masses differ.
+> Each has one proton and the configuration $1s^1$.
+! Their chemical properties are nearly the same, but their rates of reaction differ because of the mass.
+@ c2206282-7|p-block elements
+How many of $\mathrm{N_2O}$, $\mathrm{N_2O_3}$, $\mathrm{N_2O_4}$ and $\mathrm{N_2O_5}$ have a bond between the two nitrogen atoms?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ Recall the structures.
+> $\mathrm{N_2O}$ is N-N-O, $\mathrm{N_2O_3}$ is $\mathrm{ON-NO_2}$ and $\mathrm{N_2O_4}$ is $\mathrm{O_2N-NO_2}$.
+> In $\mathrm{N_2O_5}$ the nitrogen atoms are joined through an oxygen atom.
+! $\mathrm{N_2O_5}$ has an N-O-N bridge and no N-N bond.
+@ c2206282-8|p-block elements
+In which oxoacid do the sulphur atoms have two different oxidation states?
+- $\mathrm{H_2S_2O_3}$
+- $\mathrm{H_2S_2O_6}$
+- $\mathrm{H_2S_2O_7}$
+- $\mathrm{H_2S_2O_8}$
+= 1
+~ Look for sulphur atoms in different surroundings.
+> In thiosulphuric acid one sulphur takes the place of an oxygen atom of $\mathrm{H_2SO_4}$, so it is $-2$ while the centre is $+6$.
+> In the other three the two sulphur atoms are equivalent.
+! The average, $+2$, hides the two different states.
+@ c2206282-9|Amines
+Aniline is nitrated with a mixture of concentrated $\mathrm{HNO_3}$ and $\mathrm{H_2SO_4}$ at 288 K, without protecting the amino group.
+(A) o- and p-nitroaniline are the main products.
+(B) p- and m-nitroaniline are the main products.
+(C) $\mathrm{HNO_3}$ acts as an acid here.
+(D) $\mathrm{H_2SO_4}$ acts as an acid here.
+The correct statements are
+- A and C
+- A and D
+- B and D
+- B and C
+= 3
+~ In the strong acid much of the aniline becomes anilinium ion, which directs to the meta position.
+> The products are about 51% para, 47% meta and only 2% ortho, so B is right.
+> $\mathrm{H_2SO_4}$ gives a proton to $\mathrm{HNO_3}$, which then forms $\mathrm{NO_2^+}$. So $\mathrm{H_2SO_4}$ is the acid and $\mathrm{HNO_3}$ acts as a base.
+! $\mathrm{-NH_2}$ directs to ortho and para, but $\mathrm{-NH_3^+}$ directs to meta.
+@ c2206282-10|Biomolecules
+A sugar X, boiled with dilute $\mathrm{H_2SO_4}$ in alcohol, gives two isomers A and B. A gives saccharic acid with nitric acid, and B is laevorotatory. X is
+- maltose
+- sucrose
+- lactose
+- starch
+= 2
+~ Identify A and B first.
+> A is glucose, which $\mathrm{HNO_3}$ oxidises to saccharic acid. B is fructose, which is laevorotatory.
+> Sucrose is the sugar made of glucose and fructose.
+! Maltose and starch give only glucose.
+@ c2206282-11|States of matter
+100 g of an ideal gas fills 416 L at 27 °C and 1.5 bar. Find its molar mass in g/mol to the nearest integer. ($R=0.083$ L bar/(K mol))
+= 4
+~ $n=\dfrac{PV}{RT}$.
+> $n=\dfrac{1.5\times416}{0.083\times300}=25.06$ mol.
+> $M=\dfrac{100}{25.06}=3.99\approx4$ g/mol.
+! Use the value of $R$ that fits litre and bar.
+@ c2206282-12|Chemical thermodynamics
+One mole of magnesium burns in an open container at 300 K and 1 bar with $\Delta_cH^\circ=-601.70$ kJ/mol. Find the size of the change in internal energy in kJ, to the nearest integer. ($R=8.3$ J/(K mol))
+= 600
+~ $\Delta U=\Delta H-\Delta n_gRT$.
+> $\mathrm{Mg(s)+\dfrac12O_2(g)\to MgO(s)}$, so $\Delta n_g=-\dfrac12$.
+> $\Delta U=-601.70+\dfrac12(8.3)(300)\times10^{-3}=-600.46$ kJ.
+> Its size is about 600 kJ.
+! Only the gas counts in $\Delta n_g$.
+@ c2206282-13|Chemical kinetics
+A radioactive element has a half-life of 200 days. What percentage of its activity is left after 83 days, to the nearest integer? (antilog 0.125 = 1.333)
+= 75
+~ Decay is first order.
+> $\log\dfrac{A_0}A=\dfrac{0.693\times83}{200\times2.303}=0.125$.
+> $\dfrac{A_0}A=1.333$, so $\dfrac A{A_0}=0.75$.
+! 1.333 is the ratio of the first activity to that left, so turn it over.
+@ c2206282-14|Coordination compounds
+How many of these are paramagnetic: $\mathrm{[Fe(CN)_6]^{4-},\ [Fe(CN)_6]^{3-},\ [Ti(CN)_6]^{3-},\ [Ni(CN)_4]^{2-},\ [Co(CN)_6]^{3-}}$?
+= 2
+~ $\mathrm{CN^-}$ is a strong ligand, so electrons pair up where they can.
+> $\mathrm{Fe^{3+}}$ ($d^5$) has 1 unpaired electron, and $\mathrm{Ti^{3+}}$ ($d^1$) has 1.
+> $\mathrm{Fe^{2+}}$ and $\mathrm{Co^{3+}}$ ($d^6$) and $\mathrm{Ni^{2+}}$ ($d^8$, square planar) have none.
+! An odd number of $d$ electrons always makes the complex paramagnetic.
+@ c2206282-15|Coordination compounds
+Cobalt has coordination number 6 in each of $\mathrm{CoCl_3\cdot4NH_3}$, $\mathrm{CoCl_3\cdot5NH_3}$, $\mathrm{CoCl_3\cdot6NH_3}$ and $\mathrm{CoCl(NO_3)_2\cdot5NH_3}$. How many of them show cis-trans isomerism?
+= 1
+~ Write each as a complex with six ligands around cobalt.
+> $\mathrm{[Co(NH_3)_4Cl_2]Cl}$ has the form $\mathrm{MA_4B_2}$, which has cis and trans forms.
+> The others are of the forms $\mathrm{MA_5B}$ and $\mathrm{MA_6}$, which have only one arrangement.
+! Groups outside the bracket do not count as ligands.
+@ c2206282-16|Organic purification
+Burning 0.492 g of a compound of C, H and O gives 0.793 g of $\mathrm{CO_2}$ and 0.442 g of $\mathrm{H_2O}$. Find the percentage of oxygen in it, to the nearest integer.
+= 46
+~ Find carbon and hydrogen from the products. Oxygen is the rest.
+> C: $\dfrac{12}{44}\times\dfrac{0.793}{0.492}\times100=43.96\%$.
+> H: $\dfrac2{18}\times\dfrac{0.442}{0.492}\times100=9.98\%$.
+> O: $100-43.96-9.98=46.06\approx46\%$.
+! The oxygen in the products also came from the air, so it cannot be used directly.
+@ c2206282-17|Redox reactions
+A 50 mL burette is filled to the zero mark with 0.01 M $\mathrm{KMnO_4}$. It is run into 20.0 mL of acidified 0.05 M Mohr's salt solution up to the end point. What volume of $\mathrm{KMnO_4}$, in mL, is left in the burette?
+= 30
+~ One mole of $\mathrm{MnO_4^-}$ oxidises five moles of $\mathrm{Fe^{2+}}$.
+> $\mathrm{Fe^{2+}}$: $20.0\times0.05=1$ mmol, so 0.2 mmol of $\mathrm{KMnO_4}$ is needed.
+> Volume used $=\dfrac{0.2}{0.01}=20$ mL.
+> Left: $50-20=30$ mL.
+! The question asks for the volume left, not the volume used.
