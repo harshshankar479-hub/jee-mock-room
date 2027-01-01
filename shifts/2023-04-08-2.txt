@@ -1,0 +1,750 @@
+# JEE Main 2023 · 8 Apr, Shift 2
+@ m2304082-1|Complex numbers
+The sum of all $\theta$ in $(0,2\pi)$ for which $\dfrac{1+2i\sin\theta}{1-i\sin\theta}$ is purely imaginary is
+- $2\pi$
+- $3\pi$
+- $4\pi$
+- $\pi$
+= 3
+~ Multiply by the conjugate of the denominator and set the real part to zero.
+> The real part of $(1+2i\sin\theta)(1+i\sin\theta)$ is $1-2\sin^2\theta$.
+> $\sin\theta=\pm\dfrac{1}{\sqrt2}$, so $\theta=\dfrac\pi4,\dfrac{3\pi}4,\dfrac{5\pi}4,\dfrac{7\pi}4$.
+> The sum is $4\pi$.
+! Take both signs of $\sin\theta$.
+@ m2304082-2|Number theory
+The number $25^{190}-19^{190}-8^{190}+2^{190}$ is divisible by
+- both 14 and 34
+- 14 but not 34
+- 34 but not 14
+- neither 14 nor 34
+= 3
+~ Pair the terms in different ways and use $a-b\mid a^n-b^n$.
+> $25^{190}-8^{190}$ and $19^{190}-2^{190}$ are both divisible by 17. The number is even, so 34 divides it.
+> Modulo 7: $25\equiv4$, $19\equiv5$, $8\equiv1$. With $190\equiv4\pmod6$: $4^4-5^4-1+2^4\equiv4-2-1+2=3$.
+> So 7 does not divide it, and neither does 14.
+! $25-19=6$ and $8-2=6$ show divisibility by 6, not by 14.
+@ m2304082-3|Probability
+$P(X=x)=k(x+1)3^{-x}$ for $x=0,1,2,\dots$, with $k$ constant. Then $P(X\ge2)$ is
+- $\dfrac{5}{18}$
+- $\dfrac{10}{18}$
+- $\dfrac{20}{27}$
+- $\dfrac{7}{27}$
+= 4
+~ The total probability is 1. Use $\displaystyle\sum(x+1)r^x=\dfrac{1}{(1-r)^2}$.
+> With $r=\dfrac13$ the sum is $\dfrac94$, so $k=\dfrac49$.
+> $P(0)=\dfrac49$ and $P(1)=\dfrac49\times\dfrac23=\dfrac{8}{27}$.
+> $P(X\ge2)=1-\dfrac{20}{27}=\dfrac{7}{27}$.
+! $\dfrac{20}{27}$ is $P(X<2)$.
+@ m2304082-4|Sets and relations
+On $A=\{1,2,\dots,7\}$, the relation $R=\{(x,y):x+y=7\}$ is
+- symmetric only
+- transitive only
+- an equivalence relation
+- reflexive only
+= 1
+~ Test each property with the pair $(1,6)$.
+> $x+y=y+x$, so $R$ is symmetric.
+> $(1,1)$ is not in $R$, so it is not reflexive.
+> $(1,6)$ and $(6,1)$ are in $R$ but $(1,1)$ is not, so it is not transitive.
+! One counterexample is enough to reject a property.
+@ m2304082-5|Statistics
+12 observations have mean $\dfrac92$ and variance 4. Two of them had been noted as 9 and 10 in place of 7 and 14. If the correct variance is $\dfrac mn$ in lowest terms, then $m+n$ is
+- $314$
+- $315$
+- $316$
+- $317$
+= 4
+~ Correct the sum and the sum of squares.
+> Sum: $54-19+21=56$.
+> Sum of squares: $12\left(4+\dfrac{81}{4}\right)=291$, corrected to $291-181+245=355$.
+> Variance $=\dfrac{355}{12}-\left(\dfrac{56}{12}\right)^2=\dfrac{281}{36}$, so $m+n=317$.
+! The mean also changes. Use the new mean.
+@ m2304082-6|Binomial theorem
+In the expansion of $\left(2x^2+\dfrac{1}{2x}\right)^{11}$, the absolute difference of the coefficients of $x^{10}$ and $x^7$ is
+- $10^3-10$
+- $12^3-12$
+- $11^3-11$
+- $13^3-13$
+= 2
+~ The power of $x$ in $T_{r+1}$ is $22-3r$.
+> $x^{10}$: $r=4$, coefficient ${}^{11}C_4\dfrac{2^7}{2^4}=2640$.
+> $x^7$: $r=5$, coefficient ${}^{11}C_5\dfrac{2^6}{2^5}=924$.
+> Difference $=1716=12^3-12$.
+! Keep the powers of 2 from both terms.
+@ m2304082-7|Coordinate geometry
+Find the area of the quadrilateral with vertices, in order, $(1,2)$, $(5,6)$, $(7,6)$ and $(-1,-6)$.
+= 24
+~ Use the shoelace formula with the vertices in order.
+> $\sum(x_iy_{i+1}-x_{i+1}y_i)=(6-10)+(30-42)+(-42+6)+(-2+6)=-48$.
+> Area $=\dfrac12\times48=24$.
+! Do not forget the last pair, from the fourth vertex back to the first.
+@ m2304082-8|Permutations and combinations
+The number of arrangements of all letters of MATHEMATICS in which C and S are not together is $(6!)k$. Then $k$ is
+- $5670$
+- $1890$
+- $595$
+- $657$
+= 1
+~ Subtract the arrangements with C and S together from the total.
+> M, A and T each appear twice. Total $=\dfrac{11!}{8}$.
+> C and S together: $\dfrac{2\times10!}{8}$.
+> Difference $=\dfrac{9\times10!}{8}=4082400=720\times5670$.
+! C and S together can be in 2 orders.
+@ m2304082-9|Matrices and determinants
+$A=\begin{bmatrix}1&5\\\lambda&10\end{bmatrix}$, $A^{-1}=\alpha A+\beta I$ and $\alpha+\beta=-2$. Then $4\alpha^2+\beta^2+\lambda^2$ is
+- $10$
+- $12$
+- $14$
+- $19$
+= 3
+~ Use the characteristic equation of $A$.
+> $A^2-11A+dI=0$ with $d=10-5\lambda$, so $A^{-1}=\dfrac{11I-A}{d}$.
+> $\alpha+\beta=\dfrac{10}{d}=-2$, so $d=-5$ and $\lambda=3$.
+> $\alpha=\dfrac15$, $\beta=-\dfrac{11}{5}$. The value is $\dfrac{4+121}{25}+9=14$.
+! $\alpha=-\dfrac1d$. Watch the sign.
+@ m2304082-10|Limits and continuity
+$\alpha>\beta>0$ are the roots of $ax^2+bx+1=0$, and $\displaystyle\lim_{x\to\frac1\alpha}\left(\dfrac{1-\cos(x^2+bx+a)}{2(1-\alpha x)^2}\right)^{1/2}=\dfrac1k\left(\dfrac1\beta-\dfrac1\alpha\right)$. Then $k$ is
+- $\alpha$
+- $\beta$
+- $2\alpha$
+- $2\beta$
+= 3
+~ The roots of $x^2+bx+a=0$ are the reciprocals $\dfrac1\alpha,\dfrac1\beta$.
+> $x^2+bx+a=\left(x-\dfrac1\alpha\right)\left(x-\dfrac1\beta\right)$, and $1-\cos u\approx\dfrac{u^2}{2}$.
+> $(1-\alpha x)^2=\alpha^2\left(x-\dfrac1\alpha\right)^2$.
+> The limit is $\dfrac{1}{2\alpha}\left|\dfrac1\alpha-\dfrac1\beta\right|=\dfrac{1}{2\alpha}\left(\dfrac1\beta-\dfrac1\alpha\right)$, so $k=2\alpha$.
+! Take the positive root. Here $\dfrac1\beta>\dfrac1\alpha$.
+@ m2304082-11|Trigonometry
+The value of $36(4\cos^29^\circ-1)(4\cos^227^\circ-1)(4\cos^281^\circ-1)(4\cos^2243^\circ-1)$ is
+- $18$
+- $27$
+- $36$
+- $54$
+= 3
+~ $4\cos^2\theta-1=\dfrac{\sin3\theta}{\sin\theta}$.
+> The product is $\dfrac{\sin27^\circ}{\sin9^\circ}\cdot\dfrac{\sin81^\circ}{\sin27^\circ}\cdot\dfrac{\sin243^\circ}{\sin81^\circ}\cdot\dfrac{\sin729^\circ}{\sin243^\circ}$.
+> It reduces to $\dfrac{\sin729^\circ}{\sin9^\circ}=1$, since $729^\circ=720^\circ+9^\circ$.
+> So the value is 36.
+! $4\cos^2\theta-1=3-4\sin^2\theta$, which links it to $\sin3\theta$.
+@ m2304082-12|Matrices and determinants
+$S$ is the set of $\theta\in[-\pi,\pi]$ for which $x+y+\sqrt3z=0$, $-x+(\tan\theta)y+\sqrt7z=0$, $x+y+(\tan\theta)z=0$ has a non-trivial solution. Then $\dfrac{120}{\pi}\displaystyle\sum_{\theta\in S}\theta$ is
+- $10$
+- $20$
+- $30$
+- $40$
+= 2
+~ A non-trivial solution needs a zero determinant.
+> Subtracting row 1 from row 3: determinant $=(\tan\theta-\sqrt3)(\tan\theta+1)$.
+> $\tan\theta=\sqrt3$: $\theta=\dfrac\pi3,-\dfrac{2\pi}3$. $\tan\theta=-1$: $\theta=-\dfrac\pi4,\dfrac{3\pi}4$.
+> The sum is $\dfrac\pi6$, so the value is 20.
+! Each value of $\tan\theta$ gives two angles in $[-\pi,\pi]$.
+@ m2304082-13|Circles
+Tangents from the origin $O$ touch $x^2+y^2-6x+4y+8=0$ at $P$ and $Q$. The circumcircle of triangle $OPQ$ passes through $\left(\alpha,\dfrac12\right)$. A value of $\alpha$ is
+- $\dfrac52$
+- $-\dfrac12$
+- $1$
+- $\dfrac32$
+= 1
+~ The circle through $O$, $P$, $Q$ has the line from $O$ to the centre as its diameter.
+> The centre is $C(3,-2)$, and the angles at $P$ and $Q$ are right angles.
+> The circle is $x(x-3)+y(y+2)=0$.
+> At $y=\dfrac12$: $\alpha^2-3\alpha+\dfrac54=0$, so $\alpha=\dfrac12$ or $\dfrac52$.
+! There is no need to find $P$ and $Q$.
+@ m2304082-14|Sequences and series
+$a_n$ is the $n$th term of $5+8+14+23+35+50+\cdots$ and $S_n$ is the sum of its first $n$ terms. Then $S_{30}-a_{40}$ is
+- $11260$
+- $11280$
+- $11290$
+- $11310$
+= 3
+~ The differences 3, 6, 9, 12, ... form an A.P.
+> $a_n=5+\dfrac{3n(n-1)}{2}$, so $a_{40}=2345$.
+> $S_{30}=150+\dfrac32\cdot\dfrac{29\times30\times31}{3}=13635$.
+> $S_{30}-a_{40}=11290$.
+! $\displaystyle\sum n(n-1)=\dfrac{(n-1)n(n+1)}{3}$.
+@ m2304082-15|Vectors
+The vectors $(1,1,a)$, $(1,b,1)$, $(c,1,1)$ are coplanar. The vectors $(a+b,c,c)$, $(a,b+c,a)$, $(b,b,c+a)$ are also coplanar. Then $6(a+b+c)$ is
+- $0$
+- $4$
+- $6$
+- $12$
+= 4
+~ Each set of coplanar vectors gives a zero determinant.
+> First: $a+b+c-2-abc=0$.
+> Second: the determinant is $4abc$, so $abc=0$.
+> $a+b+c=2$, and the value is 12.
+! Find $abc$ from the second set before you use the first.
+@ m2304082-16|Three-dimensional geometry
+$a,b$ are integers with $|a-b|\le10$. The angle between the plane $ax+y-z=b$ and the line $x-1=a-y=z+1$ is $\cos^{-1}\dfrac13$, and the distance of $(6,-6,4)$ from the plane is $3\sqrt6$. Then $a^4+b^2$ is
+- $25$
+- $32$
+- $48$
+- $85$
+= 2
+~ For a line and a plane, the dot product gives the sine of the angle.
+> The line has direction $(1,-1,1)$ and $\sin\theta=\dfrac{2\sqrt2}{3}$.
+> $\dfrac{(a-2)^2}{3(a^2+2)}=\dfrac89$ gives $5a^2+12a+4=0$, so $a=-2$.
+> Distance: $\dfrac{|-22-b|}{\sqrt6}=3\sqrt6$ gives $b=-4$ or $-40$. $|a-b|\le10$ leaves $b=-4$.
+> $a^4+b^2=16+16=32$.
+! $a-y$ gives the direction component $-1$.
+@ m2304082-17|Logic
+The negation of $(p\wedge\sim q)\vee\sim p$ is equivalent to
+- $p\wedge\sim q$
+- $p\wedge q$
+- $p\wedge(q\wedge\sim p)$
+- $p\vee(q\vee\sim p)$
+= 2
+~ Simplify first, then negate.
+> $(p\wedge\sim q)\vee\sim p=\;\sim p\vee\sim q$.
+> Its negation is $p\wedge q$.
+! Use the distributive law: $(p\vee\sim p)\wedge(\sim q\vee\sim p)$.
+@ m2304082-18|Three-dimensional geometry
+A plane $P$ contains the line $\dfrac{x-1}{1}=\dfrac{y-2}{-3}=\dfrac{z+5}{7}$ and the point $(2,4,-3)$. The image of $(-1,3,4)$ in $P$ is $(\alpha,\beta,\gamma)$. Then $\alpha+\beta+\gamma$ is
+- $9$
+- $10$
+- $11$
+- $12$
+= 2
+~ Find the normal from the line's direction and a vector joining the two points.
+> $(1,-3,7)\times(1,2,2)=(-20,5,5)$, so the plane is $4x-y-z=7$.
+> At $(-1,3,4)$, $4x-y-z-7=-18$, and $|\vec n|^2=18$.
+> Image $=(-1,3,4)+2(4,-1,-1)=(7,1,2)$. The sum is 10.
+! The image is twice as far as the foot of the perpendicular.
+@ m2304082-19|Conic sections
+$(0,1)$, $(1,1)$ and $(1,0)$ are the midpoints of the sides of a triangle with incentre $D$. The parabola $y^2=4ax$ passes through $D$ and has focus $(\alpha+\beta\sqrt2,0)$, with $\alpha,\beta$ rational. Then $\dfrac{\alpha}{\beta^2}$ is
+- $\dfrac92$
+- $6$
+- $8$
+- $12$
+= 3
+~ Find the vertices from the midpoints. The triangle is right-angled.
+> The vertices are $(0,0)$, $(2,0)$, $(0,2)$.
+> Inradius $=\dfrac{2+2-2\sqrt2}{2}=2-\sqrt2$, so $D=(2-\sqrt2,2-\sqrt2)$.
+> $y^2=4ax$ gives $4a=2-\sqrt2$, so $a=\dfrac12-\dfrac14\sqrt2$.
+> $\dfrac{\alpha}{\beta^2}=\dfrac{1/2}{1/16}=8$.
+! The focus is $(a,0)$, not $(4a,0)$.
+@ m2304082-20|Definite integration
+$\displaystyle\int_0^{2.4}[x^2]\,dx=\alpha+\beta\sqrt2+\gamma\sqrt3+\delta\sqrt5$, where $[\,\cdot\,]$ is the greatest integer function and $\alpha,\beta,\gamma,\delta$ are integers. Find $\alpha+\beta+\gamma+\delta$.
+= 6
+~ $[x^2]$ changes at $1,\sqrt2,\sqrt3,2,\sqrt5$.
+> The integral is $(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)+4(\sqrt5-2)+5(2.4-\sqrt5)$.
+> This is $9-\sqrt2-\sqrt3-\sqrt5$.
+> The sum is $9-3=6$.
+! $2.4^2=5.76$, so the last value is 5.
+@ m2304082-21|Area under curves
+$A$ is the area enclosed by $x+y=2$, $y=0$, $x=0$ and $f(x)=\min\left\{x^2+\dfrac34,\,1+[x]\right\}$, where $[\,\cdot\,]$ is the greatest integer function. Find $12A$.
+= 17
+~ In each interval, take the lowest of the upper curves.
+> $0\le x\le\dfrac12$: $x^2+\dfrac34\le1$. Area $=\dfrac1{24}+\dfrac38=\dfrac{5}{12}$.
+> $\dfrac12\le x\le1$: $f=1$. Area $=\dfrac12$.
+> $1\le x\le2$: the line $y=2-x$ is below $f$. Area $=\dfrac12$.
+> $A=\dfrac{17}{12}$, so $12A=17$.
+! After $x=1$ the line, not $f$, is the boundary.
+@ m2304082-22|Quadratic equations
+$[x]$ is the greatest integer not more than $x$. $m$ is the number of real roots of $x^2-12x+[x]+31=0$ and $n$ is the number of real roots of $x^2-5|x+2|-4=0$. Find $m^2+mn+n^2$.
+= 9
+~ Write $[x]=x-\{x\}$ in the first equation, and split the modulus in the second.
+> $x^2-11x+31=\{x\}<1$ gives $5<x<6$, so $[x]=5$.
+> Then $x^2-12x+36=0$ gives $x=6$, which is not in the interval. $m=0$.
+> For $x\ge-2$: $x^2-5x-14=0$ gives $7,-2$. For $x<-2$: $x^2+5x+6=0$ gives $-3$. $n=3$.
+> The value is 9.
+! Check every root against its interval.
+@ m2304082-23|Permutations and combinations
+Let $R=\{a,b,c,d,e\}$ and $S=\{1,2,3,4\}$. The number of onto functions $f:R\to S$ with $f(a)\ne1$ is
+- $240$
+- $180$
+- $204$
+- $216$
+= 2
+~ Count all onto functions. By symmetry, $f(a)$ takes each value equally often.
+> Onto functions: one pair of elements shares an image, so ${}^5C_2\times4!=240$.
+> $f(a)=1$ in $\dfrac14$ of them: 60.
+> $240-60=180$.
+! Do not count only the functions in which $a$ alone goes to 1. Another element may also go to 1.
+@ m2304082-24|Differentiation
+$k$ and $m$ are positive. $f(x)=3x^2+k\sqrt{x+1}$ for $0<x<1$ and $f(x)=mx^2+k^2$ for $x\ge1$. If $f$ is differentiable for all $x>0$, find $\dfrac{8f'(8)}{f'\left(\frac18\right)}$.
+= 309
+~ Match the values and the slopes at $x=1$.
+> $3+k\sqrt2=m+k^2$ and $6+\dfrac{k}{2\sqrt2}=2m$.
+> Eliminating $m$: $k=\sqrt2-\dfrac{1}{4\sqrt2}=\dfrac{7}{4\sqrt2}$, and $m=\dfrac{103}{32}$.
+> $f'(8)=16m=\dfrac{103}{2}$.
+> $f'\left(\dfrac18\right)=\dfrac34+\dfrac{k\sqrt2}{3}=\dfrac34+\dfrac7{12}=\dfrac43$.
+> The value is $\dfrac{412}{4/3}=309$.
+! Use the first formula at $\dfrac18$ and the second at 8.
+@ m2304082-25|Differential equations
+$x=x(y)$ satisfies $(\ln\cos y)^2\cos y\,dx-(1+3x\ln\cos y)\sin y\,dy=0$ for $0<y<\dfrac\pi2$, and $x\left(\dfrac\pi3\right)=\dfrac{1}{2\ln2}$. If $x\left(\dfrac\pi6\right)=\dfrac{1}{\ln m-\ln n}$ with $m,n$ coprime, find $mn$.
+= 12
+~ Put $u=\ln\cos y$, so $du=-\tan y\,dy$.
+> The equation becomes $\dfrac{dx}{du}+\dfrac{3x}{u}=-\dfrac{1}{u^2}$.
+> $xu^3=-\dfrac{u^2}{2}+C$. The condition gives $C=0$, so $x=-\dfrac{1}{2u}$.
+> At $y=\dfrac\pi6$: $2u=\ln\dfrac34$, so $x=\dfrac{1}{\ln4-\ln3}$ and $mn=12$.
+! $\ln\cos y$ is negative, so $x$ is positive.
+@ m2304082-26|Functions
+The domain of $f(x)=\ln\left(\dfrac{6x^2+5x+1}{2x-1}\right)+\cos^{-1}\left(\dfrac{2x^2-3x+4}{3x-5}\right)$ is $(\alpha,\beta)\cup(\gamma,\delta]$. Find $18(\alpha^2+\beta^2+\gamma^2+\delta^2)$.
+= 20
+~ Find the set for each part, then take the common part.
+> $\dfrac{(3x+1)(2x+1)}{2x-1}>0$ gives $\left(-\dfrac12,-\dfrac13\right)\cup\left(\dfrac12,\infty\right)$.
+> $2x^2-3x+4$ is always positive. $2x^2-3x+4\le|3x-5|$ gives $2x^2\le1$, as the other case has no solution.
+> Domain: $\left(-\dfrac12,-\dfrac13\right)\cup\left(\dfrac12,\dfrac{1}{\sqrt2}\right]$.
+> $18\left(\dfrac14+\dfrac19+\dfrac14+\dfrac12\right)=20$.
+! For $3x-5>0$ the condition is $2x^2-6x+9\le0$, which never holds.
+@ m2304082-27|Three-dimensional geometry
+$P_1$ is the plane $3x-y-7z=11$ and $P_2$ passes through $(2,-1,0)$, $(2,0,-1)$ and $(5,1,1)$. The foot of the perpendicular from $(7,4,-1)$ on their line of intersection is $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+\gamma$.
+= 11
+~ Find $P_2$, then the line, then the foot.
+> $P_2$: $x-y-z=3$.
+> Direction of the line: $(3,2,1)$. A point on it is $(4,1,0)$.
+> $(3,3,-1)\cdot(3,2,1)=14$ and $|(3,2,1)|^2=14$, so the parameter is 1.
+> Foot $=(7,3,1)$ and the sum is 11.
+! Check the foot in both plane equations.
+@ m2304082-28|Conic sections
+$P$ and $Q$ are points on the parabola with focus $(3,0)$ and directrix $x=-3$, and their ordinates are in the ratio $3:1$. The tangents at $P$ and $Q$ meet at $R$. The locus of $R$ is
+- $y^2=16x$
+- $y^2=4x$
+- $y^2=8x$
+- $x^2=4y$
+= 1
+~ Use parameters $t_1=3t$ and $t_2=t$ on $y^2=12x$.
+> The tangents meet at $(at_1t_2,\,a(t_1+t_2))$ with $a=3$.
+> $x=9t^2$ and $y=12t$.
+> $y^2=144t^2=16x$.
+! The ordinate is $2at$, so the parameters are in the same ratio as the ordinates.
+@ m2304082-29|Sequences and series
+$0<z<y<x$, $\dfrac1x,\dfrac1y,\dfrac1z$ are in A.P., $x,\sqrt2y,z$ are in G.P. and $xy+yz+zx=\dfrac{3}{\sqrt2}xyz$. Find $3(x+y+z)^2$.
+= 150
+~ Write $x+z$ and $xz$ in terms of $y$.
+> $xz=2y^2$ and $\dfrac2y=\dfrac{x+z}{xz}$, so $x+z=4y$.
+> $xy+yz+zx=4y^2+2y^2=6y^2$ and $\dfrac{3}{\sqrt2}xyz=3\sqrt2y^3$, so $y=\sqrt2$.
+> $x+y+z=5\sqrt2$, and $3\times50=150$.
+! The square of the middle term $\sqrt2y$ is $2y^2$.
+@ p2304082-1|Mechanical properties of fluids
+A hydraulic lift raises vehicles of mass up to 5000 kg. The load piston has an area of 250 cm². The greatest pressure that the small piston must bear is ($g=10$ m/s²)
+- $20\times10^6$ Pa
+- $2\times10^5$ Pa
+- $200\times10^6$ Pa
+- $2\times10^6$ Pa
+= 4
+~ By Pascal's law the pressure is the same at both pistons.
+> $P=\dfrac{5000\times10}{250\times10^{-4}}=2\times10^6$ Pa.
+! $1$ cm² $=10^{-4}$ m².
+@ p2304082-2|Electromagnetic induction
+An emf of 0.08 V is induced in a metal rod 10 cm long that moves at right angles to its length and to a field of 0.4 T. The speed of the rod is
+- 20 m/s
+- 2 m/s
+- 0.5 m/s
+- 3.2 m/s
+= 2
+~ Motional emf is $Blv$.
+> $v=\dfrac{0.08}{0.4\times0.10}=2$ m/s.
+! Change the length to metres.
+@ p2304082-3|Dual nature of matter
+Which statements about the photoelectric effect are correct?
+A. The photocurrent is proportional to the intensity of light.
+B. The maximum kinetic energy depends on the intensity.
+C. The maximum kinetic energy depends on the frequency.
+D. Emission needs a minimum threshold intensity.
+E. The maximum kinetic energy does not depend on the frequency.
+- A and B only
+- B and C only
+- A and C only
+- A and E only
+= 3
+~ Intensity decides how many photons arrive. Frequency decides the energy of each.
+> More photons give more electrons, so A is correct.
+> $K_{max}=h\nu-\phi$, so C is correct and B and E are wrong.
+> The threshold is a frequency, not an intensity, so D is wrong.
+! Keep number of photons and energy of a photon separate.
+@ p2304082-4|Laws of motion
+A 0.1 kg bullet moving at 400 m/s hits and sticks in a 3.9 kg block at rest on a rough floor. The block slides 20 m and stops. The coefficient of friction is ($g=10$ m/s²)
+- 0.25
+- 0.50
+- 0.65
+- 0.90
+= 1
+~ Use momentum for the collision and energy for the slide.
+> $v=\dfrac{0.1\times400}{4}=10$ m/s.
+> $v^2=2\mu gs$, so $\mu=\dfrac{100}{2\times10\times20}=0.25$.
+! Kinetic energy is not conserved in the collision.
+@ p2304082-5|Gravitation
+$g$ is the acceleration due to gravity at the surface of the earth, of radius $R$. At a height $h$ much smaller than $R$ it is
+- $g\left(1-\dfrac{h^2}{2R^2}\right)$
+- $g\left(1-\dfrac{2h}{R}\right)$
+- $g\left(1-\dfrac{h}{2R}\right)$
+- $g\left(1-\dfrac{2h^2}{R^2}\right)$
+= 2
+~ Expand $g\left(1+\dfrac hR\right)^{-2}$ for small $\dfrac hR$.
+> $(1+x)^{-2}\approx1-2x$.
+> So $g'\approx g\left(1-\dfrac{2h}{R}\right)$.
+! At a depth $d$ the formula is $g\left(1-\dfrac dR\right)$, without the 2.
+@ p2304082-6|Electromagnetic waves
+High-energy electrons hit a metal target. The waves given out are
+- X-rays
+- infrared rays
+- microwaves
+- radio waves
+= 1
+~ Fast electrons that stop suddenly lose energy as high-energy photons.
+> This is how an X-ray tube works.
+! Infrared comes from hot bodies and radio waves from currents in antennas.
+@ p2304082-7|Magnetism and matter
+Assertion (A): Electromagnets are made of soft iron.
+Reason (R): Soft iron has high permeability and low retentivity.
+- A is false but R is true
+- Both are true and R explains A
+- A is true but R is false
+- Both are true, but R does not explain A
+= 2
+~ An electromagnet must be strong when the current is on and lose its magnetism when it is off.
+> High permeability gives a strong field.
+> Low retentivity means it loses the magnetism quickly.
+! Permanent magnets need the opposite: high retentivity and high coercivity.
+@ p2304082-8|Electrostatics
+The potential at a point P due to a point charge of $5\times10^{-9}$ C is 50 V. The distance of P from the charge is ($k=9\times10^9$)
+- 90 cm
+- 70 cm
+- 60 cm
+- 50 cm
+= 1
+~ $V=\dfrac{kq}{r}$.
+> $r=\dfrac{9\times10^9\times5\times10^{-9}}{50}=0.9$ m.
+! Potential varies as $\dfrac1r$, not $\dfrac{1}{r^2}$.
+@ p2304082-9|Gravitation
+A satellite in a circular orbit has angular momentum $L$. Its distance from the centre of the earth is increased by eight times its initial value. The new angular momentum is
+- $3L$
+- $4L$
+- $8L$
+- $9L$
+= 1
+~ For a circular orbit $L=m\sqrt{GMr}$.
+> Increased by eight times the value means $r'=r+8r=9r$.
+> $L'=\sqrt9L=3L$.
+! Increased by eight times gives $9r$, not $8r$.
+@ p2304082-10|Kinetic theory
+At what temperature is the average kinetic energy of oxygen molecules twice its value at 27 °C?
+- 327 °C
+- 627 °C
+- 927 °C
+- 1227 °C
+= 1
+~ Average kinetic energy is proportional to the absolute temperature.
+> $T=2\times300=600$ K.
+> $600-273=327$ °C.
+! Doubling 27 °C to 54 °C is wrong. Use kelvin.
+@ p2304082-11|Motion in a plane
+The path of a projectile is $y=x-\dfrac{x^2}{20}$, in metres. Its maximum height is
+- 5 m
+- $10\sqrt2$ m
+- 10 m
+- 200 m
+= 1
+~ At the top, $\dfrac{dy}{dx}=0$.
+> $1-\dfrac{x}{10}=0$ gives $x=10$ m.
+> $y=10-5=5$ m.
+! 10 m is the horizontal distance to the top, not the height.
+@ p2304082-12|Wave optics
+In a double slit experiment the fringe width is 2 mm with light of 400 nm. With light of 600 nm it is
+- 2 mm
+- 3 mm
+- 4 mm
+- 1.33 mm
+= 2
+~ $\beta=\dfrac{\lambda D}{d}$, so $\beta\propto\lambda$.
+> $\beta=2\times\dfrac{600}{400}=3$ mm.
+! The slits and screen do not change, so only $\lambda$ matters.
+@ p2304082-13|Units and dimensions
+Match each quantity with its dimensions.
+A. Torque, B. Stress, C. Pressure gradient, D. Coefficient of viscosity
+I. $[ML^{-2}T^{-2}]$, II. $[ML^2T^{-2}]$, III. $[ML^{-1}T^{-1}]$, IV. $[ML^{-1}T^{-2}]$
+- A-II, B-I, C-IV, D-III
+- A-II, B-IV, C-I, D-III
+- A-IV, B-II, C-III, D-I
+- A-III, B-IV, C-I, D-II
+= 2
+~ Start from force, $[MLT^{-2}]$.
+> Torque = force × length: $[ML^2T^{-2}]$. Stress = force ÷ area: $[ML^{-1}T^{-2}]$.
+> Pressure gradient = pressure ÷ length: $[ML^{-2}T^{-2}]$.
+> Viscosity = stress ÷ velocity gradient: $[ML^{-1}T^{-1}]$.
+! A gradient has one more power of length in the denominator.
+@ p2304082-14|Atoms and nuclei
+A radioactive sample falls to $\dfrac18$ of its amount in 3 days. If $8\times10^{-3}$ kg is left after 5 days, the initial amount was
+- 32 g
+- 40 g
+- 256 g
+- 64 g
+= 3
+~ $\dfrac18=\left(\dfrac12\right)^3$, which gives the half-life.
+> Three half-lives take 3 days, so the half-life is 1 day.
+> After 5 days $\dfrac{1}{32}$ is left: $8\times32=256$ g.
+! Multiply by $2^5$, not by 5.
+@ p2304082-15|Electromagnetic waves
+The power radiated by a linear antenna of length $l$ at wavelength $\lambda$ is proportional to
+- $\dfrac l\lambda$
+- $\dfrac{l}{\lambda^2}$
+- $\left(\dfrac l\lambda\right)^2$
+- $\dfrac{l^2}{\lambda}$
+= 3
+~ This is a standard result for a linear antenna.
+> Power $\propto\left(\dfrac l\lambda\right)^2$.
+> So short wavelengths are radiated better, which is one reason for modulation.
+! Halving the wavelength gives four times the power, not twice.
+@ p2304082-16|Thermodynamics
+A Carnot engine works between 27 °C and 127 °C and does 2 kJ of work. The heat it gives to the sink is
+- 4 kJ
+- 8 kJ
+- 6 kJ
+- 12 kJ
+= 3
+~ Find the efficiency from the kelvin temperatures.
+> $\eta=1-\dfrac{300}{400}=\dfrac14$.
+> Heat taken in $=\dfrac{2}{1/4}=8$ kJ. Heat rejected $=8-2=6$ kJ.
+! 8 kJ is the heat taken in, not the heat rejected.
+@ p2304082-17|Current electricity
+Copper has $8\times10^{28}$ free electrons per m³. A copper wire of cross-section $2\times10^{-6}$ m² carries 3.2 A. The drift speed is $x\times10^{-6}$ m/s. Find $x$.
+= 125
+~ $I=neAv_d$.
+> $v_d=\dfrac{3.2}{8\times10^{28}\times1.6\times10^{-19}\times2\times10^{-6}}=1.25\times10^{-4}$ m/s.
+> This is $125\times10^{-6}$ m/s.
+! Write the answer in the power of ten that is asked.
+@ p2304082-18|Ray optics
+Media of refractive index 1.0 and 1.5 are separated by a spherical surface of radius 30 cm, with its centre of curvature in the denser medium. A point object is in the rarer medium on the axis, 15 cm from the pole. Find the distance of the image from the pole, in cm.
+= 30
+~ Use $\dfrac{\mu_2}{v}-\dfrac{\mu_1}{u}=\dfrac{\mu_2-\mu_1}{R}$.
+> $u=-15$ cm and $R=+30$ cm.
+> $\dfrac{1.5}{v}+\dfrac1{15}=\dfrac{0.5}{30}$ gives $\dfrac{1.5}{v}=-\dfrac{1}{20}$.
+> $v=-30$ cm, so a virtual image is 30 cm from the pole.
+! $u$ is negative. Forgetting this changes the answer.
+@ p2304082-19|Waves and sound
+A guitar string 90 cm long has a fundamental frequency of 120 Hz. What length, in cm, gives 180 Hz at the same tension?
+= 60
+~ $f=\dfrac{v}{2L}$, so $fL$ is constant.
+> $L=\dfrac{120\times90}{180}=60$ cm.
+! A higher frequency needs a shorter string.
+@ p2304082-20|Work, energy and power
+A 5 kg body has momentum 10 kg m/s. A force of 2 N acts along its motion for 5 s. Find the increase in kinetic energy, in J.
+= 30
+~ Find the new momentum, then use $K=\dfrac{p^2}{2m}$.
+> New momentum $=10+2\times5=20$ kg m/s.
+> Increase $=\dfrac{400-100}{10}=30$ J.
+! Do not square the change in momentum. Take the difference of squares.
+@ p2304082-21|Atoms and nuclei
+The ratio of the wavelengths of the $\mathrm{H_\alpha}$ and $\mathrm{H_\beta}$ lines of the Balmer series is $\dfrac{x}{20}$. Find $x$.
+= 27
+~ $\dfrac1\lambda=R\left(\dfrac14-\dfrac{1}{n^2}\right)$ with $n=3$ for $\mathrm{H_\alpha}$ and $n=4$ for $\mathrm{H_\beta}$.
+> $\lambda_\alpha=\dfrac{36}{5R}$ and $\lambda_\beta=\dfrac{16}{3R}$.
+> Ratio $=\dfrac{36\times3}{5\times16}=\dfrac{27}{20}$.
+! $\mathrm{H_\alpha}$ has the longer wavelength, so the ratio is more than 1.
+@ p2304082-22|Thermal properties
+A steel rod of length 1 m and area $10^{-4}$ m² is heated from 0 °C to 200 °C and cannot expand or bend. The compressive force in it is $x\times10^4$ N. Find $x$. ($Y=2\times10^{11}$ N/m², $\alpha=10^{-5}$ per K)
+= 4
+~ Force $=YA\alpha\Delta T$.
+> $F=2\times10^{11}\times10^{-4}\times10^{-5}\times200=4\times10^4$ N.
+! The length does not matter.
+@ p2304082-23|Moving charges and magnetism
+The field at the centre of a circular coil of radius $R$ and the field on its axis at a distance $R$ from the centre are in the ratio $\sqrt x:1$. Find $x$.
+= 8
+~ On the axis $B=\dfrac{\mu_0IR^2}{2(R^2+z^2)^{3/2}}$.
+> At $z=R$: $B=\dfrac{\mu_0I}{2R}\cdot\dfrac{1}{2^{3/2}}$.
+> Ratio $=2\sqrt2=\sqrt8$.
+! The power is $\dfrac32$, not 1 or 2.
+@ p2304082-24|Capacitors
+A 600 pF capacitor is charged by a 200 V supply, disconnected, and joined to an uncharged 600 pF capacitor. Find the energy lost, in μJ.
+= 6
+~ The charge is shared equally, so the voltage halves.
+> Initial energy $=\dfrac12\times600\times10^{-12}\times200^2=12$ μJ.
+> Final energy $=\dfrac12\times1200\times10^{-12}\times100^2=6$ μJ.
+> Loss $=6$ μJ.
+! Charge is conserved here, not energy.
+@ p2304082-25|Alternating current
+Find the quality factor of a series circuit with $R=100$ Ω, $L=1$ H and $C=6.25$ μF.
+= 4
+~ $Q=\dfrac1R\sqrt{\dfrac LC}$.
+> $\sqrt{\dfrac{1}{6.25\times10^{-6}}}=400$.
+> $Q=\dfrac{400}{100}=4$.
+! $L$ is in the numerator under the root.
+@ c2304082-1|Coordination compounds
+Match each complex with its number of unpaired electrons.
+A. $\mathrm{[Cr(CN)_6]^{3-}}$, B. $\mathrm{[Fe(H_2O)_6]^{2+}}$, C. $\mathrm{[Co(NH_3)_6]^{3+}}$, D. $\mathrm{[Ni(NH_3)_6]^{2+}}$
+I. 0, II. 3, III. 2, IV. 4
+- A-II, B-IV, C-I, D-III
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-IV, D-III
+- A-IV, B-III, C-II, D-I
+= 1
+~ Find the d count, then see if the ligand pairs the electrons.
+> $\mathrm{Cr^{3+}}$, $d^3$: 3. $\mathrm{Fe^{2+}}$, high spin $d^6$ with water: 4.
+> $\mathrm{Co^{3+}}$, low spin $d^6$ with ammonia: 0. $\mathrm{Ni^{2+}}$, $d^8$: 2.
+! $\mathrm{Fe^{2+}}$ and $\mathrm{Co^{3+}}$ are both $d^6$, but their spins differ.
+@ c2304082-2|Alcohols, phenols and ethers
+X is heated with phthalic anhydride and conc. $\mathrm{H_2SO_4}$ to give Y, an acid-base indicator. X and Y are
+- toluidine and phenolphthalein
+- carbolic acid and phenolphthalein
+- salicylaldehyde and phenolphthalein
+- anisole and methyl orange
+= 2
+~ Two molecules of phenol condense with one of phthalic anhydride.
+> Carbolic acid is the common name of phenol.
+> The product is phenolphthalein, which is pink in base.
+! Methyl orange is an azo dye made from a diazonium salt.
+@ c2304082-3|Redox reactions
+Statement I: In redox titrations, the indicators used respond to a change in pH.
+Statement II: In acid-base titrations, the indicators used respond to a change in oxidation potential.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ The two descriptions have been exchanged.
+> Redox indicators change colour at a certain potential.
+> Acid-base indicators change colour over a certain pH range.
+! Read which titration each statement names.
+@ c2304082-4|Biomolecules
+Match the amino acids with their one-letter codes.
+A. Glutamic acid, B. Glutamine, C. Tyrosine, D. Tryptophan
+I. Q, II. W, III. E, IV. Y
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-IV, D-III
+- A-IV, B-III, C-I, D-II
+= 1
+~ These four codes do not start with the first letter of the name.
+> Glutamic acid E, glutamine Q.
+> Tyrosine Y, tryptophan W.
+! G is glycine and T is threonine.
+@ c2304082-5|Aldehydes and ketones
+Arrange in decreasing order of acidity:
+A. $\mathrm{CH_3COOH}$, B. $\mathrm{F_3C-COOH}$, C. $\mathrm{ClCH_2-COOH}$, D. $\mathrm{FCH_2-COOH}$, E. $\mathrm{BrCH_2-COOH}$
+- E > D > B > A > C
+- B > C > D > E > A
+- D > B > A > E > C
+- B > D > C > E > A
+= 4
+~ Electron-withdrawing groups make the acid stronger by the −I effect.
+> Three fluorine atoms have the largest effect, so B is first.
+> With one halogen the order is F > Cl > Br.
+> Acetic acid has no such group, so it is last.
+! The −I effect follows electronegativity, not size.
+@ c2304082-6|Mole concept
+Which numbers have the same number of significant figures?
+A. 0.00253, B. 1.0003, C. 15.0, D. 163
+- B and C only
+- C and D only
+- A, B and C only
+- A, C and D only
+= 4
+~ Zeros before the first non-zero digit do not count. Zeros after the decimal point at the end do.
+> A: 3. B: 5. C: 3. D: 3.
+! The zero in 15.0 is significant.
+@ c2304082-7|States of matter
+The correct increasing order of the van der Waals constant $a$ for A. Ar, B. $\mathrm{CH_4}$, C. $\mathrm{H_2O}$, D. $\mathrm{C_6H_6}$ is
+- A, B, C, D
+- D, C, B, A
+- B, C, D, A
+- C, D, B, A
+= 1
+~ $a$ measures the attraction between molecules.
+> Ar and $\mathrm{CH_4}$ have only weak dispersion forces, with methane a little stronger.
+> Water has hydrogen bonds. Benzene is a large molecule with strong dispersion forces and the largest $a$.
+! Hydrogen bonding does not always win. Size matters too.
+@ c2304082-8|p-block elements
+Which reaction is NOT part of the breakdown of ozone in the stratosphere?
+- $\mathrm{CF_2Cl_2\xrightarrow{uv}\dot{C}l+\dot{C}F_2Cl}$
+- $\mathrm{\dot{C}l+O_3\rightarrow Cl\dot{O}+O_2}$
+- $\mathrm{Cl\dot{O}+O\rightarrow\dot{C}l+O_2}$
+- $\mathrm{2Cl\dot{O}\rightarrow ClO_2+\dot{C}l}$
+= 4
+~ The chlorine radical is used in one step and formed again in the next.
+> UV light breaks a CFC to give $\mathrm{\dot{C}l}$.
+> It reacts with ozone, and ClO then reacts with atomic oxygen to give $\mathrm{\dot{C}l}$ back.
+> A step that forms $\mathrm{ClO_2}$ is not in this cycle.
+! One chlorine atom destroys many ozone molecules because it is regenerated.
+@ c2304082-9|Biomolecules
+Which statements about antagonist drugs are true?
+A. They bind to the receptor site.
+B. They move inside the cell to act.
+C. They inhibit the natural communication of the body.
+D. They mimic the natural messenger.
+- A and B only
+- A, C and D only
+- B only
+- A and C only
+= 4
+~ An antagonist blocks a receptor. An agonist switches it on.
+> It binds to the receptor site, so A is true.
+> This stops the natural message, so C is true.
+> D describes an agonist, and B is not how these drugs work.
+! Mimicking the messenger is the work of an agonist.
+@ c2304082-10|Periodic properties
+In the decomposition of $\mathrm{H_2O_2}$, which of these acts as a stabiliser?
+- Urea
+- Alkali
+- Glass
+- Dust
+= 1
+~ The other three speed up the decomposition.
+> Traces of alkali, metal surfaces, dust and rough glass all help it to decompose.
+> Urea is added to slow it down.
+! This is why $\mathrm{H_2O_2}$ is kept in wax-lined or plastic bottles in the dark.
+@ c2304082-11|Chemical bonding
+How many of these have exactly one lone pair on xenon: $\mathrm{XeF_5^+}$, $\mathrm{XeO_3}$, $\mathrm{XeO_2F_2}$, $\mathrm{XeF_5^-}$, $\mathrm{XeO_3F_2}$, $\mathrm{XeOF_4}$, $\mathrm{XeF_4}$?
+= 4
+~ Xenon has 8 valence electrons. Each F uses 1 and each O uses 2.
+> $\mathrm{XeF_5^+}$: $7-5=2$, one pair. $\mathrm{XeO_3}$: $8-6=2$, one. $\mathrm{XeO_2F_2}$: $8-6=2$, one. $\mathrm{XeOF_4}$: $8-6=2$, one.
+> $\mathrm{XeF_5^-}$: $9-5=4$, two. $\mathrm{XeF_4}$: two. $\mathrm{XeO_3F_2}$: none.
+> So the number is 4.
+! Adjust the electron count for the charge on an ion.
+@ c2304082-12|Coordination compounds
+The spin-only magnetic moment of $\mathrm{[Mn(SCN)_6]^{x-}}$ is 5.92 B.M. Find $x$.
+= 4
+~ 5.92 B.M. means 5 unpaired electrons.
+> $\sqrt{5\times7}=5.92$, so manganese is $3d^5$, which is $\mathrm{Mn^{2+}}$.
+> Charge $=+2-6=-4$, so $x=4$.
+! $\mathrm{SCN^-}$ carries one negative charge.
+@ c2304082-13|Equilibrium
+$K_{sp}$ of $\mathrm{BaSO_4}$ is $1\times10^{-10}$. Its solubility in 0.1 M $\mathrm{K_2SO_4}$ is $x\times10^{-9}$ g/L. Find $x$. (Molar mass of $\mathrm{BaSO_4}=233$)
+= 233
+~ The common sulphate ion lowers the solubility.
+> $[\mathrm{Ba^{2+}}]=\dfrac{10^{-10}}{0.1}=10^{-9}$ mol/L.
+> In g/L this is $233\times10^{-9}$.
+! Change mol/L to g/L at the end.
+@ c2304082-14|Solutions
+Solvents X and Y have the same molar mass. Their boiling points (in K) are in the ratio $2:1$ and their enthalpies of vaporisation in the ratio $1:2$. The boiling point elevation constant of X is $m$ times that of Y. Find $m$.
+= 8
+~ $K_b=\dfrac{RT_b^2M}{1000\,\Delta_{vap}H}$.
+> $\dfrac{K_b(X)}{K_b(Y)}=\dfrac{2^2}{1/2}=8$.
+! The boiling point is squared.
+@ c2304082-15|Chemical thermodynamics
+For $\mathrm{C_2H_4(g)+3O_2(g)\rightarrow2CO_2(g)+2H_2O(l)}$, a bomb calorimeter shows 1406 kJ/mol of heat released at 300 K. The value of $T\Delta S$ needed for equilibrium is $-x$ kJ. Find $x$ to the nearest integer. ($R=8.3$ J K⁻¹ mol⁻¹)
+= 1411
+~ A bomb calorimeter gives $\Delta U$. At equilibrium $\Delta G=0$, so $T\Delta S=\Delta H$.
+> $\Delta n_g=2-4=-2$.
+> $\Delta H=-1406+(-2)(8.3\times10^{-3})(300)=-1410.98$ kJ.
+> $T\Delta S\approx-1411$ kJ.
+! Do not use $\Delta U$ in place of $\Delta H$. Water is a liquid, so leave it out of $\Delta n_g$.
+@ c2304082-16|Atomic structure
+How many of the orbitals 7s, 7p, 6s, 8p and 8d have 5 radial nodes?
+= 3
+~ Number of radial nodes $=n-l-1$.
+> 7s: 6. 7p: 5. 6s: 5. 8p: 6. 8d: 5.
+> So 3 of them have 5 radial nodes.
+! $n-1$ is the total number of nodes, not the radial number.
+@ c2304082-17|Redox reactions
+Find the sum of the oxidation states of the metals in $\mathrm{Fe(CO)_5}$, $\mathrm{VO_2^+}$ and $\mathrm{WO_3}$.
+= 11
+~ CO is neutral and O is $-2$.
+> Fe: 0. V: $x-4=+1$, so $+5$. W: $+6$.
+> Sum $=11$.
+! $\mathrm{VO_2^+}$ and $\mathrm{VO^{2+}}$ are different ions, with V at +5 and +4.
+@ c2304082-18|Chemical bonding
+Find the ratio of the number of σ bonds to the number of π bonds in pyrophosphoric acid, $\mathrm{H_4P_2O_7}$.
+= 6
+~ Draw $\mathrm{(HO)_2P(O)-O-P(O)(OH)_2}$ and count.
+> σ bonds: 4 O–H, 4 P–OH, 2 in P–O–P and 2 in P=O, which make 12.
+> π bonds: 2.
+> Ratio $=6$.
+! Each double bond also has one σ bond.
+@ c2304082-19|Solutions
+The coagulating values of $\mathrm{AlCl_3}$ and NaCl for an $\mathrm{As_2S_3}$ sol are 0.09 and 50.04. The coagulating power of $\mathrm{AlCl_3}$ is $x$ times that of NaCl. Find $x$.
+= 556
+~ Coagulating power is the reciprocal of the coagulating value.
+> $x=\dfrac{50.04}{0.09}=556$.
+! A smaller coagulating value means a stronger coagulating agent.
