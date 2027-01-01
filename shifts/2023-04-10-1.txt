@@ -1,0 +1,656 @@
+# JEE Main 2023 · 10 Apr, Shift 1
+@ m2304101-1|Vectors
+An arc $PQ$ of a circle with centre $O$ subtends a right angle at $O$, and $R$ is its midpoint. Let $\vec{OP}=\vec u$, $\vec{OR}=\vec v$ and $\vec{OQ}=\alpha\vec u+\beta\vec v$. The quadratic equation with roots $\alpha$ and $\beta^2$ is:
+- $3x^2-2x-1=0$
+- $3x^2+2x-1=0$
+- $x^2-x-2=0$
+- $x^2+x-2=0$
+= 3
+~ Place $O$ at the origin with $P$ and $Q$ on the axes.
+> Take $\vec u=(1,0)$, $\vec{OQ}=(0,1)$ and $\vec v=\left(\dfrac1{\sqrt2},\dfrac1{\sqrt2}\right)$.
+> $(0,1)=\sqrt2\,\vec v-\vec u$, so $\alpha=-1$ and $\beta=\sqrt2$.
+> Roots $-1$ and $2$: $x^2-x-2=0$.
+! The second root is $\beta^2=2$, not $\beta$.
+@ m2304101-2|Application of derivatives
+Equal squares are cut from the corners of a square tin sheet of side $30$ cm, and the sides are folded up to make an open box. When the volume is greatest, the surface area of the box in cm² is:
+- $800$
+- $1025$
+- $900$
+- $675$
+= 1
+~ Write the volume in terms of the cut $x$ and find its maximum.
+> $V=x(30-2x)^2$, and $V'=(30-2x)(30-6x)=0$ gives $x=5$.
+> Area of the box is the sheet minus four squares: $900-4\times25=800$ cm².
+! $x=15$ also makes $V'=0$, but then the volume is zero.
+@ m2304101-3|Vectors
+The position vectors of $P,A,B,C$ are $-\hat i-2\hat j+3\hat k$, $-2\hat i+\hat j-3\hat k$, $2\hat i+4\hat j-2\hat k$ and $-4\hat i+2\hat j-\hat k$. $O$ is the origin. The length of the projection of $\vec{OP}$ on a vector perpendicular to both $\vec{AB}$ and $\vec{AC}$ is:
+- $\dfrac{10}3$
+- $\dfrac83$
+- $\dfrac73$
+- $3$
+= 4
+~ The required direction is $\vec{AB}\times\vec{AC}$.
+> $\vec{AB}=(4,3,1)$ and $\vec{AC}=(-2,1,2)$.
+> Their cross product is $(5,-10,10)$, along $\dfrac13(1,-2,2)$.
+> Projection $=\dfrac{-1+4+6}3=3$.
+! Divide by the length of the normal, which is 3 for $(1,-2,2)$.
+@ m2304101-4|Three-dimensional geometry
+Two vertices of a triangle are $(2,4,6)$ and $(0,-2,-5)$, and its centroid is $(2,1,-1)$. The image of the third vertex in the plane $x+2y+4z=11$ is $(\alpha,\beta,\gamma)$. Then $\alpha\beta+\beta\gamma+\gamma\alpha$ is:
+- $76$
+- $74$
+- $70$
+- $72$
+= 2
+~ Get the third vertex from the centroid, then reflect it.
+> Third vertex: $(6-2,\,3-2,\,-3-1)=(4,1,-4)$.
+> Plane expression: $4+2-16-11=-21$, and $1+4+16=21$.
+> Image $=(4,1,-4)+2(1,2,4)=(6,5,4)$.
+> $30+20+24=74$.
+! The image needs twice the step to the plane. One step gives only the foot.
+@ m2304101-5|Three-dimensional geometry
+The shortest distance between $\dfrac{x+2}1=\dfrac y{-2}=\dfrac{z-5}2$ and $\dfrac{x-4}1=\dfrac{y-1}2=\dfrac{z+3}0$ is:
+- $8$
+- $7$
+- $6$
+- $9$
+= 4
+~ Project the vector joining a point on each line on the common perpendicular.
+> Directions $(1,-2,2)$ and $(1,2,0)$ have cross product $(-4,2,4)$, of length $6$.
+> Joining vector: $(6,1,-8)$.
+> Distance $=\dfrac{|-24+2-32|}6=9$.
+! A zero denominator means that $z$ is constant on that line.
+@ m2304101-6|Binomial theorem
+The coefficient of $x^7$ in $\left(ax-\dfrac1{bx^2}\right)^{13}$ equals the coefficient of $x^{-5}$ in $\left(ax+\dfrac1{bx^2}\right)^{13}$. Then $a^4b^4$ is:
+- $22$
+- $44$
+- $11$
+- $33$
+= 1
+~ The general power of $x$ is $13-3r$ in both.
+> $13-3r=7$ gives $r=2$: coefficient $\dfrac{{}^{13}C_2a^{11}}{b^2}$.
+> $13-3r=-5$ gives $r=6$: coefficient $\dfrac{{}^{13}C_6a^7}{b^6}$.
+> $a^4b^4=\dfrac{1716}{78}=22$.
+! For $r=2$ the minus sign squares away.
+@ m2304101-7|Circles
+The ends of a segment $AB$ of length $\lambda$ move on a circle of radius $\lambda$. The point that divides $AB$ in the ratio $2:3$ moves on a circle of radius:
+- $\dfrac23\lambda$
+- $\dfrac{\sqrt{19}}7\lambda$
+- $\dfrac35\lambda$
+- $\dfrac{\sqrt{19}}5\lambda$
+= 4
+~ For a point inside a circle, $R^2-d^2$ equals the product of the two parts of any chord through it.
+> The parts are $\dfrac{2\lambda}5$ and $\dfrac{3\lambda}5$.
+> $\lambda^2-d^2=\dfrac{6\lambda^2}{25}$.
+> $d=\dfrac{\sqrt{19}}5\lambda$.
+! $d$ is the distance from the centre of the fixed circle, so it is the radius of the locus.
+@ m2304101-8|Matrices and determinants
+For the system $2x-y+3z=5$, $3x+2y-z=7$, $4x+5y+\alpha z=\beta$, which statement is not correct?
+- It is inconsistent for $\alpha=-5$, $\beta=8$
+- It has infinitely many solutions for $\alpha=-6$, $\beta=9$
+- It has a unique solution for $\alpha\ne-5$, $\beta=8$
+- It has infinitely many solutions for $\alpha=-5$, $\beta=9$
+= 2
+~ Look for a combination of the first two rows that gives $(4,5)$.
+> Twice the second minus the first: $4x+5y-5z=9$.
+> So $\alpha=-5$ with $\beta=9$ gives infinitely many solutions, and $\alpha=-5$ with $\beta\ne9$ gives none.
+> Any $\alpha\ne-5$ gives one solution, so the claim for $\alpha=-6$ is wrong.
+! The question asks for the statement that is not correct.
+@ m2304101-9|Sequences and series
+The first term $a$ and common ratio $r$ of a G.P. are positive integers. The sum of the squares of its first three terms is $33033$. The sum of these three terms is:
+- $210$
+- $220$
+- $231$
+- $241$
+= 3
+~ Factorise $33033$. $a^2$ must be a square factor of it.
+> $33033=3\times7\times11^2\times13$, so $a=1$ or $11$.
+> $a=11$: $1+r^2+r^4=273$ gives $r=4$. $a=1$ gives no integer $r$.
+> Terms $11,44,176$ add to $231$.
+! The squares have ratio $r^2$, so the sum is $a^2(1+r^2+r^4)$.
+@ m2304101-10|Three-dimensional geometry
+The line $\dfrac{x+3}3=\dfrac{y+2}1=\dfrac{1-z}2$ meets the plane $x+y+z=2$ at $P$. If $q$ is the distance of $P$ from the plane $3x-4y+12z=32$, then $q$ and $2q$ are the roots of:
+- $x^2+18x-72=0$
+- $x^2+18x+72=0$
+- $x^2-18x-72=0$
+- $x^2-18x+72=0$
+= 4
+~ Put the general point of the line in the plane to find $P$.
+> Point: $(3t-3,\,t-2,\,1-2t)$. The sum is $2t-4=2$, so $t=3$.
+> $P=(6,1,-5)$ and $q=\dfrac{|18-4-60-32|}{13}=6$.
+> Roots $6$ and $12$: $x^2-18x+72=0$.
+! The third ratio has $1-z$, so $z=1-2t$.
+@ m2304101-11|Differential equations
+$f$ is differentiable, $x^2f(x)-x=4\displaystyle\int_0^xt\,f(t)\,dt$ and $f(1)=\dfrac23$. Then $18f(3)$ is:
+- $180$
+- $150$
+- $210$
+- $160$
+= 4
+~ Differentiate to remove the integral. A linear equation is left.
+> $x^2f'+2xf-1=4xf$, so $f'-\dfrac2xf=\dfrac1{x^2}$.
+> $\left(\dfrac f{x^2}\right)'=\dfrac1{x^4}$, so $f=Cx^2-\dfrac1{3x}$.
+> $f(1)=\dfrac23$ gives $C=1$.
+> $f(3)=9-\dfrac19=\dfrac{80}9$, and $18f(3)=160$.
+! Use the product rule on $x^2f(x)$.
+@ m2304101-12|Probability
+$N$ is the sum of the numbers on two fair dice. The probability that $2^N<N!$ is $\dfrac mn$ in lowest terms. Then $4m-3n$ is:
+- $12$
+- $8$
+- $10$
+- $6$
+= 2
+~ Find the values of $N$ for which the inequality fails.
+> $N=2$: $4>2$. $N=3$: $8>6$. $N=4$: $16<24$, and it holds from then on.
+> $P(N=2\text{ or }3)=\dfrac3{36}$, so the required probability is $\dfrac{11}{12}$.
+> $44-36=8$.
+! $N=3$ can happen in two ways.
+@ m2304101-13|Indefinite integration
+Let $I(x)=\displaystyle\int e^{\sin^2x}(\cos x\sin2x-\sin x)\,dx$ with $I(0)=1$. Then $I\left(\dfrac\pi3\right)$ is:
+- $e^{3/4}$
+- $-e^{3/4}$
+- $\dfrac12e^{3/4}$
+- $-\dfrac12e^{3/4}$
+= 3
+~ The integrand is the derivative of a product with $e^{\sin^2x}$.
+> $\dfrac d{dx}\left(e^{\sin^2x}\cos x\right)=e^{\sin^2x}(\sin2x\cos x-\sin x)$.
+> So $I(x)=e^{\sin^2x}\cos x+C$, and $I(0)=1$ gives $C=0$.
+> $I\left(\dfrac\pi3\right)=\dfrac12e^{3/4}$.
+! The derivative of $\sin^2x$ is $\sin2x$. Look for it in the integrand.
+@ m2304101-14|Trigonometry
+$96\cos\dfrac\pi{33}\cos\dfrac{2\pi}{33}\cos\dfrac{4\pi}{33}\cos\dfrac{8\pi}{33}\cos\dfrac{16\pi}{33}$ equals:
+- $4$
+- $2$
+- $3$
+- $1$
+= 3
+~ Each angle is double the last, so multiply by $\sin\theta$ and use $2\sin\theta\cos\theta=\sin2\theta$ five times.
+> With $\theta=\dfrac\pi{33}$, the product is $\dfrac{\sin32\theta}{32\sin\theta}$.
+> $\sin\dfrac{32\pi}{33}=\sin\dfrac\pi{33}$, so the product is $\dfrac1{32}$.
+> $\dfrac{96}{32}=3$.
+! There are five cosines, so the power of 2 is $2^5=32$.
+@ m2304101-15|Complex numbers
+Let $z=x+iy$ with $x+y^2=0$. If $\dfrac{2z-3i}{2z+i}$ is purely imaginary, then $y^4+y^2-y$ is:
+- $\dfrac32$
+- $\dfrac23$
+- $\dfrac43$
+- $\dfrac34$
+= 4
+~ The real part of the numerator times the conjugate of the denominator must be zero.
+> $4x^2+(2y-3)(2y+1)=0$.
+> So $4x^2+4y^2-4y-3=0$.
+> Put $x^2=y^4$: $y^4+y^2-y=\dfrac34$.
+! $x=-y^2$ gives $x^2=y^4$, so the sign does not matter.
+@ m2304101-16|Functions
+For $x>0$ let $f(x)=\dfrac{(\tan1^\circ)x+\log_e123}{x\log_e1234-\tan1^\circ}$. The least value of $f(f(x))+f\left(f\left(\dfrac4x\right)\right)$ is:
+- $2$
+- $4$
+- $8$
+- $0$
+= 2
+~ A function $\dfrac{ax+b}{cx-a}$ is its own inverse.
+> So $f(f(x))=x$.
+> The expression is $x+\dfrac4x\ge2\sqrt4=4$.
+> Equality is at $x=2$.
+! The large logs are there to distract. Only the form of $f$ matters.
+@ m2304101-17|Differential equations
+For $x>0$, $\dfrac{dy}{dx}=\dfrac{x^2+y^2}{2xy}$ and $y(2)=0$. Then $|y(8)|$ is:
+- $4\sqrt3$
+- $4\sqrt2$
+- $2\sqrt3$
+- $8$
+= 1
+~ The equation is homogeneous. Put $y=vx$.
+> $x\dfrac{dv}{dx}=\dfrac{1-v^2}{2v}$, so $1-v^2=\dfrac kx$.
+> This gives $x^2-y^2=kx$, and $y(2)=0$ gives $k=2$.
+> At $x=8$: $y^2=64-16=48$, so $|y|=4\sqrt3$.
+! Check the constant with the given point before putting $x=8$.
+@ m2304101-18|Conic sections
+The ellipse $x^2+9y^2=9$ meets the positive axes at $A$ (on the $x$-axis) and $B$ (on the $y$-axis). Its major axis is a diameter of a circle $C$. The line $AB$ meets $C$ again at $P$. The area of triangle $OAP$, with $O$ the origin, is $\dfrac mn$ in lowest terms. Then $m-n$ is:
+- $16$
+- $15$
+- $18$
+- $17$
+= 4
+~ Find the height of $P$ above the base $OA$.
+> $A=(3,0)$, $B=(0,1)$, the line is $x+3y=3$ and the circle is $x^2+y^2=9$.
+> $(3-3y)^2+y^2=9$ gives $10y^2=18y$, so $y=\dfrac95$.
+> Area $=\dfrac12\times3\times\dfrac95=\dfrac{27}{10}$, and $m-n=17$.
+! $y=0$ is the point $A$ itself.
+@ m2304101-19|Permutations and combinations
+Some married couples play mixed doubles tennis. No couple plays in the same match. The number of possible matches is $840$. How many persons are there?
+= 16
+~ Choose two men, then two women who are not their wives, then pair them.
+> With $n$ couples: ${}^nC_2\times{}^{n-2}C_2\times2=840$.
+> $n=8$: $28\times15\times2=840$.
+> So there are $16$ persons.
+! Four chosen players can form two different matches, which gives the factor 2. The answer counts persons, not couples.
+@ m2304101-20|Quadratic equations
+How many integers $n$ satisfy $|n^2-10n+19|<6$?
+= 6
+~ Complete the square.
+> $|(n-5)^2-6|<6$ means $0<(n-5)^2<12$.
+> So $n-5=\pm1,\pm2,\pm3$, which gives 6 integers.
+! $n=5$ gives exactly 6, which is not less than 6.
+@ m2304101-21|Permutations and combinations
+Find the number of arrangements of the digits $1$ to $7$, each used once, that contain neither the block $153$ nor the block $2467$.
+= 4898
+~ Count those with each block and use inclusion and exclusion.
+> With $153$: $5!=120$. With $2467$: $4!=24$.
+> With both: $2!=2$.
+> $7!-(120+24-2)=5040-142=4898$.
+! The two blocks use different digits, so both can occur together. Add those back.
+@ m2304101-22|Conic sections
+A common tangent to $y^2=4x$ and $(x-4)^2+y^2=16$ (not the line $x=0$) touches them at $P$ and $Q$. Find $PQ^2$.
+= 32
+~ Write a tangent to the parabola and make its distance from $(4,0)$ equal to 4.
+> $y=mx+\dfrac1m$: $\left(4m+\dfrac1m\right)^2=16(1+m^2)$ gives $m^2=\dfrac18$.
+> $P=\left(\dfrac1{m^2},\dfrac2m\right)=(8,\pm4\sqrt2)$.
+> $PQ$ is a tangent from $P$ to the circle: $PQ^2=(8-4)^2+32-16=32$.
+! The point $Q$ is not needed. Use the length of the tangent.
+@ m2304101-23|Statistics
+A frequency table has classes $0$–$10$, $10$–$20$, $20$–$30$, $30$–$40$, $40$–$50$ with frequencies $2,3,x,5,4$. Its mean is $28$. Find its variance.
+= 151
+~ Use the class marks. The mean gives $x$.
+> $410+25x=28(14+x)$ gives $x=6$ and $N=20$.
+> $\sum fx^2=50+675+3750+6125+8100=18700$.
+> Variance $=935-784=151$.
+! $x$ counts in $N$ as well as in the sum.
+@ m2304101-24|Binomial theorem
+Find the coefficient of $x^7$ in $(1-x+2x^3)^{10}$.
+= 960
+~ Use the multinomial theorem: choose $b$ factors of $-x$ and $c$ factors of $2x^3$ with $b+3c=7$.
+> $(b,c)=(7,0)$: $-{}^{10}C_7=-120$.
+> $(4,1)$: $\dfrac{10!}{5!\,4!\,1!}\times2=2520$.
+> $(1,2)$: $\dfrac{10!}{7!\,1!\,2!}\times(-1)\times4=-1440$.
+> Total $=-120+2520-1440=960$.
+! The sign is $(-1)^b$, so the middle term is positive.
+@ m2304101-25|Area under curves
+The parabola $y=p(x)$ passes through $(-1,0)$, $(0,1)$ and $(1,0)$. $A$ is the area of the region $(x+1)^2+(y-1)^2\le1$, $y\le p(x)$. Find $12(\pi-4A)$.
+= 16
+~ Find the curve, then see where it cuts the circle.
+> $p(x)=1-x^2$. It meets the circle at $(-1,0)$ and $(0,1)$.
+> For $-1\le x\le0$ the region lies between the lower arc $y=1-\sqrt{1-(x+1)^2}$ and the parabola.
+> $A=\displaystyle\int_{-1}^0\left(\sqrt{1-(x+1)^2}-x^2\right)dx=\dfrac\pi4-\dfrac13$.
+> $12(\pi-4A)=12\times\dfrac43=16$.
+! Use the lower half of the circle. The upper half lies above the parabola.
+@ m2304101-26|Sequences and series
+Find the sum of all terms of the A.P. $3,8,13,\dots,373$ that are not divisible by $3$.
+= 9525
+~ Subtract the terms divisible by 3 from the whole sum.
+> There are $75$ terms, with sum $\dfrac{75}2(3+373)=14100$.
+> The terms divisible by 3 are $3,18,\dots,363$: $25$ terms with sum $\dfrac{25}2(366)=4575$.
+> $14100-4575=9525$.
+! Every third term is divisible by 3, so that A.P. has common difference 15.
+@ p2304101-1|Moving charges and magnetism
+Statement I: Doubling the turns of a moving coil galvanometer doubles its current sensitivity.
+Statement II: Raising the current sensitivity only by adding turns raises the voltage sensitivity in the same ratio.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Current sensitivity is $\dfrac{NBA}k$. Voltage sensitivity is $\dfrac{NBA}{kR}$.
+> Current sensitivity is proportional to $N$, so Statement I is true.
+> The coil's resistance also rises in proportion to $N$, so the voltage sensitivity stays the same.
+! More turns need more wire, which has more resistance.
+@ p2304101-2|Motion in a plane
+A projectile thrown at $15^\circ$ to the ground has a range of $50$ m. Thrown at the same speed at $45^\circ$, its range is:
+- $100\sqrt2$ m
+- $50$ m
+- $100$ m
+- $50\sqrt2$ m
+= 3
+~ $R=\dfrac{u^2\sin2\theta}g$.
+> $\dfrac{u^2}g\sin30^\circ=50$, so $\dfrac{u^2}g=100$ m.
+> At $45^\circ$, $\sin90^\circ=1$ and $R=100$ m.
+! Double the angle before taking the sine.
+@ p2304101-3|Conservation of momentum
+A body of mass $m$ moving at speed $v$ hits a body of mass $2m$ at rest and sticks to it. Their common speed is:
+- $\dfrac v2$
+- $\dfrac v3$
+- $\dfrac v4$
+- $v$
+= 2
+~ Momentum is conserved in every collision with no outside force.
+> $mv=3mV$.
+> $V=\dfrac v3$.
+! The moving mass afterwards is $3m$, not $2m$.
+@ p2304101-4|Gravitation
+Two satellites of masses $m$ and $3m$ move round the Earth in circular orbits of radii $r$ and $3r$. The ratio of their speeds is:
+- $3:1$
+- $1:1$
+- $\sqrt3:1$
+- $9:1$
+= 3
+~ Orbital speed is $\sqrt{\dfrac{GM}r}$ and does not depend on the satellite's mass.
+> $\dfrac{v_1}{v_2}=\sqrt{\dfrac{3r}r}=\sqrt3$.
+! The masses are given only to distract.
+@ p2304101-5|Gravitation
+A body weighs $200$ N on the surface of the Earth, taken as a uniform sphere of radius $R$. Its weight at a depth $\dfrac R2$ is:
+- $500$ N
+- $400$ N
+- $100$ N
+- $300$ N
+= 3
+~ Inside a uniform Earth, $g$ is proportional to the distance from the centre.
+> $g'=g\left(1-\dfrac dR\right)=\dfrac g2$.
+> Weight $=100$ N.
+! The inverse square law holds only outside the Earth.
+@ p2304101-6|Dual nature of matter
+The de Broglie wavelength of a gas molecule at $300$ K is $\lambda_1$. At $600$ K it is:
+- $2\lambda_1$
+- $\dfrac{\lambda_1}{\sqrt2}$
+- $\sqrt2\lambda_1$
+- $\dfrac{\lambda_1}2$
+= 2
+~ For a thermal speed, $\lambda=\dfrac h{\sqrt{3mkT}}$.
+> $\lambda\propto\dfrac1{\sqrt T}$.
+> Doubling $T$ divides the wavelength by $\sqrt2$.
+! A hotter molecule is faster, so its wavelength is shorter.
+@ p2304101-7|Errors and measurement
+$P=\dfrac{a^2b^3c}{\sqrt d}$. The percentage errors in $a,b,c,d$ are $1,2,3,4$. The greatest percentage error in $P$ is:
+- $14\%$
+- $13\%$
+- $16\%$
+- $12\%$
+= 2
+~ Multiply each percentage error by the size of its power and add.
+> $2(1)+3(2)+1(3)+\dfrac12(4)=2+6+3+2=13\%$.
+! The error in $d$ is added, even though $d$ is in the denominator.
+@ p2304101-8|Thermodynamics
+Equal samples of a monatomic gas at the same $P$, $V$ and $T$ are compressed to $\dfrac V8$, A isothermally and B adiabatically. The ratio of the final pressure of B to that of A is:
+- $8$
+- $4$
+- $\dfrac18$
+- $8^{3/2}$
+= 2
+~ Isothermal: $PV$ is constant. Adiabatic: $PV^{5/3}$ is constant.
+> $P_A=8P$.
+> $P_B=8^{5/3}P=32P$.
+> The ratio is $4$.
+! $8^{5/3}=2^5=32$.
+@ p2304101-9|Electromagnetic waves
+The energy in a small volume of space through which a plane electromagnetic wave passes oscillates with:
+- double the frequency of the wave
+- the frequency of the wave
+- zero frequency
+- half the frequency of the wave
+= 1
+~ The energy density depends on the square of the field.
+> $u\propto\sin^2(\omega t)=\dfrac{1-\cos2\omega t}2$.
+> It repeats at twice the wave's frequency.
+! The field changes sign in each cycle but the energy does not.
+@ p2304101-10|Atoms and nuclei
+The angular momentum of an electron in the first Bohr orbit of hydrogen is $L$. When the electron moves to the second orbit, its angular momentum changes by:
+- $\dfrac L2$
+- zero
+- $L$
+- $2L$
+= 3
+~ $L_n=\dfrac{nh}{2\pi}$, so it is proportional to $n$.
+> In the second orbit it is $2L$.
+> The change is $2L-L=L$.
+! The question asks for the change, not the new value.
+@ p2304101-11|Ray optics
+An object is $12$ cm in front of a plane mirror. The mirror is moved $4$ cm towards the object, which stays at rest. The image moves:
+- $4$ cm towards the object
+- $8$ cm away from the object
+- $2$ cm towards the object
+- $8$ cm towards the object
+= 4
+~ The image is as far behind the mirror as the object is in front.
+> At first the image is $24$ cm from the object.
+> Later the object is $8$ cm from the mirror, so the image is $16$ cm from it.
+> The image moves $8$ cm towards the object.
+! The image moves twice as far as the mirror.
+@ p2304101-12|Semiconductors
+A Zener diode rated $1.6$ W has a breakdown voltage of $8$ V. It regulates a supply that varies from $3$ V to $10$ V. The series resistance needed for safe operation with no load is:
+- $13.3\ \Omega$
+- $13\ \Omega$
+- $10\ \Omega$
+- $12\ \Omega$
+= 3
+~ The diode is in most danger at the highest input voltage. Keep its current within the rating.
+> Greatest current: $\dfrac{1.6}8=0.2$ A.
+> The resistor drops $10-8=2$ V.
+> $R=\dfrac2{0.2}=10\ \Omega$.
+! Use the voltage across the resistor, not the full 10 V.
+@ p2304101-13|Wave optics
+Unpolarised light of intensity $32$ W/m² passes through three polaroids. The axis of the last is perpendicular to that of the first. The light that comes out has intensity $3$ W/m². Find the smaller possible angle, in degrees, between the axes of the first two.
+= 30
+~ The first polaroid halves the intensity. Use Malus' law twice after that.
+> $16\cos^2\theta\cos^2(90^\circ-\theta)=3$.
+> $4\sin^22\theta=3$, so $\sin2\theta=\dfrac{\sqrt3}2$.
+> $\theta=30^\circ$ or $60^\circ$. The smaller is $30^\circ$.
+! Do not forget the factor $\dfrac12$ at the first polaroid.
+@ p2304101-14|Rotational motion
+If the Earth shrank to $\dfrac1{64}$ of its volume with its mass unchanged, the day would be $\dfrac{24}x$ hours long. Find $x$.
+= 16
+~ Angular momentum is conserved, so $R^2\omega$ stays the same.
+> The radius becomes $\dfrac R4$.
+> $I$ becomes $\dfrac1{16}$ of its value, so $\omega$ becomes $16$ times.
+> The day is $\dfrac{24}{16}$ h, so $x=16$.
+! Volume varies as $R^3$, so take the cube root of 64 first.
+@ p2304101-15|Electrostatics
+Three concentric spherical shells have radii $a<b<c$ and surface charge densities $\sigma,-\sigma,\sigma$. The innermost and outermost shells are at the same potential. If $a=2$ cm and $b=3$ cm, find $c$ in cm.
+= 5
+~ Inside a shell the potential equals its surface value. Outside it falls as $\dfrac1r$.
+> Inner shell: $V=\dfrac\sigma{\varepsilon_0}(a-b+c)$.
+> Outer shell: $V=\dfrac\sigma{\varepsilon_0}\cdot\dfrac{a^2-b^2+c^2}c$.
+> Equal: $c(a-b)=a^2-b^2$, so $c=a+b=5$ cm.
+! A shell of radius $r$ has potential $\dfrac{\sigma r}{\varepsilon_0}$ at its surface.
+@ p2304101-16|Waves and sound
+A wave is $y=5\sin(6t+0.003x)$, with $x$ and $y$ in cm and $t$ in s. Find its speed in m/s.
+= 20
+~ $v=\dfrac\omega k$.
+> $v=\dfrac6{0.003}=2000$ cm/s.
+> This is $20$ m/s.
+! $x$ is in cm, so the speed comes out in cm/s first.
+@ p2304101-17|Current electricity
+Ten resistors of $10\ \Omega$ each are joined to give the greatest and then the least resistance. Find the ratio of the greatest to the least.
+= 100
+~ All in series gives the greatest and all in parallel the least.
+> Series: $100\ \Omega$. Parallel: $1\ \Omega$.
+> The ratio is $100$, which is $n^2$.
+! The ratio is $n^2$ and not $n$.
+@ p2304101-18|Atoms and nuclei
+A radioactive substance has decay constant $1.5\times10^{-5}$ s$^{-1}$ and molar mass $60$ g/mol. The activity of $1.0\ \mu$g of it is $x\times10^{10}$ Bq. With $N_A=6\times10^{23}$, find $x$.
+= 15
+~ Activity $=\lambda N$.
+> $N=\dfrac{10^{-6}}{60}\times6\times10^{23}=10^{16}$.
+> $A=1.5\times10^{-5}\times10^{16}=1.5\times10^{11}$ Bq.
+> This is $15\times10^{10}$ Bq.
+! $1\ \mu$g is $10^{-6}$ g. Keep the mass in grams here.
+@ p2304101-19|Work, energy and power
+A circular tube of mean radius $15$ cm with rough inner walls stands in a vertical plane. A $1$ kg block that just fits inside has a speed of $22$ m/s at the top. After several rounds it comes to rest at the bottom. With $g=10$ m/s², find the size of the work done by the tube on the block, in joules.
+= 245
+~ All the kinetic energy and the lost potential energy go into the work against the tube.
+> Kinetic energy: $\dfrac12\times1\times22^2=242$ J.
+> Potential energy lost: $mg(2R)=10\times0.3=3$ J.
+> Total $=245$ J. The work done by the tube is negative.
+! The number of rounds does not matter. The drop is $2R$.
+@ p2304101-20|Magnetism and matter
+A bar magnet needs a magnetising field of $2.4\times10^3$ A/m in the reverse direction to lose its magnetism. It is placed in a solenoid $15$ cm long with $60$ turns. Find the current in amperes that demagnetises it.
+= 6
+~ Inside a solenoid $H=nI$.
+> $n=\dfrac{60}{0.15}=400$ per metre.
+> $I=\dfrac{2400}{400}=6$ A.
+! $\mu_0$ is not needed, as the field is given in A/m.
+@ c2304101-1|d- and f-block elements
+Long heating is avoided while preparing ferrous ammonium sulphate crystals in order to prevent:
+- hydrolysis
+- reduction
+- breaking of the crystals
+- oxidation
+= 4
+~ Iron must stay in the $+2$ state.
+> Hot $\mathrm{Fe^{2+}}$ solution is oxidised by air to $\mathrm{Fe^{3+}}$.
+> So the solution is not heated for long.
+! Hydrolysis is prevented by adding dilute sulphuric acid, not by short heating.
+@ c2304101-2|Chemical thermodynamics
+$\mathrm{2CO(g)+O_2(g)\to2CO_2(g)}$ has $\Delta H^\circ=-x$ kJ and $\mathrm{C(graphite)+O_2(g)\to CO_2(g)}$ has $\Delta H^\circ=-y$ kJ. For $\mathrm{C(graphite)+\tfrac12O_2(g)\to CO(g)}$, $\Delta H^\circ$ in kJ is:
+- $\dfrac{x-2y}2$
+- $\dfrac{x+2y}2$
+- $\dfrac{2x-y}2$
+- $2y-x$
+= 1
+~ Combine the equations so that $\mathrm{CO_2}$ cancels (Hess's law).
+> Take the second reaction and subtract half of the first.
+> $\Delta H=-y-\left(-\dfrac x2\right)=\dfrac{x-2y}2$.
+! The first equation is for two moles of CO, so halve it.
+@ c2304101-3|Organic purification
+In a column chromatography of A and B, A comes out first. Compared with A, B has:
+- high $R_f$ and weaker adsorption
+- high $R_f$ and stronger adsorption
+- low $R_f$ and stronger adsorption
+- low $R_f$ and weaker adsorption
+= 3
+~ A substance that is held strongly by the adsorbent moves slowly.
+> B leaves later, so it is adsorbed more strongly.
+> It travels a shorter distance in the same time, so its $R_f$ is lower.
+! Strong adsorption and high $R_f$ never go together.
+@ c2304101-4|Alcohols, phenols and ethers
+The best way to prepare methyl phenyl ether is to react:
+- benzene with $\mathrm{CH_3Br}$
+- $\mathrm{C_6H_5O^-Na^+}$ with $\mathrm{CH_3OH}$
+- $\mathrm{C_6H_5Br}$ with $\mathrm{CH_3O^-Na^+}$
+- $\mathrm{C_6H_5O^-Na^+}$ with $\mathrm{CH_3Br}$
+= 4
+~ In the Williamson synthesis the alkyl halide must be one that undergoes $\mathrm{S_N2}$ easily.
+> $\mathrm{CH_3Br}$ reacts fast with the phenoxide ion to give anisole.
+> The C–Br bond in bromobenzene has partial double bond character and does not react this way.
+! The halogen must be on the methyl group, not on the ring.
+@ c2304101-5|Biomolecules
+Which of these does not stabilise the secondary and tertiary structures of proteins?
+- hydrogen bonds
+- –S–S– links
+- van der Waals forces
+- –O–O– links
+= 4
+~ Recall the forces that hold a folded protein together.
+> They are hydrogen bonds, disulphide links, van der Waals forces and electrostatic attractions.
+> Peroxide (–O–O–) links are not found in proteins.
+! The disulphide link is real: it joins two cysteine units.
+@ c2304101-6|Chemical bonding
+In which pair do both compounds have a non-zero dipole moment?
+- cis-but-2-ene and trans-but-2-ene
+- benzene and anisidine
+- $\mathrm{CH_2Cl_2}$ and $\mathrm{CHCl_3}$
+- 1,4-dichlorobenzene and 1,3-dichlorobenzene
+= 3
+~ A molecule with a centre of symmetry has no net dipole.
+> trans-But-2-ene, benzene and 1,4-dichlorobenzene are symmetric and have zero dipole moment.
+> $\mathrm{CH_2Cl_2}$ and $\mathrm{CHCl_3}$ are both polar.
+! The pair must have two polar members. One is not enough.
+@ c2304101-7|d- and f-block elements
+Which statements are correct?
+(A) $E^\circ(\mathrm{M^{3+}/M^{2+}})$ is greater for Fe than for Mn.
+(B) Oxide ions stabilise the higher oxidation states of the first-row d-block elements.
+(C) Aqueous $\mathrm{Cr^{2+}}$ releases hydrogen from dilute acid.
+(D) The magnetic moment of $\mathrm{V^{2+}}$ is between $4.4$ and $5.2$ BM.
+- C and D only
+- B and C only
+- A, B and D only
+- A and B only
+= 2
+~ Use the stability of half-filled shells for A and the number of unpaired electrons for D.
+> A is wrong: $\mathrm{Mn^{2+}}$ is $d^5$, so the value for Mn is higher ($1.57$ V against $0.77$ V).
+> B is correct: oxygen can form multiple bonds to the metal.
+> C is correct: $E^\circ(\mathrm{Cr^{3+}/Cr^{2+}})=-0.41$ V.
+> D is wrong: $\mathrm{V^{2+}}$ is $d^3$, with $\mu=3.87$ BM.
+! A higher $E^\circ$ means that the $+2$ state is the more stable one.
+@ c2304101-8|d- and f-block elements
+Statement I: $\mathrm{K_2Cr_2O_7}$ is preferred to $\mathrm{Na_2Cr_2O_7}$ as a primary standard in volumetric analysis.
+Statement II: $\mathrm{K_2Cr_2O_7}$ is more soluble in water than $\mathrm{Na_2Cr_2O_7}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A primary standard must keep a fixed composition in air.
+> The sodium salt absorbs moisture, so it cannot be weighed accurately. Statement I is true.
+> The sodium salt is the more soluble one. Statement II is false.
+! High solubility is not the reason for the choice.
+@ c2304101-9|Coordination compounds
+Which of these is an octahedral, low spin, diamagnetic complex?
+- $\mathrm{[CoF_6]^{3-}}$
+- $\mathrm{[CoCl_6]^{3-}}$
+- $\mathrm{[Co(NH_3)_6]^{3+}}$
+- $\mathrm{[NiCl_4]^{2-}}$
+= 3
+~ $\mathrm{Co^{3+}}$ is $d^6$. With a strong enough ligand all six electrons pair up.
+> $\mathrm{NH_3}$ gives $t_{2g}^6e_g^0$: low spin and diamagnetic.
+> $\mathrm F^-$ and $\mathrm{Cl^-}$ are weak ligands and give high spin.
+> $\mathrm{[NiCl_4]^{2-}}$ is tetrahedral.
+! Check the shape too. Four chloride ligands cannot make an octahedron.
+@ c2304101-10|Mole concept
+$2.8375$ L of $\mathrm{O_2}$ at STP (molar volume $22.7$ L) contains:
+- $7.527\times10^{22}$ molecules and $0.125$ mol
+- $1.505\times10^{23}$ molecules and $0.250$ mol
+- $7.527\times10^{23}$ molecules and $0.125$ mol
+- $7.527\times10^{22}$ molecules and $0.250$ mol
+= 1
+~ Divide by the molar volume, then multiply by $N_A$.
+> Moles $=\dfrac{2.8375}{22.7}=0.125$.
+> Molecules $=0.125\times6.022\times10^{23}=7.527\times10^{22}$.
+! At STP as now defined (1 bar) the molar volume is $22.7$ L, not $22.4$ L.
+@ c2304101-11|Solutions
+A weak monobasic acid is $30\%$ ionised in water. By what percentage is the observed depression of freezing point greater than that calculated without ionisation?
+= 30
+~ The depression is multiplied by the van't Hoff factor.
+> $i=1+\alpha=1.3$.
+> The observed value is $1.3$ times the calculated one, which is $30\%$ more.
+! For a monobasic acid one molecule gives two ions, so $i=1+\alpha$.
+@ c2304101-12|p-block elements
+$\mathrm{Na_2O+H_2O\to2X}$ and $\mathrm{Cl_2O_7+H_2O\to2Y}$. Find the total number of oxygen atoms in one formula unit of X and one of Y.
+= 5
+~ A basic oxide gives a base and an acidic oxide gives an acid.
+> X is $\mathrm{NaOH}$, with 1 oxygen atom.
+> Y is $\mathrm{HClO_4}$, with 4 oxygen atoms.
+> Total $=5$.
+! In $\mathrm{Cl_2O_7}$ chlorine is $+7$, so the acid is $\mathrm{HClO_4}$ and not $\mathrm{HClO_3}$.
+@ c2304101-13|Chemical bonding
+Find the total number of lone pairs on the central atoms of $\mathrm{IF_5}$ and $\mathrm{IF_7}$.
+= 1
+~ Iodine has seven valence electrons and uses one for each F atom.
+> $\mathrm{IF_5}$: $7-5=2$ electrons left, one lone pair.
+> $\mathrm{IF_7}$: none left.
+> Total $=1$.
+! Count only the lone pairs on iodine, not those on fluorine.
+@ c2304101-14|Chemical bonding
+How many of these are bent? $\mathrm{N_3^-}$, $\mathrm{NO_2^-}$, $\mathrm{I_3^-}$, $\mathrm{O_3}$, $\mathrm{SO_2}$
+= 3
+~ Count lone pairs on the central atom.
+> $\mathrm{NO_2^-}$, $\mathrm{O_3}$ and $\mathrm{SO_2}$ each have one lone pair and two bonded atoms, so they are bent.
+> $\mathrm{N_3^-}$ has no lone pair on the central N, so it is linear.
+> $\mathrm{I_3^-}$ has three lone pairs in the equatorial positions, so it is linear.
+! Three lone pairs do not make $\mathrm{I_3^-}$ bent.
+@ c2304101-15|Mole concept
+A gas is at $940.3$ mm Hg. At constant temperature, find the pressure in mm Hg (to the nearest integer) at which its volume is $40\%$ less.
+= 1567
+~ Boyle's law: $P_1V_1=P_2V_2$.
+> The new volume is $0.6V_1$.
+> $P_2=\dfrac{940.3}{0.6}=1567$ mm Hg.
+! A fall of $40\%$ leaves $60\%$ of the volume.
+@ c2304101-16|Electrochemistry
+$E^\circ(\mathrm{FeO_4^{2-}/Fe^{3+}})=+2.2$ V and $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}})=+0.70$ V. Then $E^\circ(\mathrm{FeO_4^{2-}/Fe^{2+}})=x\times10^{-3}$ V. Find $x$.
+= 1825
+~ Add $nE^\circ$ values, not the potentials themselves, because $\Delta G^\circ=-nFE^\circ$.
+> $\mathrm{Fe(VI)\to Fe(III)}$ takes 3 electrons and $\mathrm{Fe(III)\to Fe(II)}$ takes 1.
+> $E^\circ=\dfrac{3(2.2)+1(0.70)}4=\dfrac{7.3}4=1.825$ V.
+> $x=1825$.
+! Averaging the two potentials is wrong, because the electron numbers differ.
+@ c2304101-17|Chemical kinetics
+A reactant is used up by two independent first order reactions with half-lives $12$ min and $3$ min. Find the time in minutes for half of it to be used up, to one decimal place.
+= 2.4
+~ The rate constants of parallel first order reactions add.
+> $\dfrac1t=\dfrac1{12}+\dfrac13=\dfrac5{12}$.
+> $t=\dfrac{12}5=2.4$ min.
+! The combined half-life must be shorter than each one.
+@ c2304101-18|Coordination compounds
+Find the number of electron pairs in the $t_{2g}$ orbitals of the metal ion in $\mathrm{K_4[Fe(CN)_6]}$.
+= 3
+~ Cyanide is a strong ligand, so the electrons pair up.
+> Iron is in the $+2$ state, $3d^6$.
+> The configuration is $t_{2g}^6e_g^0$, which is 3 pairs.
+! In the ferricyanide iron is $+3$ with only five d electrons. Here it is ferrocyanide.
