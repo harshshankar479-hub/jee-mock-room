@@ -1,0 +1,522 @@
+# JEE Main 2021 · 1 Sep, Shift 2
+@ p2109012-1|Atoms and nuclei
+The half-life of substance $x$ equals the mean life of substance $y$. Both start with the same number of atoms. Then
+- $y$ decays faster than $x$
+- both decay at the same rate at first and differently later
+- $x$ decays faster than $y$
+- both always decay at the same rate
+= 1
+~ Half-life is $\dfrac{\ln2}\lambda$ and mean life is $\dfrac1\lambda$.
+> $\dfrac{\ln2}{\lambda_x} = \dfrac1{\lambda_y}$, so $\lambda_x = 0.693\lambda_y$.
+> $\lambda_y$ is larger, so $y$ decays faster.
+! Treating half-life and mean life as the same.
+@ p2109012-2|Errors and measurement
+$R_1 = (4\pm0.8)\ \Omega$ and $R_2 = (4\pm0.4)\ \Omega$ are joined in parallel. Find the resistance of the pair.
+- $(4\pm0.4)\ \Omega$
+- $(2\pm0.3)\ \Omega$
+- $(2\pm0.4)\ \Omega$
+- $(4\pm0.3)\ \Omega$
+= 2
+~ Differentiate $\dfrac1R = \dfrac1{R_1}+\dfrac1{R_2}$.
+> $R = 2\ \Omega$.
+> $\Delta R = R^2\left(\dfrac{\Delta R_1}{R_1^2}+\dfrac{\Delta R_2}{R_2^2}\right) = 4\times\dfrac{1.2}{16} = 0.3\ \Omega$.
+! Adding percentage errors of $R_1R_2$ and $R_1+R_2$, which counts the same error twice.
+@ p2109012-3|Work, energy and power
+A body of mass $m$ dropped from height $h$ reaches the ground at speed $0.8\sqrt{gh}$. Find the work done by air friction.
+- $-0.68\,mgh$
+- $1.64\,mgh$
+- $mgh$
+- $0.64\,mgh$
+= 1
+~ The total work equals the change in kinetic energy.
+> $mgh+W = \dfrac12m(0.64gh) = 0.32\,mgh$.
+> $W = -0.68\,mgh$.
+! Losing the sign. Air friction acts against the motion.
+@ p2109012-4|Motion in a plane
+Two projectiles are fired with the same speed at $42^\circ$ and $48^\circ$ to the horizontal. Their ranges are $R_1,R_2$ and their greatest heights $H_1,H_2$. Then
+- $R_1 = R_2$ and $H_1<H_2$
+- $R_1<R_2$ and $H_1<H_2$
+- $R_1>R_2$ and $H_1 = H_2$
+- $R_1 = R_2$ and $H_1 = H_2$
+= 1
+~ The two angles add to $90^\circ$.
+> $\sin84^\circ = \sin96^\circ$, so the ranges are equal.
+> $H\propto\sin^2\theta$, so the steeper one goes higher.
+! Thinking that equal ranges mean equal heights.
+@ p2109012-5|Dual nature of matter
+Find the de Broglie wavelength of an electron with the average thermal energy of a gas particle at $300$ K. ($m_e = 9\times10^{-31}$ kg, $h = 6.6\times10^{-34}$ J s, $k = 1.38\times10^{-23}$ J/K)
+- $3.25$ nm
+- $2.26$ nm
+- $6.26$ nm
+- $8.46$ nm
+= 3
+~ The average kinetic energy is $\dfrac32kT$, so $p = \sqrt{3mkT}$.
+> $p = \sqrt{3\times9\times10^{-31}\times1.38\times10^{-23}\times300} = 1.06\times10^{-25}$ kg m/s.
+> $\lambda = \dfrac hp\approx6.2$ nm, nearest to $6.26$ nm.
+! Using $kT$ in place of $\dfrac32kT$.
+@ p2109012-6|Current electricity
+A pipe $1$ m long with cross-section $1\ \mathrm{cm^2}$ is full of ice at $-10\ {}^\circ\mathrm C$. A current of $0.5$ A in a $4\ \mathrm{k\Omega}$ resistor heats it. Find the least time to melt all the ice. ($L = 3.33\times10^5$ J/kg, specific heat of ice $2\times10^3$ J/(kg K), density $10^3\ \mathrm{kg/m^3}$)
+- $0.353$ s
+- $3.53$ s
+- $70.6$ s
+- $35.3$ s
+= 4
+~ The ice must first warm to $0\ {}^\circ\mathrm C$ and then melt.
+> Mass $= 10^3\times10^{-4} = 0.1$ kg.
+> Heat $= 0.1\times2000\times10+0.1\times3.33\times10^5 = 35300$ J.
+> Power $= 0.25\times4000 = 1000$ W, so $t = 35.3$ s.
+! Leaving out the heat that warms the ice.
+@ p2109012-7|Capacitors
+A capacitor is charged by a $20$ V battery through $10\ \Omega$. Its voltage reaches $2$ V after $1$ s. Find its capacitance in farads. ($\ln\frac{10}9 = 0.105$)
+- $9.52$
+- $1.105$
+- $0.95$
+- $1.85$
+= 3
+~ $V = V_0(1-e^{-t/RC})$.
+> $e^{-1/RC} = 0.9$, so $\dfrac1{RC} = 0.105$.
+> $C = \dfrac1{10\times0.105} = 0.95$ F.
+! Using the formula for a discharging capacitor.
+@ p2109012-8|Ray optics
+Water ($\mu = \frac43$) is poured into a tumbler $17.5$ cm deep until it looks half full from above. What is the true height of the water?
+- $10$ cm
+- $7.5$ cm
+- $11.7$ cm
+- $8.75$ cm
+= 1
+~ It looks half full when the apparent depth of the water equals the empty height above it.
+> $\dfrac{3h}4 = 17.5-h$.
+> $h = 10$ cm.
+! Setting the apparent depth to half of $17.5$ cm, which ignores that the bottom also looks raised.
+@ p2109012-9|Errors and measurement
+Young's modulus is found from $Y = \dfrac{3MgL^3}{4bd^3\delta}$, with $g$ exact. The readings and least counts are $M$: $2$ kg, $1$ g; $L$: $1$ m, $1$ mm; $b$: $4$ cm, $0.1$ mm; $d$: $0.4$ cm, $0.01$ mm; $\delta$: $5$ mm, $0.01$ mm. Find the fractional error in $Y$.
+- $0.155$
+- $0.0083$
+- $0.0155$
+- $0.083$
+= 3
+~ Multiply each fractional error by its power and add.
+> $M$: $0.0005$. $L$: $3\times0.001 = 0.003$. $b$: $0.0025$.
+> $d$: $3\times0.0025 = 0.0075$. $\delta$: $0.002$.
+> The total is $0.0155$.
+! Forgetting the power $3$ on $L$ and $d$.
+@ p2109012-10|Electromagnetic waves
+In a non-magnetic medium $E = 20\cos(2\times10^{10}t-200x)$ V/m. Find the dielectric constant of the medium.
+- $9$
+- $3$
+- $2$
+- $\dfrac13$
+= 1
+~ The wave speed is $\dfrac\omega k$, and $n = \sqrt{\varepsilon_r}$.
+> $v = \dfrac{2\times10^{10}}{200} = 10^8$ m/s, so $n = 3$.
+> $\varepsilon_r = 9$.
+! Giving the refractive index.
+@ p2109012-11|Gravitation
+Two satellites orbit a planet in the same plane and in the same sense, with periods $1$ h and $8$ h. The inner orbit has radius $2\times10^3$ km. When they are closest, the angular speed of the outer one as seen from the inner one is $\dfrac\pi x$ rad/h. Find $x$.
+= 3
+~ Angular speed as seen from the inner one is the relative speed divided by the gap.
+> $r_2 = 2\times10^3\times8^{2/3} = 8\times10^3$ km.
+> $v_1 = 4\pi\times10^3$ and $v_2 = 2\pi\times10^3$ km/h.
+> $\dfrac{2\pi\times10^3}{6\times10^3} = \dfrac\pi3$ rad/h.
+! Subtracting the two angular speeds.
+@ p2109012-12|Rotational motion
+A thin rod $0.6$ m long stands upright, hinged at its lower end. It falls from rest and swings to its lowest position. Find the speed of its free end there in m/s. ($g = 10\ \mathrm{m/s^2}$)
+= 6
+~ The centre of mass drops by the full length $L$.
+> $mgL = \dfrac12\cdot\dfrac{mL^2}3\omega^2$.
+> $v = \omega L = \sqrt{6gL} = \sqrt{36} = 6$ m/s.
+! Using a drop of $\dfrac L2$.
+@ p2109012-13|Current electricity
+A $36\ \Omega$ heating wire is joined to $240$ V. It is then cut in half and each half is joined separately to $240$ V. The ratio of the first power to the total power in the second case is $1:x$. Find $x$.
+= 4
+~ $P = \dfrac{V^2}R$.
+> Each half has $18\ \Omega$ and gives twice the first power.
+> Two halves give $4$ times.
+! Counting only one half.
+@ p2109012-14|Wave optics
+In a double slit experiment one slit is three times as wide as the other. Take the amplitude as proportional to the slit width. The ratio of the least to the greatest intensity is $x:4$. Find $x$.
+= 1
+~ The question fixes the amplitudes as $3:1$.
+> $\dfrac{I_{min}}{I_{max}} = \left(\dfrac{3-1}{3+1}\right)^2 = \dfrac14$.
+! Using the usual rule that intensity is proportional to width.
+@ p2109012-15|Work, energy and power
+An engine and wagon of total mass $40000$ kg move at $72$ km/h and are stopped by brakes. A spring buffer between them is pressed in by $1.0$ m. Friction takes $90\%$ of the energy. The spring constant is $x\times10^5$ N/m. Find $x$.
+= 16
+~ The other $10\%$ of the kinetic energy is stored in the spring.
+> $K = \dfrac12\times40000\times20^2 = 8\times10^6$ J.
+> $\dfrac12k(1)^2 = 8\times10^5$, so $k = 16\times10^5$ N/m.
+! Storing $90\%$ in the spring.
+@ p2109012-16|Thermodynamics
+$3.00$ mol of an ideal diatomic gas is heated by $40\ {}^\circ\mathrm C$ at constant pressure. Its molecules rotate but do not vibrate. If $\dfrac{\Delta U}W = \dfrac x{10}$, find $x$.
+= 25
+~ At constant pressure $W = nR\Delta T$, and $\Delta U = nC_V\Delta T$.
+> $C_V = \dfrac52R$.
+> $\dfrac{\Delta U}W = \dfrac52 = \dfrac{25}{10}$.
+! Using $C_p$ for $\Delta U$.
+@ p2109012-17|Thermal properties
+A steel rod of cross-section $10\ \mathrm{cm^2}$ is heated from $0\ {}^\circ\mathrm C$ to $400\ {}^\circ\mathrm C$ without being allowed to expand. The force in it is $x\times10^5$ N. Find $x$. ($Y = 2.0\times10^{11}\ \mathrm{N/m^2}$, $\alpha = 10^{-5}\ /{}^\circ\mathrm C$)
+= 8
+~ The blocked strain is $\alpha\Delta T$.
+> $F = YA\alpha\Delta T = 2\times10^{11}\times10^{-3}\times4\times10^{-3}$.
+> $= 8\times10^5$ N.
+! Bringing in the length of the rod, which does not matter.
+@ p2109012-18|Kinetic theory
+At what temperature in ${}^\circ\mathrm C$ is the average translational kinetic energy of $\mathrm{N_2}$ molecules equal to that of an electron accelerated from rest through $0.1$ V? Round to the nearest whole number. ($k = 1.38\times10^{-23}$ J/K, $e = 1.6\times10^{-19}$ C)
+= 500
+~ $\dfrac32kT = eV$.
+> $T = \dfrac{2\times1.6\times10^{-20}}{3\times1.38\times10^{-23}} = 773$ K.
+> $773-273 = 500\ {}^\circ\mathrm C$.
+! Using $\dfrac52kT$ because the gas is diatomic.
+@ c2109012-1|d- and f-block elements
+Calamine and malachite are ores of
+- Cu and Fe
+- Zn and Cu
+- Al and Zn
+- Ni and Al
+= 2
+~ Recall the formulas.
+> Calamine is $\mathrm{ZnCO_3}$.
+> Malachite is $\mathrm{CuCO_3\cdot Cu(OH)_2}$.
+! Mixing up malachite and magnetite.
+@ c2109012-2|d- and f-block elements
+In the titration $\mathrm{5Fe^{2+}+MnO_4^-+8H^+\to Mn^{2+}+4H_2O+5Fe^{3+}}$, what are the colours of $\mathrm{Fe^{2+}}$ and $\mathrm{Fe^{3+}}$ in water?
+- Yellow and orange
+- Green and yellow
+- Yellow and green
+- Green and orange
+= 2
+~ Recall the common salts.
+> Iron(II) salts such as green vitriol give pale green solutions.
+> Iron(III) salts such as $\mathrm{FeCl_3}$ give yellow solutions.
+! Reversing the two.
+@ c2109012-3|Alcohols, phenols and ethers
+Propene is hydrated in acid to A. A with KOI in dilute KOH gives B and C. They are
+- $\mathrm{CH_3I}$ and $\mathrm{HCOOK}$
+- $\mathrm{CI_3COOK}$ and $\mathrm{HCOOH}$
+- $\mathrm{CHI_3}$ and $\mathrm{CH_3COOK}$
+- $\mathrm{CI_3COOK}$ and $\mathrm{CH_3I}$
+= 3
+~ Markovnikov addition gives an alcohol that passes the iodoform test.
+> A is propan-2-ol. KOI first oxidises it to propanone.
+> Propanone gives iodoform and potassium acetate.
+! Taking A as propan-1-ol.
+@ c2109012-4|Coordination compounds
+An octahedral aqua complex has a crystal field stabilisation energy of $-0.8\Delta_o$ and a spin-only moment of $3.87$ BM. The metal ion is
+- $\mathrm{Cr^{3+}}$
+- $\mathrm{Co^{2+}}$
+- $\mathrm{V^{3+}}$
+- $\mathrm{Mn^{4+}}$
+= 2
+~ The moment gives $3$ unpaired electrons. The energy picks the right ion.
+> $\mathrm{Co^{2+}}$, high-spin $t_{2g}^5e_g^2$: $5(-0.4)+2(0.6) = -0.8$, with $3$ unpaired.
+> $\mathrm{Cr^{3+}}$ and $\mathrm{Mn^{4+}}$ ($d^3$) have $-1.2\Delta_o$. $\mathrm{V^{3+}}$ has $2$ unpaired.
+! Stopping at the magnetic moment.
+@ c2109012-5|p-block elements
+Which oxide of nitrogen has no N-N bond?
+- $\mathrm{N_2O}$
+- $\mathrm{N_2O_4}$
+- $\mathrm{N_2O_5}$
+- $\mathrm{N_2O_3}$
+= 3
+~ Draw the structures.
+> $\mathrm{N_2O_5}$ is $\mathrm{O_2N-O-NO_2}$, with an oxygen bridge.
+> The other three have the nitrogen atoms joined directly.
+! Giving $\mathrm{N_2O_4}$ an oxygen bridge.
+@ c2109012-6|p-block elements
+What does iodine form with $\mathrm{H_2O_2}$ in basic medium?
+- $\mathrm{IO^-}$
+- $\mathrm{IO_3^-}$
+- $\mathrm{IO_4^-}$
+- $\mathrm{I^-}$
+= 4
+~ In base $\mathrm{H_2O_2}$ acts as a reducing agent towards iodine.
+> $\mathrm{I_2+H_2O_2+2OH^-\to2I^-+2H_2O+O_2}$.
+! Assuming that $\mathrm{H_2O_2}$ is always an oxidising agent.
+@ c2109012-7|d- and f-block elements
+Which element has the configuration $[\mathrm{Ar}]3d^5$ in its $+3$ state?
+- Ru
+- Mn
+- Co
+- Fe
+= 4
+~ Add three electrons back to find the atom.
+> $18+5+3 = 26$.
+> This is Fe.
+! Choosing Mn, which is $3d^5$ in its $+2$ state.
+@ c2109012-8|Coordination compounds
+Potassium ferrocyanide gives Prussian blue with
+- $\mathrm{FeCl_3}$
+- $\mathrm{CoCl_3}$
+- $\mathrm{FeCl_2}$
+- $\mathrm{CoCl_2}$
+= 1
+~ Prussian blue has both $\mathrm{Fe^{3+}}$ and ferrocyanide ions.
+> $\mathrm{4Fe^{3+}+3[Fe(CN)_6]^{4-}\to Fe_4[Fe(CN)_6]_3}$.
+! Choosing $\mathrm{FeCl_2}$, which needs ferricyanide for a blue colour.
+@ c2109012-9|p-block elements
+How many of $\mathrm{Li_2O, CaO, Na_2O_2, KO_2, MgO, K_2O}$ are paramagnetic?
+- $0$
+- $1$
+- $3$
+- $2$
+= 2
+~ Look for an ion with an unpaired electron.
+> $\mathrm{KO_2}$ has the superoxide ion $\mathrm{O_2^-}$ with one unpaired electron.
+> Oxide and peroxide ions have all electrons paired.
+! Counting the peroxide $\mathrm{Na_2O_2}$.
+@ c2109012-10|Aldehydes and ketones
+Statement I: the addition of $\mathrm{NaHSO_3}$ to an aldehyde or ketone includes a proton transfer that gives a stable ion.
+Statement II: the addition of HCN to an aldehyde or ketone gives an amine as the final product.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Follow each addition to its final product.
+> After $\mathrm{HSO_3^-}$ adds, a proton moves from the $\mathrm{SO_3H}$ group to $\mathrm{O^-}$ and the sulphonate ion forms. I is true.
+> HCN gives a cyanohydrin, not an amine. II is false.
+! Thinking of the later reduction of the CN group.
+@ c2109012-11|Hydrocarbons
+Bromine adds to trans-but-2-ene by anti addition. How many different stereoisomers of 2,3-dibromobutane form?
+= 1
+~ Anti addition to a trans alkene with like groups gives a meso product.
+> Attack at either carbon of the bromonium ion gives the same $(2R,3S)$ compound.
+> So there is only $1$ product, and it is not optically active.
+! Giving $2$, which is the result for the cis alkene.
+@ c2109012-12|Alcohols, phenols and ethers
+An ester A, $\mathrm{C_6H_{12}O_2}$, is reduced with $\mathrm{LiAlH_4}$ and then treated with acid. One of the alcohols formed is oxidised to a $\mathrm{C_4}$ carboxylic acid. A is
+- $\mathrm{CH_3CH_2COOCH_2CH_2CH_3}$
+- $\mathrm{CH_3CH_2CH_2COOCH_2CH_3}$
+- $\mathrm{CH_3CH_2CH_2CH_2COOCH_3}$
+- $\mathrm{HCOOCH_2CH_2CH_2CH_2CH_3}$
+= 2
+~ $\mathrm{RCOOR'}$ gives $\mathrm{RCH_2OH}$ and $\mathrm{R'OH}$.
+> One of the two alcohols must be butan-1-ol.
+> Ethyl butanoate gives butan-1-ol and ethanol. The others give $\mathrm{C_3}$ only, or $\mathrm{C_5}$ and $\mathrm{C_1}$.
+! Forgetting to count the carbonyl carbon in the acid part.
+@ c2109012-13|Biomolecules
+One molecule each of glycine, leucine, aspartic acid and histidine join into an open-chain peptide. How many peptide links does it have?
+= 3
+~ Each link joins two neighbours in the chain.
+> Four amino acids in a chain have $4-1 = 3$ links.
+! Counting one link per amino acid.
+@ c2109012-14|Coordination compounds
+Find the sum of the oxidation states of the two silver ions in $[\mathrm{Ag(NH_3)_2}][\mathrm{Ag(CN)_2}]$.
+= 2
+~ The compound is a pair of complex ions, $+1$ and $-1$.
+> $[\mathrm{Ag(NH_3)_2}]^+$: Ag is $+1$.
+> $[\mathrm{Ag(CN)_2}]^-$: $x-2 = -1$, so Ag is $+1$.
+! Giving silver $-1$ in the anion.
+@ c2109012-15|Chemical thermodynamics
+For $\mathrm{2NO_2(g)\rightleftharpoons N_2O_4(g)}$, $\Delta S = -176.0$ J/K and $\Delta H = -57.8$ kJ/mol. Find the size of $\Delta G$ at $298$ K in kJ/mol, to the nearest whole number.
+= 5
+~ $\Delta G = \Delta H-T\Delta S$.
+> $T\Delta S = -298\times0.176 = -52.4$ kJ.
+> $\Delta G = -57.8+52.4 = -5.4$ kJ/mol.
+! Leaving $\Delta S$ in joules.
+@ c2109012-16|Equilibrium
+The molar solubility of $\mathrm{Zn(OH)_2}$ in $0.1$ M NaOH is $x\times10^{-18}$ M. Find $x$. ($K_{sp} = 2\times10^{-20}$; ignore complex formation)
+= 2
+~ The common ion fixes $[\mathrm{OH^-}] = 0.1$ M.
+> $s(0.1)^2 = 2\times10^{-20}$.
+> $s = 2\times10^{-18}$ M.
+! Using $4s^3$, which is for pure water.
+@ c2109012-17|Mole concept
+$80$ g of $\mathrm{CuSO_4\cdot5H_2O}$ is dissolved to make $5$ L. The concentration is $x\times10^{-3}$ mol/L. Find $x$ to the nearest whole number. (Cu $63.54$, S $32$, O $16$, H $1$)
+= 64
+~ Include the five water molecules in the molar mass.
+> $M = 63.54+32+64+90 = 249.54$ g/mol.
+> $\dfrac{80/249.54}5 = 0.0641$ mol/L.
+! Using the molar mass of anhydrous $\mathrm{CuSO_4}$.
+@ c2109012-18|Mole concept
+The number of atoms in $8$ g of sodium is $x\times10^{23}$. Find $x$ to the nearest whole number. ($N_A = 6.02\times10^{23}$, Na $= 23$)
+= 2
+~ Moles times the Avogadro constant.
+> $\dfrac8{23}\times6.02\times10^{23} = 2.09\times10^{23}$.
+! Inverting the ratio.
+@ c2109012-19|Chemical bonding
+The spin-only magnetic moment of $\mathrm{B_2^+}$ is $x\times10^{-2}$ BM. Find $x$. ($\sqrt3 = 1.73$)
+= 173
+~ Fill the molecular orbitals with $9$ electrons.
+> The last electron is alone in a $\pi2p$ orbital, so $n = 1$.
+> $\mu = \sqrt{1\times3} = 1.73$ BM $= 173\times10^{-2}$ BM.
+! Using $\mathrm{B_2}$, which has two unpaired electrons.
+@ c2109012-20|Electrochemistry
+Mercury at $0\ {}^\circ\mathrm C$ has conductivity $1.07\times10^6$ S/m. A cell filled with it has a resistance of $0.243\ \Omega$. The cell constant is $x\times10^4\ \mathrm{m^{-1}}$. Find $x$ to the nearest whole number.
+= 26
+~ Cell constant $= \kappa R$.
+> $1.07\times10^6\times0.243 = 2.6\times10^5$.
+> $= 26\times10^4\ \mathrm{m^{-1}}$.
+! Dividing the conductivity by the resistance.
+@ c2109012-21|Atomic structure
+A $50$ W bulb gives out red light of wavelength $795$ nm only. It emits $x\times10^{20}$ photons per second. Find $x$ to the nearest whole number. ($h = 6.63\times10^{-34}$ J s, $c = 3.0\times10^8$ m/s)
+= 2
+~ Divide the power by the energy of one photon.
+> $E = \dfrac{hc}\lambda = 2.50\times10^{-19}$ J.
+> $\dfrac{50}{2.50\times10^{-19}} = 2.0\times10^{20}$.
+! Leaving the wavelength in nm.
+@ c2109012-22|States of matter
+An LPG cylinder has a mass of $14.8$ kg empty and $29.0$ kg full, when the pressure is $3.47$ atm. After use its mass is $23.0$ kg at the same temperature. Treat LPG as an ideal gas and find the final pressure in atm, to the nearest whole number.
+= 2
+~ At fixed $V$ and $T$ the pressure is proportional to the mass of gas.
+> Gas: $14.2$ kg at first and $8.2$ kg later.
+> $P = 3.47\times\dfrac{8.2}{14.2}\approx2.0$ atm.
+! Using the total masses with the cylinder.
+@ m2109012-1|Sequences and series
+$a_1,a_2,\dots,a_{21}$ is an AP with $\displaystyle\sum_{n=1}^{20}\dfrac1{a_na_{n+1}} = \dfrac49$ and sum $189$. Find $a_6a_{16}$.
+- $36$
+- $57$
+- $72$
+- $48$
+= 3
+~ Each term is $\dfrac1d\left(\dfrac1{a_n}-\dfrac1{a_{n+1}}\right)$, so the sum telescopes.
+> $\dfrac{20}{a_1a_{21}} = \dfrac49$, so $a_1a_{21} = 45$. The sum gives $a_1+a_{21} = 18$.
+> The ends are $3$ and $15$, with $d = \pm\dfrac35$.
+> $a_6$ and $a_{16}$ are $6$ and $12$, and their product is $72$.
+! Taking $a_6a_{16} = a_1a_{21}$.
+@ m2109012-2|Sequences and series
+Let $S_n = \displaystyle\sum_{r=1}^{n-1}r(n-r)$ for $n\ge4$. Find $\displaystyle\sum_{n=4}^\infty\left(\dfrac{2S_n}{n!}-\dfrac1{(n-2)!}\right)$.
+- $\dfrac e3$
+- $\dfrac{e-2}6$
+- $\dfrac{e-1}3$
+- $\dfrac e6$
+= 3
+~ Find $S_n$ first: it is $\dfrac{n(n^2-1)}6$.
+> $\dfrac{2S_n}{n!} = \dfrac{n+1}{3(n-2)!}$.
+> The bracket is $\dfrac{n-2}{3(n-2)!} = \dfrac1{3(n-3)!}$.
+> The sum from $n = 4$ is $\dfrac13(e-1)$.
+! Including the term with $n = 3$.
+@ m2109012-3|Quadratic equations
+For how many pairs $(a,b)$ of real numbers is it true that whenever $\alpha$ is a root of $x^2+ax+b = 0$, $\alpha^2-2$ is also a root?
+- $4$
+- $6$
+- $2$
+- $8$
+= 2
+~ The set of roots must map into itself under $t\to t^2-2$.
+> Fixed points: $t^2-t-2 = 0$ gives $2$ and $-1$. So the root pairs $\{2,2\}$, $\{-1,-1\}$ and $\{2,-1\}$ work.
+> One root going to a fixed root: $-2\to2$ and $1\to-1$ give $\{2,-2\}$ and $\{-1,1\}$.
+> Two roots that swap: $\alpha+\beta = -1$, $\alpha\beta = -1$ gives one more. The total is $6$.
+! Missing the pair that swaps.
+@ m2109012-4|Inverse trigonometric functions
+Evaluate $\cos^{-1}(\cos(-5))+\sin^{-1}(\sin6)-\tan^{-1}(\tan12)$.
+- $3\pi+1$
+- $4\pi-11$
+- $4\pi-9$
+- $3\pi-11$
+= 2
+~ Move each angle into the principal range.
+> $\cos^{-1}(\cos5) = 2\pi-5$ and $\sin^{-1}(\sin6) = 6-2\pi$.
+> $\tan^{-1}(\tan12) = 12-4\pi$.
+> $2\pi-5+6-2\pi-12+4\pi = 4\pi-11$.
+! Cancelling each function with its inverse directly.
+@ m2109012-5|Three-dimensional geometry
+Find the distance of $(2,-1,6)$ from the line $3y-2z-1 = 0 = 3x-z+4$.
+- $\sqrt{26}$
+- $4\sqrt2$
+- $2\sqrt5$
+- $2\sqrt6$
+= 4
+~ Find a point and the direction of the line first.
+> With $z = 1$: $(-1,1,1)$ is on the line. The direction is $(1,2,3)$.
+> The vector from it to the point is $(3,-2,5)$, with length squared $38$ and dot product $14$.
+> Distance $= \sqrt{38-\dfrac{196}{14}} = \sqrt{24} = 2\sqrt6$.
+! Giving the distance to the chosen point.
+@ m2109012-6|Permutations and combinations
+$P_1,P_2,\dots,P_{15}$ are $15$ points on a circle. How many triangles $P_iP_jP_k$ have $i+j+k\ne15$?
+- $12$
+- $455$
+- $419$
+- $443$
+= 4
+~ Count all triangles and remove those with $i+j+k = 15$.
+> ${}^{15}C_3 = 455$.
+> Sets of three different numbers adding to $15$: smallest $1$ gives $5$, smallest $2$ gives $4$, smallest $3$ gives $2$, smallest $4$ gives $1$. That is $12$.
+> $455-12 = 443$.
+! Counting ordered triples that add to $15$.
+@ m2109012-7|Conic sections
+The ellipse $\dfrac{x^2}9+y^2 = 1$ and the circle $x^2+y^2 = 3$ meet in the first quadrant. Find $\tan\theta$, where $\theta$ is the acute angle between their tangents there.
+- $2$
+- $\dfrac2{\sqrt3}$
+- $\dfrac5{2\sqrt3}$
+- $\dfrac4{\sqrt3}$
+= 2
+~ Find the point, then the two slopes.
+> $x^2 = \dfrac94$ and $y^2 = \dfrac34$, so $\dfrac xy = \sqrt3$.
+> Slopes: circle $-\dfrac xy = -\sqrt3$, ellipse $-\dfrac x{9y} = -\dfrac{\sqrt3}9$.
+> $\tan\theta = \dfrac{8\sqrt3/9}{1+1/3} = \dfrac2{\sqrt3}$.
+! Leaving out the $1+m_1m_2$ on the bottom.
+@ m2109012-8|Matrices and determinants
+For the system $-x+y+2z = 0$, $3x-ay+5z = 1$, $2x-2y-az = 7$, let $S_1$ be the set of $a$ with no solution and $S_2$ the set with infinitely many solutions. Find $n(S_1)$ and $n(S_2)$.
+- $1$ and $0$
+- $2$ and $2$
+- $2$ and $0$
+- $0$ and $2$
+= 3
+~ Find where the determinant is zero and test each value.
+> The determinant is $-(a-3)(a-4)$.
+> $a = 3$: with $u = x-y$, $u = 2z$, then $11z = 1$ and $z = 7$, which clash.
+> $a = 4$: the first equation gives $2x-2y-4z = 0$, but the third says $7$. Both values give no solution.
+! Assuming that one of the values gives infinitely many solutions.
+@ m2109012-9|Area under curves
+Find the area enclosed by $y = \sin x+\cos x$, $y = |\cos x-\sin x|$, $x = 0$ and $x = \dfrac\pi2$.
+- $2\sqrt2(\sqrt2-1)$
+- $2(\sqrt2+1)$
+- $2\sqrt2(\sqrt2+1)$
+- $4(\sqrt2-1)$
+= 1
+~ The absolute value changes form at $x = \dfrac\pi4$.
+> From $0$ to $\dfrac\pi4$ the gap is $2\sin x$. From $\dfrac\pi4$ to $\dfrac\pi2$ it is $2\cos x$.
+> Each part gives $2\left(1-\dfrac1{\sqrt2}\right)$.
+> Total $= 4-2\sqrt2 = 2\sqrt2(\sqrt2-1)$.
+! Ignoring the absolute value.
+@ m2109012-10|Definite integration
+If $f(x) = x+\displaystyle\int_0^{\pi/2}\sin x\cos y\,f(y)\,dy$, then $f(x)$ equals
+- $x+(\pi-2)\sin x$
+- $x+\dfrac\pi2(\pi-2)\sin x$
+- $x+\dfrac23(\pi-2)\sin x$
+- $x+(\pi+2)\sin x$
+= 1
+~ The integral over $y$ is a constant, so $f(x) = x+k\sin x$.
+> $k = \displaystyle\int_0^{\pi/2}\cos y\,(y+k\sin y)\,dy = \left(\dfrac\pi2-1\right)+\dfrac k2$.
+> $k = \pi-2$.
+! Treating $f(y)$ inside the integral as just $y$.
+@ m2109012-11|Complex numbers
+For $|z-2-2i|\le1$, $|3iz+6|$ is greatest at $z = a+ib$. Find $a+b$.
+= 5
+~ Take out the factor $3i$: $|3iz+6| = 3|z-2i|$.
+> So find the point of the disc farthest from $2i$.
+> The centre $2+2i$ is directly to the right of $2i$, so the point is $3+2i$.
+> $a+b = 5$.
+! Using $z+2i$ after taking out the factor.
+@ m2109012-12|Binomial theorem
+The coefficients in $(x+y)^n$ add to $4096$. Find the greatest coefficient.
+= 924
+~ The coefficients add to $2^n$.
+> $2^{12} = 4096$, so $n = 12$.
+> The greatest is the middle one, ${}^{12}C_6 = 924$.
+! Using ${}^{12}C_5$.
+@ m2109012-13|Limits and continuity
+Let $f(x) = x^6+2x^4+x^3+2x+3$. If $\displaystyle\lim_{x\to1}\dfrac{x^nf(1)-f(x)}{x-1} = 44$, find the natural number $n$.
+= 7
+~ The top is $0$ at $x = 1$, so the limit is its derivative there.
+> $f(1) = 9$ and $f'(1) = 6+8+3+2 = 19$.
+> $9n-19 = 44$, so $n = 7$.
+! Forgetting to differentiate $x^nf(1)$.
+@ m2109012-14|Coordinate geometry
+A man walks from $P(-3,4)$ to touch the $x$-axis at $R$ and then to $Q(0,2)$, all at one speed and in the least time. Find $50\left(PR^2+RQ^2\right)$.
+= 1250
+~ Reflect $Q$ in the $x$-axis. The shortest path becomes a straight line.
+> The line from $(-3,4)$ to $(0,-2)$ meets the axis at $R = (-1,0)$.
+> $PR^2 = 4+16 = 20$ and $RQ^2 = 1+4 = 5$.
+> $50\times25 = 1250$.
+! Squaring the total length $PR+RQ$.
+@ m2109012-15|Permutations and combinations
+All arrangements of the letters of FARMER in which the two R's are not next to each other are listed in alphabetical order. What is the serial number of FARMER?
+= 77
+~ Count the allowed words that come before it. With the R's apart, count all arrangements and subtract those with RR together.
+> Words that start with A or E: each $\dfrac{5!}{2!}-4! = 36$, so $72$.
+> Words that start with FA use E, M, R, R next. FAE and FAM each give $\dfrac{3!}{2!}-2! = 1$, so $2$.
+> After FAR, the next letter is E or M. FARE leaves M, R: $2$ words. FARM leaves E, R, and FARMER comes first.
+> $72+2+2+1 = 77$.
+! Including words with RR together.
