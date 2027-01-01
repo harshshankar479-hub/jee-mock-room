@@ -11,10 +11,14 @@ Timed JEE Main practice in the browser: past-year questions with worked solution
 
 There is no build step. To run it locally: `python3 -m http.server`, then open http://localhost:8000.
 
+## Other exams
+
+`EX` in `app.js` holds the 2026 patterns for JEE Main, JEE Advanced Paper 1, BITSAT, NEET, MHT CET, WBJEE, KCET and COMEDK: sections, clock and marking. Add an exam by adding an entry.
+
 ## Where data lives
 
 Results and uploaded papers stay in the visitor's own browser. Nothing is sent to a server.
 
 ## Questions
 
-The questions come from memory-based papers released by coaching institutes (27 Jan 2024 Shift 1, 22 Jan 2025 Shift 1, 22 Jan 2026 Shift 1). They are reworded, and a few missing options were filled in. Not affiliated with NTA.
+The questions come from memory-based papers released by coaching institutes and papers shared online (30 Jul 2022 Shift 2, 15 Apr 2023 Shift 1, 27 Jan 2024 Shift 1, 22 Jan 2025 Shift 1, 22 Jan 2026 Shift 1, 8 Apr 2026 Shift 2). They are reworded, and some answer options were written for this site. Not affiliated with NTA.
