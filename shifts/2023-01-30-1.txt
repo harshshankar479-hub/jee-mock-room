@@ -1,0 +1,619 @@
+# JEE Main 2023 · 30 Jan, Shift 1
+@ m2301301-1|Matrices and determinants
+$A=\begin{bmatrix}m&n\\p&q\end{bmatrix}$ has $|A|=d\ne0$, and $|A-d\,(\mathrm{adj}\,A)|=0$. Then
+- $(1+d)^2=(m+q)^2$
+- $1+d^2=(m+q)^2$
+- $(1+d)^2=m^2+q^2$
+- $1+d^2=m^2+q^2$
+= 1
+~ Write out the matrix and its determinant, then use $np=mq-d$.
+> $A-d\,\mathrm{adj}\,A=\begin{bmatrix}m-dq&n(1+d)\\p(1+d)&q-dm\end{bmatrix}$.
+> Its determinant is $mq(1+d^2)-d(m^2+q^2)-np(1+d)^2$.
+> With $np=mq-d$ this becomes $d\left[(1+d)^2-(m+q)^2\right]$.
+> As $d\ne0$, $(1+d)^2=(m+q)^2$.
+! In $\mathrm{adj}\,A$ the entries $n$ and $p$ change sign, which gives $1+d$ and not $1-d$.
+@ m2301301-2|Three-dimensional geometry
+Line $l_1$ passes through $(2,6,2)$ and is perpendicular to the plane $2x+y-2z=10$. Find the shortest distance between $l_1$ and $\dfrac{x+1}2=\dfrac{y+4}{-3}=\dfrac z2$.
+- $7$
+- $\dfrac{19}3$
+- $\dfrac{19}2$
+- $9$
+= 4
+~ The direction of $l_1$ is the normal of the plane.
+> $(2,1,-2)\times(2,-3,2)=(-4,-8,-8)$, of length 12.
+> The vector between the given points is $(3,10,2)$.
+> Distance $=\dfrac{|-12-80-16|}{12}=9$.
+! The second line passes through $(-1,-4,0)$. Watch the signs.
+@ m2301301-3|Probability
+A fair die has the faces $-2,-1,0,1,2,3$ and is thrown five times. The probability that the product of the results is positive is
+- $\dfrac{881}{2592}$
+- $\dfrac{521}{2592}$
+- $\dfrac{440}{2592}$
+- $\dfrac{27}{288}$
+= 2
+~ There must be no zero, and an even number of negative results.
+> In one throw: positive $\dfrac12$, negative $\dfrac13$.
+> Probability $=\dfrac12\left[\left(\dfrac12+\dfrac13\right)^5+\left(\dfrac12-\dfrac13\right)^5\right]=\dfrac12\cdot\dfrac{3125+1}{7776}$.
+> $=\dfrac{1563}{7776}=\dfrac{521}{2592}$.
+! Zero results must be left out, so the two chances do not add to 1.
+@ m2301301-4|Matrices and determinants
+The system $x+y+kz=2$, $2x+3y-z=1$, $3x+4y+2z=k$ has infinitely many solutions. Then the system $(k+1)x+(2k-1)y=7$, $(2k+1)x+(k+5)y=10$ has
+- infinitely many solutions
+- a unique solution with $x-y=1$
+- no solution
+- a unique solution with $x+y=1$
+= 4
+~ The sum of the first two equations must be the third.
+> Adding: $3x+4y+(k-1)z=3$. So $k-1=2$ and $k=3$, and the constants agree.
+> The second system is $4x+5y=7$ and $7x+8y=10$.
+> It gives $x=-2$, $y=3$, so $x+y=1$.
+! Both the coefficient of $z$ and the constant must match, and $k=3$ does both.
+@ m2301301-5|Trigonometry
+$\tan15^\circ+\dfrac1{\tan75^\circ}+\dfrac1{\tan105^\circ}+\tan195^\circ=2a$. Find $a+\dfrac1a$.
+- $4$
+- $4-2\sqrt3$
+- $2$
+- $5-\dfrac32\sqrt3$
+= 1
+~ Write every term in terms of $\tan15^\circ$.
+> $\dfrac1{\tan75^\circ}=\tan15^\circ$, $\dfrac1{\tan105^\circ}=-\tan15^\circ$ and $\tan195^\circ=\tan15^\circ$.
+> So $2a=2\tan15^\circ$ and $a=2-\sqrt3$.
+> $a+\dfrac1a=(2-\sqrt3)+(2+\sqrt3)=4$.
+! $105^\circ$ is in the second quadrant, where the tangent is negative.
+@ m2301301-6|Functions
+$f:\mathbb R\to(0,\infty)$ is differentiable, $5f(x+y)=f(x)f(y)$ for all $x,y$, and $f(3)=320$. Find $\displaystyle\sum_{n=0}^5f(n)$.
+- $6875$
+- $6575$
+- $6825$
+- $6528$
+= 3
+~ $\dfrac{f(x)}5$ turns sums into products, so it is an exponential function.
+> $f(x)=5a^x$, and $5a^3=320$ gives $a=4$.
+> $\displaystyle\sum_{n=0}^55\cdot4^n=5\cdot\dfrac{4^6-1}3=5\times1365=6825$.
+! $f(0)=5$, not 1.
+@ m2301301-7|Sequences and series
+$a_n=\dfrac{-2}{4n^2-16n+15}$. Find $a_1+a_2+\dots+a_{25}$.
+- $\dfrac{51}{144}$
+- $\dfrac{49}{138}$
+- $\dfrac{50}{141}$
+- $\dfrac{52}{147}$
+= 3
+~ Factor the denominator and split the term.
+> $4n^2-16n+15=(2n-3)(2n-5)$, so $a_n=\dfrac1{2n-3}-\dfrac1{2n-5}$.
+> The sum is $\dfrac1{47}-\dfrac1{-3}=\dfrac1{47}+\dfrac13=\dfrac{50}{141}$.
+! For $n=1$ the factor $2n-5$ is $-3$, so the last part is added.
+@ m2301301-8|Vectors
+$\vec a,\vec b,\vec c$ are non-zero, $\hat n$ is a unit vector perpendicular to $\vec c$, $\vec a=\alpha\vec b-\hat n$ with $\alpha\ne0$, and $\vec b\cdot\vec c=12$. Find $|\vec c\times(\vec a\times\vec b)|$.
+- $15$
+- $9$
+- $12$
+- $6$
+= 3
+~ Use $\vec c\times(\vec a\times\vec b)=(\vec c\cdot\vec b)\vec a-(\vec c\cdot\vec a)\vec b$.
+> $\vec c\cdot\vec a=12\alpha-0=12\alpha$.
+> The vector is $12\vec a-12\alpha\vec b=-12\hat n$.
+> Its size is 12.
+! The lengths of $\vec b$ and $\vec c$ are not given and are not needed.
+@ m2301301-9|Application of derivatives
+At how many points of $y=54x^5-135x^4-70x^3+180x^2+210x$ is the normal parallel to $x+90y+2=0$?
+- $2$
+- $3$
+- $4$
+- $0$
+= 3
+~ The normal has slope $-\dfrac1{90}$, so the tangent has slope 90.
+> $270x^4-540x^3-210x^2+360x+210=90$ gives $9x^4-18x^3-7x^2+12x+4=0$.
+> This is $(x-1)(x-2)(3x+1)(3x+2)=0$.
+> There are 4 points.
+! Set the slope of the tangent, not of the normal, equal to the derivative.
+@ m2301301-10|Circles
+The lines $y=x+2$, $4y=3x+6$ and $3y=4x+1$ form a triangle. Its incircle is $(x-h)^2+(y-k)^2=r^2$. Find $h+k$.
+- $5$
+- $5(1+\sqrt2)$
+- $6$
+- $5\sqrt2$
+= 1
+~ Find the vertices, then the incentre.
+> The vertices are $(-2,0)$, $(5,7)$ and $(2,3)$.
+> The sides opposite them are $5$, $5$ and $7\sqrt2$.
+> $h+k=\dfrac{5(-2)+5(12)+7\sqrt2(5)}{10+7\sqrt2}=\dfrac{50+35\sqrt2}{10+7\sqrt2}=5$.
+! Each vertex is weighted by the side opposite to it.
+@ m2301301-11|Three-dimensional geometry
+A unit vector $\vec{OP}$ makes angles $\alpha,\beta,\gamma$ with the $x$, $y$, $z$ axes, and $0<\beta<\dfrac\pi2$. It is perpendicular to the plane through $(1,2,3)$, $(2,3,4)$ and $(1,5,7)$. Then
+- $\alpha$ and $\gamma$ are both obtuse
+- $\alpha$ and $\gamma$ are both acute
+- $\alpha$ is obtuse and $\gamma$ is acute
+- $\alpha$ is acute and $\gamma$ is obtuse
+= 1
+~ Find the normal, then choose its direction so that the $y$ part is positive.
+> $(1,1,1)\times(0,3,4)=(1,-4,3)$.
+> $\beta$ is acute, so take $(-1,4,-3)$.
+> The $x$ and $z$ parts are negative, so $\alpha$ and $\gamma$ are both obtuse.
+! A plane has two opposite normals. The condition on $\beta$ picks one.
+@ m2301301-12|Definite integration
+$[t]$ is the greatest integer not more than $t$. Find $\dfrac{3(e-1)}e\displaystyle\int_1^2x^2e^{[x]+[x^3]}\,dx$.
+- $e^9-e$
+- $e^8-e$
+- $e^7-1$
+- $e^8-1$
+= 2
+~ On $[1,2)$, $[x]=1$. Put $t=x^3$ for the rest.
+> The integral is $\dfrac e3\displaystyle\int_1^8e^{[t]}\,dt=\dfrac e3(e+e^2+\dots+e^7)$.
+> $=\dfrac e3\cdot\dfrac{e(e^7-1)}{e-1}$.
+> Multiplying by the factor outside: $e(e^7-1)=e^8-e$.
+! $x^3$ runs from 1 to 8, so there are seven steps.
+@ m2301301-13|Conic sections
+$P$ is the point of the parabola $x=4y^2$ nearest to $(0,33)$. Find the distance of $P$ from the directrix of the parabola $y^2=4(x+y)$.
+- $2$
+- $4$
+- $8$
+- $6$
+= 4
+~ Use the square of the distance to find $P$, and complete the square for the other parabola.
+> For $(4k^2,k)$: $16k^4+(k-33)^2$ is least when $32k^3+k-33=0$, so $k=1$ and $P=(4,1)$.
+> $(y-2)^2=4(x+1)$ has vertex $(-1,2)$ and directrix $x=-2$.
+> Distance $=4+2=6$.
+! The directrix is found from the shifted vertex, not from the origin.
+@ m2301301-14|Coordinate geometry
+A line cuts the positive axes at $A(a,0)$ and $B(0,b)$. The perpendicular to it from the origin $O$ makes $\dfrac\pi6$ with the positive $y$-axis, and the area of triangle $OAB$ is $\dfrac{98\sqrt3}3$. Find $a^2-b^2$.
+- $\dfrac{392}3$
+- $196$
+- $\dfrac{196}3$
+- $98$
+= 1
+~ The perpendicular makes $\dfrac\pi3$ with the $x$-axis. Use the normal form.
+> $\dfrac x2+\dfrac{\sqrt3y}2=p$, so $a=2p$ and $b=\dfrac{2p}{\sqrt3}$.
+> Area $=\dfrac{2p^2}{\sqrt3}=\dfrac{98}{\sqrt3}$, so $p^2=49$.
+> $a^2-b^2=196-\dfrac{196}3=\dfrac{392}3$.
+! The angle is given with the $y$-axis, not with the $x$-axis.
+@ m2301301-15|Binomial theorem
+Find the coefficient of $x^{301}$ in $(1+x)^{500}+x(1+x)^{499}+x^2(1+x)^{498}+\dots+x^{500}$.
+- ${}^{501}C_{302}$
+- ${}^{500}C_{301}$
+- ${}^{500}C_{300}$
+- ${}^{501}C_{200}$
+= 4
+~ This is a G.P. with ratio $\dfrac x{1+x}$ and 501 terms.
+> Its sum is $(1+x)^{501}-x^{501}$.
+> The coefficient of $x^{301}$ is ${}^{501}C_{301}={}^{501}C_{200}$.
+! The power after summing is 501, not 500.
+@ m2301301-16|Sets and relations
+$R=\{(a,b),(b,c)\}$ is a relation on $\{a,b,c\}$. What is the least number of pairs that must be added to make it symmetric and transitive?
+- $4$
+- $7$
+- $5$
+- $3$
+= 2
+~ Symmetric and transitive together force every pair here.
+> Symmetric: $(b,a)$ and $(c,b)$. Transitive: $(a,c)$, and then $(c,a)$.
+> $(a,b),(b,a)$ force $(a,a)$, and in the same way $(b,b)$ and $(c,c)$.
+> All 9 pairs are needed, so 7 must be added.
+! Reflexive is not asked, but the pairs $(a,a)$ and so on are still forced.
+@ m2301301-17|Logarithms
+For $0<x<\dfrac\pi2$, the solution of $\log_{\cos x}\cot x+4\log_{\sin x}\tan x=1$ is $x=\sin^{-1}\left(\dfrac{\alpha+\sqrt\beta}2\right)$ with $\alpha,\beta$ integers. Find $\alpha+\beta$.
+- $3$
+- $5$
+- $6$
+- $4$
+= 4
+~ Let $t=\log_{\cos x}\sin x$.
+> $\log_{\cos x}\cot x=1-t$ and $\log_{\sin x}\tan x=1-\dfrac1t$.
+> $1-t+4-\dfrac4t=1$ gives $(t-2)^2=0$, so $\sin x=\cos^2x$.
+> $\sin^2x+\sin x-1=0$ gives $\sin x=\dfrac{-1+\sqrt5}2$, so $\alpha+\beta=-1+5=4$.
+! The other root of the quadratic is less than $-1$, so it is not a sine.
+@ m2301301-18|Permutations and combinations
+$S=\{1,2,3,4,5,6\}$ and $P(S)$ is its power set. How many one-one functions $f:S\to P(S)$ have $f(n)\subset f(m)$ whenever $n<m$?
+= 3240
+~ The images form a chain of 6 sets, each strictly inside the next. Their sizes are six of the numbers 0 to 6, so exactly one size is left out.
+> A full chain with all 7 sizes can be built in $6!=720$ ways.
+> Leaving out size 0 or size 6: 720 chains each, since the empty set and $S$ are fixed.
+> Leaving out a size from 1 to 5: a jump of two elements at once, so $\dfrac{720}2=360$ each.
+> Total: $2\times720+5\times360=3240$.
+! When a middle size is left out, two elements enter together, so their order does not matter.
+@ m2301301-19|Area under curves
+The region of the first quadrant enclosed by $y^2=8x$ and $y=x$ is cut in two by the line $x=2$. The larger part has area $\alpha$. Find $3\alpha$.
+= 22
+~ The curves meet at $x=0$ and $x=8$. Find the area of each part.
+> $\displaystyle\int_2^8(2\sqrt2\sqrt x-x)\,dx=\left[\dfrac{4\sqrt2}3x^{3/2}-\dfrac{x^2}2\right]_2^8$.
+> $=\left(\dfrac{128}3-32\right)-\left(\dfrac{16}3-2\right)=\dfrac{32}3-\dfrac{10}3=\dfrac{22}3$.
+> The other part is $\dfrac{10}3$, so $\alpha=\dfrac{22}3$ and $3\alpha=22$.
+! The part from 2 to 8 is the larger one.
+@ m2301301-20|Three-dimensional geometry
+The angle between the planes $\vec r\cdot(3\hat i-5\hat j+\hat k)=7$ and $\vec r\cdot(\lambda\hat i+\hat j-3\hat k)=9$ is $\sin^{-1}\dfrac{2\sqrt6}5$ for two values $\lambda_1<\lambda_2$. Find the square of the distance of $(38\lambda_1,10\lambda_2,2)$ from the first plane.
+= 315
+~ The sine gives $|\cos\theta|=\dfrac15$.
+> $\dfrac{|3\lambda-8|}{\sqrt{35}\sqrt{\lambda^2+10}}=\dfrac15$ gives $19\lambda^2-120\lambda+125=0$.
+> $\lambda_1=\dfrac{25}{19}$ and $\lambda_2=5$, so the point is $(50,50,2)$.
+> Distance$^2=\dfrac{(150-250+2-7)^2}{35}=\dfrac{105^2}{35}=315$.
+! Square both sides with the modulus, or one value of $\lambda$ is lost.
+@ m2301301-21|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\dfrac{48}{x^4}\int_0^x\dfrac{t^3}{t^6+1}\,dt$.
+= 12
+~ The limit has the form $\dfrac00$, so use L'Hospital's rule.
+> The derivative of the integral is $\dfrac{x^3}{x^6+1}$.
+> The limit is $48\cdot\dfrac{x^3}{4x^3(x^6+1)}\to12$.
+! Differentiate the integral with respect to its upper limit. There is no need to work it out.
+@ m2301301-22|Statistics
+Seven observations have mean 8 and variance 16. The observation 14 is removed, and the other six have mean $a$ and variance $b$. Find $a+3b-5$.
+= 37
+~ Use the sum and the sum of squares.
+> The sum is 56, so $a=\dfrac{42}6=7$.
+> The sum of squares is $7(16+64)=560$. Without 14 it is $560-196=364$.
+> $b=\dfrac{364}6-49=\dfrac{35}3$, and $7+35-5=37$.
+! Use the new mean 7 when finding the new variance.
+@ m2301301-23|Three-dimensional geometry
+A plane passes through $(1,1,2)$ and is perpendicular to the line $x-3y+2z-1=0=4x-y+z$. Its equation is $Ax+By+Cz=1$. Find $140(C-B+A)$.
+= 15
+~ The normal of the plane is the direction of the line.
+> $(1,-3,2)\times(4,-1,1)=(-1,7,11)$.
+> The plane is $-x+7y+11z=28$, so $A=-\dfrac1{28},\ B=\dfrac7{28},\ C=\dfrac{11}{28}$.
+> $140\times\dfrac{11-7-1}{28}=15$.
+! Divide by 28 so that the right side is 1.
+@ m2301301-24|Permutations and combinations
+How many four-digit numbers divisible by 15 can be made from the digits 1, 2, 3, 5 if digits may be repeated?
+= 21
+~ The last digit is 5, and the sum of the digits is a multiple of 3.
+> The first three digits must have a sum that leaves remainder 1 when divided by 3.
+> Remainders: 3 gives 0, 1 gives 1, and 2 and 5 give 2.
+> Remainders $\{0,0,1\}$: 3 numbers. $\{0,2,2\}$: $3\times4=12$. $\{1,1,2\}$: $3\times2=6$.
+> Total: 21.
+! Two digits, 2 and 5, leave remainder 2, so each place with remainder 2 has two choices.
+@ m2301301-25|Functions
+$f_1(x)=\dfrac{3x+2}{2x+3}$ and $f_n(x)=f_1(f_{n-1}(x))$ for $n\ge2$. If $f_5(x)=\dfrac{ax+b}{bx+a}$ with $a,b$ coprime, find $a+b$.
+= 3125
+~ Such functions compose like matrices, so $f_5$ comes from $\begin{bmatrix}3&2\\2&3\end{bmatrix}^5$.
+> Each power has the form $\begin{bmatrix}a&b\\b&a\end{bmatrix}$, and $a+b$ is multiplied by 5 each time, while $a-b$ stays 1.
+> $a+b=5^5=3125$ and $a-b=1$, so $a=1563$ and $b=1562$, which are coprime.
+! Check that $a$ and $b$ have no common factor before adding.
+@ p2301301-1|Current electricity
+The charge that passes through a wire is $Q=\alpha t-\beta t^2+\gamma t^3$, with $\alpha,\beta,\gamma$ positive. The least value of the current is
+- $\alpha-\dfrac{3\beta^2}\gamma$
+- $\alpha-\dfrac{\gamma^2}{3\beta}$
+- $\beta-\dfrac{\alpha^2}{3\gamma}$
+- $\alpha-\dfrac{\beta^2}{3\gamma}$
+= 4
+~ Current is $\dfrac{dQ}{dt}$. Then find its minimum.
+> $I=\alpha-2\beta t+3\gamma t^2$.
+> $\dfrac{dI}{dt}=0$ at $t=\dfrac\beta{3\gamma}$.
+> $I_{min}=\alpha-\dfrac{2\beta^2}{3\gamma}+\dfrac{\beta^2}{3\gamma}=\alpha-\dfrac{\beta^2}{3\gamma}$.
+! Find the minimum of $I$, not of $Q$.
+@ p2301301-2|Thermal properties
+An ideal gas is taken through a process in which $PT^2$ is constant. Its coefficient of volume expansion is
+- $3T^2$
+- $\dfrac3{T^2}$
+- $\dfrac3{T^3}$
+- $\dfrac3T$
+= 4
+~ The coefficient is $\dfrac1V\dfrac{dV}{dT}$ along the process.
+> $P=\dfrac{nRT}V$, so $\dfrac{T^3}V$ is constant and $V\propto T^3$.
+> $\dfrac1V\dfrac{dV}{dT}=\dfrac3T$.
+! $\dfrac1T$ is the value for constant pressure only.
+@ p2301301-3|Ray optics
+A person uses a separate reading glass of power $+2.0$ D to read a book held 25 cm away. The least distance of distinct vision of the unaided eye is
+- $10$ cm
+- $40$ cm
+- $30$ cm
+- $50$ cm
+= 4
+~ The glass must form an image of the book at the person's own near point.
+> $\dfrac1v-\dfrac1u=\dfrac1f$ with $u=-0.25$ m and $\dfrac1f=2$.
+> $\dfrac1v=2-4=-2$, so $v=-0.5$ m.
+> The near point is at 50 cm.
+! The image is virtual and on the same side as the book.
+@ p2301301-4|Mechanical properties of solids
+For a material with Poisson ratio $\sigma$, bulk modulus $K$ and modulus of rigidity $\eta$,
+- $\sigma=\dfrac{3K-2\eta}{6K+2\eta}$
+- $\sigma=\dfrac{6K+2\eta}{3K-2\eta}$
+- $\sigma=\dfrac{3K+2\eta}{6K+2\eta}$
+- $\sigma=\dfrac{6K-2\eta}{3K+2\eta}$
+= 1
+~ Use the two formulas for Young's modulus.
+> $Y=3K(1-2\sigma)$ and $Y=2\eta(1+\sigma)$.
+> $3K-6K\sigma=2\eta+2\eta\sigma$.
+> $\sigma=\dfrac{3K-2\eta}{6K+2\eta}$.
+! A quick check: $\sigma$ must be less than $\dfrac12$, which only the right formula ensures.
+@ p2301301-5|Moving charges and magnetism
+Flat circular coils $A$ and $B$ have radii 10 cm and 20 cm, with turns $N_A,N_B$ and currents $I_A,I_B$. Their magnetic moments are equal if
+- $2N_AI_A=N_BI_B$
+- $N_A=2N_B$
+- $N_AI_A=4N_BI_B$
+- $4N_AI_A=N_BI_B$
+= 3
+~ The magnetic moment is $NI\pi r^2$.
+> $N_AI_A(10)^2=N_BI_B(20)^2$.
+> $N_AI_A=4N_BI_B$.
+! The smaller coil needs the larger $NI$.
+@ p2301301-6|Dual nature of matter
+An object at rest fully absorbs a light pulse of power 20 mW that lasts 300 ns. The momentum it gains is
+- $0.5\times10^{-17}$ kg m/s
+- $2\times10^{-17}$ kg m/s
+- $3\times10^{-17}$ kg m/s
+- $1\times10^{-17}$ kg m/s
+= 2
+~ The momentum of light of energy $E$ is $\dfrac Ec$.
+> $E=20\times10^{-3}\times300\times10^{-9}=6\times10^{-9}$ J.
+> $p=\dfrac{6\times10^{-9}}{3\times10^8}=2\times10^{-17}$ kg m/s.
+! The momentum would be double only if the light were reflected.
+@ p2301301-7|Electrostatics
+Two distant metal spheres of radii $R$ and $2R$ have the same surface charge density $\sigma$. They are joined by a thin wire. The new density on the bigger sphere is $\sigma'$. Find $\dfrac{\sigma'}\sigma$.
+- $\dfrac94$
+- $\dfrac43$
+- $\dfrac53$
+- $\dfrac56$
+= 4
+~ The total charge is shared in the ratio of the radii, since the potentials become equal.
+> Total charge: $\sigma(4\pi R^2+16\pi R^2)=20\pi R^2\sigma$.
+> The bigger sphere gets $\dfrac23$ of it: $\dfrac{40}3\pi R^2\sigma$.
+> $\sigma'=\dfrac{40\pi R^2\sigma}{3\times16\pi R^2}=\dfrac56\sigma$.
+! Equal potential does not mean equal charge density.
+@ p2301301-8|Thermodynamics
+Heat is given to an ideal gas that stays at a constant temperature. Which are true?
+(A) Its internal energy decreases.
+(B) Its internal energy increases.
+(C) Its internal energy does not change.
+(D) The gas does positive work.
+(E) The gas does negative work.
+- A and E only
+- B and D only
+- C and E only
+- C and D only
+= 4
+~ The internal energy of an ideal gas depends only on temperature.
+> $\Delta T=0$, so $\Delta U=0$ and C is true.
+> $Q=\Delta U+W$ gives $W=Q>0$, so D is true.
+! Giving heat to a gas need not raise its internal energy.
+@ p2301301-9|Units and dimensions
+The electric field in a region is $\vec E=\dfrac A{x^2}\hat i+\dfrac B{y^3}\hat j$. The SI units of $A$ and $B$ are
+- $\mathrm{N\,m^2\,C^{-1}}$ and $\mathrm{N\,m^2\,C^{-1}}$
+- $\mathrm{N\,m^2\,C^{-1}}$ and $\mathrm{N\,m^3\,C^{-1}}$
+- $\mathrm{N\,m^3\,C}$ and $\mathrm{N\,m^2\,C}$
+- $\mathrm{N\,m^3\,C^{-1}}$ and $\mathrm{N\,m^2\,C^{-1}}$
+= 2
+~ Each term must have the unit of electric field, N/C.
+> $A$: $\mathrm{N\,C^{-1}\times m^2}$.
+> $B$: $\mathrm{N\,C^{-1}\times m^3}$.
+! Match each constant with its own power of length.
+@ p2301301-10|Mechanical properties of fluids
+Liquid A rises 5 cm in a capillary tube. Liquid B has twice the surface tension and twice the density of A, and the same angle of contact. In the same tube it rises
+- $0.20$ m
+- $0.5$ m
+- $0.10$ m
+- $0.05$ m
+= 4
+~ $h=\dfrac{2T\cos\theta}{r\rho g}$.
+> $\dfrac T\rho$ is the same for both, so the rise is the same: 5 cm $=0.05$ m.
+! Both changes matter, and here they cancel.
+@ p2301301-11|Alternating current
+A series LR circuit with $X_L=R$ has power factor $P_1$. A capacitor with $X_C=X_L$ is added in series and the power factor becomes $P_2$. Then $P_1:P_2$ is
+- $3:1$
+- $1:\sqrt2$
+- $1:1$
+- $1:2$
+= 2
+~ The power factor is $\dfrac RZ$.
+> $P_1=\dfrac R{\sqrt{R^2+R^2}}=\dfrac1{\sqrt2}$.
+> With $X_C=X_L$ the circuit is at resonance, so $P_2=1$.
+! Adding the capacitor makes $Z$ smaller here, not larger.
+@ p2301301-12|Gravitation
+The gravitational field in a region is $-\dfrac K{r^2}$ along $r$, with $K=6$ J cm/kg. The potential at $r=2$ cm is 10 J/kg. The potential at $r=3$ cm is
+- $9$ J/kg
+- $11$ J/kg
+- $12$ J/kg
+- $10$ J/kg
+= 2
+~ The field is $-\dfrac{dV}{dr}$.
+> $\dfrac{dV}{dr}=\dfrac K{r^2}$, so $V(3)-V(2)=K\left(\dfrac12-\dfrac13\right)=1$ J/kg.
+> $V(3)=11$ J/kg.
+! Potential rises on moving away from an attracting body.
+@ p2301301-13|Conservation of momentum
+A 200 g ball rests on a post 20 m high. A 10 g bullet moving horizontally hits its centre and passes through. The ball lands 30 m and the bullet 120 m from the foot of the post. With $g=10\ \mathrm{m/s^2}$, the bullet's speed before the hit was
+- $120$ m/s
+- $60$ m/s
+- $400$ m/s
+- $360$ m/s
+= 4
+~ Both fall for the same time, which gives their horizontal speeds just after the hit.
+> $t=\sqrt{\dfrac{2\times20}{10}}=2$ s, so the speeds are 15 m/s and 60 m/s.
+> $0.01u=0.2\times15+0.01\times60=3.6$.
+> $u=360$ m/s.
+! Energy is not conserved here, so use momentum.
+@ p2301301-14|Oscillations
+A particle moves as $x=A\sin\omega t$ with period $T$. The slope of its graph of potential energy against time is first greatest at $t=\dfrac T\beta$. Find $\beta$.
+= 8
+~ Differentiate the potential energy with respect to time.
+> $U=\dfrac12kA^2\sin^2\omega t$, so $\dfrac{dU}{dt}=\dfrac12kA^2\omega\sin2\omega t$.
+> This is greatest when $2\omega t=\dfrac\pi2$, so $t=\dfrac T8$.
+! The slope is asked, not $U$ itself, which is greatest at $\dfrac T4$.
+@ p2301301-15|Capacitors
+A $900\ \mu$F capacitor is charged by a 100 V battery, taken off it, and joined to an identical uncharged capacitor with like plates together. The energy lost is $x\times10^{-2}$ J. Find $x$.
+= 225
+~ The charge is shared equally, so the voltage halves.
+> Energy before: $\dfrac12\times900\times10^{-6}\times100^2=4.5$ J.
+> After: $2\times\dfrac12\times900\times10^{-6}\times50^2=2.25$ J.
+> Loss $=2.25$ J $=225\times10^{-2}$ J.
+! The battery is not connected, so charge is conserved and voltage is not.
+@ p2301301-16|Wave optics
+In Young's experiment with light of wavelength 4000 Å, sheets 0.1 mm thick are put in front of the two slits. Their refractive indices are 1.51 and 1.55. By how many fringes does the central bright fringe shift?
+= 10
+~ The extra path difference is the difference of the two added optical paths.
+> $(1.55-1.51)\times0.1\times10^{-3}=4\times10^{-6}$ m.
+> Number of fringes $=\dfrac{4\times10^{-6}}{4\times10^{-7}}=10$.
+! The two sheets act against each other, so subtract.
+@ p2301301-17|Motion in a straight line
+A rider covers the first half of a distance at 5 m/s. For the other half, he rides at 10 m/s for half of the remaining time and at 15 m/s for the rest of it. His mean speed for the whole ride is $\dfrac x7$ m/s. Find $x$.
+= 50
+~ Over equal times take the plain average. Over equal distances take the harmonic mean.
+> Second half of the distance: $\dfrac{10+15}2=12.5$ m/s.
+> Whole ride: $\dfrac{2\times5\times12.5}{17.5}=\dfrac{50}7$ m/s.
+! Do not average 5 and 12.5 directly, since these are for equal distances.
+@ p2301301-18|Electromagnetic waves
+A 24 W point source that shines equally in all directions is at the centre of curvature of a hemispherical surface of radius 10 cm. The inner surface reflects perfectly. Find the net force of the light on it in units of $10^{-8}$ N. ($c=3\times10^8$ m/s)
+= 4
+~ The light hits normally and is reflected, so the pressure is $\dfrac{2I}c$.
+> $I=\dfrac P{4\pi R^2}$.
+> The net force is pressure times the flat area $\pi R^2$: $F=\dfrac{2P}{4\pi R^2c}\times\pi R^2=\dfrac P{2c}$.
+> $F=\dfrac{24}{6\times10^8}=4\times10^{-8}$ N.
+! Use $\pi R^2$ and not $2\pi R^2$, as the sideways parts cancel.
+@ p2301301-19|Errors and measurement
+A screw gauge has 100 divisions on its circular scale and a pitch of 0.5 mm. It has a positive zero error of 6 circular divisions. With a wire held in it, 4 divisions of 0.5 mm are seen on the main scale and the 46th circular division is on the line. Find the diameter of the wire in units of $10^{-2}$ mm.
+= 220
+~ True value = reading $-$ zero error.
+> The least count is $\dfrac{0.5}{100}=0.005$ mm.
+> Reading: $4\times0.5+46\times0.005=2.23$ mm. Zero error: $6\times0.005=0.03$ mm.
+> Diameter $=2.20$ mm $=220\times10^{-2}$ mm.
+! The main scale divisions are 0.5 mm each, not 1 mm.
+@ p2301301-20|Errors and measurement
+For a converging mirror the object distance is 40 cm and the distance of the real image is 120 cm. Both are measured with a scale that has 20 equal divisions in each cm, and the error in each is one division. The greatest error in the focal length is $\dfrac1K$ cm. Find $K$.
+= 32
+~ Differentiate $\dfrac1f=\dfrac1u+\dfrac1v$ and add the sizes of the errors.
+> $f=\dfrac{40\times120}{160}=30$ cm.
+> $\dfrac{\Delta f}{f^2}=\dfrac{\Delta u}{u^2}+\dfrac{\Delta v}{v^2}$ with $\Delta u=\Delta v=\dfrac1{20}$ cm.
+> $\Delta f=900\times\dfrac1{20}\left(\dfrac1{1600}+\dfrac1{14400}\right)=\dfrac1{32}$ cm.
+! The squares of the distances appear, so the percentage errors do not simply add.
+@ c2301301-1|Periodic properties
+Which of these sulphates dissolve readily in water: (A) $\mathrm{BeSO_4}$, (B) $\mathrm{MgSO_4}$, (C) $\mathrm{CaSO_4}$, (D) $\mathrm{SrSO_4}$, (E) $\mathrm{BaSO_4}$?
+- A only
+- B only
+- A and B only
+- B and C only
+= 3
+~ A small cation is strongly hydrated, and that can beat the lattice energy.
+> $\mathrm{Be^{2+}}$ and $\mathrm{Mg^{2+}}$ are small and have high hydration enthalpies, so their sulphates dissolve.
+> Down the group hydration enthalpy falls quickly, so the other three are sparingly soluble or insoluble.
+! Calcium sulphate is only slightly soluble.
+@ c2301301-2|Coordination compounds
+The order of increasing field strength of these ligands is
+- $\mathrm{CO<en<NH_3<C_2O_4^{2-}<S^{2-}}$
+- $\mathrm{S^{2-}<C_2O_4^{2-}<NH_3<en<CO}$
+- $\mathrm{NH_3<en<CO<S^{2-}<C_2O_4^{2-}}$
+- $\mathrm{S^{2-}<NH_3<en<CO<C_2O_4^{2-}}$
+= 2
+~ This is the spectrochemical series.
+> In general the donor atom gives the order: S, then O, then N, then C.
+> Between the nitrogen donors, en is stronger than $\mathrm{NH_3}$.
+! The charge on a ligand does not make it strong. Neutral CO is the strongest here.
+@ c2301301-3|Redox reactions
+Dilute $\mathrm{H_2SO_4}$ added to a sulphite gives a gas that changes acidified $\mathrm{K_2Cr_2O_7}$ solution to
+- black
+- red
+- green
+- blue
+= 3
+~ The gas is $\mathrm{SO_2}$, a reducing agent.
+> It reduces orange $\mathrm{Cr_2O_7^{2-}}$ to $\mathrm{Cr^{3+}}$, which is green.
+> $\mathrm{Cr_2O_7^{2-}+3SO_2+2H^+\to2Cr^{3+}+3SO_4^{2-}+H_2O}$.
+! The blue colour with dichromate belongs to the test with $\mathrm{H_2O_2}$.
+@ c2301301-4|Coordination compounds
+Which of these are used to stop the growth of tumours: (A) EDTA, (B) coordination compounds of Pt, (C) D-penicillamine, (D) cis-platin?
+- B and D only
+- C and D only
+- A and B only
+- A and C only
+= 1
+~ Cis-platin is $\mathrm{[Pt(NH_3)_2Cl_2]}$ in its cis form.
+> It and some related platinum complexes bind to DNA and stop cells from dividing.
+> EDTA is used for lead poisoning and D-penicillamine for removing excess copper.
+! The trans form does not work as a drug.
+@ c2301301-5|d- and f-block elements
+Which cation does not belong to group IV of the usual qualitative analysis scheme?
+- $\mathrm{Fe^{3+}}$
+- $\mathrm{Zn^{2+}}$
+- $\mathrm{Co^{2+}}$
+- $\mathrm{Ni^{2+}}$
+= 1
+~ Group IV cations are precipitated as sulphides by $\mathrm{H_2S}$ in ammonia solution.
+> These are $\mathrm{Zn^{2+},\ Co^{2+},\ Ni^{2+}}$ and $\mathrm{Mn^{2+}}$.
+> $\mathrm{Fe^{3+}}$ comes down earlier as the hydroxide, in group III.
+! $\mathrm{Al^{3+}}$ and $\mathrm{Cr^{3+}}$ are in group III as well.
+@ c2301301-6|Chemical bonding
+About $\mathrm{OF_2}$:
+(A) the oxygen atom has 2 lone pairs
+(B) the $\mathrm{F-O-F}$ angle is less than $104.5^\circ$
+(C) the oxidation state of O is $-2$
+(D) the molecule is bent
+(E) the molecule is linear
+The correct statements are
+- C, D and E only
+- B, E and A only
+- A, C and D only
+- A, B and D only
+= 4
+~ Oxygen has two bonds and two lone pairs, as in water.
+> So it is bent (A and D). Fluorine pulls the bonding pairs away from oxygen, so they repel less and the angle is about $103^\circ$ (B).
+> Fluorine is more electronegative, so oxygen is $+2$ and C is wrong.
+! Oxygen has a positive oxidation state only with fluorine.
+@ c2301301-7|p-block elements
+$\mathrm{LiAlH_4}$ can be made by the reaction of
+- LiCl and $\mathrm{Al_2H_6}$
+- LiH and $\mathrm{Al_2Cl_6}$
+- LiCl, Al and $\mathrm{H_2}$
+- LiH and $\mathrm{Al(OH)_3}$
+= 2
+~ Lithium hydride supplies the hydride ions and aluminium chloride the aluminium.
+> $\mathrm{8LiH+Al_2Cl_6\to2LiAlH_4+6LiCl}$.
+! LiCl is a product of this reaction, not a starting material.
+@ c2301301-8|Electrochemistry
+For the cell $\mathrm{Pt|H_2(1\,atm)|H^+(1\,M)||Fe^{3+},Fe^{2+}|Pt}$ the emf is 0.712 V at 298 K. Find $\dfrac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}]}$ to the nearest integer. ($E^\circ_{\mathrm{Fe^{3+}/Fe^{2+}}}=0.771$ V, $\dfrac{2.303RT}F=0.06$ V)
+= 10
+~ The hydrogen electrode is a standard one, so only the iron electrode matters.
+> $0.712=0.771-0.06\log\dfrac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}]}$.
+> $\log$ of the ratio $=\dfrac{0.059}{0.06}=0.983$.
+> The ratio is $9.6\approx10$.
+! The emf is below the standard value, so $\mathrm{Fe^{2+}}$ is in excess.
+@ c2301301-9|Mole concept
+A 300 mL drink has $\mathrm{CO_2}$ at 0.2 M. Find the volume of this $\mathrm{CO_2}$ at STP in mL. (Molar volume 22.7 L/mol)
+= 1362
+~ Find the moles, then multiply by the molar volume.
+> $0.3\times0.2=0.06$ mol.
+> $0.06\times22.7=1.362$ L $=1362$ mL.
+! With STP at 1 bar the molar volume is 22.7 L, not 22.4 L.
+@ c2301301-10|Solutions
+2 g of a non-volatile, non-electrolyte solute in 20 g of water gives a solution that boils at 373.52 K. Water boils at 373 K and $K_b=0.52$ K kg/mol. Find the molar mass of the solute in g/mol.
+= 100
+~ $\Delta T_b=K_bm$.
+> $0.52=0.52m$, so $m=1$ mol/kg.
+> 20 g of water has $0.02$ mol of solute, so $M=\dfrac2{0.02}=100$ g/mol.
+! The mass of water must be in kg.
+@ c2301301-11|Chemical kinetics
+A reaction is first order in A with $k=2.011\times10^{-3}\ \mathrm{s^{-1}}$. How many seconds, to the nearest integer, does it take for 7 g of A to fall to 2 g? ($\log7=0.845$, $\log2=0.301$)
+= 623
+~ For first order, $t=\dfrac{2.303}k\log\dfrac{[A]_0}{[A]}$.
+> $\log\dfrac72=0.845-0.301=0.544$.
+> $t=\dfrac{2.303\times0.544}{2.011\times10^{-3}}=623$ s.
+! 2 g is the mass left, not the mass used up.
+@ c2301301-12|Atomic structure
+Find the energy of one mole of photons of frequency $2\times10^{12}$ Hz in J, to the nearest integer. ($h=6.626\times10^{-34}$ J s, $N_A=6.022\times10^{23}$)
+= 798
+~ The energy is $N_Ah\nu$.
+> $6.022\times10^{23}\times6.626\times10^{-34}\times2\times10^{12}=798.0$ J.
+! Multiply by Avogadro's number, as the energy of a single photon is tiny.
+@ c2301301-13|Redox reactions
+How many electrons are gained by one permanganate ion when it is reduced to $\mathrm{MnO_2}$ in an acidic medium?
+= 3
+~ Compare the oxidation states of manganese.
+> Mn is $+7$ in $\mathrm{MnO_4^-}$ and $+4$ in $\mathrm{MnO_2}$.
+> $\mathrm{MnO_4^-+4H^++3e^-\to MnO_2+2H_2O}$.
+! Five electrons are needed only when the product is $\mathrm{Mn^{2+}}$.
+@ c2301301-14|Chemical thermodynamics
+2 L of an ideal gas expands at constant temperature into a vacuum until its volume is 6 L. Find the change in its internal energy in J.
+= 0
+~ The internal energy of an ideal gas depends only on its temperature.
+> The temperature does not change, so $\Delta U=0$.
+> Also $W=0$ because the outside pressure is zero, so $q=0$.
+! Entropy does increase here, but internal energy does not change.
+@ c2301301-15|Equilibrium
+600 mL of 0.01 M HCl is mixed with 400 mL of 0.01 M $\mathrm{H_2SO_4}$, both fully dissociated. The pH is $x\times10^{-2}$. Find $x$ to the nearest integer. ($\log2=0.30$, $\log7=0.84$)
+= 186
+~ Add the moles of $\mathrm{H^+}$ from both acids. Sulphuric acid gives two per mole.
+> $6+2\times4=14$ mmol in 1000 mL, so $[\mathrm{H^+}]=1.4\times10^{-2}$ M.
+> pH $=3-\log14=3-1.14=1.86$.
+> $x=186$.
+! Divide by the total volume, 1 L.
+@ c2301301-16|Solutions
+$\mathrm{CH_2Cl_2}$ is added to 671.141 mL of $\mathrm{CHCl_3}$ (density $1.49\ \mathrm{g/cm^3}$) to make a $2.6\times10^{-3}$ M solution. Taking the volume as unchanged, find the concentration of $\mathrm{CH_2Cl_2}$ in ppm by mass, to the nearest integer. (C = 12, H = 1, Cl = 35.5)
+= 148
+~ ppm by mass is the mass of solute in $10^6$ parts of solution.
+> Mass of $\mathrm{CHCl_3}$: $671.141\times1.49=1000$ g.
+> $\mathrm{CH_2Cl_2}$: $2.6\times10^{-3}\times0.671141=1.745\times10^{-3}$ mol, which is $1.745\times10^{-3}\times85=0.1483$ g.
+> In 1000 g this is $148.3$ ppm.
+! 0.1483 g in 1000 g is 148 parts in a million. The density of water does not apply here.
