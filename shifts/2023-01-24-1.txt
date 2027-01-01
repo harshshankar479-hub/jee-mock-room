@@ -1,0 +1,492 @@
+# JEE Main 2023 · 24 Jan, Shift 1
+@ p2301241-1|Moving charges and magnetism
+Two long parallel wires $5$ cm apart carry $10$ A each, and $10$ cm of one wire feels a force $F_1$. The gap is halved and both currents are doubled. The force on the same length is now $F_2$. Then $F_2$ equals
+- $8F_1$
+- $10F_1$
+- $\dfrac{F_1}8$
+- $\dfrac{F_1}{10}$
+= 1
+~ $F = \dfrac{\mu_0I_1I_2l}{2\pi d}$.
+> Doubling both currents gives a factor of $4$.
+> Halving the gap gives a factor of $2$, so $F_2 = 8F_1$.
+! Doubling only one current.
+@ p2301241-2|Laws of motion
+Statement I: a lift moves up or down at a uniform speed when its weight is balanced by the tension in the cable.
+Statement II: the push of the floor on a person is more than the person's weight when the lift goes down with increasing speed.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Apply Newton's second law along the vertical.
+> With balanced forces the acceleration is zero, so the speed stays uniform. I is true.
+> Going down with increasing speed, $mg-N = ma$, so $N<mg$. II is false.
+! Judging by the direction of motion instead of the direction of acceleration.
+@ p2301241-3|Dual nature of matter
+Which statements on the photoelectric effect are correct?
+A. The stopping potential depends only on the work function of the metal.
+B. The saturation current rises with the intensity of the light.
+C. The greatest kinetic energy of the electrons depends on the intensity.
+D. The wave theory of light explains the effect.
+- B and C only
+- A, C and D only
+- B only
+- A, B and D only
+= 3
+~ $eV_0 = K_{max} = h\nu-\phi$.
+> The stopping potential depends on the frequency too, so A is wrong.
+> $K_{max}$ does not depend on intensity, so C is wrong. The photon picture is needed, so D is wrong.
+> More light means more photons and more electrons, so B is right.
+! Accepting A because $\phi$ does appear in the formula.
+@ p2301241-4|Gravitation
+A body weighs $18$ N on the Earth's surface. Find its weight at a height of $3200$ km. (Radius of the Earth $= 6400$ km)
+- $9.8$ N
+- $4.9$ N
+- $19.6$ N
+- $8$ N
+= 4
+~ $g_h = g\left(\dfrac R{R+h}\right)^2$.
+> $\dfrac R{R+h} = \dfrac{6400}{9600} = \dfrac23$.
+> Weight $= 18\times\dfrac49 = 8$ N.
+! Using $1-\dfrac{2h}R$, which holds only for small heights.
+@ p2301241-5|Mechanical properties of solids
+A wire is $100$ m long with area $6.25\times10^{-4}\ \mathrm{m^2}$ and Young's modulus $10^{10}\ \mathrm{N/m^2}$. Find its extension under a load of $250$ N.
+- $6.25\times10^{-3}$ m
+- $4\times10^{-4}$ m
+- $6.25\times10^{-6}$ m
+- $4\times10^{-3}$ m
+= 4
+~ $\Delta l = \dfrac{Fl}{AY}$.
+> $\Delta l = \dfrac{250\times100}{6.25\times10^{-4}\times10^{10}}$.
+> $= 4\times10^{-3}$ m.
+! A slip in the powers of ten.
+@ p2301241-6|Thermodynamics
+$1$ g of a liquid turns into vapour at $3\times10^5$ Pa. Of the heat supplied, $10\%$ goes into the work of expanding by $1600\ \mathrm{cm^3}$. Find the rise in internal energy.
+- $4320$ J
+- $432000$ J
+- $4800$ J
+- $4.32\times10^8$ J
+= 1
+~ The work is $10\%$ of $Q$, so the other $90\%$ raises the internal energy.
+> $W = 3\times10^5\times1600\times10^{-6} = 480$ J.
+> $Q = 4800$ J.
+> $\Delta U = 4800-480 = 4320$ J.
+! Giving the total heat, $4800$ J.
+@ p2301241-7|Electromagnetic waves
+An electromagnetic wave in vacuum has electric field $\vec E$, propagation vector $\vec K$ and angular frequency $\omega$. Its magnetic field is
+- $\dfrac1\omega(\vec K\times\vec E)$
+- $\omega(\vec E\times\vec K)$
+- $\omega(\vec K\times\vec E)$
+- $\vec K\times\vec E$
+= 1
+~ $B = \dfrac Ec$, and $\vec E\times\vec B$ points along $\vec K$.
+> $c = \dfrac\omega K$, so $B = \dfrac{KE}\omega$.
+> The direction is that of $\vec K\times\vec E$.
+! Reversing the cross product.
+@ p2301241-8|Moving charges and magnetism
+A circular loop of radius $r$ carries a current. Find the ratio of the field at its centre to the field on its axis at a distance $r$ from the centre.
+- $1:3\sqrt2$
+- $3\sqrt2:2$
+- $2\sqrt2:1$
+- $1:\sqrt2$
+= 3
+~ On the axis $B = \dfrac{\mu_0Ir^2}{2(r^2+x^2)^{3/2}}$.
+> Centre: $\dfrac{\mu_0I}{2r}$.
+> At $x = r$: $\dfrac{\mu_0I}{2r\cdot2\sqrt2}$.
+> The ratio is $2\sqrt2:1$.
+! Using the power $\dfrac12$ or $1$ in place of $\dfrac32$.
+@ p2301241-9|Waves and sound
+A wave is $y = 0.05\sin(8x-4t)$ in SI units. Find its speed.
+- $4$ m/s
+- $2$ m/s
+- $0.5$ m/s
+- $8$ m/s
+= 3
+~ $v = \dfrac\omega k$.
+> $v = \dfrac48 = 0.5$ m/s.
+! Turning the ratio upside down.
+@ p2301241-10|Wave optics
+Glass has refractive index $\mu_g$.
+Statement I: if the Brewster angle for light going from air to glass is $\theta_B$, then for light going from glass to air it is $\dfrac\pi2-\theta_B$.
+Statement II: the Brewster angle for light going from glass to air is $\tan^{-1}(\mu_g)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $\tan\theta_B = \dfrac{n_2}{n_1}$, with light going from medium 1 to medium 2.
+> Air to glass: $\tan\theta_B = \mu_g$. Glass to air: $\tan\theta' = \dfrac1{\mu_g}$.
+> So $\theta' = \dfrac\pi2-\theta_B$. I is true and II is false.
+! Using $\mu_g$ for both directions.
+@ p2301241-11|Electrostatics
+Two charges a distance $d$ apart are in a medium of dielectric constant $K$. At what distance in air would they feel the same force?
+- $d\sqrt K$
+- $K\sqrt d$
+- $1.5d\sqrt K$
+- $\dfrac{2d}K$
+= 1
+~ Set the two forces equal.
+> $\dfrac1{Kd^2} = \dfrac1{d'^2}$.
+> $d' = d\sqrt K$.
+! Writing $d' = Kd$ and missing the square root.
+@ p2301241-12|Kinetic theory
+Statement I: when a gas is heated from $-73\ {}^\circ\mathrm C$ to $527\ {}^\circ\mathrm C$, the rms speed of its molecules doubles.
+Statement II: the product $PV$ of an ideal gas equals the translational kinetic energy of its molecules.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $v_{rms}\propto\sqrt T$ with $T$ in kelvin, and $PV = \dfrac23K$.
+> $200$ K to $800$ K is $4$ times, so the speed doubles. I is true.
+> $PV$ is two thirds of the translational energy. II is false.
+! Using Celsius temperatures.
+@ p2301241-13|Motion in a plane
+A person can throw a ball vertically up to a greatest height of $136$ m. What is the greatest horizontal range with the same speed?
+- $192$ m
+- $136$ m
+- $272$ m
+- $68$ m
+= 3
+~ $H = \dfrac{u^2}{2g}$ for a vertical throw and $R_{max} = \dfrac{u^2}g$.
+> $R_{max} = 2H = 272$ m.
+! Using $H = \dfrac{R_{max}}4$, which is the height of the $45^\circ$ throw.
+@ p2301241-14|Units and dimensions
+Match each quantity with its dimensions.
+A. Planck's constant, B. Stopping potential, C. Work function, D. Momentum
+I. $[ML^2T^{-2}]$, II. $[MLT^{-1}]$, III. $[ML^2T^{-1}]$, IV. $[ML^2T^{-3}A^{-1}]$
+- A-III, B-I, C-II, D-IV
+- A-III, B-IV, C-I, D-II
+- A-II, B-IV, C-III, D-I
+- A-I, B-III, C-IV, D-II
+= 2
+~ Use $E = h\nu$ and $V = \dfrac Wq$.
+> $h$ is energy times time: III. Potential is energy over charge: IV.
+> Work function is an energy: I. Momentum is mass times velocity: II.
+! Treating the stopping potential as an energy.
+@ p2301241-15|Work, energy and power
+A constant force acts on a $2$ kg body at rest. At the end of $5$ s its kinetic energy is $10000$ J. Find the force in newtons.
+= 40
+~ Get the speed from the energy, then the acceleration.
+> $\dfrac12\times2\times v^2 = 10000$, so $v = 100$ m/s.
+> $a = 20\ \mathrm{m/s^2}$ and $F = 40$ N.
+! Forgetting the $\dfrac12$ in the kinetic energy.
+@ p2301241-16|Oscillations
+A $2$ kg block on a smooth floor sits between two springs of constant $20$ N/m. Their other ends are fixed to walls on opposite sides. The period of small oscillations is $\dfrac\pi{\sqrt x}$ s. Find $x$.
+= 5
+~ When the block moves, both springs push it back, so their constants add.
+> $k = 40$ N/m.
+> $T = 2\pi\sqrt{\dfrac2{40}} = \dfrac{2\pi}{\sqrt{20}} = \dfrac\pi{\sqrt5}$.
+! Treating the springs as joined in series.
+@ p2301241-17|Thermal properties
+A metal sheet has a hole of diameter $5$ cm at $27\ {}^\circ\mathrm C$. It is heated to $177\ {}^\circ\mathrm C$. Find the increase in the diameter in units of $10^{-3}$ cm. ($\alpha = 1.6\times10^{-5}\ /{}^\circ\mathrm C$)
+= 12
+~ A hole grows as if it were made of the metal.
+> $\Delta d = d\,\alpha\,\Delta T = 5\times1.6\times10^{-5}\times150$.
+> $= 0.012$ cm $= 12\times10^{-3}$ cm.
+! Thinking that the hole gets smaller.
+@ p2301241-18|Current electricity
+A hollow metal cylinder has length $3.14$ m, inner diameter $4$ mm, outer diameter $8$ mm and resistivity $2.4\times10^{-8}\ \Omega$ m. Its resistance between the ends is $n\times10^{-3}\ \Omega$. Find $n$. ($\pi = 3.14$)
+= 2
+~ The current flows through the ring between the two radii.
+> Area $= \pi(4^2-2^2)\times10^{-6} = 12\pi\times10^{-6}\ \mathrm{m^2}$.
+> $R = \dfrac{2.4\times10^{-8}\times3.14}{12\times3.14\times10^{-6}} = 2\times10^{-3}\ \Omega$.
+! Using diameters in place of radii.
+@ p2301241-19|Vectors
+The vectors $a\hat i+b\hat j+\hat k$ and $2\hat i-3\hat j+4\hat k$ are perpendicular, and $3a+2b = 7$. If $a:b = x:2$, find $x$.
+= 1
+~ Perpendicular vectors have zero dot product.
+> $2a-3b+4 = 0$.
+> With $3a+2b = 7$: $a = 1$, $b = 2$.
+> $a:b = 1:2$, so $x = 1$.
+! Leaving out the term $1\times4$.
+@ p2301241-20|Atoms and nuclei
+Take the mass of a nucleon as $1.6\times10^{-27}$ kg and the radius of a nucleus as $1.5\times10^{-15}A^{1/3}$ m. The density of a nucleus is about $n\times10^{13}$ times that of water. Find $n$ to the nearest whole number.
+= 11
+~ The mass number cancels, so the density is the same for all nuclei.
+> $\rho = \dfrac{1.6\times10^{-27}}{\frac43\pi(1.5\times10^{-15})^3}\approx1.13\times10^{17}\ \mathrm{kg/m^3}$.
+> Divide by $10^3$: $1.13\times10^{14} = 11.3\times10^{13}$.
+! Forgetting to cube the radius.
+@ p2301241-21|Motion in a plane
+Positive particles with $\dfrac qm = 2\times10^{11}$ C/kg move along $x$ at $3\times10^7$ m/s. They enter a field of $1.8$ kV/m along $y$ that covers $10$ cm of their path. Find the sideways shift in mm when they leave the field.
+= 2
+~ The motion is like a projectile: steady along $x$ and accelerated along $y$.
+> $t = \dfrac{0.1}{3\times10^7} = \dfrac13\times10^{-8}$ s and $a = 2\times10^{11}\times1800 = 3.6\times10^{14}\ \mathrm{m/s^2}$.
+> $y = \dfrac12at^2 = \dfrac12\times3.6\times10^{14}\times\dfrac19\times10^{-16} = 2\times10^{-3}$ m.
+! Forgetting the $\dfrac12$.
+@ c2301241-1|Haloalkanes and haloarenes
+Assertion A: the hydrolysis of an alkyl chloride is slow but becomes faster when NaI is added.
+Reason R: $\mathrm{I^-}$ is a good nucleophile and also a good leaving group.
+- A is false but R is true
+- A is true but R is false
+- Both are true and R explains A
+- Both are true but R does not explain A
+= 3
+~ $\mathrm{I^-}$ works as a catalyst: it enters fast and leaves fast.
+> $\mathrm{I^-}$ replaces $\mathrm{Cl^-}$ quickly because it is a good nucleophile.
+> The alkyl iodide is hydrolysed quickly because $\mathrm{I^-}$ leaves easily. So R explains A.
+! Thinking that a good nucleophile must be a poor leaving group.
+@ c2301241-2|d- and f-block elements
+A compound of a transition metal has a spin-only magnetic moment of $3.87$ BM. Which ion is present?
+- $\mathrm{Cr^{2+}}$
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{V^{2+}}$
+- $\mathrm{Ti^{2+}}$
+= 3
+~ $\sqrt{n(n+2)} = 3.87$ gives $n = 3$.
+> $\mathrm{V^{2+}}$ is $3d^3$.
+> $\mathrm{Cr^{2+}}$ has $4$, $\mathrm{Mn^{2+}}$ has $5$ and $\mathrm{Ti^{2+}}$ has $2$ unpaired electrons.
+! Removing $3d$ electrons before $4s$ electrons.
+@ c2301241-3|p-block elements
+Which oxoacid of phosphorus gives a silver mirror with $\mathrm{AgNO_3}$ solution?
+- $(\mathrm{HPO_3})_n$
+- $\mathrm{H_4P_2O_5}$
+- $\mathrm{H_4P_2O_6}$
+- $\mathrm{H_4P_2O_7}$
+= 2
+~ Oxoacids with P-H bonds are reducing agents.
+> $\mathrm{H_4P_2O_5}$ (pyrophosphorous acid) has two P-H bonds.
+> The others have none, so they do not reduce $\mathrm{Ag^+}$.
+! Choosing $\mathrm{H_4P_2O_6}$, where phosphorus is $+4$ but is held in a P-P bond.
+@ c2301241-4|Coordination compounds
+What are the primary and secondary valencies of cobalt in $[\mathrm{Co(NH_3)_5Cl}]\mathrm{Cl_2}$?
+- $3$ and $5$
+- $2$ and $6$
+- $2$ and $8$
+- $3$ and $6$
+= 4
+~ Primary valency is the oxidation state. Secondary valency is the coordination number.
+> Three $\mathrm{Cl^-}$ in all make cobalt $+3$.
+> Five $\mathrm{NH_3}$ and one Cl are bonded inside, so the coordination number is $6$.
+! Leaving out the Cl inside the bracket.
+@ c2301241-5|Coordination compounds
+An ammoniacal solution of a metal salt gives a brilliant red precipitate with dimethylglyoxime. Which ion is it?
+- $\mathrm{Cu^{2+}}$
+- $\mathrm{Co^{2+}}$
+- $\mathrm{Fe^{2+}}$
+- $\mathrm{Ni^{2+}}$
+= 4
+~ This is the standard test for nickel.
+> $\mathrm{Ni^{2+}}$ forms the square planar chelate $[\mathrm{Ni(dmg)_2}]$, a red solid.
+! Mixing it up with the blood-red colour of $\mathrm{Fe^{3+}}$ with thiocyanate.
+@ c2301241-6|Solutions
+Which statements are correct when a dilute solution of a non-volatile solute starts to freeze?
+A. The vapour pressure of the solution is less than that of the pure solvent.
+B. The vapour pressure of the solution is more than that of the pure solvent.
+C. Only solute molecules solidify.
+D. Only solvent molecules solidify.
+- A and D only
+- B and C only
+- A and C only
+- A only
+= 1
+~ The solid that forms is pure solvent.
+> A solute lowers the vapour pressure, so A is right.
+> The freezing point is where pure solid solvent and the solution have the same vapour pressure, so D is right.
+! Thinking that solute and solvent freeze together.
+@ c2301241-7|Equilibrium
+$25$ mL of $0.2$ M $\mathrm{CH_3COONa}$ is mixed with $25$ mL of $0.02$ M $\mathrm{CH_3COOH}$ and the pH is $5$. The $K_a$ of the acid in this problem is $x\times10^{-5}$. Find $x$.
+= 10
+~ This is a buffer: $\mathrm{pH} = pK_a+\log\dfrac{[\text{salt}]}{[\text{acid}]}$.
+> $\dfrac{[\text{salt}]}{[\text{acid}]} = \dfrac{0.2}{0.02} = 10$.
+> $5 = pK_a+1$, so $pK_a = 4$ and $K_a = 10^{-4} = 10\times10^{-5}$.
+! Putting in the usual $pK_a$ of acetic acid instead of using the data.
+@ c2301241-8|Solutions
+$5$ g of NaOH is dissolved to make $450$ mL of solution. What volume of it, in mL, is needed to make $500$ mL of $0.1$ M NaOH?
+= 180
+~ The moles of NaOH taken equal the moles needed.
+> Stock: $\dfrac{5/40}{0.45} = 0.2778$ M.
+> Needed: $0.05$ mol, so the volume is $\dfrac{0.05}{0.2778} = 0.18$ L.
+! Using $500$ mL as the volume of the stock.
+@ c2301241-9|Atomic structure
+Take the first line of the Paschen series of hydrogen as $720$ nm. What is the wavelength of the second line in nm, to the nearest whole number?
+= 492
+~ $\dfrac1\lambda\propto\dfrac1{3^2}-\dfrac1{n^2}$, with $n = 4$ and then $5$.
+> First: $\dfrac7{144}$. Second: $\dfrac{16}{225}$.
+> $\lambda_2 = 720\times\dfrac{7/144}{16/225} = 492.2$ nm.
+! Starting the Paschen series from $n = 2$.
+@ c2301241-10|Chemical kinetics
+How many of these are correct?
+A. At the same temperature, a larger activation energy means a smaller rate constant (same $A$).
+B. A larger activation energy gives a larger temperature coefficient.
+C. The same rise in temperature changes $k$ more at low temperatures than at high ones.
+D. A plot of $\ln k$ against $\dfrac1T$ is a straight line of slope $-\dfrac{E_a}R$.
+= 4
+~ All four follow from $k = Ae^{-E_a/RT}$.
+> $\ln\dfrac{k_2}{k_1} = \dfrac{E_a}R\cdot\dfrac{T_2-T_1}{T_1T_2}$.
+> It grows with $E_a$ (B) and is larger for small $T_1T_2$ (C). A and D come straight from the equation.
+! Rejecting C by thinking that reactions are always more sensitive when hot.
+@ c2301241-11|Electrochemistry
+At $298$ K, $1$ L of solution has $10$ mmol of $\mathrm{Cr_2O_7^{2-}}$ and $100$ mmol of $\mathrm{Cr^{3+}}$ at pH $3$. The electrode potential is $x\times10^{-3}$ V. Find $x$. ($E^\circ = 1.33$ V, $\frac{2.303RT}F = 0.059$ V)
+= 917
+~ $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$.
+> $Q = \dfrac{(0.1)^2}{0.01\times(10^{-3})^{14}} = 10^{42}$.
+> $E = 1.33-\dfrac{0.059}6\times42 = 0.917$ V.
+! Forgetting to raise $[\mathrm{H^+}]$ to the power $14$.
+@ c2301241-12|Redox reactions
+$\mathrm{Fe_{0.93}O}$ is heated in oxygen and turns into $\mathrm{Fe_2O_3}$. How many of these are correct?
+A. Its equivalent mass is $\dfrac{\text{molar mass}}{0.79}$.
+B. One mole of it has $0.79$ mol of $\mathrm{Fe^{2+}}$ and $0.14$ mol of $\mathrm{Fe^{3+}}$.
+C. It is metal deficient, with the $\mathrm{O^{2-}}$ ions in cubic close packing.
+D. About $85\%$ of the iron is $\mathrm{Fe^{2+}}$ and $15\%$ is $\mathrm{Fe^{3+}}$.
+= 4
+~ Use charge balance to find the two kinds of iron.
+> $2a+3(0.93-a) = 2$ gives $a = 0.79$, and $0.14$ is $\mathrm{Fe^{3+}}$.
+> Only $\mathrm{Fe^{2+}}$ is oxidised, one electron each, so the $n$-factor is $0.79$.
+> $\dfrac{0.79}{0.93}\approx85\%$. All four are correct.
+! Taking the $n$-factor as $0.93$.
+@ c2301241-13|Coordination compounds
+In $[\mathrm{CoCl_4}]^{2-}$ the configuration is $e^mt_2^n$. Find $m$ plus the number of unpaired electrons.
+= 7
+~ $\mathrm{Co^{2+}}$ is $d^7$, and in a tetrahedral field $e$ lies below $t_2$.
+> The filling is $e^4t_2^3$, so $m = 4$.
+> The three $t_2$ electrons are unpaired, so the sum is $7$.
+! Using the octahedral order of levels.
+@ c2301241-14|Chemical thermodynamics
+How many of these processes are not spontaneous at $300$ K?
+A. $\Delta H = -25$ kJ/mol, $\Delta S = -80$ J/(K mol)
+B. $\Delta H = -22$ kJ/mol, $\Delta S = 40$ J/(K mol)
+C. $\Delta H = 25$ kJ/mol, $\Delta S = -50$ J/(K mol)
+D. $\Delta H = 22$ kJ/mol, $\Delta S = 20$ J/(K mol)
+= 2
+~ A process is not spontaneous when $\Delta G = \Delta H-T\Delta S>0$.
+> A: $-25+24 = -1$ kJ. B: $-22-12 = -34$ kJ. Both are spontaneous.
+> C: $25+15 = 40$ kJ. D: $22-6 = 16$ kJ. These two are not.
+! Forgetting to change J to kJ.
+@ m2301241-1|Three-dimensional geometry
+Find the distance of $(7,-3,-4)$ from the plane through $(2,-3,1)$, $(-1,1,-2)$ and $(3,-4,2)$.
+- $4$
+- $5$
+- $5\sqrt2$
+- $4\sqrt2$
+= 3
+~ The cross product of two vectors in the plane gives the normal.
+> $(-3,4,-3)\times(1,-1,1) = (1,0,-1)$, so the plane is $x-z = 1$.
+> Distance $= \dfrac{|7+4-1|}{\sqrt2} = 5\sqrt2$.
+! Forgetting to divide by the length of the normal.
+@ m2301241-2|Binomial theorem
+Find $\displaystyle\sum_{r=0}^{22}{}^{22}C_r\,{}^{23}C_r$.
+- ${}^{45}C_{23}$
+- ${}^{44}C_{23}$
+- ${}^{45}C_{24}$
+- ${}^{44}C_{22}$
+= 1
+~ Write ${}^{22}C_r = {}^{22}C_{22-r}$ and use Vandermonde's identity.
+> $\sum{}^{22}C_{22-r}\,{}^{23}C_r = {}^{45}C_{22}$.
+> ${}^{45}C_{22} = {}^{45}C_{23}$.
+! Adding the lower numbers without first changing one of them.
+@ m2301241-3|Conic sections
+A tangent to $y^2 = 24x$ meets $xy = 2$ at $A$ and $B$. The midpoint of $AB$ moves on a parabola with
+- directrix $4x = 3$
+- directrix $4x = -3$
+- latus rectum $\dfrac32$
+- latus rectum $2$
+= 1
+~ The tangent is $y = mx+\dfrac6m$. Put it into $xy = 2$.
+> $mx^2+\dfrac6mx-2 = 0$, so the midpoint has $h = -\dfrac3{m^2}$ and $k = mh+\dfrac6m = \dfrac3m$.
+> So $k^2 = -3h$, which is $y^2 = -3x$.
+> Its directrix is $x = \dfrac34$ and its latus rectum is $3$.
+! Taking the directrix on the wrong side for a parabola that opens left.
+@ m2301241-4|Probability
+A fair die shows $N$. The system $x+y+z = 1$, $2x+Ny+2z = 2$, $3x+3y+Nz = 3$ has a unique solution with probability $\dfrac k6$. Find $k$ plus the sum of all values of $N$ that give a unique solution.
+- $18$
+- $19$
+- $20$
+- $21$
+= 3
+~ A unique solution needs a non-zero determinant.
+> The determinant is $(N-2)(N-3)$.
+> So $N = 1, 4, 5, 6$ and $k = 4$.
+> $4+(1+4+5+6) = 20$.
+! Adding the values of $N$ that do not work.
+@ m2301241-5|Vectors
+In triangle $PQR$ the points $A, B, C$ lie on $QR, RP, PQ$ with $\dfrac{QA}{AR} = \dfrac{RB}{BP} = \dfrac{PC}{CQ} = \dfrac12$. Find $\dfrac{\text{area}(PQR)}{\text{area}(ABC)}$.
+- $4$
+- $3$
+- $2$
+- $\dfrac52$
+= 2
+~ Take away the three corner triangles.
+> Each corner triangle has sides $\dfrac13$ and $\dfrac23$ of the full sides, so its area is $\dfrac29$ of the whole.
+> Area of $ABC$ is $1-\dfrac69 = \dfrac13$ of the whole.
+> The ratio is $3$.
+! Reading $\dfrac{QA}{AR} = \dfrac12$ as $QA = \dfrac12QR$.
+@ m2301241-6|Matrices and determinants
+$A$ and $B$ are non-zero $n\times n$ matrices with $A^2+B = A^2B$. Which must hold?
+- $AB = I$
+- $A^2B = I$
+- $A^2 = I$ or $B = I$
+- $A^2B = BA^2$
+= 4
+~ Rearrange into a product that equals $I$.
+> $(A^2-I)(B-I) = A^2B-A^2-B+I = I$.
+> So the two factors are inverses and can be multiplied in either order.
+> $(B-I)(A^2-I) = I$ gives $BA^2 = A^2+B = A^2B$.
+! Cancelling matrices as if they were numbers.
+@ m2301241-7|Area under curves
+Find the area enclosed by $y^2+4x = 4$ and $y-2x = 2$.
+- $\dfrac{25}3$
+- $\dfrac{22}3$
+- $9$
+- $\dfrac{23}3$
+= 3
+~ Integrate along $y$, with the parabola on the right.
+> $x = \dfrac{4-y^2}4$ and $x = \dfrac{y-2}2$ meet at $y = -4$ and $y = 2$.
+> Area $= \displaystyle\int_{-4}^2\left(2-\dfrac y2-\dfrac{y^2}4\right)dy = 12+3-6 = 9$.
+! A sign slip in the middle term over negative $y$.
+@ m2301241-8|Conic sections
+$C$ is the largest circle centred at $(2,0)$ that fits inside $\dfrac{x^2}{36}+\dfrac{y^2}{16} = 1$. If $(1,\alpha)$ lies on $C$, find $10\alpha^2$.
+= 118
+~ The radius is the least distance from $(2,0)$ to the ellipse.
+> For $(6\cos t,4\sin t)$: $D^2 = 20\cos^2t-24\cos t+20$.
+> The least value is at $\cos t = \dfrac35$: $D^2 = 12.8$.
+> $1+\alpha^2 = 12.8$, so $10\alpha^2 = 118$.
+! Taking the distance to the vertex $(6,0)$, which is $4$, as the radius.
+@ m2301241-9|Binomial theorem
+If $\displaystyle\sum_{r=0}^{2023}r^2\,{}^{2023}C_r = 2023\times\alpha\times2^{2022}$, find $\alpha$.
+= 1012
+~ $\sum r^2\,{}^nC_r = n(n+1)2^{n-2}$.
+> With $n = 2023$: $2023\times2024\times2^{2021}$.
+> $= 2023\times1012\times2^{2022}$.
+! Leaving $\alpha = 2024$ without adjusting the power of $2$.
+@ m2301241-10|Permutations and combinations
+How many $9$-digit numbers use all the digits of $123412341$ with the even digits only in even places?
+= 60
+~ There are $4$ even places and $4$ even digits, so they match exactly.
+> Even digits $2,2,4,4$: $\dfrac{4!}{2!\,2!} = 6$ ways.
+> Odd digits $1,1,1,3,3$ in $5$ places: $\dfrac{5!}{3!\,2!} = 10$ ways.
+> Total $= 60$.
+! Forgetting that digits repeat.
+@ m2301241-11|Permutations and combinations
+A student picks $5$ courses from $12$, of which $5$ are language courses. At most two of the picked courses may be language courses. In how many ways can this be done?
+= 546
+~ Split by the number of language courses.
+> None: ${}^7C_5 = 21$. One: $5\times{}^7C_4 = 175$. Two: $10\times{}^7C_3 = 350$.
+> Total $= 546$.
+! Leaving out the case with no language course.
+@ m2301241-12|Conic sections
+A tangent to $9x^2+16y^2 = 144$ meets the axes at $A$ and $B$. Find the least length of $AB$.
+= 7
+~ The tangent at angle $\theta$ has intercepts $\dfrac a{\cos\theta}$ and $\dfrac b{\sin\theta}$.
+> $AB^2 = \dfrac{a^2}{\cos^2\theta}+\dfrac{b^2}{\sin^2\theta}$, whose least value is $(a+b)^2$.
+> $a = 4$ and $b = 3$, so the least length is $7$.
+! Giving $5$, which is the distance between $(4,0)$ and $(0,3)$.
+@ m2301241-13|Definite integration
+Evaluate $\displaystyle\int_0^{\pi/2}\dfrac{\cos^{2023}x}{\sin^{2023}x+\cos^{2023}x}\,dx$.
+- $\dfrac\pi2$
+- $\dfrac\pi4$
+- $\dfrac\pi{2023}$
+- $0$
+= 2
+~ Replace $x$ by $\dfrac\pi2-x$ and add the two forms.
+> The sum of the two integrands is $1$.
+> $2I = \dfrac\pi2$, so $I = \dfrac\pi4$.
+! Forgetting to halve at the end.
+@ m2301241-14|Sequences and series
+The 4th term of a GP is $500$ and its common ratio is $\dfrac1m$, where $m$ is a natural number. Let $S_n$ be the sum of its first $n$ terms. If $S_6>S_5+1$ and $S_7<S_6+\dfrac12$, how many values can $m$ take?
+= 12
+~ The differences of the sums are single terms.
+> $S_6-S_5 = \dfrac{500}{m^2}>1$ gives $m\le22$.
+> $S_7-S_6 = \dfrac{500}{m^3}<\dfrac12$ gives $m^3>1000$, so $m\ge11$.
+> $m = 11$ to $22$: $12$ values.
+! Including $m = 10$, where the term equals $\dfrac12$ exactly.
