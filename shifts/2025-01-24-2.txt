@@ -1,0 +1,675 @@
+# JEE Main 2025 · 24 Jan, Shift 2
+@ m2501242-1|Limits and continuity
+Let $f(x)=[x]+|x-2|$ for $-2<x<3$, where $[x]$ is the greatest integer function. If $f$ is discontinuous at $m$ points and not differentiable at $n$ points, find $m+n$.
+- $9$
+- $8$
+- $7$
+- $6$
+= 2
+~ $[x]$ jumps at every integer. $|x-2|$ is continuous, so it cannot repair a jump.
+> The integers inside $(-2,3)$ are $-1,0,1,2$, and $f$ jumps at each. So $m=4$.
+> A function is not differentiable where it is discontinuous, which gives the same 4 points. The corner of $|x-2|$ is at $x=2$, already counted.
+> $n=4$, so $m+n=8$.
+! Do not count $x=2$ twice in $n$, and do not count the end point $-2$.
+@ m2501242-2|Application of derivatives
+The largest open interval on which $f(x)=2\log_e(x-2)-x^2+ax+1$ is strictly increasing is $(2,3)$. The largest open interval on which $g(x)=(x-1)^3(x+2-a)^2$ is strictly decreasing is $(b,c)$. Find $100(a+b-c)$.
+- $360$
+- $280$
+- $160$
+- $420$
+= 1
+~ The increasing interval ends where $f'(x)=0$. That gives $a$, and then $g$ is fully known.
+> $f'(x)=\dfrac{2}{x-2}-2x+a$ falls steadily for $x>2$, so $f'(3)=0$: $2-6+a=0$, $a=4$.
+> $g(x)=(x-1)^3(x-2)^2$ and $g'(x)=(x-1)^2(x-2)(5x-8)$.
+> $g'<0$ for $\dfrac85<x<2$, so $b=1.6$, $c=2$.
+> $100(4+1.6-2)=360$.
+! $(x-1)^2$ does not change sign, so $x=1$ is not an end of the interval.
+@ m2501242-3|Area under curves
+Find the area of the bounded region enclosed by $y=e^x$, $y=|e^x-1|$ and the $y$-axis.
+- $1+\log_e2$
+- $\log_e2$
+- $2\log_e2-1$
+- $1-\log_e2$
+= 4
+~ For $x<0$ the second curve is $y=1-e^x$. The curves meet to the left of the $y$-axis.
+> $e^x=1-e^x$ gives $x=-\log_e2$.
+> Area $=\displaystyle\int_{-\log_e2}^{0}\left(2e^x-1\right)dx=2\left(1-\tfrac12\right)-\log_e2$.
+> This is $1-\log_e2$.
+! For $x>0$ the curves stay 1 unit apart and never meet, so the bounded region lies only on the left.
+@ m2501242-4|Coordinate geometry
+The point $\left(\dfrac{11}{2},\alpha\right)$ lies inside or on the triangle with sides along $x+y=11$, $x+2y=16$ and $2x+3y=29$. Find the product of the least and greatest values of $\alpha$.
+- $55$
+- $33$
+- $22$
+- $44$
+= 2
+~ Find the vertices, then see where the vertical line $x=\dfrac{11}{2}$ enters and leaves the triangle.
+> The vertices are $(6,5)$, $(4,7)$ and $(10,3)$.
+> At $x=\dfrac{11}{2}$ the line meets the side from $(4,7)$ to $(6,5)$, on $x+y=11$: $y=\dfrac{11}{2}$.
+> It meets the side from $(4,7)$ to $(10,3)$, on $2x+3y=29$: $y=6$.
+> Product $=\dfrac{11}{2}\times6=33$.
+! The line $x+2y=16$ gives $y=5.25$ here, but that point is outside the triangle, because this side starts only at $x=6$.
+@ m2501242-5|Quadratic equations
+How many real solutions does $x^2+3x+2=\min\{|x-3|,|x+2|\}$ have?
+- $1$
+- $3$
+- $0$
+- $2$
+= 4
+~ The two distances are equal at $x=\dfrac12$. To its left $|x+2|$ is smaller, and to its right $|x-3|$ is smaller.
+> For $x\le\dfrac12$: $(x+1)(x+2)=|x+2|$. So $x=-2$, or $x+1=1$ when $x>-2$, which gives $x=0$. When $x<-2$, $x+1=-1$ gives $x=-2$, not in this range.
+> For $x>\dfrac12$: the left side is more than 3.75. $|x-3|$ is below 2.5 up to $x=3$, and after that $x^2+3x+2>x-3$. No solution.
+> There are 2 solutions, $x=-2$ and $x=0$.
+! Cancelling $x+2$ loses the solution $x=-2$.
+@ m2501242-6|Inverse trigonometric functions
+For $\alpha>\beta>\gamma>0$, evaluate $\cot^{-1}\left(\beta+\dfrac{1+\beta^2}{\alpha-\beta}\right)+\cot^{-1}\left(\gamma+\dfrac{1+\gamma^2}{\beta-\gamma}\right)+\cot^{-1}\left(\alpha+\dfrac{1+\alpha^2}{\gamma-\alpha}\right)$.
+- $3\pi$
+- $\dfrac{\pi}{2}-(\alpha+\beta+\gamma)$
+- $0$
+- $\pi$
+= 4
+~ Each bracket simplifies to the form $\dfrac{1+xy}{x-y}$, which is the cotangent of a difference.
+> $\beta+\dfrac{1+\beta^2}{\alpha-\beta}=\dfrac{1+\alpha\beta}{\alpha-\beta}$, so the first term is $\cot^{-1}\beta-\cot^{-1}\alpha$. The next is $\cot^{-1}\gamma-\cot^{-1}\beta$.
+> The last bracket is $\dfrac{1+\alpha\gamma}{\gamma-\alpha}$, which is negative. So its value is $\pi+\cot^{-1}\alpha-\cot^{-1}\gamma$.
+> Everything cancels except $\pi$.
+! $\cot^{-1}$ of a negative number lies in $\left(\dfrac{\pi}{2},\pi\right)$. Missing this gives 0.
+@ m2501242-7|Differential equations
+$f:(0,\infty)\to\mathbb R$ is differentiable with $x^2f'(x)=2xf(x)+3$ and $f(1)=4$. Find $2f(2)$.
+- $29$
+- $39$
+- $19$
+- $23$
+= 2
+~ This is a linear equation. Dividing by $x^4$ makes the left side an exact derivative.
+> $\dfrac{x^2f'-2xf}{x^4}=\dfrac{3}{x^4}$, so $\dfrac{d}{dx}\left(\dfrac{f}{x^2}\right)=\dfrac{3}{x^4}$.
+> $\dfrac{f}{x^2}=-\dfrac{1}{x^3}+C$, and $f(1)=4$ gives $C=5$.
+> $f(x)=5x^2-\dfrac1x$, so $2f(2)=2(20-0.5)=39$.
+! The constant must be multiplied by $x^2$ as well when you go back to $f$.
+@ m2501242-8|Binomial theorem
+In the expansion of $(1+x)^{2n-1}$, the 30th and 12th terms have coefficients $A$ and $B$. If $2A=5B$, find $n$.
+- $20$
+- $22$
+- $21$
+- $19$
+= 3
+~ The $(r+1)$th term has coefficient ${}^{N}C_r$, here with $N=2n-1$.
+> $A={}^{2n-1}C_{29}$ and $B={}^{2n-1}C_{11}$, with $\dfrac AB=\dfrac52$.
+> Try $2n-1=41$: ${}^{41}C_{29}={}^{41}C_{12}$, and $\dfrac{{}^{41}C_{12}}{{}^{41}C_{11}}=\dfrac{30}{12}=\dfrac52$.
+> The ratio $\dfrac AB$ grows with $N$, so this is the only value: $n=21$.
+! The 30th term has $r=29$, not 30.
+@ m2501242-9|Sets and relations
+Let $A=\left\{x\in(0,\pi),\ x\ne\dfrac{\pi}{2}:\ \log_{2/\pi}|\sin x|+\log_{2/\pi}|\cos x|=2\right\}$ and $B=\left\{x\ge0:\ \sqrt x(\sqrt x-4)-3|\sqrt x-2|+6=0\right\}$. Find $n(A\cup B)$.
+- $8$
+- $6$
+- $2$
+- $4$
+= 1
+~ Turn $A$ into an equation in $\sin2x$ and $B$ into a quadratic in $|\sqrt x-2|$.
+> $A$: $|\sin x\cos x|=\dfrac{4}{\pi^2}$, so $|\sin2x|=\dfrac{8}{\pi^2}\approx0.81$. On $(0,\pi)$ this has 4 solutions.
+> $B$: with $u=|\sqrt x-2|$, $u^2-3u+2=0$, so $u=1$ or $2$. Then $\sqrt x=3,1,4,0$ and $x=9,1,16,0$.
+> $0,9,16$ are outside $(0,\pi)$, and $|\sin2|\approx0.909\ne0.81$, so $1\notin A$. The sets share nothing: $4+4=8$.
+! $u=2$ also gives $\sqrt x=0$, which is allowed since $x\ge0$.
+@ m2501242-10|Conic sections
+The parabola with vertex $\left(\dfrac32,3\right)$ and directrix $x+2y=0$ has equation $ax^2+by^2-cxy-30x-60y+225=0$. Find $a+b+c$.
+- $7$
+- $6$
+- $8$
+- $9$
+= 4
+~ The vertex is midway between the focus and the foot of the perpendicular on the directrix.
+> The line through the vertex perpendicular to the directrix has direction $(1,2)$ and meets the directrix at $(0,0)$. So the focus is $(3,6)$.
+> $(x-3)^2+(y-6)^2=\dfrac{(x+2y)^2}{5}$.
+> Multiply by 5: $4x^2+y^2-4xy-30x-60y+225=0$.
+> $a=4$, $b=1$, $c=4$, so the sum is 9.
+! The equation has $-cxy$, so $c=+4$.
+@ m2501242-11|Functions
+$f:(-\infty,\infty)\to(-\infty,1)$ is given by $f(x)=\dfrac{2^x-2^{-x}}{2^x+2^{-x}}$. Then $f$ is
+- onto but not one-one
+- both one-one and onto
+- neither one-one nor onto
+- one-one but not onto
+= 4
+~ Write $f$ in terms of $4^x$ and compare its range with the codomain.
+> $f(x)=\dfrac{4^x-1}{4^x+1}=1-\dfrac{2}{4^x+1}$, which increases steadily. So it is one-one.
+> As $4^x$ goes from 0 to $\infty$, $f$ covers only $(-1,1)$.
+> The codomain is $(-\infty,1)$, so values such as $-2$ are never taken. It is not onto.
+! Whether a function is onto depends on the codomain given, not only on the formula.
+@ m2501242-12|Permutations and combinations
+Group A has 7 boys and 3 girls. Group B has 6 boys and 5 girls. In how many ways can 4 boys and 4 girls be invited, if 5 of the eight come from A and 3 from B?
+- $8925$
+- $8750$
+- $9100$
+- $8575$
+= 1
+~ Let $b$ boys come from A. Everything else is then fixed.
+> From A: $b$ boys and $5-b$ girls. From B: $4-b$ boys and $b-1$ girls. Since A has 3 girls, $b=2,3,4$.
+> $b=2$: ${}^7C_2\,{}^3C_3\,{}^6C_2\,{}^5C_1=1575$.
+> $b=3$: ${}^7C_3\,{}^3C_2\,{}^6C_1\,{}^5C_2=6300$.
+> $b=4$: ${}^7C_4\,{}^3C_1\,{}^6C_0\,{}^5C_3=1050$. Total 8925.
+! $b=1$ needs 4 girls from A, and there are only 3.
+@ m2501242-13|Matrices and determinants
+The system $x+2y-3z=2$, $2x+\lambda y+5z=5$, $14x+3y+\mu z=33$ has infinitely many solutions. Find $\lambda+\mu$.
+- $10$
+- $12$
+- $13$
+- $11$
+= 2
+~ One equation must be a combination of the other two, including the right side.
+> Let the last equation be $p$ times the first plus $q$ times the second. From $x$ and the constants: $p+2q=14$ and $2p+5q=33$.
+> So $q=5$, $p=4$.
+> From $y$: $8+5\lambda=3$, so $\lambda=-1$. From $z$: $\mu=-12+25=13$.
+> $\lambda+\mu=12$.
+! A zero determinant alone is not enough. The constants must fit the same combination.
+@ m2501242-14|Vectors
+Let $\vec a=3\hat i-\hat j+2\hat k$, $\vec b=\vec a\times(\hat i-2\hat k)$ and $\vec c=\vec b\times\hat k$. Find the projection of $\vec c-2\hat j$ on $\vec a$.
+- $2\sqrt{14}$
+- $2\sqrt7$
+- $3\sqrt7$
+- $\sqrt{14}$
+= 1
+~ Work out the two cross products in turn, then use $\dfrac{\vec u\cdot\vec a}{|\vec a|}$.
+> $\vec b=2\hat i+8\hat j+\hat k$.
+> $\vec c=\vec b\times\hat k=8\hat i-2\hat j$, so $\vec c-2\hat j=8\hat i-4\hat j$.
+> The dot product with $\vec a$ is $24+4=28$, and $|\vec a|=\sqrt{14}$.
+> Projection $=\dfrac{28}{\sqrt{14}}=2\sqrt{14}$.
+! $\hat i\times\hat k=-\hat j$. A sign slip here changes $\vec c$.
+@ m2501242-15|Conic sections
+Find the chord of the ellipse $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$ whose midpoint is $(3,1)$.
+- $4x+122y=134$
+- $25x+101y=176$
+- $5x+16y=31$
+- $48x+25y=169$
+= 4
+~ The chord with midpoint $(x_1,y_1)$ is $T=S_1$.
+> $\dfrac{3x}{25}+\dfrac{y}{16}=\dfrac{9}{25}+\dfrac{1}{16}$.
+> Multiply by 400: $48x+25y=144+25=169$.
+! Passing through $(3,1)$ is not enough on its own. All four lines do that, so the slope must be right too.
+@ m2501242-16|Sequences and series
+For an arithmetic progression, $S_{40}=1030$ and $S_{12}=57$. Find $S_{30}-S_{10}$.
+- $510$
+- $525$
+- $515$
+- $505$
+= 3
+~ Two sums give two linear equations in $a$ and $d$.
+> $20(2a+39d)=1030$ gives $2a+39d=51.5$. $6(2a+11d)=57$ gives $2a+11d=9.5$.
+> So $28d=42$, $d=1.5$ and $2a=-7$.
+> $S_{30}=15(-7+43.5)=547.5$ and $S_{10}=5(-7+13.5)=32.5$.
+> The difference is 515.
+! $S_{30}-S_{10}$ is the sum of terms 11 to 30. It is not $S_{20}$.
+@ m2501242-17|Probability
+Each entry of a $2\times2$ matrix is chosen as 0 or 1, all such matrices being equally likely. What is the probability that the matrix is invertible?
+- $\dfrac{3}{16}$
+- $\dfrac38$
+- $\dfrac58$
+- $\dfrac18$
+= 2
+~ There are 16 matrices. Count those with $ad-bc\ne0$.
+> $ad=1,\ bc=0$: $a=d=1$ and $(b,c)$ has 3 choices.
+> $ad=0,\ bc=1$: another 3 choices.
+> The probability is $\dfrac{6}{16}=\dfrac38$.
+! $ad=bc=1$ gives determinant 0, so that matrix must not be counted.
+@ m2501242-18|Sequences and series
+If $7=5+\dfrac17(5+\alpha)+\dfrac1{7^2}(5+2\alpha)+\dfrac1{7^3}(5+3\alpha)+\cdots$ to infinity, find $\alpha$.
+- $\dfrac67$
+- $1$
+- $\dfrac17$
+- $6$
+= 4
+~ Split the series into a geometric part with 5 and a part $\sum\dfrac{k}{7^k}$ with $\alpha$.
+> The 5s add up to $\dfrac{5}{1-\frac17}=\dfrac{35}{6}$.
+> $\displaystyle\sum_{k\ge1}\dfrac{k}{7^k}=\dfrac{1/7}{(6/7)^2}=\dfrac{7}{36}$.
+> $7-\dfrac{35}{6}=\dfrac76=\dfrac{7\alpha}{36}$, so $\alpha=6$.
+! $\sum kr^k=\dfrac{r}{(1-r)^2}$. The square is often forgotten.
+@ m2501242-19|Matrices and determinants
+For $x\ne0$ let $f(x)=\begin{vmatrix}a+\frac{\sin x}{x}&1&b\\a&1+\frac{\sin x}{x}&b\\a&1&b+\frac{\sin x}{x}\end{vmatrix}$. If $\displaystyle\lim_{x\to0}f(x)=\lambda+\mu a+\nu b$, find $(\lambda+\mu+\nu)^2$.
+- $25$
+- $16$
+- $36$
+- $9$
+= 2
+~ Put $\dfrac{\sin x}{x}\to1$ first, then use column operations.
+> The limit is $\begin{vmatrix}a+1&1&b\\a&2&b\\a&1&b+1\end{vmatrix}$.
+> Every row adds to $a+b+2$. Adding all columns into one and taking this factor out leaves a determinant equal to 1.
+> The limit is $2+a+b$, so $\lambda=2$, $\mu=\nu=1$ and $(4)^2=16$.
+! The middle entry becomes $1+1=2$, not 1.
+@ m2501242-20|Differential equations
+For $x\in\left(0,\dfrac{\pi}{2}\right)$, $2\cos x\,\dfrac{dy}{dx}=\sin2x-4y\sin x$ and $y\left(\dfrac{\pi}{3}\right)=0$. Find $y\left(\dfrac{\pi}{4}\right)+y'\left(\dfrac{\pi}{4}\right)$.
+= 1
+~ Divide by $2\cos x$ to get a linear equation with integrating factor $\sec^2x$.
+> $y'+2y\tan x=\sin x$.
+> $y\sec^2x=\displaystyle\int\sec x\tan x\,dx=\sec x+C$, so $y=\cos x+C\cos^2x$.
+> $y\left(\dfrac\pi3\right)=\dfrac12+\dfrac C4=0$ gives $C=-2$.
+> $y\left(\dfrac\pi4\right)=\dfrac{1}{\sqrt2}-1$ and $y'=-\sin x+2\sin2x$ gives $2-\dfrac{1}{\sqrt2}$. The sum is 1.
+! The integrating factor is $e^{2\log\sec x}=\sec^2x$, not $2\sec x$.
+@ m2501242-21|Three-dimensional geometry
+$P$ is the image of $Q(7,-2,5)$ in the line $L:\dfrac{x-1}{2}=\dfrac{y+1}{3}=\dfrac z4$, and $R(5,p,q)$ lies on $L$. Find the square of the area of triangle $PQR$.
+= 957
+~ $L$ cuts $PQ$ at right angles at its midpoint $F$, so the area is $QF\times RF$.
+> Points of $L$ are $(1+2t,-1+3t,4t)$. $x=5$ gives $t=2$ and $R(5,5,8)$.
+> For the foot, $t=\dfrac{2(6)+3(-1)+4(5)}{29}=1$, so $F$ is $(3,2,4)$.
+> $QF^2=16+16+1=33$ and $RF^2=4+9+16=29$.
+> Area $=\dfrac12(2QF)(RF)$, so its square is $33\times29=957$.
+! The base $PQ$ is twice $QF$, which cancels the half in the area formula.
+@ m2501242-22|Permutations and combinations
+How many functions $f:\{1,2,\ldots,100\}\to\{0,1\}$ give the value 1 to exactly one of the integers from 1 to 98?
+= 392
+~ The condition is only on the first 98 numbers. The numbers 99 and 100 are free.
+> Choose which of the 98 numbers goes to 1: 98 ways. The other 97 go to 0.
+> 99 and 100 can each go to 0 or 1: 4 ways.
+> Total $=98\times4=392$.
+! Stopping at 98 forgets that 99 and 100 also need values.
+@ m2501242-23|Indefinite integration
+If $\displaystyle\int\dfrac{2x^2+5x+9}{\sqrt{x^2+x+1}}\,dx=x\sqrt{x^2+x+1}+\alpha\sqrt{x^2+x+1}+\beta\log_e\left|x+\dfrac12+\sqrt{x^2+x+1}\right|+C$, find $\alpha+2\beta$.
+= 16
+~ Differentiate the right side and compare the numerators over $\sqrt{x^2+x+1}$.
+> The first term gives $2x^2+\dfrac32x+1$.
+> The next gives $\alpha\left(x+\dfrac12\right)$, and the log term gives $\beta$.
+> Coefficient of $x$: $\dfrac32+\alpha=5$, so $\alpha=\dfrac72$.
+> Constant: $1+\dfrac74+\beta=9$, so $\beta=\dfrac{25}{4}$. Then $\alpha+2\beta=3.5+12.5=16$.
+! $\alpha$ also adds $\dfrac\alpha2$ to the constant term.
+@ m2501242-24|Conic sections
+The hyperbolas $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ and $\dfrac{x^2}{A^2}-\dfrac{y^2}{B^2}=1$ have latus rectums $15\sqrt2$ and $12\sqrt5$, and eccentricities $e_1=\sqrt{\dfrac52}$ and $e_2$. The product of the lengths of their transverse axes is $100\sqrt{10}$. Find $25e_2^2$.
+= 55
+~ Use $b^2=a^2(e^2-1)$ with the latus rectum $\dfrac{2b^2}{a}$.
+> First curve: $b^2=\dfrac32a^2$, so $\dfrac{2b^2}{a}=3a=15\sqrt2$ and $a=5\sqrt2$.
+> $(2a)(2A)=100\sqrt{10}$ gives $2A=\dfrac{100\sqrt{10}}{10\sqrt2}=10\sqrt5$, so $A=5\sqrt5$.
+> $\dfrac{2B^2}{A}=12\sqrt5$ gives $B^2=150$.
+> $e_2^2=1+\dfrac{150}{125}=\dfrac{11}{5}$ and $25e_2^2=55$.
+! The transverse axis is $2a$, not $a$. Using $a$ changes $A$ by a factor of 4.
+@ p2501242-1|Rotational motion
+A solid sphere rolls without slipping on a level floor. The ratio of its translational to its rotational kinetic energy is
+- $\dfrac43$
+- $\dfrac34$
+- $\dfrac25$
+- $\dfrac52$
+= 4
+~ For rolling, $v=R\omega$, so the ratio depends only on the moment of inertia.
+> Translational energy is $\dfrac12mv^2$.
+> Rotational energy is $\dfrac12\cdot\dfrac25mR^2\omega^2=\dfrac15mv^2$.
+> The ratio is $\dfrac{1/2}{1/5}=\dfrac52$.
+! $\dfrac25$ is the ratio the other way round.
+@ p2501242-2|Moving charges and magnetism
+A long straight wire of radius $a$ carries a steady current spread evenly over its cross-section. How does the magnetic field $B$ depend on the distance $r$ from the axis?
+- $B$ is constant for $r<a$ and falls as $\dfrac1r$ for $r>a$
+- $B\propto r$ for $r<a$ and $B\propto\dfrac1r$ for $r>a$
+- $B\propto r$ for $r<a$ and $B\propto\dfrac1{r^2}$ for $r>a$
+- $B=0$ for $r<a$ and $B\propto\dfrac1r$ for $r>a$
+= 2
+~ Apply Ampere's law to a circle of radius $r$ about the axis.
+> Inside, the enclosed current is $I\dfrac{r^2}{a^2}$, so $B=\dfrac{\mu_0Ir}{2\pi a^2}\propto r$.
+> Outside, the whole current is enclosed, so $B=\dfrac{\mu_0I}{2\pi r}\propto\dfrac1r$.
+> The two agree at $r=a$, where $B$ is greatest.
+! $B=0$ inside holds for a hollow pipe with current on its surface, not for a solid wire.
+@ p2501242-3|Moving charges and magnetism
+Assertion (A): An electron in a uniform magnetic field can move in a straight line with constant velocity. Reason (R): The magnetic field in that region is along the direction of the electron's velocity.
+- Both A and R are true but R does not explain A
+- A is false but R is true
+- Both A and R are true and R explains A
+- A is true but R is false
+= 3
+~ The magnetic force is $q\vec v\times\vec B$. It vanishes when $\vec v$ is parallel to $\vec B$.
+> With $\vec v\parallel\vec B$, the force is zero.
+> So the velocity stays constant and the path is straight. R gives the cause of A.
+! A magnetic field does not always bend a charge. Only the part of the velocity perpendicular to it matters.
+@ p2501242-4|Oscillations
+A particle moves along the $x$-axis as $x=x_0\sin^2\left(\dfrac{\pi t}{T}\right)$ with $x_0=1$ m. How does its kinetic energy vary with $x$?
+- It is greatest at $x=0$ and zero at $x=1$ m
+- It is zero at $x=0$ and $x=1$ m and greatest at $x=0.5$ m
+- It is greatest at $x=0$ and $x=1$ m and zero at $x=0.5$ m
+- It is the same at every $x$
+= 2
+~ Write $\sin^2$ in terms of cosine to see a simple harmonic motion about a shifted centre.
+> $x=\dfrac{x_0}{2}\left(1-\cos\dfrac{2\pi t}{T}\right)$: simple harmonic motion about $x=0.5$ m with amplitude 0.5 m.
+> The speed is zero at the ends, $x=0$ and $x=1$ m.
+> It is greatest at the centre, $x=0.5$ m. So $K$ against $x$ is a downward parabola.
+! The centre of the motion is not the origin.
+@ p2501242-5|Ray optics
+A drone camera 18 km above the ground photographs $400\ \mathrm{km^2}$ of land on a square film of size $2\ \mathrm{cm}\times2\ \mathrm{cm}$. The focal length of its lens is
+- $0.9$ cm
+- $2.8$ cm
+- $2.5$ cm
+- $1.8$ cm
+= 4
+~ The land is very far away, so the image forms at the focus. Magnification is $\dfrac{f}{u}$.
+> The land is a square of side $\sqrt{400}=20$ km.
+> $\dfrac{2\ \mathrm{cm}}{20\ \mathrm{km}}=\dfrac{f}{18\ \mathrm{km}}$.
+> $f=1.8$ cm.
+! Use the ratio of sides. The ratio of areas is the square of the magnification.
+@ p2501242-6|Electrostatics
+A small uncharged metal sphere touches an identical sphere carrying $4\times10^{-8}$ C and is then moved away until they repel with a force of $9\times10^{-3}$ N. How far apart are they? $\left(\dfrac{1}{4\pi\varepsilon_0}=9\times10^9\text{ SI units}\right)$
+- $2$ cm
+- $4$ cm
+- $1$ cm
+- $3$ cm
+= 1
+~ Identical spheres share the charge equally on contact.
+> Each has $2\times10^{-8}$ C.
+> $r^2=\dfrac{9\times10^9\times4\times10^{-16}}{9\times10^{-3}}=4\times10^{-4}\ \mathrm{m^2}$.
+> $r=2\times10^{-2}$ m $=2$ cm.
+! Using the full charge on both spheres gives 4 cm.
+@ p2501242-7|Electrostatics
+Four equal charges $q_0$ sit at the corners of a square of side $a$. They are then moved to the midpoints of its four sides. With $K=\dfrac{1}{4\pi\varepsilon_0}$, the increase in potential energy is
+- $\dfrac{Kq_0^2}{a}(4\sqrt2-2)$
+- $\dfrac{Kq_0^2}{a}(4-\sqrt2)$
+- $\dfrac{Kq_0^2}{a}(3\sqrt2-2)$
+- $\dfrac{Kq_0^2}{a}(3-\sqrt2)$
+= 3
+~ The midpoints form a smaller square of side $\dfrac{a}{\sqrt2}$. Energy goes as 1/side.
+> At the corners: $U_1=\dfrac{Kq_0^2}{a}\left(4+\dfrac{2}{\sqrt2}\right)=\dfrac{Kq_0^2}{a}(4+\sqrt2)$.
+> At the midpoints: $U_2=\sqrt2\,U_1=\dfrac{Kq_0^2}{a}(4\sqrt2+2)$.
+> $U_2-U_1=\dfrac{Kq_0^2}{a}(3\sqrt2-2)$.
+! There are six pairs: four sides and two diagonals. Leaving out the diagonals gives a wrong energy.
+@ p2501242-8|Dual nature of matter
+Which relation links the total energy $E$ and momentum $p$ of a body of rest mass $m$, with $c$ the speed of light?
+- $E^2=p^2c^2+m^2c^4$
+- $E^2=p^2c+m^2c^4$
+- $E^2=pc^2+m^2c^2$
+- $E^2=pc^2+m^4c^4$
+= 1
+~ Every term must have the dimensions of energy squared.
+> $pc$ and $mc^2$ are both energies, so the right side can only add $p^2c^2$ and $m^2c^4$.
+> Check: for $m=0$ it gives $E=pc$ (a photon), and for $p=0$ it gives $E=mc^2$.
+! $pc^2$ is not an energy squared, so the last two relations fail on dimensions alone.
+@ p2501242-9|Thermodynamics
+Assertion (A): When a gas in an insulated container is compressed adiabatically to half its volume, its temperature falls. Reason (R): Free expansion of an ideal gas is irreversible and adiabatic.
+- A is true but R is false
+- Both A and R are true and R explains A
+- Both A and R are true but R does not explain A
+- A is false but R is true
+= 4
+~ With no heat exchanged, work done on the gas goes into internal energy.
+> Compression does work on the gas and $Q=0$, so $\Delta U>0$ and the temperature rises. A is false.
+> In free expansion no heat enters and no work is done, and the gas never returns by itself. R is true.
+! In an adiabatic process temperature falls on expansion, not on compression.
+@ p2501242-10|Rotational motion
+A solid sphere and a hollow sphere of equal mass and radius roll from rest down the same incline without slipping, taking times $t_1$ and $t_2$. Then
+- $t_1>t_2$
+- $t_1=2t_2$
+- $t_1=t_2$
+- $t_1<t_2$
+= 4
+~ The acceleration is $\dfrac{g\sin\theta}{1+I/mR^2}$, so a smaller moment of inertia means a faster body.
+> $\dfrac{I}{mR^2}$ is $\dfrac25$ for the solid sphere and $\dfrac23$ for the hollow one.
+> The solid sphere has the larger acceleration, so it takes less time: $t_1<t_2$.
+! Equal mass and radius do not make the times equal. How the mass is spread also matters.
+@ p2501242-11|Wave optics
+A double slit set-up is placed in a liquid of refractive index 1.44. The slits are 1.5 mm apart, the screen is 0.72 m away and the light has wavelength 690 nm in air. The fringe width is
+- $0.33$ mm
+- $0.23$ mm
+- $0.46$ mm
+- $0.63$ mm
+= 2
+~ In a liquid the wavelength becomes $\dfrac{\lambda}{\mu}$.
+> $\beta=\dfrac{\lambda D}{\mu d}=\dfrac{690\times10^{-9}\times0.72}{1.44\times1.5\times10^{-3}}$.
+> This is $2.3\times10^{-4}$ m $=0.23$ mm.
+! Leaving out $\mu$ gives 0.33 mm.
+@ p2501242-12|Motion in a plane
+The position of a particle is $\vec r=(5t^2\hat i-5t\hat j)$ m. At $t=2$ s its velocity is
+- $5\sqrt{17}$ m/s at $\tan^{-1}4$ with the negative $y$-axis
+- $5\sqrt{15}$ m/s at $\tan^{-1}4$ with the negative $y$-axis
+- $5\sqrt{15}$ m/s at $\tan^{-1}\dfrac14$ with the positive $x$-axis
+- $5\sqrt{17}$ m/s at $\tan^{-1}4$ with the positive $x$-axis
+= 1
+~ Differentiate the position, then find the size and direction of the result.
+> $\vec v=10t\hat i-5\hat j=20\hat i-5\hat j$ at $t=2$ s.
+> Speed $=\sqrt{400+25}=5\sqrt{17}$ m/s.
+> With the negative $y$-axis, $\tan\theta=\dfrac{20}{5}=4$.
+! The angle with the positive $x$-axis is $\tan^{-1}\dfrac14$, below the axis. Check which axis the angle is measured from.
+@ p2501242-13|Electromagnetic waves
+The wavelengths of microwaves, ultraviolet, infrared and X-rays are $\lambda_1,\lambda_2,\lambda_3,\lambda_4$. The ascending order is
+- $\lambda_4<\lambda_3<\lambda_1<\lambda_2$
+- $\lambda_3<\lambda_4<\lambda_1<\lambda_2$
+- $\lambda_4<\lambda_2<\lambda_3<\lambda_1$
+- $\lambda_3<\lambda_4<\lambda_2<\lambda_1$
+= 3
+~ Shorter wavelength means higher frequency. X-rays have the shortest of these and microwaves the longest.
+> Order of wavelength: X-rays, ultraviolet, (visible), infrared, microwaves.
+> So $\lambda_4<\lambda_2<\lambda_3<\lambda_1$.
+! Ascending wavelength is descending frequency.
+@ p2501242-14|Thermal properties
+In air at $16{}^\circ\mathrm{C}$ a body cools from $40{}^\circ\mathrm{C}$ to $24{}^\circ\mathrm{C}$ in 4 minutes. Its temperature after another 4 minutes is
+- $\dfrac{28}{3}{}^\circ\mathrm{C}$
+- $\dfrac{14}{3}{}^\circ\mathrm{C}$
+- $\dfrac{56}{3}{}^\circ\mathrm{C}$
+- $\dfrac{42}{3}{}^\circ\mathrm{C}$
+= 3
+~ In equal times, the excess over the air temperature falls by the same factor.
+> The excess goes from 24 to 8, a factor of $\dfrac13$.
+> In the next 4 minutes it becomes $\dfrac83$.
+> Temperature $=16+\dfrac83=\dfrac{56}{3}{}^\circ\mathrm{C}$.
+! The body can never go below $16{}^\circ\mathrm{C}$, so the other three values are impossible.
+@ p2501242-15|Thermal properties
+Fahrenheit temperature $F$ is plotted on the $y$-axis against Celsius temperature $C$ on the $x$-axis. The graph is
+- a straight line through the origin with slope $\dfrac95$
+- a straight line with positive slope and a positive intercept on the $F$-axis
+- a straight line with positive slope and a negative intercept on the $F$-axis
+- a straight line with negative slope and a positive intercept on the $F$-axis
+= 2
+~ The two scales are related by $F=\dfrac95C+32$.
+> This has the form $y=mx+c$ with $m=\dfrac95>0$.
+> The intercept is $+32$, the freezing point of water in Fahrenheit.
+! The line does not pass through the origin, since $0{}^\circ\mathrm{C}$ is $32{}^\circ\mathrm{F}$.
+@ p2501242-16|Dual nature of matter
+In the photoelectric effect, the stopping potential $V_0$ is plotted against frequency $\nu$. Here $h$ is Planck's constant and $\phi_0$ the work function. Which statements are right? (A) The graph is a straight line. (B) Its slope is $\dfrac{\phi_0}{h}$. (C) $h$ is related to its slope. (D) The electron's charge is not needed to get $h$ from the graph. (E) The work function can be estimated without knowing $h$.
+- C and D only
+- D and E only
+- A, B and C only
+- A, C and E only
+= 4
+~ Write Einstein's equation as $V_0=\dfrac he\nu-\dfrac{\phi_0}{e}$.
+> It is linear in $\nu$, so A is right.
+> The slope is $\dfrac he$. So C is right and B is wrong. To get $h$ you need $e$, so D is wrong.
+> The intercept on the $V_0$ axis is $-\dfrac{\phi_0}{e}$, which gives $\phi_0$ without $h$. E is right.
+! The slope is $\dfrac he$, not $h$.
+@ p2501242-17|Gravitation
+The Earth's diameter shrinks to one third while its mass stays the same. The acceleration due to gravity at its surface becomes how many times the present value?
+= 9
+~ At the surface, $g=\dfrac{GM}{R^2}$.
+> With $M$ fixed, $g\propto\dfrac{1}{R^2}$.
+> $R\to\dfrac R3$ makes $g$ nine times as large.
+! If the density stayed the same, $g$ would fall to one third. Here it is the mass that is fixed.
+@ p2501242-18|Dual nature of matter
+Source $S_1$ has twice the power of source $S_2$. $S_1$ emits $2\times10^{15}$ photons per second at 600 nm, and $S_2$ emits light of 300 nm. The number of photons per second from $S_2$ is $N\times10^{14}$. Find $N$.
+= 5
+~ Power is the number of photons per second times $\dfrac{hc}{\lambda}$.
+> $\dfrac{P_1}{P_2}=\dfrac{n_1\lambda_2}{n_2\lambda_1}=2$.
+> $n_2=\dfrac{n_1\lambda_2}{2\lambda_1}=\dfrac{2\times10^{15}\times300}{2\times600}=5\times10^{14}$.
+> $N=5$.
+! Photons of 300 nm carry more energy, so fewer of them are needed for the same power.
+@ p2501242-19|Circular motion
+A mass $M$ hangs from a fixed point by a light string of length $L$ and moves as a conical pendulum, making $\dfrac3\pi$ revolutions per second about the vertical axis. The tension in the string is $k\,ML$ in SI units. Find $k$.
+= 36
+~ The horizontal part of the tension supplies the centripetal force.
+> The circle has radius $L\sin\theta$, so $T\sin\theta=M\omega^2L\sin\theta$ and $T=M\omega^2L$.
+> $\omega=2\pi\times\dfrac3\pi=6$ rad/s.
+> $T=36ML$.
+! The angle cancels, so it is not needed. Do not use $T=Mg$, since the string is not vertical.
+@ p2501242-20|Mechanical properties of solids
+Water has bulk modulus $2.15\times10^9\ \mathrm{N/m^2}$. The pressure rise that reduces its volume by 0.2% is $P\times10^5\ \mathrm{N/m^2}$. Find $P$.
+= 43
+~ Bulk modulus is the pressure change divided by the fractional change in volume.
+> $\Delta p=B\dfrac{\Delta V}{V}=2.15\times10^9\times0.002$.
+> This is $4.3\times10^6=43\times10^5\ \mathrm{N/m^2}$.
+! 0.2% is 0.002, not 0.02.
+@ p2501242-21|Moving charges and magnetism
+An electron moves in a circle with period 75 ns inside a long, tightly wound solenoid carrying 1.5 A. How many turns per metre does the solenoid have? (Electron mass $9\times10^{-31}$ kg, charge $1.6\times10^{-19}$ C, $\mu_0=4\pi\times10^{-7}$ SI units.)
+= 250
+~ The period gives the field through $T=\dfrac{2\pi m}{eB}$, and the field gives the turns through $B=\mu_0nI$.
+> $n=\dfrac{2\pi m}{eT\mu_0I}$.
+> $n=\dfrac{2\pi\times9\times10^{-31}}{1.6\times10^{-19}\times75\times10^{-9}\times4\pi\times10^{-7}\times1.5}$.
+> $n=250$ turns per metre.
+! The period does not depend on the speed or radius, so neither is missing from the data.
+@ c2501242-1|Organic analysis
+A metal sulphide A dissolves in aqua regia to give B. B with $\mathrm{KNO_2}$, $\mathrm{NH_4OH}$ and acetic acid gives a yellow precipitate. A is
+- $\mathrm{CoS}$
+- $\mathrm{NiS}$
+- $\mathrm{ZnS}$
+- $\mathrm{MnS}$
+= 1
+~ The yellow precipitate with potassium nitrite is the standard test for cobalt(II).
+> Aqua regia turns $\mathrm{CoS}$ into $\mathrm{CoCl_2}$ (B).
+> With excess $\mathrm{KNO_2}$ in acetic acid, $\mathrm{Co^{2+}}$ is oxidised and yellow $\mathrm{K_3[Co(NO_2)_6]}$ separates.
+! Nickel is also a black sulphide that needs aqua regia, but its test is a red precipitate with dimethylglyoxime.
+@ c2501242-2|Electrochemistry
+Standard potentials are: $\mathrm{Cr_2O_7^{2-}/Cr^{3+}}$ 1.33 V, $\mathrm{Cl_2/Cl^-}$ 1.36 V, $\mathrm{MnO_4^-/Mn^{2+}}$ 1.51 V and $\mathrm{Cr^{3+}/Cr}$ −0.74 V. The strongest reducing agent is
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{MnO_4^-}$
+- $\mathrm{Cr}$
+- $\mathrm{Cl^-}$
+= 3
+~ The reduced form of the couple with the lowest reduction potential is the strongest reducing agent.
+> The lowest value is $-0.74$ V, for $\mathrm{Cr^{3+}/Cr}$.
+> Its reduced form is Cr metal, which loses electrons most easily.
+! The couple with the highest potential supplies the strongest oxidising agent, $\mathrm{MnO_4^-}$.
+@ c2501242-3|Chemical bonding
+Statement I: In ozone both O–O bonds are equal in length, longer than an O=O bond and shorter than an O–O single bond. Statement II: Strong lone pair repulsion between the oxygen atoms is solely responsible for this intermediate length.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Ozone is a resonance hybrid of two equal structures.
+> Each bond is shared equally between single and double character, so both have the same length, 128 pm. This lies between 121 pm and about 148 pm. I is true.
+> The cause is the spread of the π electrons over both bonds, not lone pair repulsion. II is false.
+! Lone pair repulsion explains why the single O–O bond in $\mathrm{H_2O_2}$ is long and weak. It does not make the two bonds in ozone equal.
+@ c2501242-4|Aromatic compounds
+Which statements about electrophilic substitution in benzene rings are right? (A) $-\mathrm{OCH_3}$ and $-\mathrm{NHCOCH_3}$ are activating. (B) $-\mathrm{CN}$ and $-\mathrm{OH}$ are meta-directing. (C) $-\mathrm{CN}$ and $-\mathrm{SO_3H}$ are meta-directing. (D) Activating groups direct to ortho and para. (E) Halogens are activating.
+- A, B and E only
+- A, C and D only
+- A only
+- A and C only
+= 2
+~ Groups that donate a lone pair to the ring activate it and direct to ortho and para. Groups that pull electrons by resonance direct to meta.
+> A is right: both groups donate a lone pair to the ring.
+> B is wrong, since $-\mathrm{OH}$ is ortho/para-directing. C is right.
+> D is right. E is wrong: halogens deactivate by their inductive pull, though they direct to ortho and para.
+! Halogens are the exception: deactivating, yet ortho/para-directing.
+@ c2501242-5|Periodic properties
+The first five ionisation energies of an element are 800, 2427, 3658, 25024 and 32824 kJ/mol. Its group is
+- $4$
+- $14$
+- $2$
+- $13$
+= 4
+~ A very large jump shows that the next electron comes from an inner shell.
+> The jump is from 3658 to 25024, between the third and fourth electrons.
+> So the element has 3 valence electrons, which is group 13 (the values are those of boron).
+! The jump comes after the third electron, so count 3 valence electrons, not 4.
+@ c2501242-6|Coordination compounds
+In an octahedral complex the configuration $t_{2g}^3e_g^1$ is favoured by
+- a weak field ligand, giving low spin
+- a strong field ligand, giving low spin
+- a strong field ligand, giving high spin
+- a weak field ligand, giving high spin
+= 4
+~ The fourth electron goes to $e_g$ only if the splitting $\Delta_o$ is less than the pairing energy $P$.
+> $\Delta_o<P$ happens with weak field ligands.
+> The electrons then stay unpaired, four in all, which is high spin.
+! A strong field would give $t_{2g}^4e_g^0$, with only two unpaired electrons.
+@ c2501242-7|Periodic properties
+Statement I: The first ionisation energy of Pb is greater than that of Sn. Statement II: The first ionisation energy of Ge is greater than that of Si.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Values usually fall down a group. In group 14 the last step, Sn to Pb, goes the other way.
+> The 4f electrons shield poorly, so Pb (about 715 kJ/mol) is slightly above Sn (about 708). I is true.
+> Si is about 786 and Ge about 761 kJ/mol, so Ge is lower. II is false.
+! The exception is at Pb only. Do not extend it to Ge and Si.
+@ c2501242-8|Chemical thermodynamics
+Given $\mathrm{S(g)+\tfrac32O_2(g)\to SO_3(g)}+2x$ kcal and $\mathrm{SO_2(g)+\tfrac12O_2(g)\to SO_3(g)}+y$ kcal, the enthalpy change for forming $\mathrm{SO_2(g)}$ from $\mathrm{S(g)}$ and $\mathrm{O_2(g)}$ is
+- $\dfrac{2x}{y}$ kcal
+- $(x+y)$ kcal
+- $(y-2x)$ kcal
+- $(2x+y)$ kcal
+= 3
+~ Heat shown on the product side is released, so the enthalpy changes are $-2x$ and $-y$.
+> Subtract the second reaction from the first: $\mathrm{S+O_2\to SO_2}$.
+> $\Delta H=-2x-(-y)=y-2x$ kcal.
+! Writing $2x-y$ gives the heat released, which has the opposite sign to $\Delta H$.
+@ c2501242-9|Chemical thermodynamics
+All solutions are 1 M. Which mixture shows the largest rise in temperature?
+- 30 mL $\mathrm{CH_3COOH}$ + 30 mL $\mathrm{NaOH}$
+- 45 mL $\mathrm{CH_3COOH}$ + 25 mL $\mathrm{NaOH}$
+- 50 mL $\mathrm{HCl}$ + 20 mL $\mathrm{NaOH}$
+- 30 mL $\mathrm{HCl}$ + 30 mL $\mathrm{NaOH}$
+= 4
+~ The rise depends on the heat released per mL of mixture. Strong acid with strong base releases the most heat per mole.
+> The neutralised amounts are 30, 25, 20 and 30 mmol, in 60, 70, 70 and 60 mL.
+> The two 30 mmol mixtures release the most heat in the smallest volume.
+> Acetic acid uses some of the heat to ionise, so the $\mathrm{HCl}$ mixture gets warmer.
+! More acid does not help once the base has run out.
+@ c2501242-10|d- and f-block elements
+Match each ion with its spin-only magnetic moment. Ions: (A) $\mathrm{Ti^{3+}}$, (B) $\mathrm{V^{2+}}$, (C) $\mathrm{Ni^{2+}}$, (D) $\mathrm{Sc^{3+}}$. Moments in BM: (I) 3.87, (II) 0.00, (III) 1.73, (IV) 2.84.
+- A-IV, B-II, C-III, D-I
+- A-II, B-IV, C-I, D-III
+- A-III, B-I, C-IV, D-II
+- A-III, B-II, C-IV, D-I
+= 3
+~ Count the unpaired 3d electrons $n$ and use $\mu=\sqrt{n(n+2)}$.
+> $\mathrm{Ti^{3+}}$ is $3d^1$: 1.73. $\mathrm{V^{2+}}$ is $3d^3$: 3.87.
+> $\mathrm{Ni^{2+}}$ is $3d^8$ with 2 unpaired: 2.84. $\mathrm{Sc^{3+}}$ is $3d^0$: 0.
+! The 4s electrons leave first, so $\mathrm{V^{2+}}$ is $3d^3$, not $3d^14s^2$.
+@ c2501242-11|Coordination compounds
+Ethane-1,2-diamine is added step by step to aqueous $\mathrm{NiCl_2}$. The colours appear in the order
+- green, pale blue, blue, violet
+- pale blue, blue, green, violet
+- pale blue, blue, violet, green
+- violet, blue, pale blue, green
+= 1
+~ Each ethane-1,2-diamine replaces two water molecules and raises the splitting, so light of shorter wavelength is absorbed.
+> $[\mathrm{Ni(H_2O)_6}]^{2+}$ is green.
+> With one ligand it is pale blue, with two it is blue (to purple), and $[\mathrm{Ni(en)_3}]^{2+}$ is violet.
+! Start from the aqua ion, which is green. The colour seen is the one that is not absorbed.
+@ c2501242-12|Mole concept
+A compound contains 54.2% C, 9.2% H and 36.6% O by mass, and its molar mass is 132 g/mol. Its molecular formula is
+- $\mathrm{C_6H_{12}O_6}$
+- $\mathrm{C_6H_{12}O_3}$
+- $\mathrm{C_4H_9O_3}$
+- $\mathrm{C_4H_8O_2}$
+= 2
+~ Divide each percentage by the atomic mass to get the simplest ratio, then scale to the molar mass.
+> C : H : O $=4.52:9.2:2.29\approx2:4:1$.
+> The empirical formula is $\mathrm{C_2H_4O}$, of mass 44.
+> $\dfrac{132}{44}=3$, so the formula is $\mathrm{C_6H_{12}O_3}$.
+! $\mathrm{C_4H_8O_2}$ has the right ratio but a molar mass of only 88.
+@ c2501242-13|Organic analysis
+In the Carius method, 0.25 g of an organic compound gives 0.15 g of $\mathrm{AgBr}$. The percentage of bromine is $y\times10^{-1}$ %. Find $y$ to the nearest integer. (Ag = 108, Br = 80)
+= 255
+~ One mole of $\mathrm{AgBr}$ (188 g) holds 80 g of bromine.
+> Mass of Br $=\dfrac{80}{188}\times0.15=0.0638$ g.
+> Percentage $=\dfrac{0.0638}{0.25}\times100=25.53\%$.
+> $25.53=255.3\times10^{-1}$, so $y=255$.
+! The answer is asked in units of $10^{-1}$ %, so it is 255 and not 26.
+@ c2501242-14|Solutions
+The salt $\mathrm{MX_2}$ has a normal molar mass of 164, but colligative measurements in water give 65.6. Find its degree of ionisation in percent.
+= 75
+~ The van't Hoff factor is the normal molar mass divided by the observed one.
+> $i=\dfrac{164}{65.6}=2.5$.
+> $\mathrm{MX_2\to M^{2+}+2X^-}$ gives 3 ions, so $i=1+2\alpha$.
+> $\alpha=0.75$, or 75%.
+! Using $i=1+\alpha$ suits a salt that gives only 2 ions.
+@ c2501242-15|Alcohols, phenols and ethers
+How many stereoisomers are possible for 5-phenylpent-4-en-2-ol?
+= 4
+~ Count every stereocentre: chiral carbons and double bonds that can be cis or trans.
+> The molecule is $\mathrm{C_6H_5{-}CH{=}CH{-}CH_2{-}CH(OH){-}CH_3}$.
+> C-2 carries H, OH, $\mathrm{CH_3}$ and a different chain, so it is chiral. The C4=C5 bond has two different groups on each carbon.
+> There are $2\times2=4$ stereoisomers.
+! Counting only the chiral carbon gives 2.
+@ c2501242-16|Hydrocarbons
+A hydrocarbon of molar mass 80 g/mol contains 90% carbon by mass. Find its degree of unsaturation.
+= 3
+~ Find the formula first, then use $\dfrac{2C+2-H}{2}$.
+> Carbon: $\dfrac{72}{12}=6$ atoms. Hydrogen: $\dfrac{8}{1}=8$ atoms. The formula is $\mathrm{C_6H_8}$.
+> Degree of unsaturation $=\dfrac{2\times6+2-8}{2}=3$.
+! Divide by 2 at the end, since each ring or π bond removes two hydrogen atoms.
+@ c2501242-17|Chemical kinetics
+A complex reaction has overall rate constant $k=\sqrt{\dfrac{k_1k_3}{k_2}}$. The activation energies of steps 1, 2 and 3 are 60, 30 and 10 kJ/mol. Find the overall activation energy in kJ/mol.
+= 20
+~ Taking the log of the Arrhenius equation turns products into sums and the square root into a half.
+> $\ln k=\dfrac12(\ln k_1+\ln k_3-\ln k_2)$.
+> $E_a=\dfrac12(60+10-30)=20$ kJ/mol.
+! The step in the denominator is subtracted, and the whole sum is halved.
