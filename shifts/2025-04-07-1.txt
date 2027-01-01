@@ -1,0 +1,599 @@
+# JEE Main 2025 · 7 Apr, Shift 1
+@ m2504071-1|Limits and continuity
+Evaluate $\displaystyle\lim_{x\to 0^+}\dfrac{\tan\left(5x^{1/3}\right)\ln(1+3x^2)}{\left(\tan^{-1}3\sqrt{x}\right)^2\left(e^{5x^{4/3}}-1\right)}$.
+- $\dfrac{1}{15}$
+- $1$
+- $\dfrac{1}{3}$
+- $\dfrac{5}{3}$
+= 3
+~ For a small angle or argument $u$, each of $\tan u$, $\ln(1+u)$, $\tan^{-1}u$ and $e^u-1$ behaves like $u$.
+> Numerator: $5x^{1/3}\cdot 3x^2 = 15x^{7/3}$.
+> Denominator: $(3\sqrt{x})^2\cdot 5x^{4/3} = 9x\cdot5x^{4/3} = 45x^{7/3}$.
+> The powers of $x$ cancel, so the limit is $\dfrac{15}{45}=\dfrac{1}{3}$.
+! Forgetting to square the 3 in $3\sqrt{x}$ gives 1 instead of $\dfrac13$.
+@ m2504071-2|Three-dimensional geometry
+The shortest distance between the lines $\dfrac{x-1}{2}=\dfrac{y-2}{3}=\dfrac{z-3}{4}$ and $\dfrac{x}{1}=\dfrac{y}{\alpha}=\dfrac{z-5}{1}$ is $\dfrac{5}{\sqrt6}$. What is the sum of all possible values of $\alpha$?
+- $\dfrac{3}{2}$
+- $-\dfrac{3}{2}$
+- $3$
+- $-3$
+= 4
+~ Shortest distance is the projection of the vector joining the lines on the common normal $\vec d_1\times\vec d_2$.
+> $\vec d_1\times\vec d_2=(2,3,4)\times(1,\alpha,1)=(3-4\alpha,\;2,\;2\alpha-3)$.
+> Joining vector from $(1,2,3)$ to $(0,0,5)$ is $(-1,-2,2)$. Its dot product with the normal is $4\alpha-3-4+4\alpha-6=8\alpha-13$.
+> The square of the normal's length is $20\alpha^2-36\alpha+22$.
+> So $6(8\alpha-13)^2=25(20\alpha^2-36\alpha+22)$, which reduces to $\alpha^2+3\alpha-4=0$.
+> Both roots, $1$ and $-4$, are valid. Their sum is $-3$.
+! Dropping the modulus and solving only one sign of $8\alpha-13$ loses a root. Squaring keeps both.
+@ m2504071-3|Application of derivatives
+Let $f(x)=x^3+ax^2+b\ln|x|+1$ for $x\neq0$, with critical points at $x=-1$ and $x=2$. If $M$ and $m$ are the greatest and least values of $f$ on $\left[-2,-\dfrac12\right]$, find $|M+m|$. Take $\ln2=0.7$.
+- $21.1$
+- $19.8$
+- $22.1$
+- $20.9$
+= 1
+~ Use $f'=0$ at the two points to get $a$ and $b$, then compare the values at the critical point and the end points.
+> $f'(x)=3x^2+2ax+\dfrac{b}{x}$. From $f'(-1)=0$: $b=3-2a$. From $f'(2)=0$: $24+8a+b=0$.
+> Solving, $a=-\dfrac92$ and $b=12$.
+> $f(-2)=-8-18+12(0.7)+1=-16.6$, $f(-1)=-1-4.5+0+1=-4.5$, $f\left(-\tfrac12\right)=-0.125-1.125-8.4+1=-8.65$.
+> So $M=-4.5$, $m=-16.6$ and $|M+m|=21.1$.
+! The derivative of $\ln|x|$ is $\dfrac1x$ for negative $x$ too. Writing $\dfrac{1}{|x|}$ changes the sign of $b$'s term.
+@ m2504071-4|Binomial theorem
+What is the remainder when $\left(64^{64}\right)^{64}$ is divided by 7?
+- $4$
+- $1$
+- $3$
+- $6$
+= 2
+~ Reduce the base modulo 7 before looking at the power.
+> $64=7\times9+1$, so $64\equiv1\pmod 7$.
+> Any power of a number that leaves remainder 1 also leaves remainder 1.
+> The remainder is 1.
+! There is no need to work out the exponent or hunt for a cycle of powers.
+@ m2504071-5|Conic sections
+A parabola has focus $(-2,1)$ and directrix $2x+y+2=0$. Find the sum of the ordinates of its points whose abscissa is $-2$.
+- $\dfrac32$
+- $\dfrac52$
+- $\dfrac14$
+- $\dfrac34$
+= 1
+~ Every point of a parabola is equally far from the focus and the directrix.
+> Take the point $(-2,y)$. Its distance from the focus is $|y-1|$.
+> Its distance from the directrix is $\dfrac{|-4+y+2|}{\sqrt5}=\dfrac{|y-2|}{\sqrt5}$.
+> Equating squares: $5(y-1)^2=(y-2)^2$, so $4y^2-6y+1=0$.
+> The sum of the roots is $\dfrac64=\dfrac32$.
+! Leaving out the $\sqrt5$ in the distance to the directrix gives a linear equation and only one point.
+@ m2504071-6|Differential equations
+A curve passes through $(1,0)$ and satisfies $x(x^2+e^x)\,dy+\left(e^x(x-2)y-x^3\right)dx=0$ for $x>0$. Find $y(2)$.
+- $\dfrac{4}{4-e^2}$
+- $\dfrac{2}{2+e^2}$
+- $\dfrac{2}{2-e^2}$
+- $\dfrac{4}{4+e^2}$
+= 4
+~ The equation is linear in $y$. The integrating factor comes from noticing the derivative of $1+\dfrac{e^x}{x^2}$.
+> $\dfrac{dy}{dx}+\dfrac{e^x(x-2)}{x(x^2+e^x)}\,y=\dfrac{x^2}{x^2+e^x}$.
+> Since $\dfrac{d}{dx}\left(\dfrac{e^x}{x^2}\right)=\dfrac{e^x(x-2)}{x^3}$, the coefficient of $y$ is the derivative of $\ln\left(1+\dfrac{e^x}{x^2}\right)$.
+> The integrating factor is $\dfrac{x^2+e^x}{x^2}$, and the right side becomes 1. So $y\cdot\dfrac{x^2+e^x}{x^2}=x+C$.
+> $y(1)=0$ gives $C=-1$. At $x=2$: $y\cdot\dfrac{4+e^2}{4}=1$, so $y=\dfrac{4}{4+e^2}$.
+! Trying to separate the variables does not work here, because of the $x^3$ term.
+@ m2504071-7|Permutations and combinations
+From 7 batsmen and 6 bowlers a group of 10 is to be picked with at least 4 batsmen and at least 4 bowlers. One particular batsman (the captain) and one particular bowler (the vice-captain) must be in it. In how many ways can this be done?
+- $165$
+- $155$
+- $145$
+- $135$
+= 2
+~ Fix the two compulsory players, then choose the rest case by case.
+> After fixing them, choose 8 more from 6 batsmen and 5 bowlers.
+> 4 batsmen and 6 bowlers: ${}^{6}C_3\cdot{}^{5}C_5=20$.
+> 5 and 5: ${}^{6}C_4\cdot{}^{5}C_4=75$. 6 batsmen and 4 bowlers: ${}^{6}C_5\cdot{}^{5}C_3=60$.
+> Total $=20+75+60=155$.
+! Counting from 7 and 6 again after the two players are fixed counts teams without the captain.
+@ m2504071-8|Trigonometry
+For $\theta\in\left[-\dfrac{\pi}{3},0\right]$, the point $(x,y)=\left(3\tan\left(\theta+\dfrac{\pi}{3}\right),\,2\tan\left(\theta+\dfrac{\pi}{6}\right)\right)$ lies on $xy+\alpha x+\beta y+\gamma=0$. Find $\alpha^2+\beta^2+\gamma^2$.
+- $80$
+- $72$
+- $96$
+- $75$
+= 4
+~ The two angles differ by the constant $\dfrac{\pi}{6}$, so $\tan(A-B)$ removes $\theta$.
+> With $\tan A=\dfrac x3$, $\tan B=\dfrac y2$ and $A-B=\dfrac{\pi}{6}$: $\dfrac{\frac x3-\frac y2}{1+\frac{xy}{6}}=\dfrac{1}{\sqrt3}$.
+> Clearing fractions: $\sqrt3(2x-3y)=6+xy$, or $xy-2\sqrt3\,x+3\sqrt3\,y+6=0$.
+> So $\alpha^2+\beta^2+\gamma^2=12+27+36=75$.
+! Keep the coefficient of $xy$ equal to 1 before reading off $\alpha,\beta,\gamma$.
+@ m2504071-9|Circles
+Circle $C_1$ has radius 3, lies in the third quadrant and touches both axes. Circle $C_2$ has centre $(1,3)$ and touches $C_1$ externally at $(\alpha,\beta)$. If $(\beta-\alpha)^2=\dfrac mn$ in lowest terms, find $m+n$.
+- $9$
+- $13$
+- $22$
+- $31$
+= 3
+~ The point of contact lies on the line of centres, at distance 3 from the centre of $C_1$.
+> $C_1$ has centre $(-3,-3)$. The vector to $(1,3)$ is $(4,6)$, of length $2\sqrt{13}$.
+> Contact point: $(-3,-3)+\dfrac{3}{2\sqrt{13}}(4,6)$.
+> So $\beta-\alpha=\dfrac{3(6-4)}{2\sqrt{13}}=\dfrac{3}{\sqrt{13}}$ and $(\beta-\alpha)^2=\dfrac{9}{13}$.
+> $m+n=22$.
+! There is no need to find the radius of $C_2$ or the separate coordinates. Only the difference matters.
+@ m2504071-10|Definite integration
+Find $\displaystyle\int_0^{\pi}\dfrac{(x+3)\sin x}{1+3\cos^2x}\,dx$.
+- $\dfrac{\pi}{\sqrt3}(\pi+1)$
+- $\dfrac{\pi}{\sqrt3}(\pi+2)$
+- $\dfrac{\pi}{3\sqrt3}(\pi+6)$
+- $\dfrac{\pi}{2\sqrt3}(\pi+4)$
+= 3
+~ Replacing $x$ by $\pi-x$ leaves $\dfrac{\sin x}{1+3\cos^2x}$ unchanged, so $x$ can be replaced by its average $\dfrac{\pi}{2}$.
+> $I=\left(\dfrac{\pi}{2}+3\right)\displaystyle\int_0^{\pi}\dfrac{\sin x}{1+3\cos^2x}\,dx$.
+> With $t=\cos x$: $\displaystyle\int_{-1}^{1}\dfrac{dt}{1+3t^2}=\dfrac{2}{\sqrt3}\tan^{-1}\sqrt3=\dfrac{2\pi}{3\sqrt3}$.
+> $I=\dfrac{\pi+6}{2}\cdot\dfrac{2\pi}{3\sqrt3}=\dfrac{\pi(\pi+6)}{3\sqrt3}$.
+! In $\displaystyle\int\dfrac{dt}{1+3t^2}$, the factor $\dfrac{1}{\sqrt3}$ outside the inverse tangent is often missed.
+@ m2504071-11|Complex numbers
+Consider two statements.
+I: The set of $z\neq-i$ with $|z|=1$ for which $\dfrac{z-i}{z+i}$ is purely real has exactly two elements.
+II: The set of $z\neq-1$ with $|z|=1$ for which $\dfrac{z-1}{z+1}$ is purely imaginary has infinitely many elements.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ On the unit circle $\bar z=\dfrac1z$, which makes each quotient easy to test against its conjugate.
+> For II, let $w=\dfrac{z-1}{z+1}$. Then $\bar w=\dfrac{1/z-1}{1/z+1}=\dfrac{1-z}{1+z}=-w$, so $w$ is purely imaginary for every such $z$. The set is infinite, so II is true.
+> For I, let $w=\dfrac{z-i}{z+i}$. Then $\bar w=\dfrac{1/z+i}{1/z-i}=\dfrac{1+iz}{1-iz}=\dfrac{i(z-i)}{-i(z+i)}=-w$.
+> If $w$ is also real, then $w=0$, which means $z=i$ only. The set has one element, so I is false.
+! The points $i$ and $-i$ look like the two elements in I, but $z=-i$ is excluded because the denominator is zero there.
+@ m2504071-12|Statistics
+The mean and standard deviation of 100 observations were found to be 40 and 5.1. Later it was seen that one observation, 40, had been taken as 50. If the correct mean and standard deviation are $\mu$ and $\sigma$, find $10(\mu+\sigma)$.
+- $445$
+- $451$
+- $447$
+- $449$
+= 4
+~ Correct the sum and the sum of squares, then recompute.
+> Correct sum $=4000-50+40=3990$, so $\mu=39.9$.
+> Old mean of squares $=5.1^2+40^2=1626.01$. The correction is $\dfrac{50^2-40^2}{100}=9$, giving $1617.01$.
+> $\sigma^2=1617.01-39.9^2=1617.01-1592.01=25$, so $\sigma=5$.
+> $10(39.9+5)=449$.
+! Use the corrected mean, not 40, when finding the corrected variance.
+@ m2504071-13|Sequences and series
+$x_1,x_2,x_3,x_4$ are in G.P. When 2, 7, 9 and 5 are subtracted from them in that order, the results are in A.P. Find $\dfrac{x_1x_2x_3x_4}{24}$.
+- $72$
+- $18$
+- $36$
+- $216$
+= 4
+~ In an A.P. every second difference is zero. Apply this to the first three and the last three terms.
+> Let the terms be $a,ar,ar^2,ar^3$. First three: $(a-2)+(ar^2-9)=2(ar-7)$, so $a(r-1)^2=-3$.
+> Last three: $(ar-7)+(ar^3-5)=2(ar^2-9)$, so $ar(r-1)^2=-6$.
+> Dividing, $r=2$ and $a=-3$. The terms are $-3,-6,-12,-24$.
+> Product $=a^4r^6=81\times64=5184$ and $\dfrac{5184}{24}=216$.
+! A negative first term is fine. Rejecting $a=-3$ leaves you without an answer.
+@ m2504071-14|Quadratic equations
+Both roots of $x^2-(p+2)x+(2p+9)=0$ are negative real numbers exactly when $\alpha<p\le\beta$. Find $\beta-2\alpha$.
+- $0$
+- $9$
+- $5$
+- $20$
+= 3
+~ Two negative real roots need a non-negative discriminant, a negative sum and a positive product.
+> Discriminant: $(p+2)^2-4(2p+9)=p^2-4p-32\ge0$, so $p\le-4$ or $p\ge8$.
+> Sum: $p+2<0$, so $p<-2$. Product: $2p+9>0$, so $p>-\dfrac92$.
+> Together: $-\dfrac92<p\le-4$. So $\beta-2\alpha=-4+9=5$.
+! Leaving out the product condition would allow one positive and one negative root.
+@ m2504071-15|Area under curves
+The area of the region enclosed by $y=4-\dfrac{x^2}{4}$ and $y=\dfrac{x-4}{2}$ is $A$. Find $6A$.
+- $250$
+- $210$
+- $240$
+- $220$
+= 1
+~ Find where the curves meet, then integrate upper minus lower.
+> $4-\dfrac{x^2}{4}=\dfrac{x-4}{2}$ gives $x^2+2x-24=0$, so $x=-6$ and $x=4$.
+> Upper minus lower $=\dfrac14(4-x)(x+6)$.
+> $A=\dfrac14\cdot\dfrac{(4+6)^3}{6}=\dfrac{1000}{24}=\dfrac{125}{3}$, so $6A=250$.
+! In $\displaystyle\int_p^q(q-x)(x-p)\,dx=\dfrac{(q-p)^3}{6}$, remember the leading coefficient $\dfrac14$ outside.
+@ m2504071-16|Matrices and determinants
+The system $2x+3y+5z=9$, $7x+3y-2z=8$, $12x+3y-(4+\lambda)z=16-\mu$ has infinitely many solutions. Find the radius of the circle with centre $(\lambda,\mu)$ that touches the line $4x=3y$.
+- $\dfrac{17}{5}$
+- $\dfrac75$
+- $7$
+- $\dfrac{21}{5}$
+= 2
+~ For infinitely many solutions, the third equation must be a combination of the first two.
+> Let it be $p$ times the first plus $q$ times the second: $2p+7q=12$ and $3p+3q=3$. So $q=2$, $p=-1$.
+> Compare $z$: $-5-4=-(4+\lambda)$, so $\lambda=5$. Compare constants: $-9+16=16-\mu$, so $\mu=9$.
+> Radius $=\dfrac{|4(5)-3(9)|}{5}=\dfrac75$.
+! Setting only the main determinant to zero fixes $\lambda$ but not $\mu$. The constants must match too.
+@ m2504071-17|Three-dimensional geometry
+A line $L$ through $(1,1,1)$ meets both $\dfrac{x-1}{2}=\dfrac{y+1}{3}=\dfrac{z-1}{4}$ and $\dfrac{x-3}{1}=\dfrac{y-4}{2}=\dfrac{z}{1}$. Which point lies on $L$?
+- $(4,22,7)$
+- $(5,4,3)$
+- $(10,-29,-50)$
+- $(7,15,13)$
+= 4
+~ $L$ lies in the plane through $(1,1,1)$ and each given line, so it is the intersection of two planes.
+> Plane with the first line: normal $(2,3,4)\times(0,2,0)=(-8,0,4)$, parallel to $(-2,0,1)$.
+> Plane with the second line: normal $(1,2,1)\times(-2,-3,1)=(5,-3,1)$.
+> Direction of $L$: $(-2,0,1)\times(5,-3,1)=(3,7,6)$.
+> Points are $(1+3t,1+7t,1+6t)$. For $t=2$ this is $(7,15,13)$.
+! Check all three coordinates with the same $t$. The point $(4,22,7)$ fits two of them with $t=1$ but fails for $y$.
+@ m2504071-18|Vectors
+Unit vectors $\vec a$ and $\vec b$ make an acute angle $\theta$ with $\sin\theta=\dfrac{\sqrt{65}}{9}$. If $\vec c=3\vec a+6\vec b+9(\vec a\times\vec b)$, find $9(\vec c\cdot\vec a)-3(\vec c\cdot\vec b)$.
+- $31$
+- $27$
+- $29$
+- $24$
+= 3
+~ $\vec a\times\vec b$ is perpendicular to both vectors, so it drops out of each dot product.
+> $\cos\theta=\sqrt{1-\dfrac{65}{81}}=\dfrac49$.
+> $\vec c\cdot\vec a=3+6\cdot\dfrac49=\dfrac{17}{3}$ and $\vec c\cdot\vec b=3\cdot\dfrac49+6=\dfrac{22}{3}$.
+> $9\cdot\dfrac{17}{3}-3\cdot\dfrac{22}{3}=51-22=29$.
+! Keeping the $9(\vec a\times\vec b)$ term in the dot products is the usual slip.
+@ m2504071-19|Coordinate geometry
+In triangle $ABC$, side $AB$ lies on $3y-x=2$, side $AC$ lies on $x+y=2$, and $B$ and $C$ are on the x-axis. If $P$ is the orthocentre, find the area of triangle $PBC$.
+- $4$
+- $10$
+- $8$
+- $6$
+= 4
+~ The altitude from $A$ is vertical because $BC$ lies on the x-axis. One more altitude fixes $P$.
+> The lines meet at $A(1,1)$. Putting $y=0$: $B(-2,0)$ and $C(2,0)$.
+> Altitude from $A$: $x=1$.
+> Altitude from $B$ is perpendicular to $AC$ (slope $-1$), so it is $y=x+2$. Hence $P(1,3)$.
+> Area $=\dfrac12\times4\times3=6$.
+! Angle $A$ is obtuse, so the orthocentre is outside the triangle. That is not a sign of a mistake.
+@ m2504071-20|Limits and continuity
+Let $f(x)=\left\lfloor\dfrac{x^2}{2}\right\rfloor-\left\lfloor\sqrt x\right\rfloor$ for $x\in[0,4]$, where $\lfloor\cdot\rfloor$ is the greatest integer function. At how many points is $f$ discontinuous?
+= 8
+~ Each floor jumps when its argument becomes an integer. Check separately any point where both jump.
+> $\dfrac{x^2}{2}$ is a positive integer at $x=\sqrt2,2,\sqrt6,\sqrt8,\sqrt{10},\sqrt{12},\sqrt{14},4$.
+> $\sqrt x$ is a positive integer at $x=1$ and $x=4$.
+> At $x=4$ both jump: $f(4)=8-2=6$, and just to the left $f=7-1=6$. So $f$ is continuous there.
+> The points left are $1$ and the first seven of the list: 8 in all.
+! Counting $x=4$ gives 9. The two jumps cancel there.
+@ m2504071-21|Sets and relations
+How many relations on $\{1,2,3\}$ contain $(1,2)$, have at most 6 elements, and are reflexive and transitive but not symmetric?
+= 6
+~ Reflexive means $(1,1),(2,2),(3,3)$ are all in. With $(1,2)$ that is 4 pairs, so at most 2 more can be added.
+> No extra pair: the relation with 4 elements works. That is 1.
+> One extra pair: $(1,3)$ works and $(3,2)$ works. $(2,1)$ makes it symmetric, $(2,3)$ needs $(1,3)$ and $(3,1)$ needs $(3,2)$. That is 2.
+> Two extra pairs: $\{(1,3),(2,3)\}$, $\{(1,3),(3,2)\}$ and $\{(3,1),(3,2)\}$ are transitive. Every other choice forces a further pair. That is 3.
+> Total $=1+2+3=6$.
+! Test transitivity after adding each pair. $(2,3)$ with $(1,2)$ forces $(1,3)$.
+@ m2504071-22|Conic sections
+The hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ has one focus at $P(-3,0)$. The latus rectum through its other focus subtends a right angle at $P$. If $a^2b^2=\alpha\sqrt2-\beta$ with $\alpha,\beta$ natural numbers, find $\alpha+\beta$.
+= 1944
+~ By symmetry, each half of the latus rectum subtends $45^\circ$ at $P$, so half its length equals the distance between the foci.
+> Half the latus rectum is $\dfrac{b^2}{a}$ and the foci are 6 apart, so $b^2=6a$.
+> Also $a^2+b^2=9$, so $a^2+6a-9=0$ and $a=3(\sqrt2-1)$.
+> $a^2b^2=6a^3=162(\sqrt2-1)^3=162(5\sqrt2-7)=810\sqrt2-1134$.
+> $\alpha+\beta=810+1134=1944$.
+! Using the full latus rectum $\dfrac{2b^2}{a}=6$ is wrong. Only half of it faces $45^\circ$.
+@ m2504071-23|Matrices and determinants
+How many singular $2\times2$ matrices have all four entries chosen from $\{2,3,6,9\}$, repetition allowed?
+= 36
+~ The matrix with rows $(a,b)$ and $(c,d)$ is singular when $ad=bc$. Group ordered pairs by their product.
+> Products of ordered pairs: $4,9,36,81$ from equal pairs, and $6,12,18,18,27,54$ from unequal pairs, each of these in 2 orders.
+> The unequal pairs with product 18 are $(2,9)$ and $(3,6)$, which give 4 ordered pairs.
+> Ordered pairs per product: $4,9,36,81$ have 1 each. $6,12,27,54$ have 2 each. $18$ has 4.
+> Number of matrices $=4(1)^2+4(2)^2+4^2=4+16+16=36$.
+! Missing the coincidence $2\times9=3\times6$ gives only 28.
+@ m2504071-24|Permutations and combinations
+How many subsets of $\{1,2,3,4,5\}$, counting the empty set, contain no two consecutive numbers?
+= 13
+~ Count by size. Choosing $r$ non-consecutive numbers out of $n$ can be done in ${}^{n-r+1}C_r$ ways.
+> $r=0$: 1. $r=1$: 5. $r=2$: ${}^{4}C_2=6$. $r=3$: ${}^{3}C_3=1$.
+> Total $=1+5+6+1=13$.
+! Do not leave out the empty set and the single-element sets. They contain no consecutive pair.
+@ p2504071-1|Waves and sound
+Two harmonic waves moving in the same direction add to give $x=a\cos(1.5t)\cos(50.5t)$, with $t$ in seconds. Find the time period of the beats, to the nearest second.
+- $6$ s
+- $4$ s
+- $1$ s
+- $2$ s
+= 4
+~ A product of cosines is a sum of two cosines. The beat frequency is the difference of their frequencies.
+> The two angular frequencies are $50.5\pm1.5$, that is $52$ and $49$ rad/s.
+> Beat frequency $=\dfrac{52-49}{2\pi}=\dfrac{3}{2\pi}$ Hz.
+> Beat period $=\dfrac{2\pi}{3}\approx2.1$ s, which is about 2 s.
+! Using $\dfrac{2\pi}{1.5}$ gives 4 s. Loudness peaks twice in each cycle of the slow cosine.
+@ p2504071-2|Waves and sound
+Two electric field vibrations along the same line, $E_1=E_0\sin\omega t$ and $E_2=E_0\sin\left(\omega t+\dfrac{\pi}{3}\right)$, meet at a point. What is the amplitude of the resultant?
+- $0.9E_0$
+- $E_0$
+- $1.7E_0$
+- $3.4E_0$
+= 3
+~ Add the amplitudes like vectors separated by the phase difference.
+> $E=\sqrt{E_0^2+E_0^2+2E_0^2\cos\dfrac{\pi}{3}}=\sqrt3\,E_0$.
+> $\sqrt3\approx1.73$, so $E\approx1.7E_0$.
+! Adding the amplitudes directly to get $2E_0$ is right only when the phase difference is zero.
+@ p2504071-3|Units and dimensions
+$\varepsilon_0$ is the permittivity of free space and $\Phi_E$ is the electric flux through a surface. The quantity $\varepsilon_0\dfrac{d\Phi_E}{dt}$ has the dimensions of
+- electric field
+- electric potential
+- electric charge
+- electric current
+= 4
+~ By Gauss's law, $\varepsilon_0\Phi_E$ is a charge.
+> So $\varepsilon_0\dfrac{d\Phi_E}{dt}$ is charge divided by time, which is current.
+> This is Maxwell's displacement current.
+! Stopping at $\varepsilon_0\Phi_E$ gives charge. The time derivative turns it into current.
+@ p2504071-4|Conservation of momentum
+A uniform rod of length $5L$ is bent at a right angle so that a part of length $2L$ lies along the x-axis and the rest lies along the y-axis, with the bend at the origin. If $L=10$ cm, find the position vector of its centre of mass in cm.
+- $2\hat i+3\hat j$
+- $3\hat i+7\hat j$
+- $5\hat i+8\hat j$
+- $4\hat i+9\hat j$
+= 4
+~ Replace each straight part by a point mass at its middle. Mass is proportional to length.
+> Part along x: length 20 cm, centre at $(10,0)$. Part along y: length 30 cm, centre at $(0,15)$.
+> $x_{cm}=\dfrac{20\times10}{50}=4$ cm and $y_{cm}=\dfrac{30\times15}{50}=9$ cm.
+! Dividing each term by its own length instead of the total length gives the two midpoints, not the centre of mass.
+@ p2504071-5|Magnetism and matter
+The space inside a current-carrying solenoid is filled with magnesium of susceptibility $1.2\times10^{-5}$. By what percentage does the magnetic field inside increase?
+- $\dfrac65\times10^{-3}\,\%$
+- $\dfrac56\times10^{-5}\,\%$
+- $\dfrac56\times10^{-4}\,\%$
+- $\dfrac53\times10^{-5}\,\%$
+= 1
+~ With a core, $B=\mu_0(1+\chi)H$, so the fractional increase is just $\chi$.
+> $\dfrac{\Delta B}{B_0}=\chi=1.2\times10^{-5}$.
+> As a percentage: $1.2\times10^{-5}\times100=1.2\times10^{-3}\,\%=\dfrac65\times10^{-3}\,\%$.
+! Do not forget the factor of 100 when turning the fraction into a percentage.
+@ p2504071-6|Ray optics
+A lens of refractive index 1.6 has focal length 12 cm in air. What is its focal length in water of refractive index 1.28?
+- $355$ mm
+- $288$ mm
+- $555$ mm
+- $655$ mm
+= 2
+~ In the lens maker's formula only $\left(\dfrac{n_{lens}}{n_{medium}}-1\right)$ changes.
+> In air: $1.6-1=0.6$. In water: $\dfrac{1.6}{1.28}-1=0.25$.
+> $\dfrac{f_w}{f_a}=\dfrac{0.6}{0.25}=2.4$.
+> $f_w=2.4\times12=28.8$ cm $=288$ mm.
+! Using the difference $1.6-1.28=0.32$ instead of the ratio gives a wrong focal length.
+@ p2504071-7|Alternating current
+A current in a circuit is $i=5\sqrt2+10\cos\left(650\pi t+\dfrac{\pi}{6}\right)$ ampere. Its rms value is
+- $50$ A
+- $100$ A
+- $10$ A
+- $5\sqrt2$ A
+= 3
+~ For a steady part plus a sinusoidal part, the mean squares add because the cross term averages to zero.
+> $i_{rms}^2=(5\sqrt2)^2+\dfrac{10^2}{2}=50+50=100$.
+> $i_{rms}=10$ A.
+! Adding the separate rms values, $5\sqrt2+5\sqrt2$, is wrong. Add their squares.
+@ p2504071-8|Ray optics
+Two thin convex lenses of focal lengths 30 cm and 10 cm are placed 10 cm apart on the same axis. What is the power of the combination?
+- $5$ D
+- $1$ D
+- $20$ D
+- $10$ D
+= 4
+~ For separated lenses, $P=P_1+P_2-dP_1P_2$, with $d$ in metres.
+> $P_1=\dfrac{1}{0.3}=\dfrac{10}{3}$ D and $P_2=\dfrac{1}{0.1}=10$ D.
+> $P=\dfrac{10}{3}+10-0.1\times\dfrac{10}{3}\times10=\dfrac{10}{3}+10-\dfrac{10}{3}=10$ D.
+! Treating the lenses as touching gives 13.3 D. The separation reduces the power.
+@ p2504071-9|Motion in a plane
+Two projectiles leave the same point with the same speed at angles $45^\circ+\alpha$ and $45^\circ-\alpha$ to the horizontal. The ratio of their times of flight (first to second) is
+- $1$
+- $\dfrac{1-\tan\alpha}{1+\tan\alpha}$
+- $\dfrac{1+\sin2\alpha}{1-\sin2\alpha}$
+- $\dfrac{1+\tan\alpha}{1-\tan\alpha}$
+= 4
+~ Time of flight is $\dfrac{2u\sin\theta}{g}$, so the ratio is that of the sines.
+> $\dfrac{\sin(45^\circ+\alpha)}{\sin(45^\circ-\alpha)}=\dfrac{\cos\alpha+\sin\alpha}{\cos\alpha-\sin\alpha}$.
+> Divide by $\cos\alpha$: $\dfrac{1+\tan\alpha}{1-\tan\alpha}$.
+! The ranges are equal for these angles, but the times of flight are not. The form with $\sin2\alpha$ is the ratio of maximum heights.
+@ p2504071-10|Laws of motion
+A block slides down an incline of angle $60^\circ$ with acceleration $\dfrac g2$. Find the coefficient of kinetic friction.
+- $\sqrt3-1$
+- $\dfrac{\sqrt3}{2}$
+- $\dfrac{\sqrt2}{3}$
+- $1-\dfrac{\sqrt3}{2}$
+= 1
+~ Along the incline, $a=g(\sin\theta-\mu\cos\theta)$.
+> $\dfrac12=\dfrac{\sqrt3}{2}-\dfrac{\mu}{2}$.
+> So $\mu=\sqrt3-1\approx0.73$.
+! Swapping $\sin60^\circ$ and $\cos60^\circ$ gives zero friction, a sign that the components are the wrong way round.
+@ p2504071-11|Atoms and nuclei
+For a hydrogen-like ion, the energy gap between the second excited state and the ground state is 108.8 eV. Its atomic number is (ground state energy of hydrogen $=-13.6$ eV)
+- $4$
+- $2$
+- $1$
+- $3$
+= 4
+~ $\Delta E=13.6Z^2\left(\dfrac{1}{n_1^2}-\dfrac{1}{n_2^2}\right)$, and the second excited state is $n=3$.
+> $108.8=13.6Z^2\left(1-\dfrac19\right)=13.6Z^2\cdot\dfrac89$.
+> $Z^2=\dfrac{108.8\times9}{13.6\times8}=9$, so $Z=3$.
+! Taking the second excited state as $n=2$ gives a $Z^2$ that is not a perfect square.
+@ p2504071-12|Atoms and nuclei
+For hydrogen, find the ratio of the longest wavelength of the Lyman series to the longest wavelength of the Balmer series.
+- $5:36$
+- $5:27$
+- $3:4$
+- $27:5$
+= 2
+~ The longest wavelength in a series comes from the smallest jump into its final level.
+> Lyman, $2\to1$: $\dfrac1\lambda=R\left(1-\dfrac14\right)=\dfrac{3R}{4}$, so $\lambda_L=\dfrac{4}{3R}$.
+> Balmer, $3\to2$: $\dfrac1\lambda=R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}{36}$, so $\lambda_B=\dfrac{36}{5R}$.
+> $\dfrac{\lambda_L}{\lambda_B}=\dfrac43\cdot\dfrac{5}{36}=\dfrac{5}{27}$.
+! Using $n=\infty$ gives the shortest wavelength (series limit), not the longest.
+@ p2504071-13|Work, energy and power
+A 1000 g body starts from rest under a force $\vec F=(2t\,\hat i+3t^2\,\hat j)$ N. The power delivered at time $t$, in watt, is
+- $2t^2+3t^3$
+- $2t^2+18t^3$
+- $3t^3+5t^5$
+- $2t^3+3t^5$
+= 4
+~ Find the velocity by integrating the acceleration, then use $P=\vec F\cdot\vec v$.
+> The mass is 1 kg, so $\vec a=2t\,\hat i+3t^2\,\hat j$ and $\vec v=t^2\,\hat i+t^3\,\hat j$.
+> $P=2t\cdot t^2+3t^2\cdot t^3=2t^3+3t^5$.
+! Using $v=at$ is wrong because the acceleration changes with time.
+@ p2504071-14|Mechanical properties of solids
+Two wires A and B of the same material have $\dfrac{L_A}{L_B}=\dfrac13$ and diameters $\dfrac{d_A}{d_B}=2$. Both are stretched by the same force. The ratio of their elongations $\Delta L_A:\Delta L_B$ is
+- $1:6$
+- $1:12$
+- $3:4$
+- $1:3$
+= 2
+~ $\Delta L=\dfrac{FL}{AY}$, so for the same $F$ and $Y$ it varies as $\dfrac{L}{d^2}$.
+> $\dfrac{\Delta L_A}{\Delta L_B}=\dfrac13\times\left(\dfrac12\right)^2=\dfrac{1}{12}$.
+! Area goes as the square of the diameter. Using $d$ instead of $d^2$ gives $1:6$.
+@ p2504071-15|Ray optics
+A container has liquid of refractive index 1.2 up to a height of 60 cm. A second liquid of refractive index 1.6, which does not mix with it, is added above it to a height $H$. Seen from above, the bottom appears raised by 40 cm. Find $H$ in cm.
+= 80
+~ Each layer raises the image by $t\left(1-\dfrac1n\right)$, and the shifts add.
+> Shift from the lower liquid: $60\left(1-\dfrac{1}{1.2}\right)=10$ cm.
+> Shift from the upper liquid: $H\left(1-\dfrac{1}{1.6}\right)=\dfrac{3H}{8}$.
+> $10+\dfrac{3H}{8}=40$, so $H=80$ cm.
+! 40 cm is the apparent shift, not the apparent depth.
+@ p2504071-16|Heat transfer
+A wire of length 10 cm and diameter 0.5 mm is at $1727^\circ$C and radiates 94.2 W. Its emissivity is $\dfrac x8$. Find $x$ to the nearest integer. Take $\sigma=6.0\times10^{-8}\ \mathrm{W\,m^{-2}K^{-4}}$ and $\pi=3.14$.
+= 5
+~ Use $P=e\sigma AT^4$ with the curved surface area of the wire and the temperature in kelvin.
+> $T=1727+273=2000$ K, so $T^4=1.6\times10^{13}$.
+> $A=\pi dL=3.14\times5\times10^{-4}\times0.1=1.57\times10^{-4}\ \mathrm{m^2}$.
+> $\sigma AT^4=6\times10^{-8}\times1.57\times10^{-4}\times1.6\times10^{13}=150.72$ W.
+> $e=\dfrac{94.2}{150.72}=0.625=\dfrac58$, so $x=5$.
+! Use the curved surface $\pi dL$, not the cross-section $\dfrac{\pi d^2}{4}$.
+@ c2504071-1|Hydrocarbons
+Consider two statements about ozonolysis followed by $\mathrm{Zn/H_2O}$.
+I: cis-But-2-ene gives ethanal.
+II: 3,6-Dimethyloct-4-ene gives a product that has no chiral carbon.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Ozonolysis cuts the $\mathrm{C=C}$ bond and puts an oxygen on each carbon. The rest of the chain is untouched.
+> $\mathrm{CH_3CH{=}CHCH_3}$ gives two molecules of $\mathrm{CH_3CHO}$, so I is true.
+> 3,6-Dimethyloct-4-ene is $\mathrm{C_2H_5CH(CH_3)CH{=}CHCH(CH_3)C_2H_5}$. It gives $\mathrm{C_2H_5CH(CH_3)CHO}$, 2-methylbutanal.
+> Its carbon 2 carries H, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$ and CHO, four different groups, so it is chiral. II is false.
+! Carbon 2 in the product looks like a plain branch. Check all four groups before calling it achiral.
+@ c2504071-2|Chemical thermodynamics
+One mole of water at $10^\circ$C is turned into ice at $-10^\circ$C. The enthalpy of fusion at $0^\circ$C is $x$ kJ/mol, and the molar heat capacities of water and ice are $y$ and $z\ \mathrm{J\,mol^{-1}K^{-1}}$. The total enthalpy change in joules is
+- $-x-10y-10z$
+- $-10(100x+y+z)$
+- $10(100x+y+z)$
+- $x-10y-10z$
+= 2
+~ Heat is given out in all three steps: cooling the water, freezing it, and cooling the ice.
+> Water from $10$ to $0^\circ$C: $-10y$ J. Freezing: $-x$ kJ $=-1000x$ J. Ice from $0$ to $-10^\circ$C: $-10z$ J.
+> Total: $-(1000x+10y+10z)=-10(100x+y+z)$ J.
+! $x$ is in kJ while $y$ and $z$ are in J. Adding them without converting is the trap.
+@ c2504071-3|Equilibrium
+An HCl solution of pH 1.0 is mixed with an equal volume of water. Taking $\log2=0.30$, the pH
+- falls to 0.5
+- rises to 1.3
+- stays the same
+- rises to 2
+= 2
+~ Doubling the volume halves $[\mathrm{H^+}]$ for a strong acid.
+> Initially $[\mathrm{H^+}]=0.1$ M. After dilution it is $0.05$ M.
+> $\mathrm{pH}=-\log(5\times10^{-2})=1+\log2=1.3$.
+! pH rises to 2 only after a tenfold dilution.
+@ c2504071-4|States of matter
+Dry air has $70\%$ nitrogen, $27\%$ oxygen and $3\%$ argon by mass, at a total pressure of 1.15 atm. Find $\dfrac{p_{\mathrm{N_2}}}{p_{\mathrm{O_2}}}$ and $\dfrac{p_{\mathrm{O_2}}}{p_{\mathrm{Ar}}}$ in that order. (Molar masses: $\mathrm{N}=14$, $\mathrm{O}=16$, $\mathrm{Ar}=40$.)
+- $4.26,\ 19.3$
+- $2.59,\ 11.85$
+- $5.46,\ 17.8$
+- $2.96,\ 11.2$
+= 4
+~ In a gas mixture, partial pressures are in the ratio of moles, not masses.
+> In 100 g: $n(\mathrm{N_2})=\dfrac{70}{28}=2.5$, $n(\mathrm{O_2})=\dfrac{27}{32}=0.844$, $n(\mathrm{Ar})=\dfrac{3}{40}=0.075$.
+> $\dfrac{2.5}{0.844}=2.96$ and $\dfrac{0.844}{0.075}=11.25\approx11.2$.
+> The total pressure cancels in both ratios.
+! Using the mass ratio $\dfrac{70}{27}=2.59$ ignores the different molar masses.
+@ c2504071-5|Electrochemistry
+Consider two statements about Mohr's salt, $\mathrm{FeSO_4\cdot(NH_4)_2SO_4\cdot6H_2O}$.
+I: The only ions it gives are ferrous, ammonium and sulphate.
+II: If the limiting molar conductivities of $\mathrm{Fe^{2+}}$, $\mathrm{NH_4^+}$ and $\mathrm{SO_4^{2-}}$ are $x_1$, $x_2$ and $x_3$, then that of Mohr's salt is $x_1+x_2+2x_3$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ By Kohlrausch's law, each ion contributes as many times as it appears in the formula unit.
+> One formula unit gives one $\mathrm{Fe^{2+}}$, two $\mathrm{NH_4^+}$ and two $\mathrm{SO_4^{2-}}$. So I is true.
+> The limiting molar conductivity is $x_1+2x_2+2x_3$. So II is false.
+! It is easy to see the two sulphates and miss that there are two ammonium ions as well.
+@ c2504071-6|d- and f-block elements
+Of Cr, Co, Fe and Ni, take the metal with the lowest enthalpy of atomisation. How many valence electrons does it have?
+- $8$
+- $9$
+- $6$
+- $10$
+= 3
+~ Among these four, chromium has the lowest enthalpy of atomisation.
+> The values in kJ/mol are about: Cr 397, Fe 416, Co 425, Ni 430.
+> Chromium is $\mathrm{[Ar]\,3d^5\,4s^1}$, so it has 6 valence electrons.
+! Half-filled $d$ orbitals suggest strong bonding in Cr, but its tabulated value is lower than those of Fe, Co and Ni.
+@ c2504071-7|Organic analysis
+A salt warmed with NaOH gives a gas X. Passing X through reagent Y gives a brown precipitate. X and Y are
+- $\mathrm{NH_3}$ and $\mathrm{HgO}$
+- $\mathrm{NH_3}$ and $\mathrm{K_2HgI_4+KOH}$
+- $\mathrm{NH_4Cl}$ and $\mathrm{KOH}$
+- $\mathrm{HCl}$ and $\mathrm{NH_4Cl}$
+= 2
+~ This is the test for the ammonium ion with Nessler's reagent.
+> Ammonium salts give ammonia with alkali: $\mathrm{NH_4^+ + OH^- \to NH_3 + H_2O}$.
+> Nessler's reagent is an alkaline solution of $\mathrm{K_2HgI_4}$. Ammonia gives a brown precipitate with it, $\mathrm{HgO\cdot Hg(NH_2)I}$.
+! HgO alone is part of the product's formula, not the reagent.
+@ c2504071-8|p-block elements
+Group 14 elements A and B have first ionisation enthalpies of 708 and 715 kJ/mol, the two lowest in the group. The ions $\mathrm{A^{2+}}$ and $\mathrm{B^{4+}}$ act, in that order, as
+- reducing and reducing agents
+- oxidising and oxidising agents
+- reducing and oxidising agents
+- oxidising and reducing agents
+= 3
+~ The two are tin (708) and lead (715). The inert pair effect makes $+2$ the stable state for lead but not for tin.
+> $\mathrm{Sn^{2+}}$ goes easily to the more stable $\mathrm{Sn^{4+}}$, so it is a reducing agent.
+> $\mathrm{Pb^{4+}}$ goes easily to the more stable $\mathrm{Pb^{2+}}$, so it is an oxidising agent.
+! Lead has the higher value of the two. Ionisation enthalpy does not fall all the way down the group, because the $4f$ and $5d$ electrons shield poorly.
+@ c2504071-9|d- and f-block elements
+M is the first-series transition metal with the highest enthalpy of atomisation. One of its aqua ions, $\mathrm{M}^{n+}$, is green. The oxide in which M has this oxidation state is
+- neutral
+- acidic
+- basic
+- amphoteric
+= 3
+~ The metal is vanadium, and its green aqua ion is $\mathrm{V^{3+}}$.
+> Vanadium has the highest enthalpy of atomisation in the series, about 515 kJ/mol.
+> $\mathrm{V^{2+}}$ is violet, $\mathrm{V^{3+}}$ is green and $\mathrm{VO^{2+}}$ is blue in water.
+> The $+3$ oxide is $\mathrm{V_2O_3}$, which is basic.
+! $\mathrm{V_2O_5}$ is amphoteric, but there vanadium is $+5$. Acidic character rises with oxidation state.
+@ c2504071-10|Coordination compounds
+Two octahedral complexes A and B have the same composition, $\mathrm{Co\cdot5NH_3\cdot Cl\cdot SO_4}$. A gives a white precipitate with $\mathrm{AgNO_3}$, and B gives a white precipitate with $\mathrm{BaCl_2}$. What type of isomerism do they show?
+- Coordination
+- Linkage
+- Ionisation
+- Geometrical
+= 3
+~ Only ions outside the coordination sphere are precipitated.
+> A has free chloride: $\mathrm{[Co(NH_3)_5(SO_4)]Cl}$.
+> B has free sulphate: $\mathrm{[Co(NH_3)_5Cl]SO_4}$.
+> The two differ by exchanging an ion inside the sphere with one outside. This is ionisation isomerism.
+! Coordination isomerism needs both the cation and the anion to be complexes.
+@ c2504071-11|Organic analysis
+Complete combustion of 500 mg of an organic compound gives 220 mg of $\mathrm{CO_2}$. Find the percentage of carbon in it. ($\mathrm{C}=12$, $\mathrm{O}=16$)
+= 12
+~ All the carbon ends up in $\mathrm{CO_2}$, of which $\dfrac{12}{44}$ by mass is carbon.
+> Mass of carbon $=\dfrac{12}{44}\times220=60$ mg.
+> Percentage $=\dfrac{60}{500}\times100=12\%$.
+! Dividing 220 by 500 gives the mass of $\mathrm{CO_2}$ per gram, not the carbon content.
+@ c2504071-12|Solutions
+An aqueous solution of a salt $\mathrm{MX_3}$ has a van't Hoff factor of 2. Find its percentage dissociation, to the nearest integer.
+= 33
+~ If one formula unit gives $n$ ions, then $i=1+(n-1)\alpha$.
+> $\mathrm{MX_3\to M^{3+}+3X^-}$ gives $n=4$.
+> $2=1+3\alpha$, so $\alpha=\dfrac13=33.3\%$, or 33 to the nearest integer.
+! Using $n=3$ counts only the X ions and gives 50%.
+@ c2504071-13|Coordination compounds
+How many of these complexes are paramagnetic and have $d^2sp^3$ hybridisation: $\mathrm{[FeF_6]^{3-}}$, $\mathrm{[Fe(CN)_6]^{3-}}$, $\mathrm{[Mn(CN)_6]^{3-}}$, $\mathrm{[Co(C_2O_4)_3]^{3-}}$, $\mathrm{[MnCl_6]^{3-}}$, $\mathrm{[CoF_6]^{3-}}$?
+= 2
+~ $d^2sp^3$ means an inner-orbital complex. Pick those first, then count unpaired electrons.
+> $\mathrm{F^-}$ and $\mathrm{Cl^-}$ are weak ligands here, so $\mathrm{[FeF_6]^{3-}}$, $\mathrm{[MnCl_6]^{3-}}$ and $\mathrm{[CoF_6]^{3-}}$ are outer-orbital, $sp^3d^2$.
+> $\mathrm{[Fe(CN)_6]^{3-}}$: $d^5$ low spin, 1 unpaired electron. $\mathrm{[Mn(CN)_6]^{3-}}$: $d^4$ low spin, 2 unpaired electrons. Both count.
+> $\mathrm{[Co(C_2O_4)_3]^{3-}}$: $d^6$ low spin, no unpaired electron. It is diamagnetic.
+> The answer is 2.
+! Oxalate is not a strong ligand in general, but with $\mathrm{Co^{3+}}$ it gives a low-spin, diamagnetic complex.
