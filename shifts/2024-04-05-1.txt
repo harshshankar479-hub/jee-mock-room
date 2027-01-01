@@ -1,0 +1,702 @@
+# JEE Main 2024 · 5 Apr, Shift 1
+@ m2404051-1|Application of derivatives
+A rectangle with sides 2 and 4 is drawn inside a larger rectangle so that each of its vertices is on one side of the larger one. When the area of the larger rectangle is greatest, its sides are $a$ and $b$. Find $(a+b)^2$.
+- $72$
+- $60$
+- $80$
+- $64$
+= 1
+~ Write the outer sides using the angle $\theta$ between the two rectangles.
+> The outer sides are $4\cos\theta+2\sin\theta$ and $4\sin\theta+2\cos\theta$.
+> Their product is $8+20\sin\theta\cos\theta=8+10\sin2\theta$, which is greatest at $\theta=45^\circ$.
+> Then $a=b=\dfrac{6}{\sqrt2}=3\sqrt2$, so $(a+b)^2=(6\sqrt2)^2=72$.
+! 18 is the greatest area. The question asks for $(a+b)^2$.
+@ m2404051-2|Coordinate geometry
+Two perpendicular lines through the origin $O$ meet $3x+4y=12$ at $P$ and $Q$ so that triangle $OPQ$ is isosceles. If $l=OP^2+PQ^2+QO^2$, the greatest integer not more than $l$ is
+- $44$
+- $48$
+- $46$
+- $42$
+= 3
+~ The perpendicular from $O$ to $PQ$ is half of the hypotenuse in an isosceles right triangle.
+> Distance of $O$ from the line is $\dfrac{12}{5}$, so $PQ=\dfrac{24}{5}$.
+> $OP^2+OQ^2=PQ^2$, so $l=2PQ^2=2\times\dfrac{576}{25}=46.08$.
+> The greatest integer is 46.
+! Do not forget $PQ^2$ itself. The sum is twice $PQ^2$.
+@ m2404051-3|Differential equations
+If $\dfrac{dy}{dx}+2y=\sin2x$ and $y(0)=\dfrac34$, then $y\left(\dfrac{\pi}{8}\right)$ is
+- $e^{-\pi/8}$
+- $e^{-\pi/4}$
+- $e^{\pi/4}$
+- $e^{\pi/8}$
+= 2
+~ This is a linear equation with integrating factor $e^{2x}$.
+> $ye^{2x}=\displaystyle\int e^{2x}\sin2x\,dx=\dfrac{e^{2x}}{4}(\sin2x-\cos2x)+C$.
+> $y(0)=\dfrac34$ gives $C=1$.
+> At $x=\dfrac{\pi}{8}$, $\sin2x=\cos2x$, so $y=e^{-\pi/4}$.
+! The exponent is $-2x=-\dfrac{\pi}{4}$, not $-\dfrac{\pi}{8}$.
+@ m2404051-4|Application of derivatives
+Let $f(x)=\sin x+3x-\dfrac{2}{\pi}(x^2+x)$ for $x\in\left[0,\dfrac{\pi}{2}\right]$.
+Statement I: $f$ is increasing in $\left(0,\dfrac{\pi}{2}\right)$.
+Statement II: $f'$ is decreasing in $\left(0,\dfrac{\pi}{2}\right)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ If $f'$ is decreasing, its smallest value is at the right end. Check its sign there.
+> $f'(x)=\cos x+3-\dfrac{2}{\pi}(2x+1)$ and $f''(x)=-\sin x-\dfrac4\pi<0$, so $f'$ is decreasing.
+> At the right end $f'\left(\dfrac{\pi}{2}\right)=3-2-\dfrac2\pi\approx0.36>0$.
+> So $f'>0$ on the whole interval and $f$ is increasing.
+! A decreasing $f'$ does not mean a decreasing $f$. The sign of $f'$ decides that.
+@ m2404051-5|Matrices and determinants
+The system $11x+y+\lambda z=-5$, $2x+3y+5z=3$, $8x-19y-39z=\mu$ has infinitely many solutions. Then $\lambda^4-\mu$ is
+- $49$
+- $45$
+- $47$
+- $51$
+= 3
+~ The third equation must be a combination of the first two.
+> Let third $=a(\text{first})+b(\text{second})$: $11a+2b=8$ and $a+3b=-19$ give $a=2$, $b=-7$.
+> $z$ terms: $2\lambda-35=-39$, so $\lambda=-2$.
+> Constants: $\mu=2(-5)-7(3)=-31$.
+> $\lambda^4-\mu=16+31=47$.
+! $\mu$ is negative, so subtracting it adds 31.
+@ m2404051-6|Permutations and combinations
+Let $A=\{1,3,7,9,11\}$ and $B=\{2,4,5,7,8,10,12\}$. The number of one-one maps $f:A\to B$ with $f(1)+f(3)=14$ is
+- $180$
+- $120$
+- $480$
+- $240$
+= 4
+~ First choose the images of 1 and 3, then place the other three elements.
+> Different elements of $B$ adding to 14: $\{2,12\}$ and $\{4,10\}$. That gives $2\times2=4$ ordered choices.
+> The other 3 elements of $A$ go to the 5 elements left: $5\times4\times3=60$ ways.
+> Total $=4\times60=240$.
+! $7+7=14$ is not allowed because the map is one-one.
+@ m2404051-7|Limits and continuity
+The function $f(x)=\dfrac{\sin3x+\alpha\sin x-\beta\cos3x}{x^3}$, $x\ne0$, can be made continuous at $x=0$. Then $f(0)$ must be
+- $2$
+- $-2$
+- $4$
+- $-4$
+= 4
+~ The limit is finite only if the numerator has no constant term and no $x$ term.
+> At $x=0$ the numerator is $-\beta$, so $\beta=0$.
+> The $x$ term is $(3+\alpha)x$, so $\alpha=-3$.
+> $\sin3x-3\sin x=-4\sin^3x$, so the limit is $-4$.
+! $\sin3x=3\sin x-4\sin^3x$. Keep the minus sign.
+@ m2404051-8|Definite integration
+The value of $\displaystyle\int_0^{\pi/4}\dfrac{136\sin x}{3\sin x+5\cos x}\,dx$ is
+- $3\pi-50\ln2+20\ln5$
+- $3\pi-25\ln2+10\ln5$
+- $3\pi-10\ln(2\sqrt2)+10\ln5$
+- $3\pi-30\ln2+20\ln5$
+= 1
+~ Write the numerator as $A(\text{denominator})+B(\text{its derivative})$.
+> $\sin x=A(3\sin x+5\cos x)+B(3\cos x-5\sin x)$ gives $A=\dfrac{3}{34}$, $B=-\dfrac{5}{34}$.
+> The integral is $136\left[\dfrac{3x}{34}-\dfrac{5}{34}\ln(3\sin x+5\cos x)\right]_0^{\pi/4}=3\pi-20\ln\dfrac{4\sqrt2}{5}$.
+> $4\sqrt2=2^{5/2}$, so this is $3\pi-50\ln2+20\ln5$.
+! $\ln(4\sqrt2)=\dfrac52\ln2$, not $4\ln2$.
+@ m2404051-9|Probability
+The coefficients $a,b,c$ of $ax^2+bx+c=0$ are picked independently from $\{1,2,\dots,8\}$. The probability that the equation has repeated roots is
+- $\dfrac{3}{256}$
+- $\dfrac{1}{128}$
+- $\dfrac{1}{64}$
+- $\dfrac{3}{128}$
+= 3
+~ Repeated roots need $b^2=4ac$, so $b$ is even.
+> $b=2$: $ac=1$, 1 way. $b=4$: $ac=4$, 3 ways. $b=6$: $ac=9$, 1 way. $b=8$: $ac=16$, 3 ways.
+> Total 8 ways out of $8^3=512$.
+> Probability $=\dfrac{1}{64}$.
+! For $ac=16$, the pairs $(1,16)$ and $(16,1)$ are not allowed.
+@ m2404051-10|Probability
+Two integers $x$ and $y$ are chosen with replacement from $\{0,1,2,\dots,10\}$. The probability that $|x-y|>5$ is
+- $\dfrac{30}{121}$
+- $\dfrac{62}{121}$
+- $\dfrac{60}{121}$
+- $\dfrac{31}{121}$
+= 1
+~ Count ordered pairs for each difference from 6 to 10.
+> A difference $d$ occurs for $11-d$ unordered pairs: $5,4,3,2,1$ for $d=6$ to $10$. The sum is 15.
+> Ordered pairs: $2\times15=30$ out of $11^2=121$.
+! The two orders are different outcomes, so multiply by 2.
+@ m2404051-11|Functions
+The domain of $f(x)=\cos^{-1}\left(\dfrac{2-|x|}{4}\right)+\dfrac{1}{\ln(3-x)}$ is $[-\alpha,\beta)-\{\gamma\}$. Then $\alpha+\beta+\gamma$ is
+- $12$
+- $9$
+- $11$
+- $8$
+= 3
+~ All conditions must hold together: the inverse cosine, the logarithm and a non-zero denominator.
+> $-1\le\dfrac{2-|x|}{4}\le1$ gives $|x|\le6$.
+> $3-x>0$ gives $x<3$, and $\ln(3-x)\ne0$ gives $x\ne2$.
+> The domain is $[-6,3)-\{2\}$, so the sum is $6+3+2=11$.
+! Do not forget to remove the point where the logarithm is 0.
+@ m2404051-12|Circles
+The circles $(x+1)^2+(y+2)^2=r^2$ and $x^2+y^2-4x-4y+4=0$ meet in exactly two points. Then
+- $5<r<9$
+- $0<r<7$
+- $3<r<7$
+- $\dfrac12<r<7$
+= 3
+~ Two circles cut at two points when $|r_1-r_2|<d<r_1+r_2$.
+> Centres are $(-1,-2)$ and $(2,2)$, so $d=5$. The second radius is $\sqrt{4+4-4}=2$.
+> $r+2>5$ gives $r>3$, and $|r-2|<5$ gives $r<7$.
+! Using only $d<r_1+r_2$ misses the upper limit.
+@ m2404051-13|Conic sections
+The minor axis of an ellipse is half as long as the distance between its foci. The eccentricity is
+- $\dfrac{\sqrt5}{3}$
+- $\dfrac{\sqrt3}{2}$
+- $\dfrac{1}{\sqrt3}$
+- $\dfrac{2}{\sqrt5}$
+= 4
+~ Turn the statement into a relation between $b$ and $ae$.
+> $2b=\dfrac12(2ae)$, so $b=\dfrac{ae}{2}$.
+> $b^2=a^2(1-e^2)$ gives $\dfrac{e^2}{4}=1-e^2$, so $e^2=\dfrac45$.
+> $e=\dfrac{2}{\sqrt5}$.
+! The distance between the foci is $2ae$, not $ae$.
+@ m2404051-14|Statistics
+For the classes 0-4, 4-8, 8-12, 12-16, 16-20 the frequencies are 3, 9, 10, 8, 6. If $M$ is the median, then $20M$ is
+- $416$
+- $104$
+- $52$
+- $208$
+= 4
+~ Use the grouped median formula $M=l+\dfrac{N/2-C}{f}\times h$.
+> $N=36$, so $\dfrac N2=18$. Cumulative frequencies are 3, 12, 22, so the median class is 8-12.
+> $M=8+\dfrac{18-12}{10}\times4=10.4$.
+> $20M=208$.
+! $C$ is the cumulative frequency before the median class (12), not including it.
+@ m2404051-15|Vectors
+$A(2,3,5)$ and $C(-3,4,-2)$ are opposite vertices of a parallelogram $ABCD$. If $\overrightarrow{BD}=\hat i+2\hat j+3\hat k$, its area is
+- $\dfrac12\sqrt{410}$
+- $\dfrac12\sqrt{474}$
+- $\dfrac12\sqrt{586}$
+- $\dfrac12\sqrt{306}$
+= 2
+~ Area of a parallelogram is half the magnitude of the cross product of its diagonals.
+> $\overrightarrow{AC}=(-5,1,-7)$.
+> $\overrightarrow{AC}\times\overrightarrow{BD}=(17,8,-11)$.
+> Area $=\dfrac12\sqrt{289+64+121}=\dfrac12\sqrt{474}$.
+! With diagonals there is a factor $\dfrac12$. With sides there is none.
+@ m2404051-16|Limits and continuity
+$f$ is differentiable on $\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$ with $f(0)=\dfrac12$. If $\displaystyle\lim_{x\to0}\dfrac{x\displaystyle\int_0^xf(t)\,dt}{e^{x^2}-1}=\alpha$, then $8\alpha^2$ is
+- $16$
+- $2$
+- $1$
+- $4$
+= 2
+~ Near 0, $e^{x^2}-1$ behaves like $x^2$.
+> The limit is the same as $\displaystyle\lim_{x\to0}\dfrac{\int_0^xf(t)\,dt}{x}=f(0)$ by L'Hospital's rule.
+> So $\alpha=\dfrac12$ and $8\alpha^2=2$.
+! The answer asked is $8\alpha^2$, not $\alpha$.
+@ m2404051-17|Sets and relations
+Each of 40 students passed at least one of maths, physics and chemistry. 20 passed maths, 25 physics and 16 chemistry. At most 11 passed both maths and physics, at most 15 both physics and chemistry, and at most 15 both maths and chemistry. Find the greatest possible number who passed all three.
+= 10
+~ Use inclusion and exclusion, and note that each pair count is at least the number in all three.
+> $40=20+25+16-S+t$, where $S$ is the sum of the pair counts, so $S=21+t$.
+> Each pair count is at least $t$, so $S\ge3t$. Then $21+t\ge3t$ and $t\le10.5$.
+> $t=10$ works with pair counts 11, 10, 10, which satisfy the limits.
+! The limits of 11 and 15 suggest 11, but that breaks the total of 40.
+@ m2404051-18|Conic sections
+A latus rectum of $\dfrac{x^2}{9}-\dfrac{y^2}{b^2}=1$ subtends an angle $\dfrac{\pi}{3}$ at the centre. If $b^2=\dfrac lm(1+\sqrt n)$ with $l,m$ coprime natural numbers and $n$ a natural number, find $l^2+m^2+n^2$.
+= 182
+~ Half the latus rectum subtends $30^\circ$ at the centre.
+> $\tan30^\circ=\dfrac{b^2/a}{ae}=\dfrac{b^2}{9e}$, so $b^2=3\sqrt3\,e$.
+> Also $b^2=9(e^2-1)$, so $\sqrt3e^2-e-\sqrt3=0$ and $e=\dfrac{1+\sqrt{13}}{2\sqrt3}$.
+> $b^2=\dfrac32(1+\sqrt{13})$, so $l^2+m^2+n^2=9+4+169=182$.
+! Use half of the angle with half of the chord.
+@ m2404051-19|Functions
+$A=\{1,2,\dots,7\}$ and $P(A)$ is its power set. The number of functions $f:A\to P(A)$ with $a\in f(a)$ for every $a\in A$ is $m^n$, where $m,n$ are natural numbers and $m$ is least. Find $m+n$.
+= 44
+~ For each $a$, count the subsets that contain $a$.
+> A subset containing $a$ is fixed by choosing any of the other 6 elements: $2^6$ ways.
+> There are 7 elements, so the number of functions is $(2^6)^7=2^{42}$.
+> $m+n=2+42=44$.
+! Take the least base, 2. Writing $64^7$ gives a different sum.
+@ m2404051-20|Binomial theorem
+Find the number of integral terms in the expansion of $\left(7^{1/2}+11^{1/6}\right)^{824}$.
+= 138
+~ Both exponents in the general term must be whole numbers.
+> $T_{r+1}={}^{824}C_r\,7^{(824-r)/2}\,11^{r/6}$.
+> $r$ must be a multiple of 6. Then $824-r$ is even automatically.
+> $r=0,6,\dots,822$, which is $\dfrac{822}{6}+1=138$ terms.
+! Count $r=0$ also.
+@ m2404051-21|Differential equations
+$y=y(x)$ satisfies $(1-x^2)\,dy=\left[xy+(x^3+2)\sqrt{3(1-x^2)}\right]dx$ for $-1<x<1$, and $y(0)=0$. If $y\left(\dfrac12\right)=\dfrac mn$ with $m,n$ coprime, find $m+n$.
+= 97
+~ Divide by $1-x^2$ to get a linear equation.
+> $\dfrac{dy}{dx}-\dfrac{x}{1-x^2}y=\dfrac{\sqrt3(x^3+2)}{\sqrt{1-x^2}}$, with integrating factor $\sqrt{1-x^2}$.
+> $y\sqrt{1-x^2}=\sqrt3\left(\dfrac{x^4}{4}+2x\right)$, as $y(0)=0$.
+> At $x=\dfrac12$: $y\cdot\dfrac{\sqrt3}{2}=\sqrt3\cdot\dfrac{65}{64}$, so $y=\dfrac{65}{32}$ and $m+n=97$.
+! The integrating factor is $e^{\frac12\ln(1-x^2)}$. The sign in the exponent matters.
+@ m2404051-22|Quadratic equations
+Natural numbers $\alpha,\beta$ are the roots of $x^2-70x+\lambda=0$, and neither $\dfrac\lambda2$ nor $\dfrac\lambda3$ is a natural number. For the least possible $\lambda$, find $\dfrac{\left(\sqrt{\alpha-1}+\sqrt{\beta-1}\right)(\lambda+35)}{|\alpha-\beta|}$.
+= 60
+~ The product is small when one root is small. Try small values that keep $\lambda$ free of the factors 2 and 3.
+> $\alpha+\beta=70$. $1\times69$ has the factor 3, $2\times68$ and $4\times66$ are even, $3\times67$ has the factor 3.
+> $5\times65=325$ works, so $\lambda=325$.
+> Value $=\dfrac{(2+8)(360)}{60}=60$.
+! $\alpha=1$ gives $\lambda=69$, which is divisible by 3.
+@ m2404051-23|Differentiation
+$f(x)=\dfrac{1}{|x|}$ for $|x|\ge2$ and $f(x)=ax^2+2b$ for $|x|<2$. If $f$ is differentiable on $\mathbb R$, find $48(a+b)$.
+= 15
+~ Match the values and the slopes at $x=2$. Symmetry takes care of $x=-2$.
+> Slopes: $4a=-\dfrac14$, so $a=-\dfrac1{16}$.
+> Values: $4a+2b=\dfrac12$, so $b=\dfrac38$.
+> $48(a+b)=-3+18=15$.
+! The constant is $2b$, not $b$.
+@ m2404051-24|Sequences and series
+Let $\alpha=1^2+4^2+8^2+13^2+19^2+26^2+\cdots$ up to 10 terms and $\beta=\displaystyle\sum_{n=1}^{10}n^4$. If $4\alpha-\beta=55k+40$, find $k$.
+= 353
+~ The numbers 1, 4, 8, 13, ... have differences 3, 4, 5, ..., so their $n$th term is quadratic.
+> The $n$th number is $\dfrac{n^2+3n-2}{2}$, so $4\alpha=\displaystyle\sum(n^2+3n-2)^2$.
+> $4\alpha-\beta=\displaystyle\sum(6n^3+5n^2-12n+4)=18150+1925-660+40=19455$.
+> $55k=19415$, so $k=353$.
+! Check the formula with $n=1,2,3$ before you add.
+@ p2404051-1|Units and dimensions
+Match each quantity with its dimensions.
+A. Coefficient of viscosity, B. Surface tension, C. Angular momentum, D. Rotational kinetic energy
+I. $[ML^2T^{-2}]$, II. $[ML^2T^{-1}]$, III. $[ML^{-1}T^{-1}]$, IV. $[MT^{-2}]$
+- A-III, B-IV, C-II, D-I
+- A-I, B-II, C-III, D-IV
+- A-IV, B-III, C-II, D-I
+- A-III, B-IV, C-I, D-II
+= 1
+~ Get each one from a simple formula.
+> Viscosity: $\eta=\dfrac{F}{6\pi rv}$ gives $[ML^{-1}T^{-1}]$.
+> Surface tension is force per length: $[MT^{-2}]$.
+> Angular momentum $mvr$: $[ML^2T^{-1}]$. Energy: $[ML^2T^{-2}]$.
+! Angular momentum and energy differ by one power of time.
+@ p2404051-2|Mechanical properties of solids
+A wire of length $L$ and area $A$ has Young's modulus $Y$. If the length is doubled and the area is halved, the Young's modulus becomes
+- $\dfrac Y4$
+- $Y$
+- $4Y$
+- $2Y$
+= 2
+~ Young's modulus depends on the material, not on the shape.
+> The material and temperature are the same.
+> So the modulus is still $Y$. Only the stiffness $\dfrac{YA}{L}$ changes.
+! Do not confuse the modulus with the force constant of the wire.
+@ p2404051-3|Dual nature of matter
+The work function of a substance is 3.0 eV. The longest wavelength that can eject photoelectrons from it is about
+- 215 nm
+- 414 nm
+- 400 nm
+- 200 nm
+= 2
+~ At the threshold, the photon energy equals the work function.
+> $\lambda=\dfrac{hc}{\phi}=\dfrac{1242\ \text{eV nm}}{3.0\ \text{eV}}=414$ nm.
+! A longer wavelength has less energy, so this is the maximum.
+@ p2404051-4|Atoms and nuclei
+For the electron in the fifth excited state of hydrogen, the ratio of the magnitudes of kinetic energy and potential energy is
+- $4$
+- $\dfrac14$
+- $\dfrac12$
+- $1$
+= 3
+~ In any Bohr orbit the potential energy is $-2$ times the kinetic energy.
+> $K=\dfrac{ke^2}{2r}$ and $U=-\dfrac{ke^2}{r}$.
+> $\dfrac{K}{|U|}=\dfrac12$ for every orbit.
+! The state number is extra information. The ratio does not depend on it.
+@ p2404051-5|Electromagnetic waves
+The electric field of an electromagnetic wave in free space is $\vec E=E_0\cos(\omega t-kz)\,\hat i$. The magnetic field is
+- $E_0c\cos(\omega t-kz)\,\hat j$
+- $\dfrac{E_0}{c}\cos(\omega t-kz)\,\hat j$
+- $E_0c\cos(\omega t+kz)\,\hat j$
+- $\dfrac{E_0}{c}\cos(\omega t+kz)\,\hat j$
+= 2
+~ $B_0=\dfrac{E_0}{c}$, and $\vec E\times\vec B$ gives the direction of travel.
+> The phase $\omega t-kz$ means the wave moves along $+z$.
+> $\hat i\times\hat j=\hat k$, so $\vec B$ is along $\hat j$.
+> It has the same phase as $\vec E$ and amplitude $\dfrac{E_0}{c}$.
+! $B_0$ is smaller than $E_0$ by the factor $c$. Do not multiply.
+@ p2404051-6|Moving charges and magnetism
+Two insulated circular loops, each of radius $a$ and carrying current $I$, have a common centre and lie in perpendicular planes. The magnetic field at the centre has magnitude
+- $\dfrac{\mu_0I}{\sqrt2a}$
+- $\dfrac{\mu_0I}{2a}$
+- $\dfrac{\sqrt2\mu_0I}{a}$
+- $\dfrac{2\mu_0I}{a}$
+= 1
+~ Each field is along the axis of its loop, so the two fields are perpendicular.
+> Each loop gives $B=\dfrac{\mu_0I}{2a}$.
+> Resultant $=\sqrt2\times\dfrac{\mu_0I}{2a}=\dfrac{\mu_0I}{\sqrt2a}$.
+! Add them as vectors. A plain sum gives $\dfrac{\mu_0I}{a}$.
+@ p2404051-7|Wave optics
+Light of wavelength 400 nm passes through a slit 0.2 mm wide. A lens of focal length 100 cm focuses the pattern on a screen. The width of the first secondary maximum is
+- 2 mm
+- 2 cm
+- 0.02 mm
+- 0.2 mm
+= 1
+~ A secondary maximum lies between two neighbouring minima, which are $\dfrac{\lambda f}{a}$ apart.
+> Width $=\dfrac{\lambda f}{a}=\dfrac{400\times10^{-9}\times1}{0.2\times10^{-3}}=2\times10^{-3}$ m.
+! Only the central maximum has the double width $\dfrac{2\lambda f}{a}$.
+@ p2404051-8|Gravitation
+At a point above the earth the gravitational potential is $-5.12\times10^7$ J/kg and the acceleration due to gravity is 6.4 m/s². Taking the earth's radius as 6400 km, the height of the point is
+- 1600 km
+- 540 km
+- 1200 km
+- 1000 km
+= 1
+~ The ratio of potential to field gives the distance from the centre.
+> $\dfrac{|V|}{g}=\dfrac{GM/r}{GM/r^2}=r$.
+> $r=\dfrac{5.12\times10^7}{6.4}=8\times10^6$ m $=8000$ km.
+> Height $=8000-6400=1600$ km.
+! $r$ is measured from the centre of the earth, so subtract the radius.
+@ p2404051-9|Current electricity
+The heating element of a toaster has resistance 60 Ω at 27 °C. On a 220 V supply the current settles at 2.75 A. If $\alpha=2\times10^{-4}$ per °C, the steady temperature is about
+- 694 °C
+- 1235 °C
+- 1694 °C
+- 1667 °C
+= 3
+~ Find the hot resistance first, then use $R=R_0(1+\alpha\Delta T)$.
+> $R=\dfrac{220}{2.75}=80$ Ω.
+> $80=60(1+2\times10^{-4}\Delta T)$ gives $\Delta T\approx1667$ °C.
+> Temperature $=27+1667=1694$ °C.
+! 1667 °C is the rise, not the final temperature.
+@ p2404051-10|Conservation of momentum
+A 100 g ball is dropped from 10 m and rebounds to 5 m. With $g=9.8$ m/s², the impulse given to it by the ground is about
+- 4.32 kg m/s
+- 4.20 kg m/s
+- 2.39 kg m/s
+- 0.41 kg m/s
+= 3
+~ The velocity reverses, so the two speeds add.
+> Speed before $=\sqrt{2\times9.8\times10}=14$ m/s. Speed after $=\sqrt{2\times9.8\times5}\approx9.9$ m/s.
+> Impulse $=0.1(14+9.9)\approx2.39$ kg m/s.
+! Subtracting the speeds gives 0.41, which ignores the change of direction.
+@ p2404051-11|Rotational motion
+A particle of mass $m$ is projected with speed $u$ at $30^\circ$ to the horizontal. The magnitude of its angular momentum about the point of projection, when it is at the highest point, is
+- $\dfrac{\sqrt3mu^3}{16g}$
+- $\dfrac{\sqrt3mu^3}{2g}$
+- $\dfrac{mu^3}{\sqrt2g}$
+- zero
+= 1
+~ At the top the velocity is horizontal, so the perpendicular distance is the maximum height.
+> $H=\dfrac{u^2\sin^230^\circ}{2g}=\dfrac{u^2}{8g}$ and $v=u\cos30^\circ=\dfrac{\sqrt3u}{2}$.
+> $L=mvH=\dfrac{\sqrt3mu^3}{16g}$.
+! The velocity is not zero at the top. Only its vertical part is.
+@ p2404051-12|Kinetic theory
+At what temperature is the rms speed of hydrogen molecules equal to that of oxygen molecules at 47 °C?
+- 80 K
+- −73 K
+- 4 K
+- 20 K
+= 4
+~ $v_{rms}=\sqrt{\dfrac{3RT}{M}}$, so $\dfrac TM$ must be equal.
+> Oxygen: $T=320$ K, $M=32$, so $\dfrac TM=10$.
+> Hydrogen: $T=10\times2=20$ K.
+! Change 47 °C to kelvin first.
+@ p2404051-13|Alternating current
+A series LR circuit on a source $E=25\sin(1000t)$ V has power factor $\dfrac{1}{\sqrt2}$. With a source $E=20\sin(2000t)$ V, the power factor becomes
+- $\dfrac{1}{\sqrt2}$
+- $\dfrac{1}{\sqrt3}$
+- $\dfrac{1}{\sqrt5}$
+- $\dfrac{1}{\sqrt7}$
+= 3
+~ Only the angular frequency changes the reactance. The voltage does not matter.
+> At first $\cos\phi=\dfrac{1}{\sqrt2}$, so $X_L=R$.
+> Doubling $\omega$ makes $X_L=2R$.
+> $\cos\phi=\dfrac{R}{\sqrt{R^2+4R^2}}=\dfrac{1}{\sqrt5}$.
+! The impedance is $\sqrt{R^2+X_L^2}$, not $R+X_L$.
+@ p2404051-14|Moving charges and magnetism
+The horizontal component of the earth's field is $3.5\times10^{-5}$ T. A long straight horizontal wire carries a current of $\sqrt2$ A from south-east to north-west. The force per unit length on it due to this component is
+- $35\times10^{-6}$ N/m
+- $50\times10^{-6}$ N/m
+- $25\times10^{-6}$ N/m
+- $10\times10^{-6}$ N/m
+= 1
+~ The horizontal field points north, at $45^\circ$ to the current.
+> $\dfrac Fl=BI\sin45^\circ=3.5\times10^{-5}\times\sqrt2\times\dfrac{1}{\sqrt2}$.
+> This is $35\times10^{-6}$ N/m.
+! Do not leave out $\sin45^\circ$.
+@ p2404051-15|Atoms and nuclei
+A hydrogen atom is in the state with energy $-0.85$ eV. The maximum number of different transitions possible as it returns to lower levels is
+- $4$
+- $5$
+- $6$
+- $7$
+= 3
+~ Find $n$ from $E_n=-\dfrac{13.6}{n^2}$, then count pairs of levels.
+> $n^2=\dfrac{13.6}{0.85}=16$, so $n=4$.
+> Number of transitions $=\dfrac{n(n-1)}{2}=6$.
+! 4 is the level number, not the number of transitions.
+@ p2404051-16|Ray optics
+A convex lens forms a real image twice as large as the object. The distance between object and image is 45 cm. The focal length is
+- 5 cm
+- 10 cm
+- 15 cm
+- 20 cm
+= 2
+~ For a real image, object and image are on opposite sides, so their distances add.
+> $v=2u$ and $u+v=45$ give $u=15$ cm, $v=30$ cm.
+> $\dfrac1f=\dfrac1{30}+\dfrac1{15}=\dfrac1{10}$, so $f=10$ cm.
+! 15 cm is the object distance, not the focal length.
+@ p2404051-17|Motion in a straight line
+A uniformly accelerated body moving in a straight line covers 125 m between $t$ and $(t+1)$ s, and its velocity rises by 50 m/s in that time. The distance it covers in the next second is
+- 100 m
+- 150 m
+- 175 m
+- 200 m
+= 3
+~ With constant acceleration, the distances in successive seconds differ by $a\times(1\text{ s})^2$.
+> The velocity rises by 50 m/s in 1 s, so $a=50$ m/s².
+> Distance in the next second $=125+50=175$ m.
+! Adding only $\dfrac12a=25$ m gives 150, which is wrong.
+@ p2404051-18|Capacitors
+A capacitor $C$ charged to potential $V$ has energy $E$. It is joined in parallel, positive plate to positive plate, with a capacitor $2C$ charged to $2V$. The energy lost is $\dfrac x3E$. Find $x$.
+= 2
+~ The loss on sharing charge is $\dfrac12\dfrac{C_1C_2}{C_1+C_2}(V_1-V_2)^2$.
+> Loss $=\dfrac12\cdot\dfrac{2C^2}{3C}\cdot V^2=\dfrac23\cdot\dfrac12CV^2$.
+> So the loss is $\dfrac23E$ and $x=2$.
+! $E$ is the energy of the first capacitor only, not the total.
+@ p2404051-19|Rotational motion
+A disc of mass 5 kg and radius 2 m spins at 10 rad/s about its axis. An identical disc at rest is placed gently on it on the same axis. Find the energy lost, in J, when both turn together.
+- 200
+- 250
+- 300
+- 350
+= 2
+~ Angular momentum is conserved, but kinetic energy is not.
+> $I=\dfrac12\times5\times4=10$ kg m². Initial energy $=\dfrac12\times10\times100=500$ J.
+> The moment of inertia doubles, so $\omega$ becomes 5 rad/s.
+> Final energy $=\dfrac12\times20\times25=250$ J, so 250 J is lost.
+! Friction between the discs does work, so energy conservation cannot be used.
+@ p2404051-20|Waves and sound
+A closed organ pipe has fundamental frequency 30 Hz. Water is poured in until the fundamental is 110 Hz. The pipe's area is 2 cm² and sound travels at 330 m/s. The mass of water added is
+- 200 g
+- 300 g
+- 400 g
+- 500 g
+= 3
+~ For a closed pipe, $f=\dfrac{v}{4L}$. The water shortens the air column.
+> $L_1=\dfrac{330}{120}=2.75$ m and $L_2=\dfrac{330}{440}=0.75$ m.
+> Water column $=2$ m. Volume $=200\times2=400$ cm³, so the mass is 400 g.
+! The air column becomes 0.75 m. That is not the height of the water.
+@ p2404051-21|Electromagnetic induction
+A ceiling fan with 3 blades, each 80 cm long, turns at 1200 rpm in a horizontal plane. The earth's field there is 0.5 G and the angle of dip is $30^\circ$. The emf between the axle and the tip of a blade is $N\pi\times10^{-5}$ V. Find $N$.
+= 32
+~ Only the vertical field cuts the blades. Use $\varepsilon=\dfrac12B\omega l^2$.
+> $B_v=0.5\times10^{-4}\times\sin30^\circ=2.5\times10^{-5}$ T.
+> $\omega=2\pi\times20=40\pi$ rad/s.
+> $\varepsilon=\dfrac12\times2.5\times10^{-5}\times40\pi\times0.64=32\pi\times10^{-5}$ V.
+! The number of blades does not matter, because the blades act in parallel.
+@ c2404051-1|p-block elements
+Statement I: The gas given off when a sulphide is warmed with dilute $\mathrm{H_2SO_4}$ turns lead acetate paper black. This confirms the sulphide ion.
+Statement II: The paper turns black because lead sulphite is formed.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The gas is $\mathrm{H_2S}$. Read the name of the black solid with care.
+> $\mathrm{S^{2-}+2H^+\rightarrow H_2S}$, which reacts with lead acetate.
+> $\mathrm{(CH_3COO)_2Pb+H_2S\rightarrow PbS+2CH_3COOH}$.
+> The black solid is lead sulphide, not lead sulphite, so II is false.
+! Sulphide is $\mathrm{S^{2-}}$ and sulphite is $\mathrm{SO_3^{2-}}$.
+@ c2404051-2|Biomolecules
+Which sugar does not give a reddish-brown precipitate with Fehling's reagent?
+- Sucrose
+- Lactose
+- Glucose
+- Maltose
+= 1
+~ Only reducing sugars, which have a free hemiacetal group, reduce Fehling's reagent.
+> In sucrose, C1 of glucose is joined to C2 of fructose, so both reducing groups are used up.
+> Glucose, lactose and maltose can open to give a free aldehyde group.
+! Not every disaccharide is non-reducing. Maltose and lactose do reduce.
+@ c2404051-3|p-block elements
+Assertion (A): The covalent radius rises considerably from N to P, but only a little from As to Bi.
+Reason (R): Covalent and ionic radii in a given oxidation state increase down a group.
+- A is true but R is false
+- Both are true, but R does not explain A
+- Both are true and R explains A
+- A is false but R is true
+= 2
+~ A small rise from As to Bi needs its own reason, which R does not give.
+> Both statements are correct for group 15.
+> The small increase from As to Bi comes from filled d and f orbitals, which shield poorly.
+> R gives only the general trend, so it does not explain A.
+! A true reason is not always the correct explanation.
+@ c2404051-4|d- and f-block elements
+Which pair contains only diamagnetic lanthanoid ions?
+- $\mathrm{Nd^{3+}}$ and $\mathrm{Eu^{3+}}$
+- $\mathrm{La^{3+}}$ and $\mathrm{Ce^{4+}}$
+- $\mathrm{Nd^{3+}}$ and $\mathrm{Ce^{4+}}$
+- $\mathrm{Lu^{3+}}$ and $\mathrm{Eu^{3+}}$
+= 2
+~ A diamagnetic ion here has the configuration $4f^0$ or $4f^{14}$.
+> $\mathrm{La^{3+}}$ and $\mathrm{Ce^{4+}}$ are both $4f^0$.
+> $\mathrm{Nd^{3+}}$ is $4f^3$ and $\mathrm{Eu^{3+}}$ is $4f^6$, which have unpaired electrons.
+! $\mathrm{Lu^{3+}}$ is diamagnetic, but its partner here is not.
+@ c2404051-5|p-block elements
+Aluminium chloride in acidified water forms an ion whose geometry is
+- octahedral
+- square planar
+- tetrahedral
+- trigonal bipyramidal
+= 1
+~ In acidic solution the aluminium ion is surrounded by water molecules.
+> $\mathrm{AlCl_3}$ forms $\mathrm{[Al(H_2O)_6]^{3+}}$.
+> Six ligands around $\mathrm{Al^{3+}}$ ($sp^3d^2$) give an octahedral ion.
+! $\mathrm{AlCl_4^-}$ and $\mathrm{[Al(OH)_4]^-}$ are tetrahedral, but they are not the ion in acidified water.
+@ c2404051-6|Atomic structure
+Statement I: Orbitals of the same energy are called degenerate orbitals.
+Statement II: In the hydrogen atom, the 3p and 3d orbitals are not degenerate.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ In a one-electron atom, the energy depends only on $n$.
+> Statement I is the definition.
+> For hydrogen, 3s, 3p and 3d have the same $n$ and so the same energy. Statement II is false.
+! 3p and 3d differ in energy only in atoms with more than one electron.
+@ c2404051-7|Haloalkanes and haloarenes
+Which of these is a vinylic halide?
+- $\mathrm{CH_2=CH-Cl}$
+- $\mathrm{CH_3CH_2CH_2Cl}$
+- $\mathrm{C_6H_5CH_2Cl}$
+- $\mathrm{CH_2=CH-CH_2Cl}$
+= 1
+~ In a vinylic halide, the halogen is on a doubly bonded $sp^2$ carbon.
+> In $\mathrm{CH_2=CHCl}$ the chlorine is on a C=C carbon.
+> The others are an alkyl, a benzylic and an allylic halide.
+! In an allylic halide the halogen is one carbon away from the double bond.
+@ c2404051-8|Aldehydes and ketones
+The structure of 4-methylpent-2-enal is
+- $\mathrm{(CH_3)_2CH-CH=CH-CHO}$
+- $\mathrm{(CH_3)_2C=CH-CH_2-CHO}$
+- $\mathrm{CH_3CH_2-C(CH_3)=CH-CHO}$
+- $\mathrm{CH_3CH_2-CH=C(CH_3)-CHO}$
+= 1
+~ The CHO carbon is C1. Number from it.
+> C1 is CHO and the double bond is between C2 and C3.
+> The methyl group is on C4: $\mathrm{OHC-CH=CH-CH(CH_3)-CH_3}$.
+! Counting from the other end puts the groups on the wrong carbons.
+@ c2404051-9|Chemical bonding
+Match the molecules with their shapes.
+A. $\mathrm{BrF_5}$, B. $\mathrm{H_2O}$, C. $\mathrm{ClF_3}$, D. $\mathrm{SF_4}$
+I. T-shape, II. See-saw, III. Bent, IV. Square pyramidal
+- A-I, B-III, C-IV, D-II
+- A-II, B-I, C-III, D-IV
+- A-III, B-IV, C-I, D-II
+- A-IV, B-III, C-I, D-II
+= 4
+~ Count bond pairs and lone pairs on the central atom.
+> $\mathrm{BrF_5}$: 5 bonds, 1 lone pair, square pyramidal. $\mathrm{H_2O}$: bent.
+> $\mathrm{ClF_3}$: 3 bonds, 2 lone pairs, T-shape. $\mathrm{SF_4}$: 4 bonds, 1 lone pair, see-saw.
+! $\mathrm{SF_4}$ is not tetrahedral, because of its lone pair.
+@ c2404051-10|Hydrocarbons
+Propyne reacts with sodium to give A. A reacts with B to give hex-2-yne and NaBr. A and B are
+- $\mathrm{CH_3C{\equiv}CNa}$ and $\mathrm{CH_3CH_2CH_2Br}$
+- $\mathrm{CH_3CH_2CH_2Br}$ and $\mathrm{CH_3C{\equiv}CCH_3}$
+- $\mathrm{CH_3C{\equiv}CNa}$ and $\mathrm{CH_3C{\equiv}CH}$
+- $\mathrm{CH_3C{\equiv}CNa}$ and $\mathrm{CH_3CH_2CH_3}$
+= 1
+~ A terminal alkyne loses its acidic hydrogen to sodium. The anion then attacks an alkyl halide.
+> $\mathrm{CH_3C{\equiv}CH}$ gives $\mathrm{CH_3C{\equiv}C^-Na^+}$.
+> Hex-2-yne has three more carbons, so B is 1-bromopropane. NaBr is the other product.
+! B must contain bromine, because NaBr forms.
+@ c2404051-11|Haloalkanes and haloarenes
+Assertion (A): $\mathrm{CH_2=CH-CH_2-Cl}$ is an allyl halide.
+Reason (R): In allyl halides the halogen is on an $sp^2$ carbon.
+- A is true but R is false
+- Both are true, but R does not explain A
+- Both are true and R explains A
+- A is false but R is true
+= 1
+~ The allylic carbon is next to the double bond, not part of it.
+> In the given compound Cl is on a $\mathrm{CH_2}$ next to C=C, so A is true.
+> That carbon has four single bonds and is $sp^3$, so R is false.
+! Halogen on an $sp^2$ carbon describes vinyl and aryl halides.
+@ c2404051-12|Solutions
+A little naphthalene is added to benzene. The freezing point of the benzene
+- increases
+- does not change
+- first decreases and then increases
+- decreases
+= 4
+~ A non-volatile solute lowers the vapour pressure and so the freezing point.
+> Naphthalene dissolves in benzene and is the solute.
+> $\Delta T_f=K_fm>0$, so the freezing point falls.
+! Boiling point rises, but freezing point falls.
+@ c2404051-13|Organic analysis
+Why is Lassaigne's extract boiled with dilute $\mathrm{HNO_3}$ before testing for halogens?
+- AgCN is soluble in $\mathrm{HNO_3}$
+- Silver halides are soluble in $\mathrm{HNO_3}$
+- $\mathrm{Ag_2S}$ is soluble in $\mathrm{HNO_3}$
+- $\mathrm{HNO_3}$ decomposes $\mathrm{Na_2S}$ and NaCN
+= 4
+~ Cyanide and sulphide also give precipitates with silver nitrate, so they must be removed first.
+> Boiling with $\mathrm{HNO_3}$ drives off HCN and $\mathrm{H_2S}$.
+> Then only the silver halide can precipitate.
+! Silver halides do not dissolve in $\mathrm{HNO_3}$. If they did, the test would fail.
+@ c2404051-14|Chemical kinetics
+The rate of a first order reaction is 0.04 mol L⁻¹ s⁻¹ at 10 minutes and 0.03 mol L⁻¹ s⁻¹ at 20 minutes. Find its half-life in minutes, to the nearest integer. ($\log2=0.3010$, $\log3=0.4771$)
+= 24
+~ In a first order reaction the rate falls in the same ratio as the concentration.
+> $k=\dfrac{2.303}{10}\log\dfrac{0.04}{0.03}=0.0288$ per minute.
+> $t_{1/2}=\dfrac{0.693}{0.0288}\approx24$ minutes.
+! The time between the two readings is 10 minutes, not 20.
+@ c2404051-15|Equilibrium
+$K_{sp}$ of $\mathrm{Mg(OH)_2}$ is $1\times10^{-11}$. At what pH does it begin to precipitate from a solution with $[\mathrm{Mg^{2+}}]=0.10$ M?
+= 9
+~ Precipitation begins when the ionic product equals $K_{sp}$.
+> $[\mathrm{OH^-}]^2=\dfrac{10^{-11}}{0.10}=10^{-10}$, so $[\mathrm{OH^-}]=10^{-5}$ M.
+> $\mathrm{pOH}=5$, so $\mathrm{pH}=9$.
+! 5 is the pOH. Subtract it from 14.
+@ c2404051-16|Periodic properties
+The element with the temporary name unununium is in group $n$ of the periodic table. Find $n$.
+= 11
+~ The name gives the atomic number digit by digit.
+> un-un-un means 1-1-1, so $Z=111$.
+> The $6d$ block starts its group count so that $Z=112$ is in group 12. So $Z=111$ is in group 11, below gold.
+! The name ends in -ium for every element. It does not show the group.
+@ c2404051-17|Chemical bonding
+How many molecular orbitals in all are formed from the 2s and 2p atomic orbitals of the two atoms of a diatomic molecule?
+= 8
+~ The number of molecular orbitals equals the number of atomic orbitals combined.
+> Each atom gives one 2s and three 2p orbitals: 4 in all.
+> Two atoms give 8 atomic orbitals, so 8 molecular orbitals form.
+! Count the antibonding orbitals too, even if they are empty.
+@ c2404051-18|Organic purification
+On a TLC plate a compound moves 3.5 cm while the solvent front moves 5 cm. The retardation factor is $x\times10^{-1}$. Find $x$.
+= 7
+~ $R_f$ is the distance moved by the compound divided by the distance moved by the solvent.
+> $R_f=\dfrac{3.5}{5}=0.7=7\times10^{-1}$.
+! $R_f$ can never be more than 1.
+@ c2404051-19|Aldehydes and ketones
+How many nitrogen atoms are in one molecule of the product formed by ethanal and semicarbazide?
+= 3
+~ Semicarbazide is $\mathrm{H_2N-NH-CO-NH_2}$. Only water is lost.
+> The product is $\mathrm{CH_3CH=N-NH-CO-NH_2}$.
+> It keeps all three nitrogen atoms.
+! Only oxygen and hydrogen leave, as water. No nitrogen is lost.
+@ c2404051-20|Mole concept
+A silver layer 0.05 cm thick covers a plate of area 0.05 m². Taking the density of silver as 7.9 g/cm³ and its molar mass as 108 g/mol, the number of silver atoms is $x\times10^{23}$. Find $x$ to the nearest integer. ($N_A=6.022\times10^{23}$)
+= 11
+~ Go from volume to mass, then to moles, then to atoms.
+> Volume $=500\ \text{cm}^2\times0.05\ \text{cm}=25$ cm³. Mass $=25\times7.9=197.5$ g.
+> Moles $=\dfrac{197.5}{108}=1.829$.
+> Atoms $=1.829\times6.022\times10^{23}\approx11\times10^{23}$.
+! $0.05$ m² is 500 cm², not 5 cm².
+@ c2404051-21|Redox reactions
+Permanganate oxidises iodide to iodine in neutral or faintly alkaline medium and forms $\mathrm{MnO_2}$. In the equation balanced with the smallest whole numbers, what is the coefficient of $\mathrm{OH^-}$?
+= 8
+~ Balance electrons first, then charge with $\mathrm{OH^-}$.
+> Each Mn goes from +7 to +4 and gains 3 electrons. Each $\mathrm{I_2}$ formed gives 2 electrons.
+> $\mathrm{2MnO_4^-+6I^-+4H_2O\rightarrow2MnO_2+3I_2+8OH^-}$.
+> Charge is $-8$ on both sides.
+! In this medium Mn stops at $\mathrm{MnO_2}$. It does not reach $\mathrm{Mn^{2+}}$.
+@ c2404051-22|Mole concept
+Find the mass of sodium acetate, in grams to the nearest integer, needed to make 250 mL of a 0.35 M solution. (Molar mass 82.02 g/mol)
+= 7
+~ Mass = molarity × volume in litres × molar mass.
+> Moles $=0.35\times0.250=0.0875$.
+> Mass $=0.0875\times82.02=7.18\approx7$ g.
+! Convert the volume to litres.
