@@ -1,0 +1,629 @@
+# JEE Main 2026 · 23 Jan, Shift 1
+@ m2601231-1|Definite integration
+Evaluate $\displaystyle\int_{\pi/24}^{5\pi/24}\dfrac{dx}{1+\sqrt[3]{\tan2x}}$.
+- $\dfrac{\pi}{18}$
+- $\dfrac\pi6$
+- $\dfrac\pi3$
+- $\dfrac{\pi}{12}$
+= 4
+~ The limits add to $\dfrac\pi4$, so replace $x$ by $\dfrac\pi4-x$.
+> $\tan2\left(\dfrac\pi4-x\right) = \cot2x$.
+> The integrand becomes $\dfrac{\sqrt[3]{\tan2x}}{1+\sqrt[3]{\tan2x}}$, and the two forms add to $1$.
+> $2I = \dfrac{5\pi}{24}-\dfrac{\pi}{24} = \dfrac\pi6$, so $I = \dfrac{\pi}{12}$.
+! Forgetting to halve at the end.
+@ m2601231-2|Binomial theorem
+In $(1+x^2)^2(1+x)^n$, with $n$ a natural number, the coefficients of $x$, $x^2$ and $x^3$ are in A.P. Find the sum of all such $n$.
+- $7$
+- $9$
+- $3$
+- $12$
+= 2
+~ Multiply $1+2x^2+x^4$ by the first few terms of $(1+x)^n$.
+> The coefficients are $n$, ${}^{n}C_2+2$ and ${}^{n}C_3+2n$.
+> $2\left({}^{n}C_2+2\right) = 3n+{}^{n}C_3$ becomes $n^3-9n^2+26n-24 = 0$.
+> This is $(n-2)(n-3)(n-4) = 0$, so $n = 2,3,4$ with sum $9$.
+! Leaving out the terms that come from $2x^2$.
+@ m2601231-3|Trigonometry
+How many solutions does $\sqrt3\cos2\theta+8\cos\theta+3\sqrt3 = 0$ have in $[-3\pi,2\pi]$?
+- $0$
+- $5$
+- $4$
+- $3$
+= 2
+~ Turn it into a quadratic in $\cos\theta$.
+> $2\sqrt3\cos^2\theta+8\cos\theta+2\sqrt3 = 0$ gives $\cos\theta = -\dfrac{1}{\sqrt3}$ or $-\sqrt3$. Only the first is possible.
+> Let $\theta_0 = \cos^{-1}\left(-\dfrac{1}{\sqrt3}\right)\approx0.70\pi$.
+> In $[0,2\pi]$: $\theta_0$ and $2\pi-\theta_0$. In $[-2\pi,0]$: two more.
+> In $[-3\pi,-2\pi]$: only $-2\pi-\theta_0$. That makes $5$.
+! Counting two solutions in the last half-turn from $-3\pi$ to $-2\pi$.
+@ m2601231-4|Complex numbers
+$S = \{z : 3\le|2z-3(1+i)|\le7\}$. Find the least value of $\left|z+\dfrac12(5+3i)\right|$ for $z$ in $S$.
+- $\dfrac32$
+- $\dfrac12$
+- $\dfrac52$
+- $2$
+= 1
+~ $S$ is a ring. Compare the distance of the given point from its centre with the outer radius.
+> Dividing by $2$: the centre is $\dfrac32(1+i)$ and the radii are $\dfrac32$ and $\dfrac72$.
+> The point $-\dfrac52-\dfrac32i$ is $\sqrt{4^2+3^2} = 5$ from the centre, so it is outside the ring.
+> The least distance is $5-\dfrac72 = \dfrac32$.
+! Using $3$ and $7$ as the radii without halving them.
+@ m2601231-5|Vectors
+$\vec a = -\hat i+\hat j+2\hat k$, $\vec b = \hat i-\hat j-3\hat k$, $\vec c = \vec a\times\vec b$ and $\vec d = \vec c\times\vec a$. Find $(\vec a-\vec b)\cdot\vec d$.
+- $-2$
+- $4$
+- $-4$
+- $2$
+= 1
+~ $\vec d$ is perpendicular to $\vec a$, so only $-\vec b\cdot\vec d$ is left.
+> $\vec c = -\hat i-\hat j$.
+> $\vec d = \vec c\times\vec a = -2\hat i+2\hat j-2\hat k$.
+> $\vec b\cdot\vec d = -2-2+6 = 2$, so the answer is $-2$.
+! Reversing a cross product, which changes the sign.
+@ m2601231-6|Quadratic equations
+A and B together finish a job in $22.5$ days. A alone takes $24$ days less than B alone. How many days does A alone take?
+- $36$
+- $24$
+- $42$
+- $30$
+= 1
+~ Add the work done in one day.
+> $\dfrac1a+\dfrac{1}{a+24} = \dfrac{1}{22.5} = \dfrac{2}{45}$.
+> $45(2a+24) = 2a(a+24)$, so $a^2-21a-540 = 0$.
+> $(a-36)(a+15) = 0$, so $a = 36$.
+! Giving B's time, $60$ days.
+@ m2601231-7|Conic sections
+The domain of $f(x) = \log_3\log_5\log_7(9x-x^2-13)$ is $(m,n)$. The hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$ has eccentricity $\dfrac n3$ and latus rectum $\dfrac{8m}{3}$. Find $b^2-a^2$.
+- $11$
+- $7$
+- $5$
+- $9$
+= 2
+~ Work outwards: each logarithm inside another must be positive.
+> $\log_5\log_7u>0$ needs $\log_7u>1$, so $u = 9x-x^2-13>7$.
+> $x^2-9x+20<0$ gives $(m,n) = (4,5)$.
+> $e = \dfrac53$ gives $b^2 = \dfrac{16}{9}a^2$, and $\dfrac{2b^2}{a} = \dfrac{32}{3}$ gives $a = 3$, $b = 4$.
+> $b^2-a^2 = 7$.
+! Asking only for $u>1$. Two more logarithms act on it.
+@ m2601231-8|Binomial theorem
+Find $\dfrac{{}^{100}C_{50}}{51}+\dfrac{{}^{100}C_{51}}{52}+\cdots+\dfrac{{}^{100}C_{100}}{101}$.
+- $\dfrac{2^{100}}{101}$
+- $\dfrac{2^{100}}{100}$
+- $\dfrac{2^{101}}{101}$
+- $\dfrac{2^{101}}{100}$
+= 1
+~ Use $\dfrac{{}^{n}C_r}{r+1} = \dfrac{{}^{n+1}C_{r+1}}{n+1}$.
+> The sum is $\dfrac{1}{101}\left({}^{101}C_{51}+{}^{101}C_{52}+\cdots+{}^{101}C_{101}\right)$.
+> That is exactly the upper half of the $102$ coefficients of power $101$, so the bracket is $\dfrac{2^{101}}{2} = 2^{100}$.
+> The sum is $\dfrac{2^{100}}{101}$.
+! Using the full sum $2^{101}$.
+@ m2601231-9|Three-dimensional geometry
+$B$ and $C$ are on the line $\dfrac x1 = \dfrac{1-y}{-2} = \dfrac{z-2}{3}$, with $BC = 10$. $A$ is $(1,6,3)$. Find the area of triangle $ABC$ in square units.
+- $5\sqrt{13}$
+- $10\sqrt{13}$
+- $15\sqrt{13}$
+- $20\sqrt{13}$
+= 1
+~ The height is the distance from $A$ to the line.
+> A point on the line is $(t,\ 1+2t,\ 2+3t)$.
+> Perpendicular: $(t-1)+2(2t-5)+3(3t-1) = 0$ gives $t = 1$, so the foot is $(1,3,5)$.
+> Height $= \sqrt{0+9+4} = \sqrt{13}$.
+> Area $= \dfrac12\times10\times\sqrt{13} = 5\sqrt{13}$.
+! Reading the direction as $(1,-2,3)$. $\dfrac{1-y}{-2}$ is $\dfrac{y-1}{2}$.
+@ m2601231-10|Limits and continuity
+$f(x) = \dfrac{ax^2+2ax+3}{4x^2+4x-3}$ for $x\ne-\dfrac32,\dfrac12$, and $f$ is given a value at $x = -\dfrac32$ that makes it continuous there. If $f(f(x)) = \dfrac75$, find $x$.
+- $2$
+- $1.4$
+- $0$
+- $1$
+= 4
+~ The bottom is zero at $x = -\dfrac32$, so the top must be zero there too.
+> $\dfrac{9a}{4}-3a+3 = 0$ gives $a = 4$.
+> $f(x) = \dfrac{(2x+1)(2x+3)}{(2x-1)(2x+3)} = \dfrac{2x+1}{2x-1}$.
+> $f(f(x)) = \dfrac{2f+1}{2f-1} = \dfrac{6x+1}{2x+3}$.
+> $\dfrac{6x+1}{2x+3} = \dfrac75$ gives $16x = 16$, so $x = 1$.
+! Solving $f(x) = \dfrac75$ once and stopping there.
+@ m2601231-11|Coordinate geometry
+A rectangle is bounded by $x = 0$, $y = 0$, $x = 3$ and $y = 4$. Line $L$ is perpendicular to $3x+y+6 = 0$ and cuts the rectangle into two equal areas. Find the distance of $\left(\dfrac12,-5\right)$ from $L$.
+- $2\sqrt{10}$
+- $\sqrt{10}$
+- $3\sqrt{10}$
+- $2\sqrt5$
+= 1
+~ A line that halves the area of a rectangle passes through its centre.
+> The centre is $\left(\dfrac32,2\right)$, and the slope of $L$ is $\dfrac13$.
+> $L$: $2x-6y+9 = 0$.
+> Distance $= \dfrac{|1+30+9|}{\sqrt{40}} = \dfrac{40}{2\sqrt{10}} = 2\sqrt{10}$.
+! Using the slope $-3$ of the given line.
+@ m2601231-12|Trigonometry
+$f(\theta) = 4\left[\sin^4\left(\dfrac{7\pi}{2}-\theta\right)+\sin^4(11\pi+\theta)\right]-2\left[\sin^6\left(\dfrac{3\pi}{2}-\theta\right)+\sin^6(9\pi-\theta)\right]$ has greatest value $\alpha$ and least value $\beta$. Find $\alpha+2\beta$.
+- $3$
+- $6$
+- $5$
+- $4$
+= 3
+~ Even powers remove the signs, so only $\sin\theta$ and $\cos\theta$ are left.
+> $f = 4(\cos^4\theta+\sin^4\theta)-2(\cos^6\theta+\sin^6\theta)$.
+> With $p = \sin^2\theta\cos^2\theta$: $f = 4(1-2p)-2(1-3p) = 2-2p$.
+> $0\le p\le\dfrac14$, so $\alpha = 2$ and $\beta = \dfrac32$.
+> $\alpha+2\beta = 5$.
+! Letting $p$ reach $1$. Its largest value is $\dfrac14$.
+@ m2601231-13|Three-dimensional geometry
+The direction cosines of two lines satisfy $4l+m-n = 0$ and $2mn+10nl+3lm = 0$. Find the cosine of the acute angle between the lines.
+- $\dfrac{20}{3\sqrt{38}}$
+- $\dfrac{10}{\sqrt{38}}$
+- $\dfrac{10}{3\sqrt{38}}$
+- $\dfrac{10}{7\sqrt{38}}$
+= 3
+~ Put $n = 4l+m$ in the second equation to get a quadratic in $\dfrac ml$.
+> $2m^2+21lm+40l^2 = 0$, so $(m+8l)(2m+5l) = 0$.
+> The directions are $(1,-8,-4)$ and $(2,-5,3)$.
+> $\cos\theta = \dfrac{|2+40-12|}{9\sqrt{38}} = \dfrac{30}{9\sqrt{38}} = \dfrac{10}{3\sqrt{38}}$.
+! Forgetting to divide by both lengths, $9$ and $\sqrt{38}$.
+@ m2601231-14|Quadratic equations
+For $x\ge0$, the equation $(-2+\sqrt3)\,|\sqrt x-3|+(x-6\sqrt x)+(9-2\sqrt3) = 0$ has roots $\alpha<\beta$. Find $\sqrt{\dfrac\beta\alpha}+\sqrt{\alpha\beta}$.
+- $9$
+- $10$
+- $8$
+- $11$
+= 2
+~ $x-6\sqrt x+9 = (\sqrt x-3)^2$, so put $t = |\sqrt x-3|$.
+> $t^2-(2-\sqrt3)t-2\sqrt3 = 0$, so $(t-2)(t+\sqrt3) = 0$ and $t = 2$.
+> $\sqrt x = 5$ or $1$, so $\beta = 25$ and $\alpha = 1$.
+> $\sqrt{25}+\sqrt{25} = 10$.
+! Using $5$ and $1$ as the roots. They are values of $\sqrt x$.
+@ m2601231-15|Statistics
+The numbers $-10,-7,-1,x,y,9,2,16$ have mean $\dfrac72$ and variance $\dfrac{293}{4}$. Find the mean of $x$, $y$, $x+y+1$ and $|x-y|$.
+- $11$
+- $12$
+- $10$
+- $9$
+= 1
+~ Get $x+y$ from the mean and $x^2+y^2$ from the variance.
+> The total is $28$ and the known numbers add to $9$, so $x+y = 19$.
+> Sum of squares $= 8\left(\dfrac{293}{4}+\dfrac{49}{4}\right) = 684$, and the known ones give $491$, so $x^2+y^2 = 193$.
+> The numbers are $7$ and $12$.
+> The mean is $\dfrac{19+20+5}{4} = 11$.
+! Forgetting to add the square of the mean to the variance.
+@ m2601231-16|Matrices and determinants
+Statement I: if $\begin{vmatrix}1&\cos\alpha&\cos\beta\\\cos\alpha&1&\cos\gamma\\\cos\beta&\cos\gamma&1\end{vmatrix} = \begin{vmatrix}0&\cos\alpha&\cos\beta\\\cos\alpha&0&\cos\gamma\\\cos\beta&\cos\gamma&0\end{vmatrix}$, then $\cos^2\alpha+\cos^2\beta+\cos^2\gamma = \dfrac32$. Statement II: if $\begin{vmatrix}x^2+x&x+1&x-2\\2x^2+3x-1&3x&3x-3\\x^2+2x+3&2x-1&2x-1\end{vmatrix} = px+q$, then $p^2 = 196q^2$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Expand the first pair. In the second, two values of $x$ are enough to find $p$ and $q$.
+> Left side: $1+2\cos\alpha\cos\beta\cos\gamma-S$, where $S$ is the sum of the squares. Right side: $2\cos\alpha\cos\beta\cos\gamma$. So $S = 1$, and I is false.
+> $x = 0$ gives $q = -12$. $x = 1$ gives $p+q = 12$, so $p = 24$.
+> $p^2 = 4q^2$, so II is false.
+! Expanding the second determinant in full. Two easy values of $x$ do the job.
+@ m2601231-17|Conic sections
+The line $y-x = 1$ cuts the ellipse $\dfrac{x^2}{2}+y^2 = 1$ at $A$ and $B$. Find the angle that $AB$ makes at the centre of the ellipse.
+- $\dfrac\pi2+2\tan^{-1}\dfrac14$
+- $\pi-\tan^{-1}\dfrac14$
+- $\dfrac\pi2-\tan^{-1}\dfrac14$
+- $\dfrac\pi2+\tan^{-1}\dfrac14$
+= 4
+~ Find $A$ and $B$, then the directions of $OA$ and $OB$.
+> $\dfrac{x^2}{2}+(x+1)^2 = 1$ gives $x = 0$ or $x = -\dfrac43$.
+> $A = (0,1)$ and $B = \left(-\dfrac43,-\dfrac13\right)$.
+> $OA$ is along the positive $y$-axis. $OB$ is below the negative $x$-axis by $\tan^{-1}\dfrac14$.
+> The angle is $\dfrac\pi2+\tan^{-1}\dfrac14$.
+! Placing $B$ above the negative $x$-axis.
+@ m2601231-18|Indefinite integration
+$f(x) = \displaystyle\int\dfrac{(2-x^2)e^x}{\sqrt{1+x}\,(1-x)^{3/2}}\,dx$ with $f(0) = 0$. Find $f\!\left(\dfrac12\right)$.
+- $\sqrt{3e}+1$
+- $\sqrt{2e}-1$
+- $\sqrt{2e}+1$
+- $\sqrt{3e}-1$
+= 4
+~ Look for the form $e^x\left[g(x)+g'(x)\right]$.
+> Take $g(x) = \sqrt{\dfrac{1+x}{1-x}}$. Then $g'(x) = \dfrac{1}{(1-x)^{3/2}\sqrt{1+x}}$.
+> $g+g' = \dfrac{(1-x^2)+1}{(1-x)^{3/2}\sqrt{1+x}}$, which matches.
+> $f(x) = e^x\sqrt{\dfrac{1+x}{1-x}}-1$, so $f\!\left(\dfrac12\right) = \sqrt{3e}-1$.
+! Leaving out the constant $-1$ that makes $f(0) = 0$.
+@ m2601231-19|Sets and relations
+On $A = \{-2,-1,0,1,2,3,4\}$, $xRy$ means $|2x+y|\le3$. Let $l$ be the number of elements of $R$, and let $m$ and $n$ be the least numbers to add to make $R$ reflexive and symmetric. Find $l+m+n$.
+- $35$
+- $32$
+- $34$
+- $33$
+= 4
+~ List the $y$ values for each $x$ from $-3-2x\le y\le3-2x$.
+> $x = -2$: $4$ values; $-1$: $6$; $0$: $6$; $1$: $4$; $2$: $2$; $3$ and $4$: none. So $l = 22$.
+> $(x,x)$ needs $|3x|\le3$, so $-2,2,3,4$ are missing and $m = 4$.
+> Pairs without their reverse: $(-2,3),(-2,4),(-1,3),(-1,4),(0,-2),(0,2),(0,3)$, so $n = 7$.
+> $l+m+n = 33$.
+! Thinking $R$ is symmetric. $|2x+y|$ and $|2y+x|$ are different.
+@ m2601231-20|Differential equations
+$x^4\,dy+(4x^3y+2\sin x)\,dx = 0$ for $x>0$, and $y\!\left(\dfrac\pi2\right) = 0$. Find $\pi^4\,y\!\left(\dfrac\pi3\right)$.
+- $81$
+- $64$
+- $72$
+- $92$
+= 1
+~ The first two parts form an exact derivative: $d(x^4y)$.
+> $d(x^4y) = -2\sin x\,dx$, so $x^4y = 2\cos x+C$.
+> $y\!\left(\dfrac\pi2\right) = 0$ gives $C = 0$.
+> $y\!\left(\dfrac\pi3\right) = \dfrac{1}{(\pi/3)^4} = \dfrac{81}{\pi^4}$, so the value is $81$.
+! Getting the sign wrong when integrating $-2\sin x$.
+@ m2601231-21|Permutations and combinations
+How many four-letter words, with or without meaning, can be made from the letters of PQRPQRSTUVP?
+= 1422
+~ The letters are P three times, Q and R twice each, and S, T, U, V once each. Sort by pattern.
+> All different: ${}^{7}P_4 = 840$.
+> One pair and two others: $3\times{}^{6}C_2\times\dfrac{4!}{2!} = 540$.
+> Two pairs: ${}^{3}C_2\times\dfrac{4!}{2!\,2!} = 18$.
+> Three P's and one other: $6\times4 = 24$.
+> The total is $1422$.
+! Letting Q or R appear three times.
+@ m2601231-22|Differential equations
+$f$ is twice differentiable and never negative, with $(f(x))^2 = 25+\displaystyle\int_0^x\left[(f(t))^2+(f'(t))^2\right]dt$. Find the mean of $f(\ln1),f(\ln2),\ldots,f(\ln625)$.
+= 1565
+~ Differentiate to remove the integral.
+> $2ff' = f^2+(f')^2$, so $(f-f')^2 = 0$ and $f' = f$.
+> $f(0) = 5$, so $f(x) = 5e^x$ and $f(\ln k) = 5k$.
+> The mean is $5\times\dfrac{1+625}{2} = 1565$.
+! Taking $f(0) = 25$. The equation gives the square of $f(0)$.
+@ m2601231-23|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|A| = 6$, and $\left|\mathrm{adj}\left(3\,\mathrm{adj}\left(A^2\,\mathrm{adj}(2A)\right)\right)\right| = 2^m3^n$. Find $m+n$.
+= 62
+~ Simplify from the inside with $A\,\mathrm{adj}A = |A|I$ and $\mathrm{adj}(kA) = k^2\,\mathrm{adj}A$.
+> $A^2\,\mathrm{adj}(2A) = 4A^2\,\mathrm{adj}A = 24A$.
+> $3\,\mathrm{adj}(24A) = 3\times576\,\mathrm{adj}A = 1728\,\mathrm{adj}A$.
+> Its determinant is $1728^3\times36$, and $|\mathrm{adj}X| = |X|^2$ gives $1728^6\times6^4$.
+> $1728 = 2^63^3$, so the value is $2^{40}3^{22}$ and $m+n = 62$.
+! Taking $|kA| = k|A|$. For a $3\times3$ matrix it is $k^3|A|$.
+@ m2601231-24|Probability
+Two numbers $a$ and then $b$ are drawn from $1$ to $100$ without putting the first back. The probability that $a-b\ge10$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 311
+~ Count the pairs for each difference.
+> A difference $d$ occurs in $100-d$ pairs.
+> For $d = 10$ to $99$: $90+89+\cdots+1 = 4095$ pairs.
+> There are $100\times99 = 9900$ ordered draws, so the probability is $\dfrac{4095}{9900} = \dfrac{91}{220}$.
+> $m+n = 311$.
+! Dividing by ${}^{100}C_2$. The order of drawing matters here.
+@ m2601231-25|Area under curves
+$A$ is the area between $y = \max\{\sin x,\cos x\}$ and the $x$-axis from $x = 0$ to $x = \dfrac{3\pi}{2}$. Find $A+A^2$.
+= 12
+~ Split where the larger function changes and where the curve crosses the axis.
+> $\cos x$ is larger on $\left[0,\dfrac\pi4\right]$, $\sin x$ on $\left[\dfrac\pi4,\dfrac{5\pi}{4}\right]$, and $\cos x$ on $\left[\dfrac{5\pi}{4},\dfrac{3\pi}{2}\right]$.
+> Above the axis: $\dfrac{1}{\sqrt2}+\left(1+\dfrac{1}{\sqrt2}\right)$.
+> Below the axis, from $\pi$ to $\dfrac{3\pi}{2}$: $2\left(1-\dfrac{1}{\sqrt2}\right)$.
+> $A = 3$, so $A+A^2 = 12$.
+! Letting the part below the axis cancel the part above it.
+@ p2601231-1|Magnetism and matter
+Assertion: in a ferromagnet, atoms have dipole moments that line up by themselves in regions called domains. Reason: the domain structure breaks up at high temperature, and the spontaneous magnetisation is lost at the Curie temperature. Choose the correct statement.
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- Both are true and the reason explains the assertion
+- The assertion is false, the reason is true
+= 1
+~ Ask whether the reason says why domains form.
+> Strong interaction between neighbouring atoms lines up their dipoles in domains. The assertion is true.
+> Heating shakes this order apart, and above the Curie temperature the material is paramagnetic. The reason is true.
+> But it tells what heat does, not why the dipoles line up.
+! Assuming that two true statements on the same topic must explain each other.
+@ p2601231-2|Rotational motion
+Masses $m$ and $2m$ are at the ends of a light rigid rod of length $d$. The system turns about the axis through its centre of mass perpendicular to the rod, with angular momentum $L$. Find its angular velocity.
+- $\dfrac{2L}{5md^2}$
+- $\dfrac{3L}{2md^2}$
+- $\dfrac{2L}{md^2}$
+- $\dfrac{4L}{3md^2}$
+= 2
+~ For two particles, $I = \mu d^2$ with the reduced mass $\mu = \dfrac{m_1m_2}{m_1+m_2}$.
+> $\mu = \dfrac{2m^2}{3m} = \dfrac{2m}{3}$, so $I = \dfrac23md^2$.
+> $\omega = \dfrac LI = \dfrac{3L}{2md^2}$.
+! Taking the centre of mass at the middle of the rod.
+@ p2601231-3|Rotational motion
+Four equal solid cylinders, each of radius $R$ and length $L$ ($R<L$), form a square loop of total mass $M$. Find its moment of inertia about the axis through the midpoints of two opposite sides.
+- $\dfrac34MR^2+\dfrac{7}{12}ML^2$
+- $\dfrac38MR^2+\dfrac16ML^2$
+- $\dfrac34MR^2+\dfrac16ML^2$
+- $\dfrac38MR^2+\dfrac{7}{12}ML^2$
+= 2
+~ Two cylinders are perpendicular to the axis at their centres. The other two are parallel to it at a distance $\dfrac L2$.
+> Each has mass $\dfrac M4$.
+> Perpendicular pair: $2\times\dfrac M4\left(\dfrac{R^2}{4}+\dfrac{L^2}{12}\right)$.
+> Parallel pair: $2\times\dfrac M4\left(\dfrac{R^2}{2}+\dfrac{L^2}{4}\right)$.
+> The total is $\dfrac38MR^2+\dfrac16ML^2$.
+! Giving each cylinder the full mass $M$.
+@ p2601231-4|Atoms and nuclei
+For the hydrogen spectrum, with $R$ the Rydberg constant: (A) the longest Lyman wavelength is $\dfrac{4}{3R}$; (B) the Balmer series has lines in the visible region; (C) the shortest Paschen wavelength is $\dfrac9R$; (D) the shortest Lyman wavelength is $\dfrac{5}{4R}$. Which are right?
+- A and B only
+- A, B and D only
+- A, B and C only
+- B and D only
+= 3
+~ $\dfrac1\lambda = R\left(\dfrac{1}{n_1^2}-\dfrac{1}{n_2^2}\right)$. The longest wavelength is the first line, and the shortest has $n_2 = \infty$.
+> Longest Lyman: $\dfrac1\lambda = \dfrac{3R}{4}$, so A is right.
+> Shortest Paschen ($n_1 = 3$): $\lambda = \dfrac9R$, so C is right.
+> Shortest Lyman is $\dfrac1R$, so D is wrong. B is a known fact.
+! Mixing up the first line and the series limit.
+@ p2601231-5|Dual nature of matter
+The thermal de Broglie wavelength of an oxygen molecule at $27\ ^\circ$C is $x\times10^{-12}$ m. Find $x$. ($h = 6.63\times10^{-34}$ J s, $k_B = 1.38\times10^{-23}$ J/K, mass $= 5.31\times10^{-26}$ kg.)
+- $20$
+- $24$
+- $30$
+- $26$
+= 4
+~ With average kinetic energy $\dfrac32k_BT$, $\lambda = \dfrac{h}{\sqrt{3mk_BT}}$.
+> $3mk_BT = 3\times5.31\times10^{-26}\times1.38\times10^{-23}\times300 = 6.6\times10^{-46}$.
+> Its square root is $2.57\times10^{-23}$ kg m/s.
+> $\lambda = \dfrac{6.63\times10^{-34}}{2.57\times10^{-23}} = 25.8\times10^{-12}$ m, so $x\approx26$.
+! Putting $27$ in place of $300$ K.
+@ p2601231-6|Oscillations
+A simple pendulum with a $30$ cm string makes $20$ oscillations in $10$ s. What length in cm gives $40$ oscillations in the same time?
+- $120$
+- $15$
+- $0.75$
+- $7.5$
+= 4
+~ $T\propto\sqrt l$, so $l\propto T^2$.
+> Twice the oscillations in the same time means half the period.
+> $l = \dfrac{30}{4} = 7.5$ cm.
+! Halving the length instead of dividing it by $4$.
+@ p2601231-7|Errors and measurement
+A screw gauge of least count $0.01$ mm has a negative zero error: with the jaws closed, the zero of the circular scale is $3$ divisions past the reference line. For a sheet, the main scale reads $1$ mm and the circular scale reads $51$. Find the thickness in mm.
+- $1.48$
+- $1.54$
+- $1.50$
+- $1.51$
+= 2
+~ True reading $=$ observed reading $-$ zero error, with its sign.
+> Observed $= 1+51\times0.01 = 1.51$ mm.
+> Zero error $= -3\times0.01 = -0.03$ mm.
+> Thickness $= 1.51+0.03 = 1.54$ mm.
+! Subtracting $0.03$. A negative zero error is added.
+@ p2601231-8|Errors and measurement
+Four measurements of a length are $20.00$, $19.75$, $17.01$ and $18.25$ cm. Find the relative error in the average length.
+- $0.24$
+- $0.18$
+- $0.08$
+- $0.06$
+= 4
+~ Relative error $=$ mean absolute error $\div$ mean value.
+> Mean $= \dfrac{75.01}{4} = 18.75$ cm.
+> The deviations are $1.25$, $1.00$, $1.74$ and $0.50$, with mean $1.12$ cm.
+> $\dfrac{1.12}{18.75} = 0.06$.
+! Adding the deviations with their signs, which gives zero.
+@ p2601231-9|Ray optics
+Light goes from medium A, where its speed is $2.4\times10^8$ m/s, towards medium B, where it is $2.7\times10^8$ m/s. Find the critical angle.
+- $\cot^{-1}\dfrac{3}{\sqrt{13}}$
+- $\sin^{-1}\dfrac78$
+- $\tan^{-1}\dfrac{8}{\sqrt{17}}$
+- $\cos^{-1}\dfrac89$
+= 3
+~ $\sin C = \dfrac{n_B}{n_A} = \dfrac{v_A}{v_B}$.
+> $\sin C = \dfrac{2.4}{2.7} = \dfrac89$.
+> The third side is $\sqrt{81-64} = \sqrt{17}$, so $\tan C = \dfrac{8}{\sqrt{17}}$.
+! Writing $\cos C = \dfrac89$.
+@ p2601231-10|Electromagnetic induction
+A level copper wire $20$ m long falls from rest through a horizontal magnetic field of $0.5$ gauss that is perpendicular to the wire. Find the emf across it in mV after it has fallen $200$ m. ($g = 10\ \mathrm{m/s^2}$.)
+- $200\sqrt{10}$
+- $2\sqrt{10}$
+- $20\sqrt{10}$
+- $0.2\sqrt{10}$
+= 3
+~ Motional emf is $Blv$ with $v = \sqrt{2gh}$.
+> $v = \sqrt{2\times10\times200} = 20\sqrt{10}$ m/s.
+> $B = 0.5\times10^{-4}$ T.
+> $\varepsilon = 0.5\times10^{-4}\times20\times20\sqrt{10} = 20\sqrt{10}\times10^{-3}$ V, which is $20\sqrt{10}$ mV.
+! Forgetting that $1$ gauss $= 10^{-4}$ T.
+@ p2601231-11|Ray optics
+A thin prism of angle $5^\circ$ and refractive index $1.72$ is joined to a thin prism of refractive index $1.9$ to give dispersion without deviation. Find the angle of the second prism.
+- $6^\circ$
+- $4^\circ$
+- $4.5^\circ$
+- $5^\circ$
+= 2
+~ The deviations $(\mu-1)A$ of the two prisms must be equal and opposite.
+> $0.72\times5 = 0.9\times A$.
+> $A = 4^\circ$.
+! Using $\mu$ itself, which gives $4.5^\circ$.
+@ p2601231-12|Conservation of momentum
+Spheres of the same material with masses $15$ kg and $25$ kg move towards each other at $10$ m/s and $30$ m/s. They stick together and keep all the heat. Find their rise in temperature in $^\circ$C. (Specific heat $31$ cal/(kg $^\circ$C), $1$ cal $= 4.2$ J.)
+- $1.75$
+- $1.15$
+- $1.95$
+- $1.44$
+= 4
+~ Find the common velocity, then the lost kinetic energy, and turn it into heat.
+> $v = \dfrac{25\times30-15\times10}{40} = 15$ m/s.
+> Energy before $= 750+11250 = 12000$ J and after $= \dfrac12\times40\times225 = 4500$ J, so $7500$ J is lost.
+> $\Delta T = \dfrac{7500}{40\times31\times4.2} = 1.44\ ^\circ$C.
+! Adding the momenta. The spheres move in opposite directions.
+@ p2601231-13|Electromagnetic induction
+A pendulum has a $10$ g bob on a $10$ cm metal wire. It swings in a plane at right angles to a uniform field of $2$ T, after release from $60^\circ$ to the vertical. Find the greatest emf between the point of support and the bob in mV. ($g = 10\ \mathrm{m/s^2}$.)
+= 100
+~ For a rod turning about one end, $\varepsilon = \dfrac12B\omega l^2 = \dfrac12Blv$. It is greatest at the lowest point.
+> $v^2 = 2gl(1-\cos60^\circ) = 2\times10\times0.1\times0.5 = 1$, so $v = 1$ m/s.
+> $\varepsilon = \dfrac12\times2\times0.1\times1 = 0.1$ V $= 100$ mV.
+! Using $Blv$. Points near the support move more slowly than the bob.
+@ p2601231-14|Electromagnetic waves
+A wave in free space has an electric field of amplitude $\sqrt{377}$ N/C. Take $\sqrt{\dfrac{\mu_0}{\varepsilon_0}} = 377\ \Omega$. Its average intensity is $\dfrac1\alpha\ \mathrm{W/m^2}$. Find $\alpha$.
+= 2
+~ Average intensity $= \dfrac12\varepsilon_0cE_0^2 = \dfrac{E_0^2}{2\sqrt{\mu_0/\varepsilon_0}}$.
+> $I = \dfrac{377}{2\times377} = \dfrac12\ \mathrm{W/m^2}$.
+> So $\alpha = 2$.
+! Leaving out the factor $\dfrac12$ that comes from averaging.
+@ p2601231-15|Wave optics
+Two Young's double-slit set-ups have equal fringe widths. Their slit separations are in the ratio $2:1$ and their wavelengths in the ratio $1:2$. Find the ratio of their slit-to-screen distances, $\dfrac{D_1}{D_2}$.
+= 4
+~ Fringe width $= \dfrac{\lambda D}{d}$.
+> Equal widths give $\dfrac{D_1}{D_2} = \dfrac{d_1}{d_2}\times\dfrac{\lambda_2}{\lambda_1}$.
+> $= 2\times2 = 4$.
+! Turning the wavelength ratio over, which gives $1$.
+@ c2601231-1|Coordination compounds
+For the nickel(II) complex of dimethylglyoxime, which statements are wrong? (A) It is red. (B) It is very soluble in water at pH $9$. (C) The nickel ion has two unpaired $d$ electrons. (D) The N–Ni–N angles are close to $90^\circ$. (E) It has four five-membered rings that contain nickel.
+- A, B and D only
+- C and D only
+- C and E only
+- B, C and E only
+= 4
+~ $\mathrm{[Ni(dmg)_2]}$ is square planar, diamagnetic and insoluble. This is why it is used to weigh nickel.
+> It forms as a red precipitate in slightly alkaline solution: A is right and B is wrong.
+> Square planar $3d^8$ has all electrons paired: C is wrong, and angles near $90^\circ$ make D right.
+> Each of the two ligands makes one five-membered ring, so there are two, not four: E is wrong.
+! Counting the rings closed by hydrogen bonds. Those have six members.
+@ c2601231-2|p-block elements
+Which statements about group $13$ are right? (A) The ionic radii of the trivalent cations fall down the group. (B) Electronegativity falls steadily down the group. (C) Boron has the highest first ionisation enthalpy. (D) The trichloride and triiodide of boron are covalent.
+- A and D
+- A and C
+- B and D
+- C and D
+= 4
+~ Boron is small and holds its electrons tightly. Below it the trends are not smooth.
+> Ionic radii grow down the group, so A is wrong.
+> Electronegativity falls from B to Al and then rises slightly, so B is wrong.
+> Boron has the highest first ionisation enthalpy, $801$ kJ/mol, and its halides are covalent, so C and D are right.
+! Assuming that electronegativity always falls down a group.
+@ c2601231-3|Coordination compounds
+Statement I: $\mathrm{[CoBr_4]^{2-}}$ absorbs light of lower energy than $\mathrm{[CoCl_4]^{2-}}$. Statement II: the $d$-orbital splitting is larger in $\mathrm{[CoI_4]^{2-}}$ than in $\mathrm{[CoCl_4]^{2-}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The order of field strength of the halides is $\mathrm{I^- < Br^- < Cl^- < F^-}$.
+> $\mathrm{Br^-}$ splits the $d$ orbitals less than $\mathrm{Cl^-}$, so the absorbed light has less energy. I is true.
+> $\mathrm{I^-}$ splits them the least, so II is false.
+! Linking a larger ligand to a larger splitting.
+@ c2601231-4|Organic purification
+Statement I: sublimation is used to purify any compound with a low melting point. Statement II: the boiling point of a liquid rises when the outside pressure is reduced.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Sublimation needs a solid that turns straight into vapour. A liquid boils when its vapour pressure equals the outside pressure.
+> A low melting point is not enough: the solid must sublime while the impurities do not. I is false.
+> At lower outside pressure the liquid boils sooner, at a lower temperature. II is false. Vacuum distillation uses this.
+! Confusing easy melting with sublimation.
+@ c2601231-5|Periodic properties
+Which order of first ionisation enthalpies is right?
+- $\mathrm{Al < Si < S < P < Cl}$
+- $\mathrm{Si < S < Al < P < Cl}$
+- $\mathrm{S < Si < Al < P < Cl}$
+- $\mathrm{Al < S < P < Si < Cl}$
+= 1
+~ The values rise across the period, but P is above S because of its half-filled $3p$ shell.
+> In kJ/mol: Al $577$, Si $786$, S $1000$, P $1012$, Cl $1256$.
+> So $\mathrm{Al < Si < S < P < Cl}$.
+! Placing S above P because it lies further right.
+@ c2601231-6|Atomic structure
+Which is the correct energy for a stationary state of a one-electron species?
+- $-2.18\times10^{-18}$ J for the third orbit of $\mathrm{Li^{2+}}$
+- $-1.09\times10^{-18}$ J for the second orbit of H
+- $+2.18\times10^{-18}$ J for the second orbit of $\mathrm{He^+}$
+- $+8.72\times10^{-18}$ J for the first orbit of $\mathrm{He^+}$
+= 1
+~ $E_n = -2.18\times10^{-18}\,\dfrac{Z^2}{n^2}$ J, which is always negative.
+> $\mathrm{Li^{2+}}$, $n = 3$: $\dfrac99 = 1$, so $E = -2.18\times10^{-18}$ J. This is right.
+> H, $n = 2$: $-0.545\times10^{-18}$ J, not $-1.09\times10^{-18}$ J.
+> The two positive values cannot belong to a bound electron.
+! Dividing by $n$ instead of $n^2$ for hydrogen.
+@ c2601231-7|Equilibrium
+For $x\mathrm{A(g)}\rightleftharpoons y\mathrm{B(g)}$ at $400$ K, case (i) has $K_p = 85.87$ and $K_c = 2.586$, and case (ii) has $K_p = 0.862$ and $K_c = 28.62$ (units of bar and mol/L). Which $(x,y)$ fit?
+- (i) $1,2$; (ii) $2,1$
+- (i) $1,3$; (ii) $2,1$
+- (i) $4,1$; (ii) $4,1$
+- (i) $3,1$; (ii) $3,1$
+= 1
+~ $K_p = K_c(RT)^{\Delta n}$ with $\Delta n = y-x$.
+> $RT = 0.0831\times400 = 33.2$.
+> (i) $\dfrac{85.87}{2.586} = 33.2$, so $\Delta n = 1$: $x = 1$, $y = 2$.
+> (ii) $\dfrac{0.862}{28.62} = 0.0301 = \dfrac{1}{33.2}$, so $\Delta n = -1$: $x = 2$, $y = 1$.
+! Using $R = 8.314$, which does not go with these units.
+@ c2601231-8|Chemical thermodynamics
+An open cup of water at $5\ ^\circ$C is the system. It is heated in a microwave oven until it boils. What are the signs of $q$, $w$ (work done on the system) and $\Delta U$?
+- $q>0$, $w = 0$, $\Delta U<0$
+- $q>0$, $w<0$, $\Delta U<0$
+- $q>0$, $w<0$, $\Delta U>0$
+- $q<0$, $w<0$, $\Delta U<0$
+= 3
+~ The water takes in energy, and the vapour pushes back the air.
+> Energy goes into the water, so $q>0$.
+> Warming and boiling make it expand against the air, so the system does work and $w<0$.
+> The water ends much hotter, and the work is small beside the heat, so $\Delta U>0$.
+! Taking $w$ as positive. In this sign convention, expansion makes it negative.
+@ c2601231-9|Chemical bonding
+Among $\mathrm{HNO_3}$, $\mathrm{H_2SO_4}$, $\mathrm{NF_3}$ and $\mathrm{O_3}$, let X have the most lone pairs in its Lewis structure. What is the bond angle at the central atom of X?
+- $116^\circ$
+- $102^\circ$
+- $120^\circ$
+- $107^\circ$
+= 2
+~ Count the lone pairs on every atom.
+> $\mathrm{HNO_3}$ has $7$, $\mathrm{H_2SO_4}$ has $8$, $\mathrm{O_3}$ has $6$.
+> $\mathrm{NF_3}$ has $3$ on each F and $1$ on N, which makes $10$. So X is $\mathrm{NF_3}$.
+> Its bond angle is about $102^\circ$.
+! Giving $107^\circ$, which is for $\mathrm{NH_3}$. In $\mathrm{NF_3}$ the bonding pairs lie nearer to F and repel less.
+@ c2601231-10|Aldehydes and ketones
+Propanenitrile is treated with $\mathrm{SnCl_2/HCl}$ and then hydrolysed to give $x$. But-2-ene is ozonised and then worked up with zinc and water to give $y$. One mole each of $x$ and $y$ is warmed with alkali. Which compound is not formed?
+- Pent-2-enal
+- 3-Methylbut-2-enal
+- 2-Methylbut-2-enal
+- 2-Methylpent-2-enal
+= 2
+~ Find the two aldehydes, then list all four aldol condensation products.
+> The Stephen reaction gives $x$ = propanal. Ozonolysis gives $y$ = ethanal.
+> Ethanal as the enolate: but-2-enal with ethanal, and pent-2-enal with propanal.
+> Propanal as the enolate: 2-methylbut-2-enal with ethanal, and 2-methylpent-2-enal with propanal.
+> 3-Methylbut-2-enal would need propanone, so it is not formed.
+! Forgetting the cross products, which form beside the two self-condensation products.
+@ c2601231-11|Electrochemistry
+For the cell $\mathrm{Ag\,|\,AgCl\,|\,FeCl_2(aq),\,FeCl_3(aq)\,|\,Pt}$ at $298$ K, which changes raise $E_{cell}$? (A) more $\mathrm{Fe^{2+}}$ (B) less $\mathrm{Fe^{3+}}$ (C) less $\mathrm{Fe^{2+}}$ (D) more $\mathrm{Fe^{3+}}$ (E) more $\mathrm{Cl^-}$
+- B only
+- A and B only
+- C, D and E only
+- A and E only
+= 3
+~ Write the cell reaction. More reactant or less product raises the emf.
+> Anode: $\mathrm{Ag+Cl^-\to AgCl+e^-}$. Cathode: $\mathrm{Fe^{3+}+e^-\to Fe^{2+}}$.
+> $E = E^\circ-0.059\log\dfrac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}][\mathrm{Cl^-}]}$.
+> So less $\mathrm{Fe^{2+}}$, more $\mathrm{Fe^{3+}}$ and more $\mathrm{Cl^-}$ all raise $E$.
+! Forgetting that chloride is a reactant at the silver electrode.
+@ c2601231-12|Atomic structure
+Find the greatest number of electrons in an atom that can have (A) $n = 5$, $m_l = -1$ and (B) $n = 3$, $l = 2$, $m_l = -1$, $m_s = +\dfrac12$.
+- $26$ and $1$
+- $8$ and $1$
+- $2$ and $4$
+- $4$ and $1$
+= 2
+~ Count the orbitals that fit. Each holds two electrons unless the spin is fixed.
+> For $n = 5$, $l$ can be $0$ to $4$. $m_l = -1$ needs $l\ge1$, so $l = 1,2,3,4$: four orbitals and $8$ electrons.
+> (B) fixes all four quantum numbers, so only $1$ electron fits.
+! Stopping at four orbitals and answering $4$.
+@ c2601231-13|Coordination compounds
+Take $\Delta_o$ as the same and much larger than the pairing energy, and ignore the pairing energy. The crystal field stabilisation energy of $\mathrm{[Co(C_2O_4)_3]^{3-}}$ is $n$ times that of $\mathrm{[Cr(C_2O_4)_3]^{3-}}$. Find $n$.
+= 2
+~ A large $\Delta_o$ means low spin, so fill $t_{2g}$ first. Each such electron gives $-0.4\Delta_o$.
+> $\mathrm{Co^{3+}}$ is $d^6$: $t_{2g}^6$ gives $-2.4\Delta_o$.
+> $\mathrm{Cr^{3+}}$ is $d^3$: $t_{2g}^3$ gives $-1.2\Delta_o$.
+> $n = 2$.
+! Using high spin for $\mathrm{Co^{3+}}$, which gives $-0.4\Delta_o$.
+@ c2601231-14|Equilibrium
+$\mathrm{NH_3(g)\rightleftharpoons\frac12N_2(g)+\frac32H_2(g)}$ starts from pure ammonia. At equilibrium the total pressure is $\sqrt3$ atm and $K_p = 9$ atm. The degree of dissociation is $(x\times10^{-2})^{-1/2}$. Find $x$.
+= 125
+~ Start with $1$ mole of $\mathrm{NH_3}$. At equilibrium there are $1-\alpha$, $\dfrac\alpha2$ and $\dfrac{3\alpha}{2}$ moles, in all $1+\alpha$.
+> $K_p = \dfrac{\left(\frac\alpha2\right)^{1/2}\left(\frac{3\alpha}{2}\right)^{3/2}}{1-\alpha}\cdot\dfrac{P}{1+\alpha} = \dfrac{3\sqrt3}{4}\cdot\dfrac{\alpha^2P}{1-\alpha^2}$.
+> With $P = \sqrt3$: $\dfrac94\cdot\dfrac{\alpha^2}{1-\alpha^2} = 9$, so $\alpha^2 = \dfrac45$.
+> $\alpha = (1.25)^{-1/2}$, so $x = 125$.
+! Leaving out the total number of moles, $1+\alpha$, in the partial pressures.
+@ c2601231-15|Mole concept
+A solution of pure HCl needs $25.0$ mL of $0.1$ M $\mathrm{Ba(OH)_2}$ for neutralisation. The mass of HCl is $x\times10^{-1}$ mg. Find $x$. (HCl $= 36.5$ g/mol.)
+= 1825
+~ One mole of $\mathrm{Ba(OH)_2}$ neutralises two moles of HCl.
+> Moles of base $= 25.0\times0.1 = 2.5$ mmol, so there are $5.0$ mmol of HCl.
+> Mass $= 5.0\times36.5 = 182.5$ mg.
+> $182.5 = 1825\times10^{-1}$, so $x = 1825$.
+! Using a $1:1$ ratio.
+@ c2601231-16|Haloalkanes and haloarenes
+Each structural isomer of $\mathrm{C_5H_{11}Br}$ is treated separately with aqueous KOH and gives the alcohol by substitution without rearrangement. How many of the alcohols can show optical isomerism?
+= 3
+~ There are eight isomers. Look for an alcohol with a carbon that carries four different groups.
+> Straight chain: pentan-1-ol no, pentan-2-ol yes, pentan-3-ol no.
+> 2-Methylbutane chain: 2-methylbutan-1-ol yes, 2-methylbutan-2-ol no, 3-methylbutan-2-ol yes, 3-methylbutan-1-ol no.
+> 2,2-Dimethylpropan-1-ol: no. The total is $3$.
+! Missing 2-methylbutan-1-ol, where the chiral carbon is not the one that carries OH.
