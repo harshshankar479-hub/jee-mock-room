@@ -1,0 +1,622 @@
+# JEE Main 2026 · 5 Apr, Shift 1
+@ m2604051-1|Complex numbers
+The roots $\alpha,\beta$ of a quadratic with complex coefficients satisfy $\beta-\alpha=\sqrt{11}$ and $\beta^2-\alpha^2=3i\sqrt{11}$. Find $(\beta^3-\alpha^3)^2$.
+- $160$
+- $176$
+- $194$
+- $187$
+= 2
+~ Get the sum and the product of the roots, then factor the difference of cubes.
+> $\alpha+\beta=\dfrac{3i\sqrt{11}}{\sqrt{11}}=3i$.
+> $4\alpha\beta=(\alpha+\beta)^2-(\beta-\alpha)^2=-9-11=-20$, so $\alpha\beta=-5$.
+> $\beta^3-\alpha^3=(\beta-\alpha)\left[(\alpha+\beta)^2-\alpha\beta\right]=\sqrt{11}(-9+5)=-4\sqrt{11}$.
+> Its square is $176$.
+! $(3i)^2$ is $-9$, not $9$.
+@ m2604051-2|Sequences and series
+The sum of the first $n$ terms of an A.P. is $3n^2+5n$. Find the sum of the squares of its first 10 terms.
+- $10220$
+- $12860$
+- $15220$
+- $19780$
+= 3
+~ Find the general term from $S_n-S_{n-1}$, square it and sum.
+> $a_n=6n+2$.
+> $\displaystyle\sum_{n=1}^{10}(6n+2)^2=36(385)+24(55)+4(10)$.
+> $=13860+1320+40=15220$.
+! The sum of squares is not the square of $S_{10}$.
+@ m2604051-3|Matrices and determinants
+The system $x+2y+tz=0$, $6x+y+5tz=0$, $3x+y+f(t)z=0$ has infinitely many solutions for every real $t$, where $f:\mathbb R\to\mathbb R$ is differentiable. Then $f$
+- is constant
+- is strictly increasing on $\mathbb R$
+- is strictly decreasing on $\mathbb R$
+- has two critical points
+= 2
+~ The determinant must be zero for every $t$. This gives $f(t)$.
+> $1(f-5t)-2(6f-15t)+t(6-3)=0$.
+> $-11f+28t=0$, so $f(t)=\dfrac{28t}{11}$.
+> $f'(t)=\dfrac{28}{11}>0$, so $f$ is strictly increasing.
+! Take care with the sign of the middle term when expanding.
+@ m2604051-4|Sequences and series
+Find $\displaystyle\sum_{n=1}^{10}\dfrac{528}{n(n+1)(n+2)}$.
+- $65$
+- $130$
+- $220$
+- $440$
+= 2
+~ Split the term so that the sum telescopes.
+> $\dfrac{1}{n(n+1)(n+2)}=\dfrac12\left[\dfrac{1}{n(n+1)}-\dfrac{1}{(n+1)(n+2)}\right]$.
+> The sum is $\dfrac12\left[\dfrac12-\dfrac{1}{11\cdot12}\right]=\dfrac12\cdot\dfrac{65}{132}=\dfrac{65}{264}$.
+> $528\times\dfrac{65}{264}=130$.
+! Forgetting the factor $\dfrac12$ gives 260.
+@ m2604051-5|Trigonometry
+$\tan A$ and $\tan B$ are the roots of $x^2-2x-5=0$, with $A,B\in\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$. Find $20\sin^2\left(\dfrac{A+B}{2}\right)$.
+- $10+\sqrt{10}$
+- $10-2\sqrt{10}$
+- $10-3\sqrt{10}$
+- $10-\sqrt{10}$
+= 3
+~ Find $\tan(A+B)$, then use $2\sin^2\dfrac\theta2=1-\cos\theta$.
+> $\tan(A+B)=\dfrac{2}{1-(-5)}=\dfrac13$.
+> The product of the roots is negative, so one angle is positive and the other negative. So $A+B\in\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$ and $\cos(A+B)=\dfrac{3}{\sqrt{10}}$.
+> $20\sin^2\dfrac{A+B}{2}=10\left(1-\dfrac{3}{\sqrt{10}}\right)=10-3\sqrt{10}$.
+! Decide the sign of $\cos(A+B)$ from the quadrant. Do not assume it.
+@ m2604051-6|Probability
+A letter is known to have come either from KANPUR or from ANANTPUR, each equally likely. Only two consecutive letters, AN, of the place name can be read on the envelope. The probability that it came from ANANTPUR is
+- $\dfrac{7}{10}$
+- $\dfrac{10}{17}$
+- $\dfrac{12}{19}$
+- $\dfrac{7}{19}$
+= 2
+~ Use Bayes' theorem. For each place, count the pairs of consecutive letters and how many of them are AN.
+> KANPUR has 5 pairs, of which 1 is AN: probability $\dfrac15$.
+> ANANTPUR has 7 pairs, of which 2 are AN: probability $\dfrac27$.
+> Required probability $=\dfrac{2/7}{2/7+1/5}=\dfrac{10}{17}$.
+! A word of $n$ letters has $n-1$ consecutive pairs, not $n$.
+@ m2604051-7|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ has a focus at $S(4,0)$ and eccentricity $\dfrac45$. The point $P(3,\alpha)$ lies on it and $O$ is the origin. The area of triangle $POS$ is
+- $\dfrac{12}{5}$
+- $\dfrac{14}{5}$
+- $\dfrac{24}{5}$
+- $\dfrac{48}{5}$
+= 3
+~ Find $a$ and $b$ first. $OS$ lies on the x-axis, so the height of the triangle is $|\alpha|$.
+> $ae=4$ gives $a=5$, and $b^2=25-16=9$.
+> $\alpha^2=9\left(1-\dfrac{9}{25}\right)=\dfrac{144}{25}$, so $|\alpha|=\dfrac{12}{5}$.
+> Area $=\dfrac12\times4\times\dfrac{12}{5}=\dfrac{24}{5}$.
+! $\dfrac{12}{5}$ is the height, not the area.
+@ m2604051-8|Circles
+$P$ moves on the circle $x^2+y^2-6x-8y+21=0$. Its greatest distance from the vertex of the parabola $x^2+6x+y+13=0$ is
+- $8$
+- $10$
+- $12$
+- $9$
+= 3
+~ The greatest distance from a fixed outside point to a circle is the distance to the centre plus the radius.
+> The circle has centre $(3,4)$ and radius $\sqrt{9+16-21}=2$.
+> The parabola is $(x+3)^2=-(y+4)$, with vertex $(-3,-4)$.
+> Distance between them $=\sqrt{36+64}=10$. The greatest distance is $10+2=12$.
+! 10 is the distance to the centre only.
+@ m2604051-9|Coordinate geometry
+Triangle $PQR$ is equilateral with $P(3,5)$, and $QR$ lies on $x+y=4$. If its orthocentre is $(\alpha,\beta)$, find $9(\alpha+\beta)$.
+- $16$
+- $27$
+- $36$
+- $48$
+= 4
+~ In an equilateral triangle the orthocentre is the centroid. It divides the altitude from $P$ in the ratio $2:1$.
+> The foot of the perpendicular from $(3,5)$ to $x+y=4$ is $(3-2,5-2)=(1,3)$.
+> The orthocentre is $\dfrac{P+2D}{3}=\left(\dfrac{3+2}{3},\dfrac{5+6}{3}\right)=\left(\dfrac53,\dfrac{11}{3}\right)$.
+> $9\left(\dfrac{16}{3}\right)=48$.
+! The centroid is nearer to the side than to the vertex. Swapping the ratio gives a wrong point.
+@ m2604051-10|Trigonometry
+Find the sum of all integers $p$ for which $3\sin^2x+12\cos x-3=p$ has at least one real solution.
+- $-54$
+- $-60$
+- $-75$
+- $-84$
+= 3
+~ Write the left side in terms of $c=\cos x$ and find its range on $[-1,1]$.
+> $3(1-c^2)+12c-3=12c-3c^2$.
+> Its derivative $12-6c$ is positive on $[-1,1]$, so the range is from $-15$ (at $c=-1$) to $9$ (at $c=1$).
+> The integers from $-15$ to $9$: those from $-9$ to $9$ cancel, leaving $-(10+11+12+13+14+15)=-75$.
+! The vertex of the quadratic is at $c=2$, outside $[-1,1]$. So 12 is never reached.
+@ m2604051-11|Three-dimensional geometry
+The square of the distance of $(5,6,7)$ from the line $\dfrac{x-2}{2}=\dfrac{y-5}{3}=\dfrac{z-2}{4}$ is
+- $3$
+- $5$
+- $6$
+- $8$
+= 3
+~ Use Pythagoras: take the square of the projection along the line away from the square of the full distance.
+> The vector from $(2,5,2)$ to the point is $(3,1,5)$, of squared length 35.
+> Its dot product with $(2,3,4)$ is $6+3+20=29$, and $|(2,3,4)|^2=29$.
+> The squared distance is $35-\dfrac{29^2}{29}=6$.
+! The square of the projection is $\dfrac{(\vec v\cdot\vec d)^2}{|\vec d|^2}$. Do not leave out the division.
+@ m2604051-12|Vectors
+Let $\vec a=\sqrt7\,\hat i+\hat j-\hat k$ and $\vec b=\hat j+2\hat k$. A vector $\vec r$ satisfies $\vec r\times\vec a+\vec a\times\vec b=\vec0$ and $\vec r\cdot\vec a=0$. Find $|3\vec r|^2$.
+- $44$
+- $54$
+- $86$
+- $132$
+= 1
+~ The first condition gives $(\vec r-\vec b)\times\vec a=\vec0$, so $\vec r=\vec b+\lambda\vec a$.
+> $|\vec a|^2=9$, $\vec a\cdot\vec b=1-2=-1$ and $|\vec b|^2=5$.
+> $\vec r\cdot\vec a=-1+9\lambda=0$ gives $\lambda=\dfrac19$.
+> $|\vec r|^2=|\vec b|^2-\dfrac{(\vec a\cdot\vec b)^2}{|\vec a|^2}=5-\dfrac19=\dfrac{44}{9}$.
+> $|3\vec r|^2=44$.
+! $\vec a\times\vec b=-\vec b\times\vec a$. A sign slip here gives $\vec r=-\vec b+\lambda\vec a$.
+@ m2604051-13|Three-dimensional geometry
+For $a\ne0$ the lines $\vec r=(\hat i+\hat j-\hat k)+\lambda(a\hat i-\hat j)$ and $\vec r=(4\hat i-\hat k)+\mu(2\hat i+a\hat k)$ meet. The square of the distance of their common point from the origin is
+- $5$
+- $10$
+- $17$
+- $26$
+= 3
+~ Equate the coordinates of general points on the two lines.
+> The y-coordinate: $1-\lambda=0$, so $\lambda=1$.
+> The z-coordinate: $-1=-1+a\mu$, so $\mu=0$, since $a\ne0$.
+> The common point is $(4,0,-1)$, and $a=3$.
+> The squared distance is $16+0+1=17$.
+! The condition $a\ne0$ is what makes $\mu=0$.
+@ m2604051-14|Area under curves
+The area of the region $\{(x,y):x>0,\ xy\le27,\ 1\le y\le x^2\}$ is
+- $78\ln3-\dfrac{52}{3}$
+- $54\ln3-\dfrac{52}{3}$
+- $54\ln3-\dfrac{26}{3}$
+- $54\ln3+\dfrac{26}{3}$
+= 2
+~ The upper boundary is $y=x^2$ at first and then $y=\dfrac{27}{x}$. Split where they meet.
+> $x^2=\dfrac{27}{x}$ gives $x=3$. The line $y=1$ meets the curves at $x=1$ and $x=27$.
+> $\displaystyle\int_1^3(x^2-1)\,dx=\dfrac{26}{3}-2=\dfrac{20}{3}$.
+> $\displaystyle\int_3^{27}\left(\dfrac{27}{x}-1\right)dx=27\ln9-24=54\ln3-24$.
+> The total is $54\ln3-\dfrac{52}{3}$.
+! Take away the strip below $y=1$ in both parts.
+@ m2604051-15|Limits and continuity
+Find the product of all values of $\alpha$ for which $\displaystyle\lim_{x\to0}\dfrac{1-\cos\alpha x\,\cos(\alpha+1)x\,\cos(\alpha+2)x}{\sin^2(\alpha+1)x}=2$.
+- $-2$
+- $1$
+- $-1$
+- $\dfrac54$
+= 3
+~ For small $x$, $1-\cos px\cos qx\cos rx\approx\dfrac{(p^2+q^2+r^2)x^2}{2}$.
+> Put $u=\alpha+1$. The limit is $\dfrac{(u-1)^2+u^2+(u+1)^2}{2u^2}=\dfrac{3u^2+2}{2u^2}$.
+> Setting it equal to 2 gives $u^2=2$, so $\alpha=-1\pm\sqrt2$.
+> The product is $(-1)^2-2=-1$.
+! Give the product of the values of $\alpha$, not of $u$, which would be $-2$.
+@ m2604051-16|Definite integration
+Find $\displaystyle\int_0^{\infty}\dfrac{\ln x}{x^2+4}\,dx$.
+- $\dfrac{\pi\ln2}{2}$
+- $\dfrac{\pi\ln2}{4}$
+- $1+\pi\ln2$
+- $2+\pi\ln2$
+= 2
+~ The substitution $x=\dfrac4t$ leaves the limits the same and changes $\ln x$ into $\ln4-\ln t$.
+> With $x=\dfrac4t$: $I=\displaystyle\int_0^\infty\dfrac{\ln4-\ln t}{t^2+4}\,dt$.
+> So $2I=\ln4\displaystyle\int_0^\infty\dfrac{dt}{t^2+4}=\ln4\cdot\dfrac{\pi}{4}$.
+> $I=\dfrac{\pi\ln4}{8}=\dfrac{\pi\ln2}{4}$.
+! $\displaystyle\int_0^\infty\dfrac{dt}{t^2+4}$ is $\dfrac12\cdot\dfrac{\pi}{2}=\dfrac{\pi}{4}$. Do not lose the $\dfrac12$.
+@ m2604051-17|Application of derivatives
+A differentiable function $f:\mathbb R\to\mathbb R$ satisfies $f\left(\dfrac{x+y}{3}\right)=\dfrac{f(x)+f(y)}{3}$ for all $x,y$, and $f'(0)=3$. The least value of $g(x)=3+e^xf(x)$ is
+- $3\left(\dfrac{e+1}{e}\right)$
+- $3\left(\dfrac{e-1}{e}\right)$
+- $3-e$
+- $3e$
+= 2
+~ The condition forces $f$ to be linear through the origin.
+> $x=y=0$ gives $f(0)=\dfrac23f(0)$, so $f(0)=0$.
+> $y=0$ gives $f\left(\tfrac x3\right)=\tfrac13f(x)$, so $f(x+y)=f(x)+f(y)$. With $f'(0)=3$, $f(x)=3x$.
+> $g(x)=3+3xe^x$ and $g'(x)=3e^x(1+x)$, which is zero at $x=-1$, a minimum.
+> $g(-1)=3-\dfrac3e=3\left(\dfrac{e-1}{e}\right)$.
+! A constant added to $3x$ does not satisfy the condition, since $f(0)$ must be 0.
+@ m2604051-18|Definite integration
+Find $\displaystyle\int_{\pi/6}^{\pi/3}\dfrac{4-\operatorname{cosec}^2x}{\cos^4x}\,dx$.
+- $\dfrac{11}{\sqrt3}$
+- $\dfrac{16}{\sqrt3}$
+- $\dfrac{32}{3\sqrt3}$
+- $\dfrac{64}{3\sqrt3}$
+= 3
+~ Put $t=\tan x$. Then $\sec^4x\,dx=(1+t^2)\,dt$ and $\operatorname{cosec}^2x=1+\dfrac{1}{t^2}$.
+> The integrand becomes $(1+t^2)\left(3-\dfrac{1}{t^2}\right)=3t^2+2-\dfrac{1}{t^2}$.
+> Its integral is $t^3+2t+\dfrac1t$, from $\dfrac{1}{\sqrt3}$ to $\sqrt3$.
+> Upper value: $3\sqrt3+2\sqrt3+\dfrac{1}{\sqrt3}=\dfrac{16}{\sqrt3}$. Lower value: $\dfrac{1}{3\sqrt3}+\dfrac{2}{\sqrt3}+\sqrt3=\dfrac{16}{3\sqrt3}$.
+> The difference is $\dfrac{32}{3\sqrt3}$.
+! $\dfrac{16}{\sqrt3}$ is only the value at the upper limit.
+@ m2604051-19|Permutations and combinations
+$A=\{1,2,3,4,5,6\}$. How many one-one functions $f:A\to A$ satisfy $f(1)\ge3$, $f(3)\le4$ and $f(2)+f(3)=5$?
+= 72
+~ List the choices for $(f(2),f(3))$, then count $f(1)$, then arrange the rest.
+> $(f(2),f(3))$ can be $(1,4),(4,1),(2,3),(3,2)$.
+> $f(1)$ is from $\{3,4,5,6\}$ with the used values left out. Each pair uses exactly one of 3 and 4, so there are 3 choices.
+> The other three elements can be mapped in $3!=6$ ways.
+> Total $=4\times3\times6=72$.
+! Check in each case how many values of $f(1)$ are blocked by $f(2)$ and $f(3)$.
+@ m2604051-20|Permutations and combinations
+A and B play a series of badminton games with no draws. The first to win 5 games wins the series. In how many ways (orders of game results) can A win the series?
+= 126
+~ A must win the last game. Before it, A has 4 wins and B has $k$ wins with $k\le4$.
+> For a given $k$ the earlier games can be arranged in ${}^{4+k}C_k$ ways.
+> Total $=1+5+15+35+70=126$.
+! The last game is fixed as A's win. Using ${}^{5+k}C_k$ counts series that would have ended earlier.
+@ m2604051-21|Binomial theorem
+In the expansion of $\left(\dfrac{1}{x^3}-x^4\right)^n$, the coefficients of $x^7$ and $x^{14}$ add to zero. Find $n$.
+= 21
+~ Consecutive terms differ by $x^7$, so these two terms are next to each other and have opposite signs.
+> The general term is ${}^{n}C_r(-1)^r\,x^{7r-3n}$.
+> $7r-3n=7$ for one and $7(r+1)-3n=14$ for the next.
+> The sum is zero when ${}^{n}C_r={}^{n}C_{r+1}$, so $n=2r+1$.
+> $7r-3(2r+1)=7$ gives $r=10$ and $n=21$.
+! The signs alternate, so the sum is zero when the two binomial coefficients are equal.
+@ m2604051-22|Inverse trigonometric functions
+If $\alpha=\dfrac{\pi}{4}+\displaystyle\sum_{p=1}^{11}\tan^{-1}\left(\dfrac{2^{p-1}}{1+2^{2p-1}}\right)$, find $\tan\alpha$.
+= 2048
+~ Write each term as a difference of two inverse tangents, so that the sum telescopes.
+> $2^{p-1}=2^p-2^{p-1}$ and $2^{2p-1}=2^p\cdot2^{p-1}$.
+> So each term is $\tan^{-1}2^p-\tan^{-1}2^{p-1}$.
+> The sum is $\tan^{-1}2^{11}-\tan^{-1}1=\tan^{-1}2048-\dfrac{\pi}{4}$.
+> $\alpha=\tan^{-1}2048$, so $\tan\alpha=2048$.
+! The last term has $p=11$, so the power is $2^{11}$, not $2^{10}$.
+@ p2604051-1|Mechanical properties of solids
+A rod of length $l$ and cross-section $A$ has Young's modulus $Y$. If its length is doubled and its area is halved, its Young's modulus
+- doubles
+- becomes four times
+- is halved
+- stays the same
+= 4
+~ Young's modulus belongs to the material, not to the shape of the rod.
+> $Y=\dfrac{\text{stress}}{\text{strain}}$ is fixed for a given material at a given temperature.
+> Changing $l$ and $A$ changes the force needed for a given extension, not $Y$.
+! $\dfrac{YA}{l}$, the stiffness of the rod, does change. Here it becomes one fourth.
+@ p2604051-2|Motion in a straight line
+A ball is dropped from 18 m above the ground. How high above the ground is it when the magnitudes of its velocity and acceleration are equal in SI units? ($g=10\ \mathrm{m/s^2}$)
+- $15$ m
+- $5$ m
+- $13$ m
+- $2$ m
+= 3
+~ The acceleration is always 10 in SI units, so find where the speed is 10 m/s.
+> $v=gt=10$ gives $t=1$ s.
+> Distance fallen $=\dfrac12\times10\times1^2=5$ m.
+> Height above the ground $=18-5=13$ m.
+! 5 m is the distance fallen, not the height.
+@ p2604051-3|Moving charges and magnetism
+A charged particle moves in a magnetic field $\vec B=(3\hat i+2\hat j)$ T only. At some instant its acceleration is $\vec a=\left(4\hat i-\dfrac x2\hat j\right)\ \mathrm{m/s^2}$. Find $x$.
+= 12
+~ The magnetic force is always perpendicular to $\vec B$, so $\vec a\cdot\vec B=0$.
+> $4\times3-\dfrac x2\times2=0$.
+> $12-x=0$, so $x=12$.
+! The charge, mass and velocity are not needed.
+@ p2604051-4|Units and dimensions
+$R$, $L$ and $C$ are resistance, inductance and capacitance. Which expression has the dimensions $[ML^2T^{-4}A^{-2}]$?
+- $\dfrac{R}{\sqrt{LC}}$
+- $\dfrac1R\sqrt{\dfrac LC}$
+- $R\sqrt{LC}$
+- $\sqrt{RLC}$
+= 1
+~ $\sqrt{LC}$ has the dimensions of time, and $\sqrt{L/C}$ those of resistance.
+> $[R]=[ML^2T^{-3}A^{-2}]$.
+> $\left[\dfrac{R}{\sqrt{LC}}\right]=[ML^2T^{-4}A^{-2}]$.
+! $\dfrac1R\sqrt{\dfrac LC}$ has no dimensions. It is the quality factor of a series circuit.
+@ p2604051-5|Wave optics
+In Young's experiment in air the fringe width is 2.4 mm. What will it be in mm if the whole set-up is placed in a medium of refractive index 1.2?
+- $4$
+- $2$
+- $8$
+- $6$
+= 2
+~ Fringe width $\beta=\dfrac{\lambda D}{d}$, and the wavelength in a medium is $\dfrac{\lambda}{\mu}$.
+> $\beta'=\dfrac{\beta}{\mu}=\dfrac{2.4}{1.2}=2$ mm.
+! The fringes come closer in a denser medium. Multiplying by $\mu$ is wrong.
+@ p2604051-6|Ray optics
+The speed of light in an equilateral prism is $2.12\times10^8$ m/s. Its angle of minimum deviation is ($c=3\times10^8$ m/s)
+- $45^\circ$
+- $60^\circ$
+- $30^\circ$
+- $53^\circ$
+= 3
+~ Find $\mu$ from the speed, then use $\mu=\dfrac{\sin\frac{A+\delta}{2}}{\sin\frac A2}$.
+> $\mu=\dfrac{3}{2.12}=1.415\approx\sqrt2$.
+> $\sin\dfrac{60^\circ+\delta}{2}=\sqrt2\sin30^\circ=\dfrac{1}{\sqrt2}$.
+> $\dfrac{60^\circ+\delta}{2}=45^\circ$, so $\delta=30^\circ$.
+! $45^\circ$ is the angle of incidence, not the deviation.
+@ p2604051-7|Waves and sound
+A travelling wave is $y=3\sin\left(100t+0.018x+\dfrac{\pi}{6}\right)$ in SI units. The least distance between two crests, in metre, is about
+- $349.06$
+- $625.75$
+- $475.56$
+- $175.75$
+= 1
+~ The distance between neighbouring crests is one wavelength, $\lambda=\dfrac{2\pi}{k}$.
+> $k=0.018$ rad/m.
+> $\lambda=\dfrac{6.2832}{0.018}=349.06$ m.
+! $\dfrac{\pi}{k}$ is the distance from a crest to the next trough.
+@ p2604051-8|Gravitation
+Point A is 16 km above the Earth's surface and point B is 16 km below it. Taking $R=6400$ km and uniform density, $\dfrac{g_A}{g_B}$ is, to first order in $\dfrac hR$,
+- $1$
+- $\dfrac{398}{399}$
+- $\dfrac{399}{398}$
+- $\dfrac12$
+= 2
+~ For small heights $g_A\approx g\left(1-\dfrac{2h}{R}\right)$. For depth $g_B=g\left(1-\dfrac dR\right)$.
+> $\dfrac hR=\dfrac{16}{6400}=\dfrac{1}{400}$.
+> $g_A=\dfrac{398}{400}g$ and $g_B=\dfrac{399}{400}g$.
+> $\dfrac{g_A}{g_B}=\dfrac{398}{399}$.
+! Going up reduces $g$ twice as fast as going down the same small distance.
+@ p2604051-9|Errors and measurement
+In a vernier caliper 1 MSD is 1 mm, and 10 vernier divisions equal 9 main scale divisions. With the jaws closed, the vernier zero is to the right of the main scale zero and the 7th vernier division coincides with a main scale division. The zero error is
+- $+0.3$ mm
+- $+0.7$ mm
+- $-0.3$ mm
+- $-0.07$ mm
+= 2
+~ When the vernier zero is to the right, the error is positive and equals the coinciding division times the least count.
+> Least count $=1-0.9=0.1$ mm.
+> Zero error $=+7\times0.1=+0.7$ mm.
+! The form $(10-7)\times0.1$ is for a vernier zero to the left of the main zero, where the error is negative.
+@ p2604051-10|Alternating current
+A series RC circuit on an AC source has peak current $I$ at angular frequency $\omega$. When the frequency is changed to $\dfrac\omega4$ with the same peak voltage, the peak current is $\dfrac I3$. Find $\dfrac{R}{X_C}$ at frequency $\omega$.
+- $\sqrt{\dfrac87}$
+- $\sqrt{\dfrac27}$
+- $\sqrt{\dfrac78}$
+- $\sqrt{\dfrac98}$
+= 3
+~ $X_C=\dfrac{1}{\omega C}$ becomes 4 times as large, and the impedance becomes 3 times as large.
+> $R^2+16X_C^2=9(R^2+X_C^2)$.
+> $7X_C^2=8R^2$, so $\dfrac{R}{X_C}=\sqrt{\dfrac78}$.
+! Square the factor 3 as well when squaring the impedances.
+@ p2604051-11|Thermodynamics
+Which of these statements are correct?
+(1) The zeroth law leads to the idea of temperature.
+(2) In an isothermal expansion of an ideal gas, $\Delta Q\ne\Delta W$.
+(3) The first law leads to the idea of internal energy.
+(4) The product of an intensive and an extensive property is extensive.
+(5) The ratio of an extensive property to the mass is extensive.
+- (1) and (4) only
+- (1), (3) and (4)
+- (3), (4) and (5)
+- (1), (2) and (3)
+= 2
+~ Extensive properties grow with the size of the system. Intensive ones do not.
+> (1) and (3) are standard results of the two laws.
+> (2) is wrong: for an ideal gas at constant temperature $\Delta U=0$, so $\Delta Q=\Delta W$.
+> (4) is right, for example $P\times V$ is an energy. (5) is wrong: dividing by mass gives a specific, intensive property.
+! Specific heat and specific volume are intensive, because they are per unit mass.
+@ p2604051-12|Dual nature of matter
+A particle of mass $m$ and positive charge $q$ has velocity $4v_0\hat i$ at $t=0$ in an electric field $-E_0\hat i$. With $\lambda_0=\dfrac{h}{4mv_0}$, its de Broglie wavelength at time $t$, before it stops, is
+- $\dfrac{h\lambda_0}{h+qE_0\lambda_0t}$
+- $\dfrac{h\lambda_0}{h-qE_0\lambda_0t}$
+- $\dfrac{h\lambda_0}{h+2qE_0\lambda_0t}$
+- $\dfrac{2h\lambda_0}{2h+qE_0\lambda_0t}$
+= 2
+~ The force is opposite to the velocity, so the momentum falls steadily and the wavelength grows.
+> $p=4mv_0-qE_0t=\dfrac{h}{\lambda_0}-qE_0t$.
+> $\lambda=\dfrac hp=\dfrac{h}{\frac{h}{\lambda_0}-qE_0t}=\dfrac{h\lambda_0}{h-qE_0\lambda_0t}$.
+! Check the sign: the particle slows down, so $\lambda$ must be greater than $\lambda_0$.
+@ p2604051-13|Electromagnetic waves
+The displacement current in a capacitor of 6 μF is 4 A. The rate of change of the voltage across it, in V/s, is about
+- $6.6\times10^5$
+- $5.2\times10^5$
+- $1.3\times10^6$
+- $2.4\times10^6$
+= 1
+~ The displacement current in a capacitor equals the charging current, $I=C\dfrac{dV}{dt}$.
+> $\dfrac{dV}{dt}=\dfrac{4}{6\times10^{-6}}=6.67\times10^5$ V/s.
+> The nearest choice is $6.6\times10^5$.
+! Divide by the capacitance. Multiplying gives $2.4\times10^{-5}$.
+@ p2604051-14|Mechanical properties of solids
+A cube of side 5 cm has modulus of rigidity $10^5\ \mathrm{N/m^2}$. Its bottom face is fixed and its top face is pulled sideways with 10 N. By how many mm does the top face move?
+= 2
+~ Shear modulus is shear stress divided by shear strain, and the strain is $\dfrac{x}{L}$.
+> Stress $=\dfrac{10}{(0.05)^2}=4000\ \mathrm{N/m^2}$.
+> Strain $=\dfrac{4000}{10^5}=0.04$.
+> $x=0.04\times50=2$ mm.
+! The area is that of the face along which the force acts, $L^2$.
+@ p2604051-15|Rotational motion
+A uniform rod has mass $m$ and length $l$. Its moment of inertia about an axis perpendicular to it, through a point $\dfrac l4$ from its centre, is
+- $\dfrac{7ml^2}{48}$
+- $\dfrac{3ml^2}{48}$
+- $\dfrac{4ml^2}{48}$
+- $\dfrac{ml^2}{48}$
+= 1
+~ Use the parallel axis theorem from the centre.
+> $I=\dfrac{ml^2}{12}+m\left(\dfrac l4\right)^2=\dfrac{4ml^2}{48}+\dfrac{3ml^2}{48}$.
+> $I=\dfrac{7ml^2}{48}$.
+! $\dfrac{4ml^2}{48}$ is the value about the centre alone.
+@ p2604051-16|Atoms and nuclei
+The electron in a hydrogen atom jumps from one orbit to another whose radius is one fourth as large. The two orbits are the smallest for which this is possible. Find the wavelength of the photon in angstrom, to the nearest integer. ($R=1.0976\times10^7\ \mathrm{m^{-1}}$)
+= 1215
+~ Orbit radius goes as $n^2$, so the quantum numbers are in the ratio $2:1$.
+> The smallest pair is $n=2\to n=1$.
+> $\dfrac1\lambda=R\left(1-\dfrac14\right)=\dfrac{3R}{4}$.
+> $\lambda=\dfrac{4}{3\times1.0976\times10^7}=1.2148\times10^{-7}$ m, which is 1215 Å.
+! Taking $n$ proportional to the radius gives $4\to1$, which is wrong.
+@ c2604051-1|Chemical kinetics
+$\mathrm{A(g)\to B(g)+C(g)}$ is first order. It starts with pure A at pressure $P_0$, and the total pressure at time $t$ is $P_t$, at constant volume. The rate constant is
+- $\dfrac1t\ln\dfrac{P_0}{P_0-P_t}$
+- $\dfrac1t\ln\dfrac{P_0}{2P_0-P_t}$
+- $\dfrac1t\ln\dfrac{2P_0}{P_0-P_t}$
+- $\dfrac1t\ln\dfrac{2P_0}{2P_0-P_t}$
+= 2
+~ Find the pressure of A that is left in terms of $P_0$ and $P_t$.
+> If $x$ of A has reacted, $P_t=(P_0-x)+x+x=P_0+x$.
+> So $x=P_t-P_0$ and $P_A=P_0-x=2P_0-P_t$.
+> $k=\dfrac1t\ln\dfrac{P_0}{2P_0-P_t}$.
+! $P_t$ is the total pressure, not the pressure of A.
+@ c2604051-2|Mole concept
+2.76 g of silver carbonate is strongly heated until no more change takes place. What mass of solid is left? ($\mathrm{Ag}=108$, $\mathrm{C}=12$, $\mathrm{O}=16$)
+- $2.16$ g
+- $4.32$ g
+- $2.32$ g
+- $1.08$ g
+= 1
+~ Silver carbonate breaks down all the way to silver: $\mathrm{2Ag_2CO_3\to4Ag+2CO_2+O_2}$.
+> Molar mass of $\mathrm{Ag_2CO_3}$ is 276 g/mol, so there is 0.01 mol.
+> This gives 0.02 mol of silver, $0.02\times108=2.16$ g.
+! Stopping at $\mathrm{Ag_2O}$ gives 2.32 g. Silver oxide also breaks down on heating.
+@ c2604051-3|Solutions
+An aqueous solution has 10% urea by mass. The mole fraction of water in it is (urea 60 g/mol)
+- $0.967$
+- $0.086$
+- $0.323$
+- $0.867$
+= 1
+~ Take 100 g of solution and change both masses to moles.
+> Urea: $\dfrac{10}{60}=0.167$ mol. Water: $\dfrac{90}{18}=5$ mol.
+> Mole fraction of water $=\dfrac{5}{5.167}=0.967$.
+! 100 g of solution has 90 g of water, not 100 g.
+@ c2604051-4|Equilibrium
+A sparingly soluble salt $\mathrm{M_3A_2}$ has solubility $x$ g/L and molar mass $y$ g/mol. For its saturated solution, $\dfrac{[\mathrm{A^{3-}}]}{K_{sp}}$ is
+- $\dfrac{1}{36}\cdot\dfrac{y^4}{x^4}$
+- $\dfrac{1}{54}\cdot\dfrac{y^4}{x^4}$
+- $\dfrac{1}{54}\cdot\dfrac{x^4}{y^4}$
+- $\dfrac{1}{36}\cdot\dfrac{x^3}{y^3}$
+= 2
+~ Write both quantities in terms of the molar solubility $s=\dfrac xy$.
+> $\mathrm{M_3A_2\to3M^{2+}+2A^{3-}}$, so $[\mathrm{A^{3-}}]=2s$.
+> $K_{sp}=(3s)^3(2s)^2=108s^5$.
+> The ratio is $\dfrac{2s}{108s^5}=\dfrac{1}{54s^4}=\dfrac{1}{54}\cdot\dfrac{y^4}{x^4}$.
+! Use the molar solubility, not the solubility in g/L.
+@ c2604051-5|Chemical kinetics
+A first-order reaction has a half-life of 6.93 min. The time for 99% completion, in min, is ($\ln2=0.693$)
+- $23.06$
+- $46.06$
+- $13.86$
+- $20.79$
+= 2
+~ Find $k$, then use $t=\dfrac{2.303}{k}\log\dfrac{100}{1}$.
+> $k=\dfrac{0.693}{6.93}=0.1\ \mathrm{min^{-1}}$.
+> $t=\dfrac{2.303\times2}{0.1}=46.06$ min.
+! About 23 min is the time for 90%. For 99% it is twice as long.
+@ c2604051-6|d- and f-block elements
+Which is not a property of interstitial compounds?
+- They have high melting points, higher than those of the pure metals
+- They keep metallic conductivity
+- They are ionic in nature and soft
+- They are chemically inert
+= 3
+~ Interstitial compounds form when small atoms such as H, C or N are trapped in the spaces of a metal lattice.
+> They are very hard, have high melting points, conduct like metals and are chemically inert.
+> They are neither typically ionic nor soft, so that statement is wrong.
+! The trapped atoms make layers of metal harder to slide, which is why the solid is hard.
+@ c2604051-7|Redox reactions
+Consider two statements.
+I: Both $\mathrm{Na_2Cr_2O_7}$ and $\mathrm{K_2Cr_2O_7}$ are used as primary standards in redox titrations.
+II: Phenolphthalein is a weak base that dissociates in acidic medium.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ A primary standard must be pure and must not take up water from air.
+> $\mathrm{Na_2Cr_2O_7}$ is hygroscopic, so only $\mathrm{K_2Cr_2O_7}$ is used. I is false.
+> Phenolphthalein is a weak acid. It ionises in basic medium to give the pink ion. II is false.
+! Methyl orange is the common indicator that is a weak base.
+@ c2604051-8|Atomic structure
+Which statements are correct?
+(A) The ground state configuration of Cr is $\mathrm{[Ar]\,3d^54s^1}$.
+(B) The $2p_x$ orbital is smaller than the $3p_y$ orbital.
+(C) Heisenberg's uncertainty principle applies only to electrons.
+(D) The energy of the $2s$ orbital is the same in H and in Li.
+- A and C
+- B and D
+- A and B
+- C and D
+= 3
+~ Check each statement on its own.
+> A is right: the half-filled $3d$ subshell gives extra stability.
+> B is right: size grows with the principal quantum number.
+> C is wrong: the principle holds for all matter, though it matters only for very small particles.
+> D is wrong: the nuclear charge of Li is greater, so its $2s$ energy is lower.
+! The uncertainty principle still holds for a cricket ball. The effect is just too small to notice.
+@ c2604051-9|Coordination compounds
+Consider two statements about crystal field theory for octahedral complexes.
+I: An electron in $e_g$ raises the energy by $0.6\Delta_o$ and an electron in $t_{2g}$ lowers it by $0.4\Delta_o$.
+II: The $d$ orbitals of a free transition metal ion have equal energy, and they split when ligands approach.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The splitting keeps the average energy of the five $d$ orbitals unchanged.
+> Two $e_g$ orbitals go up and three $t_{2g}$ orbitals go down: $2(0.6)-3(0.4)=0$. So I is true.
+> Without ligands the five orbitals are degenerate. The field of the ligands splits them, so II is true.
+! In a tetrahedral field the order is reversed: $e$ lies below $t_2$.
+@ c2604051-10|p-block elements
+Which statements about nitrogen are incorrect?
+(A) The $\mathrm{N-N}$ single bond is stronger than the $\mathrm{P-P}$ single bond.
+(B) In acidic solution, all its oxidation states from $+1$ to $+4$ tend to disproportionate.
+(C) Its greatest covalency is 4.
+(D) It can form $d\pi$–$p\pi$ bonds with itself and other elements.
+(E) It has the highest density in its group because of its small size.
+- A, B and D
+- A, D and E
+- B, C and E
+- A, C and E
+= 2
+~ Nitrogen is small and has no $d$ orbitals in its valence shell. Most of its special behaviour comes from this.
+> A is incorrect: lone pairs on the two small N atoms repel, so $\mathrm{N-N}$ is weaker than $\mathrm{P-P}$.
+> D is incorrect: it has no $d$ orbitals. It forms $p\pi$–$p\pi$ bonds.
+> E is incorrect: nitrogen is a gas, and density rises down the group.
+> B and C are correct.
+! It is the $\mathrm{N{\equiv}N}$ triple bond that is very strong, not the single bond.
+@ c2604051-11|Atomic structure
+For a multi-electron atom, compare the energies of these orbitals: (A) $n=3,\ l=0,\ m=0$; (B) $n=3,\ l=1,\ m=-1$; (C) $n=4,\ l=2,\ m=0$; (D) $n=3,\ l=2,\ m=1$.
+- A > B > C > D
+- A > B > D > C
+- C > B > D > A
+- C > D > B > A
+= 4
+~ Use the $(n+l)$ rule. A greater sum means a higher energy.
+> The values of $n+l$: A 3 ($3s$), B 4 ($3p$), C 6 ($4d$), D 5 ($3d$).
+> So the order is C > D > B > A.
+! The value of $m$ does not affect the energy when there is no outside field.
+@ c2604051-12|Periodic properties
+Consider two statements.
+I: Electronegativity falls in the order $\mathrm{F>O>N}$.
+II: The oxidation state of oxygen is $+2$ in $\mathrm{OF_2}$ and $-2$ in $\mathrm{Na_2O}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The more electronegative atom in a bond gets the negative oxidation state.
+> The Pauling values are F 4.0, O 3.5 and N 3.0. So I is true.
+> Fluorine is more electronegative than oxygen, so O is $+2$ in $\mathrm{OF_2}$. In $\mathrm{Na_2O}$ it is $-2$. So II is true.
+! Oxygen is not always $-2$. Fluorides and peroxides are exceptions.
+@ c2604051-13|Biomolecules
+Which statements about D-glucose are correct?
+(a) It has two anomeric forms.
+(b) These forms differ in configuration at C1.
+(c) The $\alpha$-form has a higher melting point than the $\beta$-form.
+(d) The specific rotations are $+19^\circ$ for the $\alpha$-form and $+112^\circ$ for the $\beta$-form.
+- b and c
+- a, b and d
+- a and b
+- a, b and c
+= 3
+~ Anomers are cyclic forms that differ only at the carbon that was the carbonyl carbon.
+> (a) and (b) are correct. In glucose that carbon is C1.
+> (c) is wrong: the melting points are about 419 K for $\alpha$ and 423 K for $\beta$.
+> (d) is wrong: the values are swapped. They are about $+112^\circ$ for $\alpha$ and $+19^\circ$ for $\beta$.
+! In fructose the anomeric carbon is C2, not C1.
+@ c2604051-14|Equilibrium
+For $\mathrm{A\rightleftharpoons B+C}$, $\log K_p$ is 3.5, 2.5 and 1.5 when $\dfrac1T$ is 0.04, 0.05 and 0.06 $\mathrm{K^{-1}}$. Find $\dfrac{\Delta H}{R}$ in kelvin, to the nearest integer.
+= 230
+~ The van 't Hoff equation is $\log K_p=-\dfrac{\Delta H}{2.303R}\cdot\dfrac1T+$ constant.
+> Slope of the line $=\dfrac{2.5-3.5}{0.05-0.04}=-100$ K.
+> $\dfrac{\Delta H}{2.303R}=100$, so $\dfrac{\Delta H}{R}=230.3$ K, or 230 to the nearest integer.
+! The data use $\log_{10}$, so the factor 2.303 is needed.
+@ c2604051-15|Chemical bonding
+In how many of these species does the central atom have $sp^3d$ hybridisation: $\mathrm{XeF_4}$, $\mathrm{ICl_4^-}$, $\mathrm{ICl_2^-}$, $\mathrm{XeF_5^-}$, $\mathrm{SF_4}$, $\mathrm{XeF_2}$, $\mathrm{ClF_3}$, $\mathrm{BrF_5}$, $\mathrm{NH_4^+}$?
+= 4
+~ $sp^3d$ means five electron pairs (bonds and lone pairs) around the central atom.
+> Five pairs: $\mathrm{ICl_2^-}$ (2 + 3), $\mathrm{SF_4}$ (4 + 1), $\mathrm{XeF_2}$ (2 + 3), $\mathrm{ClF_3}$ (3 + 2).
+> Six pairs: $\mathrm{XeF_4}$, $\mathrm{ICl_4^-}$, $\mathrm{BrF_5}$. Seven pairs: $\mathrm{XeF_5^-}$. Four pairs: $\mathrm{NH_4^+}$.
+> The count is 4.
+! Include the extra electron of a negative ion when counting lone pairs.
+@ c2604051-16|Organic analysis
+In a Carius estimation, 0.4 g of an organic compound gives 0.6 g of $\mathrm{BaSO_4}$. Find the percentage of sulphur, to the nearest integer. ($\mathrm{BaSO_4}=233$ g/mol, $\mathrm{S}=32$)
+= 21
+~ One mole of $\mathrm{BaSO_4}$ holds one mole of sulphur.
+> Mass of sulphur $=\dfrac{32}{233}\times0.6=0.0824$ g.
+> Percentage $=\dfrac{0.0824}{0.4}\times100=20.6\%$, or 21 to the nearest integer.
+! Round only at the end.
