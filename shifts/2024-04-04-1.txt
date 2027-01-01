@@ -1,0 +1,756 @@
+# JEE Main 2024 · 4 Apr, Shift 1
+@ p2404041-1|Errors and measurement
+The focal length $f$ of a convex lens is found from the object distance $u$ and the image distance $v$, measured with errors $\Delta u$ and $\Delta v$. Find the greatest error in $f$.
+- $2f\left[\dfrac{\Delta u}{u}+\dfrac{\Delta v}{v}\right]$
+- $\dfrac{\Delta u}{u}+\dfrac{\Delta v}{v}$
+- $f^2\left[\dfrac{\Delta u}{u^2}+\dfrac{\Delta v}{v^2}\right]$
+- $f\left[\dfrac{\Delta u}{u}+\dfrac{\Delta v}{v}\right]$
+= 3
+~ Differentiate the lens formula with sizes only: $\dfrac1f = \dfrac1v+\dfrac1u$.
+> $\dfrac{\Delta f}{f^2} = \dfrac{\Delta v}{v^2}+\dfrac{\Delta u}{u^2}$, with errors added in the worst case.
+> $\Delta f = f^2\left[\dfrac{\Delta u}{u^2}+\dfrac{\Delta v}{v^2}\right]$.
+! Treating $f$ as a product of powers of $u$ and $v$.
+@ p2404041-2|Units and dimensions
+In $y = 2a\sin\left(\dfrac{2\pi nt}{\lambda}\right)\cos\left(\dfrac{2\pi x}{\lambda}\right)$, $\lambda$ and $x$ are lengths and $t$ is time. Which statement is not correct?
+- $\dfrac n\lambda$ has dimensions $[T]$
+- $n$ has dimensions $[LT^{-1}]$
+- $x$ has dimensions $[L]$
+- $nt$ has dimensions $[L]$
+= 1
+~ The angle of a sine or cosine has no dimensions.
+> $\dfrac{nt}{\lambda}$ has no dimensions, so $nt$ is a length and $n$ is $[LT^{-1}]$.
+> Then $\dfrac n\lambda$ is $[T^{-1}]$, not $[T]$.
+! Reading $n$ as a frequency. Here it is a speed.
+@ p2404041-3|Motion in a straight line
+A body with constant acceleration covers $102.5$ m in the $n$th second and $115.0$ m in the $(n+2)$th second. Find its acceleration in $\mathrm{m/s^2}$.
+- $6.25$
+- $12.5$
+- $9$
+- $5$
+= 1
+~ The distance covered in each second grows by $a$ from one second to the next.
+> Over two seconds it grows by $2a = 115.0-102.5 = 12.5$.
+> $a = 6.25\ \mathrm{m/s^2}$.
+! Forgetting to halve. The seconds are two apart.
+@ p2404041-4|Motion in a plane
+A particle moves with $x = 2+4t$ and $y = 3t+8t^2$. Its motion is
+- uniformly accelerated along a parabola
+- uniform along a straight line
+- uniformly accelerated along a straight line
+- non-uniformly accelerated along a parabola
+= 1
+~ Differentiate twice for the acceleration, and remove $t$ for the path.
+> $a_x = 0$ and $a_y = 16$, which is constant.
+> $t = \dfrac{x-2}{4}$ makes $y$ a quadratic in $x$, so the path is a parabola.
+! Thinking that constant acceleration always means a straight path.
+@ p2404041-5|Work, energy and power
+A ball dropped from height $h$ bounces back to $\dfrac h2$. Find the percentage of its energy lost and its speed just before it hits the ground.
+- $50\%$, $\sqrt{2gh}$
+- $50\%$, $\sqrt{gh}$
+- $40\%$, $\sqrt{2gh}$
+- $50\%$, $\sqrt{\dfrac{gh}{2}}$
+= 1
+~ At the top of each path all the energy is $mgh$.
+> Energy goes from $mgh$ to $\dfrac{mgh}{2}$, so $50\%$ is lost.
+> Before impact: $\dfrac12mv^2 = mgh$, so $v = \sqrt{2gh}$.
+! Giving the speed just after the bounce, $\sqrt{gh}$.
+@ p2404041-6|Gravitation
+A uniform wire of length $L$ and mass $M$ is bent into a semicircle. Find the gravitational force on a mass $m$ at its centre.
+- $\dfrac{GmM\pi^2}{L^2}$
+- $\dfrac{GMm\pi}{2L^2}$
+- $0$
+- $\dfrac{2GmM\pi}{L^2}$
+= 4
+~ Add the parts of the pull along the line of symmetry. The other parts cancel.
+> $R = \dfrac L\pi$, and the mass per unit length is $\mu = \dfrac ML$.
+> $F = \displaystyle\int_0^\pi\dfrac{Gm\mu}{R}\sin\theta\,d\theta = \dfrac{2Gm\mu}{R}$.
+> $F = \dfrac{2GmM\pi}{L^2}$.
+! Taking the whole mass at distance $R$, which ignores the cancelling.
+@ p2404041-7|Thermal properties
+A platinum resistance thermometer reads $8\ \Omega$ at the ice point and $10\ \Omega$ at the steam point. Find its resistance in a bath at $400\ ^\circ$C.
+- $10\ \Omega$
+- $8\ \Omega$
+- $16\ \Omega$
+- $2\ \Omega$
+= 3
+~ The resistance changes evenly with temperature.
+> It rises by $2\ \Omega$ for each $100\ ^\circ$C.
+> At $400\ ^\circ$C the rise is $8\ \Omega$, so $R = 16\ \Omega$.
+! Giving the rise alone.
+@ p2404041-8|Thermal properties
+The temperature of a body rises by $40\ ^\circ$C. Find the rise on the Fahrenheit scale.
+- $68\ ^\circ$F
+- $75\ ^\circ$F
+- $72\ ^\circ$F
+- $70\ ^\circ$F
+= 3
+~ For a change in temperature, $\Delta F = \dfrac95\Delta C$.
+> $\Delta F = \dfrac95\times40 = 72\ ^\circ$F.
+! Adding $32$. It cancels when you take a difference.
+@ p2404041-9|Current electricity
+A battery shunted with $10\ \Omega$ balances at $500$ cm on a potentiometer wire, and with $1\ \Omega$ at $400$ cm. Find its internal resistance, roughly.
+- $0.2\ \Omega$
+- $0.3\ \Omega$
+- $0.4\ \Omega$
+- $0.1\ \Omega$
+= 2
+~ The balance length is proportional to the terminal voltage $\dfrac{ER}{R+r}$.
+> $\dfrac{500}{400} = \dfrac{10}{10+r}\times\dfrac{1+r}{1}$.
+> $50+5r = 40+40r$, so $r = \dfrac{10}{35} = 0.29\ \Omega$.
+> This is about $0.3\ \Omega$.
+! Taking $500$ cm as the length for the full emf, which gives $0.25\ \Omega$.
+@ p2404041-10|Moving charges and magnetism
+An electron is sent at constant velocity along the axis of a long solenoid that carries a current. What happens to it inside?
+- It goes on along the axis at constant velocity
+- It speeds up along the axis
+- It moves in a circle about the axis
+- It follows a helix because the force is at $45^\circ$ to the axis
+= 1
+~ The force is $q\vec v\times\vec B$, and the field inside the solenoid is along its axis.
+> $\vec v$ is parallel to $\vec B$, so the force is zero.
+> The electron keeps the same velocity.
+! Expecting a circle. That needs a velocity across the field.
+@ p2404041-11|Alternating current
+In an AC circuit the current is zero at the moment the voltage is greatest. To which of these may the source be connected? (A) a pure inductor (B) a pure capacitor (C) a pure resistor (D) an inductor and a capacitor together
+- A, B and C only
+- A and B only
+- B, C and D only
+- A, B and D only
+= 4
+~ The current must be $90^\circ$ out of step with the voltage.
+> This is so for a pure inductor, a pure capacitor, and the two together with no resistance.
+> With a resistor, current and voltage peak together.
+! Leaving out the combination. Without resistance its phase difference is still $90^\circ$.
+@ p2404041-12|Electromagnetic waves
+A wave has $\vec E = 40\cos\omega\left(t-\dfrac zc\right)\hat i$ N/C. Find its magnetic field in SI units.
+- $\hat k\,\dfrac{40}{c}\cos\omega\left(t-\dfrac zc\right)$
+- $\hat j\,40\cos\omega\left(t-\dfrac zc\right)$
+- $\hat i\,\dfrac{40}{c}\cos\omega\left(t-\dfrac zc\right)$
+- $\hat j\,\dfrac{40}{c}\cos\omega\left(t-\dfrac zc\right)$
+= 4
+~ $B_0 = \dfrac{E_0}{c}$, and $\vec E\times\vec B$ points the way the wave travels.
+> The wave travels along $+z$, and $\hat i\times\hat j = \hat k$, so $\vec B$ is along $\hat j$.
+> Its amplitude is $\dfrac{40}{c}$.
+! Forgetting to divide by $c$.
+@ p2404041-13|Ray optics
+Five identical thin convex lenses touch each other on one axis. Their combined power is $25$ D. Find the focal length of each.
+- $20$ cm
+- $50$ cm
+- $500$ cm
+- $25$ cm
+= 1
+~ Powers of thin lenses in contact add.
+> Each has $\dfrac{25}{5} = 5$ D.
+> $f = \dfrac15$ m $= 20$ cm.
+! Giving the focal length of the whole set, $4$ cm.
+@ p2404041-14|Atoms and nuclei
+A neutron splits $^{235}_{92}\mathrm{U}$. Which set of products balances?
+- $^{144}_{56}\mathrm{Ba}+{}^{89}_{36}\mathrm{Kr}+4\,{}^1_0n$
+- $^{144}_{56}\mathrm{Ba}+{}^{89}_{36}\mathrm{Kr}+3\,{}^1_0n$
+- $^{140}_{54}\mathrm{Xe}+{}^{94}_{38}\mathrm{Sr}+3\,{}^1_0n$
+- $^{153}_{51}\mathrm{Sb}+{}^{99}_{41}\mathrm{Nb}+3\,{}^1_0n$
+= 2
+~ The mass numbers must add to $236$ and the charges to $92$.
+> Ba and Kr with $3$ neutrons: $144+89+3 = 236$ and $56+36 = 92$. It balances.
+> With $4$ neutrons the sum is $237$. Xe and Sr with $3$ give $237$. Sb and Nb with $3$ give $255$.
+! Forgetting the neutron that comes in, and balancing to $235$.
+@ p2404041-15|Vectors
+Two forces, one three times as large as the other, have a resultant equal to the larger one. The angle between them is $\cos^{-1}\left(\dfrac1n\right)$. Find $|n|$.
+= 6
+~ $R^2 = F_1^2+F_2^2+2F_1F_2\cos\theta$.
+> With forces $F$ and $3F$: $9F^2 = F^2+9F^2+6F^2\cos\theta$.
+> $\cos\theta = -\dfrac16$, so $|n| = 6$.
+! Setting the resultant equal to the smaller force.
+@ p2404041-16|Rotational motion
+A solid sphere and a hollow thin cylinder start with the same speed and roll up an incline without slipping. Their greatest heights are in the ratio $n:10$. Find $n$.
+= 7
+~ All the kinetic energy turns into $mgh$, so $h = \dfrac{v^2}{2g}\left(1+\dfrac{k^2}{R^2}\right)$.
+> Sphere: $1+\dfrac25 = \dfrac75$. Hollow cylinder: $1+1 = 2$.
+> The ratio is $\dfrac{7/5}{2} = \dfrac{7}{10}$.
+! Using only the energy of forward motion, which gives equal heights.
+@ p2404041-17|Mechanical properties of solids
+A spring is $a$ long under a pull of $3$ N and $b$ long under $2$ N. What pull in newtons makes it $(3a-2b)$ long?
+= 5
+~ Length $=$ natural length $+\dfrac Fk$.
+> $a = l+\dfrac3k$ and $b = l+\dfrac2k$.
+> $3a-2b = l+\dfrac{9-4}{k} = l+\dfrac5k$.
+> The pull is $5$ N.
+! Using $F = k\times$ length. The force depends on the extension.
+@ p2404041-18|Mechanical properties of fluids
+A soap bubble of diameter $7$ cm is blown larger with $36960$ erg of work. The surface tension is $40$ dyne/cm. Find the new radius in cm. $\left(\pi = \dfrac{22}{7}\right)$
+= 7
+~ A bubble has two surfaces, so $W = 8\pi S(R^2-r^2)$.
+> $36960 = 8\times\dfrac{22}{7}\times40\,(R^2-3.5^2)$, so $R^2-12.25 = 36.75$.
+> $R^2 = 49$, so $R = 7$ cm.
+! Using $7$ cm as the first radius. It is the diameter.
+@ p2404041-19|Electrostatics
+An endless sheet with charge density $+\sigma$ lies in the $xy$-plane. An endless line charge $+\lambda$ is parallel to the $y$-axis at $z = 4$ m. In SI units $|\sigma| = 2|\lambda|$. At $(0,0,2)$ the fields of the sheet and the line are in the ratio $\pi\sqrt n:1$. Find $n$.
+= 16
+~ Sheet: $\dfrac{\sigma}{2\varepsilon_0}$. Line: $\dfrac{\lambda}{2\pi\varepsilon_0r}$ with $r = 2$ m.
+> Ratio $= \dfrac{\sigma}{2}\times\dfrac{2\pi r}{\lambda} = \dfrac{\pi r\sigma}{\lambda}$.
+> $= \pi\times2\times2 = 4\pi$.
+> $\sqrt n = 4$, so $n = 16$.
+! Using $r = 4$ m. The point is halfway between.
+@ p2404041-20|Alternating current
+A current is $i = 6+\sqrt{56}\sin\left(100\pi t+\dfrac\pi3\right)$ amperes. Find its rms value in amperes.
+= 8
+~ Add the mean squares of the steady part and the sine part.
+> Steady part: $36$. Sine part: $\dfrac{56}{2} = 28$.
+> $i_{rms} = \sqrt{64} = 8$ A.
+! Adding $6$ and $\sqrt{28}$ directly.
+@ p2404041-21|Wave optics
+Young's experiment uses light of $450$ nm and $650$ nm together. Find the smallest order of the $650$ nm bright fringe, apart from the centre, that falls on a bright fringe of $450$ nm.
+= 9
+~ Fringes fall together when $n_1\lambda_1 = n_2\lambda_2$.
+> $450n_1 = 650n_2$, so $9n_1 = 13n_2$.
+> The smallest whole numbers are $n_1 = 13$ and $n_2 = 9$.
+! Giving $13$, the order for $450$ nm.
+@ c2404041-1|Periodic properties
+Arrange in increasing order of first ionisation enthalpy: (A) O, (B) N, (C) Be, (D) F, (E) B.
+- $\mathrm{E < C < A < B < D}$
+- $\mathrm{C < E < A < B < D}$
+- $\mathrm{B < D < C < E < A}$
+- $\mathrm{A < B < D < C < E}$
+= 1
+~ The values rise across the period, with two exceptions: Be above B, and N above O.
+> Values in kJ/mol: B $801$, Be $899$, O $1314$, N $1402$, F $1681$.
+> So the order is $\mathrm{B < Be < O < N < F}$.
+! Mixing up the letters with the symbols. Letter (B) is nitrogen here.
+@ c2404041-2|Chemical bonding
+Which molecule has the largest dipole moment?
+- $\mathrm{NF_3}$
+- $\mathrm{CH_4}$
+- $\mathrm{PF_5}$
+- $\mathrm{NH_3}$
+= 4
+~ $\mathrm{CH_4}$ and $\mathrm{PF_5}$ are symmetrical, with zero dipole moment. Compare the other two.
+> In $\mathrm{NH_3}$ the bond dipoles and the lone pair dipole point the same way: $1.47$ D.
+> In $\mathrm{NF_3}$ they oppose each other: $0.24$ D.
+! Choosing $\mathrm{NF_3}$ because fluorine is more electronegative.
+@ c2404041-3|Chemical bonding
+In how many of $\mathrm{NO_3^-}$, $\mathrm{BCl_3}$, $\mathrm{ClO_2^-}$ and $\mathrm{ClO_3^-}$ is the central atom $sp^3$ hybridised?
+- $4$
+- $3$
+- $2$
+- $1$
+= 3
+~ Count $\sigma$ bonds plus lone pairs on the central atom. Four means $sp^3$.
+> $\mathrm{NO_3^-}$: $3+0$, $sp^2$. $\mathrm{BCl_3}$: $3+0$, $sp^2$.
+> $\mathrm{ClO_2^-}$: $2+2$, $sp^3$. $\mathrm{ClO_3^-}$: $3+1$, $sp^3$.
+> The count is $2$.
+! Leaving out the lone pairs on chlorine.
+@ c2404041-4|Organic analysis
+Which compound contains nitrogen but does not give Lassaigne's test for it?
+- Urea
+- Phenylhydrazine
+- Glycine
+- Hydrazine
+= 4
+~ The test needs sodium cyanide, so the compound must contain both carbon and nitrogen.
+> Hydrazine, $\mathrm{N_2H_4}$, has no carbon, so no cyanide can form.
+> The other three contain both elements.
+! Choosing phenylhydrazine from its name. It has a phenyl ring, so it has carbon.
+@ c2404041-5|Hydrocarbons
+Which statement about the electromeric effect is wrong?
+- It dominates when it and the inductive effect act in opposite directions
+- It is a temporary effect
+- Attack by $\mathrm{H^+}$ on a double bond shows the negative electromeric effect
+- It appears only when a reagent is present
+= 3
+~ The electromeric effect is the full shift of a $\pi$ pair to one atom when a reagent attacks.
+> When the pair moves to the atom that the reagent joins, it is the positive effect ($+E$).
+> $\mathrm{H^+}$ joins the carbon that receives the pair, so this is $+E$. That statement is wrong.
+> The other three are standard facts.
+! Linking a positive reagent to a negative effect.
+@ c2404041-6|Solutions
+$5.85$ g of NaCl is dissolved in water to make $500$ mL of solution. Find its molarity. (Na $= 23$, Cl $= 35.5$.)
+- $2$
+- $20$
+- $4$
+- $0.2$
+= 4
+~ Molarity is moles per litre of solution.
+> Moles $= \dfrac{5.85}{58.5} = 0.1$.
+> Molarity $= \dfrac{0.1}{0.5} = 0.2$ M.
+! Dividing by $500$ without changing mL to litres.
+@ c2404041-7|Electrochemistry
+What pressure of hydrogen in bar makes the potential of a hydrogen electrode zero in pure water at $25\ ^\circ$C?
+- $10^{-7}$
+- $0.5$
+- $1$
+- $10^{-14}$
+= 4
+~ For $\mathrm{2H^++2e^-\to H_2}$, $E = -\dfrac{0.059}{2}\log\dfrac{p}{[\mathrm{H^+}]^2}$.
+> $E = 0$ needs $p = [\mathrm{H^+}]^2$.
+> In pure water $[\mathrm{H^+}] = 10^{-7}$ M, so $p = 10^{-14}$ bar.
+! Forgetting to square $[\mathrm{H^+}]$.
+@ c2404041-8|Electrochemistry
+To which kind of electrode does the calomel electrode belong?
+- Oxidation-reduction
+- Metal ion-metal
+- Gas-ion
+- Metal-insoluble salt-anion
+= 4
+~ Look at what is in it: mercury, solid $\mathrm{Hg_2Cl_2}$ and chloride ions.
+> Mercury is the metal, $\mathrm{Hg_2Cl_2}$ is its insoluble salt, and $\mathrm{Cl^-}$ is the anion.
+> $\mathrm{Hg_2Cl_2+2e^-\to2Hg+2Cl^-}$.
+! Calling it metal ion-metal. There is a solid salt, not a solution of mercury ions.
+@ c2404041-9|Equilibrium
+Arrange $\mathrm{OH^-}$, $\mathrm{RO^-}$, $\mathrm{CH_3COO^-}$ and $\mathrm{Cl^-}$ in decreasing order of basic strength (R is an alkyl group).
+- $\mathrm{RO^- > OH^- > CH_3COO^- > Cl^-}$
+- $\mathrm{Cl^- > RO^- > OH^- > CH_3COO^-}$
+- $\mathrm{OH^- > RO^- > CH_3COO^- > Cl^-}$
+- $\mathrm{Cl^- > OH^- > RO^- > CH_3COO^-}$
+= 1
+~ The weaker the acid, the stronger its conjugate base.
+> Acid strength: $\mathrm{HCl > CH_3COOH > H_2O > ROH}$.
+> So the bases go $\mathrm{RO^- > OH^- > CH_3COO^- > Cl^-}$.
+! Placing $\mathrm{OH^-}$ above $\mathrm{RO^-}$. The alkyl group pushes electrons and raises basic strength.
+@ c2404041-10|d- and f-block elements
+Which element shows only one common oxidation state apart from zero?
+- Cobalt
+- Titanium
+- Nickel
+- Scandium
+= 4
+~ Scandium is $3d^14s^2$ and loses all three outer electrons together.
+> This leaves the argon core, so scandium shows only $+3$.
+> Ti, Co and Ni have more $d$ electrons and show several states.
+! Choosing nickel because $+2$ is its usual state. It also shows others, such as $+3$ and $+4$.
+@ c2404041-11|Coordination compounds
+How many of $\mathrm{[V(H_2O)_6]^{3+}}$, $\mathrm{[Cr(H_2O)_6]^{2+}}$, $\mathrm{[Fe(H_2O)_6]^{3+}}$, $\mathrm{[Ni(H_2O)_6]^{3+}}$ and $\mathrm{[Cu(H_2O)_6]^{2+}}$ have an even number of unpaired electrons?
+- $2$
+- $1$
+- $4$
+- $5$
+= 1
+~ An ion with an even number of $d$ electrons has an even number unpaired, and the same for odd.
+> $\mathrm{V^{3+}}$ is $d^2$ and $\mathrm{Cr^{2+}}$ is $d^4$: even.
+> $\mathrm{Fe^{3+}}$ is $d^5$, $\mathrm{Ni^{3+}}$ is $d^7$ and $\mathrm{Cu^{2+}}$ is $d^9$: odd.
+> The count is $2$.
+! Spending time on high or low spin. It does not change odd to even.
+@ c2404041-12|Coordination compounds
+Which set of ligands is in decreasing order of field strength?
+- $\mathrm{NCS^- > EDTA^{4-} > CN^- > CO}$
+- $\mathrm{CO > H_2O > F^- > S^{2-}}$
+- $\mathrm{S^{2-} > OH^- > EDTA^{4-} > CO}$
+- $\mathrm{OH^- > F^- > NH_3 > CN^-}$
+= 2
+~ In the spectrochemical series CO and $\mathrm{CN^-}$ are strongest, and halides and $\mathrm{S^{2-}}$ are weak.
+> The series runs $\mathrm{S^{2-} < F^- < OH^- < H_2O < NCS^- < EDTA^{4-} < NH_3 < CN^- < CO}$.
+> $\mathrm{CO > H_2O > F^- > S^{2-}}$ follows it. The others put CO or $\mathrm{CN^-}$ last.
+! Ranking by charge. Neutral CO is the strongest.
+@ c2404041-13|Aldehydes and ketones
+Statement I: the acidity of the $\alpha$-hydrogen of aldehydes and ketones is the cause of the aldol reaction. Statement II: benzaldehyde and ethanal do not give a cross-aldol product.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A base takes an $\alpha$-hydrogen to make an enolate, which attacks another carbonyl group.
+> Statement I is true.
+> Benzaldehyde has no $\alpha$-hydrogen, but it can be attacked by the enolate of ethanal. The product is cinnamaldehyde, so II is false.
+! Thinking both partners need an $\alpha$-hydrogen. One is enough.
+@ c2404041-14|Equilibrium
+In the group III test for cations, why is $\mathrm{NH_4Cl}$ added before $\mathrm{NH_4OH}$?
+- To raise the concentration of $\mathrm{Cl^-}$
+- To raise the concentration of $\mathrm{NH_4OH}$
+- To stop phosphate from interfering
+- To lower the concentration of $\mathrm{OH^-}$
+= 4
+~ $\mathrm{NH_4^+}$ is a common ion and holds back the ionisation of the weak base $\mathrm{NH_4OH}$.
+> Less $\mathrm{OH^-}$ is then present.
+> Only the hydroxides with very small $K_{sp}$, those of $\mathrm{Fe^{3+}}$, $\mathrm{Al^{3+}}$ and $\mathrm{Cr^{3+}}$, come down. Hydroxides of later groups stay dissolved.
+! Stopping at the rise in $\mathrm{NH_4^+}$. Its purpose is to lower $\mathrm{OH^-}$.
+@ c2404041-15|Atomic structure
+The de Broglie wavelength of the electron in the fourth Bohr orbit of hydrogen is $x\pi a_0$, where $a_0$ is the Bohr radius. Find $x$.
+= 8
+~ The orbit holds $n$ whole waves: $2\pi r = n\lambda$, with $r = n^2a_0$.
+> $r = 16a_0$.
+> $\lambda = \dfrac{2\pi\times16a_0}{4} = 8\pi a_0$.
+! Using $2\pi r$ itself as the wavelength.
+@ c2404041-16|Chemical bonding
+How many of $\mathrm{O_2}$, $\mathrm{O_2^-}$, NO, $\mathrm{CN^-}$ and $\mathrm{O_2^{2-}}$ have exactly one unpaired electron?
+= 2
+~ A species with an odd number of electrons must have an unpaired one.
+> $\mathrm{O_2^-}$ has $17$ electrons and NO has $15$: one unpaired electron each.
+> $\mathrm{O_2}$ has two unpaired electrons. $\mathrm{CN^-}$ and $\mathrm{O_2^{2-}}$ have none.
+> The count is $2$.
+! Counting $\mathrm{O_2}$. It has two, not one.
+@ c2404041-17|Chemical thermodynamics
+Find the heat given out, in kJ, when one mole of ethene gas adds hydrogen to form ethane. Bond enthalpies in kJ/mol: C–H $414$, C–C $347$, C=C $615$, H–H $435$.
+= 125
+~ $\Delta H =$ energy of bonds broken $-$ energy of bonds formed.
+> Broken: C=C and H–H, $615+435 = 1050$ kJ.
+> Formed: C–C and two C–H, $347+828 = 1175$ kJ.
+> $\Delta H = -125$ kJ, so $125$ kJ is given out.
+! Counting only one new C–H bond.
+@ c2404041-18|Redox reactions
+In acidic medium $2$ mL of $\mathrm{KMnO_4}$ solution reacts exactly with $20$ mL of $2$ M oxalic acid. Find the molarity of the $\mathrm{KMnO_4}$.
+= 8
+~ Electrons gained by permanganate ($5$ each) equal electrons lost by oxalic acid ($2$ each).
+> $M\times2\times5 = 2\times20\times2$.
+> $10M = 80$, so $M = 8$.
+! Using a $1:1$ ratio of moles.
+@ c2404041-19|Hydrocarbons
+How many structural isomers does the alkane $\mathrm{C_7H_{16}}$ have?
+= 9
+~ List them by the length of the longest chain.
+> Chain of $7$: $1$. Chain of $6$: 2-methyl and 3-methyl, $2$.
+> Chain of $5$: 2,2-, 2,3-, 2,4- and 3,3-dimethyl and 3-ethyl, $5$.
+> Chain of $4$: 2,2,3-trimethyl, $1$. The total is $9$.
+! Counting 2-ethylpentane. It is 3-methylhexane.
+@ c2404041-20|Solutions
+$2.5$ g of a non-volatile non-electrolyte in $100$ g of water raises the boiling point by $2\ ^\circ$C. Find the vapour pressure of the solution at $100\ ^\circ$C in mm Hg, to the nearest whole number. Take the moles of solute as very small beside those of water. ($K_b = 0.52$ K kg/mol, $1$ atm $= 760$ mm Hg.)
+= 707
+~ Get the moles of solute from the rise in boiling point, then use Raoult's law.
+> Molality $= \dfrac{2}{0.52} = 3.846$, so $100$ g of water holds $0.3846$ mol.
+> Moles of water $= \dfrac{100}{18} = 5.556$.
+> $\dfrac{\Delta p}{760} = \dfrac{0.3846}{5.556} = 0.0692$, so $\Delta p = 52.6$.
+> $p = 760-52.6\approx707$ mm Hg.
+! Giving the fall in pressure in place of the pressure.
+@ c2404041-21|d- and f-block elements
+$\mathrm{MnO_2}$ fused with KOH in oxygen gives a green compound A. In neutral or acidic solution A disproportionates to B and C, both containing manganese. Find the sum of the spin-only magnetic moments of B and C in BM, to the nearest whole number.
+= 4
+~ A is $\mathrm{K_2MnO_4}$, and manganate goes to permanganate and $\mathrm{MnO_2}$.
+> $\mathrm{3MnO_4^{2-}+4H^+\to2MnO_4^-+MnO_2+2H_2O}$.
+> $\mathrm{MnO_4^-}$: Mn(VII) is $d^0$, moment $0$.
+> $\mathrm{MnO_2}$: Mn(IV) is $d^3$, moment $\sqrt{15} = 3.87$.
+> The sum is about $4$.
+! Taking Mn(II) as a product. That needs a reducing agent.
+@ c2404041-22|Mole concept
+Ethylamine reacts with $\mathrm{NaNO_2}$ and HCl and then water, and the nitrogen given off fills $2.24$ L at STP. The mass of ethylamine is $x\times10^{-1}$ g. Find $x$. (Molar volume $22.4$ L.)
+= 45
+~ Each mole of a primary amine gives one mole of $\mathrm{N_2}$.
+> $\mathrm{C_2H_5NH_2+HNO_2\to C_2H_5OH+N_2+H_2O}$.
+> Moles of $\mathrm{N_2} = \dfrac{2.24}{22.4} = 0.1$.
+> Mass $= 0.1\times45 = 4.5$ g, so $x = 45$.
+! Halving the moles because $\mathrm{N_2}$ has two atoms. One of them comes from $\mathrm{HNO_2}$.
+@ m2404041-1|Quadratic equations
+$2$ and $6$ are the roots of $ax^2+bx+1 = 0$. Which equation has roots $\dfrac{1}{2a+b}$ and $\dfrac{1}{6a+b}$?
+- $2x^2+11x+12 = 0$
+- $x^2+8x+12 = 0$
+- $4x^2+14x+12 = 0$
+- $x^2+10x+16 = 0$
+= 2
+~ For a root $r$, $r(ar+b) = -1$, so $\dfrac{1}{ar+b} = -r$.
+> So the new roots are $-2$ and $-6$.
+> Their sum is $-8$ and their product is $12$: $x^2+8x+12 = 0$.
+! Working out $a$ and $b$ and slipping on a sign. The shortcut avoids it.
+@ m2404041-2|Complex numbers
+$\alpha$ and $\beta$ are the sum and product of all non-zero solutions of $\bar z^2+|z| = 0$. Find $4(\alpha^2+\beta^2)$.
+- $6$
+- $8$
+- $2$
+- $4$
+= 4
+~ Take the modulus of both sides first.
+> $|z|^2 = |z|$ gives $|z| = 1$.
+> Then $\bar z^2 = -1$, so $z = \pm i$.
+> $\alpha = 0$ and $\beta = (i)(-i) = 1$, so the value is $4$.
+! Taking the product $i\times(-i)$ as $-1$.
+@ m2404041-3|Permutations and combinations
+Triangle $ABC$ has $5$ points inside side $AB$, $6$ inside $BC$ and $7$ inside $CA$, with no corner counted. How many triangles have their corners among these $18$ points?
+- $776$
+- $796$
+- $751$
+- $771$
+= 3
+~ Choose any three points, then remove the choices that lie on one line.
+> ${}^{18}C_3 = 816$.
+> Three on one side: ${}^{5}C_3+{}^{6}C_3+{}^{7}C_3 = 10+20+35 = 65$.
+> $816-65 = 751$.
+! Counting only triangles with one corner on each side.
+@ m2404041-4|Sequences and series
+The first three terms of a G.P. are $2,p,q$ with $q\ne2$. They are also the $7$th, $8$th and $13$th terms of an A.P. The $5$th term of the G.P. is the $n$th term of the A.P. Find $n$.
+- $163$
+- $151$
+- $177$
+- $169$
+= 1
+~ Write $p$ and $q$ with the common difference $d$, then use $p^2 = 2q$.
+> $p = 2+d$ and $q = 2+6d$. $(2+d)^2 = 4+12d$ gives $d = 8$.
+> $p = 10$, so the ratio is $5$ and the $5$th term is $2\times5^4 = 1250$.
+> $2+8(n-7) = 1250$, so $n = 163$.
+! Starting the A.P. at $2$. Here $2$ is its $7$th term.
+@ m2404041-5|Binomial theorem
+Find the sum of the rational terms in the expansion of $\left(2^{1/5}+5^{1/3}\right)^{15}$.
+- $3133$
+- $931$
+- $6131$
+- $633$
+= 1
+~ The general term is ${}^{15}C_r\,2^{(15-r)/5}\,5^{r/3}$, and both powers must be whole.
+> $r$ must be a multiple of $5$ and of $3$, so $r = 0$ or $15$.
+> The terms are $2^3 = 8$ and $5^5 = 3125$.
+> The sum is $3133$.
+! Accepting $r = 5$ or $r = 3$, where only one power is whole.
+@ m2404041-6|Coordinate geometry
+Triangle $ABC$ has corners $A(-1,3)$, $B(-2,2)$ and $C(3,-1)$. Each side is moved $1$ unit inwards. Find the equation of the new side nearest to the origin.
+- $x+y+(2-\sqrt2) = 0$
+- $-x+y-(2-\sqrt2) = 0$
+- $x+y-(2-\sqrt2) = 0$
+- $x-y-(2+\sqrt2) = 0$
+= 3
+~ Move each line towards the inside of the triangle and compare distances from the origin.
+> $AC$: $x+y = 2$. Moving it inwards gives $x+y = 2-\sqrt2$, at distance $\sqrt2-1 = 0.41$.
+> $AB$: $y = x+4$ is $2.83$ away and becomes $1.83$.
+> $BC$: $3x+5y = 4$ is $0.69$ away on the far side and becomes $1.69$.
+> The nearest is $x+y-(2-\sqrt2) = 0$.
+! Subtracting $1$ from the constant. It must be $1\times\sqrt{1+1}$.
+@ m2404041-7|Circles
+A square is drawn in the circle $x^2+y^2-10x-6y+30 = 0$ with one side parallel to $y = x+3$. Its corners are $(x_i,y_i)$. Find $\displaystyle\sum(x_i^2+y_i^2)$.
+- $148$
+- $152$
+- $160$
+- $156$
+= 2
+~ The corners are in opposite pairs about the centre, so the cross terms cancel.
+> The centre is $(5,3)$ and $r^2 = 25+9-30 = 4$.
+> The sum is $4\left(5^2+3^2+r^2\right) = 4(34+4)$.
+> $= 152$.
+! Finding every corner first. The direction of the side does not matter for this sum.
+@ m2404041-8|Statistics
+The observations $-3,4,7,-6,\alpha,\beta$ have mean $2$ and variance $23$. Find the mean deviation about the mean.
+- $\dfrac{13}{3}$
+- $\dfrac{16}{3}$
+- $\dfrac{11}{3}$
+- $\dfrac{14}{3}$
+= 1
+~ Find the two missing numbers from the sum and the sum of squares.
+> $\alpha+\beta = 12-2 = 10$.
+> $\alpha^2+\beta^2 = 6(23+4)-110 = 52$, so the numbers are $4$ and $6$.
+> Distances from $2$: $5,2,5,8,2,4$, with sum $26$.
+> The mean deviation is $\dfrac{26}{6} = \dfrac{13}{3}$.
+! Keeping the signs of the deviations, which gives zero.
+@ m2404041-9|Matrices and determinants
+For $\alpha>0$, $A = \begin{bmatrix}1&2&\alpha\\1&0&1\\0&1&2\end{bmatrix}$ and $\det\left(\mathrm{adj}(2A-A^T)\,\mathrm{adj}(A-2A^T)\right) = 2^8$. Find $(\det A)^2$.
+- $36$
+- $16$
+- $1$
+- $49$
+= 2
+~ $|\mathrm{adj}X| = |X|^2$ for a $3\times3$ matrix, and $A-2A^T = -(2A-A^T)^T$.
+> So the value is $|2A-A^T|^4 = 2^8$, and $|2A-A^T| = \pm4$.
+> $2A-A^T = \begin{bmatrix}1&3&2\alpha\\0&0&1\\-\alpha&1&2\end{bmatrix}$ has determinant $-1-3\alpha$.
+> $\alpha>0$ gives $\alpha = 1$. Then $|A| = -1-4+1 = -4$, and its square is $16$.
+! Treating the two matrices as unrelated, which doubles the work.
+@ m2404041-10|Matrices and determinants
+For $\alpha\in\left(0,\dfrac\pi2\right)$ the equations $x+\sqrt2\sin\alpha\,y+\sqrt2\cos\alpha\,z = 0$, $x+\cos\alpha\,y+\sin\alpha\,z = 0$ and $x+\sin\alpha\,y-\cos\alpha\,z = 0$ have a non-zero solution. Find $\alpha$.
+- $\dfrac{11\pi}{24}$
+- $\dfrac{5\pi}{24}$
+- $\dfrac{7\pi}{24}$
+- $\dfrac{3\pi}{4}$
+= 2
+~ A non-zero solution exists when the determinant of the coefficients is zero.
+> Expanding: $-1+\sqrt2(\sin2\alpha-\cos2\alpha) = 0$.
+> So $\sqrt2\sin\left(2\alpha-\dfrac\pi4\right) = \dfrac{1}{\sqrt2}$ and $\sin\left(2\alpha-\dfrac\pi4\right) = \dfrac12$.
+> $2\alpha = \dfrac\pi4+\dfrac\pi6 = \dfrac{5\pi}{12}$, so $\alpha = \dfrac{5\pi}{24}$.
+! Keeping the second angle $\dfrac{5\pi}{6}$, which puts $\alpha$ beyond $\dfrac\pi2$.
+@ m2404041-11|Functions
+The domain of $\sin^{-1}\left(\dfrac{3x-22}{2x-19}\right)+\ln\left(\dfrac{3x^2-8x+5}{x^2-3x-10}\right)$ is $(\alpha,\beta]$. Find $3\alpha+10\beta$.
+- $100$
+- $95$
+- $97$
+- $98$
+= 3
+~ Find the $x$ allowed by each part, then take what is common.
+> $\sin^{-1}$: $(3x-22)^2\le(2x-19)^2$, so $(x-3)(5x-41)\le0$ and $3\le x\le8.2$.
+> $\ln$: $\dfrac{(3x-5)(x-1)}{(x-5)(x+2)}>0$, so $x<-2$, $1<x<\dfrac53$ or $x>5$.
+> Common part: $(5,8.2]$, and $3(5)+10(8.2) = 97$.
+! Multiplying by $2x-19$ without watching its sign.
+@ m2404041-12|Application of derivatives
+The sum of the greatest and least values of $f(x) = \dfrac{2x^2-3x+8}{2x^2+3x+8}$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+- $195$
+- $201$
+- $217$
+- $182$
+= 2
+~ Divide the top and bottom by $x$ and use $t = 2x+\dfrac8x$.
+> $f = \dfrac{t-3}{t+3}$ with $t\ge8$ or $t\le-8$.
+> $t = 8$ gives the least value, $\dfrac{5}{11}$. $t = -8$ gives the greatest, $\dfrac{11}{5}$.
+> The sum is $\dfrac{25+121}{55} = \dfrac{146}{55}$, so $m+n = 201$.
+! Forgetting negative $x$, which gives the greatest value.
+@ m2404041-13|Limits and continuity
+$f(x) = \dfrac{1-\cos2x}{x^2}$ for $x<0$, $f(0) = \alpha$ and $f(x) = \dfrac{\beta\sqrt{1-\cos x}}{x}$ for $x>0$. If $f$ is continuous at $0$, find $\alpha^2+\beta^2$.
+- $3$
+- $12$
+- $48$
+- $6$
+= 2
+~ Both one-sided limits must equal $\alpha$.
+> Left: $\dfrac{2\sin^2x}{x^2}\to2$, so $\alpha = 2$.
+> Right: $\sqrt{1-\cos x}\approx\dfrac{x}{\sqrt2}$, so $\dfrac{\beta}{\sqrt2} = 2$ and $\beta = 2\sqrt2$.
+> $\alpha^2+\beta^2 = 4+8 = 12$.
+! Dropping the $\sqrt2$ in the right-hand limit.
+@ m2404041-14|Differentiation
+$f(x) = x^5+2e^{x/4}$ and $g(f(x)) = x$ for all real $x$. Find $8g'(2)$.
+- $2$
+- $8$
+- $4$
+- $16$
+= 4
+~ $g'(f(x))\,f'(x) = 1$, so find $x$ with $f(x) = 2$.
+> $f(0) = 2$, so $x = 0$.
+> $f'(x) = 5x^4+\dfrac12e^{x/4}$, and $f'(0) = \dfrac12$.
+> $g'(2) = 2$ and $8g'(2) = 16$.
+! Putting $x = 2$ in $f'(x)$.
+@ m2404041-15|Definite integration
+$f(x) = -2$ on $[-2,0]$ and $f(x) = x-2$ on $(0,2]$. Let $h(x) = f(|x|)+|f(x)|$. Find $\displaystyle\int_{-2}^2h(x)\,dx$.
+- $1$
+- $6$
+- $4$
+- $2$
+= 4
+~ Write $h$ separately for negative and positive $x$.
+> For $x>0$: $f(|x|) = x-2$ and $|f(x)| = 2-x$, so $h = 0$.
+> For $x<0$: $f(|x|) = -x-2$ and $|f(x)| = 2$, so $h = -x$.
+> $\displaystyle\int_{-2}^0(-x)\,dx = 2$.
+! Using $f(x) = -2$ for $f(|x|)$ when $x<0$. There $|x|$ is positive.
+@ m2404041-16|Area under curves
+The curves $y = 1+3x-2x^2$ and $y = \dfrac1x$ meet at $\left(\dfrac12,2\right)$ and again in the first quadrant. The area between them there is $\dfrac{1}{24}(l\sqrt5+m)-n\ln(1+\sqrt5)$ with natural numbers $l,m,n$. Find $l+m+n$.
+- $29$
+- $31$
+- $30$
+- $32$
+= 3
+~ Use the known root to find the other meeting point.
+> $2x^3-3x^2-x+1 = (2x-1)(x^2-x-1) = 0$, so the other point is $\phi = \dfrac{1+\sqrt5}{2}$.
+> Area $= \left[x+\dfrac{3x^2}{2}-\dfrac{2x^3}{3}-\ln x\right]_{1/2}^{\phi}$.
+> With $\phi^2 = \phi+1$ and $\phi^3 = 2\phi+1$ this is $\dfrac{7\phi}{6}+\dfrac56-\dfrac{19}{24}-\ln(2\phi)$.
+> $= \dfrac{14\sqrt5+15}{24}-\ln(1+\sqrt5)$, so the sum is $14+15+1 = 30$.
+! Forgetting the lower limit in the logarithm, which turns $\ln\phi$ into $\ln2\phi$.
+@ m2404041-17|Differential equations
+$(x^4+2x^3+3x^2+2x+2)\,dy-(2x^2+2x+3)\,dx = 0$ and $y(-1) = -\dfrac\pi4$. Find $y(0)$.
+- $\dfrac\pi2$
+- $-\dfrac\pi2$
+- $0$
+- $\dfrac\pi4$
+= 4
+~ The quartic factors as $(x^2+1)(x^2+2x+2)$, and the top is the sum of the two factors.
+> $\dfrac{dy}{dx} = \dfrac{1}{x^2+2x+2}+\dfrac{1}{x^2+1}$.
+> $y = \tan^{-1}(x+1)+\tan^{-1}x+C$.
+> $y(-1) = -\dfrac\pi4+C$, so $C = 0$.
+> $y(0) = \dfrac\pi4$.
+! Missing the factors and trying long partial fractions.
+@ m2404041-18|Vectors
+A unit vector $\vec C$ makes $60^\circ$ with $2\hat i+2\hat j-\hat k$ and $45^\circ$ with $\hat i-\hat k$. Which of these can $\vec C+\left(-\dfrac12\hat i+\dfrac{1}{3\sqrt2}\hat j-\dfrac{\sqrt2}{3}\hat k\right)$ be?
+- $\dfrac{\sqrt2}{3}\hat i-\dfrac12\hat k$
+- $\dfrac{\sqrt2}{3}\hat i+\dfrac12\hat k$
+- $\dfrac{\sqrt2}{3}\hat i+\dfrac{1}{3\sqrt2}\hat j-\dfrac12\hat k$
+- $-\dfrac{\sqrt2}{3}\hat i+\dfrac{\sqrt2}{3}\hat j+\dfrac12\hat k$
+= 1
+~ Let $\vec C = (x,y,z)$ and write the two angles and the unit length as equations.
+> $2x+2y-z = \dfrac32$ and $x-z = 1$, so $z = x-1$ and $y = -\dfrac12\left(x-\dfrac12\right)$.
+> $x^2+y^2+z^2 = 1$ gives $\dfrac94\left(x-\dfrac12\right)^2 = \dfrac12$, so $x = \dfrac12\pm\dfrac{\sqrt2}{3}$.
+> With the plus sign, $\vec C = \left(\dfrac12+\dfrac{\sqrt2}{3},\ -\dfrac{1}{3\sqrt2},\ -\dfrac12+\dfrac{\sqrt2}{3}\right)$.
+> Adding the given vector leaves $\dfrac{\sqrt2}{3}\hat i-\dfrac12\hat k$.
+! Forgetting to divide by the lengths $3$ and $\sqrt2$ in the angle conditions.
+@ m2404041-19|Three-dimensional geometry
+On the line through $P(1,-2,3)$ and $Q(5,-4,7)$, $(\alpha,\beta,\gamma)$ is the point at distance $9$ from $P$ that is farther from the origin. Find $\alpha^2+\beta^2+\gamma^2$.
+- $165$
+- $160$
+- $155$
+- $150$
+= 3
+~ Move $9$ units each way from $P$ along the unit vector of $PQ$.
+> $\vec{PQ} = (4,-2,4)$ has length $6$, so $9$ units is $\pm(6,-3,6)$.
+> The points are $(7,-5,9)$ and $(-5,1,-3)$.
+> Their squared distances from the origin are $155$ and $35$, so the answer is $155$.
+! Measuring $9$ units from $Q$.
+@ m2404041-20|Probability
+Urn A has $7$ red and $5$ black balls, B has $5$ red and $7$ black, and C has $6$ of each. An urn is chosen at random and a black ball is drawn. Find the probability that it was urn A.
+- $\dfrac{5}{18}$
+- $\dfrac{5}{16}$
+- $\dfrac{4}{17}$
+- $\dfrac{7}{18}$
+= 1
+~ All the urns have $12$ balls and the same chance, so compare the numbers of black balls.
+> The black balls are $5$, $7$ and $6$, in all $18$.
+> The probability is $\dfrac{5}{18}$.
+! Using the red balls of urn A.
+@ m2404041-21|Sequences and series
+$a = 1+\displaystyle\sum_{n=2}^{\infty}\dfrac{{}^{n}C_2}{(n+1)!}$ and $b = \displaystyle\sum_{n=0}^{\infty}\dfrac{{}^{n}C_0+{}^{n}C_1+\cdots+{}^{n}C_n}{n!}$. Find $\dfrac{2b}{a^2}$.
+= 8
+~ Turn each sum into series for powers of $e$.
+> $b = \displaystyle\sum\dfrac{2^n}{n!} = e^2$.
+> With $m = n+1$, $\dfrac{{}^{n}C_2}{(n+1)!} = \dfrac{m^2-3m+2}{2\,m!}$. Summed from $m = 0$ this is $\dfrac{2e-3e+2e}{2} = \dfrac e2$.
+> The $m = 0$ term is $1$, and $m = 1,2$ give $0$, so the sum from $m = 3$ is $\dfrac e2-1$ and $a = \dfrac e2$.
+> $\dfrac{2b}{a^2} = \dfrac{2e^2}{e^2/4} = 8$.
+! Forgetting to take away the $m = 0$ term.
+@ m2404041-22|Conic sections
+A focal chord of $y^2 = 12x$ has length $15$, and its distance from the origin is $p$. Find $10p^2$.
+= 72
+~ A focal chord at angle $\theta$ to the axis has length $\dfrac{4a}{\sin^2\theta}$.
+> $a = 3$, so $\sin^2\theta = \dfrac{12}{15} = \dfrac45$.
+> The focus is $(3,0)$, so $p = 3\sin\theta$.
+> $10p^2 = 10\times9\times\dfrac45 = 72$.
+! Using $\cos\theta$ for the distance from the origin.
+@ m2404041-23|Matrices and determinants
+$A$ is a $2\times2$ matrix, not a multiple of $I$, with $|A| = 2$ and trace $-3$, and $A^2+xA+yI = O$. A hyperbola has transverse axis $2x$ and conjugate axis $2y$, eccentricity $e$ and latus rectum $l$. Find $81(e^4+l^2)$.
+= 745
+~ Every $2\times2$ matrix satisfies $A^2-(\text{trace})A+|A|I = O$.
+> So $x = 3$ and $y = 2$.
+> $e^2 = 1+\dfrac49 = \dfrac{13}{9}$ and $l = \dfrac{2\times4}{3} = \dfrac83$.
+> $81\left(\dfrac{169}{81}+\dfrac{64}{9}\right) = 169+576 = 745$.
+! Using $1-\dfrac49$ for $e^2$, which belongs to an ellipse.
+@ m2404041-24|Limits and continuity
+$\displaystyle\lim_{x\to1}\dfrac{(5x+1)^{1/3}-(x+5)^{1/3}}{(2x+3)^{1/2}-(x+4)^{1/2}} = \dfrac{m\sqrt5}{n(2n)^{2/3}}$ with $\gcd(m,n) = 1$. Find $8m+12n$.
+= 100
+~ The form is $\dfrac00$, so differentiate the top and bottom at $x = 1$.
+> Top: $\dfrac13\cdot6^{-2/3}(5-1) = \dfrac{4}{3\cdot6^{2/3}}$.
+> Bottom: $\dfrac{1}{2\sqrt5}(2-1) = \dfrac{1}{2\sqrt5}$.
+> The limit is $\dfrac{8\sqrt5}{3\cdot6^{2/3}}$, so $m = 8$, $n = 3$ and $8m+12n = 100$.
+! Forgetting the inner derivatives $5$ and $2$.
+@ m2404041-25|Sets and relations
+Of $220$ students, $125$ to $130$ study Mathematics, $85$ to $95$ Physics and $75$ to $90$ Chemistry. $30$ study Physics and Chemistry, $50$ Chemistry and Mathematics, $40$ Mathematics and Physics, and $10$ none of these. Let $m$ and $n$ be the least and greatest possible numbers who study all three. Find $m+n$.
+= 45
+~ Use the formula for the union of three sets, then check the limits set by the overlaps.
+> $210 = M+P+C-120+x$, so $x = 330-(M+P+C)$.
+> The largest total is $130+95+90 = 315$, so the least $x$ is $15$.
+> The smallest total, $285$, would give $45$, but $x$ cannot pass $30$, the number in Physics and Chemistry.
+> $x = 30$ is possible with a total of $300$, so $m+n = 15+30 = 45$.
+! Giving $45$ as the greatest value and missing the overlap limit.
+@ m2404041-26|Matrices and determinants
+$A$ is a $3\times3$ matrix with real entries, none negative, and $A\begin{bmatrix}1\\1\\1\end{bmatrix} = 3\begin{bmatrix}1\\1\\1\end{bmatrix}$. Find the greatest value of $\det A$.
+= 27
+~ The condition says that each row adds to $3$.
+> The determinant is the volume of the box made by the rows, so it is at most the product of their lengths.
+> A row of non-negative numbers with sum $3$ has length at most $3$, so $\det A\le27$.
+> $A = 3I$ reaches $27$.
+! Spreading the $3$ evenly along each row, which makes the determinant $0$.
+@ m2404041-27|Definite integration
+$\displaystyle\int_0^{\pi/4}\dfrac{\sin^2x}{1+\sin x\cos x}\,dx = \dfrac1a\ln\left(\dfrac a3\right)+\dfrac{\pi}{b\sqrt3}$ with natural numbers $a$, $b$. Find $a+b$.
+= 8
+~ Put $t = \tan x$ and split into partial fractions.
+> The integral is $\displaystyle\int_0^1\dfrac{t^2}{(1+t^2)(1+t+t^2)}\,dt = \int_0^1\left(\dfrac{t}{1+t^2}-\dfrac{t}{1+t+t^2}\right)dt$.
+> First part: $\dfrac12\ln2$. Second part: $\dfrac12\ln3-\dfrac{1}{\sqrt3}\left(\dfrac\pi3-\dfrac\pi6\right)$.
+> The value is $\dfrac12\ln\dfrac23+\dfrac{\pi}{6\sqrt3}$, so $a = 2$ and $b = 6$.
+> $a+b = 8$.
+! Losing the second $1+t^2$ that comes from $dx = \dfrac{dt}{1+t^2}$.
+@ m2404041-28|Differential equations
+$\dfrac{dy}{dx}-y = 1+4\sin x$ and $y(\pi) = 1$. Find $y\!\left(\dfrac\pi2\right)+10$.
+= 7
+~ It is linear with integrating factor $e^{-x}$.
+> The solution is $y = -1-2(\sin x+\cos x)+Ce^x$.
+> $y(\pi) = -1+2+Ce^{\pi} = 1$, so $C = 0$.
+> $y\!\left(\dfrac\pi2\right) = -1-2 = -3$, and $-3+10 = 7$.
+! Using $e^{x}$ as the integrating factor.
+@ m2404041-29|Vectors
+Triangle $ABC$ has area $15\sqrt2$, $\vec{AB} = \hat i+2\hat j-7\hat k$ and $\vec{AC} = 6\hat i+d\hat j-2\hat k$ with $d>0$. Find the square of the length of its longest side.
+= 54
+~ The area is half the size of $\vec{AB}\times\vec{AC}$.
+> $\vec{AB}\times\vec{AC} = (7d-4,\ -40,\ d-12)$, and its squared length is $(30\sqrt2)^2 = 1800$.
+> $5d^2-8d-4 = 0$, so $d = 2$.
+> $AB^2 = 54$, $AC^2 = 44$, and $\vec{BC} = (5,0,5)$ gives $BC^2 = 50$.
+> The longest is $AB$, with $54$.
+! Forgetting the factor $\dfrac12$ in the area.
+@ m2404041-30|Three-dimensional geometry
+The lines $\dfrac{x+2}{2} = \dfrac{y+3}{3} = \dfrac{z-5}{4}$ and $\dfrac{x-3}{1} = \dfrac{y-2}{-3} = \dfrac{z+4}{2}$ are $\dfrac{38k}{3\sqrt5}$ apart. With $[\,\cdot\,]$ the greatest integer function, $\displaystyle\int_0^k[x^2]\,dx = \alpha-\sqrt\alpha$. Find $6\alpha^3$.
+= 48
+~ Use the formula for the shortest distance between skew lines, then split the integral where $x^2$ is whole.
+> $(2,3,4)\times(1,-3,2) = (18,0,-9)$, of length $9\sqrt5$. With $(5,5,-9)$ the dot product is $171$.
+> Distance $= \dfrac{171}{9\sqrt5} = \dfrac{19}{\sqrt5}$, so $k = \dfrac32$.
+> $[x^2] = 1$ on $[1,\sqrt2)$ and $2$ on $\left[\sqrt2,\dfrac32\right]$, so the integral is $(\sqrt2-1)+(3-2\sqrt2) = 2-\sqrt2$.
+> $\alpha = 2$, so $6\alpha^3 = 48$.
+! Integrating $x^2$ itself and ignoring the brackets.
