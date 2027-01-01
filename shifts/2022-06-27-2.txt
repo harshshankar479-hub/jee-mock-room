@@ -1,0 +1,720 @@
+# JEE Main 2022 · 27 Jun, Shift 2
+@ m2206272-1|Complex numbers
+How many points $z$ satisfy both $|z-(4+3i)|=2$ and $|z|+|z-4|=6$?
+- $0$
+- $1$
+- $2$
+- $3$
+= 3
+~ The first is a circle and the second is an ellipse with foci 0 and 4.
+> The ellipse is $\dfrac{(x-2)^2}9+\dfrac{y^2}5=1$.
+> The lowest point of the circle, $(4,1)$, gives $\dfrac49+\dfrac15<1$, so it is inside. The centre $(4,3)$ is outside.
+> The circle crosses the ellipse on its way out on each side, so there are 2 points.
+! Test a point of the circle in the ellipse instead of trusting a rough sketch.
+@ m2206272-2|Sequences and series
+$a_1,a_2,\dots$ and $b_1,b_2,\dots$ are A.P.s with $a_1=2$, $a_{10}=3$ and $a_1b_1=1=a_{10}b_{10}$. Find $a_4b_4$.
+- $\dfrac{35}{27}$
+- $1$
+- $\dfrac{27}{28}$
+- $\dfrac{28}{27}$
+= 4
+~ Find both common differences.
+> $a_4=2+\dfrac39=\dfrac73$.
+> $b_1=\dfrac12$, $b_{10}=\dfrac13$, so $b_4=\dfrac12-\dfrac3{54}=\dfrac49$.
+> $a_4b_4=\dfrac{28}{27}$.
+! The product $a_nb_n$ is not constant.
+@ m2206272-3|Application of derivatives
+$m$ and $n$ are the numbers of points of local maximum and local minimum of $f(x)=\displaystyle\int_0^{x^2}\dfrac{t^2-5t+4}{2+e^t}\,dt$. Then $(m,n)$ is
+- $(3,2)$
+- $(2,3)$
+- $(2,2)$
+- $(3,4)$
+= 2
+~ $f'(x)=2x\cdot\dfrac{(x^2-1)(x^2-4)}{2+e^{x^2}}$.
+> It is zero at $0,\pm1,\pm2$.
+> The sign goes $-,+,-,+,-,+$ from left to right.
+> Minimum at $-2,0,2$ and maximum at $-1,1$.
+! Do not forget the factor $2x$ from the upper limit.
+@ m2206272-4|Definite integration
+$f$ is differentiable on $\left(0,\dfrac\pi2\right)$ and $\displaystyle\int_{\cos x}^1t^2f(t)\,dt=\sin^3x+\cos x$. Find $\dfrac1{\sqrt3}f'\left(\dfrac1{\sqrt3}\right)$.
+- $6-9\sqrt2$
+- $6-\dfrac9{\sqrt2}$
+- $\dfrac92-6\sqrt2$
+- $\dfrac9{\sqrt2}-6$
+= 2
+~ Differentiate both sides with respect to $x$.
+> $\sin x\cos^2x\,f(\cos x)=3\sin^2x\cos x-\sin x$.
+> With $t=\cos x$: $f(t)=\dfrac{3\sqrt{1-t^2}}t-\dfrac1{t^2}$ and $f'(t)=-\dfrac3{t^2\sqrt{1-t^2}}+\dfrac2{t^3}$.
+> At $t=\dfrac1{\sqrt3}$, multiplying by $t$: $-\dfrac3{t\sqrt{1-t^2}}+\dfrac2{t^2}=-\dfrac9{\sqrt2}+6$.
+! The variable limit is the lower one, so two minus signs cancel.
+@ m2206272-5|Definite integration
+$\displaystyle\int_0^1\dfrac{dx}{7^{[1/x]}}$, where $[\cdot]$ is the greatest integer function, equals
+- $1+6\log_e\dfrac67$
+- $1-6\log_e\dfrac67$
+- $\log_e\dfrac76$
+- $1-7\log_e\dfrac67$
+= 1
+~ $\left[\dfrac1x\right]=n$ for $\dfrac1{n+1}<x\le\dfrac1n$.
+> The integral is $\displaystyle\sum_{n=1}^\infty\dfrac1{7^n}\left(\dfrac1n-\dfrac1{n+1}\right)$.
+> With $L=\log_e\dfrac76$: $\displaystyle\sum\dfrac1{n7^n}=L$ and $\displaystyle\sum\dfrac1{(n+1)7^n}=7L-1$.
+> The value is $1-6L=1+6\log_e\dfrac67$.
+! The value must lie between 0 and $\dfrac17$, which is a quick check.
+@ m2206272-6|Differential equations
+The solution curve of $(\tan^{-1}y-x)\,dy=(1+y^2)\,dx$ passes through $(1,0)$. The abscissa of its point with ordinate $\tan1$ is
+- $2e$
+- $\dfrac2e$
+- $e$
+- $\dfrac1e$
+= 2
+~ The equation is linear in $x$, with $y$ as the variable.
+> With $u=\tan^{-1}y$: $\dfrac{dx}{du}+x=u$, so $x=u-1+Ce^{-u}$.
+> $x=1$ at $u=0$ gives $C=2$.
+> At $u=1$: $x=\dfrac2e$.
+! The ordinate is $\tan1$, so $u=1$.
+@ m2206272-7|Conic sections
+The parabola with vertex $(5,4)$ and directrix $3x+y-29=0$ is $x^2+ay^2+bxy+cx+dy+k=0$. Find $a+b+c+d+k$.
+- $575$
+- $-575$
+- $576$
+- $-576$
+= 4
+~ The vertex is midway between the focus and the directrix.
+> The foot from $(5,4)$ on the directrix is $(8,5)$, so the focus is $(2,3)$.
+> $10[(x-2)^2+(y-3)^2]=(3x+y-29)^2$ gives $x^2+9y^2-6xy+134x-2y-711=0$.
+> Sum: $9-6+134-2-711=-576$.
+! The coefficient of $x^2$ is 1 here, so it is not part of the sum.
+@ m2206272-8|Circles
+The circle $4x^2+4y^2-12x+8y+k=0$ lies inside the fourth quadrant, and $\left(1,-\dfrac13\right)$ is on or inside it. The set of all $k$ is
+- the empty set
+- $\left(6,\dfrac{65}9\right]$
+- $\left[\dfrac{80}9,10\right)$
+- $\left(9,\dfrac{92}9\right]$
+= 4
+~ The centre is $\left(\dfrac32,-1\right)$ and $r^2=\dfrac{13-k}4$.
+> Inside the quadrant: $r<1$, so $k>9$.
+> The point: $4+\dfrac49-12-\dfrac83+k\le0$, so $k\le\dfrac{92}9$.
+> Both hold for $9<k\le\dfrac{92}9$.
+! The radius must be less than the smaller of the two distances to the axes, which is 1.
+@ m2206272-9|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-3}2=\dfrac{y-2}3=\dfrac{z-1}{-1}$ and $\dfrac{x+3}2=\dfrac{y-6}1=\dfrac{z-5}3$.
+- $\dfrac{18}{\sqrt5}$
+- $\dfrac{22}{3\sqrt5}$
+- $\dfrac{46}{3\sqrt5}$
+- $6\sqrt3$
+= 1
+~ Use the cross product of the two directions.
+> $(2,3,-1)\times(2,1,3)=(10,-8,-4)$, of length $6\sqrt5$.
+> The join of the points is $(-6,4,4)$, and the dot product is $-60-32-16=-108$.
+> Distance $=\dfrac{108}{6\sqrt5}=\dfrac{18}{\sqrt5}$.
+! Take the absolute value of the dot product.
+@ m2206272-10|Vectors
+$\vec a$ and $\vec b$ are along the diagonals of a parallelogram of area $2\sqrt2$, and the angle between them is acute. $|\vec a|=1$, $|\vec a\cdot\vec b|=|\vec a\times\vec b|$ and $\vec c=2\sqrt2(\vec a\times\vec b)-2\vec b$. The angle between $\vec b$ and $\vec c$ is
+- $\dfrac\pi4$
+- $-\dfrac\pi4$
+- $\dfrac{5\pi}6$
+- $\dfrac{3\pi}4$
+= 4
+~ The area from the diagonals is $\dfrac12|\vec a\times\vec b|$.
+> $|\vec a\times\vec b|=4\sqrt2$, and the angle between $\vec a$ and $\vec b$ is $\dfrac\pi4$, so $|\vec b|=8$.
+> $\vec b\cdot\vec c=-2|\vec b|^2=-128$ and $|\vec c|^2=8\times32+4\times64=512$.
+> $\cos\theta=\dfrac{-128}{8\times16\sqrt2}=-\dfrac1{\sqrt2}$.
+! $\vec a\times\vec b$ is perpendicular to $\vec b$, so it adds nothing to $\vec b\cdot\vec c$.
+@ m2206272-11|Statistics
+The data $4,5,6,6,7,8,x,y$ with $x<y$ have mean 6 and variance $\dfrac94$. Find $x^4+y^2$.
+- $162$
+- $320$
+- $674$
+- $420$
+= 2
+~ Find $x+y$ and $x^2+y^2$.
+> $x+y=48-36=12$.
+> The sum of squares is $8\left(36+\dfrac94\right)=306$, so $x^2+y^2=306-226=80$.
+> $x=4$, $y=8$, and $x^4+y^2=256+64=320$.
+! Use $x<y$ to decide which is which.
+@ m2206272-12|Probability
+A point is chosen at random in the region bounded by the $y$-axis and the lines $2y+x=6$ and $5x-6y=30$. The probability that its $y$-coordinate is less than 1 is
+- $\dfrac16$
+- $\dfrac56$
+- $\dfrac23$
+- $\dfrac67$
+= 2
+~ Compare areas.
+> The triangle has corners $(0,3)$, $(0,-5)$, $(6,0)$ and area 24.
+> The part with $y\ge1$ has corners $(0,1)$, $(0,3)$, $(4,1)$ and area 4.
+> Probability $=\dfrac{20}{24}=\dfrac56$.
+! Subtract the small upper triangle instead of working out the lower part.
+@ m2206272-13|Inverse trigonometric functions
+Find $\cot\left(\displaystyle\sum_{n=1}^{50}\tan^{-1}\dfrac1{1+n+n^2}\right)$.
+- $\dfrac{26}{25}$
+- $\dfrac{25}{26}$
+- $\dfrac{50}{51}$
+- $\dfrac{52}{51}$
+= 1
+~ $\tan^{-1}\dfrac1{1+n(n+1)}=\tan^{-1}(n+1)-\tan^{-1}n$.
+> The sum is $\tan^{-1}51-\tan^{-1}1$.
+> Its tangent is $\dfrac{50}{52}=\dfrac{25}{26}$, so the cotangent is $\dfrac{26}{25}$.
+! The question asks for the cotangent.
+@ m2206272-14|Trigonometry
+$\sin36^\circ$ is a root of
+- $16x^4-10x^2-5=0$
+- $16x^4+20x^2-5=0$
+- $16x^4-20x^2+5=0$
+- $16x^4-10x^2+5=0$
+= 3
+~ Use $\cos72^\circ=\dfrac{\sqrt5-1}4$.
+> $x^2=\sin^236^\circ=\dfrac{1-\cos72^\circ}2=\dfrac{5-\sqrt5}8$.
+> $(8x^2-5)^2=5$ gives $64x^4-80x^2+20=0$.
+> Divide by 4: $16x^4-20x^2+5=0$.
+! Squaring to remove $\sqrt5$ adds another root, which is fine here.
+@ m2206272-15|Matrices and determinants
+$f(x)=\begin{vmatrix}a&-1&0\\ax&a&-1\\ax^2&ax&a\end{vmatrix}$, $a\in\mathbb R$. The sum of the squares of all $a$ for which $2f'(10)-f'(5)+100=0$ is
+- $117$
+- $106$
+- $125$
+- $136$
+= 3
+~ Expand the determinant: it is a perfect square times $a$.
+> $f(x)=a^3+2a^2x+ax^2=a(x+a)^2$, so $f'(x)=2a(x+a)$.
+> $4a(10+a)-2a(5+a)+100=0$ gives $a^2+15a+50=0$.
+> $a=-5,-10$, and the sum of squares is 125.
+! Differentiate with respect to $x$, and treat $a$ as a constant.
+@ m2206272-16|Complex numbers
+$a=\alpha-i\beta$ with $\alpha,\beta$ real. The system $4ix+(1+i)y=0$, $8\left(\cos\dfrac{2\pi}3+i\sin\dfrac{2\pi}3\right)x+\bar ay=0$ has more than one solution. Find $\dfrac\alpha\beta$.
+- $-2+\sqrt3$
+- $2-\sqrt3$
+- $2+\sqrt3$
+- $-2-\sqrt3$
+= 2
+~ The determinant must be zero.
+> $4i\bar a=8\omega(1+i)$ gives $\bar a=2\omega(1-i)$.
+> $2\omega=-1+i\sqrt3$, so $\bar a=(\sqrt3-1)+i(\sqrt3+1)$.
+> $\bar a=\alpha+i\beta$, so $\dfrac\alpha\beta=\dfrac{\sqrt3-1}{\sqrt3+1}=2-\sqrt3$.
+! $\bar a=\alpha+i\beta$, because $a=\alpha-i\beta$.
+@ m2206272-17|Matrices and determinants
+$A$ and $B$ are $3\times3$ matrices with $AB=I$ and $|A|=\dfrac18$. Find $\left|\mathrm{adj}\big(B\,\mathrm{adj}(2A)\big)\right|$.
+- $16$
+- $32$
+- $64$
+- $128$
+= 3
+~ For $3\times3$ matrices $|\mathrm{adj}M|=|M|^2$ and $|2A|=8|A|$.
+> $|B|=8$ and $|\mathrm{adj}(2A)|=(8\times\tfrac18)^2=1$.
+> $|B\,\mathrm{adj}(2A)|=8$, so the answer is $8^2=64$.
+! $|2A|=2^3|A|$, not $2|A|$.
+@ m2206272-18|Sequences and series
+$S=2+\dfrac67+\dfrac{12}{7^2}+\dfrac{20}{7^3}+\dfrac{30}{7^4}+\dots$. Find $4S$.
+- $\left(\dfrac73\right)^2$
+- $\dfrac{7^3}{3^2}$
+- $\left(\dfrac73\right)^3$
+- $\dfrac{7^2}{3^3}$
+= 3
+~ The top numbers are $n(n+1)$.
+> $\displaystyle\sum n(n+1)x^{n-1}=\dfrac2{(1-x)^3}$.
+> At $x=\dfrac17$: $S=2\left(\dfrac76\right)^3$.
+> $4S=\dfrac{8\times7^3}{6^3}=\left(\dfrac73\right)^3$.
+! The differences $4,6,8,10$ show that the top is quadratic in $n$.
+@ m2206272-19|Three-dimensional geometry
+$P$ is the foot of the perpendicular from $(1,2,4)$ to $\dfrac{x+2}4=\dfrac{y-1}2=\dfrac{z+1}3$. The distance of $P$ from $3x+4y+12z+23=0$ is
+- $5$
+- $\dfrac{50}{13}$
+- $4$
+- $\dfrac{63}{13}$
+= 1
+~ Find the parameter of the foot first.
+> $4(4t-3)+2(2t-1)+3(3t-5)=0$ gives $29t=29$, so $P=(2,3,2)$.
+> Distance $=\dfrac{6+12+24+23}{13}=5$.
+! Use the length of the normal, $\sqrt{9+16+144}=13$.
+@ m2206272-20|Logic
+Which statement is a tautology?
+- $((\sim q)\wedge p)\wedge q$
+- $((\sim q)\wedge p)\wedge(p\wedge(\sim p))$
+- $((\sim q)\wedge p)\vee(p\vee(\sim p))$
+- $(p\wedge q)\wedge(\sim(p\wedge q))$
+= 3
+~ $p\vee(\sim p)$ is always true.
+> "Anything or true" is true.
+> The other three contain a statement joined by "and" with its opposite, so they are always false.
+! "And" with a true statement does not make a tautology, but "or" does.
+@ m2206272-21|Functions
+$S=\{1,2,\dots,10\}$. $f(n)=2n$ for $n\le5$ and $f(n)=2n-11$ for $n\ge6$. $g:S\to S$ satisfies $f(g(n))=n+1$ for odd $n$ and $n-1$ for even $n$. Find $g(10)\,[g(1)+g(2)+g(3)+g(4)+g(5)]$.
+= 190
+~ $f$ is a bijection, so $g(n)=f^{-1}(n\pm1)$.
+> $g(10)=f^{-1}(9)=10$.
+> $g(1),\dots,g(5)$ are $f^{-1}$ of $2,1,4,3,6$, which are $1,6,2,7,3$ with sum 19.
+> The product is 190.
+! Even values of $f$ come from 1 to 5, and odd values from 6 to 10.
+@ m2206272-22|Quadratic equations
+$\alpha,\beta$ are roots of $x^2-4\lambda x+5=0$, and $\alpha,\gamma$ are roots of $x^2-(3\sqrt2+2\sqrt3)x+7+3\lambda\sqrt3=0$, with $\lambda>0$. If $\beta+\gamma=3\sqrt2$, find $(\alpha+2\beta+\gamma)^2$.
+= 98
+~ $\alpha+2\beta+\gamma=(\alpha+\beta)+(\beta+\gamma)$.
+> $\alpha-\beta=(\alpha+\gamma)-(\beta+\gamma)=2\sqrt3$ and $\alpha+\beta=4\lambda$.
+> $4\alpha\beta=16\lambda^2-12=20$ gives $\lambda=\sqrt2$.
+> $(4\sqrt2+3\sqrt2)^2=98$.
+! Check with $\alpha\gamma$: it is $7+3\sqrt6$, as needed.
+@ m2206272-23|Permutations and combinations
+How many $2\times2$ matrices with entries from $\{0,1,3,4,5\}$ have a sum of entries equal to a prime $p$ with $2<p<8$?
+= 76
+~ The sum can be 3, 5 or 7. List the sets of four entries for each.
+> Sum 3: $\{3,0,0,0\}$ in 4 ways and $\{1,1,1,0\}$ in 4 ways: 8.
+> Sum 5: $\{5,0,0,0\}$ 4, $\{4,1,0,0\}$ 12, $\{3,1,1,0\}$ 12: 28.
+> Sum 7: $\{5,1,1,0\}$ 12, $\{4,3,0,0\}$ 12, $\{4,1,1,1\}$ 4, $\{3,3,1,0\}$ 12: 40. The total is 76.
+! 2 is not an allowed entry.
+@ m2206272-24|Differentiation
+$y=(x^x)^x$ for $x>0$. Find $\dfrac{d^2x}{dy^2}+20$ at $x=1$.
+= 16
+~ $\dfrac{d^2x}{dy^2}=-\dfrac{y''}{(y')^3}$, and $y=x^{x^2}$.
+> $y'=y(2x\log_ex+x)$, so $y'(1)=1$.
+> $y''=y(2x\log_ex+x)^2+y(2\log_ex+3)$, so $y''(1)=4$.
+> $-4+20=16$.
+! $\dfrac{d^2x}{dy^2}$ is not the reciprocal of $\dfrac{d^2y}{dx^2}$.
+@ m2206272-25|Area under curves
+$A$ is the area of $\{(x,y):|x|^{2/3}+|y|^{2/3}\le1,\;x+y\ge0,\;y\ge0\}$. Find $\dfrac{256A}\pi$.
+= 36
+~ The whole astroid has area $\dfrac{3\pi}8$, and each quadrant has $\dfrac{3\pi}{32}$.
+> The region is the full first quadrant part and half of the second quadrant part.
+> $A=\dfrac{3\pi}{32}+\dfrac{3\pi}{64}=\dfrac{9\pi}{64}$.
+> $\dfrac{256A}\pi=36$.
+! The line $x+y=0$ divides the second quadrant part into two equal halves.
+@ m2206272-26|Differential equations
+$(1-x^2)\,dy=\left(xy+(x^3+2)\sqrt{1-x^2}\right)dx$ for $-1<x<1$, and $y(0)=0$. If $\displaystyle\int_{-1/2}^{1/2}\sqrt{1-x^2}\,y(x)\,dx=k$, find $k^{-1}$.
+= 320
+~ The integrating factor is $\sqrt{1-x^2}$.
+> $\dfrac d{dx}\left(y\sqrt{1-x^2}\right)=x^3+2$, so $y\sqrt{1-x^2}=\dfrac{x^4}4+2x$.
+> The odd part integrates to 0: $k=2\cdot\dfrac14\cdot\dfrac1{5\cdot32}=\dfrac1{320}$.
+> $k^{-1}=320$.
+! There is no need to find $y$ itself.
+@ m2206272-27|Probability
+$S=\{E_1,\dots,E_8\}$ is a sample space with $P(E_n)=\dfrac n{36}$. How many subsets $A$ of $S$ have $P(A)\ge\dfrac45$?
+= 19
+~ Count the complements: their numbers must add up to at most 7.
+> $P(A)\ge\dfrac45$ means a sum of at least $28.8$, so the left-out sum is at most 7.
+> Sets of different numbers with sums $0,1,\dots,7$: $1,1,1,2,2,3,4,5$.
+> Total 19.
+! The empty complement counts, because $A=S$ is allowed.
+@ m2206272-28|Binomial theorem
+In the expansion of $\left(x^n+\dfrac2{x^5}\right)^7$ the coefficients of all positive powers of $x$ add up to 939. Find the sum of all possible integers $n$.
+= 57
+~ The term with $2^r$ has the power $n(7-r)-5r$ and the coefficient ${}^7C_r2^r$.
+> $1+14+84+280+560=939$, so the powers are positive for $r=0$ to $4$ only.
+> $r=4$: $3n-20>0$, so $n\ge7$. $r=5$: $2n-25\le0$, so $n\le12$.
+> $7+8+9+10+11+12=57$.
+! A zero power is not a positive power.
+@ m2206272-29|Circles
+A circle of radius 5 lies below the $x$-axis. The line $4x+3y+2=0$ passes through its centre $P$ and meets $3x-4y-11=0$ at $Q$, where the second line touches the circle. Find the distance of $P$ from $5x-12y+51=0$.
+= 11
+~ $PQ=5$, and $P$ lies on the first line.
+> The lines meet at $Q(1,-2)$.
+> $P=(1,-2)\pm(3,-4)$, which is $(4,-6)$ or $(-2,2)$. The circle is below the $x$-axis, so $P=(4,-6)$.
+> Distance $=\dfrac{20+72+51}{13}=11$.
+! The other centre is above the $x$-axis.
+@ p2206272-1|Units and dimensions
+The SI unit of a physical quantity is pascal-second. Its dimensional formula is
+- $[ML^{-1}T^{-1}]$
+- $[ML^{-1}T^{-2}]$
+- $[ML^2T^{-1}]$
+- $[M^{-1}L^3T^0]$
+= 1
+~ Multiply the dimensions of pressure by time.
+> $[ML^{-1}T^{-2}][T]=[ML^{-1}T^{-1}]$.
+! This is the coefficient of viscosity, not pressure.
+@ p2206272-2|Units and dimensions
+The Sun is $1.5\times10^{11}$ m from the Earth, and its angular diameter is 2000 seconds of arc. Its diameter is
+- $2.45\times10^{10}$ m
+- $1.45\times10^{10}$ m
+- $1.45\times10^9$ m
+- $0.14\times10^9$ m
+= 3
+~ Diameter = distance × angle in radians.
+> $2000''=\dfrac{2000}{3600}\times\dfrac\pi{180}=9.7\times10^{-3}$ rad.
+> $D=1.5\times10^{11}\times9.7\times10^{-3}=1.45\times10^9$ m.
+! Change seconds of arc to radians.
+@ p2206272-3|Motion in a straight line
+A ball dropped from 4.9 m above a lake hits the water with speed $v$ and sinks at the same constant speed. It reaches the bottom 4.0 s after it is dropped. The depth of the lake is about
+- $19.6$ m
+- $29.4$ m
+- $39.2$ m
+- $73.5$ m
+= 2
+~ Split the motion at the surface.
+> In air: $4.9=\dfrac12(9.8)t^2$ gives $t=1$ s and $v=9.8$ m/s.
+> In water: $9.8\times3=29.4$ m.
+! The 4 s includes the fall in air.
+@ p2206272-4|Circular motion
+A light spring of constant $k$ and natural length $l_0$ is fixed at one end. A mass $m$ at the other end moves in a circle on a smooth horizontal table with angular velocity $\omega$. The elongation of the spring is
+- $\dfrac{k-m\omega^2l_0}{m\omega^2}$
+- $\dfrac{m\omega^2l_0}{k+m\omega^2}$
+- $\dfrac{m\omega^2l_0}{k-m\omega^2}$
+- $\dfrac{k+m\omega^2l_0}{m\omega^2}$
+= 3
+~ The spring force gives the centripetal force.
+> $kx=m\omega^2(l_0+x)$.
+> $x=\dfrac{m\omega^2l_0}{k-m\omega^2}$.
+! The radius is the stretched length $l_0+x$.
+@ p2206272-5|Circular motion
+A stone on a string of length $L$ is whirled in a vertical circle, and its speed at the lowest point is $u$. When the string is horizontal, the size of the change in its velocity is $\sqrt{x(u^2-gL)}$. Find $x$.
+- $3$
+- $2$
+- $1$
+- $5$
+= 2
+~ The two velocities are perpendicular.
+> $v^2=u^2-2gL$.
+> $|\Delta\vec v|^2=u^2+v^2=2u^2-2gL=2(u^2-gL)$.
+! The change is found with vectors, not as $u-v$.
+@ p2206272-6|Gravitation
+Four masses $m$ are at the corners of a square of side $d$, and a mass $M$ is at its centre. The gravitational potential energy of the system is
+- $-\dfrac{Gm}d\left[(4+\sqrt2)m+4\sqrt2M\right]$
+- $-\dfrac{Gm}d\left[(4+\sqrt2)M+4\sqrt2m\right]$
+- $-\dfrac{Gm}d\left[3m^2+4\sqrt2M\right]$
+- $-\dfrac{Gm}d\left[6m^2+4\sqrt2M\right]$
+= 1
+~ Add the energy of every pair.
+> Four sides: $-\dfrac{4Gm^2}d$. Two diagonals: $-\dfrac{2Gm^2}{\sqrt2d}=-\dfrac{\sqrt2Gm^2}d$.
+> Four pairs with $M$ at a distance $\dfrac d{\sqrt2}$: $-\dfrac{4\sqrt2GMm}d$.
+! There are 10 pairs in all. Count each once.
+@ p2206272-7|Kinetic theory
+Consider: A. All motion of gas molecules freezes at $0^\circ$C. B. The mean free path falls when the density of molecules rises. C. At constant pressure the mean free path rises with temperature. D. The average kinetic energy per molecule per degree of freedom is $\dfrac32k_BT$ for a monoatomic gas. The correct ones are
+- A and C only
+- B and C only
+- A and B only
+- C and D only
+= 2
+~ $\lambda=\dfrac1{\sqrt2\pi d^2n}=\dfrac{k_BT}{\sqrt2\pi d^2P}$.
+> A larger $n$ makes $\lambda$ smaller, and at constant $P$ it grows with $T$. So B and C are right.
+> Motion does not stop at $0^\circ$C, and the energy per degree of freedom is $\dfrac12k_BT$.
+! $\dfrac32k_BT$ is for all three degrees of freedom together.
+@ p2206272-8|Thermal properties
+A lead bullet goes into a solid object and melts. 40% of its kinetic energy heats it. It is at $127^\circ$C at first, its melting point is $327^\circ$C, its latent heat of fusion is $2.5\times10^4$ J/kg and its specific heat is 125 J/(kg K). Its initial speed is
+- $125$ m/s
+- $500$ m/s
+- $250$ m/s
+- $600$ m/s
+= 2
+~ The heat taken warms the bullet and then melts it.
+> Per kg: $125\times200+2.5\times10^4=5\times10^4$ J.
+> $0.4\times\dfrac12v^2=5\times10^4$ gives $v=500$ m/s.
+! Only 40% of the energy is used for heating.
+@ p2206272-9|Oscillations
+The displacement of a particle is $x=\sin\pi\left(t+\dfrac13\right)$ m. Its speed at $t=1$ s is
+- $0$
+- $157$ cm/s
+- $272$ cm/s
+- $314$ cm/s
+= 2
+~ Differentiate and put $t=1$.
+> $v=\pi\cos\dfrac{4\pi}3=-\dfrac\pi2$ m/s.
+> The speed is $1.57$ m/s $=157$ cm/s.
+! Speed is the size of the velocity, so drop the minus sign.
+@ p2206272-10|Electrostatics
+Three identical balls with equal charges of 2 C hang from one point by silk threads 2 m long and form an equilateral triangle of side 1 m. The ratio of the net electric force on one ball to the force between any two of them is
+- $1:1$
+- $1:4$
+- $\sqrt3:2$
+- $\sqrt3:1$
+= 4
+~ Two equal forces act on each ball, at $60^\circ$ to each other.
+> $F_{net}=2F\cos30^\circ=\sqrt3F$.
+! The length of the threads and the charge are not needed for the ratio.
+@ p2206272-11|Units and dimensions
+For inductance $L$, capacitance $C$ and resistance $R$, which does not have the dimensions of time?
+- $RC$
+- $\dfrac LR$
+- $\sqrt{LC}$
+- $\dfrac LC$
+= 4
+~ Recall the time constants and the frequency of an LC circuit.
+> $RC$ and $\dfrac LR$ are time constants, and $\sqrt{LC}=\dfrac1\omega$.
+> $\dfrac LC$ has the dimensions of $R^2$.
+! $\sqrt{\dfrac LC}$ is a resistance.
+@ p2206272-12|Electromagnetic waves
+Statement I: A time-varying electric field produces a changing magnetic field and the reverse, so a disturbance in one gives electromagnetic waves. Statement II: In a material medium the speed of these waves is $\dfrac1{\sqrt{\mu_0\varepsilon_0}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The constants in the speed are those of the medium.
+> In a medium $v=\dfrac1{\sqrt{\mu\varepsilon}}$.
+> $\dfrac1{\sqrt{\mu_0\varepsilon_0}}$ is the speed in vacuum, so II is false.
+! The speed in a medium is lower than in vacuum.
+@ p2206272-13|Wave optics
+A light wave is refracted into a denser medium. Then
+- its wavelength, speed and frequency all decrease
+- its wavelength increases, its speed decreases and its frequency stays the same
+- its wavelength and speed decrease and its frequency stays the same
+- its wavelength, speed and frequency all increase
+= 3
+~ The frequency is set by the source.
+> $v=\dfrac c\mu$ falls in a denser medium.
+> $\lambda=\dfrac vf$ falls in the same ratio.
+! The colour of light depends on its frequency, so it does not change.
+@ p2206272-14|Semiconductors
+To work as a switch, a transistor must be operated in
+- the active region
+- the saturation state only
+- the cut-off state only
+- the saturation and cut-off states
+= 4
+~ A switch has an on state and an off state.
+> Cut-off: no collector current, so the switch is off.
+> Saturation: the largest collector current, so the switch is on.
+! The active region is used for amplifiers.
+@ p2206272-15|Laws of motion
+A 10 kg mass hangs from a roof by a 5 m rope. A horizontal force of 30 N at the midpoint of the rope holds its upper half at $\theta=\tan^{-1}(x\times10^{-1})$ to the vertical. Find $x$. ($g=10$ m/s$^2$)
+= 3
+~ Balance the forces at the midpoint.
+> Vertical: $T\cos\theta=100$ N. Horizontal: $T\sin\theta=30$ N.
+> $\tan\theta=0.3=3\times10^{-1}$.
+! The length of the rope does not matter.
+@ p2206272-16|Thermodynamics
+A diatomic gas ($\gamma=1.4$) does 400 J of work in an isobaric expansion. Find the heat supplied in joules.
+= 1400
+~ $\dfrac QW=\dfrac{C_p}R=\dfrac\gamma{\gamma-1}$.
+> $Q=\dfrac{1.4}{0.4}\times400=1400$ J.
+! The other 1000 J goes into internal energy.
+@ p2206272-17|Oscillations
+A particle in SHM has amplitude 8 cm and period 6 s. Find the time in seconds to go from its greatest displacement to half the amplitude.
+= 1
+~ Starting from the extreme, $x=A\cos\omega t$.
+> $\cos\omega t=\dfrac12$ gives $\omega t=\dfrac\pi3$.
+> $t=\dfrac T6=1$ s.
+! From the mean position to half the amplitude it takes $\dfrac T{12}$.
+@ p2206272-18|Current electricity
+A cylindrical wire of radius $r=4.0$ mm has a uniform current density of $1.0\times10^6$ A/m$^2$. The current between the radial distances $\dfrac r2$ and $r$ is $x\pi$ A. Find $x$.
+= 12
+~ Multiply the current density by the ring area.
+> Area $=\pi(16-4)\times10^{-6}$ m$^2$.
+> $I=12\pi$ A.
+! Half the radius holds one fourth of the area.
+@ p2206272-19|Moving charges and magnetism
+A deuteron and a proton with equal kinetic energy enter a uniform magnetic field at right angles to it. The ratio of the radii of their paths, $r_d:r_p$, is $\sqrt x:1$. Find $x$.
+= 2
+~ $r=\dfrac{\sqrt{2mK}}{qB}$.
+> The charges are the same and $m_d=2m_p$.
+> $\dfrac{r_d}{r_p}=\sqrt2$.
+! For equal speeds the ratio would be 2.
+@ p2206272-20|Electromagnetic induction
+A 20 cm metal rod lies horizontally in the north-south direction and is moved east at 20 m/s. The horizontal part of the Earth's field is $4\times10^{-3}$ T and the dip is $45^\circ$. Find the induced emf in mV.
+= 16
+~ The rod and its velocity are both horizontal, so only the vertical field matters.
+> $B_V=B_H\tan45^\circ=4\times10^{-3}$ T.
+> $\varepsilon=B_Vlv=4\times10^{-3}\times0.2\times20=16$ mV.
+! The horizontal field is along the rod, so it gives no emf.
+@ c2206272-1|Chemical bonding
+Which statement about $\mathrm{PCl_5}$ is not correct?
+- Phosphorus is taken to be $sp^3d$ hybridised
+- Its shape is trigonal bipyramidal
+- The two axial bonds are stronger than the three equatorial bonds
+- The three equatorial bonds lie in one plane
+= 3
+~ Compare the repulsions on the two kinds of bond.
+> Each axial bond has three equatorial bonds at $90^\circ$ and feels more repulsion.
+> So the axial bonds are longer (240 pm against 202 pm) and weaker.
+! In the solid, $\mathrm{PCl_5}$ is ionic: $\mathrm{[PCl_4]^+[PCl_6]^-}$.
+@ c2206272-2|Chemical bonding
+The increasing order of the strength of intermolecular hydrogen bonding is
+- $\mathrm{HCN<H_2O<NH_3}$
+- $\mathrm{HCN<CH_4<NH_3}$
+- $\mathrm{CH_4<HCN<NH_3}$
+- $\mathrm{CH_4<NH_3<HCN}$
+= 3
+~ Hydrogen must be joined to F, O or N for strong hydrogen bonds.
+> $\mathrm{CH_4}$ has none.
+> In $\mathrm{HCN}$ the hydrogen is on carbon, so the bonding is weaker than in $\mathrm{NH_3}$.
+! Water would be above ammonia, not below it.
+@ c2206272-3|Periodic properties
+The increasing order of ionic radii is
+- $\mathrm{Mg^{2+}<Na^+<F^-<O^{2-}<N^{3-}}$
+- $\mathrm{N^{3-}<O^{2-}<F^-<Na^+<Mg^{2+}}$
+- $\mathrm{F^-<Na^+<O^{2-}<Mg^{2+}<N^{3-}}$
+- $\mathrm{Na^+<F^-<Mg^{2+}<O^{2-}<N^{3-}}$
+= 1
+~ All of them have 10 electrons.
+> The more protons, the smaller the ion.
+> The numbers of protons are Mg 12, Na 11, F 9, O 8, N 7.
+! The order is opposite to that of the nuclear charge.
+@ c2206272-4|p-block elements
+Assertion: Fluorine forms only one oxoacid. Reason: Fluorine is the smallest halogen and is highly electronegative.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ The only oxoacid is $\mathrm{HOF}$.
+> Higher oxoacids need a positive oxidation state of the halogen.
+> Fluorine is too electronegative and small to have one, so the reason explains it.
+! The other halogens can form up to four oxoacids.
+@ c2206272-5|d- and f-block elements
+Which 3d metal has the highest standard potential $E^\circ(\mathrm{M^{2+}/M})$?
+- $\mathrm{Cr}$
+- $\mathrm{Fe}$
+- $\mathrm{Cu}$
+- $\mathrm{Zn}$
+= 3
+~ Only one of them has a positive value.
+> Cu is $+0.34$ V, and Cr, Fe and Zn are $-0.90$, $-0.44$ and $-0.76$ V.
+! This is why copper does not give hydrogen with dilute acids.
+@ c2206272-6|d- and f-block elements
+Which pair has a half-filled and a completely filled $4f$ subshell? (Eu 63, Sm 62, Tm 69, Tb 65, Yb 70, Dy 66)
+- $\mathrm{Eu^{2+},\ Tm^{2+}}$
+- $\mathrm{Sm^{2+},\ Tm^{3+}}$
+- $\mathrm{Tb^{4+},\ Yb^{2+}}$
+- $\mathrm{Dy^{3+},\ Yb^{3+}}$
+= 3
+~ Find the number of $4f$ electrons: atomic number $-54-$ charge.
+> $\mathrm{Tb^{4+}}$: $65-54-4=7$. $\mathrm{Yb^{2+}}$: $70-54-2=14$.
+> $\mathrm{Tm^{2+}}$ has 13, $\mathrm{Dy^{3+}}$ 9 and $\mathrm{Yb^{3+}}$ 13.
+! $\mathrm{Eu^{2+}}$ is $4f^7$, but its partner here is not $4f^{14}$.
+@ c2206272-7|Coordination compounds
+The increasing order of magnetic moment of (1) $\mathrm{[FeF_6]^{3-}}$, (2) $\mathrm{[Fe(CN)_6]^{3-}}$, (3) $\mathrm{[MnCl_6]^{3-}}$ (high spin), (4) $\mathrm{[Mn(CN)_6]^{3-}}$ is
+- 1 < 2 < 4 < 3
+- 2 < 4 < 3 < 1
+- 1 < 3 < 4 < 2
+- 2 < 4 < 1 < 3
+= 2
+~ Count the unpaired electrons.
+> $\mathrm{Fe^{3+}}$ ($3d^5$): 5 with $\mathrm{F^-}$ and 1 with $\mathrm{CN^-}$.
+> $\mathrm{Mn^{3+}}$ ($3d^4$): 4 with $\mathrm{Cl^-}$ and 2 with $\mathrm{CN^-}$.
+! Low spin $d^4$ has 2 unpaired electrons, not 0.
+@ c2206272-8|Aromatic compounds
+The six diaminobenzoic acids are decarboxylated. Three of them give the diamine $A$, two give $B$ and one gives $C$. The melting point of $C$ is
+- $63^\circ$C
+- $90^\circ$C
+- $104^\circ$C
+- $142^\circ$C
+= 4
+~ Find in how many ways a COOH group can be added to each diaminobenzene.
+> meta: 3 ways. ortho: 2 ways. para: 1 way.
+> $C$ is the para isomer. It is the most symmetrical and has the highest melting point, $142^\circ$C.
+! ortho melts at $104^\circ$C and meta at $63^\circ$C.
+@ c2206272-9|Biomolecules
+Statement I: Maltose has two $\alpha$-D-glucose units linked by C1 and C4 and is a reducing sugar. Statement II: Maltose has $\alpha$-D-glucose and $\beta$-D-glucose linked by C1 and C6 and is a non-reducing sugar.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Recall the structure of maltose.
+> C1 of one $\alpha$-glucose is joined to C4 of the other.
+> The second ring has a free anomeric carbon, so the sugar is reducing.
+! A sugar is non-reducing only when both anomeric carbons are used, as in sucrose.
+@ c2206272-10|Organic analysis
+Match the anion with the gas it gives with dilute $\mathrm{H_2SO_4}$: A. $\mathrm{CO_3^{2-}}$, B. $\mathrm{S^{2-}}$, C. $\mathrm{SO_3^{2-}}$, D. $\mathrm{NO_2^-}$. I. turns lead acetate paper black, II. turns acidified $\mathrm{K_2Cr_2O_7}$ green, III. brown fumes that turn acidified KI-starch blue, IV. turns lime water milky with brisk effervescence.
+- A-III, B-I, C-II, D-IV
+- A-II, B-I, C-IV, D-III
+- A-IV, B-I, C-III, D-II
+- A-IV, B-I, C-II, D-III
+= 4
+~ Name the gas in each case.
+> $\mathrm{CO_2}$ turns lime water milky, and $\mathrm{H_2S}$ gives black $\mathrm{PbS}$.
+> $\mathrm{SO_2}$ reduces dichromate to green $\mathrm{Cr^{3+}}$, and $\mathrm{NO_2}$ is brown.
+! $\mathrm{SO_2}$ also turns lime water milky, but the dichromate test tells it from $\mathrm{CO_2}$.
+@ c2206272-11|d- and f-block elements
+Statement I: Leaching gold with cyanide in the absence of air gives a cyano complex of Au(III). Statement II: Zinc is oxidised in the displacement reaction that gives gold.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Write the two steps of the cyanide process.
+> $\mathrm{4Au+8CN^-+2H_2O+O_2\rightarrow4[Au(CN)_2]^-+4OH^-}$ needs air and gives Au(I).
+> $\mathrm{2[Au(CN)_2]^-+Zn\rightarrow[Zn(CN)_4]^{2-}+2Au}$, where zinc is oxidised.
+! Statement I has two mistakes: the absence of air and the oxidation state.
+@ c2206272-12|p-block elements
+Aqueous $\mathrm{NH_4Cl}$ is treated with $\mathrm{NaNO_2}$. The gas given off is
+- $\mathrm{NH_3}$
+- $\mathrm{N_2}$
+- $\mathrm{N_2O}$
+- $\mathrm{Cl_2}$
+= 2
+~ This is the laboratory method for nitrogen.
+> $\mathrm{NH_4Cl+NaNO_2\rightarrow N_2+2H_2O+NaCl}$.
+! Ammonium nitrate on heating gives $\mathrm{N_2O}$.
+@ c2206272-13|p-block elements
+On polar stratospheric clouds chlorine nitrate is hydrolysed to $A$ and $B$, and with $\mathrm{HCl}$ it gives $B$ and $C$. $A$, $B$ and $C$ are
+- $\mathrm{HOCl,\ HNO_3,\ Cl_2}$
+- $\mathrm{Cl_2,\ HNO_3,\ HOCl}$
+- $\mathrm{HClO_2,\ HNO_2,\ HOCl}$
+- $\mathrm{HOCl,\ HNO_2,\ Cl_2O}$
+= 1
+~ Write both reactions. $B$ is common to them.
+> $\mathrm{ClONO_2+H_2O\rightarrow HOCl+HNO_3}$.
+> $\mathrm{ClONO_2+HCl\rightarrow Cl_2+HNO_3}$.
+! In spring sunlight breaks $\mathrm{HOCl}$ and $\mathrm{Cl_2}$ into chlorine radicals, which destroy ozone.
+@ c2206272-14|Hydrocarbons
+Which is true about Buna-N?
+- It is a linear polymer of 1,3-butadiene
+- It is a copolymer of 1,3-butadiene and styrene
+- It is a copolymer of 1,3-butadiene and acrylonitrile
+- The N stands for its natural origin
+= 3
+~ The N stands for the nitrile group.
+> 1,3-Butadiene and acrylonitrile polymerise together with a peroxide catalyst.
+! The copolymer with styrene is Buna-S.
+@ c2206272-15|Biomolecules
+Match: A. antipyretic, B. analgesic, C. tranquilizer, D. antacid with I. reduces pain, II. reduces stress, III. reduces fever, IV. reduces acidity.
+- A-III, B-I, C-II, D-IV
+- A-III, B-I, C-IV, D-II
+- A-I, B-IV, C-II, D-III
+- A-I, B-III, C-II, D-IV
+= 1
+~ The names tell the action.
+> "Pyretic" is about fever, and "analgesic" means without pain.
+> Tranquilizers calm stress, and antacids reduce stomach acid.
+! Some drugs, such as aspirin, are both antipyretic and analgesic.
+@ c2206272-16|Mole concept
+116 g of a substance gives 7.5 g of hydrogen, 60 g of oxygen and 48.5 g of carbon. How many of these agree with the data? $\mathrm{CH_3COOH,\ HCHO,\ CH_3OOCH_3,\ CH_3CHO}$
+= 2
+~ Find the empirical formula.
+> Moles: H 7.5, O 3.75, C 4.04, which is about $2:1:1$.
+> The empirical formula is $\mathrm{CH_2O}$, which fits $\mathrm{HCHO}$ and $\mathrm{CH_3COOH}$.
+> $\mathrm{CH_3OOCH_3}$ is $\mathrm{C_2H_6O_2}$ and $\mathrm{CH_3CHO}$ is $\mathrm{C_2H_4O}$.
+! Different compounds can have the same empirical formula.
+@ c2206272-17|Atomic structure
+How many of these sets of quantum numbers $(n,l,m)$ are allowed? $(3,3,-3)$, $(3,2,-2)$, $(2,1,+1)$, $(2,2,+2)$
+= 2
+~ $l$ runs from 0 to $n-1$ and $m$ from $-l$ to $+l$.
+> $(3,3,-3)$ and $(2,2,+2)$ have $l=n$, which is not allowed.
+> The other two are allowed.
+! Check $l$ against $n$ before you check $m$.
+@ c2206272-18|Chemical thermodynamics
+5 mol of helium expands isothermally and reversibly at 300 K from 10 L to 20 L. Find the size of the work in joules, to the nearest integer. ($R=8.3$ J K$^{-1}$ mol$^{-1}$, $\ln x=2.303\log x$, $\log2=0.3010$)
+= 8630
+~ $|W|=2.303\,nRT\log\dfrac{V_2}{V_1}$.
+> $2.303\times5\times8.3\times300\times0.3010=8630.4$ J.
+! A reversible path gives the largest work of expansion.
+@ c2206272-19|Solutions
+$2.5\times10^{-3}$ kg of a solute in $75\times10^{-3}$ kg of water boils at 373.535 K. Find its molar mass in g/mol, to the nearest integer. ($K_b=0.52$ K kg mol$^{-1}$, boiling point of water 373.15 K)
+= 45
+~ $\Delta T_b=K_bm$.
+> $\Delta T_b=0.385$ K, so $m=0.7404$ mol/kg.
+> $M=\dfrac{2.5}{0.7404\times0.075}=45.02\approx45$.
+! Put the mass of the solute in grams to get g/mol.
+@ c2206272-20|Equilibrium
+Find the pH of 0.001 M $\mathrm{NaOH}$ at $25^\circ$C.
+= 11
+~ $\mathrm{NaOH}$ is a strong base.
+> pOH $=-\log10^{-3}=3$.
+> pH $=14-3=11$.
+! 3 is the pOH, not the pH.
+@ c2206272-21|Chemical kinetics
+The rate constant of a reaction doubles when the temperature rises by 9 K from 300 K. Find the activation energy in kJ/mol, to the nearest integer. ($\ln10=2.3$, $R=8.3$ J K$^{-1}$ mol$^{-1}$, $\log2=0.30$)
+= 59
+~ $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\cdot\dfrac{T_2-T_1}{T_1T_2}$.
+> $E_a=\dfrac{8.3\times0.69\times300\times309}9=5.90\times10^4$ J/mol.
+> This is 59 kJ/mol.
+! Use 300 K and 309 K, not the difference alone.
+@ c2206272-22|Organic analysis
+In the Carius method 0.25 g of an organic compound gives 0.40 g of $\mathrm{AgCl}$. Find the percentage of chlorine to the nearest integer. (Ag = 108, Cl = 35.5)
+= 40
+~ Find the mass of chlorine in the $\mathrm{AgCl}$.
+> $0.40\times\dfrac{35.5}{143.5}=0.0990$ g.
+> $\dfrac{0.0990}{0.25}\times100=39.6\approx40$.
+! Divide by the mass of the compound, not of $\mathrm{AgCl}$.
+@ c2206272-23|p-block elements
+$\mathrm{BeO}$ reacts with $\mathrm{HF}$ and ammonia to give $A$. On heating, $A$ gives $B$ and ammonium fluoride. Find the oxidation state of Be in $A$.
+= 2
+~ $A$ is ammonium tetrafluoroberyllate.
+> $\mathrm{BeO+2NH_3+4HF\rightarrow(NH_4)_2BeF_4+H_2O}$.
+> $2(+1)+x+4(-1)=0$ gives $x=+2$.
+! Group 2 metals have only the $+2$ state in their usual compounds.
