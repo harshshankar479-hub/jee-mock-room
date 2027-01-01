@@ -1,0 +1,629 @@
+# JEE Main 2026 · 4 Apr, Shift 2
+@ m2604042-1|Functions
+Let $f:[1,\infty)\to[1,\infty)$ with $f(x)=(x-1)^4+1$.
+Statement I: The equation $f(x)=f^{-1}(x)$ has exactly two solutions.
+Statement II: The equation $f(x)=f^{-1}(x+1)$ has no solution.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $f$ is increasing, so $f(x)=f^{-1}(x)$ only where $f(x)=x$.
+> $(x-1)^4=x-1$ gives $x=1$ and $x=2$. I is true.
+> $f^{-1}(y)=1+(y-1)^{1/4}$, so the second equation is $(x-1)^4=x^{1/4}$.
+> At $x=1$ the left side is smaller, and for large $x$ it is larger. So the two sides are equal somewhere, and II is false.
+! The shortcut $f(x)=x$ works for the first equation only.
+@ m2604042-2|Complex numbers
+Let $S$ be the set of roots of $z^2+4z+16=0$. Find $\displaystyle\sum_{z\in S}|z+\sqrt3\,i|^2$.
+- $38$
+- $23$
+- $42$
+- $27$
+= 1
+~ Solve the quadratic, then find each modulus.
+> $z=-2\pm2\sqrt3\,i$.
+> $|-2+3\sqrt3\,i|^2=4+27=31$.
+> $|-2-\sqrt3\,i|^2=4+3=7$.
+> The sum is $38$.
+! Add $\sqrt3\,i$ to each root first. The two terms are not equal.
+@ m2604042-3|Matrices and determinants
+The system $x+y+z=5$, $x+2y+3z=9$, $x+3y+\lambda z=\mu$ has infinitely many solutions. Find $\lambda+\mu$.
+- $18$
+- $23$
+- $21$
+- $22$
+= 1
+~ The third equation must be a combination of the first two.
+> From the $x$ and $y$ coefficients it must be twice the second minus the first.
+> That gives $x+3y+5z=18-5=13$.
+> So $\lambda=5$, $\mu=13$ and the sum is $18$.
+! If only $\lambda=5$ holds and $\mu\ne13$, there is no solution.
+@ m2604042-4|Definite integration
+Two of the roots of $x^3+ax^2+bx+c=0$, with $a,b,c$ real, are $1$ and $1+i\sqrt2$. Find $\displaystyle\int_{-1}^1(x^3+ax^2+bx+c)\,dx$.
+- $-2$
+- $-4$
+- $-8$
+- $8$
+= 3
+~ Complex roots come in conjugate pairs, so all three roots are known.
+> $(x-1)(x^2-2x+3)=x^3-3x^2+5x-3$.
+> The odd powers integrate to zero over $[-1,1]$.
+> $2\displaystyle\int_0^1(-3x^2-3)\,dx=2(-1-3)=-8$.
+! The third root is $1-i\sqrt2$. It is not free to choose.
+@ m2604042-5|Quadratic equations
+For how many integers $\lambda$ does $(\lambda+2)x^2-3\lambda x+4\lambda=0$, $\lambda\ne-2$, have two positive real roots?
+- $2$
+- $4$
+- $1$
+- $3$
+= 1
+~ The roots must be real, with a positive sum and a positive product.
+> Discriminant: $9\lambda^2-16\lambda(\lambda+2)\ge0$, so $-\dfrac{32}7\le\lambda\le0$.
+> Sum and product: $\dfrac{\lambda}{\lambda+2}>0$, so $\lambda<-2$ or $\lambda>0$.
+> Together: $-\dfrac{32}7\le\lambda<-2$, so $\lambda=-4,-3$.
+! $\lambda=0$ gives both roots zero, which is not positive.
+@ m2604042-6|Circles
+Let $p$ be the largest real root of $\det(A-\alpha I)=0$ for $A=\begin{bmatrix}1&2&7\\4&-2&8\\3&8&-7\end{bmatrix}$. In how many points does the circle $(x-p)^2+(y-2p)^2=320$ meet the coordinate axes?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ Find $p$, then check whether the circle passes through the origin.
+> The characteristic equation is $\alpha^3+8\alpha^2-88\alpha-320=0$, which factors as $(\alpha-8)(\alpha^2+16\alpha+40)=0$. So $p=8$.
+> The centre is $(8,16)$ and $8^2+16^2=320$, so the circle passes through the origin.
+> It meets the axes at $(0,0)$, $(16,0)$ and $(0,32)$: $3$ points.
+! The origin is on both axes, so count it once.
+@ m2604042-7|Logarithms
+If $\alpha=\dfrac14+\dfrac18+\dfrac1{16}+\cdots$ and $\beta=\dfrac13+\dfrac19+\dfrac1{27}+\cdots$, find $(0.2)^{\log_{\sqrt5}\alpha}+(0.04)^{\log_5\beta}$.
+- $4$
+- $8$
+- $12$
+- $10$
+= 2
+~ Sum the two series, then write everything as powers of $5$.
+> $\alpha=\dfrac{1/4}{1/2}=\dfrac12$ and $\beta=\dfrac{1/3}{2/3}=\dfrac12$.
+> $\log_{\sqrt5}\dfrac12=2\log_5\dfrac12$, so the first term is $5^{-2\log_5(1/2)}=4$.
+> The second is $5^{-2\log_5(1/2)}=4$. The sum is $8$.
+! Changing the base from $\sqrt5$ to $5$ doubles the logarithm.
+@ m2604042-8|Statistics
+For ten observations, $\sum(x_i+2)^2=180$ and $\sum(x_i-1)^2=90$. Their standard deviation is:
+- $2\sqrt2$
+- $3$
+- $9$
+- $10$
+= 2
+~ Subtract the two equations to get the mean.
+> $(x+2)^2-(x-1)^2=6x+3$, so $6\sum x_i+30=90$ and $\sum x_i=10$.
+> The mean is $1$, so $\sum(x_i-1)^2=90$ is already taken about the mean.
+> Variance $=9$ and standard deviation $=3$.
+! $9$ is the variance.
+@ m2604042-9|Binomial theorem
+The term free of $x$ in $\left(9x-\dfrac1{3\sqrt x}\right)^{18}$, $x>0$, is $221k$. Find $k$.
+- $82$
+- $83$
+- $84$
+- $86$
+= 3
+~ Find the value of $r$ that makes the power of $x$ zero.
+> $T_{r+1}={}^{18}C_r\,9^{18-r}\left(-\dfrac13\right)^rx^{18-\frac{3r}2}$, so $r=12$.
+> $9^6\cdot3^{-12}=1$, so the term is ${}^{18}C_{12}=18564$.
+> $k=\dfrac{18564}{221}=84$.
+! The sign is $(-1)^{12}=+1$.
+@ m2604042-10|Coordinate geometry
+$P(3\cos\alpha,2\sin\alpha)$, $\alpha\ne0$, is on $\dfrac{x^2}9+\dfrac{y^2}4=1$, $Q$ is on $x^2+y^2-14x-14y+82=0$ and $R$ is on $x+y=5$. The centroid of triangle $PQR$ is $\left(2+\cos\alpha,\;3+\dfrac23\sin\alpha\right)$. Find the sum of the ordinates of all possible points $R$.
+- $6$
+- $2$
+- $4$
+- $8$
+= 4
+~ The terms in $\alpha$ cancel, which ties $Q$ to $R$.
+> Let $R=(r,5-r)$. The centroid gives $x_Q=6-r$ and $y_Q=9-(5-r)=4+r$.
+> The circle is $(x-7)^2+(y-7)^2=16$, so $(r+1)^2+(r-3)^2=16$.
+> $r^2-2r-3=0$, so $r=3$ or $-1$.
+> The ordinates are $2$ and $6$, with sum $8$.
+! The ordinate is $5-r$, not $r$.
+@ m2604042-11|Conic sections
+The foci of $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ are $6$ apart and its directrices are $\dfrac83$ apart. The line $x=\alpha$ meets it at $A$ and $B$, and triangle $AOB$, with $O$ the origin, has area $4\sqrt{15}$. Find $\alpha^2$.
+- $12$
+- $16$
+- $24$
+- $20$
+= 2
+~ Find $a$ and $b$ first, then the area in terms of $\alpha$.
+> $2ae=6$ and $\dfrac{2a}e=\dfrac83$ give $a^2=4$ and $b^2=9-4=5$.
+> At $x=\alpha$, $y^2=\dfrac54(\alpha^2-4)$, and the area is $|\alpha y|$.
+> $\dfrac54\alpha^2(\alpha^2-4)=240$, so $\alpha^4-4\alpha^2-192=0$ and $\alpha^2=16$.
+! The base $AB$ is $2|y|$, so the area is $|\alpha y|$, not half of it.
+@ m2604042-12|Application of derivatives
+The greatest value of $16\sin\dfrac x2\cos^3\dfrac x2$ for $0\le x\le\pi$ is:
+- $2$
+- $3\sqrt3$
+- $4\sqrt3$
+- $6$
+= 2
+~ Put $t=\dfrac x2$ and set the derivative to zero.
+> $\dfrac d{dt}(\sin t\cos^3t)=\cos^2t(\cos^2t-3\sin^2t)$, so $\tan t=\dfrac1{\sqrt3}$.
+> At $t=\dfrac{\pi}6$: $16\cdot\dfrac12\cdot\dfrac{3\sqrt3}8=3\sqrt3$.
+> At both ends the value is $0$, so this is the greatest.
+! $t$ runs only up to $\dfrac{\pi}2$.
+@ m2604042-13|Three-dimensional geometry
+The point $\left(2\alpha+1,\;\alpha^2-3\alpha,\;\dfrac{\alpha-1}2\right)$ is the image of $(\alpha,2\alpha,1)$ in the line $\dfrac{x-2}3=\dfrac{y-1}2=\dfrac z1$. The possible values of $\alpha$ are:
+- $3$ only
+- $3$ and $-1$
+- $3$ and $\dfrac14$
+- $\dfrac14$ only
+= 1
+~ The join must be perpendicular to the line, and its midpoint must lie on the line.
+> Perpendicular: $3(\alpha+1)+2(\alpha^2-5\alpha)+\dfrac{\alpha-3}2=0$, so $4\alpha^2-13\alpha+3=0$ and $\alpha=3$ or $\dfrac14$.
+> For $\alpha=3$ the midpoint is $(5,3,1)$, which is on the line.
+> For $\alpha=\dfrac14$ the midpoint is not on the line.
+! Perpendicularity alone is not enough. Test the midpoint too.
+@ m2604042-14|Vectors
+Unit vectors $\hat u$ and $\hat v$ make an acute angle, and $|\hat u\times\hat v|=\dfrac{\sqrt3}2$. If $\vec A=\lambda\hat u+\hat v+(\hat u\times\hat v)$, then $\lambda$ equals:
+- $\dfrac43(\vec A\cdot\hat u)-\dfrac23(\vec A\cdot\hat v)$
+- $\dfrac23(\vec A\cdot\hat u)-\dfrac13(\vec A\cdot\hat v)$
+- $\dfrac43(\vec A\cdot\hat u)+\dfrac23(\vec A\cdot\hat v)$
+- $\dfrac23(\vec A\cdot\hat u)+\dfrac43(\vec A\cdot\hat v)$
+= 1
+~ Take the dot product with $\hat u$ and with $\hat v$. The cross product term drops out.
+> The angle is $60^\circ$, so $\hat u\cdot\hat v=\dfrac12$.
+> $\vec A\cdot\hat u=\lambda+\dfrac12$ and $\vec A\cdot\hat v=\dfrac{\lambda}2+1$.
+> Eliminating the constants: $\vec A\cdot\hat u-\dfrac12\vec A\cdot\hat v=\dfrac34\lambda$.
+> $\lambda=\dfrac43(\vec A\cdot\hat u)-\dfrac23(\vec A\cdot\hat v)$.
+! $\hat u\times\hat v$ is perpendicular to both vectors, so its dot products are zero.
+@ m2604042-15|Functions
+For all real $x,y$, $f(x+y)=f(x)+2y^2+y+\alpha xy$, with $f(0)=-1$ and $f(1)=2$. Find $\displaystyle\sum_{n=1}^5(\alpha+f(n))$.
+- $110$
+- $140$
+- $150$
+- $130$
+= 2
+~ Put $x=0$ to find $f$, then compare the $xy$ terms.
+> $f(y)=2y^2+y-1$, and $f(1)=2$ agrees.
+> $f(x+y)-f(x)=2y^2+y+4xy$, so $\alpha=4$.
+> $\displaystyle\sum f(n)=2(55)+15-5=120$.
+> Total $=120+5\times4=140$.
+! $\alpha$ is added five times, once for each $n$.
+@ m2604042-16|Permutations and combinations
+How many triples $(a,b,c)$ of non-negative integers satisfy $a+b+2c=22$?
+- $121$
+- $124$
+- $144$
+- $136$
+= 3
+~ Fix $c$ and count the pairs $(a,b)$.
+> $a+b=22-2c$ has $23-2c$ solutions, for $c=0,1,\ldots,11$.
+> The sum is $23+21+\cdots+1=12^2=144$.
+! Zero is allowed for $a$, $b$ and $c$.
+@ m2604042-17|Area under curves
+Find the area enclosed by $x+3y^2=0$ and $x+4y^2=1$.
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac43$
+- $\dfrac83$
+= 3
+~ Both curves give $x$ in terms of $y$, so integrate along $y$.
+> $-3y^2=1-4y^2$ gives $y=\pm1$.
+> Area $=\displaystyle\int_{-1}^1\left[(1-4y^2)-(-3y^2)\right]dy=\int_{-1}^1(1-y^2)\,dy=\dfrac43$.
+! The curve $x=1-4y^2$ is on the right between the crossing points.
+@ m2604042-18|Differential equations
+For $x\in(-1,2)$, $\dfrac{dy}{dx}+P(x)\,y=2+e^{-2x}$ with $P(x)=\dfrac{6x^2+(3x^2+2x^3+4)e^{-2x}}{(x^3+2)(2+e^{-2x})}$ and $y(0)=\dfrac32$. If $y(1)=\alpha(2+e^{-2})$, find $\alpha$.
+- $\dfrac{13}8$
+- $\dfrac6{13}$
+- $\dfrac{12}{13}$
+- $\dfrac{13}{12}$
+= 4
+~ Split $P(x)$ into two simple fractions to get the integrating factor.
+> $P=\dfrac{3x^2}{x^3+2}+\dfrac{2e^{-2x}}{2+e^{-2x}}$, so the integrating factor is $\dfrac{x^3+2}{2+e^{-2x}}$.
+> $y\cdot\dfrac{x^3+2}{2+e^{-2x}}=\displaystyle\int(x^3+2)\,dx=\dfrac{x^4}4+2x+C$.
+> $x=0$: $\dfrac32\cdot\dfrac23=1=C$.
+> $x=1$: $\dfrac{3y}{2+e^{-2}}=\dfrac{13}4$, so $\alpha=\dfrac{13}{12}$.
+! The derivative of $2+e^{-2x}$ is $-2e^{-2x}$, so this factor goes in the denominator.
+@ m2604042-19|Definite integration
+Evaluate $\displaystyle\int_0^1\cot^{-1}(1+x+x^2)\,dx$.
+- $2\tan^{-1}2+\dfrac12\ln\dfrac54+\dfrac{\pi}2$
+- $2\tan^{-1}2+\dfrac12\ln\dfrac54-\dfrac{\pi}2$
+- $2\tan^{-1}2-\dfrac12\ln\dfrac54+\dfrac{\pi}2$
+- $2\tan^{-1}2-\dfrac12\ln\dfrac54-\dfrac{\pi}2$
+= 4
+~ $\cot^{-1}(1+x+x^2)=\tan^{-1}(x+1)-\tan^{-1}x$.
+> The integral is $\displaystyle\int_1^2\tan^{-1}t\,dt-\int_0^1\tan^{-1}t\,dt$.
+> Use $\displaystyle\int\tan^{-1}t\,dt=t\tan^{-1}t-\dfrac12\ln(1+t^2)$.
+> $=2\tan^{-1}2-\dfrac12\ln5-2\left(\dfrac{\pi}4-\dfrac12\ln2\right)=2\tan^{-1}2-\dfrac12\ln\dfrac54-\dfrac{\pi}2$.
+! The value at $t=1$ is subtracted twice, once from each integral.
+@ m2604042-20|Probability
+Three different dates are picked at random from a month of $31$ days. The probability that they are in increasing AP when put in order is $\dfrac ab$ in lowest terms. Find $a+b$.
+= 944
+~ Count the APs by their common difference.
+> For common difference $d$ there are $31-2d$ sets, with $d=1,\ldots,15$.
+> Their number is $465-240=225$.
+> ${}^{31}C_3=4495$ and $\dfrac{225}{4495}=\dfrac{45}{899}$.
+> $a+b=944$.
+! Reduce the fraction before adding.
+@ m2604042-21|Limits and continuity
+Let $f(x)=e^{x-1}$ for $x<0$ and $f(x)=x^2-5x+6$ for $x\ge0$. Let $g(x)=f(|x|)+|f(x)|$. If $g$ is discontinuous at $\alpha$ points and not differentiable at $\beta$ points, find $\alpha+\beta$.
+= 4
+~ Check $x=0$ and the points where $f$ changes sign.
+> At $0$, $f(|x|)$ is continuous, but $|f(x)|$ jumps from $e^{-1}$ to $6$. So $\alpha=1$.
+> $f$ is zero at $x=2$ and $x=3$, and $|f|$ has a corner at each.
+> So $g$ is not differentiable at $0,2,3$, and $\beta=3$.
+> $\alpha+\beta=4$.
+! A point of discontinuity is also a point where $g$ is not differentiable.
+@ m2604042-22|Coordinate geometry
+$P$ is the vertex of the graph $x-\sqrt3|y|=\alpha$, $\alpha>0$. Points $A$ and $B$ are on its two arms, each at distance $\alpha$ from $P$. The bisector of angle $APB$ meets $AB$ at $Q$ and $PQ=\dfrac92$. If $R$ is the circumradius of triangle $PAB$, find $\dfrac{\alpha^2}R$.
+= 9
+~ Each arm has slope $\pm\dfrac1{\sqrt3}$, so the angle at $P$ is $60^\circ$.
+> With $PA=PB=\alpha$ the triangle is equilateral.
+> $PQ=\dfrac{\sqrt3}2\alpha=\dfrac92$, so $\alpha=3\sqrt3$.
+> $R=\dfrac{\alpha}{\sqrt3}=3$, so $\dfrac{\alpha^2}R=\dfrac{27}3=9$.
+! The arms are at $30^\circ$ to the $x$-axis, so the angle between them is $60^\circ$.
+@ m2604042-23|Conic sections
+Right-angled triangles $ABC$ are drawn in the parabola $y^2=16x$ with the right angle at $B(4,8)$. The centroid of $ABC$ moves on a conic $C_0$. Find three times the length of the latus rectum of $C_0$.
+= 16
+~ Use parameters $t_1,t_2$ for $A$ and $C$. Here $B$ has parameter $1$.
+> $BA\perp BC$ gives $\dfrac2{t_1+1}\cdot\dfrac2{t_2+1}=-1$, so $t_1t_2=-5-s$ with $s=t_1+t_2$.
+> The centroid has $3y=8(1+s)$ and $3x=4(1+t_1^2+t_2^2)=4\left[(s+1)^2+10\right]$.
+> Eliminating $s$: $3x-40=\dfrac{9y^2}{16}$, that is $y^2=\dfrac{16}3\left(x-\dfrac{40}3\right)$.
+> The latus rectum is $\dfrac{16}3$, and three times it is $16$.
+! The latus rectum is the whole coefficient of $x$, not a quarter of it.
+@ m2604042-24|Differential equations
+On $\left(-\dfrac{\pi}2,\dfrac{\pi}2\right)$, $f(x)=\displaystyle\int_0^x\tan(t-x)\,dt-\int_0^xf(t)\tan t\,dt$. Find $f''\left(\dfrac{\pi}6\right)+12f'\left(-\dfrac{\pi}6\right)+f\left(\dfrac{\pi}6\right)$.
+= 5
+~ Simplify the first integral, then differentiate to get a separable equation.
+> With $u=x-t$ the first integral is $-\displaystyle\int_0^x\tan u\,du$.
+> So $f'=-(1+f)\tan x$ with $f(0)=0$, which gives $f=\cos x-1$.
+> $f''\left(\dfrac{\pi}6\right)=-\dfrac{\sqrt3}2$, $f'\left(-\dfrac{\pi}6\right)=\dfrac12$ and $f\left(\dfrac{\pi}6\right)=\dfrac{\sqrt3}2-1$.
+> The sum is $6-1=5$.
+! $x$ is inside the first integrand, so substitute before differentiating.
+@ c2604042-1|Mole concept
+Compare the total number of atoms in (A) $2$ mol of $\mathrm{C_6H_{12}}$, (B) $684$ g of $\mathrm{C_{12}H_{22}O_{11}}$ and (C) $90.8$ L of $\mathrm{H_2}$ at STP (molar volume $22.7$ L).
+- C > A > B
+- C > B > A
+- B > C > A
+- B > A > C
+= 4
+~ Find the moles of molecules, then multiply by the atoms in each molecule.
+> A: $2\times18=36$ mol of atoms.
+> B: $\dfrac{684}{342}=2$ mol, and $2\times45=90$ mol of atoms.
+> C: $\dfrac{90.8}{22.7}=4$ mol, and $4\times2=8$ mol of atoms.
+! C has the most molecules but the fewest atoms.
+@ c2604042-2|Atomic structure
+Which two of these have the same Bohr radius?
+(A) H, $n=1$, (B) $\mathrm{He^+}$, $n=1$, (C) $\mathrm{He^+}$, $n=2$, (D) $\mathrm{Li^{2+}}$, $n=1$, (E) $\mathrm{Be^{3+}}$, $n=2$
+- A and C
+- A and E
+- B and E
+- C and D
+= 2
+~ $r\propto\dfrac{n^2}Z$.
+> A: $1$. B: $\dfrac12$. C: $\dfrac42=2$. D: $\dfrac13$. E: $\dfrac44=1$.
+> A and E are equal.
+! $n$ is squared but $Z$ is not.
+@ c2604042-3|Equilibrium
+$20$ mL of acetic acid ($pK_a=4.75$) needs $28.4$ mL of $0.1$ M NaOH to be neutralised. What is the pH of a mixture of $20$ mL of the same acid and $14.2$ mL of $0.1$ M NaOH?
+- $7.0$
+- $4.75$
+- $3.5$
+- $4.82$
+= 2
+~ $14.2$ mL is exactly half of $28.4$ mL, so half of the acid is neutralised.
+> Then $[\text{salt}]=[\text{acid}]$.
+> pH $=pK_a+\log1=4.75$.
+! The pH is not $7$ at half neutralisation. It equals $pK_a$.
+@ c2604042-4|Periodic properties
+The first ionisation enthalpy of magnesium is $+737$ kJ/mol. The most likely value of its second ionisation enthalpy, in kJ/mol, is:
+- $-906$
+- $-856$
+- $+1450$
+- $+590$
+= 3
+~ Taking an electron from a positive ion always needs more energy than taking one from the atom.
+> Ionisation absorbs energy, so the value is positive.
+> It must be more than $737$, so it is $+1450$.
+! The second electron of Mg is also a $3s$ electron, so the rise is moderate, not very large.
+@ c2604042-5|p-block elements
+Consider thallium:
+(A) $\mathrm{Tl^{3+}}$ is a reducing agent.
+(B) $\mathrm{Tl^{3+}}$ is an oxidising agent.
+(C) $\mathrm{Tl^{3+}}$ is more stable than $\mathrm{Tl^+}$.
+(D) The standard potential of $\mathrm{Tl^{3+}/Tl}$ is positive.
+The correct statements are:
+- A and C
+- B and C
+- B and D
+- A and D
+= 3
+~ The inert pair effect makes the $+1$ state the stable one for thallium.
+> $\mathrm{Tl^{3+}}$ gains two electrons easily to give $\mathrm{Tl^+}$, so it is an oxidising agent. B is right, and A and C are wrong.
+> $E^\circ(\mathrm{Tl^{3+}/Tl})=+1.26$ V. D is right.
+! Aluminium is the opposite: its $+3$ state is very stable and its potential is negative.
+@ c2604042-6|d- and f-block elements
+In which pairs do the two atoms have the same number of $4f$ electrons? (Eu $63$, Gd $64$, Dy $66$, Ho $67$, Tm $69$, Yb $70$, Lu $71$, Hf $72$.)
+(A) Eu and Gd, (B) Dy and Ho, (C) Yb and Hf, (D) Lu and Tm
+- B and C
+- A and B
+- A and D
+- A and C
+= 4
+~ Gd puts its extra electron in $5d$ to keep a half-filled $4f$ shell. After Yb the $4f$ shell is full.
+> Eu: $4f^7$. Gd: $4f^75d^1$. Same.
+> Dy: $4f^{10}$. Ho: $4f^{11}$. Different.
+> Yb: $4f^{14}$. Hf: $4f^{14}5d^2$. Same.
+> Lu: $4f^{14}$. Tm: $4f^{13}$. Different.
+! Gd is not $4f^8$.
+@ c2604042-7|Coordination compounds
+For (A) $\mathrm{[Ni(en)_3]^{2+}}$, (B) $\mathrm{[NiCl_4]^{2-}}$ and (C) $\mathrm{[Ni(NH_3)_6]^{2+}}$, the numbers of unpaired electrons and the order of the frequency of light absorbed are:
+- $2,2,2$ and A > C > B
+- $0,2,0$ and A > C > B
+- $2,2,0$ and B > C > A
+- $2,2,2$ and C > A > B
+= 1
+~ $\mathrm{Ni^{2+}}$ is $d^8$. In an octahedral or a tetrahedral field it always has two unpaired electrons.
+> So the numbers are $2,2,2$.
+> The splitting is largest with en, smaller with $\mathrm{NH_3}$, and smallest for tetrahedral $\mathrm{[NiCl_4]^{2-}}$.
+> A larger splitting means a higher frequency absorbed: A > C > B.
+! Only square planar $d^8$ complexes have all electrons paired.
+@ c2604042-8|d- and f-block elements
+Let $x$ be the difference between the oxidation states of manganese in its highest oxide, $\mathrm{Mn_2O_7}$, and its highest simple fluoride, $\mathrm{MnF_4}$. Which of these ions have $x$ unpaired electrons?
+(A) $\mathrm{Sc^{3+}}$, (B) $\mathrm{Zn^{2+}}$, (C) $\mathrm{V^{2+}}$, (D) $\mathrm{Fe^{2+}}$, (E) $\mathrm{Co^{2+}}$
+- A and B
+- C, D and E
+- C and E
+- B and E
+= 3
+~ $x=7-4=3$, so look for ions with three unpaired $d$ electrons.
+> $\mathrm{Sc^{3+}}$ $d^0$: $0$. $\mathrm{Zn^{2+}}$ $d^{10}$: $0$.
+> $\mathrm{V^{2+}}$ $d^3$: $3$. $\mathrm{Co^{2+}}$ $d^7$: $3$.
+> $\mathrm{Fe^{2+}}$ $d^6$: $4$.
+! Oxygen brings out a higher state than fluorine because it can form double bonds with the metal.
+@ c2604042-9|Organic analysis
+Match each compound with the test it responds to.
+(A) Cyclohexanol, (B) Cyclohexanamine, (C) Cyclohexanecarbaldehyde, (D) Phenol
+(I) Hinsberg's test, (II) Phthalein dye test, (III) Lucas test, (IV) Tollens' test
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-I, B-III, C-II, D-IV
+- A-I, B-II, C-III, D-IV
+= 1
+~ Link each functional group to its usual test.
+> Cyclohexanol is a secondary alcohol: Lucas reagent.
+> An amine reacts with benzenesulphonyl chloride: Hinsberg's test.
+> An aldehyde reduces Tollens' reagent.
+> Phenol gives phenolphthalein with phthalic anhydride.
+! Phenol does not give the Lucas test.
+@ c2604042-10|Chemical thermodynamics
+$3.365$ g of liquid ethanol ($46$ g/mol) burnt in a bomb calorimeter at $298.15$ K gives out $99.472$ kJ. $\Delta_cH$ of graphite is $-393.5$ kJ/mol and $\Delta_fH$ of liquid water is $-285.8$ kJ/mol. The size of the enthalpy of formation of ethanol is $x\times10^2$ kJ/mol. Find $x$ to the nearest whole number.
+= 3
+~ A bomb calorimeter gives $\Delta U$. Change it to $\Delta H$, then use Hess's law.
+> Moles $=0.07315$, so $\Delta U=-1359.8$ kJ/mol.
+> $\mathrm{C_2H_5OH(l)+3O_2\to2CO_2+3H_2O(l)}$ has $\Delta n_g=-1$, so $\Delta H=-1359.8-2.5=-1362.3$ kJ/mol.
+> $\Delta_fH=2(-393.5)+3(-285.8)+1362.3\approx-282$ kJ/mol.
+> $2.82$ rounds to $3$.
+! At constant volume the heat is $\Delta U$, not $\Delta H$.
+@ c2604042-11|Equilibrium
+At $50^\circ$C, $\mathrm{2N_2O_5(g)\rightleftharpoons2N_2O_4(g)+O_2(g)}$ is at equilibrium at a total pressure of $2$ atm, with half of the $\mathrm{N_2O_5}$ dissociated. Take $T=323$ K, $R=8.314$ J/mol K, $\ln10=2.303$, $\log2=0.30$. Find the size of $\Delta G^\circ$ in J/mol to the nearest whole number.
+= 2474
+~ Find $K_p$ from the mole fractions, then use $\Delta G^\circ=-RT\ln K_p$.
+> From $1$ mol: $0.5$ mol $\mathrm{N_2O_5}$, $0.5$ mol $\mathrm{N_2O_4}$ and $0.25$ mol $\mathrm{O_2}$, in all $1.25$ mol.
+> The partial pressures are $0.8$, $0.8$ and $0.4$ atm, so $K_p=0.4$.
+> $\log0.4=2(0.30)-1=-0.40$.
+> $\Delta G^\circ=8.314\times323\times2.303\times0.40\approx2474$ J/mol.
+! The equation has $2$ mol of $\mathrm{N_2O_5}$, so half a mole lost gives a quarter mole of $\mathrm{O_2}$.
+@ c2604042-12|Organic analysis
+$2.0\times10^{-3}$ mol of an organic compound ($76$ g/mol) gives $0.4813$ g of $\mathrm{BaSO_4}$ ($233$ g/mol) in the Carius method. The percentage of sulphur (S $=32$) is $k\times10^{-1}$. Find $k$ to the nearest whole number.
+= 435
+~ All the sulphur ends up in the $\mathrm{BaSO_4}$.
+> Mass of sulphur $=\dfrac{32}{233}\times0.4813=0.0661$ g.
+> Mass of sample $=2.0\times10^{-3}\times76=0.152$ g.
+> $\%\mathrm S=\dfrac{0.0661}{0.152}\times100\approx43.5$, so $k=435$.
+! The answer is asked in tenths of a percent.
+@ p2604042-1|Motion in a straight line
+Car A moves at $100$ km/h ahead of car B, which moves at $80$ km/h in the same direction. A stone thrown forward from B at $V$ km/h relative to B hits A at $5$ m/s relative to A. Ignore gravity. Find $V$.
+- $18$
+- $38$
+- $48$
+- $20$
+= 2
+~ Write the stone's velocity relative to the ground in two ways.
+> $5$ m/s $=18$ km/h.
+> Relative to the ground the stone moves at $100+18=118$ km/h.
+> This is also $80+V$, so $V=38$.
+! Change $5$ m/s to km/h before adding.
+@ p2604042-2|Magnetism and matter
+The core of a solenoid has relative permeability $400$ and the magnetic field inside it is $1.0$ T. The magnetising field $H$ is $\alpha\times10^5$ A/m. With $\mu_0=4\pi\times10^{-7}$ SI, $\alpha$ is:
+- $\dfrac5{\pi}$
+- $\dfrac1{4\pi}$
+- $\dfrac1{16\pi}$
+- $\dfrac7{\pi}$
+= 3
+~ $B=\mu_0\mu_rH$.
+> $H=\dfrac1{4\pi\times10^{-7}\times400}=\dfrac{10^5}{16\pi}$ A/m.
+> So $\alpha=\dfrac1{16\pi}$.
+! Leaving out $\mu_r$ gives a value $400$ times too large.
+@ p2604042-3|Laws of motion
+A $100$ g body at rest at the origin is acted on by a steady force $(5\hat i+10\hat j)$ N from $t=0$. At $t=2$ s its position is $(2x\,\hat i+5y\,\hat j)$ m. Find $x:y$.
+- $1:2$
+- $2:5$
+- $5:2$
+- $5:4$
+= 4
+~ Find the acceleration, then the displacement in each direction.
+> $\vec a=\dfrac{\vec F}{0.1}=(50\hat i+100\hat j)$ m/s².
+> $\vec r=\dfrac12\vec a(2)^2=(100\hat i+200\hat j)$ m.
+> $2x=100$ and $5y=200$ give $x=50$, $y=40$, so $x:y=5:4$.
+! The coordinates are $2x$ and $5y$, not $x$ and $y$.
+@ p2604042-4|Motion in a plane
+A projectile has $x=24t$ and $y=43.6t-4.9t^2$ in SI units. At $t=2$ s its velocity makes what angle with the horizontal?
+- $60^\circ$
+- $45^\circ$
+- $30^\circ$
+- $75^\circ$
+= 2
+~ Differentiate to get the velocity components.
+> $v_x=24$ m/s.
+> $v_y=43.6-9.8\times2=24$ m/s.
+> $\tan\theta=1$, so $\theta=45^\circ$.
+! Use velocities, not the ratio $\dfrac yx$.
+@ p2604042-5|Mechanical properties of fluids
+A spherical droplet of density $d$ floats half immersed in a liquid of density $\rho$. Surface tension $T$ acts upward all round its widest circle. The radius of the droplet is:
+- $\sqrt{\dfrac{2T}{3(d+\rho)g}}$
+- $\sqrt{\dfrac T{(d+\rho)g}}$
+- $\sqrt{\dfrac T{(d-\rho)g}}$
+- $\sqrt{\dfrac{3T}{(2d-\rho)g}}$
+= 4
+~ The weight is balanced by the upthrust on half the sphere and the surface tension force.
+> $\dfrac43\pi r^3dg=\dfrac23\pi r^3\rho g+2\pi rT$.
+> $\dfrac23r^2g(2d-\rho)=2T$.
+> $r=\sqrt{\dfrac{3T}{(2d-\rho)g}}$.
+! Only half the volume displaces liquid.
+@ p2604042-6|Mechanical properties of solids
+A light wire A hangs from a ceiling with a block of mass $M$ at its lower end. A second light wire B hangs from this block and carries a block of mass $2M$. The wires are equally thick, $\dfrac{L_A}{L_B}=2$ and $\dfrac{Y_A}{Y_B}=0.5$. The ratio of the extension of A to that of B is:
+- $1$
+- $4$
+- $8$
+- $6$
+= 4
+~ $\Delta L=\dfrac{FL}{AY}$. First find the tension in each wire.
+> A carries both blocks: $3Mg$. B carries $2Mg$.
+> Ratio $=\dfrac32\times2\times\dfrac1{0.5}=6$.
+! Wire A holds up the lower block as well.
+@ p2604042-7|Mechanical properties of fluids
+Water flows at $50$ cm/s in a hose of cross-section $30$ cm². It leaves through a nozzle with $10$ holes, each of area $15$ mm². The speed of the water leaving each hole is:
+- $100$ m/s
+- $10$ m/s
+- $1000$ m/s
+- $1500$ m/s
+= 2
+~ The volume flowing per second is the same in the hose and through all the holes together.
+> Total area of holes $=150$ mm² $=1.5$ cm².
+> $v=\dfrac{30\times50}{1.5}=1000$ cm/s $=10$ m/s.
+! $1$ cm² $=100$ mm².
+@ p2604042-8|Kinetic theory
+Statement I: If the molecules of hydrogen and oxygen in two containers of different size have the same mean kinetic energy, the gases are at the same temperature.
+Statement II: At the same temperature the rms speeds of hydrogen and oxygen molecules are equal.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Mean translational kinetic energy is $\dfrac32kT$, for any gas.
+> It depends on $T$ only, not on volume or mass. I is true.
+> $v_{rms}=\sqrt{\dfrac{3RT}M}$ depends on the molar mass. Hydrogen is $4$ times as fast as oxygen. II is false.
+! Equal kinetic energy does not mean equal speed.
+@ p2604042-9|Thermal properties
+A metal strip has coefficient of linear expansion $\alpha$. It lengthens by $\Delta L_1$ when heated from $T_1$ to $T_2$, and by a further $\Delta L_2$ from $T_2$ to $T_3$. If $T_1+T_3=2T_2$ and $T_2-T_1=\Delta T$, then $\Delta L_2$ is:
+- $\Delta L_1\left[1+2\alpha^2(\Delta T)^2\right]$
+- $\Delta L_1\left[1+\alpha^2(\Delta T)^2\right]$
+- $\Delta L_1\left[1+2\alpha\Delta T\right]$
+- $\Delta L_1\left[1+\alpha\Delta T\right]$
+= 4
+~ The temperature rises are equal, but the second one starts from a longer strip.
+> $T_3-T_2=T_2-T_1=\Delta T$.
+> $\Delta L_1=L\alpha\Delta T$.
+> $\Delta L_2=(L+\Delta L_1)\alpha\Delta T=\Delta L_1(1+\alpha\Delta T)$.
+! Taking the original length both times gives $\Delta L_2=\Delta L_1$.
+@ p2604042-10|Oscillations
+A rigid dipole makes small oscillations about its centre in a uniform field $E_0\hat x$. A second uniform field $2E_0(\hat y+\hat z)$ is switched on as well. The frequency of small oscillations about the new equilibrium rises by about:
+- $73\%$
+- $63\%$
+- $83\%$
+- $53\%$
+= 1
+~ $f=\dfrac1{2\pi}\sqrt{\dfrac{pE}I}$, so the frequency varies as $\sqrt E$.
+> The new field has size $E_0\sqrt{1+4+4}=3E_0$.
+> The frequency becomes $\sqrt3=1.73$ times as large, a rise of about $73\%$.
+! Add the fields as vectors, and then take the square root.
+@ p2604042-11|Electromagnetic waves
+The magnetic field of a plane wave of frequency $\nu$ and wavelength $\lambda$ in vacuum is $\vec B=B_0\sin\left(2\pi\nu t-\dfrac{2\pi x}{\lambda}\right)\hat j$. Its electric field is:
+- $-\nu\lambda B_0\sin\left(2\pi\nu t-\dfrac{2\pi x}{\lambda}\right)\hat k$
+- $-\nu\lambda B_0\sin\left(2\pi\nu t-\dfrac{2\pi x}{\lambda}\right)\hat i$
+- $\nu\lambda B_0\sin\left(2\pi\nu t-\dfrac{2\pi x}{\lambda}\right)\hat k$
+- $\nu\lambda B_0\sin\left(2\pi\nu t-\dfrac{2\pi x}{\lambda}\right)\hat i$
+= 1
+~ $E_0=cB_0$ with $c=\nu\lambda$, and $\vec E\times\vec B$ points the way the wave travels.
+> The wave moves along $+\hat i$.
+> $(-\hat k)\times\hat j=\hat i$, so $\vec E$ is along $-\hat k$.
+! $\vec E$ cannot be along $\hat i$, because the wave is transverse.
+@ p2604042-12|Ray optics
+A biconvex lens of refractive index $1.4$ has both radii equal to $R$. In air, $\dfrac fR$ is:
+- $0.5$
+- $2.5$
+- $0.8$
+- $1.25$
+= 4
+~ Use the lens maker's formula.
+> $\dfrac1f=(1.4-1)\left(\dfrac1R+\dfrac1R\right)=\dfrac{0.8}R$.
+> $\dfrac fR=1.25$.
+! The result $f=R$ holds only for refractive index $1.5$.
+@ p2604042-13|Wave optics
+Unpolarised light passes through two polarisers whose axes are at $30^\circ$ and $90^\circ$ to a fixed line. A third one at $60^\circ$ is then put between them. The ratio of the final intensity with the third polariser to that without it is:
+- $\dfrac34$
+- $\dfrac43$
+- $\dfrac94$
+- $\dfrac49$
+= 3
+~ Use Malus' law with the angle between neighbouring axes.
+> Without it: $\dfrac{I_0}2\cos^260^\circ=\dfrac{I_0}8$.
+> With it: $\dfrac{I_0}2\cos^230^\circ\cos^230^\circ=\dfrac{9I_0}{32}$.
+> The ratio is $\dfrac94$.
+! An extra polariser can let more light through.
+@ p2604042-14|Dual nature of matter
+An electron and a proton start from rest and cross the same potential difference. The ratio of the de Broglie wavelength of the electron to that of the proton is:
+- $\sqrt{\dfrac{m_p}{m_e}}$
+- $\sqrt{\dfrac{m_e}{m_p}}$
+- $\dfrac{m_p}{m_e}$
+- $\left(\dfrac{m_p}{m_e}\right)^2$
+= 1
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> $q$ and $V$ are the same in size, so $\lambda\propto\dfrac1{\sqrt m}$.
+> $\dfrac{\lambda_e}{\lambda_p}=\sqrt{\dfrac{m_p}{m_e}}$.
+! The lighter particle has the longer wavelength.
+@ p2604042-15|Semiconductors
+Statement I: A reverse-biased diode passes a small, nearly constant current until a critical voltage, where the current rises sharply.
+Statement II: Below the critical voltage the current in a reverse-biased diode is carried by the majority carriers.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Reverse bias holds back majority carriers and sweeps minority carriers across the junction.
+> The small reverse current is limited by the supply of minority carriers, so it hardly changes until breakdown. I is true.
+> It is carried by minority carriers, so II is false.
+! Majority carriers carry the current in forward bias.
+@ p2604042-16|Semiconductors
+A Zener diode with breakdown voltage $10$ V can take at most $0.5$ W. It is used with a $25$ V supply. Find the least series resistance in ohms that protects it when no load is connected.
+= 300
+~ The power limit fixes the greatest current. The resistor takes the rest of the voltage.
+> $I_{max}=\dfrac{0.5}{10}=0.05$ A.
+> $R=\dfrac{25-10}{0.05}=300\ \Omega$.
+! The resistor has $15$ V across it, not $25$ V.
+@ p2604042-17|Motion in a plane
+A gun at ground level fires bullets at the same speed in all directions. The farthest that any bullet lands is $6.4$ m away. With $g=10$ m/s², find the speed in m/s.
+= 8
+~ The greatest range is at $45^\circ$: $R=\dfrac{u^2}g$.
+> $u^2=6.4\times10=64$.
+> $u=8$ m/s.
+! The bullets cover a circle on the ground, and $6.4$ m is its radius.
+@ p2604042-18|Magnetism and matter
+Two identical short bar magnets, each of moment $3\sqrt5$ J/T, have their centres $10$ cm apart and their axes perpendicular. The midpoint $P$ of the line joining them is on the axis of one and on the equatorial line of the other. The field at $P$ is $\alpha\times10^{-3}$ T. With $\dfrac{\mu_0}{4\pi}=10^{-7}$ SI, find $\alpha$.
+= 12
+~ The axial field is twice the equatorial field, and here the two are perpendicular.
+> At $r=0.05$ m, $B_{eq}=\dfrac{10^{-7}\times3\sqrt5}{1.25\times10^{-4}}=2.4\sqrt5\times10^{-3}$ T, and $B_{ax}=2B_{eq}$.
+> Net field $=\sqrt5\,B_{eq}=2.4\times5\times10^{-3}=12\times10^{-3}$ T.
+! $P$ is $5$ cm from each centre, not $10$ cm.
+@ p2604042-19|Moving charges and magnetism
+A circular coil of radius $2$ cm with $125$ turns carries $1$ A in a uniform field of $0.4$ T. The axis of the coil is at $30^\circ$ to the field. With $\pi=3.14$, the torque on it is $\alpha\times10^{-4}$ N m. Find $\alpha$.
+= 314
+~ $\tau=NIAB\sin\theta$, where $\theta$ is the angle between the axis and the field.
+> $A=3.14\times4\times10^{-4}=1.256\times10^{-3}$ m².
+> $\tau=125\times1\times1.256\times10^{-3}\times0.4\times0.5=0.0314$ N m.
+> $\alpha=314$.
+! The axis is normal to the plane of the coil, so use $\sin30^\circ$, not $\cos30^\circ$.
+@ p2604042-20|Wave optics
+In a double-slit set-up with light of $450$ nm, a mica sheet of refractive index $1.56$ over one slit moves the central fringe to where the $7$th bright fringe was. Find the thickness of the sheet in nanometres.
+= 5625
+~ The extra path in the sheet equals $7$ wavelengths.
+> $(1.56-1)t=7\times450$.
+> $t=\dfrac{3150}{0.56}=5625$ nm.
+! Use $\mu-1$, because the sheet replaces air.

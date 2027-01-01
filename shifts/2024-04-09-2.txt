@@ -1,0 +1,723 @@
+# JEE Main 2024 · 9 Apr, Shift 2
+@ m2404092-1|Limits and continuity
+Find $\lim\limits_{x\to0}\dfrac{e-(1+2x)^{1/(2x)}}x$.
+- $e$
+- $-\dfrac e2$
+- $0$
+- $e-e^2$
+= 1
+~ For small $u$, $(1+u)^{1/u}\approx e\left(1-\dfrac u2\right)$.
+> With $u=2x$: $(1+2x)^{1/(2x)}\approx e(1-x)$.
+> The numerator is about $ex$, so the limit is $e$.
+! Replacing the power by $e$ at once gives $0$, which loses the term that matters.
+@ m2404092-2|Three-dimensional geometry
+Line $L$ passes through $(1,2,3)$ and $(2,3,5)$. Find the distance of $\left(\dfrac{11}3,\dfrac{11}3,\dfrac{19}3\right)$ from $L$, measured along the line $\dfrac{3x-11}2=\dfrac{3y-11}1=\dfrac{3z-19}2$.
+- $3$
+- $5$
+- $4$
+- $6$
+= 1
+~ Move from the point in the direction $(2,1,2)$ until you reach $L$.
+> A point on the path is $\left(\dfrac{11+2t}3,\dfrac{11+t}3,\dfrac{19+2t}3\right)$.
+> On $L$, $x-1=y-2$, so $8+2t=5+t$ and $t=-3$.
+> The point is $\left(\dfrac53,\dfrac83,\dfrac{13}3\right)$, and it also fits $z-3=2(x-1)$.
+> The shift is $(-2,-1,-2)$, of length $3$.
+! Check the third coordinate as well, to be sure the lines really meet.
+@ m2404092-3|Differential equations
+For $0\le x\le3$, $y\ge0$, $y(0)=0$ and $\displaystyle\int_0^x\sqrt{1-(y'(t))^2}\,dt=\int_0^xy(t)\,dt$. If $y$ is not constant, find $y''+y+1$ at $x=2$.
+- $1$
+- $2$
+- $\sqrt2$
+- $\dfrac12$
+= 1
+~ Differentiate both sides to remove the integrals.
+> $\sqrt{1-y'^2}=y$, so $y'^2=1-y^2$.
+> With $y(0)=0$ and $y\ge0$, $y=\sin x$.
+> Then $y''+y=0$, so the value is $1$.
+! You do not need $\sin2$. The two terms cancel for every $x$.
+@ m2404092-4|Complex numbers
+If $\mathrm{Re}\left(\dfrac{z-2i}{z+2i}\right)=0$, the greatest value of $|z-(6+8i)|$ is:
+- $12$
+- $\infty$
+- $10$
+- $8$
+= 1
+~ The condition is a circle with $2i$ and $-2i$ as ends of a diameter.
+> It reduces to $|z|^2=4$.
+> The distance from the origin to $6+8i$ is $10$.
+> The greatest distance is $10+2=12$.
+! $10$ is the distance to the centre, not the greatest distance.
+@ m2404092-5|Area under curves
+Find the area of the part of the first quadrant that lies inside $x^2+3y^2=18$ and below the line $y=x$.
+- $\sqrt3\,\pi-1$
+- $\sqrt3\,\pi$
+- $\sqrt3\,\pi+1$
+- $\dfrac{\sqrt3\,\pi}2$
+= 2
+~ Stretch $y$ by $\sqrt3$ to turn the ellipse into a circle.
+> With $Y=\sqrt3\,y$ the ellipse is $x^2+Y^2=18$, and the line is $Y=\sqrt3\,x$, at $60^\circ$.
+> The sector has area $\dfrac12\cdot18\cdot\dfrac{\pi}3=3\pi$.
+> Undo the stretch: $\dfrac{3\pi}{\sqrt3}=\sqrt3\,\pi$.
+! Divide by the stretch factor at the end.
+@ m2404092-6|Conic sections
+A hyperbola has the same foci as $\dfrac{(x-1)^2}{100}+\dfrac{(y-1)^2}{75}=1$, and its eccentricity is the reciprocal of the ellipse's. Its transverse and conjugate axes have lengths $\alpha$ and $\beta$. Find $3\alpha^2+2\beta^2$.
+- $242$
+- $225$
+- $237$
+- $205$
+= 2
+~ Both curves share $c$. Find it from the ellipse.
+> $c^2=100-75=25$, so $c=5$ and $e=\dfrac12$.
+> For the hyperbola $e=2$, so its semi-axis is $\dfrac52$ and $\alpha=5$.
+> $b^2=25-\dfrac{25}4=\dfrac{75}4$, so $\beta^2=4b^2=75$.
+> $75+150=225$.
+! $\alpha$ and $\beta$ are full lengths, not half lengths.
+@ m2404092-7|Coordinate geometry
+Triangle $ABC$ has $A(3,-1)$, $B(-2,3)$ and orthocentre $P(1,1)$. $C$ is $(\alpha,\beta)$, and the circumcentre of triangle $PAB$ is $(h,k)$. Find $(\alpha+\beta)+2(h+k)$.
+- $51$
+- $81$
+- $5$
+- $15$
+= 3
+~ If $P$ is the orthocentre of $ABC$, then $C$ is the orthocentre of $PAB$.
+> In any triangle, orthocentre $+\;2\times$ circumcentre $=$ sum of the vertices.
+> The vertices of $PAB$ add to $(3-2+1,\,-1+3+1)=(2,3)$.
+> So $(\alpha+\beta)+2(h+k)=2+3=5$.
+! You do not need $C$ itself, which is $(21,26)$.
+@ m2404092-8|Statistics
+The values $c,2c,3c,4c,5c,6c$ have frequencies $2,1,1,1,1,1$, where $c$ is a natural number. The variance is $160$. Find $c$.
+- $5$
+- $8$
+- $7$
+- $6$
+= 3
+~ Take out $c$. The variance scales as $c^2$.
+> For $1$ to $6$ with these frequencies: $n=7$, sum $22$, sum of squares $92$.
+> Variance $=\dfrac{92}7-\dfrac{484}{49}=\dfrac{160}{49}$.
+> $\dfrac{160}{49}c^2=160$, so $c=7$.
+! The first value counts twice, so $n=7$, not $6$.
+@ m2404092-9|Functions
+The range of $f(x)=\dfrac1{2+\sin3x+\cos3x}$ is $[a,b]$. If $\alpha$ and $\beta$ are the arithmetic and geometric means of $a$ and $b$, then $\dfrac{\alpha}{\beta}$ is:
+- $\sqrt2$
+- $2$
+- $\dfrac1{\sqrt2}$
+- $\pi$
+= 1
+~ $\sin3x+\cos3x$ takes every value from $-\sqrt2$ to $\sqrt2$.
+> $a=\dfrac1{2+\sqrt2}$ and $b=\dfrac1{2-\sqrt2}$.
+> $a+b=\dfrac4{4-2}=2$, so $\alpha=1$. $ab=\dfrac12$, so $\beta=\dfrac1{\sqrt2}$.
+> $\dfrac{\alpha}{\beta}=\sqrt2$.
+! The arithmetic mean is never less than the geometric mean, so the ratio cannot be below $1$.
+@ m2404092-10|Vectors
+Statement I: If $\vec a=\hat i+2\hat j-3\hat k$ and $\vec b=2\hat i+\hat j-\hat k$, the vector $\vec r$ with $\vec a\times\vec r=\vec a\times\vec b$ and $\vec a\cdot\vec r=0$ has magnitude $\sqrt{10}$.
+Statement II: In any triangle $ABC$, $\cos2A+\cos2B+\cos2C\ge-\dfrac32$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ From the cross products, $\vec r=\vec b+\lambda\vec a$.
+> $\vec a\cdot\vec b=7$ and $|\vec a|^2=14$, so $\lambda=-\dfrac12$ and $\vec r=\dfrac32\hat i+\dfrac12\hat k$.
+> $|\vec r|=\sqrt{\dfrac52}$, so I is false.
+> II is a standard result, with equality for an equilateral triangle, where the sum is $3\cos120^\circ=-\dfrac32$.
+! $\vec a\times\vec r=\vec a\times\vec b$ does not mean $\vec r=\vec b$.
+@ m2404092-11|Limits and continuity
+Find $\lim\limits_{x\to\pi/2}\dfrac{\displaystyle\int_{x^3}^{(\pi/2)^3}\left(\sin(2t^{1/3})+\cos(t^{1/3})\right)dt}{\left(x-\frac{\pi}2\right)^2}$.
+- $\dfrac{9\pi^2}8$
+- $\dfrac{11\pi^2}{10}$
+- $\dfrac{3\pi^2}2$
+- $\dfrac{5\pi^2}9$
+= 1
+~ The form is $\dfrac00$. Use L'Hôpital's rule with the Leibniz rule.
+> The derivative of the numerator is $-3x^2(\sin2x+\cos x)$.
+> Put $x=\dfrac{\pi}2+h$: $\sin2x\approx-2h$ and $\cos x\approx-h$.
+> The limit is $\dfrac{3\left(\frac{\pi}2\right)^2\cdot3h}{2h}=\dfrac{9\pi^2}8$.
+! $x$ is in the lower limit, which brings a minus sign, and $x^3$ brings the factor $3x^2$.
+@ m2404092-12|Binomial theorem
+In $\left(x^{2/3}+\dfrac12x^{-2/5}\right)^9$, find the sum of the coefficients of $x^{2/3}$ and $x^{-2/5}$.
+- $\dfrac{21}4$
+- $\dfrac{69}{16}$
+- $\dfrac{63}{16}$
+- $\dfrac{19}4$
+= 1
+~ Write the power of $x$ in the general term and match it.
+> The power is $\dfrac23(9-r)-\dfrac25r=6-\dfrac{16r}{15}$.
+> It is $\dfrac23$ for $r=5$ and $-\dfrac25$ for $r=6$.
+> ${}^9C_5\cdot\dfrac1{32}+{}^9C_6\cdot\dfrac1{64}=\dfrac{63}{16}+\dfrac{21}{16}=\dfrac{21}4$.
+! Keep the powers of $\dfrac12$. They are different in the two terms.
+@ m2404092-13|Matrices and determinants
+Let $B=\begin{bmatrix}1&3\\1&5\end{bmatrix}$, and let $A$ be a $2\times2$ matrix with $AB^{-1}=A^{-1}$. If $BCB^{-1}=A$ and $C^4+\alpha C^2+\beta I=O$, find $2\beta-\alpha$.
+- $16$
+- $2$
+- $8$
+- $10$
+= 4
+~ Turn the conditions into $A^2=B$, then use the characteristic equation of $B$.
+> $AB^{-1}=A^{-1}$ gives $A^2=B$, so $A$ commutes with $B$.
+> $C=B^{-1}AB=A$, so $C^2=B$.
+> $B^2-6B+2I=O$ becomes $C^4-6C^2+2I=O$.
+> $\alpha=-6$, $\beta=2$ and $2\beta-\alpha=10$.
+! $\alpha$ is $-6$, so subtracting it adds $6$.
+@ m2404092-14|Differentiation
+If $\ln y=3\sin^{-1}x$, find $(1-x^2)y''-xy'$ at $x=\dfrac12$.
+- $9e^{\pi/6}$
+- $3e^{\pi/6}$
+- $3e^{\pi/2}$
+- $9e^{\pi/2}$
+= 4
+~ Differentiate, clear the root, and differentiate again.
+> $\sqrt{1-x^2}\,y'=3y$.
+> Differentiating and multiplying by $\sqrt{1-x^2}$: $(1-x^2)y''-xy'=9y$.
+> At $x=\dfrac12$, $y=e^{3\cdot\pi/6}=e^{\pi/2}$.
+! $\sin^{-1}\dfrac12$ is multiplied by $3$ in the exponent.
+@ m2404092-15|Definite integration
+Evaluate $\displaystyle\int_{1/4}^{3/4}\cos\left(2\cot^{-1}\sqrt{\dfrac{1-x}{1+x}}\right)dx$.
+- $-\dfrac12$
+- $\dfrac14$
+- $\dfrac12$
+- $-\dfrac14$
+= 4
+~ Put $c=\cot\phi=\sqrt{\dfrac{1-x}{1+x}}$ and use $\cos2\phi=\dfrac{c^2-1}{c^2+1}$.
+> $c^2-1=\dfrac{-2x}{1+x}$ and $c^2+1=\dfrac2{1+x}$, so the integrand is $-x$.
+> $-\displaystyle\int_{1/4}^{3/4}x\,dx=-\dfrac12\left(\dfrac9{16}-\dfrac1{16}\right)=-\dfrac14$.
+! With $\tan^{-1}$ in place of $\cot^{-1}$ the sign would be positive.
+@ m2404092-16|Sequences and series
+An infinite GP has first term $a$, ratio $r$ and sum $57$. The sum of the cubes of its terms is $9747$. Find $a+18r$.
+- $27$
+- $46$
+- $38$
+- $31$
+= 4
+~ The cubes form a GP with first term $a^3$ and ratio $r^3$.
+> $a=57(1-r)$ and $\dfrac{a^3}{1-r^3}=9747$, so $\dfrac{1+r+r^2}{(1-r)^2}=\dfrac{57^3}{9747}=19$.
+> $6r^2-13r+6=0$, so $r=\dfrac23$ because $|r|<1$.
+> $a=19$ and $a+18r=19+12=31$.
+! Reject $r=\dfrac32$, for which the sum does not exist.
+@ m2404092-17|Probability
+A fair die is rolled three times. Find the probability that each roll after the first is greater than the one before it.
+- $\dfrac3{54}$
+- $\dfrac2{54}$
+- $\dfrac5{54}$
+- $\dfrac1{54}$
+= 3
+~ Every set of three different numbers can be put in increasing order in just one way.
+> Favourable results: ${}^6C_3=20$.
+> Probability $=\dfrac{20}{216}=\dfrac5{54}$.
+! Equal numbers do not count, because each roll must be strictly greater.
+@ m2404092-18|Quadratic equations
+Let $\alpha>\beta$ be the roots of $x^2-\sqrt2x-\sqrt3=0$ and $P_n=\alpha^n-\beta^n$. Then $(11\sqrt3-10\sqrt2)P_{10}+(11\sqrt2+10)P_{11}-11P_{12}$ equals:
+- $10\sqrt2\,P_9$
+- $10\sqrt3\,P_9$
+- $11\sqrt2\,P_9$
+- $11\sqrt3\,P_9$
+= 2
+~ The roots satisfy $P_{n+2}=\sqrt2\,P_{n+1}+\sqrt3\,P_n$.
+> $11P_{12}=11\sqrt2\,P_{11}+11\sqrt3\,P_{10}$, which cancels the terms in $11$.
+> What is left is $10P_{11}-10\sqrt2\,P_{10}=10\sqrt3\,P_9$.
+! Group the terms by the factors $11$ and $10$ before using the relation.
+@ m2404092-19|Vectors
+Let $\vec a=2\hat i+\alpha\hat j+\hat k$, $\vec b=-\hat i+\hat k$ and $\vec c=\beta\hat j-\hat k$, with integers $\alpha,\beta$ such that $\alpha\beta=-6$. A parallelogram with diagonals $\vec a+\vec b$ and $\vec b+\vec c$ has area $\dfrac{\sqrt{21}}2$. The possible pairs are $(\alpha_1,\beta_1)$ and $(\alpha_2,\beta_2)$. Find $\alpha_1^2+\beta_1^2-\alpha_2\beta_2$.
+- $17$
+- $24$
+- $21$
+- $19$
+= 4
+~ The area is half the size of the cross product of the diagonals.
+> The diagonals are $(1,\alpha,2)$ and $(-1,\beta,0)$, with cross product $(-2\beta,-2,\alpha+\beta)$.
+> $4\beta^2+4+(\alpha+\beta)^2=21$ with $\alpha\beta=-6$ gives $(3,-2)$ and $(-3,2)$.
+> $9+4+6=19$.
+! For diagonals use half the cross product. For sides use all of it.
+@ m2404092-20|Conic sections
+Three chords of the circle $x^2+y^2=4$ lie on three different lines through $(\alpha,0)$, and each is bisected by the parabola $y^2=8x$. The set of all such $\alpha$ is the interval $(p,q)$. Find $(2q-p)^2$.
+= 80
+~ Take the midpoint as $(2t^2,4t)$. A midpoint of a chord must lie inside the circle.
+> The chord with this midpoint is $2t^2x+4ty=4t^4+16t^2$.
+> Through $(\alpha,0)$: $t=0$, or $\alpha=2t^2+8$.
+> Inside the circle: $4t^4+16t^2<4$, so $0<t^2<\sqrt5-2$.
+> So $8<\alpha<4+2\sqrt5$, and $2q-p=4\sqrt5$, whose square is $80$.
+! $t=0$ gives the chord along the $x$-axis. The other two come from $\pm t$.
+@ m2404092-21|Application of derivatives
+The function $f(x)=(p^2-6p+8)(\sin^22x-\cos^22x)+2(2-p)x+7$ has no critical point exactly when $p\in(a,b)$. Find $16ab$.
+= 252
+~ Write $\sin^22x-\cos^22x=-\cos4x$, then ask when $f'$ is never zero.
+> $f'(x)=4(p-2)(p-4)\sin4x-2(p-2)=2(p-2)\left[2(p-4)\sin4x-1\right]$.
+> For $p\ne2$ the bracket is never zero if $|2(p-4)|<1$.
+> So $\dfrac72<p<\dfrac92$, and $16ab=16\cdot\dfrac{63}4=252$.
+! At $p=2$, $f'$ is zero everywhere, so $2$ is not allowed.
+@ m2404092-22|Differential equations
+$f'(x)=3f(x)+\alpha$, $f(0)=1$ and $\lim\limits_{x\to-\infty}f(x)=7$. Find $9f(-\ln3)$.
+= 61
+~ Solve the linear equation. The exponential part dies out as $x\to-\infty$.
+> $f(x)=Ce^{3x}-\dfrac{\alpha}3$, and the limit gives $-\dfrac{\alpha}3=7$.
+> $f(0)=C+7=1$, so $C=-6$.
+> $f(-\ln3)=7-\dfrac6{27}=\dfrac{61}9$, so the answer is $61$.
+! $e^{3(-\ln3)}=3^{-3}=\dfrac1{27}$, not $\dfrac19$.
+@ m2404092-23|Permutations and combinations
+How many integers from $100$ to $1000$ have digit sum $14$?
+= 70
+~ Count solutions of $x+y+z=14$ with $1\le x\le9$ and $0\le y,z\le9$.
+> For $x=1$ to $4$, $y+z=14-x$ is from $13$ to $10$ and has $19-(14-x)=5+x$ solutions: $6+7+8+9=30$.
+> For $x=5$ to $9$, $y+z$ is from $9$ to $5$ and has $15-x$ solutions: $10+9+8+7+6=40$.
+> Total $=70$.
+! A digit cannot be more than $9$, so plain stars and bars counts too many.
+@ m2404092-24|Sets and relations
+Let $A=\{(x,y):2x+3y=23,\;x,y\in\mathbb N\}$ and $B=\{x:(x,y)\in A\}$. How many one-one functions are there from $A$ to $B$?
+= 24
+~ List the solutions, then count arrangements.
+> $y$ must be odd: $(10,1),(7,3),(4,5),(1,7)$. So $A$ has $4$ elements.
+> The four values of $x$ are different, so $B$ also has $4$.
+> The number of one-one functions is $4!=24$.
+! $y$ must be a natural number, so $y=0$ is out.
+@ m2404092-25|Conic sections
+$A$, $B$ and $C$ are points on $y^2=6x$. The line $L$ through $C$ parallel to the $x$-axis meets $AB$ at $D$. $M$ and $N$ are the feet of the perpendiculars from $A$ and $B$ to $L$. Find $\left(\dfrac{AM\cdot BN}{CD}\right)^2$.
+= 36
+~ Write everything in terms of the ordinates $y_1,y_2,y_3$ of $A,B,C$.
+> $AM=|y_1-y_3|$ and $BN=|y_2-y_3|$.
+> The chord $AB$ is $6x=(y_1+y_2)y-y_1y_2$. At $y=y_3$ this gives $D$.
+> $6\,CD=|(y_1+y_2)y_3-y_1y_2-y_3^2|=|(y_1-y_3)(y_2-y_3)|$.
+> The ratio is $6$, and its square is $36$.
+! The answer is the same for every choice of the three points.
+@ m2404092-26|Three-dimensional geometry
+Find the square of the distance from the origin to the image of $(6,1,5)$ in the line $\dfrac{x-1}3=\dfrac y2=\dfrac{z-2}4$.
+= 62
+~ Find the foot of the perpendicular. It is the midpoint of the point and its image.
+> A point on the line is $(1+3t,2t,2+4t)$, and $(5,1,3)\cdot(3,2,4)=29=29t$, so $t=1$.
+> The foot is $(4,2,6)$ and the image is $(2,3,7)$.
+> $4+9+49=62$.
+! Use the image, not the foot, for the distance.
+@ m2404092-27|Sequences and series
+Find the natural number $\alpha$ for which $\displaystyle\sum_{k=1}^{1012}\dfrac1{\alpha+k}-\left(\dfrac1{2\cdot1}+\dfrac1{4\cdot3}+\dfrac1{6\cdot5}+\cdots+\dfrac1{2024\cdot2023}\right)=\dfrac1{2024}$.
+= 1011
+~ Split each product, then turn the alternating sum into a plain one.
+> $\dfrac1{2\cdot1}+\dfrac1{4\cdot3}+\cdots=1-\dfrac12+\dfrac13-\cdots-\dfrac1{2024}=\dfrac1{1013}+\cdots+\dfrac1{2024}$.
+> With $\alpha=1011$ the first sum is $\dfrac1{1012}+\cdots+\dfrac1{2023}$.
+> The difference is $\dfrac1{1012}-\dfrac1{2024}=\dfrac1{2024}$, as needed.
+! With $\alpha=1012$ the two sums are equal and the difference is $0$.
+@ m2404092-28|Matrices and determinants
+Let $A=\begin{bmatrix}2&-5\\3&m\end{bmatrix}$, and let $\begin{bmatrix}x\\y\end{bmatrix}$ solve $A\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}20\\m\end{bmatrix}$. The set of all $m$ for which $x<0$ and $y<0$ is $(a,b)$. Find $8\displaystyle\int_a^b|A|\,dm$, where $|A|$ is the determinant.
+= 450
+~ Use Cramer's rule and study the signs.
+> $|A|=2m+15$, $x=\dfrac{25m}{2m+15}$ and $y=\dfrac{2m-60}{2m+15}$.
+> If $2m+15>0$, we need $m<0$ and $m<30$, so $-\dfrac{15}2<m<0$. If $2m+15<0$ there is no solution.
+> $8\displaystyle\int_{-15/2}^0(2m+15)\,dm=8\times\dfrac{225}4=450$.
+! If $2m+15<0$, then $x<0$ would need $m>0$, which is impossible.
+@ p2404092-1|Conservation of momentum
+A nucleus at rest breaks into two parts with masses in the ratio $2:1$. The parts move:
+- in opposite directions with speeds in the ratio $1:2$
+- in opposite directions with speeds in the ratio $2:1$
+- in the same direction with the same speed
+- in opposite directions with the same speed
+= 1
+~ The total momentum stays zero.
+> $m_1v_1=m_2v_2$ in opposite directions.
+> $\dfrac{v_1}{v_2}=\dfrac{m_2}{m_1}=\dfrac12$.
+! The heavier part is the slower one.
+@ p2404092-2|Kinetic theory
+The mean translational kinetic energy of a gas molecule is $K$ at $-78^\circ$C. At what temperature is it $2K$?
+- $-39^\circ$C
+- $117^\circ$C
+- $127^\circ$C
+- $-78^\circ$C
+= 2
+~ The mean kinetic energy is proportional to the absolute temperature.
+> $T_1=273-78=195$ K.
+> $T_2=390$ K $=117^\circ$C.
+! Work in kelvin. Doubling a Celsius value has no meaning here.
+@ p2404092-3|Atoms and nuclei
+A hydrogen atom in its ground state is given $10.2$ eV. How many spectral lines can it then emit?
+- $6$
+- $3$
+- $10$
+- $1$
+= 4
+~ Find the level that the atom reaches.
+> $-13.6+10.2=-3.4$ eV, which is $n=2$.
+> From $n=2$ the atom can fall only to $n=1$, so there is $1$ line.
+! The ground state is $n=1$, so $10.2$ eV lifts the electron by one level only.
+@ p2404092-4|Electromagnetic induction
+A square loop of side $15$ cm moves at $2$ cm/s at right angles to its leading edge. At $t=0$ the leading edge enters a region $50$ cm wide with a uniform field of $1.0$ T perpendicular to the loop. The induced emf at $t=10$ s is:
+- $0.3$ mV
+- $4.5$ mV
+- zero
+- $3$ mV
+= 3
+~ An emf appears only while the flux through the loop is changing.
+> In $10$ s the leading edge has gone $20$ cm into the field.
+> The loop is $15$ cm long, so it is wholly inside, and the leading edge is not yet out at $50$ cm.
+> The flux is constant, so the emf is zero.
+! $BLv=3$ mV holds only while the loop is entering or leaving.
+@ p2404092-5|Motion in a straight line
+Two cars travel towards each other at $20$ m/s each. When they are $300$ m apart, both brake at $2$ m/s² until they stop. How far apart are they then?
+- $200$ m
+- $50$ m
+- $100$ m
+- $25$ m
+= 3
+~ Find the stopping distance of each car.
+> $s=\dfrac{v^2}{2a}=\dfrac{400}4=100$ m.
+> Gap $=300-2\times100=100$ m.
+! Take off the stopping distance of both cars.
+@ p2404092-6|Mechanical properties of fluids
+The excess pressure inside one soap bubble is three times that inside a second one. The ratio of the volume of the first to that of the second is:
+- $1:9$
+- $1:3$
+- $1:81$
+- $1:27$
+= 4
+~ The excess pressure is $\dfrac{4T}r$, so it varies as $\dfrac1r$.
+> $\dfrac{r_1}{r_2}=\dfrac13$.
+> Volume goes as $r^3$, so the ratio is $1:27$.
+! A smaller bubble has the larger excess pressure.
+@ p2404092-7|Gravitation
+A $10^3$ kg satellite circles the Earth in an orbit of radius $2R$, where $R$ is the Earth's radius in metres. It is given $\dfrac{10^4R}6$ J of extra energy. With $g=10$ m/s² at the surface, the radius of its new circular orbit is:
+- $2.5R$
+- $3R$
+- $4R$
+- $6R$
+= 4
+~ The energy in an orbit of radius $r$ is $-\dfrac{GMm}{2r}=-\dfrac{mgR^2}{2r}$.
+> Here $mgR=10^4R$, so at the start $E=-\dfrac{10^4R}4$.
+> New energy: $10^4R\left(-\dfrac14+\dfrac16\right)=-\dfrac{10^4R}{12}$.
+> $\dfrac R{2r}=\dfrac1{12}$, so $r=6R$.
+! The energy is negative, so adding energy makes the orbit larger.
+@ p2404092-8|Moving charges and magnetism
+A proton and a deuteron (twice the mass, same charge) with equal kinetic energy enter a uniform magnetic field at right angles to it. The ratio of the radius of the deuteron's path to that of the proton is:
+- $1:1$
+- $1:\sqrt2$
+- $\sqrt2:1$
+- $1:2$
+= 3
+~ $r=\dfrac{\sqrt{2mK}}{qB}$.
+> With $K$, $q$ and $B$ the same, $r\propto\sqrt m$.
+> So $r_d:r_p=\sqrt2:1$.
+! For equal speeds the ratio would be $2:1$. Here the kinetic energies are equal.
+@ p2404092-9|Dual nature of matter
+Ultraviolet photons of $4.13$ eV fall on a metal with work function $3.13$ eV. The greatest kinetic energy of the photoelectrons is:
+- $4.13$ eV
+- $1$ eV
+- $3.13$ eV
+- $7.26$ eV
+= 2
+~ Einstein's equation: $K_{max}=h\nu-\phi$.
+> $K_{max}=4.13-3.13=1$ eV.
+! The work function is spent, so it is subtracted.
+@ p2404092-10|Laws of motion
+A $1$ kg mass hangs from a light rope of length $4$ m fixed to a ceiling. A horizontal force $F$ at the middle of the rope holds the upper half at $45^\circ$ to the vertical. With $g=10$ m/s², $F$ is:
+- $\dfrac{10}{\sqrt2}$ N
+- $1$ N
+- $\dfrac1{10\sqrt2}$ N
+- $10$ N
+= 4
+~ Balance the forces at the middle of the rope.
+> The lower half is vertical with tension $mg=10$ N.
+> $T\cos45^\circ=10$ and $T\sin45^\circ=F$.
+> $F=10\tan45^\circ=10$ N.
+! The length of the rope does not matter.
+@ p2404092-11|Magnetism and matter
+A straight magnetic strip of moment $44$ A m² is bent into a semicircle. With $\pi=\dfrac{22}7$, find its new magnetic moment in A m².
+= 28
+~ The pole strength is the same, but the distance between the poles becomes the diameter.
+> $l=\pi r$, so the new distance is $2r=\dfrac{2l}{\pi}$.
+> New moment $=44\times\dfrac2{\pi}=44\times\dfrac7{11}=28$ A m².
+! Use the straight distance between the poles, not the length along the strip.
+@ p2404092-12|Oscillations
+A $0.50$ kg particle moves under the force $F=-50x$ N, with $x$ in metres. Its period is $\dfrac n{35}$ s. With $\pi=\dfrac{22}7$, find $n$.
+= 22
+~ Compare with $F=-kx$.
+> $T=2\pi\sqrt{\dfrac mk}=2\pi\sqrt{\dfrac{0.5}{50}}=\dfrac{2\pi}{10}$ s.
+> $=\dfrac{22}{35}$ s, so $n=22$.
+! $\sqrt{0.01}=0.1$, not $0.01$.
+@ p2404092-13|Alternating current
+A $4\ \Omega$ resistor is in series with a reactance of $4\sqrt3\ \Omega$ across an AC source of peak voltage $8\sqrt2$ V. Find the power used in watts.
+= 4
+~ Only the resistor uses power: $P=I_{rms}^2R$.
+> $Z=\sqrt{16+48}=8\ \Omega$.
+> $V_{rms}=8$ V, so $I_{rms}=1$ A.
+> $P=1^2\times4=4$ W.
+! Change the peak voltage to its rms value first.
+@ p2404092-14|Electrostatics
+The electric field in a region is $\vec E=2x\,\hat i$ N/C, with $x$ in metres. A cube of side $2$ m has one corner at the origin and its edges along the positive axes. Find the electric flux through the cube in N m²/C.
+= 16
+~ Only the two faces perpendicular to $x$ have any flux.
+> At $x=0$ the field is zero, so there is no flux.
+> At $x=2$: $E=4$ N/C and the area is $4$ m², so the flux is $16$.
+! The field is not uniform, so the flux in does not equal the flux out.
+@ p2404092-15|Rotational motion
+A disc slides without friction down an incline in time $t$. When it rolls down the same incline without slipping it takes $\sqrt{\dfrac{\alpha}2}\;t$. Find $\alpha$.
+= 3
+~ For the same length, time varies as $\dfrac1{\sqrt a}$.
+> Sliding: $a=g\sin\theta$.
+> Rolling disc: $a=\dfrac{g\sin\theta}{1+\frac12}=\dfrac23g\sin\theta$.
+> The ratio of times is $\sqrt{\dfrac32}$, so $\alpha=3$.
+! For a disc $\dfrac I{mR^2}=\dfrac12$. For a ring it is $1$.
+@ p2404092-16|Vectors
+The resultant of $\vec A$ and $\vec B$ is perpendicular to $\vec A$, and its size is half of $|\vec B|$. Find the angle between $\vec A$ and $\vec B$ in degrees.
+= 150
+~ Split $\vec B$ along $\vec A$ and perpendicular to it.
+> The part of $\vec B$ perpendicular to $\vec A$ is the whole resultant: $B\sin\theta=\dfrac B2$.
+> The part along $\vec A$ must cancel $\vec A$, so $\cos\theta<0$.
+> $\theta=150^\circ$.
+! $30^\circ$ also has sine $\dfrac12$, but then the part along $\vec A$ would not cancel.
+@ p2404092-17|Wave optics
+In a double-slit set-up with light of $500$ nm, a glass plate of refractive index $1.5$ over one slit moves the central maximum to where the fourth bright fringe was. Find the thickness of the plate in micrometres.
+= 4
+~ The extra path in the plate is $(\mu-1)t$.
+> $(\mu-1)t=4\lambda$.
+> $t=\dfrac{4\times500}{0.5}=4000$ nm $=4\ \mu$m.
+! Use $\mu-1$, not $\mu$, because the plate replaces air.
+@ p2404092-18|Work, energy and power
+A force $(3x^2+2x-5)$ N moves a body along the $x$-axis from $x=2$ m to $x=4$ m. Find the work done in joules.
+= 58
+~ The force changes with position, so integrate.
+> $W=\left[x^3+x^2-5x\right]_2^4$.
+> $=(64+16-20)-(8+4-10)=60-2=58$ J.
+! Force times distance works only for a constant force.
+@ p2404092-19|Current electricity
+A heater coil has resistance $50\ \Omega$ at $27^\circ$C and a temperature coefficient of $2.4\times10^{-4}$ per $^\circ$C, referred to $27^\circ$C. At what temperature in $^\circ$C is its resistance $62\ \Omega$?
+= 1027
+~ $R=R_0(1+\alpha\Delta T)$.
+> $\Delta T=\dfrac{62-50}{50\times2.4\times10^{-4}}=1000^\circ$C.
+> $T=27+1000=1027^\circ$C.
+! $1000^\circ$C is the rise, not the final temperature.
+@ c2404092-1|Mole concept
+The candela is the luminous intensity of a source of frequency $A\times10^{12}$ Hz whose radiant intensity is $\dfrac1B$ watt per steradian. $A$ and $B$ are:
+- $540$ and $\dfrac1{683}$
+- $540$ and $683$
+- $450$ and $\dfrac1{683}$
+- $450$ and $683$
+= 2
+~ Recall the definition of this SI base unit.
+> The frequency is $540\times10^{12}$ Hz, which is green light.
+> The radiant intensity is $\dfrac1{683}$ W/sr, so $B=683$.
+! The $1$ over is already in the question, so $B$ is $683$.
+@ c2404092-2|Chemical bonding
+The order of increasing bond angle is:
+- $\mathrm{PF_3<BF_3<ClF_3}$
+- $\mathrm{BF_3<PF_3<ClF_3}$
+- $\mathrm{ClF_3<PF_3<BF_3}$
+- $\mathrm{BF_3=PF_3<ClF_3}$
+= 3
+~ Find each shape by VSEPR.
+> $\mathrm{BF_3}$ is trigonal planar: $120^\circ$.
+> $\mathrm{PF_3}$ is pyramidal with one lone pair: about $98^\circ$.
+> $\mathrm{ClF_3}$ is T-shaped with two lone pairs: just under $90^\circ$.
+! All three have the formula $\mathrm{XF_3}$, but their shapes are different.
+@ c2404092-3|Organic analysis
+Match each reagent with what is seen in a positive test.
+(A) Bromine water, (B) Ceric ammonium nitrate, (C) Ferric chloride, (D) 2,4-DNP
+(I) yellow or orange solid, (II) reddish-orange colour goes away, (III) red colour appears, (IV) blue, green, violet or red colour
+- A-I, B-II, C-III, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-IV, C-I, D-II
+- A-IV, B-I, C-II, D-III
+= 2
+~ Each reagent finds one kind of group.
+> Bromine water loses its colour with $\mathrm{C{=}C}$ bonds.
+> Ceric ammonium nitrate turns red with alcohols.
+> Ferric chloride gives coloured complexes with phenols.
+> 2,4-DNP gives a yellow or orange solid with aldehydes and ketones.
+! The colour with ferric chloride depends on the phenol, so several colours are listed.
+@ c2404092-4|Electrochemistry
+Match each cell with its description.
+(A) Leclanché cell, (B) Ni–Cd cell, (C) Fuel cell, (D) Mercury cell
+(I) turns the energy of combustion into electricity, (II) no ion in the overall reaction changes in concentration, used in hearing aids, (III) can be recharged, (IV) anode reaction $\mathrm{Zn\to Zn^{2+}+2e^-}$
+- A-I, B-II, C-III, D-IV
+- A-III, B-I, C-IV, D-II
+- A-IV, B-III, C-I, D-II
+- A-II, B-III, C-IV, D-I
+= 3
+~ Sort them into primary, secondary and fuel cells.
+> The Leclanché (dry) cell has a zinc anode.
+> The Ni–Cd cell is a secondary cell, so it can be recharged.
+> A fuel cell uses the combustion of a fuel such as hydrogen.
+> The mercury cell keeps a steady voltage and powers hearing aids.
+! The mercury cell also uses zinc, as an amalgam, but its product is ZnO, not free $\mathrm{Zn^{2+}}$.
+@ c2404092-5|Coordination compounds
+Match each complex with the hybridisation of its metal.
+(A) $\mathrm{K_2[Ni(CN)_4]}$, (B) $\mathrm{[Ni(CO)_4]}$, (C) $\mathrm{[Co(NH_3)_6]Cl_3}$, (D) $\mathrm{Na_3[CoF_6]}$
+(I) $sp^3$, (II) $sp^3d^2$, (III) $dsp^2$, (IV) $d^2sp^3$
+- A-III, B-I, C-II, D-IV
+- A-III, B-II, C-IV, D-I
+- A-I, B-III, C-II, D-IV
+- A-III, B-I, C-IV, D-II
+= 4
+~ Strong ligands pair the $d$ electrons and free inner $d$ orbitals.
+> $\mathrm{[Ni(CN)_4]^{2-}}$: square planar, $dsp^2$.
+> $\mathrm{[Ni(CO)_4]}$: Ni(0), $d^{10}$, tetrahedral, $sp^3$.
+> $\mathrm{[Co(NH_3)_6]^{3+}}$: inner orbital, $d^2sp^3$.
+> $\mathrm{[CoF_6]^{3-}}$: outer orbital, $sp^3d^2$.
+! $\mathrm{NH_3}$ and $\mathrm{F^-}$ act differently on the same $\mathrm{Co^{3+}}$ ion.
+@ c2404092-6|Coordination compounds
+What is the geometry around $\mathrm{Ca^{2+}}$ in its complex with $\mathrm{EDTA^{4-}}$?
+- tetrahedral
+- octahedral
+- square planar
+- trigonal prismatic
+= 2
+~ Count the donor atoms of EDTA.
+> One EDTA ion binds through two N atoms and four O atoms.
+> Six donor atoms give an octahedral arrangement.
+! EDTA is one ligand, but it fills six positions.
+@ c2404092-7|Biomolecules
+Which statement about glucose is wrong?
+- It dissolves in water because of its aldehyde group.
+- It exists in more than one isomeric form in water.
+- It is an aldohexose.
+- It is one of the two units in sucrose.
+= 1
+~ Think about which groups form hydrogen bonds with water.
+> Glucose dissolves mainly because of its five $\mathrm{-OH}$ groups, so the first statement is wrong.
+> In water, $\alpha$, $\beta$ and a little open-chain form exist together.
+> Sucrose is made of glucose and fructose.
+! Only a tiny part of glucose in water has a free aldehyde group.
+@ c2404092-8|Aldehydes and ketones
+Which compound gives the iodoform test after it is warmed with aqueous KOH?
+- pentan-3-one
+- 2,2-dichlorobutane
+- butanal
+- 1,1-dichlorobutane
+= 2
+~ Aqueous KOH changes a $\mathrm{CCl_2}$ group into $\mathrm{C{=}O}$. Look for a $\mathrm{CH_3CO-}$ group in the result.
+> 2,2-dichlorobutane gives $\mathrm{CH_3COCH_2CH_3}$, a methyl ketone.
+> Pentan-3-one has no $\mathrm{CH_3CO-}$ group.
+> 1,1-dichlorobutane gives butanal, and butanal does not respond.
+! A diol with both $\mathrm{-OH}$ groups on one carbon loses water to form the carbonyl group.
+@ c2404092-9|Equilibrium
+In a saturated solution of $\mathrm{AB_2}$, $[\mathrm{A^{2+}}]=1.2\times10^{-4}$ M and $[\mathrm{B^-}]=0.24\times10^{-3}$ M. Its solubility product is:
+- $0.069\times10^{-12}$
+- $6.91\times10^{-12}$
+- $0.276\times10^{-12}$
+- $27.65\times10^{-12}$
+= 2
+~ $K_{sp}=[\mathrm{A^{2+}}][\mathrm{B^-}]^2$.
+> $=1.2\times10^{-4}\times(2.4\times10^{-4})^2$.
+> $=6.91\times10^{-12}$.
+! The $[\mathrm{B^-}]$ given is already the full value. Do not double it again.
+@ c2404092-10|d- and f-block elements
+Statement I: Down a group of transition metals the higher oxidation states become more stable, unlike in the p-block.
+Statement II: Copper cannot set free hydrogen from weak acids.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Compare Mo and W with Cr, and look at copper's electrode potential.
+> Mo(VI) and W(VI) are more stable than Cr(VI), while in the p-block the inert pair effect favours lower states. I is true.
+> $E^\circ(\mathrm{Cu^{2+}/Cu})=+0.34$ V, so copper cannot reduce $\mathrm{H^+}$. II is true.
+! Copper dissolves in nitric acid because nitrate is the oxidising agent, and no hydrogen forms.
+@ c2404092-11|Hydrocarbons
+Which statement about ethyne is wrong?
+- Its C–C bond is shorter than that in ethene.
+- Both carbon atoms are $sp$ hybridised.
+- The molecule is linear.
+- Its C–C bond is weaker than that in ethene.
+= 4
+~ A triple bond is shorter and stronger than a double bond.
+> Bond lengths: $120$ pm in ethyne and $134$ pm in ethene.
+> Bond enthalpies: about $823$ kJ/mol in ethyne and $681$ kJ/mol in ethene.
+> So the C–C bond in ethyne is stronger.
+! Ethyne reacts easily at its $\pi$ bonds, but the whole triple bond is still strong.
+@ c2404092-12|Periodic properties
+Match each property of the group 13 elements with its order.
+(A) Melting point, (B) Ionic radius of $\mathrm{M^{3+}}$, (C) First ionisation enthalpy, (D) Atomic radius
+(I) Tl > In > Ga > Al > B, (II) B > Tl > Ga > Al > In, (III) Tl > In > Al > Ga > B, (IV) B > Al > Tl > In > Ga
+- A-III, B-IV, C-I, D-II
+- A-II, B-III, C-IV, D-I
+- A-IV, B-I, C-II, D-III
+- A-I, B-II, C-III, D-IV
+= 3
+~ Look for the odd places of gallium and thallium.
+> Gallium melts at only $303$ K, so it is last in the melting point order: IV.
+> The ionic radius rises steadily down the group: I.
+> The ionisation enthalpy is highest for B and lowest for In: II.
+> The atomic radius of Ga ($135$ pm) is a little less than that of Al ($143$ pm): III.
+! The $3d$ electrons shield poorly, which makes the Ga atom smaller than Al.
+@ c2404092-13|Aldehydes and ketones
+Which of these give a silver mirror with ammoniacal silver nitrate?
+(A) formic acid, (B) formaldehyde, (C) benzaldehyde, (D) acetone
+- C and D
+- A, B and C
+- A only
+- B and C
+= 2
+~ The test needs a $\mathrm{-CHO}$ group.
+> Formaldehyde and benzaldehyde are aldehydes.
+> Formic acid, $\mathrm{HCOOH}$, has an H on its carbonyl carbon, so it acts like an aldehyde here.
+> Acetone is a ketone and does not react.
+! Formic acid is the only simple carboxylic acid that gives this test.
+@ c2404092-14|d- and f-block elements
+The electronic configuration of einsteinium ($Z=99$) is:
+- $[\mathrm{Rn}]\,5f^{12}6d^07s^2$
+- $[\mathrm{Rn}]\,5f^{11}6d^07s^2$
+- $[\mathrm{Rn}]\,5f^{13}6d^07s^2$
+- $[\mathrm{Rn}]\,5f^{10}6d^07s^2$
+= 2
+~ Radon has $86$ electrons.
+> $99-86=13$ electrons are left.
+> Two go into $7s$ and $11$ into $5f$.
+! Check the total: $11+2=13$.
+@ c2404092-15|p-block elements
+How many oxygen atoms are there in the formula of fuming sulphuric acid?
+= 7
+~ Fuming sulphuric acid is oleum.
+> $\mathrm{H_2SO_4+SO_3\to H_2S_2O_7}$.
+> It has $7$ oxygen atoms.
+! Peroxodisulphuric acid, $\mathrm{H_2S_2O_8}$, is a different compound with $8$.
+@ c2404092-16|d- and f-block elements
+Among Sc, Ti, V, Cr, Mn and Fe, M has the highest second ionisation enthalpy. Find the spin-only magnetic moment of $\mathrm{M^+}$ in BM to the nearest whole number.
+= 6
+~ The second electron is hardest to remove from a half-filled $d^5$ ion.
+> $\mathrm{Cr^+}$ is $3d^5$, so M is Cr.
+> $\mu=\sqrt{5\times7}=5.92\approx6$ BM.
+! $\mathrm{Mn^+}$ is $3d^54s^1$, so its next electron comes off more easily.
+@ c2404092-17|Solutions
+At $27^\circ$C pure benzene has vapour pressure $80$ Torr and pure toluene $24$ Torr. They form an ideal mixture with equal moles of each. The mole fraction of toluene in the vapour is $x\times10^{-2}$. Find $x$ to the nearest whole number.
+= 23
+~ Use Raoult's law for the partial pressures, then Dalton's law.
+> Partial pressures: $40$ Torr for benzene and $12$ Torr for toluene.
+> $y=\dfrac{12}{52}=0.2308$, so $x=23$.
+! The vapour holds less toluene than the liquid, because toluene is less volatile.
+@ c2404092-18|Coordination compounds
+$\mathrm{Co^{2+}}$ gives a black solid A with $\mathrm{H_2S}$. Aqua regia turns A into B. B reacts with $\mathrm{KNO_2}$ and acetic acid to give a yellow solid C. Find the spin-only magnetic moment of C in BM.
+= 0
+~ This is the test for cobalt. Identify C and count unpaired electrons.
+> A is CoS, B is $\mathrm{CoCl_2}$ and C is $\mathrm{K_3[Co(NO_2)_6]}$.
+> In C, cobalt is $\mathrm{Co^{3+}}$, $3d^6$, and $\mathrm{NO_2^-}$ is a strong ligand.
+> All six $d$ electrons are paired, so the moment is $0$.
+! Nitrite oxidises cobalt from $+2$ to $+3$ in the last step.
+@ c2404092-19|Chemical kinetics
+$\mathrm{A(g)\to2B(g)+C(g)}$ is first order. Starting from pure A at constant volume and temperature, the total pressure is $200$ torr after $23$ s and $300$ torr at the end. The rate constant is $x\times10^{-2}$ s$^{-1}$. Find $x$ to the nearest whole number.
+= 3
+~ The final pressure gives the starting pressure. Then find the pressure of A at $23$ s.
+> $3P_0=300$, so $P_0=100$ torr.
+> At $23$ s: $100+2p=200$, so $p=50$ and A has fallen to half.
+> $k=\dfrac{0.693}{23}=0.030$ s$^{-1}$, so $x=3$.
+! Each mole of A that reacts raises the total by two moles, not three.
+@ c2404092-20|Atomic structure
+An electron is confined within a nucleus of diameter $10^{-15}$ m. By the uncertainty principle, the least uncertainty in its velocity is $x\times10^9$ m/s. Find $x$ to the nearest whole number. ($m=9.1\times10^{-31}$ kg, $h=6.626\times10^{-34}$ J s, $\pi=3.14$.)
+= 58
+~ $\Delta x\cdot m\Delta v\ge\dfrac h{4\pi}$.
+> $\Delta v=\dfrac{6.626\times10^{-34}}{4\times3.14\times9.1\times10^{-31}\times10^{-15}}$.
+> $=5.8\times10^{10}=58\times10^9$ m/s.
+! This is more than the speed of light, which shows that electrons cannot be inside the nucleus.
+@ c2404092-21|Aromatic compounds
+How many of these do not undergo the Friedel–Crafts reaction: toluene, nitrobenzene, xylene, cumene, aniline, chlorobenzene, m-nitroaniline, m-dinitrobenzene?
+= 4
+~ Strongly deactivated rings do not react, and amines bind the catalyst $\mathrm{AlCl_3}$.
+> Nitrobenzene and m-dinitrobenzene are strongly deactivated.
+> Aniline and m-nitroaniline form salts with $\mathrm{AlCl_3}$.
+> The other four react.
+! Chlorobenzene is only weakly deactivated, so it does react.
+@ c2404092-22|Chemical bonding
+Find the total number of electrons in the $\pi^*$ molecular orbitals of $\mathrm{O_2}$, $\mathrm{O_2^+}$ and $\mathrm{O_2^-}$ taken together.
+= 6
+~ In $\mathrm{O_2}$ the last two electrons are in $\pi^*$ orbitals.
+> $\mathrm{O_2}$: $2$. $\mathrm{O_2^+}$: $1$. $\mathrm{O_2^-}$: $3$.
+> The total is $6$.
+! The electron lost from $\mathrm{O_2}$ comes from a $\pi^*$ orbital, not from a bonding one.
+@ c2404092-23|Chemical thermodynamics
+A liquid has enthalpy of vaporisation $30$ kJ/mol and entropy of vaporisation $75$ J mol$^{-1}$ K$^{-1}$ at $1$ atm. Find its boiling point in kelvin.
+= 400
+~ At the boiling point the liquid and vapour are in equilibrium, so $\Delta G=0$.
+> $T=\dfrac{\Delta H}{\Delta S}=\dfrac{30000}{75}=400$ K.
+! Change kJ to J before dividing.
