@@ -1,0 +1,619 @@
+# JEE Main 2023 · 1 Feb, Shift 1
+@ m2302011-1|Definite integration
+Find $\displaystyle\lim_{n\to\infty}\left(\dfrac1{n+1}+\dfrac1{n+2}+\dots+\dfrac1{2n}\right)$.
+- $0$
+- $\ln2$
+- $\ln\dfrac32$
+- $\ln\dfrac23$
+= 2
+~ Write the sum as a Riemann sum.
+> The sum is $\dfrac1n\displaystyle\sum_{r=1}^n\dfrac1{1+\frac rn}$.
+> The limit is $\displaystyle\int_0^1\dfrac{dx}{1+x}=\ln2$.
+! Each term tends to 0, but the number of terms grows, so the limit is not 0.
+@ m2302011-2|Probability
+For a binomial distribution $B(n,p)$ the sum and the product of the mean and the variance are 5 and 6. With $q=1-p$, find $6(n+p-q)$.
+- $51$
+- $52$
+- $53$
+- $50$
+= 2
+~ The mean is $np$ and the variance is $npq$, which is the smaller of the two.
+> The numbers are 3 and 2, so $np=3$ and $npq=2$.
+> $q=\dfrac23$, $p=\dfrac13$ and $n=9$.
+> $6\left(9+\dfrac13-\dfrac23\right)=52$.
+! The mean cannot be 2 here, since that would make $q>1$.
+@ m2302011-3|Sequences and series
+Find the sum of the first 10 terms of $\dfrac1{1+1^2+1^4}+\dfrac2{1+2^2+2^4}+\dfrac3{1+3^2+3^4}+\dots$
+- $\dfrac{59}{111}$
+- $\dfrac{55}{111}$
+- $\dfrac{56}{111}$
+- $\dfrac{58}{111}$
+= 2
+~ Factor $1+n^2+n^4=(n^2-n+1)(n^2+n+1)$ and split the term.
+> $\dfrac n{1+n^2+n^4}=\dfrac12\left(\dfrac1{n^2-n+1}-\dfrac1{n^2+n+1}\right)$.
+> The sum is $\dfrac12\left(1-\dfrac1{111}\right)=\dfrac{55}{111}$.
+! Do not lose the factor $\dfrac12$.
+@ m2302011-4|Binomial theorem
+Find the value of $\dfrac1{1!\,50!}+\dfrac1{3!\,48!}+\dfrac1{5!\,46!}+\dots+\dfrac1{49!\,2!}+\dfrac1{51!}$.
+- $\dfrac{2^{50}}{50!}$
+- $\dfrac{2^{50}}{51!}$
+- $\dfrac{2^{51}}{51!}$
+- $\dfrac{2^{51}}{50!}$
+= 2
+~ Multiply and divide by $51!$ to get binomial coefficients.
+> The sum is $\dfrac1{51!}\left({}^{51}C_1+{}^{51}C_3+\dots+{}^{51}C_{51}\right)$.
+> The coefficients with odd places add to $2^{50}$.
+> The value is $\dfrac{2^{50}}{51!}$.
+! Only half of the coefficients appear, so the sum is $2^{50}$ and not $2^{51}$.
+@ m2302011-5|Coordinate geometry
+$(\alpha,\beta)$ is the orthocentre of the triangle with vertices $(1,2)$, $(2,3)$ and $(3,1)$. The equation with roots $\alpha+4\beta$ and $4\alpha+\beta$ is
+- $x^2-19x+90=0$
+- $x^2-18x+80=0$
+- $x^2-22x+120=0$
+- $x^2-20x+99=0$
+= 4
+~ Find where two altitudes meet.
+> The altitude from $(3,1)$ has slope $-1$: $x+y=4$.
+> The altitude from $(1,2)$ has slope $\dfrac12$: $x-2y+3=0$. They meet at $\left(\dfrac53,\dfrac73\right)$.
+> The roots are 11 and 9, so the equation is $x^2-20x+99=0$.
+! The altitude is perpendicular to the opposite side, not to a side through the vertex.
+@ m2302011-6|Trigonometry
+In triangle $ABC$, $\cos2A+\cos2B+\cos2C$ has its least value. The inradius is 3 and $M$ is the incentre. Which statement is not correct?
+- The perimeter is $18\sqrt3$
+- $\sin2A+\sin2B+\sin2C=\sin A+\sin B+\sin C$
+- $\vec{MA}\cdot\vec{MB}=-18$
+- The area is $\dfrac{27\sqrt3}2$
+= 4
+~ The least value $-\dfrac32$ comes when the triangle is equilateral.
+> $r=\dfrac a{2\sqrt3}=3$ gives $a=6\sqrt3$, so the perimeter is $18\sqrt3$.
+> $MA=MB=6$ with $120^\circ$ between them, so the dot product is $-18$. Both sums of sines are $\dfrac{3\sqrt3}2$.
+> The area is $\dfrac{\sqrt3}4(108)=27\sqrt3$, so the last statement is wrong.
+! Check the area with $rs=3\times9\sqrt3=27\sqrt3$.
+@ m2302011-7|Coordinate geometry
+The joint equation of the bisectors of the angles between the lines $2x^2+xy-3y^2=0$ is
+- $3x^2+5xy+2y^2=0$
+- $x^2-y^2+10xy=0$
+- $3x^2+xy-2y^2=0$
+- $x^2-y^2-10xy=0$
+= 4
+~ For $ax^2+2hxy+by^2=0$ the bisectors are $\dfrac{x^2-y^2}{a-b}=\dfrac{xy}h$.
+> $a-b=5$ and $h=\dfrac12$.
+> $\dfrac{x^2-y^2}5=2xy$, so $x^2-y^2-10xy=0$.
+! The coefficient of $xy$ is $2h$, so $h=\dfrac12$ here.
+@ m2302011-8|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-5}1=\dfrac{y-2}2=\dfrac{z-4}{-3}$ and $\dfrac{x+3}1=\dfrac{y+5}4=\dfrac{z-1}{-5}$.
+- $7\sqrt3$
+- $5\sqrt3$
+- $6\sqrt3$
+- $4\sqrt3$
+= 3
+~ Project the vector between the given points on the common perpendicular.
+> $(1,2,-3)\times(1,4,-5)=(2,2,2)$.
+> The vector between the points is $(8,7,3)$.
+> Distance $=\dfrac{2(8+7+3)}{2\sqrt3}=6\sqrt3$.
+! The points are $(5,2,4)$ and $(-3,-5,1)$. Watch the signs.
+@ m2302011-9|Matrices and determinants
+$S$ is the set of real $\lambda$ for which $\lambda x+y+z=1$, $x+\lambda y+z=1$, $x+y+\lambda z=1$ has no solution. Find $\displaystyle\sum_{\lambda\in S}\left(|\lambda|^2+|\lambda|\right)$.
+- $2$
+- $12$
+- $4$
+- $6$
+= 4
+~ The determinant must be zero, and then each case has to be checked.
+> The determinant is $(\lambda-1)^2(\lambda+2)$.
+> For $\lambda=1$ all three equations are the same, so there are infinitely many solutions.
+> For $\lambda=-2$ adding the equations gives $0=3$, so there is no solution. So $S=\{-2\}$ and the sum is $4+2=6$.
+! Including $\lambda=1$ would wrongly give 8.
+@ m2302011-10|Quadratic equations
+How many real numbers $x$ satisfy $\left(\sqrt3+\sqrt2\right)^{x^2-4}+\left(\sqrt3-\sqrt2\right)^{x^2-4}=10$?
+- $2$
+- $4$
+- $6$
+- $0$
+= 2
+~ The two bases are reciprocals, since their product is 1.
+> With $t=(\sqrt3+\sqrt2)^{x^2-4}$: $t+\dfrac1t=10$, so $t=5\pm2\sqrt6=(\sqrt3\pm\sqrt2)^2$.
+> So $x^2-4=\pm2$, that is $x^2=6$ or $x^2=2$.
+> Each gives two values of $x$, so there are 4.
+! $x^2-4$ may also be $-2$.
+@ m2302011-11|Complex numbers
+$\left|\dfrac{z-2}{z-3}\right|=2$ is a circle with centre $(\alpha,\beta)$ and radius $\gamma$. Find $3(\alpha+\beta+\gamma)$.
+- $11$
+- $9$
+- $10$
+- $12$
+= 4
+~ Square both sides and put $z=x+iy$.
+> $(x-2)^2+y^2=4(x-3)^2+4y^2$ gives $x^2+y^2-\dfrac{20}3x+\dfrac{32}3=0$.
+> The centre is $\left(\dfrac{10}3,0\right)$ and $\gamma^2=\dfrac{100}9-\dfrac{96}9=\dfrac49$.
+> $3\left(\dfrac{10}3+0+\dfrac23\right)=12$.
+! Square the 2 as well, which gives 4.
+@ m2302011-12|Differential equations
+$y(x)$ satisfies $\dfrac{dy}{dx}+y\tan x=x\sec x$ for $0\le x\le\dfrac\pi3$, with $y(0)=1$. Then $y\left(\dfrac\pi6\right)$ is
+- $\dfrac\pi{12}+\dfrac{\sqrt3}2\ln\dfrac2{e\sqrt3}$
+- $\dfrac\pi{12}+\dfrac{\sqrt3}2\ln\dfrac{2\sqrt3}e$
+- $\dfrac\pi{12}-\dfrac{\sqrt3}2\ln\dfrac{2\sqrt3}e$
+- $\dfrac\pi{12}-\dfrac{\sqrt3}2\ln\dfrac2{e\sqrt3}$
+= 4
+~ The integrating factor is $\sec x$.
+> $y\sec x=\displaystyle\int x\sec^2x\,dx=x\tan x+\ln\cos x+C$, and $y(0)=1$ gives $C=1$.
+> At $\dfrac\pi6$: $y=\dfrac{\sqrt3}2\left(\dfrac\pi{6\sqrt3}+\ln\dfrac{\sqrt3}2+1\right)=\dfrac\pi{12}+\dfrac{\sqrt3}2\ln\dfrac{e\sqrt3}2$.
+> This equals $\dfrac\pi{12}-\dfrac{\sqrt3}2\ln\dfrac2{e\sqrt3}$.
+! Turning the fraction inside the logarithm over changes the sign in front.
+@ m2302011-13|Sets and relations
+A relation $R$ on the real numbers has $(a,b)\in R$ when $3a-3b+\sqrt7$ is irrational. $R$ is
+- reflexive but neither symmetric nor transitive
+- reflexive and transitive but not symmetric
+- reflexive and symmetric but not transitive
+- an equivalence relation
+= 1
+~ Test each property, and look for counterexamples that use $\sqrt7$.
+> Reflexive: $a=b$ gives $\sqrt7$, which is irrational.
+> Not symmetric: for $a=\dfrac{\sqrt7}3,\ b=0$ the value is $2\sqrt7$, but for $(b,a)$ it is 0.
+> Not transitive: $\left(0,\dfrac{2\sqrt7}3\right)$ gives $-\sqrt7$ and $\left(\dfrac{2\sqrt7}3,\dfrac{\sqrt7}3\right)$ gives $2\sqrt7$, so both are in $R$. But $\left(0,\dfrac{\sqrt7}3\right)$ gives 0, so it is not.
+! $a$ and $b$ can be any real numbers, not only rational ones.
+@ m2302011-14|Three-dimensional geometry
+$Q$ is the mirror image of $P(2,-1,3)$ in the plane $x+2y-z=0$. Find the distance of $Q$ from the plane $3x+2y+z+29=0$.
+- $\dfrac{22\sqrt2}7$
+- $\dfrac{24\sqrt2}7$
+- $2\sqrt{14}$
+- $3\sqrt{14}$
+= 4
+~ Move from $P$ along the normal by twice the distance to the plane.
+> $\dfrac{x-2}1=\dfrac{y+1}2=\dfrac{z-3}{-1}=-2\cdot\dfrac{2-2-3}6=1$, so $Q=(3,1,2)$.
+> Distance $=\dfrac{9+2+2+29}{\sqrt{14}}=\dfrac{42}{\sqrt{14}}=3\sqrt{14}$.
+! Without the factor 2 you get the foot of the perpendicular, not the image.
+@ m2302011-15|Matrices and determinants
+For $\dfrac\pi6\le x\le\dfrac\pi3$ let $f(x)=\begin{vmatrix}1+\sin^2x&\cos^2x&\sin2x\\\sin^2x&1+\cos^2x&\sin2x\\\sin^2x&\cos^2x&1+\sin2x\end{vmatrix}$. If $\alpha$ and $\beta$ are its greatest and least values, then
+- $\beta^2-2\sqrt\alpha=\dfrac{19}4$
+- $\beta^2+2\sqrt\alpha=\dfrac{19}4$
+- $\alpha^2-\beta^2=4\sqrt3$
+- $\alpha^2+\beta^2=\dfrac92$
+= 1
+~ Add the second and third columns to the first.
+> The first column becomes $2+\sin2x$ in every row, and the rest reduces to 1. So $f(x)=2+\sin2x$.
+> $2x$ runs from $\dfrac\pi3$ to $\dfrac{2\pi}3$, so $\alpha=3$ and $\beta=2+\dfrac{\sqrt3}2$.
+> $\beta^2=\dfrac{19}4+2\sqrt3$ and $2\sqrt\alpha=2\sqrt3$, so the difference is $\dfrac{19}4$.
+! The least value is at both ends of the interval, and the greatest is at $\dfrac\pi4$.
+@ m2302011-16|Application of derivatives
+On $[0,3]$ let $f(x)=2x+\tan^{-1}x$ and $g(x)=\ln\left(\sqrt{1+x^2}+x\right)$. Which is true?
+- $f'(x)<g'(x)$ for some $x$ in $[0,3]$
+- The greatest value of $f$ is more than the greatest value of $g$
+- There are $0<x_1<x_2<3$ with $f(x)<g(x)$ for all $x$ in $(x_1,x_2)$
+- The least value of $f'$ is $1$ more than the greatest value of $g'$
+= 2
+~ Compare the derivatives.
+> $f'(x)=2+\dfrac1{1+x^2}>2$ and $g'(x)=\dfrac1{\sqrt{1+x^2}}\le1$.
+> So $f'>g'$ everywhere, and as $f(0)=g(0)=0$, $f>g$ for $x>0$.
+> Both increase, so the greatest values are $f(3)=6+\tan^{-1}3$ and $g(3)=\ln(3+\sqrt{10})$, and $f(3)$ is greater.
+> The least $f'$ is $2+\dfrac1{10}=2.1$, but $1+1=2$.
+! The least value of $f'$ on $[0,3]$ is at $x=3$, and it is not exactly 2.
+@ m2302011-17|Statistics
+Five observations have mean 5 and variance 8. Three of them are 1, 3 and 5. Find the sum of the cubes of the other two.
+- $1072$
+- $1792$
+- $1216$
+- $1456$
+= 1
+~ Find the sum and the sum of squares of the other two.
+> Sum: $25-9=16$.
+> Sum of squares: $5(8+25)-35=130$. The product is $\dfrac{256-130}2=63$.
+> The numbers are 7 and 9, and $343+729=1072$.
+! The sum of squares is $n(\text{variance}+\text{mean}^2)$.
+@ m2302011-18|Differential equations
+A curve $C$ satisfies $\dfrac{dy}{dx}+\dfrac{x+a}{y-2}=0$ with $y(1)=0$, and the area inside it is $4\pi$. It cuts the $y$-axis at $P$ and $Q$. The normals at $P$ and $Q$ meet the $x$-axis at $R$ and $S$. Find the length $RS$.
+- $2\sqrt3$
+- $\dfrac{2\sqrt3}3$
+- $2$
+- $\dfrac{4\sqrt3}3$
+= 4
+~ The curve is a circle, and every normal passes through its centre.
+> $(x+a)^2+(y-2)^2=4$, since the area gives radius 2. At $(1,0)$: $(1+a)^2=0$, so $a=-1$.
+> At $x=0$: $y=2\pm\sqrt3$. The normals join these points to the centre $(1,2)$ and have slopes $\mp\sqrt3$.
+> They meet $y=0$ at $x=1\pm\dfrac2{\sqrt3}$, so $RS=\dfrac4{\sqrt3}=\dfrac{4\sqrt3}3$.
+! Use the point $(1,0)$ to find $a$, after the radius is known.
+@ m2302011-19|Sequences and series
+An A.P. has first term 8. Its first four terms add to 50 and its last four terms add to 170. Find the product of its two middle terms.
+= 754
+~ Find the common difference, then the last term, then the number of terms.
+> $32+6d=50$, so $d=3$.
+> $4l-6d=170$ gives $l=47$, so $8+3(n-1)=47$ and $n=14$.
+> The middle terms are the 7th and 8th: $26\times29=754$.
+! For the last four terms the common difference is taken away.
+@ m2302011-20|Three-dimensional geometry
+$A(2,6,2)$, $B(-4,0,\lambda)$, $C(2,3,-1)$ and $D(4,5,0)$, with $|\lambda|\le5$, are the vertices of a quadrilateral $ABCD$ of area 18 square units. Find $5-6\lambda$.
+= 11
+~ The area is half the size of the cross product of the diagonals.
+> $\vec{AC}=(0,-3,-3)$ and $\vec{BD}=(8,5,-\lambda)$.
+> Their cross product is $(3\lambda+15,-24,24)$, and its size must be 36.
+> $(3\lambda+15)^2=1296-1152=144$, so $\lambda=-1$ or $-9$. Only $-1$ is allowed.
+> $5-6(-1)=11$.
+! Use the limit on $\lambda$ to reject $-9$.
+@ m2302011-21|Number theory
+How many three-digit numbers are divisible by 2 or 3 but not by 7?
+= 514
+~ Count those divisible by 2 or 3, then take away those that are also divisible by 7.
+> Among 100 to 999: by 2: 450, by 3: 300, by 6: 150. So $450+300-150=600$.
+> Also by 7: by 14: 64, by 21: 43, by 42: 21. So $64+43-21=86$.
+> $600-86=514$.
+! Count multiples up to 999 and take away those up to 99.
+@ m2302011-22|Number theory
+Find the remainder when $19^{200}+23^{200}$ is divided by 49.
+= 29
+~ Write $19=21-2$ and $23=21+2$. In the expansion $21^2$ is a multiple of 49.
+> Adding, the terms with odd powers of 21 cancel, so the sum leaves the same remainder as $2\cdot2^{200}=2^{201}$.
+> $2^{21}$ leaves remainder 1 on division by 49, and $201=21\times9+12$.
+> $2^{12}=4096=49\times83+29$, so the remainder is 29.
+! The power is $2^{201}$, because there are two equal terms $2^{200}$.
+@ m2302011-23|Definite integration
+$\displaystyle\int_0^1(x^{21}+x^{14}+x^7)(2x^{14}+3x^7+6)^{1/7}dx=\dfrac1l(11)^{m/n}$, where $l,m,n$ are natural numbers and $m,n$ are coprime. Find $l+m+n$.
+= 63
+~ Take one $x$ from the first bracket into the seventh root.
+> The integrand becomes $(x^{20}+x^{13}+x^6)(2x^{21}+3x^{14}+6x^7)^{1/7}$.
+> With $u=2x^{21}+3x^{14}+6x^7$, $du=42(x^{20}+x^{13}+x^6)\,dx$, and $u$ goes from 0 to 11.
+> The integral is $\dfrac1{42}\cdot\dfrac78(11)^{8/7}=\dfrac1{48}(11)^{8/7}$.
+> $48+8+7=63$.
+! $x=(x^7)^{1/7}$ is what makes the substitution work.
+@ m2302011-24|Differentiation
+$f(x)=x^2+g'(1)x+g''(2)$ and $g(x)=f(1)x^2+xf'(x)+f''(x)$. Find $f(4)-g(4)$.
+= 14
+~ Let $p=g'(1)$ and $q=g''(2)$, which are just numbers.
+> $f(1)=1+p+q$, $f'(x)=2x+p$ and $f''(x)=2$, so $g(x)=(3+p+q)x^2+px+2$.
+> $g'(1)=2(3+p+q)+p=p$ gives $p+q=-3$. Then $q=g''(2)=2(3+p+q)=0$ and $p=-3$.
+> $f(x)=x^2-3x$ and $g(x)=-3x+2$. $f(4)-g(4)=4+10=14$.
+! $g$ turns out to be linear, because its $x^2$ term vanishes.
+@ m2302011-25|Vectors
+$\vec v=\alpha\hat i+2\hat j-3\hat k$, $\vec w=2\alpha\hat i+\hat j-\hat k$, and $|\vec u|=\alpha>0$. The least value of $[\vec u\ \vec v\ \vec w]$ is $-\alpha\sqrt{3401}$. At this value $|\vec u\cdot\hat i|^2=\dfrac mn$ in lowest terms. Find $m+n$.
+= 3501
+~ $[\vec u\ \vec v\ \vec w]=\vec u\cdot(\vec v\times\vec w)$ is least when $\vec u$ is opposite to $\vec v\times\vec w$.
+> $\vec v\times\vec w=(1,-5\alpha,-3\alpha)$, of size $\sqrt{1+34\alpha^2}$.
+> $1+34\alpha^2=3401$ gives $\alpha=10$.
+> $\vec u=-\dfrac{10}{\sqrt{3401}}(1,-50,-30)$, so $|\vec u\cdot\hat i|^2=\dfrac{100}{3401}$.
+> $m+n=3501$.
+! Square $|\vec u|=10$ as well, which gives 100 in the numerator.
+@ m2302011-26|Permutations and combinations
+In how many ways can all the letters of ASSASSINATION be arranged so that the vowels are together?
+= 50400
+~ Treat the vowels as one block, then arrange inside it.
+> Vowels: A, A, A, I, I, O. Consonants: S four times, N twice, T.
+> The block and 7 consonants: $\dfrac{8!}{4!\,2!}=840$.
+> Inside the block: $\dfrac{6!}{3!\,2!}=60$.
+> $840\times60=50400$.
+! Divide for the repeated letters both outside and inside the block.
+@ m2302011-27|Differential equations
+$f$ is differentiable on the real line, $f'(x)+f(x)=\displaystyle\int_0^2f(t)\,dt$ and $f(0)=e^{-2}$. Find $2f(0)-f(2)$.
+= 1
+~ The integral is a constant $k$.
+> $f(x)=k+ce^{-x}$, and $k+c=e^{-2}$.
+> $k=\displaystyle\int_0^2f=2k+c(1-e^{-2})$ gives $k=-c(1-e^{-2})$, so $ce^{-2}=e^{-2}$ and $c=1$.
+> $f(2)=(e^{-2}-1)+e^{-2}=2e^{-2}-1$, so $2f(0)-f(2)=1$.
+! Find $k$ from its own definition. It is not zero.
+@ p2302011-1|Semiconductors
+At ordinary temperatures, where is the Fermi level in an intrinsic semiconductor, an n-type semiconductor, a p-type semiconductor and a metal, in that order?
+- in the middle of the gap, near the conduction band, near the valence band, inside the conduction band
+- near the conduction band, in the middle of the gap, near the valence band, inside the conduction band
+- near the conduction band, near the valence band, in the middle of the gap, inside the conduction band
+- near the valence band, in the middle of the gap, near the conduction band, inside the conduction band
+= 1
+~ The Fermi level moves towards the band that has the majority carriers.
+> With equal electrons and holes it is in the middle of the gap.
+> Extra electrons move it up towards the conduction band, and extra holes move it down.
+> In a metal the conduction band is partly filled, so the level is inside it.
+! n-type is near the conduction band, not near the valence band.
+@ p2302011-2|Motion in a straight line
+$A$, $B$, $C$, $D$ are in order on a straight road with $AB=BC=CD$. A body covers these parts at speeds $v_1$, $v_2$ and $v_3$. Its average speed from $A$ to $D$ is
+- $\dfrac{v_1+v_2+v_3}3$
+- $\dfrac{v_1v_2v_3}{3(v_1v_2+v_2v_3+v_3v_1)}$
+- $\dfrac{3v_1v_2v_3}{v_1v_2+v_2v_3+v_3v_1}$
+- $\dfrac{v_1+v_2+v_3}{3v_1v_2v_3}$
+= 3
+~ Average speed is total distance over total time.
+> Time $=\dfrac d{v_1}+\dfrac d{v_2}+\dfrac d{v_3}$.
+> $\dfrac{3d}{\text{time}}=\dfrac{3v_1v_2v_3}{v_1v_2+v_2v_3+v_3v_1}$.
+! The plain average is right only for equal times, not for equal distances.
+@ p2302011-3|Gravitation
+Statement I: the acceleration due to gravity is different at different places on the Earth's surface.
+Statement II: the acceleration due to gravity increases on going down below the Earth's surface.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Look at the effect of latitude and of depth.
+> $g$ is greater at the poles than at the equator, because of the Earth's shape and spin. Statement I is true.
+> For a uniform Earth $g_d=g\left(1-\dfrac dR\right)$, which falls with depth. Statement II is false.
+! Going down brings you nearer the centre, but less mass pulls you inward.
+@ p2302011-4|Alternating current
+An AC generator, a transformer, the occurrence of resonance and the sharpness of resonance go, in that order, with
+- mutual inductance, electromagnetic induction, presence of both $L$ and $C$, quality factor
+- electromagnetic induction, presence of both $L$ and $C$, quality factor, mutual inductance
+- electromagnetic induction, mutual inductance, presence of both $L$ and $C$, quality factor
+- mutual inductance, quality factor, presence of both $L$ and $C$, electromagnetic induction
+= 3
+~ Match each item with the idea it depends on.
+> A coil turning in a field gives an emf by electromagnetic induction. A transformer works by mutual inductance between two coils.
+> Resonance needs $X_L=X_C$, so both $L$ and $C$ must be there. The quality factor measures how sharp it is.
+! A circuit with only $L$ or only $C$ cannot resonate.
+@ p2302011-5|Electromagnetic waves
+Microwaves, gamma rays, radio waves and X-rays are produced, in that order, by
+- radioactive decay, fast-changing motion of electrons in aerials, inner-shell electrons, a klystron valve
+- a klystron valve, radioactive decay, fast-changing motion of electrons in aerials, inner-shell electrons
+- radioactive decay, inner-shell electrons, a klystron valve, fast-changing motion of electrons in aerials
+- a klystron valve, inner-shell electrons, fast-changing motion of electrons in aerials, radioactive decay
+= 2
+~ The source sets the energy of the waves.
+> Microwaves: klystron. Gamma rays: decay of the nucleus.
+> Radio waves: electrons speeding up and slowing down in an aerial. X-rays: jumps of inner-shell electrons.
+! X-rays come from the electrons of an atom, gamma rays from its nucleus.
+@ p2302011-6|Laws of motion
+A level force of 30 N moves a 5 kg block 50 m from rest in 10 s along a rough level floor. With $g=10\ \mathrm{m/s^2}$, the coefficient of friction is
+- $0.5$
+- $0.7$
+- $0.3$
+- $0.8$
+= 1
+~ Find the acceleration from the motion, then use Newton's second law.
+> $50=\dfrac12a(10)^2$, so $a=1\ \mathrm{m/s^2}$.
+> $30-f=5$, so $f=25$ N.
+> $\mu=\dfrac{25}{50}=0.5$.
+! The block is accelerating, so friction is less than 30 N.
+@ p2302011-7|Units and dimensions
+For a real gas $\left(P+\dfrac{an^2}{V^2}\right)(V-nb)=nRT$. The quantity $\dfrac{V^2}{an^2}$ has the dimensions of
+- compressibility
+- bulk modulus
+- viscosity
+- energy density
+= 1
+~ Only like quantities can be added, so $\dfrac{an^2}{V^2}$ is a pressure.
+> Its inverse has the dimensions of $\dfrac1{\text{pressure}}$.
+> Compressibility is the inverse of bulk modulus, which is a pressure.
+! Energy density and bulk modulus have the dimensions of pressure, not of its inverse.
+@ p2302011-8|Motion in a straight line
+A stone is thrown straight up at 10 m/s from the top of a cliff 100 m high. With $g=10\ \mathrm{m/s^2}$, its average speed up to the time it reaches the ground is
+- $\dfrac{64}{1+\sqrt{21}}$ m/s
+- $55$ m/s
+- $110(1+\sqrt{21})$ m/s
+- $\dfrac{110}{1+\sqrt{21}}$ m/s
+= 4
+~ Average speed uses the whole path, up and down.
+> It rises $\dfrac{10^2}{20}=5$ m, so the path is $5+105=110$ m.
+> $-100=10t-5t^2$ gives $t=1+\sqrt{21}$ s.
+> Average speed $=\dfrac{110}{1+\sqrt{21}}$ m/s.
+! Using the displacement of 100 m gives the average velocity instead.
+@ p2302011-9|Rotational motion
+A uniform solid cylinder is let go at the top of a ramp 600 m long, inclined at $30^\circ$. It rolls without slipping. With $g=10\ \mathrm{m/s^2}$, it reaches the bottom in
+- $60$ s
+- $6\sqrt{10}$ s
+- $3\sqrt{10}$ s
+- $20$ s
+= 2
+~ For rolling down, $a=\dfrac{g\sin\theta}{1+\frac I{MR^2}}$.
+> $a=\dfrac{5}{1.5}=\dfrac{10}3\ \mathrm{m/s^2}$.
+> $600=\dfrac12\cdot\dfrac{10}3t^2$, so $t^2=360$ and $t=6\sqrt{10}$ s.
+! Without rotation the acceleration would be $5\ \mathrm{m/s^2}$, which is too large here.
+@ p2302011-10|Motion in a plane
+A ball is thrown horizontally at 5 m/s from a height of 10 m. With $g=10\ \mathrm{m/s^2}$, its speed when it hits the ground is
+- $15$ m/s
+- $5$ m/s
+- $10$ m/s
+- $20$ m/s
+= 1
+~ The horizontal velocity stays, and the vertical one grows.
+> $v_y^2=2\times10\times10=200$.
+> $v=\sqrt{25+200}=15$ m/s.
+! Add the squares of the two parts, not the parts.
+@ p2302011-11|Thermodynamics
+Two moles of an ideal gas with $\gamma=\dfrac32$ expand adiabatically, and the temperature falls by $T$. The work done by the gas is
+- $3RT$
+- $2RT$
+- $4RT$
+- $-RT$
+= 3
+~ In an adiabatic process $W=-\Delta U=-nC_V\Delta T$.
+> $C_V=\dfrac R{\gamma-1}=2R$.
+> $W=2\times2R\times T=4RT$.
+! The gas expands, so the work it does is positive.
+@ p2302011-12|Mechanical properties of fluids
+A mercury drop breaks into 125 equal drops, each of radius $10^{-3}$ m. The surface tension is 0.45 N/m. The change in surface energy is about
+- $1.14\times10^{-4}$ J
+- $7.06\times10^{-4}$ J
+- $8.47\times10^{-4}$ J
+- $5.65\times10^{-4}$ J
+= 4
+~ The change is the surface tension times the change in area.
+> The big drop had radius $125^{1/3}\times10^{-3}=5\times10^{-3}$ m.
+> $\Delta A=4\pi(125-25)\times10^{-6}=4\pi\times10^{-4}\ \mathrm{m^2}$.
+> $\Delta E=0.45\times4\pi\times10^{-4}=5.65\times10^{-4}$ J.
+! Take away the area of the original drop.
+@ p2302011-13|Moving charges and magnetism
+A charge of $2\times10^{-6}$ C starts from rest, is accelerated through 100 V, and enters a field of 4 mT at right angles. It moves on a circle of radius 3 cm. Its mass is
+- $1.44\times10^{-16}$ kg
+- $7.2\times10^{-16}$ kg
+- $1.44\times10^{-10}$ kg
+- $7.2\times10^{-10}$ kg
+= 1
+~ $r=\dfrac{\sqrt{2mqV}}{qB}$ gives $m=\dfrac{qB^2r^2}{2V}$.
+> $m=\dfrac{2\times10^{-6}\times(4\times10^{-3})^2\times(3\times10^{-2})^2}{200}$.
+> $=1.44\times10^{-16}$ kg.
+! Square both the field and the radius.
+@ p2302011-14|Waves and sound
+A string of mass $7\times10^{-3}$ kg per metre has a tension of 70 N. The speed of transverse waves on it is
+- $10$ m/s
+- $50$ m/s
+- $100$ m/s
+- $200$ m/s
+= 3
+~ $v=\sqrt{\dfrac T\mu}$.
+> $\sqrt{\dfrac{70}{7\times10^{-3}}}=\sqrt{10^4}=100$ m/s.
+! Do not forget the square root.
+@ p2302011-15|Electrostatics
+Two large thin parallel insulating sheets each have surface charge density $+\sigma$. The sizes of the field on the left of both, between them, and on the right of both are
+- $\dfrac\sigma{\epsilon_0},\ 0,\ \dfrac\sigma{\epsilon_0}$
+- $0,\ 0,\ 0$
+- $0,\ \dfrac\sigma{2\epsilon_0},\ \dfrac\sigma{\epsilon_0}$
+- $\dfrac\sigma{\epsilon_0},\ 0,\ \dfrac\sigma{2\epsilon_0}$
+= 1
+~ Each sheet gives a field $\dfrac\sigma{2\epsilon_0}$ pointing away from it on both sides.
+> Outside, both fields point the same way and add to $\dfrac\sigma{\epsilon_0}$.
+> Between the sheets they are opposite and cancel.
+! For sheets of opposite charge it is the other way round.
+@ p2302011-16|Alternating current
+A series LCR circuit is connected to a 220 V, 50 Hz supply. The inductive reactance is $79.6\ \Omega$. The power delivered is greatest when the capacitance is $x\ \mu$F. Find $x$ to the nearest integer.
+= 40
+~ The power is greatest at resonance, when $X_C=X_L$.
+> $C=\dfrac1{2\pi fX_C}=\dfrac1{314\times79.6}$.
+> $=4.0\times10^{-5}$ F $=40\ \mu$F.
+! The supply voltage is not needed.
+@ p2302011-17|Dual nature of matter
+An $\alpha$-particle and a proton have the same de Broglie wavelength. Find the ratio of the kinetic energy of the $\alpha$-particle to that of the proton, as a decimal.
+= 0.25
+~ Equal wavelengths mean equal momenta.
+> $KE=\dfrac{p^2}{2m}$, so $KE\propto\dfrac1m$.
+> The ratio is $\dfrac14=0.25$.
+! The charge does not matter here, as nothing is said about a voltage.
+@ p2302011-18|Gravitation
+A planet has 9 times the mass and twice the radius of the Earth. Its escape speed is $\dfrac x{\sqrt2}$ times that of the Earth. Find $x$.
+= 3
+~ $v_e\propto\sqrt{\dfrac MR}$.
+> The ratio is $\sqrt{\dfrac92}=\dfrac3{\sqrt2}$.
+! Take the square root of the ratio of the masses too.
+@ p2302011-19|Wave optics
+Unpolarised light of intensity $I_0$ passes through $n$ polarisers in a row, each with its axis at $45^\circ$ to the one before. The light that comes out has intensity $\dfrac{I_0}{64}$. Find $n$.
+= 6
+~ The first polariser halves the intensity. Each later one multiplies it by $\cos^245^\circ=\dfrac12$.
+> After $n$ polarisers: $\dfrac{I_0}{2^n}$.
+> $2^n=64$ gives $n=6$.
+! The first factor $\dfrac12$ comes from the light being unpolarised, not from an angle.
+@ p2302011-20|Electrostatics
+Two equal like charges are a distance $2a$ apart. On the perpendicular bisector of the line joining them, a small test charge feels the greatest force at a distance $\dfrac a{\sqrt x}$ from the midpoint. Find $x$.
+= 2
+~ Write the force on the bisector and differentiate.
+> $F\propto\dfrac y{(a^2+y^2)^{3/2}}$.
+> $\dfrac{dF}{dy}=0$ gives $a^2+y^2=3y^2$.
+> $y=\dfrac a{\sqrt2}$, so $x=2$.
+! At the midpoint the force is zero, so that is not the place of greatest force.
+@ c2302011-1|Periodic properties
+Consider these statements.
+(A) BeO is a purely acidic oxide.
+(B) $\mathrm{BeSO_4}$ dissolves in water.
+(C) $\mathrm{BeCO_3}$ is stable to heat.
+(D) Be behaves differently from the rest of group 2.
+The correct ones are
+- A and B only
+- B and C only
+- B and D only
+- C and D only
+= 3
+~ Beryllium has a very small ion with high polarising power.
+> BeO is amphoteric, so A is wrong. $\mathrm{BeCO_3}$ decomposes easily, so C is wrong.
+> The high hydration enthalpy of $\mathrm{Be^{2+}}$ makes the sulphate soluble (B), and its small size makes it unusual (D).
+! The carbonates of group 2 get more stable down the group, so that of Be is the least stable.
+@ c2302011-2|Electrochemistry
+In a cell the cathode reaction is $\mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}$, with $[\mathrm{MnO_4^-}]=0.001$ M and $[\mathrm{Mn^{2+}}]=0.1$ M, and the anode is a standard hydrogen electrode. $E^\circ_{cell}=1.54$ V and $E_{cell}=1.2832$ V. Taking $\dfrac{2.303RT}F=0.059$ V, the pH at the cathode is closest to
+- $2.46$
+- $3.52$
+- $6.38$
+- $1.02$
+= 1
+~ Use the Nernst equation with 5 electrons.
+> $1.2832=1.54-\dfrac{0.059}5\log\dfrac{0.1}{0.001[\mathrm{H^+}]^8}$.
+> $\log\dfrac{100}{[\mathrm{H^+}]^8}=\dfrac{0.2568\times5}{0.059}=21.76$, so $2+8\,\mathrm{pH}=21.76$.
+> pH $=2.47$, which is closest to 2.46.
+! $[\mathrm{H^+}]$ is raised to the power 8 in the quotient.
+@ c2302011-3|d- and f-block elements
+In a molecule of $\mathrm{Mn_2O_7}$ there are $X$ Mn-Mn bonds and $Y$ Mn-O-Mn bridges. Find $X+Y$.
+= 1
+~ The molecule is two $\mathrm{MnO_4}$ tetrahedra that share one oxygen atom.
+> Each Mn has three terminal oxygen atoms and one bridging oxygen: $2\times3+1=7$ oxygen atoms.
+> So $X=0$ and $Y=1$.
+! There is no direct bond between the two Mn atoms.
+@ c2302011-4|Redox reactions
+The oxidation number of bromine is $X$ in bromic acid and $Y$ in perbromic acid. Find $X+Y$.
+= 12
+~ Write the formulas: $\mathrm{HBrO_3}$ and $\mathrm{HBrO_4}$.
+> $1+X-6=0$ gives $X=5$.
+> $1+Y-8=0$ gives $Y=7$, and the sum is 12.
+! Bromic acid is $\mathrm{HBrO_3}$. $\mathrm{HBrO_2}$ is bromous acid.
+@ c2302011-5|Chemical kinetics
+A and B decay by separate first-order reactions with half-lives 15 min and 5 min. At the start $[\mathrm A]=1$ M and $[\mathrm B]=8$ M. They become equal after $X$ min. Find $2X$.
+= 45
+~ After time $t$ the amount left is $[\ ]_0\times2^{-t/t_{1/2}}$.
+> $2^{-t/15}=8\times2^{-t/5}$.
+> $\dfrac t5-\dfrac t{15}=3$, so $\dfrac{2t}{15}=3$ and $t=22.5$ min.
+> $2X=45$.
+! The half-lives are different, so use powers of 2 and not a count of whole half-lives.
+@ c2302011-6|Atomic structure
+A hydrogen atom in its ground state absorbs a photon of 12.75 eV. The angular momentum of its electron becomes $\dfrac{nh}{2\pi}$. Find $n$.
+= 4
+~ Add the energy to that of the ground state.
+> $-13.6+12.75=-0.85$ eV.
+> $-\dfrac{13.6}{n^2}=-0.85$ gives $n^2=16$ and $n=4$.
+! 12.75 eV is the energy gap, not the energy of the new level.
+@ c2302011-7|Solutions
+25 mL of a KCl solution needs 20 mL of 1 M $\mathrm{AgNO_3}$ to precipitate all its chloride. Take $K_f=1.86$ K kg/mol, full dissociation, and molality equal to molarity. Find the depression of freezing point in K, to the nearest integer.
+= 3
+~ Find the concentration from the precipitation, then use $\Delta T_f=iK_fm$.
+> $[\mathrm{KCl}]=\dfrac{20\times1}{25}=0.8$ M.
+> $\Delta T_f=2\times1.86\times0.8=2.98\approx3$ K.
+! KCl gives two ions, so $i=2$.
+@ c2302011-8|Coordination compounds
+Which complex has the greatest crystal field splitting?
+- $\mathrm{[Fe(CN)_6]^{4-}}$
+- $\mathrm{[Fe(NH_3)_6]^{2+}}$
+- $\mathrm{[FeCl_6]^{4-}}$
+- $\mathrm{[Fe(C_2O_4)_3]^{4-}}$
+= 1
+~ The metal ion is $\mathrm{Fe^{2+}}$ in all of them, so only the ligand matters.
+> Field strength: $\mathrm{Cl^-<C_2O_4^{2-}<NH_3<CN^-}$.
+> So the cyanide complex has the greatest splitting.
+! The charge on the whole complex does not decide the splitting.
+@ c2302011-9|Kinetic theory
+The average kinetic energy of the molecules of an ideal gas depends on
+- the nature of the gas
+- its pressure
+- its temperature
+- its volume
+= 3
+~ The average kinetic energy of translation per molecule is $\dfrac32kT$.
+> Only the temperature appears in it.
+! The average speed depends on the molar mass, but the average kinetic energy does not.
+@ c2302011-10|Equilibrium
+For $\mathrm{X(g)\rightleftharpoons2Y(g)}$ and $\mathrm{A(g)\rightleftharpoons B(g)+C(g)}$ the equilibrium constants are $K_{P1}$ and $K_{P2}$. Both start from the pure reactant and have equal degrees of dissociation at total pressures $P_1$ and $P_2$. Then $P_1:P_2$ is
+- $\dfrac{K_{P1}}{K_{P2}}$
+- $\dfrac{4K_{P1}}{K_{P2}}$
+- $\dfrac{K_{P1}}{4K_{P2}}$
+- $\dfrac{K_{P1}}{2K_{P2}}$
+= 3
+~ Write each constant in terms of $\alpha$ and the total pressure.
+> $K_{P1}=\dfrac{4\alpha^2}{1-\alpha^2}P_1$ and $K_{P2}=\dfrac{\alpha^2}{1-\alpha^2}P_2$.
+> Dividing: $\dfrac{K_{P1}}{K_{P2}}=\dfrac{4P_1}{P_2}$, so $\dfrac{P_1}{P_2}=\dfrac{K_{P1}}{4K_{P2}}$.
+! In the first reaction $2\alpha$ moles of one product form, and squaring it gives the 4.
+@ c2302011-11|Coordination compounds
+The Prussian blue formed from $\mathrm{FeCl_3}$ and $\mathrm{K_4[Fe(CN)_6]}$ is
+- $\mathrm{Fe_3[Fe(CN)_6]_4}$
+- $\mathrm{Fe_4[Fe(CN)_6]_3}$
+- $\mathrm{K_2Fe[Fe(CN)_6]}$
+- $\mathrm{K_2Fe_3[Fe(CN)_6]_2}$
+= 2
+~ Balance the charges of $\mathrm{Fe^{3+}}$ and $\mathrm{[Fe(CN)_6]^{4-}}$.
+> Four $\mathrm{Fe^{3+}}$ give $+12$, and three $\mathrm{[Fe(CN)_6]^{4-}}$ give $-12$.
+> The compound is $\mathrm{Fe_4[Fe(CN)_6]_3}$.
+! The iron inside the bracket is $+2$, and that outside is $+3$.
+@ c2302011-12|Organic analysis
+Schiff's test, the carbylamine test, Molisch's test and the biuret test detect, in that order,
+- carbohydrates, peptides, primary amines, aldehydes
+- peptides, primary amines, aldehydes, carbohydrates
+- primary amines, aldehydes, peptides, carbohydrates
+- aldehydes, primary amines, carbohydrates, peptides
+= 4
+~ Each test is for one kind of group.
+> Aldehydes bring back the pink colour of Schiff's reagent. Primary amines give foul-smelling isocyanides with $\mathrm{CHCl_3}$ and KOH.
+> Carbohydrates give a violet ring in Molisch's test, and peptide bonds give a violet colour with alkaline $\mathrm{Cu^{2+}}$.
+! Both of the last two give violet, but for different compounds.
+@ c2302011-13|Solutions
+A 3 M solution of NaCl has density 1 g/mL. Its molality is $x$. Find $2x$ to the nearest integer. (Na = 23, Cl = 35.5)
+= 7
+~ Take 1 L of solution and find the mass of water in it.
+> 1 L has mass 1000 g and holds $3\times58.5=175.5$ g of NaCl, so the water is $824.5$ g.
+> $x=\dfrac3{0.8245}=3.64$, and $2x=7.28\approx7$.
+! Molality uses the mass of the solvent, not of the solution.
