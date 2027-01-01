@@ -1,0 +1,779 @@
+# JEE Main 2022 · 24 Jun, Shift 1
+@ m2206241-1|Complex numbers
+$A=\{z\in\mathbb C:1\le|z-(1+i)|\le2\}$ and $B=\{z\in A:|z-(1-i)|=1\}$. Then $B$
+- is empty
+- has exactly two elements
+- has exactly three elements
+- is an infinite set
+= 4
+~ $A$ is a ring with centre $(1,1)$. $B$ is the part of a circle with centre $(1,-1)$ that lies in it.
+> The centres are 2 apart, so points of the circle are from $2-1=1$ to $2+1=3$ away from $(1,1)$.
+> All points with a distance from 1 to 2 are in $A$, and they form an arc.
+> So $B$ is infinite.
+! $B$ is an arc, not only the points where the boundary circles meet.
+@ m2206241-2|Number theory
+The remainder when $3^{2022}$ is divided by 5 is
+- $1$
+- $2$
+- $3$
+- $4$
+= 4
+~ The powers of 3 repeat with period 4 modulo 5.
+> $3^4=81\equiv1$.
+> $2022=4\times505+2$, so the remainder is that of $3^2=9$, which is 4.
+! $9$ leaves 4, not 9.
+@ m2206241-3|Application of derivatives
+The surface area of a spherical balloon grows at a constant rate. Its radius is 3 units at first and 7 units after 5 s. Its radius after 9 s is
+- $9$
+- $10$
+- $11$
+- $12$
+= 1
+~ The area is $4\pi r^2$, so $r^2$ grows steadily.
+> $r^2=9+kt$, and $49=9+5k$ gives $k=8$.
+> At $t=9$: $r^2=81$, so $r=9$.
+! The radius itself does not grow at a constant rate.
+@ m2206241-4|Probability
+Bag $A$ has 2 white, 1 black and 3 red balls. Bag $B$ has 3 black, 2 red and $n$ white balls. One bag is picked at random and 2 balls drawn from it are 1 red and 1 black. The probability that they came from $A$ is $\dfrac6{11}$. Find $n$.
+- $13$
+- $6$
+- $4$
+- $3$
+= 3
+~ Use Bayes' theorem with equal chances for the bags.
+> From $A$: $\dfrac{3\times1}{{}^6C_2}=\dfrac15$. From $B$: $q=\dfrac{2\times3}{{}^{n+5}C_2}$.
+> $\dfrac{1/5}{1/5+q}=\dfrac6{11}$ gives $q=\dfrac16$.
+> $(n+5)(n+4)=72$, so $n=4$.
+! The total in $B$ is $n+5$.
+@ m2206241-5|Matrices and determinants
+For how many real $\alpha$ is the system $x+y+z=\alpha$, $\alpha x+2\alpha y+3z=-1$, $x+3\alpha y+5z=4$ inconsistent?
+- $0$
+- $1$
+- $2$
+- $3$
+= 2
+~ Find where the determinant is zero.
+> The determinant is $3\alpha^2-6\alpha+3=3(\alpha-1)^2$.
+> At $\alpha=1$ the sum of the first and third left sides is twice the second. The constants give $1+4=5\ne-2$.
+> So only $\alpha=1$ works.
+! A double root is still one value.
+@ m2206241-6|Quadratic equations
+The sum of the squares of the reciprocals of the roots $\alpha,\beta$ of $3x^2+\lambda x-1=0$ is 15. Find $6(\alpha^3+\beta^3)^2$.
+- $18$
+- $24$
+- $36$
+- $96$
+= 2
+~ Find $\alpha+\beta$ from the given sum.
+> $\alpha\beta=-\dfrac13$, and $\dfrac{(\alpha+\beta)^2+\frac23}{1/9}=15$ gives $(\alpha+\beta)^2=1$.
+> $\alpha^3+\beta^3=s^3-3\alpha\beta s=s^3+s=\pm2$.
+> $6\times4=24$.
+! The sign of $s$ does not matter, because the result is squared.
+@ m2206241-7|Inverse trigonometric functions
+For $x\in\mathbb R$, $(\tan^{-1}x)^3+(\cot^{-1}x)^3=k\pi^3$. The set of all possible $k$ is
+- $\left[\dfrac1{32},\dfrac78\right)$
+- $\left(\dfrac1{24},\dfrac{13}{16}\right)$
+- $\left[\dfrac1{48},\dfrac{13}{16}\right]$
+- $\left[\dfrac1{32},\dfrac98\right)$
+= 1
+~ Put $t=\tan^{-1}x$, so the other angle is $\dfrac\pi2-t$.
+> $t^3+\left(\dfrac\pi2-t\right)^3$ is a quadratic in $t$, least at $t=\dfrac\pi4$: $\dfrac{2\pi^3}{64}=\dfrac{\pi^3}{32}$.
+> As $t\to-\dfrac\pi2$ it tends to $-\dfrac{\pi^3}8+\pi^3=\dfrac{7\pi^3}8$, which is not reached.
+! Negative $x$ gives the large values, because $\cot^{-1}x$ goes up to $\pi$.
+@ m2206241-8|Application of derivatives
+For $f(x)=4\log_e(x-1)-2x^2+4x+5$, $x>1$, which is not correct?
+- $f$ is increasing in $(1,2)$ and decreasing in $(2,\infty)$
+- $f(x)=-1$ has exactly two solutions
+- $f'(e)-f''(2)<0$
+- $f(x)=0$ has a root in $(e,e+1)$
+= 3
+~ $f'(x)=\dfrac4{x-1}-4(x-1)$.
+> $f'>0$ for $x<2$ and $f'<0$ after it, and $f(2)=5$. So $f=-1$ twice.
+> $f(e)\approx3.3>0$ and $f(e+1)\approx-3.8<0$, so there is a root between.
+> $f''(2)=-8$ and $f'(e)\approx-4.5$, so $f'(e)-f''(2)\approx3.5>0$.
+! Subtracting a negative number makes the result larger.
+@ m2206241-9|Application of derivatives
+Find the sum of the absolute maximum and the absolute minimum of $f(x)=|2x^2+3x-2|+\sin x\cos x$ on $[0,1]$.
+- $3+\dfrac12\sin1\cos^2\dfrac12$
+- $3+\dfrac12(1+2\cos1)\sin1$
+- $5+\dfrac12(\sin1+\sin2)$
+- $2+\sin\dfrac12\cos\dfrac12$
+= 2
+~ $2x^2+3x-2=(2x-1)(x+2)$ changes sign at $x=\dfrac12$.
+> $f$ falls on $\left[0,\dfrac12\right]$ and rises on $\left[\dfrac12,1\right]$. The minimum is $\dfrac12\sin1$.
+> $f(0)=2$ and $f(1)=3+\dfrac12\sin2$, so the maximum is at 1.
+> Sum $=3+\dfrac12(\sin1+\sin2)=3+\dfrac12(1+2\cos1)\sin1$.
+! Compare both ends before choosing the maximum.
+@ m2206241-10|Sequences and series
+$a_1,a_2,\dots,a_n$ ($n$ even) is an A.P. with common difference 1. $\displaystyle\sum_{i=1}^na_i=192$ and $\displaystyle\sum_{i=1}^{n/2}a_{2i}=120$. Find $n$.
+- $48$
+- $96$
+- $92$
+- $104$
+= 2
+~ Compare the sums of the terms in even and odd places.
+> Odd places: $192-120=72$.
+> Each even term is 1 more than the term before it, so the difference is $\dfrac n2=120-72=48$.
+> $n=96$.
+! There are $\dfrac n2$ pairs, not $n$.
+@ m2206241-11|Differential equations
+$y\dfrac{dx}{dy}=2x+y^3(y+1)e^y$ and $x(1)=0$, where $x$ is a function of $y$. Find $x(e)$.
+- $e^3(e^e-1)$
+- $e^e(e^3-1)$
+- $e^2(e^e+1)$
+- $e^e(e^2-1)$
+= 1
+~ The equation is linear in $x$, with integrating factor $\dfrac1{y^2}$.
+> $\dfrac d{dy}\left(\dfrac x{y^2}\right)=(y+1)e^y$, so $\dfrac x{y^2}=ye^y+C$.
+> $x(1)=0$ gives $C=-e$.
+> $x(e)=e^2(e\cdot e^e-e)=e^3(e^e-1)$.
+! The value in the bracket is a value of $y$.
+@ m2206241-12|Vectors
+$\hat a,\hat b$ are unit vectors, and $\vec c$ makes an angle $\dfrac\pi{12}$ with $\hat a$. If $\hat b=\vec c+2(\vec c\times\hat a)$, find $|6\vec c|^2$.
+- $6(3-\sqrt3)$
+- $3+\sqrt3$
+- $6(3+\sqrt3)$
+- $6(\sqrt3+1)$
+= 3
+~ $\vec c$ and $\vec c\times\hat a$ are perpendicular, so the squares of the lengths add.
+> $1=|\vec c|^2\left(1+4\sin^2\dfrac\pi{12}\right)=|\vec c|^2(3-\sqrt3)$.
+> $|6\vec c|^2=\dfrac{36}{3-\sqrt3}=6(3+\sqrt3)$.
+! $4\sin^2\dfrac\pi{12}=2\left(1-\cos\dfrac\pi6\right)=2-\sqrt3$.
+@ m2206241-13|Functions
+The domain of $f(x)=\dfrac{\cos^{-1}\left(\frac{x^2-5x+6}{x^2-9}\right)}{\log_e(x^2-3x+2)}$ is
+- $(-\infty,1)\cup(2,\infty)$
+- $(2,\infty)$
+- $\left[-\dfrac12,1\right)\cup(2,\infty)$
+- $\left[-\dfrac12,1\right)\cup(2,\infty)-\left\{3,\dfrac{3+\sqrt5}2,\dfrac{3-\sqrt5}2\right\}$
+= 4
+~ Use the conditions for $\cos^{-1}$, for the logarithm and for a non-zero bottom.
+> $\left|\dfrac{x-2}{x+3}\right|\le1$ with $x\ne3$ gives $x\ge-\dfrac12$.
+> $x^2-3x+2>0$ gives $x<1$ or $x>2$.
+> $x^2-3x+2\ne1$ removes $\dfrac{3\pm\sqrt5}2$.
+! $x=3$ cancels in the fraction but is still not allowed.
+@ m2206241-14|Circles
+The circle $x^2+y^2+Ax+By+C=0$ passes through $(0,6)$ and touches $y=x^2$ at $(2,4)$. Find $A+C$.
+- $16$
+- $\dfrac{88}5$
+- $72$
+- $-8$
+= 1
+~ Use the family of circles touching the tangent line at the given point.
+> The tangent is $4x-y-4=0$, so $(x-2)^2+(y-4)^2+k(4x-y-4)=0$.
+> $(0,6)$: $8-10k=0$, so $k=\dfrac45$.
+> $A=-4+\dfrac{16}5$ and $C=20-\dfrac{16}5$, so $A+C=16$.
+! The circle and the parabola have the same tangent at the point of contact.
+@ m2206241-15|Matrices and determinants
+$S=\{\sqrt n:1\le n\le50,\;n\text{ odd}\}$, $a\in S$ and $A=\begin{bmatrix}1&0&a\\-1&1&0\\-a&0&1\end{bmatrix}$. If $\displaystyle\sum_{a\in S}\det(\mathrm{adj}A)=100\lambda$, find $\lambda$.
+- $218$
+- $221$
+- $663$
+- $1717$
+= 2
+~ $|A|=1+a^2$ and $|\mathrm{adj}A|=|A|^2$.
+> The sum is $\displaystyle\sum_{n\text{ odd}}(1+n)^2=2^2+4^2+\dots+50^2$.
+> $=4\cdot\dfrac{25\cdot26\cdot51}6=22100$.
+> $\lambda=221$.
+! $a^2=n$, because $a=\sqrt n$.
+@ m2206241-16|Application of derivatives
+The tangent at $(x_1,y_1)$ on $y=x^3+3x^2+5$ passes through the origin. On which curve does $(x_1,y_1)$ not lie?
+- $x^2+\dfrac{y^2}{81}=2$
+- $\dfrac{y^2}9-x^2=8$
+- $y=4x^2+5$
+- $\dfrac x3-y^2=2$
+= 4
+~ The slope of the tangent equals $\dfrac{y_1}{x_1}$.
+> $x^3+3x^2+5=x(3x^2+6x)$ gives $2x^3+3x^2-5=0$, so $x_1=1$ and $y_1=9$.
+> $\dfrac13-81\ne2$. The other three are satisfied.
+! The cubic has only one real root, because $2x^2+5x+5$ has none.
+@ m2206241-17|Conic sections
+$\lambda x-2y=\mu$ is a tangent to $a^2x^2-y^2=b^2$. Find $\left(\dfrac\lambda a\right)^2-\left(\dfrac\mu b\right)^2$.
+- $-2$
+- $-4$
+- $2$
+- $4$
+= 4
+~ Use $c^2=A^2m^2-B^2$ for $\dfrac{x^2}{A^2}-\dfrac{y^2}{B^2}=1$.
+> $A^2=\dfrac{b^2}{a^2}$, $B^2=b^2$, $m=\dfrac\lambda2$, $c=-\dfrac\mu2$.
+> $\dfrac{\mu^2}4=\dfrac{b^2\lambda^2}{4a^2}-b^2$.
+> Divide by $\dfrac{b^2}4$: $\dfrac{\lambda^2}{a^2}-\dfrac{\mu^2}{b^2}=4$.
+! Put the curve in standard form before using the condition.
+@ m2206241-18|Probability
+$X$ has the binomial distribution $B(n,p)$. Its mean is 1 more than its variance, and $2P(X=2)=3P(X=1)$. Find $n^2P(X>1)$.
+- $15$
+- $16$
+- $12$
+- $11$
+= 4
+~ Mean $-$ variance $=np-npq=np^2$.
+> $np^2=1$, and the second condition gives $(n-1)p=3(1-p)$.
+> So $np=3-2p$ and $3p-2p^2=1$, which gives $p=\dfrac12$, $n=4$.
+> $P(X>1)=1-\dfrac{1+4}{16}=\dfrac{11}{16}$, and the answer is 11.
+! $p=1$ also solves the quadratic, but then $P(X=1)=0$ and $n=1$.
+@ m2206241-19|Trigonometry
+$S=\left\{\theta\in[-\pi,\pi]-\left\{\pm\dfrac\pi2\right\}:\sin\theta\tan\theta+\tan\theta=\sin2\theta\right\}$ and $T=\displaystyle\sum_{\theta\in S}\cos2\theta$. Find $T+n(S)$.
+- $7+\sqrt3$
+- $9$
+- $8+\sqrt3$
+- $10$
+= 2
+~ Take out $\sin\theta$ as a factor.
+> $\sin\theta=0$: $\theta=-\pi,0,\pi$.
+> Otherwise $1+\sin\theta=2\cos^2\theta$ gives $\sin\theta=\dfrac12$: $\theta=\dfrac\pi6,\dfrac{5\pi}6$.
+> $T=3+\dfrac12+\dfrac12=4$ and $n(S)=5$, so the answer is 9.
+! $\sin\theta=-1$ is left out, because $\tan\theta$ is not defined there.
+@ m2206241-20|Logic
+For how many choices of $r\in\{p,q,\sim p,\sim q\}$ is $\big((p\wedge q)\Rightarrow(r\vee q)\big)\wedge\big((p\wedge r)\Rightarrow q\big)$ a tautology?
+- $1$
+- $2$
+- $4$
+- $3$
+= 2
+~ The first part is always true, because $q$ gives $r\vee q$.
+> $(p\wedge r)\Rightarrow q$: for $r=q$ it is true, and for $r=\sim p$ the left side is always false, so it is true.
+> For $r=p$ or $r=\sim q$ it fails at $p=T$, $q=F$.
+> So there are 2 choices.
+! A false left side makes an implication true.
+@ m2206241-21|Permutations and combinations
+$A=\{1,2,\dots,6\}$. How many one-one functions $f:A\to A$ have $f(1)\ge3$, $f(3)\le4$ and $f(2)+f(3)=5$?
+= 72
+~ List the pairs $(f(2),f(3))$.
+> $(1,4),(4,1),(2,3),(3,2)$ are all allowed.
+> Each pair uses one number from $\{3,4,5,6\}$, so $f(1)$ has 3 choices.
+> The other three values can be placed in $3!$ ways: $4\times3\times6=72$.
+! $f(1)$ must differ from $f(2)$ and $f(3)$.
+@ m2206241-22|Permutations and combinations
+A test has 5 questions with 3 choices each, of which one is right. Marks are $+3$ for a right answer, $-2$ for a wrong one and 0 for none. In how many ways can a student get 5 marks?
+= 40
+~ Solve $3c-2w=5$ with $c+w\le5$.
+> $c=3$, $w=2$ is the only solution.
+> ${}^5C_3\times2^2=40$.
+! Each wrong answer can be given in 2 ways.
+@ m2206241-23|Coordinate geometry
+$A$ is $\left(\dfrac3{\sqrt a},\sqrt a\right)$ with $a>0$. $B$ is the image of $A$ in the $y$-axis and $C$ is the image of $B$ in the $x$-axis. $D(3\cos\theta,a\sin\theta)$ is in the fourth quadrant. The largest area of triangle $ACD$ is 12. Find $a$.
+= 8
+~ $C=-A$, so the origin is the midpoint of $AC$.
+> Area $=|x_Ay_D-y_Ax_D|=3\sqrt a\,|\sin\theta-\cos\theta|$.
+> In the fourth quadrant the greatest value of $|\sin\theta-\cos\theta|$ is $\sqrt2$.
+> $3\sqrt{2a}=12$ gives $a=8$.
+! The area of $ACD$ is twice that of $OAD$.
+@ m2206241-24|Three-dimensional geometry
+A line with direction ratios $1,-4,2$ meets $\dfrac{x-7}3=\dfrac{y-1}{-1}=\dfrac{z+2}1$ at $A$ and $\dfrac x2=\dfrac{y-7}3=\dfrac z1$ at $B$. Find $AB^2$.
+= 84
+~ Take a general point on each line and match the direction.
+> $A(7+3s,1-s,s-2)$ and $B(2t,7+3t,t)$, so $\vec{AB}=(2t-3s-7,\;3t+s+6,\;t-s+2)$.
+> In the ratio $1:-4:2$: $3t-5s=16$ and $5t-s=-10$, so $t=-3$, $s=-5$.
+> $\vec{AB}=(2,-8,4)$ and $AB^2=84$.
+! Use different parameters for the two lines.
+@ m2206241-25|Limits and continuity
+$f(x)=|2x^2-3x-7|$ for $x\le-1$, $[4x^2-1]$ for $-1<x<1$ and $|x+1|+|x-2|$ for $x\ge1$, where $[\cdot]$ is the greatest integer function. At how many points is $f$ discontinuous?
+= 7
+~ Check the two joins and the points where $4x^2-1$ passes through an integer.
+> At $-1$: the value is 2 and the right limit is 2, so it is continuous.
+> Inside: $4x^2-1=0,1,2$ at $\pm\dfrac12,\pm\dfrac1{\sqrt2},\pm\dfrac{\sqrt3}2$, which is 6 jumps.
+> At 1: the left limit is 2 and the value is 3, so there is one more. Total 7.
+! At $x=0$, $4x^2-1$ has its least value $-1$, so there is no jump.
+@ m2206241-26|Definite integration
+$f(\theta)=\sin\theta+\displaystyle\int_{-\pi/2}^{\pi/2}(\sin\theta+t\cos\theta)f(t)\,dt$. Find $\left|\displaystyle\int_0^{\pi/2}f(\theta)\,d\theta\right|$.
+= 1
+~ $f(\theta)=P\sin\theta+Q\cos\theta$ with constants $P$ and $Q$.
+> $P=1+\displaystyle\int f(t)\,dt=1+2Q$ and $Q=\displaystyle\int tf(t)\,dt=2P$.
+> $P=-\dfrac13$ and $Q=-\dfrac23$.
+> The integral is $P+Q=-1$, and its size is 1.
+! Odd parts integrate to 0 over the symmetric interval.
+@ m2206241-27|Definite integration
+$\alpha$ and $\beta$ are the maximum and minimum of $\dfrac{9-x^2}{5-x}$ on $0\le x\le2$. If $\displaystyle\int_{\beta-8/3}^{2\alpha-1}\max\left\{\dfrac{9-x^2}{5-x},x\right\}dx=\alpha_1+\alpha_2\log_e\dfrac8{15}$, find $\alpha_1+\alpha_2$.
+= 34
+~ Find the limits, then where the two functions are equal.
+> The maximum is 2 (at $x=1$) and the minimum is $\dfrac53$ (at $x=2$), so the limits are $-1$ and $3$.
+> The functions are equal at $x=\dfrac95$, and $\dfrac{9-x^2}{5-x}=x+5-\dfrac{16}{5-x}$.
+> $\displaystyle\int_{-1}^{9/5}=15.12+16\log_e\dfrac8{15}$ and $\displaystyle\int_{9/5}^3x\,dx=2.88$. So $18+16=34$.
+! After $x=\dfrac95$ the larger function is $x$.
+@ m2206241-28|Area under curves
+$S$ is the region bounded by $y=x^3$ and $y^2=x$. The curve $y=2|x|$ divides $S$ into parts of areas $R_1$ and $R_2$, with $R_2$ the larger. Find $\dfrac{R_2}{R_1}$.
+= 19
+~ Find the whole area and the small part above the line.
+> Whole area: $\dfrac23-\dfrac14=\dfrac5{12}$.
+> $y=2x$ meets $y=\sqrt x$ at $x=\dfrac14$: $R_1=\displaystyle\int_0^{1/4}(\sqrt x-2x)\,dx=\dfrac1{12}-\dfrac1{16}=\dfrac1{48}$.
+> $R_2=\dfrac{20}{48}-\dfrac1{48}=\dfrac{19}{48}$, so the ratio is 19.
+! The line leaves the region at $x=\dfrac14$.
+@ m2206241-29|Three-dimensional geometry
+The shortest distance between $\vec r=(-\hat i+3\hat k)+\lambda(\hat i-a\hat j)$ and $\vec r=(-\hat j+2\hat k)+\mu(\hat i-\hat j+\hat k)$ is $\sqrt{\dfrac23}$. Find the integer value of $a$.
+= 2
+~ Use the cross product of the directions.
+> $(1,-a,0)\times(1,-1,1)=(-a,-1,a-1)$, and the join of the points is $(1,-1,-1)$.
+> $\dfrac{|2-2a|}{\sqrt{2a^2-2a+2}}=\sqrt{\dfrac23}$ gives $2a^2-5a+2=0$.
+> $a=2$ or $\dfrac12$, so the integer is 2.
+! Square both sides only after taking the absolute value.
+@ m2206241-30|Conic sections
+Two perpendicular tangents are drawn from $P$ to the parabola $y^2=16(x-3)$. The locus of $P$ is
+- $x+1=0$
+- $x+2=0$
+- $x+3=0$
+- $x+4=0$
+= 1
+~ Perpendicular tangents of a parabola meet on its directrix.
+> The vertex is $(3,0)$ and $4a=16$, so $a=4$.
+> The directrix is $x=3-4=-1$.
+! Shift the directrix along with the vertex.
+@ p2206241-1|Mechanical properties of solids
+The bulk modulus of a liquid is $3\times10^{10}$ N/m$^2$. The pressure needed to reduce its volume by 2% is
+- $3\times10^8$ N/m$^2$
+- $9\times10^8$ N/m$^2$
+- $6\times10^8$ N/m$^2$
+- $12\times10^8$ N/m$^2$
+= 3
+~ $P=B\dfrac{\Delta V}V$.
+> $P=3\times10^{10}\times0.02=6\times10^8$ N/m$^2$.
+! Write 2% as 0.02.
+@ p2206241-2|Moving charges and magnetism
+Assertion: In a uniform magnetic field the speed and energy of a charged particle do not change. Reason: The magnetic force on it is always perpendicular to its motion.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ A force perpendicular to the motion does no work.
+> $\vec F=q\vec v\times\vec B$ is perpendicular to $\vec v$.
+> The work is zero, so the kinetic energy and the speed stay the same.
+! The velocity still changes, because its direction changes.
+@ p2206241-3|Current electricity
+Two identical cells of emf 1.5 V are joined in parallel across two $20\ \Omega$ resistors that are also in parallel. A voltmeter across the cells reads 1.2 V. The internal resistance of each cell is
+- $2.5\ \Omega$
+- $4\ \Omega$
+- $5\ \Omega$
+- $10\ \Omega$
+= 3
+~ The cells act as one of emf 1.5 V and internal resistance $\dfrac r2$.
+> The outer resistance is $10\ \Omega$, so $I=\dfrac{1.2}{10}=0.12$ A.
+> $0.3=0.12\times\dfrac r2$ gives $r=5\ \Omega$.
+! $2.5\ \Omega$ is the value for the pair, not for each cell.
+@ p2206241-4|Units and dimensions
+Which pair has different dimensions?
+- wave number and Rydberg constant
+- stress and coefficient of elasticity
+- coercivity and magnetisation
+- specific heat capacity and latent heat
+= 4
+~ Look at the units.
+> Specific heat is in J kg$^{-1}$ K$^{-1}$ and latent heat is in J kg$^{-1}$.
+> The other pairs have the units m$^{-1}$, N m$^{-2}$ and A m$^{-1}$.
+! They differ by the unit of temperature.
+@ p2206241-5|Motion in a plane
+A projectile is fired at 25 m/s at an angle $\theta$ to the horizontal. After $t$ seconds its path is horizontal. $R$ is its range and $g=10$ m/s$^2$. Then $\theta$ is
+- $\dfrac12\sin^{-1}\dfrac{5t^2}{4R}$
+- $\dfrac12\sin^{-1}\dfrac{4R}{5t^2}$
+- $\tan^{-1}\dfrac{4t^2}{5R}$
+- $\cot^{-1}\dfrac R{20t^2}$
+= 4
+~ The path is horizontal at the top, so $t$ is the time of rise.
+> $u\sin\theta=10t$ and $R=u\cos\theta\cdot2t$.
+> $\tan\theta=\dfrac{10t}{R/2t}=\dfrac{20t^2}R$.
+! $t$ is half the time of flight.
+@ p2206241-6|Laws of motion
+A 10 kg block starts to slide on a level surface at 9.8 m/s. The coefficient of friction is 0.5. How far does it go before it stops? ($g=9.8$ m/s$^2$)
+- $4.9$ m
+- $9.8$ m
+- $12.5$ m
+- $19.6$ m
+= 2
+~ The retardation is $\mu g$.
+> $a=4.9$ m/s$^2$.
+> $s=\dfrac{9.8^2}{2\times4.9}=9.8$ m.
+! The mass is not needed.
+@ p2206241-7|Circular motion
+A 100 g stone on a light 2 m string moves in a horizontal circle. The string can bear a tension of 80 N. The greatest speed is $\dfrac K\pi$ rev/min. Find $K$.
+- $400$
+- $300$
+- $600$
+- $800$
+= 3
+~ $T=mr\omega^2$.
+> $80=0.1\times2\times\omega^2$ gives $\omega=20$ rad/s.
+> $\dfrac{20\times60}{2\pi}=\dfrac{600}\pi$ rev/min.
+! Change rad/s to revolutions per minute.
+@ p2206241-8|Electrostatics
+A vertical field of $4.9\times10^5$ N/C just keeps a water drop of mass 0.1 g from falling. The charge on the drop is ($g=9.8$ m/s$^2$)
+- $1.6\times10^{-9}$ C
+- $2.0\times10^{-9}$ C
+- $3.2\times10^{-9}$ C
+- $0.5\times10^{-9}$ C
+= 2
+~ $qE=mg$.
+> $q=\dfrac{10^{-4}\times9.8}{4.9\times10^5}=2\times10^{-9}$ C.
+! $0.1$ g is $10^{-4}$ kg.
+@ p2206241-9|Work, energy and power
+A particle moves in a horizontal plane from $(1,2)$ to $(2,3)$ (in metres) under $\vec F=(4x\,\hat i+3y^2\,\hat j)$ N. The change in its kinetic energy is
+- $50.0$ J
+- $12.5$ J
+- $25.0$ J
+- $0$ J
+= 3
+~ The change in kinetic energy equals the work done.
+> $\displaystyle\int_1^24x\,dx=6$ J and $\int_2^33y^2\,dy=19$ J.
+> Total 25 J.
+! Use the $y$ limits 2 and 3 for the second part.
+@ p2206241-10|Gravitation
+At what height above the Earth's surface is the weight of a body one third of its weight at the surface? ($R=6400$ km, $\sqrt3=1.732$)
+- $3840$ km
+- $4685$ km
+- $2133$ km
+- $4267$ km
+= 2
+~ $\left(\dfrac R{R+h}\right)^2=\dfrac13$.
+> $R+h=\sqrt3R$.
+> $h=0.732\times6400\approx4685$ km.
+! The height is large, so the approximate formula $1-\dfrac{2h}R$ fails.
+@ p2206241-11|Alternating current
+A $40\ \Omega$ resistor is joined to a 220 V, 50 Hz supply. The time for the current to go from its peak value to its rms value is
+- $2.5$ ms
+- $1.25$ ms
+- $2.5$ s
+- $0.25$ s
+= 1
+~ Starting from the peak, $i=i_0\cos\omega t$.
+> $\cos\omega t=\dfrac1{\sqrt2}$ gives $\omega t=\dfrac\pi4$, so $t=\dfrac T8$.
+> $T=20$ ms, so $t=2.5$ ms.
+! The resistance and the voltage do not matter.
+@ p2206241-12|Waves and sound
+Two waves are $y_1=5\sin2\pi(x-vt)$ cm and $y_2=3\sin2\pi(x-vt+1.5)$ cm. The amplitude of the resultant is
+- $2$ cm
+- $4$ cm
+- $5.8$ cm
+- $8$ cm
+= 1
+~ Find the phase difference.
+> It is $2\pi\times1.5=3\pi$, which is the same as $\pi$.
+> The waves are opposite in phase, so the amplitude is $5-3=2$ cm.
+! Multiply 1.5 by $2\pi$ before judging the phase.
+@ p2206241-13|Electromagnetic waves
+A plane electromagnetic wave travels in a medium with $\mu_r=1.61$ and $\varepsilon_r=6.44$. At a point $H=4.5\times10^{-2}$ A/m. The electric field there is about
+- $16.96$ V/m
+- $2.25\times10^{-2}$ V/m
+- $8.48$ V/m
+- $6.75\times10^6$ V/m
+= 3
+~ $\dfrac EH=\sqrt{\dfrac\mu\varepsilon}=\mu_0c\sqrt{\dfrac{\mu_r}{\varepsilon_r}}$.
+> $\sqrt{\dfrac{1.61}{6.44}}=\dfrac12$ and $\mu_0c\approx377\ \Omega$.
+> $E=4.5\times10^{-2}\times188.5=8.48$ V/m.
+! $H$ is given, not $B$.
+@ p2206241-14|Atoms and nuclei
+A nucleus of mass number 220 and binding energy 5.6 MeV per nucleon splits into nuclei of mass numbers 105 and 115, each with 6.4 MeV per nucleon. The energy released is
+- $0.8$ MeV
+- $275$ MeV
+- $220$ MeV
+- $176$ MeV
+= 4
+~ The energy released is the rise in total binding energy.
+> $220\times(6.4-5.6)=176$ MeV.
+! $0.8$ MeV is the gain for one nucleon.
+@ p2206241-15|Moving charges and magnetism
+The field at the centre of a circular coil of radius $r$ is $B$. The field on its axis at a distance $\dfrac r2$ from the centre is
+- $\dfrac B2$
+- $2B$
+- $\left(\dfrac2{\sqrt5}\right)^3B$
+- $\left(\dfrac2{\sqrt3}\right)^3B$
+= 3
+~ $B_x=\dfrac{\mu_0Ir^2}{2(r^2+x^2)^{3/2}}=B\left(\dfrac{r^2}{r^2+x^2}\right)^{3/2}$.
+> With $x=\dfrac r2$: $\left(\dfrac45\right)^{3/2}B=\left(\dfrac2{\sqrt5}\right)^3B$.
+! The field on the axis must be less than $B$.
+@ p2206241-16|Electromagnetic waves
+A 3.5 MHz signal is sent by amplitude modulation on a 3.5 GHz carrier. The smallest antenna needed is
+- $42.8$ m
+- $42.8$ mm
+- $21.4$ mm
+- $21.4$ m
+= 3
+~ The antenna should be at least $\dfrac\lambda4$ of the carrier wave.
+> $\lambda=\dfrac{3\times10^8}{3.5\times10^9}=85.7$ mm.
+> $\dfrac\lambda4=21.4$ mm.
+! Use the carrier frequency, not the signal frequency.
+@ p2206241-17|Thermodynamics
+A Carnot engine with its sink at $27^\circ$C has an efficiency of 25%. By how much must the source temperature change to raise the efficiency by 100% of its value?
+- an increase of $18^\circ$C
+- an increase of $200^\circ$C
+- an increase of $120^\circ$C
+- an increase of $73^\circ$C
+= 2
+~ $\eta=1-\dfrac{T_2}{T_1}$.
+> $0.25=1-\dfrac{300}{T_1}$ gives $T_1=400$ K.
+> $0.50=1-\dfrac{300}{T_1'}$ gives $T_1'=600$ K, a rise of 200 K.
+! Raising 25% by 100% of itself gives 50%, not 100%.
+@ p2206241-18|Kinetic theory
+0.056 kg of nitrogen is in a closed vessel at $127^\circ$C. Find the heat in kcal needed to double the speed of its molecules. ($R=2$ cal mol$^{-1}$ K$^{-1}$)
+= 12
+~ Double the speed means 4 times the temperature.
+> $n=2$ mol, and $T$ goes from 400 K to 1600 K.
+> $Q=nC_v\Delta T=2\times5\times1200=12000$ cal $=12$ kcal.
+! For a diatomic gas $C_v=\dfrac52R=5$ cal mol$^{-1}$ K$^{-1}$.
+@ p2206241-19|Ray optics
+Two identical thin biconvex lenses of focal length 15 cm and refractive index 1.5 touch each other, and the space between them is filled with a liquid of index 1.25. Find the focal length of the combination in cm.
+= 10
+~ The liquid forms a biconcave lens.
+> For each glass lens $\dfrac1{15}=0.5\times\dfrac2R$, so $R=15$ cm.
+> Liquid lens: $\dfrac1f=-0.25\times\dfrac2{15}=-\dfrac1{30}$.
+> Total: $\dfrac2{15}-\dfrac1{30}=\dfrac1{10}$, so $f=10$ cm.
+! The liquid lens is diverging, so its power is subtracted.
+@ p2206241-20|Wave optics
+Light of wavelengths 650 nm and 655 nm falls in turn on a slit 0.5 mm wide. The screen is 2.0 m away. The distance between the positions of the first secondary maxima in the two cases is $x\times10^{-5}$ m. Find $x$.
+= 3
+~ The first secondary maximum is at $y=\dfrac{3\lambda D}{2a}$.
+> $\Delta y=\dfrac{3D\,\Delta\lambda}{2a}=\dfrac{3\times2\times5\times10^{-9}}{2\times0.5\times10^{-3}}$.
+> $=3\times10^{-5}$ m.
+! $\dfrac{\lambda D}a$ gives the first minimum, not the maximum.
+@ p2206241-21|Dual nature of matter
+Light of twice the threshold frequency gives photoelectrons of maximum speed $v_1$, and light of 5 times the threshold frequency gives $v_2=x\,v_1$. Find $x$.
+= 2
+~ $\dfrac12mv^2=h(f-f_0)$.
+> $\dfrac{v_2^2}{v_1^2}=\dfrac{5-1}{2-1}=4$.
+> $x=2$.
+! Subtract the threshold frequency first.
+@ p2206241-22|Motion in a straight line
+A ball thrown up from a tower hits the ground in 6 s. Thrown down with the same speed from the same place, it takes 1.5 s. Find the time in seconds if it is released from rest there.
+= 3
+~ Write the height for both throws.
+> $h=-6u+18g$ and $h=1.5u+1.125g$. Removing $u$ gives $h=\dfrac12g(6)(1.5)$.
+> So $t=\sqrt{t_1t_2}=\sqrt9=3$ s.
+! The time is the geometric mean, not the mean, of the two times.
+@ p2206241-23|Rotational motion
+A metre scale balances at its centre. With two 10 g coins stacked at the 10.0 cm mark it balances at 40.0 cm. The mass of the scale is $x\times10^{-2}$ kg. Find $x$.
+= 6
+~ Take moments about the new balance point.
+> $20\times(40-10)=m\times(50-40)$.
+> $m=60$ g $=6\times10^{-2}$ kg.
+! The weight of the scale acts at 50 cm.
+@ c2206241-1|Mole concept
+A rocket burns $\mathrm{C_{15}H_{30}}$ (density 0.756 g/mL) with liquid oxygen. For one litre of fuel, the oxygen needed and the $\mathrm{CO_2}$ released are
+- 1188 g and 1296 g
+- 2376 g and 2592 g
+- 2592 g and 2376 g
+- 3429 g and 3142 g
+= 3
+~ $\mathrm{C_{15}H_{30}+\tfrac{45}2O_2\rightarrow15CO_2+15H_2O}$.
+> Moles of fuel $=\dfrac{756}{210}=3.6$.
+> $\mathrm{O_2}$: $3.6\times22.5\times32=2592$ g. $\mathrm{CO_2}$: $3.6\times15\times44=2376$ g.
+! Keep the two answers in the order asked.
+@ c2206241-2|Atomic structure
+Two electrons are described by $(n,l,m_l,m_s)$ in each case: A. $(3,1,1,+\frac12)$ and $(3,2,1,+\frac12)$; B. $(3,2,-2,-\frac12)$ and $(3,2,-1,-\frac12)$; C. $(4,2,2,+\frac12)$ and $(3,2,2,+\frac12)$. In a many-electron atom, which pairs are in degenerate orbitals?
+- only A
+- only B
+- only C
+- B and C
+= 2
+~ Degenerate orbitals have the same $n$ and the same $l$.
+> B: both electrons are in $3d$.
+> A is $3p$ and $3d$, and C is $4d$ and $3d$.
+! The values of $m_l$ and $m_s$ do not change the energy.
+@ c2206241-3|Chemical bonding
+Match: A. $\mathrm{[PtCl_4]^{2-}}$, B. $\mathrm{BrF_5}$, C. $\mathrm{PCl_5}$, D. $\mathrm{[Co(NH_3)_6]^{3+}}$ with I. $sp^3d$, II. $d^2sp^3$, III. $dsp^2$, IV. $sp^3d^2$.
+- A-II, B-IV, C-I, D-III
+- A-III, B-IV, C-I, D-II
+- A-III, B-I, C-IV, D-II
+- A-II, B-I, C-IV, D-III
+= 2
+~ Count the electron pairs around the central atom.
+> $\mathrm{[PtCl_4]^{2-}}$ is square planar: $dsp^2$. $\mathrm{BrF_5}$ has 5 bonds and a lone pair: $sp^3d^2$.
+> $\mathrm{PCl_5}$ has 5 bonds: $sp^3d$. The cobalt complex is inner orbital: $d^2sp^3$.
+! Include the lone pair in $\mathrm{BrF_5}$.
+@ c2206241-4|Equilibrium
+For $\mathrm{A(g)\rightleftharpoons B(g)+\tfrac12C(g)}$ with degree of dissociation $\alpha$ and total pressure $p$, $K$ is
+- $\dfrac{\alpha^{1/2}p^{3/2}}{\left(1+\frac32\alpha\right)^{1/2}(1-\alpha)}$
+- $\dfrac{\alpha^{3/2}p^{1/2}}{(2+\alpha)^{1/2}(1-\alpha)}$
+- $\dfrac{(\alpha p)^{3/2}}{\left(1+\frac32\alpha\right)^{1/2}(1-\alpha)}$
+- $\dfrac{(\alpha p)^{3/2}}{(1+\alpha)(1-\alpha)^{1/2}}$
+= 2
+~ Start with 1 mol of A and find the partial pressures.
+> Moles: $1-\alpha$, $\alpha$, $\dfrac\alpha2$, and the total is $1+\dfrac\alpha2$.
+> $K=\dfrac\alpha{1-\alpha}\left(\dfrac{\frac\alpha2\,p}{1+\frac\alpha2}\right)^{1/2}=\dfrac{\alpha^{3/2}p^{1/2}}{(1-\alpha)(2+\alpha)^{1/2}}$.
+! The change in moles is $\dfrac12$, so $p$ must have the power $\dfrac12$.
+@ c2206241-5|p-block elements
+How many of the oxides $\mathrm{Na_2O,\ As_2O_3,\ N_2O,\ NO,\ Cl_2O_7}$ are amphoteric?
+- $0$
+- $1$
+- $2$
+- $3$
+= 2
+~ Sort them into basic, acidic, neutral and amphoteric.
+> $\mathrm{Na_2O}$ is basic, $\mathrm{Cl_2O_7}$ is acidic, and $\mathrm{N_2O}$ and $\mathrm{NO}$ are neutral.
+> Only $\mathrm{As_2O_3}$ is amphoteric.
+! Neutral is not the same as amphoteric.
+@ c2206241-6|p-block elements
+The most stable trihalide of nitrogen is
+- $\mathrm{NF_3}$
+- $\mathrm{NCl_3}$
+- $\mathrm{NBr_3}$
+- $\mathrm{NI_3}$
+= 1
+~ The N–X bond gets weaker as the halogen gets larger.
+> Nitrogen and fluorine are close in size, so the bond is strong.
+> $\mathrm{NF_3}$ is the only one with a negative enthalpy of formation.
+! $\mathrm{NI_3}$ is a well known explosive.
+@ c2206241-7|Aldehydes and ketones
+Statement I: A monocarboxylic acid with an even number of carbon atoms melts at a higher temperature than the acids just below and above it in the series. Statement II: The solubility of monocarboxylic acids in water falls as the molar mass rises.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ One is about packing in the solid, and the other about the hydrocarbon part.
+> With an even number the end groups are on opposite sides of the chain, so the molecules pack better.
+> A longer non-polar chain lowers the solubility.
+! Boiling points rise steadily. Only the melting points go up and down.
+@ c2206241-8|Biomolecules
+A polysaccharide $X$ is boiled with dilute $\mathrm{H_2SO_4}$ at 393 K under 2 to 3 atm and gives $Y$. $Y$ with bromine water gives gluconic acid. $X$ has only $\beta$-glycosidic linkages. $X$ is
+- starch
+- cellulose
+- amylose
+- amylopectin
+= 2
+~ $Y$ is glucose, so the linkage decides the answer.
+> Cellulose is made of $\beta$-D-glucose units joined by C1–C4 links.
+> Starch and its two parts have $\alpha$ links.
+! All four give glucose on hydrolysis.
+@ c2206241-9|Organic analysis
+A reagent $X$ with an alkaline solution of a cation $Y^{2+}$ gives a bright red precipitate. $X$ and $Y^{2+}$ are
+- dimethylglyoxime and $\mathrm{Ni^{2+}}$
+- dimethylglyoxime and $\mathrm{Co^{2+}}$
+- Nessler's reagent and $\mathrm{Hg^{2+}}$
+- Nessler's reagent and $\mathrm{Ni^{2+}}$
+= 1
+~ This is the standard test for nickel.
+> In ammoniacal solution $\mathrm{Ni^{2+}}$ gives the red chelate $\mathrm{[Ni(dmg)_2]}$.
+! Nessler's reagent tests for ammonium ions and gives a brown precipitate.
+@ c2206241-10|States of matter
+Statement I: Emulsions of oil in water are unstable and can separate into two layers on standing. Statement II: Excess electrolyte is added to make an emulsion stable.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Emulsions are made stable by emulsifying agents.
+> Without soap or a protein the droplets join and the layers separate, so I is true.
+> An electrolyte removes the charge on the droplets and breaks the emulsion, so II is false.
+! Electrolytes are used for breaking emulsions.
+@ c2206241-11|d- and f-block elements
+Match the ore with its composition: A. sphalerite, B. calamine, C. galena, D. siderite; I. $\mathrm{FeCO_3}$, II. $\mathrm{PbS}$, III. $\mathrm{ZnCO_3}$, IV. $\mathrm{ZnS}$.
+- A-IV, B-III, C-II, D-I
+- A-IV, B-I, C-II, D-III
+- A-II, B-III, C-I, D-IV
+- A-III, B-IV, C-II, D-I
+= 1
+~ Recall the common ores of zinc, lead and iron.
+> Sphalerite (zinc blende) is $\mathrm{ZnS}$ and calamine is $\mathrm{ZnCO_3}$.
+> Galena is $\mathrm{PbS}$ and siderite is $\mathrm{FeCO_3}$.
+! Both sphalerite and calamine are zinc ores: one is a sulphide, the other a carbonate.
+@ c2206241-12|p-block elements
+Industry uses the largest amount of molecular hydrogen to make compounds of
+- carbon
+- nitrogen
+- oxygen
+- chlorine
+= 2
+~ Think of the biggest use of hydrogen.
+> The largest single use is making ammonia by the Haber process.
+> Ammonia is then turned into nitric acid and fertilisers.
+! Methanol and $\mathrm{HCl}$ also use hydrogen, but much less.
+@ c2206241-13|p-block elements
+Which are correct? A. $\mathrm{LiCl}$ and $\mathrm{MgCl_2}$ are both soluble in ethanol. B. $\mathrm{Li_2O}$ and $\mathrm{MgO}$ form superoxides with excess oxygen. C. $\mathrm{LiF}$ is less soluble in water than the other alkali metal fluorides. D. $\mathrm{Li_2O}$ is more soluble in water than the other alkali metal oxides.
+- A and C only
+- A, C and D only
+- B and C only
+- A and D only
+= 1
+~ Use the diagonal relationship of Li and Mg and the effect of lattice enthalpy.
+> Both chlorides are partly covalent, so they dissolve in ethanol. A is right.
+> $\mathrm{LiF}$ has a very high lattice enthalpy, so C is right.
+> Neither oxide forms a superoxide, and $\mathrm{Li_2O}$ is the least soluble of these oxides, so B and D are wrong.
+! Small ions give a high lattice enthalpy, which lowers solubility.
+@ c2206241-14|p-block elements
+Which statements about $\mathrm{B_2H_6}$ are correct? A. All the B–H bonds are equivalent. B. It has four 3-centre 2-electron bonds. C. It is a Lewis acid. D. It can be made from both $\mathrm{BF_3}$ and $\mathrm{NaBH_4}$. E. It is planar.
+- A and E only
+- B, C and E only
+- C and D only
+- C and E only
+= 3
+~ Recall the bridged structure of diborane.
+> It has four terminal bonds and two bridging 3-centre 2-electron bonds, so A, B and E are wrong.
+> It is short of electrons, so it is a Lewis acid.
+> $\mathrm{BF_3}$ with $\mathrm{NaH}$, and $\mathrm{NaBH_4}$ with iodine, both give it.
+! The bridging hydrogens are above and below the plane of the other atoms.
+@ c2206241-15|p-block elements
+Which species is not present in the enamel of teeth?
+- $\mathrm{Ca^{2+}}$
+- $\mathrm{P^{3+}}$
+- $\mathrm{F^-}$
+- $\mathrm{P^{5+}}$
+= 2
+~ Enamel is hydroxyapatite, partly changed into fluorapatite.
+> $\mathrm{[3Ca_3(PO_4)_2\cdot Ca(OH)_2]}$ has phosphorus in the $+5$ state.
+> Fluoride ions replace some $\mathrm{OH^-}$ ions.
+! Phosphorus in phosphate is $+5$, not $+3$.
+@ c2206241-16|Hydrocarbons
+Which polymer is a polyester?
+- the copolymer of butadiene and styrene
+- melamine polymer
+- neoprene
+- poly-$\beta$-hydroxybutyrate-co-$\beta$-hydroxyvalerate
+= 4
+~ Look for monomers with both $\mathrm{OH}$ and $\mathrm{COOH}$.
+> PHBV is made from 3-hydroxybutanoic acid and 3-hydroxypentanoic acid, which join by ester links.
+> The others have C–C or C–N links.
+! PHBV is also biodegradable.
+@ c2206241-17|Biomolecules
+Which is not a broad spectrum antibiotic?
+- vancomycin
+- ampicillin
+- ofloxacin
+- penicillin G
+= 4
+~ Recall the NCERT grouping of antibiotics.
+> Penicillin G has a narrow spectrum.
+> Ampicillin, vancomycin and ofloxacin are listed as broad spectrum.
+! Ampicillin is a modified penicillin with a wider range.
+@ c2206241-18|Equilibrium
+$\mathrm{N_2O_5}$ is 50% dissociated at $50^\circ$C and 2 atm: $\mathrm{2N_2O_5(g)\rightleftharpoons2N_2O_4(g)+O_2(g)}$. Find the size of the standard free energy change in J/mol, to the nearest integer. ($R=8.314$, $\log2=0.30$, $\ln10=2.303$, $0^\circ$C = 273 K)
+= 2474
+~ Find $K_p$, then use $\Delta G^\circ=-RT\ln K_p$.
+> From 1 mol: 0.5, 0.5 and 0.25, total 1.25. The pressures are 0.8, 0.8 and 0.4 atm, so $K_p=0.4$.
+> $\log0.4=0.60-1=-0.40$.
+> $\Delta G^\circ=8.314\times323\times2.303\times0.40=2474$ J/mol.
+! The total pressure is 2 atm after dissociation.
+@ c2206241-19|Solutions
+The osmotic pressure of blood is 7.47 bar at 300 K. Find the strength in g/L of a glucose solution that is isotonic with it. ($R=0.083$ L bar K$^{-1}$ mol$^{-1}$)
+= 54
+~ $\pi=CRT$.
+> $C=\dfrac{7.47}{0.083\times300}=0.3$ mol/L.
+> $0.3\times180=54$ g/L.
+! Glucose does not dissociate, so $i=1$.
+@ c2206241-20|Electrochemistry
+The cell $\mathrm{Pt|H_2(g,1\ bar)|H^+(aq)||Cu^{2+}(0.01\ M)|Cu(s)}$ has an emf of 0.576 V at 298 K. Find the pH to the nearest integer. ($E^\circ_{\mathrm{Cu^{2+}/Cu}}=0.34$ V, $\dfrac{2.303RT}F=0.06$ V)
+= 5
+~ $E=E^\circ-\dfrac{0.06}2\log\dfrac{[\mathrm{H^+}]^2}{[\mathrm{Cu^{2+}}]}$.
+> $0.576=0.34-0.03(-2\,\mathrm{pH}+2)$.
+> $0.06\,\mathrm{pH}=0.296$, so the pH is $4.93\approx5$.
+! $[\mathrm{H^+}]$ is squared, because two $\mathrm{H^+}$ ions form.
+@ c2206241-21|Coordination compounds
+In the solid form of $\mathrm{[Co_2(CO)_8]}$, $X$ is the number of Co–Co bonds and $Y$ the number of terminal CO groups. Find $X+Y$.
+= 7
+~ Recall the bridged structure.
+> Two CO groups bridge the two cobalt atoms, and each cobalt has 3 terminal CO groups.
+> $X=1$ and $Y=6$, so the sum is 7.
+! $\mathrm{Mn_2(CO)_{10}}$ has no bridging groups, unlike this one.
+@ c2206241-22|Organic analysis
+In Kjeldahl's method the ammonia from 0.25 g of a compound neutralises 2.5 mL of 2 M $\mathrm{H_2SO_4}$. Find the percentage of nitrogen.
+= 56
+~ One mole of $\mathrm{H_2SO_4}$ neutralises two moles of ammonia.
+> Acid: 5 mmol, so $\mathrm{NH_3}$ is 10 mmol.
+> Nitrogen: 0.14 g, which is $\dfrac{0.14}{0.25}\times100=56\%$.
+! The acid gives two $\mathrm{H^+}$ ions.
+@ c2206241-23|States of matter
+Atoms of $A$ form a hexagonal close packed lattice and atoms of $M$ fill two thirds of the tetrahedral voids. The formula is
+- $\mathrm{M_2A_3}$
+- $\mathrm{M_4A_3}$
+- $\mathrm{MA_3}$
+- $\mathrm{M_4A}$
+= 2
+~ There are two tetrahedral voids for each atom in close packing.
+> For one $A$: $M=\dfrac23\times2=\dfrac43$.
+> The formula is $\mathrm{M_4A_3}$.
+! Octahedral voids are only one per atom.
