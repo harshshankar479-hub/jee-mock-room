@@ -1,0 +1,649 @@
+# JEE Main 2026 · 24 Jan, Shift 2
+@ m2601242-1|Number theory
+What is the largest $n$ for which $40^n$ divides $60!$?
+- $13$
+- $11$
+- $14$
+- $12$
+= 3
+~ $40=2^3\cdot5$, so find the powers of 2 and 5 in $60!$ and see which runs out first.
+> Power of 2: $30+15+7+3+1=56$, which allows $\left\lfloor\dfrac{56}{3}\right\rfloor=18$.
+> Power of 5: $12+2=14$, which allows 14.
+> The smaller is 14.
+! Each 40 uses three 2s. Comparing 56 with 14 directly happens to give the same answer here, but it is not safe in general.
+@ m2601242-2|Application of derivatives
+Let $f(x)=|\ln x|-|x-1|$ for $x>0$. Consider:
+(P) $f$ is differentiable for all $x>0$.
+(Q) $f$ is increasing on $(0,1)$.
+(R) $f$ is decreasing on $(1,\infty)$.
+Which are true?
+- P, Q and R
+- Q and R only
+- P and R only
+- P only
+= 3
+~ Write $f$ without the modulus signs on each side of $x=1$.
+> For $0<x<1$: $f=-\ln x-1+x$, so $f'=1-\dfrac1x<0$. $f$ is decreasing, and Q is false.
+> For $x>1$: $f=\ln x-x+1$, so $f'=\dfrac1x-1<0$. R is true.
+> At $x=1$ both one-sided derivatives are 0, so $f$ is differentiable there. P is true.
+! Each modulus alone has a corner at $x=1$, but the two corners cancel.
+@ m2601242-3|Matrices and determinants
+$P=[p_{ij}]$ and $Q=[q_{ij}]$ are $3\times3$ matrices with $q_{ij}=2^{\,i+j-1}p_{ij}$ and $\det Q=2^{10}$. Find $\det(\operatorname{adj}(\operatorname{adj}P))$.
+- $81$
+- $16$
+- $32$
+- $124$
+= 2
+~ Take the powers of 2 out of rows and columns to link $\det Q$ and $\det P$.
+> Write $2^{i+j-1}=2^{i}\cdot2^{j-1}$. Rows give $2^{1+2+3}=2^6$ and columns give $2^{0+1+2}=2^3$.
+> So $\det Q=2^9\det P$ and $\det P=2$.
+> For order 3, $\det(\operatorname{adj}(\operatorname{adj}P))=(\det P)^{4}=16$.
+! The power is $(n-1)^2=4$, not $n-1=2$.
+@ m2601242-4|Statistics
+Let $X=\{1,2,\dots,19\}$ and $Y=\{ax+b:x\in X\}$. The mean of $Y$ is 30 and its variance is 750. Find the sum of all possible values of $b$.
+- $60$
+- $80$
+- $100$
+- $20$
+= 1
+~ The mean changes as $a\bar x+b$ and the variance as $a^2\sigma_x^2$.
+> $\bar x=10$ and $\sigma_x^2=\dfrac{19^2-1}{12}=30$.
+> $30a^2=750$ gives $a=\pm5$.
+> $10a+b=30$ gives $b=-20$ or $b=80$. The sum is 60.
+! Taking only $a=5$ loses one value of $b$.
+@ m2601242-5|Coordinate geometry
+Two lines through $(2,3)$ meet the line $x+y=6$ at points that are $\sqrt{\dfrac23}$ away from $(2,3)$. They make angles $\theta_1$ and $\theta_2$ with the positive x-axis. Find $\theta_1+\theta_2$.
+- $\dfrac{\pi}{6}$
+- $\dfrac{\pi}{2}$
+- $\dfrac{\pi}{12}$
+- $\dfrac{\pi}{3}$
+= 2
+~ The two lines are placed symmetrically about the perpendicular from the point to $x+y=6$.
+> That perpendicular has length $\dfrac{|2+3-6|}{\sqrt2}=\dfrac{1}{\sqrt2}$ and makes $45^\circ$ with the x-axis.
+> If each line makes an angle $\phi$ with it, $\cos\phi=\dfrac{1/\sqrt2}{\sqrt{2/3}}=\dfrac{\sqrt3}{2}$, so $\phi=30^\circ$.
+> The angles are $15^\circ$ and $75^\circ$. Their sum is $90^\circ=\dfrac{\pi}{2}$.
+! Symmetry gives the sum $2\times45^\circ$ at once, as long as the two points exist.
+@ m2601242-6|Sequences and series
+Four integers $a_1,a_2,a_3,a_4$ are in A.P. with integer common difference $d$. Their sum is 48 and $a_1a_2a_3a_4+d^4=361$. Find the largest of them.
+- $27$
+- $23$
+- $24$
+- $21$
+= 1
+~ The product of four terms in A.P. plus the fourth power of the common difference is a perfect square.
+> Take the terms as $12\pm\dfrac d2,\ 12\pm\dfrac{3d}{2}$, since the average is 12.
+> $\left(144-\dfrac{d^2}{4}\right)\left(144-\dfrac{9d^2}{4}\right)+d^4=\left(144-\dfrac{5d^2}{4}\right)^2=361$.
+> So $144-\dfrac{5d^2}{4}=\pm19$. This gives $d^2=100$ or $d^2=130.4$, and only 100 suits an integer $d$.
+> The terms are $-3,7,17,27$, so the largest is 27.
+! Terms may be negative. Looking only for positive terms gives no solution.
+@ m2601242-7|Permutations and combinations
+All arrangements of the letters of UDAYPUR are listed in dictionary order. What is the position of UDAYPUR?
+- $1578$
+- $1579$
+- $1580$
+- $1581$
+= 3
+~ Go letter by letter and count the words that come earlier. The letters in order are A, D, P, R, U, U, Y.
+> First letter A, D, P or R: $4\times\dfrac{6!}{2!}=1440$ words.
+> After U, the letters left are A, D, P, R, U, Y. Second letter A: $5!=120$ words.
+> After UDA, the letters left are P, R, U, Y. Fourth letter P, R or U: $3\times3!=18$ words.
+> After UDAYP, the letters left are R and U. Sixth letter R: 1 word.
+> Words before it: $1440+120+18+1=1579$. Its position is 1580.
+! Divide by $2!$ only while both Us are still to be placed.
+@ m2601242-8|Three-dimensional geometry
+The shortest distance between $\dfrac{x+1}{\alpha}=\dfrac{y-2}{-1}=\dfrac{z-4}{-\alpha}$ and $\dfrac{x}{\alpha}=\dfrac{y-1}{2}=\dfrac{z-1}{2\alpha}$ is $\sqrt2$. Find the sum of all possible values of $\alpha$.
+- $6$
+- $-6$
+- $-8$
+- $8$
+= 2
+~ Project the vector joining the lines on the common normal.
+> $(\alpha,-1,-\alpha)\times(\alpha,2,2\alpha)=(0,-3\alpha^2,3\alpha)$, which is along $(0,-\alpha,1)$.
+> The joining vector is $(0,1,1)-(-1,2,4)=(1,-1,-3)$. Its dot product with $(0,-\alpha,1)$ is $\alpha-3$.
+> $\dfrac{|\alpha-3|}{\sqrt{\alpha^2+1}}=\sqrt2$ gives $\alpha^2+6\alpha-7=0$, so $\alpha=1$ or $-7$.
+> The sum is $-6$.
+! $\alpha=0$ makes the cross product zero, so cancelling $\alpha$ is allowed only after noting that it cannot be 0.
+@ m2601242-9|Inverse trigonometric functions
+The domain of $\sin^{-1}\left(\dfrac{1}{x^2-2x-2}\right)$ is $(-\infty,\alpha]\cup[\beta,\gamma]\cup[\delta,\infty)$. Find $\alpha+\beta+\gamma+\delta$.
+- $5$
+- $2$
+- $4$
+- $3$
+= 3
+~ $\sin^{-1}\dfrac1u$ needs $|u|\ge1$.
+> $x^2-2x-2\ge1$ gives $(x-3)(x+1)\ge0$, so $x\le-1$ or $x\ge3$.
+> $x^2-2x-2\le-1$ gives $x^2-2x-1\le0$, so $1-\sqrt2\le x\le1+\sqrt2$.
+> The sum is $-1+(1-\sqrt2)+(1+\sqrt2)+3=4$.
+! Solving only $u\ge1$ misses the middle interval, where $u\le-1$.
+@ m2601242-10|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ has a latus rectum of length 30. Its eccentricity is the greatest value of $-\dfrac34+2t-t^2$. Find $a^2+b^2$.
+- $276$
+- $516$
+- $256$
+- $496$
+= 4
+~ First get $e$ from the quadratic, then combine $b^2=a^2(1-e^2)$ with the latus rectum.
+> $-\dfrac34+2t-t^2=\dfrac14-(t-1)^2$, so $e=\dfrac14$.
+> $b^2=\dfrac{15}{16}a^2$. Also $\dfrac{2b^2}{a}=30$ gives $b^2=15a$.
+> So $a=16$, $b^2=240$ and $a^2+b^2=256+240=496$.
+! 256 is only $a^2$. Add $b^2$ as well.
+@ m2601242-11|Functions
+Let $m=\displaystyle\sum_{i=1}^{9}i^2$. For $x\ne0$, $3f(x)+2f\left(\dfrac{m}{19x}\right)=5x$. Find $f(5)-f(2)$.
+- $18$
+- $9$
+- $-9$
+- $36$
+= 1
+~ Replace $x$ by $\dfrac{m}{19x}$ to get a second equation in the same two unknowns.
+> $m=\dfrac{9\cdot10\cdot19}{6}=285$, so $\dfrac{m}{19x}=\dfrac{15}{x}$.
+> The pair is $3f(x)+2f\left(\tfrac{15}{x}\right)=5x$ and $3f\left(\tfrac{15}{x}\right)+2f(x)=\dfrac{75}{x}$.
+> Eliminating: $5f(x)=15x-\dfrac{150}{x}$, so $f(x)=3x-\dfrac{30}{x}$.
+> $f(5)=15-6=9$ and $f(2)=6-15=-9$. The difference is 18.
+! Watch the sign of $f(2)$. $9-(-9)$ is 18, not 0.
+@ m2601242-12|Quadratic equations
+What is the smallest positive integer $a$ for which all roots of $x^4-ax^2+9=0$ are real and distinct?
+- $3$
+- $9$
+- $7$
+- $4$
+= 3
+~ Put $t=x^2$. Four distinct real $x$ need two distinct positive values of $t$.
+> $t^2-at+9=0$ has product 9, so both roots have the same sign. They are positive when $a>0$.
+> They are distinct when $a^2-36>0$, so $a>6$.
+> The smallest such integer is 7.
+! At $a=6$ the two values of $t$ are equal, and the roots repeat.
+@ m2601242-13|Vectors
+Let $\vec a=2\hat i-5\hat j+5\hat k$ and $\vec b=\hat i-\hat j+3\hat k$. A vector $\vec c$ satisfies $2(\vec a\times\vec c)+3(\vec b\times\vec c)=\vec0$ and $(\vec a-\vec b)\cdot\vec c=-97$. Find $|\vec c\times\hat k|^2$.
+- $193$
+- $218$
+- $205$
+- $233$
+= 2
+~ The first condition says $(2\vec a+3\vec b)\times\vec c=\vec0$, so $\vec c$ is parallel to $2\vec a+3\vec b$.
+> $2\vec a+3\vec b=(7,-13,19)$, so $\vec c=\lambda(7,-13,19)$.
+> $\vec a-\vec b=(1,-4,2)$. The dot product is $\lambda(7+52+38)=97\lambda=-97$, so $\lambda=-1$.
+> $\vec c=(-7,13,-19)$. Crossing with $\hat k$ keeps only the x and y parts: $|\vec c\times\hat k|^2=49+169=218$.
+! Do not include the z-component. $\hat k\times\hat k=\vec0$.
+@ m2601242-14|Indefinite integration
+For $x>0$, let $f(x)=\displaystyle\int\dfrac{7x^{10}+9x^8}{(1+x^2+2x^9)^2}\,dx$. Let $A=\begin{bmatrix}0&0&1\\ \frac14&f'(1)&1\\ \alpha&4&1\end{bmatrix}$ and $B=\operatorname{adj}(\operatorname{adj}A)$. Find the positive value of $\alpha$ for which $\det B=1$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ Only $f'(1)$ is needed, and that is just the integrand at $x=1$.
+> $f'(1)=\dfrac{7+9}{(1+1+2)^2}=1$.
+> Expanding along the first row: $\det A=\dfrac14\cdot4-\alpha\cdot1=1-\alpha$.
+> $\det B=(\det A)^4=(1-\alpha)^4=1$, so $\alpha=0$ or $2$. The positive value is 2.
+! There is no need to work out the integral. That is the time trap here.
+@ m2601242-15|Sequences and series
+Find the sum to infinity of $\left(\dfrac13+\dfrac47\right)+\left(\dfrac{1}{3^2}+\dfrac13\cdot\dfrac47+\dfrac{4^2}{7^2}\right)+\left(\dfrac{1}{3^3}+\dfrac{1}{3^2}\cdot\dfrac47+\dfrac13\cdot\dfrac{4^2}{7^2}+\dfrac{4^3}{7^3}\right)+\cdots$
+- $\dfrac74$
+- $\dfrac43$
+- $\dfrac65$
+- $\dfrac52$
+= 4
+~ With $p=\dfrac13$ and $q=\dfrac47$, the brackets hold all products $p^iq^j$ except the one with $i=j=0$.
+> The sum of all $p^iq^j$ with $i,j\ge0$ is $\dfrac{1}{1-p}\cdot\dfrac{1}{1-q}=\dfrac32\cdot\dfrac73=\dfrac72$.
+> Take away the missing first term, 1: the sum is $\dfrac52$.
+! Forgetting to subtract 1 gives $\dfrac72$.
+@ m2601242-16|Differential equations
+$y(x)$ is differentiable on $(0,\infty)$ with $y(1)=2$, and $\displaystyle\lim_{t\to x}\dfrac{t^2y(x)-x^2y(t)}{x-t}=3$ for every $x>0$. Find $2y(2)$.
+- $23$
+- $12$
+- $18$
+- $27$
+= 1
+~ The limit has the form $\dfrac00$, so differentiate top and bottom with respect to $t$. This gives a differential equation.
+> The limit is $\dfrac{2x\,y-x^2y'}{-1}=x^2y'-2xy$. So $x^2y'-2xy=3$.
+> Dividing by $x^4$: $\dfrac{d}{dx}\left(\dfrac{y}{x^2}\right)=\dfrac{3}{x^4}$, so $y=-\dfrac1x+Cx^2$.
+> $y(1)=2$ gives $C=3$. Then $y(2)=-\dfrac12+12=\dfrac{23}{2}$ and $2y(2)=23$.
+! The denominator is $x-t$, so its derivative in $t$ is $-1$. Missing this sign changes the equation.
+@ m2601242-17|Conic sections
+The mirror image of the parabola $x^2=4y$ in the line $x-y=1$ is $(y+a)^2=b(x-c)$, where $a,b,c$ are natural numbers. Find $a+b+c$.
+- $4$
+- $6$
+- $12$
+- $8$
+= 2
+~ Reflection in $y=x-1$ takes $(x,y)$ to $(y+1,\,x-1)$.
+> If $(X,Y)$ is the image, the original point is $(Y+1,\,X-1)$.
+> Put this in $x^2=4y$: $(Y+1)^2=4(X-1)$.
+> So $a=1$, $b=4$, $c=1$ and the sum is 6.
+! Simply swapping $x$ and $y$ reflects in $y=x$, which is a different line.
+@ m2601242-18|Trigonometry
+How many values of $x$ in $[0^\circ,180^\circ]$ satisfy $\tan(x+100^\circ)=\tan(x+50^\circ)\tan x\tan(x-50^\circ)$?
+= 4
+~ Write it as $\dfrac{\tan(x+100^\circ)}{\tan(x-50^\circ)}=\tan(x+50^\circ)\tan x$ and apply componendo and dividendo.
+> The left side becomes $\dfrac{\sin(2x+50^\circ)}{\sin150^\circ}$ and the right side becomes $\dfrac{\cos50^\circ}{-\cos(2x+50^\circ)}$.
+> So $2\sin(2x+50^\circ)\cos(2x+50^\circ)=-\cos50^\circ$, that is $\sin(4x+100^\circ)=-\sin40^\circ$.
+> $4x+100^\circ=220^\circ$ or $320^\circ$, plus multiples of $360^\circ$. So $x=30^\circ,55^\circ,120^\circ,145^\circ$.
+> All four tangents are defined at each of these values, so there are 4 solutions.
+! $4x$ runs over two full turns. Stopping after the first turn gives only 2 solutions.
+@ m2601242-19|Complex numbers
+Let $z=(1+i)(1+2i)(1+3i)\cdots(1+ni)$. If $|z|^2=44200$, find $n$.
+= 5
+~ The modulus of a product is the product of the moduli, and $|1+ki|^2=1+k^2$.
+> The factors are $2,5,10,17,26,\dots$
+> $2\times5\times10\times17=1700$ and $1700\times26=44200$.
+> That uses $k=1$ to $5$, so $n=5$.
+! Expanding the product itself is not needed.
+@ m2601242-20|Conic sections
+The point $(h,k)$ moves on the circle $x^2+y^2=4$. The point $(2h+1,\,3k+2)$ then moves on an ellipse of eccentricity $e$. Find $\dfrac{5}{e^2}$.
+= 9
+~ Write $h$ and $k$ in terms of the new point and put them in the circle.
+> With $X=2h+1$, $Y=3k+2$: $\dfrac{(X-1)^2}{4}+\dfrac{(Y-2)^2}{9}=4$.
+> So $\dfrac{(X-1)^2}{16}+\dfrac{(Y-2)^2}{36}=1$.
+> $e^2=1-\dfrac{16}{36}=\dfrac59$ and $\dfrac{5}{e^2}=9$.
+! The major axis is vertical. Put the larger denominator below in $1-\dfrac{b^2}{a^2}$.
+@ m2601242-21|Definite integration
+$f(x)=e^x+\displaystyle\int_0^1(y+xe^x)f(y)\,dy$. Find $e+f(0)$.
+= 2
+~ The integrals of $f(y)$ and $y f(y)$ over $[0,1]$ are constants. Name them and solve for the one you need.
+> Let $A=\displaystyle\int_0^1yf(y)\,dy$ and $B=\displaystyle\int_0^1f(y)\,dy$. Then $f(x)=e^x+A+Bxe^x$.
+> Integrate over $[0,1]$: $B=(e-1)+A+B\displaystyle\int_0^1xe^x\,dx$, and that integral is 1.
+> So $B$ cancels and $A=1-e$.
+> $f(0)=1+A=2-e$, so $e+f(0)=2$.
+! There is no need to find $B$. At $x=0$ its term vanishes.
+@ m2601242-22|Probability
+A set $S$ has 5 elements. An ordered pair $(A,B)$ of subsets of $S$ is chosen at random. The probability that $A\cap B=\varnothing$ is $\dfrac{3^p}{2^q}$. Find $p+q$.
+= 15
+~ Decide for each element separately where it goes.
+> In all, each element has 4 choices: in $A$ only, $B$ only, both or neither. That is $4^5=2^{10}$ pairs.
+> For disjoint sets, "both" is not allowed, so there are $3^5$ pairs.
+> The probability is $\dfrac{3^5}{2^{10}}$, so $p+q=15$.
+! "Neither" is allowed. Leaving it out gives $2^5$ instead of $3^5$.
+@ p2601242-1|Atoms and nuclei
+Given $\mathrm{{}^3He}+n\to\mathrm{{}^4He}+20$ MeV and $\mathrm{{}^4He}+n\to\mathrm{{}^5He}-0.9$ MeV. If $X_3$, $X_4$, $X_5$ stand for the stabilities of $\mathrm{{}^3He}$, $\mathrm{{}^4He}$, $\mathrm{{}^5He}$, then
+- $X_4>X_5>X_3$
+- $X_4=X_5=X_3$
+- $X_4>X_5$ and $X_5<X_3$
+- $X_4<X_5<X_3$
+= 1
+~ Energy given out means the product is more tightly bound. Compare binding energy per nucleon.
+> Going from $\mathrm{{}^3He}$ (binding energy about 7.7 MeV) to $\mathrm{{}^4He}$ adds about 20 MeV, so $\mathrm{{}^4He}$ has about 28 MeV.
+> Adding another neutron takes in 0.9 MeV, so $\mathrm{{}^5He}$ has about 27 MeV.
+> Per nucleon: about 2.6, 6.9 and 5.4 MeV. So $X_4>X_5>X_3$.
+! In the second reaction energy must be supplied, which shows that $\mathrm{{}^5He}$ is less stable than $\mathrm{{}^4He}$.
+@ p2601242-2|Current electricity
+Six wires, each of resistance $r$, form a regular hexagon. Six more wires of resistance $r$ join its centre to the corners. What is the resistance between two opposite corners?
+- $\dfrac{4r}{5}$
+- $\dfrac{3r}{4}$
+- $\dfrac{3r}{5}$
+- $\dfrac{5r}{8}$
+= 1
+~ The centre and the two middle points of symmetry are at half the applied voltage, so the circuit can be split there.
+> Apply $+V$ at one corner P and $-V$ at the opposite corner. By symmetry the centre is at 0.
+> Let the two corners next to P be at potential $u$. Each joins P, the centre and a corner at $-u$: $(V-u)=u+2u$, so $u=\dfrac V4$.
+> Current from P: $2\cdot\dfrac{V-V/4}{r}+\dfrac Vr=\dfrac{5V}{2r}$.
+> Resistance $=\dfrac{2V}{5V/2r}=\dfrac{4r}{5}$.
+! Ignoring the spokes that do not lie along the line of current gives a wrong value. They carry current too.
+@ p2601242-3|Ray optics
+A mirror forms a real image three times the size of the object. The distance between object and image is 40 cm. The focal length of the mirror in cm is
+- $-\dfrac{15}{2}$
+- $-10$
+- $-20$
+- $-15$
+= 4
+~ A real image in a mirror is on the same side as the object, so the distance between them is the difference of $|v|$ and $|u|$.
+> $|v|=3|u|$ and $|v|-|u|=40$, so $|u|=20$ cm and $|v|=60$ cm.
+> $\dfrac1f=-\dfrac{1}{60}-\dfrac{1}{20}=-\dfrac{1}{15}$, so $f=-15$ cm.
+! Adding the distances, $3|u|+|u|=40$, is right for a lens but not for a mirror.
+@ p2601242-4|Waves and sound
+The fifth harmonic of a closed organ pipe has the same frequency as the first harmonic of an open pipe. The ratio of their lengths, closed to open, is $\dfrac5x$. Find $x$.
+- $2$
+- $3$
+- $4$
+- $1$
+= 1
+~ For a closed pipe $f_n=\dfrac{nv}{4L}$ with $n$ odd. For an open pipe $f_1=\dfrac{v}{2L}$.
+> $\dfrac{5v}{4L_c}=\dfrac{v}{2L_o}$.
+> $\dfrac{L_c}{L_o}=\dfrac{10}{4}=\dfrac52$, so $x=2$.
+! The fifth harmonic is 5 times the fundamental. It is the second overtone of a closed pipe, not the fifth.
+@ p2601242-5|Errors and measurement
+In a vernier instrument 50 vernier divisions equal 48 main scale divisions, and one main scale division is 0.05 mm. Its least count in mm is
+- $0.02$
+- $0.005$
+- $0.002$
+- $0.05$
+= 3
+~ Least count is one main scale division minus one vernier division.
+> $1\ \text{VSD}=\dfrac{48}{50}$ MSD.
+> Least count $=\left(1-\dfrac{48}{50}\right)\times0.05=\dfrac{2}{50}\times0.05=0.002$ mm.
+! The rule $\dfrac{1\ \text{MSD}}{n}$ works only when $n$ vernier divisions equal $n-1$ main divisions.
+@ p2601242-6|Laws of motion
+A uniform flexible chain of mass $m$ hangs between two supports at the same level. At each support the chain makes $30^\circ$ with the horizontal. The tension at its lowest point is
+- $\sqrt3\,mg$
+- $\dfrac{\sqrt3}{2}mg$
+- $mg$
+- $\dfrac{mg}{2}$
+= 2
+~ At the lowest point the chain is horizontal, so the tension there equals the horizontal part of the tension at a support.
+> Vertical balance of the whole chain: $2T\sin30^\circ=mg$, so $T=mg$.
+> At the lowest point: $T_0=T\cos30^\circ=\dfrac{\sqrt3}{2}mg$.
+! $mg$ is the tension at the supports, not at the bottom.
+@ p2601242-7|Current electricity
+A galvanometer of resistance 100 Ω gives full-scale deflection at 1 mA. What shunt, in ohm, turns it into an ammeter of range 5 mA?
+- $25$
+- $2.5$
+- $10$
+- $0.5$
+= 1
+~ The shunt carries the extra current at the same voltage as the galvanometer.
+> Shunt current $=5-1=4$ mA.
+> $S=\dfrac{1\times100}{4}=25\ \Omega$.
+! Using 5 mA through the shunt instead of 4 mA gives 20 Ω.
+@ p2601242-8|Wave optics
+A point source is at the centre of a spherical detector. If the volume of the sphere is made 8 times as large, the intensity at the detector becomes
+- 8 times
+- 64 times
+- one fourth
+- one eighth
+= 3
+~ For a point source, intensity falls as $\dfrac{1}{r^2}$.
+> Volume goes as $r^3$, so 8 times the volume means twice the radius.
+> The intensity becomes $\dfrac{1}{2^2}=\dfrac14$ of its first value.
+! The energy spreads over the surface, not through the volume. So the factor is not $\dfrac18$.
+@ p2601242-9|Ray optics
+In an experiment with a convex lens of power $+5$ D, five pairs of object and image distances $(u,v)$ in cm are noted: $P_1(25,96)$, $P_2(30,62)$, $P_3(35,37)$, $P_4(45,35)$, $P_5(50,32)$. Allowing for small experimental errors, which is right?
+- $P_4$ and $P_5$ are wrong readings
+- $P_2$ and $P_3$ are wrong readings
+- All readings are acceptable
+- Only $P_3$ is a wrong reading
+= 4
+~ Work out the expected $v=\dfrac{uf}{u-f}$ with $f=20$ cm and compare.
+> Expected values: $u=25$ gives 100, $u=30$ gives 60, $u=35$ gives 46.7, $u=45$ gives 36, $u=50$ gives 33.3.
+> The readings 96, 62, 35 and 32 are close to these.
+> For $u=35$ the reading is 37 against 46.7. Only $P_3$ is wrong.
+! The readings fall steadily from $P_1$ to $P_5$, so checking the trend alone does not show the error.
+@ p2601242-10|Wave optics
+In Young's experiment each slit alone gives intensity $I_0$ on the screen. The slits are 2 mm apart, the screen is 10 m away and the wavelength is 6000 Å. The intensity at the point directly in front of one slit is
+- $I_0$
+- $2I_0$
+- $\dfrac{I_0}{2}$
+- $4I_0$
+= 1
+~ The point in front of a slit is at $y=\dfrac d2$ from the centre of the screen.
+> Path difference $=\dfrac{yd}{D}=\dfrac{10^{-3}\times2\times10^{-3}}{10}=2\times10^{-7}$ m.
+> Phase difference $=\dfrac{2\pi}{6\times10^{-7}}\times2\times10^{-7}=\dfrac{2\pi}{3}$.
+> $I=4I_0\cos^2\dfrac{\pi}{3}=I_0$.
+! Using $y=d$ doubles the phase. The central point is midway between the slits.
+@ p2601242-11|Mechanical properties of fluids
+A cube of side 8.0 cm and density $600\ \mathrm{kg/m^3}$ floats upright in a liquid of density $900\ \mathrm{kg/m^3}$. The height under the liquid, in cm, is about
+- $5.3$
+- $6.3$
+- $7.3$
+- $4.3$
+= 1
+~ For a floating body, the fraction submerged is the ratio of the densities.
+> $\dfrac hH=\dfrac{600}{900}=\dfrac23$.
+> $h=\dfrac23\times8.0=5.3$ cm.
+! 2.7 cm is the height above the liquid.
+@ p2601242-12|Dual nature of matter
+For light of wavelength $\lambda$ the stopping potential of a metal is 3.2 V. For wavelength $2\lambda$ it is 0.7 V. Taking $hc=1240$ eV nm, $\lambda$ in metres is about
+- $2.2\times10^{-8}$
+- $3.1\times10^{-7}$
+- $2.5\times10^{-7}$
+- $2.9\times10^{-8}$
+= 3
+~ Subtract the two photoelectric equations to remove the work function.
+> $\dfrac{hc}{\lambda}-\phi=3.2$ eV and $\dfrac{hc}{2\lambda}-\phi=0.7$ eV.
+> Subtracting: $\dfrac{hc}{2\lambda}=2.5$ eV, so $\dfrac{hc}{\lambda}=5$ eV.
+> $\lambda=\dfrac{1240}{5}=248$ nm $\approx2.5\times10^{-7}$ m.
+! Doubling the wavelength halves the photon energy, not the stopping potential.
+@ p2601242-13|Mechanical properties of fluids
+A soap bubble is blown up slowly from a diameter of 7 cm to 14 cm. The surface tension is 0.04 N/m. The work done against surface tension is $(15000-x)\ \mu$J. Find $x$. Take $\pi=\dfrac{22}{7}$.
+= 11304
+~ A bubble has two surfaces, so the work is $T\times2\times$ the increase in $4\pi r^2$.
+> $W=8\pi T(r_2^2-r_1^2)$ with $r_1=3.5$ cm and $r_2=7$ cm.
+> $r_2^2-r_1^2=(49-12.25)\times10^{-4}=36.75\times10^{-4}\ \mathrm{m^2}$.
+> $W=8\times\dfrac{22}{7}\times0.04\times36.75\times10^{-4}=3.696\times10^{-3}$ J $=3696\ \mu$J.
+> $x=15000-3696=11304$.
+! Use radii, not diameters, and count both surfaces.
+@ p2601242-14|Rotational motion
+A solid cylinder of length $L$ and radius $R$ has moment of inertia $I_1$ about its axis. A coaxial cylinder of length $\dfrac L2$ and radius $\dfrac R3$ is cut out of it. The moment of inertia of the piece cut out, about the same axis, is $I_2$. Find $\dfrac{I_1}{I_2}$.
+= 162
+~ For a solid cylinder $I=\dfrac12MR^2$, and the mass goes as $R^2L$.
+> Mass of the piece: $m=M\cdot\dfrac19\cdot\dfrac12=\dfrac{M}{18}$.
+> $I_2=\dfrac12\cdot\dfrac{M}{18}\cdot\dfrac{R^2}{9}=\dfrac{1}{162}\cdot\dfrac12MR^2$.
+> $\dfrac{I_1}{I_2}=162$.
+! The radius counts twice: once in the mass and once in $R^2$. The ratio goes as $R^4L$.
+@ p2601242-15|Current electricity
+In a metre bridge, 2 Ω is in the left gap and 3 Ω in the right gap. When an unknown resistance $x$ is joined in parallel with the 3 Ω, the null point moves 10 cm to the right. Find $x$ in ohm.
+= 6
+~ At balance, $\dfrac{R_{left}}{R_{right}}=\dfrac{l}{100-l}$.
+> At first $\dfrac23=\dfrac{l}{100-l}$, so $l=40$ cm.
+> The new null point is at 50 cm, so the right gap must be 2 Ω.
+> $\dfrac{3x}{3+x}=2$ gives $x=6\ \Omega$.
+! Adding a parallel resistance lowers the right side, so the null point moves right. Check this direction first.
+@ c2601242-1|Organic analysis
+In the group analysis of cations, $\mathrm{Ba^{2+}}$ and $\mathrm{Ca^{2+}}$ are precipitated as
+- hydroxide and carbonate
+- sulphide and sulphide
+- chromate and sulphide
+- carbonate and carbonate
+= 4
+~ Both ions belong to group V, whose reagent is ammonium carbonate.
+> With $\mathrm{NH_4Cl}$, $\mathrm{NH_4OH}$ and $\mathrm{(NH_4)_2CO_3}$ they give $\mathrm{BaCO_3}$ and $\mathrm{CaCO_3}$.
+> Their sulphides are soluble in water, and $\mathrm{Ca(OH)_2}$ does not come down in this medium.
+! Barium chromate is used later as a confirmatory test. It is not the group precipitate.
+@ c2601242-2|d- and f-block elements
+X is the oxoanion of the lightest group 7 element in which the metal is in the $+6$ oxidation state. The colour of the potassium salt of X is
+- purple
+- green
+- orange
+- yellow
+= 2
+~ The lightest group 7 metal is manganese. In the $+6$ state its oxoanion is manganate.
+> $\mathrm{MnO_4^{2-}}$ has $\mathrm{Mn}$ in $+6$.
+> $\mathrm{K_2MnO_4}$ is dark green.
+! Purple is $\mathrm{KMnO_4}$, in which manganese is $+7$.
+@ c2601242-3|p-block elements
+Which statement about carbon is wrong?
+- It shows negative oxidation states as well as $+4$ and $+2$
+- $\mathrm{CO_2}$ is the most acidic of the dioxides of group 14
+- The isotope $\mathrm{{}^{13}C}$ is radioactive
+- Its covalency cannot be more than four
+= 3
+~ Carbon has three natural isotopes, and only one of them is radioactive.
+> $\mathrm{{}^{12}C}$ and $\mathrm{{}^{13}C}$ are stable. $\mathrm{{}^{14}C}$ is radioactive, with a half-life of about 5770 years.
+> Carbon has no $d$ orbitals in its valence shell, so its covalency stops at four.
+> Acidic character of the dioxides falls down the group, so $\mathrm{CO_2}$ is the most acidic.
+! $\mathrm{{}^{13}C}$ is used in NMR because it has nuclear spin, not because it decays.
+@ c2601242-4|Solutions
+A and B form an ideal solution. At a certain temperature the vapour pressures of pure A and pure B are 55 kPa and 15 kPa. If the mole fraction of A in the vapour is 0.8, its mole fraction in the liquid is
+- $0.340$
+- $0.663$
+- $0.480$
+- $0.5217$
+= 4
+~ Combine Raoult's law with Dalton's law: $y_A=\dfrac{x_Ap_A^\circ}{x_Ap_A^\circ+x_Bp_B^\circ}$.
+> The ratio in the vapour is $\dfrac{y_A}{y_B}=4=\dfrac{55x_A}{15(1-x_A)}$.
+> $60(1-x_A)=55x_A$, so $x_A=\dfrac{60}{115}=0.5217$.
+! The vapour is richer in the more volatile component, so $x_A$ must be less than 0.8.
+@ c2601242-5|Biomolecules
+How many different tripeptides can be made from alanine, glycine and valine if no amino acid is repeated?
+- $3$
+- $6$
+- $8$
+- $4$
+= 2
+~ A peptide chain has direction: one end is N-terminal and the other C-terminal.
+> So the order of the residues matters, and each order is a different tripeptide.
+> Number $=3!=6$.
+! Ala–Gly–Val and Val–Gly–Ala are different compounds. Treating them as the same gives 3.
+@ c2601242-6|p-block elements
+One mole of $\mathrm{Cl_2}$ is passed into 2 L of cold 2 M KOH and the volume stays the same. The final molar concentrations of $\mathrm{Cl^-}$, $\mathrm{ClO^-}$ and $\mathrm{OH^-}$ are
+- $1,\ 1,\ 1$
+- $0.5,\ 0.5,\ 0.5$
+- $0.5,\ 0.5,\ 1$
+- $0.75,\ 0.75,\ 1$
+= 3
+~ With cold dilute alkali: $\mathrm{Cl_2+2OH^-\to Cl^-+ClO^-+H_2O}$.
+> There are $2\times2=4$ mol of $\mathrm{OH^-}$. One mole of $\mathrm{Cl_2}$ uses 2 mol, leaving 2 mol.
+> 1 mol each of $\mathrm{Cl^-}$ and $\mathrm{ClO^-}$ forms.
+> Dividing by 2 L: 0.5 M, 0.5 M and 1 M.
+! Hot concentrated alkali gives chlorate instead. Read the conditions first.
+@ c2601242-7|Solutions
+Air contains 80 mole % nitrogen. Water is in equilibrium with air at 10 atm and 298 K. If $K_H$ for nitrogen is $6.5\times10^7$ mm Hg, the mole fraction of nitrogen in the water is
+- $9.35\times10^{-5}$
+- $1.17\times10^{-4}$
+- $9.35\times10^{5}$
+- $1.23\times10^{-7}$
+= 1
+~ Henry's law: $p=K_Hx$, with $p$ the partial pressure of nitrogen in the same units as $K_H$.
+> $p=0.8\times10\times760=6080$ mm Hg.
+> $x=\dfrac{6080}{6.5\times10^7}=9.35\times10^{-5}$.
+! Using the total pressure gives $1.17\times10^{-4}$. Leaving $p$ in atm gives $1.23\times10^{-7}$.
+@ c2601242-8|Coordination compounds
+Arrange the complexes by the wavelength of light they absorb: (I) $\mathrm{[Co(NH_3)_6]^{3+}}$, (II) $\mathrm{[Co(H_2O)_6]^{3+}}$, (III) $\mathrm{[Co(CN)_6]^{3-}}$, (IV) $\mathrm{[Co(NH_3)_5(H_2O)]^{3+}}$, (V) $\mathrm{[CoF_6]^{3-}}$.
+- III < I < IV < II < V
+- III < I < II < IV < V
+- III < IV < I < II < V
+- III < I < IV < V < II
+= 1
+~ A stronger ligand field means a larger $\Delta_o$ and a shorter absorbed wavelength.
+> In the spectrochemical series, $\mathrm{CN^->NH_3>H_2O>F^-}$.
+> IV has one water in place of ammonia, so its field is between those of I and II.
+> So $\Delta_o$: III > I > IV > II > V, and the wavelength order is the reverse.
+! Energy and wavelength run in opposite directions. Check which one is asked.
+@ c2601242-9|Equilibrium
+For $\mathrm{P_2(g)+Q_2(g)\rightleftharpoons2PQ(g)}$ in a closed vessel, the equilibrium mixture has 2 mol of each of $\mathrm{P_2}$, $\mathrm{Q_2}$ and $\mathrm{PQ}$. One mole each of $\mathrm{P_2}$ and $\mathrm{Q_2}$ is then added at the same temperature. The new equilibrium amounts of $\mathrm{P_2}$, $\mathrm{Q_2}$ and $\mathrm{PQ}$ in mol are
+- $1.21,\ 2.24,\ 1.56$
+- $2.67,\ 2.67,\ 2.67$
+- $1.66,\ 1.66,\ 1.66$
+- $2.56,\ 1.62,\ 2.24$
+= 2
+~ The number of gas moles does not change in the reaction, so the volume cancels and moles can be used in $K$.
+> $K=\dfrac{2^2}{2\times2}=1$.
+> After the addition, let $y$ mol react: $\mathrm{P_2}=\mathrm{Q_2}=3-y$ and $\mathrm{PQ}=2+2y$.
+> $\dfrac{(2+2y)^2}{(3-y)^2}=1$ gives $2+2y=3-y$, so $y=\dfrac13$.
+> Each amount is $\dfrac83=2.67$ mol.
+! Each mole of $\mathrm{P_2}$ that reacts gives two moles of PQ. Using $2+y$ gives a wrong result.
+@ c2601242-10|Aldehydes and ketones
+Consider two statements.
+I: Crossed aldol condensation between two different aldehydes always gives four products.
+II: When semicarbazide is added to a mixture of benzaldehyde and acetophenone at the best pH, only acetophenone forms the condensation product.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ For I, ask whether both aldehydes have $\alpha$-hydrogens. For II, ask which carbonyl is more reactive.
+> If one aldehyde has no $\alpha$-hydrogen, such as benzaldehyde, fewer products form. So "always" makes I false.
+> Aldehydes react faster than ketones in nucleophilic addition, so benzaldehyde is the one that reacts more easily. II is false.
+! Four products form only when both aldehydes have $\alpha$-hydrogens.
+@ c2601242-11|Atomic structure
+In the spectrum of $\mathrm{Li^{2+}}$, a line comes from a transition between two levels whose quantum numbers add up to 4 and differ by 2. Its wavelength is ($R_H=1.097\times10^5\ \mathrm{cm^{-1}}$)
+- $1.14\times10^{-7}$ cm
+- $2.28\times10^{-7}$ cm
+- $2.28\times10^{-6}$ cm
+- $1.14\times10^{-6}$ cm
+= 4
+~ $n_1+n_2=4$ and $n_2-n_1=2$ give the levels 1 and 3.
+> $\dfrac1\lambda=R_HZ^2\left(1-\dfrac19\right)=1.097\times10^5\times9\times\dfrac89=8.776\times10^5\ \mathrm{cm^{-1}}$.
+> $\lambda=1.14\times10^{-6}$ cm.
+! Do not forget $Z^2=9$ for $\mathrm{Li^{2+}}$.
+@ c2601242-12|Chemical thermodynamics
+The enthalpies of atomisation of $\mathrm{CH_4}$ and $\mathrm{C_2H_6}$ are $x$ and $y$ kJ/mol. In SI units, the longest wavelength of light that can break the $\mathrm{C-C}$ bond is
+- $\dfrac{hc}{1000}\left(\dfrac{y-6x}{4}\right)^{-1}$
+- $\dfrac{N_Ahc}{250(y-6x)}$
+- $N_Ahc\left(\dfrac{y-6x}{4}\right)^{-1}$
+- $\dfrac{N_Ahc}{250(4y-6x)}$
+= 4
+~ Find the $\mathrm{C-C}$ bond energy per mole, then use $E=\dfrac{N_Ahc}{\lambda}$.
+> $\mathrm{CH_4}$ has four $\mathrm{C-H}$ bonds, so each is $\dfrac x4$.
+> $\mathrm{C_2H_6}$ has six $\mathrm{C-H}$ bonds and one $\mathrm{C-C}$: $E_{CC}=y-\dfrac{6x}{4}=\dfrac{4y-6x}{4}$ kJ/mol.
+> In joules this is $250(4y-6x)$ J/mol, so $\lambda=\dfrac{N_Ahc}{250(4y-6x)}$.
+! Convert kJ to J, and remember that the energy is per mole while a photon breaks one bond.
+@ c2601242-13|Chemical bonding
+In which pair do both species have the same bond order and are both paramagnetic?
+- $\mathrm{O_2^-}$, $\mathrm{N_2^-}$
+- $\mathrm{O_2^+}$, $\mathrm{N_2^{2-}}$
+- $\mathrm{O_2^-}$, $\mathrm{N_2^+}$
+- $\mathrm{O_2^+}$, $\mathrm{N_2^-}$
+= 4
+~ Use molecular orbital filling. An odd number of electrons always means the species is paramagnetic.
+> Bond orders: $\mathrm{O_2^-}$ 1.5, $\mathrm{O_2^+}$ 2.5, $\mathrm{N_2^-}$ 2.5, $\mathrm{N_2^+}$ 2.5, $\mathrm{N_2^{2-}}$ 2.
+> $\mathrm{O_2^+}$ and $\mathrm{N_2^-}$ both have 15 electrons. Their bond order is 2.5 and each has one unpaired electron.
+! For $\mathrm{N_2^-}$ the extra electron goes into an antibonding orbital, so the bond order falls from 3.
+@ c2601242-14|Hydrocarbons
+Which of these statements are not true?
+(A) A resonance structure with more covalent bonds and less charge separation is more stable.
+(B) In the electromeric effect, a nucleophile causes $+E$ and an electrophile causes $-E$.
+(C) The inductive effect helps explain the melting points, boiling points and dipole moments of polar compounds.
+(D) More alkyl groups on the double-bonded carbons mean a higher heat of hydrogenation.
+(E) A carbanion is more stable when the charged carbon has more $s$-character.
+- B, D and E
+- A, D and E
+- B and D
+- A, C and D
+= 3
+~ Test each statement. Two of them have the trend reversed.
+> B is reversed: the $\pi$ electrons move towards the attacked atom with an electrophile ($+E$), and away from it with a nucleophile ($-E$).
+> D is reversed: more alkyl groups make the alkene more stable, so its heat of hydrogenation is lower.
+> A, C and E are true. In E, an $sp$ carbon holds the negative charge closest to the nucleus.
+! The question asks for statements that are not true.
+@ c2601242-15|Periodic properties
+What is the correct order of the second ionisation enthalpies of C, N, O and F?
+- C < N < F < O
+- F < N < C < O
+- C < O < N < F
+- C < F < N < O
+= 1
+~ Look at the configuration of the $+1$ ions, since the second electron is removed from them.
+> $\mathrm{C^+}$: $2s^22p^1$. $\mathrm{N^+}$: $2p^2$. $\mathrm{O^+}$: $2p^3$. $\mathrm{F^+}$: $2p^4$.
+> $\mathrm{O^+}$ has a stable half-filled $2p$ subshell, so its value is just above that of fluorine.
+> The values in kJ/mol are about 2353, 2856, 3374 (F) and 3388 (O).
+! For the first ionisation enthalpy the exception is at nitrogen. For the second it moves to oxygen.
+@ c2601242-16|Mole concept
+9.3 g of aniline treated with acetic anhydride gives 11 g of dry acetanilide. The percentage yield is about
+- $97.5$
+- $81.5$
+- $59.5$
+- $72.5$
+= 2
+~ One mole of aniline gives one mole of acetanilide. Compare the actual mass with the theoretical one.
+> Moles of aniline $=\dfrac{9.3}{93}=0.1$.
+> Theoretical mass of acetanilide, $\mathrm{C_8H_9NO}$ (135 g/mol), $=13.5$ g.
+> Yield $=\dfrac{11}{13.5}\times100=81.5\%$.
+! Dividing 11 by 9.3 compares two different substances and gives more than 100%.
+@ c2601242-17|Chemical kinetics
+The half-life of $\mathrm{{}^{65}Zn}$ is 245 days. After how many days does 75% of the original activity remain? Give the nearest integer. ($\log3=0.4771$, $\log2=0.3010$)
+= 102
+~ Radioactive decay is first order: $t=\dfrac{t_{1/2}}{\log2}\log\dfrac{A_0}{A}$.
+> $\log\dfrac{100}{75}=\log\dfrac43=0.6020-0.4771=0.1249$.
+> $t=\dfrac{245}{0.3010}\times0.1249=101.7$ days, or 102 to the nearest integer.
+! 75% remains, so 25% has decayed. Using $\log4$ gives the time for 75% to decay.
+@ c2601242-18|Electrochemistry
+The molar conductivity of 0.18 M HQ is $\dfrac{1}{30}$ of that of 0.02 M HZ. Both are weak acids with a very small degree of dissociation, and the limiting molar conductivities of $\mathrm{Q^-}$ and $\mathrm{Z^-}$ are equal. Find $\mathrm{p}K_a(\mathrm{HQ})-\mathrm{p}K_a(\mathrm{HZ})$.
+= 2
+~ The degree of dissociation is $\alpha=\dfrac{\Lambda_m}{\Lambda_m^\circ}$, and for small $\alpha$, $K_a=c\alpha^2$.
+> The limiting values are equal, so $\dfrac{\alpha_Q}{\alpha_Z}=\dfrac{1}{30}$.
+> $\dfrac{K_a(\mathrm{HQ})}{K_a(\mathrm{HZ})}=\dfrac{0.18}{0.02}\times\dfrac{1}{900}=\dfrac{1}{100}$.
+> The difference in $\mathrm{p}K_a$ is $\log100=2$.
+! The concentrations differ, so do not cancel them.
+@ c2601242-19|Coordination compounds
+A complex of composition $\mathrm{CrCl_3\cdot6H_2O}$ has a magnetic moment of 3.87 BM and is a 1:2 electrolyte. A solution of 2.75 g of it is passed through a cation exchanger, and excess $\mathrm{AgNO_3}$ is added to the solution that comes out. What mass of AgCl forms, to the nearest gram? ($\mathrm{Cr}=52$, $\mathrm{Cl}=35.5$, $\mathrm{Ag}=108$, $\mathrm{O}=16$, $\mathrm{H}=1$)
+= 3
+~ A 1:2 electrolyte has two chloride ions outside the coordination sphere: $\mathrm{[Cr(H_2O)_5Cl]Cl_2\cdot H_2O}$.
+> The exchanger keeps the complex cation. Both free chloride ions pass through.
+> Molar mass is 266.5 g/mol, so there are $\dfrac{2.75}{266.5}=0.01032$ mol.
+> AgCl formed $=2\times0.01032\times143.5=2.96$ g, which is 3 g to the nearest gram.
+! The chlorine bonded to chromium is not precipitated. Counting three chlorides gives 4.4 g.
+@ c2601242-20|Organic analysis
+0.25 g of a compound of C, H and O is burnt completely. The calcium chloride tube gains 0.15 g and the potash tube gains 0.1837 g. Find the percentage of oxygen in the compound, to the nearest integer.
+= 73
+~ Calcium chloride absorbs water and potash absorbs $\mathrm{CO_2}$. Oxygen is found by difference.
+> Hydrogen: $\dfrac{2}{18}\times0.15=0.01667$ g, or $6.67\%$.
+> Carbon: $\dfrac{12}{44}\times0.1837=0.0501$ g, or $20.04\%$.
+> Oxygen: $100-6.67-20.04=73.3\%$, which is 73 to the nearest integer.
+! The gain in mass is of water and $\mathrm{CO_2}$, not of hydrogen and carbon.
+@ c2601242-21|Haloalkanes and haloarenes
+A Grignard reagent RMgBr reacts with water to give a gas Q, and 1 g of Q occupies 1.4 L at STP. The same reagent with dry ice, followed by acid, gives Z. What is the mass of 0.1 mol of Z in grams? (Molar volume at STP $=22.4$ L)
+= 6
+~ The gas is the hydrocarbon RH. Its molar mass shows what R is.
+> Molar mass of Q $=\dfrac{22.4}{1.4}=16$ g/mol, so Q is methane and R is $\mathrm{CH_3}$.
+> $\mathrm{CH_3MgBr+CO_2}$, then acid, gives $\mathrm{CH_3COOH}$, of molar mass 60 g/mol.
+> 0.1 mol has a mass of 6 g.
+! Dry ice adds one carbon. Z is ethanoic acid, not methanoic acid.
