@@ -1,0 +1,528 @@
+# JEE Main 2025 · 4 Apr, Shift 1
+@ m2504041-1|Conic sections
+An ellipse has eccentricity $\dfrac45$ and its foci are at $(2,5)$ and $(2,-3)$. The length of its latus rectum is:
+- $\dfrac95$
+- $\dfrac25$
+- $\dfrac{18}5$
+- $\dfrac15$
+= 3
+~ The distance between the foci is $2ae$. The latus rectum is $\dfrac{2b^2}a$.
+> $2ae=8$, so $a=\dfrac4{4/5}=5$.
+> $b^2=a^2(1-e^2)=25\cdot\dfrac9{25}=9$.
+> Latus rectum $=\dfrac{2\cdot9}5=\dfrac{18}5$.
+! $a$ is half the major axis, which is vertical here. The formula is the same.
+@ m2504041-2|Definite integration
+The value of $\displaystyle\int_{-1}^1\dfrac{1+2x}{e^x+e^{-x}}\,dx$ is:
+- $2\left(\tan^{-1}e-\dfrac\pi4\right)$
+- $2\left(\tan^{-1}e-\dfrac\pi3\right)$
+- $2\left(\tan^{-1}e-\dfrac\pi2\right)$
+- $2\left(\dfrac\pi2-\tan^{-1}e\right)$
+= 1
+~ The denominator is even, so the $2x$ part is odd and gives zero.
+> Left with $2\displaystyle\int_0^1\dfrac{dx}{e^x+e^{-x}}=2\int_0^1\dfrac{e^x}{1+e^{2x}}\,dx$.
+> $=2\left[\tan^{-1}e^x\right]_0^1=2\left(\tan^{-1}e-\dfrac\pi4\right)$.
+! $\tan^{-1}e^0=\frac\pi4$, not $0$.
+@ m2504041-3|Sequences and series
+The sum of the first $40$ terms of $1+3+5^2+7+9^2+11+13^2+\dots$ is:
+- $41880$
+- $42880$
+- $41860$
+- $40860$
+= 1
+~ The odd numbered terms are squares $1^2,5^2,9^2,\dots$ and the even numbered terms are $3,7,11,\dots$ Take $20$ of each.
+> $\displaystyle\sum_{k=1}^{20}(4k-3)^2=16(2870)-24(210)+180=41060$.
+> $\displaystyle\sum_{k=1}^{20}(4k-1)=4(210)-20=820$.
+> Total $=41060+820=41880$.
+! $40$ terms means $20$ in each group, not $40$.
+@ m2504041-4|Sets and relations
+Set $A$ holds the first $2025$ terms of $1,6,11,\dots$ and set $B$ the first $2025$ terms of $9,16,23,\dots$ The number of elements in $A\cup B$ is:
+- $3761$
+- $4035$
+- $3022$
+- $2025$
+= 1
+~ Count the common terms and subtract. They form an A.P. whose difference is the LCM of $5$ and $7$.
+> Last terms: $1+5(2024)=10121$ and $9+7(2024)=14177$.
+> The first common term is $16$, and the difference is $35$.
+> $16+35(k-1)\le10121$ gives $k\le289.7$, so there are $289$ common terms.
+> $4050-289=3761$.
+! The common terms stop at the smaller last term, $10121$.
+@ m2504041-5|Trigonometry
+If $10\sin^4\theta+15\cos^4\theta=6$, find the value of $\dfrac{27\,\mathrm{cosec}^6\theta+8\sec^6\theta}{16\sec^8\theta}$ as a decimal.
+= 0.4
+~ Put $s=\sin^2\theta$. The condition becomes a perfect square.
+> $10s^2+15(1-s)^2=6$ gives $25s^2-30s+9=0$, that is $(5s-3)^2=0$.
+> $\sin^2\theta=\dfrac35$ and $\cos^2\theta=\dfrac25$.
+> $27\cdot\dfrac{125}{27}+8\cdot\dfrac{125}8=250$.
+> $16\cdot\dfrac{625}{16}=625$. The ratio is $\dfrac{250}{625}=0.4$.
+! $\mathrm{cosec}^6\theta$ is the cube of $\frac53$, not its sixth power.
+@ m2504041-6|Probability
+A committee of $12$ is picked at random from $4$ engineers, $2$ doctors and $10$ professors. The probability that it has exactly $3$ engineers and $1$ doctor is:
+- $\dfrac{15}{91}$
+- $\dfrac{18}{71}$
+- $\dfrac{18}{91}$
+- $\dfrac{17}{91}$
+= 3
+~ The other $8$ members must be professors.
+> Favourable: ${}^4C_3\cdot{}^2C_1\cdot{}^{10}C_8=4\cdot2\cdot45=360$.
+> Total: ${}^{16}C_{12}=1820$.
+> $\dfrac{360}{1820}=\dfrac{18}{91}$.
+! Do not forget to choose the $8$ professors.
+@ m2504041-7|Quadratic equations
+For how many natural numbers $n$ from $20$ to $100$ does $x^2+4x-n=0$ have integer roots?
+- $7$
+- $5$
+- $4$
+- $6$
+= 4
+~ Complete the square. Then $n+4$ must be a perfect square.
+> $(x+2)^2=n+4$, with $24\le n+4\le104$.
+> The squares in this range are $25,36,49,64,81,100$.
+> So there are $6$ values of $n$.
+! Count squares in the shifted range $24$ to $104$, not $20$ to $100$.
+@ m2504041-8|Area under curves
+The region $|x-5|\le y\le4\sqrt x$ has area $A$. Find $3A$.
+= 368
+~ Find where $4\sqrt x$ meets the V-shaped graph, then subtract the areas.
+> Left: $5-x=4\sqrt x$ gives $\sqrt x=1$, $x=1$. Right: $x-5=4\sqrt x$ gives $\sqrt x=5$, $x=25$.
+> $\displaystyle\int_1^{25}4\sqrt x\,dx=\dfrac83(125-1)=\dfrac{992}3$.
+> Under the V: two triangles, $\dfrac{4^2}2+\dfrac{20^2}2=208$.
+> $A=\dfrac{992}3-208=\dfrac{368}3$, so $3A=368$.
+! The region starts at $x=1$, not at $x=5$.
+@ m2504041-9|Probability
+A box has $10$ balls, of which $3$ are defective. Two balls are drawn at random together. The variance of the number of defective balls drawn is:
+- $\dfrac{28}{75}$
+- $\dfrac{21}{50}$
+- $\dfrac35$
+- $\dfrac7{15}$
+= 1
+~ Write the distribution of $X=0,1,2$ and use $E(X^2)-[E(X)]^2$.
+> $P(0)=\dfrac{21}{45}$, $P(1)=\dfrac{21}{45}$, $P(2)=\dfrac3{45}$.
+> $E(X)=\dfrac{27}{45}=\dfrac35$ and $E(X^2)=\dfrac{21+12}{45}=\dfrac{11}{15}$.
+> Variance $=\dfrac{11}{15}-\dfrac9{25}=\dfrac{28}{75}$.
+! The binomial formula $npq=\frac{21}{50}$ needs drawing with replacement.
+@ m2504041-10|Matrices and determinants
+The matrix $A=\begin{bmatrix}\cos\theta&0&-\sin\theta\\0&1&0\\\sin\theta&0&\cos\theta\end{bmatrix}$ satisfies $A^2=A^T$. Find the sum of the diagonal entries of $(A+I)^3+(A-I)^3-6A$.
+= 6
+~ $A$ is a rotation, so $AA^T=I$. With $A^2=A^T$ this gives $A^3=I$.
+> $(A+I)^3+(A-I)^3=2A^3+6A$.
+> Subtracting $6A$ leaves $2A^3=2I$.
+> Trace $=2\times3=6$.
+! You do not need $\theta$. Powers of $A$ and $I$ commute, so the usual expansion holds.
+@ m2504041-11|Limits and continuity
+Let $f(x)=\max\{x,x^3,x^5,\dots,x^{21}\}$ for real $x$. If $f$ is discontinuous at $p$ points and not differentiable at $q$ points, find $p+q$.
+= 3
+~ Find which power is largest on each part of the line, then compare slopes where the parts join.
+> $x\le-1$: $f=x$. $-1\le x\le0$: $f=x^{21}$. $0\le x\le1$: $f=x$. $x\ge1$: $f=x^{21}$.
+> The pieces agree at $-1,0,1$, so $p=0$.
+> Slopes (left, right): $(1,21)$ at $-1$, $(0,1)$ at $0$, $(1,21)$ at $1$. So $q=3$.
+> $p+q=3$.
+! For negative $x$ the order flips: for $x<-1$ the largest is $x$ itself.
+@ m2504041-12|Limits and continuity
+For real $\lambda$, $\mu$, $\displaystyle\lim_{x\to1^+}\dfrac{(x-1)\left(6+\lambda\cos(x-1)\right)+\mu\sin(1-x)}{(x-1)^3}=-1$. Then $\lambda+\mu$ is:
+- $17$
+- $18$
+- $19$
+- $20$
+= 2
+~ Put $t=x-1$ and expand up to $t^3$. The $t$ term must vanish.
+> Top: $t\left(6+\lambda-\dfrac{\lambda t^2}2\right)-\mu\left(t-\dfrac{t^3}6\right)+\dots$
+> Coefficient of $t$: $6+\lambda-\mu=0$.
+> Coefficient of $t^3$: $-\dfrac\lambda2+\dfrac\mu6=-1$.
+> So $\lambda=6$, $\mu=12$ and the sum is $18$.
+! $\sin(1-x)=-\sin(x-1)$. Watch this sign.
+@ m2504041-13|Functions
+For $x>1$ let $f(x)=\dfrac{2x+3}{5x+2}$ and $g(x)=\dfrac{2-3x}{1-x}$. On $[2,4]$ the range of $f(g(x))$ is $[\alpha,\beta]$. Find $\dfrac1{\beta-\alpha}$.
+= 56
+~ Both functions are monotonic for $x>1$, so the ends of the interval give the ends of the range.
+> $g(2)=\dfrac{-4}{-1}=4$ and $g(4)=\dfrac{-10}{-3}=\dfrac{10}3$.
+> $f(4)=\dfrac{11}{22}=\dfrac12$ and $f\left(\dfrac{10}3\right)=\dfrac{29}{56}$.
+> $\beta-\alpha=\dfrac{29}{56}-\dfrac{28}{56}=\dfrac1{56}$.
+! Apply $g$ first, then $f$.
+@ m2504041-14|Binomial theorem
+In the expansion of $\left(\sqrt[3]2+\dfrac1{\sqrt[3]3}\right)^n$, the $15$th term from the start and the $15$th term from the end are in the ratio $\dfrac16$. Find ${}^nC_3$.
+= 2300
+~ The two terms have the same binomial coefficient, so only the powers matter.
+> From the start: $2^{(n-14)/3}\,3^{-14/3}$. From the end: $2^{14/3}\,3^{-(n-14)/3}$.
+> Ratio $=2^{(n-28)/3}\,3^{(n-28)/3}=6^{(n-28)/3}$.
+> $\dfrac{n-28}3=-1$, so $n=25$.
+> ${}^{25}C_3=2300$.
+! The $15$th term uses ${}^nC_{14}$, so the powers are $14$ and $n-14$.
+@ m2504041-15|Differential equations
+A function satisfies $f(x)=1-2x+\displaystyle\int_0^xe^{x-t}f(t)\,dt$. The area enclosed by $y=f(x)$ and the two coordinate axes is:
+- $\dfrac12$
+- $\dfrac32$
+- $2$
+- $1$
+= 1
+~ Differentiate once and use the given equation again to remove the integral.
+> Let $J$ be the integral. Then $J'=J+f$ and $J=f-1+2x$.
+> $f'=-2+J+f=2f+2x-3$, with $f(0)=1$.
+> The solution is $f(x)=1-x$.
+> It meets the axes at $(1,0)$ and $(0,1)$, so the area is $\dfrac12$.
+! $e^{x-t}$ depends on $x$ too, so differentiating gives an extra $J$.
+@ m2504041-16|Inverse trigonometric functions
+For $-\dfrac12<x<\dfrac1{\sqrt2}$, $\sin^{-1}\left(\dfrac{\sqrt3}2x+\dfrac12\sqrt{1-x^2}\right)$ equals:
+- $\dfrac{2\pi}3-\cos^{-1}x$
+- $\pi-\cos^{-1}x$
+- $\dfrac\pi3-\cos^{-1}x$
+- $\dfrac\pi2-\cos^{-1}x$
+= 1
+~ Put $x=\sin t$. The bracket is then $\sin\left(t+\dfrac\pi6\right)$.
+> $-\dfrac\pi6<t<\dfrac\pi4$, so $0<t+\dfrac\pi6<\dfrac{5\pi}{12}$, inside the principal range.
+> The value is $\sin^{-1}x+\dfrac\pi6=\dfrac\pi2-\cos^{-1}x+\dfrac\pi6$.
+> $=\dfrac{2\pi}3-\cos^{-1}x$.
+! Check the range before cancelling $\sin^{-1}$ with $\sin$.
+@ m2504041-17|Three-dimensional geometry
+$N$ is the foot of the perpendicular from $(1,2,3)$ to the line $\dfrac{x-6}3=\dfrac{y-7}3=\dfrac{z-7}{-2}$. Two points $A$ and $B$ on the line are each $2\sqrt{22}$ from $N$. With $O$ the origin, find $\vec{OA}\cdot\vec{OB}$.
+= 18
+~ The direction vector $(3,3,-2)$ has length $\sqrt{22}$, so $A$ and $B$ are two direction vectors either side of $N$.
+> Point on the line: $(6+3t,7+3t,7-2t)$. Perpendicular: $3(5+3t)+3(5+3t)-2(4-2t)=0$, so $t=-1$.
+> $N=(3,4,9)$.
+> $A=(9,10,5)$ and $B=(-3,-2,13)$.
+> Dot product $=-27-20+65=18$.
+! The distance is measured from the foot $N$, not from $(1,2,3)$.
+@ m2504041-18|Three-dimensional geometry
+The shortest distance between $\dfrac{x-3}3=\dfrac{y-\alpha}1=\dfrac{z+2}{-2}$ and $\dfrac{x+1}2=\dfrac{y+2}1=\dfrac{z-\beta}{-1}$ is $30\sqrt3$. Find $|\alpha+\beta|$.
+= 90
+~ Shortest distance $=\dfrac{|(\vec a_1-\vec a_2)\cdot(\vec d_1\times\vec d_2)|}{|\vec d_1\times\vec d_2|}$.
+> $(3,1,-2)\times(2,1,-1)=(1,-1,1)$, of length $\sqrt3$.
+> $\vec a_1-\vec a_2=(4,\ \alpha+2,\ -2-\beta)$.
+> Dot product: $4-\alpha-2-2-\beta=-(\alpha+\beta)$.
+> $\dfrac{|\alpha+\beta|}{\sqrt3}=30\sqrt3$, so $|\alpha+\beta|=90$.
+! The constants cancel exactly. If yours do not, recheck the signs of the points.
+@ m2504041-19|Vectors
+Let $\vec v=2\hat i+\hat j-\lambda\hat k$ with $\lambda>0$, and $\vec u=3\hat i-\hat j$. Write $\vec v=\vec v_1+\vec v_2$, where $\vec v_1$ is parallel and $\vec v_2$ perpendicular to $\vec u$. The angle between $\vec v$ and $\vec v_1$ is $\cos^{-1}\dfrac{\sqrt5}{2\sqrt7}$. Find $|\vec v_1|^2+|\vec v_2|^2$.
+= 14
+~ The two parts are perpendicular, so the sum asked for is $|\vec v|^2$.
+> $\vec v\cdot\vec u=5>0$, so $\vec v_1$ points along $\vec u$.
+> $\cos=\dfrac5{\sqrt{10}\,|\vec v|}=\dfrac{\sqrt5}{2\sqrt7}$. Squaring: $\dfrac{25}{10|\vec v|^2}=\dfrac5{28}$.
+> $|\vec v|^2=14$.
+! There is no need to find $\vec v_1$ and $\vec v_2$ separately.
+@ p2504041-1|Units and dimensions
+The ratio of electric flux to magnetic flux has dimensions $[M^aL^bT^c]$. Then:
+- $a=1,\ b=1,\ c=-1$
+- $a=0,\ b=1,\ c=-1$
+- $a=1,\ b=2,\ c=-1$
+- $a=1,\ b=2,\ c=2$
+= 2
+~ Both fluxes are field times area, so the area cancels.
+> Ratio $=\dfrac{EA}{BA}=\dfrac EB$.
+> $\dfrac EB$ is a speed (think of $E=vB$): $[LT^{-1}]$.
+> $a=0$, $b=1$, $c=-1$.
+! You do not need the dimensions of charge.
+@ p2504041-2|Kinetic theory
+In a gas the mean free path is $20\ \mu$m and the average molecular speed is $600$ m/s. The collision frequency of a molecule is nearest to:
+- $2\times10^{-7}$ s⁻¹
+- $3\times10^7$ s⁻¹
+- $4\times10^7$ s⁻¹
+- $1.2\times10^7$ s⁻¹
+= 2
+~ A molecule covers one mean free path between two collisions.
+> Frequency $=\dfrac v\lambda=\dfrac{600}{20\times10^{-6}}$.
+> $=3\times10^7$ per second.
+! Multiplying speed by path, or inverting the ratio, gives the wrong size.
+@ p2504041-3|Alternating current
+A current is $i=100\sqrt2\sin(100\pi t)$ A. Its r.m.s. value and frequency are:
+- $100$ A, $100$ Hz
+- $200$ A, $50$ Hz
+- $100$ A, $50$ Hz
+- $50\sqrt2$ A, $200$ Hz
+= 3
+~ Compare with $i=i_0\sin(2\pi ft)$.
+> $i_{rms}=\dfrac{100\sqrt2}{\sqrt2}=100$ A.
+> $2\pi f=100\pi$, so $f=50$ Hz.
+! $100\pi$ is the angular frequency, not the frequency.
+@ p2504041-4|Ray optics
+A spherical mirror forms an image of a real object with magnification $-\dfrac13$. The object and image are $30$ cm apart. The focal length in cm is:
+- $-22.5$
+- $-11.25$
+- $-45$
+- $-50$
+= 2
+~ Negative magnification means a real image on the object's side, so the mirror is concave.
+> $|v|=\dfrac{|u|}3$ and $|u|-|v|=30$, so $|u|=45$ cm and $|v|=15$ cm.
+> $\dfrac1f=-\dfrac1{15}-\dfrac1{45}=-\dfrac4{45}$.
+> $f=-11.25$ cm.
+! Here the distances are subtracted, because both lie on the same side.
+@ p2504041-5|Gravitation
+A body of mass $m$ rests on the Earth, of radius $R$.
+Statement I: the least kinetic energy needed to send it from the surface to infinity is $mgR$.
+Statement II: its potential energy at the surface is always taken as zero when infinity is the reference.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ With zero at infinity, the potential energy at the surface is $-\dfrac{GMm}R$.
+> Kinetic energy needed $=\dfrac{GMm}R$, and $GM=gR^2$, so it is $mgR$. I is true.
+> At the surface the potential energy is $-mgR$, not zero. II is false.
+! Zero at the surface is a handy choice near the ground. It is not the same reference as infinity.
+@ p2504041-6|Wave optics
+In Young's experiment the slit separation is raised from $0.2$ mm to $0.4$ mm and nothing else changes. The percentage change in fringe width is:
+- $25\%$
+- $50\%$
+- $100\%$
+- $75\%$
+= 2
+~ Fringe width $\beta=\dfrac{\lambda D}d$ varies inversely with slit separation.
+> Doubling $d$ halves $\beta$.
+> Change $=50\%$, a decrease.
+! Doubling $d$ does not double the width. It narrows the fringes.
+@ p2504041-7|Waves and sound
+Helium ($\gamma=\frac53$, $M=4$), methane ($\gamma=\frac43$, $M=16$) and carbon dioxide ($\gamma=\frac75$, $M=44$) are at the same temperature. The speeds of sound in them, in this order, are in the ratio:
+- $\dfrac1{\sqrt3}:\dfrac1{\sqrt5}:\dfrac12$
+- $\sqrt5:1:\sqrt{\dfrac{21}{55}}$
+- $\sqrt3:\sqrt5:\dfrac1{\sqrt{11}}$
+- $\sqrt5:\sqrt7:\dfrac1{\sqrt{11}}$
+= 2
+~ $v=\sqrt{\dfrac{\gamma RT}M}$, so at one temperature compare $\dfrac\gamma M$.
+> Helium: $\dfrac5{12}$. Methane: $\dfrac1{12}$. Carbon dioxide: $\dfrac7{220}$.
+> Divide by $\dfrac1{12}$: $5:1:\dfrac{84}{220}=5:1:\dfrac{21}{55}$.
+> Take square roots: $\sqrt5:1:\sqrt{\dfrac{21}{55}}$.
+! $\gamma$ differs for the three gases. Mass alone is not enough.
+@ p2504041-8|Dual nature of matter
+Assertion: in the photoelectric effect, brighter light of the same single frequency raises the stopping potential.
+Reason: brighter light gives a larger photocurrent.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is false, the reason is true
+- The assertion is true, the reason is false
+= 3
+~ Stopping potential depends on frequency. Current depends on the number of photons.
+> $eV_0=h\nu-\phi$ has no intensity in it, so the assertion is false.
+> More photons per second free more electrons per second, so the reason is true.
+! Brighter light means more photons, not more energetic ones.
+@ p2504041-9|Waves and sound
+An organ pipe closed at one end stands upright and water fills one fifth of it. Its fundamental frequency changes by:
+- $50\%$
+- $100\%$
+- $25\%$
+- $400\%$
+= 3
+~ The water surface acts as the closed end, so the air column is shorter.
+> New length $=\dfrac45L$.
+> $f=\dfrac v{4L}$ becomes $\dfrac54f$.
+> Increase $=25\%$.
+! A $20\%$ cut in length gives a $25\%$ rise, because $f\propto\frac1L$.
+@ p2504041-10|Current electricity
+The current in a wire is $I=0.02t+0.01$ A, with $t$ in seconds. The charge that passes from $t=1$ s to $t=2$ s is:
+- $0.04$ C
+- $0.05$ C
+- $0.02$ C
+- $0.03$ C
+= 1
+~ Charge is the integral of current over time.
+> $q=\displaystyle\int_1^2(0.02t+0.01)\,dt=\left[0.01t^2+0.01t\right]_1^2$.
+> $=0.06-0.02=0.04$ C.
+! $0.03$ C is what you get by using the current at $t=1$ s for the whole second.
+@ p2504041-11|Rotational motion
+A particle at $\vec r$ has momentum $\vec p$, angular momentum $\vec L$, and a net force $\vec F$ on it. Which expression does not give the torque about the origin?
+- $\vec r\times\vec L$
+- $\dfrac d{dt}(\vec r\times\vec p)$
+- $\vec r\times\dfrac{d\vec p}{dt}$
+- $\vec r\times\vec F$
+= 1
+~ Torque is $\vec r\times\vec F$, and it equals $\dfrac{d\vec L}{dt}$.
+> $\vec F=\dfrac{d\vec p}{dt}$, so $\vec r\times\dfrac{d\vec p}{dt}$ is the torque.
+> $\vec L=\vec r\times\vec p$, so its time derivative is the torque too.
+> $\vec r\times\vec L$ does not have the dimensions of torque.
+! In $\frac d{dt}(\vec r\times\vec p)$ the term $\vec v\times\vec p$ is zero, as the two are parallel.
+@ p2504041-12|Dual nature of matter
+A small, perfectly reflecting mirror of mass $m$ hangs from a light string. A steady laser beam of power $P$ strikes it horizontally and is reflected straight back. Taking the push as horizontal, the string settles at an angle to the vertical of ($c$ is the speed of light):
+- $\tan^{-1}\dfrac{4P}{mgc}$
+- $\tan^{-1}\dfrac P{2mgc}$
+- $\tan^{-1}\dfrac P{mgc}$
+- $\tan^{-1}\dfrac{2P}{mgc}$
+= 4
+~ Light carries momentum $\dfrac Ec$. Reflection reverses it, so the push is doubled.
+> Force $F=\dfrac{2P}c$.
+> Balance: $T\sin\theta=\dfrac{2P}c$ and $T\cos\theta=mg$.
+> $\tan\theta=\dfrac{2P}{mgc}$.
+! $\frac Pc$ is the push on a surface that absorbs the light.
+@ p2504041-13|Oscillations
+Two simple pendulums have lengths $\ell_1$, $\ell_2$ and small angular amplitudes $\theta_1$, $\theta_2$. Their greatest angular accelerations are equal. Then:
+- $\theta_1\ell_2^2=\theta_2\ell_1^2$
+- $\theta_1\ell_1^2=\theta_2\ell_2^2$
+- $\theta_1\ell_2=\theta_2\ell_1$
+- $\theta_1\ell_1=\theta_2\ell_2$
+= 3
+~ In SHM the greatest angular acceleration is $\omega^2\theta_0$, with $\omega^2=\dfrac g\ell$.
+> $\dfrac g{\ell_1}\theta_1=\dfrac g{\ell_2}\theta_2$.
+> So $\theta_1\ell_2=\theta_2\ell_1$.
+! Equal linear accelerations would give $\theta_1=\theta_2$. Read the quantity carefully.
+@ p2504041-14|Semiconductors
+Which set of gates builds $Y=A\bar BC+\bar A\bar C$ directly, as written?
+- One 3-input AND, three NOT, one 2-input AND, one 2-input OR
+- One 3-input AND, three NOT, one 2-input OR
+- One 3-input OR, three NOT, one 2-input AND
+- One 3-input AND, one NOT, one 2-input NOR, one 2-input OR
+= 1
+~ Count one AND gate for each product, one OR for the sum, and one NOT for each inverted input.
+> $A\bar BC$ needs a 3-input AND.
+> $\bar A\bar C$ needs a 2-input AND.
+> The sum needs a 2-input OR.
+> $\bar A$, $\bar B$ and $\bar C$ need three NOT gates.
+! The second product needs its own AND gate.
+@ p2504041-15|Rotational motion
+A ring and a solid sphere start from rest at the same height and roll down an incline without slipping. The ratio of their speeds at the bottom, ring to sphere, is $\sqrt{\dfrac7x}$. Find $x$.
+= 10
+~ For rolling from height $h$: $v^2=\dfrac{2gh}{1+I/mR^2}$.
+> Ring: $I=mR^2$, so $v^2=gh$.
+> Solid sphere: $I=\dfrac25mR^2$, so $v^2=\dfrac{10}7gh$.
+> Ratio of squares $=\dfrac7{10}$, so $x=10$.
+! Mass and radius cancel. Only the shape matters.
+@ c2504041-1|Atomic structure
+The radius of the fifth Bohr orbit of $\mathrm{He^+}$ divided by that of $\mathrm{Li^{2+}}$ is:
+- $\dfrac23$
+- $\dfrac32$
+- $\dfrac94$
+- $\dfrac49$
+= 2
+~ $r_n\propto\dfrac{n^2}Z$. Here $n$ is the same for both.
+> Ratio $=\dfrac{Z_{\mathrm{Li}}}{Z_{\mathrm{He}}}=\dfrac32$.
+! A larger nuclear charge pulls the orbit in, so $\mathrm{He^+}$ has the bigger one.
+@ c2504041-2|d- and f-block elements
+In which pair do both ions have the same number of unpaired electrons?
+- $\mathrm{V^{2+},\ Ni^{2+}}$
+- $\mathrm{Cr^{2+},\ Mn^{2+}}$
+- $\mathrm{Fe^{2+},\ Sc^{2+}}$
+- $\mathrm{Mn^{3+},\ Fe^{2+}}$
+= 4
+~ Remove the $4s$ electrons first, then fill the $3d$ orbitals singly.
+> $\mathrm{V^{2+}}$ $d^3$: $3$. $\mathrm{Ni^{2+}}$ $d^8$: $2$.
+> $\mathrm{Cr^{2+}}$ $d^4$: $4$. $\mathrm{Mn^{2+}}$ $d^5$: $5$.
+> $\mathrm{Sc^{2+}}$ $d^1$: $1$.
+> $\mathrm{Mn^{3+}}$ $d^4$ and $\mathrm{Fe^{2+}}$ $d^6$ both have $4$.
+! $d^4$ and $d^6$ match because $d^6$ has one pair and four single electrons.
+@ c2504041-3|Periodic properties
+Which order of atomic radius is wrong?
+- $\mathrm{B<Al}$
+- $\mathrm{In<Tl}$
+- $\mathrm{Al<Ga}$
+- $\mathrm{Ga<In}$
+= 3
+~ Radius usually grows down a group, but gallium is slightly smaller than aluminium.
+> The ten $3d$ electrons before gallium shield the nucleus poorly.
+> The outer electrons are pulled in: $\mathrm{Al}$ about $143$ pm, $\mathrm{Ga}$ about $135$ pm.
+> The other three orders follow the normal trend.
+! Group 13 does not follow a simple downward trend.
+@ c2504041-4|Chemical thermodynamics
+One mole of an ideal gas expands reversibly at constant temperature from $10$ dm³ to $20$ dm³. Which is correct?
+- $\Delta U=0,\ q=0,\ w=0$
+- $\Delta U=0,\ q\ne0,\ w\ne0$
+- $\Delta U\ne0,\ q=0,\ w\ne0$
+- $\Delta U\ne0,\ q\ne0,\ w=0$
+= 2
+~ The internal energy of an ideal gas depends only on temperature.
+> $T$ is constant, so $\Delta U=0$.
+> The gas expands against a pressure, so $w=-nRT\ln2\ne0$.
+> $q=-w$, so $q\ne0$.
+! Isothermal does not mean no heat flow. That is adiabatic.
+@ c2504041-5|Chemical kinetics
+A reaction has rate $=k[\mathrm A]^n[\mathrm B]^m$. The concentration of A is doubled and that of B is halved. The rate is multiplied by:
+- $2^{n-m}$
+- $2^{m-n}$
+- $2^{n+m}$
+- $1$
+= 1
+~ Put the new concentrations into the rate law and divide.
+> New rate $=k(2[\mathrm A])^n\left(\dfrac{[\mathrm B]}2\right)^m$.
+> Factor $=2^n\cdot2^{-m}=2^{n-m}$.
+! Check which power belongs to A. Here it is $n$.
+@ c2504041-6|Solutions
+Which material is used to make the semipermeable membrane for reverse osmosis in water purification?
+- Cellulose acetate
+- Porous silicate
+- Silicone
+- Glass
+= 1
+~ The membrane must let water through but hold back dissolved ions, and it must stand high pressure.
+> A film of cellulose acetate on a suitable support does this.
+> The pressure applied on the salt water side must be above its osmotic pressure.
+! The water moves out of the salt solution, opposite to normal osmosis.
+@ c2504041-7|Atomic structure
+Which statement about a $1s$ orbital is correct?
+- It is spherically symmetrical
+- It is non-symmetrical
+- It points in a fixed direction
+- It has two radial nodes
+= 1
+~ For $s$ orbitals $l=0$, so the electron density depends only on distance from the nucleus.
+> No dependence on angle means a spherical shape with no direction.
+> Radial nodes $=n-l-1=1-0-1=0$.
+! Two radial nodes belong to the $3s$ orbital.
+@ c2504041-8|Coordination compounds
+The total numbers of stereoisomers of $[\mathrm{CrCl_3(py)_3}]$ and $[\mathrm{CrCl_2(C_2O_4)_2}]^{3-}$ are, in this order:
+- $2,\ 3$
+- $3,\ 2$
+- $3,\ 3$
+- $2,\ 2$
+= 1
+~ Count geometrical isomers, then check each for a mirror image that differs.
+> $[\mathrm{MA_3B_3}]$: facial and meridional, neither optically active. Total $2$.
+> $[\mathrm{M(AA)_2B_2}]$: trans is inactive, cis has two mirror-image forms. Total $3$.
+! Oxalate binds at two places, so the second complex is octahedral too.
+@ c2504041-9|Coordination compounds
+Which complex has zero crystal field stabilisation energy and a magnetic moment of $5.92$ BM?
+- $[\mathrm{Fe(CN)_6}]^{4-}$
+- $[\mathrm{FeF_6}]^{4-}$
+- $[\mathrm{Co(NH_3)_6}]^{3+}$
+- $[\mathrm{Mn(SCN)_6}]^{4-}$
+= 4
+~ $5.92$ BM means five unpaired electrons. Zero stabilisation fits high-spin $d^5$.
+> $\mathrm{Mn^{2+}}$ is $d^5$ and $\mathrm{SCN^-}$ is a weak ligand: $t_{2g}^3e_g^2$.
+> Energy $=3(-0.4)+2(0.6)=0$ in units of $\Delta_o$.
+> $\mu=\sqrt{5\times7}=5.92$ BM.
+! $[\mathrm{FeF_6}]^{4-}$ holds $\mathrm{Fe^{2+}}$, which is $d^6$, not $d^5$.
+@ c2504041-10|d- and f-block elements
+When $\mathrm{KMnO_4}$ acts as an oxidising agent in acidic solution, the oxidation number of manganese falls by $x$. Neutral $\mathrm{FeCl_3}$ and oxalate ions form a complex whose metal ion has $y$ electrons in its $3d$ orbitals. Then $x+y$ is:
+- $5$
+- $10$
+- $6$
+- $8$
+= 2
+~ In acid, $\mathrm{MnO_4^-}$ goes to $\mathrm{Mn^{2+}}$. The iron stays as $\mathrm{Fe^{3+}}$ in the complex.
+> $x=7-2=5$.
+> $[\mathrm{Fe(C_2O_4)_3}]^{3-}$ has $\mathrm{Fe^{3+}}$, $3d^5$, so $y=5$.
+> $x+y=10$.
+! In neutral or faintly alkaline solution manganese falls only to $+4$.
+@ c2504041-11|Alcohols, phenols and ethers
+$\mathrm A$ ($\mathrm{C_3H_6O}$) $\xrightarrow{\mathrm{H_2/Pd}}\mathrm B\xrightarrow{\mathrm{HBr}}\mathrm C\xrightarrow{\mathrm{Mg,\ ether}}\mathrm D$. When D reacts with A and the product is hydrolysed, 2,3-dimethylbutan-2-ol forms. A, B and C are:
+- Propanone, propan-2-ol, 2-bromopropane
+- Propanal, propan-1-ol, 1-bromopropane
+- Prop-2-en-1-ol, propan-1-ol, 1-bromopropane
+- Propanal, propan-2-ol, 2-bromopropane
+= 1
+~ Split the tertiary alcohol into a ketone and a Grignard reagent.
+> The carbon bearing OH has two methyl groups, so it comes from propanone.
+> The other part is isopropyl, so D is isopropylmagnesium bromide and C is 2-bromopropane.
+> B is propan-2-ol, which comes from reducing propanone. So A is propanone, as needed.
+! A Grignard reagent with an aldehyde gives a secondary alcohol, not a tertiary one.
+@ c2504041-12|Chemical kinetics
+A reaction has activation energies of $100$ kJ/mol forward and $180$ kJ/mol backward. A catalyst is added at the same temperature. Which statement is correct?
+- The catalyst does not change $\Delta G$ of the reaction
+- The catalyst makes a non-spontaneous reaction spontaneous
+- The catalyst changes $\Delta H$ of the reaction
+- $\Delta H$ of the reaction is $280$ kJ/mol
+= 1
+~ A catalyst changes the path, not the starting and final states.
+> $\Delta G$ and $\Delta H$ depend only on those states, so they stay the same.
+> $\Delta H=100-180=-80$ kJ/mol.
+! $\Delta H$ is the difference of the two activation energies, not the sum.
+@ c2504041-13|Chemical bonding
+How many of $\mathrm{O_2,\ N_2,\ F_2,\ B_2,\ Cl_2}$ are paramagnetic?
+= 2
+~ Look for unpaired electrons in the molecular orbitals.
+> $\mathrm{O_2}$ has two, in the $\pi^*2p$ orbitals.
+> $\mathrm{B_2}$ has two, in the $\pi2p$ orbitals, which lie below $\sigma2p$ there.
+> $\mathrm{N_2}$, $\mathrm{F_2}$ and $\mathrm{Cl_2}$ have none.
+! With the wrong order of orbitals, $\mathrm{B_2}$ looks diamagnetic.
+@ c2504041-14|Equilibrium
+A $0.01$ M solution of a weak acid HX ($K_a=4\times10^{-10}$) is diluted until its pH is $6$. The new concentration is $x\times10^{-4}$ M. Find $x$ to the nearest integer.
+= 25
+~ For a very weak acid, $[\mathrm{H^+}]^2\approx K_aC$.
+> $[\mathrm{H^+}]=10^{-6}$ M.
+> $C=\dfrac{10^{-12}}{4\times10^{-10}}=2.5\times10^{-3}=25\times10^{-4}$ M.
+> Counting the $\mathrm{H^+}$ from water as well gives $24.75$, which also rounds to $25$.
+! The starting concentration $0.01$ M is not needed.
