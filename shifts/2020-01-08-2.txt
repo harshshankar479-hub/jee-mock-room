@@ -1,0 +1,491 @@
+# JEE Main 2020 · 8 Jan, Shift 2
+@ p2001082-1|Wave optics
+In a double-slit experiment with equal slits, the path difference at a point on the screen is $\dfrac\lambda8$. The ratio of the intensity there to that at the centre of a bright fringe is closest to:
+- $0.853$
+- $0.924$
+- $0.568$
+- $0.707$
+= 1
+~ Turn the path difference into a phase difference, then use $I=I_0\cos^2\dfrac\phi2$.
+> $\phi=\dfrac{2\pi}\lambda\cdot\dfrac\lambda8 = \dfrac\pi4$.
+> $\dfrac I{I_0} = \cos^2\dfrac\pi8 = \dfrac{1+\cos45^\circ}2 = 0.853$.
+! $\cos\dfrac\pi8=0.924$ is the amplitude ratio. Square it for intensity.
+@ p2001082-2|Electromagnetic waves
+A plane wave of frequency $25$ GHz travels in vacuum along $+z$. At one point and instant its magnetic field is $\vec B=5\times10^{-8}\hat j$ T. With $c=3\times10^8$ m/s, the electric field there is:
+- $15\hat i$ V/m
+- $-15\hat i$ V/m
+- $1.66\times10^{-16}\hat i$ V/m
+- $15\hat k$ V/m
+= 1
+~ $E=cB$, and $\vec E\times\vec B$ points along the direction of travel.
+> $E=3\times10^8\times5\times10^{-8} = 15$ V/m.
+> We need $\hat e\times\hat j=\hat k$. Since $\hat i\times\hat j=\hat k$, $\hat e=\hat i$.
+> $\vec E=15\hat i$ V/m.
+! The frequency is not needed. The sign comes from $\vec E\times\vec B$, in that order.
+@ p2001082-3|Moving charges and magnetism
+A galvanometer has a coil of resistance $100\ \Omega$ and shows full deflection at $1$ mA. What series resistance in k$\Omega$ makes it a voltmeter of range $10$ V?
+= 9.9
+~ At full deflection, the total resistance must take $10$ V at $1$ mA.
+> Total $=\dfrac{10}{10^{-3}} = 10000\ \Omega$.
+> Series resistance $=10000-100 = 9900\ \Omega = 9.9$ k$\Omega$.
+! Take away the coil's own resistance.
+@ p2001082-4|Electrostatics
+A charged particle is released from rest in a uniform electric field, with no other force acting. Its speed $v$ depends on the distance $x$ covered as:
+- $v\propto x$
+- $v\propto\sqrt x$
+- $v\propto x^2$
+- $v$ does not depend on $x$
+= 2
+~ The force is constant, so the acceleration is constant.
+> $a=\dfrac{qE}m$.
+> $v^2=2ax = \dfrac{2qE}mx$, so $v\propto\sqrt x$.
+! $v$ is proportional to time, not to distance.
+@ p2001082-5|Errors and measurement
+A simple pendulum is $25.0$ cm long. A stopwatch of resolution $1$ s gives $50$ s for $40$ oscillations. The percentage accuracy in $g$ is:
+- $2.4\%$
+- $3.4\%$
+- $4.4\%$
+- $5.4\%$
+= 3
+~ $g=\dfrac{4\pi^2l}{T^2}$, so add the relative error in $l$ to twice that in $T$.
+> $\dfrac{\Delta l}l = \dfrac{0.1}{25.0} = 0.4\%$.
+> $\dfrac{\Delta T}T = \dfrac1{50} = 2\%$.
+> $\dfrac{\Delta g}g = 0.4+2\times2 = 4.4\%$.
+! The error of the whole $50$ s is $1$ s. Do not apply $1$ s to a single oscillation.
+@ p2001082-6|Mechanical properties of fluids
+A vertical square wall of side $10$ m holds back two liquids that do not mix. The upper layer has density $\rho$ and the lower layer $2\rho$, and each is $5$ m deep. Ignoring air pressure, the ratio of the force on the upper half of the wall to that on the lower half is:
+- $\dfrac12$
+- $\dfrac13$
+- $\dfrac14$
+- $\dfrac23$
+= 3
+~ The force on each half is its average pressure times its area, and the areas are equal.
+> Upper half: pressure goes from $0$ to $5\rho g$, average $2.5\rho g$.
+> Lower half: from $5\rho g$ to $5\rho g+10\rho g=15\rho g$, average $10\rho g$.
+> Ratio $=\dfrac{2.5}{10} = \dfrac14$.
+! The lower half also carries the pressure of the upper liquid.
+@ p2001082-7|Waves and sound
+A transverse wave travels at speed $v$ on a steel wire under a tension of $2.06\times10^4$ N. To bring the speed down to $\dfrac v2$, the tension must be close to:
+- $5.15\times10^3$ N
+- $1.03\times10^4$ N
+- $8.24\times10^4$ N
+- $2.50\times10^4$ N
+= 1
+~ $v=\sqrt{T/\mu}$, so the tension varies as $v^2$.
+> Half the speed needs a quarter of the tension.
+> $T=\dfrac{2.06\times10^4}4 = 5.15\times10^3$ N.
+! Halving the tension lowers the speed only by a factor of $\sqrt2$.
+@ p2001082-8|Electromagnetic induction
+A battery of emf $\varepsilon$ is joined in series with an inductor $L$ and a resistance $R$ at $t=0$. The charge that leaves the battery in one time constant is:
+- $\dfrac{\varepsilon L}{eR^2}$
+- $\dfrac{\varepsilon L}{R^2}$
+- $\dfrac{\varepsilon L}{R^2}\left(1-\dfrac1e\right)$
+- $\dfrac{\varepsilon R}{eL^2}$
+= 1
+~ Integrate the growing current from $0$ to $\tau=L/R$.
+> $i=\dfrac\varepsilon R\left(1-e^{-t/\tau}\right)$.
+> $q=\dfrac\varepsilon R\left[\tau-\tau\left(1-e^{-1}\right)\right] = \dfrac{\varepsilon\tau}{eR}$.
+> With $\tau=\dfrac LR$, $q=\dfrac{\varepsilon L}{eR^2}$.
+! $1-\dfrac1e$ gives the current at $t=\tau$, not the charge.
+@ p2001082-9|Conservation of momentum
+A particle is dropped from a height $h$. At the same moment an identical particle is thrown straight up from the ground below it at speed $\sqrt{2gh}$. They meet head-on and stick together. The time the combined mass then takes to reach the ground, in units of $\sqrt{h/g}$, is:
+- $\sqrt{\dfrac34}$
+- $\sqrt{\dfrac32}$
+- $\dfrac12$
+- $\sqrt{\dfrac12}$
+= 2
+~ Their relative speed is constant before they meet. Then use conservation of momentum.
+> They meet after $t=\dfrac h{\sqrt{2gh}} = \sqrt{\dfrac h{2g}}$, when the first has fallen $\dfrac h4$.
+> At that moment both speeds are $\sqrt{\dfrac{gh}2}$, in opposite directions, so the joined mass is at rest.
+> It falls from $\dfrac{3h}4$: time $=\sqrt{\dfrac{2(3h/4)}g} = \sqrt{\dfrac32}\sqrt{\dfrac hg}$.
+! The time asked for starts at the collision, not at the release.
+@ p2001082-10|Kinetic theory
+A mixture holds $n$ mol of helium and $2n$ mol of oxygen. Oxygen molecules are rigid. The ratio $C_p/C_v$ of the mixture is:
+- $\dfrac{19}{13}$
+- $\dfrac{67}{45}$
+- $\dfrac{40}{27}$
+- $\dfrac{23}{15}$
+= 1
+~ Add the heat capacities, not the $\gamma$ values.
+> $C_v$ total $=n\cdot\tfrac32R+2n\cdot\tfrac52R = \tfrac{13}2nR$.
+> $C_p$ total $=\tfrac{13}2nR+3nR = \tfrac{19}2nR$.
+> Ratio $=\dfrac{19}{13}$.
+! A weighted average of $\tfrac53$ and $\tfrac75$ is not the $\gamma$ of the mixture.
+@ p2001082-11|Dual nature of matter
+An electron (mass $m$, charge $-e$) has initial velocity $v_0\hat i+v_0\hat j$ in a uniform field $\vec E=-E_0\hat k$. Its initial de Broglie wavelength is $\lambda_0$. At time $t$ its wavelength is:
+- $\dfrac{\lambda_0}{\sqrt{1+\dfrac{e^2E_0^2t^2}{2m^2v_0^2}}}$
+- $\dfrac{\lambda_0}{\sqrt{1+\dfrac{e^2E_0^2t^2}{m^2v_0^2}}}$
+- $\dfrac{\lambda_0}{\sqrt{2+\dfrac{e^2E_0^2t^2}{m^2v_0^2}}}$
+- $\lambda_0\sqrt{1+\dfrac{e^2E_0^2t^2}{2m^2v_0^2}}$
+= 1
+~ The field changes only the $z$ momentum. The wavelength depends on the total momentum.
+> Initial momentum $p_0=\sqrt2mv_0$.
+> At time $t$, $p_z=eE_0t$, so $p=\sqrt{2m^2v_0^2+e^2E_0^2t^2}$.
+> $\lambda=\lambda_0\dfrac{p_0}p = \dfrac{\lambda_0}{\sqrt{1+\dfrac{e^2E_0^2t^2}{2m^2v_0^2}}}$.
+! The initial speed is $\sqrt2v_0$, not $v_0$.
+@ p2001082-12|Rotational motion
+A uniform solid sphere of mass $500$ g rolls without slipping on a level surface. Its centre moves at $5.00$ cm/s. Its kinetic energy is:
+- $8.75\times10^{-4}$ J
+- $6.25\times10^{-4}$ J
+- $8.75\times10^{-3}$ J
+- $1.13\times10^{-3}$ J
+= 1
+~ Add the kinetic energy of the centre and the energy of spin.
+> For a rolling sphere, $K=\tfrac12mv^2\left(1+\tfrac25\right) = \tfrac7{10}mv^2$.
+> $K=0.7\times0.5\times(0.05)^2 = 8.75\times10^{-4}$ J.
+! $6.25\times10^{-4}$ J leaves out the spin.
+@ p2001082-13|Electrostatics
+Two charged metal spheres have radii $R_1$ and $R_2$. The fields at their surfaces satisfy $\dfrac{E_1}{E_2}=\dfrac{R_1}{R_2}$. The ratio $\dfrac{V_1}{V_2}$ of their surface potentials is:
+- $1$
+- $\dfrac{R_1}{R_2}$
+- $\left(\dfrac{R_1}{R_2}\right)^2$
+- $\left(\dfrac{R_1}{R_2}\right)^3$
+= 3
+~ At the surface of a charged sphere, $V=ER$.
+> $E=\dfrac{kQ}{R^2}$ and $V=\dfrac{kQ}R$, so $V=ER$.
+> $\dfrac{V_1}{V_2} = \dfrac{E_1}{E_2}\cdot\dfrac{R_1}{R_2} = \left(\dfrac{R_1}{R_2}\right)^2$.
+! The spheres are not joined, so their potentials need not be equal.
+@ p2001082-14|Circular motion
+A particle has position $\vec r=\cos\omega t\,\hat i+\sin\omega t\,\hat j$ with constant $\omega$. Which is true for its velocity $\vec v$ and acceleration $\vec a$?
+- $\vec v$ is perpendicular to $\vec r$, and $\vec a$ points towards the origin
+- $\vec v$ is perpendicular to $\vec r$, and $\vec a$ points away from the origin
+- $\vec v$ is parallel to $\vec r$, and $\vec a$ points towards the origin
+- $\vec v$ and $\vec a$ are both perpendicular to $\vec r$
+= 1
+~ This is uniform motion on a unit circle. Differentiate to confirm.
+> $\vec v=\omega(-\sin\omega t\,\hat i+\cos\omega t\,\hat j)$, and $\vec v\cdot\vec r=0$.
+> $\vec a=-\omega^2\vec r$, which points towards the origin.
+! Only the tangential acceleration is zero here. The centripetal part is not.
+@ p2001082-15|Motion in a straight line
+A ball is dropped from a $100$ m tower on a planet with no air. It covers the last $19$ m in $\dfrac12$ s. Find $g$ on the planet in m/s².
+= 8
+~ Write the fall for the whole time $T$ and for $T-\tfrac12$, and compare.
+> $\tfrac12gT^2=100$ and $\tfrac12g\left(T-\tfrac12\right)^2=81$.
+> Dividing and taking roots: $\dfrac{T-\frac12}T = \dfrac9{10}$, so $T=5$ s.
+> $g=\dfrac{200}{25} = 8$ m/s².
+! Before the last half second it has fallen $81$ m, not $19$ m.
+@ p2001082-16|Atoms and nuclei
+The first line of the Balmer series of hydrogen has a wavelength of $6561$ Å. Find the wavelength of the second line in nm.
+= 486
+~ Use $\dfrac1\lambda = R\left(\dfrac14-\dfrac1{n^2}\right)$ with $n=3$ and $n=4$.
+> First line: $\dfrac1{\lambda_1} = \dfrac{5R}{36}$. Second line: $\dfrac1{\lambda_2} = \dfrac{3R}{16}$.
+> $\lambda_2 = \lambda_1\cdot\dfrac{5}{36}\cdot\dfrac{16}3 = 6561\times\dfrac{20}{27} = 4860$ Å.
+> This is $486$ nm.
+! $1$ nm $=10$ Å, so $4860$ Å is $486$ nm.
+@ p2001082-17|Gravitation
+An asteroid heads straight for the Earth's centre. At a distance of $10R$ from the centre ($R$ is the Earth's radius) its speed is $12$ km/s. The Earth's escape speed is $11.2$ km/s. Ignoring the air, find its speed at the surface in km/s, to the nearest integer.
+= 16
+~ Conserve energy and write $\dfrac{2GM}R$ as $v_e^2$.
+> $v^2 = v_0^2+2GM\left(\dfrac1R-\dfrac1{10R}\right) = v_0^2+0.9v_e^2$.
+> $v^2 = 144+0.9\times125.44 = 256.9$.
+> $v\approx16$ km/s.
+! Starting from $10R$ is not the same as starting from infinity. Keep the factor $0.9$.
+@ p2001082-18|Current electricity
+Two batteries, each of emf $10$ V, have internal resistances $20\ \Omega$ and $5\ \Omega$. They are joined in series, helping each other, across a $30\ \Omega$ resistor in parallel with a resistance $R$. The potential difference across the terminals of the $20\ \Omega$ battery is zero. Find $R$ in ohms.
+= 30
+~ Zero terminal voltage means the whole emf is lost in the battery's own resistance.
+> $10-20I=0$, so $I=0.5$ A.
+> Total resistance $=\dfrac{20}{0.5} = 40\ \Omega$, so the outside part is $40-25=15\ \Omega$.
+> $\dfrac{30R}{30+R}=15$ gives $R=30\ \Omega$.
+! Zero terminal voltage does not mean zero current.
+@ c2001082-1|Periodic properties
+The increasing order of atomic radius of C, O, F, Cl and Br is:
+- $\mathrm{F<O<C<Cl<Br}$
+- $\mathrm{C<O<F<Cl<Br}$
+- $\mathrm{F<O<C<Br<Cl}$
+- $\mathrm{Br<Cl<C<O<F}$
+= 1
+~ Radius falls across a period and rises down a group.
+> In period 2: $\mathrm{F<O<C}$.
+> Cl (period 3) and Br (period 4) are larger than all three.
+> So $\mathrm{F<O<C<Cl<Br}$.
+! More electrons do not make F larger than C. They go into the same shell while the nuclear pull grows.
+@ c2001082-2|Organic analysis
+For which of these compounds can Kjeldahl's method not be used to estimate nitrogen?
+- aniline, $\mathrm{C_6H_5NH_2}$
+- nitrobenzene, $\mathrm{C_6H_5NO_2}$
+- benzamide, $\mathrm{C_6H_5CONH_2}$
+- benzylamine, $\mathrm{C_6H_5CH_2NH_2}$
+= 2
+~ The method works only if hot concentrated $\mathrm{H_2SO_4}$ turns all the nitrogen into ammonium sulphate.
+> Amines and amides give ammonium sulphate.
+> Nitrogen in nitro and azo groups, and in rings such as pyridine, does not change this way.
+> So the method fails for nitrobenzene.
+! Having nitrogen is not enough. The type of nitrogen matters.
+@ c2001082-3|p-block elements
+A metal A burns in nitrogen to give B. B reacts with water to give a colourless gas that turns $\mathrm{CuSO_4}$ solution deep blue-violet. A and B are:
+- Mg and $\mathrm{Mg_3N_2}$
+- Na and $\mathrm{NaNO_3}$
+- Na and $\mathrm{Na_3N}$
+- Mg and $\mathrm{Mg(NO_3)_2}$
+= 1
+~ The gas is ammonia, so B must be a metal nitride.
+> $\mathrm{3Mg+N_2\to Mg_3N_2}$.
+> $\mathrm{Mg_3N_2+6H_2O\to3Mg(OH)_2+2NH_3}$.
+> Ammonia with $\mathrm{Cu^{2+}}$ gives deep blue $\mathrm{[Cu(NH_3)_4]^{2+}}$.
+! Sodium does not form a nitride by heating in nitrogen. Lithium is the alkali metal that does.
+@ c2001082-4|Equilibrium
+Statement I: The pH of pure water rises when it is heated. Statement II: The dissociation of water into $\mathrm{H^+}$ and $\mathrm{OH^-}$ is exothermic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Breaking water into ions takes in heat, so heating makes $K_w$ larger.
+> The dissociation is endothermic, so statement II is false.
+> A larger $K_w$ means a larger $[\mathrm{H^+}]$, so the pH falls below $7$. Statement I is false.
+! Hot water is still neutral. Its neutral pH is simply lower than $7$.
+@ c2001082-5|Haloalkanes and haloarenes
+The average bond energies of the carbon–halogen bonds fall in the order:
+- $\mathrm{C{-}F>C{-}Cl>C{-}Br>C{-}I}$
+- $\mathrm{C{-}Cl>C{-}F>C{-}Br>C{-}I}$
+- $\mathrm{C{-}I>C{-}Br>C{-}Cl>C{-}F}$
+- $\mathrm{C{-}F>C{-}Br>C{-}Cl>C{-}I}$
+= 1
+~ A longer bond to a larger halogen atom is weaker.
+> Halogen size rises from F to I, so overlap with carbon gets poorer.
+> Bond energy falls steadily from C–F to C–I.
+! The odd order of F and Cl holds for $\mathrm{F_2}$ and $\mathrm{Cl_2}$, not for bonds with carbon.
+@ c2001082-6|Atomic structure
+With $a_0$ the Bohr radius of hydrogen, the radius of the second Bohr orbit of $\mathrm{Li^{2+}}$ is:
+- $\dfrac23a_0$
+- $\dfrac43a_0$
+- $\dfrac49a_0$
+- $\dfrac{4}{1}a_0$
+= 2
+~ For a one-electron ion, $r_n=\dfrac{n^2}Za_0$.
+> Here $n=2$ and $Z=3$.
+> $r=\dfrac{2^2}3a_0 = \dfrac43a_0$.
+! Square $n$, but not $Z$.
+@ c2001082-7|Coordination compounds
+Consider (a) $\mathrm{[Pt(NH_3)_3Cl]^+}$, (b) $\mathrm{[Pt(NH_3)Cl_5]^-}$, (c) $\mathrm{[Pt(NH_3)_2Cl(NO_2)]}$, (d) $\mathrm{[Pt(NH_3)_4ClBr]^{2+}}$. Which can show geometrical isomerism?
+- (a) and (b)
+- (b) and (c)
+- (c) and (d)
+- (a) and (d)
+= 3
+~ Cis and trans forms need at least two places that can be next to or opposite each other.
+> (a) is $\mathrm{MA_3B}$ (square planar) and (b) is $\mathrm{MAB_5}$ (octahedral). Each has one form only.
+> (c) is square planar $\mathrm{MA_2BC}$: the two $\mathrm{NH_3}$ can be cis or trans.
+> (d) is octahedral $\mathrm{MA_4BC}$: Cl and Br can be cis or trans.
+! Having different ligands does not guarantee isomers. Check if a real second arrangement exists.
+@ c2001082-8|Biomolecules
+The two monosaccharide units in maltose are:
+- $\alpha$-D-glucose and $\alpha$-D-glucose
+- $\alpha$-D-glucose and $\beta$-D-fructose
+- $\alpha$-D-glucose and $\beta$-D-galactose
+- $\beta$-D-glucose and $\beta$-D-glucose
+= 1
+~ Maltose is made of two glucose units joined by an $\alpha$-1,4 link.
+> C1 of one $\alpha$-D-glucose is joined to C4 of another.
+> Hydrolysis by maltase gives only D-glucose.
+! Glucose with fructose is sucrose. Glucose with galactose is lactose.
+@ c2001082-9|Atomic structure
+The three isotopes of hydrogen have $x$, $y$ and $z$ neutrons. Find $x+y+z$.
+= 3
+~ The neutron number is the mass number minus one.
+> Protium has $0$, deuterium $1$ and tritium $2$.
+> The sum is $0+1+2=3$.
+! The sum of the mass numbers is $6$, which also counts the protons.
+@ c2001082-10|Coordination compounds
+Take (A) $\mathrm{Ni(CO)_4}$, (B) $\mathrm{[Ni(H_2O)_6]Cl_2}$, (C) $\mathrm{Na_2[Ni(CN)_4]}$ and (D) $\mathrm{PdCl_2(PPh_3)_2}$. Their calculated spin-only magnetic moments follow the order:
+- $\mathrm{A=C=D<B}$
+- $\mathrm{A=C<B=D}$
+- $\mathrm{C<D<B<A}$
+- $\mathrm{C=D<B<A}$
+= 1
+~ Find the number of unpaired electrons in each complex.
+> $\mathrm{Ni(CO)_4}$ is $3d^{10}$: none unpaired.
+> $\mathrm{[Ni(CN)_4]^{2-}}$ and the Pd(II) complex are square planar $d^8$: none unpaired.
+> $\mathrm{[Ni(H_2O)_6]^{2+}}$ is octahedral $d^8$ with two unpaired electrons, $\mu=\sqrt8\approx2.83$ BM.
+! $\mathrm{PdCl_2(PPh_3)_2}$ is square planar and diamagnetic. The nickel complex $\mathrm{NiCl_2(PPh_3)_2}$ is tetrahedral.
+@ c2001082-11|Electrochemistry
+For the cell $\mathrm{Sn|Sn^{2+}(1\,M)||Pb^{2+}(1\,M)|Pb}$, $E^\circ(\mathrm{Sn^{2+}/Sn})=-0.14$ V and $E^\circ(\mathrm{Pb^{2+}/Pb})=-0.13$ V. Take $\dfrac{2.303RT}F=0.06$ V. Find $\dfrac{[\mathrm{Sn^{2+}}]}{[\mathrm{Pb^{2+}}]}$ at equilibrium, to two decimal places.
+= 2.15
+~ At equilibrium the cell emf is zero, so the Nernst equation gives the ratio.
+> $E^\circ_{cell} = -0.13+0.14 = 0.01$ V.
+> $0=0.01-\dfrac{0.06}2\log\dfrac{[\mathrm{Sn^{2+}}]}{[\mathrm{Pb^{2+}}]}$.
+> $\log(\text{ratio}) = \dfrac13$, so the ratio is $10^{1/3}\approx2.15$.
+! Two electrons are transferred, so divide $0.06$ by $2$.
+@ c2001082-12|Chemical thermodynamics
+Four moles of an ideal gas are heated at constant volume from $300$ K to $500$ K. The internal energy rises by $5000$ J. Find the molar heat capacity at constant volume in J K⁻¹ mol⁻¹.
+= 6.25
+~ $\Delta U=nC_v\Delta T$.
+> $5000=4\times C_v\times200$.
+> $C_v=\dfrac{5000}{800} = 6.25$ J K⁻¹ mol⁻¹.
+! $25$ J/K is the heat capacity of all four moles.
+@ c2001082-13|Chemical bonding
+$\mathrm{ML_5}$ complexes of Ni and Fe have ideal square pyramidal and ideal trigonal bipyramidal shapes. Find the total number of $90^\circ$, $120^\circ$ and $180^\circ$ L–M–L angles in the two complexes together.
+= 20
+~ Five ligands give $10$ pairs of ligands in each shape. Sort the pairs by angle.
+> Square pyramid: $4$ apex–base and $4$ neighbouring base pairs at $90^\circ$, and $2$ opposite base pairs at $180^\circ$. Total $10$.
+> Trigonal bipyramid: $6$ at $90^\circ$, $3$ at $120^\circ$ and $1$ at $180^\circ$. Total $10$.
+> In all, $10+10=20$.
+! In an ideal square pyramid the metal lies in the base plane, so opposite base ligands are at $180^\circ$.
+@ m2001082-1|Vectors
+Let $\vec a=\hat i-2\hat j+\hat k$ and $\vec b=\hat i-\hat j+\hat k$. A vector $\vec c$ satisfies $\vec b\times\vec c=\vec b\times\vec a$ and $\vec c\cdot\vec a=0$. Then $\vec c\cdot\vec b$ is:
+- $-\dfrac32$
+- $\dfrac12$
+- $-\dfrac12$
+- $-1$
+= 3
+~ $\vec b\times(\vec c-\vec a)=\vec0$ means $\vec c=\vec a+\lambda\vec b$.
+> $\vec a\cdot\vec a=6$, $\vec a\cdot\vec b=4$, $\vec b\cdot\vec b=3$.
+> $\vec c\cdot\vec a = 6+4\lambda=0$, so $\lambda=-\dfrac32$.
+> $\vec c\cdot\vec b = 4+3\lambda = -\dfrac12$.
+! $-\dfrac32$ is $\lambda$, not the answer.
+@ m2001082-2|Area under curves
+The area of the region $x^2\le y\le3-2x$ is:
+- $\dfrac{31}3$
+- $\dfrac{32}3$
+- $\dfrac{29}3$
+- $\dfrac{34}3$
+= 2
+~ Find where the line cuts the parabola, then integrate line minus parabola.
+> $x^2+2x-3=0$ gives $x=-3$ and $x=1$.
+> Area $=\displaystyle\int_{-3}^1(3-2x-x^2)\,dx = \left[3x-x^2-\dfrac{x^3}3\right]_{-3}^1$.
+> $=\dfrac53-(-9) = \dfrac{32}3$.
+! At $x=-3$ the value is $-9-9+9=-9$. Watch the signs.
+@ m2001082-3|Definite integration
+If $I=\displaystyle\int_1^2\dfrac{dx}{\sqrt{2x^3-9x^2+12x+4}}$, then:
+- $\dfrac19<I^2<\dfrac18$
+- $\dfrac1{16}<I^2<\dfrac19$
+- $\dfrac18<I^2<\dfrac14$
+- $\dfrac16<I^2<\dfrac12$
+= 1
+~ Bound the integrand by its least and greatest values on $[1,2]$.
+> Let $g=2x^3-9x^2+12x+4$. Then $g'=6(x-1)(x-2)\le0$ on $[1,2]$.
+> So $g$ falls from $g(1)=9$ to $g(2)=8$.
+> The interval has length $1$, so $\dfrac13<I<\dfrac1{\sqrt8}$ and $\dfrac19<I^2<\dfrac18$.
+! You do not need to evaluate the integral.
+@ m2001082-4|Sequences and series
+The $10$th term of an A.P. is $\dfrac1{20}$ and the $20$th term is $\dfrac1{10}$. The sum of the first $200$ terms is:
+- $50$
+- $50\dfrac14$
+- $100$
+- $100\dfrac12$
+= 4
+~ Subtract the two terms to get the common difference.
+> $10d=\dfrac1{10}-\dfrac1{20} = \dfrac1{20}$, so $d=\dfrac1{200}$.
+> $a=\dfrac1{20}-\dfrac9{200} = \dfrac1{200}$.
+> $S_{200} = \dfrac1{200}\cdot\dfrac{200\cdot201}2 = 100.5$.
+! The terms differ by $10$ steps, not by $20$.
+@ m2001082-5|Functions
+Let $f:(1,3)\to\mathbb R$ be $f(x)=\dfrac{x[x]}{1+x^2}$, where $[x]$ is the greatest integer not more than $x$. The range of $f$ is:
+- $\left(\dfrac25,\dfrac12\right)\cup\left(\dfrac35,\dfrac45\right]$
+- $\left(\dfrac25,\dfrac45\right]$
+- $\left(\dfrac35,\dfrac45\right)$
+- $\left(\dfrac25,\dfrac12\right)\cup\left[\dfrac35,\dfrac45\right)$
+= 1
+~ Split the interval at $x=2$. Note that $\dfrac x{1+x^2}$ falls for $x>1$.
+> For $1<x<2$: $f=\dfrac x{1+x^2}$ falls from $\dfrac12$ to $\dfrac25$, with neither end reached.
+> For $2\le x<3$: $f=\dfrac{2x}{1+x^2}$ falls from $\dfrac45$ (reached) towards $\dfrac35$ (not reached).
+> Join the two pieces.
+! $x=2$ is in the domain, so $\dfrac45$ is included.
+@ m2001082-6|Matrices and determinants
+The system $\lambda x+2y+2z=5$, $2\lambda x+3y+5z=8$, $4x+\lambda y+6z=10$ has:
+- no solution when $\lambda=2$
+- infinitely many solutions when $\lambda=2$
+- a unique solution when $\lambda=-8$
+- no solution when $\lambda=8$
+= 1
+~ Find where the determinant vanishes, then test that value.
+> The determinant is $-(\lambda^2+6\lambda-16) = -(\lambda+8)(\lambda-2)$, which is zero at $\lambda=2$ and $\lambda=-8$.
+> For $\lambda=2$, twice the second equation minus twice the first has left side $4x+2y+6z$, the same as the third.
+> Its right side is $16-10=6$, but the third equation has $10$. So there is no solution.
+! At $\lambda=8$ the determinant is not zero, so the solution is unique there.
+@ m2001082-7|Binomial theorem
+In $\left(x+\sqrt{x^2-1}\right)^6+\left(x-\sqrt{x^2-1}\right)^6$, the coefficients of $x^4$ and $x^2$ are $\alpha$ and $\beta$. Then:
+- $\alpha+\beta=-30$
+- $\alpha-\beta=-132$
+- $\alpha+\beta=60$
+- $\alpha-\beta=60$
+= 2
+~ Odd powers of the root cancel and even powers double.
+> The sum is $2\left[x^6+15x^4(x^2-1)+15x^2(x^2-1)^2+(x^2-1)^3\right]$.
+> $x^4$: $2(-15-30-3)=-96=\alpha$.
+> $x^2$: $2(15+3)=36=\beta$, so $\alpha-\beta=-132$.
+! The term $(x^2-1)^3$ also gives $x^4$ and $x^2$ terms.
+@ m2001082-8|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{\int_0^xt\sin(10t)\,dt}x$ equals:
+- $0$
+- $\dfrac1{10}$
+- $10$
+- $-\dfrac1{10}$
+= 1
+~ It is a $\tfrac00$ form, so use L'Hôpital's rule with the fundamental theorem.
+> The derivative of the top is $x\sin(10x)$. The derivative of the bottom is $1$.
+> The limit is $0\cdot\sin0=0$.
+! Do not integrate by parts. Differentiating the integral is much faster.
+@ m2001082-9|Matrices and determinants
+If $A=\begin{bmatrix}2&2\\9&4\end{bmatrix}$, then $10A^{-1}$ equals:
+- $A-6I$
+- $6I-A$
+- $A-4I$
+- $4I-A$
+= 1
+~ Use the Cayley–Hamilton theorem.
+> Trace $=6$ and determinant $=8-18=-10$.
+> So $A^2-6A-10I=O$.
+> Multiply by $A^{-1}$: $10A^{-1}=A-6I$.
+! The determinant is negative. Missing its sign gives $6I-A$.
+@ m2001082-10|Statistics
+Twenty observations have mean $10$ and variance $4$. One value was recorded as $9$ instead of the correct $11$. The correct variance is:
+- $3.99$
+- $3.98$
+- $4.01$
+- $4.02$
+= 1
+~ Correct the sum and the sum of squares, then find the variance again.
+> Sum: $200-9+11=202$, so the mean is $10.1$.
+> Sum of squares: $20(4+100)-81+121 = 2120$.
+> Variance $=\dfrac{2120}{20}-10.1^2 = 106-102.01 = 3.99$.
+! Use the corrected mean $10.1$, not $10$.
+@ m2001082-11|Probability
+For events $A$ and $B$, the probability that exactly one occurs is $\dfrac25$ and the probability that at least one occurs is $\dfrac12$. The probability that both occur is:
+- $0.10$
+- $0.20$
+- $0.01$
+- $0.02$
+= 1
+~ At least one means exactly one or both.
+> $P(A\cup B) = P(\text{exactly one})+P(A\cap B)$.
+> $P(A\cap B) = \dfrac12-\dfrac25 = \dfrac1{10}$.
+! Do not multiply probabilities. Independence is not given.
+@ m2001082-12|Complex numbers
+Let $\alpha=\dfrac{-1+i\sqrt3}2$, $a=(1+\alpha)\displaystyle\sum_{k=0}^{100}\alpha^{2k}$ and $b=\displaystyle\sum_{k=0}^{100}\alpha^{3k}$. The quadratic equation with roots $a$ and $b$ is:
+- $x^2-102x+101=0$
+- $x^2+101x+100=0$
+- $x^2-101x+100=0$
+- $x^2+102x+101=0$
+= 1
+~ $\alpha$ is a cube root of unity, so $\alpha^3=1$ and $1+\alpha+\alpha^2=0$.
+> $b$ is a sum of $101$ ones, so $b=101$.
+> $a=(1+\alpha)\dfrac{1-\alpha^{202}}{1-\alpha^2} = \dfrac{1-\alpha^{202}}{1-\alpha}$. Since $202=3\times67+1$, $\alpha^{202}=\alpha$ and $a=1$.
+> Sum $102$ and product $101$ give $x^2-102x+101=0$.
+! From $k=0$ to $100$ there are $101$ terms.
+@ m2001082-13|Trigonometry
+Let $\alpha,\beta\in\left(0,\dfrac\pi2\right)$ with $\dfrac{\sqrt2\sin\alpha}{\sqrt{1+\cos2\alpha}}=\dfrac17$ and $\sqrt{\dfrac{1-\cos2\beta}2}=\dfrac1{\sqrt{10}}$. Find $\tan(\alpha+2\beta)$.
+= 1
+~ Simplify both conditions with the double-angle formulas.
+> $\sqrt{1+\cos2\alpha}=\sqrt2\cos\alpha$, so $\tan\alpha=\dfrac17$.
+> $\sin\beta=\dfrac1{\sqrt{10}}$, so $\tan\beta=\dfrac13$ and $\tan2\beta=\dfrac{2/3}{8/9} = \dfrac34$.
+> $\tan(\alpha+2\beta) = \dfrac{\frac17+\frac34}{1-\frac3{28}} = \dfrac{25/28}{25/28} = 1$.
+! The question has $2\beta$, not $\beta$.
+@ m2001082-14|Application of derivatives
+A cubic polynomial $f$ has $f(-1)=10$ and $f(1)=-6$. $f$ has a critical point at $x=-1$ and $f'$ has a critical point at $x=1$. At what $x$ does $f$ have a local minimum?
+= 3
+~ $f''$ vanishes at $x=1$, so the two critical points of $f$ lie equally far on either side of $1$.
+> $f'$ is a quadratic with its vertex at $x=1$ and one root at $x=-1$, so the other root is $x=3$.
+> $f'=k(x+1)(x-3)$, so $f(1)-f(-1) = k\left[\dfrac{x^3}3-x^2-3x\right]_{-1}^1 = -\dfrac{16}3k$.
+> This equals $-16$, so $k=3>0$, and the minimum is at $x=3$.
+! Check the sign of $k$. If it were negative, $x=3$ would be a maximum.
+@ m2001082-15|Permutations and combinations
+How many $4$-letter words, with or without meaning, can be made from the letters of EXAMINATION?
+= 2454
+~ The letters are A, I, N twice each and E, X, M, T, O once each. Split by repeats.
+> All different: ${}^8P_4 = 1680$.
+> One pair and two different letters: $3\times{}^7C_2\times\dfrac{4!}{2!} = 756$.
+> Two pairs: ${}^3C_2\times\dfrac{4!}{2!\,2!} = 18$.
+> Total $=1680+756+18 = 2454$.
+! After choosing a pair, the other two letters come from the $7$ other kinds.
