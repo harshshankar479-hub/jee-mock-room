@@ -1,0 +1,246 @@
+# JEE Main 2026 · 2 Apr, Shift 1
+@ m2604021-1|Differential equations
+$y=f(x)$ satisfies $(1+\sin x)\dfrac{dy}{dx}+\cos x=0$ with $f(0)=0$. Find $f\left(\dfrac\pi2\right)$.
+- $\log_e2$
+- $-\log_e2$
+- $\log_e3$
+- $\log_e4$
+= 2
+~ Separate the variables. $\cos x$ is the derivative of $1+\sin x$.
+> $dy=-\dfrac{\cos x}{1+\sin x}dx$, so $y=-\log_e(1+\sin x)+C$.
+> $f(0)=0$ gives $C=0$.
+> $f\left(\dfrac\pi2\right)=-\log_e2$.
+! Keep the minus sign when $\cos x$ goes to the other side.
+@ m2604021-2|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ passes through $(3,4)$ and has eccentricity $\dfrac{\sqrt5}3$. The length of its latus rectum is
+- $\dfrac{4\sqrt5}3$
+- $\dfrac{8\sqrt5}3$
+- $\dfrac{4\sqrt7}3$
+- $\dfrac{8\sqrt7}3$
+= 2
+~ The eccentricity gives $b^2$ in terms of $a^2$, and the point fixes the size.
+> $b^2=a^2\left(1-\dfrac59\right)=\dfrac49a^2$.
+> $\dfrac9{a^2}+\dfrac{16\times9}{4a^2}=\dfrac{45}{a^2}=1$, so $a^2=45$ and $b^2=20$.
+> $\dfrac{2b^2}a=\dfrac{40}{3\sqrt5}=\dfrac{8\sqrt5}3$.
+! The latus rectum is $\dfrac{2b^2}a$. Stopping at $\dfrac{b^2}a$ gives half of it.
+@ m2604021-3|Permutations and combinations
+How many seven-digit numbers can be made from the digits 1, 2, 3, 4, 5 if each digit is used at least once?
+- $16800$
+- $13200$
+- $15200$
+- $15800$
+= 1
+~ The two extra digits are either the same digit again or two different digits.
+> One digit used 3 times: $5\times\dfrac{7!}{3!}=4200$.
+> Two digits used twice: ${}^5C_2\times\dfrac{7!}{2!\,2!}=12600$.
+> Total: 16800.
+! Choosing places for 1 to 5 first and filling the rest freely counts many numbers more than once.
+@ m2604021-4|Trigonometry
+How many $x\in[-\pi,\pi]$ make $\sin x(\sin x+\cos x)$ an integer?
+- $5$
+- $10$
+- $9$
+- $4$
+= 3
+~ Write it as $\dfrac{1+\sin2x-\cos2x}2$, which lies between $\dfrac{1-\sqrt2}2$ and $\dfrac{1+\sqrt2}2$.
+> The only integers in this range are 0 and 1.
+> Value 0: $\sin x=0$ gives 3 solutions and $\tan x=-1$ gives 2.
+> Value 1: $\sin x\cos x=\cos^2x$, so $\cos x=0$ gives 2 solutions and $\tan x=1$ gives 2.
+> The total is 9.
+! Both $x=-\pi$ and $x=\pi$ are in the interval and both count.
+@ m2604021-5|Inverse trigonometric functions
+The range of $f(x)=\sin^{-1}\left(\dfrac1{x^2-2x+2}\right)$ is
+- $\left(0,\dfrac\pi2\right)$
+- $\left[0,\dfrac\pi2\right]$
+- $\left(0,\dfrac\pi2\right]$
+- $\left[0,\dfrac\pi2\right)$
+= 3
+~ Complete the square in the denominator.
+> $x^2-2x+2=(x-1)^2+1\ge1$.
+> So the fraction takes all values in $(0,1]$.
+> $\sin^{-1}$ is increasing, so the range is $\left(0,\dfrac\pi2\right]$.
+! The fraction gets close to 0 but never reaches it.
+@ m2604021-6|Definite integration
+Evaluate $\displaystyle\int_0^3\dfrac{e^x+e^{-x}}{[x]!}\,dx$, where $[x]$ is the greatest integer not above $x$.
+- $\dfrac12(e^2+e^3-e^{-2}-e^{-3})$
+- $e^2-e^3+e^{-2}-e^{-3}$
+- $\dfrac14(e^2+e^3-e^{-2}-e^{-3})$
+- $\dfrac12(e^2+e-e^{-1}-e^{-2})$
+= 1
+~ $[x]!$ is constant on each unit interval: $0!=1$, $1!=1$, $2!=2$.
+> An antiderivative of the top is $e^x-e^{-x}$.
+> From 0 to 2: $e^2-e^{-2}$.
+> From 2 to 3: $\dfrac12(e^3-e^{-3}-e^2+e^{-2})$.
+> The sum is $\dfrac12(e^2+e^3-e^{-2}-e^{-3})$.
+! $0!$ is 1, not 0.
+@ m2604021-7|Quadratic equations
+The roots of $x(x+2)+(x+1)(x+3)+\cdots+(x+n-1)(x+n+1)=4n$ are $\alpha$ and $\alpha+2$, with $n$ a natural number. Find $|2\alpha+n|$.
+= 3
+~ Each product is $(x+k+1)^2-1$ for $k=0$ to $n-1$. Collect the sum about its middle value.
+> $n\left(x+\dfrac{n+1}2\right)^2+\dfrac{n(n^2-1)}{12}-n=4n$.
+> Roots 2 apart need $\left(x+\dfrac{n+1}2\right)^2=1$, so $\dfrac{n^2-1}{12}=4$ and $n=7$.
+> $x=-4\pm1$, so $\alpha=-5$.
+> $|2\alpha+n|=|-10+7|=3$.
+! $\alpha$ is the smaller root, since the other one is $\alpha+2$.
+@ m2604021-8|Coordinate geometry
+The midpoints of the sides of a triangle are $\left(\dfrac52,7\right)$, $\left(\dfrac52,3\right)$ and $(4,5)$. Its incentre is $(h,k)$. Find $3h+k$.
+= 13
+~ Each vertex is the sum of two midpoints minus the other one.
+> The vertices are $(1,5)$, $(4,9)$ and $(4,1)$.
+> The opposite sides are 8, 5 and 5.
+> $h=\dfrac{8(1)+5(4)+5(4)}{18}=\dfrac83$ and $k=\dfrac{8(5)+5(9)+5(1)}{18}=5$.
+> $3h+k=13$.
+! In the incentre formula each vertex is multiplied by the side opposite to it.
+@ p2604021-1|Units and dimensions
+The dimensions of $\dfrac12\varepsilon_0E^2$, with $E$ an electric field, are
+- $[\mathrm{MLT^{-2}}]$
+- $[\mathrm{ML^{-1}T^{-2}}]$
+- $[\mathrm{MLT^{-1}}]$
+- $[\mathrm{ML^{-1}T^{-1}}]$
+= 2
+~ $\dfrac12\varepsilon_0E^2$ is the energy per unit volume of an electric field.
+> $\dfrac{[\mathrm{ML^2T^{-2}}]}{[\mathrm{L^3}]}=[\mathrm{ML^{-1}T^{-2}}]$.
+! Energy density has the same dimensions as pressure.
+@ p2604021-2|Mechanical properties of fluids
+A wooden cube of side 10 cm and relative density 0.4 floats in water. A coin placed on top makes it sink by a further 0.3 cm. The weight of the coin is $(g=10\ \mathrm{m/s^2})$
+- $0.2$ N
+- $0.3$ N
+- $3$ N
+- $30$ N
+= 2
+~ The weight of the coin equals the weight of the extra water pushed aside.
+> Extra volume: $10\times10\times0.3=30\ \mathrm{cm^3}$.
+> Its mass is 30 g.
+> Weight $=0.030\times10=0.3$ N.
+! The density of the wood is not needed, because only the change matters.
+@ p2604021-3|Rotational motion
+A wheel turns through $\theta=\dfrac{t^4}4-t^2$ radians in $t$ seconds. Find its angular acceleration at $t=1$ s in $\mathrm{rad/s^2}$.
+= 1
+~ Differentiate the angle twice.
+> $\omega=t^3-2t$.
+> $\alpha=3t^2-2$, which is 1 at $t=1$ s.
+! Put in the time only after both derivatives are done.
+@ p2604021-4|Thermodynamics
+A diatomic gas with $C_V=\dfrac52R$ expands reversibly at constant pressure. The ratio $\Delta Q:\Delta U:W$ is
+- $7:5:2$
+- $5:3:2$
+- $3:2:1$
+- $6:5:1$
+= 1
+~ All three are proportional to $n\Delta T$.
+> $\Delta Q=\dfrac72nR\Delta T$, $\Delta U=\dfrac52nR\Delta T$ and $W=nR\Delta T$.
+> The ratio is $7:5:2$.
+! The first number must be the sum of the other two. $5:3:2$ is for a monoatomic gas.
+@ p2604021-5|Motion in a plane
+The velocity of a particle at the point $(x,y,z)$ is $\vec v=-x\hat i+2y\hat j-2\hat k$ m/s. The size of its acceleration at $(1,2,4)$ in $\mathrm{m/s^2}$ is
+- $\sqrt{17}$
+- $\sqrt{65}$
+- $\sqrt5$
+- $\sqrt{21}$
+= 2
+~ Differentiate each part with time, using $\dfrac{dx}{dt}=v_x$ and $\dfrac{dy}{dt}=v_y$.
+> $a_x=-v_x=x=1$.
+> $a_y=2v_y=4y=8$, and $a_z=0$.
+> $a=\sqrt{1+64}=\sqrt{65}$.
+! The velocity depends on position, so it changes with time as the particle moves.
+@ p2604021-6|Waves and sound
+A wave is given by $y=5\cos\pi\left(200t-\dfrac x{150}\right)$ with $x,y$ in cm and $t$ in s. Find the wave speed in m/s.
+= 300
+~ The speed is the coefficient of $t$ divided by the coefficient of $x$.
+> $v=\dfrac{200\pi}{\pi/150}=30000$ cm/s.
+> This is 300 m/s.
+! $x$ is in centimetres, so change the unit at the end.
+@ p2604021-7|Atomic structure
+An electron in a hydrogen atom has angular momentum $\dfrac{3h}{2\pi}$. Its energy is about
+- $-13.6$ eV
+- $-3.4$ eV
+- $-1.51$ eV
+- $-0.85$ eV
+= 3
+~ Bohr's condition $L=\dfrac{nh}{2\pi}$ gives $n$.
+> $n=3$.
+> $E=-\dfrac{13.6}9=-1.51$ eV.
+! Divide by $n^2$, not by $n$.
+@ p2604021-8|Thermodynamics
+One mole of an ideal gas with $C_P=3R$ and $C_V=2R$ expands adiabatically and reversibly from 8 bar to 1 bar. It starts at $140{}^\circ\mathrm{C}$. The work it does is
+- $140R$
+- $70R$
+- $826R$
+- $413R$
+= 4
+~ $\gamma=1.5$, and $T\propto P^{(\gamma-1)/\gamma}=P^{1/3}$.
+> $T_1=413$ K and $T_2=413\left(\dfrac18\right)^{1/3}=206.5$ K.
+> $W=C_V(T_1-T_2)=2R\times206.5=413R$.
+! Use 413 K, not 140.
+@ c2604021-1|Chemical bonding
+The order of increasing bond length is
+- $\mathrm{O_2^+<O_2<O_2^-<O_2^{2-}}$
+- $\mathrm{O_2^+<O_2<O_2^{2-}<O_2^-}$
+- $\mathrm{O_2^{2-}<O_2^-<O_2<O_2^+}$
+- $\mathrm{O_2^-<O_2^{2-}<O_2^+<O_2}$
+= 1
+~ A higher bond order means a shorter bond.
+> The bond orders are 2.5, 2, 1.5 and 1.
+> So the length grows from $\mathrm{O_2^+}$ to $\mathrm{O_2^{2-}}$.
+! The electrons are added to or taken from antibonding orbitals, so losing one shortens the bond.
+@ c2604021-2|Chemical kinetics
+A reaction with activation energy 60 kJ/mol has rate constant $1.5\times10^3$ at $27{}^\circ\mathrm{C}$ and $4.5\times10^3$ (same units) at $t{}^\circ\mathrm{C}$. Find $t$ to the nearest integer. $(R=8.314\ \mathrm{J\,K^{-1}mol^{-1}},\ \ln3=1.0986,\ 0{}^\circ\mathrm{C}=273\ \mathrm K)$
+= 41
+~ Use $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $\dfrac{E_a}R=7217$ K, so $\dfrac1{300}-\dfrac1{T_2}=\dfrac{1.0986}{7217}=1.522\times10^{-4}$.
+> $\dfrac1{T_2}=3.1811\times10^{-3}$ and $T_2=314.4$ K.
+> $t=41.4$, or 41 to the nearest integer.
+! Change 60 kJ to 60000 J to match $R$.
+@ c2604021-3|Hydrocarbons
+Compounds of formula $\mathrm{C_5H_{10}}$ that do not decolourise Baeyer's reagent are monochlorinated. Counting structural isomers only, how many monochloro products can form from all of them together?
+= 14
+~ No reaction with Baeyer's reagent means no C=C bond, so they are cycloalkanes.
+> Cyclopentane gives 1 and methylcyclobutane gives 4.
+> Ethylcyclopropane gives 4, 1,1-dimethylcyclopropane gives 2 and 1,2-dimethylcyclopropane gives 3.
+> The total is $1+4+4+2+3=14$.
+! The $\mathrm{CH_3}$ groups can also be chlorinated, not only the ring.
+@ c2604021-4|Organic analysis
+In IUPAC naming, the order of decreasing priority of these groups as the principal group (the alkyne being lowest) is
+- amide > aldehyde > ketone > amine > alkyne
+- aldehyde > amide > ketone > amine > alkyne
+- aldehyde > amide > amine > alkyne > ketone
+- alkyne > aldehyde > amide > amine > ketone
+= 1
+~ Acids and their derivatives come first, then the carbonyl compounds.
+> Amides are acid derivatives, so they come before aldehydes.
+> After them come ketones and then amines.
+> The triple bond is shown by the ending "yne" and has the lowest place here.
+! Nitriles lie between amides and aldehydes in the full order.
+@ c2604021-5|Biomolecules
+Match the vitamins with their names. (I) Vitamin C (II) Vitamin $\mathrm{B_1}$ (III) Vitamin $\mathrm{B_6}$ (IV) Vitamin $\mathrm{B_2}$. (A) Thiamine (B) Riboflavin (C) Ascorbic acid (D) Pyridoxine
+- I-A, II-B, III-C, IV-D
+- I-C, II-A, III-D, IV-B
+- I-A, II-C, III-B, IV-D
+- I-C, II-D, III-A, IV-B
+= 2
+~ Start with vitamin C, which is ascorbic acid.
+> $\mathrm{B_1}$ is thiamine and $\mathrm{B_2}$ is riboflavin.
+> $\mathrm{B_6}$ is pyridoxine.
+! All four dissolve in water. Do not mix up $\mathrm{B_1}$ and $\mathrm{B_6}$.
+@ c2604021-6|Organic analysis
+Which salt can give an apple-green colour in the flame test?
+- $\mathrm{BaSO_4}$
+- $\mathrm{Mn_3(PO_4)_2}$
+- $\mathrm{Ca_3(PO_4)_2}$
+- $\mathrm{Al_2(SO_4)_3}$
+= 1
+~ The colour comes from the metal ion, made volatile as its chloride with concentrated $\mathrm{HCl}$.
+> Barium gives an apple-green flame.
+> Calcium gives brick red.
+! Copper gives a bluish-green flame, which is a different shade.
+@ c2604021-7|Mole concept
+One mole of an alkane needs 8 moles of $\mathrm{O_2}$ for complete combustion. Its formula is
+- $\mathrm{C_4H_{10}}$
+- $\mathrm{C_5H_{12}}$
+- $\mathrm{C_7H_{16}}$
+- $\mathrm{C_3H_8}$
+= 2
+~ $\mathrm{C}_n\mathrm{H}_{2n+2}$ needs $n+\dfrac{n+1}2=\dfrac{3n+1}2$ moles of $\mathrm{O_2}$.
+> $\dfrac{3n+1}2=8$ gives $n=5$.
+> The alkane is $\mathrm{C_5H_{12}}$.
+! Count the oxygen needed for water as well as for $\mathrm{CO_2}$.
