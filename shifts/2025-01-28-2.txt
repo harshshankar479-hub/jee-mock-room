@@ -1,0 +1,651 @@
+# JEE Main 2025 · 28 Jan, Shift 2
+@ m2501282-1|Three-dimensional geometry
+From the point $P\left(\dfrac{15}7,\dfrac{32}7,7\right)$ you travel parallel to $\hat i+4\hat j+7\hat k$ until you meet the line $\dfrac{x+1}3=\dfrac{y+3}5=\dfrac{z+5}7$. The square of the distance travelled is:
+- $41$
+- $44$
+- $54$
+- $66$
+= 4
+~ Write a general point on the path from $P$ and make it lie on the given line.
+> Path: $\left(\dfrac{15}7+t,\ \dfrac{32}7+4t,\ 7+7t\right)$. Line: $(3s-1,\ 5s-3,\ 7s-5)$.
+> From $z$: $s=t+\dfrac{12}7$. From $x$: $3s=t+\dfrac{22}7$. So $2t=-2$ and $t=-1$, $s=\dfrac57$.
+> Check $y$: $\dfrac{32}7-4=\dfrac47$ and $5\cdot\dfrac57-3=\dfrac47$.
+> Distance squared $=t^2(1+16+49)=66$.
+! This is not the perpendicular distance. The direction of travel is fixed.
+@ m2501282-2|Trigonometry
+The sum $\displaystyle\sum_{r=1}^{13}\dfrac1{\sin\left(\frac\pi4+\frac{(r-1)\pi}6\right)\sin\left(\frac\pi4+\frac{r\pi}6\right)}$ equals $a\sqrt3+b$ with integers $a$, $b$. Then $a^2+b^2$ is:
+- $10$
+- $4$
+- $8$
+- $2$
+= 3
+~ The two angles differ by $\dfrac\pi6$, so each term splits into a difference of cotangents.
+> $\dfrac{\sin(B-A)}{\sin A\sin B}=\cot A-\cot B$, and $\sin\dfrac\pi6=\dfrac12$, so each term is $2(\cot A-\cot B)$.
+> The sum telescopes to $2\left[\cot\dfrac\pi4-\cot\left(\dfrac\pi4+\dfrac{13\pi}6\right)\right]$.
+> The last angle is equivalent to $75^\circ$, and $\cot75^\circ=2-\sqrt3$.
+> Sum $=2(1-2+\sqrt3)=2\sqrt3-2$, so $a^2+b^2=4+4=8$.
+! Do not forget to divide by $\sin\frac\pi6$, which gives the factor $2$.
+@ m2501282-3|Functions
+A polynomial $f$ of degree $2$, used on the non-zero reals, takes values below $1$ only and satisfies $f(x)f\left(\dfrac1x\right)=f(x)+f\left(\dfrac1x\right)$. If $f(K)=-2K$, the sum of the squares of all possible $K$ is:
+- $1$
+- $7$
+- $9$
+- $6$
+= 4
+~ The functional equation forces $f(x)=1\pm x^n$. The range picks the sign.
+> Degree $2$ gives $f(x)=1\pm x^2$. Values below $1$ give $f(x)=1-x^2$.
+> $1-K^2=-2K$, so $K^2-2K-1=0$.
+> Sum of squares $=(\text{sum})^2-2(\text{product})=4+2=6$.
+! Taking $1+x^2$ ignores the given range.
+@ m2501282-4|Complex numbers
+The equation $x^2-(3-2i)x-(2i-2)=0$ has roots $\alpha+i\beta$ and $\gamma+i\delta$, with $\alpha,\beta,\gamma,\delta$ real. Then $\alpha\gamma+\beta\delta$ is:
+- $6$
+- $2$
+- $-2$
+- $-6$
+= 2
+~ Find both roots from the quadratic formula. The square root of the discriminant is a simple complex number.
+> Discriminant $=(3-2i)^2+4(2i-2)=5-12i+8i-8=-3-4i$.
+> $-3-4i=(1-2i)^2$.
+> Roots: $\dfrac{3-2i\pm(1-2i)}2$, that is $2-2i$ and $1$.
+> $\alpha\gamma+\beta\delta=2\cdot1+(-2)\cdot0=2$.
+! The product of the roots gives $\alpha\gamma-\beta\delta$, a different quantity in general.
+@ m2501282-5|Probability
+Bag I holds $6$ white and $4$ blue balls, bag II holds $4$ white and $6$ blue, and bag III holds $5$ of each. A bag is picked at random and one ball is drawn. It is white. The probability that it came from bag II is:
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac4{15}$
+- $\dfrac25$
+= 3
+~ Use Bayes' theorem. The bags are equally likely, so the factor $\frac13$ cancels.
+> Chances of white: $\dfrac6{10}$, $\dfrac4{10}$, $\dfrac5{10}$.
+> $P(\text{II}\mid\text{white})=\dfrac4{6+4+5}=\dfrac4{15}$.
+! $\frac25$ is the chance of white given bag II, which is the reverse condition.
+@ m2501282-6|Area under curves
+The area enclosed between the curves $x(1+y^2)=1$ and $y^2=2x$ is:
+- $\dfrac\pi4-\dfrac13$
+- $\dfrac\pi2-\dfrac13$
+- $\dfrac\pi4-\dfrac16$
+- $\pi-\dfrac23$
+= 2
+~ Both curves give $x$ in terms of $y$, so integrate along $y$.
+> Put $x=\dfrac{y^2}2$ in the first: $y^2(1+y^2)=2$, so $y^2=1$ and $y=\pm1$.
+> Area $=2\displaystyle\int_0^1\left(\dfrac1{1+y^2}-\dfrac{y^2}2\right)dy$.
+> $=2\left(\dfrac\pi4-\dfrac16\right)=\dfrac\pi2-\dfrac13$.
+! Remember the factor $2$ for the part below the $x$-axis.
+@ m2501282-7|Matrices and determinants
+Let $A=\begin{bmatrix}\frac1{\sqrt2}&-2\\0&1\end{bmatrix}$ and $P=\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}$ with $\theta>0$. Put $B=PAP^T$ and $C=P^TB^{10}P$. The sum of the diagonal entries of $C$ is $\dfrac mn$ in lowest terms. Then $m+n$ is:
+- $258$
+- $65$
+- $127$
+- $2049$
+= 2
+~ $P$ is orthogonal, so the rotations cancel and $C=A^{10}$.
+> $B^{10}=PA^{10}P^T$ because $P^TP=I$. Hence $C=A^{10}$.
+> $A$ is upper triangular, so the diagonal of $A^{10}$ is $\left(\frac1{\sqrt2}\right)^{10}=\dfrac1{32}$ and $1$.
+> Trace $=\dfrac{33}{32}$, so $m+n=65$.
+! There is no need to find the corner entry of $A^{10}$. It does not affect the trace.
+@ m2501282-8|Coordinate geometry
+The equal sides of an isosceles triangle lie along $-x+2y=4$ and $x+y=4$. If the third side has slope $m$, the sum of all distinct values of $m$ is:
+- $-2\sqrt{10}$
+- $12$
+- $6$
+- $-6$
+= 3
+~ The third side makes equal angles with the two equal sides.
+> The given slopes are $\dfrac12$ and $-1$.
+> Equal and opposite angles: $\dfrac{m-\frac12}{1+\frac m2}=-\dfrac{m+1}{1-m}$.
+> $(2m-1)(1-m)=-(m+1)(m+2)$, which gives $m^2-6m-1=0$.
+> Both roots are valid, and their sum is $6$.
+! There are two possible third sides, one perpendicular to each angle bisector.
+@ m2501282-9|Vectors
+The vector $\vec a=\alpha\hat i+\beta\hat j+\gamma\hat k$ has component $\dfrac{16}{11}(3\hat i+\hat j-\hat k)$ along $\vec b=3\hat i+\hat j-\hat k$ and component $\dfrac1{11}(-4\hat i-5\hat j-17\hat k)$ perpendicular to $\vec b$. Then $\alpha^2+\beta^2+\gamma^2$ is:
+- $18$
+- $26$
+- $23$
+- $16$
+= 2
+~ A vector is the sum of its parts along and perpendicular to any direction.
+> $\alpha=\dfrac{48-4}{11}=4$.
+> $\beta=\dfrac{16-5}{11}=1$.
+> $\gamma=\dfrac{-16-17}{11}=-3$.
+> $16+1+9=26$.
+! Check the split: $(-4,-5,-17)\cdot(3,1,-1)=0$, as it must be.
+@ m2501282-10|Binomial theorem
+In the expansion of $(a+b)^{12}$, let $p$ be the number of values of $r$ for which the coefficients of the $r$th, $(r+1)$th and $(r+2)$th terms are in geometric progression. Let $q$ be the sum of the rational terms in the expansion of $\left(\sqrt[4]3+\sqrt[3]4\right)^{12}$. Then $p+q$ is:
+- $283$
+- $295$
+- $287$
+- $299$
+= 1
+~ Ratios of neighbouring binomial coefficients strictly decrease, so three in a row are never in G.P.
+> ${}^{12}C_{k+1}/{}^{12}C_k=\dfrac{12-k}{k+1}$ falls as $k$ rises, so $p=0$.
+> A term of the second expansion is ${}^{12}C_k\,3^{(12-k)/4}\,4^{k/3}$.
+> It is rational only when $k$ is a multiple of both $4$ and $3$: $k=0$ or $12$.
+> $q=3^3+4^4=27+256=283$, so $p+q=283$.
+! With $4^{k/3}=2^{2k/3}$, $k$ must still be a multiple of $3$.
+@ m2501282-11|Conic sections
+The circle $x^2+y^2-8x=0$ meets the hyperbola $\dfrac{x^2}9-\dfrac{y^2}4=1$ at $A$ and $B$. A point $P$ moves along $2x-3y+4=0$. The centroid of triangle $PAB$ always lies on:
+- $4x-9y=12$
+- $x+9y=36$
+- $9x-9y=32$
+- $6x-9y=20$
+= 4
+~ Find $A$ and $B$, then write $P$ in terms of the centroid.
+> $y^2=4\left(\dfrac{x^2}9-1\right)$ in the circle gives $13x^2-72x-36=0$, so $x=6$ or $-\dfrac6{13}$.
+> Only $x=6$ gives real $y$: $A,B=(6,\pm2\sqrt3)$.
+> Centroid $(h,k)$: $3h=12+x_P$ and $3k=y_P$.
+> $2(3h-12)-3(3k)+4=0$, so $6h-9k=20$.
+! Reject $x=-\frac6{13}$: it lies between the branches of the hyperbola.
+@ m2501282-12|Sequences and series
+For positive integers $n$, $a_n=\dfrac{n^2+5n+6}4$ and $S_n=\displaystyle\sum_{k=1}^n\dfrac1{a_k}$. The value of $507\,S_{2025}$ is:
+- $540$
+- $1350$
+- $675$
+- $135$
+= 3
+~ Factorise and split into partial fractions so the sum telescopes.
+> $\dfrac1{a_k}=\dfrac4{(k+2)(k+3)}=4\left(\dfrac1{k+2}-\dfrac1{k+3}\right)$.
+> $S_{2025}=4\left(\dfrac13-\dfrac1{2028}\right)=4\cdot\dfrac{675}{2028}=\dfrac{675}{507}$.
+> $507\,S_{2025}=675$.
+! The last term left is $\frac1{n+3}=\frac1{2028}$, not $\frac1{2025}$.
+@ m2501282-13|Definite integration
+A function $f$ is continuous for $x>0$ and $g(x)=\displaystyle\int_0^xt\,f(t)\,dt$. If $g(x^3)=x^6+x^7$, then $\displaystyle\sum_{r=1}^{15}f(r^3)$ is:
+- $320$
+- $340$
+- $270$
+- $310$
+= 4
+~ Differentiate $g(x^3)$ with the chain rule. Here $g'(u)=u\,f(u)$.
+> $3x^2\cdot x^3f(x^3)=6x^5+7x^6$.
+> $f(x^3)=2+\dfrac73x$.
+> Sum $=2\cdot15+\dfrac73\cdot\dfrac{15\cdot16}2=30+280=310$.
+! Do not drop the factor $3x^2$ that comes from the inner function.
+@ m2501282-14|Inverse trigonometric functions
+With $[x]$ the greatest integer not exceeding $x$, the domain of $f(x)=\sec^{-1}(2[x]+1)$ is:
+- $(-\infty,-1]\cup[0,\infty)$
+- $(-\infty,\infty)$
+- $(-\infty,-1]\cup[1,\infty)$
+- $(-\infty,\infty)-\{0\}$
+= 2
+~ $\sec^{-1}u$ needs $|u|\ge1$. An odd integer always meets this.
+> $[x]$ is an integer, so $2[x]+1$ is an odd integer.
+> An odd integer is never $0$, so its size is at least $1$.
+> Every real $x$ is allowed.
+! For $-1<x<0$, $[x]=-1$ and the input is $-1$, which is allowed.
+@ m2501282-15|Definite integration
+$f$ is twice differentiable with $f(2)=1$, and $F(x)=xf(x)$. Given $\displaystyle\int_0^2xF'(x)\,dx=6$ and $\displaystyle\int_0^2x^2F''(x)\,dx=40$, the value of $F'(2)+\displaystyle\int_0^2F(x)\,dx$ is:
+- $11$
+- $15$
+- $9$
+- $13$
+= 1
+~ Integrate each given integral by parts.
+> $F(2)=2f(2)=2$.
+> $6=\left[xF\right]_0^2-\displaystyle\int_0^2F\,dx=4-\int_0^2F\,dx$, so $\displaystyle\int_0^2F\,dx=-2$.
+> $40=\left[x^2F'\right]_0^2-2\displaystyle\int_0^2xF'\,dx=4F'(2)-12$, so $F'(2)=13$.
+> Total $=13-2=11$.
+! $F(2)$ is $2$, not $1$.
+@ m2501282-16|Probability
+The letters of GARDEN are arranged at random. The probability that the vowels are not in alphabetical order is:
+- $\dfrac14$
+- $\dfrac23$
+- $\dfrac13$
+- $\dfrac12$
+= 4
+~ Only the relative order of the two vowels matters.
+> The vowels are A and E.
+> Swapping them pairs each word with A first with one word with E first.
+> So exactly half of the words have E before A: probability $\dfrac12$.
+! The vowels do not need to be next to each other.
+@ m2501282-17|Functions
+The functions $f:[0,3]\to A$, $f(x)=2x^3-15x^2+36x+7$, and $g:[0,\infty)\to B$, $g(x)=\dfrac x{x^{2025}+1}$, are both onto. The number of integers that lie in $A$ or in $B$ is:
+- $30$
+- $36$
+- $29$
+- $31$
+= 1
+~ Onto means that $A$ and $B$ are the ranges. Find both.
+> $f'(x)=6(x-2)(x-3)$. Values: $f(0)=7$, $f(2)=35$, $f(3)=34$. So $A=[7,35]$ with $29$ integers.
+> For $g$: $g(0)=0$, and $0<g(x)<1$ for $x>0$ (if $x\ge1$ then $x^{2025}+1>x$). So $B$ holds only the integer $0$.
+> Total $=29+1=30$.
+! The maximum of $f$ is at $x=2$, inside the interval, not at an end.
+@ m2501282-18|Indefinite integration
+Let $f(x)=\displaystyle\int\dfrac{dx}{x^{1/4}\left(1+x^{1/4}\right)}$ with $f(0)=-6$. Then $f(1)$ is:
+- $\log_e2+2$
+- $4(\log_e2-2)$
+- $2-\log_e2$
+- $4(\log_e2+2)$
+= 2
+~ Substitute $x=t^4$ to clear the fractional powers.
+> $dx=4t^3dt$, so the integral is $\displaystyle\int\dfrac{4t^2}{1+t}\,dt=4\int\left(t-1+\dfrac1{1+t}\right)dt$.
+> $f=2t^2-4t+4\log_e(1+t)+c$, and $f(0)=-6$ gives $c=-6$.
+> At $x=1$, $t=1$: $f(1)=2-4+4\log_e2-6=4(\log_e2-2)$.
+! Divide $t^2$ by $1+t$ before integrating.
+@ m2501282-19|Conic sections
+A chord of the ellipse $\dfrac{x^2}9+\dfrac{y^2}4=1$ has midpoint $\left(\sqrt2,\dfrac43\right)$ and length $\dfrac{2\sqrt\alpha}3$. Then $\alpha$ is:
+- $18$
+- $22$
+- $26$
+- $20$
+= 2
+~ Get the chord's slope from its midpoint, then move a distance $t$ each way to the ellipse.
+> Slope $=-\dfrac{4x_1}{9y_1}=-\dfrac{4\sqrt2}{12}=-\dfrac{\sqrt2}3$. Unit direction: $\dfrac{(3,-\sqrt2)}{\sqrt{11}}$.
+> Put the end point in the ellipse. The terms in $t$ cancel: $\dfrac29+\dfrac49+t^2\left(\dfrac1{11}+\dfrac1{22}\right)=1$.
+> $\dfrac{3t^2}{22}=\dfrac13$, so $t^2=\dfrac{22}9$.
+> Length $=2t=\dfrac{2\sqrt{22}}3$, so $\alpha=22$.
+! $t$ is half the chord. Double it.
+@ m2501282-20|Coordinate geometry
+With origin $O$, points $A$, $B$, $C$ have position vectors $\sqrt3\hat i+\hat j$, $\hat i+\sqrt3\hat j$ and $a\hat i+(1-a)\hat j$. The distance of $C$ from the line bisecting angle $AOB$ is $\sqrt{\dfrac92}$. The sum of all possible values of $a$ is:
+- $1$
+- $\dfrac92$
+- $0$
+- $2$
+= 1
+~ $OA$ and $OB$ make $30^\circ$ and $60^\circ$ with the $x$-axis, so the bisector is $y=x$.
+> Distance of $(a,1-a)$ from $y=x$: $\dfrac{|2a-1|}{\sqrt2}=\dfrac3{\sqrt2}$.
+> $2a-1=\pm3$, so $a=2$ or $a=-1$.
+> Sum $=1$.
+! Keep both signs of the modulus.
+@ m2501282-21|Permutations and combinations
+How many natural numbers between $212$ and $999$ have digits that add up to $15$?
+= 64
+~ Fix the hundreds digit $h$ and count pairs of digits adding to $15-h$.
+> For a sum $s$ from $9$ to $18$, the number of digit pairs is $19-s$.
+> $h=2$: $s=13$ gives $6$ pairs, the smallest being $249$, so all exceed $212$.
+> $h=3,4,5,6$: $s=12,11,10,9$ give $7,8,9,10$.
+> $h=7,8,9$: $s=8,7,6$ give $9,8,7$ pairs (here the count is $s+1$).
+> Total $=6+7+8+9+10+9+8+7=64$.
+! The pair count changes its rule at $s=9$, because a digit cannot exceed $9$.
+@ m2501282-22|Limits and continuity
+Let $f(x)=\displaystyle\lim_{n\to\infty}\sum_{r=0}^n\dfrac{\tan\theta_r+\tan^3\theta_r}{1-\tan^2\theta_r}$ with $\theta_r=\dfrac x{2^{r+1}}$. Then $\displaystyle\lim_{x\to0}\dfrac{e^x-e^{f(x)}}{x-f(x)}$ is:
+- $1$
+- $0$
+- $\infty$
+- $-1$
+= 1
+~ Each term is $\tan2\theta_r-\tan\theta_r$, so the sum telescopes.
+> $\tan2\theta-\tan\theta=\dfrac{2t}{1-t^2}-t=\dfrac{t+t^3}{1-t^2}$ with $t=\tan\theta$.
+> The sum is $\tan x-\tan\dfrac x{2^{n+1}}\to\tan x$, so $f(x)=\tan x$.
+> $\dfrac{e^x-e^{f}}{x-f}=e^{f}\cdot\dfrac{e^{x-f}-1}{x-f}\to1\cdot1=1$.
+! Take out $e^{f(x)}$ and use the standard limit. Repeated differentiation is much longer.
+@ m2501282-23|Sequences and series
+The interior angles of a polygon with $n$ sides form an arithmetic progression with common difference $6^\circ$. The largest is $219^\circ$. Then $n$ is:
+- $20$
+- $18$
+- $25$
+- $15$
+= 1
+~ Count the progression down from the largest angle and use the angle sum $180(n-2)$.
+> $\dfrac n2\left[2(219)-6(n-1)\right]=180(n-2)$.
+> $444n-6n^2=360n-720$, so $n^2-14n-120=0$.
+> $(n-20)(n+6)=0$, so $n=20$.
+! The smallest angle is $219-114=105^\circ$, which is positive, so the answer is possible.
+@ m2501282-24|Conic sections
+The parabola $y^2=4x$, with focus $S$, is reflected in the line $x+y+4=0$. The line $y+5=0$ cuts the reflected curve at $A$ and $B$. Let $d=AB$ and let $a$ be the area of triangle $SAB$. Find $a+d$.
+= 14
+~ Reflection in $x+y+4=0$ sends $(x,y)$ to $(-y-4,-x-4)$.
+> Put this in $y^2=4x$: the image is $(x+4)^2=-4(y+4)$.
+> At $y=-5$: $(x+4)^2=4$, so $x=-2,-6$ and $d=4$.
+> $S=(1,0)$ is $5$ units from $y=-5$, so $a=\dfrac12\cdot4\cdot5=10$.
+> $a+d=14$.
+! $S$ is the focus of the original parabola, not of the image.
+@ m2501282-25|Differential equations
+For $-2<x<2$, $y(x)$ satisfies $\sqrt{4-x^2}\,\dfrac{dy}{dx}=\left(\left(\sin^{-1}\dfrac x2\right)^2-y\right)\sin^{-1}\dfrac x2$, and $y\to\dfrac{\pi^2-8}4$ as $x\to2$. Find $\left(y(0)\right)^2$.
+= 4
+~ Put $u=\sin^{-1}\dfrac x2$. Then $du=\dfrac{dx}{\sqrt{4-x^2}}$ and the equation becomes linear.
+> $\dfrac{dy}{du}+uy=u^3$, with integrating factor $e^{u^2/2}$.
+> Solution: $y=u^2-2+Ce^{-u^2/2}$.
+> At $x=2$, $u=\dfrac\pi2$: $\dfrac{\pi^2}4-2+Ce^{-\pi^2/8}=\dfrac{\pi^2}4-2$, so $C=0$.
+> At $x=0$, $u=0$: $y=-2$ and $y^2=4$.
+! The question asks for the square of $y(0)$, so the answer is positive.
+@ p2501282-1|Electromagnetic waves
+In a plane wave the magnetic field is $\vec B=\left(\dfrac{\sqrt3}2\hat i+\dfrac12\hat j\right)30\sin\omega\left(t-\dfrac zc\right)$ in SI units. The electric field is:
+- $\left(\dfrac12\hat i+\dfrac{\sqrt3}2\hat j\right)30c\sin\omega\left(t+\dfrac zc\right)$
+- $\left(\dfrac34\hat i+\dfrac14\hat j\right)30c\cos\omega\left(t-\dfrac zc\right)$
+- $\left(\dfrac{\sqrt3}2\hat i-\dfrac12\hat j\right)30c\sin\omega\left(t+\dfrac zc\right)$
+- $\left(\dfrac12\hat i-\dfrac{\sqrt3}2\hat j\right)30c\sin\omega\left(t-\dfrac zc\right)$
+= 4
+~ $\vec E=c\,\vec B\times\hat n$, where $\hat n$ is the direction of travel. The phase stays the same.
+> The phase $t-\frac zc$ means travel along $+\hat k$.
+> $\hat i\times\hat k=-\hat j$ and $\hat j\times\hat k=\hat i$.
+> $\vec B\times\hat k\propto-\dfrac{\sqrt3}2\hat j+\dfrac12\hat i$.
+> $\vec E=\left(\dfrac12\hat i-\dfrac{\sqrt3}2\hat j\right)30c\sin\omega\left(t-\dfrac zc\right)$.
+! Check that $\vec E\cdot\vec B=0$ and that $\vec E\times\vec B$ points along $+z$.
+@ p2501282-2|Kinetic theory
+Two gases are at the same temperature. Their vapour densities are in the ratio $4:25$. Their r.m.s. speeds are in the ratio:
+- $\dfrac{25}4$
+- $\dfrac25$
+- $\dfrac52$
+- $\dfrac4{25}$
+= 3
+~ At one temperature, $v_{rms}=\sqrt{\dfrac{3RT}M}\propto\dfrac1{\sqrt M}$.
+> Molar mass is twice the vapour density, so $\dfrac{M_1}{M_2}=\dfrac4{25}$.
+> $\dfrac{v_1}{v_2}=\sqrt{\dfrac{25}4}=\dfrac52$.
+! The lighter gas is faster, so the ratio must be above $1$.
+@ p2501282-3|Gravitation
+The Earth has $8$ times the mass and $2$ times the radius of a certain planet. If the escape speed from the Earth is $11.2$ km/s, the escape speed from the planet in km/s is:
+- $5.6$
+- $2.8$
+- $11.2$
+- $8.4$
+= 1
+~ $v_e=\sqrt{\dfrac{2GM}R}$, so it depends on $\dfrac MR$.
+> $\dfrac{v_E}{v_P}=\sqrt{\dfrac82}=2$.
+> $v_P=\dfrac{11.2}2=5.6$ km/s.
+! The planet is the smaller body. Divide by $2$, do not multiply.
+@ p2501282-4|Laws of motion
+A balloon with its contents has mass $M$ and rises with acceleration $a$. How much mass must be thrown out so that it rises with acceleration $3a$? The upthrust does not change.
+- $\dfrac{3Ma}{2a+g}$
+- $\dfrac{3Ma}{2a-g}$
+- $\dfrac{2Ma}{3a+g}$
+- $\dfrac{2Ma}{3a-g}$
+= 3
+~ The upthrust is the same before and after. Write Newton's second law twice.
+> Before: $F=M(g+a)$.
+> After releasing $m$: $F=(M-m)(g+3a)$.
+> $M-m=\dfrac{M(g+a)}{g+3a}$, so $m=\dfrac{2Ma}{3a+g}$.
+! The weight falls too. Do not change only the $ma$ term.
+@ p2501282-5|Units and dimensions
+Match each quantity with its dimensions.
+(A) Angular impulse, (B) Latent heat, (C) Electrical resistivity, (D) Electromotive force
+(I) $[M^0L^2T^{-2}]$, (II) $[ML^2T^{-3}A^{-1}]$, (III) $[ML^3T^{-3}A^{-2}]$, (IV) $[ML^2T^{-1}]$
+- A-II, B-I, C-IV, D-III
+- A-I, B-III, C-IV, D-II
+- A-IV, B-I, C-III, D-II
+- A-III, B-I, C-II, D-IV
+= 3
+~ Write each quantity from its defining formula.
+> Angular impulse is change in angular momentum $mvr$: $[ML^2T^{-1}]$.
+> Latent heat is energy per mass: $[L^2T^{-2}]$.
+> EMF is energy per charge: $[ML^2T^{-3}A^{-1}]$.
+> Resistivity is $\dfrac{RA}l$, with $R=[ML^2T^{-3}A^{-2}]$: $[ML^3T^{-3}A^{-2}]$.
+! Resistivity has one more power of length than resistance.
+@ p2501282-6|Kinetic theory
+Find the total translational kinetic energy of the molecules in $50$ g of carbon dioxide at $17^\circ$C. Take $R=8.3$ J/mol K.
+- $4102.8$ J
+- $4205.5$ J
+- $3986.3$ J
+- $3582.7$ J
+= 1
+~ Translational energy is $\dfrac32nRT$ for every ideal gas, whatever its atomicity.
+> $n=\dfrac{50}{44}$ and $T=290$ K.
+> $E=\dfrac32\times\dfrac{50}{44}\times8.3\times290\approx4102.8$ J.
+! Do not use $\frac52$ or $3$ for CO₂. Rotation is not asked.
+@ p2501282-7|Ray optics
+Two liquids in a tube, A ($\mu=1.3$) and B ($\mu=1.4$), meet in a curved surface that is convex towards A. An object in A, on the axis and $13$ cm from the surface, has an image with magnification $-2$. The radius of curvature of the surface is:
+- $\dfrac13$ cm
+- $1$ cm
+- $\dfrac43$ cm
+- $\dfrac23$ cm
+= 4
+~ Use the magnification for one refracting surface, then the surface formula.
+> $m=\dfrac{\mu_1v}{\mu_2u}$: $-2=\dfrac{1.3\,v}{1.4\times(-13)}$, so $v=28$ cm.
+> $\dfrac{\mu_2}v-\dfrac{\mu_1}u=\dfrac{\mu_2-\mu_1}R$: $\dfrac{1.4}{28}+\dfrac{1.3}{13}=\dfrac{0.1}R$.
+> $0.15=\dfrac{0.1}R$, so $R=\dfrac23$ cm.
+! For refraction $m$ is not simply $\frac vu$. The indices enter too.
+@ p2501282-8|Atoms and nuclei
+In Bohr's model, the number of revolutions per second of the electron in the $n$th orbit varies as:
+- $\dfrac1{n^3}$
+- $\dfrac1{n^4}$
+- $\dfrac1n$
+- $\dfrac1{n^2}$
+= 1
+~ Frequency is speed divided by the circumference.
+> $v\propto\dfrac1n$ and $r\propto n^2$.
+> $f=\dfrac v{2\pi r}\propto\dfrac1{n^3}$.
+! This is the orbital frequency, not the frequency of the emitted light.
+@ p2501282-9|Oscillations
+Consider a particle of known mass in simple harmonic motion of known angular frequency.
+Assertion: its position and momentum at one moment are enough to find both at every later time.
+Reason: its amplitude and phase can be written in terms of that position and momentum.
+- Both are true, and the reason explains the assertion
+- The assertion is false, the reason is true
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+= 1
+~ The motion is fixed by two constants, amplitude and phase. Two starting values determine them.
+> $x_0=A\sin\phi$ and $p_0=mA\omega\cos\phi$.
+> $A=\sqrt{x_0^2+\dfrac{p_0^2}{m^2\omega^2}}$ and $\tan\phi=\dfrac{m\omega x_0}{p_0}$.
+> With $A$ and $\phi$ known, $x$ and $p$ follow at any time. So the reason explains the assertion.
+! Position alone is not enough. The direction of motion is needed too.
+@ p2501282-10|Rotational motion
+A uniform metre rod of mass $250$ g rests on a knife edge at its $40$ cm mark. A $400$ g mass hangs at the $10$ cm mark. What mass must hang at the $90$ cm mark to keep the rod level?
+- $300$ g
+- $200$ g
+- $290$ g
+- $190$ g
+= 4
+~ Balance the moments about the knife edge. The rod's weight acts at the $50$ cm mark.
+> Left: $400\times30=12000$.
+> Right: $250\times10+m\times50$.
+> $50m=9500$, so $m=190$ g.
+! Leaving out the rod's own weight gives $240$ g.
+@ p2501282-11|Electromagnetic induction
+A copper disc of radius $20$ cm spins at $10\pi$ rad/s about its axis, in a uniform field of $0.4$ T perpendicular to the disc. The potential difference between its axis and rim is (use $\pi=3.14$):
+- $0.5024$ V
+- $0.2512$ V
+- $0.0628$ V
+- $0.1256$ V
+= 2
+~ Each radius acts as a rod turning about one end: emf $=\dfrac12B\omega R^2$.
+> $=\dfrac12\times0.4\times31.4\times(0.2)^2$.
+> $=0.2512$ V.
+! The factor $\frac12$ is there because the inner parts move more slowly.
+@ p2501282-12|Dual nature of matter
+Which of these cannot be explained by treating light as a wave?
+- Reflection
+- Diffraction
+- Refraction
+- Compton effect
+= 4
+~ The Compton effect needs photons that carry momentum.
+> Reflection, refraction and diffraction all follow from Huygens' wave picture.
+> In Compton scattering an X-ray photon hits an electron and leaves with a longer wavelength. The shift follows from treating the two as colliding particles.
+! Diffraction is strong evidence for waves, not against them.
+@ p2501282-13|Mechanical properties of fluids
+A solid cube of edge $10$ cm and mass $400$ g floats in water of density $1000$ kg/m³. The volume above the water is:
+- $600$ cm³
+- $4000$ cm³
+- $1400$ cm³
+- $400$ cm³
+= 1
+~ A floating body displaces water of its own mass.
+> Water displaced: $400$ g, which is $400$ cm³.
+> Total volume $=10^3=1000$ cm³.
+> Volume outside $=1000-400=600$ cm³.
+! $400$ cm³ is the part under water.
+@ p2501282-14|Ray optics
+A concave mirror forms an image with magnification $-3$. The object and image are $20$ cm apart. The size of the mirror's radius of curvature is:
+- $7.5$ cm
+- $30$ cm
+- $15$ cm
+- $3.75$ cm
+= 3
+~ A negative magnification means a real image, on the same side as the object.
+> $|v|=3|u|$ and $|v|-|u|=20$, so $|u|=10$ cm and $|v|=30$ cm.
+> $\dfrac1{|f|}=\dfrac1{30}+\dfrac1{10}=\dfrac4{30}$, so $|f|=7.5$ cm.
+> $R=2f=15$ cm.
+! $7.5$ cm is the focal length, not the radius.
+@ p2501282-15|Wave optics
+A flat liquid film of refractive index $1.4$ covers a ring of radius $1.8$ cm. As it evaporates, light of wavelength $560$ nm passing straight through shows a minimum once every $12$ s. The liquid evaporates at $x\pi\times10^{-13}$ m³/s. Find $x$.
+= 54
+~ Between two minima the optical path $2\mu t$ changes by one wavelength.
+> $\Delta t=\dfrac\lambda{2\mu}=\dfrac{560}{2.8}=200$ nm.
+> Volume lost in $12$ s: $\pi(1.8\times10^{-2})^2\times2\times10^{-7}=6.48\pi\times10^{-11}$ m³.
+> Rate $=\dfrac{6.48\pi\times10^{-11}}{12}=5.4\pi\times10^{-12}=54\pi\times10^{-13}$ m³/s.
+! Light crosses the film twice more before interfering, so the path is $2\mu t$, not $\mu t$.
+@ p2501282-16|Electrostatics
+A dipole of moment $6\times10^{-6}$ C m points along a uniform field of $10^6$ V/m. How much work in joules is needed to turn it to point against the field?
+= 12
+~ Work done equals the rise in potential energy $U=-pE\cos\theta$.
+> $W=pE(\cos0^\circ-\cos180^\circ)=2pE$.
+> $=2\times6\times10^{-6}\times10^6=12$ J.
+! $pE$ is the work for a turn of $90^\circ$ only.
+@ p2501282-17|Mechanical properties of solids
+A solid copper cube of edge $10$ cm is under a hydraulic pressure of $7\times10^6$ Pa. The bulk modulus of copper is $1.4\times10^{11}$ N/m². Find the fall in volume in mm³.
+= 50
+~ $\Delta V=\dfrac{PV}B$ in size.
+> $\dfrac PB=\dfrac{7\times10^6}{1.4\times10^{11}}=5\times10^{-5}$.
+> $V=100^3=10^6$ mm³.
+> $\Delta V=5\times10^{-5}\times10^6=50$ mm³.
+! Convert the edge to millimetres before cubing.
+@ c2501282-1|Periodic properties
+Statement I: the law of octaves arranged the elements in order of increasing atomic number.
+Statement II: Lothar Meyer plotted physical properties against atomic weight and saw a repeating pattern.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Early classifications used atomic weight. Atomic number came later, with Moseley.
+> Newlands (1865) placed the elements in order of increasing atomic weight, so I is false.
+> Meyer plotted properties such as atomic volume and melting point against atomic weight and found a periodic pattern, so II is true.
+! Atomic number as the basis belongs to Moseley (1913) and the modern periodic law.
+@ c2501282-2|Biomolecules
+Which statements about hydrolysis with acid are correct?
+(A) Starch gives galactose.
+(B) Cane sugar gives glucose and fructose in equal amounts.
+(C) Milk sugar gives glucose and galactose.
+(D) Amylopectin gives glucose and fructose.
+(E) Amylose gives glucose only.
+- B, C and E only
+- B, C and D only
+- A, B and C only
+- C, D and E only
+= 1
+~ Starch, and both its parts, amylose and amylopectin, are made of glucose only.
+> A and D are wrong, because glucose is the only product. E is right.
+> Sucrose is glucose joined to fructose, so B is right.
+> Lactose is galactose joined to glucose, so C is right.
+! Amylopectin is branched, but the branches are glucose too.
+@ c2501282-3|Coordination compounds
+Match each complex with the hybridisation of its metal ion.
+(A) $[\mathrm{CoF_6}]^{3-}$, (B) $[\mathrm{NiCl_4}]^{2-}$, (C) $[\mathrm{Co(NH_3)_6}]^{3+}$, (D) $[\mathrm{Ni(CN)_4}]^{2-}$
+(I) $d^2sp^3$, (II) $sp^3$, (III) $sp^3d^2$, (IV) $dsp^2$
+- A-I, B-II, C-III, D-IV
+- A-III, B-IV, C-I, D-II
+- A-III, B-II, C-I, D-IV
+- A-I, B-IV, C-III, D-II
+= 3
+~ Strong ligands pair the $d$ electrons and give inner orbital complexes. Weak ligands do not.
+> $\mathrm{Co^{3+}}$ is $3d^6$. $\mathrm{F^-}$ is weak: $sp^3d^2$. $\mathrm{NH_3}$ pairs the electrons here: $d^2sp^3$.
+> $\mathrm{Ni^{2+}}$ is $3d^8$. $\mathrm{Cl^-}$ is weak: tetrahedral $sp^3$. $\mathrm{CN^-}$ is strong: square planar $dsp^2$.
+! Four ligands do not always mean tetrahedral.
+@ c2501282-4|Organic analysis
+Which statements about amines are correct?
+(A) Primary amines give no diazonium salt with $\mathrm{NaNO_2}$ in acid.
+(B) Aliphatic and aromatic primary amines form isocyanides when heated with $\mathrm{CHCl_3}$ and ethanolic $\mathrm{KOH}$.
+(C) Secondary and tertiary amines also pass the carbylamine test.
+(D) Benzenesulphonyl chloride is Hinsberg's reagent.
+(E) Tertiary amines react readily with benzenesulphonyl chloride.
+- D and E only
+- B and D only
+- A and B only
+- B and C only
+= 2
+~ The carbylamine test is given only by primary amines. Hinsberg's reagent needs an N–H bond.
+> B is right and C is wrong, because only primary amines form isocyanides.
+> D is right. E is wrong, because a tertiary amine has no hydrogen on nitrogen to lose.
+> A is wrong: aniline, a primary amine, gives a diazonium salt at $0$–$5^\circ$C.
+! Aliphatic diazonium salts also form, but they break down at once.
+@ c2501282-5|Chemical kinetics
+The gas reaction $\mathrm{A+B\to C+D}$ takes place in one elementary step. The volume of the vessel is suddenly cut to one third. The rate becomes how many times its first value?
+- $\dfrac19$
+- $9$
+- $3$
+- $\dfrac13$
+= 2
+~ For an elementary step the rate law follows the equation: rate $=k[\mathrm A][\mathrm B]$.
+> Cutting the volume to one third makes each concentration $3$ times larger.
+> Rate $\to k(3[\mathrm A])(3[\mathrm B])=9\times$ the first rate.
+! The reaction is second order overall, so the factor is $3^2$, not $3$.
+@ c2501282-6|Organic purification
+An impure solid is heated so that it turns straight into vapour, and the vapour is then cooled to give back the pure solid. This method is called:
+- Distillation
+- Sublimation
+- Crystallisation
+- Extraction
+= 2
+~ Going from solid to vapour with no liquid in between is sublimation.
+> The solid that sublimes turns to vapour, and impurities that do not sublime stay behind.
+> Cooling the vapour gives the pure solid. Camphor and naphthalene are examples.
+! Distillation passes through the liquid state.
+@ c2501282-7|Biomolecules
+Match each carbohydrate with its glycosidic linkage.
+(A) Sucrose, (B) Maltose, (C) Lactose, (D) Amylopectin
+(I) $\alpha$ 1–4, (II) $\alpha$ 1–4 and $\alpha$ 1–6, (III) $\alpha$ 1–$\beta$ 2, (IV) $\beta$ 1–4
+- A-II, B-IV, C-III, D-I
+- A-I, B-II, C-III, D-IV
+- A-III, B-I, C-IV, D-II
+- A-IV, B-III, C-II, D-I
+= 3
+~ Look at which carbons are joined and whether the chain is branched.
+> Sucrose: C1 of $\alpha$-glucose to C2 of $\beta$-fructose.
+> Maltose: two $\alpha$-glucose units, 1–4. Lactose: $\beta$-galactose to glucose, 1–4.
+> Amylopectin: $\alpha$ 1–4 chains with $\alpha$ 1–6 branches.
+! Amylose has only $\alpha$ 1–4 links. The 1–6 links mark the branched form.
+@ c2501282-8|Equilibrium
+Arranged by increasing solubility product in water at $25^\circ$C, the correct order is:
+- $\mathrm{HgS<AgBr<PbS<Ca(OH)_2}$
+- $\mathrm{PbS<HgS<Ca(OH)_2<AgBr}$
+- $\mathrm{Ca(OH)_2<AgBr<HgS<PbS}$
+- $\mathrm{HgS<PbS<AgBr<Ca(OH)_2}$
+= 4
+~ Heavy metal sulphides have tiny solubility products, and $\mathrm{HgS}$ has the smallest here.
+> $\mathrm{HgS}$: about $10^{-53}$. $\mathrm{PbS}$: about $10^{-28}$.
+> $\mathrm{AgBr}$: about $10^{-13}$. $\mathrm{Ca(OH)_2}$: about $10^{-6}$.
+! $\mathrm{Ca(OH)_2}$ is sparingly soluble, yet its value is by far the largest of these.
+@ c2501282-9|Mole concept
+A bottle of nitric acid is labelled $75\%$ by mass, density $1.25$ g/mL. What volume contains $30$ g of $\mathrm{HNO_3}$?
+- $55$ mL
+- $45$ mL
+- $40$ mL
+- $32$ mL
+= 4
+~ Go from mass of acid to mass of solution, then to volume.
+> Mass of solution $=\dfrac{30}{0.75}=40$ g.
+> Volume $=\dfrac{40}{1.25}=32$ mL.
+! $40$ is the mass in grams, not the volume.
+@ c2501282-10|d- and f-block elements
+Among $\mathrm{Mn_2O_3}$, $\mathrm{TiO}$ and $\mathrm{VO}$, take the strongest oxidising agent. Find the spin-only magnetic moment of its metal ion in BM, to the nearest integer.
+= 5
+~ $\mathrm{Mn^{3+}}$ is easily reduced to the stable $3d^5$ ion $\mathrm{Mn^{2+}}$. $\mathrm{Ti^{2+}}$ and $\mathrm{V^{2+}}$ are reducing.
+> The strongest oxidising agent is $\mathrm{Mn_2O_3}$.
+> $\mathrm{Mn^{3+}}$ is $3d^4$, with $4$ unpaired electrons.
+> $\mu=\sqrt{4\times6}=\sqrt{24}\approx4.90$, which rounds to $5$.
+! Use $\mathrm{Mn^{3+}}$ itself, not the $\mathrm{Mn^{2+}}$ formed from it.
+@ c2501282-11|Chemical thermodynamics
+The enthalpies of formation of $\mathrm{CO_2(g)}$ and $\mathrm{H_2O(l)}$ are $-393.5$ and $-286.0$ kJ/mol. The enthalpy of combustion of benzene is $-3267.0$ kJ/mol. Find the enthalpy of formation of benzene in kJ/mol.
+= 48
+~ Combustion enthalpy is products minus reactants.
+> $\mathrm{C_6H_6+\tfrac{15}2O_2\to6CO_2+3H_2O}$.
+> $-3267=6(-393.5)+3(-286)-\Delta H_f$.
+> $\Delta H_f=-2361-858+3267=48$ kJ/mol.
+! Benzene gives $3$ moles of water, not $6$.
+@ c2501282-12|Chemical bonding
+How many of these are paramagnetic?
+$\mathrm{O_2,\ O_2^+,\ O_2^-,\ NO,\ NO_2,\ CO,\ K_2[NiCl_4],\ [Co(NH_3)_6]Cl_3,\ K_2[Ni(CN)_4]}$
+= 6
+~ A species is paramagnetic if it has at least one unpaired electron.
+> $\mathrm{O_2}$ has two. $\mathrm{O_2^+}$, $\mathrm{O_2^-}$, $\mathrm{NO}$ and $\mathrm{NO_2}$ have one each.
+> $[\mathrm{NiCl_4}]^{2-}$ is tetrahedral $d^8$ with two.
+> $\mathrm{CO}$, $[\mathrm{Co(NH_3)_6}]^{3+}$ and $[\mathrm{Ni(CN)_4}]^{2-}$ have none.
+> Total: $6$.
+! An odd number of electrons always means paramagnetic, but $\mathrm{O_2}$ has an even number and is paramagnetic too.
+@ c2501282-13|p-block elements
+Some group 15 elements can form $d\pi$–$d\pi$ bonds with transition metals. Among these, choose the one whose hydride $\mathrm{EH_3}$ is the strongest base. Find its atomic number.
+= 15
+~ $d\pi$–$d\pi$ bonding needs empty $d$ orbitals, which nitrogen does not have.
+> Phosphorus and arsenic form such bonds when their compounds act as ligands.
+> Basic strength falls down the group: $\mathrm{PH_3>AsH_3}$.
+> The element is phosphorus, atomic number $15$.
+! $\mathrm{NH_3}$ is the strongest base in the group, but nitrogen has no $d$ orbitals.
+@ c2501282-14|Electrochemistry
+When $600$ mL of aqueous $\mathrm{NaCl}$ is electrolysed for $5$ minutes, the pH rises to $12$. Find the current in amperes, to the nearest integer. ($F=96500$ C/mol, the volume stays the same.)
+= 2
+~ One mole of electrons gives one mole of $\mathrm{OH^-}$ at the cathode.
+> pH $12$ means $[\mathrm{OH^-}]=10^{-2}$ M, so moles $=0.01\times0.6=0.006$.
+> Charge $=0.006\times96500=579$ C.
+> $I=\dfrac{579}{300}=1.93\approx2$ A.
+! Use the $\mathrm{OH^-}$ concentration, not $[\mathrm{H^+}]=10^{-12}$ M.
