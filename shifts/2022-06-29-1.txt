@@ -1,0 +1,698 @@
+# JEE Main 2022 · 29 Jun, Shift 1
+@ p2206291-1|Motion in a straight line
+Ball A is dropped from the top of a $180$ m tower. Two seconds later ball B is thrown down from the top with speed $u$. They meet $100$ m above the ground. Find $u$ in m/s. ($g = 10\ \mathrm{m/s^2}$)
+- $10$
+- $15$
+- $20$
+- $30$
+= 4
+~ Both balls fall $80$ m, but B has $2$ s less.
+> A: $80 = 5t^2$, so $t = 4$ s.
+> B: $80 = 2u+\dfrac12\times10\times4$, so $u = 30$ m/s.
+! Using $100$ m as the distance fallen.
+@ p2206291-2|Conservation of momentum
+A body at rest breaks into three pieces with masses in the ratio $1:1:2$. The two lighter pieces fly off at right angles to each other at $30$ m/s and $40$ m/s. Find the speed of the third piece.
+- $15$ m/s
+- $25$ m/s
+- $35$ m/s
+- $50$ m/s
+= 2
+~ The total momentum stays zero.
+> The two lighter pieces have a combined momentum of $m\sqrt{30^2+40^2} = 50m$.
+> $2mv = 50m$, so $v = 25$ m/s.
+! Forgetting that the third piece has mass $2m$.
+@ p2206291-3|Atoms and nuclei
+A sample has activity $2.56\times10^{-3}$ Ci and half-life $5$ days. After how many days is its activity $2\times10^{-5}$ Ci?
+- $30$
+- $35$
+- $40$
+- $25$
+= 2
+~ Find how many times the activity has halved.
+> $\dfrac{2.56\times10^{-3}}{2\times10^{-5}} = 128 = 2^7$.
+> Time $= 7\times5 = 35$ days.
+! Taking $128 = 2^8$.
+@ p2206291-4|Thermodynamics
+A rigid $44.8$ L cylinder holds helium at STP. How much heat raises its temperature by $20\ {}^\circ\mathrm C$? ($R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$, molar volume $22.4$ L)
+- $249$ J
+- $415$ J
+- $498$ J
+- $830$ J
+= 3
+~ The volume is fixed, so $Q = nC_V\Delta T$ with $C_V = \dfrac32R$.
+> $n = 2$ mol.
+> $Q = 2\times1.5\times8.3\times20 = 498$ J.
+! Using $C_p$, which gives $830$ J.
+@ p2206291-5|Mechanical properties of solids
+A wire hung from a fixed support has length $L_1$ with a $1$ kg load and $L_2$ with a $2$ kg load. Find its length without a load.
+- $\sqrt{L_1L_2}$
+- $\dfrac{L_1+L_2}2$
+- $2L_1-L_2$
+- $3L_1-2L_2$
+= 3
+~ The extension is proportional to the load.
+> $L_2-L = 2(L_1-L)$.
+> $L = 2L_1-L_2$.
+! Taking the average of the two lengths.
+@ p2206291-6|Work, energy and power
+A $500$ g particle moves with $v = bx^{5/2}$, where $b = 0.25\ \mathrm{m^{-3/2}\,s^{-1}}$. Find the net work done on it from $x = 0$ to $x = 4$ m.
+- $2$ J
+- $4$ J
+- $8$ J
+- $16$ J
+= 4
+~ The net work equals the change in kinetic energy.
+> At $x = 4$: $v = 0.25\times32 = 8$ m/s. At $x = 0$: $v = 0$.
+> $W = \dfrac12\times0.5\times64 = 16$ J.
+! Trying to integrate the force, which is longer.
+@ p2206291-7|Moving charges and magnetism
+A charged particle moves in a circle in a uniform magnetic field. Its kinetic energy is made four times as large. Find the ratio of the new radius to the old one.
+- $1:1$
+- $1:2$
+- $2:1$
+- $1:4$
+= 3
+~ $r = \dfrac{\sqrt{2mK}}{qB}$.
+> $r\propto\sqrt K$, so the radius doubles.
+! Taking $r\propto K$.
+@ p2206291-8|Units and dimensions
+In $\left[P+\dfrac a{V^2}\right][V-b] = RT$, the ratio $\dfrac ab$ has the same dimensions as
+- $\dfrac PV$
+- $\dfrac VP$
+- $PV$
+- $PV^3$
+= 3
+~ Only quantities with the same dimensions can be added.
+> $a$ has the dimensions of $PV^2$ and $b$ those of $V$.
+> $\dfrac ab$ has those of $PV$.
+! Giving $a$ the dimensions of $P$.
+@ p2206291-9|Vectors
+$|\vec A| = |\vec B|$ and $|\vec A+\vec B| = 2|\vec A-\vec B|$. Find the angle between $\vec A$ and $\vec B$.
+- $\sin^{-1}\dfrac35$
+- $\sin^{-1}\dfrac13$
+- $\cos^{-1}\dfrac35$
+- $\cos^{-1}\dfrac13$
+= 3
+~ Square both sides.
+> $2A^2(1+\cos\theta) = 4\cdot2A^2(1-\cos\theta)$.
+> $5\cos\theta = 3$, so $\theta = \cos^{-1}\dfrac35$.
+! Forgetting to square the $2$.
+@ p2206291-10|Gravitation
+The escape speed from planet A is $12$ km/s. Planet B has four times the density and half the radius of A. Find the escape speed from B.
+- $12$ km/s
+- $24$ km/s
+- $36$ km/s
+- $6$ km/s
+= 1
+~ $v_e = \sqrt{\dfrac{2GM}R}\propto R\sqrt\rho$.
+> The factor is $\dfrac12\times\sqrt4 = 1$.
+> The escape speed is still $12$ km/s.
+! Using $v\propto\sqrt{\rho R}$.
+@ p2206291-11|Magnetism and matter
+At a place the dip is $30^\circ$ and the horizontal part of the Earth's field is $0.5$ G. Find the total field in gauss.
+- $\dfrac1{\sqrt3}$
+- $\dfrac12$
+- $\sqrt3$
+- $1$
+= 1
+~ $H = B\cos\delta$.
+> $B = \dfrac{0.5}{\cos30^\circ} = \dfrac1{\sqrt3}$ G.
+! Dividing by $\sin30^\circ$, which gives $1$.
+@ p2206291-12|Waves and sound
+In the longitudinal wave $y = 10\sin2\pi\left(nt-\dfrac x\lambda\right)$ cm, the greatest particle speed is $4$ times the wave speed. Find $\lambda$ in cm.
+- $2\pi$
+- $5\pi$
+- $\pi$
+- $\dfrac{5\pi}2$
+= 2
+~ The greatest particle speed is $2\pi nA$ and the wave speed is $n\lambda$.
+> $2\pi n\times10 = 4n\lambda$.
+> $\lambda = 5\pi$ cm.
+! Leaving out the factor $2\pi$.
+@ p2206291-13|Capacitors
+A capacitor filled with a dielectric of constant $10$ is joined to a battery. The slab is replaced by one of constant $15$ with the battery still joined. By what percentage does the stored energy change?
+- $+50\%$
+- $-15\%$
+- $+25\%$
+- $+33\%$
+= 1
+~ The voltage is fixed, so $U = \dfrac12CV^2\propto K$.
+> $\dfrac{U_2}{U_1} = \dfrac{15}{10} = 1.5$.
+> The energy rises by $50\%$.
+! Using $\dfrac{Q^2}{2C}$ with fixed charge, which gives a fall.
+@ p2206291-14|Electrostatics
+A $100$ mg particle with charge $40\ \mathrm{\mu C}$ is thrown at $200$ m/s against a uniform field of $10^5$ N/C. How far does it go before stopping for a moment? Ignore gravity.
+- $1$ m
+- $5$ m
+- $10$ m
+- $0.5$ m
+= 4
+~ The work done against the field equals the starting kinetic energy.
+> $\dfrac12\times10^{-4}\times200^2 = 2$ J.
+> Force $= 40\times10^{-6}\times10^5 = 4$ N.
+> Distance $= \dfrac24 = 0.5$ m.
+! Changing mg to kg with $10^{-3}$.
+@ p2206291-15|Wave optics
+In a double slit experiment light of $5000$ angstrom gives fringes $0.5$ mm wide. The light is changed to $6000$ angstrom and the slit gap is doubled. Find the new fringe width.
+- $0.5$ mm
+- $1.0$ mm
+- $0.6$ mm
+- $0.3$ mm
+= 4
+~ $\beta = \dfrac{\lambda D}d$.
+> The factor is $\dfrac{6000}{5000}\times\dfrac12 = 0.6$.
+> $\beta = 0.6\times0.5 = 0.3$ mm.
+! Giving the factor $0.6$ as the width.
+@ p2206291-16|Current electricity
+Two coils used one at a time with the same supply give the same heat in $20$ min and $60$ min. How many minutes do they take for this heat when joined in parallel to the same supply?
+= 15
+~ In parallel each coil has the full voltage, so their powers add.
+> $\dfrac1t = \dfrac1{20}+\dfrac1{60} = \dfrac4{60}$.
+> $t = 15$ min.
+! Adding the times, which is for coils in series.
+@ p2206291-17|Electromagnetic waves
+Light of intensity $0.22\ \mathrm{W/m^2}$ falls on a surface. Find the amplitude of its magnetic field in units of $10^{-9}$ T, to the nearest whole number. ($\varepsilon_0 = 8.85\times10^{-12}$ SI units, $c = 3\times10^8$ m/s)
+= 43
+~ $I = \dfrac12\varepsilon_0cE_0^2$ and $B_0 = \dfrac{E_0}c$.
+> $B_0^2 = \dfrac{2I}{\varepsilon_0c^3} = \dfrac{0.44}{8.85\times10^{-12}\times27\times10^{24}} = 1.84\times10^{-15}$.
+> $B_0\approx42.9\times10^{-9}$ T.
+! Leaving out the $\dfrac12$.
+@ p2206291-18|Oscillations
+A particle oscillates with amplitude $10$ cm. At $5$ cm from the mean position its velocity is suddenly tripled. Its new amplitude is $\sqrt x$ cm. Find $x$.
+= 700
+~ $v^2 = \omega^2(A^2-y^2)$, and $\omega$ does not change.
+> Before: $v^2 = 75\omega^2$. After: $9v^2 = 675\omega^2$.
+> $A'^2-25 = 675$, so $A'^2 = 700$.
+! Tripling the amplitude.
+@ p2206291-19|Thermodynamics
+A reversible heat engine takes $300$ cal from a source at $227\ {}^\circ\mathrm C$ and gives out $225$ cal. Find the temperature of the sink in ${}^\circ\mathrm C$.
+= 102
+~ For a reversible engine $\dfrac{Q_2}{Q_1} = \dfrac{T_2}{T_1}$ with kelvin temperatures.
+> $T_2 = 500\times\dfrac{225}{300} = 375$ K.
+> That is $102\ {}^\circ\mathrm C$.
+! Using $227$ directly in the ratio.
+@ p2206291-20|Atoms and nuclei
+Alpha particles scattered by gold nuclei through $60^\circ$ and $90^\circ$ had impact parameters $\sqrt{d_1}$ and $\sqrt{d_2}$. If $d_1 = xd_2$, find $x$.
+= 3
+~ The impact parameter is proportional to $\cot\dfrac\theta2$.
+> $\sqrt{\dfrac{d_1}{d_2}} = \dfrac{\cot30^\circ}{\cot45^\circ} = \sqrt3$.
+> $x = 3$.
+! Using $\cot\theta$ in place of $\cot\dfrac\theta2$.
+@ p2206291-21|Semiconductors
+In a common-emitter amplifier a change of $100\ \mathrm{\mu A}$ in base current changes the collector current by $10$ mA. The load is $2\ \mathrm{k\Omega}$ and the input resistance is $1\ \mathrm{k\Omega}$. The power gain is $x\times10^4$. Find $x$.
+= 2
+~ Power gain $= \beta^2\dfrac{R_L}{R_i}$.
+> $\beta = \dfrac{10^{-2}}{10^{-4}} = 100$.
+> Gain $= 10^4\times2$.
+! Giving the voltage gain, $200$.
+@ p2206291-22|Ray optics
+A narrow parallel beam along a diameter falls on a transparent sphere of diameter $30$ cm and refractive index $1.5$. How far from the centre, in mm, does it come to a focus?
+= 225
+~ For rays near the axis a ball lens has focal length $\dfrac{nR}{2(n-1)}$ from its centre.
+> $\dfrac{1.5\times15}{2\times0.5} = 22.5$ cm.
+> That is $225$ mm.
+! Measuring from the far surface, which gives $75$ mm.
+@ c2206291-1|Mole concept
+$4.640$ kg of $\mathrm{Fe_3O_4}$ reacts with $2.520$ kg of CO: $\mathrm{Fe_3O_4+4CO\to3Fe+4CO_2}$. Find the mass of iron formed in grams. (Fe $= 56$)
+- $1400$
+- $2200$
+- $3360$
+- $4200$
+= 3
+~ Find the limiting reactant first.
+> $\mathrm{Fe_3O_4}$: $\dfrac{4640}{232} = 20$ mol. CO: $\dfrac{2520}{28} = 90$ mol, and only $80$ are needed.
+> Iron $= 60$ mol $= 3360$ g.
+! Taking CO as the limiting reactant.
+@ c2206291-2|Atomic structure
+Which statements are correct?
+(A) Chromium is $[\mathrm{Ar}]3d^54s^1$.
+(B) The magnetic quantum number may be negative.
+(C) In the ground state orbitals are filled in order of increasing energy.
+(D) The total number of nodes is $n-2$.
+- (A), (C) and (D)
+- (A) and (B)
+- (A) and (C)
+- (A), (B) and (C)
+= 4
+~ Check each statement against the basic rules.
+> $m_l$ runs from $-l$ to $+l$, so (B) is right. (A) and (C) are standard.
+> The total number of nodes is $n-1$, so (D) is wrong.
+! Mixing up total nodes with radial nodes, which are $n-l-1$.
+@ c2206291-3|Chemical bonding
+Which is the order of decreasing covalent character?
+- $\mathrm{KCl>LiCl>NaCl>CsCl}$
+- $\mathrm{NaCl>LiCl>KCl>CsCl}$
+- $\mathrm{LiCl>NaCl>KCl>CsCl}$
+- $\mathrm{LiCl>NaCl>CsCl>KCl}$
+= 3
+~ By Fajans' rules a smaller cation polarises the anion more.
+> The cations grow from $\mathrm{Li^+}$ to $\mathrm{Cs^+}$ and the anion is the same.
+> So the covalent character falls from LiCl to CsCl.
+! Giving the order of ionic character.
+@ c2206291-4|Equilibrium
+In which of these does AgCl dissolve the most?
+- $0.01$ M KCl
+- $0.01$ M HCl
+- $0.01$ M $\mathrm{AgNO_3}$
+- Deionised water
+= 4
+~ A common ion lowers the solubility.
+> KCl and HCl supply $\mathrm{Cl^-}$, and $\mathrm{AgNO_3}$ supplies $\mathrm{Ag^+}$.
+> Pure water has no common ion.
+! Thinking that acid helps to dissolve AgCl.
+@ c2206291-5|Atomic structure
+What is the ground-state configuration of platinum ($Z = 78$)?
+- $[\mathrm{Xe}]4f^{14}5d^96s^1$
+- $[\mathrm{Kr}]4f^{14}5d^{10}$
+- $[\mathrm{Xe}]4f^{14}5d^{10}$
+- $[\mathrm{Xe}]4f^{14}5d^86s^2$
+= 1
+~ Platinum is one of the exceptions to the usual filling order.
+> The expected $5d^86s^2$ changes to $5d^96s^1$.
+! Writing the expected configuration.
+@ c2206291-6|d- and f-block elements
+For which metal is a cyanide salt not commonly used in its extraction?
+- Zinc
+- Gold
+- Silver
+- Copper
+= 4
+~ Recall where NaCN is used in metallurgy.
+> Gold and silver are leached with NaCN solution.
+> For zinc, NaCN is the depressant that separates ZnS from PbS in froth flotation.
+> Copper is obtained by roasting and smelting its sulphide ore.
+! Forgetting the use of NaCN as a depressant.
+@ c2206291-7|p-block elements
+Which reaction shows $\mathrm{H_2O_2}$ as a reducing agent in basic medium?
+- $\mathrm{HOCl+H_2O_2\to H_3O^++Cl^-+O_2}$
+- $\mathrm{PbS+4H_2O_2\to PbSO_4+4H_2O}$
+- $\mathrm{2MnO_4^-+3H_2O_2\to2MnO_2+3O_2+2H_2O+2OH^-}$
+- $\mathrm{Mn^{2+}+H_2O_2\to Mn^{4+}+2OH^-}$
+= 3
+~ As a reducing agent $\mathrm{H_2O_2}$ turns into $\mathrm{O_2}$. A basic medium shows $\mathrm{OH^-}$.
+> Permanganate goes from $+7$ to $+4$ and $\mathrm{O_2}$ and $\mathrm{OH^-}$ form.
+> The HOCl reaction is in acidic medium. In the other two $\mathrm{H_2O_2}$ is the oxidising agent.
+! Picking a reaction with $\mathrm{OH^-}$ but no $\mathrm{O_2}$.
+@ c2206291-8|p-block elements
+White phosphorus and alkali give an oxoacid of phosphorus (as its salt) with two P-H bonds. Name the acid.
+- Phosphonic acid
+- Phosphinic acid
+- Pyrophosphorous acid
+- Hypophosphoric acid
+= 2
+~ $\mathrm{P_4+3NaOH+3H_2O\to PH_3+3NaH_2PO_2}$.
+> $\mathrm{H_3PO_2}$ has one P-OH bond, one P=O bond and two P-H bonds.
+> It is phosphinic (hypophosphorous) acid.
+! Choosing phosphonic acid, $\mathrm{H_3PO_3}$, which has one P-H bond.
+@ c2206291-9|Hydrocarbons
+An alkene $\mathrm{C_4H_8}$ is oxidised by hot acidic $\mathrm{KMnO_4}$ to a ketone and a gas that causes effervescence. Which alkene is it?
+- But-1-ene
+- cis-But-2-ene
+- trans-But-2-ene
+- 2-Methylpropene
+= 4
+~ A $\mathrm{{=}CH_2}$ end gives $\mathrm{CO_2}$, and a $\mathrm{{=}CR_2}$ end gives a ketone.
+> $\mathrm{(CH_3)_2C{=}CH_2}$ gives propanone and $\mathrm{CO_2}$.
+> But-1-ene gives an acid and $\mathrm{CO_2}$. The but-2-enes give only acetic acid.
+! Choosing but-1-ene because it also gives $\mathrm{CO_2}$.
+@ c2206291-10|Biomolecules
+The sugars in DNA and RNA, in that order, are
+- $\beta$-D-2-deoxyribose and $\beta$-D-3-deoxyribose
+- $\beta$-D-2-deoxyribose and $\beta$-D-ribose
+- $\beta$-D-ribose and $\beta$-D-2-deoxyribose
+- $\alpha$-D-ribose and $\beta$-D-ribose
+= 2
+~ The names tell you: deoxyribonucleic acid and ribonucleic acid.
+> DNA has no OH at $\mathrm{C_2}$ of its sugar.
+> RNA has ribose, with that OH present.
+! Reversing the order.
+@ c2206291-11|Alcohols, phenols and ethers
+Statement I: phenols are weakly acidic.
+Statement II: so they dissolve freely in NaOH solution and are weaker acids than alcohols and water.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The phenoxide ion is stabilised by resonance.
+> Phenol has $pK_a\approx10$. Water and alcohols have about $14$ to $18$.
+> So phenols are stronger acids than water and alcohols. II is false.
+! Accepting II because its first half is right.
+@ c2206291-12|States of matter
+The vapour density of geraniol is $0.46$ g/L at $257\ {}^\circ\mathrm C$ and $100$ mm Hg. Find its molar mass in g/mol to the nearest whole number. ($R = 0.082\ \mathrm{L\,atm\,K^{-1}\,mol^{-1}}$)
+= 152
+~ $M = \dfrac{dRT}P$.
+> $T = 530$ K and $P = \dfrac{100}{760}$ atm.
+> $M = 0.46\times0.082\times530\times7.6\approx152$.
+! Leaving the pressure in mm Hg.
+@ c2206291-13|Chemical thermodynamics
+$17.0$ g of $\mathrm{NH_3}$ vaporises at its boiling point with an enthalpy change of $23.4$ kJ/mol. Find the enthalpy change in kJ for $85$ g under the same conditions.
+= 117
+~ Enthalpy change is proportional to the amount.
+> $85$ g is $5$ mol.
+> $5\times23.4 = 117$ kJ.
+! Giving the value per mole.
+@ c2206291-14|Solutions
+$1.2$ mL of acetic acid (density $1.02$ g/mL, $60$ g/mol) is dissolved in water to make $2.0$ L. The freezing point falls by $0.0198\ {}^\circ\mathrm C$. Find the percentage of the acid ionised, to the nearest whole number. ($K_f = 1.85\ \mathrm{K\,kg\,mol^{-1}}$; take $2.0$ kg of water)
+= 5
+~ Compare the observed fall with the one expected without ionisation.
+> Moles $= \dfrac{1.224}{60} = 0.0204$, so $m = 0.0102$ mol/kg.
+> $i = \dfrac{0.0198}{1.85\times0.0102} = 1.049$.
+> For two ions $\alpha = i-1\approx5\%$.
+! Giving $105\%$ by forgetting to subtract $1$.
+@ c2206291-15|Electrochemistry
+Dilute $\mathrm{H_2SO_4}$ is electrolysed with $0.10$ A for $2$ hours. Find the total volume of gas at STP in $\mathrm{cm^3}$, to the nearest whole number. ($F = 96500$ C/mol, molar volume $22.7$ L/mol)
+= 127
+~ Hydrogen needs $2$ electrons per molecule and oxygen needs $4$.
+> $Q = 0.1\times7200 = 720$ C $= 7.46\times10^{-3}$ mol of electrons.
+> Gas $= 7.46\times10^{-3}\left(\dfrac12+\dfrac14\right) = 5.60\times10^{-3}$ mol.
+> Volume $= 5.60\times10^{-3}\times22700\approx127\ \mathrm{cm^3}$.
+! Counting only the hydrogen.
+@ c2206291-16|Chemical kinetics
+A reaction has activation energy $532611$ J/mol. When the temperature falls from $310$ K to $300$ K, $k_{300} = x\times10^{-3}k_{310}$. Find $x$. ($\ln10 = 2.3$, $R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$)
+= 1
+~ $\ln\dfrac{k_{310}}{k_{300}} = \dfrac{E_a}R\cdot\dfrac{10}{310\times300}$.
+> $= \dfrac{532611}{8.3}\times\dfrac{10}{93000} = 6.9 = 3\ln10$.
+> $k_{300} = 10^{-3}k_{310}$.
+! Reading $6.9$ as a base-10 logarithm.
+@ c2206291-17|d- and f-block elements
+Chromite ore is fused with $\mathrm{Na_2CO_3}$ in air to give a yellow salt A. Acid turns A into B, which has an orange anion. How many terminal oxygen atoms are in the anion of B?
+= 6
+~ A is sodium chromate and B is sodium dichromate.
+> $\mathrm{2CrO_4^{2-}+2H^+\to Cr_2O_7^{2-}+H_2O}$.
+> $\mathrm{Cr_2O_7^{2-}}$ has one bridging oxygen and $6$ terminal ones.
+! Counting all seven.
+@ c2206291-18|d- and f-block elements
+In acid the manganate ion disproportionates. Find the spin-only magnetic moment in BM of the product in which Mn has the higher oxidation state.
+= 0
+~ $\mathrm{3MnO_4^{2-}+4H^+\to2MnO_4^-+MnO_2+2H_2O}$.
+> The higher state is $+7$ in $\mathrm{MnO_4^-}$, which is $3d^0$.
+> With no unpaired electrons the moment is $0$.
+! Using $\mathrm{MnO_2}$, where Mn is $+4$.
+@ c2206291-19|Organic analysis
+In Kjeldahl's method the ammonia from $0.55$ g of a compound neutralised $12.5$ mL of $1$ M $\mathrm{H_2SO_4}$. Find the percentage of nitrogen to the nearest whole number.
+= 64
+~ Each mole of $\mathrm{H_2SO_4}$ takes up two moles of $\mathrm{NH_3}$.
+> $\mathrm{NH_3}$: $2\times12.5 = 25$ mmol.
+> Nitrogen: $0.025\times14 = 0.35$ g.
+> $\dfrac{0.35}{0.55}\times100\approx64\%$.
+! Using 1:1 and getting $32\%$.
+@ c2206291-20|Alcohols, phenols and ethers
+Glucose is fermented with zymase to give A. Warming A with NaOI gives iodoform and a salt B. How many carbon atoms does B have?
+= 1
+~ The iodoform reaction removes one carbon as $\mathrm{CHI_3}$.
+> A is ethanol, $\mathrm{C_2H_5OH}$.
+> B is sodium formate, $\mathrm{HCOONa}$, with $1$ carbon atom.
+! Giving $2$, the carbon count of ethanol.
+@ m2206291-1|Probability
+The four entries of a $2\times2$ matrix are picked at random, with repeats allowed, from the first $10$ primes. Find the probability that the matrix is singular.
+- $\dfrac{133}{10^4}$
+- $\dfrac{18}{10^3}$
+- $\dfrac{19}{10^3}$
+- $\dfrac{271}{10^4}$
+= 3
+~ $ad = bc$ with primes means that the pair $\{a,d\}$ equals the pair $\{b,c\}$.
+> If $a = d$: then $b = c = a$, which gives $10$ cases.
+> If $a\ne d$: $90$ choices for $(a,d)$ and $2$ orders for $(b,c)$, which gives $180$.
+> $\dfrac{190}{10^4} = \dfrac{19}{10^3}$.
+! Forgetting that $b$ and $c$ can swap.
+@ m2206291-2|Differential equations
+Let $x\dfrac{dy}{dx}-y = \sqrt{y^2+16x^2}$ with $y(1) = 3$. Find $y(2)$.
+- $15$
+- $11$
+- $13$
+- $17$
+= 1
+~ Put $y = vx$ to separate the variables.
+> $\dfrac{dv}{\sqrt{v^2+16}} = \dfrac{dx}x$, so $v+\sqrt{v^2+16} = Cx$.
+> At $x = 1$, $v = 3$: $C = 8$.
+> At $x = 2$: $v+\sqrt{v^2+16} = 16$, so $v = \dfrac{15}2$ and $y = 15$.
+! Giving $v$ in place of $y = vx$.
+@ m2206291-3|Three-dimensional geometry
+The mirror image of $(2,4,7)$ in the plane $3x-y+4z = 2$ is $(a,b,c)$. Find $2a+b+2c$.
+- $54$
+- $50$
+- $-6$
+- $-42$
+= 3
+~ The image is $P-2\dfrac{\vec n\cdot P-d}{|\vec n|^2}\vec n$.
+> $\vec n\cdot P-d = 6-4+28-2 = 28$ and $|\vec n|^2 = 26$, so the factor is $\dfrac{28}{13}$.
+> $2a+b+2c = (4+4+14)-\dfrac{28}{13}(6-1+8) = 22-28 = -6$.
+! Leaving out the factor $2$, which gives the foot of the perpendicular.
+@ m2206291-4|Limits and continuity
+Let $f(x) = \max_{t\le x}\{t^3-3t\}$ for $x\le2$, $x^2+2x-6$ for $2<x<3$, $[x-3]+9$ for $3\le x\le5$ and $2x+1$ for $x>5$. Let $m$ be the number of points where $f$ is not differentiable and $I = \displaystyle\int_{-2}^2f(x)\,dx$. Find $(m,I)$.
+- $\left(3,\dfrac{27}4\right)$
+- $\left(3,\dfrac{23}4\right)$
+- $\left(4,\dfrac{27}4\right)$
+- $\left(4,\dfrac{23}4\right)$
+= 3
+~ $t^3-3t$ rises to $2$ at $t = -1$ and next reaches $2$ at $t = 2$.
+> So $f = x^3-3x$ for $x\le-1$ and $f = 2$ on $[-1,2]$. It is smooth at $-1$.
+> It fails at $2$ (slopes $0$ and $6$), at $3$ (slopes $8$ and $0$), and at $4$ and $5$ (jumps), so $m = 4$.
+> $I = \displaystyle\int_{-2}^{-1}(x^3-3x)\,dx+2\times3 = \dfrac34+6 = \dfrac{27}4$.
+! Counting $x = -1$ as a corner.
+@ m2206291-5|Vectors
+Let $\vec a = \alpha\hat i+3\hat j-\hat k$, $\vec b = 3\hat i-\beta\hat j+4\hat k$ and $\vec c = \hat i+2\hat j-2\hat k$. The projection of $\vec a$ on $\vec c$ is $\dfrac{10}3$ and $\vec b\times\vec c = -6\hat i+10\hat j+7\hat k$. Find $\alpha+\beta$.
+- $3$
+- $4$
+- $5$
+- $6$
+= 1
+~ The projection gives $\alpha$ and one part of the cross product gives $\beta$.
+> $\dfrac{\alpha+6+2}3 = \dfrac{10}3$, so $\alpha = 2$.
+> The $\hat k$ part is $6+\beta = 7$, so $\beta = 1$.
+> The sum is $3$.
+! Dividing by $|\vec a|$ in the projection.
+@ m2206291-6|Area under curves
+Find the area enclosed by $y^2 = 8x$ and $y = \sqrt2x$ that lies outside the triangle formed by $y = \sqrt2x$, $x = 1$ and $y = 2\sqrt2$.
+- $\dfrac{16\sqrt2}6$
+- $\dfrac{11\sqrt2}6$
+- $\dfrac{13\sqrt2}6$
+- $\dfrac{5\sqrt2}6$
+= 3
+~ Find the full area, check that the triangle lies inside it, then subtract.
+> The curves meet at $x = 0$ and $x = 4$: $\displaystyle\int_0^4(2\sqrt2\sqrt x-\sqrt2x)\,dx = \dfrac{8\sqrt2}3$.
+> The triangle has corners $(1,\sqrt2)$, $(1,2\sqrt2)$, $(2,2\sqrt2)$ and area $\dfrac{\sqrt2}2$.
+> $\dfrac{8\sqrt2}3-\dfrac{\sqrt2}2 = \dfrac{13\sqrt2}6$.
+! Using the wrong corner for $x = 1$.
+@ m2206291-7|Matrices and determinants
+The system $2x+y-z = 7$, $x-3y+2z = 1$, $x+4y+\delta z = k$ has infinitely many solutions. Find $\delta+k$.
+- $-3$
+- $3$
+- $6$
+- $9$
+= 2
+~ The third equation must be a combination of the first two.
+> First minus second: $x+4y-3z = 6$.
+> So $\delta = -3$ and $k = 6$, and the sum is $3$.
+! Finding $\delta$ and then forgetting to fix $k$.
+@ m2206291-8|Logic
+For which connective $\Delta$ is $(p\wedge q)\,\Delta\,((p\vee q)\Rightarrow q)$ a tautology?
+- $\wedge$
+- $\vee$
+- $\Rightarrow$
+- $\Leftrightarrow$
+= 3
+~ $(p\vee q)\Rightarrow q$ is the same as $p\Rightarrow q$.
+> When $p\wedge q$ is true, $q$ is true, so the right side is true.
+> So $(p\wedge q)\Rightarrow(\dots)$ always holds. With $p = q = F$ the left is false and the right is true, so $\Leftrightarrow$ and $\wedge$ fail. With $p = T$, $q = F$ both are false, so $\vee$ fails.
+! Testing only the row where both are true.
+@ m2206291-9|Matrices and determinants
+$A = [a_{ij}]$ is the $3\times3$ matrix with $a_{ij} = 2^{j-i}$. Then $A^2+A^3+\dots+A^{10}$ equals
+- $\dfrac{3^{10}-3}2A$
+- $\dfrac{3^{10}-1}2A$
+- $\dfrac{3^{10}+1}2A$
+- $\dfrac{3^{10}+3}2A$
+= 1
+~ Each entry of $A^2$ is a sum of three equal products.
+> $\sum_k2^{k-i}2^{j-k} = 3\cdot2^{j-i}$, so $A^2 = 3A$ and $A^n = 3^{n-1}A$.
+> The sum is $(3+3^2+\dots+3^9)A = \dfrac{3^{10}-3}2A$.
+! Starting the series from $1$ instead of $3$.
+@ m2206291-10|Sets and relations
+A set $A$ is the union of $k$ disjoint non-empty sets $A_1,\dots,A_k$. Let $x\,R\,y$ when $x$ and $y$ are in the same $A_i$. Then $R$ is
+- reflexive and symmetric but not transitive
+- reflexive and transitive but not symmetric
+- reflexive but neither symmetric nor transitive
+- an equivalence relation
+= 4
+~ A partition of a set always gives an equivalence relation.
+> $x$ is in the same part as itself, and the relation works both ways.
+> If $x,y$ share a part and $y,z$ share a part, it is the same part, as the parts are disjoint.
+! Doubting transitivity and forgetting that the parts do not overlap.
+@ m2206291-11|Sequences and series
+$a_0 = a_1 = 0$ and $a_{n+2} = 2a_{n+1}-a_n+1$ for $n\ge0$. Find $\displaystyle\sum_{n=2}^\infty\dfrac{a_n}{7^n}$.
+- $\dfrac6{343}$
+- $\dfrac7{216}$
+- $\dfrac8{343}$
+- $\dfrac{49}{216}$
+= 2
+~ The second differences are all $1$, so $a_n = \dfrac{n(n-1)}2$.
+> $\displaystyle\sum_{n\ge2}{}^nC_2x^n = \dfrac{x^2}{(1-x)^3}$.
+> With $x = \dfrac17$: $\dfrac{1/49}{216/343} = \dfrac7{216}$.
+! Using $(1-x)^2$ on the bottom.
+@ m2206291-12|Coordinate geometry
+$A$ and $A'$ lie on $y = 2$ and $B$ is $(2,3)$. The segments $AB$ and $A'B$ each subtend an angle $\dfrac\pi4$ at the origin. Find $AA'$.
+- $10$
+- $\dfrac{48}5$
+- $\dfrac{52}5$
+- $3$
+= 3
+~ The lines from the origin to $A$ and $A'$ are at $45^\circ$ on each side of $OB$.
+> $OB$ has slope $\dfrac32$. The two lines have slopes $-5$ and $\dfrac15$.
+> On $y = 2$ they give $x = -\dfrac25$ and $x = 10$.
+> $AA' = \dfrac{52}5$.
+! Taking both points on the same side of $OB$.
+@ m2206291-13|Application of derivatives
+A $22$ m wire is cut into two pieces. One is bent into a square and the other into an equilateral triangle. Find the side of the triangle when the total area is least.
+- $\dfrac{22}{9+4\sqrt3}$
+- $\dfrac{66}{9+4\sqrt3}$
+- $\dfrac{22}{4+9\sqrt3}$
+- $\dfrac{66}{4+9\sqrt3}$
+= 2
+~ Write the area in terms of the triangle's side $x$.
+> $S = \dfrac{\sqrt3}4x^2+\left(\dfrac{22-3x}4\right)^2$.
+> $S' = \dfrac{\sqrt3}2x-\dfrac38(22-3x) = 0$.
+> $x(4\sqrt3+9) = 66$, so $x = \dfrac{66}{9+4\sqrt3}$.
+! Giving the length of wire used or the side of the square.
+@ m2206291-14|Inverse trigonometric functions
+Find the domain of $\cos^{-1}\left(\dfrac2\pi\sin^{-1}\dfrac1{4x^2-1}\right)$.
+- $\mathbb R-\left\{-\dfrac12,\dfrac12\right\}$
+- $(-\infty,-1]\cup[1,\infty)\cup\{0\}$
+- $\left(-\infty,-\dfrac12\right)\cup\left(\dfrac12,\infty\right)\cup\{0\}$
+- $\left(-\infty,-\dfrac1{\sqrt2}\right]\cup\left[\dfrac1{\sqrt2},\infty\right)\cup\{0\}$
+= 4
+~ $\dfrac2\pi\sin^{-1}(\cdot)$ is always in $[-1,1]$, so only the inner function limits $x$.
+> We need $|4x^2-1|\ge1$.
+> Either $4x^2\ge2$, so $|x|\ge\dfrac1{\sqrt2}$, or $4x^2\le0$, so $x = 0$.
+! Missing the single point $x = 0$.
+@ m2206291-15|Binomial theorem
+The constant term of $\left(3x^3-2x^2+\dfrac5{x^5}\right)^{10}$ is $2^kl$ with $l$ odd. Find $k$.
+- $6$
+- $7$
+- $8$
+- $9$
+= 4
+~ Use the multinomial term with powers $a, b, c$ of the three parts.
+> $a+b+c = 10$ and $3a+2b = 5c$. The only solution is $a = 1$, $b = 6$, $c = 3$.
+> The term is $\dfrac{10!}{1!\,6!\,3!}\cdot3\cdot2^6\cdot5^3 = 840\cdot3\cdot2^6\cdot5^3$.
+> $840 = 2^3\times105$, so $k = 6+3 = 9$.
+! Ignoring the powers of $2$ in the coefficient $840$.
+@ m2206291-16|Definite integration
+With $[t]$ the greatest integer not above $t$, find $\displaystyle\int_0^5\cos\left(\pi\left(x-\left[\dfrac x2\right]\right)\right)dx$.
+- $-3$
+- $-2$
+- $2$
+- $0$
+= 4
+~ $\left[\dfrac x2\right]$ is constant on $[0,2)$, $[2,4)$ and $[4,5]$.
+> On the first two parts the cosine runs through a full period, so each integral is $0$.
+> On $[4,5]$ it is $\displaystyle\int_4^5\cos\pi x\,dx = 0$.
+> The total is $0$.
+! Taking the integral of a cosine over half a period from a peak to a trough as non-zero.
+@ m2206291-17|Conic sections
+$PQ$ is a focal chord of $y^2 = 4x$ that subtends a right angle at $(3,0)$. It is also a focal chord of $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2} = 1$, $a^2>b^2$, which has eccentricity $e$ and passes through $P$ and $Q$. Find $\dfrac1{e^2}$.
+- $1+\sqrt2$
+- $3+2\sqrt2$
+- $1+2\sqrt3$
+- $4+5\sqrt3$
+= 2
+~ Take the ends as $(t^2,2t)$ and $\left(\dfrac1{t^2},-\dfrac2t\right)$.
+> The right angle gives $(t^2-3)\left(\dfrac1{t^2}-3\right) = 4$, so $t^2+\dfrac1{t^2} = 2$ and $t = \pm1$.
+> So $PQ$ joins $(1,2)$ and $(1,-2)$. It is a latus rectum of the ellipse: $ae = 1$ and $\dfrac{b^2}a = 2$.
+> $\dfrac1e-e = 2$ gives $e = \sqrt2-1$ and $\dfrac1{e^2} = 3+2\sqrt2$.
+! Giving $\dfrac1e$ in place of $\dfrac1{e^2}$.
+@ m2206291-18|Circles
+The tangent to $x^2+y^2 = 2$ at $(-1,1)$ cuts $(x-3)^2+(y-2)^2 = 5$ at $A$ and $B$. The tangents to the second circle at $A$ and $B$ meet at $N$. Find the area of triangle $ANB$.
+- $\dfrac12$
+- $\dfrac23$
+- $\dfrac16$
+- $\dfrac53$
+= 3
+~ Let $d$ be the distance from the centre to the chord and $h$ half of the chord.
+> The line is $x-y+2 = 0$, so $d = \dfrac3{\sqrt2}$ and $h = \sqrt{5-\dfrac92} = \dfrac1{\sqrt2}$.
+> The distance from $N$ to the chord is $\dfrac{h^2}d = \dfrac{\sqrt2}6$.
+> Area $= h\times\dfrac{\sqrt2}6 = \dfrac16$.
+! Using $d$ as the height of the triangle.
+@ m2206291-19|Statistics
+Five observations have mean $\dfrac{24}5$ and variance $\dfrac{194}{25}$. The first four have mean $\dfrac72$ and variance $a$. Find $4a+x_5$.
+- $13$
+- $15$
+- $17$
+- $18$
+= 2
+~ Use the sums and the sums of squares.
+> $x_5 = 24-14 = 10$.
+> $\sum x^2 = 5\left(\dfrac{194}{25}+\dfrac{576}{25}\right) = 154$, so the first four give $54$.
+> $a = \dfrac{54}4-\dfrac{49}4 = \dfrac54$, and $4a+x_5 = 15$.
+! Forgetting to square the mean.
+@ m2206291-20|Complex numbers
+Let $S$ be the set of $z$ with $|z-2|\le1$ and $z(1+i)+\bar z(1-i)\le2$. Over $S$, $|z-4i|$ is least at $z_1$ and greatest at $z_2$. If $5(|z_1|^2+|z_2|^2) = \alpha+\beta\sqrt5$ with integers $\alpha,\beta$, find $\alpha+\beta$.
+= 26
+~ With $z = x+iy$ the second condition is $x-y\le1$, the part of the disc above a chord.
+> The nearest point to $(0,4)$ lies on the line from it to the centre: $z_1 = 2-\dfrac1{\sqrt5}+\dfrac2{\sqrt5}i$, so $|z_1|^2 = 5-\dfrac4{\sqrt5}$.
+> The farthest point is the end of the chord at $z_2 = 1$, with $|z_2|^2 = 1$.
+> $5\left(6-\dfrac4{\sqrt5}\right) = 30-4\sqrt5$, so $\alpha+\beta = 26$.
+! Taking the far end of the diameter, which is outside the region.
+@ m2206291-21|Three-dimensional geometry
+Let $d$ be the distance between the feet of the perpendiculars from $P(1,2,-1)$ and $Q(2,-1,3)$ to the plane $-x+y+z = 1$. Find $d^2$.
+= 26
+~ $d$ is the length of the projection of $PQ$ on the plane.
+> $\vec{PQ} = (1,-3,4)$, and its dot product with the normal $(-1,1,1)$ is $0$.
+> So $PQ$ is parallel to the plane and $d = PQ$.
+> $d^2 = 1+9+16 = 26$.
+! Working out both feet, which takes longer.
+@ m2206291-22|Trigonometry
+How many $\theta$ in $[-4\pi,4\pi]$ satisfy $3\cos^22\theta+6\cos2\theta-10\cos^2\theta+5 = 0$?
+= 32
+~ Write $10\cos^2\theta = 5+5\cos2\theta$.
+> $3\cos^22\theta+\cos2\theta = 0$, so $\cos2\theta = 0$ or $-\dfrac13$.
+> The range holds $8$ full periods of $\cos2\theta$, and each value is taken twice in a period.
+> $8\times2\times2 = 32$.
+! Counting $4$ periods by using the period of $\cos\theta$.
+@ m2206291-23|Application of derivatives
+How many real solutions does $2\theta-\cos^2\theta+\sqrt2 = 0$ have?
+= 1
+~ Check whether the left side always rises.
+> Its derivative is $2+\sin2\theta\ge1>0$.
+> It rises from $-\infty$ to $+\infty$, so it is zero exactly once.
+! Counting crossings from a rough sketch.
+@ m2206291-24|Inverse trigonometric functions
+Evaluate $50\tan\left(3\tan^{-1}\dfrac12+2\cos^{-1}\dfrac1{\sqrt5}\right)+4\sqrt2\tan\left(\dfrac12\tan^{-1}2\sqrt2\right)$.
+= 29
+~ $\cos^{-1}\dfrac1{\sqrt5} = \tan^{-1}2 = \dfrac\pi2-\tan^{-1}\dfrac12$.
+> The first angle is $\pi+\tan^{-1}\dfrac12$, whose tangent is $\dfrac12$. This part is $25$.
+> If $t = \tan\left(\dfrac12\tan^{-1}2\sqrt2\right)$, then $\dfrac{2t}{1-t^2} = 2\sqrt2$ gives $t = \dfrac1{\sqrt2}$. This part is $4$.
+> The total is $29$.
+! Taking the negative root for $t$.
+@ m2206291-25|Functions
+Let $f(x) = (c+1)x^2+(1-c^2)x+2k$ and $f(x+y) = f(x)+f(y)-xy$ for all real $x,y$. Find $|2(f(1)+f(2)+\dots+f(20))|$.
+= 3395
+~ Put in special values and compare the $xy$ terms.
+> $x = y = 0$ gives $f(0) = 0$, so $k = 0$. The $xy$ term gives $2(c+1) = -1$, so $c = -\dfrac32$.
+> $f(x) = -\dfrac{x^2}2-\dfrac{5x}4$.
+> $2\sum f = -2870-\dfrac52(210) = -3395$.
+! Dropping the linear term.
+@ m2206291-26|Conic sections
+For $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$ the lengths of the transverse and conjugate axes add to $4(2\sqrt2+\sqrt{14})$ and the eccentricity is $\dfrac{\sqrt{11}}2$. Find $a^2+b^2$.
+= 88
+~ The eccentricity gives the ratio $\dfrac ba$.
+> $\dfrac{b^2}{a^2} = \dfrac{11}4-1 = \dfrac74$.
+> $2a\left(1+\dfrac{\sqrt7}2\right) = 4(2\sqrt2+\sqrt{14}) = 8\sqrt2\left(1+\dfrac{\sqrt7}2\right)$, so $a = 4\sqrt2$.
+> $a^2+b^2 = 32+56 = 88$.
+! Using $a+b$ in place of $2a+2b$.
+@ m2206291-27|Three-dimensional geometry
+Plane $P_1$ is $\vec r\cdot(2\hat i+\hat j-3\hat k) = 4$. Plane $P_2$ passes through $(2,-3,2)$, $(2,-2,-3)$ and $(1,-4,2)$. The line where they meet has direction ratios $16,\alpha,\beta$. Find $\alpha+\beta$.
+= 28
+~ The line is along the cross product of the two normals.
+> Normal of $P_2$: $(0,1,-5)\times(-1,-1,0) = (-5,5,1)$.
+> $(-5,5,1)\times(2,1,-3) = (-16,-13,-15)$.
+> The direction is $(16,13,15)$, so $\alpha+\beta = 28$.
+! Forgetting to change all the signs when scaling to $16$.
+@ m2206291-28|Permutations and combinations
+Four different integers $b_1,b_2,b_3,b_4$ are taken from $1$ to $100$ in order. How many such arrangements have $b_1,b_2,b_3$ as consecutive rising integers or $b_2,b_3,b_4$ as consecutive rising integers?
+= 18915
+~ Add the two cases and remove the overlap.
+> $b_1,b_2,b_3$ consecutive: $98$ ways, and $97$ choices are left for $b_4$: $9506$.
+> $b_2,b_3,b_4$ consecutive: also $9506$.
+> Both: all four consecutive, $97$ ways. Total $= 9506+9506-97 = 18915$.
+! Forgetting to subtract the overlap.
