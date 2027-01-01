@@ -1,0 +1,687 @@
+# JEE Main 2025 · 22 Jan, Shift 2
+@ m2501222-1|Binomial theorem
+For $x>1$, let $\alpha,\beta,\gamma,\delta$ be the coefficients of $x^7,x^5,x^3,x$ in $\left(x+\sqrt{x^3-1}\right)^5+\left(x-\sqrt{x^3-1}\right)^5$. If $\alpha u+\beta v=18$ and $\gamma u+\delta v=20$, find $u+v$.
+- $5$
+- $4$
+- $3$
+- $8$
+= 1
+~ In the sum, only even powers of the square root survive.
+> The sum is $2\left[x^5+10x^3(x^3-1)+5x(x^3-1)^2\right]$.
+> $=2\left[5x^7+10x^6+x^5-10x^4-10x^3+5x\right]$, so $\alpha=10,\beta=2,\gamma=-20,\delta=10$.
+> $10u+2v=18$ and $-20u+10v=20$ give $u=1$, $v=4$.
+! Do not forget the factor $2$ in front.
+@ m2501222-2|Permutations and combinations
+Three girls and four boys, two of them named $B_1$ and $B_2$, stand in a queue. The girls stand together, the boys stand together, and $B_1$ and $B_2$ are not next to each other. How many queues are possible?
+- $144$
+- $72$
+- $96$
+- $120$
+= 1
+~ Treat the girls and the boys as two blocks, then arrange inside each block.
+> The blocks can be ordered in $2$ ways and the girls in $3!=6$ ways.
+> Boys with $B_1,B_2$ apart: $4!-2\times3!=12$.
+> Total $=2\times6\times12=144$.
+! Either block can come first. Missing this gives $72$.
+@ m2501222-3|Conic sections
+$P(4,4\sqrt3)$ is a point of $y^2=4ax$ and $PQ$ is a focal chord. $M$ and $N$ are the feet of the perpendiculars from $P$ and $Q$ to the directrix. Find the area of the quadrilateral $PQNM$.
+- $\dfrac{263\sqrt3}8$
+- $17\sqrt3$
+- $\dfrac{343\sqrt3}8$
+- $\dfrac{34\sqrt3}3$
+= 3
+~ The figure is a trapezium. Its parallel sides are the focal distances of $P$ and $Q$.
+> $48=16a$ gives $a=3$. With $P=(3t^2,6t)$, $t=\dfrac2{\sqrt3}$.
+> $Q$ has parameter $-\dfrac1t=-\dfrac{\sqrt3}2$, so $Q=\left(\dfrac94,-3\sqrt3\right)$.
+> $PM=4+3=7$, $QN=\dfrac94+3=\dfrac{21}4$ and $MN=7\sqrt3$.
+> Area $=\dfrac12\left(7+\dfrac{21}4\right)7\sqrt3=\dfrac{343\sqrt3}8$.
+! The distance to the directrix is $x+a$, not $x$.
+@ m2501222-4|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|A|=\dfrac12$ and trace $3$. If $B=\mathrm{adj}(\mathrm{adj}(2A))$, find $|B|+\mathrm{trace}(B)$.
+- $56$
+- $132$
+- $174$
+- $280$
+= 4
+~ For a $3\times3$ matrix, $\mathrm{adj}(\mathrm{adj}\,X)=|X|\,X$.
+> $|2A|=8\times\dfrac12=4$, so $B=4(2A)=8A$.
+> $|B|=8^3\times\dfrac12=256$ and trace$(B)=24$.
+> The sum is $280$.
+! $|2A|=2^3|A|$, not $2|A|$.
+@ m2501222-5|Sequences and series
+An AP has $2k$ terms. The terms in odd places add to $40$ and those in even places add to $55$. The last term is $27$ more than the first. Find $k$.
+- $5$
+- $8$
+- $6$
+- $4$
+= 1
+~ Each even-place term is $d$ more than the term before it.
+> $55-40=kd$, so $kd=15$.
+> $a_{2k}-a_1=(2k-1)d=27$, so $30-d=27$ and $d=3$.
+> $k=5$.
+! There are $2k-1$ gaps between the first and the last term.
+@ m2501222-6|Three-dimensional geometry
+A line through $P(-2,-1,3)$ is parallel to $3\hat i+2\hat j+2\hat k$. A point $Q\ne P$ on it is at distance $5$ from $R(1,3,3)$. Find the square of the area of triangle $PQR$.
+- $136$
+- $140$
+- $144$
+- $148$
+= 1
+~ Write $Q$ with a parameter, find it from $QR=5$, then use a cross product.
+> $Q=P+t(3,2,2)$ gives $QR^2=17t^2-34t+25=25$, so $t=2$ because $Q\ne P$.
+> $\overrightarrow{PQ}=(6,4,4)$ and $\overrightarrow{PR}=(3,4,0)$.
+> The cross product is $(-16,12,12)$, with squared length $544$.
+> Area$^2=\dfrac{544}4=136$.
+! $t=0$ gives $Q=P$, which is not allowed.
+@ m2501222-7|Limits and continuity
+If $\alpha=\lim\limits_{x\to\infty}\left(\dfrac e{1-e}\left(\dfrac1e-\dfrac x{1+x}\right)\right)^x$, find $\dfrac{\ln\alpha}{1+\ln\alpha}$.
+- $e$
+- $e^{-2}$
+- $e^2$
+- $e^{-1}$
+= 1
+~ The base tends to $1$, so this is the form $1^\infty$.
+> $\dfrac x{1+x}=1-\dfrac1{1+x}$, so the base is $1+\dfrac e{1-e}\cdot\dfrac1{1+x}$.
+> $\ln\alpha=\dfrac e{1-e}$.
+> $1+\ln\alpha=\dfrac1{1-e}$, so the ratio is $e$.
+! $\ln\alpha$ is negative here, because $1-e<0$.
+@ m2501222-8|Application of derivatives
+Let $f(x)=\displaystyle\int_0^{x^2}\dfrac{t^2-8t+15}{e^t}\,dt$ for real $x$. The numbers of local maximum and local minimum points of $f$, in that order, are:
+- $2$ and $3$
+- $3$ and $2$
+- $1$ and $3$
+- $2$ and $2$
+= 1
+~ Differentiate with the chain rule and follow the sign of $f'$.
+> $f'(x)=2x\,e^{-x^2}(x^2-3)(x^2-5)$.
+> It is zero at $0,\pm\sqrt3,\pm\sqrt5$.
+> From left to right the signs are $-,+,-,+,-,+$.
+> So there are minima at $-\sqrt5,0,\sqrt5$ and maxima at $\pm\sqrt3$.
+! Do not miss the factor $2x$, which gives the point $x=0$.
+@ m2501222-9|Three-dimensional geometry
+Find the perpendicular distance from $P(2,-10,1)$ to the line $\dfrac{x-1}2=\dfrac{y+2}{-1}=\dfrac{z+3}2$.
+- $6$
+- $5\sqrt2$
+- $3\sqrt5$
+- $4\sqrt3$
+= 3
+~ Take the vector from a point of the line to $P$ and remove its part along the line.
+> The point $(1,-2,-3)$ is on the line, and the vector to $P$ is $(1,-8,4)$, of length $9$.
+> Its part along the line is $\dfrac{2+8+8}3=6$.
+> Distance $=\sqrt{81-36}=3\sqrt5$.
+! $6$ is the length along the line, not the perpendicular distance.
+@ m2501222-10|Differential equations
+Let $x=f(y)$ satisfy $(1+y^2)+\left(x-2e^{\tan^{-1}y}\right)\dfrac{dy}{dx}=0$ with $f(0)=1$. Find $f\left(\dfrac1{\sqrt3}\right)$.
+- $e^{\pi/4}$
+- $e^{\pi/12}$
+- $e^{\pi/3}$
+- $e^{\pi/6}$
+= 4
+~ Treat $x$ as the unknown function. The equation is linear in $x$.
+> $\dfrac{dx}{dy}+\dfrac x{1+y^2}=\dfrac{2e^{\tan^{-1}y}}{1+y^2}$, with integrating factor $e^{\tan^{-1}y}$.
+> $x\,e^{\tan^{-1}y}=e^{2\tan^{-1}y}+C$, and $f(0)=1$ gives $C=0$.
+> So $x=e^{\tan^{-1}y}$, and at $y=\dfrac1{\sqrt3}$ it is $e^{\pi/6}$.
+! It is not linear in $y$, so solve it for $x$.
+@ m2501222-11|Indefinite integration
+Let $\displaystyle\int e^x\left(\dfrac{x\sin^{-1}x}{\sqrt{1-x^2}}+\dfrac{\sin^{-1}x}{(1-x^2)^{3/2}}+\dfrac x{1-x^2}\right)dx=g(x)+C$ with $g(0)=0$. Find $g\left(\dfrac12\right)$.
+- $\dfrac{\pi}6\sqrt{\dfrac e2}$
+- $\dfrac{\pi}4\sqrt{\dfrac e2}$
+- $\dfrac{\pi}6\sqrt{\dfrac e3}$
+- $\dfrac{\pi}4\sqrt{\dfrac e3}$
+= 3
+~ Look for the form $\displaystyle\int e^x(h+h')\,dx=e^xh$.
+> Take $h=\dfrac{x\sin^{-1}x}{\sqrt{1-x^2}}$.
+> Its derivative is $\dfrac{\sin^{-1}x}{(1-x^2)^{3/2}}+\dfrac x{1-x^2}$, which is the rest of the bracket.
+> $g\left(\dfrac12\right)=\sqrt e\cdot\dfrac{\frac12\cdot\frac{\pi}6}{\frac{\sqrt3}2}=\dfrac{\pi}6\sqrt{\dfrac e3}$.
+! Check $h'$ in full before using the form.
+@ m2501222-12|Quadratic equations
+Let $\alpha,\beta$ be the roots of $2x^2+(\cos\theta)x-1=0$ for $\theta\in(0,2\pi)$. If $m$ and $M$ are the least and greatest values of $\alpha^4+\beta^4$, find $16(M+m)$.
+- $24$
+- $25$
+- $27$
+- $17$
+= 2
+~ Express $\alpha^4+\beta^4$ through the sum and product of the roots.
+> $\alpha+\beta=-\dfrac{\cos\theta}2$ and $\alpha\beta=-\dfrac12$, so $\alpha^2+\beta^2=\dfrac{\cos^2\theta}4+1$.
+> $\alpha^4+\beta^4=\left(\dfrac{\cos^2\theta}4+1\right)^2-\dfrac12$.
+> At $\cos^2\theta=0$: $m=\dfrac12$. At $\cos^2\theta=1$: $M=\dfrac{17}{16}$.
+> $16(M+m)=17+8=25$.
+! $\cos^2\theta=1$ is reached at $\theta=\pi$, even though $0$ and $2\pi$ are left out.
+@ m2501222-13|Functions
+Let $A=\{1,2,3,4\}$ and $B=\{1,4,9,16\}$. How many many-one functions $f:A\to B$ have $1$ in their range?
+- $127$
+- $151$
+- $163$
+- $139$
+= 2
+~ Count the functions that take the value $1$, then remove those that are one-one.
+> All functions: $4^4=256$. Those that never take the value $1$: $3^4=81$.
+> So $175$ functions have $1$ in the range.
+> One-one functions: $4!=24$, and each of them has $1$ in the range.
+> $175-24=151$.
+! Here every one-one function uses all of $B$, so all $24$ must be removed.
+@ m2501222-14|Matrices and determinants
+The system $x+y+2z=6$, $2x+3y+az=a+1$, $-x-3y+bz=2b$ has infinitely many solutions. Find $7a+3b$.
+- $9$
+- $12$
+- $16$
+- $22$
+= 3
+~ Eliminate $x$. The two equations left must be multiples of each other.
+> $y+(a-4)z=a-11$ and $-2y+(b+2)z=2b+6$.
+> So $b+2=-2(a-4)$ and $2b+6=-2(a-11)$.
+> That is $2a+b=6$ and $a+b=8$, so $a=-2$ and $b=10$.
+> $7a+3b=-14+30=16$.
+! The constant terms must match too, not only the coefficients.
+@ m2501222-15|Vectors
+Unit vectors $\vec a$ and $\vec b$ are at $\dfrac{\pi}3$ to each other. How many values of $\lambda$ in $[-1,3]$ make $\lambda\vec a+2\vec b$ perpendicular to $3\vec a-\lambda\vec b$?
+- $3$
+- $2$
+- $1$
+- $0$
+= 4
+~ Set the dot product to zero, using $\vec a\cdot\vec b=\dfrac12$.
+> $3\lambda-\dfrac{\lambda^2}2+3-2\lambda=0$, so $\lambda^2-2\lambda-6=0$.
+> $\lambda=1\pm\sqrt7\approx3.65$ and $-1.65$.
+> Neither is in $[-1,3]$, so the number is $0$.
+! Solving the quadratic is not enough. Check the interval.
+@ m2501222-16|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ and the hyperbola $\dfrac{x^2}{A^2}-\dfrac{y^2}{B^2}=1$ both have foci $2\sqrt3$ apart. Also $a-A=2$, and the ratio of their eccentricities is $\dfrac13$. Find the sum of the lengths of their latus recta.
+- $10$
+- $7$
+- $8$
+- $9$
+= 3
+~ With the same $c$, the eccentricities are $\dfrac ca$ and $\dfrac cA$.
+> $\dfrac Aa=\dfrac13$ and $a-A=2$ give $a=3$, $A=1$.
+> $c^2=3$, so $b^2=9-3=6$ and $B^2=3-1=2$.
+> Sum $=\dfrac{2\times6}3+\dfrac{2\times2}1=8$.
+! For the ellipse $b^2=a^2-c^2$, but for the hyperbola $B^2=c^2-A^2$.
+@ m2501222-17|Probability
+$P(A\cap B)=0.1$, and $P(A|B)$ and $P(B|A)$ are the roots of $12x^2-7x+1=0$. Find $\dfrac{P(\bar A\cup\bar B)}{P(\bar A\cap\bar B)}$.
+- $\dfrac53$
+- $\dfrac43$
+- $\dfrac94$
+- $\dfrac74$
+= 3
+~ The roots give $P(A)$ and $P(B)$. Then use De Morgan's laws.
+> The roots are $\dfrac13$ and $\dfrac14$, so $P(A)$ and $P(B)$ are $0.3$ and $0.4$ in some order.
+> $P(A\cup B)=0.3+0.4-0.1=0.6$.
+> The ratio is $\dfrac{1-0.1}{1-0.6}=\dfrac94$.
+! $\bar A\cup\bar B$ is the complement of $A\cap B$, not of $A\cup B$.
+@ m2501222-18|Trigonometry
+Find the sum of all $\theta\in[0,2\pi]$ that satisfy both $2\sin^2\theta=\cos2\theta$ and $2\cos^2\theta=3\sin\theta$.
+- $\dfrac{\pi}2$
+- $4\pi$
+- $\dfrac{5\pi}6$
+- $\pi$
+= 4
+~ Turn both equations into equations in $\sin\theta$ and keep the common solutions.
+> First: $2\sin^2\theta=1-2\sin^2\theta$, so $\sin\theta=\pm\dfrac12$.
+> Second: $2\sin^2\theta+3\sin\theta-2=0$, so $\sin\theta=\dfrac12$.
+> $\theta=\dfrac{\pi}6,\dfrac{5\pi}6$, and the sum is $\pi$.
+! $\sin\theta=-\dfrac12$ satisfies only the first equation.
+@ m2501222-19|Complex numbers
+The curve $z(1+i)+\bar z(1-i)=4$ cuts the region $|z-3|\le1$ into two parts of areas $\alpha$ and $\beta$. Find $|\alpha-\beta|$.
+- $1+\dfrac{\pi}2$
+- $1+\dfrac{\pi}3$
+- $1+\dfrac{\pi}4$
+- $1+\dfrac{\pi}6$
+= 1
+~ The curve is a straight line, so one part is a segment of the disc.
+> With $z=x+iy$ the equation is $x-y=2$.
+> Its distance from $(3,0)$ is $\dfrac1{\sqrt2}$, so the chord makes a right angle at the centre.
+> The segment has area $\dfrac{\pi}4-\dfrac12$.
+> $|\alpha-\beta|=\pi-2\left(\dfrac{\pi}4-\dfrac12\right)=1+\dfrac{\pi}2$.
+! Subtract the small segment twice, because the other part is $\pi$ minus it.
+@ m2501222-20|Area under curves
+Find the area enclosed by $y=x^2-4x+4$ and $y^2=16-8x$.
+- $\dfrac83$
+- $\dfrac43$
+- $5$
+- $8$
+= 1
+~ Put $u=2-x$ to make both parabolas simple.
+> The curves become $y=u^2$ and $y^2=8u$, which meet at $u=0$ and $u=2$.
+> Area $=\displaystyle\int_0^2\left(\sqrt{8u}-u^2\right)du=\dfrac{16}3-\dfrac83=\dfrac83$.
+! The shift and reflection do not change the area.
+@ m2501222-21|Differential equations
+For $-1<x<1$, $y=f(x)$ satisfies $\dfrac{dy}{dx}+\dfrac{xy}{x^2-1}=\dfrac{x^6+4x}{\sqrt{1-x^2}}$ and $f(0)=0$. If $6\displaystyle\int_{-1/2}^{1/2}f(x)\,dx=2\pi-\alpha$, find $\alpha^2$.
+= 27
+~ The integrating factor is $\sqrt{1-x^2}$. Then drop the odd part of $f$ in the integral.
+> $y\sqrt{1-x^2}=\displaystyle\int(x^6+4x)\,dx=\dfrac{x^7}7+2x^2$.
+> The $x^7$ part is odd, so the integral is $6\times2\displaystyle\int_0^{1/2}\dfrac{2x^2}{\sqrt{1-x^2}}\,dx$.
+> With $x=\sin t$: $24\displaystyle\int_0^{\pi/6}\sin^2t\,dt=24\left(\dfrac{\pi}{12}-\dfrac{\sqrt3}8\right)=2\pi-3\sqrt3$.
+> $\alpha^2=27$.
+! For $|x|<1$ the integrating factor is $\sqrt{1-x^2}$, not $\sqrt{x^2-1}$.
+@ m2501222-22|Coordinate geometry
+Triangle $ABC$ has vertices $A(6,8)$, $B(10\cos\alpha,-10\sin\alpha)$ and $C(-10\sin\alpha,10\cos\alpha)$. Its orthocentre is $(a,9)$ and its centroid is $(h,k)$. Find $5a-3h+6k+100\sin2\alpha$.
+= 145
+~ All three vertices are $10$ units from the origin, so the circumcentre is the origin.
+> Then the orthocentre is the sum of the three position vectors.
+> $8+10(\cos\alpha-\sin\alpha)=9$, so $\cos\alpha-\sin\alpha=0.1$ and $a=6+1=7$.
+> Squaring: $1-\sin2\alpha=0.01$, so $100\sin2\alpha=99$.
+> The centroid is $\left(\dfrac73,3\right)$. The value is $35-7+18+99=145$.
+! The rule $H=A+B+C$ works only when the circumcentre is the origin.
+@ m2501222-23|Coordinate geometry
+Two parallel lines are $5$ units apart. A point $P$ between them is $1$ unit from one of them. Triangle $PQR$ is equilateral, with $Q$ on one line and $R$ on the other. Find $(QR)^2$.
+= 28
+~ Write the distances of $Q$ and $R$ from $P$ using one angle.
+> Let the side be $s$, and let $PR$ make an angle $\theta$ with the perpendicular to the lines. Then $s\cos\theta=4$.
+> $PQ$ goes to the other line at $60^\circ$ to $PR$, so $s\cos(120^\circ-\theta)=1$.
+> $-\dfrac12\cdot4+\dfrac{\sqrt3}2s\sin\theta=1$, so $s\sin\theta=2\sqrt3$.
+> $s^2=16+12=28$.
+! The distances of $P$ from the lines are $1$ and $4$, not $1$ and $5$.
+@ m2501222-24|Binomial theorem
+If $\displaystyle\sum_{r=1}^{30}\dfrac{r^2\left({}^{30}C_r\right)^2}{{}^{30}C_{r-1}}=\alpha\times2^{29}$, find $\alpha$.
+= 465
+~ Use $\dfrac{r\;{}^{30}C_r}{{}^{30}C_{r-1}}=31-r$ to simplify each term.
+> The sum is $\displaystyle\sum r(31-r)\,{}^{30}C_r=31\sum r\,{}^{30}C_r-\sum r^2\,{}^{30}C_r$.
+> $\sum r\,{}^{30}C_r=30\cdot2^{29}$ and $\sum r^2\,{}^{30}C_r=30\cdot31\cdot2^{28}$.
+> The sum is $930\cdot2^{29}-465\cdot2^{29}=465\cdot2^{29}$.
+! Give the answer with $2^{29}$, not $2^{28}$.
+@ m2501222-25|Sets and relations
+How many relations on $A=\{1,2,3\}$ contain $(1,2)$ and $(2,3)$ and are reflexive and transitive but not symmetric?
+= 3
+~ Start from the pairs that are forced, then see what can be added.
+> Reflexive needs $(1,1),(2,2),(3,3)$. Transitive needs $(1,3)$.
+> This smallest relation works.
+> Adding only $(2,1)$ works, and adding only $(3,2)$ works.
+> Adding $(3,1)$, or both $(2,1)$ and $(3,2)$, forces all nine pairs, which is symmetric. So there are $3$.
+! Check transitivity after each addition. $(3,1)$ cannot be added alone.
+@ p2501222-1|Mechanical properties of fluids
+A small ball of mass $M$ falls through glycerine in a tall tube and reaches a steady speed. The density of glycerine is half that of the ball. The viscous force on the ball is then:
+- $\dfrac{3Mg}2$
+- $\dfrac{Mg}2$
+- $Mg$
+- $2Mg$
+= 2
+~ At steady speed the net force is zero.
+> The upthrust is the weight of liquid displaced, $\dfrac{Mg}2$.
+> Viscous force $=Mg-\dfrac{Mg}2=\dfrac{Mg}2$.
+! Leaving out the upthrust gives $Mg$.
+@ p2501222-2|Errors and measurement
+A cylindrical wire has mass $(0.60\pm0.003)$ g, radius $(0.50\pm0.01)$ cm and length $(10.00\pm0.05)$ cm. The greatest percentage error in its density is:
+- $4$
+- $5$
+- $8$
+- $7$
+= 2
+~ $\rho=\dfrac m{\pi r^2L}$, so add the percentage errors, counting the radius twice.
+> Mass: $0.5\%$. Radius: $2\%$. Length: $0.5\%$.
+> Total $=0.5+2\times2+0.5=5\%$.
+! The radius is squared, so its error is doubled.
+@ p2501222-3|Alternating current
+A series LCR circuit at resonance has current amplitude $I_0$. Only the resistance is changed, to double its value. The current amplitude at resonance is now:
+- $I_0$
+- $\dfrac{I_0}2$
+- $\dfrac{I_0}{\sqrt2}$
+- $2I_0$
+= 2
+~ At resonance the impedance is just $R$.
+> $I_0=\dfrac{E_0}R$.
+> With $2R$ the amplitude is $\dfrac{E_0}{2R}=\dfrac{I_0}2$.
+! The resonant frequency does not change, because $L$ and $C$ are the same.
+@ p2501222-4|Electrostatics
+A short dipole at the origin points along the $x$-axis. At a point on the $x$-axis at distance $r$ the potential is $V_0$ and the field has size $E_0$. At a point on the $y$-axis at distance $2r$ the potential and the size of the field are:
+- $\dfrac{V_0}2$ and $\dfrac{E_0}{16}$
+- zero and $\dfrac{E_0}8$
+- zero and $\dfrac{E_0}{16}$
+- $V_0$ and $\dfrac{E_0}4$
+= 3
+~ The $y$-axis is the equatorial line. There the potential is zero.
+> Axial field: $E_0=\dfrac{2kp}{r^3}$.
+> Equatorial field: $\dfrac{kp}{(2r)^3}=\dfrac{kp}{8r^3}=\dfrac{E_0}{16}$.
+! Zero potential does not mean zero field.
+@ p2501222-5|Units and dimensions
+Using mass $M$, length $L$, time $T$ and charge $C$ as base quantities, the dimensions of capacitance are:
+- $C^2M^{-2}L^2T^2$
+- $CM^{-2}L^{-2}T^{-2}$
+- $CM^{-1}L^{-2}T^2$
+- $C^2M^{-1}L^{-2}T^2$
+= 4
+~ Use energy $=\dfrac{Q^2}{2\times\text{capacitance}}$.
+> Capacitance $=\dfrac{Q^2}{\text{energy}}$.
+> $\dfrac{C^2}{ML^2T^{-2}}=C^2M^{-1}L^{-2}T^2$.
+! Charge comes in squared. One power comes from $Q$ and one from the volt.
+@ p2501222-6|Atoms and nuclei
+An electron moves in a circle in a uniform magnetic field $B$ perpendicular to its motion. Suppose Bohr's rule for angular momentum holds. The radius of the orbit in the first excited state is:
+- $\sqrt{\dfrac{2h}{\pi eB}}$
+- $\sqrt{\dfrac{4h}{\pi eB}}$
+- $\sqrt{\dfrac h{2\pi eB}}$
+- $\sqrt{\dfrac h{\pi eB}}$
+= 4
+~ Combine $mv=eBr$ with $mvr=\dfrac{nh}{2\pi}$.
+> $eBr^2=\dfrac{nh}{2\pi}$, so $r=\sqrt{\dfrac{nh}{2\pi eB}}$.
+> The first excited state has $n=2$: $r=\sqrt{\dfrac h{\pi eB}}$.
+! The first excited state is $n=2$, not $n=1$.
+@ p2501222-7|Kinetic theory
+$\gamma_1$ is $\dfrac{C_p}{C_v}$ for a diatomic gas of rigid molecules. $\gamma_2$ is the value for a diatomic gas whose molecules also vibrate. Then:
+- $\gamma_2>\gamma_1$
+- $\gamma_2=\gamma_1$
+- $2\gamma_2=\gamma_1$
+- $\gamma_2<\gamma_1$
+= 4
+~ $\gamma=1+\dfrac2f$, where $f$ is the number of degrees of freedom.
+> Rigid: $f=5$, $\gamma_1=\dfrac75$.
+> With vibration: $f=7$, $\gamma_2=\dfrac97$.
+> $\dfrac97<\dfrac75$.
+! One vibrational mode adds two degrees of freedom, not one.
+@ p2501222-8|Dual nature of matter
+Light of wavelength $\lambda$ gives photoelectrons of greatest kinetic energy $2$ eV from a metal of work function $1$ eV. With light of wavelength $\dfrac{\lambda}2$ the greatest kinetic energy is:
+- $2$ eV
+- $6$ eV
+- $5$ eV
+- $3$ eV
+= 3
+~ Halving the wavelength doubles the photon energy. The work function stays the same.
+> $\dfrac{hc}{\lambda}=2+1=3$ eV.
+> New photon energy is $6$ eV, so $K=6-1=5$ eV.
+! Doubling the kinetic energy itself is wrong.
+@ p2501222-9|Oscillations
+Statement I: A simple pendulum keeps the same period when taken to a planet of $4$ times the Earth's mass and $2$ times its radius.
+Statement II: The mass of the pendulum is the same on the Earth and on the planet.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Compare $g=\dfrac{GM}{R^2}$ on the two bodies.
+> On the planet $g'=\dfrac{4}{2^2}g=g$, so the period does not change. I is true.
+> Mass does not depend on the place. II is true.
+! II is not the reason for I. The period does not involve the mass at all.
+@ p2501222-10|Rotational motion
+A force $\vec F=2\hat i+\hat j+2\hat k$ acts at $\vec r=\hat i+\hat j+\hat k$. Its torque about the origin is:
+- $\hat i-\hat j+\hat k$
+- $\hat i+\hat k$
+- $\hat i-\hat k$
+- $\hat j-\hat k$
+= 3
+~ $\vec\tau=\vec r\times\vec F$.
+> $x$: $1\times2-1\times1=1$.
+> $y$: $1\times2-1\times2=0$.
+> $z$: $1\times1-1\times2=-1$.
+! $\vec F\times\vec r$ gives the opposite sign.
+@ p2501222-11|Wave optics
+Statement I: In the double-slit experiment the fringes with red light are closer together than those with blue light.
+Statement II: The fringe width is directly proportional to the wavelength.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ $\beta=\dfrac{\lambda D}d$.
+> II follows directly from this formula.
+> Red has a longer wavelength than blue, so its fringes are wider apart. I is false.
+! Red is at the long-wavelength end of the visible range.
+@ p2501222-12|Motion in a plane
+A $100$ g ball is thrown at $20$ m/s at $60^\circ$ to the horizontal. By how much does its kinetic energy fall on the way to the highest point?
+- $20$ J
+- $15$ J
+- zero
+- $5$ J
+= 2
+~ The horizontal velocity does not change. Only the vertical part is lost.
+> Start: $\dfrac12\times0.1\times20^2=20$ J.
+> At the top the speed is $10$ m/s, so the energy is $5$ J.
+> The fall is $15$ J.
+! $5$ J is what is left, not what is lost.
+@ p2501222-13|Wave optics
+A film of refractive index $2.0$ coats glass of refractive index $1.45$. Light of wavelength $550$ nm falls on it almost normally. The smallest thickness for the greatest transmission is:
+- $94.8$ nm
+- $68.7$ nm
+- $137.5$ nm
+- $275$ nm
+= 3
+~ Transmission is greatest when the two reflected rays cancel.
+> Only the reflection at the top surface changes phase by $\pi$, because the glass has a lower index than the film.
+> So the reflected rays cancel when $2nt=m\lambda$.
+> $t=\dfrac{550}{2\times2.0}=137.5$ nm.
+! $2nt=\dfrac{\lambda}2$ would be right only if the glass had the higher index.
+@ p2501222-14|Mechanical properties of fluids
+Water enters a horizontal tube at $2$ m/s where its radius is $2$ cm. It leaves where the radius is $1$ cm. The speed at the exit is:
+- $2$ m/s
+- $4$ m/s
+- $6$ m/s
+- $8$ m/s
+= 4
+~ Area times speed stays constant.
+> The area falls by a factor $\left(\dfrac21\right)^2=4$.
+> The speed rises to $4\times2=8$ m/s.
+! Area goes as the square of the radius.
+@ p2501222-15|Thermodynamics
+$U$ is internal energy, $V$ volume, $M$ mass, $P$ pressure, $T$ temperature and $\rho$ density. Which statements are right?
+(A) $U,V,M$ are extensive. (B) $P,T,\rho$ are intensive. (C) $V,T,\rho$ are intensive. (D) $M,T,U$ are extensive.
+- C and D only
+- D and A only
+- A and B only
+- B and C only
+= 3
+~ Cut the system in half. Extensive quantities halve and intensive ones do not change.
+> $U,V,M$ halve, so they are extensive.
+> $P,T,\rho$ stay the same, so they are intensive.
+> C is wrong because of $V$, and D is wrong because of $T$.
+! Density is a ratio of two extensive quantities, so it is intensive.
+@ p2501222-16|Moving charges and magnetism
+A proton moves undeflected at $2\times10^5$ m/s through crossed electric and magnetic fields. When the electric field is switched off it moves in a circle of radius $2$ cm. The electric field was $x\times10^4$ N/C. Find $x$. (Proton mass $1.6\times10^{-27}$ kg, charge $1.6\times10^{-19}$ C.)
+= 2
+~ Find $B$ from the circle, then use $E=vB$.
+> $B=\dfrac{mv}{qr}=\dfrac{1.6\times10^{-27}\times2\times10^5}{1.6\times10^{-19}\times0.02}=0.1$ T.
+> $E=2\times10^5\times0.1=2\times10^4$ N/C.
+! Put the radius in metres.
+@ p2501222-17|Moving charges and magnetism
+Two long parallel wires $X$ and $Y$ are $6$ cm apart and carry $5$ A and $4$ A in opposite directions. Point $P$ is in their plane, $4$ cm from $Y$ and $10$ cm from $X$. The magnetic field at $P$ is $x\times10^{-5}$ T. Find $x$.
+= 1
+~ $P$ is outside the pair, so the fields of opposite currents oppose each other.
+> From $Y$: $\dfrac{2\times10^{-7}\times4}{0.04}=2\times10^{-5}$ T.
+> From $X$: $\dfrac{2\times10^{-7}\times5}{0.10}=1\times10^{-5}$ T.
+> Net field $=1\times10^{-5}$ T.
+! Between the wires the two fields would add. Outside they subtract.
+@ p2501222-18|Electromagnetic waves
+A capacitor with plates of area $16$ cm² is being charged by a current of $6$ A. Find the displacement current, in mA, through an area of $3.2$ cm² between the plates and parallel to them.
+= 1200
+~ The total displacement current equals the charging current and is spread evenly over the plates.
+> $I_d=6\times\dfrac{3.2}{16}=1.2$ A $=1200$ mA.
+! The plate separation is not needed.
+@ p2501222-19|Circular motion
+A tube $1$ m long is completely filled with liquid of mass $2M$ and closed at both ends. It turns in a horizontal plane about one end at a steady angular speed. The liquid pushes on the far end with force $F$. The angular speed is $\alpha\sqrt{\dfrac FM}$ in SI units. Find $\alpha$.
+= 1
+~ The far end supplies the centripetal force for the whole liquid, whose centre of mass is at half the length.
+> $F=(2M)\omega^2\cdot\dfrac L2=M\omega^2L$.
+> With $L=1$ m, $\omega=\sqrt{\dfrac FM}$, so $\alpha=1$.
+! Use the distance of the centre of mass, $\dfrac L2$, not $L$.
+@ c2501222-1|Chemical bonding
+Which is the right order of increasing dipole moment?
+- $\mathrm{NF_3<HBr<H_2S<CHCl_3}$
+- $\mathrm{HBr<H_2S<NF_3<CHCl_3}$
+- $\mathrm{H_2S<HBr<NF_3<CHCl_3}$
+- $\mathrm{CHCl_3<NF_3<HBr<H_2S}$
+= 1
+~ In $\mathrm{NF_3}$ the lone pair's moment opposes the bond moments, so the total is very small.
+> The values in debye are about: $\mathrm{NF_3}$ $0.23$, HBr $0.79$, $\mathrm{H_2S}$ $0.95$, $\mathrm{CHCl_3}$ $1.04$.
+! N–F bonds are quite polar, but that does not make the whole molecule very polar.
+@ c2501222-2|p-block elements
+Among the non-metals of group 15, element E has the weakest E–E single bond. The highest covalency of E is:
+- $5$
+- $3$
+- $6$
+- $4$
+= 4
+~ The N–N single bond is weak because lone pairs on the small atoms repel each other.
+> So E is nitrogen.
+> Nitrogen has only one $2s$ and three $2p$ orbitals, so it can form at most $4$ covalent bonds, as in $\mathrm{NH_4^+}$.
+! Phosphorus can reach $5$ or $6$ because it has $d$ orbitals. Nitrogen has none.
+@ c2501222-3|Redox reactions
+Which ion cannot disproportionate?
+- $\mathrm{ClO_2^-}$
+- $\mathrm{ClO_4^-}$
+- $\mathrm{ClO^-}$
+- $\mathrm{ClO_3^-}$
+= 2
+~ To disproportionate, an element must be able to go both up and down in oxidation state.
+> The states of Cl are $+3$, $+7$, $+1$ and $+5$ in the order listed.
+> $+7$ is the highest state of chlorine, so it can only be reduced.
+! An element in its lowest state cannot disproportionate either.
+@ c2501222-4|Haloalkanes and haloarenes
+An alkyl bromide RBr is turned into a Grignard reagent in dry ether and then treated with water. The product is 2-methylbutane. How many structural isomers of RBr can give this?
+- $4$
+- $5$
+- $3$
+- $1$
+= 1
+~ The steps replace Br by H. So count the different positions for Br on 2-methylbutane.
+> $\mathrm{(CH_3)_2CHCH_2CH_3}$ has four kinds of carbon: the two equal methyls at the branch, the CH, the $\mathrm{CH_2}$ and the end $\mathrm{CH_3}$.
+> Each gives one bromide, so there are $4$.
+! The two methyl groups on the branched carbon are equivalent, so count them once.
+@ c2501222-5|Chemical thermodynamics
+Match each derivative with the quantity it equals.
+(A) $\left(\dfrac{\partial G}{\partial T}\right)_P$, (B) $\left(\dfrac{\partial H}{\partial T}\right)_P$, (C) $\left(\dfrac{\partial G}{\partial P}\right)_T$, (D) $\left(\dfrac{\partial U}{\partial T}\right)_V$
+(I) $C_P$, (II) $-S$, (III) $C_V$, (IV) $V$
+- A-II, B-I, C-III, D-IV
+- A-II, B-I, C-IV, D-III
+- A-I, B-II, C-IV, D-III
+- A-II, B-III, C-I, D-IV
+= 2
+~ Start from $dG=V\,dP-S\,dT$ and the definitions of heat capacity.
+> At constant $P$: $\dfrac{dG}{dT}=-S$. At constant $T$: $\dfrac{dG}{dP}=V$.
+> $C_P$ is the change of $H$ with $T$ at constant $P$.
+> $C_V$ is the change of $U$ with $T$ at constant $V$.
+! $C_P$ goes with $H$ and $C_V$ goes with $U$.
+@ c2501222-6|Coordination compounds
+Arrange by increasing crystal field splitting energy: $\mathrm{[Co(NH_3)_4]^{2+}}$, $\mathrm{[Co(NH_3)_6]^{2+}}$, $\mathrm{[Co(NH_3)_6]^{3+}}$, $\mathrm{[Co(en)_3]^{3+}}$.
+- $\mathrm{[Co(NH_3)_4]^{2+}<[Co(NH_3)_6]^{2+}<[Co(en)_3]^{3+}<[Co(NH_3)_6]^{3+}}$
+- $\mathrm{[Co(NH_3)_4]^{2+}<[Co(NH_3)_6]^{2+}<[Co(NH_3)_6]^{3+}<[Co(en)_3]^{3+}}$
+- $\mathrm{[Co(NH_3)_6]^{2+}<[Co(NH_3)_6]^{3+}<[Co(NH_3)_4]^{2+}<[Co(en)_3]^{3+}}$
+- $\mathrm{[Co(en)_3]^{3+}<[Co(NH_3)_6]^{3+}<[Co(NH_3)_6]^{2+}<[Co(NH_3)_4]^{2+}}$
+= 2
+~ Splitting grows from tetrahedral to octahedral, with the charge on the metal, and with ligand strength.
+> Tetrahedral splitting is only about $\dfrac49$ of octahedral, so $\mathrm{[Co(NH_3)_4]^{2+}}$ is lowest.
+> $\mathrm{Co^{3+}}$ splits more than $\mathrm{Co^{2+}}$ with the same ligand.
+> en is a stronger ligand than $\mathrm{NH_3}$, so $\mathrm{[Co(en)_3]^{3+}}$ is highest.
+! Compare geometry first, then charge, then ligand.
+@ c2501222-7|Solutions
+A $3$ M solution of NaCl ($58.5$ g/mol) has density $1.25$ g/mL. Its molality is about:
+- $1.79$ m
+- $2$ m
+- $3$ m
+- $2.79$ m
+= 4
+~ Take $1$ L of solution and subtract the salt to get the mass of water.
+> Mass of solution $=1250$ g. NaCl $=3\times58.5=175.5$ g.
+> Water $=1074.5$ g.
+> Molality $=\dfrac3{1.0745}\approx2.79$ m.
+! Dividing by $1.25$ kg uses the mass of solution, not of water.
+@ c2501222-8|Equilibrium
+The molar solubility $s$ of $\mathrm{Zr_3(PO_4)_4}$ in terms of its solubility product is:
+- $\left(\dfrac{K_{sp}}{6912}\right)^{1/7}$
+- $\left(\dfrac{K_{sp}}{5348}\right)^{1/6}$
+- $\left(\dfrac{K_{sp}}{8435}\right)^{1/7}$
+- $\left(\dfrac{K_{sp}}{9612}\right)^{1/3}$
+= 1
+~ Each formula unit gives $3$ cations and $4$ anions.
+> $K_{sp}=(3s)^3(4s)^4=27\times256\,s^7=6912\,s^7$.
+> $s=\left(\dfrac{K_{sp}}{6912}\right)^{1/7}$.
+! The power is the total number of ions, $7$.
+@ c2501222-9|Periodic properties
+Statement I: Elements at the far left of the periodic table form acidic oxides.
+Statement II: The oxide of a reactive element at the far right, such as chlorine, gives an acid with water.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Oxides change from basic to acidic across a period.
+> Alkali metal oxides such as $\mathrm{Na_2O}$ give NaOH with water, so they are basic. I is false.
+> $\mathrm{Cl_2O_7+H_2O\to2HClO_4}$. II is true.
+! Metals give basic oxides and non-metals mostly give acidic ones.
+@ c2501222-10|Atomic structure
+Statement I: A spectral line is seen for the transition $2p_x\to2p_y$ in a hydrogen atom.
+Statement II: $2p_x$ and $2p_y$ are degenerate orbitals.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A spectral line needs an energy difference between the two states.
+> $2p_x$ and $2p_y$ have the same energy. II is true.
+> So $\Delta E=0$ and no light is given out or taken in. I is false.
+! In a magnetic field the degeneracy is lifted, but no field is mentioned here.
+@ c2501222-11|Organic analysis
+Statement I: Nitrogen, sulphur, halogens and phosphorus in an organic compound can be found by Lassaigne's test.
+Statement II: In this test the compound is fused with magnesium to change its elements into ionic form.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Lassaigne's test uses sodium metal.
+> Fusion with sodium gives ions such as $\mathrm{CN^-}$, $\mathrm{S^{2-}}$ and $\mathrm{X^-}$, which are then tested in water. I is true.
+> The metal is sodium, not magnesium. II is false.
+! The sodium fusion extract is often called Lassaigne's extract.
+@ c2501222-12|Coordination compounds
+Which of these are homoleptic and low spin?
+(A) $\mathrm{[Fe(CN)_5NO]^{2-}}$, (B) $\mathrm{[CoF_6]^{3-}}$, (C) $\mathrm{[Fe(CN)_6]^{4-}}$, (D) $\mathrm{[Co(NH_3)_6]^{3+}}$, (E) $\mathrm{[Cr(H_2O)_6]^{2+}}$
+- B and E
+- A and C
+- C and D
+- C only
+= 3
+~ Homoleptic means that there is only one kind of ligand. Then check the ligand strength.
+> A has two kinds of ligand, so it is heteroleptic.
+> B (fluoride) and E (water with $\mathrm{Cr^{2+}}$) are high spin.
+> C and D are both $d^6$ with all electrons paired.
+! $\mathrm{NH_3}$ with $\mathrm{Co^{3+}}$ is strong enough to pair the electrons.
+@ c2501222-13|Electrochemistry
+Statement I: Corrosion is electrochemical. Pure metal acts as the anode and impure metal as the cathode.
+Statement II: Iron corrodes faster in alkaline than in acidic conditions.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ At the cathode, $\mathrm{O_2+4H^++4e^-\to2H_2O}$.
+> Metal atoms lose electrons at the purer spots, which are the anode. I is true.
+> The cathode reaction uses $\mathrm{H^+}$, so acid speeds up corrosion. II is false.
+! Acid rain speeds up rusting for this reason.
+@ c2501222-14|Hydrocarbons
+Which alkane has exactly two secondary hydrogen atoms?
+- 4-ethyl-3,4-dimethyloctane
+- 2,2,4,4-tetramethylhexane
+- 2,2,3,3-tetramethylpentane
+- 2,2,4,5-tetramethylheptane
+= 3
+~ A secondary hydrogen is on a $\mathrm{CH_2}$ group, so look for exactly one $\mathrm{CH_2}$.
+> 2,2,3,3-tetramethylpentane is $\mathrm{(CH_3)_3C{-}C(CH_3)_2{-}CH_2{-}CH_3}$, with one $\mathrm{CH_2}$.
+> 2,2,4,4-tetramethylhexane has two $\mathrm{CH_2}$ groups, and so has 2,2,4,5-tetramethylheptane.
+> 4-ethyl-3,4-dimethyloctane has more.
+! Hydrogens in $\mathrm{CH_3}$ groups are primary.
+@ c2501222-15|d- and f-block elements
+Niobium ($Z=41$) and ruthenium ($Z=44$) have $x$ and $y$ electrons in their $4d$ orbitals. Find $x+y$.
+= 11
+~ Both are exceptions, with only one electron in $5s$.
+> Nb: $[\mathrm{Kr}]\,4d^4\,5s^1$, so $x=4$.
+> Ru: $[\mathrm{Kr}]\,4d^7\,5s^1$, so $y=7$.
+> $x+y=11$.
+! The simple filling rule would give $3$ and $6$, which is wrong here.
+@ c2501222-16|Coordination compounds
+How many hydrogen atoms are there in one molecule of the red complex of $\mathrm{Ni^{2+}}$ with dimethylglyoxime?
+= 14
+~ The complex is $\mathrm{[Ni(dmg)_2]}$, where each ligand has lost one proton.
+> Dimethylglyoxime is $\mathrm{C_4H_8N_2O_2}$, with $8$ H atoms.
+> Each ligand in the complex has $7$ H atoms, so there are $14$.
+! Two $\mathrm{H^+}$ are lost in all, so the number is not $16$.
+@ c2501222-17|Chemical thermodynamics
+The enthalpies of combustion of ethane, graphite and hydrogen are $-1550$, $-393.5$ and $-286$ kJ/mol, with liquid water as a product. Find the size of the enthalpy of formation of ethane in kJ/mol.
+= 95
+~ $\Delta_fH$ is the combustion enthalpy of the elements minus that of the compound.
+> $2\mathrm C+3\mathrm{H_2}\to\mathrm{C_2H_6}$.
+> $\Delta_fH=2(-393.5)+3(-286)-(-1550)=-95$ kJ/mol.
+! With combustion data it is reactants minus products, the opposite of formation data.
+@ c2501222-18|Mole concept
+$20$ mL of $2$ M NaOH is added to $400$ mL of $0.5$ M NaOH. The final concentration is $x\times10^{-2}$ M. Find $x$ to the nearest whole number.
+= 57
+~ Add the moles and divide by the total volume.
+> Moles: $20\times2+400\times0.5=240$ mmol.
+> Volume: $420$ mL.
+> Concentration $=\dfrac{240}{420}=0.571$ M, so $x=57$.
+! Do not average the two concentrations.
