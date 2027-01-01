@@ -1,0 +1,698 @@
+# JEE Main 2022 · 25 Jul, Shift 2
+@ m2207252-1|Complex numbers
+For $z\in\mathbb C$ the least value of $|z-3\sqrt2|+|z-p\sqrt2\,i|$ is $5\sqrt2$. A value of $p$ is
+- $3$
+- $\dfrac72$
+- $4$
+- $\dfrac92$
+= 3
+~ The least sum of distances from two points is the distance between them.
+> The points are $(3\sqrt2,0)$ and $(0,p\sqrt2)$.
+> $18+2p^2=50$ gives $p=\pm4$.
+! The least value is reached at every point of the segment joining the two points.
+@ m2207252-2|Matrices and determinants
+For how many real $\lambda$ does the system $2x-3y+5z=9$, $x+3y-z=-18$, $3x-y+(\lambda^2-|\lambda|)z=16$ have no solution?
+- $0$
+- $1$
+- $2$
+- $4$
+= 3
+~ Put $m=\lambda^2-|\lambda|$ and make the determinant zero.
+> The determinant is $9m-43$, so $m=\dfrac{43}9$.
+> Then the third left side is $\dfrac{10}9$ of the first plus $\dfrac79$ of the second. The constants give $10-14=-4\ne16$, so there is no solution.
+> $|\lambda|^2-|\lambda|=\dfrac{43}9$ has one positive root, so $\lambda$ has 2 values.
+! $|\lambda|$ cannot be negative, so the other root is dropped.
+@ m2207252-3|Permutations and combinations
+The number of bijections $f:\{1,3,5,\dots,99\}\to\{2,4,6,\dots,100\}$ with $f(3)\ge f(9)\ge f(15)\ge\dots\ge f(99)$ is
+- ${}^{50}P_{17}$
+- ${}^{50}P_{33}$
+- $33!\times17!$
+- $\dfrac{50!}2$
+= 2
+~ The order of the values at $3,9,15,\dots,99$ is fixed.
+> There are 17 such numbers, and their values are all different.
+> Choose the values in ${}^{50}C_{17}$ ways, with one order. The other 33 can go in $33!$ ways.
+> ${}^{50}C_{17}\cdot33!=\dfrac{50!}{17!}={}^{50}P_{33}$.
+! $3,9,\dots,99$ has common difference 6, which gives 17 terms.
+@ m2207252-4|Number theory
+The remainder when $11^{1011}+1011^{11}$ is divided by 9 is
+- $1$
+- $4$
+- $6$
+- $8$
+= 4
+~ Reduce the bases modulo 9.
+> $11\equiv2$ and $2^6\equiv1$, so $2^{1011}\equiv2^3=8$.
+> $1011\equiv3$ and $3^{11}\equiv0$.
+> The remainder is 8.
+! $1011=6\times168+3$.
+@ m2207252-5|Probability
+$P(A)=\dfrac13$, $P(B)=\dfrac15$ and $P(A\cup B)=\dfrac12$. Find $P(A|B')+P(B|A')$.
+- $\dfrac34$
+- $\dfrac58$
+- $\dfrac54$
+- $\dfrac78$
+= 2
+~ First find $P(A\cap B)$.
+> $P(A\cap B)=\dfrac13+\dfrac15-\dfrac12=\dfrac1{30}$.
+> $P(A|B')=\dfrac{\frac13-\frac1{30}}{\frac45}=\dfrac38$ and $P(B|A')=\dfrac{\frac15-\frac1{30}}{\frac23}=\dfrac14$.
+> The sum is $\dfrac58$.
+! Divide by $P(B')$ and $P(A')$, not by $P(B)$ and $P(A)$.
+@ m2207252-6|Definite integration
+$[t]$ is the greatest integer not more than $t$. Find $\displaystyle\int_{-3}^{101}\left([\sin\pi x]+e^{[\cos2\pi x]}\right)dx$.
+- $\dfrac{52(1-e)}e$
+- $\dfrac{52}e$
+- $\dfrac{52(2+e)}e$
+- $\dfrac{104}e$
+= 2
+~ The function repeats with period 2, and the interval has 52 periods.
+> In one period $[\sin\pi x]$ is 0 for length 1 and $-1$ for length 1, which gives $-1$.
+> $[\cos2\pi x]$ is 0 for half the time and $-1$ for the other half, which gives $1+\dfrac1e$.
+> The total is $52\left(-1+1+\dfrac1e\right)=\dfrac{52}e$.
+! Single points, where sine or cosine is 1, do not change the integral.
+@ m2207252-7|Coordinate geometry
+$P(\alpha,\beta)$ is at unit distance from both $L_1:3x-4y+12=0$ and $L_2:8x+6y+11=0$. It lies below $L_1$ and above $L_2$. Find $100(\alpha+\beta)$.
+- $-14$
+- $42$
+- $-22$
+- $14$
+= 4
+~ Find the sign of each expression on the given side.
+> Below $L_1$: $3\alpha-4\beta+12=5$. Above $L_2$: $8\alpha+6\beta+11=10$.
+> Solving: $\alpha=-\dfrac{23}{25}$ and $\beta=\dfrac{53}{50}$.
+> $100(\alpha+\beta)=-92+106=14$.
+! The coefficient of $y$ in $L_1$ is negative, so points below it make the expression positive.
+@ m2207252-8|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ meets $\dfrac x7+\dfrac y{2\sqrt6}=1$ on the $x$-axis and $\dfrac x7-\dfrac y{2\sqrt6}=1$ on the $y$-axis. Its eccentricity is
+- $\dfrac57$
+- $\dfrac{2\sqrt6}7$
+- $\dfrac37$
+- $\dfrac{2\sqrt5}7$
+= 1
+~ The meeting points are the ends of the axes.
+> $(7,0)$ and $(0,-2\sqrt6)$ give $a=7$ and $b^2=24$.
+> $e=\sqrt{1-\dfrac{24}{49}}=\dfrac57$.
+! $\dfrac{2\sqrt6}7$ is $\dfrac ba$, not $e$.
+@ m2207252-9|Conic sections
+The foci of $\dfrac{x^2}{16}+\dfrac{y^2}7=1$ and $\dfrac{x^2}{144}-\dfrac{y^2}\alpha=\dfrac1{25}$ coincide. The latus rectum of the hyperbola is
+- $\dfrac{32}9$
+- $\dfrac{18}5$
+- $\dfrac{27}4$
+- $\dfrac{27}{10}$
+= 4
+~ Write the hyperbola in standard form first.
+> The foci are $(\pm3,0)$. For the hyperbola $a^2=\dfrac{144}{25}$ and $b^2=\dfrac\alpha{25}$.
+> $\dfrac{144+\alpha}{25}=9$ gives $\alpha=81$.
+> Latus rectum $=\dfrac{2b^2}a=\dfrac{2\times81/25}{12/5}=\dfrac{27}{10}$.
+! The right side is $\dfrac1{25}$, so $a=\dfrac{12}5$, not 12.
+@ m2207252-10|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x+7}{-6}=\dfrac{y-6}7=z$ and $\dfrac{7-x}2=y-2=z-6$.
+- $2\sqrt{29}$
+- $1$
+- $\sqrt{\dfrac{37}{29}}$
+- $\dfrac{\sqrt{29}}2$
+= 1
+~ The directions are $(-6,7,1)$ and $(-2,1,1)$.
+> Their cross product is $(6,4,8)$, of length $\sqrt{116}$.
+> The join of $(-7,6,0)$ and $(7,2,6)$ is $(14,-4,6)$, and the dot product is $84-16+48=116$.
+> Distance $=\sqrt{116}=2\sqrt{29}$.
+! $\dfrac{7-x}2$ gives the direction number $-2$.
+@ m2207252-11|Vectors
+$\vec a=\hat i-\hat j+2\hat k$, $\vec a\times\vec b=2\hat i-\hat k$ and $\vec a\cdot\vec b=3$. The projection of $\vec b$ on $\vec a-\vec b$ is
+- $\dfrac2{\sqrt{21}}$
+- $2\sqrt{\dfrac37}$
+- $\dfrac23\sqrt{\dfrac73}$
+- $\dfrac23$
+= 1
+~ Find $|\vec b|$ from $|\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2=|\vec a|^2|\vec b|^2$.
+> $5+9=6|\vec b|^2$ gives $|\vec b|^2=\dfrac73$.
+> $\vec b\cdot(\vec a-\vec b)=3-\dfrac73=\dfrac23$ and $|\vec a-\vec b|^2=6+\dfrac73-6=\dfrac73$.
+> Projection $=\dfrac23\sqrt{\dfrac37}=\dfrac2{\sqrt{21}}$.
+! There is no need to find the components of $\vec b$.
+@ m2207252-12|Statistics
+The numbers $3,5,7,2k,12,16,21,24$ are in increasing order, and their mean deviation about the median is 6. The median is
+- $11.5$
+- $10.5$
+- $12$
+- $11$
+= 4
+~ The median is $\dfrac{2k+12}2=k+6$.
+> The sum of deviations is (upper four) minus (lower four): $73-(15+2k)=58-2k$.
+> $\dfrac{58-2k}8=6$ gives $k=5$.
+> The median is 11.
+! The median cancels in the sum because there are four numbers on each side.
+@ m2207252-13|Trigonometry
+$2\sin\dfrac\pi{22}\sin\dfrac{3\pi}{22}\sin\dfrac{5\pi}{22}\sin\dfrac{7\pi}{22}\sin\dfrac{9\pi}{22}$ equals
+- $\dfrac3{16}$
+- $\dfrac1{16}$
+- $\dfrac1{32}$
+- $\dfrac9{32}$
+= 2
+~ Change the sines into cosines of multiples of $\dfrac\pi{11}$.
+> The product is $2\cos\dfrac{5\pi}{11}\cos\dfrac{4\pi}{11}\cos\dfrac{3\pi}{11}\cos\dfrac{2\pi}{11}\cos\dfrac\pi{11}$.
+> The product of these five cosines is $\dfrac1{2^5}$.
+> The value is $\dfrac1{16}$.
+! Remember the 2 in front.
+@ m2207252-14|Sequences and series
+$\displaystyle\sum_{n=1}^{21}\dfrac3{(4n-1)(4n+3)}$ equals
+- $\dfrac7{87}$
+- $\dfrac7{29}$
+- $\dfrac{14}{87}$
+- $\dfrac{21}{29}$
+= 2
+~ $\dfrac3{(4n-1)(4n+3)}=\dfrac34\left(\dfrac1{4n-1}-\dfrac1{4n+3}\right)$.
+> The sum is $\dfrac34\left(\dfrac13-\dfrac1{87}\right)=\dfrac34\cdot\dfrac{28}{87}=\dfrac7{29}$.
+! The last bottom number is $4\times21+3=87$.
+@ m2207252-15|Definite integration
+$\displaystyle\lim_{n\to\infty}\dfrac1{2^n}\left(\dfrac1{\sqrt{1-\frac1{2^n}}}+\dfrac1{\sqrt{1-\frac2{2^n}}}+\dots+\dfrac1{\sqrt{1-\frac{2^n-1}{2^n}}}\right)$ equals
+- $\dfrac12$
+- $1$
+- $2$
+- $-2$
+= 3
+~ This is a Riemann sum with $N=2^n$ parts.
+> The limit is $\displaystyle\int_0^1\dfrac{dx}{\sqrt{1-x}}$.
+> $=\left[-2\sqrt{1-x}\right]_0^1=2$.
+! The antiderivative has a minus sign, but the value is positive.
+@ m2207252-16|Differential equations
+The slope of the tangent to $y=f(x)$ at $(x,y)$ is directly proportional to $-\dfrac yx$. The curve passes through $(1,2)$ and $(8,1)$. Find $\left|y\left(\dfrac18\right)\right|$.
+- $2\log_e2$
+- $4$
+- $1$
+- $4\log_e2$
+= 2
+~ $\dfrac{dy}{dx}=-k\dfrac yx$ gives $y=Cx^{-k}$.
+> $C=2$, and $1=2\cdot8^{-k}$ gives $k=\dfrac13$.
+> $y\left(\dfrac18\right)=2\cdot8^{1/3}=4$.
+! The constant $k$ is found from the second point. It is not 1.
+@ m2207252-17|Conic sections
+The tangents to $y^2-2x-2y=1$ at $A(1,3)$ and $B(1,-1)$ meet at $P$. The area of triangle $PAB$ is
+- $4$
+- $6$
+- $7$
+- $8$
+= 4
+~ Write the curve as $(y-1)^2=2(x+1)$. By symmetry $P$ is on $y=1$.
+> The tangent at $A$ has slope $\dfrac1{y-1}=\dfrac12$, so it is $2y=x+5$.
+> At $y=1$, $x=-3$, so $P=(-3,1)$.
+> Area $=\dfrac12\times4\times4=8$.
+! The base $AB$ is vertical, with length 4.
+@ m2207252-18|Three-dimensional geometry
+The plane $E$ passes through $P(1,-1,1)$ and is perpendicular to $2x-2y+z=0$ and $x-y+2z=4$. The distance of $Q(a,a,2)$ from $E$ is $3\sqrt2$. Find $PQ^2$.
+- $9$
+- $12$
+- $21$
+- $33$
+= 3
+~ The normal of $E$ is the cross product of the two normals.
+> $(2,-2,1)\times(1,-1,2)=(-3,-3,0)$, so $E$ is $x+y=0$.
+> $\dfrac{|2a|}{\sqrt2}=3\sqrt2$ gives $a=\pm3$.
+> $PQ^2=(a-1)^2+(a+1)^2+1=2a^2+3=21$.
+! Both values of $a$ give the same answer.
+@ m2207252-19|Logic
+$P$: Ramu is intelligent. $Q$: Ramu is rich. $R$: Ramu is not honest. The negation of "Ramu is intelligent and honest if and only if Ramu is not rich" is
+- $((P\wedge\sim R)\wedge Q)\wedge((\sim Q)\wedge((\sim P)\vee R))$
+- $((P\wedge R)\wedge Q)\vee((\sim Q)\wedge((\sim P)\vee(\sim R)))$
+- $((P\wedge R)\wedge Q)\wedge((\sim Q)\wedge((\sim P)\vee(\sim R)))$
+- $((P\wedge\sim R)\wedge Q)\vee((\sim Q)\wedge((\sim P)\vee R))$
+= 4
+~ The negation of $X\Leftrightarrow Y$ is $(X\wedge\sim Y)\vee(\sim X\wedge Y)$.
+> $X=P\wedge\sim R$ and $Y=\sim Q$.
+> $X\wedge\sim Y=(P\wedge\sim R)\wedge Q$ and $\sim X\wedge Y=((\sim P)\vee R)\wedge\sim Q$.
+! $R$ says "not honest", so "honest" is $\sim R$.
+@ m2207252-20|Sets and relations
+$A=\{1,2,\dots,7\}$. $B$ is the set of all $T\subseteq A$ with $1\notin T$ or $2\in T$. $C$ is the set of all $T\subseteq A$ whose elements have a prime sum. Find $n(B\cup C)$.
+= 107
+~ Count the subsets in neither: $1\in T$, $2\notin T$ and a sum that is not prime.
+> $T=\{1\}\cup U$ with $U\subseteq\{3,4,5,6,7\}$, which is 32 subsets.
+> The sum is prime for 11 of them: $U=\{4\},\{6\},\{4,6\},\{3,7\},\{5,7\},\{3,4,5\},\{3,6,7\},\{4,5,7\},\{5,6,7\},\{3,4,5,6\},\{4,5,6,7\}$.
+> Neither: $32-11=21$, so the answer is $128-21=107$.
+! Count the sum with the element 1 included.
+@ m2207252-21|Functions
+$f$ is a quadratic with leading coefficient 1, $f(0)=p\ne0$ and $f(1)=\dfrac13$. The equations $f(x)=0$ and $f(f(f(f(x))))=0$ have a common real root. Find $f(-3)$.
+= 25
+~ If $\alpha$ is the common root, then $f(\alpha)=0$ and $f(f(f(0)))=0$.
+> Let $f(x)=x^2+bx+p$ with $b+p=-\dfrac23$. Then $f(p)=p(p+b+1)=\dfrac p3$.
+> $f\left(\dfrac p3\right)=0$ gives $\dfrac p9+\dfrac b3+1=0$, so $p=\dfrac72$ and $b=-\dfrac{25}6$.
+> $f(-3)=9+\dfrac{25}2+\dfrac72=25$.
+! Apply $f$ one step at a time: $f(\alpha)=0$, then $f(0)=p$, then $f(p)$.
+@ m2207252-22|Matrices and determinants
+$A=\begin{bmatrix}1&a&a\\0&1&b\\0&0&1\end{bmatrix}$ and $A^n=\begin{bmatrix}1&48&2160\\0&1&96\\0&0&1\end{bmatrix}$ for a natural $n$. Find $n+a+b$.
+= 24
+~ Write $A=I+N$ with $N^3=O$.
+> $A^n=I+nN+\dfrac{n(n-1)}2N^2$: $na=48$, $nb=96$ and $na+\dfrac{n(n-1)}2ab=2160$.
+> $\dfrac{n-1}{2n}\cdot48\cdot96=2112$ gives $n=12$.
+> $a=4$, $b=8$, and the sum is 24.
+! $N^2$ has only one non-zero entry, $ab$.
+@ m2207252-23|Differential equations
+$\dfrac{dy}{dx}=\dfrac{4y^3+2yx^2}{3xy^2+x^3}$ with $y(1)=1$. For a natural number $n$, $y(2)\in[n-1,n)$. Find $n$.
+= 3
+~ The equation is homogeneous, so put $y=vx$.
+> $x\dfrac{dv}{dx}=\dfrac{v^3+v}{3v^2+1}$ gives $v^3+v=Cx$, and $C=2$.
+> At $x=2$: $v^3+v=4$, so $v\approx1.38$ and $y\approx2.76$.
+> So $n=3$.
+! $y=vx=2v$ at $x=2$, not $v$.
+@ m2207252-24|Differentiation
+$f$ is twice differentiable, $f'(0)=4$ and $f(x)+\displaystyle\int_0^x(x-t)f'(t)\,dt=(e^{2x}+e^{-2x})\cos2x+\dfrac2ax$. Find $(2a+1)^5a^2$.
+= 8
+~ Differentiate once and put $x=0$.
+> The left side becomes $f'(x)+\displaystyle\int_0^xf'(t)\,dt$, which is 4 at 0.
+> The first part on the right is an even function, so its derivative at 0 is 0. This leaves $\dfrac2a$.
+> $a=\dfrac12$, and $2^5\cdot\dfrac14=8$.
+! Treat $x$ outside $t$ as a variable when you differentiate the integral.
+@ m2207252-25|Definite integration
+$a_n=\displaystyle\int_{-1}^n\left(1+\dfrac x2+\dfrac{x^2}3+\dots+\dfrac{x^{n-1}}n\right)dx$. Find the sum of all natural $n$ for which $a_n$ lies in $(2,30)$.
+= 5
+~ Integrate term by term and try small $n$.
+> $a_n=\displaystyle\sum_{k=1}^n\dfrac{n^k-(-1)^k}{k^2}$.
+> $a_1=2$, $a_2=3.75$, $a_3\approx9.1$, $a_4\approx31.9$, and it keeps growing.
+> Only $n=2,3$ work, and the sum is 5.
+! $a_1=2$ is not inside the open interval.
+@ m2207252-26|Application of derivatives
+$A$ is the area enclosed by the $x$-axis and the tangent and normal at $(-2,3)$ to $4x^3-3xy^2+6x^2-5xy-8y^2+9x+14=0$. Find $8A$.
+= 170
+~ Find the slope by implicit differentiation.
+> $\dfrac{dy}{dx}=-\dfrac{12x^2-3y^2+12x-5y+9}{-6xy-5x-16y}=-\dfrac{-9}{-2}=-\dfrac92$.
+> The tangent meets the $x$-axis at $-\dfrac43$ and the normal (slope $\dfrac29$) at $-\dfrac{31}2$.
+> $A=\dfrac12\times3\times\dfrac{85}6=\dfrac{85}4$, so $8A=170$.
+! The height of the triangle is the $y$ value of the point, 3.
+@ m2207252-27|Inverse trigonometric functions
+$x=\sin(2\tan^{-1}\alpha)$ and $y=\sin\left(\dfrac12\tan^{-1}\dfrac43\right)$. $S$ is the set of real $\alpha$ with $y^2=1-x$. Find $\displaystyle\sum_{\alpha\in S}16\alpha^3$.
+= 130
+~ Find $y^2$ with the half-angle formula.
+> $\cos\theta=\dfrac35$, so $y^2=\dfrac{1-\frac35}2=\dfrac15$ and $x=\dfrac45$.
+> $\dfrac{2\alpha}{1+\alpha^2}=\dfrac45$ gives $2\alpha^2-5\alpha+2=0$, so $\alpha=2,\dfrac12$.
+> $16\left(8+\dfrac18\right)=130$.
+! Both roots count, because $\sin(2\tan^{-1}\alpha)=\dfrac{2\alpha}{1+\alpha^2}$ for all real $\alpha$.
+@ p2207252-1|Moving charges and magnetism
+A circular coil of 2 turns has field $B_1$ at its centre. The same wire is wound again into 5 turns and carries the same current, and the field is $B_2$. Find $\dfrac{B_2}{B_1}$.
+- $\dfrac52$
+- $\dfrac{25}4$
+- $\dfrac54$
+- $\dfrac{25}2$
+= 2
+~ For a fixed wire the radius is inversely proportional to the number of turns.
+> $B=\dfrac{\mu_0NI}{2r}\propto N^2$.
+> $\dfrac{B_2}{B_1}=\dfrac{25}4$.
+! Both $N$ and $r$ change.
+@ p2207252-2|Mechanical properties of fluids
+A spherical drop of density $\rho$ floats half immersed in a liquid of density $\sigma$ (both in kg/m$^3$). The surface tension is $7.5\times10^{-4}$ N/cm and $g=10$ m/s$^2$. The radius of the drop in cm is
+- $\dfrac{15}{\sqrt{2\rho-\sigma}}$
+- $\dfrac{15}{\sqrt{\rho-\sigma}}$
+- $\dfrac3{2\sqrt{\rho-\sigma}}$
+- $\dfrac3{20\sqrt{2\rho-\sigma}}$
+= 1
+~ The weight is balanced by the buoyant force and by the surface tension along the circle of contact.
+> $\dfrac43\pi r^3\rho g=\dfrac23\pi r^3\sigma g+2\pi rT$.
+> $r^2=\dfrac{3T}{(2\rho-\sigma)g}=\dfrac{3\times0.075}{10(2\rho-\sigma)}$.
+> $r=\dfrac{0.15}{\sqrt{2\rho-\sigma}}$ m $=\dfrac{15}{\sqrt{2\rho-\sigma}}$ cm.
+! $7.5\times10^{-4}$ N/cm is $0.075$ N/m.
+@ p2207252-3|Capacitors
+The capacitance of an isolated sphere of radius $R_1$ becomes $n$ times as large when it is enclosed by a concentric earthed sphere of radius $R_2$. Find $\dfrac{R_2}{R_1}$.
+- $\dfrac n{n-1}$
+- $\dfrac{2n}{2n+1}$
+- $\dfrac{n+1}n$
+- $\dfrac{2n+1}n$
+= 1
+~ Compare $4\pi\varepsilon_0R_1$ with the spherical capacitor.
+> $\dfrac{4\pi\varepsilon_0R_1R_2}{R_2-R_1}=n\cdot4\pi\varepsilon_0R_1$.
+> $R_2=n(R_2-R_1)$, so $\dfrac{R_2}{R_1}=\dfrac n{n-1}$.
+! The ratio must be more than 1, because $R_2$ is the outer sphere.
+@ p2207252-4|Dual nature of matter
+A proton and a deuteron are accelerated through $V_p$ and $V_d$. Their de Broglie wavelengths are in the ratio $1:\sqrt2$. Find $V_p:V_d$.
+- $1:1$
+- $\sqrt2:1$
+- $2:1$
+- $4:1$
+= 4
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> The charges are equal and $m_d=2m_p$, so $\dfrac{\lambda_p}{\lambda_d}=\sqrt{\dfrac{2V_d}{V_p}}=\dfrac1{\sqrt2}$.
+> $\dfrac{V_p}{V_d}=4$.
+! A deuteron has twice the mass but the same charge as a proton.
+@ p2207252-5|Electromagnetic waves
+The electric field of light in air is $E_y=540\sin[\pi\times10^4(x-ct)]$ V/m. The peak magnetic field is
+- $18\times10^{-7}$ T
+- $54\times10^{-7}$ T
+- $54\times10^{-8}$ T
+- $18\times10^{-8}$ T
+= 1
+~ $B_0=\dfrac{E_0}c$.
+> $B_0=\dfrac{540}{3\times10^8}=18\times10^{-7}$ T.
+! The number in the sine is the wave number, which is not needed.
+@ p2207252-6|Alternating current
+A person with a piece of metal walks through a metal detector at an airport, and the alarm sounds. The detector works on the principle of
+- electromagnetic induction
+- resonance in ac circuits
+- mutual induction in ac circuits
+- interference of electromagnetic waves
+= 2
+~ The doorway is a coil joined to a capacitor tuned to resonance.
+> Metal in the coil changes its inductance and so the impedance of the circuit.
+> The current changes a lot near resonance, and this sets off the alarm.
+! Induction is present, but the detection depends on a tuned circuit.
+@ p2207252-7|Gravitation
+A seconds pendulum is set up at a height $h=2R$, where $R$ is the radius of the Earth. With $g=\pi^2$ m/s$^2$ at the surface, its length is
+- $\dfrac29$ m
+- $\dfrac49$ m
+- $\dfrac89$ m
+- $\dfrac19$ m
+= 4
+~ A seconds pendulum has a period of 2 s.
+> At $3R$ from the centre $g'=\dfrac g9=\dfrac{\pi^2}9$.
+> $2=2\pi\sqrt{\dfrac l{g'}}$ gives $l=\dfrac{g'}{\pi^2}=\dfrac19$ m.
+! The distance from the centre is $R+2R=3R$.
+@ p2207252-8|Kinetic theory
+Sound travels in a mixture of 2 moles of helium and $n$ moles of hydrogen. The rms speed of the molecules in the mixture is $\sqrt2$ times the speed of sound. Find $n$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$ and $v_s=\sqrt{\dfrac{\gamma RT}M}$.
+> $\dfrac3\gamma=2$ gives $\gamma=\dfrac32$.
+> $\gamma=\dfrac{2\times\frac52+n\times\frac72}{2\times\frac32+n\times\frac52}=\dfrac32$ gives $n=2$.
+! Average $C_p$ and $C_v$, not the values of $\gamma$.
+@ p2207252-9|Gravitation
+An object is moved from the Earth's surface to a distance $\dfrac{5R}4$ from the centre of the Earth. Its weight falls by
+- $36\%$
+- $50\%$
+- $64\%$
+- $25\%$
+= 1
+~ Weight is proportional to $\dfrac1{r^2}$.
+> New weight $=\left(\dfrac45\right)^2W=0.64W$.
+> The fall is 36%.
+! $\dfrac{5R}4$ is measured from the centre, so the height is $\dfrac R4$.
+@ p2207252-10|Motion in a plane
+A ball is thrown at 15 m/s at an angle $\theta$ so that its range equals its maximum height. Find $\tan\theta$.
+- $\dfrac14$
+- $\dfrac12$
+- $2$
+- $4$
+= 4
+~ $\dfrac{u^2\sin2\theta}g=\dfrac{u^2\sin^2\theta}{2g}$.
+> $2\sin\theta\cos\theta=\dfrac{\sin^2\theta}2$.
+> $\tan\theta=4$.
+! The speed cancels, so it is not needed.
+@ p2207252-11|Errors and measurement
+The greatest errors in measuring resistance, current and time are 1%, 2% and 3%. The greatest error in the heat produced is
+- $2\%$
+- $4\%$
+- $6\%$
+- $8\%$
+= 4
+~ $H=I^2Rt$.
+> $\dfrac{\Delta H}H=2(2)+1+3=8\%$.
+! The error in the current counts twice.
+@ p2207252-12|Atoms and nuclei
+A hydrogen atom falls from an excited state of principal quantum number $n$ to the ground state and gives out a photon of wavelength $\lambda$. With $R$ the Rydberg constant, $n$ is
+- $\sqrt{\dfrac{\lambda R}{\lambda-1}}$
+- $\sqrt{\dfrac{\lambda R}{\lambda R-1}}$
+- $\sqrt{\dfrac\lambda{\lambda R-1}}$
+- $\sqrt{\dfrac{\lambda R^2}{\lambda R-1}}$
+= 2
+~ $\dfrac1\lambda=R\left(1-\dfrac1{n^2}\right)$.
+> $\dfrac1{n^2}=1-\dfrac1{\lambda R}=\dfrac{\lambda R-1}{\lambda R}$.
+> Invert and take the root.
+! $\lambda R$ has no units, so $n$ must depend on $\lambda R$ only.
+@ p2207252-13|Waves and sound
+An amplitude modulated wave has a greatest amplitude of 6 V and a least amplitude of 2 V. The modulation index is
+- $100\%$
+- $80\%$
+- $60\%$
+- $50\%$
+= 4
+~ $\mu=\dfrac{A_{max}-A_{min}}{A_{max}+A_{min}}$.
+> $\mu=\dfrac{6-2}{6+2}=0.5$.
+! Do not divide by the greatest amplitude alone.
+@ p2207252-14|Thermodynamics
+An ideal engine has efficiency $\eta_1$ between $447^\circ$C and $147^\circ$C, and $\eta_2$ between $947^\circ$C and $47^\circ$C. The ratio $\dfrac{\eta_1}{\eta_2}$ is about
+- $0.41$
+- $0.56$
+- $0.73$
+- $0.70$
+= 2
+~ $\eta=1-\dfrac{T_2}{T_1}$ in kelvin.
+> $\eta_1=\dfrac{300}{720}=0.417$ and $\eta_2=\dfrac{900}{1220}=0.738$.
+> The ratio is $0.56$.
+! The difference can be taken in Celsius, but the bottom number must be in kelvin.
+@ p2207252-15|Motion in a straight line
+The velocity of a particle moving in a straight line increases by 5 m/s for every metre it moves. Find its acceleration in m/s$^2$ when its speed is 20 m/s.
+= 100
+~ $a=v\dfrac{dv}{dx}$.
+> $a=20\times5=100$ m/s$^2$.
+! The rate is given per metre, not per second.
+@ p2207252-16|Rotational motion
+Three identical spheres of mass $M$ are at the corners of a right triangle whose perpendicular sides are 3 m each. With the origin at the right angle, the position vector of the centre of mass has length $\sqrt x$ m. Find $x$.
+= 2
+~ The corners are $(0,0)$, $(3,0)$ and $(0,3)$.
+> The centre of mass is $(1,1)$.
+> Its distance from the origin is $\sqrt2$.
+! Divide by 3, the number of spheres, including the one at the origin.
+@ p2207252-17|Atoms and nuclei
+For hydrogen, the ratio of the photon energies for the jumps (i) from the third level to the second and (ii) from the highest level to the second is $\dfrac x{x+4}$. Find $x$.
+= 5
+~ Use $E\propto\dfrac1{n_1^2}-\dfrac1{n_2^2}$.
+> (i) $\dfrac14-\dfrac19=\dfrac5{36}$. (ii) $\dfrac14$.
+> The ratio is $\dfrac59$, so $x=5$.
+! For the highest level $\dfrac1{n^2}=0$.
+@ p2207252-18|Capacitors
+Capacitors $C$ and $3C$ are joined in parallel and charged to 18 V. The battery is removed, and a dielectric of constant 9 then fills the capacitor $C$. Find the final potential difference in volts.
+= 6
+~ The total charge stays the same.
+> $Q=4C\times18=72C$.
+> The new capacitance is $9C+3C=12C$, so $V=6$ V.
+! Only one capacitor is filled.
+@ p2207252-19|Ray optics
+A convex lens of focal length 20 cm and a convex mirror are on the same axis, 10 cm apart. A point object 60 cm in front of the lens has its final image at its own place. Find the focal length of the mirror in cm.
+= 10
+~ The light must hit the mirror normally, so it heads for the centre of curvature.
+> Lens: $\dfrac1v=\dfrac1{20}-\dfrac1{60}=\dfrac1{30}$, so $v=30$ cm.
+> This is 20 cm behind the mirror, so $R=20$ cm and $f=10$ cm.
+! Measure from the mirror: take away the 10 cm gap.
+@ p2207252-20|Electromagnetic induction
+The flux through a closed circuit of resistance $20\ \Omega$ is $\phi=8t^2-9t+5$ Wb. Find the size of the induced current at $t=0.25$ s in mA.
+= 250
+~ $|\varepsilon|=\left|\dfrac{d\phi}{dt}\right|$.
+> $16t-9=4-9=-5$, so $|\varepsilon|=5$ V.
+> $I=\dfrac5{20}=0.25$ A $=250$ mA.
+! The answer is asked in mA.
+@ p2207252-21|Current electricity
+In a potentiometer a cell of 1.20 V balances at 36 cm. It is replaced by a cell of 1.80 V. Find the difference between the two balancing lengths in cm.
+= 18
+~ The emf is proportional to the balancing length.
+> $l_2=36\times\dfrac{1.80}{1.20}=54$ cm.
+> The difference is 18 cm.
+! The question asks for the difference, not the new length.
+@ p2207252-22|Oscillations
+Two simple harmonic waves of the same frequency and amplitude travel in the same direction. The resultant amplitude is $\sqrt3$ times that of each. Find the phase difference in degrees.
+= 60
+~ $A_R=2A\cos\dfrac\phi2$.
+> $\cos\dfrac\phi2=\dfrac{\sqrt3}2$, so $\dfrac\phi2=30^\circ$ and $\phi=60^\circ$.
+! Double the angle at the end.
+@ c2207252-1|Chemical bonding
+Match: A. $\mathrm{XeO_3}$, B. $\mathrm{XeF_2}$, C. $\mathrm{XeOF_4}$, D. $\mathrm{XeF_6}$ with I. $sp^3d$, linear, II. $sp^3$, pyramidal, III. $sp^3d^3$, distorted octahedral, IV. $sp^3d^2$, square pyramidal.
+- A-II, B-I, C-IV, D-III
+- A-II, B-IV, C-III, D-I
+- A-IV, B-II, C-III, D-I
+- A-IV, B-II, C-I, D-III
+= 1
+~ Count the sigma bonds and lone pairs on xenon.
+> $\mathrm{XeO_3}$: 3+1. $\mathrm{XeF_2}$: 2+3.
+> $\mathrm{XeOF_4}$: 5+1. $\mathrm{XeF_6}$: 6+1.
+! Double bonds count as one sigma bond each.
+@ c2207252-2|Solutions
+1 g each of non-volatile solutes $X$ and $Y$ are dissolved separately in 1 kg of water. The depressions of freezing point are in the ratio $1:4$. The ratio of the molar masses of $X$ and $Y$ is
+- $1:4$
+- $1:0.25$
+- $1:0.20$
+- $1:5$
+= 2
+~ For equal masses $\Delta T_f\propto\dfrac1M$.
+> $\dfrac{M_X}{M_Y}=\dfrac41=1:0.25$.
+! The solute with the smaller depression has the larger molar mass.
+@ c2207252-3|Equilibrium
+$K_{a_1}$ and $K_{a_2}$ are the first and second ionisation constants of oxalic acid. $K_{a_3}$ is for $\mathrm{H_2C_2O_4\rightleftharpoons2H^++C_2O_4^{2-}}$. Then
+- $K_{a_3}=K_{a_1}+K_{a_2}$
+- $K_{a_3}=K_{a_1}-K_{a_2}$
+- $K_{a_3}=\dfrac{K_{a_1}}{K_{a_2}}$
+- $K_{a_3}=K_{a_1}\times K_{a_2}$
+= 4
+~ When equations are added, their constants are multiplied.
+> The overall equation is the sum of the two steps.
+> So $K_{a_3}=K_{a_1}K_{a_2}$.
+! The values of $\Delta G^\circ$ add, not the constants.
+@ c2207252-4|Periodic properties
+The correct order of first ionisation enthalpy is
+- $\mathrm{O<N<B<Be}$
+- $\mathrm{Be<B<N<O}$
+- $\mathrm{B<Be<N<O}$
+- $\mathrm{B<Be<O<N}$
+= 4
+~ The general rise has two exceptions.
+> Be ($2s^2$) is above B, and N (half-filled $2p^3$) is above O.
+> The values are B 801, Be 899, O 1314, N 1402 kJ/mol.
+! Check both exceptions.
+@ c2207252-5|Coordination compounds
+The order of the energy of light absorbed by A. $\mathrm{[Ni(en)_3]^{2+}}$, B. $\mathrm{[Ni(NH_3)_6]^{2+}}$, C. $\mathrm{[Ni(H_2O)_6]^{2+}}$ is
+- C < B < A
+- B < C < A
+- C < A < B
+- A < C < B
+= 1
+~ A stronger ligand gives a larger splitting.
+> In the spectrochemical series $\mathrm{H_2O<NH_3<en}$.
+> So the energy absorbed is C < B < A.
+! A higher energy means a shorter wavelength is absorbed.
+@ c2207252-6|p-block elements
+Match: A. sulphate, B. fluoride, C. nicotine, D. sodium arsenite with I. pesticide, II. bending of bones, III. laxative effect, IV. herbicide.
+- A-II, B-III, C-IV, D-I
+- A-IV, B-III, C-II, D-I
+- A-III, B-II, C-I, D-IV
+- A-III, B-II, C-IV, D-I
+= 3
+~ Recall the effect of an excess of each ion in drinking water.
+> More than 500 ppm of sulphate is laxative. Too much fluoride harms bones.
+> Nicotine is a natural pesticide, and sodium arsenite kills weeds.
+! A little fluoride (about 1 ppm) is good for teeth.
+@ c2207252-7|Biomolecules
+The glycosidic linkage between C1 of $\alpha$-glucose and C2 of $\beta$-fructose is found in
+- maltose
+- sucrose
+- lactose
+- amylose
+= 2
+~ Only one of these has fructose.
+> Sucrose is $\alpha$-D-glucose joined to $\beta$-D-fructose by C1–C2.
+> Maltose and amylose have only glucose, and lactose has galactose and glucose.
+! Both anomeric carbons are used, so sucrose is not a reducing sugar.
+@ c2207252-8|Equilibrium
+At the end point of a titration of a base against an acid, with the acid added from the burette, methyl orange is present in the
+- quinonoid form
+- heterocyclic form
+- phenolic form
+- benzenoid form
+= 1
+~ Methyl orange changes structure between acid and base.
+> In base it is yellow and benzenoid.
+> At the end point the solution turns slightly acidic, and it becomes red and quinonoid.
+! The end point is on the acidic side here.
+@ c2207252-9|d- and f-block elements
+Statement I: Pig iron is made by heating cast iron with scrap iron. Statement II: Pig iron has a lower carbon content than cast iron.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Pig iron comes straight from the blast furnace.
+> Cast iron is made by melting pig iron with scrap iron and coke, so I is the wrong way round.
+> Pig iron has about 4% carbon and cast iron about 3%, so II is false.
+! Wrought iron is the purest form of commercial iron.
+@ c2207252-10|p-block elements
+Dihydrogen of high purity (above 99.95%) is obtained by
+- the reaction of zinc with aqueous alkali
+- electrolysis of acidified water with platinum electrodes
+- electrolysis of warm aqueous barium hydroxide with nickel electrodes
+- the reaction of zinc with dilute acid
+= 3
+~ This is the special method for very pure hydrogen.
+> Warm $\mathrm{Ba(OH)_2}$ solution is electrolysed between nickel electrodes.
+! Zinc with dilute acid is the usual laboratory method, and its gas is less pure.
+@ c2207252-11|p-block elements
+The correct order of density is
+- $\mathrm{Be>Mg>Ca>Sr}$
+- $\mathrm{Sr>Ca>Mg>Be}$
+- $\mathrm{Sr>Be>Mg>Ca}$
+- $\mathrm{Be>Sr>Mg>Ca}$
+= 3
+~ The density of group 2 metals first falls and then rises.
+> The values are Be 1.84, Mg 1.74, Ca 1.55 and Sr 2.63 g/cm$^3$.
+! Calcium has the lowest density in the group.
+@ c2207252-12|p-block elements
+The number of acidic oxides among $\mathrm{NO,\ N_2O,\ B_2O_3,\ N_2O_5,\ CO,\ SO_3,\ P_4O_{10}}$ is
+- $3$
+- $4$
+- $5$
+- $6$
+= 2
+~ Take out the neutral oxides first.
+> $\mathrm{NO}$, $\mathrm{N_2O}$ and $\mathrm{CO}$ are neutral.
+> $\mathrm{B_2O_3}$, $\mathrm{N_2O_5}$, $\mathrm{SO_3}$ and $\mathrm{P_4O_{10}}$ are acidic.
+! Not every oxide of a non-metal is acidic.
+@ c2207252-13|Hydrocarbons
+Match: A. nylon 6,6, B. low density polythene, C. high density polythene, D. teflon with I. buckets, II. non-stick utensils, III. bristles of brushes, IV. toys.
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-IV, D-III
+- A-II, B-IV, C-I, D-III
+= 2
+~ Match the strength of each polymer with its use.
+> Nylon 6,6 is a strong fibre. Low density polythene is soft and is used for toys and squeeze bottles.
+> High density polythene is hard and is used for buckets. Teflon is used for non-stick surfaces.
+! The two kinds of polythene are easy to interchange.
+@ c2207252-14|Biomolecules
+Some drugs bind to an enzyme at a place other than its active site. This place is called the
+- non-active site
+- allosteric site
+- competitive site
+- therapeutic site
+= 2
+~ Binding there changes the shape of the active site.
+> The substrate then cannot fit, so the enzyme is blocked.
+! Competitive inhibitors bind at the active site itself.
+@ c2207252-15|Mole concept
+56.0 L of $\mathrm{N_2}$ is mixed with excess $\mathrm{H_2}$, and 20 L of $\mathrm{NH_3}$ forms at the same temperature and pressure. Find the volume of unused $\mathrm{N_2}$ in litres.
+= 46
+~ At the same conditions volumes are in the ratio of moles.
+> $\mathrm{N_2+3H_2\rightarrow2NH_3}$: 20 L of $\mathrm{NH_3}$ needs 10 L of $\mathrm{N_2}$.
+> Left: $56-10=46$ L.
+! One volume of nitrogen gives two volumes of ammonia.
+@ c2207252-16|Chemical thermodynamics
+The enthalpy of neutralisation is $-57.3$ kJ/mol for $\mathrm{HCl}$ with $\mathrm{NaOH}$ and $-55.3$ kJ/mol for $\mathrm{CH_3COOH}$ with $\mathrm{NaOH}$. Find the enthalpy of ionisation of $\mathrm{CH_3COOH}$ in kJ/mol.
+= 2
+~ A weak acid uses some of the heat for its ionisation.
+> $-55.3=\Delta H_{ion}-57.3$.
+> $\Delta H_{ion}=2$ kJ/mol.
+! The value is positive, because ionisation takes in heat here.
+@ c2207252-17|Chemical bonding
+Find the total number of lone pairs on the central atoms of $\mathrm{XeO_3}$, $\mathrm{XeOF_4}$ and $\mathrm{XeF_6}$.
+= 3
+~ Xenon has 8 valence electrons.
+> $\mathrm{XeO_3}$ uses 6, $\mathrm{XeOF_4}$ uses $2+4=6$ and $\mathrm{XeF_6}$ uses 6.
+> Each has one lone pair, so the total is 3.
+! Count only the lone pairs on Xe, not those on O and F.
+@ c2207252-18|d- and f-block elements
+Of the couples $\mathrm{Cr^{3+}/Cr^{2+}}$, $\mathrm{Mn^{3+}/Mn^{2+}}$, $\mathrm{Fe^{3+}/Fe^{2+}}$ and $\mathrm{Co^{3+}/Co^{2+}}$, one has a negative standard potential. Find the spin-only magnetic moment of its $\mathrm{M^{3+}}$ ion in BM, to the nearest integer.
+= 4
+~ $\mathrm{Cr^{3+}}$ is very stable in water.
+> $E^\circ(\mathrm{Cr^{3+}/Cr^{2+}})=-0.41$ V, and the others are positive.
+> $\mathrm{Cr^{3+}}$ is $3d^3$: $\mu=\sqrt{3\times5}=3.87\approx4$.
+! Use the electrons of $\mathrm{Cr^{3+}}$, not of $\mathrm{Cr^{2+}}$.
+@ c2207252-19|Alcohols, phenols and ethers
+4.5 mg of a monohydric alcohol $\mathrm{ROH}$ is treated with excess $\mathrm{CH_3MgI}$, and 3.1 mL of gas is collected at STP (molar volume 22.4 L). Find the molar mass of the alcohol to the nearest integer.
+= 33
+~ Each OH group gives one molecule of methane.
+> Moles of $\mathrm{CH_4}=\dfrac{3.1}{22400}=1.384\times10^{-4}$.
+> $M=\dfrac{4.5\times10^{-3}}{1.384\times10^{-4}}=32.5$, which rounds to 33.
+! The value is near 32, so the alcohol is methanol, but the data give 32.5.
+@ c2207252-20|Organic purification
+In paper chromatography the solvent front moves 3.25 cm, and the spots of $A$ and $B$ move 2.08 cm and 1.05 cm. Find the ratio of $R_f(A)$ to $R_f(B)$, to the nearest integer.
+= 2
+~ $R_f$ is the distance of the spot divided by that of the solvent front.
+> The solvent distance cancels: $\dfrac{2.08}{1.05}=1.98\approx2$.
+! $R_f$ itself is always 1 or less, but a ratio of two such values can be larger.
+@ c2207252-21|Haloalkanes and haloarenes
+Find the total number of monobromo derivatives of the alkanes of formula $\mathrm{C_5H_{12}}$, not counting stereoisomers.
+= 8
+~ Count the different kinds of hydrogen in each isomer.
+> n-Pentane: 3. 2-Methylbutane: 4. 2,2-Dimethylpropane: 1.
+> Total 8.
+! In 2-methylbutane the two methyl groups on C2 are equivalent.
+@ c2207252-22|States of matter
+A sealed 2 dm$^3$ flask holds 11 g of propane and bursts at 2 MPa. Find the lowest temperature in $^\circ$C at which it may burst, to the nearest integer. ($R=8.3$ J K$^{-1}$ mol$^{-1}$, C = 12, H = 1)
+= 1655
+~ Use the ideal gas equation in SI units.
+> $n=\dfrac{11}{44}=0.25$ mol.
+> $T=\dfrac{2\times10^6\times2\times10^{-3}}{0.25\times8.3}=1927.7$ K.
+> $1927.7-273=1654.7\approx1655\ ^\circ$C.
+! $2\ \mathrm{dm}^3=2\times10^{-3}\ \mathrm{m}^3$.
