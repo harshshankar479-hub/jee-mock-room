@@ -1,0 +1,604 @@
+# JEE Main 2026 · 28 Jan, Shift 1
+@ m2601281-1|Complex numbers
+$z$ satisfies both $|z-6| = 5$ and $|z+2-6i| = 5$. Find $z^3+3z^2-15z+141$.
+- $61$
+- $37$
+- $42$
+- $50$
+= 4
+~ Compare the distance between the centres with the sum of the radii.
+> The centres are $6$ and $-2+6i$, a distance $\sqrt{64+36} = 10 = 5+5$ apart. The circles touch at the midpoint, $z = 2+3i$.
+> So $z^2 = 4z-13$ and $z^3 = 4z^2-13z = 3z-52$.
+> The value is $(3z-52)+(12z-39)-15z+141 = 50$.
+! Reading the second centre as $2-6i$.
+@ m2601281-2|Functions
+$g(x) = 3x^2+2x-3$, $f(0) = -3$ and $4g(f(x)) = 3x^2-32x+72$, where $f$ is a polynomial. Find $f(g(2))$.
+- $-\dfrac{25}{6}$
+- $\dfrac{25}{6}$
+- $\dfrac72$
+- $-\dfrac72$
+= 3
+~ $g(f(x))$ has degree $2$, so $f$ is linear. Write $f(x) = px-3$.
+> $4g(f) = 12f^2+8f-12$, whose $x$ coefficient is $-72p+8p = -64p$.
+> $-64p = -32$ gives $p = \dfrac12$, which also fits $12p^2 = 3$.
+> $g(2) = 13$, so $f(13) = \dfrac{13}{2}-3 = \dfrac72$.
+! Taking $p = -\dfrac12$ from the $x^2$ term alone.
+@ m2601281-3|Three-dimensional geometry
+From the point $(1,2,a)$ you reach the line $\dfrac{x-1}{1} = \dfrac y2 = \dfrac{z-1}{1}$ by moving along $\dfrac{x-1}{3} = \dfrac{y-2}{4} = \dfrac{z-a}{b}$, or along $\dfrac{x-1}{1} = \dfrac{y-2}{4} = \dfrac{z-a}{c}$. The two distances are equal. Find $a+b+c$.
+- $7$
+- $5$
+- $4$
+- $6$
+= 1
+~ Find where each path meets the line, then set the lengths equal.
+> First path: $(1+3t,\ 2+4t,\ a+bt)$ on the line gives $3t = 1+2t$, so $t = 1$ and $a+b = 4$.
+> Second path: $(1+s,\ 2+4s,\ a+cs)$ gives $s = 1+2s$, so $s = -1$ and $a = c$.
+> Equal lengths: $9+16+b^2 = 1+16+c^2$, so $a^2-b^2 = 8$ and $a-b = 2$.
+> $a = 3$, $b = 1$, $c = 3$, with sum $7$.
+! Setting the direction lengths equal without checking that $|t| = |s|$. Here both are $1$, so it works.
+@ m2601281-4|Area under curves
+Find the area of the region $xy\le8$, $1\le y\le x^2$, $x\ge0$.
+- $\dfrac23(20\ln2+9)$
+- $\dfrac13(40\ln2+27)$
+- $\dfrac23(24\ln2-7)$
+- $\dfrac13(49\ln2-15)$
+= 3
+~ The top edge is $y = x^2$ until it meets $y = \dfrac8x$, and then it is $y = \dfrac8x$.
+> They meet at $x = 2$. The line $y = 1$ meets $y = x^2$ at $x = 1$ and $y = \dfrac8x$ at $x = 8$.
+> Area $= \displaystyle\int_1^2(x^2-1)\,dx+\int_2^8\left(\dfrac8x-1\right)dx$.
+> $= \dfrac43+16\ln2-6 = 16\ln2-\dfrac{14}{3} = \dfrac23(24\ln2-7)$.
+! Measuring down to $y = 0$ instead of $y = 1$.
+@ m2601281-5|Probability
+A bag has $10$ balls, each red or black, and every number of red balls from $0$ to $10$ is equally likely. Three balls drawn without putting any back are all black. Find the probability that the bag had $1$ red and $9$ black balls.
+- $\dfrac{7}{11}$
+- $\dfrac{7}{110}$
+- $\dfrac{14}{55}$
+- $\dfrac{7}{55}$
+= 3
+~ Use Bayes' theorem. With equal starting chances, only the ways to draw three black balls matter.
+> With $j$ black balls there are ${}^{j}C_3$ ways.
+> The total is ${}^{3}C_3+{}^{4}C_3+\cdots+{}^{10}C_3 = {}^{11}C_4 = 330$.
+> The probability is $\dfrac{{}^{9}C_3}{330} = \dfrac{84}{330} = \dfrac{14}{55}$.
+! Giving the chance of three black balls from that bag, $\dfrac{84}{120}$.
+@ m2601281-6|Coordinate geometry
+An equilateral triangle $ABC$ has its orthocentre at the origin and side $BC$ on $x+2\sqrt2\,y = 4$. If $A = (\alpha,\beta)$, find the greatest integer not more than $|\alpha+\sqrt2\,\beta|$.
+- $3$
+- $5$
+- $2$
+- $4$
+= 4
+~ In an equilateral triangle the orthocentre is the centroid, so $\vec{OA} = -2\,\vec{OD}$, where $D$ is the midpoint of $BC$.
+> $D$ is the foot of the perpendicular from $O$: $D = \dfrac49(1,2\sqrt2)$.
+> $A = -2D = \left(-\dfrac89,-\dfrac{16\sqrt2}{9}\right)$.
+> $\alpha+\sqrt2\,\beta = -\dfrac{8+32}{9} = -\dfrac{40}{9}$, whose size is $4.44$.
+> The greatest integer is $4$.
+! Taking $A = -D$. The centroid divides the median $2:1$.
+@ m2601281-7|Permutations and combinations
+Nine-digit numbers are formed from the digits $1$ to $9$. Let $x$ be the count with exactly one digit repeated, and that exactly twice. Let $y$ be the count with exactly two digits repeated, each exactly twice. Then
+- $45x = 7y$
+- $29x = 5y$
+- $56x = 9y$
+- $21x = 4y$
+= 4
+~ Choose the repeated digits, then the single digits, then arrange.
+> $x = 9\times{}^{8}C_7\times\dfrac{9!}{2!} = 36\times9!$.
+> $y = {}^{9}C_2\times{}^{7}C_5\times\dfrac{9!}{2!\,2!} = 36\times21\times\dfrac{9!}{4} = 189\times9!$.
+> $\dfrac xy = \dfrac{36}{189} = \dfrac{4}{21}$, so $21x = 4y$.
+! Forgetting to choose which of the other digits appear.
+@ m2601281-8|Differential equations
+$x\dfrac{dy}{dx}-\sin2y = x^3(2-x^3)\cos^2y$ for $x>0$, and $y(2) = 0$. Find $\tan(y(1))$.
+- $\dfrac74$
+- $-\dfrac74$
+- $-\dfrac34$
+- $\dfrac34$
+= 1
+~ Divide by $\cos^2y$ and put $u = \tan y$ to get a linear equation.
+> $x\dfrac{du}{dx}-2u = 2x^3-x^6$.
+> Dividing by $x^3$: $\dfrac{d}{dx}\left(\dfrac{u}{x^2}\right) = 2-x^3$.
+> $u = x^2\left(2x-\dfrac{x^4}{4}+C\right)$, and $u(2) = 0$ gives $C = 0$.
+> $u(1) = 2-\dfrac14 = \dfrac74$.
+! Forgetting that $\dfrac{\sin2y}{\cos^2y} = 2\tan y$.
+@ m2601281-9|Trigonometry
+For $A,B,C\in\left(0,\dfrac\pi2\right)$, $\dfrac{\tan(A-B)}{\tan A}+\dfrac{\sin^2C}{\sin^2A} = 1$. Then
+- $\tan A,\tan C,\tan B$ are in A.P.
+- $\tan A,\tan B,\tan C$ are in A.P.
+- $\tan A,\tan B,\tan C$ are in G.P.
+- $\tan A,\tan C,\tan B$ are in G.P.
+= 4
+~ Write everything in $a = \tan A$, $b = \tan B$, $c = \tan C$.
+> $1-\dfrac{\tan(A-B)}{\tan A} = 1-\dfrac{a-b}{a(1+ab)} = \dfrac{b(1+a^2)}{a(1+ab)}$.
+> $\dfrac{\sin^2C}{\sin^2A} = \dfrac{c^2(1+a^2)}{a^2(1+c^2)}$.
+> Setting them equal: $\dfrac{c^2}{1+c^2} = \dfrac{ab}{1+ab}$, so $c^2 = ab$.
+! Ending with $\tan B$ in the middle. The middle term of the G.P. is $\tan C$.
+@ m2601281-10|Indefinite integration
+$\displaystyle\int\dfrac{1-5\cos^2x}{\sin^5x\cos^2x}\,dx = f(x)+C$. Find $f\!\left(\dfrac\pi6\right)-f\!\left(\dfrac\pi4\right)$.
+- $\dfrac{2}{\sqrt3}(4+\sqrt6)$
+- $\dfrac{1}{\sqrt3}(26+\sqrt3)$
+- $\dfrac{1}{\sqrt3}(26-\sqrt3)$
+- $\dfrac{4}{\sqrt3}(8-\sqrt6)$
+= 4
+~ Look for a product whose derivative gives both parts.
+> Writing $1 = \sin^2x+\cos^2x$, the integrand is $\dfrac{1}{\sin^3x\cos^2x}-\dfrac{4}{\sin^5x}$.
+> This is the derivative of $f(x) = \dfrac{1}{\cos x\,\sin^4x}$.
+> $f\!\left(\dfrac\pi6\right) = \dfrac{32}{\sqrt3}$ and $f\!\left(\dfrac\pi4\right) = 4\sqrt2$.
+> The difference is $\dfrac{32-4\sqrt6}{\sqrt3} = \dfrac{4}{\sqrt3}(8-\sqrt6)$.
+! Integrating the two parts one by one. Each is long, but together they form an exact derivative.
+@ m2601281-11|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\dfrac{\ln\left[\sec(ex)\sec(e^2x)\cdots\sec(e^{10}x)\right]}{e^2-e^{2\cos x}}$.
+- $\dfrac{e^{20}-1}{2(e^2-1)}$
+- $\dfrac{e^{10}-1}{2(e^2-1)}$
+- $\dfrac{e^{20}-1}{2e^2(e^2-1)}$
+- $\dfrac{e^{10}-1}{2e^2(e^2-1)}$
+= 1
+~ For small $\theta$, $\ln\sec\theta\approx\dfrac{\theta^2}{2}$.
+> Top $\approx\dfrac{x^2}{2}\left(e^2+e^4+\cdots+e^{20}\right) = \dfrac{x^2}{2}\cdot\dfrac{e^2(e^{20}-1)}{e^2-1}$.
+> Bottom $= e^2\left(1-e^{2\cos x-2}\right)\approx e^2(2-2\cos x)\approx e^2x^2$.
+> The limit is $\dfrac{e^{20}-1}{2(e^2-1)}$.
+! Using the series $e+e^2+\cdots+e^{10}$. The angles are squared.
+@ m2601281-12|Vectors
+Unit vectors $\vec a,\vec b,\vec c$ satisfy $|\vec a-\vec b|^2+|\vec b-\vec c|^2+|\vec c-\vec a|^2 = 9$ and $|2\vec a+k\vec b+k\vec c| = 3$. Find the positive value of $k$.
+- $6$
+- $4$
+- $5$
+- $3$
+= 3
+~ The first condition forces $\vec a+\vec b+\vec c = \vec0$.
+> Expanding: $6-2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a) = 9$, so the sum of the dot products is $-\dfrac32$.
+> Then $|\vec a+\vec b+\vec c|^2 = 3-3 = 0$, so $\vec b+\vec c = -\vec a$.
+> $|2\vec a-k\vec a| = |2-k| = 3$ gives $k = 5$ or $-1$. The positive value is $5$.
+! Squaring the long vector directly. Use $\vec b+\vec c = -\vec a$ first.
+@ m2601281-13|Quadratic equations
+$\lambda x^2-(\lambda+3)x+3 = 0$ has roots $\alpha<\beta$ with $\dfrac1\alpha-\dfrac1\beta = \dfrac13$. Find the sum of all possible values of $\lambda$.
+- $2$
+- $6$
+- $8$
+- $4$
+= 2
+~ Factor the quadratic: $(x-1)(\lambda x-3) = 0$.
+> The roots are $1$ and $\dfrac3\lambda$.
+> If $\alpha = 1$: $1-\dfrac\lambda3 = \dfrac13$, so $\lambda = 2$ and $\beta = \dfrac32$, which fits.
+> If $\beta = 1$: $\dfrac\lambda3-1 = \dfrac13$, so $\lambda = 4$ and $\alpha = \dfrac34$, which fits.
+> The sum is $6$.
+! Checking only one of the two orders of the roots.
+@ m2601281-14|Sequences and series
+The common difference of the A.P. $a_1,a_2,\ldots$ is $13$ more than that of the A.P. $b_1,b_2,\ldots$ Also $b_{31} = -277$, $b_{43} = -385$ and $a_{78} = 327$. Find $a_1$.
+- $21$
+- $16$
+- $19$
+- $24$
+= 3
+~ Find the difference of the $b$ series first.
+> $12d = -385+277 = -108$, so $d = -9$.
+> The difference of the $a$ series is $-9+13 = 4$.
+> $a_1 = 327-77\times4 = 19$.
+! Using $78\times4$ instead of $77\times4$.
+@ m2601281-15|Definite integration
+$f$ is a polynomial with $f(x^2+1) = x^4+5x^2+2$ for all real $x$. Find $\displaystyle\int_0^3f(x)\,dx$.
+- $\dfrac{27}{2}$
+- $\dfrac53$
+- $\dfrac{33}{2}$
+- $\dfrac{41}{3}$
+= 3
+~ Put $t = x^2+1$ to find $f$ itself.
+> $f(t) = (t-1)^2+5(t-1)+2 = t^2+3t-2$.
+> $\displaystyle\int_0^3(x^2+3x-2)\,dx = 9+\dfrac{27}{2}-6 = \dfrac{33}{2}$.
+! Integrating $x^4+5x^2+2$, which is $f(x^2+1)$ and not $f(x)$.
+@ m2601281-16|Statistics
+Ten observations have mean $9$ and variance $34.2$. Eight of them are $2,3,5,10,11,13,15,21$. Find the mean deviation about the median of all ten.
+- $5$
+- $6$
+- $7$
+- $4$
+= 1
+~ Use the mean and variance to find the two missing values.
+> The eight add to $80$, so the missing two add to $10$.
+> Sum of squares $= 10(34.2+81) = 1152$, and the eight give $1094$, so the missing squares add to $58$. The values are $3$ and $7$.
+> In order: $2,3,3,5,7,10,11,13,15,21$, with median $8.5$.
+> The deviations add to $50$, so the mean deviation is $5$.
+! Finding the mean deviation about the mean instead of the median.
+@ m2601281-17|Matrices and determinants
+$A$, $B$, $C$ are real $2\times2$ matrices with $B = (I+A)^{-1}$ and $A+C = I$. If $BC = \begin{bmatrix}1&-5\\-1&2\end{bmatrix}$ and $CB\begin{bmatrix}x_1\\x_2\end{bmatrix} = \begin{bmatrix}12\\-6\end{bmatrix}$, find $x_1+x_2$.
+- $0$
+- $4$
+- $2$
+- $-2$
+= 1
+~ $C = I-A$ and $B = (I+A)^{-1}$ both come from $A$, so they commute.
+> Hence $CB = BC$.
+> $x_1-5x_2 = 12$ and $-x_1+2x_2 = -6$.
+> Adding, $-3x_2 = 6$, so $x_2 = -2$ and $x_1 = 2$.
+> The sum is $0$.
+! Trying to find $A$ first. It is not needed.
+@ m2601281-18|Sequences and series
+Find $\displaystyle\sum_{k=1}^{\infty}(-1)^{k+1}\dfrac{k(k+1)}{k!}$.
+- $\dfrac2e$
+- $\dfrac e2$
+- $\dfrac1e$
+- $\sqrt e$
+= 3
+~ Cancel $k$ with $k!$ and use the series for $e^{-1}$.
+> With $j = k-1$, the sum is $\displaystyle\sum_{j=0}^{\infty}(-1)^j\dfrac{j+2}{j!}$.
+> $\displaystyle\sum\dfrac{(-1)^jj}{j!} = -\dfrac1e$ and $\displaystyle\sum\dfrac{2(-1)^j}{j!} = \dfrac2e$.
+> The total is $\dfrac1e$.
+! Losing the minus sign in $\displaystyle\sum\dfrac{(-1)^jj}{j!} = -\dfrac1e$.
+@ m2601281-19|Permutations and combinations
+Polynomials $x^3+ax^2+bx+c$ have $a$, $b$, $c$ chosen from the natural numbers $1$ to $20$. How many are divisible by $x^2+2$?
+- $10$
+- $6$
+- $20$
+- $120$
+= 1
+~ The other factor must be linear and start with $x$.
+> $(x^2+2)(x+a) = x^3+ax^2+2x+2a$.
+> So $b = 2$ and $c = 2a\le20$.
+> $a$ runs from $1$ to $10$, which gives $10$ polynomials.
+! Letting $a$ go up to $20$. Then $c$ would pass $20$.
+@ m2601281-20|Vectors
+In triangle $PQR$, $\vec{PQ} = -2\hat i-\hat j+2\hat k$ and $\vec{PR} = a\hat i+b\hat j-4\hat k$ with integers $a$, $b$ and $|\vec{PR}| = 9$. Point $S$ on side $QR$ is equally far from lines $PQ$ and $PR$, and $\vec{PS} = \hat i-7\hat j+2\hat k$ up to a positive factor. Find $3a-4b$.
+= 37
+~ $S$ lies on the bisector of angle $P$, so $\vec{PS}$ is along the sum of the two unit vectors.
+> The sum is $\dfrac{\vec{PQ}}{3}+\dfrac{\vec{PR}}{9} = \dfrac19\left[(a-6)\hat i+(b-3)\hat j+2\hat k\right]$.
+> Comparing with $\hat i-7\hat j+2\hat k$: $a-6 = 1$ and $b-3 = -7$.
+> $a = 7$, $b = -4$, and $49+16+16 = 81$ checks.
+> $3a-4b = 21+16 = 37$.
+! Adding $\vec{PQ}$ and $\vec{PR}$ without making them unit vectors.
+@ m2601281-21|Conic sections
+For $\theta\in\left(0,\dfrac\pi2\right)$, the hyperbola $x^2-y^2\sec^2\theta = 8$ has eccentricity $e_1$ and latus rectum $l_1$, and the ellipse $x^2\sec^2\theta+y^2 = 6$ has $e_2$ and $l_2$. If $e_1^2 = e_2^2(\sec^2\theta+1)$, find $\dfrac{l_1l_2}{e_1e_2}\tan^2\theta$.
+= 8
+~ Write both curves in standard form and use the condition to find $\theta$.
+> Hyperbola: $a^2 = 8$, $b^2 = 8\cos^2\theta$, so $e_1^2 = 1+\cos^2\theta$. Ellipse: its longer axis is along $y$, and $e_2^2 = 1-\cos^2\theta = \sin^2\theta$.
+> The condition becomes $1+\cos^2\theta = \tan^2\theta\,(1+\cos^2\theta)$, so $\theta = \dfrac\pi4$.
+> $l_1 = \dfrac{2\times4}{\sqrt8} = 2\sqrt2$, $l_2 = \dfrac{2\times3}{\sqrt6} = \sqrt6$ and $e_1e_2 = \sqrt{\dfrac32\times\dfrac12} = \dfrac{\sqrt3}{2}$.
+> The value is $\dfrac{4\sqrt3}{\sqrt3/2}\times1 = 8$.
+! Treating the ellipse's longer axis as the $x$-axis.
+@ m2601281-22|Sequences and series
+The first three terms of a real G.P. have product $27$. Their sum can be any real number outside the open interval $(a,b)$. Find $a^2+b^2$.
+= 90
+~ Take the terms as $\dfrac tr$, $t$, $tr$, so $t^3 = 27$.
+> $t = 3$ and the sum is $3\left(r+\dfrac1r+1\right)$.
+> $r+\dfrac1r\ge2$ or $\le-2$, so the sum is at least $9$ or at most $-3$.
+> The missing interval is $(-3,9)$, and $a^2+b^2 = 9+81 = 90$.
+! Forgetting negative ratios, which give the sums below $-3$.
+@ m2601281-23|Definite integration
+Find $\displaystyle\sum_{r=1}^{20}\sqrt{\pi\int_0^rx\,|\sin\pi x|\,dx}$.
+= 210
+~ On each unit interval $|\sin\pi x|$ is symmetric about the middle, so $x$ can be replaced by its middle value.
+> $\displaystyle\int_k^{k+1}|\sin\pi x|\,dx = \dfrac2\pi$, so $\displaystyle\int_k^{k+1}x|\sin\pi x|\,dx = \dfrac{2k+1}{\pi}$.
+> Adding for $k = 0$ to $r-1$ gives $\dfrac{r^2}{\pi}$.
+> Each term of the sum is $\sqrt{r^2} = r$, and $1+2+\cdots+20 = 210$.
+! Ignoring the modulus sign, which lets the integral change sign.
+@ m2601281-24|Inverse trigonometric functions
+Let $k = \tan\left(\dfrac\pi4+\dfrac12\cos^{-1}\dfrac23\right)+\tan\left(\dfrac12\sin^{-1}\dfrac23\right)$. How many solutions does $\sin^{-1}(kx-1) = \sin^{-1}x-\cos^{-1}x$ have?
+= 1
+~ With $\phi = \cos^{-1}\dfrac23$, $\dfrac12\sin^{-1}\dfrac23 = \dfrac\pi4-\dfrac\phi2$.
+> $k = \tan\left(\dfrac\pi4+\dfrac\phi2\right)+\tan\left(\dfrac\pi4-\dfrac\phi2\right) = \dfrac{2}{\cos\phi} = 3$.
+> The right side is $2\sin^{-1}x-\dfrac\pi2$. Taking sines: $3x-1 = 2x^2-1$.
+> $x = 0$ or $x = \dfrac32$. Only $x = 0$ is in the domain, and both sides are then $-\dfrac\pi2$.
+> There is $1$ solution.
+! Keeping $x = \dfrac32$, which is outside the domain of $\sin^{-1}x$.
+@ p2601281-1|Mechanical properties of solids
+Wires A and B have lengths $6.0$ cm and $5.4$ cm and cross-sections $3.0\times10^{-5}\ \mathrm{m^2}$ and $4.5\times10^{-5}\ \mathrm{m^2}$. The same load stretches them by the same amount. If $Y_A:Y_B = x:3$, find $x$.
+- $4$
+- $2$
+- $1$
+- $5$
+= 4
+~ $Y = \dfrac{FL}{A\,\Delta L}$, so for the same $F$ and $\Delta L$, $Y\propto\dfrac LA$.
+> $\dfrac{Y_A}{Y_B} = \dfrac{6.0}{5.4}\times\dfrac{4.5}{3.0} = \dfrac53$.
+> So $x = 5$.
+! Turning the area ratio over.
+@ p2601281-2|Atoms and nuclei
+A nucleus of mass number $8$ takes in $10$ protons and $9$ neutrons. Its new surface area is what percentage of the old one?
+- $225\%$
+- $250\%$
+- $150\%$
+- $900\%$
+= 1
+~ Nuclear radius goes as $A^{1/3}$, so surface area goes as $A^{2/3}$.
+> New mass number $= 8+10+9 = 27$.
+> Ratio of radii $= \left(\dfrac{27}{8}\right)^{1/3} = \dfrac32$.
+> Ratio of areas $= \dfrac94 = 225\%$.
+! Giving the ratio of radii, $150\%$.
+@ p2601281-3|Alternating current
+A current varies as $i = i_0\dfrac tT$ from $t = 0$ to $t = T$. Find its rms value over this time.
+- $\dfrac{i_0}{\sqrt6}$
+- $\dfrac{i_0}{\sqrt3}$
+- $i_0$
+- $\dfrac{i_0}{\sqrt2}$
+= 2
+~ The rms value is the square root of the mean of $i^2$.
+> $\dfrac1T\displaystyle\int_0^Ti_0^2\dfrac{t^2}{T^2}\,dt = \dfrac{i_0^2}{3}$.
+> $i_{rms} = \dfrac{i_0}{\sqrt3}$.
+! Using $\dfrac{i_0}{\sqrt2}$, which is only for a sine wave.
+@ p2601281-4|Current electricity
+A cell is balanced on a potentiometer wire. With $4\ \Omega$ across the cell the balance length is $120$ cm, and with $12\ \Omega$ it is $180$ cm. Find the cell's internal resistance in ohms.
+- $6$
+- $3$
+- $4$
+- $12$
+= 3
+~ The balance length measures the terminal voltage $\dfrac{ER}{R+r}$.
+> $\dfrac{4}{4+r}:\dfrac{12}{12+r} = 120:180 = 2:3$.
+> $12(12+r) = 24(4+r)$, so $144+12r = 96+24r$.
+> $r = 4\ \Omega$.
+! Taking either length as the balance length for the full emf.
+@ p2601281-5|Current electricity
+Two identical cells of emf $E$ and internal resistance $r$ send the same current through a $6\ \Omega$ resistor whether they are joined in series or in parallel. Find $r$ in ohms.
+- $3$
+- $4$
+- $6$
+- $9$
+= 3
+~ In series the emf is $2E$ with resistance $2r$. In parallel it is $E$ with $\dfrac r2$.
+> $\dfrac{2E}{6+2r} = \dfrac{E}{6+\frac r2}$.
+> $12+r = 6+2r$, so $r = 6\ \Omega$.
+! Using $2E$ for the parallel joining.
+@ p2601281-6|Moving charges and magnetism
+The field at the centre of a circular loop of radius $R$ is $16\ \mathrm{\mu T}$. Find the field in $\mathrm{\mu T}$ on its axis at a distance $\sqrt3\,R$ from the centre.
+- $4$
+- $8$
+- $2$
+- $2\sqrt2$
+= 3
+~ $B = \dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$, which is $B_0\left(\dfrac{R^2}{R^2+x^2}\right)^{3/2}$.
+> $\dfrac{R^2}{R^2+3R^2} = \dfrac14$.
+> $B = 16\times\left(\dfrac14\right)^{3/2} = \dfrac{16}{8} = 2\ \mathrm{\mu T}$.
+! Using the power $1$ in place of $\dfrac32$, which gives $4$.
+@ p2601281-7|Thermal properties
+$10$ kg of ice at $-10\ ^\circ$C is put into $100$ kg of water at $25\ ^\circ$C, with no heat lost outside. By how many degrees does the water cool? ($c_{ice} = 2100$ and $c_{water} = 4200$ J/(kg $^\circ$C), $L = 3.36\times10^5$ J/kg.)
+- $11.6$
+- $10$
+- $6.67$
+- $15$
+= 2
+~ Heat lost by the water $=$ heat to warm the ice, melt it, and warm the melted water.
+> Let the final temperature be $T$. Warming the ice takes $2.1\times10^5$ J and melting takes $33.6\times10^5$ J.
+> $100\times4200(25-T) = 35.7\times10^5+10\times4200\,T$.
+> $69.3\times10^5 = 4.62\times10^5\,T$, so $T = 15\ ^\circ$C.
+> The water cools by $10\ ^\circ$C.
+! Giving the final temperature, $15$, in place of the fall.
+@ p2601281-8|Motion in a straight line
+Water drops leave a tap $5$ m above the floor at equal time intervals. The first drop lands just as the sixth leaves. How high above the floor is the fourth drop at that moment, in metres? ($g = 10\ \mathrm{m/s^2}$.)
+- $4.0$
+- $2.5$
+- $4.2$
+- $3.8$
+= 3
+~ There are five intervals between the first and sixth drops.
+> Time to fall $5$ m is $1$ s, so each interval is $0.2$ s.
+> The fourth drop left two intervals before the sixth, so it has fallen for $0.4$ s.
+> It has fallen $5\times0.16 = 0.8$ m, so its height is $4.2$ m.
+! Dividing $1$ s into six intervals, or giving the distance fallen.
+@ p2601281-9|Electromagnetic waves
+The electric field of a wave in a medium is $E = 25\sin(2.0\times10^{15}t-10^7x)$ in SI units. Find the refractive index of the medium.
+- $1.5$
+- $2$
+- $1.2$
+- $1.7$
+= 1
+~ The wave speed is $\dfrac\omega k$.
+> $v = \dfrac{2.0\times10^{15}}{10^7} = 2\times10^8$ m/s.
+> $n = \dfrac{3\times10^8}{2\times10^8} = 1.5$.
+! Giving $\dfrac vc$ in place of $\dfrac cv$.
+@ p2601281-10|Ray optics
+A biconvex lens ($n = 1.5$) and a plano-concave lens ($n = 1.7$) have powers equal in size. The curved face of the plano-concave lens fits the back face of the biconvex lens. Find the ratio of the front radius to the back radius of the biconvex lens.
+- $12:5$
+- $5:2$
+- $5:12$
+- $2:5$
+= 2
+~ Write each power with the lens maker's formula, where $R_2$ is the shared radius.
+> Biconvex: $0.5\left(\dfrac{1}{R_1}+\dfrac{1}{R_2}\right)$. Plano-concave: size $\dfrac{0.7}{R_2}$.
+> Equal: $\dfrac{0.5}{R_1} = \dfrac{0.7-0.5}{R_2} = \dfrac{0.2}{R_2}$.
+> $\dfrac{R_1}{R_2} = \dfrac{0.5}{0.2} = \dfrac52$.
+! Counting two curved faces for the plano-concave lens.
+@ p2601281-11|Electrostatics
+Charges of $1$ nC and $2$ nC are fixed at two corners of an equilateral triangle of side $3$ cm. Find the work, in $\mathrm{\mu J}$, to bring a $3$ nC charge from far away to the third corner. ($k = 9\times10^9$ SI units.)
+- $3.3$
+- $2.7$
+- $27$
+- $5.4$
+= 2
+~ Work $= qV$, where $V$ is the potential at the third corner due to the two fixed charges.
+> $V = \dfrac{9\times10^9\times(1+2)\times10^{-9}}{0.03} = 900$ V.
+> $W = 3\times10^{-9}\times900 = 2.7\times10^{-6}$ J $= 2.7\ \mathrm{\mu J}$.
+! Adding the energy of the two fixed charges. They were already in place.
+@ p2601281-12|Laws of motion
+A $5$ kg block is on a $30^\circ$ incline with coefficient of friction $\dfrac{\sqrt3}{2}$. What force, in newtons, acting down along the incline makes it slide down at a steady speed? ($g = 10\ \mathrm{m/s^2}$.)
+- $15$
+- $12.5$
+- $25$
+- $7.5$
+= 2
+~ At steady speed the forces along the incline balance.
+> Friction, up the incline: $\mu mg\cos30^\circ = \dfrac{\sqrt3}{2}\times50\times\dfrac{\sqrt3}{2} = 37.5$ N.
+> Pull of gravity down the incline: $50\sin30^\circ = 25$ N.
+> $F = 37.5-25 = 12.5$ N.
+! Assuming the block slides by itself. Here $\mu$ is more than $\tan30^\circ$, so it does not.
+@ p2601281-13|Dual nature of matter
+A deuteron has kinetic energy $E$ and an alpha particle has $2E$. Their de Broglie wavelengths are in the ratio $n:1$. Find $n$, taking the proton and neutron masses as equal.
+= 2
+~ $\lambda = \dfrac{h}{\sqrt{2mK}}$, so compare $mK$ for the two.
+> Deuteron: mass $2$ units, $mK = 2E$. Alpha: mass $4$ units, $mK = 8E$.
+> $\dfrac{\lambda_d}{\lambda_\alpha} = \sqrt{\dfrac{8E}{2E}} = 2$.
+! Including the charges. They matter only when an accelerating voltage is given.
+@ p2601281-14|Oscillations
+A particle moves as $x = A\sin\omega t$ with period $T$. Its potential energy first reaches its greatest value at $t = \dfrac{T}{2\beta}$. Find $\beta$.
+= 2
+~ Potential energy is greatest at the extreme position.
+> $\sin\omega t = 1$ first when $\omega t = \dfrac\pi2$, so $t = \dfrac T4$.
+> $\dfrac{T}{2\beta} = \dfrac T4$ gives $\beta = 2$.
+! Taking the mean position, where the kinetic energy is greatest.
+@ p2601281-15|Rotational motion
+A solid sphere of radius $10$ cm turns about an axis $15$ cm from its centre. Its radius of gyration is $\sqrt n$ cm. Find $n$.
+= 265
+~ Use the parallel axis theorem and divide by the mass.
+> $k^2 = \dfrac25R^2+d^2$.
+> $k^2 = \dfrac25(100)+225 = 40+225 = 265$.
+! Using only $\dfrac25R^2$, which is for an axis through the centre.
+@ p2601281-16|Ray optics
+A convex lens of refractive index $1.5$ has focal length $f = 18$ cm in air. In water $\left(n = \dfrac43\right)$ its focal length is longer by $\alpha f$. Find $\alpha$.
+= 3
+~ $\dfrac1f$ is proportional to $\dfrac{n_{lens}}{n_{medium}}-1$.
+> In air this is $0.5$. In water it is $\dfrac{1.5}{4/3}-1 = \dfrac18$.
+> $f_w = f\times\dfrac{0.5}{0.125} = 4f$.
+> The increase is $3f$, so $\alpha = 3$.
+! Giving $4$, which is the ratio and not the difference.
+@ c2601281-1|Coordination compounds
+Which statement about $\mathrm{Ni(CO)_4}$, $\mathrm{[NiCl_4]^{2-}}$ and $\mathrm{[Ni(CN)_4]^{2-}}$ is right?
+- $\mathrm{Ni(CO)_4}$ is diamagnetic, the other two are paramagnetic
+- $\mathrm{Ni(CO)_4}$ and $\mathrm{[Ni(CN)_4]^{2-}}$ are diamagnetic, $\mathrm{[NiCl_4]^{2-}}$ is paramagnetic
+- $\mathrm{Ni(CO)_4}$ is paramagnetic, the other two are diamagnetic
+- $\mathrm{Ni(CO)_4}$ and $\mathrm{[NiCl_4]^{2-}}$ are diamagnetic, $\mathrm{[Ni(CN)_4]^{2-}}$ is paramagnetic
+= 2
+~ Find the $d$ electrons and see whether the ligand pairs them.
+> $\mathrm{Ni(CO)_4}$: Ni(0) becomes $3d^{10}$, with no unpaired electrons.
+> $\mathrm{[NiCl_4]^{2-}}$: $3d^8$ with a weak ligand, tetrahedral, $2$ unpaired electrons.
+> $\mathrm{[Ni(CN)_4]^{2-}}$: $3d^8$ with a strong ligand, square planar, all paired.
+! Thinking both tetrahedral complexes are paramagnetic. Ni(0) has a full $d$ shell.
+@ c2601281-2|Organic analysis
+Statement I: the Griess-Ilosvay test finds nitrite ions with sulphanilic acid and $\alpha$-naphthylamine. Statement II: in this test acidified nitrite turns sulphanilic acid into a diazonium salt, which couples with $\alpha$-naphthylamine to give an azo dye.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Nitrite in acid gives nitrous acid, which turns a primary aromatic amine into a diazonium salt.
+> Sulphanilic acid is the amine that is diazotised.
+> The diazonium salt couples with $\alpha$-naphthylamine to give a red azo dye.
+> Both statements are true.
+! Mixing it up with the brown ring test, which is for nitrate.
+@ c2601281-3|Periodic properties
+In period $4$, leaving out the noble gas, which elements have the largest and the smallest atomic radius, in that order?
+- K and Br
+- K and Se
+- Ca and Br
+- Ca and Se
+= 1
+~ Atomic radius falls from left to right across a period.
+> K, in group $1$, starts period $4$ and is the largest.
+> Br, in group $17$, is the last element before the noble gas and is the smallest.
+! Stopping at Se. Br has one more proton in the same shell.
+@ c2601281-4|d- and f-block elements
+Statement I: among the pairs $[\mathrm{Sc^{3+}, Ti^{3+}}]$, $[\mathrm{Mn^{2+}, Cr^{2+}}]$, $[\mathrm{Cu^{2+}, Zn^{2+}}]$ and $[\mathrm{Ni^{2+}, Ti^{4+}}]$, three have both ions coloured in water. Statement II: $\mathrm{Th^{4+}}$ is the strongest reducing agent among $\mathrm{Th^{4+}}$, $\mathrm{Ce^{4+}}$, $\mathrm{Gd^{3+}}$ and $\mathrm{Eu^{2+}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ $d^0$ and $d^{10}$ ions are colourless. A reducing agent must be able to lose an electron.
+> $\mathrm{Sc^{3+}}$ and $\mathrm{Ti^{4+}}$ are $d^0$, and $\mathrm{Zn^{2+}}$ is $d^{10}$. Only the pair $[\mathrm{Mn^{2+}, Cr^{2+}}]$ has both coloured, so I is false.
+> $\mathrm{Th^{4+}}$ has a noble gas core and no outer electron to give. $\mathrm{Eu^{2+}}$ goes to $\mathrm{Eu^{3+}}$ and is the reducing agent here, so II is false.
+! Taking $\mathrm{Mn^{2+}}$ as colourless. It is pale pink.
+@ c2601281-5|Chemical kinetics
+In a first-order decomposition, the times for the concentration to fall to $\dfrac18$ and to $\dfrac{1}{10}$ of its first value are $t_{1/8}$ and $t_{1/10}$. Find $\dfrac{t_{1/8}}{t_{1/10}}\times10$. ($\log2 = 0.3$.)
+- $0.9$
+- $3$
+- $9$
+- $30$
+= 3
+~ $t = \dfrac{2.303}{k}\log\dfrac{[\mathrm A]_0}{[\mathrm A]}$, so the constants cancel in the ratio.
+> $\dfrac{t_{1/8}}{t_{1/10}} = \dfrac{\log8}{\log10} = 3\times0.3 = 0.9$.
+> Multiplying by $10$ gives $9$.
+! Stopping at $0.9$.
+@ c2601281-6|Chemical thermodynamics
+An ideal gas at $0.5$ MPa and $600$ K has a volume of $20.0\ \mathrm{dm^3}$. It expands isothermally and reversibly until its pressure is $0.2$ MPa. Which set is right? ($\log2 = 0.3010$, $\log5 = 0.6989$; $w$ is the work done on the gas.)
+- $w = +4.1$ kJ, $\Delta U = 0$, $\Delta H = 0$, $q = -4.1$ kJ
+- $w = +9.1$ kJ, $\Delta U = 9.1$ kJ, $\Delta H = 0$, $q = 0$
+- $w = -3.9$ kJ, $\Delta U = 0$, $\Delta H = 0$, $q = +3.9$ kJ
+- $w = -9.1$ kJ, $\Delta U = 0$, $\Delta H = 0$, $q = +9.1$ kJ
+= 4
+~ For an ideal gas at constant temperature $\Delta U = \Delta H = 0$, and $w = -2.303\,nRT\log\dfrac{P_1}{P_2}$.
+> $nRT = P_1V_1 = 0.5\times10^6\times20\times10^{-3} = 10$ kJ.
+> $\log\dfrac{0.5}{0.2} = \log5-\log2 = 0.398$.
+> $w = -2.303\times10\times0.398\approx-9.1$ kJ, and $q = +9.1$ kJ.
+! Forgetting the factor $2.303$, which gives $-3.9$ kJ.
+@ c2601281-7|Solutions
+$2$ mol of liquid A and $3$ mol of liquid B form an ideal solution of vapour pressure $320$ mm Hg. When $1$ mol of each is added, the vapour pressure becomes $328.6$ mm Hg. Find the vapour pressures of pure A and pure B in mm Hg.
+- $400,\ 300$
+- $500,\ 200$
+- $600,\ 400$
+- $300,\ 200$
+= 2
+~ Use Raoult's law, $P = x_AP_A+x_BP_B$, for both mixtures.
+> First: $2P_A+3P_B = 5\times320 = 1600$.
+> Second: $3P_A+4P_B = 7\times328.6 = 2300$.
+> Solving, $P_A = 3(2300)-4(1600) = 500$ and $P_B = 200$.
+! Using $6$ moles in all for the second mixture. It is $3+4 = 7$.
+@ c2601281-8|Atomic structure
+Which set of wave numbers belongs to the Balmer series of hydrogen? ($R$ is the Rydberg constant.)
+- $\dfrac{5R}{36},\ \dfrac{3R}{16},\ \dfrac{21R}{100}$
+- $\dfrac{5R}{36},\ \dfrac{8R}{9},\ \dfrac{15R}{16}$
+- $\dfrac{7R}{144},\ \dfrac{3R}{16},\ \dfrac{16R}{255}$
+- $\dfrac{3R}{4},\ \dfrac{3R}{16},\ \dfrac{7R}{144}$
+= 1
+~ Balmer lines end at $n = 2$: $\bar\nu = R\left(\dfrac14-\dfrac{1}{n^2}\right)$.
+> $n = 3$: $\dfrac{5R}{36}$. $n = 4$: $\dfrac{3R}{16}$. $n = 5$: $\dfrac{21R}{100}$.
+> $\dfrac{8R}{9}$, $\dfrac{15R}{16}$ and $\dfrac{3R}{4}$ are Lyman lines, and $\dfrac{7R}{144}$ is a Paschen line.
+! Checking only the first value in each set.
+@ c2601281-9|Chemical bonding
+Statement I: of $\mathrm{BF_4^-}$, $\mathrm{SiF_4}$, $\mathrm{XeF_4}$ and $\mathrm{SF_4}$, two have unequal bond lengths to fluorine. Statement II: of $\mathrm{O_2^-}$, $\mathrm{O_2^{2-}}$, $\mathrm{F_2}$ and $\mathrm{O_2^+}$, the highest bond order is that of $\mathrm{O_2^-}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Unequal bonds come from places that are not alike, such as axial and equatorial.
+> $\mathrm{BF_4^-}$ and $\mathrm{SiF_4}$ are regular tetrahedra and $\mathrm{XeF_4}$ is square planar, all with equal bonds. Only $\mathrm{SF_4}$ has two bond lengths, so I is false.
+> Bond orders: $\mathrm{O_2^-}$ $1.5$, $\mathrm{O_2^{2-}}$ $1$, $\mathrm{F_2}$ $1$, $\mathrm{O_2^+}$ $2.5$. The highest is $\mathrm{O_2^+}$, so II is false.
+! Thinking the lone pairs in $\mathrm{XeF_4}$ make its bonds unequal. They sit opposite each other.
+@ c2601281-10|Hydrocarbons
+Arrange the carbanions $\mathrm{CH_2{=}CH^-}$, $\mathrm{CH_3CH_2^-}$ and $\mathrm{CH{\equiv}C^-}$ in decreasing order of stability.
+- $\mathrm{CH{\equiv}C^- > CH_3CH_2^- > CH_2{=}CH^-}$
+- $\mathrm{CH{\equiv}C^- > CH_2{=}CH^- > CH_3CH_2^-}$
+- $\mathrm{CH_2{=}CH^- > CH{\equiv}C^- > CH_3CH_2^-}$
+- $\mathrm{CH_3CH_2^- > CH_2{=}CH^- > CH{\equiv}C^-}$
+= 2
+~ More $s$-character means a more electronegative carbon, which holds the negative charge better.
+> $s$-character: $sp$ $50\%$, $sp^2$ $33\%$, $sp^3$ $25\%$.
+> So the order is $\mathrm{CH{\equiv}C^- > CH_2{=}CH^- > CH_3CH_2^-}$.
+! Using the order for carbocations, which is different.
+@ c2601281-11|p-block elements
+For the hydrides $\mathrm{NH_3}$, $\mathrm{PH_3}$, $\mathrm{AsH_3}$ and $\mathrm{SbH_3}$, going down the group: (A) stability falls, (B) basic strength falls, (C) reducing strength rises, (D) boiling point rises all the way. Which are right?
+- A, B and C only
+- B and C only
+- A and D only
+- A, B, C and D
+= 1
+~ The E–H bond gets weaker down the group, and hydrogen bonding makes ammonia an exception in boiling point.
+> Weaker bonds mean less stable hydrides that give up hydrogen more easily, so A and C are right.
+> The lone pair spreads over a larger atom, so B is right.
+> Ammonia boils higher than $\mathrm{PH_3}$ and $\mathrm{AsH_3}$ because of hydrogen bonds, so D is wrong.
+! Forgetting hydrogen bonding in ammonia.
+@ c2601281-12|Coordination compounds
+Let $X$ be the number of geometrical isomers of $\mathrm{[Pt(NH_3)(H_2O)BrCl]}$, $Y$ the number of optically inactive isomers of $\mathrm{[CrCl_2(ox)_2]^{3-}}$ (ox is oxalate), and $Z$ the number of geometrical isomers of $\mathrm{[Co(NH_3)_3(NO_2)_3]}$. Find $X+Y+Z$.
+= 6
+~ Count each type by its pattern: square planar MABCD, octahedral $\mathrm{M(AA)_2B_2}$ and octahedral $\mathrm{MA_3B_3}$.
+> Square planar with four different ligands: $3$ isomers, so $X = 3$.
+> $\mathrm{[CrCl_2(ox)_2]^{3-}}$: the cis form is optically active, and only the trans form is inactive, so $Y = 1$.
+> $\mathrm{MA_3B_3}$: facial and meridional, so $Z = 2$.
+> The sum is $6$.
+! Counting the two cis forms for $Y$. They are mirror images, and both are optically active.
+@ c2601281-13|Organic analysis
+Compound X contains only C, H and Br. In the Carius method $0.53$ g of X gives $0.75$ g of AgBr. On combustion $1.0$ g of X gives $1.32$ g of $\mathrm{CO_2}$. Find the percentage of hydrogen to the nearest whole number. (H $= 1$, C $= 12$, O $= 16$, Br $= 80$, Ag $= 108$.)
+= 4
+~ Find the percentages of Br and C. The rest is H.
+> $\%\,\mathrm{Br} = \dfrac{80}{188}\times\dfrac{0.75}{0.53}\times100 = 60.2$.
+> $\%\,\mathrm C = \dfrac{12}{44}\times\dfrac{1.32}{1.0}\times100 = 36.0$.
+> $\%\,\mathrm H = 100-60.2-36.0 = 3.8\approx4$.
+! Using the same sample mass for both experiments.
+@ c2601281-14|Equilibrium
+A weak acid HA has p$K_a = 4$. Find the pH of its $10$ mM solution, taking its degree of dissociation as very small compared with $1$.
+= 3
+~ For a weak acid $[\mathrm{H^+}] = \sqrt{K_aC}$.
+> $[\mathrm{H^+}] = \sqrt{10^{-4}\times10^{-2}} = 10^{-3}$ M.
+> pH $= 3$.
+! Reading $10$ mM as $10$ M. It is $10^{-2}$ M.
+@ c2601281-15|Redox reactions
+In acidic solution $\mathrm{BH_4^-}$ reacts with $\mathrm{ClO_3^-}$ to give $\mathrm{H_2BO_3^-}$ and $\mathrm{Cl^-}$. Find the number of electrons $n$ to use in the Nernst equation when the reaction is balanced with the smallest whole numbers.
+= 24
+~ Boron stays at $+3$. It is the hydride hydrogen that is oxidised, from $-1$ to $+1$.
+> Each $\mathrm{BH_4^-}$ loses $4\times2 = 8$ electrons.
+> Each $\mathrm{ClO_3^-}$ gains $6$ electrons as Cl goes from $+5$ to $-1$.
+> The least common multiple of $8$ and $6$ is $24$: $3\,\mathrm{BH_4^-}$ react with $4\,\mathrm{ClO_3^-}$.
+! Taking boron as $-5$ and hydrogen as $+1$. That also gives $8$ electrons, but the change is on hydrogen.
