@@ -1,0 +1,755 @@
+# JEE Main 2022 · 27 Jul, Shift 2
+@ m2207272-1|Functions
+$[t]$ is the greatest integer not more than $t$. The domain of $f(x)=\sin^{-1}[2x^2-3]+\log_2\left(\log_{1/2}(x^2-5x+5)\right)$ is
+- $\left(-\sqrt{\dfrac52},\dfrac{5-\sqrt5}{2}\right)$
+- $\left(\dfrac{5-\sqrt5}{2},\dfrac{5+\sqrt5}{2}\right)$
+- $\left(1,\dfrac{5-\sqrt5}{2}\right)$
+- $\left(1,\dfrac{5+\sqrt5}{2}\right)$
+= 3
+~ Find the condition for each part and take the common part.
+> $[2x^2-3]\in\{-1,0,1\}$ gives $1\le x^2<\dfrac52$.
+> $\log_{1/2}(u)>0$ needs $0<u<1$. $x^2-5x+5<1$ gives $1<x<4$.
+> $x^2-5x+5>0$ gives $x<\dfrac{5-\sqrt5}{2}\approx1.38$ or $x>3.62$.
+> With $x<\sqrt{2.5}\approx1.58$, the common part is $\left(1,\dfrac{5-\sqrt5}{2}\right)$.
+! A logarithm to a base less than 1 is positive when its argument is less than 1.
+@ m2207272-2|Complex numbers
+For $\pi<\alpha,\beta<2\pi$, $S$ is the set of $(\alpha,\beta)$ for which $\dfrac{1-i\sin\alpha}{1+2i\sin\alpha}$ is purely imaginary and $\dfrac{1+i\cos\beta}{1-2i\cos\beta}$ is purely real. If $Z_{\alpha\beta}=\sin2\alpha+i\cos2\beta$, then $\displaystyle\sum_{(\alpha,\beta)\in S}\left(iZ_{\alpha\beta}+\dfrac{1}{i\bar Z_{\alpha\beta}}\right)$ is
+- $3$
+- $3i$
+- $1$
+- $2-i$
+= 3
+~ Find the allowed $\alpha$ and $\beta$ first.
+> $1-2\sin^2\alpha=0$ gives $\alpha=\dfrac{5\pi}4,\dfrac{7\pi}4$. $\cos\beta=0$ gives $\beta=\dfrac{3\pi}2$.
+> $Z=1-i$ and $Z=-1-i$.
+> $iZ$: $1+i$ and $1-i$, with sum 2.
+> $\dfrac{1}{i\bar Z}$: $\dfrac{-1-i}{2}$ and $\dfrac{-1+i}{2}$, with sum $-1$. The total is 1.
+! The second term has the conjugate of $Z$.
+@ m2207272-3|Logarithms
+$\alpha,\beta$ are the roots of $x^2-\left(5+3^{\sqrt{\log_35}}-5^{\sqrt{\log_53}}\right)x+3\left(3^{(\log_35)^{1/3}}-5^{(\log_53)^{2/3}}-1\right)=0$. The equation with roots $\alpha+\dfrac1\beta$ and $\beta+\dfrac1\alpha$ is
+- $3x^2-20x-12=0$
+- $3x^2-10x-4=0$
+- $3x^2-10x+2=0$
+- $3x^2-20x+16=0$
+= 2
+~ Show that the two powers in each bracket are equal. Put $\log_35=t$, so $5=3^t$ and $\log_53=\dfrac1t$.
+> $5^{\sqrt{1/t}}=3^{t/\sqrt t}=3^{\sqrt t}$ and $5^{t^{-2/3}}=3^{t^{1/3}}$.
+> The equation is $x^2-5x-3=0$.
+> New sum $=5+\dfrac{5}{-3}=\dfrac{10}{3}$. New product $=-3+2-\dfrac13=-\dfrac43$.
+> The equation is $3x^2-10x-4=0$.
+! The product is $\alpha\beta+2+\dfrac{1}{\alpha\beta}$.
+@ m2207272-4|Limits and continuity
+For $p\ne q\ne0$, $f(x)=\dfrac{\sqrt[7]{p(729+x)}-3}{\sqrt[3]{729+qx}-9}$ is continuous at $x=0$. Then
+- $7pq\,f(0)-1=0$
+- $63q\,f(0)-p^2=0$
+- $21q\,f(0)-p^2=0$
+- $7pq\,f(0)-9=0$
+= 2
+~ The denominator is 0 at $x=0$, so the numerator must be 0 too.
+> $(729p)^{1/7}=3$ gives $729p=3^7$, so $p=3$.
+> Near 0 the numerator is $3\cdot\dfrac17\cdot\dfrac{x}{729}$ and the denominator is $9\cdot\dfrac13\cdot\dfrac{qx}{729}$.
+> $f(0)=\dfrac{1}{7q}$, so $63q\,f(0)=9=p^2$.
+! Use $p=3$ to compare with the forms given.
+@ m2207272-5|Definite integration
+$f(x)=2+|x|-|x-1|+|x+1|$.
+Statement I: $f'\left(-\dfrac32\right)+f'\left(-\dfrac12\right)+f'\left(\dfrac12\right)+f'\left(\dfrac32\right)=2$.
+Statement II: $\displaystyle\int_{-2}^2f(x)\,dx=12$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Write $f$ on the four intervals cut by $-1,0,1$.
+> $f=-x$ for $x<-1$, $x+2$ on $(-1,0)$, $3x+2$ on $(0,1)$, $x+4$ for $x>1$.
+> The slopes are $-1,1,3,1$, with sum 4. I is false.
+> The integrals are $\dfrac32,\dfrac32,\dfrac72,\dfrac{11}2$, with sum 12. II is true.
+! For $x<0$, $|x|$ has slope $-1$.
+@ m2207272-6|Sequences and series
+An infinite G.P. with first term $a$ and ratio $r$ has sum 5. The sum of its first five terms is $\dfrac{98}{25}$. An A.P. has first term $10ar$, common difference $10ar^2$ and $n$th term $a_n$. The sum of its first 21 terms is
+- $21a_{11}$
+- $22a_{11}$
+- $15a_{16}$
+- $14a_{16}$
+= 1
+~ For an odd number of terms, the sum of an A.P. is the number of terms times the middle term.
+> The middle of 21 terms is the 11th.
+> $S_{21}=21a_{11}$.
+! The values of $a$ and $r$ are not needed.
+@ m2207272-7|Area under curves
+The area of the region given by $y\le4x^2$, $x^2\le9y$, $y\le4$ is
+- $\dfrac{40}{3}$
+- $\dfrac{56}{3}$
+- $\dfrac{112}{3}$
+- $\dfrac{80}{3}$
+= 4
+~ Integrate along $y$. The region is symmetric about the y-axis.
+> For a given $y$, $|x|$ goes from $\dfrac{\sqrt y}{2}$ to $3\sqrt y$.
+> Area $=2\displaystyle\int_0^4\dfrac52\sqrt y\,dy=5\times\dfrac{16}{3}=\dfrac{80}{3}$.
+! Double the area for both sides.
+@ m2207272-8|Definite integration
+$\displaystyle\int_0^2\left(|2x^2-3x|+\left[x-\dfrac12\right]\right)dx$, where $[t]$ is the greatest integer not more than $t$, is
+- $\dfrac76$
+- $\dfrac{19}{12}$
+- $\dfrac{31}{12}$
+- $\dfrac32$
+= 2
+~ Split the modulus at $\dfrac32$ and the greatest integer part at $\dfrac12$ and $\dfrac32$.
+> $\displaystyle\int_0^{3/2}(3x-2x^2)dx=\dfrac98$ and $\displaystyle\int_{3/2}^2(2x^2-3x)dx=\dfrac{11}{24}$. The sum is $\dfrac{19}{12}$.
+> The other part is $-1$ on $\left(0,\dfrac12\right)$, 0 in the middle and 1 on $\left(\dfrac32,2\right)$. Its integral is 0.
+! $[x-\frac12]=-1$ for $x<\dfrac12$, not 0.
+@ m2207272-9|Coordinate geometry
+Triangle $ABC$ has sides $AB:2x+y=0$, $BC:x+py=39$, $CA:x-y=3$ and circumcentre $(2,3)$. Which is NOT true?
+- $(AC)^2=9p$
+- $(AC)^2+p^2=136$
+- $32<\text{area}(\triangle ABC)<36$
+- $34<\text{area}(\triangle ABC)<38$
+= 4
+~ Find $A$, then use equal distances from the circumcentre to find $B$ and $C$.
+> $A=(1,-2)$ and $R^2=26$.
+> $B=\left(-\dfrac{13}{5},\dfrac{26}{5}\right)$ and $C=(7,4)$. So $p=8$.
+> $AC^2=72=9p$ and $72+64=136$. Area $=32.4$.
+> 32.4 is not between 34 and 38.
+! Reject the solution that gives $A$ again when you find $B$ and $C$.
+@ m2207272-10|Three-dimensional geometry
+The perpendicular from $P(a,4,2)$, $a>0$, on the line $\dfrac{x+1}{2}=\dfrac{y-3}{3}=\dfrac{z-1}{-1}$ has length $2\sqrt6$. $Q(\alpha_1,\alpha_2,\alpha_3)$ is the image of $P$ in the line. Then $a+\alpha_1+\alpha_2+\alpha_3$ is
+- $7$
+- $8$
+- $12$
+- $14$
+= 2
+~ Use Pythagoras with the projection on the line.
+> From $(-1,3,1)$ to $P$: $(a+1,1,1)$. Its dot product with $(2,3,-1)$ is $2a+4$.
+> $(a+1)^2+2-\dfrac{(2a+4)^2}{14}=24$ gives $5a^2+6a-155=0$, so $a=5$.
+> The foot is $(1,6,0)$ and $Q=(-3,8,-2)$. The sum is $5+3=8$.
+! The foot is the midpoint of $P$ and its image.
+@ m2207272-11|Probability
+A biased die satisfies $3P(x)=6P(y)=2P(1)$ for every prime face $x$ and every composite face $y$. $X$ is the number of times a perfect square shows in two throws. The mean of $X$ is
+- $\dfrac{3}{11}$
+- $\dfrac{5}{11}$
+- $\dfrac{7}{11}$
+- $\dfrac{8}{11}$
+= 4
+~ Write every face in terms of one unknown.
+> Let $P(1)=3k$. Each of 2, 3, 5 has $2k$ and each of 4, 6 has $k$.
+> The total is $11k=1$.
+> Perfect squares are 1 and 4: $P=4k=\dfrac{4}{11}$. Mean $=2\times\dfrac{4}{11}=\dfrac{8}{11}$.
+! 1 is a perfect square but neither prime nor composite.
+@ m2207272-12|Matrices and determinants
+If $A=\begin{bmatrix}4&-2\\\alpha&\beta\end{bmatrix}$ satisfies $A^2+\gamma A+18I=0$, then $|A|$ is
+- $-18$
+- $18$
+- $-50$
+- $50$
+= 2
+~ Compare with the characteristic equation $A^2-(\mathrm{tr}A)A+|A|I=0$.
+> $A$ is not a multiple of $I$, so the two equations must be the same.
+> $|A|=18$.
+! The constant term is $+|A|$ for a $2\times2$ matrix.
+@ m2207272-13|Circles
+Circle $C_1$ passes through the origin $O$ and has a diameter of length 4 along the positive x-axis. The line $y=2x$ cuts a chord $OA$ of $C_1$. $C_2$ is the circle on $OA$ as diameter. Its tangent at $A$ meets the x-axis at $P$ and the y-axis at $Q$. Then $QA:AP$ is
+- $1:4$
+- $1:5$
+- $2:5$
+- $1:3$
+= 1
+~ The tangent at $A$ is perpendicular to the diameter $OA$.
+> $C_1$: $x^2+y^2=4x$. With $y=2x$: $A=\left(\dfrac45,\dfrac85\right)$.
+> Tangent: slope $-\dfrac12$, so $x+2y=4$. $P=(4,0)$, $Q=(0,2)$.
+> Using x-coordinates, $QA:AP=\dfrac45:\left(4-\dfrac45\right)=1:4$.
+! Ratios along a line can be read from one coordinate.
+@ m2207272-14|Conic sections
+A parabola has focus $(a,a)$, tangent at the vertex $x+y=a$ and latus rectum of length 16. Then $|a|$ is
+- $2\sqrt2$
+- $2\sqrt3$
+- $4\sqrt2$
+- $4$
+= 3
+~ The distance from the focus to the tangent at the vertex is a quarter of the latus rectum.
+> $\dfrac{|a+a-a|}{\sqrt2}=4$.
+> $|a|=4\sqrt2$.
+! The distance to the directrix would be half the latus rectum.
+@ m2207272-15|Probability
+$X$ is a binomial variable $B(n,p)$. The sum of its mean and variance is 24 and their product is 128. If $P(X>n-3)=\dfrac{k}{2^n}$, then $k$ is
+- $528$
+- $529$
+- $629$
+- $630$
+= 2
+~ The mean is larger than the variance.
+> The two numbers are 16 and 8, so $q=\dfrac12$, $p=\dfrac12$ and $n=32$.
+> $P(X>29)=\dfrac{{}^{32}C_{30}+{}^{32}C_{31}+{}^{32}C_{32}}{2^{32}}$.
+> $k=496+32+1=529$.
+! $X>n-3$ includes $n-2$, $n-1$ and $n$.
+@ m2207272-16|Trigonometry
+$PQ$ is a vertical tower of height 10 with $Q$ on the ground. From $A$ on the ground the elevation of $P$ is $45^\circ$. $R$ is on $AQ$ and $B$ is vertically above $R$, with $\angle BAQ=30^\circ$ and $AB=d$. The elevation of $P$ from $B$ is $60^\circ$. If the area of the trapezium $PQRB$ is $\alpha$, then $(d,\alpha)$ is
+- $\left(10(\sqrt3-1),25\right)$
+- $\left(10(\sqrt3-1),\dfrac{25}{2}\right)$
+- $\left(10(\sqrt3+1),25\right)$
+- $\left(10(\sqrt3+1),\dfrac{25}{2}\right)$
+= 1
+~ Write the position of $B$ in terms of $d$ and use the $60^\circ$ angle.
+> $AQ=10$, $AR=\dfrac{\sqrt3d}{2}$, $BR=\dfrac d2$.
+> $10-\dfrac d2=\sqrt3\left(10-\dfrac{\sqrt3d}{2}\right)$ gives $d=10(\sqrt3-1)$.
+> $BR=5\sqrt3-5$ and $RQ=5\sqrt3-5$. Area $=\dfrac12(10+5\sqrt3-5)(5\sqrt3-5)=25$.
+! The elevation from $B$ is measured from the level of $B$, not from the ground.
+@ m2207272-17|Trigonometry
+$S=\left\{\theta\in\left(0,\dfrac\pi2\right):\displaystyle\sum_{m=1}^9\sec\left(\theta+(m-1)\dfrac\pi6\right)\sec\left(\theta+\dfrac{m\pi}6\right)=-\dfrac{8}{\sqrt3}\right\}$. Then
+- $S=\left\{\dfrac\pi{12}\right\}$
+- $S=\left\{\dfrac{2\pi}3\right\}$
+- $\displaystyle\sum_{\theta\in S}\theta=\dfrac\pi2$
+- $\displaystyle\sum_{\theta\in S}\theta=\dfrac{3\pi}4$
+= 3
+~ $\sec A\sec B=\dfrac{\tan B-\tan A}{\sin(B-A)}$ makes the sum telescope.
+> The sum is $2\left[\tan\left(\theta+\dfrac{3\pi}2\right)-\tan\theta\right]=-2(\cot\theta+\tan\theta)$.
+> $\tan\theta+\cot\theta=\dfrac{4}{\sqrt3}$, so $\sin2\theta=\dfrac{\sqrt3}{2}$.
+> $\theta=\dfrac\pi6,\dfrac\pi3$ and their sum is $\dfrac\pi2$.
+! $\tan\left(\theta+\dfrac{3\pi}2\right)=-\cot\theta$.
+@ m2207272-18|Logic
+$(P\wedge\sim R)\to((\sim R)\wedge Q)$ has the truth value F. Which of these also has the truth value F?
+- $P\vee Q\to\sim R$
+- $R\vee Q\to\sim P$
+- $\sim(P\vee Q)\to\sim R$
+- $\sim(R\vee Q)\to\sim P$
+= 4
+~ An implication is false only when the first part is true and the second is false.
+> $P$ is T, $R$ is F and $\sim R\wedge Q$ is F, so $Q$ is F.
+> $\sim(R\vee Q)$ is T and $\sim P$ is F, so the last implication is F.
+> The other three are T.
+! An implication with a false first part is true.
+@ m2207272-19|Functions
+$A=\{x\in\mathbb N:x^2-10x+9\le0\}$ and $B=\{n^2:n\in\mathbb N\}$. Find the number of functions $f:A\to B$ with $f(x)\le(x-3)^2+1$ for every $x\in A$.
+= 1440
+~ For each $x$ from 1 to 9, count the perfect squares not above $(x-3)^2+1$.
+> The limits are 5, 2, 1, 2, 5, 10, 17, 26, 37.
+> The counts are 2, 1, 1, 1, 2, 3, 4, 5, 6.
+> The product is 1440.
+! Multiply the counts, because the choices are independent.
+@ m2207272-20|Binomial theorem
+In the expansion of $(3+6x)^n$ in increasing powers of $6x$, the 9th term is the greatest when $x=\dfrac32$. $n_0$ is the least such $n$, and $k$ is the ratio of the coefficient of $x^6$ to that of $x^3$ for $n=n_0$. Find $k+n_0$.
+= 24
+~ Compare the 9th term with the 8th and the 10th.
+> At $x=\dfrac32$, $6x=9$. $\dfrac{T_9}{T_8}=\dfrac{3(n-7)}{8}>1$ gives $n>9.67$.
+> $\dfrac{T_{10}}{T_9}=\dfrac{3(n-8)}{9}<1$ gives $n<11$. So $n_0=10$.
+> $k=\dfrac{{}^{10}C_6\,3^4\,6^6}{{}^{10}C_3\,3^7\,6^3}=\dfrac{210\times216}{120\times27}=14$.
+> $k+n_0=24$.
+! The 9th term has ${}^nC_8$, not ${}^nC_9$.
+@ m2207272-21|Application of derivatives
+A conical tank stands with its vertex down. Its semi-vertical angle is $\tan^{-1}\dfrac34$. Water is poured in at 6 m³/h. Find the rate, in m²/h, at which the wet curved surface area increases when the water is 4 m deep.
+= 5
+~ Write the volume and the area in terms of the depth $h$.
+> $r=\dfrac{3h}{4}$, $l=\dfrac{5h}{4}$, $V=\dfrac{3\pi h^3}{16}$, $S=\pi rl=\dfrac{15\pi h^2}{16}$.
+> $\dfrac{9\pi h^2}{16}\dfrac{dh}{dt}=6$ gives $\dfrac{dh}{dt}=\dfrac{2}{3\pi}$ at $h=4$.
+> $\dfrac{dS}{dt}=\dfrac{15\pi h}{8}\cdot\dfrac{2}{3\pi}=5$.
+! Replace $r$ by $h$ before you differentiate.
+@ m2207272-22|Differentiation
+The point $(\alpha,\alpha)$, $\alpha>0$, is on the curve $(x^2+y^2-3)+(x^2-y^2-1)^5=0$. Find $3y'-y^3y''$ at this point.
+= 16
+~ Find $\alpha$, then differentiate twice.
+> $2\alpha^2-3-1=0$ gives $\alpha=\sqrt2$.
+> With $u=x^2-y^2-1=-1$: $x+yy'+5u^4(x-yy')=0$ gives $6x=4yy'$, so $y'=\dfrac32$.
+> Differentiating again: $1+y'^2+yy''+40u^3(x-yy')^2+5u^4(1-y'^2-yy'')=0$.
+> This gives $yy''=-\dfrac{23}{4}$, so $y^3y''=2\times\left(-\dfrac{23}{4}\right)=-\dfrac{23}{2}$.
+> The value is $\dfrac92+\dfrac{23}{2}=16$.
+! $u^3=-1$, so the term with 40 is negative.
+@ m2207272-23|Definite integration
+$f(x)=\min\{[x-1],[x-2],\dots,[x-10]\}$, where $[t]$ is the greatest integer not more than $t$. Find $\displaystyle\int_0^{10}f(x)\,dx+\int_0^{10}(f(x))^2dx+\int_0^{10}|f(x)|\,dx$.
+= 385
+~ The least of the numbers is always the last one.
+> $f(x)=[x]-10$, which is negative on $[0,10)$.
+> So the first and third integrals cancel.
+> $\displaystyle\int_0^{10}f^2dx=10^2+9^2+\cdots+1^2=385$.
+! Check the sign of $f$ before you work out three integrals.
+@ m2207272-24|Matrices and determinants
+$A=\begin{bmatrix}\alpha&\beta&\gamma\\\alpha^2&\beta^2&\gamma^2\\\beta+\gamma&\gamma+\alpha&\alpha+\beta\end{bmatrix}$, with $\alpha,\beta,\gamma$ distinct natural numbers. If $\dfrac{|\mathrm{adj}(\mathrm{adj}(\mathrm{adj}(\mathrm{adj}A)))|}{(\alpha-\beta)^{16}(\beta-\gamma)^{16}(\gamma-\alpha)^{16}}=2^{32}\times3^{16}$, find the number of such ordered triples $(\alpha,\beta,\gamma)$.
+= 42
+~ Four adjoints raise the determinant to the power $2^4=16$.
+> Adding row 1 to row 3 gives $|A|=(\alpha+\beta+\gamma)(\alpha-\beta)(\beta-\gamma)(\gamma-\alpha)$ up to sign.
+> $(\alpha+\beta+\gamma)^{16}=(2^2\cdot3)^{16}$, so the sum is 12.
+> All ordered triples: ${}^{11}C_2=55$. Those with equal numbers: 13.
+> $55-13=42$.
+! $(4,4,4)$ is counted once among the triples to be removed.
+@ m2207272-25|Sequences and series
+Find the value of $\dfrac{2^3-1^3}{1\times7}+\dfrac{4^3-3^3+2^3-1^3}{2\times11}+\dfrac{6^3-5^3+4^3-3^3+2^3-1^3}{3\times15}+\cdots+\dfrac{30^3-29^3+\cdots+2^3-1^3}{15\times63}$.
+= 120
+~ Find the numerator of the $n$th term as a formula.
+> $(2k)^3-(2k-1)^3=12k^2-6k+1$.
+> Summing from 1 to $n$: $2n(n+1)(2n+1)-3n(n+1)+n=n^2(4n+3)$.
+> The $n$th term is $\dfrac{n^2(4n+3)}{n(4n+3)}=n$.
+> The sum is $1+2+\cdots+15=120$.
+! Test the formula with the first two terms: 7 and 44.
+@ m2207272-26|Conic sections
+A common tangent to $\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$ and $\dfrac{x^2}{42}-\dfrac{y^2}{143}=1$ does not pass through the fourth quadrant. It touches them at $(x_1,y_1)$ and $(x_2,y_2)$. Find $|2x_1+x_2|$.
+= 20
+~ Use the tangency conditions for $y=mx+c$.
+> $c^2=4m^2+9=42m^2-143$ gives $m^2=4$ and $c^2=25$.
+> A line that misses the fourth quadrant here is $y=2x+5$.
+> $x_1=-\dfrac{4m}{c}=-\dfrac85$ and $x_2=-\dfrac{42m}{c}=-\dfrac{84}{5}$.
+> $|2x_1+x_2|=\dfrac{16+84}{5}=20$.
+! The line with negative slope and positive intercept does enter the fourth quadrant.
+@ p2207272-1|Units and dimensions
+An energy density is $u=\dfrac\alpha\beta\sin\left(\dfrac{\alpha x}{kt}\right)$, where $x$ is displacement, $k$ Boltzmann's constant and $t$ temperature. The dimensions of $\beta$ are
+- $[ML^2T^{-2}\theta^{-1}]$
+- $[M^0L^2T^{-2}]$
+- $[M^0L^0T^0]$
+- $[M^0L^2T^0]$
+= 4
+~ The argument of sine has no dimensions.
+> $\alpha x$ has the dimensions of $kt$, energy, so $[\alpha]=[MLT^{-2}]$.
+> $[u]=[ML^{-1}T^{-2}]$, so $[\beta]=\dfrac{[\alpha]}{[u]}=[L^2]$.
+! $kt$ together is an energy, so temperature does not appear.
+@ p2207272-2|Motion in a plane
+A 10 kg body is projected at $45^\circ$ to the horizontal and passes through $(20,10)$ m. $T$ is its time of flight and $g=10$ m/s². Its momentum at $t=\dfrac{T}{\sqrt2}$, in kg m/s, is
+- $100\hat i+(100\sqrt2-200)\hat j$
+- $100\sqrt2\,\hat i+(100-200\sqrt2)\hat j$
+- $100\hat i+(100-200\sqrt2)\hat j$
+- $100\sqrt2\,\hat i+(100\sqrt2-200)\hat j$
+= 4
+~ Find the speed from the equation of the path.
+> $y=x-\dfrac{gx^2}{u^2}$ gives $10=20-\dfrac{4000}{u^2}$, so $u=20$ m/s.
+> $T=\dfrac{2\times10\sqrt2}{10}=2\sqrt2$ s, so $t=2$ s.
+> $v_x=10\sqrt2$ and $v_y=10\sqrt2-20$. Multiply by 10 kg.
+! The horizontal velocity is $10\sqrt2$, not 10.
+@ p2207272-3|Laws of motion
+A block of mass $M$ slides down a rough incline of angle $\theta$ at constant velocity. The magnitude of the contact force on it is
+- $Mg$
+- $Mg\cos\theta$
+- $\sqrt{Mg\sin\theta+Mg\cos\theta}$
+- $Mg\sin\theta\sqrt{1+\mu}$
+= 1
+~ Contact force is the resultant of the normal reaction and friction.
+> Constant velocity means zero net force.
+> So the contact force balances the weight and equals $Mg$.
+! The normal reaction alone is $Mg\cos\theta$.
+@ p2207272-4|Laws of motion
+In a lift moving up at constant velocity, a block takes 2 s to slide from rest down a smooth incline of length $l$ and angle $30^\circ$. If the angle is made $45^\circ$ with the same length, the time is about
+- 2.66 s
+- 0.83 s
+- 1.68 s
+- 0.70 s
+= 3
+~ At constant velocity there is no pseudo force. $l=\dfrac12g\sin\theta\,t^2$.
+> $t\propto\dfrac{1}{\sqrt{\sin\theta}}$.
+> $t=2\sqrt{\dfrac{0.5}{0.707}}=1.68$ s.
+! Only an accelerating lift would change the effective $g$.
+@ p2207272-5|Work, energy and power
+The speed of a bullet falls to one third after it goes 4 cm into wood. The resistance is constant and it stops after $(4+x)$ cm. The value of $x$ is
+- $2.0$
+- $1.0$
+- $0.5$
+- $1.5$
+= 3
+~ For a constant force, the loss of kinetic energy is proportional to distance.
+> In 4 cm it loses $1-\dfrac19=\dfrac89$ of its energy.
+> The last $\dfrac19$ is lost in $4\times\dfrac18=0.5$ cm.
+! Energy varies as $v^2$, so $\dfrac19$ is left, not $\dfrac13$.
+@ p2207272-6|Gravitation
+A body is thrown straight up from the earth's surface with speed $\lambda v_e$, where $v_e$ is the escape speed and $\lambda<1$. Its greatest distance from the centre of the earth, of radius $R$, is
+- $\dfrac{R}{1+\lambda^2}$
+- $\dfrac{R}{1-\lambda^2}$
+- $\dfrac{R}{1-\lambda}$
+- $\dfrac{\lambda^2R}{1-\lambda^2}$
+= 2
+~ Use energy conservation with $v_e^2=\dfrac{2GM}{R}$.
+> $\dfrac{\lambda^2GM}{R}-\dfrac{GM}{R}=-\dfrac{GM}{r}$.
+> $r=\dfrac{R}{1-\lambda^2}$.
+! The height above the surface is $\dfrac{\lambda^2R}{1-\lambda^2}$. Read which distance is asked.
+@ p2207272-7|Mechanical properties of solids
+A steel wire 3.2 m long ($Y=2.0\times10^{11}$ N/m²) and a copper wire 4.4 m long ($Y=1.1\times10^{11}$ N/m²), both of radius 1.4 mm, are joined end to end. A load stretches the pair by 1.4 mm in all. The load is $\left(\pi=\dfrac{22}{7}\right)$
+- 360 N
+- 160 N
+- 1080 N
+- 154 N
+= 4
+~ The same force acts on both wires, and the extensions add.
+> $\dfrac FA\left(\dfrac{3.2}{2\times10^{11}}+\dfrac{4.4}{1.1\times10^{11}}\right)=1.4\times10^{-3}$.
+> The bracket is $5.6\times10^{-11}$ and $A=6.16\times10^{-6}$ m².
+> $F=154$ N.
+! Use the radius, 1.4 mm, in $\pi r^2$. It is not the diameter.
+@ p2207272-8|Kinetic theory
+Which statements are correct?
+A. A molecule with $n$ degrees of freedom has $n^2$ ways of storing energy.
+B. Each degree of freedom has an average energy of $\dfrac12RT$ per mole.
+C. A monatomic gas molecule has 1 rotational degree of freedom and a diatomic one has 2.
+D. $\mathrm{CH_4}$ has 6 degrees of freedom in all (without vibration).
+- B and C
+- B and D
+- A and B
+- C and D
+= 2
+~ Use the law of equipartition of energy.
+> B is the law itself, for one mole.
+> $\mathrm{CH_4}$ is non-linear: 3 translational and 3 rotational, 6 in all. D is correct.
+> There are $n$ ways, not $n^2$. A monatomic molecule has no rotational degree of freedom.
+! Per molecule the value is $\dfrac12kT$.
+@ p2207272-9|Current electricity
+Which statements about the drift velocity of electrons in a wire are correct, when one quantity is changed at a time?
+A. It decreases as the temperature rises.
+B. It is inversely proportional to the area of cross-section, at a given voltage.
+C. It does not depend on the applied potential difference.
+D. It is inversely proportional to the length of the wire, at a given voltage.
+E. It increases as the temperature rises.
+- A and B
+- A and D
+- B and E
+- B and C
+= 2
+~ $v_d=\dfrac{eV\tau}{ml}$.
+> A higher temperature makes $\tau$ shorter, so $v_d$ falls: A.
+> $v_d\propto\dfrac1l$ at a fixed $V$: D.
+> The area does not appear in the formula.
+! The area matters only when the current, not the voltage, is fixed.
+@ p2207272-10|Moving charges and magnetism
+A cyclotron accelerates protons in a field of 1.0 T. Its dees have radius 60 cm. The kinetic energy of the protons, in MeV, is ($m_p=1.6\times10^{-27}$ kg, $e=1.6\times10^{-19}$ C)
+- $12$
+- $18$
+- $16$
+- $32$
+= 2
+~ $K=\dfrac{q^2B^2r^2}{2m}$.
+> $K=\dfrac{(1.6\times10^{-19})^2\times1\times0.36}{2\times1.6\times10^{-27}}=2.88\times10^{-12}$ J.
+> Divide by $1.6\times10^{-13}$ J per MeV: 18 MeV.
+! The largest radius gives the largest energy.
+@ p2207272-11|Alternating current
+A series circuit has $L=0.01$ H, $R=10$ Ω, $C=1$ μF and a source of amplitude 50 V. At a frequency 60% lower than the resonant frequency, the amplitude of the current is about
+- 466 mA
+- 312 mA
+- 238 mA
+- 196 mA
+= 3
+~ Find $\omega_0$, take 40% of it, and work out the impedance.
+> $\omega_0=\dfrac{1}{\sqrt{10^{-8}}}=10^4$ rad/s, so $\omega=4000$ rad/s.
+> $X_L=40$ Ω, $X_C=250$ Ω, $Z=\sqrt{10^2+210^2}\approx210$ Ω.
+> $I=\dfrac{50}{210}\approx0.238$ A.
+! 60% lower means 40% of the value is left.
+@ p2207272-12|Electromagnetic waves
+Which statements about electromagnetic waves are correct?
+A. $\vec E$ and $\vec B$ are perpendicular, and the wave travels along $\vec E$ or $\vec B$.
+B. The energy is shared equally between the electric and magnetic fields.
+C. $\vec E$ and $\vec B$ are parallel to each other.
+D. $\vec E$, $\vec B$ and the direction of travel are mutually perpendicular.
+E. The ratio $\dfrac{B_0}{E_0}$ is the speed of light.
+- D only
+- B and D only
+- B, C and E only
+- A, B and E only
+= 2
+~ The waves are transverse, with $E_0=cB_0$.
+> $\dfrac12\varepsilon_0E^2=\dfrac{B^2}{2\mu_0}$, so B is correct.
+> D describes a transverse wave and rules out A and C.
+> $\dfrac{E_0}{B_0}=c$, so E is wrong.
+! Check which field is on top in the ratio.
+@ p2207272-13|Dual nature of matter
+Which statements about the photoelectric effect are correct?
+A. The square of the maximum speed of photoelectrons varies linearly with frequency.
+B. The saturation current increases when the source is moved away.
+C. The maximum kinetic energy falls when the power of the source is reduced.
+D. Immediate emission cannot be explained by the particle nature of light.
+E. The existence of a threshold wavelength cannot be explained by the wave nature of light.
+- A and B
+- A and E
+- C and E
+- D and E
+= 2
+~ $\dfrac12mv^2=h\nu-\phi$.
+> $v^2$ is linear in $\nu$, so A is correct.
+> In wave theory any frequency would work if the light were strong enough, so E is correct.
+> Moving the source away or reducing its power lowers the number of photons, not their energy.
+! Immediate emission is one of the successes of the photon picture.
+@ p2207272-14|Magnetism and matter
+A magnetometer needle makes 20 oscillations per minute at P, where the dip is $30^\circ$, and 10 per minute at Q, where the dip is $60^\circ$. The ratio of the total magnetic fields $B_Q:B_P$ is
+- $\sqrt3:4$
+- $4:\sqrt3$
+- $\sqrt3:2$
+- $2:\sqrt3$
+= 1
+~ The frequency depends on the horizontal field, $B\cos\delta$.
+> $f^2\propto B\cos\delta$, so $\dfrac{B_Q\cos60^\circ}{B_P\cos30^\circ}=\dfrac14$.
+> $\dfrac{B_Q}{B_P}=\dfrac14\times\sqrt3$.
+! Square the ratio of frequencies.
+@ p2207272-15|Atoms and nuclei
+A radioactive sample has activity $6.4\times10^{-4}$ Ci and a half-life of 5 days. Its activity becomes $5\times10^{-6}$ Ci after
+- 7 days
+- 15 days
+- 25 days
+- 35 days
+= 4
+~ Write the ratio of activities as a power of 2.
+> $\dfrac{6.4\times10^{-4}}{5\times10^{-6}}=128=2^7$.
+> Time $=7\times5=35$ days.
+! 7 is the number of half-lives, not the number of days.
+@ p2207272-16|Semiconductors
+In a transistor in the active state with constant $V_{CE}$, the collector current rises from 4 mA to 6 mA when the base current rises from 20 μA to 25 μA. The small-signal current gain is
+- $240$
+- $400$
+- $0.0025$
+- $200$
+= 2
+~ $\beta_{ac}=\dfrac{\Delta I_C}{\Delta I_B}$.
+> $\beta=\dfrac{2\times10^{-3}}{5\times10^{-6}}=400$.
+! Use the changes. $\dfrac{I_C}{I_B}$ gives the dc gain.
+@ p2207272-17|Electromagnetic induction
+A circular loop of radius 1 m is in the x-y plane in a field $\vec B=(3t^3\,\hat j+3t^2\,\hat k)$ T. The emf in it at $t=2$ s is $n\pi$ V. Find $n$.
+= 12
+~ Only the field component along the normal, $\hat k$, gives flux.
+> $\Phi=3t^2\times\pi(1)^2$.
+> $|\varepsilon|=6\pi t=12\pi$ V at $t=2$ s.
+! The $\hat j$ part is parallel to the loop and gives no flux.
+@ p2207272-18|Capacitors
+A parallel plate capacitor has plates 4 cm wide and 8 cm long, 4 mm apart, joined to a 20 V battery. A dielectric slab ($K=5$) 1 cm long, 4 cm wide and 4 mm thick is put between the plates. The energy stored is $x\varepsilon_0$ J. Find $x$.
+= 240
+~ The slab fills the gap over part of the area, so there are two capacitors in parallel.
+> $C=\dfrac{\varepsilon_0(28+5\times4)\times10^{-4}}{4\times10^{-3}}=1.2\varepsilon_0$.
+> $U=\dfrac12\times1.2\varepsilon_0\times400=240\varepsilon_0$ J.
+! Change cm² to m² and mm to m.
+@ p2207272-19|Waves and sound
+A 30 cm wire between rigid supports has its $n$th and $(n+1)$th harmonics at 400 Hz and 450 Hz. Its tension is 2700 N. Find its mass per unit length, in kg/m.
+= 3
+~ The difference between neighbouring harmonics is the fundamental frequency.
+> $f_1=50$ Hz $=\dfrac{v}{2\times0.30}$, so $v=30$ m/s.
+> $\mu=\dfrac{T}{v^2}=\dfrac{2700}{900}=3$ kg/m.
+! The fundamental is 50 Hz, not 400 Hz.
+@ p2207272-20|Mechanical properties of fluids
+A soap bubble of radius 3 cm is formed inside another of radius 6 cm. The pressure inside it, above atmospheric, equals that in a single soap bubble of radius $r$ cm. Find $r$.
+= 2
+~ Add the excess pressures of the two bubbles.
+> $\dfrac{4S}{r}=\dfrac{4S}{3}+\dfrac{4S}{6}$.
+> $\dfrac1r=\dfrac12$, so $r=2$ cm.
+! The inner pressure is larger than in either bubble alone, so $r$ is less than 3 cm.
+@ c2207272-1|Atomic structure
+For a multi-electron atom, arrange these orbitals in decreasing order of energy:
+A. $n=3,l=0$; B. $n=4,l=0$; C. $n=3,l=1$; D. $n=3,l=2$
+- D > B > C > A
+- B > D > C > A
+- C > B > D > A
+- B > C > D > A
+= 1
+~ Use the $(n+l)$ rule. If $n+l$ is equal, the larger $n$ is higher.
+> 3s: 3. 4s: 4. 3p: 4. 3d: 5.
+> 4s and 3p both have 4, and 4s has the larger $n$.
+> So the order is 3d > 4s > 3p > 3s.
+! 3d is above 4s even though $n$ is smaller.
+@ c2207272-2|Chemical bonding
+Match the formulas with the terms.
+A. $\psi_A-\psi_B$, B. $\mu=Q\times r$, C. $\dfrac{N_b-N_a}{2}$, D. $\psi_A+\psi_B$
+I. Dipole moment, II. Bonding molecular orbital, III. Antibonding molecular orbital, IV. Bond order
+- A-II, B-I, C-IV, D-III
+- A-III, B-IV, C-I, D-II
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+= 3
+~ Adding wave functions builds up electron density between the nuclei. Subtracting removes it.
+> Sum: bonding. Difference: antibonding.
+> $Q\times r$ is the dipole moment, and $\dfrac{N_b-N_a}{2}$ the bond order.
+! $N_b$ and $N_a$ are numbers of electrons, not of orbitals.
+@ c2207272-3|Electrochemistry
+Statement I: The molar conductivity of KI rises steeply on dilution.
+Statement II: The molar conductivity of carbonic acid rises slowly on dilution.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Strong and weak electrolytes behave differently on dilution.
+> KI is a strong electrolyte. It is already fully ionised, so the rise is slow.
+> Carbonic acid is weak. Dilution increases its ionisation, so the rise is steep.
+! The two statements have been exchanged.
+@ c2207272-4|Periodic properties
+The outer configurations of four elements are A. $3s^2$, B. $3s^23p^1$, C. $3s^23p^3$, D. $3s^23p^4$. The order of first ionisation enthalpy is
+- A < B < C < D
+- B < A < D < C
+- B < D < A < C
+- B < A < C < D
+= 2
+~ The elements are Mg, Al, P and S. Look for filled and half-filled subshells.
+> Al loses a 3p electron more easily than Mg loses a 3s electron.
+> P has a stable half-filled 3p subshell, so it is higher than S.
+> Order: Al < Mg < S < P.
+! The general rise across a period breaks at Al and at S.
+@ c2207272-5|Coordination compounds
+Low oxidation states of metals are common in complexes in which the ligands
+- have good π-accepting character
+- are only good σ-donors
+- are good π-donors
+- are poor σ-donors
+= 1
+~ A metal in a low oxidation state has many electrons and needs to pass some on.
+> Ligands like CO take electron density from the metal into empty π* orbitals.
+> This back bonding stabilises the low oxidation state.
+! Ni in $\mathrm{Ni(CO)_4}$ and Fe in $\mathrm{Fe(CO)_5}$ are in the zero state.
+@ c2207272-6|Aldehydes and ketones
+Match each preparation of an aldehyde with its name.
+A. $\mathrm{C_6H_5COCl}$ with $\mathrm{H_2}$, Pd–$\mathrm{BaSO_4}$
+B. $\mathrm{CH_3CN}$ with $\mathrm{SnCl_2}$/HCl, then $\mathrm{H_3O^+}$
+C. Toluene with $\mathrm{CrO_2Cl_2}$, then $\mathrm{H_3O^+}$
+D. Benzene with CO, HCl and anhydrous $\mathrm{AlCl_3}$
+I. Gattermann–Koch, II. Etard, III. Stephen, IV. Rosenmund
+- A-IV, B-III, C-II, D-I
+- A-I, B-II, C-III, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-I, D-IV
+= 1
+~ Look at the starting material of each reaction.
+> Acid chloride: Rosenmund. Nitrile: Stephen.
+> Methylbenzene: Etard. Benzene with CO: Gattermann–Koch.
+! Gattermann–Koch uses CO and HCl. The Gattermann reaction uses copper powder with a diazonium salt.
+@ c2207272-7|Biomolecules
+Match the reagents acting on glucose with the products.
+A. HI, B. $\mathrm{Br_2}$ water, C. Acetic anhydride, D. $\mathrm{HNO_3}$
+I. Gluconic acid, II. Glucose pentaacetate, III. Saccharic acid, IV. Hexane
+- A-IV, B-I, C-II, D-III
+- A-IV, B-III, C-II, D-I
+- A-III, B-I, C-IV, D-II
+- A-I, B-III, C-IV, D-II
+= 1
+~ A mild oxidising agent attacks only CHO. A strong one attacks the terminal $\mathrm{CH_2OH}$ too.
+> Bromine water gives gluconic acid. Nitric acid gives saccharic acid.
+> HI reduces glucose to n-hexane. Acetic anhydride gives the pentaacetate.
+! The formation of hexane shows the straight chain of 6 carbons.
+@ c2207272-8|Organic purification
+Match each mixture with the best way to separate it.
+A. Chloroform and aniline, B. Benzoic acid and naphthalene, C. Water and aniline, D. Naphthalene and NaCl
+I. Steam distillation, II. Sublimation, III. Distillation, IV. Crystallisation
+- A-IV, B-III, C-I, D-II
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+- A-III, B-IV, C-I, D-II
+= 4
+~ Look at the boiling points, solubility and volatility of the two parts.
+> Chloroform (334 K) and aniline (457 K) differ widely in boiling point: distillation.
+> Benzoic acid dissolves in hot water and naphthalene does not: crystallisation.
+> Aniline is steam volatile and does not mix with water. Naphthalene sublimes and NaCl does not.
+! Benzoic acid and naphthalene both sublime, so sublimation cannot separate them.
+@ c2207272-9|Coordination compounds
+$\mathrm{Fe^{3+}}$ gives a Prussian blue precipitate with $\mathrm{K_4[Fe(CN)_6]}$. The precipitate is
+- $\mathrm{[Fe(H_2O)_6]_2[Fe(CN)_6]}$
+- $\mathrm{Fe_2[Fe(CN)_6]_2}$
+- $\mathrm{Fe_3[Fe(OH)_2(CN)_4]_2}$
+- $\mathrm{Fe_4[Fe(CN)_6]_3}$
+= 4
+~ Balance the charges of $\mathrm{Fe^{3+}}$ and $\mathrm{[Fe(CN)_6]^{4-}}$.
+> Four $\mathrm{Fe^{3+}}$ give $+12$ and three $\mathrm{[Fe(CN)_6]^{4-}}$ give $-12$.
+> The compound is iron(III) hexacyanidoferrate(II).
+! Iron is present in two oxidation states, +3 outside and +2 inside.
+@ c2207272-10|Solutions
+Assertion (A): Dissolved substances can be removed from a colloidal solution by diffusion through parchment paper.
+Reason (R): Particles of a true solution cannot pass through parchment paper, but colloidal particles can.
+- Both are true and R explains A
+- Both are true, but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 3
+~ This is dialysis. The smaller particles pass through the membrane.
+> Ions and small molecules pass through, and colloidal particles are held back. A is true.
+> R states the opposite, so it is false.
+! Colloidal particles pass through filter paper but not through parchment.
+@ c2207272-11|Periodic properties
+Element A of Group 1 has the highest hydration enthalpy in its group and resembles element B of Group 2. B is
+- Mg
+- Be
+- Ca
+- Sr
+= 1
+~ The smallest ion has the highest hydration enthalpy.
+> A is lithium.
+> Lithium has a diagonal relationship with magnesium.
+! Beryllium resembles aluminium, not lithium.
+@ c2207272-12|p-block elements
+Statement I: Fly ash and slag from the steel industry, which are not biodegradable, are used by the cement industry.
+Statement II: The fuel obtained from plastic waste is lead-free.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Both are examples of waste management given in the environmental chemistry chapter.
+> Cement plants use fly ash and slag as raw material.
+> Fuel made from plastic waste has a high octane rating and contains no lead.
+! Waste that is not biodegradable can still be recycled.
+@ c2207272-13|Organic analysis
+Match the monomers with the polymers.
+A. Tetrafluoroethene, B. Acrylonitrile, C. Caprolactam, D. Isoprene
+I. Orlon, II. Natural rubber, III. Teflon, IV. Nylon-6
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+- A-II, B-III, C-IV, D-I
+- A-IV, B-I, C-II, D-III
+= 1
+~ Each of these polymers has a single monomer.
+> $\mathrm{CF_2=CF_2}$ gives Teflon. $\mathrm{CH_2=CHCN}$ gives Orlon.
+> Caprolactam, with 6 carbons, gives Nylon-6. Isoprene gives natural rubber.
+! Nylon-6,6 is different. It needs two monomers.
+@ c2207272-14|Organic analysis
+Which substance improves the lathering of soap?
+- Sodium stearate
+- Sodium carbonate
+- Sodium rosinate
+- Trisodium phosphate
+= 3
+~ Rosin is added to soap during manufacture.
+> It forms sodium rosinate, which lathers well.
+> Sodium carbonate and trisodium phosphate are fillers that help laundry soaps act faster.
+! Sodium stearate is the soap itself, not the additive.
+@ c2207272-15|Solutions
+100 mL of 0.1 M $\mathrm{H_2SO_4}$ is mixed with 50 mL of 0.1 M NaOH. The normality of $\mathrm{H_2SO_4}$ in the mixture is $x\times10^{-1}$ N. Find $x$.
+= 1
+~ Work in milliequivalents. $\mathrm{H_2SO_4}$ has two acidic hydrogens.
+> Acid $=100\times0.2=20$. Base $=50\times0.1=5$. Acid left $=15$.
+> Normality $=\dfrac{15}{150}=0.1$ N.
+! 0.1 M $\mathrm{H_2SO_4}$ is 0.2 N.
+@ c2207272-16|Chemical thermodynamics
+A gas of molar mass 280 g/mol is burnt in excess oxygen in a calorimeter of heat capacity 2.5 kJ/K. The temperature rises from 298.0 K to 298.45 K. The heat of combustion is 9 kJ/mol. Find the mass of gas burnt, in g.
+= 35
+~ The heat taken up by the calorimeter equals the heat of combustion.
+> Heat $=2.5\times0.45=1.125$ kJ.
+> Moles $=\dfrac{1.125}{9}=0.125$.
+> Mass $=0.125\times280=35$ g.
+! The rise in temperature is 0.45 K, not 298.45 K.
+@ c2207272-17|Chemical kinetics
+In a first order reaction A → B, [A] falls to half in 70 minutes. The rate constant is $x\times10^{-6}$ s⁻¹. Find $x$ to the nearest integer. ($\ln2=0.693$)
+= 165
+~ $k=\dfrac{0.693}{t_{1/2}}$.
+> $t_{1/2}=4200$ s.
+> $k=\dfrac{0.693}{4200}=1.65\times10^{-4}=165\times10^{-6}$ s⁻¹.
+! Change minutes to seconds.
+@ c2207272-18|Chemical bonding
+How many of these are non-planar: $\mathrm{NO_3^-}$, $\mathrm{H_2O_2}$, $\mathrm{BF_3}$, $\mathrm{PCl_3}$, $\mathrm{XeF_4}$, $\mathrm{SF_4}$, $\mathrm{XeO_3}$, $\mathrm{PH_4^+}$, $\mathrm{SO_3}$, $\mathrm{[Al(OH)_4]^-}$?
+= 6
+~ Find the shape of each from its bond pairs and lone pairs.
+> Planar: $\mathrm{NO_3^-}$, $\mathrm{BF_3}$, $\mathrm{SO_3}$ (trigonal planar) and $\mathrm{XeF_4}$ (square planar).
+> Non-planar: $\mathrm{H_2O_2}$, $\mathrm{PCl_3}$, $\mathrm{SF_4}$, $\mathrm{XeO_3}$, $\mathrm{PH_4^+}$, $\mathrm{[Al(OH)_4]^-}$.
+> That is 6.
+! $\mathrm{H_2O_2}$ has an open-book shape.
+@ c2207272-19|Coordination compounds
+Find the spin-only magnetic moment of the complex in Fehling's reagent, in B.M., to the nearest integer.
+= 2
+~ The reagent has a tartrate complex of $\mathrm{Cu^{2+}}$.
+> $\mathrm{Cu^{2+}}$ is $3d^9$, with 1 unpaired electron.
+> $\mu=\sqrt{1\times3}=1.73\approx2$ B.M.
+! The red precipitate $\mathrm{Cu_2O}$ has $\mathrm{Cu^+}$, but the reagent itself has $\mathrm{Cu^{2+}}$.
+@ c2207272-20|Mole concept
+5 g of toluene is converted to benzaldehyde with 92% yield. The mass of benzaldehyde is $x\times10^{-2}$ g. Find $x$.
+= 530
+~ One mole of toluene (92 g) gives one mole of benzaldehyde (106 g).
+> Mass at full yield $=\dfrac{5}{92}\times106$ g.
+> At 92%: $\dfrac{5}{92}\times106\times0.92=5.30$ g $=530\times10^{-2}$ g.
+! The two 92s cancel only because the yield and the molar mass have the same digits.
+@ c2207272-21|States of matter
+At 25 °C and 99 bar a real gas has compressibility factor 2. Ignoring the constant $a$, the van der Waals constant $b$ is $x\times10^{-2}$ L/mol. Find $x$ to the nearest integer. ($R=0.083$ L bar K⁻¹ mol⁻¹)
+= 25
+~ At high pressure $Z=1+\dfrac{Pb}{RT}$.
+> $\dfrac{Pb}{RT}=1$, so $b=\dfrac{0.083\times298}{99}=0.25$ L/mol.
+! $Z>1$ shows that repulsion, and so $b$, is the main effect.
+@ c2207272-22|d- and f-block elements
+How many of these are ores of iron: bauxite, siderite, cuprite, calamine, haematite, kaolinite, malachite, magnetite, sphalerite, limonite, cryolite?
+= 4
+~ Recall the formula of each mineral.
+> Iron: siderite $\mathrm{FeCO_3}$, haematite $\mathrm{Fe_2O_3}$, magnetite $\mathrm{Fe_3O_4}$, limonite $\mathrm{Fe_2O_3\cdot3H_2O}$.
+> The others are minerals of aluminium, copper and zinc.
+! Siderite is a carbonate, not an oxide.
+@ c2207272-23|d- and f-block elements
+Find the oxidation state of manganese in the product formed when $\mathrm{KMnO_4}$ reacts with $\mathrm{H_2O_2}$ in basic medium.
+= 4
+~ The product depends on the medium.
+> $\mathrm{2MnO_4^-+3H_2O_2\rightarrow2MnO_2+3O_2+2H_2O+2OH^-}$.
+> In $\mathrm{MnO_2}$ manganese is +4.
+! In acid the product is $\mathrm{Mn^{2+}}$.
