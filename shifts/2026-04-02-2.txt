@@ -1,0 +1,569 @@
+# JEE Main 2026 · 2 Apr, Shift 2
+@ p2604022-1|Laws of motion
+Masses of $2$ kg and $1$ kg hang from the two ends of a light string over a smooth light pulley. They are let go from rest. Find the displacement of their centre of mass in the first $2$ s. Take $g = 10\ \mathrm{m/s^2}$.
+- $\dfrac{20}{9}$ m downward
+- $\dfrac{20}{9}$ m upward
+- $\dfrac{10}{9}$ m downward
+- $\dfrac{10}{9}$ m upward
+= 1
+~ Find the acceleration of each mass, then the acceleration of the centre of mass.
+> $a = \dfrac{2-1}{2+1}g = \dfrac{10}{3}\ \mathrm{m/s^2}$, down for $2$ kg and up for $1$ kg.
+> $a_{cm} = \dfrac{2a - 1a}{3} = \dfrac{10}{9}\ \mathrm{m/s^2}$ downward.
+> $s = \dfrac12\times\dfrac{10}{9}\times2^2 = \dfrac{20}{9}$ m downward.
+! Using $a$ itself as the acceleration of the centre of mass. The two masses move in opposite directions.
+@ p2604022-2|Circular motion
+A hollow upright cylinder of radius $1$ m spins about its axis at $10$ rad/s. A block stays at rest against its inner wall without touching the floor. Find the least coefficient of friction. Take $g = 10\ \mathrm{m/s^2}$.
+- $0.1$
+- $0.2$
+- $0.15$
+- $0.25$
+= 1
+~ The wall's normal force gives the centripetal force, and friction holds the weight.
+> $N = m\omega^2r$.
+> $\mu N \ge mg$, so $\mu \ge \dfrac{g}{\omega^2r}$.
+> $\mu_{min} = \dfrac{10}{100\times1} = 0.1$.
+! Setting $N = mg$. The normal force here is horizontal.
+@ p2604022-3|Mechanical properties of fluids
+An air bubble of radius $1$ mm rises at a steady $0.5$ cm/s through a liquid of density $2000\ \mathrm{kg/m^3}$. Ignore the density of air. Find the viscosity of the liquid in poise. Take $g = 10\ \mathrm{m/s^2}$.
+- $\dfrac{70}{9}$
+- $20$
+- $\dfrac{80}{9}$
+- $50$
+= 3
+~ At steady speed the upthrust equals the viscous drag $6\pi\eta rv$.
+> $\eta = \dfrac{2r^2\rho g}{9v} = \dfrac{2\times10^{-6}\times2000\times10}{9\times5\times10^{-3}}$.
+> $\eta = \dfrac{8}{9}$ Pa s.
+> $1$ Pa s $= 10$ poise, so $\eta = \dfrac{80}{9}$ poise.
+! Leaving the answer in Pa s, or using $0.5$ cm/s without converting.
+@ p2604022-4|Dual nature of matter
+Light falls on a metal of work function $2.3$ eV, and the fastest electrons come out with $0.18$ eV. Find the wavelength of the light. Take $hc = 1240$ eV nm.
+- $200$ nm
+- $500$ nm
+- $250$ nm
+- $300$ nm
+= 2
+~ The photon energy equals the work function plus the greatest kinetic energy.
+> $E = 2.3 + 0.18 = 2.48$ eV.
+> $\lambda = \dfrac{1240}{2.48} = 500$ nm.
+! Subtracting the kinetic energy from the work function.
+@ p2604022-5|Oscillations
+A particle moves as $x = A\sin\left(50t + \dfrac\pi3\right)$, with $t$ in seconds. Find the first time $t_1$ at which its speed is zero and the first time $t_2$ at which its acceleration is zero.
+- $\dfrac{\pi}{300},\ \dfrac{\pi}{75}$
+- $\dfrac{\pi}{300},\ \dfrac{\pi}{150}$
+- $\dfrac{\pi}{150},\ \dfrac{\pi}{75}$
+- $\dfrac{\pi}{150},\ \dfrac{\pi}{300}$
+= 1
+~ Speed is zero at an extreme position. Acceleration is zero at the mean position.
+> Extreme: $50t_1 + \dfrac\pi3 = \dfrac\pi2$, so $t_1 = \dfrac{\pi}{300}$ s.
+> Mean: $50t_2 + \dfrac\pi3 = \pi$, so $t_2 = \dfrac{2\pi}{150} = \dfrac{\pi}{75}$ s.
+! Setting the phase to $0$ for the mean position. That would need a negative time.
+@ p2604022-6|Atoms and nuclei
+Find the binding energy per nucleon of $^{209}_{83}\mathrm{Bi}$ in MeV. Nuclear mass $= 208.9804$ u, $m_p = 1.007276$ u, $m_n = 1.008665$ u, and $1$ u $= 931$ MeV.
+- $5.89$
+- $3.00$
+- $4.25$
+- $7.64$
+= 4
+~ The mass defect times $931$ gives the binding energy. Divide by the number of nucleons.
+> There are $83$ protons and $209-83 = 126$ neutrons, of total mass $83.6039+127.0918 = 210.6957$ u.
+> Mass defect $= 210.6957 - 208.9804 = 1.7153$ u.
+> $\dfrac{1.7153\times931}{209} = 7.64$ MeV.
+! Dividing by $83$, or using $209$ neutrons.
+@ p2604022-7|Errors and measurement
+A screw gauge has a pitch of $0.1$ mm and $100$ divisions on its circular scale. With the jaws closed, the $5$th division lines up with the reference line (positive zero error). With a sphere between the jaws, the main scale reads $5$ mm and the $50$th division lines up. Find the diameter of the sphere.
+- $5.55$ mm
+- $5.45$ mm
+- $5.056$ mm
+- $5.045$ mm
+= 4
+~ Least count $=$ pitch $\div$ divisions. Subtract a positive zero error.
+> Least count $= \dfrac{0.1}{100} = 0.001$ mm.
+> Reading $= 5 + 50\times0.001 = 5.050$ mm.
+> Zero error $= 5\times0.001 = 0.005$ mm.
+> Diameter $= 5.050 - 0.005 = 5.045$ mm.
+! Adding the zero error, or using a least count of $0.01$ mm.
+@ p2604022-8|Gravitation
+A $1$ kg body is let go from rest very far from the Earth. With what speed does it reach the surface, if air drag is ignored? ($R = 6400$ km, $g = 9.8\ \mathrm{m/s^2}$.)
+- $12.5$ km/s
+- $11.2$ km/s
+- $9.8$ km/s
+- $2.4$ km/s
+= 2
+~ Falling from far away is the reverse of escaping, so the speed equals the escape speed.
+> $\dfrac12mv^2 = \dfrac{GMm}{R} = mgR$.
+> $v = \sqrt{2gR} = \sqrt{2\times9.8\times6.4\times10^6} = 1.12\times10^4$ m/s.
+> That is $11.2$ km/s, and the mass does not matter.
+! Using $mgh$ with a fixed $g$ over a huge height. Gravity weakens with distance.
+@ p2604022-9|Mechanical properties of fluids
+A soap bubble is blown up from a diameter of $2$ cm to $6$ cm. The surface tension is $0.03$ N/m. The work done is $\alpha\pi\times10^{-4}$ J. Find $\alpha$ to two decimal places.
+= 1.92
+~ A soap bubble has two surfaces, so the work is $2S$ times the change in area.
+> The radii are $1$ cm and $3$ cm.
+> Change in area of one surface $= 4\pi(9-1)\times10^{-4} = 32\pi\times10^{-4}\ \mathrm{m^2}$.
+> $W = 2\times0.03\times32\pi\times10^{-4} = 1.92\pi\times10^{-4}$ J.
+! Counting one surface only, or putting diameters in place of radii.
+@ p2604022-10|Moving charges and magnetism
+A charge of $10^{-9}$ C feels a force $(2\hat i + 3\hat j)\times10^{-10}$ N in the fields $\vec E = 0.4\,\hat j$ V/m and $\vec B = 2\times10^{-3}\,\hat k$ T. It moves in the $xy$ plane. Find its velocity in m/s.
+- $50\hat i + 100\hat j$
+- $100\hat i + 100\hat j$
+- $50\hat i + 50\hat j$
+- $50\hat i + 10\hat j$
+= 1
+~ $\vec F = q(\vec E + \vec v\times\vec B)$.
+> $\dfrac{\vec F}{q} = 0.2\,\hat i + 0.3\,\hat j$, so $\vec v\times\vec B = 0.2\,\hat i - 0.1\,\hat j$.
+> $(v_x\hat i + v_y\hat j)\times B\hat k = v_yB\,\hat i - v_xB\,\hat j$.
+> $v_y = \dfrac{0.2}{2\times10^{-3}} = 100$ and $v_x = \dfrac{0.1}{2\times10^{-3}} = 50$.
+! Getting the sign of $\hat i\times\hat k$ wrong. It is $-\hat j$.
+@ p2604022-11|Units and dimensions
+Which expression in $M$, $L$, $T$ and Planck's constant $h$ has the dimensions of the gravitational constant $G$?
+- $M^{-2}L\,T^{-1}h^{2}$
+- $M^{-2}L\,T^{-1}h$
+- $M^{-1}L\,T^{-1}h^{3}$
+- $M^{-2}L\,T^{-1}$
+= 2
+~ Write $G$ and $h$ in $M$, $L$, $T$ and compare.
+> $G$: $M^{-1}L^3T^{-2}$, and $h$: $ML^2T^{-1}$.
+> $\dfrac{G}{h}$ has dimensions $M^{-2}L\,T^{-1}$.
+> So $G$ matches $M^{-2}L\,T^{-1}h$.
+! Taking $h$ as energy. It is energy times time.
+@ p2604022-12|Electrostatics
+Two spherical surfaces of radii $4$ m and $6$ m share the same centre. A charge of $8\ \mathrm{\mu C}$ is inside the smaller one, and a charge of $-2\ \mathrm{\mu C}$ lies between the two. Find the ratio of the electric flux through the smaller surface to that through the larger.
+- $2.36$
+- $1.33$
+- $5.72$
+- $6.83$
+= 2
+~ By Gauss's law the flux depends only on the charge inside the surface.
+> Smaller surface: $\dfrac{8}{\varepsilon_0}$ (in $\mathrm{\mu C}$).
+> Larger surface: $\dfrac{8-2}{\varepsilon_0} = \dfrac{6}{\varepsilon_0}$.
+> The ratio is $\dfrac86 = 1.33$.
+! Bringing in the radii. The size of the surface does not affect the flux.
+@ p2604022-13|Electromagnetic induction
+A very small circular coil of radius $R$ sits at the centre of a square loop of side $L$ ($L \gg R$), in the same plane. Find their mutual inductance.
+- $\dfrac{\sqrt2\,\mu_0R^2}{L}$
+- $\dfrac{4\sqrt2\,\mu_0R^2}{L}$
+- $\dfrac{2\mu_0R^2}{L}$
+- $\dfrac{2\sqrt2\,\mu_0R^2}{L}$
+= 4
+~ Pass a current through the large loop. The field over the tiny coil is then nearly uniform.
+> Field at the centre from one side: $\dfrac{\mu_0I}{4\pi(L/2)}\left(2\sin45^\circ\right) = \dfrac{\mu_0I}{\sqrt2\,\pi L}$.
+> Four sides: $B = \dfrac{2\sqrt2\,\mu_0I}{\pi L}$.
+> $M = \dfrac{B\,\pi R^2}{I} = \dfrac{2\sqrt2\,\mu_0R^2}{L}$.
+! Passing the current through the small coil instead. The flux through the square is then hard to find.
+@ p2604022-14|Wave optics
+In Young's experiment with equal slits, the intensity at a point is $\dfrac34$ of the maximum. The smallest path difference there is $\dfrac{\lambda}{\alpha}$. Find $\alpha$.
+- $4$
+- $6$
+- $5$
+- $2$
+= 2
+~ $I = I_{max}\cos^2\dfrac\phi2$, and path difference $= \dfrac{\lambda}{2\pi}\phi$.
+> $\cos\dfrac\phi2 = \dfrac{\sqrt3}{2}$, so $\dfrac\phi2 = \dfrac\pi6$ and $\phi = \dfrac\pi3$.
+> Path difference $= \dfrac{\lambda}{2\pi}\times\dfrac\pi3 = \dfrac\lambda6$, so $\alpha = 6$.
+! Using $\dfrac\phi2$ as the phase difference, which gives $12$.
+@ p2604022-15|Thermodynamics
+Five moles of an ideal gas with $C_P = 8$ cal/(mol $^\circ$C) are heated from $10\ ^\circ$C to $20\ ^\circ$C. Find the change in internal energy in calories. Take $R = 2$ cal/(mol $^\circ$C).
+= 300
+~ The internal energy of an ideal gas changes by $nC_V\Delta T$ in every process.
+> $C_V = C_P - R = 8 - 2 = 6$ cal/(mol $^\circ$C).
+> $\Delta U = 5\times6\times10 = 300$ cal.
+! Using $C_P$, which gives the heat at constant pressure, $400$ cal.
+@ p2604022-16|Work, energy and power
+A $1$ kg ball is dropped from $20$ m above a bed of sand and stops after sinking $10$ cm into it. Find the average force of the sand on the ball in newtons. Take $g = 10\ \mathrm{m/s^2}$.
+- $1000$
+- $1980$
+- $2010$
+- $2020$
+= 3
+~ The ball starts and ends at rest, so the total work done on it is zero.
+> Gravity acts over the full $20 + 0.1 = 20.1$ m.
+> $F\times0.1 = 1\times10\times20.1 = 201$ J.
+> $F = 2010$ N.
+! Leaving out the work of gravity inside the sand gives $2000$ N.
+@ c2604022-1|Chemical kinetics
+The first-order reaction $\mathrm{2A(g) \to 4B(g) + C(g)}$ starts with A alone at constant volume and temperature. The total pressure is $300$ torr after $30$ s and $600$ torr when the reaction is complete. Find the partial pressure of C after $30$ s, in torr.
+= 20
+~ At the end all of A has changed, which gives the starting pressure of A.
+> $2$ moles of A give $5$ moles of gas, so $\dfrac52P_0 = 600$ and $P_0 = 240$ torr.
+> Let C have pressure $x$. Then A is $240-2x$ and B is $4x$.
+> The total is $240 + 3x = 300$, so $x = 20$ torr.
+! Writing A as $240 - x$. Two moles of A are used for each mole of C.
+@ c2604022-2|Solutions
+A protein has molar mass $50000$ g/mol. Solution X has $1$ g in $0.5$ L, solution Y has $2$ g in $1$ L, and Z is made by mixing X and Y. Find the osmotic pressures of X, Y and Z at $300$ K in bar. ($R = 0.083$ L bar/(K mol).)
+- $9.96\times10^{-4},\ 9.96\times10^{-4},\ 4.48\times10^{-4}$
+- $9.96\times10^{-4},\ 19.2\times10^{-4},\ 9.96\times10^{-4}$
+- $19.2\times10^{-4}$ for all three
+- $9.96\times10^{-4}$ for all three
+= 4
+~ $\pi = cRT$ depends on concentration, not on the amount of solution.
+> X and Y both hold $2$ g per litre, so their mixture also holds $2$ g per litre.
+> $c = \dfrac{2}{50000} = 4\times10^{-5}$ M.
+> $\pi = 4\times10^{-5}\times0.083\times300 = 9.96\times10^{-4}$ bar for each.
+! Thinking Y has twice the pressure because it holds twice the mass. Its volume is also double.
+@ c2604022-3|Mole concept
+Aqueous $\mathrm{H_2SO_4}$ is $4.9$ M and has density $1.40$ g/mL. Find its molality $m$ and the mole fraction $x$ of the acid. ($M = 98$ g/mol.)
+- $m = 5.33,\ x = 0.072$
+- $m = 5.33,\ x = 0.087$
+- $m = 5.21,\ x = 0.072$
+- $m = 5.21,\ x = 0.087$
+= 2
+~ Take $1$ L of solution and find the mass of water in it.
+> Mass of solution $= 1400$ g and mass of acid $= 4.9\times98 = 480.2$ g.
+> Water $= 919.8$ g, so $m = \dfrac{4.9}{0.9198} = 5.33$ mol/kg.
+> Moles of water $= \dfrac{919.8}{18} = 51.1$, so $x = \dfrac{4.9}{56.0} \approx 0.087$.
+! Dividing by the mass of solution instead of the mass of water.
+@ c2604022-4|Mole concept
+A hydrocarbon has carbon and hydrogen in the mass ratio $12:1$ and two carbon atoms in each molecule. What mass of $\mathrm{CO_2}$ forms when $3.38$ g of it burns completely?
+- $11.44$ g
+- $22.88$ g
+- $3.28$ g
+- $6.44$ g
+= 1
+~ The mass ratio gives the empirical formula, and the carbon count gives the molecule.
+> The mole ratio is $\dfrac{12}{12} : \dfrac11 = 1:1$, so the empirical formula is CH and the molecule is $\mathrm{C_2H_2}$.
+> Moles $= \dfrac{3.38}{26} = 0.13$.
+> Each molecule gives $2\,\mathrm{CO_2}$: $0.26\times44 = 11.44$ g.
+! Forgetting that each molecule gives two molecules of $\mathrm{CO_2}$.
+@ c2604022-5|Electrochemistry
+A methanol fuel cell uses $\mathrm{O_2 + 4H^+ + 4e^- \to 2H_2O}$ ($E^\circ = 1.23$ V) and $\mathrm{CO_2 + 6H^+ + 6e^- \to CH_3OH + H_2O}$ ($E^\circ = 0.02$ V). It works at $80\%$ efficiency. The work from $1$ mole of methanol is used to expand a gas isothermally against a constant pressure of $1$ kPa. Find the increase in volume in $\mathrm{m^3}$, to the nearest whole number. ($F = 96500$ C/mol.)
+= 560
+~ The greatest electrical work is $nFE^\circ$. Work against a constant pressure is $P\,\Delta V$.
+> $E^\circ_{cell} = 1.23 - 0.02 = 1.21$ V, and each mole of methanol gives $6$ moles of electrons.
+> $nFE^\circ = 6\times96500\times1.21 = 700590$ J.
+> Useful work $= 0.8\times700590 = 560472$ J.
+> $\Delta V = \dfrac{560472}{1000} \approx 560\ \mathrm{m^3}$.
+! Using $n = 4$ from the oxygen half-reaction. Here the count is for one mole of methanol.
+@ c2604022-6|Chemical thermodynamics
+In going from state X to state Y a gas takes in $2$ J of heat and does $10$ J of work. On the way back by another path it gives out $6$ J of heat. What is the work for the return path?
+- $14$ J is done on the gas
+- $2$ J is done by the gas
+- $20$ J is done on the gas
+- $12$ J is done by the gas
+= 1
+~ Internal energy is a state function, so $\Delta U$ for the return is the opposite of that for the first path.
+> X to Y: $\Delta U = q + w = 2 - 10 = -8$ J.
+> Y to X: $\Delta U = +8 = -6 + w$.
+> $w = +14$ J, so $14$ J is done on the gas.
+! Treating work as a state function and giving $10$ J.
+@ c2604022-7|Chemical kinetics
+A reaction $x\mathrm A \to y\mathrm B$ has $k = 0.3\ \mathrm{M^{-1}s^{-1}}$. Statements: (i) making $[\mathrm A]$ four times as large makes the rate $16$ times as large; (ii) the decomposition of $\mathrm{N_2O_5}$ is of this type; (iii) the order is $2$; (iv) a plot of $\ln\dfrac{[\mathrm A]_0}{[\mathrm A]}$ against time is a straight line; (v) the half-life does not depend on concentration. Which are right?
+- (i), (ii) and (v)
+- (i) and (iii)
+- (iii), (iv) and (v)
+- (i), (iii) and (v)
+= 2
+~ The unit of $k$ gives the order: $\mathrm{M^{-1}s^{-1}}$ means second order.
+> Rate $= k[\mathrm A]^2$, so $4$ times $[\mathrm A]$ gives $4^2 = 16$ times the rate. So (i) and (iii) are right.
+> The decomposition of $\mathrm{N_2O_5}$ is first order, so (ii) is wrong.
+> A straight log plot and a fixed half-life are marks of first order, so (iv) and (v) are wrong.
+! Taking $x$ as the order. The order comes from the unit of $k$.
+@ c2604022-8|Equilibrium
+$0.1$ mol of $\mathrm{H_2S}$ is dissolved in $1$ L of $0.1$ M HCl. Find $[\mathrm{HS^-}]$. ($K_{a1} = 8.3\times10^{-8}$, $K_{a2} = 1\times10^{-13}$.)
+- $8.3\times10^{-8}$ M
+- $1\times10^{-13}$ M
+- $0.1$ M
+- $0.05$ M
+= 1
+~ The strong acid fixes $[\mathrm{H^+}]$ and holds back the weak acid (common ion effect).
+> $[\mathrm{H^+}] \approx 0.1$ M and $[\mathrm{H_2S}] \approx 0.1$ M.
+> $K_{a1} = \dfrac{[\mathrm{H^+}][\mathrm{HS^-}]}{[\mathrm{H_2S}]}$.
+> $[\mathrm{HS^-}] = \dfrac{8.3\times10^{-8}\times0.1}{0.1} = 8.3\times10^{-8}$ M.
+! Using $\sqrt{K_{a1}C}$, which holds only without the added HCl.
+@ c2604022-9|Equilibrium
+To $20$ mL of $0.2$ M HA ($K_a = 5\times10^{-4}$) you add $10$ mL of $0.2$ M NaOH. Find the pH before and after the addition. ($\log5 = 0.7$.)
+- $2,\ 3.3$
+- $1.65,\ 2$
+- $3.3,\ 2$
+- $2,\ 3.6$
+= 1
+~ At first it is a weak acid. After half of it is neutralised it is a buffer with pH $=$ p$K_a$.
+> Before: $[\mathrm{H^+}] = \sqrt{5\times10^{-4}\times0.2} = 10^{-2}$ M, so pH $= 2$.
+> After: $4$ mmol of acid meets $2$ mmol of base, leaving $2$ mmol HA and $2$ mmol $\mathrm{A^-}$.
+> pH $=$ p$K_a = 4 - 0.7 = 3.3$.
+! Treating the final mixture as fully neutralised.
+@ c2604022-10|d- and f-block elements
+How many of these ions are paramagnetic: $\mathrm{Lu^{3+}}$, $\mathrm{Yb^{2+}}$, $\mathrm{Gd^{2+}}$, $\mathrm{Ce^{4+}}$, $\mathrm{La^{3+}}$, $\mathrm{Zn^{2+}}$, $\mathrm{Cu^{2+}}$, $\mathrm{Mn^{2+}}$, $\mathrm{Sc^{3+}}$, $\mathrm{Ti^{4+}}$?
+= 3
+~ An ion is paramagnetic if it has at least one unpaired electron.
+> Empty shells ($d^0$ or $f^0$): $\mathrm{Ce^{4+}}$, $\mathrm{La^{3+}}$, $\mathrm{Sc^{3+}}$, $\mathrm{Ti^{4+}}$.
+> Full shells: $\mathrm{Lu^{3+}}$ and $\mathrm{Yb^{2+}}$ are $4f^{14}$, and $\mathrm{Zn^{2+}}$ is $3d^{10}$.
+> With unpaired electrons: $\mathrm{Gd^{2+}}$ ($4f^75d^1$), $\mathrm{Cu^{2+}}$ ($3d^9$), $\mathrm{Mn^{2+}}$ ($3d^5$). That makes $3$.
+! Taking $\mathrm{Yb^{2+}}$ as $4f^{13}$. That is $\mathrm{Yb^{3+}}$.
+@ c2604022-11|Chemical bonding
+Which of these have the same shape as $\mathrm{SF_4}$? (A) $\mathrm{IF_4^+}$ (B) $\mathrm{BrF_4^-}$ (C) $\mathrm{XeO_2F_2}$ (D) $\mathrm{CH_4}$ (E) $\mathrm{XeF_4}$
+- A, B and E
+- A, C and E
+- A and C only
+- B and E only
+= 3
+~ $\mathrm{SF_4}$ has four bonded atoms and one lone pair, which makes a see-saw.
+> $\mathrm{IF_4^+}$: $7-1 = 6$ valence electrons on I, with $4$ bonds and $1$ lone pair: see-saw.
+> $\mathrm{XeO_2F_2}$: four bonded atoms and $1$ lone pair: see-saw.
+> $\mathrm{BrF_4^-}$ and $\mathrm{XeF_4}$ have $2$ lone pairs and are square planar. $\mathrm{CH_4}$ is tetrahedral.
+! Counting only the atoms around the centre. All five have four, so the lone pairs decide.
+@ c2604022-12|p-block elements
+Which set has one basic, one acidic, one amphoteric and one neutral oxide?
+- $\mathrm{Na_2O,\ N_2O,\ Al_2O_3,\ CO}$
+- $\mathrm{Al_2O_3,\ As_2O_3,\ CO,\ NO}$
+- $\mathrm{K_2O,\ Cl_2O_7,\ As_2O_3,\ NO}$
+- $\mathrm{Na_2O,\ K_2O,\ Al_2O_3,\ As_2O_3}$
+= 3
+~ Know the neutral oxides, CO, NO and $\mathrm{N_2O}$, and the amphoteric ones, such as $\mathrm{Al_2O_3}$ and $\mathrm{As_2O_3}$.
+> $\mathrm{K_2O}$ is basic and $\mathrm{Cl_2O_7}$ is acidic.
+> $\mathrm{As_2O_3}$ is amphoteric and NO is neutral, so this set has all four types.
+> The set with $\mathrm{N_2O}$ has no acidic oxide. The one with $\mathrm{Al_2O_3}$ and two neutral oxides has no basic one. The last set has no neutral one.
+! Taking $\mathrm{N_2O}$ as acidic because nitrogen is a non-metal.
+@ c2604022-13|Periodic properties
+Statement I: the second ionisation enthalpies follow $\mathrm{B > Al > Ga}$. Statement II: the first ionisation enthalpies follow $\mathrm{Si > Ge < Pb < Sn}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Poor shielding by $d$ and $f$ electrons breaks the steady fall down a group.
+> Second values in kJ/mol: B $2427$, Ga $1979$, Al $1816$. Ga is above Al, so I is false.
+> First values: Si $786$, Ge $761$, Pb $715$, Sn $708$. Ge is above Pb, and Pb is above Sn, so II is false.
+! Assuming a steady fall down each group.
+@ c2604022-14|Coordination compounds
+Arrange (a) $\mathrm{[Co(H_2O)_6]^{2+}}$, (b) $\mathrm{[Co(H_2O)_6]^{3+}}$ and (c) $\mathrm{[Co(en)_3]^{3+}}$ in increasing order of crystal field splitting $\Delta_o$.
+- $b < c < a$
+- $c < a < b$
+- $a < b < c$
+- $c < b < a$
+= 3
+~ $\Delta_o$ grows with the charge on the metal ion and with the strength of the ligand.
+> (a) and (b) have the same ligand, but (b) has $\mathrm{Co^{3+}}$, so $a < b$.
+> (b) and (c) have the same ion, but en is a stronger ligand than water, so $b < c$.
+> The order is $a < b < c$.
+! Comparing ligands only and placing (a) and (b) level.
+@ c2604022-15|d- and f-block elements
+Among $\mathrm{Zn^{2+}}$, $\mathrm{Fe^{3+}}$, $\mathrm{Fe^{2+}}$ and $\mathrm{Co^{2+}}$, which ion gives a coloured borax bead and is also the hardest to ionise further?
+- $\mathrm{Zn^{2+}}$
+- $\mathrm{Fe^{3+}}$
+- $\mathrm{Fe^{2+}}$
+- $\mathrm{Co^{2+}}$
+= 2
+~ A coloured bead needs a partly filled $d$ shell. A higher charge makes the next electron harder to remove.
+> $\mathrm{Zn^{2+}}$ is $3d^{10}$ and gives no coloured bead.
+> Of the rest, $\mathrm{Fe^{3+}}$ has the highest charge and a half-filled $3d^5$ shell.
+> So $\mathrm{Fe^{3+}}$ needs the most energy to lose another electron.
+! Choosing $\mathrm{Zn^{2+}}$ for its full $d$ shell. It fails the bead test.
+@ c2604022-16|Biomolecules
+One hormone is made from an amino acid and contains iodine. Give the one-letter code of that amino acid and the name of the hormone.
+- Y, insulin
+- T, thyroxine
+- Y, thyroxine
+- T, insulin
+= 3
+~ Thyroxine is made in the thyroid gland from tyrosine and carries four iodine atoms.
+> The one-letter code for tyrosine is Y.
+> T stands for threonine.
+> Insulin is a peptide hormone with no iodine.
+! Using T for tyrosine because of its first letter.
+@ m2604022-1|Statistics
+A set of $n$ observations has mean $8$ and variance $16$. The first $n-1$ of them have sum $48$ and sum of squares $496$. Find $n$.
+- $7$
+- $9$
+- $8$
+- $12$
+= 1
+~ Call the last observation $x$ and write the total sum and the total sum of squares.
+> $48 + x = 8n$ and $496 + x^2 = n(16 + 8^2) = 80n$.
+> Putting $x = 8n-48$ gives $4n^2 - 53n + 175 = 0$.
+> $n = \dfrac{53\pm3}{8}$, so $n = 7$ (the other root is not a whole number).
+! Using $16n$ for the sum of squares. The square of the mean must be added to the variance first.
+@ m2604022-2|Application of derivatives
+$f$ is a polynomial of degree $5$ with extreme values at $x = 1$ and $x = -1$, and $\displaystyle\lim_{x\to0}\dfrac{f(x)}{x^3} = -5$. Find $f(2) - f(-2)$.
+- $110$
+- $112$
+- $115$
+- $118$
+= 2
+~ A finite limit means $f$ has no term below $x^3$, and the $x^3$ coefficient is $-5$.
+> $f(x) = ax^5 + bx^4 - 5x^3$, so $f'(x) = x^2(5ax^2 + 4bx - 15)$.
+> $f'(1) = f'(-1) = 0$ gives $b = 0$ and $a = 3$.
+> $f(x) = 3x^5 - 5x^3$ is odd, so $f(2)-f(-2) = 2f(2) = 2(96-40) = 112$.
+! Giving $f(2) = 56$ and forgetting to take away $f(-2)$.
+@ m2604022-3|Complex numbers
+$z_1$ moves on $|z| = r$ and $z_2$ on $|z-(3+4i)| = 5$. The least value of $|z_1-z_2|$ is $2$. Find its greatest value.
+- $12$
+- $18$
+- $20$
+- $22$
+= 4
+~ Work with the distance from the origin. The second circle passes through the origin.
+> The centre $3+4i$ is $5$ from the origin and the radius is $5$, so $|z_2|$ runs from $0$ to $10$.
+> If $r \le 10$ the circles meet and the least distance is $0$. So $r > 10$ and $r - 10 = 2$, giving $r = 12$.
+> The greatest distance is $r + 10 = 22$.
+! Assuming the circles lie outside each other. The second circle reaches the origin, so it must lie inside the first.
+@ m2604022-4|Conic sections
+The parabola $y = x^2+px+q$ passes through $(1,-1)$, and its vertex is as near to the $x$-axis as possible. Find $p^2+q^2$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 4
+~ The vertex height is $q - \dfrac{p^2}{4}$. Write it in terms of $p$ alone.
+> $1+p+q = -1$, so $q = -2-p$.
+> Height $= -2-p-\dfrac{p^2}{4} = -\dfrac{(p+2)^2}{4} - 1$.
+> Its size is least, equal to $1$, when $p = -2$. Then $q = 0$.
+> $p^2+q^2 = 4$.
+! Setting the height to zero. The curve passes below the axis at $x = 1$, so its vertex cannot be on the axis.
+@ m2604022-5|Conic sections
+Circle $C$ has centre $(0,0)$ and radius $6$, and $A$ is $(3,0)$. Point $B$ moves so that the circle on $AB$ as diameter touches $C$ from inside. Find the eccentricity of the path of $B$.
+- $2$
+- $\dfrac12$
+- $3$
+- $\dfrac34$
+= 2
+~ For inside contact, the distance between the centres is the difference of the radii.
+> Let $M$ be the midpoint of $AB$. Then $OM = 6 - \dfrac{AB}{2}$.
+> With $A' = (-3,0)$, $O$ is the midpoint of $AA'$, so $OM = \dfrac{A'B}{2}$.
+> So $A'B + AB = 12$: an ellipse with foci $(\pm3,0)$ and $a = 6$.
+> $e = \dfrac{c}{a} = \dfrac36 = \dfrac12$.
+! Taking $2a = 6$, which would give $e = 1$.
+@ m2604022-6|Sequences and series
+The $r$th term of a series is $\dfrac{1^3+2^3+\cdots+r^3}{1+3+5+\cdots+(2r-1)}$. Find the sum of its first $8$ terms.
+- $84$
+- $71$
+- $61$
+- $100$
+= 2
+~ Replace the top and bottom by their standard sums.
+> The top is $\dfrac{r^2(r+1)^2}{4}$ and the bottom is $r^2$, so the term is $\dfrac{(r+1)^2}{4}$.
+> The sum is $\dfrac14\left(2^2+3^2+\cdots+9^2\right) = \dfrac14(285-1)$.
+> $= 71$.
+! Starting the squares from $1^2$. The first term is $\dfrac{2^2}{4}$.
+@ m2604022-7|Matrices and determinants
+The equations $x+5y+6z = 4$, $2x+2y+4z = 1$ and $x+y+az = b$ have infinitely many solutions. On which line does $(a,b)$ lie?
+- $x - 2y = 1$
+- $x - y = 3$
+- $x + y = 2$
+- $y - x = 3$
+= 1
+~ With infinitely many solutions, the third equation must be a combination of the first two.
+> The left side $x+y$ is half of $2x+2y$, with none of the first equation.
+> So $a = \dfrac42 = 2$ and $b = \dfrac12$.
+> $a - 2b = 2 - 1 = 1$, so $(a,b)$ lies on $x-2y = 1$.
+! Finding $a$ from the zero determinant and stopping there. The value of $b$ must match too.
+@ m2604022-8|Definite integration
+Evaluate $\displaystyle\int_0^{20\pi}\left(\sin^4x+\cos^4x\right)dx$.
+- $15\pi$
+- $\dfrac{15\pi}{2}$
+- $25\pi$
+- $\dfrac{25\pi}{2}$
+= 1
+~ Reduce the powers and then use the average value over full periods.
+> $\sin^4x+\cos^4x = 1 - \dfrac12\sin^22x = \dfrac34 + \dfrac14\cos4x$.
+> $\cos4x$ gives zero over $0$ to $20\pi$.
+> The integral is $\dfrac34\times20\pi = 15\pi$.
+! Replacing $\sin^4x+\cos^4x$ by $1$.
+@ m2604022-9|Permutations and combinations
+$P_n$ is the number of triangles with corners at the corners of a regular $n$-sided polygon, and $P_{n+1} - P_n = 66$. Find the sum of the prime divisors of $n$.
+- $9$
+- $5$
+- $11$
+- $23$
+= 2
+~ $P_n = {}^nC_3$, and ${}^{n+1}C_3 - {}^nC_3 = {}^nC_2$.
+> $\dfrac{n(n-1)}{2} = 66$, so $n(n-1) = 132 = 12\times11$ and $n = 12$.
+> $12 = 2^2\times3$, and its prime divisors are $2$ and $3$.
+> The sum is $5$.
+! Adding $2+2+3$. Each prime divisor is counted once.
+@ m2604022-10|Sets and relations
+$A = \{2,3,4,5,6\}$. On $A\times A$, $(x,y)\,R\,(a,b)$ means that $x$ divides $a$ and $y \le b$. Find the number of elements in $R$.
+- $24$
+- $120$
+- $720$
+- $144$
+= 2
+~ The two conditions are separate, so count each and multiply.
+> $x$ divides $a$: $2$ divides $2,4,6$; $3$ divides $3,6$; $4$, $5$ and $6$ divide only themselves. That is $3+2+1+1+1 = 8$ pairs.
+> $y \le b$: $5+4+3+2+1 = 15$ pairs.
+> $n(R) = 8\times15 = 120$.
+! Leaving out the pairs with equal numbers. Every number divides itself, and $y = b$ is allowed.
+@ m2604022-11|Limits and continuity
+$f(x) = [x^2-x+2]$ on $[2,4]$, where $[\,\cdot\,]$ is the greatest integer function. At how many points is $f$ not continuous?
+- $9$
+- $11$
+- $8$
+- $10$
+= 4
+~ The inside is increasing here, so $f$ jumps each time the inside reaches a new whole number.
+> $x^2-x+2$ rises from $4$ at $x = 2$ to $14$ at $x = 4$.
+> At $x = 2$, $f = 4$ and it stays $4$ just to the right, so there is no break.
+> It jumps when the inside is $5,6,\ldots,14$. At $x = 4$ the value is $14$ but the left limit is $13$, so this counts.
+> That gives $10$ points.
+! Leaving out the end point $x = 4$, or counting $x = 2$.
+@ m2604022-12|Indefinite integration
+$I(x) = \displaystyle\int\dfrac{16x+24}{x^2+2x-15}\,dx$ with $I(4) = 14\ln3$. If $I(7) = \ln\left(2^{\alpha}3^{\beta}\right)$ with whole numbers $\alpha$ and $\beta$, find $\alpha+\beta$.
+- $39$
+- $33$
+- $36$
+- $42$
+= 1
+~ Factor the bottom and use partial fractions.
+> $\dfrac{16x+24}{(x+5)(x-3)} = \dfrac{7}{x+5}+\dfrac{9}{x-3}$.
+> $I(x) = 7\ln|x+5| + 9\ln|x-3| + C$. At $x = 4$, $7\ln9 = 14\ln3$, so $C = 0$.
+> $I(7) = 7\ln12 + 9\ln4 = 32\ln2 + 7\ln3$.
+> $\alpha+\beta = 32+7 = 39$.
+! Writing $\ln12$ as $\ln2+\ln3$. It is $2\ln2+\ln3$.
+@ m2604022-13|Circles
+The lines $x+(k-1)y+3 = 0$ and $2x+k^2y-4 = 0$ are perpendicular ($k$ real). A circle through the origin has its centre where they meet. The line $x-y+2 = 0$ cuts it at $A$ and $B$. Find $AB^2$.
+- $18$
+- $20$
+- $9$
+- $36$
+= 1
+~ Lines are perpendicular when $a_1a_2+b_1b_2 = 0$.
+> $2+k^2(k-1) = 0$ gives $k^3-k^2+2 = 0$, and the only real root is $k = -1$.
+> The lines are $x-2y+3 = 0$ and $2x+y-4 = 0$, which meet at $(1,2)$, so $r^2 = 5$.
+> The distance from $(1,2)$ to $x-y+2 = 0$ is $\dfrac{1}{\sqrt2}$.
+> $AB^2 = 4\left(5-\dfrac12\right) = 18$.
+! Forgetting the factor $4$. Half the chord is $\sqrt{r^2-d^2}$.
+@ m2604022-14|Area under curves
+The area enclosed by the hyperbola $16x^2-9y^2 = 144$ and the line $8x-3y = 24$ is $A - 6\ln3$. Find $A$.
+- $5$
+- $6$
+- $7$
+- $8$
+= 4
+~ Find where they meet, then integrate the curve minus the line.
+> With $y = \dfrac{8(x-3)}{3}$ in the hyperbola, $x^2-8x+15 = 0$, so $x = 3$ and $x = 5$.
+> Area $= \displaystyle\int_3^5\left(\dfrac43\sqrt{x^2-9} - \dfrac{8(x-3)}{3}\right)dx$.
+> First part: $\dfrac43\left[10 - \dfrac92\ln3\right] = \dfrac{40}{3} - 6\ln3$. Second part: $\dfrac{16}{3}$.
+> Area $= 8 - 6\ln3$, so $A = 8$.
+! Leaving out the area under the line, which gives $\dfrac{40}{3}$.
+@ m2604022-15|Trigonometry
+Let $S$ be the set of integers $a$ for which $(\cos^2\theta-\sin^2\theta)\sec2\theta = a^2$ for some $\theta \in [0,4\pi]$ with $\tan^2\theta \ne 1$. Find the number of elements in $S$.
+= 2
+~ $\cos^2\theta-\sin^2\theta = \cos2\theta$, which cancels with $\sec2\theta$.
+> $\tan^2\theta \ne 1$ means $\cos2\theta \ne 0$, so the left side is $1$ for every allowed $\theta$.
+> $a^2 = 1$ gives $a = 1$ or $a = -1$.
+> $S$ has $2$ elements.
+! Counting values of $\theta$. The set $S$ holds values of $a$.
+@ m2604022-16|Three-dimensional geometry
+$A$ is the foot of the perpendicular from $P(a,b,0)$ to the line $\dfrac{x-1}{2} = \dfrac{y-2}{1} = \dfrac{z-\alpha}{3}$. The midpoint of $AP$ is $\left(0,\dfrac34,-\dfrac14\right)$. Find $a^2+b^2+\alpha^2$.
+= 1
+~ Get $A$ from the midpoint. Then use two facts: $AP$ is perpendicular to the line, and $A$ is on the line.
+> $A = \left(-a,\ \dfrac32-b,\ -\dfrac12\right)$.
+> Perpendicular: $2(-2a)+\left(\dfrac32-2b\right)+3\left(-\dfrac12\right) = 0$, so $b = -2a$.
+> On the line: $\dfrac{-a-1}{2} = -\dfrac12-b = -\dfrac12+2a$, so $a = 0$ and $b = 0$.
+> Each ratio is $-\dfrac12$, so $-\dfrac12-\alpha = -\dfrac32$ and $\alpha = 1$. The sum is $1$.
+! Taking the given midpoint as the foot of the perpendicular.
+@ m2604022-17|Matrices and determinants
+$A = \begin{bmatrix}2&-2\\4&-2\end{bmatrix}$ and $B = \begin{bmatrix}1&3\\3&9\end{bmatrix}$. If $PA = B$ and $AQ = B$, find the trace of $2(P+Q)$.
+= 10
+~ $P = BA^{-1}$ and $Q = A^{-1}B$ have the same trace.
+> $|A| = -4+8 = 4$ and $A^{-1} = \dfrac14\begin{bmatrix}-2&2\\-4&2\end{bmatrix}$.
+> The diagonal of $A^{-1}B$ is $\dfrac{-2+6}{4} = 1$ and $\dfrac{-12+18}{4} = \dfrac32$, so the trace is $\dfrac52$.
+> The trace of $2(P+Q)$ is $2\left(\dfrac52+\dfrac52\right) = 10$.
+! Taking $P = Q$. Only their traces are equal.
+@ m2604022-18|Probability
+A fair coin is tossed again and again. Each head gives $10$ points and each tail gives $5$ points. The probability that the running total is exactly $30$ at some stage is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 107
+~ Let $p_k$ be the probability that the total is ever $5k$. The last toss was a tail from $5(k-1)$ or a head from $5(k-2)$.
+> $p_k = \dfrac12p_{k-1}+\dfrac12p_{k-2}$ with $p_0 = 1$ and $p_1 = \dfrac12$.
+> $p_2 = \dfrac34$, $p_3 = \dfrac58$, $p_4 = \dfrac{11}{16}$, $p_5 = \dfrac{21}{32}$, $p_6 = \dfrac{43}{64}$.
+> $m+n = 43+64 = 107$.
+! Fixing the number of tosses. A total of $30$ can come after $3$, $4$, $5$ or $6$ tosses.
