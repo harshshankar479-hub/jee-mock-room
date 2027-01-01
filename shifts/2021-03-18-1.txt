@@ -1,0 +1,682 @@
+# JEE Main 2021 · 18 Mar, Shift 1
+@ m2103181-1|Functions
+$f(x)=\sqrt x$ and $g(x)=\sqrt{1-x}$. Find the common domain of $f+g$, $f-g$, $\dfrac fg$, $\dfrac gf$ and $g-f$.
+- $0<x\le1$
+- $0\le x<1$
+- $0\le x\le1$
+- $0<x<1$
+= 4
+~ Both functions must exist, and neither may be zero, because each one is a denominator once.
+> $f$ and $g$ both exist on $[0,1]$.
+> $\dfrac fg$ needs $x\ne1$ and $\dfrac gf$ needs $x\ne0$.
+> The common domain is $0<x<1$.
+! Check both quotients, not just one.
+@ m2103181-2|Matrices and determinants
+$x^3+ax^2+bx+c=0$ has real roots $\alpha,\beta,\gamma$, with $a,b\ne0$. The system $\alpha u+\beta v+\gamma w=0$, $\beta u+\gamma v+\alpha w=0$, $\gamma u+\alpha v+\beta w=0$ has a non-trivial solution. Find $\dfrac{a^2}b$.
+- $5$
+- $1$
+- $0$
+- $3$
+= 4
+~ The determinant must be zero, which means $\alpha^3+\beta^3+\gamma^3-3\alpha\beta\gamma=0$.
+> So $\alpha+\beta+\gamma=0$ or $\alpha=\beta=\gamma$.
+> The sum is $-a\ne0$, so the roots are equal.
+> $a^2=9\alpha^2$ and $b=3\alpha^2$, so $\dfrac{a^2}b=3$.
+! For real numbers, $\sum(\alpha-\beta)^2=0$ makes all three equal.
+@ m2103181-3|Complex numbers
+$a|z|^2+\overline\alpha z+\alpha\overline z+d=0$, with $a,d$ real, is a circle when
+- $|\alpha|^2-ad\ne0$
+- $|\alpha|^2-ad>0$ and $a\in\mathbb R-\{0\}$
+- $\alpha=0$ and $a,d\in\mathbb R^+$
+- $|\alpha|^2-ad\ge0$ and $a\in\mathbb R$
+= 2
+~ Divide by $a$ and complete the square.
+> $\left|z+\dfrac\alpha a\right|^2=\dfrac{|\alpha|^2-ad}{a^2}$.
+> For a circle the right side must be positive, and $a$ cannot be 0.
+! With $a=0$ the equation is a straight line.
+@ m2103181-4|Sequences and series
+Find $\dfrac1{3^2-1}+\dfrac1{5^2-1}+\dfrac1{7^2-1}+\dots+\dfrac1{201^2-1}$.
+- $\dfrac{101}{404}$
+- $\dfrac{101}{408}$
+- $\dfrac{99}{400}$
+- $\dfrac{25}{101}$
+= 4
+~ $(2r+1)^2-1=4r(r+1)$, which splits into partial fractions.
+> Each term is $\dfrac14\left(\dfrac1r-\dfrac1{r+1}\right)$ for $r=1$ to $100$.
+> The sum is $\dfrac14\left(1-\dfrac1{101}\right)=\dfrac{25}{101}$.
+! $201=2(100)+1$, so there are 100 terms.
+@ m2103181-5|Coordinate geometry
+For how many integers $m$ is the $x$-coordinate of the meeting point of $3x+4y=9$ and $y=mx+1$ an integer?
+- $3$
+- $2$
+- $1$
+- $0$
+= 2
+~ Solve for $x$ and look at the divisors.
+> $3x+4(mx+1)=9$ gives $x=\dfrac5{3+4m}$.
+> $3+4m$ must be $\pm1$ or $\pm5$. Only $-1$ and $-5$ give integers: $m=-1$ and $m=-2$.
+! Negative divisors count too.
+@ m2103181-6|Matrices and determinants
+Solve in $(0,\pi)$: $\begin{vmatrix}1+\sin^2x&\sin^2x&\sin^2x\\\cos^2x&1+\cos^2x&\cos^2x\\4\sin2x&4\sin2x&1+4\sin2x\end{vmatrix}=0$.
+- $\dfrac\pi6,\ \dfrac{5\pi}6$
+- $\dfrac{7\pi}{12},\ \dfrac{11\pi}{12}$
+- $\dfrac{5\pi}{12},\ \dfrac{7\pi}{12}$
+- $\dfrac\pi{12},\ \dfrac\pi6$
+= 2
+~ Add all the rows into the first row and take out the common factor.
+> The determinant is $1+\sin^2x+\cos^2x+4\sin2x=2+4\sin2x$.
+> $\sin2x=-\dfrac12$, so $2x=\dfrac{7\pi}6$ or $\dfrac{11\pi}6$.
+> $x=\dfrac{7\pi}{12}$ or $\dfrac{11\pi}{12}$.
+! $2x$ runs over $(0,2\pi)$, so both angles are needed.
+@ m2103181-7|Limits and continuity
+$f(x)=\dfrac1{|x|}$ for $|x|\ge1$ and $f(x)=ax^2+b$ for $|x|<1$. If $f$ is differentiable everywhere, $(a,b)$ is
+- $\left(\dfrac52,-\dfrac32\right)$
+- $\left(-\dfrac12,\dfrac32\right)$
+- $\left(\dfrac12,\dfrac12\right)$
+- $\left(\dfrac12,-\dfrac32\right)$
+= 2
+~ At $x=1$ the values and the slopes must both match.
+> Values: $a+b=1$.
+> Slopes: $2a=-1$, so $a=-\dfrac12$ and $b=\dfrac32$.
+> The function is even, so $x=-1$ works too.
+! Matching the values alone gives only continuity.
+@ m2103181-8|Vectors
+A plane vector has components $3p$ and $1$. After the axes are turned anticlockwise about the origin, its components are $p+1$ and $\sqrt{10}$. A value of $p$ is
+- $1$
+- $-1$
+- $\dfrac45$
+- $-\dfrac54$
+= 2
+~ Turning the axes does not change the length of a vector.
+> $9p^2+1=(p+1)^2+10$ gives $4p^2-p-5=0$.
+> $(4p-5)(p+1)=0$, so $p=-1$ or $\dfrac54$.
+> Only $-1$ is among the choices.
+! The other root is $+\dfrac54$, not $-\dfrac54$.
+@ m2103181-9|Permutations and combinations
+Find the sum of all different 4-digit numbers that use the digits 1, 2, 2, 3.
+- $26664$
+- $122664$
+- $122234$
+- $22264$
+= 1
+~ Find the total of the digits in each place.
+> There are $\dfrac{4!}{2!}=12$ numbers.
+> In each place, 1 appears 3 times, 2 appears 6 times and 3 appears 3 times, so each place totals 24.
+> The sum is $24\times1111=26664$.
+! Treating the two 2s as different doubles the answer.
+@ m2103181-10|Circles
+The circles $x^2+y^2-10x-10y+41=0$ and $x^2+y^2-22x-10y+137=0$
+- have no point in common
+- meet at two points
+- meet at exactly one point
+- have the same centre
+= 3
+~ Compare the distance between the centres with the radii.
+> Centres $(5,5)$ and $(11,5)$ are 6 apart.
+> Both radii are 3.
+> $3+3=6$, so the circles touch externally.
+! Find each radius from $\sqrt{g^2+f^2-c}$.
+@ m2103181-11|Indefinite integration
+Find $\displaystyle\int\dfrac{(2x-1)\cos\sqrt{(2x-1)^2+5}}{\sqrt{4x^2-4x+6}}\,dx$.
+- $\dfrac12\sin\sqrt{(2x+1)^2+5}+c$
+- $\dfrac12\sin\sqrt{(2x-1)^2+5}+c$
+- $\dfrac12\cos\sqrt{(2x+1)^2+5}+c$
+- $\dfrac12\cos\sqrt{(2x-1)^2+5}+c$
+= 2
+~ The denominator is the same root: $4x^2-4x+6=(2x-1)^2+5$.
+> Put $t=\sqrt{(2x-1)^2+5}$. Then $t\,dt=2(2x-1)\,dx$.
+> The integral is $\dfrac12\displaystyle\int\cos t\,dt=\dfrac12\sin t+c$.
+! The derivative of $2x-1$ gives the extra factor of 2.
+@ m2103181-12|Differential equations
+The differential equation of the family $y^2=4a(x+a)$ is
+- $yy'+2xy'-y=0$
+- $y(y')^2+2xy'-y=0$
+- $y(y')^2-2xy'-y=0$
+- $y(y')^2-2xy'+y=0$
+= 2
+~ Differentiate once and remove $a$.
+> $2yy'=4a$, so $a=\dfrac{yy'}2$.
+> $y^2=2yy'\left(x+\dfrac{yy'}2\right)$. Divide by $y$: $y=2xy'+y(y')^2$.
+! $a$ appears twice in the family, so replace it in both places.
+@ m2103181-13|Inverse trigonometric functions
+Find the domain of $f(x)=\dfrac{\mathrm{cosec}^{-1}x}{\sqrt{x-[x]}}$, where $[x]$ is the greatest integer function.
+- All non-integers outside $[-1,1]$
+- All integers except $0,-1,1$
+- All reals except integers
+- All reals outside $[-1,1]$
+= 1
+~ Two conditions must hold at the same time.
+> $\mathrm{cosec}^{-1}x$ needs $|x|\ge1$.
+> $x-[x]>0$ means that $x$ is not an integer.
+> Together: non-integers with $|x|>1$.
+! The fractional part is zero at every integer, so the denominator is zero there.
+@ m2103181-14|Limits and continuity
+If $L=\displaystyle\lim_{x\to0}\dfrac{\sin^{-1}x-\tan^{-1}x}{3x^3}$, find $6L+1$.
+- $\dfrac12$
+- $2$
+- $\dfrac16$
+- $6$
+= 2
+~ Use the series up to $x^3$.
+> $\sin^{-1}x=x+\dfrac{x^3}6+\dots$ and $\tan^{-1}x=x-\dfrac{x^3}3+\dots$
+> The difference is $\dfrac{x^3}2$, so $L=\dfrac16$.
+> $6L+1=2$.
+! The $x^3$ term of $\tan^{-1}x$ is negative, so the two parts add.
+@ m2103181-15|Circles
+The circles $M:x^2+y^2=1$, $N:x^2+y^2-2x=0$, $O:x^2+y^2-2x-2y+1=0$ and $P:x^2+y^2-2y=0$ have their centres joined in the order $M,N,O,P,M$. The figure is a
+- rectangle that is not a square
+- square
+- parallelogram that is not a rectangle
+- rhombus that is not a square
+= 2
+~ Read off the centres.
+> They are $(0,0)$, $(1,0)$, $(1,1)$ and $(0,1)$.
+> All sides are 1 and the angles are right angles, so it is a square.
+! The centre of $x^2+y^2+2gx+2fy+c=0$ is $(-g,-f)$.
+@ m2103181-16|Binomial theorem
+$(1+x+2x^2)^{20}=a_0+a_1x+\dots+a_{40}x^{40}$. Find $a_1+a_3+a_5+\dots+a_{37}$.
+- $2^{20}(2^{20}+21)$
+- $2^{19}(2^{20}+21)$
+- $2^{20}(2^{20}-21)$
+- $2^{19}(2^{20}-21)$
+= 4
+~ Put $x=1$ and $x=-1$, then take away $a_{39}$.
+> Sum of all odd coefficients: $\dfrac{4^{20}-2^{20}}2=2^{39}-2^{19}$.
+> $a_{39}=20\times2^{19}$, from 19 factors of $2x^2$ and one of $x$.
+> The sum is $2^{39}-21\times2^{19}=2^{19}(2^{20}-21)$.
+! The list stops at $a_{37}$, so $a_{39}$ is not included.
+@ m2103181-17|Matrices and determinants
+$A+2B=\begin{bmatrix}1&2&0\\6&-3&3\\-5&3&1\end{bmatrix}$ and $2A-B=\begin{bmatrix}2&-1&5\\2&-1&6\\0&1&2\end{bmatrix}$. Find $\mathrm{Tr}(A)-\mathrm{Tr}(B)$.
+- $0$
+- $1$
+- $3$
+- $2$
+= 4
+~ The trace is linear, so only the diagonals matter.
+> $\mathrm{Tr}A+2\,\mathrm{Tr}B=-1$ and $2\,\mathrm{Tr}A-\mathrm{Tr}B=3$.
+> $\mathrm{Tr}A=1$ and $\mathrm{Tr}B=-1$, so the difference is 2.
+! There is no need to find $A$ and $B$ in full.
+@ m2103181-18|Coordinate geometry
+A line through $(1,3)$ makes an angle $\tan^{-1}\sqrt2$ with $y+1=3\sqrt2\,x$. One such line is
+- $5\sqrt2x+4y-(15+4\sqrt2)=0$
+- $4\sqrt2x-5y-(5+4\sqrt2)=0$
+- $4\sqrt2x+5y-4\sqrt2=0$
+- $4\sqrt2x+5y-(15+4\sqrt2)=0$
+= 4
+~ Use the formula for the angle between two lines.
+> $\left|\dfrac{m-3\sqrt2}{1+3\sqrt2m}\right|=\sqrt2$ gives $m=-\dfrac{4\sqrt2}5$ or $\dfrac{2\sqrt2}7$.
+> With $m=-\dfrac{4\sqrt2}5$: $y-3=-\dfrac{4\sqrt2}5(x-1)$, which is $4\sqrt2x+5y-(15+4\sqrt2)=0$.
+! Check that the line passes through $(1,3)$ as well as having the right slope.
+@ m2103181-19|Permutations and combinations
+How many times is the digit 3 written when the integers from 1 to 1000 are listed?
+= 300
+~ Count the 3s in each place separately.
+> Write the numbers as 000 to 999. In each place the digit 3 appears 100 times.
+> Three places give 300. The number 1000 has no 3.
+! 33 has the digit twice, and counting by places handles that.
+@ m2103181-20|Three-dimensional geometry
+$ax+by+cz+d=0$ is a plane parallel to $x-2y+2z-3=0$ and at unit distance from $(1,2,3)$. If $b-d=K(c-a)$, find the positive value of $K$.
+= 4
+~ Take $a=1$, $b=-2$, $c=2$ and find $d$ from the distance.
+> $\dfrac{|1-4+6+d|}3=1$ gives $d=0$ or $d=-6$.
+> $c-a=1$, so $K=-2-d$, which is $-2$ or $4$.
+> The positive value is 4.
+! There is one plane on each side of the point. Test both.
+@ m2103181-21|Definite integration
+For all $x$, $f(x^2)+g(4-x)=4x^3$ and $g(4-x)+g(x)=0$. Find $\displaystyle\int_{-4}^4f(x^2)\,dx$.
+= 512
+~ $f(x^2)$ is even, so double the integral from 0 to 4.
+> $\displaystyle\int_0^4g(4-x)dx=\int_0^4g(x)dx$, and their sum is 0, so each is 0.
+> $\displaystyle\int_0^4f(x^2)dx=\int_0^44x^3dx=256$.
+> The answer is $2\times256=512$.
+! $4x^3$ is odd, but $f(x^2)$ is not, so the integral is not zero.
+@ m2103181-22|Statistics
+The mean age of 25 teachers is 40 years. One aged 60 retires and a new teacher takes the place. The mean is now 39 years. Find the age of the new teacher.
+= 35
+~ Compare the totals before and after.
+> Before: $25\times40=1000$. After: $25\times39=975$.
+> $975=1000-60+x$, so $x=35$.
+! The number of teachers stays 25.
+@ m2103181-23|Coordinate geometry
+The four vertices of a square $ABCD$ and the midpoints of its sides all lie on $x^2y^2=1$. Find the square of the area of $ABCD$.
+= 80
+~ The centre of the square is the origin, so adjacent vertices are $\left(a,\dfrac1a\right)$ and $\left(-\dfrac1a,a\right)$.
+> Their midpoint is $\left(\dfrac{a-1/a}2,\dfrac{a+1/a}2\right)$.
+> It is on the curve if $a^2-\dfrac1{a^2}=\pm4$, so $a^2+\dfrac1{a^2}=\sqrt{20}$.
+> Area $=2\left(a^2+\dfrac1{a^2}\right)=2\sqrt{20}$, and its square is 80.
+! $a^2+\dfrac1{a^2}$ is the square of half the diagonal, not of the side.
+@ m2103181-24|Trigonometry
+How many solutions does $|\cot x|=\cot x+\dfrac1{\sin x}$ have in $[0,2\pi]$?
+= 1
+~ Take the cases $\cot x\ge0$ and $\cot x<0$.
+> If $\cot x\ge0$, then $\dfrac1{\sin x}=0$, which is impossible.
+> If $\cot x<0$, then $-2\cot x=\dfrac1{\sin x}$, so $\cos x=-\dfrac12$.
+> $x=\dfrac{2\pi}3$ has $\cot x<0$, but $x=\dfrac{4\pi}3$ does not. One solution.
+! Check each root against the sign of $\cot x$.
+@ m2103181-25|Complex numbers
+The roots $z_1,z_2$ of $z^2+az+12=0$ form an equilateral triangle with the origin, where $a$ is real. Find $|a|$.
+= 6
+~ For an equilateral triangle with the origin, $z_1^2+z_2^2=z_1z_2$.
+> $(z_1+z_2)^2=3z_1z_2$, so $a^2=36$.
+> $|a|=6$.
+! Equal sides alone are not enough. The $60^\circ$ angle is used in this relation.
+@ m2103181-26|Three-dimensional geometry
+$ax+by+cz+d=0$, with integer coefficients, is the perpendicular bisector plane of the segment from $(4,-3,1)$ to $(2,3,-5)$. Find the least value of $a^2+b^2+c^2+d^2$.
+= 28
+~ The normal is along the segment, and the plane passes through its midpoint.
+> The direction is $(-2,6,-6)$, so use $(1,-3,3)$.
+> The midpoint is $(3,0,-2)$: $x-3y+3z+3=0$.
+> $1+9+9+9=28$.
+! Divide out the common factor to get the least value.
+@ m2103181-27|Indefinite integration
+$f(x)=\displaystyle\int\dfrac{5x^8+7x^6}{(x^2+1+2x^7)^2}\,dx$ for $x\ge0$, with $f(0)=0$ and $f(1)=\dfrac1k$. Find $k$.
+= 4
+~ Divide the top and bottom by $x^{14}$.
+> The integrand becomes $\dfrac{5x^{-6}+7x^{-8}}{(x^{-5}+x^{-7}+2)^2}$.
+> So $f(x)=\dfrac1{x^{-5}+x^{-7}+2}=\dfrac{x^7}{x^2+1+2x^7}$, which is 0 at $x=0$.
+> $f(1)=\dfrac14$, so $k=4$.
+! The derivative of $x^{-5}+x^{-7}$ is negative, which cancels the minus sign of $-\dfrac1t$.
+@ p2103181-1|Alternating current
+In a series LCR circuit only the resistance is raised. Then
+- the resonant frequency rises
+- the quality factor rises
+- the quality factor and the resonant frequency stay the same
+- the bandwidth rises
+= 4
+~ $\omega_0=\dfrac1{\sqrt{LC}}$, $Q=\dfrac{\omega_0L}R$ and the bandwidth is $\dfrac RL$.
+> $\omega_0$ does not depend on $R$.
+> A larger $R$ makes $Q$ smaller and the bandwidth larger.
+! A wide resonance curve means a low quality factor.
+@ p2103181-2|Atoms and nuclei
+A sample decays by two independent processes with half-lives $T_1$ and $T_2$. Its effective half-life is
+- $T_1+T_2$
+- $\dfrac{T_1+T_2}{T_1-T_2}$
+- $\dfrac{T_1T_2}{T_1+T_2}$
+- $\dfrac{T_1+T_2}2$
+= 3
+~ The decay constants add.
+> $\lambda=\lambda_1+\lambda_2$, so $\dfrac1T=\dfrac1{T_1}+\dfrac1{T_2}$.
+> $T=\dfrac{T_1T_2}{T_1+T_2}$.
+! Two ways to decay make the half-life shorter than either one.
+@ p2103181-3|Errors and measurement
+In an Ohm's law experiment the readings are $V=5.0$ V, $I=2.00$ A, length 10.0 cm and diameter 5.00 mm. Take the error in each as one unit of its last digit. The maximum error in the resistivity is
+- $7.5\%$
+- $3.9\%$
+- $8.4\%$
+- $3.0\%$
+= 2
+~ $\rho=\dfrac{\pi d^2V}{4lI}$, and the percentage errors add.
+> $V$: 2%. $I$: 0.5%. $l$: 1%. $d$: 0.2%, which counts twice.
+> Total: $2+0.5+1+0.4=3.9\%$.
+! The diameter is squared, so double its error.
+@ p2103181-4|Alternating current
+A 220 V, 50 Hz supply is joined to a resistor. The time for the current to fall from its peak to its rms value is
+- $0.25$ ms
+- $25$ ms
+- $2.5$ ms
+- $2.5$ s
+= 3
+~ From the peak, $i=i_0\cos\omega t$.
+> $\cos\omega t=\dfrac1{\sqrt2}$, so $\omega t=\dfrac\pi4$.
+> $t=\dfrac T8=\dfrac{20}8=2.5$ ms.
+! $\dfrac\pi4$ of phase is one eighth of a period.
+@ p2103181-5|Electromagnetic waves
+A plane wave travels in vacuum along $+x$. At some point and time $\vec B=2.0\times10^{-8}\,\hat k$ T. There $\vec E$ is
+- $0.6\,\hat j$ V/m
+- $6.0\,\hat k$ V/m
+- $6.0\,\hat j$ V/m
+- $0.6\,\hat k$ V/m
+= 3
+~ $E=cB$, and $\vec E\times\vec B$ points along the direction of travel.
+> $E=3\times10^8\times2\times10^{-8}=6$ V/m.
+> $\hat j\times\hat k=\hat i$, so $\vec E$ is along $\hat j$.
+! $\vec E$ and $\vec B$ can never be parallel in such a wave.
+@ p2103181-6|Dual nature of matter
+A particle moves 4 times as fast as an electron, and the ratio of its de Broglie wavelength to that of the electron is $2:1$. Its mass is
+- $\dfrac1{16}$ of the electron mass
+- $\dfrac16$ of the electron mass
+- $\dfrac18$ of the electron mass
+- $8$ times the electron mass
+= 3
+~ $\lambda=\dfrac h{mv}$, so $m=\dfrac h{\lambda v}$.
+> $\dfrac m{m_e}=\dfrac1{2\times4}=\dfrac18$.
+! A longer wavelength means a smaller momentum.
+@ p2103181-7|Kinetic theory
+The average energy per degree of freedom of an ideal gas molecule at temperature $T$ is
+- $k_BT$
+- $\dfrac23k_BT$
+- $\dfrac32k_BT$
+- $\dfrac12k_BT$
+= 4
+~ This is the law of equipartition of energy.
+> Each degree of freedom has $\dfrac12k_BT$ on average.
+! $\dfrac32k_BT$ is for three translational degrees together.
+@ p2103181-8|Errors and measurement
+A simple pendulum has length 10 cm, known to 1 mm. The time of 200 oscillations is 100 s on a clock of 1 s resolution. The percentage error in $g$ is
+- $5\%$
+- $4\%$
+- $3\%$
+- $2\%$
+= 3
+~ $g=\dfrac{4\pi^2l}{T^2}$, so the error is that of $l$ plus twice that of $T$.
+> Length: $\dfrac{0.1}{10}=1\%$.
+> Time: $\dfrac1{100}=1\%$, which counts twice.
+> Total: 3%.
+! The error in $T$ is the same fraction as the error in the total time.
+@ p2103181-9|Electrostatics
+An oil drop of radius 2 mm and density 3 g/cm³ hangs at rest in a field of $3.55\times10^5$ V/m. Take $g=9.81$ m/s². The number of excess electrons on it is nearly
+- $1.73\times10^{10}$
+- $48.8\times10^{11}$
+- $1.73\times10^{12}$
+- $17.3\times10^{10}$
+= 1
+~ The electric force balances the weight: $neE=mg$.
+> $m=\dfrac43\pi(2\times10^{-3})^3\times3000=1.005\times10^{-4}$ kg.
+> $n=\dfrac{1.005\times10^{-4}\times9.81}{1.6\times10^{-19}\times3.55\times10^5}=1.73\times10^{10}$.
+! 3 g/cm³ is 3000 kg/m³.
+@ p2103181-10|Gravitation
+A satellite at distance $R$ from the centre of the Earth has period $T$. Another at distance $9R$ has period
+- $3T$
+- $9T$
+- $27T$
+- $12T$
+= 3
+~ Kepler's third law: $T^2\propto r^3$.
+> $T'=9^{3/2}T=27T$.
+! The power is $\dfrac32$, not 1.
+@ p2103181-11|Moving charges and magnetism
+A loose, flexible wire loop of irregular shape carries a current. In an external magnetic field it becomes
+- circular, with its plane parallel to the field
+- unchanged in shape
+- a straight stretched wire
+- circular, with its plane normal to the field
+= 4
+~ The loop moves to the state of least energy, which has the greatest flux.
+> The forces on the wire push outwards until the area is greatest. For a fixed length that is a circle.
+> The magnetic moment turns along the field, so the plane is normal to it.
+! The magnetic moment is normal to the plane of the loop.
+@ p2103181-12|Wave optics
+In Young's experiment the slits are 0.5 mm apart, the screen is 0.5 m away and $\lambda=5890$ Å. The distance between the first and third bright fringes is
+- $1178\times10^{-6}$ m
+- $1178\times10^{-9}$ m
+- $5890\times10^{-7}$ m
+- $1178\times10^{-12}$ m
+= 1
+~ The gap between the first and third bright fringes is two fringe widths.
+> $\beta=\dfrac{5890\times10^{-10}\times0.5}{0.5\times10^{-3}}=5.89\times10^{-4}$ m.
+> $2\beta=1178\times10^{-6}$ m.
+! It is two fringe widths, not three.
+@ p2103181-13|Work, energy and power
+A machine of constant power pulls a box from rest along a straight level line. The distance covered in time $t$ varies as
+- $t$
+- $t^{3/2}$
+- $t^{1/2}$
+- $t^{2/3}$
+= 2
+~ The work done, $Pt$, becomes kinetic energy.
+> $\dfrac12mv^2=Pt$, so $v\propto t^{1/2}$.
+> Integrating, $s\propto t^{3/2}$.
+! The force is not constant here, so $s=\dfrac12at^2$ does not apply.
+@ p2103181-14|Rotational motion
+A thin ring of mass $M$ and radius $r$ spins about its axis at $\omega$. Two masses $m$ are gently fixed at opposite ends of a diameter. The new angular speed is
+- $\dfrac{\omega M}{M+2m}$
+- $\dfrac{\omega M}{M+m}$
+- $\dfrac{\omega(M+2m)}M$
+- $\dfrac{\omega(M-2m)}{M+2m}$
+= 1
+~ No external torque acts, so angular momentum is conserved.
+> $Mr^2\omega=(M+2m)r^2\omega'$.
+> $\omega'=\dfrac{\omega M}{M+2m}$.
+! Kinetic energy is not conserved here.
+@ p2103181-15|Atoms and nuclei
+The electron of a hydrogen atom is replaced by a particle of the same charge and 207 times the mass. Treat the nucleus as fixed. The ionisation potential becomes
+- $27.2$ V
+- $331.2$ V
+- $13.6$ V
+- $2815.2$ V
+= 4
+~ In Bohr's model the energy is proportional to the mass of the orbiting particle.
+> $13.6\times207=2815.2$ V.
+! The orbit becomes 207 times smaller, so the binding is stronger.
+@ p2103181-16|Capacitors
+A parallel-plate capacitor has plate area 100 m² and separation 10 m. A slab of thickness 5 m and dielectric constant 10 covers the full area. Find the capacitance in pF, to the nearest integer. ($\varepsilon_0=8.85\times10^{-12}$ F/m)
+= 161
+~ The air part and the slab are in series.
+> $C=\dfrac{\varepsilon_0A}{(d-t)+t/K}=\dfrac{8.85\times10^{-12}\times100}{5+0.5}$.
+> $C=1.609\times10^{-10}$ F, which is 161 pF.
+! The slab fills only half of the gap.
+@ p2103181-17|Semiconductors
+An NPN common-emitter amplifier has a power gain of $10^6$, an input resistance of 100 Ω and a load of 10 kΩ. Find its current gain.
+= 100
+~ Power gain $=\beta^2\times\dfrac{R_{out}}{R_{in}}$.
+> $\dfrac{R_{out}}{R_{in}}=100$.
+> $\beta^2=10^4$, so $\beta=100$.
+! Power gain is current gain times voltage gain, so $\beta$ appears squared.
+@ p2103181-18|Mechanical properties of solids
+Wires $A$ and $B$ of the same material stretch by 2 mm and 4 mm under the same force. The radius of $B$ is 4 times that of $A$. The ratio of the length of $A$ to that of $B$ is $1:x$. Find $x$.
+= 32
+~ $\Delta L=\dfrac{FL}{\pi r^2Y}$, so $L\propto r^2\,\Delta L$.
+> $\dfrac{L_B}{L_A}=4^2\times\dfrac42=32$.
+! The radius is squared.
+@ p2103181-19|Laws of motion
+A 0.1 kg bullet moving at 10 m/s goes 50 cm into a wooden block and stops with uniform deceleration. Find the retarding force in newtons.
+= 10
+~ The work of the retarding force equals the loss of kinetic energy.
+> $\dfrac12(0.1)(10)^2=5$ J.
+> $F=\dfrac5{0.5}=10$ N.
+! Change 50 cm to 0.5 m.
+@ p2103181-20|Conservation of momentum
+A 10 kg ball moving at $10\sqrt3$ m/s along the $x$-axis hits a 20 kg ball at rest and stops. The second ball breaks into two equal pieces. One moves along the $y$-axis at 10 m/s and the other at $30^\circ$ to the $x$-axis. Find the speed of the second piece in m/s.
+= 20
+~ Momentum is conserved along each axis.
+> Along $x$: $10\times10\sqrt3=10\,v\cos30^\circ$, so $v=20$ m/s.
+> Along $y$: $10\times10=10\times20\sin30^\circ$, so the two pieces balance.
+! Each piece has mass 10 kg, not 20 kg.
+@ p2103181-21|Motion in a plane
+A swimmer swims at 10 m/s relative to the water, at $120^\circ$ to the flow, and reaches the point directly opposite. Find the speed of the river in m/s.
+= 5
+~ The part of his velocity along the river must cancel the flow.
+> $10\cos60^\circ=5$ m/s against the flow.
+> So the river flows at 5 m/s.
+! $120^\circ$ is measured from the flow, so he points $30^\circ$ upstream of straight across.
+@ p2103181-22|Oscillations
+A particle in SHM has period 2 s. It goes from the mean position to half its amplitude in $\dfrac1a$ s. Find $a$.
+= 6
+~ From the mean position, $x=A\sin\omega t$.
+> $\sin\omega t=\dfrac12$, so $\omega t=\dfrac\pi6$ and $t=\dfrac T{12}$.
+> $t=\dfrac16$ s, so $a=6$.
+! It is not half of a quarter period, because the particle is fastest near the mean position.
+@ c2103181-1|Periodic properties
+The ionic radius of $\mathrm{Na^+}$ is 1.02 Å. The radii of $\mathrm{Mg^{2+}}$ and $\mathrm{Al^{3+}}$ in Å are, in order,
+- $0.72$ and $0.54$
+- $0.68$ and $0.72$
+- $1.05$ and $0.99$
+- $0.85$ and $0.99$
+= 1
+~ The three ions have the same number of electrons, so the radius falls as the nuclear charge rises.
+> $\mathrm{Na^+>Mg^{2+}>Al^{3+}}$.
+> Only 0.72 and 0.54 are both below 1.02 and in falling order.
+! More protons pull the same 10 electrons closer.
+@ c2103181-2|Hydrocarbons
+Match. A: alcoholic KOH; B: $\mathrm{Pd/BaSO_4}$; C: benzene hexachloride; D: polyacetylene. (i) electrodes in batteries; (ii) formed by an addition reaction; (iii) used for $\beta$-elimination; (iv) Lindlar's catalyst.
+- A-iii, B-iv, C-ii, D-i
+- A-iii, B-i, C-iv, D-ii
+- A-ii, B-iv, C-iii, D-i
+- A-iv, B-iii, C-ii, D-i
+= 1
+~ Recall the use or the origin of each one.
+> Alcoholic KOH removes HX from haloalkanes, a $\beta$-elimination.
+> $\mathrm{Pd/BaSO_4}$ is a poisoned catalyst that stops alkynes at alkenes.
+> $\mathrm{C_6H_6Cl_6}$ forms when chlorine adds to benzene in UV light. Polyacetylene conducts, so it is used in electrodes.
+! Aqueous KOH would mostly give substitution instead.
+@ c2103181-3|Aldehydes and ketones
+Propanal and propanone both have the formula $\mathrm{C_3H_6O}$. This pair shows
+- position isomerism
+- metamerism
+- chain isomerism
+- functional group isomerism
+= 4
+~ Look at the functional group in each molecule.
+> Propanal is an aldehyde and propanone is a ketone.
+> The same formula with different functional groups is functional isomerism.
+! Metamers need different alkyl groups on both sides of the same functional group.
+@ c2103181-4|p-block elements
+Match. A: $\mathrm{Ca(OCl)_2}$; B: $\mathrm{CaSO_4\cdot\frac12H_2O}$; C: CaO; D: $\mathrm{CaCO_3}$. (i) antacid; (ii) cement; (iii) bleach; (iv) plaster of Paris.
+- A-iii, B-iv, C-ii, D-i
+- A-i, B-iv, C-iii, D-ii
+- A-iii, B-ii, C-iv, D-i
+- A-iii, B-ii, C-i, D-iv
+= 1
+~ These are common uses of calcium compounds.
+> $\mathrm{Ca(OCl)_2}$ bleaches, and the hemihydrate of calcium sulphate is plaster of Paris.
+> CaO is a main part of cement, and $\mathrm{CaCO_3}$ neutralises acid in the stomach.
+! Gypsum is $\mathrm{CaSO_4\cdot2H_2O}$, not the hemihydrate.
+@ c2103181-5|Mole concept
+Atoms of $A$ form an hcp lattice and $M$ fills $\dfrac23$ of the tetrahedral voids. The formula is
+- $M_2A_3$
+- $MA_3$
+- $M_4A$
+- $M_4A_3$
+= 4
+~ There are 2 tetrahedral voids for each atom of the close-packed lattice.
+> For each $A$, the number of $M$ is $2\times\dfrac23=\dfrac43$.
+> The ratio is $4:3$, so the formula is $M_4A_3$.
+! Octahedral voids are equal in number to the atoms. Tetrahedral voids are double.
+@ c2103181-6|Biomolecules
+Match the drug class with an example. A: antacid; B: artificial sweetener; C: antifertility drug; D: tranquiliser. (i) novestrol; (ii) cimetidine; (iii) valium; (iv) alitame.
+- A-iv, B-iii, C-ii, D-i
+- A-iv, B-i, C-ii, D-iii
+- A-ii, B-iv, C-i, D-iii
+- A-ii, B-iv, C-iii, D-i
+= 3
+~ Recall one standard example of each class.
+> Cimetidine lowers stomach acid. Alitame is a very strong sweetener.
+> Novestrol is used for birth control. Valium is a tranquiliser.
+! Alitame sounds like a drug, but it is a sweetener.
+@ c2103181-7|Organic analysis
+A solution of 1-naphthylamine and sulphanilic acid in acetic acid is used to detect
+- $\mathrm{NO}$
+- $\mathrm{N_2O}$
+- $\mathrm{NO_3^-}$
+- $\mathrm{NO_2^-}$
+= 4
+~ This is the Griess-Ilosvay reagent.
+> Nitrite gives nitrous acid, which turns sulphanilic acid into a diazonium salt.
+> The salt couples with 1-naphthylamine to give a red azo dye.
+! Nitrate must first be reduced to nitrite to give this test.
+@ c2103181-8|Coordination compounds
+Match each with its metal. A: chlorophyll; B: vitamin $\mathrm{B_{12}}$; C: the anticancer drug cisplatin; D: Grubbs catalyst. (i) Ru; (ii) Pt; (iii) Co; (iv) Mg.
+- A-iv, B-iii, C-ii, D-i
+- A-iii, B-ii, C-iv, D-i
+- A-iv, B-iii, C-i, D-ii
+- A-iv, B-ii, C-iii, D-i
+= 1
+~ Recall the central metal of each complex.
+> Chlorophyll has Mg and vitamin $\mathrm{B_{12}}$ has Co.
+> Cisplatin is $\mathrm{[PtCl_2(NH_3)_2]}$, and Grubbs catalyst is a ruthenium complex.
+! Haemoglobin has iron, but chlorophyll has magnesium.
+@ c2103181-9|p-block elements
+$\mathrm{PCl_3}$ reacts with phosphonic acid, $\mathrm{H_3PO_3}$. How many ionisable hydrogens are in the phosphorus acid that forms?
+- $3$
+- $1$
+- $0$
+- $2$
+= 4
+~ The product is pyrophosphorous acid, $\mathrm{H_4P_2O_5}$.
+> $\mathrm{PCl_3+5H_3PO_3\to3H_4P_2O_5+3HCl}$.
+> Each phosphorus holds one H directly and one OH group. Only the 2 OH hydrogens ionise.
+! Hydrogen joined directly to phosphorus is not acidic.
+@ c2103181-10|Atomic structure
+Which orbital has two radial nodes and no angular node?
+- $2p$
+- $3p$
+- $2s$
+- $3s$
+= 4
+~ Angular nodes $=l$ and radial nodes $=n-l-1$.
+> No angular node means $l=0$, an $s$ orbital.
+> $n-1=2$ gives $n=3$.
+! $3p$ has one radial node and one angular node.
+@ c2103181-11|p-block elements
+Which substance is added to lower the melting point in the electrolytic extraction of aluminium?
+- Cryolite
+- Calamine
+- Kaolinite
+- Bauxite
+= 1
+~ Pure alumina melts above 2000 °C.
+> Cryolite, $\mathrm{Na_3AlF_6}$, lowers the melting point and makes the melt conduct better.
+! Bauxite is the ore itself, and calamine is an ore of zinc.
+@ c2103181-12|Biomolecules
+A non-reducing sugar gives two reducing monosaccharides on hydrolysis. The sugar is
+- glucose
+- fructose
+- sucrose
+- galactose
+= 3
+~ A non-reducing sugar has no free hemiacetal group.
+> In sucrose, glucose and fructose are joined through both of their anomeric carbons.
+> Hydrolysis sets them free, and both are reducing sugars.
+! Fructose is a ketose, but it still reduces Tollens' reagent.
+@ c2103181-13|Chemical kinetics
+Match the process with its catalyst. A: Deacon's process; B: contact process; C: cracking of hydrocarbons; D: hydrogenation of vegetable oils. (i) ZSM-5; (ii) $\mathrm{CuCl_2}$; (iii) Ni; (iv) $\mathrm{V_2O_5}$.
+- A-ii, B-iv, C-i, D-iii
+- A-i, B-iii, C-ii, D-iv
+- A-iii, B-i, C-iv, D-ii
+- A-iv, B-ii, C-i, D-iii
+= 1
+~ These are standard industrial catalysts.
+> Deacon's process makes $\mathrm{Cl_2}$ from HCl over $\mathrm{CuCl_2}$.
+> $\mathrm{V_2O_5}$ helps turn $\mathrm{SO_2}$ into $\mathrm{SO_3}$. ZSM-5 is a zeolite, and nickel hydrogenates oils.
+! Both Deacon's and the contact process are oxidations, but their catalysts differ.
+@ c2103181-14|Solutions
+A 2 molal solution of a weak acid HA freezes at $-3.885^\circ$C. $K_f=1.85$ K kg mol⁻¹. The degree of dissociation is $x\times10^{-3}$. Find $x$.
+= 50
+~ Find $i$, then use $i=1+\alpha$.
+> $i=\dfrac{3.885}{1.85\times2}=1.05$.
+> $\alpha=0.05=50\times10^{-3}$.
+! HA gives two particles, so $i=1+\alpha$.
+@ c2103181-15|Coordination compounds
+How many unpaired electrons are in $\mathrm{K_3[Cr(C_2O_4)_3]}$?
+= 3
+~ Find the oxidation state and the $d$ electrons of the metal.
+> Chromium is $+3$, which is $3d^3$.
+> The three electrons go singly into the $t_{2g}$ orbitals for any ligand.
+! For $d^3$ a strong or weak ligand makes no difference.
+@ c2103181-16|Mole concept
+3-Hydroxypropanal ($M=74$) loses water to give acrolein ($M=56$) in 64% yield. How many grams of 3-hydroxypropanal give 7.8 g of acrolein? Round to the nearest integer.
+= 16
+~ Find the theoretical moles from the actual yield.
+> Moles of acrolein: $\dfrac{7.8}{56}=0.1393$.
+> Moles of reactant: $\dfrac{0.1393}{0.64}=0.2176$.
+> Mass: $0.2176\times74=16.1$ g.
+! Divide by the yield, do not multiply by it.
+@ c2103181-17|Amines
+0.1 mol of benzylamine and bromomethane give 23 g of benzyltrimethylammonium bromide. The bromomethane used is $n\times10^{-1}$ mol. Find $n$. (C 12, H 1, N 14, Br 80)
+= 3
+~ Three methyl groups are added to each amine molecule.
+> $\mathrm{C_6H_5CH_2N(CH_3)_3Br}$ has $M=230$, so 23 g is 0.1 mol.
+> $3\times0.1=0.3$ mol, so $n=3$.
+! The third methylation gives the quaternary salt, so it must be counted too.
+@ c2103181-18|Chemical thermodynamics
+Find the enthalpy change in kJ/mol for $\mathrm{C_2H_6\to C_2H_4+H_2}$ from these bond enthalpies in kJ/mol: C–C 347, C=C 611, C–H 414, H–H 436.
+= 128
+~ Add the bonds broken and take away the bonds formed.
+> Broken: one C–C and two C–H, $347+828=1175$.
+> Formed: one C=C and one H–H, $611+436=1047$.
+> $\Delta H=1175-1047=128$ kJ/mol.
+! Only two C–H bonds break. The other four stay.
+@ c2103181-19|Equilibrium
+An acetate buffer has pH 5.74. The $\mathrm pK_a$ of acetic acid is 4.74 and its concentration is 1.0 M. Find the concentration of sodium acetate in M.
+= 10
+~ Use the Henderson equation.
+> $5.74=4.74+\log\dfrac{[\text{salt}]}{1.0}$.
+> $\log[\text{salt}]=1$, so it is 10 M.
+! The salt goes on top of the fraction.
+@ c2103181-20|Mole concept
+3 g of ethane burns completely. The water formed contains $x\times10^{22}$ molecules. Find $x$ to the nearest integer.
+= 18
+~ Each ethane molecule gives 3 water molecules.
+> 3 g of ethane is 0.1 mol, which gives 0.3 mol of water.
+> $0.3\times6.02\times10^{23}=18\times10^{22}$.
+! Ethane has 6 hydrogen atoms, so it forms 3 molecules of water.
