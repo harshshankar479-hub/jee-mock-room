@@ -1,0 +1,438 @@
+# JEE Main 2025 · 24 Jan, Shift 1
+@ m2501241-1|Statistics
+Ten observations have mean $5.5$ and sum of squares $371$. Later it was found that $4$ and $5$ had been written in place of the correct values $6$ and $8$. Find the correct variance.
+- $7$
+- $9$
+- $5$
+- $4$
+= 1
+~ Correct the sum and the sum of squares first, then use $\sigma^2 = \dfrac{\sum x^2}n-\bar x^2$.
+> Sum: $55-(4+5)+(6+8) = 60$, so the mean is $6$.
+> Sum of squares: $371-(16+25)+(36+64) = 430$.
+> Variance: $\dfrac{430}{10}-6^2 = 43-36 = 7$.
+! Correcting the sum of squares but still using the old mean.
+@ m2501241-2|Probability
+$A$ and $B$ take turns to throw a pair of dice, and $A$ goes first. $A$ wins by throwing a sum of $5$ before $B$ throws a sum of $8$. $B$ wins by throwing a sum of $8$ before $A$ throws a sum of $5$. Find the probability that $A$ wins.
+- $\dfrac8{17}$
+- $\dfrac8{19}$
+- $\dfrac9{17}$
+- $\dfrac9{19}$
+= 4
+~ If both miss, the game starts again, so the chances form a geometric series.
+> $P(5) = \dfrac4{36} = \dfrac19$ and $P(8) = \dfrac5{36}$.
+> Both miss with probability $\dfrac89\times\dfrac{31}{36} = \dfrac{62}{81}$.
+> $P(A) = \dfrac{1/9}{1-62/81} = \dfrac{9}{19}$.
+! Comparing only $\dfrac19$ and $\dfrac5{36}$. That ignores that $A$ throws first.
+@ m2501241-3|Definite integration
+For $m,n>0$ let $I(m,n) = \displaystyle\int_0^1x^{m-1}(1-x)^{n-1}\,dx$. Find $I(9,14)+I(10,13)$.
+- $I(9,13)$
+- $I(9,1)$
+- $I(1,13)$
+- $I(19,27)$
+= 1
+~ Add the two integrands and take out the common factor.
+> $I(9,14)+I(10,13) = \displaystyle\int_0^1x^8(1-x)^{12}\big[(1-x)+x\big]\,dx$.
+> The bracket is $1$, so this is $\displaystyle\int_0^1x^8(1-x)^{12}\,dx = I(9,13)$.
+! Adding the arguments, as if $I$ were linear in $m$ and $n$.
+@ m2501241-4|Area under curves
+Find the area of the region $x^2+4x+2\le y\le|x+2|$.
+- $7$
+- $\dfrac{24}5$
+- $5$
+- $\dfrac{20}3$
+= 4
+~ Shift with $u = x+2$. The region then becomes symmetric about $u = 0$.
+> $x^2+4x+2 = u^2-2$, so the region is $u^2-2\le y\le|u|$.
+> For $u\ge0$ the curves meet where $u^2-u-2 = 0$, so $u = 2$.
+> Area $= 2\displaystyle\int_0^2(u-u^2+2)\,du = 2\left(2-\dfrac83+4\right) = \dfrac{20}3$.
+! Forgetting the other half of the region gives $\dfrac{10}3$.
+@ m2501241-5|Permutations and combinations
+$S$ is the set of the first ten primes. $P$ is the set of all products of one or more distinct elements of $S$, and $A = S\cup P$. How many ordered pairs $(x,y)$ with $x\in S$ and $y\in A$ are there such that $x$ divides $y$?
+= 5120
+~ Each element of $A$ matches one non-empty subset of $S$, and $x$ divides it only when $x$ is in that subset.
+> Fix the prime $x$. Subsets that contain it: the other nine primes are free, so $2^9 = 512$.
+> There are $10$ choices of $x$.
+> Total $= 10\times512 = 5120$.
+! Counting the single primes twice. They are already among the products of one element.
+@ p2501241-1|Errors and measurement
+$y = \dfrac{32.3\times1125}{27.4}$, and every digit given is significant. How should $y$ be reported?
+- $1326.2$
+- $1326.19$
+- $1326.186$
+- $1330$
+= 4
+~ A product or quotient keeps as many significant figures as the least precise number in it.
+> $32.3$ and $27.4$ have three significant figures, and $1125$ has four.
+> So $y$ has three. The calculator value is $1326.19$.
+> Rounded to three significant figures, $y = 1330$.
+! Counting decimal places. That rule is for sums and differences.
+@ p2501241-2|Ray optics
+A plano-convex lens of glass ($n = 1.5$) is in a liquid of index $1.2$. Its plane face is silvered, and it acts as a concave mirror of focal length $0.2$ m. Find the radius of its curved face.
+- $0.15$ m
+- $0.10$ m
+- $0.20$ m
+- $0.25$ m
+= 2
+~ Light crosses the lens twice. The plane mirror adds no power, so the total is twice that of the lens.
+> Lens: $\dfrac1f = \left(\dfrac{1.5}{1.2}-1\right)\dfrac1R = \dfrac{0.25}R$.
+> Combination: $\dfrac1F = \dfrac2f = \dfrac{0.5}R$.
+> $F = 2R = 0.2$ m, so $R = 0.10$ m.
+! Using $n-1 = 0.5$ as if the lens were in air.
+@ p2501241-3|Wave optics
+Light of $480$ nm and $600$ nm is used together in Young's experiment. Counting out from the central fringe, which bright fringe of the $480$ nm light is the first to fall on a bright fringe of the $600$ nm light?
+- $4$th
+- $8$th
+- $6$th
+- $5$th
+= 4
+~ Bright fringes fall together when $n_1\lambda_1 = n_2\lambda_2$.
+> $480n_1 = 600n_2$, so $\dfrac{n_1}{n_2} = \dfrac54$.
+> The smallest whole numbers are $n_1 = 5$ and $n_2 = 4$.
+> So it is the $5$th fringe of the $480$ nm light.
+! Swapping the two orders. The shorter wavelength needs the larger number of fringes.
+@ p2501241-4|Ray optics
+The power of a lens goes up from $2.5$ D by $0.1$ D. Roughly what is the fractional fall in its focal length?
+- $0.04$
+- $0.40$
+- $0.1$
+- $0.01$
+= 1
+~ $f = \dfrac1P$, so for small changes $\left|\dfrac{\Delta f}f\right| \approx \dfrac{\Delta P}P$.
+> $\dfrac{\Delta P}P = \dfrac{0.1}{2.5} = 0.04$.
+> The exact value is $\dfrac{0.1}{2.6} = 0.038$, which also rounds to $0.04$.
+! Giving $0.1$, which is the change in power and not a fraction.
+@ p2501241-5|Mechanical properties of fluids
+It takes $10$ J to break a liquid drop into $27$ equal drops. How much work breaks the same drop into $64$ equal drops?
+- $15$ J
+- $10$ J
+- $20$ J
+- $5$ J
+= 1
+~ Splitting into $n$ equal drops needs work $4\pi R^2T\left(n^{1/3}-1\right)$.
+> Each small drop has radius $\dfrac R{n^{1/3}}$, so the total area is $n^{1/3}$ times the first area.
+> For $27$: $4\pi R^2T(3-1) = 10$ J, so $4\pi R^2T = 5$ J.
+> For $64$: $5\times(4-1) = 15$ J.
+! Taking the work as proportional to the number of drops.
+@ p2501241-6|Oscillations
+A particle moves as $x = A\sin\omega t$ with period $2$ s and amplitude $1$ cm. In $12.5$ s it covers distance $D$ and ends with displacement $d$. Find $\dfrac Dd$.
+- $\dfrac{15}4$
+- $25$
+- $10$
+- $\dfrac{16}5$
+= 2
+~ In each full period the distance covered is $4A$ and the displacement is zero.
+> $\dfrac{12.5}2 = 6.25$ periods.
+> $D = 6.25\times4A = 25$ cm.
+> After six full periods and a quarter more, the particle is at $x = A$, so $d = 1$ cm.
+> $\dfrac Dd = 25$.
+! Using $2A$ as the distance in one period.
+@ p2501241-7|Mechanical properties of fluids
+An air bubble of radius $0.1$ cm is $20$ cm below the surface of a liquid of density $1000\ \mathrm{kg/m^3}$. The pressure inside it is $2100\ \mathrm{N/m^2}$ above atmospheric. Find the surface tension in N/m. Take $g = 10\ \mathrm{m/s^2}$.
+- $0.02$
+- $0.1$
+- $0.25$
+- $0.05$
+= 4
+~ The pressure inside is higher by the liquid's $\rho gh$ and by $\dfrac{2T}r$ for a bubble in a liquid.
+> $\rho gh = 1000\times10\times0.2 = 2000\ \mathrm{N/m^2}$.
+> $\dfrac{2T}r = 2100-2000 = 100\ \mathrm{N/m^2}$.
+> $T = \dfrac{100\times10^{-3}}2 = 0.05$ N/m.
+! Using $\dfrac{4T}r$. That is for a soap bubble in air, which has two surfaces.
+@ p2501241-8|Gravitation
+One satellite moves in a circular orbit of radius $R$ and another in one of radius $1.03R$. By about how much is the period of the second longer?
+- $3\%$
+- $4.5\%$
+- $9\%$
+- $2.5\%$
+= 2
+~ Kepler's third law: $T \propto r^{3/2}$.
+> For small changes, $\dfrac{\Delta T}T = \dfrac32\cdot\dfrac{\Delta r}r$.
+> $\dfrac32\times3\% = 4.5\%$.
+! Turning the power upside down gives $2\%$.
+@ p2501241-9|Alternating current
+A current is $i = I_A\sin\omega t+I_B\cos\omega t$. Find its rms value.
+- $\sqrt{I_A^2+I_B^2}$
+- $\sqrt{\dfrac{I_A^2+I_B^2}2}$
+- $\dfrac{I_A+I_B}{\sqrt2}$
+- $\dfrac{\sqrt{I_A^2+I_B^2}}2$
+= 2
+~ A sine and a cosine of the same frequency are $90^\circ$ apart, so their peaks add like the sides of a right triangle.
+> Peak value $= \sqrt{I_A^2+I_B^2}$.
+> rms $= \dfrac{\text{peak}}{\sqrt2} = \sqrt{\dfrac{I_A^2+I_B^2}2}$.
+! Adding the two rms values directly. They are not in phase.
+@ p2501241-10|Rotational motion
+A solid cylinder rolls from rest without slipping down a rough plane inclined at $45^\circ$. Find the acceleration of its axis.
+- $\dfrac{g}{\sqrt2}$
+- $\dfrac{g}{3\sqrt2}$
+- $\dfrac{\sqrt2\,g}3$
+- $\dfrac{2g}3$
+= 3
+~ For rolling, $a = \dfrac{g\sin\theta}{1+I/(mr^2)}$.
+> For a solid cylinder $\dfrac I{mr^2} = \dfrac12$, so $a = \dfrac23g\sin\theta$.
+> $a = \dfrac23g\cdot\dfrac1{\sqrt2} = \dfrac{\sqrt2\,g}3$.
+! Using $g\sin\theta$, which is for sliding without friction.
+@ p2501241-11|Capacitors
+A parallel plate capacitor has plates $3$ cm by $1$ cm that are $3\ \mu$m apart. Which of these, written as length, breadth, gap, has ten times its capacitance? A. $30$ cm, $1$ cm, $1\ \mu$m. B. $3$ cm, $1$ cm, $30\ \mu$m. C. $6$ cm, $5$ cm, $3\ \mu$m. D. $1$ cm, $1$ cm, $10\ \mu$m. E. $5$ cm, $2$ cm, $1\ \mu$m.
+- C and E only
+- B and D only
+- A only
+- C only
+= 1
+~ $C \propto \dfrac{lb}d$, so compare this number for each case.
+> At first: $\dfrac{3\times1}3 = 1$. We need $10$.
+> A: $30$. B: $0.1$. C: $\dfrac{30}3 = 10$. D: $0.1$. E: $\dfrac{10}1 = 10$.
+> C and E fit.
+! Accepting A because its length is ten times larger. Its gap has changed too.
+@ p2501241-12|Semiconductors
+Which statements are right? A. The junction area of a solar cell is made very small compared with a photodiode. B. A solar cell is used without external bias. C. An LED is a lightly doped p-n junction. D. The light from an LED keeps increasing however large the forward current is. E. An LED works only in forward bias.
+- B, D and E
+- A and C
+- A, C and E
+- B and E
+= 4
+~ A solar cell makes power from light. An LED makes light when electrons and holes recombine.
+> A solar cell has a large junction area to catch more light, and needs no battery. A is wrong, B is right.
+> An LED is heavily doped and is run in forward bias. C is wrong, E is right.
+> Beyond a certain forward current the light output of an LED falls. D is wrong.
+! Accepting D, which holds only up to a limit.
+@ p2501241-13|Rotational motion
+A body of mass $m$ is thrown from the origin at $45^\circ$ to the $x$-axis in the vertical $xy$-plane with speed $v_0$. Find its angular momentum about the origin when it is at its highest point.
+- $\dfrac{mv_0^3}{2\sqrt2\,g}$ along $-z$
+- $\dfrac{mv_0^3}{2\sqrt2\,g}$ along $+z$
+- $\dfrac{mv_0^3}{4\sqrt2\,g}$ along $+z$
+- $\dfrac{mv_0^3}{4\sqrt2\,g}$ along $-z$
+= 4
+~ At the top the velocity is horizontal, so the lever arm about the origin is the greatest height $H$.
+> $v_x = \dfrac{v_0}{\sqrt2}$ and $H = \dfrac{v_0^2\sin^245^\circ}{2g} = \dfrac{v_0^2}{4g}$.
+> $L = mv_xH = \dfrac{mv_0^3}{4\sqrt2\,g}$.
+> $\vec r\times\vec v$ contains $y\hat j\times v_x\hat i = -yv_x\hat k$, so it points along $-z$.
+! Using half the range as the lever arm. The velocity is horizontal, so only the height counts.
+@ p2501241-14|Ray optics
+A plano-convex lens of curved radius $2$ cm has focal length $f_1$ in air. Another, of radius $3$ cm, has focal length $f_2$ in a liquid of index $1.2$. Both are of glass of index $1.5$. Find $f_1 : f_2$.
+- $3 : 5$
+- $1 : 3$
+- $1 : 2$
+- $2 : 3$
+= 2
+~ For a plano-convex lens, $f = \dfrac R{n_{\text{rel}}-1}$, with the index taken relative to the surroundings.
+> In air: $f_1 = \dfrac2{0.5} = 4$ cm.
+> In the liquid $n_{\text{rel}} = \dfrac{1.5}{1.2} = 1.25$, so $f_2 = \dfrac3{0.25} = 12$ cm.
+> $f_1 : f_2 = 1 : 3$.
+! Subtracting the indices, $1.5-1.2$, in place of dividing them.
+@ p2501241-15|Circular motion
+A car goes round a road of radius $r$ banked at $\theta$. Its greatest safe speed without slipping is $v_0$. Find the coefficient of friction.
+- $\dfrac{v_0^2-rg\tan\theta}{rg+v_0^2\tan\theta}$
+- $\dfrac{v_0^2+rg\tan\theta}{rg+v_0^2\tan\theta}$
+- $\dfrac{v_0^2-rg\tan\theta}{rg-v_0^2\tan\theta}$
+- $\dfrac{v_0^2+rg\tan\theta}{rg-v_0^2\tan\theta}$
+= 1
+~ At the greatest speed, friction acts down the slope and has its limiting value.
+> The force of the road makes an angle $\theta+\phi$ with the vertical, where $\tan\phi = \mu$.
+> So $\dfrac{v_0^2}{rg} = \tan(\theta+\phi) = \dfrac{\tan\theta+\mu}{1-\mu\tan\theta}$.
+> $v_0^2-\mu v_0^2\tan\theta = rg\tan\theta+\mu rg$.
+> $\mu = \dfrac{v_0^2-rg\tan\theta}{rg+v_0^2\tan\theta}$.
+! Taking friction up the slope. That is the case of the lowest safe speed.
+@ p2501241-16|Capacitors
+A parallel plate capacitor with plate area $A$ and gap $d$ has an electric field $E$ between its plates. How much energy does it store?
+- $\dfrac12\varepsilon_0E^2Ad$
+- $\dfrac34\varepsilon_0E^2Ad$
+- $\dfrac14\varepsilon_0E^2Ad$
+- $\varepsilon_0E^2Ad$
+= 1
+~ The energy per unit volume of an electric field is $\dfrac12\varepsilon_0E^2$.
+> The field fills the volume $Ad$.
+> $U = \dfrac12\varepsilon_0E^2Ad$. The same follows from $\dfrac12CV^2$ with $C = \dfrac{\varepsilon_0A}d$ and $V = Ed$.
+! Dropping the $\dfrac12$.
+@ p2501241-17|Thermodynamics
+The pressure of a fixed amount of ideal gas rises in direct proportion to its absolute temperature. Which are right? A. The work done is zero. B. The heat added is not equal to the change in internal energy. C. The volume increases. D. The internal energy increases. E. The process is isochoric.
+- A, B, C and D
+- A, D and E
+- E only
+- A and C
+= 2
+~ $P\propto T$ for a fixed amount of gas means that $V$ is constant.
+> $V = \dfrac{nRT}P$ is constant, so the process is isochoric. E is right and C is wrong.
+> With no change in volume, $W = 0$, so A is right.
+> Then $Q = \Delta U$, so B is wrong.
+> The temperature rises, so the internal energy rises. D is right.
+! Stopping at E and missing what follows from it.
+@ p2501241-18|Atoms and nuclei
+In a Bohr atom, the jump from level $A$ to level $C$ gives light of $2000$ Å and the jump from $B$ to $C$ gives $6000$ Å. Find the wavelength for the jump from $A$ to $B$.
+- $3000$ Å
+- $6000$ Å
+- $4000$ Å
+- $2000$ Å
+= 1
+~ Energies add, $E_{AC} = E_{AB}+E_{BC}$, and $E = \dfrac{hc}\lambda$.
+> $\dfrac1{\lambda_{AB}} = \dfrac1{2000}-\dfrac1{6000} = \dfrac2{6000}$.
+> $\lambda_{AB} = 3000$ Å.
+! Subtracting the wavelengths gives $4000$ Å. It is their reciprocals that subtract.
+@ p2501241-19|Errors and measurement
+A screw gauge has a least count of $0.01$ mm. Its pitch is made $75\%$ larger and the number of divisions on its circular scale is halved. The new least count is $N\times10^{-3}$ mm. Find $N$.
+= 35
+~ Least count $= \dfrac{\text{pitch}}{\text{number of circular divisions}}$.
+> The pitch becomes $1.75$ times and the divisions become $0.5$ times.
+> New least count $= 0.01\times\dfrac{1.75}{0.5} = 0.035$ mm.
+> That is $35\times10^{-3}$ mm.
+! Multiplying by $0.5$. Fewer divisions make the least count larger.
+@ p2501241-20|Thermodynamics
+One mole of a monoatomic ideal gas is warmed by $50$ K at constant pressure. $E_1$ is the heat given and $E_2$ the rise in internal energy. If $\dfrac{E_1}{E_2} = \dfrac x9$, find $x$.
+= 15
+~ $E_1 = nC_P\Delta T$ and $E_2 = nC_V\Delta T$, so their ratio is $\gamma$.
+> For a monoatomic gas $\gamma = \dfrac53$.
+> $\dfrac x9 = \dfrac53$, so $x = 15$.
+! Taking the two as equal. At constant pressure, part of the heat does work.
+@ p2501241-21|Current electricity
+A wire of resistance $9\ \Omega$ is bent into an equilateral triangle. Find the resistance, in ohms, between any two of its corners.
+= 2
+~ One side is in parallel with the other two sides, which are in series.
+> Each side has $3\ \Omega$.
+> $3\ \Omega$ is in parallel with $6\ \Omega$: $\dfrac{3\times6}{3+6} = 2\ \Omega$.
+! Treating all three sides as parallel gives $1\ \Omega$.
+@ c2501241-1|Aldehydes and ketones
+Arrange in increasing order of reactivity towards nucleophilic addition: p-nitrobenzaldehyde, benzaldehyde, p-tolualdehyde, acetophenone.
+- Benzaldehyde < acetophenone < p-nitrobenzaldehyde < p-tolualdehyde
+- Acetophenone < benzaldehyde < p-tolualdehyde < p-nitrobenzaldehyde
+- p-Nitrobenzaldehyde < benzaldehyde < p-tolualdehyde < acetophenone
+- Acetophenone < p-tolualdehyde < benzaldehyde < p-nitrobenzaldehyde
+= 4
+~ The nucleophile attacks the carbonyl carbon, so a more positive and less crowded carbon reacts faster.
+> Acetophenone is a ketone. Its extra methyl group crowds and feeds electrons to the carbon, so it is slowest.
+> The methyl group of p-tolualdehyde pushes electrons in, so it is slower than benzaldehyde.
+> The nitro group pulls electrons out, so p-nitrobenzaldehyde is fastest.
+! Forgetting that ketones come after aldehydes, whatever the ring carries.
+@ c2501241-2|Coordination compounds
+An octahedral complex of Co(III) contains only ammonia and chloride. One mole of it gives three moles of ions in water, and two moles of AgCl with excess silver nitrate. What is it?
+- $[\mathrm{Co(NH_3)_5Cl}]\mathrm{Cl_2}$
+- $[\mathrm{Co(NH_3)_6}]\mathrm{Cl_3}$
+- $[\mathrm{Co(NH_3)_4Cl_2}]\mathrm{Cl}$
+- $[\mathrm{Co(NH_3)_3Cl_3}]$
+= 1
+~ Only the chloride outside the bracket forms AgCl.
+> Two moles of AgCl mean two chloride ions outside the bracket.
+> With the complex ion that makes three ions.
+> Co(III) needs three chlorides, so one is inside. The other five places hold $\mathrm{NH_3}$.
+> The complex is $[\mathrm{Co(NH_3)_5Cl}]\mathrm{Cl_2}$.
+! Counting the chloride inside the bracket as if it could ionise.
+@ c2501241-3|Electrochemistry
+Given $E^\circ(\mathrm{Ag^+/Ag}) = x$ V, $E^\circ(\mathrm{Fe^{2+}/Fe}) = y$ V and $E^\circ(\mathrm{Fe^{3+}/Fe}) = z$ V, find $E^\circ$ of the cell for $\mathrm{Ag^+ + Fe^{2+} \to Ag + Fe^{3+}}$.
+- $x+2y-3z$
+- $x+y-z$
+- $x+2y$
+- $y-2x$
+= 1
+~ Electrode potentials do not add, but $\Delta G^\circ = -nFE^\circ$ does.
+> $\mathrm{Fe^{3+}+3e^-\to Fe}$ has $-3Fz$ and $\mathrm{Fe^{2+}+2e^-\to Fe}$ has $-2Fy$.
+> Subtract: $\mathrm{Fe^{3+}+e^-\to Fe^{2+}}$ has $-F(3z-2y)$, so its potential is $3z-2y$.
+> $E^\circ_{\text{cell}} = x-(3z-2y) = x+2y-3z$.
+! Writing $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}}) = z-y$. The two steps have different numbers of electrons.
+@ c2501241-4|Chemical bonding
+The bond axis of a diatomic molecule of identical atoms is $z$. Which pairs of atomic orbitals can combine into molecular orbitals? A. $2p_x$ and $2p_z$. B. $2s$ and $2p_x$. C. $3d_{xy}$ and $3d_{x^2-y^2}$. D. $2s$ and $2p_z$. E. $2p_z$ and $3d_{x^2-y^2}$.
+- A and B only
+- E only
+- C and D only
+- D only
+= 4
+~ Two orbitals combine only if they have the same symmetry about the bond axis.
+> $2s$ and $2p_z$ both look the same all round the $z$ axis, so they overlap. D works.
+> $2p_x$ changes sign on turning half way round $z$, but $2s$ and $2p_z$ do not. A and B fail.
+> $3d_{xy}$ and $3d_{x^2-y^2}$ are turned by $45^\circ$ from each other, so their overlap cancels. C fails.
+> $3d_{x^2-y^2}$ has both signs around $z$ and cancels with $2p_z$. E fails.
+! Looking only at energy. Without matching symmetry the net overlap is zero.
+@ c2501241-5|Chemical thermodynamics
+An endothermic reaction does not occur by itself at the freezing point of the mixture but does at its boiling point. What are the signs of $\Delta H$ and $\Delta S$?
+- Both positive
+- Both negative
+- $\Delta H$ positive, $\Delta S$ negative
+- $\Delta H$ negative, $\Delta S$ positive
+= 1
+~ $\Delta G = \Delta H-T\Delta S$ must turn negative as $T$ rises.
+> Endothermic means $\Delta H>0$.
+> $\Delta G$ can fall below zero on heating only if $T\Delta S$ grows, so $\Delta S>0$.
+! If $\Delta S$ were negative, heating would only make $\Delta G$ larger.
+@ c2501241-6|Chemical kinetics
+$\mathrm{N_2O_5(g) \to 2NO_2(g)+\tfrac12O_2(g)}$ takes place at constant volume and temperature, starting with no products. When half of the $\mathrm{N_2O_5}$ has decomposed, how many times its starting value is the total pressure?
+- $\dfrac52$
+- $\dfrac74$
+- $\dfrac72$
+- $5$
+= 2
+~ At constant $V$ and $T$, pressure is proportional to moles of gas.
+> Start with $1$ mole. At half way, $0.5$ mole of $\mathrm{N_2O_5}$ is left.
+> Products: $1$ mole of $\mathrm{NO_2}$ and $0.25$ mole of $\mathrm{O_2}$.
+> Total $= 1.75$, so the pressure is $\dfrac74$ times the starting value.
+! Using the value at completion, which is $\dfrac52$.
+@ c2501241-7|Organic analysis
+Statement I: the Dumas method is used to estimate nitrogen in an organic compound. Statement II: in the Dumas method nitrogen is changed into ammonium sulphate by heating with concentrated $\mathrm{H_2SO_4}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ There are two methods for nitrogen: Dumas collects $\mathrm{N_2}$ gas, Kjeldahl makes ammonium sulphate.
+> In the Dumas method the compound is heated with CuO in $\mathrm{CO_2}$ and the $\mathrm{N_2}$ is measured. Statement I is true.
+> Heating with concentrated $\mathrm{H_2SO_4}$ is the Kjeldahl method. Statement II is false.
+! Mixing up the two methods because both estimate nitrogen.
+@ c2501241-8|d- and f-block elements
+Which ion is the strongest oxidising agent? ($Z$: Ce $58$, Eu $63$, Tb $65$, Lu $71$.)
+- $\mathrm{Eu^{2+}}$
+- $\mathrm{Ce^{3+}}$
+- $\mathrm{Lu^{3+}}$
+- $\mathrm{Tb^{4+}}$
+= 4
+~ Lanthanoids prefer the $+3$ state. An ion in the $+4$ state tends to gain an electron.
+> $\mathrm{Tb^{4+}}$ easily takes one electron to become $\mathrm{Tb^{3+}}$, so it oxidises others.
+> $\mathrm{Ce^{3+}}$ and $\mathrm{Lu^{3+}}$ are already in the stable state.
+> $\mathrm{Eu^{2+}}$ tends to lose an electron, so it is a reducing agent.
+! Choosing by the half-filled $4f^7$ of $\mathrm{Tb^{4+}}$. It helps the ion exist, but $+3$ is still preferred.
+@ c2501241-9|d- and f-block elements
+$\mathrm{MnO_2}$ is fused with KOH and $\mathrm{KNO_3}$ as the first step in making potassium permanganate. Which compound forms in this step?
+- $\mathrm{K_3[Mn(OH)_6]}$
+- $\mathrm{KMnO_4}$
+- $\mathrm{K_2MnO_4}$
+- $\mathrm{K_3MnO_4}$
+= 3
+~ Fusion with alkali and an oxidising agent takes Mn from $+4$ to $+6$.
+> $\mathrm{MnO_2+2KOH+KNO_3\to K_2MnO_4+KNO_2+H_2O}$.
+> This dark green manganate is then turned into permanganate in acid or by electrolysis.
+! Jumping to the final product. Permanganate forms only in the second step.
+@ c2501241-10|p-block elements
+Oxygen and sulphur differ greatly in melting and boiling points. Which property explains this?
+- Atomicity
+- Electronegativity
+- Atomic size
+- Electron gain enthalpy
+= 1
+~ Melting and boiling need the forces between molecules to be overcome, and bigger molecules have stronger forces.
+> Oxygen exists as $\mathrm{O_2}$ and sulphur as $\mathrm{S_8}$.
+> $\mathrm{S_8}$ is much larger and heavier, so its van der Waals forces are much stronger.
+> The number of atoms in the molecule, the atomicity, explains the gap.
+! Choosing electronegativity. Both molecules are non-polar.
+@ c2501241-11|Equilibrium
+The solubility product of $\mathrm{Cr(OH)_3}$ is $1.6\times10^{-30}$. Find its molar solubility in water, ignoring the ionisation of water.
+- $\left(\dfrac{1.6\times10^{-30}}{27}\right)^{1/4}$
+- $\left(1.6\times10^{-30}\right)^{1/4}$
+- $\left(\dfrac{1.6\times10^{-30}}{27}\right)^{1/3}$
+- $\left(\dfrac{1.6\times10^{-30}}{4}\right)^{1/4}$
+= 1
+~ If the solubility is $s$, then $[\mathrm{Cr^{3+}}] = s$ and $[\mathrm{OH^-}] = 3s$.
+> $K_{sp} = s(3s)^3 = 27s^4$.
+> $s = \left(\dfrac{1.6\times10^{-30}}{27}\right)^{1/4}$.
+! Writing $3s^3$ in place of $(3s)^3$.
+@ c2501241-12|Equilibrium
+$37.8$ g of $\mathrm{N_2O_5}$ is put in a $1$ L vessel at $500$ K, where $\mathrm{2N_2O_5(g)\rightleftharpoons2N_2O_4(g)+O_2(g)}$. The total pressure at equilibrium is $18.65$ bar. Find $K_p\times10^2$ (in bar) to the nearest integer. Take $R = 0.082\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}}$ and the molar mass of $\mathrm{N_2O_5}$ as $108$ g/mol.
+= 962
+~ Find the starting pressure. The rise in total pressure is then the pressure of $\mathrm{O_2}$.
+> Moles $= \dfrac{37.8}{108} = 0.35$, so $P_0 = 0.35\times0.082\times500 = 14.35$ bar.
+> If $P_{\mathrm{O_2}} = x$, the total is $14.35-2x+2x+x$, so $x = 18.65-14.35 = 4.30$ bar.
+> $P_{\mathrm{N_2O_4}} = 8.60$ bar and $P_{\mathrm{N_2O_5}} = 14.35-8.60 = 5.75$ bar.
+> $K_p = \dfrac{(8.60)^2\times4.30}{(5.75)^2} = 9.62$ bar, so the answer is $962$.
+! Forgetting to square the two partial pressures.
+@ c2501241-13|Mole concept
+Benzoic acid reacts with excess sodium bicarbonate solution and gives $11.2$ L of $\mathrm{CO_2}$ at STP. Find the mass of the acid in grams. (Take $22.4$ L/mol at STP.)
+= 61
+~ One mole of a monobasic acid releases one mole of $\mathrm{CO_2}$.
+> Moles of $\mathrm{CO_2} = \dfrac{11.2}{22.4} = 0.5$.
+> The molar mass of $\mathrm{C_6H_5COOH}$ is $122$ g/mol.
+> Mass $= 0.5\times122 = 61$ g.
+! Assuming two moles of acid for each $\mathrm{CO_2}$, as with sodium carbonate.

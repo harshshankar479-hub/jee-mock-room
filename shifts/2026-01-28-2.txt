@@ -1,0 +1,528 @@
+# JEE Main 2026 · 28 Jan, Shift 2
+@ m2601282-1|Number theory
+Statement I: $25^{13}+20^{13}+31^{13}$ is divisible by $7$. Statement II: the integer part of $(7+4\sqrt3)^{25}$ is odd.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Work with remainders on division by $7$ for the first, and add the conjugate power for the second.
+> On division by $7$: $25\to4$, $20\to-1$, $31\to3$. Since $4$ is the same as $-3$, $4^{13}+3^{13}$ leaves $0$.
+> That leaves $(-1)^{13} = -1$, so the sum is not divisible by $7$. Statement I is false.
+> Let $N = (7+4\sqrt3)^{25}+(7-4\sqrt3)^{25}$. The terms with $\sqrt3$ cancel and the rest double, so $N$ is even.
+> $0<7-4\sqrt3<1$, so the integer part is $N-1$, which is odd. Statement II is true.
+! Taking $N$ itself as the integer part. The conjugate power is a small positive number that must be removed.
+@ m2601282-2|Binomial theorem
+In $(1+x)^{1000}+x(1+x)^{999}+x^2(1+x)^{998}+\cdots+x^{1000}$, find the sum of the coefficients of $x^{499}$ and $x^{500}$.
+- ${}^{1000}C_{501}$
+- ${}^{1002}C_{500}$
+- ${}^{1001}C_{501}$
+- ${}^{1002}C_{501}$
+= 2
+~ The expression is a geometric series with ratio $\dfrac x{1+x}$.
+> Its sum is $(1+x)^{1001}-x^{1001}$.
+> The term $x^{1001}$ does not affect the powers we need.
+> ${}^{1001}C_{499}+{}^{1001}C_{500} = {}^{1002}C_{500}$.
+! Using $1000$ in place of $1001$. Summing the series raises the power by one.
+@ m2601282-3|Conic sections
+An ellipse has centre $(1,-2)$, one focus at $(3,-2)$ and one vertex at $(5,-2)$. Find the length of its latus rectum.
+- $\dfrac{16}{\sqrt3}$
+- $6$
+- $4\sqrt3$
+- $6\sqrt3$
+= 2
+~ Read $a$ and $c$ as distances from the centre, then use $\dfrac{2b^2}a$.
+> $c = 3-1 = 2$ and $a = 5-1 = 4$.
+> $b^2 = a^2-c^2 = 12$.
+> Latus rectum $= \dfrac{2\times12}4 = 6$.
+! Giving $\dfrac{b^2}a = 3$, which is only half of it.
+@ m2601282-4|Functions
+Statement I: $f(x) = \dfrac x{1+|x|}$ on $\mathbb R$ is one-one. Statement II: $f(x) = \dfrac{x^2+4x-30}{x^2-8x+18}$ on $\mathbb R$ is many-one.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A continuous function on $\mathbb R$ is one-one only if it always rises or always falls.
+> For I, the derivative is $\dfrac1{(1+|x|)^2}>0$, so it always rises. Statement I is true.
+> For II, $x^2-8x+18 = (x-4)^2+2$ is never zero, so $f$ is continuous everywhere.
+> It tends to $1$ at both ends, so it cannot always rise or always fall. It is many-one, and statement II is true.
+! Thinking that $|x|$ makes the first function even. The $x$ on top makes it odd.
+@ m2601282-5|Conic sections
+$A$ is the focus of $y^2 = 8x$. The line $y = mx+c$ cuts the parabola at two points $B$ and $C$. The centroid of triangle $ABC$ is $\left(\dfrac73,\dfrac43\right)$. Find $(BC)^2$.
+- $41$
+- $89$
+- $32$
+- $80$
+= 4
+~ The centroid gives the sums of the coordinates of $B$ and $C$, which are sums of roots.
+> $A = (2,0)$, so $y_1+y_2 = 4$ and $x_1+x_2 = 7-2 = 5$.
+> Slope of $BC$: $m = \dfrac8{y_1+y_2} = 2$.
+> $x_1+x_2 = \dfrac{y_1^2+y_2^2}8 = 5$, so $16-2y_1y_2 = 40$ and $y_1y_2 = -12$.
+> $(y_1-y_2)^2 = 16+48 = 64$, and $(x_1-x_2)^2 = \dfrac{64}4 = 16$.
+> $(BC)^2 = 64+16 = 80$.
+! Forgetting that $A$ also counts in the centroid.
+@ m2601282-6|Definite integration
+Find $\displaystyle\int_{-\pi/2}^{\pi/2}\dfrac{12(3+[x])}{3+[\sin x]+[\cos x]}\,dx$, where $[\,\cdot\,]$ is the greatest integer function.
+- $13\pi+1$
+- $12\pi+5$
+- $11\pi+2$
+- $15\pi+4$
+= 3
+~ Split at $x = -1, 0, 1$, where the step functions change.
+> For $0<x<\dfrac\pi2$ the denominator is $3$. For $-\dfrac\pi2<x<0$, $[\sin x] = -1$ and it is $2$.
+> Right part: $4\left[3\cdot1+4\left(\dfrac\pi2-1\right)\right] = 8\pi-4$.
+> Left part: $6\left[1\cdot\left(\dfrac\pi2-1\right)+2\cdot1\right] = 3\pi+6$.
+> Total: $11\pi+2$.
+! Forgetting that $\dfrac\pi2>1$, so $[x]$ takes two values on each side.
+@ m2601282-7|Vectors
+$\overrightarrow{AB} = 3\hat i+\hat j-\hat k$ and $\overrightarrow{AC} = \hat i-\hat j+3\hat k$. $P$ lies on the bisector of angle $BAC$ with $|\overrightarrow{AP}| = \dfrac{\sqrt5}2$. Find the area of triangle $ABP$.
+- $2$
+- $\dfrac32$
+- $\dfrac{\sqrt{26}}4$
+- $\dfrac{\sqrt{30}}4$
+= 4
+~ Area $= \dfrac12|AB||AP|\sin\dfrac\theta2$, where $\theta$ is angle $BAC$.
+> $|AB| = |AC| = \sqrt{11}$ and $\overrightarrow{AB}\cdot\overrightarrow{AC} = 3-1-3 = -1$, so $\cos\theta = -\dfrac1{11}$.
+> $\sin^2\dfrac\theta2 = \dfrac{1-\cos\theta}2 = \dfrac6{11}$.
+> Area $= \dfrac12\cdot\sqrt{11}\cdot\dfrac{\sqrt5}2\cdot\sqrt{\dfrac6{11}} = \dfrac{\sqrt{30}}4$.
+! Using $\sin\theta$ in place of $\sin\dfrac\theta2$.
+@ m2601282-8|Probability
+$X$ takes the values $4k,\ \dfrac{30k}7,\ \dfrac{32k}7,\ \dfrac{34k}7,\ \dfrac{36k}7,\ \dfrac{38k}7,\ \dfrac{40k}7,\ 6k$ with probabilities $\dfrac2{15},\ \dfrac1{15},\ \dfrac2{15},\ \dfrac15,\ \dfrac1{15},\ \dfrac2{15},\ \dfrac15,\ \dfrac1{15}$. If $E(X) = \dfrac{263}{15}$, find $P(X<20)$.
+- $\dfrac35$
+- $\dfrac{14}{15}$
+- $\dfrac8{15}$
+- $\dfrac{11}{15}$
+= 4
+~ Use the mean to find $k$. Then see which values are below $20$.
+> $E(X) = \dfrac k{15}\left[8+6+\dfrac{30+64+102+36+76+120}7\right] = \dfrac k{15}\cdot\dfrac{526}7$.
+> Setting this equal to $\dfrac{263}{15}$ gives $k = \dfrac72$.
+> The values are $14, 15, 16, 17, 18, 19, 20, 21$.
+> $P(X<20) = 1-\dfrac15-\dfrac1{15} = \dfrac{11}{15}$.
+! Including $X = 20$. The inequality is strict.
+@ m2601282-9|Inverse trigonometric functions
+Using principal values, find $\tan\left(2\sin^{-1}\dfrac2{\sqrt{13}}-2\cos^{-1}\dfrac3{\sqrt{10}}\right)$.
+- $\dfrac{33}{56}$
+- $-\dfrac{33}{56}$
+- $\dfrac{16}{63}$
+- $-\dfrac{16}{63}$
+= 1
+~ Turn both angles into tangents, double them, then use $\tan(A-B)$.
+> $\sin^{-1}\dfrac2{\sqrt{13}} = \tan^{-1}\dfrac23$, and its double has tangent $\dfrac{4/3}{5/9} = \dfrac{12}5$.
+> $\cos^{-1}\dfrac3{\sqrt{10}} = \tan^{-1}\dfrac13$, and its double has tangent $\dfrac{2/3}{8/9} = \dfrac34$.
+> $\tan(A-B) = \dfrac{\frac{12}5-\frac34}{1+\frac{12}5\cdot\frac34} = \dfrac{33/20}{14/5} = \dfrac{33}{56}$.
+! Subtracting the angles in the wrong order gives $-\dfrac{33}{56}$.
+@ m2601282-10|Circles
+The circle $x^2+y^2 = 4$ meets the $x$-axis at $A(2,0)$ and $B(-2,0)$. $P(2\cos\alpha,2\sin\alpha)$ with $0<\alpha<\dfrac\pi2$ and $Q(2\cos\beta,2\sin\beta)$ are points on it with $\alpha-\beta = \dfrac\pi2$. Lines $AQ$ and $BP$ meet at a point that always lies on
+- $x^2+y^2-4x-4y-4 = 0$
+- $x^2+y^2-4x-4 = 0$
+- $x^2+y^2-4y-4 = 0$
+- $x^2+y^2-4x-4y = 0$
+= 3
+~ Write the two lines with half-angles and remove $\alpha$.
+> Line $BP$ has slope $\tan\dfrac\alpha2 = t$, so $y = t(x+2)$.
+> Line $AQ$ has slope $-\cot\dfrac\beta2$ with $\dfrac\beta2 = \dfrac\alpha2-\dfrac\pi4$. So its slope is $\dfrac{1+t}{1-t}$.
+> Put $t = \dfrac y{x+2}$: $\dfrac y{x-2} = \dfrac{x+2+y}{x+2-y}$.
+> Cross-multiplying gives $y(x+2)-y^2 = x^2-4+y(x-2)$, so $x^2+y^2-4y-4 = 0$.
+! Testing with $\alpha = 60^\circ$ only. That point has $x = y$ and fits two of the choices.
+@ m2601282-11|Complex numbers
+$A = \{z : |z-2|\le4\}$ and $B = \{z : |z-2|+|z+2| = 5\}$. Find the greatest value of $|z_1-z_2|$ for $z_1\in A$, $z_2\in B$.
+- $8$
+- $\dfrac{15}2$
+- $9$
+- $\dfrac{17}2$
+= 4
+~ $A$ is a disc and $B$ an ellipse. The greatest distance is the farthest point of $B$ from the disc's centre, plus the radius.
+> $B$ has foci $\pm2$ and $2a = 5$, so $a = \dfrac52$.
+> The disc's centre $2$ is a focus. The farthest point of an ellipse from a focus is $a+c = \dfrac52+2 = \dfrac92$ away.
+> Greatest distance $= \dfrac92+4 = \dfrac{17}2$.
+! Measuring from the origin instead of from the centre $2$ of the disc.
+@ m2601282-12|Sequences and series
+Find $\dfrac6{3^{26}}+\dfrac{10\cdot1}{3^{25}}+\dfrac{10\cdot2}{3^{24}}+\dfrac{10\cdot2^2}{3^{23}}+\cdots+\dfrac{10\cdot2^{24}}3$.
+- $3^{25}$
+- $2^{25}$
+- $3^{26}$
+- $2^{26}$
+= 4
+~ From the second term on, this is a G.P. with ratio $6$.
+> It has $25$ terms and first term $\dfrac{10}{3^{25}}$.
+> Its sum is $\dfrac{10}{3^{25}}\cdot\dfrac{6^{25}-1}5 = 2^{26}-\dfrac2{3^{25}}$.
+> The term in front is $\dfrac6{3^{26}} = \dfrac2{3^{25}}$, which cancels the extra part. The total is $2^{26}$.
+! Taking the ratio as $2$. The power of $3$ below changes as well.
+@ m2601282-13|Functions
+$f(x) = \mathrm{sgn}(\sin x)+\mathrm{sgn}(\cos x)+\mathrm{sgn}(\tan x)+\mathrm{sgn}(\cot x)$ for $x\ne\dfrac{n\pi}2$, where $\mathrm{sgn}(t)$ is $1$ for $t>0$ and $-1$ for $t<0$. Find the sum of all the elements in the range of $f$.
+- $0$
+- $2$
+- $-2$
+- $4$
+= 2
+~ Only the quadrant of $x$ matters.
+> First quadrant: $4$. Second: $1-1-1-1 = -2$.
+> Third: $-1-1+1+1 = 0$. Fourth: $-1+1-1-1 = -2$.
+> The range is $\{4,-2,0\}$, with sum $2$.
+! Counting $-2$ twice. A set lists each value once.
+@ m2601282-14|Sequences and series
+$\displaystyle\sum_{r=1}^{25}\dfrac r{r^4+r^2+1} = \dfrac pq$ in lowest terms. Find $p+q$.
+= 976
+~ $r^4+r^2+1 = (r^2-r+1)(r^2+r+1)$, so the sum telescopes.
+> $\dfrac r{r^4+r^2+1} = \dfrac12\left[\dfrac1{r^2-r+1}-\dfrac1{r^2+r+1}\right]$.
+> The sum is $\dfrac12\left[1-\dfrac1{25^2+25+1}\right] = \dfrac12\cdot\dfrac{650}{651} = \dfrac{325}{651}$.
+> $325 = 5^2\cdot13$ and $651 = 3\cdot7\cdot31$ share no factor, so $p+q = 976$.
+! Forgetting the $\dfrac12$.
+@ m2601282-15|Permutations and combinations
+Three people get into a lift on the ground floor. It goes up to the $10$th floor but does not stop at floors $1$, $2$ and $3$. In how many ways can they get out at three different floors?
+= 210
+~ Count the floors where the lift stops, then give different floors to different people.
+> It stops at floors $4$ to $10$, which is $7$ floors.
+> The first person has $7$ choices, the second $6$ and the third $5$.
+> $7\times6\times5 = 210$.
+! Using ${}^7C_3 = 35$. That chooses the floors but not who gets out where.
+@ p2601282-1|Ray optics
+For a prism, the angle of minimum deviation equals the refracting angle. In what range does its refractive index $n$ lie?
+- $\sqrt2<n<2$
+- $\sqrt2<n<2\sqrt2$
+- $n\ge2$
+- $1<n<2$
+= 1
+~ Put $\delta_m = A$ in $n = \dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$.
+> $n = \dfrac{\sin A}{\sin\frac A2} = 2\cos\dfrac A2$.
+> The angle of incidence is $i = \dfrac{A+\delta_m}2 = A$, so $0<A<90^\circ$.
+> Then $\cos\dfrac A2$ lies between $\dfrac1{\sqrt2}$ and $1$, so $\sqrt2<n<2$.
+! Giving $1<n<2$ by missing that $i = A$ cannot be more than $90^\circ$.
+@ p2601282-2|Electrostatics
+Which statements are right? A. Electrostatic field lines form closed loops. B. The field lines of a positive point charge point radially outward. C. Gauss's law holds only for an inverse-square force. D. The work done round any closed path in an electrostatic field is zero. E. A particle moving under the Coulomb force of a fixed charge alone stays in one plane.
+- A, B, C and D
+- A, C and E
+- B, C, D and E
+- A, B, D and E
+= 3
+~ The electrostatic force is conservative, central and inverse-square.
+> Closed field lines would give non-zero work round a loop, so A is wrong and D is right.
+> Lines start on positive charges, so B is right.
+> Flux is independent of distance only when the field falls as $\dfrac1{r^2}$, so C is right.
+> A central force has no torque about its centre, so angular momentum is fixed and the path lies in a plane. E is right.
+! Mixing up electric field lines with magnetic ones, which do form closed loops.
+@ p2601282-3|Waves and sound
+A longitudinal wave travels at $400$ m/s in a metal bar. If the density rises by $0.5\%$ and Young's modulus by $1\%$, what is the new speed, approximately?
+- $399$ m/s
+- $398$ m/s
+- $402$ m/s
+- $401$ m/s
+= 4
+~ $v = \sqrt{\dfrac Y\rho}$, so $\dfrac{\Delta v}v = \dfrac12\left(\dfrac{\Delta Y}Y-\dfrac{\Delta\rho}\rho\right)$.
+> $\dfrac12(1-0.5)\% = 0.25\%$.
+> $\Delta v = 400\times0.0025 = 1$ m/s.
+> The new speed is about $401$ m/s.
+! Leaving out the $\dfrac12$ gives $402$ m/s.
+@ p2601282-4|Kinetic theory
+The molecules of a gas have diameter $5\times10^{-10}$ m. Find their mean free path at $41^\circ$C and $1.38\times10^5$ Pa. Take $k_B = 1.38\times10^{-23}$ J/K and $\pi = 3.14$.
+- $2\sqrt2\times10^{-8}$ m
+- $10\sqrt2\times10^{-8}$ m
+- $2\times10^{-8}$ m
+- $2\sqrt2\times10^{-10}$ m
+= 1
+~ $\lambda = \dfrac{k_BT}{\sqrt2\,\pi d^2p}$.
+> $T = 314$ K, so $\dfrac{k_BT}p = \dfrac{1.38\times10^{-23}\times314}{1.38\times10^5} = 314\times10^{-28}\ \mathrm{m^3}$.
+> $\pi d^2 = 3.14\times25\times10^{-20}\ \mathrm{m^2}$.
+> $\lambda = \dfrac{314\times10^{-28}}{\sqrt2\times3.14\times25\times10^{-20}} = \dfrac{4}{\sqrt2}\times10^{-8} = 2\sqrt2\times10^{-8}$ m.
+! Using the radius in place of the diameter, which makes the answer four times too large.
+@ p2601282-5|Atoms and nuclei
+Nucleus $A$ has mass number $\alpha$ and nucleus $B$ has mass number $\beta = 8\alpha$. Find the ratio of the radius of $A$ to that of $B$.
+- $1$
+- $8$
+- $0.5$
+- $2$
+= 3
+~ $R = R_0A^{1/3}$.
+> $\dfrac{R_\alpha}{R_\beta} = \left(\dfrac18\right)^{1/3} = \dfrac12$.
+! Taking the radius as proportional to the mass number.
+@ p2601282-6|Errors and measurement
+Readings of a length are $1.24$, $1.25$, $1.23$ and $1.21$ mm. What is the likely least count of the instrument?
+- $0.01$ mm
+- $0.1$ mm
+- $0.05$ mm
+- $0.001$ mm
+= 1
+~ The last decimal place recorded shows the smallest step the instrument can read.
+> All the readings go to the second decimal place and differ by steps as small as $0.01$ mm.
+> So the least count is $0.01$ mm.
+! Choosing $0.05$ mm. Readings such as $1.24$ and $1.23$ would then not be possible.
+@ p2601282-7|Dual nature of matter
+A $6$ mW laser gives light of wavelength $663$ nm. How many photons does it send out each second? Take $h = 6.63\times10^{-34}$ J s and $c = 3\times10^8$ m/s.
+- $10^{15}$
+- $5\times10^{16}$
+- $5\times10^{15}$
+- $2\times10^{16}$
+= 4
+~ The number per second is power divided by the energy of one photon.
+> $E = \dfrac{hc}\lambda = \dfrac{6.63\times10^{-34}\times3\times10^8}{663\times10^{-9}} = 3\times10^{-19}$ J.
+> $n = \dfrac{6\times10^{-3}}{3\times10^{-19}} = 2\times10^{16}$.
+! Reading mW as W.
+@ p2601282-8|Motion in a straight line
+A particle moves as $x = 4t^3-3t$ (SI units) from $t = 0$. Which are right? A. It comes back to the origin at $t = 0.866$ s. B. It is $1$ unit from the origin when it turns. C. Its acceleration is never negative. D. It is $0.5$ units from the origin when it turns. E. It never turns, because its acceleration is never negative.
+- C and E
+- A, B and C
+- A, C and D
+- A and C
+= 2
+~ It turns where $v = 0$ and $v$ changes sign.
+> $x = 0$ again when $4t^2 = 3$, so $t = \dfrac{\sqrt3}2 = 0.866$ s. A is right.
+> $v = 12t^2-3 = 0$ at $t = 0.5$ s, where $x = 0.5-1.5 = -1$. B is right and D is wrong.
+> $a = 24t\ge0$, so C is right.
+> The velocity starts negative and becomes positive, so it does turn. E is wrong.
+! Giving the time of turning, $0.5$ s, as the distance.
+@ p2601282-9|Units and dimensions
+Match each quantity with its dimensions. A coefficient of viscosity, B surface tension, C pressure, D surface energy. With: I $[ML^{-1}T^{-2}]$, II $[ML^2T^{-2}]$, III $[ML^0T^{-2}]$, IV $[ML^{-1}T^{-1}]$.
+- A-I, B-III, C-II, D-IV
+- A-IV, B-I, C-II, D-III
+- A-IV, B-III, C-I, D-II
+- A-I, B-II, C-IV, D-III
+= 3
+~ Use one defining formula for each.
+> Viscosity: $\eta = \dfrac F{6\pi rv}$ gives $[ML^{-1}T^{-1}]$: A-IV.
+> Surface tension is force per length: $[MT^{-2}]$: B-III.
+> Pressure is force per area: $[ML^{-1}T^{-2}]$: C-I.
+> Surface energy is an energy: $[ML^2T^{-2}]$: D-II.
+! Mixing surface energy with surface energy per unit area, which has the dimensions of surface tension.
+@ p2601282-10|Electromagnetic waves
+A plane wave in free space has $\vec E = 54\sin(kz-\omega t)\,\hat j$ V/m. Find its magnetic field. ($c = 3\times10^8$ m/s.)
+- $-1.8\times10^{-7}\sin(kz-\omega t)\,\hat i$ T
+- $1.4\times10^{-7}\sin(kz-\omega t)\,\hat k$ T
+- $1.4\times10^{-7}\sin(kz-\omega t)\,\hat i$ T
+- $1.8\times10^{-7}\sin(kz-\omega t)\,\hat i$ T
+= 1
+~ $B_0 = \dfrac{E_0}c$, and $\vec E\times\vec B$ points the way the wave travels.
+> $B_0 = \dfrac{54}{3\times10^8} = 1.8\times10^{-7}$ T.
+> The wave goes along $+z$. $\hat j\times(-\hat i) = \hat k$, so $\vec B$ is along $-\hat i$ when $\vec E$ is along $+\hat j$.
+! Getting the size right but not checking the direction with the cross product.
+@ p2601282-11|Moving charges and magnetism
+A long, thick, straight cylinder carries a current spread evenly over its cross-section. Which statement about the magnetic field inside it is right?
+- It is least on the axis
+- It is greatest on the axis
+- It is least at the surface
+- It is the same at every point of the cross-section
+= 1
+~ Apply Ampere's law to a circle of radius $r$ inside the cylinder.
+> The current inside the circle is $J\pi r^2$, so $B\cdot2\pi r = \mu_0J\pi r^2$.
+> $B = \dfrac{\mu_0Jr}2$, which is zero on the axis and greatest at the surface.
+! Using $B\propto\dfrac1r$ inside. That holds only outside the cylinder.
+@ p2601282-12|Vectors
+All position vectors are reversed, $\vec r\to-\vec r$. Which of these vectors does not change direction?
+- Linear momentum
+- Angular momentum
+- Velocity
+- Acceleration
+= 2
+~ A vector made from the cross product of two vectors that both reverse keeps its direction.
+> Velocity, acceleration and momentum come from $\vec r$ by differentiating, so they reverse.
+> $\vec L = \vec r\times\vec p\to(-\vec r)\times(-\vec p) = \vec r\times\vec p$.
+! Assuming every vector reverses. Angular momentum is an axial vector.
+@ p2601282-13|Waves and sound
+Tuning forks $A$ and $B$ sounded together give $8$ beats in $2$ s. When $A$ is loaded with wax they give $4$ beats in $2$ s. $B$ has frequency $380$ Hz. Find the original frequency of $A$ in Hz.
+= 384
+~ Wax lowers the frequency of $A$. See which starting value then gives fewer beats.
+> The beat rates are $4$ per second before and $2$ per second after, so $A$ is $384$ or $376$ Hz.
+> If $A$ were $376$ Hz, lowering it would increase the beats.
+> So $A$ was $384$ Hz and falls to $382$ Hz.
+! Using $8$ beats per second. The beats were counted over $2$ s.
+@ p2601282-14|Wave optics
+Light of $650$ nm and $550$ nm falls on two slits $2$ mm apart. The screen is $1.2$ m away. The least distance from the central maximum at which bright fringes of both colours coincide is $N\times10^{-5}$ m. Find $N$.
+= 429
+~ Bright fringes coincide when $n_1\lambda_1 = n_2\lambda_2$.
+> $650n_1 = 550n_2$, so $\dfrac{n_1}{n_2} = \dfrac{11}{13}$.
+> $y = \dfrac{n_1\lambda_1D}d = \dfrac{11\times650\times10^{-9}\times1.2}{2\times10^{-3}}$.
+> $y = 4.29\times10^{-3}$ m $= 429\times10^{-5}$ m.
+! Using $n_1 = 13$ with the longer wavelength. The longer wavelength takes the smaller order.
+@ p2601282-15|Alternating current
+A coil stores $16$ J of magnetic energy and gives out heat at $32$ W when a steady current of $2$ A flows through it. Find the ratio of its reactance to its resistance at $50$ Hz. Take $\pi = 3.14$.
+= 314
+~ Get $L$ from $\dfrac12LI^2$ and $R$ from $I^2R$.
+> $\dfrac12L(2)^2 = 16$, so $L = 8$ H.
+> $(2)^2R = 32$, so $R = 8\ \Omega$.
+> $\dfrac{X_L}R = \dfrac{2\pi fL}R = 2\times3.14\times50 = 314$.
+! Using $f$ in place of $\omega = 2\pi f$ for the reactance.
+@ c2601282-1|Periodic properties
+Among N, P, O, S, Cl and F, how many valence electrons do the most metallic and the least metallic elements have, in that order?
+- $7$ and $5$
+- $6$ and $7$
+- $5$ and $6$
+- $5$ and $7$
+= 4
+~ Metallic character rises down a group and falls across a period.
+> The leftmost element in the lower period is phosphorus, the most metallic. It has $5$ valence electrons.
+> Fluorine, at the top right, is the least metallic. It has $7$.
+! Choosing nitrogen as the most metallic. Phosphorus lies below it in the same group.
+@ c2601282-2|Chemical thermodynamics
+A graph of $\log_{10}K$ against $\dfrac1T$ is a straight line. What are its intercept and slope, in that order?
+- $\dfrac{2.303R}{\Delta H^\circ}$ and $\dfrac{2.303R}{\Delta S^\circ}$
+- $-\dfrac{\Delta S^\circ R}{2.303}$ and $\dfrac{\Delta H^\circ R}{2.303}$
+- $\dfrac{\Delta S^\circ}{2.303R}$ and $-\dfrac{\Delta H^\circ}{2.303R}$
+- $-\dfrac{\Delta H^\circ}{2.303R}$ and $\dfrac{\Delta S^\circ}{2.303R}$
+= 3
+~ Put $\Delta G^\circ = -2.303RT\log K$ equal to $\Delta H^\circ-T\Delta S^\circ$.
+> $\log K = -\dfrac{\Delta H^\circ}{2.303R}\cdot\dfrac1T+\dfrac{\Delta S^\circ}{2.303R}$.
+> Compare with $y = mx+c$: the slope has $\Delta H^\circ$ and the intercept has $\Delta S^\circ$.
+! Giving slope first. The question asks for the intercept first.
+@ c2601282-3|Hydrocarbons
+Which reactions give an alcohol as the main product? A. $\mathrm{CH_4+O_2}$ with $\mathrm{Mo_2O_3}$, heat. B. $\mathrm{2CH_3CH_3+3O_2}$ with $\mathrm{(CH_3COO)_2Mn}$, heat. C. $\mathrm{(CH_3)_3CH}$ with $\mathrm{KMnO_4}$. D. $\mathrm{2CH_4+O_2}$ with Cu, $523$ K, $100$ atm.
+- A and B
+- C and D
+- A and D
+- B and C
+= 2
+~ The product of controlled oxidation of an alkane depends on the catalyst.
+> A gives methanal, HCHO.
+> B gives ethanoic acid, $\mathrm{CH_3COOH}$.
+> C: the tertiary hydrogen is oxidised, giving 2-methylpropan-2-ol.
+> D gives methanol, $\mathrm{CH_3OH}$.
+! Swapping A and D. Copper under pressure gives methanol, molybdenum oxide gives methanal.
+@ c2601282-4|Organic analysis
+In the Carius method, $0.314$ g of an organic compound gives $0.4813$ g of $\mathrm{BaSO_4}$. Find the percentage of sulphur. (S $= 32$, $\mathrm{BaSO_4} = 233$ g/mol.)
+- $21.05\%$
+- $48.24\%$
+- $42.10\%$
+- $63.15\%$
+= 1
+~ Each mole of $\mathrm{BaSO_4}$ holds one mole of sulphur.
+> Mass of S $= \dfrac{32}{233}\times0.4813 = 0.0661$ g.
+> Percentage $= \dfrac{0.0661}{0.314}\times100 = 21.05\%$.
+! Using $64$ for sulphur gives double the right value.
+@ c2601282-5|Organic analysis
+Each of these is treated with Hinsberg's reagent: aniline, N-methylaniline, methanamine, N,N-dimethylmethanamine, N-methylmethanamine, phenylmethanamine, N-propylaniline, N-phenylaniline, N,N-dimethylaniline, allylamine, isopropylamine. How many give a sulphonamide that does not dissolve in alkali?
+- $4$
+- $3$
+- $5$
+- $8$
+= 1
+~ A secondary amine gives a sulphonamide with no hydrogen on nitrogen, so it cannot dissolve in alkali.
+> Primary amines give sulphonamides with an acidic N–H, which dissolve. Tertiary amines do not form sulphonamides.
+> The secondary amines are N-methylaniline, N-methylmethanamine, N-propylaniline and N-phenylaniline.
+> That makes $4$.
+! Counting the tertiary amines. They stay undissolved in alkali, but as unreacted amine.
+@ c2601282-6|Atomic structure
+Photon A has wavelength $400$ nm, photon B has frequency $10^{16}\ \mathrm{s^{-1}}$ and photon C has wave number $10^5\ \mathrm{cm^{-1}}$. Arrange them by energy.
+- C > B > A
+- B > C > A
+- A > C > B
+- A > B > C
+= 2
+~ Change all three to frequency, since $E = h\nu$.
+> A: $\nu = \dfrac{3\times10^8}{400\times10^{-9}} = 7.5\times10^{14}\ \mathrm{s^{-1}}$.
+> B: $\nu = 10^{16}\ \mathrm{s^{-1}}$.
+> C: $\nu = c\bar\nu = 3\times10^{10}\times10^5 = 3\times10^{15}\ \mathrm{s^{-1}}$.
+> So B > C > A.
+! Using $c$ in m/s with a wave number in $\mathrm{cm^{-1}}$.
+@ c2601282-7|Equilibrium
+In a $1$ L flask, $\mathrm{A(g)\rightleftharpoons B(g)}$ is at equilibrium with $[\mathrm A] = 0.5$ M and $[\mathrm B] = 0.375$ M. Then $0.1$ mol of A is added at the same temperature. Find the new equilibrium values of $[\mathrm A]$ and $[\mathrm B]$ in M.
+- $0.742$ and $0.557$
+- $0.367$ and $0.275$
+- $0.53$ and $0.4$
+- $0.557$ and $0.418$
+= 4
+~ $K$ does not change, and the total of A and B rises by $0.1$ M.
+> $K = \dfrac{0.375}{0.5} = 0.75$.
+> Total $= 0.875+0.1 = 0.975$ M $= [\mathrm A](1+0.75)$.
+> $[\mathrm A] = 0.557$ M and $[\mathrm B] = 0.75\times0.557 = 0.418$ M.
+! Leaving $[\mathrm B]$ as it was. Some of the added A turns into B.
+@ c2601282-8|p-block elements
+Statement I: the boiling points rise in the order $\mathrm{HCl<HBr<HI<HF}$. Statement II: the melting points rise in the order $\mathrm{HCl<HBr<HF<HI}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Hydrogen bonding lifts HF, while van der Waals forces grow from HCl to HI.
+> Boiling points in K are about: HCl $189$, HBr $206$, HI $238$, HF $293$. Statement I is true.
+> Melting points in K are about: HCl $159$, HBr $186$, HF $190$, HI $222$. Statement II is true.
+! Assuming that HF is highest in both. Its melting point is below that of HI.
+@ c2601282-9|Chemical bonding
+Match the species with the same shape. A $\mathrm{XeO_3}$, B $\mathrm{XeF_2}$, C $\mathrm{XeO_2F_2}$, D $\mathrm{XeOF_4}$. With: I $\mathrm{BrF_5}$, II $\mathrm{NH_3}$, III $[\mathrm{I_3}]^-$, IV $\mathrm{SF_4}$.
+- A-II, B-III, C-I, D-IV
+- A-II, B-I, C-III, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-IV, D-I
+= 3
+~ Count the sigma bonds and lone pairs on the central atom.
+> $\mathrm{XeO_3}$: $3$ bonds, $1$ lone pair, pyramidal like $\mathrm{NH_3}$.
+> $\mathrm{XeF_2}$: $2$ bonds, $3$ lone pairs, linear like $\mathrm{I_3^-}$.
+> $\mathrm{XeO_2F_2}$: $4$ bonds, $1$ lone pair, see-saw like $\mathrm{SF_4}$.
+> $\mathrm{XeOF_4}$: $5$ bonds, $1$ lone pair, square pyramidal like $\mathrm{BrF_5}$.
+! Counting a double bond to oxygen as two places around xenon.
+@ c2601282-10|Mole concept
+$90$ g of $\mathrm{CaCO_3}$ is added to $300$ mL of hydrochloric acid of density $1.13$ g/mL containing $38.55\%$ HCl by mass. Which statement is right? (HCl $= 36.5$, $\mathrm{CaCO_3} = 100$ g/mol.)
+- $60.32$ g of HCl is left over
+- $32.85$ g of $\mathrm{CaCO_3}$ is left over
+- $97.30$ g of HCl has reacted
+- $64.97$ g of HCl is left over
+= 4
+~ Find the moles of each and see which one runs out.
+> Mass of HCl $= 300\times1.13\times0.3855 = 130.7$ g, or $3.58$ mol.
+> $\mathrm{CaCO_3}$: $0.9$ mol, which needs $1.8$ mol of HCl, or $65.7$ g.
+> HCl left over $= 130.7-65.7\approx64.97$ g.
+! Using a $1 : 1$ ratio. Each $\mathrm{CaCO_3}$ needs two HCl.
+@ c2601282-11|d- and f-block elements
+Which are right? A. Manganate and permanganate ions are both tetrahedral. B. Mn is $+7$ in manganate and $+6$ in permanganate. C. Oxidising a Mn(II) salt with peroxodisulphate gives manganate as the final product. D. Manganate is paramagnetic and permanganate is diamagnetic. E. Acidified permanganate reduces oxalate, nitrite and iodide.
+- A, D and E
+- A and D
+- A, C and D
+- A, B and E
+= 2
+~ Manganate is $\mathrm{MnO_4^{2-}}$ with Mn(VI), $d^1$. Permanganate is $\mathrm{MnO_4^-}$ with Mn(VII), $d^0$.
+> Both ions are tetrahedral. A is right.
+> B has the two oxidation states the wrong way round.
+> Peroxodisulphate takes Mn(II) all the way to permanganate, so C is wrong.
+> $d^1$ has one unpaired electron and $d^0$ has none. D is right.
+> Permanganate oxidises oxalate, nitrite and iodide, so E is wrong.
+! Reading E too fast. Permanganate itself is reduced, and the others are oxidised.
+@ c2601282-12|Coordination compounds
+Arrange by increasing spin-only magnetic moment: A $[\mathrm{MnBr_4}]^{2-}$, B $[\mathrm{Cu(H_2O)_6}]^{2+}$, C $[\mathrm{Ni(CN)_4}]^{2-}$, D $[\mathrm{Ni(H_2O)_6}]^{2+}$.
+- A = B < C < D
+- B < D < C < A
+- C < B < A < D
+- C < B < D < A
+= 4
+~ Count unpaired electrons, since more of them mean a larger moment.
+> C: $d^8$ with a strong ligand, square planar, $0$ unpaired.
+> B: $d^9$, $1$ unpaired. D: $d^8$ octahedral, $2$ unpaired.
+> A: $d^5$ tetrahedral with a weak ligand, $5$ unpaired.
+> So C < B < D < A.
+! Giving both nickel complexes the same moment. Cyanide pairs the electrons, water does not.
+@ c2601282-13|Aromatic compounds
+What does a $-\mathrm{NO_2}$ group on a benzene ring do? A. It activates the ring towards electrophilic substitution. B. It deactivates the ring towards electrophilic substitution. C. It activates the ring towards nucleophilic substitution. D. It deactivates the ring towards nucleophilic substitution.
+- A and D
+- B and C
+- A and C
+- B and D
+= 2
+~ The nitro group pulls electrons out of the ring.
+> An electron-poor ring attracts electrophiles less, so B is right.
+> It lets nucleophiles attack more easily and steadies the negative charge that forms, so C is right.
+! Thinking a deactivating group slows every reaction of the ring.
+@ c2601282-14|Solutions
+Arrange these water solutions by increasing boiling point, taking full ionisation of the salts. I: $2.2$ g glucose in $125$ mL. II: $1.9$ g $\mathrm{CaCl_2}$ in $250$ mL. III: $9.0$ g urea in $500$ mL. IV: $20.5$ g $\mathrm{Al_2(SO_4)_3}$ in $750$ mL.
+- I < III < IV < II
+- III < I < II < IV
+- I < II < III < IV
+- III < II < I < IV
+= 3
+~ The rise in boiling point depends on $i\times$ concentration.
+> I: $\dfrac{2.2}{180\times0.125} = 0.098$ M.
+> II: $3\times\dfrac{1.9}{111\times0.250} = 0.205$ M.
+> III: $\dfrac{9.0}{60\times0.500} = 0.300$ M.
+> IV: $5\times\dfrac{20.5}{342\times0.750} = 0.400$ M.
+! Leaving out the van't Hoff factors, which puts II and IV too low.
+@ c2601282-15|Electrochemistry
+A strong electrolyte follows $\Lambda_m = \Lambda_m^\circ-A\sqrt c$. At $c = 0.04, 0.09, 0.16, 0.25$ mol/L its $\Lambda_m$ is $96.1, 95.7, 95.3, 94.9\ \mathrm{S\,cm^2\,mol^{-1}}$. Find $A$ in $\mathrm{S\,cm^2\,mol^{-1}\,(mol/L)^{-1/2}}$.
+= 4
+~ $A$ is the fall in $\Lambda_m$ for each unit rise in $\sqrt c$.
+> The values of $\sqrt c$ are $0.2, 0.3, 0.4, 0.5$.
+> $\Lambda_m$ falls by $0.4$ for every $0.1$.
+> $A = \dfrac{0.4}{0.1} = 4$.
+! Dividing by the change in $c$ instead of in $\sqrt c$.
+@ c2601282-16|Atomic structure
+Two positive particles with the same charge and masses $1$ amu and $4$ amu are accelerated through the same $200$ kV. The de Broglie wavelength of the lighter one is $x$ times that of the heavier one. Find $x$.
+= 2
+~ $\lambda = \dfrac h{\sqrt{2mqV}}$.
+> With the same $q$ and $V$, $\lambda\propto\dfrac1{\sqrt m}$.
+> $x = \sqrt{\dfrac41} = 2$.
+! Giving $4$ by leaving out the square root.
