@@ -1,0 +1,370 @@
+# JEE Main 2023 · 13 Apr, Shift 1
+@ m2304131-1|Matrices and determinants
+The number of symmetric $3\times3$ matrices with every entry from $\{0,1,2,\dots,9\}$ is:
+- $10^9$
+- $10^6$
+- $10^3$
+- $9^6$
+= 2
+~ In a symmetric matrix the entries below the diagonal copy those above it.
+> Free entries: $3$ on the diagonal and $3$ above it.
+> Each can be chosen in $10$ ways, so the number is $10^6$.
+! $10^9$ counts all matrices, symmetric or not.
+@ m2304131-2|Sequences and series
+Ten arithmetic progressions have first terms $1,2,\dots,10$ and common differences $1,3,5,\dots,19$, in that order. $S_k$ is the sum of the first $12$ terms of the $k$th one. Find $S_1+S_2+\dots+S_{10}$.
+= 7260
+~ The sum of $12$ terms is $12a+66d$. Add over all ten progressions.
+> Sum of first terms: $55$. Sum of differences: $10^2=100$.
+> Total $=12(55)+66(100)=660+6600=7260$.
+! In $\frac n2[2a+(n-1)d]$ use $n=12$, so $(n-1)=11$.
+@ m2304131-3|Probability
+A coin shows heads three times as often as tails. It is tossed until a head or three tails have appeared. The mean number of tosses is:
+- $\dfrac{21}{16}$
+- $\dfrac{15}{16}$
+- $\dfrac{37}{16}$
+- $\dfrac{81}{64}$
+= 1
+~ The tossing stops after $1$, $2$ or $3$ tosses. Find each probability.
+> $P(H)=\dfrac34$, $P(T)=\dfrac14$.
+> $P(1)=\dfrac34$, $P(2)=\dfrac14\cdot\dfrac34=\dfrac3{16}$, $P(3)=\dfrac1{16}$.
+> Mean $=\dfrac{12+6+3}{16}=\dfrac{21}{16}$.
+! The third toss ends the game whatever it shows, so $P(3)=\frac14\cdot\frac14$.
+@ m2304131-4|Permutations and combinations
+How many seven-digit numbers can be made from the digits $1,2,3,4$, with repetition, so that the digits add up to $12$?
+= 413
+~ Take $1$ from each digit. Then seven numbers from $0$ to $3$ must add to $5$.
+> Without the upper limit: ${}^{11}C_6=462$.
+> Remove cases with a number $\ge4$: choose it in $7$ ways, and the $1$ left over can go to any of $7$ places: $49$.
+> $462-49=413$.
+! Two of the numbers cannot both be $4$ or more, so nothing has to be added back.
+@ m2304131-5|Definite integration
+The value of $\displaystyle\int_0^\infty\dfrac{6\,dx}{e^{3x}+6e^{2x}+11e^x+6}$ is:
+- $\log_e\dfrac{32}{27}$
+- $\log_e\dfrac{27}{32}$
+- $\log_e\dfrac{64}{27}$
+- $\log_e\dfrac{256}{81}$
+= 1
+~ Put $u=e^x$. The denominator factorises as $(u+1)(u+2)(u+3)$.
+> The integral becomes $\displaystyle\int_1^\infty\dfrac{6\,du}{u(u+1)(u+2)(u+3)}$.
+> Partial fractions: $\dfrac1u-\dfrac3{u+1}+\dfrac3{u+2}-\dfrac1{u+3}$.
+> $=\left[\log_e\dfrac{u(u+2)^3}{(u+1)^3(u+3)}\right]_1^\infty=0-\log_e\dfrac{27}{32}$.
+> $=\log_e\dfrac{32}{27}$.
+! $dx=\frac{du}u$ puts an extra $u$ in the denominator.
+@ m2304131-6|Conic sections
+The tangent and the normal to $\dfrac{x^2}{36}+\dfrac{y^2}4=1$ at $(3\sqrt3,1)$ meet the $y$-axis at $A$ and $B$. The circle with diameter $AB$ is cut by the line $x=2\sqrt5$ at $P$ and $Q$. The tangents to the circle at $P$ and $Q$ meet at $(\alpha,\beta)$. Find $\alpha^2-\beta^2$, to one decimal place.
+= 60.8
+~ The line $PQ$ is the chord of contact of the point $(\alpha,\beta)$.
+> Tangent: $\dfrac{\sqrt3x}{12}+\dfrac y4=1$, so $A=(0,4)$.
+> Normal: $\dfrac{36x}{3\sqrt3}-4y=32$, so $B=(0,-8)$.
+> Circle: centre $(0,-2)$, radius $6$: $x^2+(y+2)^2=36$.
+> Chord of contact: $\alpha x+(\beta+2)(y+2)=36$ must be $x=2\sqrt5$. So $\beta=-2$ and $\alpha=\dfrac{36}{2\sqrt5}$.
+> $\alpha^2-\beta^2=64.8-4=60.8$.
+! The centre is not the origin. Do not forget the shift of $2$.
+@ m2304131-7|Area under curves
+Find the total area between the curve $y=\max\{\sin x,\cos x\}$ and the $x$-axis for $-\pi\le x\le\pi$.
+= 4
+~ Find which function is larger on each part, and take areas below the axis as positive.
+> $-\pi$ to $-\dfrac{3\pi}4$: $\sin x$, below the axis, area $1-\dfrac1{\sqrt2}$.
+> $-\dfrac{3\pi}4$ to $-\dfrac\pi2$: $\cos x$, below the axis, area $1-\dfrac1{\sqrt2}$.
+> $-\dfrac\pi2$ to $\dfrac\pi4$: $\cos x$, area $1+\dfrac1{\sqrt2}$. $\dfrac\pi4$ to $\pi$: $\sin x$, area $\dfrac1{\sqrt2}+1$.
+> Total $=4$.
+! Integrating without splitting lets the negative part cancel some area.
+@ m2304131-8|Limits and continuity
+If $\displaystyle\lim_{n\to\infty}\dfrac{1^{15}+2^{15}+\dots+n^{15}}{n^{16}}=\dfrac1k$, find $k$.
+= 16
+~ Write the limit as the integral of $x^{15}$ from $0$ to $1$.
+> The expression is $\dfrac1n\displaystyle\sum_{r=1}^n\left(\dfrac rn\right)^{15}$.
+> Limit $=\displaystyle\int_0^1x^{15}dx=\dfrac1{16}$.
+> $k=16$.
+! Each term tends to $0$, but there are $n$ of them. The limit is not $0$.
+@ m2304131-9|Differential equations
+$y_1(x)$ and $y_2(x)$ are solutions of $\dfrac{dy}{dx}=y+7$ with $y_1(0)=0$ and $y_2(0)=1$. Find the number of points where the two curves meet.
+= 0
+~ Solve for both and look at the difference.
+> $y+7=Ce^x$.
+> $y_1=7e^x-7$ and $y_2=8e^x-7$.
+> $y_2-y_1=e^x>0$ for every $x$, so they never meet.
+! Both approach $y=-7$ as $x\to-\infty$, but that is not a meeting point.
+@ m2304131-10|Sequences and series
+Find the sum of the first $20$ terms of $2\cdot2^2-3^2+2\cdot4^2-5^2+2\cdot6^2-7^2+\dots$
+= 1310
+~ Group the terms in pairs: $2(2k)^2-(2k+1)^2$.
+> One pair: $8k^2-4k^2-4k-1=4k^2-4k-1$.
+> $20$ terms make $10$ pairs: $4(385)-4(55)-10$.
+> $=1540-220-10=1310$.
+! $k$ runs to $10$, not to $20$.
+@ p2304131-1|Electromagnetic waves
+The height of a TV tower is raised by $21\%$. Its line-of-sight range on the ground goes up by:
+- $10\%$
+- $21\%$
+- $19\%$
+- $42\%$
+= 1
+~ The range is $d=\sqrt{2Rh}$, so it varies as the square root of the height.
+> New range $=\sqrt{1.21}\,d=1.1d$.
+> The increase is $10\%$.
+! Halving the percentage gives $10.5\%$. That is only an estimate for small changes.
+@ p2304131-2|Electrostatics
+A dipole has charges of $0.01$ C separated by $0.4$ mm. In a uniform field of $10$ dyne/C the greatest torque on it is:
+- $4\times10^{-9}$ N m
+- $2\times10^{-10}$ N m
+- $4\times10^{-10}$ N m
+- $2\times10^{-9}$ N m
+= 3
+~ The greatest torque is $pE$. Change dyne to newton first.
+> $p=0.01\times4\times10^{-4}=4\times10^{-6}$ C m.
+> $E=10\times10^{-5}=10^{-4}$ N/C.
+> $\tau=4\times10^{-10}$ N m.
+! $1$ dyne $=10^{-5}$ N.
+@ p2304131-3|Work, energy and power
+Two bodies have equal momentum. Their kinetic energies are in the ratio $16:9$. Their masses are in the ratio:
+- $\dfrac9{16}$
+- $\dfrac43$
+- $\dfrac34$
+- $\dfrac{16}9$
+= 1
+~ $K=\dfrac{p^2}{2m}$, so at equal momentum the mass varies inversely with the kinetic energy.
+> $\dfrac{m_1}{m_2}=\dfrac{K_2}{K_1}=\dfrac9{16}$.
+! The lighter body has more kinetic energy.
+@ p2304131-4|Rotational motion
+The centre of mass of a uniform semicircular disc of radius $R$ lies at what distance from the centre of its straight edge?
+- $\dfrac{2R}\pi$
+- $\dfrac{4R}{3\pi}$
+- $\dfrac R2$
+- $\dfrac{3R}8$
+= 2
+~ Build the disc from thin half rings. Each half ring of radius $r$ has its centre of mass at $\dfrac{2r}\pi$.
+> $\bar y=\dfrac{\int_0^R\frac{2r}\pi\cdot\pi r\,dr}{\frac12\pi R^2}=\dfrac{\frac23R^3}{\frac12\pi R^2}$.
+> $=\dfrac{4R}{3\pi}$.
+! $\frac{2R}\pi$ is for a half ring, and $\frac{3R}8$ is for a solid hemisphere.
+@ p2304131-5|Kinetic theory
+The pressure of a gas changes as $P=aV^{-3}$, with $a$ constant. Its bulk modulus in this process is:
+- $3V$
+- $3P$
+- $P$
+- $V$
+= 2
+~ Bulk modulus is $B=-V\dfrac{dP}{dV}$.
+> $\dfrac{dP}{dV}=-3aV^{-4}$.
+> $B=3aV^{-3}=3P$.
+! For $PV^n=$ constant the result is always $nP$.
+@ p2304131-6|Dual nature of matter
+Two metals have work functions $9$ eV and $4.5$ eV. With $hc=1240$ eV nm, their threshold wavelengths differ by about:
+- $138$ nm
+- $130$ nm
+- $112$ nm
+- $145$ nm
+= 1
+~ Threshold wavelength is $\dfrac{hc}\phi$.
+> $\dfrac{1240}{4.5}=275.6$ nm and $\dfrac{1240}9=137.8$ nm.
+> The difference is about $138$ nm.
+! Do not put the difference of the work functions into the formula. It happens to be $4.5$ eV and gives $276$ nm.
+@ p2304131-7|Current electricity
+A wire across a voltage $V_0$ gives out power $P_0$. It is cut into two equal halves, and each half is joined across $V_0$ on its own. The total power is now $P_1$. If $\dfrac{P_0}{P_1}=\dfrac1x$, find $x$.
+= 4
+~ At fixed voltage $P=\dfrac{V^2}R$.
+> Each half has resistance $\dfrac R2$, so it gives $2P_0$.
+> Two halves give $P_1=4P_0$, so $x=4$.
+! The current changes here. Do not use $I^2R$ with the old current.
+@ p2304131-8|Oscillations
+A particle in SHM has amplitude $A=40$ cm. At $x=A\cos30^\circ$ its kinetic energy is $200$ J. Find the force constant in kN/m.
+= 10
+~ Kinetic energy is $\dfrac12k(A^2-x^2)$.
+> $A^2-x^2=A^2\sin^230^\circ=0.16\times\dfrac14=0.04$ m².
+> $200=\dfrac12k(0.04)$, so $k=10^4$ N/m $=10$ kN/m.
+! Change the amplitude to metres.
+@ p2304131-9|Atoms and nuclei
+A nucleus ${}^{298}_{94}X$ decays into ${}^{294}_{92}Y$ and an $\alpha$ particle with release of energy $Q$. The binding energies per nucleon of $X$, $Y$ and $\alpha$ are $a$, $b$ and $c$. Then $Q$ is:
+- $294b+4c-298a$
+- $92b+2c-94a$
+- $294b+4c+298a$
+- $92b+2c+94a$
+= 1
+~ $Q$ is the total binding energy after the decay minus the total before.
+> After: $294b+4c$.
+> Before: $298a$.
+> $Q=294b+4c-298a$.
+! Multiply by mass numbers, not by atomic numbers.
+@ p2304131-10|Atoms and nuclei
+The energy of $\mathrm{He^+}$ in its second orbit is $-13.6$ eV. The energy of $\mathrm{Be^{3+}}$ in the orbit $n=4$ is:
+- $-3.4$ eV
+- $-27.2$ eV
+- $-13.6$ eV
+- $-54.4$ eV
+= 3
+~ $E_n=-13.6\dfrac{Z^2}{n^2}$ eV.
+> $\mathrm{He^+}$: $\dfrac{Z}{n}=\dfrac22=1$.
+> $\mathrm{Be^{3+}}$: $Z=4$, $n=4$, so $\dfrac Zn=1$ again.
+> The energy is $-13.6$ eV.
+! $Z$ is the nuclear charge, $4$ for beryllium, not the charge $3$ of the ion.
+@ p2304131-11|Rotational motion
+A solid sphere of mass $M$ and radius $R$ rolls without slipping. The ratio of its angular momentum about its centre to its total kinetic energy is $\dfrac\pi{22}$ in SI units. With $\pi=\dfrac{22}7$, find its angular speed in rad/s.
+= 4
+~ Write both in terms of $\omega$. The mass and radius cancel.
+> $L=\dfrac25MR^2\omega$.
+> $K=\dfrac12MR^2\omega^2+\dfrac15MR^2\omega^2=\dfrac7{10}MR^2\omega^2$.
+> $\dfrac LK=\dfrac4{7\omega}=\dfrac\pi{22}=\dfrac17$, so $\omega=4$.
+! Count both the moving and the spinning energy.
+@ p2304131-12|Errors and measurement
+A body has mass $(5\pm0.2)$ kg and speed $(20\pm0.4)$ m/s. Find the greatest percentage error in its kinetic energy.
+= 8
+~ For $K=\dfrac12mv^2$ the relative errors add, and that of $v$ counts twice.
+> Mass: $\dfrac{0.2}5=4\%$. Speed: $\dfrac{0.4}{20}=2\%$.
+> Total $=4+2\times2=8\%$.
+! The square of $v$ doubles its error.
+@ p2304131-13|Conservation of momentum
+A gun of mass $3$ kg fires a $10$ g bullet at $600$ m/s. The size of the impulse on the gun is:
+- $6$ N s
+- $12$ N s
+- $36$ N s
+- $8$ N s
+= 1
+~ The gun and the bullet get equal and opposite impulses.
+> Momentum of the bullet $=0.01\times600=6$ kg m/s.
+> So the impulse on the gun is $6$ N s.
+! The mass of the gun is needed only for its recoil speed, $2$ m/s.
+@ c2304131-1|p-block elements
+Which statement about borazine is incorrect?
+- It reacts with water
+- It resembles benzene in structure
+- It contains banana bonds
+- It has a ring structure
+= 3
+~ Borazine is $\mathrm{B_3N_3H_6}$, also called inorganic benzene.
+> It is a flat six-membered ring of alternate B and N atoms.
+> The polar B–N bonds react with water, unlike benzene.
+> Banana bonds, B–H–B bridges, occur in diborane.
+! Do not mix up borazine with diborane.
+@ c2304131-2|Atomic structure
+The radius of the second orbit of $\mathrm{He^+}$ is $r_0$. The radius of the fourth orbit of $\mathrm{Be^{3+}}$ is $x\,r_0$. Then $x$ is:
+- $2$
+- $4$
+- $1$
+- $3$
+= 1
+~ $r_n\propto\dfrac{n^2}Z$.
+> $\mathrm{He^+}$: $\dfrac42=2$.
+> $\mathrm{Be^{3+}}$: $\dfrac{16}4=4$.
+> $x=\dfrac42=2$.
+! These two orbits have equal energy but different radii.
+@ c2304131-3|d- and f-block elements
+Which metal is not correctly matched with its refining method?
+- Zinc: liquation
+- Copper: electrolysis
+- Nickel: Mond process
+- Titanium: van Arkel method
+= 1
+~ Zinc has a low boiling point, so it is refined by distillation.
+> Liquation suits low-melting metals such as tin.
+> Nickel forms a volatile carbonyl (Mond). Titanium forms a volatile iodide (van Arkel).
+! Low melting point and low boiling point lead to different methods.
+@ c2304131-4|Chemical bonding
+In which change does a paramagnetic species become diamagnetic while its bond order rises?
+- $\mathrm{N_2\to N_2^+}$
+- $\mathrm{O_2\to O_2^-}$
+- $\mathrm{NO\to NO^+}$
+- $\mathrm{O_2\to O_2^+}$
+= 3
+~ Removing an antibonding electron raises the bond order.
+> $\mathrm{NO}$ has one electron in $\pi^*$: bond order $2.5$, paramagnetic.
+> $\mathrm{NO^+}$ has none there: bond order $3$, diamagnetic.
+> $\mathrm{O_2^+}$ also has a higher bond order than $\mathrm{O_2}$, but it is still paramagnetic.
+! Check both conditions, not the bond order alone.
+@ c2304131-5|Biomolecules
+Match each polymer with the best description.
+(A) Nylon 6, (B) Vulcanised rubber, (C) Polymer of isoprene made in a factory, (D) Neoprene
+(P) Cross-linking, (Q) Caprolactam, (R) Synthetic polyisoprene rubber, (S) Chloroprene
+- A-R, B-P, C-S, D-Q
+- A-Q, B-P, C-R, D-S
+- A-S, B-P, C-Q, D-R
+- A-Q, B-P, C-S, D-R
+= 2
+~ Link each polymer with its monomer or its special feature.
+> Nylon 6 is made from caprolactam. Neoprene is made from chloroprene.
+> Vulcanising adds sulphur links between chains.
+> Isoprene units give polyisoprene rubber.
+! Chloroprene and isoprene differ by Cl in place of $\mathrm{CH_3}$.
+@ c2304131-6|Solutions
+A lyophilic sol is added to a lyophobic sol. What happens?
+- The lyophobic particles form a layer around the lyophilic ones
+- The lyophilic particles form a layer around the lyophobic ones
+- An emulsion forms
+- Electrophoresis takes place
+= 2
+~ Lyophilic colloids protect lyophobic ones from being coagulated.
+> The lyophilic particles surround each lyophobic particle.
+> This layer is heavily solvated, so electrolytes cannot easily make the sol settle.
+! The stable colloid does the protecting, not the unstable one.
+@ c2304131-7|Coordination compounds
+Which pairings are incorrect?
+(A) $[\mathrm{Ag(CN)_2}]^-$ and the fixing step in photography
+(B) EDTA and estimating the hardness of water
+(C) Wilkinson's catalyst and $[\mathrm{(Ph_3P)_3RhCl}]$
+(D) Chlorophyll and cobalt
+- A and D only
+- A, B and C only
+- B and C only
+- A and C only
+= 1
+~ Recall the metal and the use of each complex.
+> A is wrong: photographic fixing forms $[\mathrm{Ag(S_2O_3)_2}]^{3-}$. The cyanide complex is used in silver plating.
+> D is wrong: chlorophyll has magnesium.
+> B and C are right.
+! Cobalt is in vitamin $\mathrm{B_{12}}$, and iron is in haemoglobin.
+@ c2304131-8|Organic analysis
+On combustion an organic compound gives $0.22$ g of $\mathrm{CO_2}$ and $0.126$ g of $\mathrm{H_2O}$. It has $40\%$ carbon by mass. Its percentage of hydrogen is:
+- $9.33\%$
+- $14\%$
+- $10\%$
+- $6.67\%$
+= 1
+~ The carbon gives the mass of the sample. Then use the water for hydrogen.
+> Carbon $=\dfrac{12}{44}\times0.22=0.06$ g, so the sample is $\dfrac{0.06}{0.4}=0.15$ g.
+> Hydrogen $=\dfrac2{18}\times0.126=0.014$ g.
+> $\dfrac{0.014}{0.15}\times100=9.33\%$.
+! Two of the $18$ mass units in water are hydrogen, not one.
+@ c2304131-9|Chemical kinetics
+For a first order reaction, the time for $87.5\%$ completion divided by the time for $50\%$ completion is:
+- $2$
+- $3$
+- $4$
+- $1$
+= 2
+~ Each half-life halves what is left.
+> After $87.5\%$ completion $\dfrac18$ is left, and $\dfrac18=\left(\dfrac12\right)^3$.
+> So it takes $3$ half-lives.
+! Count halvings of the amount left, not of the amount reacted.
+@ c2304131-10|d- and f-block elements
+Which two lanthanoids have unusually high third ionisation enthalpies compared with their neighbours?
+- $\mathrm{Lu}$ and $\mathrm{Yb}$
+- $\mathrm{Eu}$ and $\mathrm{Gd}$
+- $\mathrm{Eu}$ and $\mathrm{Yb}$
+- $\mathrm{Dy}$ and $\mathrm{Yb}$
+= 3
+~ Removing an electron from a half-filled or filled $4f$ shell is hard.
+> $\mathrm{Eu^{2+}}$ is $4f^7$ and $\mathrm{Yb^{2+}}$ is $4f^{14}$.
+> Both lose this stability when the third electron goes.
+! $\mathrm{Gd^{2+}}$ is $4f^75d^1$, so its third electron comes off easily and leaves $4f^7$.
+@ c2304131-11|p-block elements
+$\mathrm{Be(OH)_2}$ reacts with $\mathrm{Sr(OH)_2}$. Which statement about this reaction or its product is incorrect?
+- Beryllium is tetrahedrally bonded in the product
+- Beryllium is in the cationic part of the product
+- It is an acid–base reaction
+- $\mathrm{Be(OH)_2}$ acts as a Lewis acid
+= 2
+~ $\mathrm{Be(OH)_2}$ is amphoteric, and $\mathrm{Sr(OH)_2}$ is a strong base.
+> The product is $\mathrm{Sr[Be(OH)_4]}$.
+> Beryllium accepts two $\mathrm{OH^-}$ ions, so it acts as a Lewis acid and becomes tetrahedral.
+> It lies in the anion $[\mathrm{Be(OH)_4}]^{2-}$. The cation is $\mathrm{Sr^{2+}}$.
+! Beryllium differs from the rest of its group by being amphoteric.
+@ c2304131-12|Solutions
+A solution holding $12$ g of a non-electrolyte in $1$ L is isotonic with $0.05$ M glucose at the same temperature. The molar mass of the solute in g/mol is:
+- $120$
+- $240$
+- $360$
+- $180$
+= 2
+~ Isotonic solutions of non-electrolytes at one temperature have equal molar concentrations.
+> Concentration $=0.05$ mol/L, so $12$ g is $0.05$ mol.
+> $M=\dfrac{12}{0.05}=240$ g/mol.
+! $180$ is the molar mass of glucose, which is not needed.
