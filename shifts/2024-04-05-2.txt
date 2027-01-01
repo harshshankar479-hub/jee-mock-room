@@ -1,0 +1,625 @@
+# JEE Main 2024 · 5 Apr, Shift 2
+@ m2404052-1|Circles
+The circle $x^2+y^2-2x-2y+1=0$ has centre $M$. A second circle has centre $(-1,0)$ and radius $2$. Their common chord meets the $y$-axis at $P$. Then $PM^2$ is:
+- $4$
+- $6$
+- $2$
+- $1$
+= 3
+~ Subtracting the two circle equations gives the line of the common chord.
+> Second circle: $x^2+y^2+2x-3=0$.
+> Subtract: $4x+2y-4=0$, that is $2x+y=2$.
+> At $x=0$, $y=2$, so $P=(0,2)$.
+> $M=(1,1)$, so $PM^2=1+1=2$.
+! The question asks for the square of the distance, not the distance.
+@ m2404052-2|Functions
+Let $f(x)=|x-1|$ and let $g(x)=e^x$ for $x\ge0$, $g(x)=x+1$ for $x\le0$, both from $\mathbb R$ to $\mathbb R$. Then $f(g(x))$ is:
+- neither one-one nor onto
+- one-one but not onto
+- both one-one and onto
+- onto but not one-one
+= 1
+~ Write the composite on each side of zero and look at its values.
+> For $x\ge0$: $|e^x-1|=e^x-1\ge0$.
+> For $x\le0$: $|x+1-1|=-x\ge0$.
+> The value is never negative, so it is not onto.
+> It goes from 0 to infinity on both sides, so each positive value is taken twice. It is not one-one.
+! The codomain is $\mathbb R$. Negative numbers are never reached.
+@ m2404052-3|Three-dimensional geometry
+The image of $(8,5,7)$ in the line $\dfrac{x-1}2=\dfrac{y+1}3=\dfrac{z-2}5$ is $(\alpha,\beta,\gamma)$. Then $\alpha+\beta+\gamma$ is:
+- $16$
+- $20$
+- $18$
+- $14$
+= 4
+~ Find the foot of the perpendicular. It is the midpoint of the point and its image.
+> Point on the line: $(1+2t,\,-1+3t,\,2+5t)$.
+> Perpendicular: $2(2t-7)+3(3t-6)+5(5t-5)=0$, so $38t=57$ and $t=\dfrac32$.
+> Foot $=\left(4,\dfrac72,\dfrac{19}2\right)$.
+> Image $=(0,2,12)$, and the sum is $14$.
+! Do not stop at the foot. Its coordinates add to $17$.
+@ m2404052-4|Complex numbers
+The area of the region where $|z|\le5$, $\operatorname{Re}z\ge0$ and $\operatorname{Im}\left(\dfrac{z+1-\sqrt3i}{1-\sqrt3i}\right)\ge0$ all hold is:
+- $\dfrac{125\pi}{24}$
+- $\dfrac{125\pi}6$
+- $\dfrac{125\pi}{12}$
+- $\dfrac{125\pi}4$
+= 3
+~ Split the fraction: $\dfrac z{1-\sqrt3i}+1$. Only the argument of the first part matters.
+> $\arg(1-\sqrt3i)=-60^\circ$, so $0\le\arg z+60^\circ\le180^\circ$.
+> This gives $-60^\circ\le\arg z\le120^\circ$.
+> With $\operatorname{Re}z\ge0$: $-60^\circ\le\arg z\le90^\circ$, a sector of $150^\circ$.
+> Area $=\dfrac{150}{360}\times25\pi=\dfrac{125\pi}{12}$.
+! The boundary is a line through the origin, not through $-1+\sqrt3i$ only.
+@ m2404052-5|Vectors
+Let $\vec a=2\hat i+5\hat j-\hat k$ and $\vec b=2\hat i-2\hat j+2\hat k$. If $(\vec c+\hat i)\times(\vec a+\vec b+\hat i)=\vec a\times(\vec c+\hat i)$ and $\vec a\cdot\vec c=-29$, then $\vec c\cdot(-2\hat i+\hat j+\hat k)$ is:
+- $15$
+- $10$
+- $5$
+- $12$
+= 3
+~ Bring both products to one side. Then $\vec c+\hat i$ is parallel to a known vector.
+> $\vec a\times(\vec c+\hat i)=-(\vec c+\hat i)\times\vec a$, so $(\vec c+\hat i)\times(2\vec a+\vec b+\hat i)=\vec0$.
+> $2\vec a+\vec b+\hat i=7\hat i+8\hat j$, so $\vec c=(7\lambda-1)\hat i+8\lambda\hat j$.
+> $\vec a\cdot\vec c=54\lambda-2=-29$ gives $\lambda=-\dfrac12$.
+> $\vec c=-\dfrac92\hat i-4\hat j$, and the product is $9-4=5$.
+! Swapping the order of a cross product changes its sign.
+@ m2404052-6|Coordinate geometry
+Let $A(-1,1)$ and $B(2,3)$. A point $P$ above the line $AB$ moves so that the area of triangle $PAB$ is $10$. If its locus is $ax+by=15$, then $5a+2b$ is:
+- $-\dfrac{12}5$
+- $-\dfrac65$
+- $6$
+- $4$
+= 1
+~ A fixed area on a fixed base means a fixed height, so the locus is a line parallel to $AB$.
+> Line $AB$: $2x-3y+5=0$, and $AB=\sqrt{13}$.
+> Height $=\dfrac{20}{\sqrt{13}}$, so $|2x-3y+5|=20$.
+> Above the line $2x-3y+5<0$, so $-2x+3y=25$.
+> Multiply by $\dfrac35$: $-\dfrac65x+\dfrac95y=15$.
+> $5a+2b=-6+\dfrac{18}5=-\dfrac{12}5$.
+! Scale the equation so that the right side is 15 before reading $a$ and $b$.
+@ m2404052-7|Matrices and determinants
+The system $x+y+z=4$, $2x+5y+5z=17$, $x+2y+mz=n$ has infinitely many solutions. Then $m$ and $n$ satisfy:
+- $m^2+n^2-m-n=46$
+- $m^2+n^2+mn=68$
+- $m^2+n^2-mn=39$
+- $m^2+n^2+m+n=64$
+= 3
+~ Solve the first two equations, then make the third one agree with them.
+> Second minus twice the first: $3y+3z=9$, so $y+z=3$ and $x=1$.
+> The third becomes $2y+mz=n-1$. It must be twice $y+z=3$.
+> So $m=2$ and $n=7$.
+> $4+49-14=39$.
+! $D=0$ alone is not enough. It gives $m=2$ but also allows no solution.
+@ m2404052-8|Differentiation
+If $y(\theta)=\dfrac{2\cos\theta+\cos2\theta}{\cos3\theta+4\cos2\theta+5\cos\theta+2}$, then $y''+y'+y$ at $\theta=\dfrac\pi2$ is:
+- $\dfrac12$
+- $1$
+- $\dfrac32$
+- $2$
+= 4
+~ Write everything in $c=\cos\theta$. A common factor cancels.
+> Numerator: $2c^2+2c-1$.
+> Denominator: $4c^3+8c^2+2c-2=2(c+1)(2c^2+2c-1)$.
+> So $y=\dfrac1{2(1+\cos\theta)}$.
+> $y'=\dfrac{\sin\theta}{2(1+\cos\theta)^2}$, and at $\dfrac\pi2$: $y=\dfrac12$, $y'=\dfrac12$.
+> $y''=\dfrac{\cos\theta}{2(1+\cos\theta)^2}+\dfrac{\sin^2\theta}{(1+\cos\theta)^3}=1$ there. The total is $2$.
+! Simplify first. The quotient rule on the original form is long and easy to get wrong.
+@ m2404052-9|Definite integration
+Let $\beta(m,n)=\displaystyle\int_0^1x^{m-1}(1-x)^{n-1}dx$ for $m,n>0$. If $\displaystyle\int_0^1(1-x^{10})^{20}dx=a\,\beta(b,c)$ with $a=b$, then $100(a+b+c)$ is:
+- $2012$
+- $1021$
+- $1120$
+- $2120$
+= 4
+~ Substitute $t=x^{10}$ to bring the integral to the beta form.
+> $x=t^{1/10}$, so $dx=\dfrac1{10}t^{-9/10}dt$.
+> The integral is $\dfrac1{10}\displaystyle\int_0^1t^{\frac1{10}-1}(1-t)^{21-1}dt=\dfrac1{10}\beta\left(\dfrac1{10},21\right)$.
+> $100\left(\dfrac1{10}+\dfrac1{10}+21\right)=2120$.
+! The power is $n-1=20$, so $n=21$.
+@ m2404052-10|Permutations and combinations
+The set $\{2,4,8,16,\dots,512\}$ is split into three sets $A$, $B$, $C$ of equal size, with no common elements. The number of ways to do this, with the sets named, is:
+- $1640$
+- $1520$
+- $1710$
+- $1680$
+= 4
+~ The set has 9 elements, so each named set gets 3.
+> $2^1$ to $2^9$ gives 9 elements.
+> Number of ways $=\dfrac{9!}{3!\,3!\,3!}=1680$.
+! The sets have names, so do not divide again by $3!$.
+@ m2404052-11|Probability
+$a$, $b$ and $c$ are each chosen from $\{1,2,3,4,5,6\}$ by a fair die. Let $p$ be the probability that $ax^2+bx+c=0$ has two different real roots. Then $216p$ is:
+- $38$
+- $76$
+- $57$
+- $19$
+= 1
+~ Count the triples with $b^2>4ac$.
+> $b=3$: $ac\le2$ gives 3 pairs.
+> $b=4$: $ac\le3$ gives 5 pairs.
+> $b=5$: $ac\le6$ gives 14 pairs.
+> $b=6$: $ac\le8$ gives 16 pairs.
+> Total $=3+5+14+16=38$, out of $216$.
+! Leave out $b^2=4ac$, where the two roots are equal.
+@ m2404052-12|Matrices and determinants
+For $\alpha\beta\ne0$, $B=\begin{bmatrix}3\alpha&-9&3\alpha\\-\alpha&7&-2\alpha\\-2\alpha&5&-2\beta\end{bmatrix}$ is the matrix of cofactors of $A=\begin{bmatrix}\beta&\alpha&3\\\alpha&\alpha&\beta\\-\beta&\alpha&2\alpha\end{bmatrix}$. Then $\det(AB)$ is:
+- $64$
+- $343$
+- $125$
+- $216$
+= 4
+~ For a $3\times3$ matrix, the determinant of the cofactor matrix is $|A|^2$, so $|AB|=|A|^3$.
+> First cofactor: $2\alpha^2-\alpha\beta=3\alpha$, so $\beta=2\alpha-3$.
+> Second cofactor: $-(2\alpha^2+\beta^2)=-9$. Together these give $\alpha=2$, $\beta=1$.
+> Expanding along row 1: $|A|=1(6)+2(-9)+3(6)=6$.
+> $|AB|=6^3=216$.
+! $\alpha=0$ also solves the equations but is ruled out by $\alpha\beta\ne0$.
+@ m2404052-13|Sequences and series
+For some $x\ge0$, the numbers $4^{1+x}+4^{1-x}$, $\dfrac K2$, $16^x+16^{-x}$ are in A.P. The least value of $K$ is:
+- $10$
+- $4$
+- $8$
+- $16$
+= 1
+~ In an A.P. twice the middle term is the sum of the outer terms. Then use $t+\dfrac1t\ge2$.
+> $K=4(4^x+4^{-x})+(16^x+16^{-x})$.
+> Each bracket is at least 2, with equality at $x=0$.
+> Least $K=8+2=10$.
+! Twice $\dfrac K2$ is $K$, not $2K$.
+@ m2404052-14|Area under curves
+The area enclosed by $y=x|x|$ and $y=x-|x|$ is:
+- $\dfrac83$
+- $\dfrac23$
+- $\dfrac43$
+- $1$
+= 3
+~ Remove the modulus separately for positive and negative $x$.
+> $x\ge0$: the curves are $y=x^2$ and $y=0$. They meet only at 0, so no region is enclosed.
+> $x<0$: the curves are $y=-x^2$ and $y=2x$. They meet at $x=-2$ and $x=0$.
+> Area $=\displaystyle\int_{-2}^0(-x^2-2x)\,dx=-\dfrac83+4=\dfrac43$.
+! For negative $x$, $x-|x|=2x$, not $0$.
+@ m2404052-15|Permutations and combinations
+All words made from the letters B, B, H, J, O are listed as in a dictionary. The 50th word is:
+- OBBJH
+- HBBJO
+- OBBHJ
+- JBBOH
+= 1
+~ Count the words by first letter. A repeated letter halves the count.
+> Starting with B: $4!=24$.
+> Starting with H: $\dfrac{4!}{2!}=12$, total $36$. Starting with J: $12$, total $48$.
+> The 49th word is OBBHJ and the 50th is OBBJH.
+! Only when B is first are the other four letters all different.
+@ m2404052-16|Differential equations
+The differential equation of all circles through the origin with centre on $y=x$ is:
+- $(x^2-y^2+2xy)\,dx=(x^2-y^2+2xy)\,dy$
+- $(x^2+y^2-2xy)\,dx=(x^2+y^2+2xy)\,dy$
+- $(x^2+y^2+2xy)\,dx=(x^2+y^2-2xy)\,dy$
+- $(x^2-y^2+2xy)\,dx=(x^2-y^2-2xy)\,dy$
+= 4
+~ Write the family with one constant, then remove the constant by differentiating.
+> Circle: $x^2+y^2=2a(x+y)$, so $\dfrac{x^2+y^2}{x+y}=2a$.
+> Differentiate: $(2x+2yy')(x+y)=(x^2+y^2)(1+y')$.
+> Collect: $x^2+2xy-y^2=y'(x^2-y^2-2xy)$.
+! Divide to isolate $a$ before differentiating. It saves a substitution.
+@ m2404052-17|Differential equations
+$y(x)$ solves $\dfrac{dy}{dx}+\dfrac{2x}{(1+x^2)^2}y=x\,e^{\frac1{1+x^2}}$ with $y(0)=0$. Let $f(x)=y(x)\,e^{-\frac1{1+x^2}}$. Find the area enclosed by $y=f(x)$ and the line $y-x=4$.
+= 18
+~ The given $f$ is exactly $y$ times the integrating factor.
+> Integrating factor: $e^{\int\frac{2x}{(1+x^2)^2}dx}=e^{-\frac1{1+x^2}}$.
+> So $f'(x)=x$ and $f(x)=\dfrac{x^2}2$, since $f(0)=0$.
+> $\dfrac{x^2}2=x+4$ gives $x=-2,4$.
+> Area $=\displaystyle\int_{-2}^4\left(x+4-\dfrac{x^2}2\right)dx=6+24-12=18$.
+! The integral of $\dfrac{2x}{(1+x^2)^2}$ is $-\dfrac1{1+x^2}$. Keep the minus sign.
+@ m2404052-18|Probability
+A random variable takes the values $\alpha,1,0,-3$ with probabilities $\dfrac13,K,\dfrac16,\dfrac14$, where $\alpha\ne0$. Its mean is $\mu$ and its standard deviation is $\sigma$. If $\sigma-\mu=2$, find $\sigma+\mu$.
+= 5
+~ Find $K$ from the total probability, then write $\sigma^2$ in two ways.
+> $K=1-\dfrac13-\dfrac16-\dfrac14=\dfrac14$.
+> $\mu=\dfrac\alpha3-\dfrac12$ and $E(X^2)=\dfrac{\alpha^2}3+\dfrac52$.
+> $(\mu+2)^2=E(X^2)-\mu^2$ gives $\dfrac{2\alpha^2}9+\dfrac{2\alpha}3+\dfrac52=\dfrac{\alpha^2}3+\dfrac52$, so $\alpha=6$.
+> $\mu=\dfrac32$ and $\sigma=\dfrac72$, so the sum is $5$.
+! $E(X^2)$ includes $(-3)^2\times\dfrac14=\dfrac94$ with a plus sign.
+@ m2404052-19|Three-dimensional geometry
+$L_1:\dfrac{x+2}{-3}=\dfrac{y-2}4=\dfrac{z-5}2$ and $L_2:\dfrac{x+2}{-1}=\dfrac{y+6}2=\dfrac{z-1}0$. The point $(-1,\alpha,\beta)$ lies on the line of shortest distance between them. Find $(\alpha-\beta)^2$.
+= 25
+~ The line of shortest distance is perpendicular to both lines, so find where it meets each of them.
+> Its direction is along the cross product of the two directions: $(2,1,1)$.
+> Points $(-2-3s,2+4s,5+2s)$ and $(-2-t,-6+2t,1)$ differ by a multiple of $(2,1,1)$.
+> This gives $s=-1$, $t=1$: the points are $(1,-2,3)$ and $(-3,-4,1)$.
+> The line is $(1,-2,3)+k(2,1,1)$. At $x=-1$, $k=-1$ and the point is $(-1,-3,2)$.
+> $(\alpha-\beta)^2=25$.
+! The direction alone is not enough. You also need a point on the common perpendicular.
+@ m2404052-20|Definite integration
+For $0<t<\pi$ let $f(t)=\displaystyle\int_0^\pi\dfrac{2x\,dx}{1-\cos^2t\sin^2x}$. Find $\displaystyle\int_0^{\pi/2}\dfrac{\pi^2}{f(t)}\,dt$.
+= 1
+~ Use $x\to\pi-x$ to remove the $x$ in the numerator.
+> Adding the two forms: $f(t)=\pi\displaystyle\int_0^\pi\dfrac{dx}{1-\cos^2t\sin^2x}$.
+> Since $\displaystyle\int_0^\pi\dfrac{dx}{1-k\sin^2x}=\dfrac\pi{\sqrt{1-k}}$, we get $f(t)=\dfrac{\pi^2}{\sin t}$.
+> $\displaystyle\int_0^{\pi/2}\sin t\,dt=1$.
+! $\sqrt{1-\cos^2t}=\sin t$ because $\sin t>0$ on this interval.
+@ m2404052-21|Quadratic equations
+Find the number of real solutions of $x|x+5|+2|x+7|-2=0$.
+= 3
+~ The signs change at $-7$ and $-5$, so solve in three intervals and keep only the roots that fit.
+> $x\ge-5$: $x^2+7x+12=0$ gives $x=-3,-4$. Both fit.
+> $-7\le x<-5$: $x^2+3x-12=0$ gives $x=\dfrac{-3-\sqrt{57}}2\approx-5.27$, which fits. The other root does not.
+> $x<-7$: $x^2+7x+16=0$ has negative discriminant.
+> Total: 3 solutions.
+! Check each root against its interval before counting it.
+@ m2404052-22|Conic sections
+A line perpendicular to $2x-y=10$ touches $y^2=4(x-9)$ at $P$. Find the distance from $P$ to the centre of the circle $x^2+y^2-14x-8y+56=0$.
+= 10
+~ For $y^2=4a(x-h)$, the tangent of slope $m$ touches at $\left(h+\dfrac a{m^2},\dfrac{2a}m\right)$.
+> The slope is $m=-\dfrac12$.
+> $P=(9+4,\,-4)=(13,-4)$.
+> The centre is $(7,4)$, so the distance is $\sqrt{36+64}=10$.
+! The slope is negative, so $P$ is below the axis of the parabola.
+@ p2404052-1|Work, energy and power
+A machine of constant power moves a body from rest along a straight line. The displacement in time $t$ is proportional to:
+- $t^{2/3}$
+- $t^{3/2}$
+- $t$
+- $t^2$
+= 2
+~ Constant power from rest means $\dfrac12mv^2=Pt$.
+> $v\propto t^{1/2}$.
+> Integrating, $s\propto t^{3/2}$.
+! $t^2$ is for constant force, not constant power.
+@ p2404052-2|Units and dimensions
+For one mole of a gas, $\left(P+\dfrac a{V^2}\right)(V-b)=RT$. The dimensions of $\dfrac ab$ are:
+- $[M^6L^7T^4]$
+- $[M^{-1}L^5T^3]$
+- $[M^0L^3T^{-2}]$
+- $[ML^2T^{-2}]$
+= 4
+~ Only like quantities add: $\dfrac a{V^2}$ is a pressure and $b$ is a volume.
+> $[a]=[PV^2]$ and $[b]=[V]$.
+> $\left[\dfrac ab\right]=[PV]$, which is energy: $[ML^2T^{-2}]$.
+! Do not divide $a$ by $V^2$ again. $a$ itself is $PV^2$.
+@ p2404052-3|Laws of motion
+The momentum of a particle is $\vec p(t)=\hat i\cos kt-\hat j\sin kt$, where $k$ is constant. The angle between the force and the momentum is:
+- $\dfrac\pi2$
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+- $\dfrac\pi6$
+= 1
+~ Force is the rate of change of momentum. Check $\vec F\cdot\vec p$.
+> $\vec F=\dfrac{d\vec p}{dt}=-k\sin kt\,\hat i-k\cos kt\,\hat j$.
+> $\vec F\cdot\vec p=-k\sin kt\cos kt+k\sin kt\cos kt=0$.
+> They are perpendicular.
+! The size of $\vec p$ is constant here, so the force only turns it.
+@ p2404052-4|Thermodynamics
+In an adiabatic change the pressure of a gas varies as the cube of its absolute temperature. The ratio $\dfrac{C_P}{C_V}$ is:
+- $\dfrac53$
+- $\dfrac32$
+- $\dfrac75$
+- $\dfrac97$
+= 2
+~ In an adiabatic process $P\propto T^{\frac\gamma{\gamma-1}}$.
+> $\dfrac\gamma{\gamma-1}=3$.
+> $\gamma=3\gamma-3$, so $\gamma=\dfrac32$.
+! The power is $\dfrac\gamma{\gamma-1}$ for $P$ and $T$. $\gamma$ alone is for $P$ and $V$.
+@ p2404052-5|Circular motion
+A cyclist with a monkey on his shoulder rides round a circular track of radius $9$ m at $120$ revolutions in $3$ minutes. The centripetal acceleration of the monkey in m/s² is:
+- $4\pi^2$
+- $16\pi^2$
+- $57600\pi^2$
+- zero
+= 2
+~ The monkey moves in the same circle, so use $a=\omega^2r$.
+> Frequency $=\dfrac{120}{180}=\dfrac23$ per second, so $\omega=\dfrac{4\pi}3$ rad/s.
+> $a=\dfrac{16\pi^2}9\times9=16\pi^2$ m/s².
+! The monkey is at rest relative to the cyclist, but not relative to the ground.
+@ p2404052-6|Alternating current
+A series LCR circuit is joined to a $200$ V, $50$ Hz supply. The voltage across the $10$ mH inductor is $31.4$ V. The current is:
+- $10$ A
+- $10$ mA
+- $68$ A
+- $63$ A
+= 1
+~ The same current flows through every part, so the inductor alone gives it.
+> $X_L=2\pi fL=2\times3.14\times50\times0.01=3.14\ \Omega$.
+> $I=\dfrac{V_L}{X_L}=\dfrac{31.4}{3.14}=10$ A.
+! The supply voltage is not needed.
+@ p2404052-7|Mechanical properties of solids
+Match each description with its name.
+(A) Restoring force per unit area
+(B) Modulus for equal and opposite forces parallel to opposite faces
+(C) Modulus for a uniform force per unit area normal to the whole surface
+(D) Modulus for equal and opposite forces normal to two opposite faces
+(I) Bulk modulus, (II) Young's modulus, (III) Stress, (IV) Shear modulus
+- A-IV, B-II, C-III, D-I
+- A-III, B-IV, C-I, D-II
+- A-II, B-IV, C-I, D-III
+- A-III, B-I, C-II, D-IV
+= 2
+~ Look at the direction of the forces: along a face is shear, all round is bulk, along one line is Young's.
+> Force per unit area is stress, so A-III.
+> Parallel to the faces is shear, so B-IV.
+> Uniform on all sides is bulk, so C-I.
+> Normal to two opposite faces stretches or squeezes the body along one line, so D-II.
+! Stress is not a modulus. A modulus is stress divided by strain.
+@ p2404052-8|Gravitation
+A satellite goes round a planet in $6$ hours. The planet's mass is one quarter of the Earth's. The geostationary orbit of the Earth has radius $4.2\times10^4$ km. The radius of the satellite's orbit is:
+- $1.68\times10^5$ km
+- $1.4\times10^4$ km
+- $8.4\times10^4$ km
+- $1.05\times10^4$ km
+= 4
+~ From $T^2=\dfrac{4\pi^2r^3}{GM}$, $r^3\propto MT^2$.
+> Mass ratio $\dfrac14$, and time ratio $\dfrac6{24}=\dfrac14$.
+> $\left(\dfrac r{r_E}\right)^3=\dfrac14\times\dfrac1{16}=\dfrac1{64}$.
+> $r=\dfrac{4.2\times10^4}4=1.05\times10^4$ km.
+! The central mass is different here, so include it. $T^2\propto r^3$ alone is not enough.
+@ p2404052-9|Experimental skills
+In a vernier calliper, $20$ vernier divisions equal $19$ main scale divisions, and the least count is $0.1$ mm. One main scale division in mm is:
+- $5$
+- $2$
+- $1$
+- $0.5$
+= 2
+~ Least count $=$ 1 MSD $-$ 1 VSD.
+> 1 VSD $=\dfrac{19}{20}$ MSD, so the least count is $\dfrac1{20}$ MSD.
+> $\dfrac1{20}\,\mathrm{MSD}=0.1$ mm gives 1 MSD $=2$ mm.
+! Do not assume a main scale division is 1 mm.
+@ p2404052-10|Atoms and nuclei
+In the Bohr model, the angular momentum of the electron in a hydrogen atom depends on its orbit radius $r$ as:
+- $\dfrac1r$
+- $\dfrac1{\sqrt r}$
+- $\sqrt r$
+- $r$
+= 3
+~ Both the radius and the angular momentum depend on $n$.
+> $L=\dfrac{nh}{2\pi}$, so $L\propto n$.
+> $r\propto n^2$, so $n\propto\sqrt r$ and $L\propto\sqrt r$.
+! $L=mvr$ does not mean $L\propto r$, because $v$ falls as $r$ rises.
+@ p2404052-11|Current electricity
+A galvanometer of resistance $100\ \Omega$ reads up to $10$ V when $400\ \Omega$ is joined in series. To read up to $10$ A it needs a shunt of about $x\times10^{-2}\ \Omega$. Then $x$ is:
+- $2$
+- $20$
+- $800$
+- $200$
+= 2
+~ The voltmeter data give the full-scale current. The shunt carries the rest.
+> $I_g=\dfrac{10}{100+400}=0.02$ A.
+> $S=\dfrac{I_gG}{I-I_g}=\dfrac{2}{9.98}\approx0.2\ \Omega$.
+> $0.2=20\times10^{-2}$, so $x=20$.
+! The full-scale current uses the total $500\ \Omega$, not $400\ \Omega$.
+@ p2404052-12|Kinetic theory
+A gas has $n$ molecules per unit volume, each of diameter $d$. The mean free path is:
+- $\dfrac1{\sqrt2\,n\pi d^2}$
+- $\dfrac1{\sqrt2\,n^2\pi^2d^2}$
+- $\sqrt2\,n\pi d^2$
+- $\dfrac1{\sqrt{2n\pi d^2}}$
+= 1
+~ A molecule sweeps out a cylinder of cross-section $\pi d^2$. The motion of the others adds a factor $\sqrt2$.
+> Collisions per unit length $=\sqrt2\,n\pi d^2$.
+> The mean free path is its inverse, $\dfrac1{\sqrt2\,n\pi d^2}$.
+! Only the 2 is under the root.
+@ p2404052-13|Waves and sound
+A $90$ cm length of a sonometer wire vibrates at a fundamental frequency of $400$ Hz. With the tension unchanged, find the length in cm that gives $600$ Hz.
+= 60
+~ At fixed tension the fundamental frequency is inversely proportional to the length.
+> $f_1L_1=f_2L_2$.
+> $L_2=\dfrac{400\times90}{600}=60$ cm.
+! A higher frequency needs a shorter wire.
+@ p2404052-14|Wave optics
+Light of wavelength $550$ nm passes through a single slit $0.20$ mm wide to a screen $100$ cm away. The first minimum is $x\times10^{-5}$ m from the centre. Find $x$.
+= 275
+~ For the first minimum $a\sin\theta=\lambda$, so $y=\dfrac{\lambda D}a$.
+> $y=\dfrac{550\times10^{-9}\times1}{0.2\times10^{-3}}=2.75\times10^{-3}$ m.
+> This is $275\times10^{-5}$ m.
+! $\dfrac{\lambda D}{2a}$ is not a minimum for a single slit.
+@ p2404052-15|Rotational motion
+A thin hollow sphere rolls without slipping. The ratio of its rotational kinetic energy to its total kinetic energy is $\dfrac x5$. Find $x$.
+= 2
+~ In pure rolling the ratio is $\dfrac{k^2/R^2}{1+k^2/R^2}$.
+> For a thin hollow sphere $I=\dfrac23mR^2$.
+> Ratio $=\dfrac{2/3}{5/3}=\dfrac25$, so $x=2$.
+! $\dfrac25mR^2$ is for a solid sphere. That gives $\dfrac27$.
+@ p2404052-16|Current electricity
+A uniform wire of resistance $20\ \Omega$ is cut into $10$ equal parts. The parts are joined in parallel two at a time, and the five pairs are joined in series. Find the total resistance in ohms.
+= 5
+~ Work from one part, to one pair, to the whole set.
+> Each part is $2\ \Omega$.
+> Two in parallel give $1\ \Omega$.
+> Five pairs in series give $5\ \Omega$.
+! There are five pairs, not ten.
+@ p2404052-17|Motion in a straight line
+A ball thrown straight up reaches $64$ m. If it is thrown with half the speed, find the greatest height in metres.
+= 16
+~ $H=\dfrac{u^2}{2g}$, so the height varies as the square of the speed.
+> $H'=\dfrac{64}4=16$ m.
+! Half the speed gives a quarter of the height, not half.
+@ p2404052-18|Atoms and nuclei
+The shortest wavelength in the Lyman series of hydrogen is $915$ Å. Find the longest wavelength in the Balmer series, in Å.
+= 6588
+~ The Lyman limit gives $\dfrac1R$. The longest Balmer line is $3\to2$.
+> $\dfrac1R=915$ Å.
+> $\dfrac1\lambda=R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}{36}$.
+> $\lambda=\dfrac{36}5\times915=6588$ Å.
+! The longest wavelength is the smallest energy jump, so use $n=3$ and not $n=\infty$.
+@ p2404052-19|Electromagnetic induction
+The current in a coil is $I=3t+8$ (A, with $t$ in s). The size of the induced emf is $12$ mV. Find the self-inductance in mH.
+= 4
+~ $|\varepsilon|=L\left|\dfrac{dI}{dt}\right|$.
+> $\dfrac{dI}{dt}=3$ A/s.
+> $L=\dfrac{12}3=4$ mH.
+! The constant 8 A does not matter. Only the rate of change counts.
+@ p2404052-20|Moving charges and magnetism
+A solenoid $0.5$ m long and $1$ cm in radius has $m$ turns and carries $5$ A. The field inside is $6.28\times10^{-3}$ T. Taking $\pi=3.14$, find $m$.
+= 500
+~ Inside a long solenoid $B=\mu_0\dfrac ml I$.
+> $m=\dfrac{Bl}{\mu_0I}=\dfrac{6.28\times10^{-3}\times0.5}{4\times3.14\times10^{-7}\times5}$.
+> $m=\dfrac{3.14\times10^{-3}}{6.28\times10^{-6}}=500$.
+! The radius is extra information.
+@ c2404052-1|Coordination compounds
+Among $\mathrm{TiCl_4}$, $\mathrm{[MnO_4]^-}$, $\mathrm{[FeO_4]^{2-}}$, $\mathrm{[FeCl_4]^-}$ and $\mathrm{[CoCl_4]^{2-}}$, the number with no electrons in the $t_2$ orbitals is:
+- $4$
+- $2$
+- $3$
+- $1$
+= 3
+~ In a tetrahedral field the $e$ set is lower, so it fills first.
+> $\mathrm{TiCl_4}$ and $\mathrm{[MnO_4]^-}$ are $d^0$: no $t_2$ electrons.
+> $\mathrm{[FeO_4]^{2-}}$ has $\mathrm{Fe(VI)}$, $d^2$, with $e^2t_2^0$.
+> $\mathrm{[FeCl_4]^-}$ is $d^5$ ($e^2t_2^3$) and $\mathrm{[CoCl_4]^{2-}}$ is $d^7$ ($e^4t_2^3$).
+> The number is 3.
+! In a tetrahedral field $t_2$ is the upper set. It is the reverse of the octahedral case.
+@ c2404052-2|Chemical bonding
+Match the molecule with its shape.
+(A) $\mathrm{ICl}$, (B) $\mathrm{ICl_3}$, (C) $\mathrm{ClF_5}$, (D) $\mathrm{IF_7}$
+(I) T-shaped, (II) square pyramidal, (III) pentagonal bipyramidal, (IV) linear
+- A-I, B-IV, C-III, D-II
+- A-IV, B-I, C-II, D-III
+- A-I, B-III, C-II, D-IV
+- A-IV, B-III, C-II, D-I
+= 2
+~ Count bond pairs and lone pairs on the central halogen.
+> $\mathrm{ICl}$ has two atoms: linear.
+> $\mathrm{ICl_3}$: 3 bond pairs and 2 lone pairs: T-shaped.
+> $\mathrm{ClF_5}$: 5 bond pairs and 1 lone pair: square pyramidal.
+> $\mathrm{IF_7}$: 7 bond pairs: pentagonal bipyramidal.
+! $\mathrm{ICl_3}$ is not trigonal planar. Its two lone pairs sit in the equatorial positions.
+@ c2404052-3|Organic analysis
+Match each pair with its type of isomerism.
+(A) n-propanol and isopropanol, (B) methoxypropane and ethoxyethane, (C) propanone and propanal, (D) neopentane and isopentane
+(I) metamerism, (II) chain, (III) position, (IV) functional
+- A-II, B-I, C-IV, D-III
+- A-III, B-I, C-II, D-IV
+- A-III, B-I, C-IV, D-II
+- A-I, B-III, C-IV, D-II
+= 3
+~ Ask what has changed: the place of a group, the groups on the hetero atom, the functional group or the chain.
+> A: the OH group has moved, so position isomers.
+> B: different alkyl groups on oxygen, so metamers.
+> C: ketone and aldehyde, so functional isomers.
+> D: different carbon skeletons, so chain isomers.
+! Metamerism needs a polyvalent hetero atom such as O, S or N.
+@ c2404052-4|Chemical bonding
+Assertion: $\mathrm{NH_3}$ and $\mathrm{NF_3}$ are both pyramidal with a lone pair on N, but $\mathrm{NH_3}$ has the larger dipole moment.
+Reason: In $\mathrm{NH_3}$ the lone pair dipole is in the same direction as the resultant of the N–H bond dipoles.
+- Assertion is false, Reason is true
+- Assertion is true, Reason is false
+- Both are true, but the Reason does not explain the Assertion
+- Both are true, and the Reason explains the Assertion
+= 4
+~ Bond dipoles and the lone pair dipole add in one molecule and oppose in the other.
+> In $\mathrm{NH_3}$, N is the negative end, so the bond dipoles point towards N, the same way as the lone pair. They add.
+> In $\mathrm{NF_3}$, the bond dipoles point towards F, against the lone pair. They partly cancel.
+> So $\mathrm{NH_3}$ has the larger dipole moment, for the reason given.
+! The N–F bond is polar too. It is the direction that makes $\mathrm{NF_3}$ weakly polar.
+@ c2404052-5|d- and f-block elements
+Among $\mathrm{Ti^{2+}}$, $\mathrm{V^{2+}}$ and $\mathrm{Cr^{2+}}$, the number of ions that can release hydrogen from a dilute acid is:
+- $1$
+- $2$
+- $3$
+- $0$
+= 3
+~ An ion releases $\mathrm{H_2}$ if its $\mathrm{M^{3+}/M^{2+}}$ potential is negative.
+> The potentials are about $-0.37$ V for Ti, $-0.26$ V for V and $-0.41$ V for Cr.
+> All three are negative, so all three reduce $\mathrm{H^+}$.
+! For Mn, Fe and Co the value is positive, so their $+2$ ions do not do this.
+@ c2404052-6|Mole concept
+Complete combustion of methane gives $11$ g of $\mathrm{CO_2}$. The moles of methane burnt are:
+- $0.35$
+- $0.25$
+- $0.5$
+- $0.75$
+= 2
+~ One mole of $\mathrm{CH_4}$ gives one mole of $\mathrm{CO_2}$.
+> Moles of $\mathrm{CO_2}=\dfrac{11}{44}=0.25$.
+> So $0.25$ mol of methane was burnt.
+! Use the molar mass of $\mathrm{CO_2}$, not of methane, for the $11$ g.
+@ c2404052-7|Electrochemistry
+When one coulomb of charge passes through $\mathrm{AgNO_3}$ solution, the silver deposited is:
+- $0.1$ gram atom
+- $1$ chemical equivalent
+- $1$ g
+- $1$ electrochemical equivalent
+= 4
+~ The electrochemical equivalent is defined as the mass deposited by one coulomb.
+> $m=ZQ$.
+> With $Q=1$ C, $m=Z$.
+! One chemical equivalent needs one faraday, about $96500$ C.
+@ c2404052-8|Electrochemistry
+Given $E^\circ(\mathrm{M^{2+}/M})=0.46$ V and $E^\circ(\mathrm{X/X^{2-}})=0.34$ V for the cell $\mathrm{M\,|\,M^{2+}\,||\,X\,|\,X^{2-}}$. Which is correct under standard conditions?
+- $E_{cell}=0.80$ V
+- $\mathrm{M+X\to M^{2+}+X^{2-}}$ is spontaneous
+- $E_{cell}=-0.80$ V
+- $\mathrm{M^{2+}+X^{2-}\to M+X}$ is spontaneous
+= 4
+~ $E_{cell}=E_{cathode}-E_{anode}$, both as reduction potentials.
+> For the cell as written, $E_{cell}=0.34-0.46=-0.12$ V.
+> A negative value means the cell reaction $\mathrm{M+X\to M^{2+}+X^{2-}}$ is not spontaneous.
+> The reverse reaction is spontaneous.
+! Do not add the two reduction potentials.
+@ c2404052-9|Periodic properties
+Statement I: The metallic radius of Na is $1.86$ Å, and the radius of $\mathrm{Na^+}$ is smaller than this.
+Statement II: An ion is always smaller than its parent atom.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Losing electrons makes a species smaller. Gaining electrons makes it larger.
+> $\mathrm{Na^+}$ has lost its whole outer shell, so it is smaller than Na. Statement I is true.
+> An anion such as $\mathrm{Cl^-}$ is larger than its atom. Statement II is false.
+! "Always" covers anions too.
+@ c2404052-10|Atomic structure
+Find the greatest number of electrons in an atom that can have $n=4$, $|m_l|=1$ and $m_s=-\dfrac12$.
+= 6
+~ Count the orbitals with $m_l=+1$ or $-1$ in the fourth shell. Each holds one electron of the given spin.
+> $l=1,2,3$ each have two such orbitals. $l=0$ has none.
+> That is 6 orbitals, so 6 electrons.
+! $|m_l|=1$ covers both $+1$ and $-1$.
+@ c2404052-11|Solutions
+$5$ mL of acetic acid (density $1.2$ g/mL, molar mass $60$) is dissolved in $1$ L of water. $K_a=6.25\times10^{-5}$ and $K_f=1.86$ K kg/mol. The solution freezes at $-x\times10^{-2}$ °C. Take the density of water as $1$ g/mL and the molarity equal to the molality. Find $x$ to the nearest integer.
+= 19
+~ Find the degree of dissociation, then the van't Hoff factor, then $\Delta T_f=iK_fm$.
+> Moles of acid $=\dfrac{5\times1.2}{60}=0.1$, so $m=0.1$.
+> $\alpha\approx\sqrt{\dfrac{6.25\times10^{-5}}{0.1}}=0.025$ and $i=1.025$.
+> $\Delta T_f=1.025\times1.86\times0.1=0.19$ K, so $x=19$.
+! For $\mathrm{HA\rightleftharpoons H^++A^-}$, $i=1+\alpha$, not $1+2\alpha$.
+@ c2404052-12|Chemical kinetics
+The gas reaction $\mathrm{2A+B\to C}$ takes place in a single step at constant temperature. At the start $p_A=1.5$ atm and $p_B=0.7$ atm, and the rate is $r_1$. When $p_C=0.5$ atm the rate is $r_2$. Find $x$ if $\dfrac{r_1}{r_2}=x\times10^{-1}$.
+= 315
+~ For a single-step reaction the orders are the coefficients: $r=kp_A^2p_B$.
+> When $p_C=0.5$: $p_A=1.5-1.0=0.5$ and $p_B=0.7-0.5=0.2$ atm.
+> $\dfrac{r_1}{r_2}=\dfrac{1.5^2\times0.7}{0.5^2\times0.2}=\dfrac{1.575}{0.05}=31.5$.
+> $31.5=315\times10^{-1}$.
+! Two units of A are used for each C, so A falls by 1.0 atm.
+@ c2404052-13|Aldehydes and ketones
+Claisen–Schmidt condensation of $87$ g of acetone with enough benzaldehyde gives $351$ g of dibenzalacetone. Find the mass of benzaldehyde used in g. ($\mathrm C=12$, $\mathrm H=1$, $\mathrm O=16$)
+= 318
+~ One acetone joins with two benzaldehyde molecules and loses two water molecules.
+> Dibenzalacetone is $\mathrm{C_{17}H_{14}O}$, molar mass $234$.
+> Moles formed $=\dfrac{351}{234}=1.5$, which agrees with $\dfrac{87}{58}=1.5$ mol of acetone.
+> Benzaldehyde: $3$ mol $\times106=318$ g.
+! Both sides of acetone react, so the ratio is $2:1$.
+@ c2404052-14|Chemical thermodynamics
+Enthalpies of formation in kJ/mol: benzene(l) $+48.5$, $\mathrm{CO_2(g)}$ $-393.5$, $\mathrm{H_2O(l)}$ $-286$. Find the heat released, in kJ, when $2$ mol of liquid benzene burns completely.
+= 6535
+~ $\Delta H$ = formation enthalpies of products minus those of reactants.
+> $\mathrm{C_6H_6+\tfrac{15}2O_2\to6CO_2+3H_2O}$.
+> $\Delta H=6(-393.5)+3(-286)-48.5=-3267.5$ kJ/mol.
+> For 2 mol: $6535$ kJ released.
+! The formation enthalpy of benzene is positive, so subtracting it makes the heat released larger.
+@ c2404052-15|Amines
+$X$ g of ethanamine is treated with $\mathrm{NaNO_2/HCl}$. The diazonium chloride formed is hydrolysed, giving $\mathrm{N_2}$ and HCl. This HCl needs $0.2$ mol of NaOH for neutralisation. Find $X$.
+= 9
+~ Each amine molecule gives one diazonium chloride, and each of these gives one HCl.
+> $\mathrm{C_2H_5N_2^+Cl^-+H_2O\to C_2H_5OH+N_2+HCl}$.
+> HCl $=0.2$ mol, so the amine is $0.2$ mol.
+> $X=0.2\times45=9$ g.
+! The molar mass of $\mathrm{C_2H_5NH_2}$ is $45$, not $31$.
+@ c2404052-16|Chemical bonding
+How many of these have zero dipole moment? $\mathrm{HF}$, $\mathrm{H_2}$, $\mathrm{H_2S}$, $\mathrm{CO_2}$, $\mathrm{NH_3}$, $\mathrm{BF_3}$, $\mathrm{CH_4}$, $\mathrm{CHCl_3}$, $\mathrm{SiF_4}$, $\mathrm{H_2O}$, $\mathrm{BeF_2}$
+= 6
+~ A molecule is non-polar if it has no polar bonds or if its bond dipoles cancel by symmetry.
+> $\mathrm{H_2}$ has no polar bond.
+> $\mathrm{CO_2}$ and $\mathrm{BeF_2}$ are linear, $\mathrm{BF_3}$ is trigonal planar, and $\mathrm{CH_4}$ and $\mathrm{SiF_4}$ are tetrahedral. All are symmetric.
+> The rest are polar. The count is 6.
+! $\mathrm{CHCl_3}$ is tetrahedral in shape, but its four bonds are not alike.
