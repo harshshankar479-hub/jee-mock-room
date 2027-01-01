@@ -1,0 +1,515 @@
+# JEE Main 2025 · 3 Apr, Shift 2
+@ p2504032-1|Wave optics
+Light from two coherent sources has intensities in the ratio $1:9$. Find the ratio of the greatest to the least intensity in the interference pattern.
+- $3:1$
+- $25:1$
+- $4:1$
+- $16:1$
+= 3
+~ Amplitudes, not intensities, add in interference, and amplitude varies as $\sqrt I$.
+> The amplitudes are in the ratio $1:3$.
+> $\dfrac{I_{max}}{I_{min}} = \left(\dfrac{3+1}{3-1}\right)^2 = 4$.
+! Using $1$ and $9$ as amplitudes gives $25:16$. Take the square roots first.
+@ p2504032-2|Mechanical properties of fluids
+The excess pressure inside soap bubble A is half of that inside soap bubble B. The surface tension is the same. Find the ratio of the volume of A to that of B.
+- $5$
+- $2$
+- $9$
+- $8$
+= 4
+~ The excess pressure in a soap bubble is $\dfrac{4S}{R}$, so it varies inversely as the radius.
+> Half the excess pressure means $R_A = 2R_B$.
+> Volume varies as $R^3$, so $\dfrac{V_A}{V_B} = 2^3 = 8$.
+! Stopping at the ratio of radii, which is $2$.
+@ p2504032-3|Waves and sound
+In a tube closed at one end, two resonances that follow one another are heard for air columns of $100$ cm and $140$ cm. The tuning fork has frequency $400$ Hz. Find the speed of sound.
+- $400$ m/s
+- $420$ m/s
+- $300$ m/s
+- $320$ m/s
+= 4
+~ Resonance lengths that follow one another differ by half a wavelength.
+> $\dfrac{\lambda}{2} = 140 - 100 = 40$ cm, so $\lambda = 0.8$ m.
+> $v = f\lambda = 400\times0.8 = 320$ m/s.
+! Taking the gap as a full wavelength, or taking $100$ cm as $\dfrac{\lambda}{4}$.
+@ p2504032-4|Electrostatics
+An electric dipole feels a torque of $80\sqrt3$ N m when its moment makes $60^\circ$ with a uniform field. Find its potential energy in this position.
+- $100$ J
+- $120$ J
+- $-80$ J
+- $90$ J
+= 3
+~ $\tau = pE\sin\theta$ and $U = -pE\cos\theta$.
+> $pE = \dfrac{80\sqrt3}{\sin60^\circ} = 160$ J.
+> $U = -160\cos60^\circ = -80$ J.
+! Losing the minus sign. The energy is negative when the angle is less than $90^\circ$.
+@ p2504032-5|Waves and sound
+Two air columns, each closed at one end, have lengths $100$ cm and $120$ cm. Sounded together in their fundamental modes, they give $15$ beats per second. Find the speed of sound.
+- $320$ m/s
+- $360$ m/s
+- $380$ m/s
+- $350$ m/s
+= 2
+~ The fundamental frequency of a closed pipe is $\dfrac{v}{4L}$, and the beat frequency is the difference of the two.
+> $\dfrac v4\left(\dfrac{1}{1} - \dfrac{1}{1.2}\right) = 15$.
+> $\dfrac v4\times\dfrac16 = 15$, so $v = 360$ m/s.
+! Using $\dfrac{v}{2L}$, which is for open pipes.
+@ p2504032-6|Work, energy and power
+A $1$ kg block moving at $10$ m/s enters a rough stretch from $x = 0.1$ m to $x = 1.9$ m. The retarding force there is $F = -kx$ with $k = 10$ N/m. Find its speed as it leaves the stretch.
+- $8$ m/s
+- $6$ m/s
+- $5$ m/s
+- $7$ m/s
+= 1
+~ The force changes with position, so integrate it to get the work, then use the work-energy theorem.
+> $W = -\displaystyle\int_{0.1}^{1.9}10x\,dx = -5(3.61 - 0.01) = -18$ J.
+> $\dfrac12(1)v^2 = 50 - 18 = 32$.
+> $v = 8$ m/s.
+! Squaring the length $1.8$ m. Use the difference of squares, $1.9^2 - 0.1^2$.
+@ p2504032-7|Wave optics
+Light of frequency $5\times10^{14}$ Hz travels in a medium of refractive index $2$. Find its wavelength in the medium. Take $c = 3\times10^8$ m/s.
+- $600$ nm
+- $400$ nm
+- $300$ nm
+- $200$ nm
+= 3
+~ Frequency does not change in a medium, but the speed falls to $\dfrac{c}{n}$.
+> In vacuum $\lambda = \dfrac{3\times10^8}{5\times10^{14}} = 600$ nm.
+> In the medium $\lambda' = \dfrac{600}{2} = 300$ nm.
+! Giving the vacuum wavelength, $600$ nm.
+@ p2504032-8|Errors and measurement
+$S = \dfrac{pq}{r^3\sqrt t}$. The percentage errors in $p$, $q$, $r$ and $t$ are $1\%$, $1\%$, $3\%$ and $2\%$. Find the largest percentage error in $S$.
+- $12\%$
+- $11\%$
+- $5\%$
+- $3\%$
+= 1
+~ Add each percentage error multiplied by the size of its power.
+> $\dfrac{\Delta S}{S}\times100 = 1 + 1 + 3(3) + \dfrac12(2)$.
+> $= 1 + 1 + 9 + 1 = 12\%$.
+! Subtracting the errors of the quantities in the denominator. Largest errors always add.
+@ p2504032-9|Capacitors
+A $100$ pF capacitor is charged by a $60$ V cell and then disconnected. It is now joined to an uncharged capacitor, and the common voltage becomes $20$ V. Find the capacitance of the second capacitor.
+- $100$ pF
+- $200$ pF
+- $400$ pF
+- $500$ pF
+= 2
+~ The total charge stays the same after the cell is removed.
+> $Q = 100\times60 = 6000$ pC.
+> $6000 = (100 + C)\times20$, so $100 + C = 300$.
+> $C = 200$ pF.
+! Conserving energy instead of charge. Some energy is lost when the charge is shared.
+@ p2504032-10|Alternating current
+A bulb marked $100$ W, $220$ V is run on a $220$ V AC supply. Find the peak current through it.
+- $2$ A
+- $8$ A
+- $3.2$ A
+- $0.64$ A
+= 4
+~ Ratings are rms values. The peak is $\sqrt2$ times the rms value.
+> $I_{rms} = \dfrac{100}{220} = 0.4545$ A.
+> $I_0 = \sqrt2\times0.4545 = 0.64$ A.
+! Stopping at the rms current, $0.45$ A.
+@ p2504032-11|Kinetic theory
+At constant volume, warming an ideal gas by $1\ ^\circ$C raises its pressure by $0.4\%$. Find the initial temperature.
+- $2500$ K
+- $300$ K
+- $250$ K
+- $1500$ K
+= 3
+~ At constant volume $P \propto T$, so $\dfrac{\Delta P}{P} = \dfrac{\Delta T}{T}$.
+> $\dfrac{0.4}{100} = \dfrac1T$.
+> $T = 250$ K.
+! Adding $273$ to the temperature rise. A change of $1\ ^\circ$C is a change of $1$ K.
+@ p2504032-12|Moving charges and magnetism
+Particles enter a uniform magnetic field at right angles to it, all with the same speed. Statement I: the path of $\mathrm{O^{2-}}$ has a smaller radius than that of $\mathrm{H^+}$. Statement II: the path of an electron has a larger radius than that of a proton.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ $r = \dfrac{mv}{qB}$, so at equal speed the radius follows $\dfrac mq$.
+> For $\mathrm{O^{2-}}$, $\dfrac mq = \dfrac{16}{2} = 8$ units. For $\mathrm{H^+}$ it is $1$. So the radius for $\mathrm{O^{2-}}$ is larger and I is false.
+> An electron has the same size of charge as a proton but far less mass, so its radius is smaller and II is false.
+! Looking at the charge alone. The mass matters just as much.
+@ p2504032-13|Units and dimensions
+Match each quantity with its dimensions. Quantities: A Planck's constant, B coefficient of viscosity, C Boltzmann constant, D thermal conductivity. Dimensions: I $ML^2T^{-1}$, II $MLT^{-3}K^{-1}$, III $ML^2T^{-2}K^{-1}$, IV $ML^{-1}T^{-1}$.
+- A-I, B-II, C-III, D-IV
+- A-I, B-IV, C-III, D-II
+- A-II, B-III, C-I, D-IV
+- A-IV, B-I, C-II, D-III
+= 2
+~ Get each one from a simple formula that contains it.
+> $h = \dfrac{E}{\nu}$ gives $ML^2T^{-1}$: A-I.
+> $\eta = \dfrac{F}{A\,(dv/dx)}$ gives $ML^{-1}T^{-1}$: B-IV.
+> $k_B = \dfrac{E}{T}$ gives $ML^2T^{-2}K^{-1}$: C-III.
+> Conductivity is power per metre per kelvin, $MLT^{-3}K^{-1}$: D-II.
+! Mixing up viscosity and thermal conductivity. Only the second one contains kelvin.
+@ p2504032-14|Mechanical properties of fluids
+Two upright cylindrical vessels, each of cross-section $2\ \mathrm{m^2}$, hold water to heights of $10$ m and $8$ m. They are joined at the bottom. Find the work done by gravity as the levels become equal. Take density $10^3\ \mathrm{kg/m^3}$ and $g = 10\ \mathrm{m/s^2}$.
+- $25$ kJ
+- $30$ kJ
+- $10$ kJ
+- $20$ kJ
+= 4
+~ The work done by gravity is the fall in potential energy, where each column has its centre of mass at half its height.
+> Both levels end at $9$ m.
+> In effect the top $1$ m of the taller column moves to the top of the other, and its centre falls by $1$ m.
+> Mass moved $= 10^3\times2\times1 = 2000$ kg.
+> $W = 2000\times10\times1 = 20000$ J $= 20$ kJ.
+! Taking the fall as $2$ m, the starting difference in level.
+@ p2504032-15|Atoms and nuclei
+An electron in a hydrogen atom drops from the fourth excited state to level $n$ and gives out a photon of $2.86$ eV. Find $n$. (Ground state energy $= -13.6$ eV.)
+= 2
+~ The fourth excited state is $n = 5$, and $E_n = -\dfrac{13.6}{n^2}$ eV.
+> $E_5 = -\dfrac{13.6}{25} = -0.544$ eV.
+> $E_n = -0.544 - 2.86 = -3.40$ eV.
+> $n^2 = \dfrac{13.6}{3.4} = 4$, so $n = 2$.
+! Taking the fourth excited state as $n = 4$.
+@ c2504032-1|Periodic properties
+Match each family with its heaviest known member. Families: A pnictogen, B chalcogen, C halogen, D noble gas. Elements: I Mc, II Ts, III Og, IV Lv.
+- A-I, B-IV, C-II, D-III
+- A-IV, B-I, C-III, D-II
+- A-I, B-IV, C-III, D-II
+- A-IV, B-II, C-I, D-III
+= 1
+~ These elements have atomic numbers $115$ to $118$ and fill groups $15$ to $18$ in order.
+> Mc ($115$) is in group $15$, the pnictogens: A-I.
+> Lv ($116$) is in group $16$, the chalcogens: B-IV.
+> Ts ($117$) is in group $17$: C-II. Og ($118$) is in group $18$: D-III.
+! Swapping Mc and Lv. Moscovium comes first.
+@ c2504032-2|Atomic structure
+Statement I: the Bohr model works for hydrogen and for one-electron ions like it. Statement II: the Bohr model takes no account of repulsion between electrons.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Bohr's model includes only the pull between the nucleus and a single electron.
+> It gives the right energies for H, $\mathrm{He^+}$ and $\mathrm{Li^{2+}}$, so I is true.
+> It has no term for repulsion between electrons, which is why it fails for helium. So II is true.
+! Reading II as praise of the model. It states a limitation, and the limitation is real.
+@ c2504032-3|d- and f-block elements
+Statement I: $\mathrm{CrO_3}$ is a stronger oxidising agent than $\mathrm{MoO_3}$. Statement II: $\mathrm{CrO_3}$ is more stable than $\mathrm{MoO_3}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Down a $d$-block group, the higher oxidation states become more stable.
+> Mo(VI) is more stable than Cr(VI), so $\mathrm{MoO_3}$ is the more stable oxide and II is false.
+> Cr(VI) is easily reduced to Cr(III), so $\mathrm{CrO_3}$ is the stronger oxidant and I is true.
+! Using the $p$-block trend, where the highest state becomes less stable down a group.
+@ c2504032-4|Atomic structure
+Find the orbital angular momentum of an electron in a $2s$ orbital and in a $2p$ orbital, in that order.
+- $0,\ \dfrac{h}{\sqrt2\,\pi}$
+- $0,\ \dfrac{\sqrt2\,h}{\pi}$
+- $\dfrac{h}{\pi},\ \dfrac{h}{\pi}$
+- $0,\ \dfrac{h}{2\pi}$
+= 1
+~ Orbital angular momentum is $\sqrt{l(l+1)}\,\dfrac{h}{2\pi}$ and depends only on $l$.
+> For $2s$, $l = 0$, so it is $0$.
+> For $2p$, $l = 1$, so it is $\sqrt2\,\dfrac{h}{2\pi} = \dfrac{h}{\sqrt2\,\pi}$.
+! Using Bohr's $\dfrac{nh}{2\pi}$, which would give $\dfrac h\pi$ for both.
+@ c2504032-5|p-block elements
+Which of these orders for group $13$ elements is right?
+- Atomic radius: $\mathrm{B < Ga < Al < In < Tl}$
+- First ionisation enthalpy: $\mathrm{B > Ga > Tl > In}$
+- Density: $\mathrm{Tl > In > Ga > B > Al}$
+- Electronegativity: $\mathrm{B < Ga < Al < In < Tl}$
+= 1
+~ Poor shielding by $3d$ and $4f$ electrons breaks the smooth trends in this group.
+> Radii in pm: B $88$, Ga $135$, Al $143$, In $167$, Tl $170$. The radius order is right.
+> Ionisation enthalpies in kJ/mol: B $801$, Tl $589$, Ga $579$, In $558$. Tl is above Ga, so that order is wrong.
+> Al ($2.70\ \mathrm{g/cm^3}$) is denser than B ($2.35$), so the density order is wrong.
+> B is the most electronegative of the group, so the last order is wrong.
+! Expecting Ga to be larger than Al. The $3d$ electrons shield poorly and pull Ga in.
+@ c2504032-6|Biomolecules
+Which of these vitamins is soluble in fat?
+- Vitamin $\mathrm{B_1}$
+- Vitamin C
+- Vitamin $\mathrm{B_{12}}$
+- Vitamin K
+= 4
+~ Vitamins A, D, E and K dissolve in fat. The B group and C dissolve in water.
+> $\mathrm{B_1}$, $\mathrm{B_{12}}$ and C are water-soluble.
+> Vitamin K is fat-soluble and is stored in the liver and fatty tissue.
+! $\mathrm{B_{12}}$ is stored in the body, but it is still water-soluble.
+@ c2504032-7|Hydrocarbons
+Statement I: hyperconjugation is not a permanent effect. Statement II: the more alkyl groups there are on a positively charged carbon, the greater the hyperconjugation and the more stable the cation.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Hyperconjugation is the spreading of C–H $\sigma$ electrons into a neighbouring empty $p$ orbital or $\pi$ system.
+> It is present all the time, without any attacking reagent, so it is a permanent effect. Statement I is false.
+> More alkyl groups give more $\alpha$-H atoms and more spreading of charge. Statement II is true.
+! Confusing it with the electromeric effect, which appears only when a reagent is near.
+@ c2504032-8|Biomolecules
+Statement I: wet cotton takes longer to dry than wet nylon. Statement II: nylon forms more hydrogen bonds with water than cotton does.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The more hydrogen bonds a fibre forms with water, the more slowly it dries.
+> Cotton is cellulose, with many OH groups in every unit, so it holds water strongly.
+> Nylon has only amide groups, spaced along a hydrocarbon chain, so it holds less water. II is false.
+> So cotton dries more slowly, and I is true.
+! Nylon chains bond strongly to each other, not to water.
+@ c2504032-9|Chemical kinetics
+Which statement about the Arrhenius equation $k = A\,e^{-E_a/RT}$ is right?
+- $k$ and $A$ have the same dimensions
+- $k$ generally falls as the temperature rises
+- $A$ always falls as the temperature rises
+- $k$ rises as $E_a$ rises
+= 1
+~ The exponential is a pure number, so it has no dimensions.
+> Since $e^{-E_a/RT}$ has no dimensions, $k$ and $A$ must share the same ones.
+> A higher $T$ makes the exponent less negative, so $k$ rises.
+> A higher $E_a$ makes the exponent more negative, so $k$ falls. $A$ is taken as constant.
+! Giving $A$ the unit $\mathrm{s^{-1}}$ every time. Its unit depends on the order, just as for $k$.
+@ c2504032-10|Mole concept
+What mass of magnesium, in mg, gives $224$ mL of hydrogen at STP with excess HCl? (Mg $= 24$ g/mol, molar volume $= 22.4$ L/mol.)
+= 240
+~ One mole of Mg gives one mole of $\mathrm{H_2}$.
+> $\mathrm{Mg + 2HCl \to MgCl_2 + H_2}$.
+> Moles of $\mathrm{H_2} = \dfrac{224}{22400} = 0.01$.
+> Mass of Mg $= 0.01\times24 = 0.24$ g $= 240$ mg.
+! Halving the moles because of the $2$ in front of HCl.
+@ c2504032-11|d- and f-block elements
+Among Sc, Ti, Mn and Co, take the metal with the highest enthalpy of atomisation. Find the spin-only magnetic moment of its $+2$ ion in BM, to the nearest whole number.
+= 3
+~ In the first transition series, atomisation enthalpy is high where several unpaired $d$ electrons join in metallic bonding, and Mn is an exception with a low value.
+> The values in kJ/mol are Sc $326$, Ti $473$, Mn $281$, Co $425$, so the metal is Ti.
+> $\mathrm{Ti^{2+}}$ is $3d^2$, with $2$ unpaired electrons.
+> $\mu = \sqrt{2\times4} = 2.83 \approx 3$ BM.
+! Choosing Mn because it has the most unpaired electrons. Its stable $3d^54s^2$ set-up makes the metallic bonding weak.
+@ c2504032-12|Organic analysis
+In the Dumas method, $0.4$ g of a compound gives $60$ mL of nitrogen collected over water at $300$ K and $715$ mm Hg. The aqueous tension is $15$ mm Hg. Find the percentage of nitrogen to the nearest whole number. ($R = 0.0821$ L atm/(K mol).)
+= 16
+~ Subtract the aqueous tension to get the pressure of dry nitrogen, then use $PV = nRT$.
+> $P = 715 - 15 = 700$ mm Hg $= \dfrac{700}{760}$ atm.
+> $n = \dfrac{700}{760}\times\dfrac{0.060}{0.0821\times300} = 2.244\times10^{-3}$ mol.
+> Mass of $\mathrm{N_2} = 28\times2.244\times10^{-3} = 0.0628$ g.
+> $\%\,\mathrm N = \dfrac{0.0628}{0.4}\times100 = 15.7 \approx 16$.
+! Using $715$ mm Hg, or the mass $14$ in place of $28$ for $\mathrm{N_2}$.
+@ c2504032-13|Aromatic compounds
+Nitration of $x$ g of nitrobenzene with $\mathrm{HNO_3}$ and $\mathrm{H_2SO_4}$ gives $4.2$ g of 1,3-dinitrobenzene in $100\%$ yield. Find $x$ to the nearest whole number.
+= 3
+~ One mole of nitrobenzene gives one mole of dinitrobenzene.
+> Molar masses: $\mathrm{C_6H_5NO_2} = 123$ and $\mathrm{C_6H_4(NO_2)_2} = 168$ g/mol.
+> Moles of product $= \dfrac{4.2}{168} = 0.025$.
+> $x = 0.025\times123 = 3.075 \approx 3$.
+! Using $78$, the molar mass of benzene. The starting material already has one nitro group.
+@ c2504032-14|Aromatic compounds
+How many structural isomers of formula $\mathrm{C_9H_{12}}$ are derivatives of benzene?
+= 8
+~ The ring uses $6$ carbons, so $3$ carbons are left to share out as alkyl groups.
+> One group: propyl or isopropyl, $2$ isomers.
+> Two groups (ethyl and methyl): ortho, meta and para, $3$ isomers.
+> Three methyl groups: 1,2,3-, 1,2,4- and 1,3,5-, $3$ isomers.
+> Total $= 2 + 3 + 3 = 8$.
+! Forgetting isopropylbenzene, or the three trimethylbenzenes.
+@ m2504032-1|Limits and continuity
+If $\displaystyle\lim_{x\to0}\left(\dfrac{\tan x}{x}\right)^{1/x^2} = p$, find $96\ln p$.
+= 32
+~ This is a $1^\infty$ form, so $\ln p = \displaystyle\lim_{x\to0}\dfrac{1}{x^2}\left(\dfrac{\tan x}{x} - 1\right)$.
+> $\tan x = x + \dfrac{x^3}{3} + \cdots$, so $\dfrac{\tan x}{x} - 1 = \dfrac{x^2}{3} + \cdots$.
+> $\ln p = \dfrac13$.
+> $96\ln p = 32$.
+! Saying $1$ to any power is $1$. Here the base only tends to $1$ while the power grows without limit.
+@ m2504032-2|Sets and relations
+On $A = \{-3,-2,-1,0,1,2,3\}$ a relation is defined by $xRy$ when $y = \max\{x,1\}$. Let $n$ be the number of pairs in $R$, and let $l$ and $m$ be the least numbers of pairs to add to $R$ to make it reflexive and symmetric respectively. Find $l+m+n$.
+= 15
+~ Write out the pairs. Each $x$ gives exactly one $y$.
+> $R = \{(-3,1),(-2,1),(-1,1),(0,1),(1,1),(2,2),(3,3)\}$, so $n = 7$.
+> Reflexive: $(-3,-3),(-2,-2),(-1,-1),(0,0)$ are missing, so $l = 4$.
+> Symmetric: $(1,-3),(1,-2),(1,-1),(1,0)$ are missing, so $m = 4$.
+> $l+m+n = 15$.
+! Counting $m$ after the reflexive pairs are added, or adding the reverse of $(1,1)$.
+@ m2504032-3|Circles
+A circle of radius $r$ passes through $(0,0)$, $(k,3k)$, $(2,3)$ and $(-1,5)$, with $k \ne 0$. Find $10k + 2r^2$.
+- $35$
+- $34$
+- $27$
+- $32$
+= 3
+~ Three known points fix the circle. Then put in the point with $k$.
+> Let $x^2+y^2+Dx+Ey = 0$. The points $(2,3)$ and $(-1,5)$ give $2D+3E = -13$ and $-D+5E = -26$.
+> So $E = -5$, $D = 1$ and $r^2 = \dfrac{1+25}{4} = \dfrac{13}{2}$.
+> $(k,3k)$: $10k^2 + k - 15k = 0$, so $k = \dfrac75$.
+> $10k + 2r^2 = 14 + 13 = 27$.
+! Forgetting to divide by $4$ in $r^2 = \dfrac{D^2+E^2}{4}$.
+@ m2504032-4|Definite integration
+Evaluate $\displaystyle\int_0^{\pi}\dfrac{8x}{4\cos^2x + \sin^2x}\,dx$.
+- $\pi^2$
+- $2\pi^2$
+- $4\pi^2$
+- $\dfrac{\pi^2}{2}$
+= 2
+~ Use $x \to \pi - x$ to remove the $x$ from the top.
+> Adding the two forms gives $2I = 8\pi\displaystyle\int_0^{\pi}\dfrac{dx}{4\cos^2x+\sin^2x}$.
+> So $I = 8\pi\displaystyle\int_0^{\pi/2}\dfrac{\sec^2x\,dx}{4+\tan^2x}$, using symmetry about $\dfrac\pi2$.
+> The last integral is $\left[\dfrac12\tan^{-1}\dfrac{\tan x}{2}\right]_0^{\pi/2} = \dfrac{\pi}{4}$.
+> $I = 8\pi\times\dfrac\pi4 = 2\pi^2$.
+! Putting $t = \tan x$ over the whole range $0$ to $\pi$. It breaks at $\dfrac\pi2$, so split the range first.
+@ m2504032-5|Three-dimensional geometry
+Find the distance of the point $(7,10,11)$ from the line $\dfrac{x-4}{1} = \dfrac{y-4}{0} = \dfrac{z-2}{3}$, measured along the line $\dfrac{x-9}{2} = \dfrac{y-13}{3} = \dfrac{z-17}{6}$.
+= 14
+~ Move from the point in the direction $(2,3,6)$ until you reach the first line.
+> A point on this path is $(7+2t,\ 10+3t,\ 11+6t)$.
+> The first line has $y = 4$, so $t = -2$ and the point is $(3,4,-1)$.
+> Check: $\dfrac{3-4}{1} = -1$ and $\dfrac{-1-2}{3} = -1$, so it lies on the line.
+> Distance $= |t|\sqrt{4+9+36} = 2\times7 = 14$.
+! Finding the perpendicular distance. The direction of measurement is given.
+@ m2504032-6|Sequences and series
+Find the sum of the endless series $1 + \dfrac{1+3}{1!} + \dfrac{1+3+5}{2!} + \dfrac{1+3+5+7}{3!} + \cdots$
+- $4e^{-2}$
+- $4e$
+- $5e$
+- $7e$
+= 3
+~ The sum of the first $n+1$ odd numbers is $(n+1)^2$.
+> The series is $\displaystyle\sum_{n=0}^{\infty}\dfrac{(n+1)^2}{n!} = \sum\dfrac{n^2+2n+1}{n!}$.
+> $\displaystyle\sum\dfrac{n^2}{n!} = 2e$, $\displaystyle\sum\dfrac{n}{n!} = e$ and $\displaystyle\sum\dfrac{1}{n!} = e$.
+> Total $= 2e + 2e + e = 5e$.
+! Taking $\displaystyle\sum\dfrac{n^2}{n!}$ as $e$. Write $n^2 = n(n-1) + n$ to get $2e$.
+@ m2504032-7|Differential equations
+$y = f(x)$ satisfies $\dfrac{dy}{dx} + 3y\tan^2x + 3y = \sec^2x$ with $f(0) = \dfrac{e^3}{3} + 1$. Find $f\!\left(\dfrac\pi4\right)$.
+- $1 + e^{-3}$
+- $\dfrac23\left(1+e^{-3}\right)$
+- $\dfrac13\left(1-e^{-3}\right)$
+- $\dfrac13\left(1+e^{-3}\right)$
+= 2
+~ $1+\tan^2x = \sec^2x$ makes the equation linear with integrating factor $e^{3\tan x}$.
+> $\dfrac{dy}{dx} + 3y\sec^2x = \sec^2x$.
+> $y\,e^{3\tan x} = \dfrac13e^{3\tan x} + C$.
+> At $x = 0$: $\dfrac{e^3}{3}+1 = \dfrac13 + C$, so $C = \dfrac{e^3}{3}+\dfrac23$.
+> At $x = \dfrac\pi4$: $y = \dfrac13 + \left(\dfrac{e^3}{3}+\dfrac23\right)e^{-3} = \dfrac23\left(1+e^{-3}\right)$.
+! Dropping the constant $C$, or forgetting to divide it by $e^{3\tan x}$.
+@ m2504032-8|Area under curves
+Find the area of the region $|x-y| \le y \le 4\sqrt x$, in square units.
+- $\dfrac{2048}{3}$
+- $\dfrac{1024}{3}$
+- $\dfrac{512}{3}$
+- $\dfrac{128}{3}$
+= 2
+~ Turn $|x-y| \le y$ into plain inequalities first.
+> $-y \le x-y \le y$ gives $x \ge 0$ and $y \ge \dfrac x2$.
+> The line $y = \dfrac x2$ meets $y = 4\sqrt x$ at $x = 0$ and $x = 64$.
+> Area $= \displaystyle\int_0^{64}\left(4\sqrt x - \dfrac x2\right)dx = \dfrac83(512) - 1024 = \dfrac{1024}{3}$.
+! Using the line $y = x$ as the lower edge. The condition gives $y = \dfrac x2$.
+@ m2504032-9|Probability
+A random variable has $P(X=x) = k(x+1)\,3^{-x}$ for $x = 0,1,2,\ldots$ Find $P(X \ge 3)$.
+- $\dfrac{7}{27}$
+- $\dfrac{8}{27}$
+- $\dfrac49$
+- $\dfrac19$
+= 4
+~ Find $k$ from a total probability of $1$, then subtract the first three terms.
+> $\displaystyle\sum_{x=0}^{\infty}(x+1)r^x = \dfrac{1}{(1-r)^2} = \dfrac94$ for $r = \dfrac13$, so $k = \dfrac49$.
+> $P(X\le2) = \dfrac49\left(1+\dfrac23+\dfrac39\right) = \dfrac89$.
+> $P(X\ge3) = 1 - \dfrac89 = \dfrac19$.
+! Leaving out $x = 0$ when finding $k$.
+@ m2504032-10|Functions
+The domain of $f(x) = \log_7\left(1-\log_4(x^2-9x+18)\right)$ is $(\alpha,\beta)\cup(\gamma,\delta)$. Find $\alpha+\beta+\gamma+\delta$.
+- $18$
+- $16$
+- $15$
+- $17$
+= 1
+~ Every logarithm needs a positive input.
+> Inner: $x^2-9x+18 > 0$, so $x < 3$ or $x > 6$.
+> Outer: $\log_4(x^2-9x+18) < 1$, so $x^2-9x+14 < 0$ and $2 < x < 7$.
+> The domain is $(2,3)\cup(6,7)$, and the sum is $2+3+6+7 = 18$.
+! Checking only the outer condition, which gives the single interval $(2,7)$.
+@ m2504032-11|Trigonometry
+How many solutions does $(4-\sqrt3)\sin x - 2\sqrt3\cos^2x = \dfrac{-4}{1+\sqrt3}$ have for $x \in \left[-2\pi, \dfrac{5\pi}{2}\right]$?
+- $4$
+- $6$
+- $5$
+- $3$
+= 3
+~ Write everything in $\sin x$ and solve the quadratic.
+> The right side is $-2(\sqrt3-1) = 2-2\sqrt3$.
+> With $s = \sin x$: $2\sqrt3\,s^2 + (4-\sqrt3)s - 2 = 0$, which factors as $(2s-1)(\sqrt3\,s+2) = 0$.
+> $s = -\dfrac{2}{\sqrt3}$ is less than $-1$, so only $\sin x = \dfrac12$ works.
+> There are $2$ solutions in $[-2\pi,0]$, $2$ in $[0,2\pi]$, and $1$ in $\left[2\pi,\dfrac{5\pi}{2}\right]$: $5$ in all.
+! Counting $2\pi + \dfrac{5\pi}{6}$, which is beyond $\dfrac{5\pi}{2}$.
+@ m2504032-12|Complex numbers
+$z_1, z_2, z_3$ are the corners of an equilateral triangle with $|z_1-z_2| = 1$, and $z_0$ is its centroid. Find $\displaystyle\sum_{i=1}^3|z_i-z_0|^2$.
+- $1$
+- $2$
+- $3$
+- $9$
+= 1
+~ In an equilateral triangle the distance from the centroid to a corner is $\dfrac{\text{side}}{\sqrt3}$.
+> Each $|z_i - z_0| = \dfrac{1}{\sqrt3}$.
+> The sum is $3\times\dfrac13 = 1$.
+! Using the height $\dfrac{\sqrt3}{2}$ as the distance. The centroid is $\dfrac23$ of the way down it.
+@ m2504032-13|Application of derivatives
+Let $f(x) = \big||x+2|-2|x|\big|$. Find the total number of points of local maximum and local minimum of $f$.
+- $5$
+- $3$
+- $2$
+- $7$
+= 2
+~ The graph is made of straight pieces, so check the slope on both sides of each corner.
+> $f = 0$ when $|x+2| = 2|x|$, at $x = 2$ and $x = -\dfrac23$. Both are local minima.
+> At $x = 0$ the slope goes from $+3$ to $-1$, so it is a local maximum with $f = 2$.
+> At $x = -2$ the slope goes from $-1$ to $-3$. The graph keeps falling, so this is not an extremum.
+> The total is $3$.
+! Counting every corner. $x = -2$ is a corner but not a maximum or minimum.
+@ m2504032-14|Quadratic equations
+The equation $x(x-2)(12-k) = 2$ has equal roots. Find the distance of the point $\left(k,\dfrac k2\right)$ from the line $3x+4y+5 = 0$.
+- $24$
+- $14$
+- $15$
+- $20$
+= 3
+~ Equal roots mean the discriminant is zero.
+> Let $a = 12-k$. Then $ax^2 - 2ax - 2 = 0$ and $4a^2 + 8a = 0$.
+> $a \ne 0$, so $a = -2$ and $k = 14$.
+> The distance of $(14,7)$ is $\dfrac{|42+28+5|}{5} = 15$.
+! Taking $a = 0$, which leaves $0 = 2$ and no equation at all.
+@ m2504032-15|Conic sections
+Find the shortest distance between the parabola $y^2 = 8x$ and the circle $x^2+y^2+12y+35 = 0$.
+- $2\sqrt2-1$
+- $\sqrt2-1$
+- $2\sqrt2+1$
+- $\sqrt2+1$
+= 1
+~ Find the point of the parabola nearest to the centre of the circle, then subtract the radius.
+> The centre is $(0,-6)$ and the radius is $\sqrt{36-35} = 1$.
+> For $(2t^2,4t)$, $D^2 = 4t^4 + (4t+6)^2$. Setting the derivative to zero gives $t^3+2t+3 = 0$, so $t = -1$.
+> The nearest point is $(2,-4)$ and $D = \sqrt{4+4} = 2\sqrt2$.
+> The shortest distance is $2\sqrt2-1$.
+! Giving the distance to the centre, without subtracting the radius.
+@ m2504032-16|Functions
+$f(x) + 3f\!\left(\dfrac{24}{x}\right) = 4x$ for all $x \ne 0$. Find $f(3) + f(8)$.
+- $12$
+- $10$
+- $13$
+- $11$
+= 4
+~ $3\times8 = 24$, so putting $x = 3$ and $x = 8$ gives two equations in the same two unknowns.
+> $x = 3$: $f(3) + 3f(8) = 12$.
+> $x = 8$: $f(8) + 3f(3) = 32$.
+> Adding, $4\left[f(3)+f(8)\right] = 44$, so the sum is $11$.
+! Solving for $f(x)$ in full. Adding the two equations is enough.
+@ m2504032-17|Conic sections
+The hyperbola $3x^2 - y^2 - \alpha x + \beta y + \gamma = 0$ has foci $(4,2)$ and $(8,2)$. Find $\alpha+\beta+\gamma$.
+- $81$
+- $137$
+- $121$
+- $141$
+= 4
+~ The centre is the midpoint of the foci, and $c^2 = a^2+b^2$.
+> The centre is $(6,2)$ and $c = 2$.
+> Write it as $3(x-6)^2 - (y-2)^2 = k$. Then $a^2 = \dfrac k3$, $b^2 = k$ and $\dfrac{4k}{3} = 4$, so $k = 3$.
+> Expanding: $3x^2 - y^2 - 36x + 4y + 101 = 0$.
+> $\alpha+\beta+\gamma = 36+4+101 = 141$.
+! Taking $\alpha = -36$. The minus sign is already in the equation.
