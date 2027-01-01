@@ -42,12 +42,14 @@ Question text, maths in $...$ (KaTeX).
 
 ## Finish
 
+Papers are collected on the `papers` branch, which Vercel does not deploy, and go live when it is shipped to `main`. Vercel allows a limited number of deployments a day, so ship once per session, not once per paper.
+
 ```
-npm i --prefix /tmp/k katex@0.16.9
-NODE_PATH=/tmp/k/node_modules node tools/check.js
-node tools/build.js
-git add -A && git commit -m "Add <shift>" && git pull --rebase && node tools/build.js && git push
+npm i --prefix /tmp/k katex@0.16.9          # once
+NODE_PATH=/tmp/k/node_modules node tools/check.js   # must report 0 problems
+bash tools/save.sh "Add <paper>"            # after every paper: commits and pushes to papers
+bash tools/ship.sh                          # once, at the end: puts everything live
 ```
 
-If a paper has no readable source, add a line `<file name without .txt> <reason>` to `tools/skipped.txt`.
-Every push to `main` goes live at https://jee-mock-room.vercel.app.
+If a paper has no readable source, write the reason in `tools/skipped/<file name>.txt` and save it the same way.
+`years/` is built by Vercel (`node tools/build.js`) and is not in git. Run that command to try the site locally.

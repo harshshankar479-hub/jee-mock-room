@@ -6,12 +6,12 @@ Timed JEE Main practice in the browser: past-year questions with worked solution
 
 - `index.html`: page structure and styles
 - `shifts/*.txt`: the question bank, one file per shift (format in `CONTRIBUTING.md`)
-- `years/*.json`: made from `shifts/` by `node tools/build.js`, and loaded by the page
+- `years/*.json`: made from `shifts/` by `node tools/build.js` when Vercel deploys, and loaded by the page (not in git)
 - `shifts.js`, `bank.js`: the list of shifts, and the loader
 - `app.js`: test engine, results, mistakes and progress
 - `import.js`: uploads (PDF, .docx, images, text, HTML, CSV, JSON), page viewer and paper editor
 
-Run `node tools/build.js` after changing a shift file. To run it locally: `python3 -m http.server`, then open http://localhost:8000.
+Run `node tools/build.js` first, and again after changing a shift file. To run it locally: `python3 -m http.server`, then open http://localhost:8000.
 
 ## Past papers by shift
 
