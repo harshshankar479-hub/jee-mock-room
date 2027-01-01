@@ -71,7 +71,7 @@ function renderImport() {
 const note = t => { if (D) D.note = t; const m = $('#imsg'); if (m) m.textContent = t; }, draftSave = () => { if (D?.step === 'edit') { const { pages, files, ...x } = D; ls('draft', { ...x, hadFiles: !!files }); } };
 async function takeFiles(list) {
   const files = [...list]; if (!files.length) return; const bad = files.find(f => !/^(pdf|docx|txt|md|html?|csv|tsv|json|png|jpe?g|webp|gif)$/.test(ext(f))); if (bad) return note(`${bad.name} is a type this page cannot read.${/^doc$/.test(ext(bad)) ? ' Save it as .docx or PDF first.' : ' Use PDF, .docx, an image, text, HTML, CSV or JSON.'}`);
-  note('Reading the file…'); D = { ...blank(), ex: D.ex, files, title: files[0].name.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ') };
+  note('Reading the file…'); D = { ...blank(), ex: D.ex, files, preset: D.preset, title: D.preset || files[0].name.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ') };
   try { if (/^(csv|tsv|json)$/.test(ext(files[0]))) { D.qs = fromRows(await files[0].text(), ext(files[0])); if (!D.qs.length) throw Error('No questions found. Check the column names below.'); return toEdit('q', ''); } D.pages = await pagesOf(files); if (!D.pages.length) throw Error('The file has no pages.'); D.step = 'how'; D.note = ''; renderImport(); }
   catch (e) { const m = e.name === 'PasswordException' ? 'This PDF is locked with a password. Remove it and upload again.' : e instanceof SyntaxError ? 'The JSON file is not valid.' : 'Could not read that file. ' + (e.message || ''); D = { ...blank(), ex: D.ex }; D.note = m; renderImport(); }
 }

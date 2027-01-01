@@ -24,7 +24,7 @@ async function connect() {
     const [d, u] = await Promise.all([c.use('db'), c.use('user')]), me = d && u && await u.id(); if (!me) return; BASE = 'data/users/' + me; DB = d;
     for (const k of ['att', 'papers']) { const s = await d.collection(`${BASE}/lists/${k}`).get(); if (s.metadata?.fromCache && !s.docs.length) continue; const un = S[k].filter(x => x.un), got = s.docs.map(x => JSON.parse(x.data().j)).filter(x => !un.some(y => y.id === x.id)); S[k] = [...got, ...un]; keep(k); for (const o of un) await push(k, o); }
     const b = await d.doc(`${BASE}/lists/book/all`).get(); if (b.exists) { const r = JSON.parse(b.data().j); for (const k in r) if (!S.book[k] || r[k].at > S.book[k].at) S.book[k] = r[k]; keep('book'); }
-    S.att.sort((a, b) => a.at - b.at); if (!E && view !== 'import') route();
+    fixOld(); keep('att'); S.att.sort((a, b) => a.at - b.at); if (!E && view !== 'import') route();
   } catch { }
 }
 
@@ -46,9 +46,10 @@ function exPick(k) {
   const f = Math.min(1, ...Object.keys(need).map(z => pool[z].length / need[z])), qs = [], mq = []; for (const b of B) for (const id of pool[b[0] + b[2]].splice(0, Math.floor(b[1] * f))) { qs.push(id); mq.push([b[3], b[4]]); } return { qs, mq, dur: Math.round(x.t * qs.length / x.b.reduce((n, b) => n + b[1], 0)) * 60 };
 }
 
+const YRS = [19, 20, 21, 22, 23, 24, 25, 26];
 // Test set-up sheet
-const CFG = { sub: ['M', 'P', 'C'], yr: [22, 23, 24, 25, 26], n: 30, mode: 'exam', ...(ls('cfg2') || {}) };
-const ROWS = [['sub', 'Subjects', [['M', 'Maths'], ['P', 'Physics'], ['C', 'Chemistry']], 1], ['yr', 'Years', [[22, '2022'], [23, '2023'], [24, '2024'], [25, '2025'], [26, '2026']], 1], ['n', 'Questions', [[15, '15'], [30, '30'], [75, '75, full mock']]], ['mode', 'Mode', [['exam', 'Exam, timed'], ['practice', 'Practice, check as you go']]]];
+const CFG = { sub: ['M', 'P', 'C'], yr: YRS, n: 30, mode: 'exam', ...(ls('cfg3') || {}) };
+const ROWS = [['sub', 'Subjects', [['M', 'Maths'], ['P', 'Physics'], ['C', 'Chemistry']], 1], ['yr', 'Years', YRS.map(y => [y, '20' + y]), 1], ['n', 'Questions', [[15, '15'], [30, '30'], [75, '75, full mock']]], ['mode', 'Mode', [['exam', 'Exam, timed'], ['practice', 'Practice, check as you go']]]];
 const poolOf = c => BANK.filter(q => c.sub.includes(q.s) && c.yr.includes(q.y));
 function renderCfg() {
   $('#cfg').innerHTML = ROWS.map(([k, t, o, many]) => `<fieldset><legend>${t}</legend><div class="bs">${o.map(([v, l]) => `<button type="button" class="bub" data-k="${k}" data-v="${v}" aria-pressed="${many ? CFG[k].includes(v) : CFG[k] === v}"><i></i>${l}</button>`).join('')}</div></fieldset>`).join('');
@@ -60,7 +61,7 @@ function pick(c) {
   for (const s of order) { const P = poolOf({ ...c, sub: [s] }).map(q => [(seen[q.id] || 0) + Math.random() * .9, q]).sort((a, b) => a[0] - b[0]).map(x => x[1]), num = P.filter(q => q.t === 'num').slice(0, Math.round(per[s] / 5)), mc = P.filter(q => q.t === 'mcq').slice(0, per[s] - num.length); const rest = P.filter(q => !num.includes(q) && !mc.includes(q)).slice(0, per[s] - num.length - mc.length); out.push(...mc, ...[...num, ...rest].sort((a, b) => (a.t > b.t) - (a.t < b.t))); }
   return out.map(q => q.id);
 }
-const PRE = [['Full mock', 'Three sections of 25: 20 multiple choice and 5 numerical in each. Three hours, 300 marks.', { sub: ['M', 'P', 'C'], yr: [22, 23, 24, 25, 26], n: 75 }], ['Maths section', '25 questions in 60 minutes.', { sub: ['M'], yr: [22, 23, 24, 25, 26], n: 25 }], ['Physics section', '25 questions in 60 minutes.', { sub: ['P'], yr: [22, 23, 24, 25, 26], n: 25 }], ['Chemistry section', '25 questions in 60 minutes.', { sub: ['C'], yr: [22, 23, 24, 25, 26], n: 25 }]];
+const PRE = [['Full mock', 'Three sections of 25: 20 multiple choice and 5 numerical in each. Three hours, 300 marks.', { sub: ['M', 'P', 'C'], yr: YRS, n: 75 }], ['Maths section', '25 questions in 60 minutes.', { sub: ['M'], yr: YRS, n: 25 }], ['Physics section', '25 questions in 60 minutes.', { sub: ['P'], yr: YRS, n: 25 }], ['Chemistry section', '25 questions in 60 minutes.', { sub: ['C'], yr: YRS, n: 25 }]];
 function renderHome() {
   renderCfg(); $('#presets').innerHTML = PRE.map((p, i) => `<div><h3>${p[0]}</h3><p class="soft">${p[1]}</p><button data-pre="${i}">Start</button></div>`).join('');
   $('#exams').innerHTML = `<h2>Mocks for other exams</h2><p class="soft">Practise uses the built-in past-year JEE Main questions with that exam's marking and pace. For a full mock, upload one of its papers and the sections, clock and marking are set for you.</p><div class="cards">${Object.entries(EX).filter(x => x[0] !== 'jee').map(([k, x]) => { const p = exPick(k); return `<div><h3>${x.n}</h3><p class="soft">${x.d}${x.h ? ' ' + x.h : ''}</p><div class="row"><button data-exb="${k}">Practise, ${p.qs.length} questions</button><button class="link small" data-exp="${k}">Upload a full paper</button></div></div>`; }).join('')}</div>`;
@@ -75,7 +76,7 @@ let E = null, tick = 0, last = 0, palOpen = false;
 async function begin(o) {
   if (ls('run') && await ask('Replace the test in progress?', '<p>Starting a new test discards the unfinished one.</p>', [['Keep it'], ['Start new', 'pen']]) !== 1) return;
   if (o.mode === 'exam' && await ask(o.title, `<p>${n1(o.qs.length, 'question')} in ${Math.round(o.dur / 60)} minutes. ${o.rule ? esc(o.rule) : `+4 for a right answer and −1 for a wrong one${o.neg === false ? ' (no penalty on numerical questions)' : ''}.`} Skipping costs nothing.</p><p>Your answer is saved as soon as you choose it. You can move between sections at any time, and the test submits itself when the clock reaches zero.</p>`, [['Cancel'], ['Start now', 'pen']]) !== 1) return;
-  E = { id: uid(), i: 0, ans: {}, mk: {}, seen: {}, t: {}, seq: [], chk: {}, pg: {}, left: o.dur, neg: true, ...o }; run();
+  E = { id: uid(), i: 0, ans: {}, mk: {}, seen: {}, t: {}, seq: [], chk: {}, pg: {}, bv2: 1, left: o.dur, neg: true, ...o }; run();
 }
 function run() { $('#exam').hidden = false; document.body.style.overflow = 'hidden'; last = Date.now(); clearInterval(tick); tick = setInterval(beat, 500); E.seen[E.i] = 1; renderExam(); saveRun(); }
 function beat() {
@@ -121,10 +122,29 @@ async function endAsk() {
 }
 function close() { clearInterval(tick); E = null; palOpen = false; $('#exam').hidden = true; $('#exam').innerHTML = ''; document.body.style.overflow = ''; }
 function finish(auto) {
-  const d = $('#dlg'); if (d.open) d.close(); const a = { id: E.id, title: E.title, at: Date.now(), dur: E.dur, mode: E.mode, neg: E.neg, mq: E.mq, ex: E.ex, qs: E.qs, ans: E.ans, pg: E.pg, mk: E.mk, t: E.qs.map((_, i) => Math.round((E.t[i] || 0) * 10) / 10), seq: E.seq.filter(s => s[1] > 1).map(s => [s[0], Math.round(s[1])]).slice(-400), seen: E.seen, auto: !!auto };
+  const d = $('#dlg'); if (d.open) d.close(); const a = { id: E.id, title: E.title, at: Date.now(), dur: E.dur, mode: E.mode, neg: E.neg, mq: E.mq, ex: E.ex, qs: E.qs, ans: E.ans, pg: E.pg, mk: E.mk, t: E.qs.map((_, i) => Math.round((E.t[i] || 0) * 10) / 10), seq: E.seq.filter(s => s[1] > 1).map(s => [s[0], Math.round(s[1])]).slice(-400), bv: 2, seen: E.seen, auto: !!auto };
   ls('run', null); close(); a.qs.forEach((id, i) => { const o = outcome(a, i); if (o === 'no') { const b = S.book[id] || {}; S.book[id] = { ...b, done: false, at: a.at }; } else if (o === 'ok' && S.book[id] && /^Mistakes/.test(a.title)) S.book[id] = { ...S.book[id], done: true, at: a.at }; }); saveBook(); save('att', a); location.hash = 'result-' + a.id; if (view === 'result') route();
 }
 
+// Attempts saved before options were turned round (bv 2) have their answers moved to match
+function fixOld() { S.att.forEach(a => { if (a.bv) return; a.bv = 2; a.qs.forEach((id, i) => { if (/^[mpc](36|42|43)-/.test(id) && bankMap[id]?.t === 'mcq' && given(a.ans[i])) a.ans[i] = (a.ans[i] - 1 + turn(id, bankMap[id].o)) % 4 + 1; }); }); }
+// Past papers, shift by shift
+const SHIFTS = {
+  2026: '8th-april-e 6th-april-e 6th-april-m 5th-april-e 5th-april-m 4th-april-e 4th-april-m 2nd-april-e 2nd-april-m 28th-january-e 28th-january-m 24th-january-e 24th-january-m 23rd-january-e 23rd-january-m 22nd-january-e 22nd-january-m 21st-january-e 21st-january-m',
+  2025: '8th-april-e 7th-april-e 7th-april-m 4th-april-e 4th-april-m 3rd-april-e 3rd-april-m 2nd-april-e 2nd-april-m 29th-january-e 29th-january-m 28th-january-e 28th-january-m 24th-january-e 24th-january-m 23rd-january-e 23rd-january-m 22nd-january-e 22nd-january-m',
+  2024: '9th-april-e 9th-april-m 8th-april-e 8th-april-m 6th-april-e 6th-april-m 5th-april-e 5th-april-m 4th-april-e 4th-april-m 1st-february-e 1st-february-m 31st-january-e 31st-january-m 30th-january-e 30th-january-m 29th-january-e 29th-january-m 27th-january-e 27th-january-m',
+  2023: '15th-april-m 13th-april-e 13th-april-m 12th-april-m 11th-april-e 11th-april-m 10th-april-e 10th-april-m 8th-april-e 8th-april-m 6th-april-e 6th-april-m 1st-february-e 1st-february-m 31st-january-e 31st-january-m 30th-january-e 30th-january-m 29th-january-e 29th-january-m 25th-january-e 25th-january-m 24th-january-e 24th-january-m',
+  2022: '30th-july-e 29th-july-e 29th-july-m 28th-july-e 28th-july-m 27th-july-e 27th-july-m 26th-july-e 26th-july-m 25th-july-e 25th-july-m 30th-june-m 29th-june-e 29th-june-m 28th-june-e 28th-june-m 27th-june-e 27th-june-m 26th-june-e 26th-june-m 25th-june-e 25th-june-m 24th-june-e 24th-june-m',
+  2021: '1st-september-e 31st-august-e 31st-august-m 27th-august-e 27th-august-m 26th-august-e 26th-august-m 27th-july-e 27th-july-m 25th-july-e 25th-july-m 22th-july-e 20th-july-e 20th-july-m 18th-march-e 18th-march-m 17th-march-e 17th-march-m 16th-march-e 16th-march-m 26th-february-e 26th-february-m 25th-february-e 25th-february-m 24th-february-e 24th-february-m',
+  2020: '6th-september-e 6th-september-m 5th-september-e 5th-september-m 4th-september-e 4th-september-m 3rd-september-e 3rd-september-m 2nd-september-e 2nd-september-m 9th-january-e 9th-january-m 8th-january-e 8th-january-m 7th-january-e 7th-january-m',
+  2019: '12th-april-e 12th-april-m 10th-april-e 10th-april-m 9th-april-e 9th-april-m 8th-april-e 8th-april-m 12th-january-e 12th-january-m 11th-january-e 11th-january-m 10th-january-e 10th-january-m 9th-january-e 9th-january-m',
+  2018: '16th-april-m 15th-april-e 15th-april-m offline', 2017: '9th-april-m 8th-april-m offline', 2016: '10th-april-m 9th-april-m offline', 2015: '11th-april-m 10th-april-m offline', 2014: '19th-april-m 12th-april-m 11th-april-m 9th-april-m offline', 2013: '25th-april-m 23th-april-m 22th-april-m 9th-april-m offline'
+};
+function shiftList(y) { return SHIFTS[y].split(' ').map(s => { if (s === 'offline') return { l: `JEE Main ${y} · Offline paper`, u: `jee-main-${y}-offline` }; const [d, m, t] = s.split('-'), mon = m[0].toUpperCase() + m.slice(1, 3); return { l: `JEE Main ${y} · ${parseInt(d)} ${mon}, Shift ${t === 'e' ? 2 : 1}`, u: `jee-main-${y}-online-${d}-${m}-${t === 'e' ? 'evening' : 'morning'}-${y > 2021 || y == 2021 && m !== 'february' ? 'shift' : 'slot'}` }; }).map(x => ({ ...x, qs: BANK.filter(q => q.src === x.l) })); }
+let PY = 2026; function renderPapers() {
+  const L = shiftList(PY).sort((a, b) => !!b.qs.length - !!a.qs.length), have = Object.values(SRC).length;
+  $('#v-papers').innerHTML = `<section class="in"><h2>Past papers by shift</h2><p class="soft">${have} shifts have questions built in, without the ones that need a figure. For any other shift, open the paper, save it as a PDF and bring it here to sit in full.</p><p class="small">NTA also posts its own recent papers at <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener" style="color:inherit">jeemain.nta.nic.in</a>.</p><div class="chips">${Object.keys(SHIFTS).reverse().map(y => `<button data-py="${y}" aria-pressed="${+y === PY}">${y}</button>`).join('')}</div><b>${L.length} papers in ${PY}</b>${L.map((x, i) => `<div class="item row" style="justify-content:space-between"><span><b>${x.l.split(' · ')[1]}</b>${x.qs.length ? `<br><span class="small soft">${['M', 'P', 'C'].map(s => [x.qs.filter(q => q.s === s).length, SUB[s]]).filter(z => z[0]).map(z => z[1] + ' ' + z[0]).join(', ')}</span>` : ''}</span><span class="row">${x.qs.length ? `<button class="go" data-sh="${esc(x.l)}" data-m="exam">Start, ${x.qs.length} questions</button><button data-sh="${esc(x.l)}" data-m="practice">Practise</button>` : ''}<a class="small" style="color:inherit;padding:10px 4px" href="https://questions.examside.com/past-years/year-wise/jee/jee-main/${x.u}" target="_blank" rel="noopener">See the paper</a><button class="link small" data-shup="${esc(x.l)}">Upload it</button></span></div>`).join('')}</section>`;
+}
 // Results
 const outcome = (a, i) => { const q = getQ(a.qs[i]), v = a.ans[i]; if (!given(v)) return 'sk'; if (!q || q.a == null) return 'na'; return right(q, v) ? 'ok' : q.t === 'multi' && markOf(a, i)[2] && [].concat(v).every(x => [].concat(q.a).includes(x)) ? 'pt' : 'no'; };
 const markOf = (a, i) => a.mq?.[i] || getQ(a.qs[i])?.mk || [4, a.neg === false && getQ(a.qs[i])?.t === 'num' ? 0 : -1], r2 = n => Math.round(n * 100) / 100;
@@ -169,7 +189,7 @@ async function doubt(f) {
 const BF = { s: '', ch: '', y: '', t: '', k: '' };
 function renderBank() {
   const chs = [...new Set(BANK.filter(q => !BF.s || q.s === BF.s).map(q => q.ch))].sort(); if (!chs.includes(BF.ch)) BF.ch = ''; const sel = (k, l, o) => `<label class="fld" style="flex:1 1 150px"><span>${l}</span><select id="bf-${k}" data-bf="${k}"><option value="">All</option>${o.map(([v, t]) => `<option value="${v}" ${String(BF[k]) === String(v) ? 'selected' : ''}>${t}</option>`).join('')}</select></label>`;
-  $('#v-bank').innerHTML = `<section class="in"><h2>Question bank</h2><p class="soft">${BANK.length} past-year questions. Try one, then open its solution, or turn any selection into a test.</p><div class="row">${sel('s', 'Subject', [['M', 'Mathematics'], ['P', 'Physics'], ['C', 'Chemistry']])}${sel('ch', 'Chapter', chs.map(c => [c, c]))}${sel('y', 'Year', [[22, '2022'], [23, '2023'], [24, '2024'], [25, '2025'], [26, '2026']])}${sel('t', 'Type', [['mcq', 'Multiple choice'], ['num', 'Numerical']])}<label class="fld" style="flex:1 1 180px"><span>Search</span><input id="bf-k" data-bf="k" type="search" value="${esc(BF.k)}"></label></div><div id="bl"></div></section>`; bankList();
+  $('#v-bank').innerHTML = `<section class="in"><h2>Question bank</h2><p class="soft">${BANK.length} past-year questions. Try one, then open its solution, or turn any selection into a test.</p><div class="row">${sel('s', 'Subject', [['M', 'Mathematics'], ['P', 'Physics'], ['C', 'Chemistry']])}${sel('ch', 'Chapter', chs.map(c => [c, c]))}${sel('y', 'Year', YRS.map(y => [y, '20' + y]))}${sel('t', 'Type', [['mcq', 'Multiple choice'], ['num', 'Numerical']])}<label class="fld" style="flex:1 1 180px"><span>Search</span><input id="bf-k" data-bf="k" type="search" value="${esc(BF.k)}"></label></div><div id="bl"></div></section>`; bankList();
 }
 const bankSel = () => BANK.filter(q => (!BF.s || q.s === BF.s) && (!BF.ch || q.ch === BF.ch) && (!BF.y || q.y === +BF.y) && (!BF.t || q.t === BF.t) && (!BF.k || (q.q + q.ch).toLowerCase().includes(BF.k.toLowerCase())));
 let bankN = 15; function bankList() { const L = bankSel(), b = $('#bl'); b.innerHTML = `<div class="row" style="margin-bottom:14px"><b>${n1(L.length, 'question')}</b>${L.length ? `<button class="go" data-bt="exam">Timed test on these</button><button data-bt="practice">Practise these</button>` : ''}</div>${L.slice(0, bankN).map(q => itemHTML(q.id, { hide: 1 })).join('')}${L.length > bankN ? '<button id="more">Show more</button>' : ''}`; ready(b); }
@@ -192,8 +212,8 @@ function renderProgress() {
 
 // Navigation and events
 let view = 'home'; function route() {
-  const h = location.hash.slice(1), r = h.startsWith('result-') ? 'result' : ['home', 'bank', 'import', 'mistakes', 'progress'].includes(h) ? h : 'home', moved = r !== view; view = r; document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== 'v-' + r); document.querySelectorAll('nav a').forEach(a => a.hash === '#' + r || r === 'result' && a.hash === '#progress' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  ({ home: renderHome, bank: renderBank, import: () => renderImport(), mistakes: renderMistakes, progress: renderProgress, result: () => renderResult(h.slice(7)) })[r](); if (moved) scrollTo(0, 0);
+  const h = location.hash.slice(1), r = h.startsWith('result-') ? 'result' : ['home', 'papers', 'bank', 'import', 'mistakes', 'progress'].includes(h) ? h : 'home', moved = r !== view; view = r; document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== 'v-' + r); document.querySelectorAll('nav a').forEach(a => a.hash === '#' + r || r === 'result' && a.hash === '#progress' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  ({ home: renderHome, papers: renderPapers, bank: renderBank, import: () => renderImport(), mistakes: renderMistakes, progress: renderProgress, result: () => renderResult(h.slice(7)) })[r](); if (moved) scrollTo(0, 0);
 }
 function boot() {
   addEventListener('hashchange', () => { if (!E) route(); }); $('#exam').addEventListener('click', examClick);
@@ -203,9 +223,10 @@ function boot() {
   $('#main').addEventListener('change', e => { const w = e.target.dataset.why; if (w) { S.book[w] = { ...S.book[w], why: e.target.value, at: Date.now() }; saveBook(); } });
   $('#main').addEventListener('click', async e => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-    if (d.k) { const v = d.k === 'yr' || d.k === 'n' ? +d.v : d.v; if (Array.isArray(CFG[d.k])) { const L = CFG[d.k]; CFG[d.k] = L.includes(v) ? L.length > 1 ? L.filter(x => x !== v) : L : [...L, v]; } else CFG[d.k] = v; ls('cfg2', CFG); return renderCfg(); }
+    if (d.k) { const v = d.k === 'yr' || d.k === 'n' ? +d.v : d.v; if (Array.isArray(CFG[d.k])) { const L = CFG[d.k]; CFG[d.k] = L.includes(v) ? L.length > 1 ? L.filter(x => x !== v) : L : [...L, v]; } else CFG[d.k] = v; ls('cfg3', CFG); return renderCfg(); }
     if (b.id === 'start') { const q = pick(CFG); return begin({ title: CFG.sub.length === 3 ? 'Mixed test' : CFG.sub.map(s => SUB[s]).join(' and ') + ' test', qs: q, dur: q.length * 144, mode: CFG.mode }); }
     if (d.pre) { const p = PRE[d.pre], q = pick(p[2]); return begin({ title: p[0], qs: q, dur: q.length * 144, mode: 'exam' }); }
+    if (d.py) { PY = +d.py; return renderPapers(); } if (d.sh) { const q = BANK.filter(q => q.src === d.sh).sort((x, y) => 'MPC'.indexOf(x.s) - 'MPC'.indexOf(y.s) || (x.t > y.t) - (x.t < y.t)).map(q => q.id); return begin({ title: d.sh, qs: q, dur: q.length * 144, mode: d.m }); } if (d.shup) { D = { ...blank(), ex: 'jee', preset: d.shup, note: 'Choose the saved file for ' + d.shup + '.' }; ls('draft', null); return location.hash = 'import'; }
     if (d.exb) { const p = exPick(d.exb), x = EX[d.exb]; return begin({ title: x.n.split(',')[0] + ' practice', ...p, mode: 'exam', ex: d.exb, rule: 'Marked as in ' + x.n + ': ' + x.d.split('. ').slice(1).join('. ') }); } if (d.exp) { D = { ...blank(), ex: d.exp }; ls('draft', null); if (location.hash === '#import') return renderImport(); return location.hash = 'import'; }
     if (d.go) return location.hash = d.go; if (b.id === 'res-go') { E = ls('run'); if (E.qs.some(q => !getQ(q))) { E = null; ls('run', null); return renderHome(); } return run(); } if (b.id === 'res-x') { ls('run', null); return renderHome(); }
     if (d.sit) return sitPaper(S.papers.find(p => p.id === d.sit)); if (d.editp) return editPaper(d.editp); if (d.delp) { if (await ask('Delete this paper?', '<p>Its questions also disappear from your past results and mistakes.</p>', [['Keep'], ['Delete', 'pen']]) === 1) { drop('papers', d.delp); fileStore('delete', d.delp); route(); } return; }
@@ -217,6 +238,7 @@ function boot() {
     if (it && d.rev !== undefined) { const q = getQ(it.dataset.id), h = it.querySelector('.hid'), box = document.createElement('div'); if (h) { const p = h.querySelector('[aria-pressed=true]'), n = h.querySelector('input'); box.innerHTML = answerHTML(q, p ? +p.dataset.o : n?.value || undefined, true) + solHTML(q); h.replaceWith(box); } else { box.innerHTML = solHTML(q); b.parentElement.replaceWith(box); } return math(box); }
     if (d.page) { const g = b.nextElementSibling; g.hidden = !g.hidden; b.textContent = g.hidden ? 'Show the page' : 'Hide the page'; if (!g.hidden) showPage(g, getQ(it.dataset.id).pid, +d.page, 1); }
   });
+  fixOld(); keep('att'); const r0 = ls('run'); if (r0 && !r0.bv2) { const w = { bv: 0, qs: r0.qs, ans: r0.ans }; const o = S.att; S.att = [w]; fixOld(); S.att = o; r0.bv2 = 1; ls('run', r0); }
   route(); connect(); window.initImport?.();
 }
 async function retest(ids) { const on = ids.filter(i => getQ(i).kind !== 'pages'); if (on.length) return begin({ title: 'Mistakes retest', qs: on, dur: on.length * 144, mode: 'exam' }); const p = ids[0].split(':')[0], L = ids.filter(i => i.startsWith(p + ':')); begin({ title: 'Mistakes retest', qs: L, dur: L.length * 144, mode: 'exam', pages: true, pid: p }); }

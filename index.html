@@ -28,18 +28,18 @@ nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;co
 .omr fieldset{border:0;margin:0;padding:8px 18px;display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:4px 10px;border-bottom:1px solid var(--rule)}.omr legend{float:left;padding:0;font-weight:700;font-size:15px;color:var(--pen)}.omr .bs{display:flex;flex-wrap:wrap;gap:0 14px}
 .bub{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;border:0;border-radius:6px;font-weight:500;font-size:15px}.bub i{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);flex:none;position:relative}.bub[aria-pressed=true] i{border-color:var(--ink);background:var(--ink)}.bub[aria-pressed=true]{font-weight:700}.omr .foot{padding:14px 18px 0;justify-content:space-between}
 section.in{padding-top:clamp(26px,4vw,48px);padding-bottom:clamp(26px,4vw,48px)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 28px;margin-top:10px}.cards>div{border-top:2px solid var(--ink);padding:14px 0 18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}.cards p{margin:0;flex:1}
-@media(max-width:760px){nav a{font-size:14px;padding:11px 7px}nav{margin-left:-7px}#hero .in{grid-template-columns:minmax(0,1fr)}.omr fieldset{grid-template-columns:minmax(0,1fr);padding:8px 14px}.omr{box-shadow:5px 5px 0 var(--line)}}
+@media(max-width:760px){nav a{font-size:13px;padding:11px 4px}nav{margin-left:-4px;gap:2px}#hero .in{grid-template-columns:minmax(0,1fr)}.omr fieldset{grid-template-columns:minmax(0,1fr);padding:8px 14px}.omr{box-shadow:5px 5px 0 var(--line)}}
 </style>
-<header id="top"><div class="in"><b>JEE mock room</b><nav aria-label="Main"><a href="#home">Test</a><a href="#bank">Questions</a><a href="#import">Upload</a><a href="#mistakes">Mistakes</a><a href="#progress">Progress</a></nav></div></header>
+<header id="top"><div class="in"><b>JEE mock room</b><nav aria-label="Main"><a href="#home">Test</a><a href="#papers">Papers</a><a href="#bank">Questions</a><a href="#import">Upload</a><a href="#mistakes">Mistakes</a><a href="#progress">Progress</a></nav></div></header>
 <main id="main">
 <div id="v-home" class="view">
-<div id="hero"><div class="in"><div><h1>Fill the bubbles. Sit a past-year JEE Main test.</h1><p>220 real questions from 2022 to 2026 papers, each with a full worked solution. Practise for BITSAT, NEET and other exams too, or upload your own paper.</p><div id="resume" hidden></div></div>
+<div id="hero"><div class="in"><div><h1>Fill the bubbles. Sit a past-year JEE Main test.</h1><p>349 real questions from 2019 to 2026 papers, shift by shift, each with a full worked solution. Practise for BITSAT, NEET and other exams too, or upload your own paper.</p><div id="resume" hidden></div></div>
 <div class="omr" id="omr"><div class="strip"></div><div id="cfg"></div><div class="row foot"><span id="cfgsum" class="small"></span><button class="pen" id="start">Start the test</button></div></div></div></div>
 <section class="in"><h2>Ready-made tests</h2><div class="cards" id="presets"></div></section>
 <section class="in" id="exams" style="padding-top:0"></section>
 <section class="in" id="mypapers" style="padding-top:0"></section>
 </div>
-<div id="v-bank" class="view" hidden></div><div id="v-import" class="view" hidden></div><div id="v-mistakes" class="view" hidden></div><div id="v-progress" class="view" hidden></div><div id="v-result" class="view" hidden></div>
+<div id="v-papers" class="view" hidden></div><div id="v-bank" class="view" hidden></div><div id="v-import" class="view" hidden></div><div id="v-mistakes" class="view" hidden></div><div id="v-progress" class="view" hidden></div><div id="v-result" class="view" hidden></div>
 </main>
 <style>
 #exam{position:fixed;inset:0;background:var(--bg);z-index:5;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr) 300px}#exam>header{grid-column:1/-1;background:var(--field);border-bottom:1.5px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 16px}#exam>header b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
