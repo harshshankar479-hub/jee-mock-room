@@ -1,0 +1,763 @@
+# JEE Main 2024 · 4 Apr, Shift 2
+@ m2404042-1|Conic sections
+A hyperbola is centred at the origin with its foci on the $x$-axis. A circle centred at the origin touches it and has area $36\pi$. A second circle is centred at a focus, touches the hyperbola at the nearer vertex and has area $4\pi$. Find the length of the latus rectum.
+- $\dfrac{28}{3}$
+- $\dfrac{14}{3}$
+- $\dfrac{10}{3}$
+- $\dfrac{11}{3}$
+= 1
+~ The radii give $a$ and $c-a$.
+> The central circle touches at the vertices, so $a = 6$.
+> The focal circle has radius $c-a = 2$, so $c = 8$ and $b^2 = 64-36 = 28$.
+> Latus rectum $= \dfrac{2b^2}{a} = \dfrac{56}{6} = \dfrac{28}{3}$.
+! Taking the second radius as $c$ instead of $c-a$.
+@ m2404042-2|Binomial theorem
+In the expansion of $(1+x)^n$ the coefficients of $x^4$, $x^5$ and $x^6$ are in arithmetic progression. What is the largest possible $n$?
+- $14$
+- $21$
+- $28$
+- $7$
+= 1
+~ Write $2\,{}^nC_5 = {}^nC_4+{}^nC_6$ and divide by ${}^nC_5$.
+> $2 = \dfrac{5}{n-4}+\dfrac{n-5}{6}$.
+> This gives $n^2-21n+98 = 0$, so $n = 7$ or $14$.
+> The largest value is $14$.
+! Stopping at $n = 7$, which also works but is smaller.
+@ m2404042-3|Sequences and series
+Evaluate $\dfrac{\sum_{k=1}^{100}k(k+1)^2}{\sum_{k=1}^{100}k^2(k+1)}$.
+- $\dfrac{306}{305}$
+- $\dfrac{305}{301}$
+- $\dfrac{32}{31}$
+- $\dfrac{31}{30}$
+= 2
+~ Expand both sums and use the standard formulas for $\sum k$, $\sum k^2$ and $\sum k^3$.
+> Top: $\sum(k^3+2k^2+k) = \dfrac{n(n+1)(n+2)(3n+5)}{12}$.
+> Bottom: $\sum(k^3+k^2) = \dfrac{n(n+1)(n+2)(3n+1)}{12}$.
+> The ratio is $\dfrac{3n+5}{3n+1} = \dfrac{305}{301}$ for $n = 100$.
+! Cancelling the sums term by term.
+@ m2404042-4|Limits and continuity
+Let $f(x) = \dfrac{72^x-9^x-8^x+1}{\sqrt2-\sqrt{1+\cos x}}$ for $x\ne0$ and $f(0) = a\log_e2\,\log_e3$. If $f$ is continuous at $0$, find $a^2$.
+- $968$
+- $1152$
+- $746$
+- $1250$
+= 2
+~ The top factorises as $(9^x-1)(8^x-1)$, and $\sqrt{1+\cos x} = \sqrt2\cos\dfrac x2$ near $0$.
+> Top $\approx x^2\ln9\,\ln8 = 6x^2\ln2\,\ln3$.
+> Bottom $= \sqrt2\left(1-\cos\dfrac x2\right)\approx\dfrac{\sqrt2\,x^2}{8}$.
+> $a = \dfrac{48}{\sqrt2} = 24\sqrt2$, so $a^2 = 1152$.
+! Using $1-\cos\frac x2\approx\frac{x^2}{2}$ and losing the factor $\frac14$.
+@ m2404042-5|Three-dimensional geometry
+The lines $\dfrac{x-2}{1} = \dfrac{y-4}{5} = \dfrac{z-2}{1}$ and $\dfrac{x-3}{2} = \dfrac{y-2}{3} = \dfrac{z-3}{2}$ meet at $P$. How far is $P$ from the line $4x = 2y = z$?
+- $\dfrac{5\sqrt{14}}{7}$
+- $\dfrac{\sqrt{14}}{7}$
+- $\dfrac{3\sqrt{14}}{7}$
+- $\dfrac{6\sqrt{14}}{7}$
+= 3
+~ Find $P$, then use distance $= \dfrac{|\vec{OP}\times\vec d|}{|\vec d|}$, as the line passes through the origin.
+> Solving, both parameters are $-1$, so $P = (1,-1,1)$.
+> $4x = 2y = z$ has direction $(1,2,4)$.
+> $(1,-1,1)\times(1,2,4) = (-6,-3,3)$, of length $\sqrt{54}$.
+> Distance $= \sqrt{\dfrac{54}{21}} = \dfrac{3\sqrt{14}}{7}$.
+! Reading the direction of $4x = 2y = z$ as $(4,2,1)$.
+@ m2404042-6|Application of derivatives
+Let $\alpha$ and $\beta$ be the least and greatest values of $f(x) = 3\sqrt{x-2}+\sqrt{4-x}$. Find $\alpha^2+2\beta^2$.
+- $44$
+- $42$
+- $24$
+- $38$
+= 2
+~ The domain is $[2,4]$. Put $x-2 = 2\sin^2t$ so that $f = \sqrt2(3\sin t+\cos t)$.
+> The greatest value is $\sqrt2\cdot\sqrt{10} = \sqrt{20}$.
+> At the ends $f(2) = \sqrt2$ and $f(4) = 3\sqrt2$, so the least value is $\sqrt2$.
+> $\alpha^2+2\beta^2 = 2+40 = 42$.
+! Taking the least value as $3\sqrt2$, or forgetting the ends of the domain.
+@ m2404042-7|Limits and continuity
+If $f(x) = \displaystyle\int_0^x\left(t+\sin(1-e^t)\right)dt$, find $\displaystyle\lim_{x\to0}\dfrac{f(x)}{x^3}$.
+- $\dfrac16$
+- $-\dfrac16$
+- $-\dfrac23$
+- $\dfrac23$
+= 2
+~ Use L'Hopital's rule once, then expand in powers of $x$.
+> The limit equals $\displaystyle\lim_{x\to0}\dfrac{x+\sin(1-e^x)}{3x^2}$.
+> $1-e^x = -x-\dfrac{x^2}{2}-\dots$, and its sine agrees with it up to $x^2$.
+> The top is $-\dfrac{x^2}{2}$, so the limit is $-\dfrac16$.
+! Replacing $1-e^x$ by $-x$ only, which gives $0$.
+@ m2404042-8|Area under curves
+Find the area of the region where $y^2\le2x$ and $y\ge4x-1$.
+- $\dfrac{11}{32}$
+- $\dfrac89$
+- $\dfrac{11}{12}$
+- $\dfrac9{32}$
+= 4
+~ Integrate along $y$: the line is on the right and the parabola on the left.
+> Put $x = \dfrac{y+1}{4}$ in $y^2 = 2x$: $2y^2-y-1 = 0$, so $y = -\dfrac12, 1$.
+> Area $= \displaystyle\int_{-1/2}^1\left(\dfrac{y+1}{4}-\dfrac{y^2}{2}\right)dy = \dfrac{15}{32}-\dfrac{3}{16} = \dfrac9{32}$.
+! Integrating along $x$ without splitting the region.
+@ m2404042-9|Inverse trigonometric functions
+For $x,y\in[-1,1]$ let $\cos^{-1}x-\sin^{-1}y = \alpha$, where $-\dfrac\pi2\le\alpha\le\pi$. Find the least value of $x^2+y^2+2xy\sin\alpha$.
+- $-1$
+- $0$
+- $-\dfrac12$
+- $\dfrac12$
+= 2
+~ Turn the condition into $\sin^{-1}x+\sin^{-1}y = \dfrac\pi2-\alpha$.
+> Let $A = \sin^{-1}x$ and $B = \sin^{-1}y$, so $\cos(A+B) = \sin\alpha$.
+> $\sin^2A+\sin^2B+2\sin A\sin B\cos(A+B) = \sin^2(A+B)$.
+> The expression is $\cos^2\alpha$, which is $0$ when $\alpha = \dfrac\pi2$.
+! Setting $\sin\alpha = -1$ and treating $x$ and $y$ as free.
+@ m2404042-10|Vectors
+Let $\vec a = \hat i+\lambda\hat j-3\hat k$ with $\lambda>0$ and $\vec b = 3\hat i-\hat j+2\hat k$. The vectors $\vec a+\vec b$ and $\vec a-\vec b$ are perpendicular, and $\theta$ is the angle between $\vec a$ and $\vec b$. Find $(14\cos\theta)^2$.
+- $25$
+- $20$
+- $45$
+- $40$
+= 1
+~ If the sum and difference are perpendicular, the two vectors have equal length.
+> $10+\lambda^2 = 14$, so $\lambda = 2$.
+> $\vec a\cdot\vec b = 3-2-6 = -5$, so $\cos\theta = -\dfrac5{14}$.
+> $(14\cos\theta)^2 = 25$.
+! Setting $\vec a\cdot\vec b = 0$.
+@ m2404042-11|Differential equations
+A curve satisfies $(x^2+4)^2\,dy+(2x^3y+8xy-2)\,dx = 0$ with $y(0) = 0$. Find $y(2)$.
+- $\dfrac\pi8$
+- $\dfrac\pi{16}$
+- $2\pi$
+- $\dfrac\pi{32}$
+= 4
+~ Since $2x^3+8x = 2x(x^2+4)$, the equation is linear in $y$.
+> $\dfrac{dy}{dx}+\dfrac{2x}{x^2+4}y = \dfrac{2}{(x^2+4)^2}$, with integrating factor $x^2+4$.
+> $y(x^2+4) = \displaystyle\int\dfrac{2\,dx}{x^2+4} = \tan^{-1}\dfrac x2$, as $y(0) = 0$.
+> $8y(2) = \dfrac\pi4$, so $y(2) = \dfrac\pi{32}$.
+! Losing a factor of $2$ in $\int\frac{dx}{x^2+4} = \frac12\tan^{-1}\frac x2$.
+@ m2404042-12|Probability
+$X$ takes the values $0, 2, 4, 6, 8$ with probabilities $a,\ 2a,\ a+b,\ 2b,\ 3b$. Its mean is $\dfrac{46}{9}$. Find its variance.
+- $\dfrac{581}{81}$
+- $\dfrac{566}{81}$
+- $\dfrac{173}{27}$
+- $\dfrac{151}{27}$
+= 2
+~ The total probability and the mean give $a$ and $b$. Then variance $= E(X^2)-[E(X)]^2$.
+> $4a+6b = 1$ and $8a+40b = \dfrac{46}9$ give $b = \dfrac19$, $a = \dfrac1{12}$.
+> $E(X^2) = 24a+280b = 2+\dfrac{280}9 = \dfrac{298}9$.
+> Variance $= \dfrac{298}9-\dfrac{2116}{81} = \dfrac{566}{81}$.
+! Forgetting to square the mean before subtracting.
+@ m2404042-13|Conic sections
+A chord of $y^2 = 12x$ has its midpoint at $(4,1)$. Which point lies on the line of this chord?
+- $(3,-3)$
+- $\left(\dfrac32,-16\right)$
+- $(2,-9)$
+- $\left(\dfrac12,-20\right)$
+= 4
+~ A chord with midpoint $(x_1,y_1)$ has the equation $T = S_1$.
+> $y-6(x+4) = 1-48$, so $y = 6x-23$.
+> At $x = \dfrac12$, $y = -20$.
+! Using the tangent form $T = 0$.
+@ m2404042-14|Circles
+A circle of radius $\sqrt{10}$ is centred at the origin. The line $x+y = 2$ cuts it in the chord $PQ$. Another chord $MN$ has length $2$ and slope $-1$. What can the distance between the two chords be?
+- $2-\sqrt3$
+- $3-\sqrt2$
+- $\sqrt2-1$
+- $\sqrt2+1$
+= 2
+~ The chords are parallel, so compare their distances from the centre.
+> $PQ$ is $\dfrac2{\sqrt2} = \sqrt2$ from the centre.
+> $MN$ is $\sqrt{10-1} = 3$ from the centre.
+> On the same side the gap is $3-\sqrt2$. On opposite sides it would be $3+\sqrt2$.
+! Using the full chord length $2$ in place of half of it.
+@ m2404042-15|Complex numbers
+Find the area of the region of the complex plane where $|z-1|\le2$, $(z+\bar z)+i(z-\bar z)\le2$ and $\operatorname{Im}z\ge0$.
+- $\dfrac{7\pi}3$
+- $\dfrac{3\pi}2$
+- $\dfrac{17\pi}8$
+- $\dfrac{7\pi}4$
+= 2
+~ Put $z = x+iy$. Both lines pass through the centre of the disc, so the region is a sector.
+> $2x-2y\le2$, so $y\ge x-1$.
+> With centre $(1,0)$ the sector runs from $45^\circ$ to $180^\circ$, an angle of $\dfrac{3\pi}4$.
+> Area $= \dfrac12\cdot4\cdot\dfrac{3\pi}4 = \dfrac{3\pi}2$.
+! Taking $i(z-\bar z)$ as $+2y$ instead of $-2y$.
+@ m2404042-16|Definite integration
+If $\displaystyle\int_{-1}^1\dfrac{\cos\alpha x}{1+3^x}\,dx = \dfrac2\pi$, which value can $\alpha$ take?
+- $\dfrac\pi6$
+- $\dfrac\pi2$
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+= 2
+~ Add the integral to itself with $x\to-x$: the factors $\dfrac1{1+3^x}$ and $\dfrac1{1+3^{-x}}$ add to $1$.
+> The integral is $\displaystyle\int_0^1\cos\alpha x\,dx = \dfrac{\sin\alpha}\alpha$.
+> $\dfrac{\sin\alpha}\alpha = \dfrac2\pi$ holds for $\alpha = \dfrac\pi2$.
+! Keeping a factor of $2$ from the even function.
+@ m2404042-17|Sequences and series
+$a, b, c$ are in arithmetic progression with mean $8$ and $a>10$. Also $a+1,\ b,\ c+3$ are in geometric progression. Find the cube of the geometric mean of $a, b, c$.
+- $120$
+- $312$
+- $316$
+- $128$
+= 1
+~ The cube of the geometric mean of three numbers is their product.
+> $b = 8$ and $a+c = 16$.
+> $(a+1)(19-a) = 64$ gives $a^2-18a+45 = 0$, so $a = 15$ as $a>10$.
+> $c = 1$ and $abc = 120$.
+! Using $a = 3$, which breaks $a>10$.
+@ m2404042-18|Sets and relations
+On $\mathbb N\times\mathbb N$ let $(x_1,y_1)\,R\,(x_2,y_2)$ when $x_1\le x_2$ or $y_1\le y_2$.
+Statement I: $R$ is reflexive but not symmetric.
+Statement II: $R$ is transitive.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Test each property with small pairs. The word "or" breaks transitivity.
+> $x_1\le x_1$, so $R$ is reflexive. $(1,1)R(2,2)$ holds but $(2,2)R(1,1)$ does not, so it is not symmetric.
+> $(3,3)R(1,4)$ and $(1,4)R(2,1)$ hold, but $(3,3)R(2,1)$ fails.
+> So $R$ is not transitive.
+! Reading "or" as "and", which would make $R$ transitive.
+@ m2404042-19|Matrices and determinants
+Let $A = \begin{bmatrix}1&2\\0&1\end{bmatrix}$ and $B = I+\operatorname{adj}A+(\operatorname{adj}A)^2+\dots+(\operatorname{adj}A)^{10}$. Find the sum of all the elements of $B$.
+- $-110$
+- $22$
+- $-88$
+- $-124$
+= 3
+~ Powers of $\begin{bmatrix}1&-2\\0&1\end{bmatrix}$ only change the corner entry.
+> $\operatorname{adj}A = \begin{bmatrix}1&-2\\0&1\end{bmatrix}$ and $(\operatorname{adj}A)^k = \begin{bmatrix}1&-2k\\0&1\end{bmatrix}$.
+> $B = \begin{bmatrix}11&-110\\0&11\end{bmatrix}$.
+> The sum is $22-110 = -88$.
+! Counting $10$ matrices instead of $11$.
+@ m2404042-20|Vectors
+Let $\vec a = \hat i+\hat j+\hat k$, $\vec b = 2\hat i+4\hat j-5\hat k$ and $\vec c = x\hat i+2\hat j+3\hat k$. The unit vector along $\vec b+\vec c$ has dot product $1$ with $\vec a$. Find $(\vec a\times\vec b)\cdot\vec c$.
+- $9$
+- $6$
+- $3$
+- $11$
+= 4
+~ The condition is $\vec a\cdot(\vec b+\vec c) = |\vec b+\vec c|$.
+> $\vec b+\vec c = (x+2,6,-2)$, so $x+6 = \sqrt{(x+2)^2+40}$ and $x = 1$.
+> $\vec a\times\vec b = (-9,7,2)$.
+> $(-9,7,2)\cdot(1,2,3) = -9+14+6 = 11$.
+! A sign slip in the middle part of the cross product.
+@ m2404042-21|Trigonometry
+The equation $(\sin^4\theta+\cos^4\theta)x^2+(\sin2\theta)x+(\sin^6\theta+\cos^6\theta) = 0$ has real roots. Let $\alpha$ and $\beta$ be the smallest and largest values that $\sin^22\theta$ can then take. Find $3\left((\alpha-2)^2+(\beta-1)^2\right)$.
+= 4
+~ Write everything in $t = \sin^22\theta$ and use discriminant $\ge0$.
+> The coefficients are $1-\dfrac t2$ and $1-\dfrac{3t}4$.
+> $t-4\left(1-\dfrac t2\right)\left(1-\dfrac{3t}4\right)\ge0$ gives $3t^2-12t+8\le0$.
+> So $2-\dfrac2{\sqrt3}\le t\le1$, as $t$ cannot exceed $1$.
+> $3\left(\dfrac43+0\right) = 4$.
+! Taking $\beta = 2+\frac2{\sqrt3}$, which is above $1$.
+@ m2404042-22|Indefinite integration
+Given $\displaystyle\int\operatorname{cosec}^5x\,dx = \alpha\cot x\operatorname{cosec}x\left(\operatorname{cosec}^2x+\dfrac32\right)+\beta\log_e\left|\tan\dfrac x2\right|+C$, find $8(\alpha+\beta)$.
+= 1
+~ Use the reduction formula $\displaystyle\int\operatorname{cosec}^nx\,dx = -\dfrac{\operatorname{cosec}^{n-2}x\cot x}{n-1}+\dfrac{n-2}{n-1}\int\operatorname{cosec}^{n-2}x\,dx$.
+> $I_5 = -\dfrac14\operatorname{cosec}^3x\cot x+\dfrac34I_3$.
+> $I_3 = -\dfrac12\operatorname{cosec}x\cot x+\dfrac12\log_e\left|\tan\dfrac x2\right|$.
+> $\alpha = -\dfrac14$ and $\beta = \dfrac38$, so $8(\alpha+\beta) = 1$.
+! Missing the minus sign on $\alpha$.
+@ m2404042-23|Matrices and determinants
+$A$ is a symmetric $2\times2$ matrix with $|A| = 1$ and $A\begin{bmatrix}1\\1\end{bmatrix} = \begin{bmatrix}3\\7\end{bmatrix}$. If $A^{-1} = \alpha A+\beta I$, find $\alpha+\beta$.
+= 5
+~ Find the trace of $A$, then use the Cayley-Hamilton theorem.
+> Let $A = \begin{bmatrix}3-b&b\\b&7-b\end{bmatrix}$. Then $|A| = 21-10b = 1$, so $b = 2$.
+> The trace is $1+5 = 6$, so $A^2-6A+I = 0$.
+> $A^{-1} = 6I-A$, so $\alpha+\beta = -1+6 = 5$.
+! Dropping the sign of $\alpha$ and giving $7$.
+@ m2404042-24|Coordinate geometry
+In triangle $ABC$, $A = (1,2)$, $\angle ABC = \dfrac\pi6$ and $\angle BAC = \dfrac{2\pi}3$. $B(\alpha,\beta)$ and $C(\gamma,\delta)$ lie on $y = x+4$. Find $\alpha^2+\gamma^2$.
+= 14
+~ The third angle is also $\dfrac\pi6$, so the foot of the perpendicular from $A$ is the midpoint of $BC$.
+> The distance from $A$ to the line is $\dfrac3{\sqrt2}$, with foot $\left(-\dfrac12,\dfrac72\right)$.
+> Half of $BC$ is $\dfrac3{\sqrt2}\tan60^\circ = \dfrac{3\sqrt3}{\sqrt2}$, which is $\pm\dfrac{3\sqrt3}2$ along $x$.
+> $\alpha^2+\gamma^2 = 2\left(\dfrac14+\dfrac{27}4\right) = 14$.
+! Using $\tan30^\circ$ for the half base.
+@ m2404042-25|Probability
+A team plays $10$ matches, each won with probability $\dfrac13$ or lost with probability $\dfrac23$. Let $p$ be the probability that the numbers of wins and losses differ by at most $2$. Find $3^9p$.
+= 8288
+~ Wins and losses add to $10$, so the number of wins is $4$, $5$ or $6$.
+> $3^{10}p = {}^{10}C_4\,2^6+{}^{10}C_5\,2^5+{}^{10}C_6\,2^4$.
+> $= 13440+8064+3360 = 24864$.
+> $3^9p = \dfrac{24864}3 = 8288$.
+! Counting only wins $5$ and $6$.
+@ m2404042-26|Functions
+Let $f(x) = \dfrac{2x}{\sqrt{1+9x^2}}$. Applying $f$ ten times in a row gives $\dfrac{2^{10}x}{\sqrt{1+9\alpha x^2}}$. Find $\sqrt{3\alpha+1}$.
+= 1024
+~ Apply $f$ two or three times to see the pattern.
+> $f(f(x)) = \dfrac{4x}{\sqrt{1+9x^2(1+4)}}$, and the next step adds $4^2$.
+> After ten steps $\alpha = 1+4+\dots+4^9 = \dfrac{4^{10}-1}3$.
+> $\sqrt{3\alpha+1} = 4^5 = 1024$.
+! Summing up to $4^{10}$ instead of $4^9$.
+@ m2404042-27|Differential equations
+Let $\dfrac{dy}{dx} = (x+y+2)^2$ with $y(0) = -2$. On $\left[0,\dfrac\pi3\right]$ the greatest and least values of $y$ are $\alpha$ and $\beta$. If $(3\alpha+\pi)^2+\beta^2 = \gamma+\delta\sqrt3$ with integers $\gamma,\delta$, find $\gamma+\delta$.
+= 31
+~ Put $u = x+y+2$, which makes the variables separate.
+> $\dfrac{du}{dx} = 1+u^2$ and $u(0) = 0$, so $y = \tan x-x-2$.
+> $y' = \tan^2x\ge0$, so $\beta = y(0) = -2$ and $\alpha = \sqrt3-\dfrac\pi3-2$.
+> $(3\sqrt3-6)^2+4 = 67-36\sqrt3$, so $\gamma+\delta = 31$.
+! Giving $\delta$ as $+36$.
+@ m2404042-28|Three-dimensional geometry
+A line passes through $P(1,2,1)$ and $Q(2,1,-1)$. The mirror image of $A(2,2,2)$ in this line is $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+6\gamma$.
+= 6
+~ The foot of the perpendicular from $A$ is the midpoint of $A$ and its image.
+> Direction $\vec d = (1,-1,-2)$ and $\vec{PA} = (1,0,1)$, so the parameter of the foot is $\dfrac{-1}6$.
+> Foot $= \left(\dfrac56,\dfrac{13}6,\dfrac43\right)$.
+> Image $= \left(-\dfrac13,\dfrac73,\dfrac23\right)$, and the sum is $2+4 = 6$.
+! Giving the foot instead of the image.
+@ m2404042-29|Permutations and combinations
+Group A has $4$ men and $5$ women. Group B has $5$ men and $4$ women. Four people are chosen from each group so that the eight chosen are $4$ men and $4$ women. In how many ways can this be done?
+= 5626
+~ Split by the number $k$ of men chosen from group A. Group B must then give $4-k$ men and $k$ women.
+> The count for each $k$ is $\left({}^4C_k\cdot{}^5C_{4-k}\right)^2$.
+> For $k = 0,1,2,3,4$: $5^2, 40^2, 60^2, 20^2, 1^2$.
+> Total $= 25+1600+3600+400+1 = 5626$.
+! Adding the counts of the two groups instead of multiplying them.
+@ p2404042-1|Units and dimensions
+A planet moves in a circle of radius $r$ round a star of mass $M$ with period $T$. Which relation has the same dimensions on both sides?
+- $T^2 = \dfrac{4\pi^2r}{GM^2}$
+- $T^2 = 4\pi^2r^3$
+- $T^2 = \dfrac{4\pi^2r^3}{GM}$
+- $T^2 = \dfrac{4\pi^2r^2}{GM}$
+= 3
+~ $GM$ has dimensions $[L^3T^{-2}]$.
+> $\dfrac{r^3}{GM}$ has dimensions $\dfrac{[L^3]}{[L^3T^{-2}]} = [T^2]$.
+> So $T^2 = \dfrac{4\pi^2r^3}{GM}$ is the balanced one.
+! Forgetting that $G$ has dimensions.
+@ p2404042-2|Laws of motion
+A $2$ kg brick just begins to slide on a surface tilted at $45^\circ$ to the horizontal. Find the coefficient of static friction.
+- $1$
+- $\dfrac1{\sqrt3}$
+- $0.5$
+- $1.7$
+= 1
+~ At the angle where sliding begins, $\mu_s = \tan\theta$.
+> $mg\sin\theta = \mu_smg\cos\theta$.
+> $\mu_s = \tan45^\circ = 1$. The mass cancels.
+! Thinking that the mass matters.
+@ p2404042-3|Thermodynamics
+One mole of a gas with $\gamma = \dfrac32$ at temperature $T$ expands adiabatically to twice its volume. Find the work done by the gas.
+- $RT[\sqrt2-2]$
+- $RT[1-2\sqrt2]$
+- $RT[2\sqrt2-1]$
+- $RT[2-\sqrt2]$
+= 4
+~ Use $TV^{\gamma-1} = $ constant, then $W = \dfrac{R(T_1-T_2)}{\gamma-1}$.
+> $T_2 = \dfrac T{2^{1/2}} = \dfrac T{\sqrt2}$.
+> $W = 2RT\left(1-\dfrac1{\sqrt2}\right) = RT(2-\sqrt2)$.
+! Getting a negative answer. Work done by an expanding gas is positive.
+@ p2404042-4|Magnetism and matter
+A bar magnet of moment $0.5\ \mathrm{A\,m^2}$ hangs in a uniform field of $8\times10^{-2}$ T. Find the work needed to turn it from its most stable to its most unstable position.
+- $16\times10^{-2}$ J
+- $8\times10^{-2}$ J
+- $4\times10^{-2}$ J
+- Zero
+= 2
+~ $U = -MB\cos\theta$ goes from $-MB$ to $+MB$.
+> $W = 2MB = 2\times0.5\times8\times10^{-2}$.
+> $W = 8\times10^{-2}$ J.
+! Giving $MB$, which is the work for a quarter turn only.
+@ p2404042-5|Dual nature of matter
+Assertion A: in the photoelectric effect, the number of photons increases when the frequency of light is increased.
+Reason R: the greatest kinetic energy of the emitted electrons increases with the frequency of the light.
+- Both are correct, but R does not explain A
+- A is correct but R is not
+- Both are correct and R explains A
+- A is not correct but R is correct
+= 4
+~ Frequency sets the energy of each photon. Intensity decides how many photons there are.
+> A raised frequency does not by itself give more photons, so A is wrong.
+> $K_{max} = h\nu-\phi$ grows with $\nu$, so R is right.
+! Mixing up intensity and frequency.
+@ p2404042-6|Gravitation
+A $90$ kg body is at a height $2R$ above the Earth's surface, where $R$ is the radius of the Earth. Find the pull of gravity on it. ($g = 10\ \mathrm{m/s^2}$ at the surface)
+- $300$ N
+- $225$ N
+- $120$ N
+- $100$ N
+= 4
+~ Gravity falls as the square of the distance from the centre.
+> The distance from the centre is $3R$, so $g' = \dfrac g9$.
+> Force $= \dfrac{900}9 = 100$ N.
+! Using $2R$ as the distance from the centre, which gives $225$ N.
+@ p2404042-7|Atoms and nuclei
+In Bohr's model, what is the angular momentum of the electron in the 4th orbit of hydrogen?
+- $\dfrac{8h}\pi$
+- $\dfrac h\pi$
+- $\dfrac{2h}\pi$
+- $\dfrac h{2\pi}$
+= 3
+~ Bohr's rule is $L = \dfrac{nh}{2\pi}$.
+> For $n = 4$: $L = \dfrac{4h}{2\pi} = \dfrac{2h}\pi$.
+! Using $n^2$ in place of $n$.
+@ p2404042-8|Wave optics
+In a double slit experiment one slit is $4$ times as wide as the other. Find the ratio of the greatest to the least intensity in the pattern.
+- $9:1$
+- $16:1$
+- $1:1$
+- $4:1$
+= 1
+~ Intensity is proportional to slit width, and amplitude to its square root.
+> $I_1:I_2 = 4:1$, so the amplitudes are $2:1$.
+> $\dfrac{I_{max}}{I_{min}} = \left(\dfrac{2+1}{2-1}\right)^2 = 9$.
+! Taking the amplitudes as $4:1$, which gives $25:9$.
+@ p2404042-9|Kinetic theory
+How many translational ($f_t$) and rotational ($f_r$) degrees of freedom does a $\mathrm{CH_4}$ molecule have?
+- $f_t = 2,\ f_r = 2$
+- $f_t = 3,\ f_r = 3$
+- $f_t = 3,\ f_r = 2$
+- $f_t = 2,\ f_r = 3$
+= 2
+~ A molecule that is not linear can rotate about three axes.
+> Every molecule has $f_t = 3$.
+> $\mathrm{CH_4}$ is tetrahedral, so $f_r = 3$.
+! Using $f_r = 2$, which is for linear molecules.
+@ p2404042-10|Electrostatics
+A charge $q$ sits at the centre of one face of a cube. What electric flux passes through the cube?
+- $\dfrac q{4\varepsilon_0}$
+- $\dfrac q{2\varepsilon_0}$
+- $\dfrac q{8\varepsilon_0}$
+- Zero
+= 2
+~ Add a second cube on the other side of that face, so the charge is fully enclosed.
+> The two cubes together take the flux $\dfrac q{\varepsilon_0}$.
+> By symmetry each takes half: $\dfrac q{2\varepsilon_0}$.
+! Using $\dfrac q{8\varepsilon_0}$, which is for a charge at a corner.
+@ p2404042-11|Gravitation
+A satellite has period $T$. With Earth's radius $R$ and surface gravity $g$, which formula gives its height above the surface?
+- $\left(\dfrac{T^2R^2g}{4\pi}\right)^{1/2}-R$
+- $\left(\dfrac{T^2R^2g}{4\pi^2}\right)^{1/3}-R$
+- $\left(\dfrac{T^2R^2}{4\pi^2g}\right)^{1/3}-R$
+- $\left(\dfrac{T^2R^2}{4\pi^2g}\right)^{-1/3}+R$
+= 2
+~ Use $T^2 = \dfrac{4\pi^2r^3}{GM}$ with $GM = gR^2$ and $r = R+h$.
+> $(R+h)^3 = \dfrac{gR^2T^2}{4\pi^2}$.
+> $h = \left(\dfrac{T^2R^2g}{4\pi^2}\right)^{1/3}-R$.
+! Forgetting to subtract $R$ at the end.
+@ p2404042-12|Mechanical properties of fluids
+Statement I: the angle of contact depends on both the solid and the liquid.
+Statement II: the rise of a liquid in a capillary tube does not depend on the inner radius of the tube.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The capillary rise is $h = \dfrac{2S\cos\theta}{\rho gr}$.
+> The angle of contact is fixed by the pair of materials, so I is true.
+> $h\propto\dfrac1r$, so II is false.
+! Forgetting the $r$ in the formula for the rise.
+@ p2404042-13|Current electricity
+A bulb marked $50$ W, $200$ V is joined to a $100$ V supply. What power does it use? Take its resistance as constant.
+- $12.5$ W
+- $25$ W
+- $50$ W
+- $100$ W
+= 1
+~ The resistance stays the same, so $P\propto V^2$.
+> The voltage is halved, so the power becomes $\dfrac14$.
+> $P = \dfrac{50}4 = 12.5$ W.
+! Halving the power instead of dividing it by $4$.
+@ p2404042-14|Electromagnetic waves
+The wavelengths of gamma rays, X-rays, infrared waves and microwaves are $\lambda_1,\lambda_2,\lambda_3,\lambda_4$ in that order. Which order is correct?
+- $\lambda_4<\lambda_3<\lambda_1<\lambda_2$
+- $\lambda_4<\lambda_3<\lambda_2<\lambda_1$
+- $\lambda_1<\lambda_2<\lambda_3<\lambda_4$
+- $\lambda_2<\lambda_1<\lambda_4<\lambda_3$
+= 3
+~ Gamma rays have the highest frequency and so the shortest wavelength.
+> In rising wavelength: gamma rays, X-rays, infrared, microwaves.
+> So $\lambda_1<\lambda_2<\lambda_3<\lambda_4$.
+! Giving the order of frequency instead.
+@ p2404042-15|Conservation of momentum
+Masses of $3$ kg and $2$ kg are some distance apart. The $3$ kg mass is moved $2$ cm towards the centre of mass. How many cm must the $2$ kg mass move towards the centre of mass to keep that point fixed?
+= 3
+~ For the centre of mass to stay fixed, $m_1d_1 = m_2d_2$.
+> $3\times2 = 2\times d_2$.
+> $d_2 = 3$ cm.
+! Moving both masses by the same distance.
+@ p2404042-16|Motion in a straight line
+A bus moving at $72$ km/h is stopped in $4$ s by a steady braking force. How many metres does it travel in this time?
+= 40
+~ With steady braking the average speed is half the starting speed.
+> $72$ km/h $= 20$ m/s.
+> Distance $= \dfrac{20+0}2\times4 = 40$ m.
+! Not changing km/h to m/s.
+@ p2404042-17|Electromagnetic induction
+A rod $60$ cm long spins at $20$ rad/s about its perpendicular bisector. A uniform field of $0.5$ T is parallel to the axis of rotation. What is the potential difference, in volts, between the two ends of the rod?
+= 0
+~ Each half has an emf between the centre and its end, and the two halves are equal.
+> Centre to either end: $\dfrac12B\omega\left(\dfrac L2\right)^2$, the same for both halves.
+> Both ends are at the same potential, so the difference is $0$.
+! Using $\dfrac12B\omega L^2$, which is for a rod turning about one end.
+@ p2404042-18|Atoms and nuclei
+Find the energy released, in MeV, in ${}^{235}\mathrm U\to{}^{140}\mathrm{Ce}+{}^{94}\mathrm{Zr}+\mathrm n$. The masses in u are U: $235.0439$, Ce: $139.9054$, Zr: $93.9063$, n: $1.0086$. Take $1$ u $= 931$ MeV and round to the nearest whole number.
+= 208
+~ The energy comes from the loss of mass.
+> Mass lost $= 235.0439-(139.9054+93.9063+1.0086) = 0.2236$ u.
+> $Q = 0.2236\times931\approx208$ MeV.
+! Leaving out the neutron.
+@ p2404042-19|Mechanical properties of fluids
+A tube of radius $2$ cm is filled with mercury to a height of $30$ cm and is open to the air. Find the force on its bottom from the liquid, in newtons, to the nearest whole number. (Air pressure $10^5\ \mathrm{N/m^2}$, density of mercury $1.36\times10^4\ \mathrm{kg/m^3}$, $g = 10\ \mathrm{m/s^2}$, $\pi = \frac{22}7$)
+= 177
+~ The pressure at the bottom is the air pressure plus $\rho gh$.
+> $P = 10^5+1.36\times10^4\times10\times0.3 = 1.408\times10^5\ \mathrm{N/m^2}$.
+> Area $= \dfrac{22}7\times4\times10^{-4}\ \mathrm{m^2}$.
+> $F = PA\approx177$ N.
+! Leaving out the air pressure, which gives about $51$ N.
+@ p2404042-20|Ray optics
+Light falls on a glass slab of thickness $4\sqrt3$ cm and refractive index $\sqrt2$. The angle of incidence equals the critical angle for glass and air. Find the sideways shift in cm. (Take $\sin15^\circ = 0.25$)
+= 2
+~ The sideways shift is $\dfrac{t\sin(i-r)}{\cos r}$.
+> $\sin i = \dfrac1{\sqrt2}$, so $i = 45^\circ$.
+> $\sin r = \dfrac{\sin45^\circ}{\sqrt2} = \dfrac12$, so $r = 30^\circ$.
+> Shift $= \dfrac{4\sqrt3\times0.25}{\sqrt3/2} = 2$ cm.
+! Dividing by $\cos i$ instead of $\cos r$.
+@ p2404042-21|Current electricity
+Wires A and B have the same mass and are of the same metal. Their radii are $2.0$ mm and $4.0$ mm. B has a resistance of $2\ \Omega$. Find the resistance of A in ohms.
+= 32
+~ Same mass and metal mean the same volume, so the thinner wire is also longer.
+> $R = \dfrac{\rho l}A = \dfrac{\rho V}{A^2}\propto\dfrac1{r^4}$.
+> $R_A = 2\times2^4 = 32\ \Omega$.
+! Using $R\propto\dfrac1{r^2}$, which is for equal lengths.
+@ p2404042-22|Oscillations
+A particle moves as $x = 10\sin\left(\omega t+\dfrac\pi3\right)$ m with period $3.14$ s. Find its velocity at $t = 0$ in m/s.
+= 10
+~ Differentiate: $v = A\omega\cos\left(\omega t+\dfrac\pi3\right)$.
+> $\omega = \dfrac{2\pi}{3.14} = 2$ rad/s.
+> $v = 10\times2\times\cos60^\circ = 10$ m/s.
+! Giving the greatest speed, $20$ m/s.
+@ p2404042-23|Capacitors
+A $12.5$ pF capacitor is charged to $12$ V and the battery is removed. A slab of dielectric constant $6$ then fills the gap. By how much does the stored energy fall, in units of $10^{-12}$ J?
+= 750
+~ The charge stays fixed, so the energy $\dfrac{Q^2}{2C}$ falls to $\dfrac16$.
+> Start: $\dfrac12\times12.5\times144 = 900$ in these units.
+> End: $\dfrac{900}6 = 150$.
+> The fall is $750$.
+! Keeping the voltage fixed. That needs the battery to stay connected.
+@ c2404042-1|Electrochemistry
+Consider these statements about the $\mathrm{H_2}$-$\mathrm{O_2}$ fuel cell.
+A. It has been used in spacecraft.
+B. Its efficiency in producing electricity is only $40\%$.
+C. It uses aluminium as the catalyst.
+D. It does not pollute.
+E. It is a type of galvanic cell.
+Which are correct?
+- A, B and C only
+- A, B and D only
+- A, B, D and E only
+- A, D and E only
+= 4
+~ A fuel cell turns the energy of a fuel directly into electricity, at an efficiency of about $70\%$.
+> B is wrong: $40\%$ is typical of a thermal power plant.
+> C is wrong: the catalyst is finely divided platinum or palladium.
+> A, D and E are right. Water is the only product.
+! Mixing up the efficiency with that of a thermal plant.
+@ c2404042-2|Coordination compounds
+The iron(III) complex $[\mathrm{Fe(NH_3)}_x\mathrm{(CN)}_y]^-$ has no electrons in its $e_g$ orbitals. Find $x+y$.
+- $5$
+- $6$
+- $3$
+- $4$
+= 2
+~ $t_{2g}$ and $e_g$ belong to an octahedral field, so six ligands are needed.
+> The charge $+3-y = -1$ gives $y = 4$.
+> Low-spin $d^5$ is $t_{2g}^5e_g^0$ with six ligands, so $x = 2$.
+> $x+y = 6$.
+! Stopping at $y = 4$.
+@ c2404042-3|Coordination compounds
+How many unpaired $d$-electrons are there in $[\mathrm{Co(H_2O)_6}]^{3+}$?
+- $4$
+- $2$
+- $0$
+- $1$
+= 3
+~ $\mathrm{Co^{3+}}$ is $d^6$, and its high charge makes it low spin even with water.
+> The electrons fill as $t_{2g}^6e_g^0$.
+> All are paired, so there are $0$.
+! Calling it high spin because water is a weak ligand.
+@ c2404042-4|Periodic properties
+Which order of first ionisation enthalpy is correct?
+- $\mathrm{Al>Ga>Tl}$
+- $\mathrm{Ga>Al>B}$
+- $\mathrm{B>Al>Ga}$
+- $\mathrm{Tl>Ga>Al}$
+= 4
+~ In group 13 the values do not fall smoothly, because $d$ and $f$ electrons shield poorly.
+> Values in kJ/mol: B $801$, Al $577$, Ga $579$, Tl $589$.
+> So $\mathrm{Tl>Ga>Al}$.
+! Assuming a steady fall down the group.
+@ c2404042-5|Periodic properties
+Statement I: the first ionisation enthalpy follows $\mathrm{Na<Li<Cl<F}$.
+Statement II: the negative electron gain enthalpy follows $\mathrm{Na<Li<F<Cl}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Chlorine releases more energy than fluorine on gaining an electron, as fluorine is very small and crowded.
+> Ionisation enthalpies in kJ/mol: Na $496$, Li $520$, Cl $1256$, F $1680$.
+> Electron gain enthalpies: Na $-53$, Li $-60$, F $-328$, Cl $-349$.
+> Both orders are right.
+! Placing F above Cl for electron gain enthalpy.
+@ c2404042-6|Electrochemistry
+For a strong electrolyte, molar conductivity plotted against $\sqrt c$ is a straight line. What is the unit of its slope?
+- $\mathrm{S\,cm^2\,mol^{-3/2}\,L^{1/2}}$
+- $\mathrm{S\,cm^2\,mol^{-1}\,L^{1/2}}$
+- $\mathrm{S\,cm^2\,mol^{-3/2}\,L}$
+- $\mathrm{S\,cm^2\,mol^{-3/2}\,L^{-1/2}}$
+= 1
+~ The slope has the unit of $\Lambda_m$ divided by that of $\sqrt c$.
+> $\Lambda_m$ is in $\mathrm{S\,cm^2\,mol^{-1}}$ and $\sqrt c$ in $\mathrm{mol^{1/2}\,L^{-1/2}}$.
+> The ratio is $\mathrm{S\,cm^2\,mol^{-3/2}\,L^{1/2}}$.
+! Using $c$ in place of $\sqrt c$.
+@ c2404042-7|p-block elements
+A salt heated with $\mathrm{MnO_2}$ and $\mathrm{H_2SO_4}$ gives a greenish-yellow gas. Which salt is it?
+- $\mathrm{NaBr}$
+- $\mathrm{CaI_2}$
+- $\mathrm{KNO_3}$
+- $\mathrm{NH_4Cl}$
+= 4
+~ A greenish-yellow gas is chlorine, so the salt is a chloride.
+> $\mathrm{MnO_2}$ oxidises $\mathrm{Cl^-}$ in acid to $\mathrm{Cl_2}$.
+> The only chloride here is $\mathrm{NH_4Cl}$.
+! Mixing up the colours: $\mathrm{Br_2}$ is red-brown and $\mathrm{I_2}$ is violet.
+@ c2404042-8|Chemical bonding
+Which of these statements on hydrogen bonding are correct?
+A. It forms when H is covalently bonded to a highly electronegative atom.
+B. o-Nitrophenol has intermolecular hydrogen bonds.
+C. HF has intramolecular hydrogen bonds.
+D. Its strength depends on the physical state of the compound.
+E. It strongly affects structure and properties.
+- A only
+- A, D and E only
+- A, B and D only
+- A, B and C only
+= 2
+~ Intra means within one molecule, inter means between molecules.
+> o-Nitrophenol has the bond inside the molecule, so B is wrong.
+> HF molecules bond to each other, so C is wrong.
+> A, D and E are right. The bond is strongest in solids and weakest in gases.
+! Swapping the words inter and intra.
+@ c2404042-9|Mole concept
+Which statement is not part of Dalton's atomic theory?
+- Compounds form when atoms of different elements combine in any ratio
+- All atoms of one element have the same properties, including mass
+- Matter is made of atoms that cannot be divided
+- Chemical reactions only rearrange atoms
+= 1
+~ Dalton said that atoms combine in fixed, whole-number ratios.
+> A compound has a fixed ratio of atoms, so "any ratio" is wrong.
+> The other three are in his theory, even though isotopes later proved one of them untrue.
+! Picking the line on identical masses. It is now known to be false, but Dalton did state it.
+@ c2404042-10|Chemical bonding
+How many of $\mathrm{S_2O_3^{2-}}$, $\mathrm{SO_4^{2-}}$, $\mathrm{SO_3^{2-}}$ and $\mathrm{S_2O_7^{2-}}$ have a pyramidal shape round the central sulphur atom?
+- $4$
+- $3$
+- $1$
+- $2$
+= 3
+~ A pyramidal shape needs three bonded atoms and one lone pair.
+> In $\mathrm{SO_3^{2-}}$ sulphur has three oxygens and a lone pair, so it is pyramidal.
+> In the others the sulphur has four bonded atoms and is tetrahedral.
+! Counting $\mathrm{S_2O_3^{2-}}$, where the fourth atom is the other sulphur.
+@ c2404042-11|d- and f-block elements
+A first-row transition metal has a spin-only magnetic moment of $3.86$ BM in its $+2$ state. Find its atomic number.
+- $25$
+- $26$
+- $22$
+- $23$
+= 4
+~ $\sqrt{n(n+2)}\approx3.87$ means $n = 3$ unpaired electrons.
+> $\mathrm{V^{2+}}$ ($Z = 23$) is $3d^3$, with $3$ unpaired electrons.
+> $\mathrm{Mn^{2+}}$ has $5$, $\mathrm{Fe^{2+}}$ has $4$ and $\mathrm{Ti^{2+}}$ has $2$.
+! Removing $3d$ electrons before $4s$ electrons.
+@ c2404042-12|Alcohols, phenols and ethers
+What is the common name of benzene-1,2-diol?
+- Quinol
+- Resorcinol
+- Catechol
+- o-Cresol
+= 3
+~ The three benzenediols have different common names.
+> 1,2 is catechol, 1,3 is resorcinol and 1,4 is quinol.
+! Choosing o-cresol, which has one $\mathrm{OH}$ and one $\mathrm{CH_3}$.
+@ c2404042-13|Equilibrium
+For $\mathrm{SO_3(g)\rightleftharpoons SO_2(g)+\frac12O_2(g)}$, $K_c = 4.9\times10^{-2}$. Find $K_c$ for $\mathrm{2SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$.
+- $4.9$
+- $41.6$
+- $49$
+- $416$
+= 4
+~ The new reaction is the old one reversed and doubled.
+> $K' = \dfrac1{K_c^2} = \dfrac1{(4.9\times10^{-2})^2}$.
+> $K'\approx416$.
+! Inverting without squaring.
+@ c2404042-14|Organic purification
+From silica gel (A), alumina (B), quicklime (C) and magnesia (D), which are the usual adsorbents in adsorption chromatography?
+- B only
+- C and D only
+- A and B only
+- A only
+= 3
+~ The stationary phase must be a finely divided solid that adsorbs without reacting.
+> Silica gel and alumina are the two standard adsorbents.
+> Quicklime is used as a drying agent.
+! Naming only silica gel.
+@ c2404042-15|Atomic structure
+How many orbitals have $n = 4$ and $m_l = 0$?
+= 4
+~ Each subshell has exactly one orbital with $m_l = 0$.
+> For $n = 4$, $l = 0,1,2,3$.
+> That gives $4$ orbitals.
+! Counting electrons ($8$) instead of orbitals.
+@ c2404042-16|Chemical bonding
+How many of these have a dipole moment that is not zero? $\mathrm{BeCl_2, BCl_3, NF_3, XeF_4, CCl_4, H_2O, H_2S, HBr, CO_2, H_2, HCl}$
+= 5
+~ Bond dipoles cancel in symmetric shapes.
+> Linear $\mathrm{BeCl_2}$ and $\mathrm{CO_2}$, planar $\mathrm{BCl_3}$ and $\mathrm{XeF_4}$, tetrahedral $\mathrm{CCl_4}$ and $\mathrm{H_2}$ all have zero.
+> $\mathrm{NF_3, H_2O, H_2S, HBr, HCl}$ do not: $5$.
+! Leaving out $\mathrm{NF_3}$. Its dipole is small but not zero.
+@ c2404042-17|Organic analysis
+Find the total number of $\sigma$ and $\pi$ bonds in 2-oxohex-4-ynoic acid.
+= 18
+~ Write the structure: $\mathrm{CH_3-C\equiv C-CH_2-CO-COOH}$.
+> There are $15$ atoms in an open chain, so there are $14$ $\sigma$ bonds.
+> $\pi$ bonds: $2$ in the triple bond and $1$ in each of two $\mathrm{C=O}$ groups, so $4$.
+> Total $= 18$.
+! Counting a triple bond as one $\pi$ bond.
+@ c2404042-18|Mole concept
+What is the greatest mass of acetanilide that can be made from $6.55$ g of aniline? Give the answer in units of $10^{-1}$ g, to the nearest whole number.
+= 95
+~ One mole of aniline ($93$ g) gives one mole of acetanilide ($135$ g).
+> Mass $= \dfrac{6.55}{93}\times135\approx9.5$ g.
+> That is $95\times10^{-1}$ g.
+! Giving $9.5$ and missing the unit asked for.
+@ c2404042-19|Solutions
+$2.7$ kg of water and $2.7$ kg of acetic acid are mixed. The mixture freezes at $-x\ {}^\circ\mathrm C$. Acetic acid neither ionises nor pairs up. Find $x$ to the nearest whole number. ($K_f$ of water $= 1.86$ and of acetic acid $= 3.90\ \mathrm{K\,kg\,mol^{-1}}$; freezing points $273$ K and $290$ K)
+= 31
+~ The part with more moles is the solvent.
+> Water: $\dfrac{2700}{18} = 150$ mol. Acetic acid: $\dfrac{2700}{60} = 45$ mol. So water is the solvent.
+> $\Delta T_f = 1.86\times\dfrac{45}{2.7} = 31$ K.
+> The mixture freezes at $-31\ {}^\circ\mathrm C$.
+! Using the $K_f$ of acetic acid.
+@ c2404042-20|Chemical kinetics
+For $\mathrm{A+B\to C}$ the rate is $k[\mathrm A]^{1/2}[\mathrm B]^{1/2}$ with $k = 4.6\times10^{-2}\ \mathrm{s^{-1}}$. Both start at $1$ M. After how many seconds, to the nearest whole number, is $[\mathrm A] = 0.1$ M?
+= 50
+~ A and B start equal and are used up equally, so $[\mathrm A] = [\mathrm B]$ all the time.
+> Rate $= k[\mathrm A]$, which is first order.
+> $t = \dfrac{2.303}{4.6\times10^{-2}}\log\dfrac1{0.1}\approx50$ s.
+! Treating it as a half-order reaction.
+@ c2404042-21|Chemical thermodynamics
+Three moles of an ideal gas are compressed at constant temperature from $60$ L to $20$ L by a constant outside pressure of $5$ atm. How much heat, in L atm, does the gas give out?
+= 200
+~ At constant temperature $\Delta U = 0$ for an ideal gas, so the heat given out equals the work done on it.
+> $w = -P_{ext}\Delta V = -5(20-60) = 200$ L atm.
+> $q = -200$ L atm, so $200$ L atm is given out.
+! Using the formula with $\ln$, which is for a reversible change.
+@ c2404042-22|Aldehydes and ketones
+Vanillin is 4-hydroxy-3-methoxybenzaldehyde. Add the number of oxygen atoms and the number of $\pi$ electrons in one molecule.
+= 11
+~ Count from the groups on the ring.
+> Oxygen: one each in $\mathrm{OH}$, $\mathrm{OCH_3}$ and $\mathrm{CHO}$, so $3$.
+> $\pi$ electrons: $6$ in the ring and $2$ in $\mathrm{C=O}$, so $8$.
+> The total is $11$.
+! Counting $\pi$ bonds ($4$) instead of $\pi$ electrons.
