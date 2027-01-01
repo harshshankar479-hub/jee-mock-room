@@ -1,0 +1,668 @@
+# JEE Main 2021 · 27 Jul, Shift 1
+@ m2107271-1|Probability
+A two-digit number $n$ is chosen at random. Find the probability that $2^n-2$ is a multiple of 3.
+- $\dfrac23$
+- $\dfrac12$
+- $\dfrac13$
+- $\dfrac16$
+= 2
+~ $2$ and $-1$ leave the same remainder with 3.
+> $2^n-2$ behaves like $(-1)^n+1$, which is 0 only for odd $n$.
+> 45 of the 90 two-digit numbers are odd, so the probability is $\dfrac12$.
+! For even $n$ the value leaves remainder 2, not 0.
+@ m2107271-2|Three-dimensional geometry
+The plane $ax+by+cz+8=0$ passes through $(-1,0,-2)$ and is perpendicular to both $2x+y-z=2$ and $x-y-z=3$. Find $a+b+c$.
+- $5$
+- $8$
+- $3$
+- $4$
+= 4
+~ The normal is the cross product of the two given normals.
+> $(2,1,-1)\times(1,-1,-1)=(-2,1,-3)$.
+> Through the point: $-2(x+1)+y-3(z+2)=0$, which is $2x-y+3z+8=0$.
+> $2-1+3=4$.
+! Change the sign of the whole equation so that the constant is $+8$.
+@ m2107271-3|Circles
+Tangents from $P(-1,1)$ touch $x^2+y^2-2x-6y+6=0$ at $A$ and $B$. $D$ is another point of the circle with $AD=AB$. Find the area of triangle $ABD$.
+- $3\sqrt2+2$
+- $2$
+- $3\sqrt2-2$
+- $4$
+= 4
+~ The centre is $(1,3)$ and the radius is 2, so the contact points are easy to find.
+> The tangents are $x=-1$ and $y=1$, so $A=(-1,3)$ and $B=(1,1)$.
+> $D$ is the mirror image of $B$ in the diameter through $A$, so $D=(1,5)$.
+> Area $=\dfrac12\times BD\times2=\dfrac12\times4\times2=4$.
+! $AD=AB$ makes $D$ the mirror image of $B$ in the line joining $A$ to the centre.
+@ m2107271-4|Trigonometry
+$\sin\theta+\cos\theta=\dfrac12$. Find $16(\sin2\theta+\cos4\theta+\sin6\theta)$.
+- $27$
+- $-27$
+- $23$
+- $-23$
+= 4
+~ Square to get $\sin2\theta$, then write everything with it.
+> $1+\sin2\theta=\dfrac14$, so $\sin2\theta=-\dfrac34$.
+> $\cos4\theta=1-2\cdot\dfrac9{16}=-\dfrac18$.
+> $\sin6\theta=3\left(-\dfrac34\right)-4\left(-\dfrac{27}{64}\right)=-\dfrac9{16}$.
+> $16\left(-\dfrac{12}{16}-\dfrac2{16}-\dfrac9{16}\right)=-23$.
+! The cube of a negative number is negative.
+@ m2107271-5|Circles
+A circle with centre $C(2,3)$ passes through the origin $O$. $P$ and $Q$ are points on it with $CP$ and $CQ$ perpendicular to $OC$. The set $\{P,Q\}$ is
+- $\{(4,2),(0,4)\}$
+- $\{(2+2\sqrt2,3),(2-2\sqrt2,3)\}$
+- $\{(4,0),(0,6)\}$
+- $\{(-1,5),(5,1)\}$
+= 4
+~ $P$ and $Q$ are the ends of the diameter perpendicular to $OC$.
+> $OC$ has direction $(2,3)$ and length $\sqrt{13}$.
+> A perpendicular vector of the same length is $(3,-2)$.
+> The points are $(2,3)\pm(3,-2)=(5,1)$ and $(-1,5)$.
+! $(4,0)$ and $(0,6)$ are also ends of a diameter, but not of this one.
+@ m2107271-6|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2+(20)^{1/4}x+5^{1/2}=0$. Find $\alpha^8+\beta^8$.
+- $100$
+- $10$
+- $160$
+- $50$
+= 4
+~ Square step by step, using the sum and the product.
+> $\alpha^2+\beta^2=\sqrt{20}-2\sqrt5=0$.
+> $\alpha^4+\beta^4=0-2(5)=-10$.
+> $\alpha^8+\beta^8=100-2(25)=50$.
+! $\alpha\beta=\sqrt5$, so $\alpha^2\beta^2=5$ and $\alpha^4\beta^4=25$.
+@ m2107271-7|Statistics
+The numbers 6, 10, 7, 13, $a$, 12, $b$, 12 have mean 9 and variance $\dfrac{37}4$. Find $(a-b)^2$.
+- $12$
+- $24$
+- $16$
+- $32$
+= 3
+~ Find $a+b$ and $a^2+b^2$.
+> $a+b=72-60=12$.
+> $\sum x^2=8\left(81+\dfrac{37}4\right)=722$, so $a^2+b^2=722-642=80$.
+> $(a-b)^2=2(80)-144=16$.
+! Variance is the mean of the squares minus the square of the mean.
+@ m2107271-8|Binomial theorem
+The coefficient of $x^7$ in $\left(x^2+\dfrac1{bx}\right)^{11}$ equals the coefficient of $x^{-7}$ in $\left(x+\dfrac1{bx^2}\right)^{11}$, with $b\ne0$. Find $b$.
+- $-2$
+- $-1$
+- $2$
+- $1$
+= 4
+~ Find the term number in each expansion from the power of $x$.
+> First: $22-3r=7$ gives $r=5$, with coefficient $\dfrac{{}^{11}C_5}{b^5}$.
+> Second: $11-3r=-7$ gives $r=6$, with coefficient $\dfrac{{}^{11}C_6}{b^6}$.
+> ${}^{11}C_5={}^{11}C_6$, so $b=1$.
+! The powers of $b$ differ by one, which is what fixes $b$.
+@ m2107271-9|Definite integration
+Find $\displaystyle\lim_{n\to\infty}\dfrac1n\sum_{j=1}^n\dfrac{(2j-1)+8n}{(2j-1)+4n}$.
+- $5+\ln\dfrac32$
+- $1+2\ln\dfrac32$
+- $3+2\ln\dfrac23$
+- $2-\ln\dfrac23$
+= 2
+~ Divide the top and bottom by $n$. It is a Riemann sum with $x=\dfrac jn$.
+> The limit is $\displaystyle\int_0^1\dfrac{2x+8}{2x+4}dx=\int_0^1\left(1+\dfrac2{x+2}\right)dx$.
+> $=1+2\ln\dfrac32$.
+! The $-1$ in $2j-1$ disappears in the limit.
+@ m2107271-10|Conic sections
+A ray through $(2,1)$ is reflected at the $y$-axis and then passes through $(5,3)$. The reflected ray is along a directrix of an ellipse of eccentricity $\dfrac13$. The focus nearer to this directrix is $\dfrac8{\sqrt{53}}$ from it. The other directrix is
+- $11x+7y+8=0$ or $11x+7y-15=0$
+- $11x-7y-8=0$ or $11x+7y+15=0$
+- $2x-7y+29=0$ or $2x-7y-7=0$
+- $2x-7y-39=0$ or $2x-7y-7=0$
+= 3
+~ The reflected ray seems to come from the image $(-2,1)$.
+> The line through $(-2,1)$ and $(5,3)$ is $2x-7y+11=0$.
+> $\dfrac ae-ae=\dfrac{8a}3=\dfrac8{\sqrt{53}}$, so $a=\dfrac3{\sqrt{53}}$.
+> The directrices are $\dfrac{2a}e=\dfrac{18}{\sqrt{53}}$ apart, so the constant changes by $\pm18$: $29$ or $-7$.
+! The distance between parallel lines is the difference of constants divided by $\sqrt{53}$.
+@ m2107271-11|Differential equations
+$\ln\left(\dfrac{dy}{dx}\right)=3x+4y$ with $y(0)=0$, and $y\left(-\dfrac23\ln2\right)=\alpha\ln2$. Find $\alpha$.
+- $2$
+- $-\dfrac14$
+- $\dfrac14$
+- $-\dfrac12$
+= 2
+~ $\dfrac{dy}{dx}=e^{3x}e^{4y}$, which separates.
+> $\dfrac{1-e^{-4y}}4=\dfrac{e^{3x}-1}3$.
+> At $x=-\dfrac23\ln2$, $e^{3x}=\dfrac14$, so the right side is $-\dfrac14$.
+> $e^{-4y}=2$, so $y=-\dfrac14\ln2$.
+! $e^{-2\ln2}=\dfrac14$.
+@ m2107271-12|Limits and continuity
+On $\left(-\dfrac\pi4,\dfrac\pi4\right)$, $f(x)=(1+|\sin x|)^{3a/|\sin x|}$ for $x<0$, $f(0)=b$, and $f(x)=e^{\cot4x/\cot2x}$ for $x>0$. If $f$ is continuous at 0, find $6a+b^2$.
+- $1-e$
+- $e-1$
+- $1+e$
+- $e$
+= 3
+~ Find the limit on each side and set both equal to $b$.
+> Left: $(1+t)^{3a/t}\to e^{3a}$.
+> Right: $\dfrac{\cot4x}{\cot2x}=\dfrac{\tan2x}{\tan4x}\to\dfrac12$, so the limit is $e^{1/2}$.
+> $b=\sqrt e$ and $3a=\dfrac12$, so $6a+b^2=1+e$.
+! $\dfrac{\cot4x}{\cot2x}\to\dfrac12$, not 2.
+@ m2107271-13|Area under curves
+The area of the region $\max\{0,\ln x\}\le y\le2^x$, $\dfrac12\le x\le2$, is $\alpha(\ln2)^{-1}+\beta\ln2+\gamma$ with $\alpha,\beta,\gamma$ free of $\ln2$. Find $(\alpha+\beta-2\gamma)^2$.
+- $8$
+- $2$
+- $4$
+- $1$
+= 2
+~ Take the area below $2^x$ and remove the area below $\ln x$ from 1 to 2.
+> $\displaystyle\int_{1/2}^22^xdx=\dfrac{4-\sqrt2}{\ln2}$.
+> $\displaystyle\int_1^2\ln x\,dx=2\ln2-1$.
+> $\alpha=4-\sqrt2$, $\beta=-2$, $\gamma=1$, so $(\alpha+\beta-2\gamma)^2=(-\sqrt2)^2=2$.
+! For $x<1$, $\ln x$ is negative, so the lower boundary is 0 there.
+@ m2107271-14|Limits and continuity
+$f$ is differentiable with $f(2)=4$ and $f'(2)=1$. Find $\displaystyle\lim_{x\to2}\dfrac{x^2f(2)-4f(x)}{x-2}$.
+- $16$
+- $8$
+- $12$
+- $4$
+= 3
+~ The form is $\dfrac00$, so differentiate the top and bottom.
+> The derivative of the top is $2xf(2)-4f'(x)$.
+> At $x=2$: $4\times4-4\times1=12$.
+! $f(2)$ is a constant, so it is not differentiated.
+@ m2107271-15|Three-dimensional geometry
+A plane contains the line $\dfrac{x-2}{-3}=\dfrac{y-3}2=\dfrac{z+2}1$ and passes through $(3,7,-7)$. Its distance from the origin is $d$. Find $d^2$.
+= 3
+~ Two directions in the plane are the line and the join of the two known points.
+> $(3,7,-7)-(2,3,-2)=(1,4,-5)$.
+> $(1,4,-5)\times(-3,2,1)=(14,14,14)$, so the plane is $x+y+z=3$.
+> $d=\dfrac3{\sqrt3}$ and $d^2=3$.
+! Simplify the normal to $(1,1,1)$ before finding the constant.
+@ m2107271-16|Vectors
+$\vec a=\hat i+\hat j+\hat k$ and $\vec c=\hat j-\hat k$. A vector $\vec b$ satisfies $\vec a\times\vec b=\vec c$ and $\vec a\cdot\vec b=1$. If $l$ is the length of the projection of $\vec b$ on $\vec a\times\vec c$, find $3l^2$.
+= 2
+~ Take the cross product of $\vec a$ with the first condition.
+> $\vec a\times\vec c=-2\hat i+\hat j+\hat k$.
+> $(\vec a\cdot\vec b)\vec a-|\vec a|^2\vec b=\vec a\times\vec c$ gives $\vec b=\hat i$.
+> $l=\dfrac2{\sqrt6}$, so $3l^2=3\times\dfrac46=2$.
+! Check: $\vec a\times\hat i=\hat j-\hat k$, as given.
+@ m2107271-17|Functions
+$S=\{1,2,3,4,5,6,7\}$. How many functions $f:S\to S$ satisfy $f(mn)=f(m)f(n)$ whenever $m$, $n$ and $mn$ are all in $S$?
+= 490
+~ The values at 2, 3, 5 and 7 decide everything.
+> $f(m)=f(1)f(m)$ gives $f(1)=1$. Also $f(4)=f(2)^2$ and $f(6)=f(2)f(3)$.
+> $f(2)=1$: $f(3)$ has 7 choices. $f(2)=2$: $f(4)=4$, and $f(3)\le3$ gives 3 choices.
+> $f(5)$ and $f(7)$ are free: $7\times7=49$. The total is $(7+3)\times49=490$.
+! $f(2)=3$ would make $f(4)=9$, which is outside $S$.
+@ m2107271-18|Differential equations
+For $-\dfrac\pi2<y<\dfrac\pi2$, $\sec y\dfrac{dy}{dx}-\sin(x+y)-\sin(x-y)=0$ and $y(0)=0$. Find $5y'\left(\dfrac\pi2\right)$.
+= 2
+~ Add the two sines: $\sin(x+y)+\sin(x-y)=2\sin x\cos y$.
+> $\sec^2y\,dy=2\sin x\,dx$, so $\tan y=2-2\cos x$.
+> At $x=\dfrac\pi2$: $\tan y=2$ and $\sec^2y=5$.
+> $y'=\dfrac25$, so $5y'=2$.
+! Use $\sec^2y=1+\tan^2y$. There is no need to find $y$.
+@ m2107271-19|Logarithms
+$\log_32$, $\log_3(2^x-5)$ and $\log_3\left(2^x-\dfrac72\right)$ are in A.P. Find $x$.
+= 3
+~ If logarithms are in A.P., their arguments are in G.P.
+> With $t=2^x$: $(t-5)^2=2\left(t-\dfrac72\right)$.
+> $t^2-12t+32=0$, so $t=4$ or $8$.
+> $t>5$ is needed, so $t=8$ and $x=3$.
+! $t=4$ would give the logarithm of a negative number.
+@ m2107271-20|Definite integration
+The domain of $f(x)=\log_4(\log_5(\log_3(18x-x^2-77)))$ is $(a,b)$. Find $\displaystyle\int_a^b\dfrac{\sin^3x}{\sin^3x+\sin^3(a+b-x)}\,dx$.
+= 1
+~ The integral depends only on $b-a$, by the property $x\to a+b-x$.
+> $\log_3(18x-x^2-77)>1$ gives $x^2-18x+80<0$, so $8<x<10$.
+> Adding the integral to its reflected form gives $2I=b-a=2$.
+> $I=1$.
+! $\log_5(\cdot)$ must be positive, so the inner logarithm must be above 1, not just above 0.
+@ m2107271-21|Limits and continuity
+On $[0,3]$, $f(x)=\min\{x-[x],\ 1+[x]-x\}$, where $[x]$ is the greatest integer function. $P$ is the set of points where $f$ is not continuous and $Q$ is the set of points of $(0,3)$ where it is not differentiable. Find $n(P)+n(Q)$.
+= 5
+~ $f(x)$ is the distance from $x$ to the nearest integer.
+> Its graph is a continuous zig-zag, so $P$ is empty.
+> The corners in $(0,3)$ are at $\dfrac12,1,\dfrac32,2,\dfrac52$.
+> The total is 5.
+! The integers are corners too, not only the half-integers.
+@ p2107271-1|Kinetic theory
+An ideal gas fills 1 L at 300 K and 2 atm. The mean kinetic energy of a molecule is $2\times10^{-9}$ J. The number of molecules is nearly
+- $1.5\times10^{11}$
+- $6\times10^{11}$
+- $0.75\times10^{11}$
+- $3\times10^{11}$
+= 1
+~ $PV=\dfrac23N\,\overline{KE}$.
+> $PV=2\times10^5\times10^{-3}=200$ J.
+> $N=\dfrac{3\times200}{2\times2\times10^{-9}}=1.5\times10^{11}$.
+! Use the given energy, not $\dfrac32kT$. The data are not realistic, but the relation holds.
+@ p2107271-2|Errors and measurement
+I: A screw gauge has 50 circular divisions and its main scale moves 5 mm in 5 full turns, so its least count is 0.001 cm.
+II: Least count = pitch ÷ number of divisions on the circular scale.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The pitch is the distance moved in one turn.
+> Pitch $=\dfrac55=1$ mm.
+> Least count $=\dfrac1{50}=0.02$ mm $=0.002$ cm, so I is false. II is the correct formula.
+! Change mm to cm with care.
+@ p2107271-3|Conservation of momentum
+Blocks $A$, $B$, $C$ of masses $m$, $2m$, $2m$ are in a line on a smooth floor. $A$ moves at 9 m/s and hits $B$ elastically. $B$ then hits $C$ and sticks to it. The final speed of $C$ is
+- $4$ m/s
+- $3$ m/s
+- $9$ m/s
+- $6$ m/s
+= 2
+~ Deal with the collisions one at a time.
+> Elastic: $v_B=\dfrac{2m}{m+2m}\times9=6$ m/s.
+> Sticking: $2m\times6=4mv$, so $v=3$ m/s.
+! Only momentum is conserved in the second collision.
+@ p2107271-4|Oscillations
+A particle in SHM has amplitude $a$ and total energy $E$. Its kinetic energy is $\dfrac{3E}4$ when the displacement is
+- $\dfrac a{\sqrt2}$
+- $\dfrac{a\sqrt3}2$
+- $a$
+- $\dfrac a2$
+= 4
+~ The potential energy is then $\dfrac E4$.
+> $\dfrac12ky^2=\dfrac14\cdot\dfrac12ka^2$, so $y=\dfrac a2$.
+! $\dfrac{a\sqrt3}2$ is the place where the potential energy is $\dfrac{3E}4$.
+@ p2107271-5|Rotational motion
+Two solid discs have the same mass per unit area and radii $R$ and $r$, with $R>r$. The ratio of the moment of inertia of the larger disc about its own axis to that of the smaller disc about a diameter is
+- $R^2:r^2$
+- $2r^4:R^4$
+- $2R^2:r^2$
+- $2R^4:r^4$
+= 4
+~ The mass of each disc is proportional to the square of its radius.
+> Larger: $\dfrac12MR^2\propto\dfrac12R^4$.
+> Smaller: $\dfrac14mr^2\propto\dfrac14r^4$.
+> The ratio is $2R^4:r^4$.
+! About a diameter a disc has half of its moment of inertia about the axis.
+@ p2107271-6|Heat transfer
+A body cools from $61^\circ$C to $59^\circ$C in 4 minutes in a room at $30^\circ$C. By Newton's law of cooling, the time it takes to cool from $51^\circ$C to $49^\circ$C is
+- $8$ min
+- $6$ min
+- $3$ min
+- $4$ min
+= 2
+~ The rate of cooling is proportional to the mean temperature above the room.
+> $\dfrac24=K(60-30)$, so $K=\dfrac1{60}$.
+> $\dfrac2t=\dfrac1{60}(50-30)$, so $t=6$ min.
+! Both falls are $2^\circ$C, but the second is slower because the body is closer to room temperature.
+@ p2107271-7|Capacitors
+A 1 μF capacitor is charged through 100 Ω from a 100 V battery. How long does it take to reach 50 V? ($\ln2=0.69$)
+- $3.33\times10^{-4}$ s
+- $0.30\times10^{-4}$ s
+- $0.69\times10^{-4}$ s
+- $1.44\times10^{-4}$ s
+= 3
+~ $V=V_0(1-e^{-t/RC})$.
+> $50=100(1-e^{-t/RC})$ gives $t=RC\ln2$.
+> $RC=10^{-4}$ s, so $t=0.69\times10^{-4}$ s.
+! Half of the voltage is reached at $RC\ln2$, not at $\dfrac{RC}2$.
+@ p2107271-8|Motion in a straight line
+A ball is thrown straight up and its greatest height is $h$. Find the ratio of the two times at which it is at height $\dfrac h3$.
+- $\dfrac13$
+- $\dfrac{\sqrt3-1}{\sqrt3+1}$
+- $\dfrac{\sqrt2-1}{\sqrt2+1}$
+- $\dfrac{\sqrt3-\sqrt2}{\sqrt3+\sqrt2}$
+= 4
+~ Measure the times from the moment at the top.
+> Time from the ground to the top: $T=\sqrt{\dfrac{2h}g}$. Time between the top and $\dfrac h3$: $\sqrt{\dfrac{2(2h/3)}g}=T\sqrt{\dfrac23}$.
+> The ratio is $\dfrac{1-\sqrt{2/3}}{1+\sqrt{2/3}}=\dfrac{\sqrt3-\sqrt2}{\sqrt3+\sqrt2}$.
+! The ball is $\dfrac{2h}3$ below the top there, not $\dfrac h3$.
+@ p2107271-9|Wave optics
+In Young's experiment the orange source is replaced by a blue one. Then
+- the fringes come closer together
+- the central bright fringe becomes dark
+- the fringes move farther apart
+- the minima become brighter
+= 1
+~ The fringe width is $\beta=\dfrac{\lambda D}d$.
+> Blue light has a shorter wavelength, so $\beta$ is smaller.
+! The central fringe is bright for every colour, because the path difference there is zero.
+@ p2107271-10|Rotational motion
+Match each rod with its moment of inertia. All axes are perpendicular to the rod. A: length $L$, mass $M$, through the midpoint; B: length $L$, mass $2M$, through one end; C: length $2L$, mass $M$, through the midpoint; D: length $2L$, mass $2M$, through one end. (i) $\dfrac{8ML^2}3$; (ii) $\dfrac{ML^2}3$; (iii) $\dfrac{ML^2}{12}$; (iv) $\dfrac{2ML^2}3$.
+- A-ii, B-i, C-iii, D-iv
+- A-iii, B-iv, C-i, D-ii
+- A-ii, B-iii, C-i, D-iv
+- A-iii, B-iv, C-ii, D-i
+= 4
+~ Use $\dfrac{ml^2}{12}$ for the midpoint and $\dfrac{ml^2}3$ for an end.
+> A: $\dfrac{ML^2}{12}$. B: $\dfrac{2ML^2}3$.
+> C: $\dfrac{M(2L)^2}{12}=\dfrac{ML^2}3$. D: $\dfrac{2M(2L)^2}3=\dfrac{8ML^2}3$.
+! Square the whole length $2L$.
+@ p2107271-11|Capacitors
+Capacitors $2C$ and $C$ are joined in parallel and charged to $V$. The battery is removed and $C$ is filled with a dielectric of constant $K$. The new potential difference is
+- $\dfrac VK$
+- $\dfrac{3V}K$
+- $\dfrac V{K+2}$
+- $\dfrac{3V}{K+2}$
+= 4
+~ With the battery removed, the total charge stays the same.
+> Total charge: $3CV$.
+> New capacitance: $2C+KC$.
+> $V'=\dfrac{3V}{K+2}$.
+! Check with $K=1$: the voltage must come back to $V$.
+@ p2107271-12|Alternating current
+A 0.07 H inductor and a 12 Ω resistor are in series with a 220 V, 50 Hz supply. Take $\pi=\dfrac{22}7$. The current and the phase angle are nearly
+- $8.8$ A and $\tan^{-1}\dfrac6{11}$
+- $88$ A and $\tan^{-1}\dfrac{11}6$
+- $8.8$ A and $\tan^{-1}\dfrac{11}6$
+- $0.88$ A and $\tan^{-1}\dfrac{11}6$
+= 3
+~ Find the reactance, then the impedance.
+> $X_L=2\times\dfrac{22}7\times50\times0.07=22$ Ω.
+> $Z=\sqrt{144+484}=25$ Ω, so $I=8.8$ A.
+> $\tan\phi=\dfrac{22}{12}=\dfrac{11}6$.
+! $\tan\phi$ is $\dfrac{X_L}R$, not $\dfrac R{X_L}$.
+@ p2107271-13|Atoms and nuclei
+$f$ is the fraction of the nuclei of a sample that have decayed up to time $t$. The decay constant is $\lambda$. Then $\dfrac{df}{dt}$ is
+- $\lambda(1-e^{-\lambda t})$
+- $-\lambda e^{-\lambda t}$
+- $\lambda e^{-\lambda t}$
+- $-\lambda(1-e^{-\lambda t})$
+= 3
+~ The fraction left is $e^{-\lambda t}$, so the fraction decayed is $1-e^{-\lambda t}$.
+> Differentiate: $\dfrac{df}{dt}=\lambda e^{-\lambda t}$.
+! The fraction decayed grows with time, so the rate is positive.
+@ p2107271-14|Electromagnetic waves
+Water has relative permittivity 81 and relative permeability 1. With these values, the speed of light in it is
+- $3.33\times10^7$ m/s
+- $4.33\times10^7$ m/s
+- $2.33\times10^7$ m/s
+- $5.33\times10^7$ m/s
+= 1
+~ $v=\dfrac c{\sqrt{\mu_r\varepsilon_r}}$.
+> $v=\dfrac{3\times10^8}9=3.33\times10^7$ m/s.
+! The value 81 holds at low frequency. At the frequency of light it is much smaller, but the question uses 81.
+@ p2107271-15|Capacitors
+The gap of a parallel-plate capacitor of area $A$ is filled by three layers parallel to the plates. Their thicknesses are $d,2d,3d$ and their dielectric constants are $K,3K,5K$. The capacitance is
+- $\dfrac{15K\varepsilon_0A}{34d}$
+- $\dfrac{9K\varepsilon_0A}{6d}$
+- $\dfrac{25K\varepsilon_0A}{6d}$
+- $\dfrac{15K\varepsilon_0A}{6d}$
+= 1
+~ The layers are in series, so add $\dfrac{\text{thickness}}{\text{constant}}$.
+> $\dfrac dK+\dfrac{2d}{3K}+\dfrac{3d}{5K}=\dfrac{(15+10+9)d}{15K}=\dfrac{34d}{15K}$.
+> $C=\dfrac{15K\varepsilon_0A}{34d}$.
+! Layers one behind another are in series, not in parallel.
+@ p2107271-16|Atomic structure
+An electron moves in a circle of radius 0.5 Å at $2.2\times10^6$ m/s. The current is $x\times10^{-2}$ mA. Find $x$. ($\pi=\dfrac{22}7$)
+= 112
+~ The current is the charge divided by the time of one turn: $I=\dfrac{ev}{2\pi r}$.
+> $I=\dfrac{1.6\times10^{-19}\times2.2\times10^6\times7}{2\times22\times0.5\times10^{-10}}=1.12\times10^{-3}$ A.
+> This is 1.12 mA $=112\times10^{-2}$ mA.
+! 0.5 Å is $0.5\times10^{-10}$ m.
+@ p2107271-17|Semiconductors
+In a common-emitter circuit the collector resistor of 1000 Ω has 0.6 V across it and the current gain is 24. Find the base current in μA.
+= 25
+~ Find the collector current, then divide by $\beta$.
+> $I_C=\dfrac{0.6}{1000}=0.6$ mA.
+> $I_B=\dfrac{0.6\text{ mA}}{24}=25$ μA.
+! The supply voltage is not needed.
+@ p2107271-18|Gravitation
+Two fixed planets have masses $M$ and $9M$, radii $R$ and $2R$, and centres $8R$ apart. A satellite is fired from the surface of the lighter planet straight at the other centre. The least speed for it to reach the other planet is $\sqrt{\dfrac{aGM}{7R}}$. Find $a$.
+= 4
+~ It only has to reach the point where the two pulls balance.
+> $\dfrac M{x^2}=\dfrac{9M}{(8R-x)^2}$ gives $x=2R$.
+> $\dfrac12v^2=GM\left[\left(\dfrac1R+\dfrac9{7R}\right)-\left(\dfrac1{2R}+\dfrac9{6R}\right)\right]=\dfrac{2GM}{7R}$.
+> $v^2=\dfrac{4GM}{7R}$.
+! Include the potential of both planets at both points.
+@ p2107271-19|Atoms and nuclei
+A radioactive sample has a mean life of 30 ms. A charged 200 μF capacitor is discharged through a resistor $R$. Find $R$ in ohms so that the ratio of the charge on the capacitor to the activity of the sample stays constant.
+= 150
+~ Both fall exponentially, so their time constants must be equal.
+> $RC=\tau$.
+> $R=\dfrac{30\times10^{-3}}{200\times10^{-6}}=150$ Ω.
+! Mean life is $\dfrac1\lambda$. It is not the half-life.
+@ p2107271-20|Dual nature of matter
+A particle of mass $9.1\times10^{-31}$ kg moves at $10^6$ m/s, and a photon has momentum $10^{-27}$ kg m/s. The wavelength of the photon is how many times that of the particle?
+= 910
+~ $\lambda=\dfrac hp$ for both, so the ratio of wavelengths is the inverse ratio of momenta.
+> The particle has $p=9.1\times10^{-25}$ kg m/s.
+> $\dfrac{9.1\times10^{-25}}{10^{-27}}=910$.
+! Planck's constant cancels.
+@ p2107271-21|Magnetism and matter
+A magnetic needle has moment $9.85\times10^{-2}$ A m² and moment of inertia $5\times10^{-6}$ kg m². In a uniform field it makes 10 oscillations in 5 s. Find the field in mT, to the nearest integer. ($\pi^2=9.85$)
+= 8
+~ $T=2\pi\sqrt{\dfrac I{MB}}$, so $B=\dfrac{4\pi^2I}{MT^2}$.
+> $T=0.5$ s.
+> $B=\dfrac{4\times9.85\times5\times10^{-6}}{9.85\times10^{-2}\times0.25}=8\times10^{-3}$ T.
+! The period is the time of one oscillation, 0.5 s.
+@ p2107271-22|Mechanical properties of solids
+A rubber cord of length 0.1 m, area $10^{-6}$ m² and Young's modulus $0.5\times10^9$ N/m² is stretched by 0.04 m and shoots a 20 g stone. Find the speed of the stone in m/s.
+= 20
+~ The elastic energy becomes kinetic energy.
+> $k=\dfrac{YA}L=5000$ N/m, so the energy is $\dfrac12(5000)(0.04)^2=4$ J.
+> $\dfrac12(0.02)v^2=4$ gives $v=20$ m/s.
+! Use 0.02 kg for the mass.
+@ c2107271-1|Chemical thermodynamics
+Which cannot be learned from an Ellingham diagram?
+- Changes of phase during the reaction
+- The rate of the reaction
+- Whether a metal oxide can be reduced
+- The change in free energy
+= 2
+~ The diagram plots $\Delta G^\circ$ against $T$, which is thermodynamics only.
+> It shows whether a reduction can happen, and breaks in the lines show phase changes.
+> It says nothing about how fast the reaction goes.
+! A possible reaction may still be very slow.
+@ c2107271-2|p-block elements
+Electrolysis of acidified sulphate solution at high current density gives
+- $\mathrm{HO_3SOOSO_3H}$
+- $\mathrm{HO_2SOSO_2H}$
+- $\mathrm{HSO_4^-}$
+- $\mathrm{HO_3SOSO_3H}$
+= 1
+~ Two hydrogensulphate ions each lose one electron and join through a peroxide link.
+> $\mathrm{2HSO_4^-\to HO_3SOOSO_3H+2e^-}$. This is peroxodisulphuric acid.
+! $\mathrm{HO_3SOSO_3H}$ is pyrosulphuric acid (oleum), which has no O–O bond.
+@ c2107271-3|Redox reactions
+The oxidation states of phosphorus in $\mathrm{H_4P_2O_7}$, $\mathrm{H_4P_2O_5}$ and $\mathrm{H_4P_2O_6}$ are, in order,
+- $7, 5, 6$
+- $5, 3, 4$
+- $5, 4, 3$
+- $6, 4, 5$
+= 2
+~ Hydrogen is $+1$ and oxygen is $-2$.
+> $\mathrm{H_4P_2O_7}$: $\dfrac{14-4}2=5$.
+> $\mathrm{H_4P_2O_5}$: $\dfrac{10-4}2=3$. $\mathrm{H_4P_2O_6}$: $\dfrac{12-4}2=4$.
+! Divide by 2, because each molecule has two P atoms.
+@ c2107271-4|Chemical kinetics
+The unit of the rate constant of a reaction of order $n$ is
+- $\mathrm{mol^{1-n}\,L^{2n}\,s^{-1}}$
+- $\mathrm{mol^{1-n}\,L^{n-1}\,s^{-1}}$
+- $\mathrm{mol^{1-n}\,L^{1-n}\,s^{-1}}$
+- $\mathrm{mol^{1-n}\,L^{n-1}\,s}$
+= 2
+~ Rate $=k[A]^n$.
+> $k=\dfrac{\mathrm{mol\,L^{-1}\,s^{-1}}}{(\mathrm{mol\,L^{-1}})^n}=\mathrm{mol^{1-n}\,L^{n-1}\,s^{-1}}$.
+! Check with $n=1$: the unit must be $\mathrm{s^{-1}}$.
+@ c2107271-5|Solutions
+Which statement about eutrophication is wrong?
+- It leads to a lack of oxygen in the water
+- Dissolved oxygen below 6 ppm slows the growth of fish
+- It is a sign that the water body is polluted
+- It raises the oxygen level of the water
+= 4
+~ Extra nutrients make algae grow, and their decay uses up oxygen.
+> The oxygen level falls and fish die.
+! Algae do give some oxygen in light, but the decay of dead plants uses much more.
+@ c2107271-6|Amines
+I: Aniline is less basic than acetamide.
+II: In aniline the lone pair of nitrogen is spread over the ring by resonance, so it is less available to a proton.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Compare how strongly each lone pair is pulled away.
+> In acetamide the lone pair goes to the C=O group, which pulls more strongly than the ring. So acetamide is the weaker base and I is false.
+> II is correct.
+! Both lone pairs take part in resonance. The carbonyl group has the greater effect.
+@ c2107271-7|Biomolecules
+Match each drug with its class. A: furacin; B: arsphenamine; C: brompheniramine; D: valium. (i) antibiotic; (ii) tranquiliser; (iii) antiseptic; (iv) synthetic antihistamine.
+- A-ii, B-i, C-iii, D-iv
+- A-i, B-iii, C-iv, D-ii
+- A-iii, B-i, C-iv, D-ii
+- A-iii, B-iv, C-ii, D-i
+= 3
+~ Recall one use of each.
+> Furacin is put on wounds. Arsphenamine (salvarsan) was used against syphilis.
+> Brompheniramine blocks histamine, and valium is a tranquiliser.
+! Antiseptics go on living tissue. Antibiotics act inside the body.
+@ c2107271-8|Coordination compounds
+The hybridisation and magnetic nature of $\mathrm{[MnCl_6]^{3-}}$ are
+- $sp^3d^2$, paramagnetic
+- $d^2sp^3$, diamagnetic
+- $sp^3d^2$, diamagnetic
+- $d^2sp^3$, paramagnetic
+= 1
+~ Chloride is a weak ligand, so the complex is high spin.
+> $\mathrm{Mn^{3+}}$ is $3d^4$ with 4 unpaired electrons.
+> The outer $4d$ orbitals are used, which is $sp^3d^2$.
+! $\mathrm{[Mn(CN)_6]^{3-}}$ is $d^2sp^3$, because cyanide is a strong ligand.
+@ c2107271-9|p-block elements
+Classify A: NaOH, B: $\mathrm{Be(OH)_2}$, C: $\mathrm{Ca(OH)_2}$, D: $\mathrm{B(OH)_3}$, E: $\mathrm{Al(OH)_3}$ as (i) acidic, (ii) basic, (iii) amphoteric.
+- A-ii, B-ii, C-iii, D-i, E-iii
+- A-ii, B-i, C-ii, D-iii, E-iii
+- A-ii, B-iii, C-ii, D-i, E-iii
+- A-ii, B-ii, C-iii, D-ii, E-iii
+= 3
+~ Metallic character decides the nature of a hydroxide.
+> Na and Ca give basic hydroxides. Boric acid is acidic.
+> Be and Al are alike (diagonal relationship), and both hydroxides are amphoteric.
+! $\mathrm{Be(OH)_2}$ differs from the other group 2 hydroxides.
+@ c2107271-10|Biomolecules
+Which test tells monosaccharides from disaccharides?
+- Tollens' test
+- Iodine test
+- Barfoed's test
+- Seliwanoff's test
+= 3
+~ Barfoed's reagent is copper acetate in weak acid.
+> Monosaccharides reduce it quickly and give a red precipitate. Disaccharides do so only slowly.
+! Tollens' reagent reacts with every reducing sugar, so it cannot tell them apart.
+@ c2107271-11|Atomic structure
+I: Rutherford's gold foil experiment cannot explain the line spectrum of hydrogen.
+II: Bohr's model of the hydrogen atom contradicts Heisenberg's uncertainty principle.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Each model has a known weakness.
+> Rutherford's model has no fixed energy levels, so it cannot explain lines.
+> Bohr gives the electron an exact radius and an exact momentum at once, which the uncertainty principle forbids.
+! Bohr's model does give the right line spectrum of hydrogen.
+@ c2107271-12|Chemical bonding
+I: Lithium halides are partly covalent.
+II: The lithium ion has a high polarising power.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ By Fajans' rules, a small cation pulls the electron cloud of the anion towards itself.
+> $\mathrm{Li^+}$ is the smallest alkali metal ion, so its polarising power is the highest.
+> This gives lithium halides some covalent character.
+! LiI is the most covalent of them, because iodide is the largest and easiest to distort.
+@ c2107271-13|Coordination compounds
+The numbers of geometrical isomers of $\mathrm{[PtCl_2(NH_3)_2]}$ (square planar), $\mathrm{[Ni(CO)_4]}$, $\mathrm{[Ru(H_2O)_3Cl_3]}$ and $\mathrm{[CoCl_2(NH_3)_4]^+}$ are, in order,
+- $2, 0, 2, 2$
+- $2, 1, 2, 2$
+- $2, 1, 2, 1$
+- $1, 1, 1, 1$
+= 1
+~ Count 0 when a complex shows no geometrical isomerism.
+> $\mathrm{[PtCl_2(NH_3)_2]}$ and $\mathrm{[CoCl_2(NH_3)_4]^+}$ have cis and trans forms.
+> $\mathrm{[Ru(H_2O)_3Cl_3]}$ has fac and mer forms. Tetrahedral $\mathrm{[Ni(CO)_4]}$ has none.
+! In a tetrahedron all positions are next to one another, so cis and trans do not exist.
+@ c2107271-14|Hydrocarbons
+The staggered and eclipsed conformations of ethane are
+- rotamers
+- mirror images
+- enantiomers
+- polymers
+= 1
+~ They change into each other by turning about the C–C single bond.
+> Forms that differ only by such a rotation are conformers, or rotamers.
+! No bond is broken, so they are not separate isomers that can be stored.
+@ c2107271-15|Chemical bonding
+A unit cell has $a=2.5$, $b=3.0$, $c=4.0$ Å and $\alpha=90^\circ$, $\beta=120^\circ$, $\gamma=90^\circ$. The crystal system is
+- monoclinic
+- orthorhombic
+- triclinic
+- hexagonal
+= 1
+~ Look at how many angles differ from $90^\circ$.
+> All edges are different and only $\beta$ is not $90^\circ$. That is monoclinic.
+! Hexagonal also has an angle of $120^\circ$, but it needs $a=b$.
+@ c2107271-16|Hydrocarbons
+$\mathrm{CH_4+I_2\rightleftharpoons CH_3I+HI}$ in light is reversible. It can be driven forward by adding
+- liquid $\mathrm{NH_3}$
+- dilute $\mathrm{HNO_2}$
+- concentrated $\mathrm{HIO_3}$
+- $\mathrm{HOCl}$
+= 3
+~ HI must be removed, because it reduces $\mathrm{CH_3I}$ back to methane.
+> $\mathrm{HIO_3+5HI\to3I_2+3H_2O}$.
+> This uses up HI and gives back iodine.
+! Use an oxidising agent that adds no other halogen.
+@ c2107271-17|Coordination compounds
+$X$ is the number of geometrical isomers of triamminetrinitrocobalt(III) and $Y$ is that of trioxalatochromate(III). Find $X+Y$.
+= 2
+~ $MA_3B_3$ has geometrical isomers, but $M(AA)_3$ does not.
+> $\mathrm{[Co(NH_3)_3(NO_2)_3]}$ has fac and mer forms: $X=2$.
+> $\mathrm{[Cr(C_2O_4)_3]^{3-}}$ has only optical isomers: $Y=0$.
+! Optical isomers are not counted here.
+@ c2107271-18|Electrochemistry
+A 0.001 M solution of a weak acid HA has conductivity $2.0\times10^{-5}$ S/cm. $\Lambda^\circ_m=190$ S cm² mol⁻¹. $K_a=x\times10^{-6}$. Find $x$ to the nearest integer.
+= 12
+~ Find the molar conductivity, then the degree of dissociation.
+> $\Lambda_m=\dfrac{2.0\times10^{-5}\times1000}{0.001}=20$, so $\alpha=\dfrac{20}{190}=0.105$.
+> $K_a=\dfrac{c\alpha^2}{1-\alpha}=\dfrac{0.001\times0.01108}{0.895}=1.24\times10^{-5}$.
+! $\alpha$ is about 0.1, so keep $1-\alpha$. Dropping it gives 11.
+@ c2107271-19|Chemical thermodynamics
+For water boiling at $100^\circ$C and 1 bar, $\Delta_{vap}H-\Delta_{vap}U=x\times10^2$ J/mol. Find $x$ to the nearest integer. ($R=8.31$ J K⁻¹ mol⁻¹)
+= 31
+~ The difference is $\Delta n_gRT$.
+> $1\times8.31\times373=3100$ J/mol.
+> $3100=31\times10^2$.
+! Use 373 K, not $100^\circ$C.
+@ c2107271-20|Organic purification
+In the Carius method, 0.5 g of a chlorine compound gives 0.3849 g of AgCl. Find the percentage of chlorine, to the nearest integer. (Ag 107.87, Cl 35.5)
+= 19
+~ All the chlorine ends up in the AgCl.
+> Mass of Cl: $0.3849\times\dfrac{35.5}{143.37}=0.0953$ g.
+> $\dfrac{0.0953}{0.5}\times100=19.1\%$.
+! Use the mass fraction of chlorine in AgCl, not the whole mass of AgCl.
+@ c2107271-21|Solutions
+1.46 g of a biopolymer in 100 mL of water at 300 K has an osmotic pressure of $2.42\times10^{-3}$ bar. Its molar mass is $x\times10^4$ g/mol. Find $x$ to the nearest integer. ($R=0.083$ L bar mol⁻¹ K⁻¹)
+= 15
+~ $M=\dfrac{wRT}{\pi V}$.
+> $M=\dfrac{1.46\times0.083\times300}{2.42\times10^{-3}\times0.1}=1.50\times10^5$ g/mol.
+> This is $15\times10^4$.
+! Change 100 mL to 0.1 L.
+@ c2107271-22|Chemical bonding
+The difference between the bond orders of CO and $\mathrm{NO^+}$ is $\dfrac x2$. Find $x$.
+= 0
+~ Count the electrons of each species.
+> CO has $6+8=14$ electrons and $\mathrm{NO^+}$ has $7+8-1=14$.
+> Both have bond order 3, so the difference is 0.
+! Neutral NO has bond order 2.5. The ion has lost an antibonding electron.
+@ c2107271-23|States of matter
+$\mathrm{CO_2}$ on charcoal follows the Freundlich isotherm $\dfrac xm=kp^{1/n}$. Doubling the pressure makes the adsorbed mass 64 times as large. $n=y\times10^{-2}$. Find $y$ to the nearest integer.
+= 17
+~ Compare the two pressures in the equation.
+> $64=2^{1/n}$, so $\dfrac1n=6$.
+> $n=0.167=16.7\times10^{-2}$.
+! Real gases have $\dfrac1n$ between 0 and 1, but the question fixes the numbers.
+@ c2107271-24|Equilibrium
+For $\mathrm{PCl_5\rightleftharpoons PCl_3+Cl_2}$, $K_c=1.844$ at some temperature. 3.0 mol of $\mathrm{PCl_5}$ is put in a closed 1 L vessel. The amount of $\mathrm{PCl_5}$ at equilibrium is $x\times10^{-3}$ mol. Find $x$ to the nearest integer.
+= 1396
+~ Let $y$ mol of $\mathrm{PCl_5}$ break up.
+> $\dfrac{y^2}{3-y}=1.844$ gives $y^2+1.844y-5.532=0$.
+> $y=1.604$.
+> $\mathrm{PCl_5}$ left: $3-1.604=1.396$ mol.
+! $K_c$ is not small, so $3-y$ cannot be replaced by 3.
