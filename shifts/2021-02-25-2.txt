@@ -1,0 +1,697 @@
+# JEE Main 2021 · 25 Feb, Shift 2
+@ m2102252-1|Three-dimensional geometry
+A plane passes through $(1,2,3)$, $(2,3,1)$ and $(2,4,2)$. $O$ is the origin and $P$ is $(2,-1,1)$. Find the length of the projection of $\overrightarrow{OP}$ on the plane.
+- $\sqrt{\dfrac25}$
+- $\sqrt{\dfrac23}$
+- $\sqrt{\dfrac2{11}}$
+- $\sqrt{\dfrac27}$
+= 3
+~ Remove the part of $\overrightarrow{OP}$ along the normal of the plane.
+> The normal is $(1,1,-2)\times(1,2,-1)=(3,-1,1)$.
+> The part along the normal has length $\dfrac{|6+1+1|}{\sqrt{11}}=\dfrac8{\sqrt{11}}$.
+> Projection $=\sqrt{6-\dfrac{64}{11}}=\sqrt{\dfrac2{11}}$.
+! $\dfrac8{\sqrt{11}}$ is the projection on the normal, not on the plane.
+@ m2102252-2|Logic
+The contrapositive of "If you will work, you will earn money" is
+- If you will not earn money, you will not work
+- You will earn money, if you will not work
+- If you will earn money, you will work
+- To earn money, you need to work
+= 1
+~ The contrapositive of $p\Rightarrow q$ is $\sim q\Rightarrow\sim p$.
+> Negate both parts and change their order: no money, then no work.
+! Changing the order without negating gives the converse.
+@ m2102252-3|Complex numbers
+$1-2i$ is a root of $z^2+\alpha z+\beta=0$ with $\alpha,\beta$ real. Find $\alpha-\beta$.
+- $7$
+- $-3$
+- $3$
+- $-7$
+= 4
+~ With real coefficients the other root is the conjugate, $1+2i$.
+> Sum $=2$, so $\alpha=-2$.
+> Product $=5$, so $\beta=5$.
+> $\alpha-\beta=-7$.
+! The sum of the roots is $-\alpha$.
+@ m2102252-4|Definite integration
+$I_n=\displaystyle\int_{\pi/4}^{\pi/2}\cot^nx\,dx$. Which is true?
+- $\dfrac1{I_2+I_4},\dfrac1{I_3+I_5},\dfrac1{I_4+I_6}$ are in G.P.
+- $\dfrac1{I_2+I_4},\dfrac1{I_3+I_5},\dfrac1{I_4+I_6}$ are in A.P.
+- $I_2+I_4,\ I_3+I_5,\ I_4+I_6$ are in A.P.
+- $I_2+I_4,\ I_3+I_5,\ I_4+I_6$ are in G.P.
+= 2
+~ Use $\cot^nx+\cot^{n+2}x=\cot^nx\,\mathrm{cosec}^2x$.
+> $I_n+I_{n+2}=\displaystyle\int_0^1t^ndt=\dfrac1{n+1}$.
+> The sums are $\dfrac13,\dfrac14,\dfrac15$, so their reciprocals 3, 4, 5 are in A.P.
+! The sums themselves are in H.P.
+@ m2102252-5|Matrices and determinants
+$A=\begin{bmatrix}1&-\alpha\\\alpha&\beta\end{bmatrix}$ has real entries and $AA^T=I$. Find $\alpha^4+\beta^4$.
+- $1$
+- $3$
+- $2$
+- $4$
+= 1
+~ The rows of $A$ must be unit vectors.
+> Row 1: $1+\alpha^2=1$, so $\alpha=0$.
+> Row 2: $\alpha^2+\beta^2=1$, so $\beta^2=1$.
+> $\alpha^4+\beta^4=1$.
+! $\beta$ can be 1 or $-1$, but $\beta^4$ is the same.
+@ m2102252-6|Functions
+$A$ has 3 elements and $B$ has 5. $x$ is the number of one-one functions from $A$ to $B$ and $y$ is the number from $A$ to $A\times B$. Then
+- $y=273x$
+- $2y=91x$
+- $y=91x$
+- $2y=273x$
+= 2
+~ The number of one-one functions is the number of ordered choices of different images.
+> $x=5\times4\times3=60$.
+> $A\times B$ has 15 elements: $y=15\times14\times13=2730$.
+> $\dfrac yx=\dfrac{91}2$.
+! $A\times B$ has $3\times5$ elements, not $3+5$.
+@ m2102252-7|Conic sections
+$x^2+2y^2=2$ meets $x+y=1$ at $P$ and $Q$. Find the angle that $PQ$ subtends at the origin.
+- $\dfrac\pi2+\tan^{-1}\dfrac14$
+- $\dfrac\pi2-\tan^{-1}\dfrac14$
+- $\dfrac\pi2+\tan^{-1}\dfrac13$
+- $\dfrac\pi2-\tan^{-1}\dfrac13$
+= 1
+~ Make the curve homogeneous with the line: $x^2+2y^2=2(x+y)^2$.
+> This gives $x(x+4y)=0$, so $P=(0,1)$ and $Q=\left(\dfrac43,-\dfrac13\right)$.
+> $OP$ is along the positive $y$-axis and $OQ$ is $\tan^{-1}\dfrac14$ below the positive $x$-axis.
+> The angle is $\dfrac\pi2+\tan^{-1}\dfrac14$.
+! Find where the points are. The formula for the angle between lines gives only the acute angle.
+@ m2102252-8|Conic sections
+A hyperbola passes through the foci of $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. Its transverse and conjugate axes lie along the major and minor axes of the ellipse, and the product of the two eccentricities is 1. Its equation is
+- $\dfrac{x^2}9-\dfrac{y^2}4=1$
+- $\dfrac{x^2}9-\dfrac{y^2}{16}=1$
+- $x^2-y^2=9$
+- $\dfrac{x^2}9-\dfrac{y^2}{25}=1$
+= 2
+~ Find the eccentricity and the foci of the ellipse first.
+> $e=\dfrac35$ and the foci are $(\pm3,0)$.
+> The hyperbola has $a=3$ and $e'=\dfrac53$.
+> $b^2=9\left(\dfrac{25}9-1\right)=16$.
+! The hyperbola passes through the foci of the ellipse, so they are its vertices, not its foci.
+@ m2102252-9|Definite integration
+Find $\displaystyle\lim_{n\to\infty}\left[\dfrac1n+\dfrac n{(n+1)^2}+\dfrac n{(n+2)^2}+\dots+\dfrac n{(2n-1)^2}\right]$.
+- $1$
+- $\dfrac13$
+- $\dfrac12$
+- $\dfrac14$
+= 3
+~ Write the general term as $\dfrac1n\cdot\dfrac1{(1+r/n)^2}$, a Riemann sum.
+> $r$ goes from 0 to $n-1$, so the limit is $\displaystyle\int_0^1\dfrac{dx}{(1+x)^2}$.
+> $=\left[-\dfrac1{1+x}\right]_0^1=\dfrac12$.
+! Each term tends to 0, but the number of terms grows.
+@ m2102252-10|Probability
+Of 400 people, 160 are smokers and non-vegetarian, 100 are smokers and vegetarian, and 140 are non-smokers and vegetarian. Their chances of a chest disorder are 35%, 20% and 10%. A person chosen at random has the disorder. Find the probability that the person is a smoker and non-vegetarian.
+- $\dfrac7{45}$
+- $\dfrac8{45}$
+- $\dfrac{14}{45}$
+- $\dfrac{28}{45}$
+= 4
+~ Count the expected number with the disorder in each group (Bayes' theorem).
+> $160\times0.35=56$, $100\times0.20=20$ and $140\times0.10=14$.
+> $\dfrac{56}{56+20+14}=\dfrac{56}{90}=\dfrac{28}{45}$.
+! Divide by all those with the disorder, not by 400.
+@ m2102252-11|Matrices and determinants
+The system $2x+3y+2z=9$, $3x+2y+2z=9$, $x-y+4z=8$
+- has no solution
+- has a unique solution
+- has a solution $(\alpha,\beta,\gamma)$ with $\alpha+\beta^2+\gamma^3=12$
+- has infinitely many solutions
+= 2
+~ Find the determinant, then the solution.
+> The determinant is $2(10)-3(10)+2(-5)=-20\ne0$, so there is a unique solution.
+> It is $(1,1,2)$, and $1+1+8=10$, not 12.
+! Work out the solution before you reject the statement with 12.
+@ m2102252-12|Application of derivatives
+For $a>0$ and real $x$, the least value of $f(x)=a^{a^x}+a^{1-a^x}$ is
+- $a+\dfrac1a$
+- $a+1$
+- $2a$
+- $2\sqrt a$
+= 4
+~ The product of the two positive terms is constant, so use A.M. $\ge$ G.M.
+> The product is $a^{a^x+1-a^x}=a$.
+> So $f(x)\ge2\sqrt a$, with equality when $a^x=\dfrac12$.
+! The sum is least when the two terms are equal.
+@ m2102252-13|Functions
+$f(x)=\dfrac{5^x}{5^x+5}$. Find $f\left(\dfrac1{20}\right)+f\left(\dfrac2{20}\right)+\dots+f\left(\dfrac{39}{20}\right)$.
+- $\dfrac{19}2$
+- $\dfrac{49}2$
+- $\dfrac{39}2$
+- $\dfrac{29}2$
+= 3
+~ Check that $f(x)+f(2-x)=1$.
+> $f(2-x)=\dfrac{25}{25+5\cdot5^x}=\dfrac5{5+5^x}$, so the sum is 1.
+> The 39 terms make 19 pairs and the middle term $f(1)=\dfrac12$.
+> The total is $\dfrac{39}2$.
+! Do not count the middle term twice.
+@ m2102252-14|Quadratic equations
+$\alpha>\beta$ are the roots of $x^2-6x-2=0$ and $a_n=\alpha^n-\beta^n$. Find $\dfrac{a_{10}-2a_8}{3a_9}$.
+- $4$
+- $1$
+- $2$
+- $3$
+= 3
+~ Each root satisfies $x^2-2=6x$.
+> $\alpha^{10}-2\alpha^8=\alpha^8(\alpha^2-2)=6\alpha^9$, and the same holds for $\beta$.
+> $\dfrac{6a_9}{3a_9}=2$.
+! There is no need to find the roots.
+@ m2102252-15|Matrices and determinants
+$A$ is a $3\times3$ matrix with $\det A=4$. In $2A$ the row operation $R_2\to2R_2+5R_3$ gives $B$. Find $\det B$.
+- $64$
+- $16$
+- $80$
+- $128$
+= 1
+~ Follow the determinant step by step.
+> $\det(2A)=2^3\times4=32$.
+> Multiplying a row by 2 doubles it to 64. Adding $5R_3$ does not change it.
+! $\det(2A)$ is $2^3\det A$, not $2\det A$.
+@ m2102252-16|Application of derivatives
+Find the shortest distance between the line $x-y=1$ and the curve $x^2=2y$.
+- $\dfrac12$
+- $0$
+- $\dfrac1{2\sqrt2}$
+- $\dfrac1{\sqrt2}$
+= 3
+~ At the nearest point the tangent is parallel to the line.
+> The slope of the curve is $x=1$, so the point is $\left(1,\dfrac12\right)$.
+> Distance $=\dfrac{\left|1-\frac12-1\right|}{\sqrt2}=\dfrac1{2\sqrt2}$.
+! First check that the line does not cut the curve: $x^2-2x+2=0$ has no real root.
+@ m2102252-17|Probability
+$A$ is the set of 4-digit numbers with exactly one digit equal to 7. Find the probability that a number chosen from $A$ leaves remainder 2 when divided by 5.
+- $\dfrac15$
+- $\dfrac29$
+- $\dfrac{97}{297}$
+- $\dfrac{122}{297}$
+= 3
+~ The last digit must be 2 or 7.
+> Size of $A$: 7 in front, $9^3=729$. Otherwise $3\times8\times81=1944$. The total is 2673.
+> Last digit 7: $8\times9\times9=648$. Last digit 2: $81+2\times8\times9=225$.
+> $\dfrac{873}{2673}=\dfrac{97}{297}$.
+! The first digit cannot be 0, so treat it separately.
+@ m2102252-18|Inverse trigonometric functions
+Find $\mathrm{cosec}\left(2\cot^{-1}5+\cos^{-1}\dfrac45\right)$.
+- $\dfrac{75}{56}$
+- $\dfrac{65}{56}$
+- $\dfrac{56}{33}$
+- $\dfrac{65}{33}$
+= 2
+~ Turn both angles into right triangles.
+> $2\cot^{-1}5=\tan^{-1}\dfrac{2/5}{1-1/25}=\tan^{-1}\dfrac5{12}$, and $\cos^{-1}\dfrac45=\tan^{-1}\dfrac34$.
+> $\sin(\text{sum})=\dfrac5{13}\cdot\dfrac45+\dfrac{12}{13}\cdot\dfrac35=\dfrac{56}{65}$.
+> So the value is $\dfrac{65}{56}$.
+! Take the reciprocal at the end.
+@ m2102252-19|Trigonometry
+$0<x,y<\pi$ and $\cos x+\cos y-\cos(x+y)=\dfrac32$. Find $\sin x+\cos y$.
+- $\dfrac{1+\sqrt3}2$
+- $\dfrac{1-\sqrt3}2$
+- $\dfrac{\sqrt3}2$
+- $\dfrac12$
+= 1
+~ Write it as a quadratic in $c=\cos\dfrac{x+y}2$.
+> $2c\cos\dfrac{x-y}2-2c^2+1=\dfrac32$, so $4c^2-4c\cos\dfrac{x-y}2+1=0$.
+> Real $c$ needs $\cos^2\dfrac{x-y}2\ge1$, so $x=y$ and $c=\dfrac12$.
+> $x=y=\dfrac\pi3$, and the value is $\dfrac{\sqrt3}2+\dfrac12$.
+! One equation fixes both unknowns only because $\dfrac32$ is the greatest value of the left side.
+@ m2102252-20|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{ax-(e^{4x}-1)}{ax(e^{4x}-1)}$ exists and equals $b$. Find $a-2b$.
+= 5
+~ The denominator behaves like $4ax^2$, so the numerator must have no term in $x$.
+> $e^{4x}-1=4x+8x^2+\dots$, so $a=4$.
+> $b=\dfrac{-8}{16}=-\dfrac12$.
+> $a-2b=5$.
+! $\dfrac{(4x)^2}2=8x^2$.
+@ m2102252-21|Conic sections
+A common tangent of $(x-3)^2+y^2=9$ and $y^2=4x$ touches them at different points $(a,b)$ and $(c,d)$ in the first quadrant. Find $2(a+c)$.
+= 9
+~ Use the tangent $y=mx+\dfrac1m$ of the parabola.
+> Its distance from $(3,0)$ is 3: $9m^2+6+\dfrac1{m^2}=9+9m^2$, so $m=\dfrac1{\sqrt3}$.
+> On the parabola $x=\dfrac1{m^2}=3$. On the circle, the foot from $(3,0)$ to $x-\sqrt3y+3=0$ has $x=\dfrac32$.
+> $2\left(3+\dfrac32\right)=9$.
+! The $y$-axis is also a common tangent, but there both contact points are the origin.
+@ m2102252-22|Definite integration
+Find $\displaystyle\int_{-2}^2|3x^2-3x-6|\,dx$.
+= 19
+~ $3x^2-3x-6=3(x-2)(x+1)$ changes sign at $x=-1$ in this interval.
+> From $-2$ to $-1$ it is positive, with integral $\dfrac{11}2$.
+> From $-1$ to 2 it is negative, with area $\dfrac{27}2$.
+> The total is 19.
+! Without the split the two parts would partly cancel.
+@ m2102252-23|Number theory
+$x$ leaves remainder 3 when divided by 4. Find the remainder when $(2020+x)^{2022}$ is divided by 8.
+= 1
+~ The base is odd, and the square of an odd number leaves remainder 1 with 8.
+> $2020+x$ is a multiple of 4 plus 3, so it is odd.
+> $\left((2020+x)^2\right)^{1011}$ leaves $1^{1011}=1$.
+! Only the fact that the base is odd matters.
+@ m2102252-24|Application of derivatives
+The curves $x=y^4$ and $xy=k$ cut at right angles. Find $(4k)^6$.
+= 4
+~ The product of the slopes at the common point is $-1$.
+> The slopes are $\dfrac1{4y^3}$ and $-\dfrac yx$, so $4xy^2=1$.
+> With $x=y^4$: $4y^6=1$ and $k=y^5$.
+> $k^6=(y^6)^5=\dfrac1{4^5}$, so $(4k)^6=\dfrac{4^6}{4^5}=4$.
+! For $x=y^4$, $\dfrac{dy}{dx}$ is $\dfrac1{4y^3}$, not $4y^3$.
+@ m2102252-25|Number theory
+How many two-digit numbers $n$ make $3^n+7^n$ a multiple of 10?
+= 45
+~ $7$ and $-3$ leave the same remainder with 10.
+> $7^n$ behaves like $(-3)^n$, so the sum is 0 when $n$ is odd.
+> When $n$ is even, it behaves like $2\cdot9^{n/2}$, which ends in 2 or 8.
+> There are 45 odd two-digit numbers.
+! Two-digit numbers run from 10 to 99, which is 90 numbers.
+@ m2102252-26|Vectors
+$\vec a=\hat i+\alpha\hat j+3\hat k$ and $\vec b=3\hat i-\alpha\hat j+\hat k$ are adjacent sides of a parallelogram of area $8\sqrt3$. Find $\vec a\cdot\vec b$.
+= 2
+~ The area is $|\vec a\times\vec b|$.
+> $\vec a\times\vec b=4\alpha\hat i+8\hat j-4\alpha\hat k$.
+> $32\alpha^2+64=192$, so $\alpha^2=4$.
+> $\vec a\cdot\vec b=3-\alpha^2+3=2$.
+! Only $\alpha^2$ is needed, so its sign does not matter.
+@ m2102252-27|Differential equations
+A solution of $(2xy^2-y)\,dx+x\,dy=0$ passes through the meeting point of $2x-3y=1$ and $3x+2y=8$. Find $|y(1)|$.
+= 1
+~ Divide by $y^2$ and look for $d\left(\dfrac xy\right)$.
+> $\dfrac{y\,dx-x\,dy}{y^2}=2x\,dx$, so $\dfrac xy=x^2+C$.
+> The lines meet at $(2,1)$: $2=4+C$, so $C=-2$.
+> At $x=1$: $\dfrac1y=-1$, so $|y|=1$.
+! $d\left(\dfrac xy\right)=\dfrac{y\,dx-x\,dy}{y^2}$. Keep the order of the terms.
+@ p2102252-1|Semiconductors
+Match. A: rectifier; B: stabiliser; C: transformer; D: filter. (i) steps an ac voltage up or down; (ii) turns ac into dc; (iii) removes the ripple; (iv) keeps the output constant when the input or the load changes.
+- A-ii, B-iv, C-i, D-iii
+- A-ii, B-i, C-iv, D-iii
+- A-iii, B-iv, C-i, D-ii
+- A-ii, B-i, C-iii, D-iv
+= 1
+~ These are the stages of a dc power supply.
+> The transformer changes the voltage, the rectifier makes it one-way, the filter smooths it and the stabiliser holds it steady.
+! A rectifier alone gives pulsating dc, so a filter is still needed.
+@ p2102252-2|Oscillations
+A particle moves as $y=A\sin(\omega t+\phi_0)$. At $t=0$, $y=\dfrac A2$ and the particle moves in the negative direction. Find $\phi_0$.
+- $\dfrac\pi6$
+- $\dfrac\pi3$
+- $\dfrac{2\pi}3$
+- $\dfrac{5\pi}6$
+= 4
+~ Use both the position and the sign of the velocity.
+> $\sin\phi_0=\dfrac12$ gives $\dfrac\pi6$ or $\dfrac{5\pi}6$.
+> The velocity is $A\omega\cos\phi_0<0$, so $\phi_0=\dfrac{5\pi}6$.
+! $\dfrac\pi6$ has the right position but the wrong direction.
+@ p2102252-3|Atoms and nuclei
+An electron in a hydrogen atom falls from $n=2$ to $n=1$. The wavelength of the photon is nearly
+- $194.8$ nm
+- $490.7$ nm
+- $913.3$ nm
+- $121.8$ nm
+= 4
+~ The photon takes the energy difference of the two levels.
+> $\Delta E=13.6\left(1-\dfrac14\right)=10.2$ eV.
+> $\lambda=\dfrac{1242}{10.2}=121.8$ nm.
+! This is the first Lyman line, in the ultraviolet.
+@ p2102252-4|Magnetism and matter
+In a ferromagnet below its Curie temperature, a domain is
+- a macroscopic region with neighbouring dipoles in opposite directions
+- a macroscopic region with zero magnetisation
+- a macroscopic region with saturation magnetisation
+- a macroscopic region with dipoles in random directions
+= 3
+~ Inside one domain all the atomic dipoles line up.
+> So each domain is fully magnetised, even when the whole sample is not.
+! An unmagnetised sample has domains that cancel one another.
+@ p2102252-5|Oscillations
+A point moves at constant speed on a circle of radius 0.36 m and covers $30^\circ$ in 0.1 s. $P$ is its projection on a diameter. The restoring force per unit mass on $P$ at an end of the diameter is nearly
+- $100$ N/kg
+- $50$ N/kg
+- $9.87$ N/kg
+- $0.49$ N/kg
+= 3
+~ $P$ moves in SHM, and its acceleration at the end is $\omega^2A$.
+> $\omega=\dfrac{\pi/6}{0.1}=5.24$ rad/s.
+> $\omega^2A=27.4\times0.36=9.87$ N/kg.
+! Change $30^\circ$ to radians.
+@ p2102252-6|Dual nature of matter
+Light of 491 nm gives photoelectrons with a stopping potential of 0.710 V. Another wavelength gives 1.43 V from the same surface. The second wavelength is nearly
+- $400$ nm
+- $382$ nm
+- $309$ nm
+- $329$ nm
+= 2
+~ Subtract the two photoelectric equations so that the work function cancels.
+> $\dfrac{1240}{491}=2.525$ eV.
+> $\dfrac{1240}{\lambda_2}=2.525+(1.43-0.71)=3.245$ eV.
+> $\lambda_2=382$ nm.
+! A larger stopping potential needs a shorter wavelength.
+@ p2102252-7|Rotational motion
+A solid sphere rolls without slipping on a level floor with the speed $v_0$ of its centre. It then rolls up an incline of angle $\theta$ without slipping. The distance it goes along the incline is
+- $\dfrac{2v_0^2}{5g\sin\theta}$
+- $\dfrac{10v_0^2}{7g\sin\theta}$
+- $\dfrac{v_0^2}{5g\sin\theta}$
+- $\dfrac{7v_0^2}{10g\sin\theta}$
+= 4
+~ All the kinetic energy, moving and spinning, becomes potential energy.
+> $\dfrac7{10}mv_0^2=mgs\sin\theta$.
+> $s=\dfrac{7v_0^2}{10g\sin\theta}$.
+! Leaving out the energy of rotation gives $\dfrac{v_0^2}{2g\sin\theta}$.
+@ p2102252-8|Wave optics
+Sunlight passes through a pinhole of diameter 0.1 μm and makes a diffraction pattern. If the diameter is made slightly larger, the pattern
+- gets smaller and brighter
+- gets larger and dimmer
+- gets larger and brighter
+- gets smaller and dimmer
+= 1
+~ The angular size of the central disc is about $\dfrac{1.22\lambda}D$.
+> A larger $D$ gives a smaller angle.
+> More light comes in and it is spread over a smaller area, so it is brighter.
+! A wider opening makes a narrower pattern.
+@ p2102252-9|Dual nature of matter
+An electron and a proton have the same speed, and the proton has 1836 times the mass of the electron. The ratio of the de Broglie wavelength of the electron to that of the proton is
+- $918$
+- $1836$
+- $\dfrac1{1836}$
+- $1$
+= 2
+~ $\lambda=\dfrac h{mv}$, so at equal speeds $\lambda\propto\dfrac1m$.
+> $\dfrac{\lambda_e}{\lambda_p}=\dfrac{m_p}{m_e}=1836$.
+! For equal kinetic energies it would be $\sqrt{1836}$.
+@ p2102252-10|Motion in a straight line
+Stone $A$ is dropped from the top of a building. When it has fallen 5 m, stone $B$ is dropped from a point 25 m below the top. Both reach the ground together. Find the height of the building. ($g=10$ m/s²)
+- $45$ m
+- $35$ m
+- $25$ m
+- $50$ m
+= 1
+~ Take the time $t$ from the release of $B$.
+> $A$ then has speed $\sqrt{2\times10\times5}=10$ m/s.
+> $H-5=10t+5t^2$ and $H-25=5t^2$. Subtracting gives $t=2$ s.
+> $H=25+20=45$ m.
+! $A$ already has speed when $B$ starts.
+@ p2102252-11|Electromagnetic waves
+A message of frequency $f_m$ is amplitude-modulated on a carrier of frequency $f_c$ and sent from an antenna. The wavelength of the carrier in air is
+- $\dfrac c{f_c+f_m}$
+- $\dfrac c{f_c-f_m}$
+- $\dfrac c{f_m}$
+- $\dfrac c{f_c}$
+= 4
+~ The signal changes the amplitude of the carrier, not its frequency.
+> $\lambda=\dfrac c{f_c}$.
+! $f_c\pm f_m$ are the sideband frequencies.
+@ p2102252-12|Kinetic theory
+I: At a given temperature, the rotational energies of diatomic molecules follow the Maxwell distribution.
+II: The rotational energy of a diatomic molecule equals its translational kinetic energy.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Collisions spread energy among all kinds of motion.
+> The rotational energies are spread in the Maxwell way, so I is true.
+> On average there are 3 translational degrees of freedom and 2 rotational ones: $\dfrac32kT$ against $kT$. II is false.
+! Equipartition gives equal energy to each degree of freedom, not to each kind of motion.
+@ p2102252-13|Capacitors
+An electron enters the space between parallel capacitor plates at angle $\alpha$ to the plates with kinetic energy $K_1$. It leaves at angle $\beta$ to the plates with kinetic energy $K_2$. Then $K_1:K_2$ is
+- $\dfrac{\sin^2\beta}{\cos^2\alpha}$
+- $\dfrac{\cos^2\beta}{\cos^2\alpha}$
+- $\dfrac{\cos\beta}{\sin\alpha}$
+- $\dfrac{\cos\beta}{\cos\alpha}$
+= 2
+~ The field is perpendicular to the plates, so the velocity along the plates does not change.
+> $v_1\cos\alpha=v_2\cos\beta$.
+> $\dfrac{K_1}{K_2}=\dfrac{v_1^2}{v_2^2}=\dfrac{\cos^2\beta}{\cos^2\alpha}$.
+! Square the speeds to get the ratio of energies.
+@ p2102252-14|Alternating current
+A series LCR circuit has $R=110$ Ω and a 220 V supply at 300 rad/s. With only $C$ removed the current lags the voltage by $45^\circ$. With only $L$ removed it leads by $45^\circ$. The rms current in the full circuit is
+- $2.5$ A
+- $2$ A
+- $1$ A
+- $1.5$ A
+= 2
+~ Equal angles mean $X_L=X_C$, so the circuit is at resonance.
+> $\tan45^\circ=\dfrac{X_L}R=\dfrac{X_C}R$, so $X_L=X_C$.
+> $I=\dfrac{220}{110}=2$ A.
+! With both parts in the circuit, the reactances cancel.
+@ p2102252-15|Semiconductors
+When the doping of extrinsic semiconductors is raised, the Fermi level
+- does not move in p-type or n-type
+- moves down in p-type and up in n-type
+- moves up in both types
+- moves up in p-type and down in n-type
+= 2
+~ The Fermi level moves towards the band with the main carriers.
+> More donors push it up towards the conduction band.
+> More acceptors pull it down towards the valence band.
+! Holes live in the valence band, so p-type has the lower Fermi level.
+@ p2102252-16|Units and dimensions
+The dimensions of $\dfrac1{4\pi\varepsilon_0}\cdot\dfrac{e^2}{hc}$ are
+- $[LC^{-1}]$
+- $[M^0L^0T^0]$
+- $[MLT^0]$
+- $[MLT^{-1}]$
+= 2
+~ Compare $\dfrac{e^2}{4\pi\varepsilon_0}$ with $hc$.
+> $\dfrac{e^2}{4\pi\varepsilon_0r}$ is an energy, so $\dfrac{e^2}{4\pi\varepsilon_0}$ is energy times length.
+> $\dfrac{hc}\lambda$ is an energy, so $hc$ is also energy times length. The ratio has no dimensions.
+! With $\hbar$ in place of $h$ this is the fine structure constant, $\dfrac1{137}$.
+@ p2102252-17|Waves and sound
+The tension in a string rises by 4%. By what percentage does the speed of a transverse wave on it rise? Use the small-change approximation.
+= 2
+~ $v=\sqrt{\dfrac T\mu}$, so $\dfrac{\Delta v}v=\dfrac12\cdot\dfrac{\Delta T}T$.
+> $\dfrac12\times4\%=2\%$.
+! The speed varies as the square root of the tension.
+@ p2102252-18|Electrostatics
+Two 10 mg spheres hang from one point on 0.5 m threads. With equal charges they stay 0.20 m apart. The charge on each is $\dfrac a{21}\times10^{-8}$ C. Find $a$ to the nearest integer. ($g=10$ m/s²)
+= 20
+~ For each sphere, $\tan\theta=\dfrac F{mg}$.
+> $\tan\theta=\dfrac{0.1}{\sqrt{0.25-0.01}}=0.204$.
+> $\dfrac{9\times10^9q^2}{0.04}=10^{-4}\times0.204$, so $q=0.952\times10^{-8}$ C.
+> $a=21\times0.952=20$.
+! 10 mg is $10^{-5}$ kg.
+@ p2102252-19|Electrostatics
+Two equal small conducting spheres carry 2.1 nC and $-0.1$ nC. They touch and are then placed 0.5 m apart. The force between them is $x\times10^{-9}$ N. Find $x$.
+= 36
+~ After touching, equal spheres share the total charge equally.
+> Each has $\dfrac{2.1-0.1}2=1$ nC.
+> $F=\dfrac{9\times10^9\times10^{-18}}{0.25}=36\times10^{-9}$ N.
+! Add the charges with their signs.
+@ p2102252-20|Gravitation
+A body thrown straight up from the Earth reaches a height of $10R$, where $R$ is the radius of the Earth. Its starting speed is $\sqrt{\dfrac xy}$ times the escape speed, with $x,y$ coprime. Find $x$.
+= 10
+~ Conserve energy from the surface to a distance of $11R$ from the centre.
+> $\dfrac12v^2=GM\left(\dfrac1R-\dfrac1{11R}\right)=\dfrac{10}{11}\cdot\dfrac{GM}R$.
+> $v_e^2=\dfrac{2GM}R$, so $\dfrac{v^2}{v_e^2}=\dfrac{10}{11}$.
+! The distance from the centre is $R+10R$.
+@ p2102252-21|Current electricity
+Three 21 Ω wires form a triangle $PQR$. A current of 6 A enters at $P$ and leaves at $R$. Find the current in the wire $PQ$ in amperes.
+= 2
+~ The path $PQR$ of 42 Ω is in parallel with the wire $PR$ of 21 Ω.
+> The current divides in the inverse ratio of the resistances, $1:2$.
+> So $PQ$ carries $\dfrac63=2$ A.
+! The larger current takes the path of smaller resistance.
+@ p2102252-22|Dual nature of matter
+A particle at rest has the same energy as an X-ray photon of wavelength 10 Å. Its mass is $\dfrac x3h$ kg, where $h$ is the value of Planck's constant in SI units. Find $x$.
+= 10
+~ Set $mc^2=\dfrac{hc}\lambda$.
+> $m=\dfrac h{\lambda c}=\dfrac h{10^{-9}\times3\times10^8}=\dfrac h{0.3}$.
+> $m=\dfrac{10}3h$, so $x=10$.
+! 10 Å is $10^{-9}$ m.
+@ p2102252-23|Thermodynamics
+A reversible engine turns one-fourth of its heat input into work. When the sink is made 52 K cooler, the efficiency doubles. Find the temperature of the source in kelvin.
+= 208
+~ For a reversible engine $\eta=1-\dfrac{T_2}{T_1}$.
+> $\dfrac{T_2}{T_1}=\dfrac34$ and $\dfrac{T_2-52}{T_1}=\dfrac12$.
+> Subtract: $\dfrac{52}{T_1}=\dfrac14$, so $T_1=208$ K.
+! The source temperature stays the same.
+@ p2102252-24|Work, energy and power
+Masses of 4 g and 16 g have equal kinetic energies. The ratio of their momenta is $n:2$. Find $n$.
+= 1
+~ $p=\sqrt{2mK}$, so $p\propto\sqrt m$.
+> $\sqrt4:\sqrt{16}=2:4=1:2$.
+! Equal energies do not mean equal momenta.
+@ p2102252-25|Vectors
+Non-zero vectors satisfy $\vec P\times\vec Q=\vec Q\times\vec P$. The angle between them is $\theta$ with $0^\circ<\theta<360^\circ$. Find $\theta$ in degrees.
+= 180
+~ Changing the order of a cross product changes its sign.
+> $\vec P\times\vec Q=-(\vec P\times\vec Q)$, so the product is zero.
+> $\sin\theta=0$ gives $\theta=180^\circ$ in this range.
+! $0^\circ$ and $360^\circ$ are not in the given range.
+@ c2102252-1|p-block elements
+The correct order of bond dissociation enthalpy is
+- $\mathrm{F_2>Cl_2>Br_2>I_2}$
+- $\mathrm{Cl_2>F_2>Br_2>I_2}$
+- $\mathrm{Cl_2>Br_2>F_2>I_2}$
+- $\mathrm{I_2>Br_2>Cl_2>F_2}$
+= 3
+~ Longer bonds are weaker, but fluorine is an exception.
+> The values in kJ/mol are about 243 for $\mathrm{Cl_2}$, 193 for $\mathrm{Br_2}$, 159 for $\mathrm{F_2}$ and 151 for $\mathrm{I_2}$.
+! Lone pairs on the small F atoms repel strongly and weaken the bond.
+@ c2102252-2|Equilibrium
+Which statement is false for hydrophilic sols?
+- They are reversible in nature
+- They are not easily coagulated
+- They need no added electrolyte for stability
+- Their viscosity is about the same as that of water
+= 4
+~ The particles of these sols hold a lot of water around them.
+> That layer makes them stable and reversible. It also makes the viscosity much higher than that of water.
+! A viscosity close to that of water is a property of hydrophobic sols.
+@ c2102252-3|p-block elements
+Water does not give carbon monoxide when it reacts with
+- $\mathrm{C_3H_8}$
+- $\mathrm C$
+- $\mathrm{CH_4}$
+- $\mathrm{CO_2}$
+= 4
+~ Steam must be reduced to hydrogen while carbon is oxidised.
+> Hot carbon and hydrocarbons reduce steam and give $\mathrm{CO+H_2}$.
+> Carbon in $\mathrm{CO_2}$ is already $+4$, so it only gives carbonic acid.
+! Forming CO from $\mathrm{CO_2}$ needs a reducing agent, which water is not.
+@ c2102252-4|Coordination compounds
+Arrange by falling spin-only magnetic moment: (i) $\mathrm{[FeF_6]^{3-}}$, (ii) $\mathrm{[Co(NH_3)_6]^{3+}}$, (iii) $\mathrm{[NiCl_4]^{2-}}$, (iv) $\mathrm{[Cu(NH_3)_4]^{2+}}$.
+- ii > i > iii > iv
+- iii > iv > ii > i
+- ii > iii > i > iv
+- i > iii > iv > ii
+= 4
+~ Count the unpaired electrons in each one.
+> (i) High-spin $d^5$: 5. (iii) Tetrahedral $d^8$: 2.
+> (iv) $d^9$: 1. (ii) Low-spin $d^6$: 0.
+! Ammonia forces pairing in $\mathrm{Co^{3+}}$.
+@ c2102252-5|Aromatic compounds
+Which order of reagents makes 4-bromo-2-nitroethylbenzene from benzene?
+- $\mathrm{CH_3COCl/AlCl_3}$; $\mathrm{Br_2/AlBr_3}$; $\mathrm{HNO_3/H_2SO_4}$; $\mathrm{Zn/HCl}$
+- $\mathrm{CH_3COCl/AlCl_3}$; $\mathrm{Zn\text{-}Hg/HCl}$; $\mathrm{Br_2/AlBr_3}$; $\mathrm{HNO_3/H_2SO_4}$
+- $\mathrm{Br_2/AlBr_3}$; $\mathrm{CH_3COCl/AlCl_3}$; $\mathrm{HNO_3/H_2SO_4}$; $\mathrm{Zn/HCl}$
+- $\mathrm{HNO_3/H_2SO_4}$; $\mathrm{Br_2/AlCl_3}$; $\mathrm{CH_3COCl/AlCl_3}$; $\mathrm{Zn\text{-}Hg/HCl}$
+= 2
+~ Bromine must enter para to the ethyl group, so the ethyl group must be ready first.
+> Acylation and Clemmensen reduction give ethylbenzene.
+> Bromination gives mainly the para product. Nitration then goes ortho to the ethyl group.
+! Reducing after nitration would also turn the nitro group into an amino group.
+@ c2102252-6|d- and f-block elements
+The main components of German silver are
+- Cu, Zn and Mg
+- Ge, Cu and Ag
+- Zn, Ni and Ag
+- Cu, Zn and Ni
+= 4
+~ The name comes only from its silvery look.
+> German silver is an alloy of copper, zinc and nickel.
+! It contains no silver.
+@ c2102252-7|p-block elements
+Indium is purified by
+- the van Arkel method
+- vapour phase refining
+- zone refining
+- liquation
+= 3
+~ Impurities are more soluble in the melt than in the solid metal.
+> A moving heater carries the impurities to one end. This is used for Ge, Si, B, Ga and In.
+! The van Arkel method is for Ti and Zr.
+@ c2102252-8|Chemical bonding
+In which species are the bond lengths not all equal?
+- $\mathrm{XeF_4}$
+- $\mathrm{SiF_4}$
+- $\mathrm{BF_4^-}$
+- $\mathrm{SF_4}$
+= 4
+~ Look for a shape with two kinds of positions.
+> $\mathrm{SF_4}$ has a see-saw shape, and its axial bonds are longer than its equatorial bonds.
+> $\mathrm{XeF_4}$ is square planar. $\mathrm{SiF_4}$ and $\mathrm{BF_4^-}$ are tetrahedral.
+! The lone pair of $\mathrm{SF_4}$ sits in an equatorial position.
+@ c2102252-9|p-block elements
+I: $\alpha$- and $\beta$-sulphur change into each other on slow heating or cooling.
+II: At room temperature the stable crystalline form of sulphur is monoclinic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The two forms change into each other at 369 K.
+> Below 369 K the rhombic form ($\alpha$) is stable. Above it the monoclinic form ($\beta$) is stable.
+> So I is true and II is false.
+! Both forms are made of $\mathrm{S_8}$ rings.
+@ c2102252-10|Organic analysis
+In the test for halogens, which substance is added to the sodium fusion extract before silver nitrate?
+- Nitric acid
+- Sodium hydroxide
+- Hydrochloric acid
+- Ammonia
+= 1
+~ The extract may hold cyanide and sulphide, which also give precipitates with silver.
+> Boiling with nitric acid drives them off as HCN and $\mathrm{H_2S}$.
+! Hydrochloric acid adds chloride, so the test would always be positive.
+@ c2102252-11|Equilibrium
+I: The pH of rain water is normally about 5.6.
+II: Rain with a pH below 5.6 is called acid rain.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Clean rain is slightly acidic because it dissolves $\mathrm{CO_2}$.
+> Dissolved $\mathrm{CO_2}$ gives $\mathrm{H^+}$ and a pH near 5.6.
+> Oxides of sulphur and nitrogen push it lower, and that is acid rain.
+! Clean rain does not have a pH of 7.
+@ c2102252-12|Equilibrium
+$K_{sp}$ of $\mathrm{Ca(OH)_2}$ is $5.5\times10^{-6}$. Its solubility in water in mol/L is
+- $1.11\times10^{-6}$
+- $1.77\times10^{-6}$
+- $1.77\times10^{-2}$
+- $1.11\times10^{-2}$
+= 4
+~ For $\mathrm{Ca(OH)_2}$, $K_{sp}=s(2s)^2=4s^3$.
+> $s^3=1.375\times10^{-6}$.
+> $s=1.11\times10^{-2}$ mol/L.
+! Leaving out the factor of 4 gives $1.77\times10^{-2}$.
+@ c2102252-13|Solutions
+AB is 75% dissociated into two ions in water. The solution boils 2.5 K above water. $K_b=0.52$ K kg mol⁻¹. Find the molality to the nearest integer.
+= 3
+~ $\Delta T_b=iK_bm$ with $i=1+\alpha$.
+> $i=1.75$.
+> $m=\dfrac{2.5}{1.75\times0.52}=2.75$, which rounds to 3.
+! Use 0.75 for $\alpha$, so $i$ is 1.75.
+@ c2102252-14|d- and f-block elements
+Find the spin-only magnetic moment in B.M., to the nearest integer, of the divalent ion of the element with atomic number 29.
+= 2
+~ The ion is $\mathrm{Cu^{2+}}$, $3d^9$.
+> It has one unpaired electron.
+> $\mu=\sqrt{1\times3}=1.73$, which rounds to 2.
+! Copper loses its $4s$ electron and one $3d$ electron.
+@ c2102252-15|Aldehydes and ketones
+How many of these have a $-\mathrm{COOH}$ group: sulphanilic acid, picric acid, aspirin, ascorbic acid?
+= 1
+~ The word acid in a name does not always mean a carboxylic acid.
+> Sulphanilic acid has $-\mathrm{SO_3H}$. Picric acid is a trinitrophenol.
+> Ascorbic acid is a lactone with enol groups. Only aspirin has $-\mathrm{COOH}$.
+! Vitamin C is acidic because of its enol OH groups.
+@ c2102252-16|Mole concept
+Copper has an fcc lattice with edge 3.596 Å and molar mass 63.54 g/mol. Find its density in kg/m³, to the nearest integer. ($N_A=6.022\times10^{23}$)
+= 9076
+~ $d=\dfrac{ZM}{N_Aa^3}$ with $Z=4$.
+> $a^3=(3.596\times10^{-10})^3=4.650\times10^{-29}$ m³.
+> $d=\dfrac{4\times0.06354}{6.022\times10^{23}\times4.650\times10^{-29}}=9076$ kg/m³.
+! Use the molar mass in kg/mol.
+@ c2102252-17|Mole concept
+10.0 mL of 1.25 M oxalic acid needs 4.4 mL of NaOH solution. Find the molarity of the NaOH to the nearest integer.
+= 6
+~ Oxalic acid gives two $\mathrm{H^+}$ ions per molecule.
+> $M\times4.4=2\times1.25\times10.0$.
+> $M=5.68$, which rounds to 6.
+! Missing the factor of 2 gives about 3.
+@ c2102252-18|Atomic structure
+Light of 663 nm is just enough to ionise an atom of a metal. Find the ionisation energy in kJ/mol, to the nearest integer. ($h=6.63\times10^{-34}$ J s, $N_A=6.02\times10^{23}$)
+= 181
+~ The photon energy equals the ionisation energy of one atom.
+> $E=\dfrac{6.63\times10^{-34}\times3\times10^8}{663\times10^{-9}}=3\times10^{-19}$ J.
+> Per mole: $3\times10^{-19}\times6.02\times10^{23}=180.6$ kJ.
+! Multiply by $N_A$ to change from one atom to one mole.
+@ c2102252-19|Chemical kinetics
+A rate constant becomes 5 times larger when the temperature goes from $27^\circ$C to $52^\circ$C. Find the activation energy in kJ/mol, to the nearest integer. ($R=8.314$ J K⁻¹ mol⁻¹)
+= 52
+~ Use $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $T_1=300$ K and $T_2=325$ K, so the bracket is $2.564\times10^{-4}$.
+> $E_a=\dfrac{1.609\times8.314}{2.564\times10^{-4}}=52.2$ kJ/mol.
+! Use kelvin, not degrees Celsius.
