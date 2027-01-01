@@ -1,0 +1,698 @@
+# JEE Main 2021 · 27 Aug, Shift 2
+@ p2108272-1|Electromagnetic induction
+A uniform field of $1$ T fills the region $x>0$ and is perpendicular to a flat ring of radius $1$ m. The ring moves along $+x$ at $1$ m/s, and at $t = 0$ its centre is at $x = -1$ m. Find the induced emf at $t = 1$ s.
+- $1$ V
+- $0$ V
+- $2$ V
+- $4$ V
+= 3
+~ The emf is $Blv$, where $l$ is the chord of the ring along the edge of the field.
+> At $t = 1$ s the centre is on the edge, so the chord is the diameter, $2$ m.
+> Emf $= 1\times2\times1 = 2$ V.
+! Using the half circumference in place of the chord.
+@ p2108272-2|Moving charges and magnetism
+A galvanometer shows its full scale of $50$ divisions at $50$ mV. Its current sensitivity is $2$ divisions per mA. Find its resistance.
+- $4\ \Omega$
+- $5\ \Omega$
+- $1\ \Omega$
+- $2\ \Omega$
+= 4
+~ Find the full-scale current first.
+> $I_g = \dfrac{50}2 = 25$ mA.
+> $G = \dfrac{50\text{ mV}}{25\text{ mA}} = 2\ \Omega$.
+! Multiplying $50$ by $2$ to get the current.
+@ p2108272-3|Dual nature of matter
+Light of $670.5$ nm gives a stopping voltage of $0.48$ V for a metal. What is the stopping voltage for light of $474.6$ nm? ($hc = 1240$ eV nm)
+- $0.24$ V
+- $0.96$ V
+- $1.5$ V
+- $1.25$ V
+= 4
+~ The work function is the same, so subtract the two photoelectric equations.
+> $\Delta V = 1240\left(\dfrac1{474.6}-\dfrac1{670.5}\right) = 2.61-1.85 = 0.76$ V.
+> $V = 0.48+0.76\approx1.25$ V.
+! Scaling the stopping voltage by the ratio of wavelengths.
+@ p2108272-4|Semiconductors
+For a transistor $\alpha = \dfrac{I_C}{I_E}$ and $\beta = \dfrac{I_C}{I_B}$. Which relation is right?
+- $\alpha = \dfrac\beta{1-\beta}$
+- $\alpha\beta = 1$
+- $\beta = \dfrac\alpha{1-\alpha}$
+- $\alpha = \dfrac{1-\beta}\beta$
+= 3
+~ $I_E = I_B+I_C$.
+> Divide by $I_C$: $\dfrac1\alpha = \dfrac1\beta+1$.
+> So $\beta = \dfrac\alpha{1-\alpha}$.
+! Getting the sign wrong in $I_B = I_E-I_C$.
+@ p2108272-5|Motion in a straight line
+Drops fall from a tap $9.8$ m above the floor at equal time gaps. When the first drop hits the floor the third one leaves the tap. How high above the floor is the second drop then?
+- $2.45$ m
+- $2.94$ m
+- $7.35$ m
+- $4.18$ m
+= 3
+~ The first drop has fallen for two gaps and the second for one.
+> Distance fallen $\propto t^2$, so the second has fallen $\dfrac{9.8}4 = 2.45$ m.
+> Its height is $9.8-2.45 = 7.35$ m.
+! Giving the distance fallen instead of the height.
+@ p2108272-6|Rotational motion
+Two discs with moments of inertia $I_1,I_2$ and angular speeds $\omega_1,\omega_2$ in the same sense about a common axis are pressed together until they turn as one. Find the loss of kinetic energy.
+- $\dfrac{I_1I_2}{2(I_1+I_2)}(\omega_1-\omega_2)^2$
+- $\dfrac{I_1I_2}{I_1+I_2}(\omega_1-\omega_2)^2$
+- $\dfrac{(\omega_1-\omega_2)^2}{2(I_1+I_2)}$
+- $\dfrac{(I_1-I_2)^2\omega_1\omega_2}{2(I_1+I_2)}$
+= 1
+~ Angular momentum is conserved, but kinetic energy is not.
+> $\omega = \dfrac{I_1\omega_1+I_2\omega_2}{I_1+I_2}$.
+> Loss $= \dfrac12I_1\omega_1^2+\dfrac12I_2\omega_2^2-\dfrac12(I_1+I_2)\omega^2 = \dfrac{I_1I_2}{2(I_1+I_2)}(\omega_1-\omega_2)^2$.
+! Dropping the factor $\dfrac12$.
+@ p2108272-7|Units and dimensions
+If force $F$, length $L$ and time $T$ are the base quantities, what are the dimensions of density?
+- $[FL^{-3}T^2]$
+- $[FL^{-3}T^3]$
+- $[FL^{-5}T^2]$
+- $[FL^{-4}T^2]$
+= 4
+~ Write mass in terms of force.
+> $M = FL^{-1}T^2$.
+> Density $= \dfrac M{L^3} = FL^{-4}T^2$.
+! Forgetting the $L^{-1}$ in the mass.
+@ p2108272-8|Gravitation
+A $50$ kg point mass is at the centre of a thin uniform spherical shell of mass $100$ kg and radius $50$ m. Find the gravitational potential $25$ m from the centre, in J/kg.
+- $-4G$
+- $-20G$
+- $-60G$
+- $+2G$
+= 1
+~ Inside a shell the potential of the shell is constant, $-\dfrac{GM}R$.
+> Shell: $-\dfrac{100G}{50} = -2G$. Point mass: $-\dfrac{50G}{25} = -2G$.
+> The sum is $-4G$.
+! Taking the potential of the shell inside it as zero. Only its field is zero.
+@ p2108272-9|Motion in a plane
+A football is kicked at $25$ m/s at $45^\circ$ to the ground. Find its greatest height and the time to reach it. ($g = 10\ \mathrm{m/s^2}$)
+- $15.625$ m, $1.77$ s
+- $10$ m, $2.5$ s
+- $15.625$ m, $3.54$ s
+- $3.54$ m, $0.125$ s
+= 1
+~ Only the vertical part of the velocity matters.
+> $u_y = \dfrac{25}{\sqrt2} = 17.7$ m/s.
+> $t = \dfrac{u_y}g = 1.77$ s and $H = \dfrac{u_y^2}{2g} = \dfrac{312.5}{20} = 15.625$ m.
+! Giving the full time of flight, $3.54$ s.
+@ p2108272-10|Units and dimensions
+Match each quantity with its SI unit.
+(a) Rydberg constant, (b) Planck's constant, (c) Magnetic energy density, (d) Coefficient of viscosity
+(i) $\mathrm{kg\,m^{-1}\,s^{-1}}$, (ii) $\mathrm{kg\,m^2\,s^{-1}}$, (iii) $\mathrm{m^{-1}}$, (iv) $\mathrm{kg\,m^{-1}\,s^{-2}}$
+- a-iii, b-ii, c-i, d-iv
+- a-iii, b-ii, c-iv, d-i
+- a-iv, b-ii, c-i, d-iii
+- a-ii, b-iii, c-iv, d-i
+= 2
+~ Use one formula for each.
+> $\dfrac1\lambda = R_H(\dots)$ gives $\mathrm{m^{-1}}$. $h = \dfrac E\nu$ gives $\mathrm{kg\,m^2\,s^{-1}}$.
+> Energy per volume is $\mathrm{kg\,m^{-1}\,s^{-2}}$. $F = 6\pi\eta rv$ gives $\mathrm{kg\,m^{-1}\,s^{-1}}$.
+! Swapping energy density and viscosity, which differ by one power of a second.
+@ p2108272-11|Kinetic theory
+Take the rms speed of $\mathrm{O_2}$ molecules at $0\ {}^\circ\mathrm C$ as $160$ m/s. What is the rms speed of $\mathrm{H_2}$ at $0\ {}^\circ\mathrm C$?
+- $80$ m/s
+- $640$ m/s
+- $332$ m/s
+- $40$ m/s
+= 2
+~ At the same temperature $v_{rms}\propto\dfrac1{\sqrt M}$.
+> $\sqrt{\dfrac{32}2} = 4$.
+> $4\times160 = 640$ m/s.
+! Using the ratio $16$ without the root.
+@ p2108272-12|Moving charges and magnetism
+In a coaxial cable the inner wire of radius $a$ carries a current spread evenly over its cross-section. The outer shell, of inner radius $b$, carries the same current back. Find the ratio of the field at distance $x_1<a$ to the field at $x_2$, where $a<x_2<b$.
+- $\dfrac{x_1x_2}{a^2}$
+- $\dfrac{a^2}{x_1x_2}$
+- $\dfrac{x_1x_2}{b^2-a^2}$
+- $\dfrac{x_1}{x_2}$
+= 1
+~ Use Ampere's law with the current inside each circle.
+> $x_1<a$: $B_1 = \dfrac{\mu_0ix_1}{2\pi a^2}$.
+> $a<x_2<b$: $B_2 = \dfrac{\mu_0i}{2\pi x_2}$.
+> $\dfrac{B_1}{B_2} = \dfrac{x_1x_2}{a^2}$.
+! Including the outer shell, whose current is outside both circles.
+@ p2108272-13|Wave optics
+Two coherent sources each have intensity $I_0$, and the intensity at the minima is zero. Find the intensity at the maxima.
+- $4I_0$
+- $5I_0$
+- $2I_0$
+- $I_0$
+= 1
+~ Amplitudes add at a maximum.
+> Amplitude $2A$ means intensity $(2)^2I_0 = 4I_0$.
+! Adding intensities to get $2I_0$.
+@ p2108272-14|Thermal properties
+Water falls $63$ m in a waterfall. If all its energy warms it, find the difference in temperature between the bottom and the top. (Specific heat $1\ \mathrm{cal\,g^{-1}\,{}^\circ C^{-1}}$, $1$ cal $= 4.2$ J, $g = 9.8\ \mathrm{m/s^2}$)
+- $0.014\ {}^\circ\mathrm C$
+- $1.476\ {}^\circ\mathrm C$
+- $0.147\ {}^\circ\mathrm C$
+- $14.76\ {}^\circ\mathrm C$
+= 3
+~ $mgh = mc\Delta T$.
+> $c = 4200\ \mathrm{J\,kg^{-1}\,{}^\circ C^{-1}}$.
+> $\Delta T = \dfrac{9.8\times63}{4200} = 0.147\ {}^\circ\mathrm C$.
+! Using $c$ in calories with $gh$ in joules.
+@ p2108272-15|Atoms and nuclei
+Hydrogen atoms are excited to $n = 6$. How many different wavelengths can be seen as they fall back to the ground state?
+= 15
+~ Each pair of levels gives one line.
+> $\dfrac{n(n-1)}2 = \dfrac{6\times5}2 = 15$.
+! Giving $5$, the number of lines that end at $n = 1$.
+@ p2108272-16|Waves and sound
+Find the length in cm of the shortest closed organ pipe that resonates with a $250$ Hz tuning fork. (Speed of sound $340$ m/s)
+= 34
+~ The shortest pipe sounds its fundamental, with length $\dfrac\lambda4$.
+> $\lambda = \dfrac{340}{250} = 1.36$ m.
+> $L = 0.34$ m $= 34$ cm.
+! Using $\dfrac\lambda2$, which is for an open pipe.
+@ p2108272-17|Electromagnetic waves
+An electromagnetic wave of frequency $30$ MHz travels in free space. At one point and time its electric field is $6$ V/m. Its magnetic field there is $x\times10^{-8}$ T. Find $x$.
+= 2
+~ $B = \dfrac Ec$ at every moment.
+> $\dfrac6{3\times10^8} = 2\times10^{-8}$ T.
+! Using the frequency, which is not needed.
+@ p2108272-18|Alternating current
+A series circuit has a resistor $R$ and an inductor with $X_L = 3R$. A capacitor with $X_C = 2R$ is added in series. The ratio of the new power factor to the old one is $\sqrt5:x$. Find $x$.
+= 1
+~ Power factor $= \dfrac RZ$.
+> Old: $Z = \sqrt{R^2+9R^2} = \sqrt{10}R$.
+> New: $Z = \sqrt{R^2+R^2} = \sqrt2R$.
+> The ratio is $\dfrac{\sqrt{10}}{\sqrt2} = \sqrt5$.
+! Adding the two reactances.
+@ p2108272-19|Conservation of momentum
+A $10$ g bullet hits the $1$ kg bob of a pendulum at rest, head-on, and bounces back at $100$ m/s. The string is $0.5$ m long. Find the least speed of the bullet in m/s for the bob to move round a full vertical circle. ($g = 10\ \mathrm{m/s^2}$)
+= 400
+~ At the lowest point the bob needs a speed of $\sqrt{5gL}$.
+> $\sqrt{5\times10\times0.5} = 5$ m/s.
+> $0.01v = 1\times5-0.01\times100$.
+> $v = 400$ m/s.
+! Ignoring the recoil of the bullet or its sign.
+@ p2108272-20|Thermodynamics
+In each cycle a heat engine takes $300$ J from a hot reservoir at $T_1$ and gives $240$ J to a cold reservoir at $400$ K. Find the least possible $T_1$ in kelvin.
+= 500
+~ No engine can beat the Carnot efficiency.
+> $\eta = 1-\dfrac{240}{300} = 0.2$.
+> $0.2\le1-\dfrac{400}{T_1}$ gives $T_1\ge500$ K.
+! Using $\dfrac{T_1}{T_2} = \dfrac{240}{300}$.
+@ p2108272-21|Oscillations
+Two oscillations are $y_1 = 10\sin\left(3\pi t+\dfrac\pi3\right)$ and $y_2 = 5\left(\sin3\pi t+\sqrt3\cos3\pi t\right)$. Their amplitudes are in the ratio $x:1$. Find $x$.
+= 1
+~ Combine the two terms of $y_2$ into one sine.
+> $\sqrt{1+3} = 2$, so the amplitude of $y_2$ is $5\times2 = 10$.
+> The ratio is $1:1$.
+! Taking $5$ as the amplitude of $y_2$.
+@ c2108272-1|d- and f-block elements
+$\mathrm{KMnO_4}$ is heated at $513$ K. The manganese salt that forms is
+- paramagnetic and green
+- paramagnetic and colourless
+- diamagnetic and colourless
+- diamagnetic and green
+= 1
+~ $\mathrm{2KMnO_4\to K_2MnO_4+MnO_2+O_2}$.
+> The salt is potassium manganate, which is green.
+> Mn is $+6$, $3d^1$, so it has one unpaired electron.
+! Giving the magnetic behaviour of $\mathrm{KMnO_4}$.
+@ c2108272-2|Biomolecules
+The hydrolysis of sucrose gives
+- D-$(-)$-glucose and D-$(+)$-fructose
+- D-$(+)$-glucose and D-$(-)$-fructose
+- D-$(+)$-glucose and D-$(+)$-fructose
+- D-$(-)$-glucose and D-$(-)$-fructose
+= 2
+~ The mixture is called invert sugar because the sign of rotation changes.
+> Glucose rotates light to the right ($+52.5^\circ$) and fructose to the left ($-92.4^\circ$).
+> Both belong to the D family.
+! Linking D with $(+)$. The letter does not give the direction of rotation.
+@ c2108272-3|Aldehydes and ketones
+Which set of reactions does not give propanoic acid?
+- $\mathrm{CH_3CH_2CH_2Br}$ with Mg in dry ether, then $\mathrm{CO_2}$, then $\mathrm{H_3O^+}$
+- $\mathrm{CH_3CH_2CCl_3}$ with $\mathrm{OH^-}$, then $\mathrm{H_3O^+}$
+- $\mathrm{CH_3CH_2CH_2OH}$ with hot alkaline $\mathrm{KMnO_4}$, then $\mathrm{H_3O^+}$
+- $\mathrm{CH_3CH_2COCH_3}$ with $\mathrm{OI^-}$, then $\mathrm{H_3O^+}$
+= 1
+~ Count the carbon atoms in each product.
+> A Grignard reagent with $\mathrm{CO_2}$ adds one carbon: propyl bromide gives butanoic acid.
+> $\mathrm{CCl_3}$ becomes COOH, the alcohol is oxidised with the same carbon count, and the iodoform reaction removes one carbon from butanone. These three give propanoic acid.
+! Forgetting the carbon that comes from $\mathrm{CO_2}$.
+@ c2108272-4|Alcohols, phenols and ethers
+Statement I: ethyl pent-4-ynoate with excess $\mathrm{CH_3MgBr}$, followed by acid, gives a tertiary alcohol.
+Statement II: one mole of ethyl pent-4-ynoate uses up only two moles of $\mathrm{CH_3MgBr}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The ester group takes two moles. The molecule also has an acidic terminal alkyne.
+> The ester gives $\mathrm{R-C(OH)(CH_3)_2}$, so I is true.
+> The $\mathrm{C{\equiv}C-H}$ hydrogen reacts with one more mole, so three moles are used. II is false.
+! Missing the acidic hydrogen of the alkyne.
+@ c2108272-5|Biomolecules
+Which test does not use a copper reagent?
+- Seliwanoff's test
+- Barfoed's test
+- Benedict's test
+- Biuret test
+= 1
+~ Recall what each reagent contains.
+> Seliwanoff's reagent is resorcinol in HCl.
+> Barfoed's has copper acetate, Benedict's has copper citrate, and the biuret test uses alkaline $\mathrm{CuSO_4}$.
+! Forgetting that the violet colour of the biuret test is a copper complex.
+@ c2108272-6|d- and f-block elements
+Match each ore with its formula.
+(a) Calamine, (b) Malachite, (c) Siderite, (d) Sphalerite
+(i) $\mathrm{ZnS}$, (ii) $\mathrm{FeCO_3}$, (iii) $\mathrm{ZnCO_3}$, (iv) $\mathrm{CuCO_3\cdot Cu(OH)_2}$
+- a-iv, b-iii, c-i, d-ii
+- a-iii, b-ii, c-iv, d-i
+- a-iii, b-iv, c-i, d-ii
+- a-iii, b-iv, c-ii, d-i
+= 4
+~ Zinc has two ores in the list: a carbonate and a sulphide.
+> Calamine is $\mathrm{ZnCO_3}$ and sphalerite is $\mathrm{ZnS}$.
+> Siderite is $\mathrm{FeCO_3}$ and malachite is the basic copper carbonate.
+! Swapping siderite and sphalerite.
+@ c2108272-7|Periodic properties
+Which statement about alkali metal halides is correct?
+- LiF is the least soluble alkali metal fluoride in water
+- CsI has low solubility because of its high lattice enthalpy
+- The enthalpy of formation of the bromides becomes less negative down the group
+- LiF has the least negative enthalpy of formation of the alkali metal fluorides
+= 1
+~ Compare lattice enthalpy with hydration enthalpy.
+> $\mathrm{Li^+}$ and $\mathrm{F^-}$ are both small, so the lattice enthalpy is very high and LiF dissolves very little.
+> CsI is poorly soluble because its ions are weakly hydrated. Bromides get more negative down the group, and LiF has the most negative value of the fluorides.
+! Using lattice enthalpy to explain both LiF and CsI.
+@ c2108272-8|Periodic properties
+Which is the correct order of ionic radii?
+- $\mathrm{K^+>Ca^{2+}>P^{3-}>S^{2-}>Cl^-}$
+- $\mathrm{P^{3-}>S^{2-}>Cl^->K^+>Ca^{2+}}$
+- $\mathrm{P^{3-}>S^{2-}>Cl^->Ca^{2+}>K^+}$
+- $\mathrm{Cl^->S^{2-}>P^{3-}>Ca^{2+}>K^+}$
+= 2
+~ All five ions have $18$ electrons.
+> The more protons an ion has, the smaller it is.
+> $Z$ rises from P ($15$) to Ca ($20$), so the radius falls in that order.
+! Placing $\mathrm{Ca^{2+}}$ above $\mathrm{K^+}$.
+@ c2108272-9|p-block elements
+Which reagent is used to remove plutonium from spent nuclear fuel as $\mathrm{PuF_6}$?
+- $\mathrm{I_2O_5}$
+- $\mathrm{O_2F_2}$
+- $\mathrm{ClF_3}$
+- $\mathrm{BrO_3}$
+= 2
+~ A very strong fluorinating agent is needed.
+> $\mathrm{O_2F_2}$ oxidises plutonium to volatile $\mathrm{PuF_6}$, which is then taken away.
+> $\mathrm{ClF_3}$ is used for making $\mathrm{UF_6}$.
+! Mixing up the uses of $\mathrm{O_2F_2}$ and $\mathrm{ClF_3}$.
+@ c2108272-10|p-block elements
+Red phosphorus heated in a sealed tube at $803$ K mainly gives
+- yellow phosphorus
+- $\alpha$-black phosphorus
+- $\beta$-black phosphorus
+- white phosphorus
+= 2
+~ The two black forms are made in different ways.
+> $\alpha$-black comes from red phosphorus at $803$ K in a sealed tube.
+> $\beta$-black comes from white phosphorus at $473$ K under high pressure.
+! Swapping the two black forms.
+@ c2108272-11|Chemical kinetics
+The first-order decomposition of $\mathrm{CaCO_3}$ has $k = 6.36\times10^{-3}\ \mathrm{s^{-1}}$ at $700$ K and activation energy $209$ kJ/mol. At $600$ K, $k = x\times10^{-6}\ \mathrm{s^{-1}}$. Find $x$ to the nearest whole number. ($R = 8.31\ \mathrm{J\,K^{-1}\,mol^{-1}}$, $\log(6.36\times10^{-3}) = -2.19$, $10^{-4.79} = 1.62\times10^{-5}$)
+= 16
+~ Use the two-temperature form of the Arrhenius equation.
+> $\log\dfrac{k_{700}}{k_{600}} = \dfrac{209000}{2.303\times8.31}\times\dfrac{100}{700\times600} = 2.60$.
+> $\log k_{600} = -2.19-2.60 = -4.79$.
+> $k = 1.62\times10^{-5} = 16.2\times10^{-6}\ \mathrm{s^{-1}}$.
+! Adding $2.60$ instead of subtracting it.
+@ c2108272-12|Solutions
+$40$ g of glucose ($180$ g/mol) is dissolved in $200$ mL of water. Find the freezing point in kelvin to the nearest whole number. ($K_f = 1.86\ \mathrm{K\,kg\,mol^{-1}}$, freezing point of water $273.15$ K)
+= 271
+~ $\Delta T_f = K_fm$.
+> $m = \dfrac{40/180}{0.2} = 1.11$ mol/kg.
+> $\Delta T_f = 2.07$ K.
+> $273.15-2.07 = 271.08$ K.
+! Adding the change instead of subtracting it.
+@ c2108272-13|Chemical bonding
+How many of $\mathrm{SO_3, NO_3^-, PCl_3, CO_3^{2-}}$ are not pyramidal?
+= 3
+~ Three bonds and no lone pair give a flat triangle.
+> $\mathrm{SO_3}$, $\mathrm{NO_3^-}$ and $\mathrm{CO_3^{2-}}$ are trigonal planar.
+> $\mathrm{PCl_3}$ has a lone pair and is pyramidal.
+! Confusing $\mathrm{SO_3}$ with the pyramidal $\mathrm{SO_3^{2-}}$.
+@ c2108272-14|Chemical thermodynamics
+Flask I ($1$ L) has $2.8$ g of $\mathrm{N_2}$ at $300$ K. Flask II ($2$ L) has $0.2$ g of $\mathrm{N_2}$ at $60$ K. The flasks are insulated and a valve between them is opened. The final pressure is $x\times10^{-2}$ bar. Find $x$ to the nearest whole number. ($R = 8.31\ \mathrm{J\,mol^{-1}\,K^{-1}}$, ideal gas)
+= 84
+~ No heat enters and no outside work is done, so the total internal energy is fixed.
+> So $\sum nT$ is fixed: $0.1\times300+\dfrac{0.2}{28}\times60 = 30.43$ mol K.
+> $P = \dfrac{R\sum nT}V = \dfrac{8.31\times30.43}{3\times10^{-3}} = 8.43\times10^4$ Pa.
+> $P = 0.843$ bar.
+! Taking the plain average of the two temperatures.
+@ c2108272-15|Chemical thermodynamics
+For $\mathrm{FeO(s)+C(graphite)\to Fe(s)+CO(g)}$, $\Delta_fH^\circ$ of FeO and CO are $-266.3$ and $-110.5$ kJ/mol. The molar entropies in J/(mol K) are FeO $57.49$, C $5.74$, Fe $27.28$, CO $197.6$. Above what temperature in kelvin is it spontaneous? Round to the nearest whole number.
+= 964
+~ The reaction becomes spontaneous when $T>\dfrac{\Delta H}{\Delta S}$.
+> $\Delta H = -110.5+266.3 = 155.8$ kJ.
+> $\Delta S = 27.28+197.6-57.49-5.74 = 161.65$ J/K.
+> $T = \dfrac{155800}{161.65}\approx964$ K.
+! Leaving $\Delta H$ in kJ.
+@ c2108272-16|Electrochemistry
+A cell of constant $1.14\ \mathrm{cm^{-1}}$ filled with $0.001$ M KCl has a resistance of $1500\ \Omega$. Find the molar conductivity in $\mathrm{S\,cm^2\,mol^{-1}}$ from these data.
+= 760
+~ First $\kappa$, then $\Lambda_m = \dfrac{1000\kappa}c$.
+> $\kappa = \dfrac{1.14}{1500} = 7.6\times10^{-4}\ \mathrm{S\,cm^{-1}}$.
+> $\Lambda_m = \dfrac{1000\times7.6\times10^{-4}}{0.001} = 760$.
+! Leaving out the factor $1000$.
+@ c2108272-17|Mole concept
+$100$ g of propane burns completely in $1000$ g of oxygen. The mole fraction of $\mathrm{CO_2}$ in the final mixture, with water and unused oxygen included, is $x\times10^{-2}$. Find $x$ to the nearest whole number. (H $1.008$, C $12.00$, O $16.00$)
+= 19
+~ $\mathrm{C_3H_8+5O_2\to3CO_2+4H_2O}$, and some oxygen is left.
+> Propane: $2.27$ mol. Oxygen: $31.25$ mol, of which $11.35$ is used and $19.90$ is left.
+> $\mathrm{CO_2}$: $6.81$ mol. $\mathrm{H_2O}$: $9.08$ mol.
+> $\dfrac{6.81}{35.79} = 0.19$.
+! Leaving out the unused oxygen.
+@ c2108272-18|Coordination compounds
+How many optical isomers does $[\mathrm{Cr(C_2O_4)_3}]^{3-}$ have?
+= 2
+~ Three chelate rings round one metal form a propeller.
+> The complex has no plane of symmetry.
+> So it has a right-handed and a left-handed form.
+! Saying there are none because all three ligands are the same.
+@ c2108272-19|Equilibrium
+$5.1$ g of solid $\mathrm{NH_4HS}$ is put in an empty $2$ L flask at $27\ {}^\circ\mathrm C$, and $20\%$ of it turns into $\mathrm{NH_3}$ and $\mathrm{H_2S}$. If $K_p = x\times10^{-2}\ \mathrm{atm^2}$, find $x$ to the nearest whole number. ($R = 0.082\ \mathrm{L\,atm\,K^{-1}\,mol^{-1}}$)
+= 6
+~ $K_p = p_{\mathrm{NH_3}}\,p_{\mathrm{H_2S}}$. The solid is not included.
+> $0.1$ mol of solid gives $0.02$ mol of each gas.
+> Each pressure is $\dfrac{0.02\times0.082\times300}2 = 0.246$ atm.
+> $K_p = 0.246^2 = 0.0605$.
+! Including the solid in the expression.
+@ c2108272-20|Atomic structure
+A range finder gives out infrared light of wavelength $1000$ nm with a power of $1$ mW. It emits $x\times10^{13}$ photons in $0.1$ s. Find $x$ to the nearest whole number. ($h = 6.63\times10^{-34}$ J s, $c = 3.00\times10^8$ m/s)
+= 50
+~ Divide the energy emitted by the energy of one photon.
+> Energy $= 10^{-3}\times0.1 = 10^{-4}$ J.
+> One photon: $\dfrac{hc}\lambda = 1.99\times10^{-19}$ J.
+> Number $= 5.03\times10^{14} = 50.3\times10^{13}$.
+! Finding the number for one second.
+@ m2108272-1|Trigonometry
+Upright poles $AB$ and $CD$ stand on level ground with their feet $B$ and $D$ a distance $x$ apart. $AB = a$ and $CD = a+b$. If $\tan\angle ACB = \dfrac12$, then
+- $x^2+2(a+2b)x+a(a+b) = 0$
+- $x^2-2ax+b(a+b) = 0$
+- $x^2+2(a+2b)x-b(a+b) = 0$
+- $x^2-2ax+a(a+b) = 0$
+= 2
+~ The angle at $C$ is the difference of the two angles of depression.
+> From $C$, $A$ is $b$ lower and $B$ is $a+b$ lower, so the tangents are $\dfrac bx$ and $\dfrac{a+b}x$.
+> $\dfrac{a/x}{1+b(a+b)/x^2} = \dfrac12$.
+> $x^2-2ax+b(a+b) = 0$.
+! Using $a$ in place of $b$ for the drop to $A$.
+@ m2108272-2|Definite integration
+Evaluate $\displaystyle\int_0^1\dfrac{\sqrt x\,dx}{(1+x)(1+3x)(3+x)}$.
+- $\dfrac\pi8\left(1-\dfrac{\sqrt3}2\right)$
+- $\dfrac\pi8\left(1-\dfrac{\sqrt3}6\right)$
+- $\dfrac\pi4\left(1-\dfrac{\sqrt3}6\right)$
+- $\dfrac\pi4\left(1-\dfrac{\sqrt3}2\right)$
+= 1
+~ Put $x = t^2$ and split into partial fractions in $t^2$.
+> $\dfrac{2t^2}{(1+t^2)(1+3t^2)(3+t^2)} = \dfrac{1/2}{1+t^2}-\dfrac{3/8}{1+3t^2}-\dfrac{3/8}{3+t^2}$.
+> The integrals from $0$ to $1$ are $\dfrac\pi8$, $\dfrac38\cdot\dfrac\pi{3\sqrt3}$ and $\dfrac38\cdot\dfrac\pi{6\sqrt3}$.
+> Result: $\dfrac\pi8-\dfrac{\sqrt3\,\pi}{16} = \dfrac\pi8\left(1-\dfrac{\sqrt3}2\right)$.
+! Forgetting the $2t\,dt$ from the substitution.
+@ m2108272-3|Matrices and determinants
+With $[t]$ the greatest integer not above $t$, for which real $\lambda$ does the system $x+y+z = 4$, $3x+2y+5z = 3$, $9x+4y+(28+[\lambda])z = [\lambda]$ have a solution?
+- $[-9,-8)$
+- $(-\infty,-9)\cup[-8,\infty)$
+- All of $\mathbb R$
+- $(-\infty,-9)\cup(-9,\infty)$
+= 3
+~ The determinant is $-9-[\lambda]$. Test the case where it is zero.
+> If $[\lambda]\ne-9$ there is a unique solution.
+> If $[\lambda] = -9$, the third equation is $5\times$ second $-6\times$ first: $15-24 = -9$, which matches.
+> So there is always a solution.
+! Rejecting $[\lambda] = -9$ without testing it.
+@ m2108272-4|Three-dimensional geometry
+Find the plane through the line of intersection of $\vec r\cdot(\hat i+\hat j+\hat k) = 1$ and $\vec r\cdot(2\hat i+3\hat j-\hat k)+4 = 0$ that is parallel to the $x$-axis.
+- $\vec r\cdot(\hat j-3\hat k)+6 = 0$
+- $\vec r\cdot(\hat j+3\hat k)+6 = 0$
+- $\vec r\cdot(\hat j-3\hat k)-6 = 0$
+- $\vec r\cdot(\hat i-3\hat k)+6 = 0$
+= 1
+~ A plane parallel to the $x$-axis has no $x$ term.
+> $(x+y+z-1)+t(2x+3y-z+4) = 0$ needs $t = -\dfrac12$.
+> This gives $-\dfrac y2+\dfrac{3z}2-3 = 0$, or $y-3z+6 = 0$.
+! Removing the $y$ or $z$ term instead.
+@ m2108272-5|Three-dimensional geometry
+The direction cosines of two lines satisfy $2l+2m-n = 0$ and $mn+nl+lm = 0$. Find the angle between the lines.
+- $\dfrac\pi3$
+- $\cos^{-1}\dfrac89$
+- $\dfrac\pi2$
+- $\pi-\cos^{-1}\dfrac49$
+= 3
+~ Put $n = 2(l+m)$ in the second equation.
+> $2(l+m)^2+lm = 0$ gives $(2l+m)(l+2m) = 0$.
+> The directions are $(1,-2,-2)$ and $(-2,1,-2)$.
+> Their dot product is $-2-2+4 = 0$.
+! Losing the sign of $n$ in one direction.
+@ m2108272-6|Sequences and series
+For $0<x<1$ let $y = \dfrac12x^2+\dfrac23x^3+\dfrac34x^4+\dots$. Find $e^{1+y}$ at $x = \dfrac12$.
+- $2e$
+- $2e^2$
+- $\dfrac12\sqrt e$
+- $\dfrac12e^2$
+= 4
+~ Each coefficient is $\dfrac{n-1}n = 1-\dfrac1n$.
+> $y = \displaystyle\sum_{n\ge2}x^n-\sum_{n\ge2}\dfrac{x^n}n = \dfrac{x^2}{1-x}+\ln(1-x)+x$.
+> At $x = \dfrac12$: $y = \dfrac12-\ln2+\dfrac12 = 1-\ln2$.
+> $e^{1+y} = e^{2-\ln2} = \dfrac{e^2}2$.
+! Starting the logarithm series from $n = 2$ without removing the $x$ term.
+@ m2108272-7|Differential equations
+The solution curve of $(2x-10y^3)\,dy+y\,dx = 0$ passes through $(0,1)$ and $(2,\beta)$. Then $\beta$ is a root of
+- $2y^5-2y-1 = 0$
+- $2y^5-y^2-2 = 0$
+- $y^5-y^2-1 = 0$
+- $y^5-2y-2 = 0$
+= 3
+~ Treat $x$ as a function of $y$. The equation is then linear.
+> $\dfrac{dx}{dy}+\dfrac{2x}y = 10y^2$, with integrating factor $y^2$.
+> $xy^2 = 2y^5+C$, and $(0,1)$ gives $C = -2$.
+> At $x = 2$: $2\beta^2 = 2\beta^5-2$.
+! Trying to solve for $y$ in terms of $x$.
+@ m2108272-8|Differential equations
+Parabolas have axes parallel to the $y$-axis, open upwards and have a latus rectum equal to the distance of $(2,-3)$ from $3x+4y = 5$. Find their differential equation.
+- $11\dfrac{d^2x}{dy^2} = 10$
+- $10\dfrac{d^2y}{dx^2} = 11$
+- $11\dfrac{d^2y}{dx^2} = 10$
+- $10\dfrac{d^2x}{dy^2} = 11$
+= 3
+~ The family is $(x-h)^2 = L(y-k)$ with $L$ fixed.
+> $L = \dfrac{|6-12-5|}5 = \dfrac{11}5$.
+> Differentiate twice: $2 = L\dfrac{d^2y}{dx^2}$.
+> $11\dfrac{d^2y}{dx^2} = 10$.
+! Differentiating with respect to $y$.
+@ m2108272-9|Matrices and determinants
+With $[t]$ the greatest integer not above $t$, let $A = \begin{bmatrix}[x+1]&[x+2]&[x+3]\\ [x]&[x+3]&[x+3]\\ [x]&[x+2]&[x+4]\end{bmatrix}$. If $|A| = 192$, then $x$ lies in
+- $[68,69)$
+- $[65,66)$
+- $[62,63)$
+- $[60,61)$
+= 3
+~ Put $n = [x]$ and subtract the third row from the other two.
+> The first two rows become $(1,0,-1)$ and $(0,1,-1)$.
+> $|A| = (n+4)+(n+2)+n = 3n+6$.
+> $3n+6 = 192$, so $n = 62$.
+! Treating $[x+1]$ as different from $[x]+1$.
+@ m2108272-10|Quadratic equations
+For which $k>-1$ does $(3x^2+4x+3)^2-(k+1)(3x^2+4x+3)(3x^2+4x+2)+k(3x^2+4x+2)^2 = 0$ have real roots?
+- $\left(1,\dfrac52\right]$
+- $[2,3)$
+- $\left[-\dfrac12,1\right)$
+- $\left(\dfrac12,\dfrac32\right]-\{1\}$
+= 1
+~ Let $b = 3x^2+4x+2$. The equation factorises as $(b+1-b)(b+1-kb) = 0$.
+> So $k = 1+\dfrac1b$.
+> The least value of $b$ is $2-\dfrac43 = \dfrac23$, so $0<\dfrac1b\le\dfrac32$.
+> $1<k\le\dfrac52$.
+! Using the discriminant without the limit on $b$.
+@ m2108272-11|Conic sections
+Two perpendicular tangents are drawn from $P$ to $y^2 = 16(x-3)$. Find the locus of $P$.
+- $x+1 = 0$
+- $x+2 = 0$
+- $x+3 = 0$
+- $x+4 = 0$
+= 1
+~ Perpendicular tangents of a parabola meet on its directrix.
+> The vertex is $(3,0)$ and $a = 4$.
+> The directrix is $x = 3-4 = -1$.
+! Forgetting that the vertex is shifted, which gives $x = -4$.
+@ m2108272-12|Probability
+A and B each toss three fair coins. Find the probability that they get the same number of heads.
+- $\dfrac58$
+- $\dfrac18$
+- $\dfrac5{16}$
+- $1$
+= 3
+~ Add the squares of the probabilities of $0, 1, 2, 3$ heads.
+> $\dfrac{1^2+3^2+3^2+1^2}{64} = \dfrac{20}{64}$.
+> $= \dfrac5{16}$.
+! Assuming that each number of heads is equally likely.
+@ m2108272-13|Sets and relations
+For integers $x,y$ let $A: (x-2)^2+y^2\le4$, $B: x^2+y^2\le4$ and $C: (x-2)^2+(y-2)^2\le4$. The number of relations from $A\cap B$ to $A\cap C$ is $2^p$. Find $p$.
+- $9$
+- $16$
+- $25$
+- $49$
+= 3
+~ The number of relations is $2^{mn}$, where $m$ and $n$ are the sizes of the two sets.
+> $A\cap B = \{(0,0),(1,0),(2,0),(1,1),(1,-1)\}$, so $m = 5$.
+> $A\cap C = \{(2,0),(2,1),(2,2),(1,1),(3,1)\}$, so $n = 5$.
+> $p = 25$.
+! Adding $m$ and $n$.
+@ m2108272-14|Coordinate geometry
+Triangle $ABC$ has $A(a,0)$, $B(b,2b+1)$, $C(0,b)$ with $b\ne0$, $|b|\ne1$, and area $1$. Find the sum of all possible values of $a$.
+- $\dfrac{2b}{b+1}$
+- $-\dfrac{2b}{b+1}$
+- $\dfrac{2b^2}{b+1}$
+- $-\dfrac{2b^2}{b+1}$
+= 4
+~ The area formula with absolute value gives two values of $a$.
+> $\dfrac12|a(b+1)+b^2| = 1$.
+> $a = \dfrac{\pm2-b^2}{b+1}$.
+> The sum is $-\dfrac{2b^2}{b+1}$.
+! Keeping only the positive sign.
+@ m2108272-15|Differentiation
+For $x\in\left(\dfrac\pi2,\pi\right)$ let $y = \cot^{-1}\left(\dfrac{\sqrt{1+\sin x}+\sqrt{1-\sin x}}{\sqrt{1+\sin x}-\sqrt{1-\sin x}}\right)$. Find $\dfrac{dy}{dx}$ at $x = \dfrac{5\pi}6$.
+- $\dfrac12$
+- $-\dfrac12$
+- $0$
+- $-1$
+= 2
+~ $1\pm\sin x = \left(\sin\dfrac x2\pm\cos\dfrac x2\right)^2$, and here $\sin\dfrac x2>\cos\dfrac x2$.
+> The fraction is $\dfrac{2\sin(x/2)}{2\cos(x/2)} = \tan\dfrac x2$.
+> $y = \dfrac\pi2-\dfrac x2$, so $\dfrac{dy}{dx} = -\dfrac12$.
+! Using $\cos\dfrac x2-\sin\dfrac x2$, which is negative here and gives $+\dfrac12$.
+@ m2108272-16|Inverse trigonometric functions
+$M$ and $m$ are the greatest and least values of $\tan^{-1}(\sin x+\cos x)$ on $\left[0,\dfrac\pi2\right]$. Find $\tan(M-m)$.
+- $2+\sqrt3$
+- $2-\sqrt3$
+- $3-2\sqrt2$
+- $3+2\sqrt2$
+= 3
+~ On this range $\sin x+\cos x$ runs from $1$ to $\sqrt2$.
+> $\tan M = \sqrt2$ and $\tan m = 1$.
+> $\tan(M-m) = \dfrac{\sqrt2-1}{1+\sqrt2} = (\sqrt2-1)^2 = 3-2\sqrt2$.
+! Taking the least value as $-\sqrt2$.
+@ m2108272-17|Application of derivatives
+Squares of side $x$ are cut from the corners of an $a\times b$ sheet and the sides are folded up to make an open box. For which $x$ is its volume greatest?
+- $\dfrac{a+b-\sqrt{a^2+b^2-ab}}6$
+- $\dfrac{a+b-\sqrt{a^2+b^2-ab}}{12}$
+- $\dfrac{a+b-\sqrt{a^2+b^2+ab}}6$
+- $\dfrac{a+b+\sqrt{a^2+b^2-ab}}6$
+= 1
+~ $V = x(a-2x)(b-2x)$.
+> $V' = 12x^2-4(a+b)x+ab = 0$.
+> $x = \dfrac{a+b\pm\sqrt{a^2+b^2-ab}}6$.
+> The larger root is more than half of the shorter side, so take the minus sign.
+! Keeping the plus sign.
+@ m2108272-18|Area under curves
+Find the area bounded by $(y-2)^2 = x-1$, its tangent at the point with $y = 3$, and the $x$-axis.
+- $6$
+- $9$
+- $10$
+- $4$
+= 2
+~ Find the tangent and integrate along $y$ from $0$ to $3$.
+> The point is $(2,3)$ with slope $\dfrac12$, so the tangent is $x = 2y-4$.
+> Area $= \displaystyle\int_0^3\left[(y-2)^2+1-(2y-4)\right]dy = \int_0^3(y-3)^2dy = 9$.
+! Integrating along $x$ without splitting the region.
+@ m2108272-19|Logic
+$(p\wedge q)\Rightarrow((r\wedge q)\wedge p)$ is equivalent to
+- $(q\wedge r)\Rightarrow(p\wedge q)$
+- $(p\wedge q)\Rightarrow(r\wedge q)$
+- $(p\wedge q)\Rightarrow(r\vee q)$
+- $(p\wedge r)\Rightarrow(p\wedge q)$
+= 2
+~ When $p\wedge q$ holds, $p$ on the right side adds nothing new.
+> The statement says: if $p$ and $q$ are true, then $r$ is true.
+> $(p\wedge q)\Rightarrow(r\wedge q)$ says the same.
+! Choosing the form with $r\vee q$, which is always true.
+@ m2108272-20|Limits and continuity
+Find $(a,b)$ such that $\displaystyle\lim_{x\to\infty}\left(\sqrt{x^2-x+1}-ax\right) = b$.
+- $\left(-1,-\dfrac12\right)$
+- $\left(1,-\dfrac12\right)$
+- $\left(1,\dfrac12\right)$
+- $\left(-1,\dfrac12\right)$
+= 2
+~ For a finite limit the leading terms must cancel, so $a = 1$.
+> $\sqrt{x^2-x+1}-x = \dfrac{-x+1}{\sqrt{x^2-x+1}+x}$.
+> This tends to $-\dfrac12$.
+! Taking $\sqrt{x^2-x+1}\approx x$ and giving $b = 0$.
+@ m2108272-21|Statistics
+Of $50$ candidates, $20$ are boys with mean mark $12$ and variance $2$. The $30$ girls also have variance $2$. The mean of all $50$ is $15$. Let $\mu$ be the girls' mean and $\sigma^2$ the variance of all $50$. Find $\mu+\sigma^2$.
+= 25
+~ The total variance is the variance inside the groups plus the variance between them.
+> $\mu = \dfrac{750-240}{30} = 17$.
+> $\sigma^2 = 2+\dfrac{20(3)^2+30(2)^2}{50} = 2+6 = 8$.
+> $\mu+\sigma^2 = 25$.
+! Giving $\sigma^2 = 2$ because both groups have variance $2$.
+@ m2108272-22|Number theory
+Find the remainder when $3\times7^{22}+2\times10^{22}-44$ is divided by $18$.
+= 15
+~ Find each power modulo $18$.
+> $7^3 = 343\equiv1$, so $7^{22}\equiv7$ and $3\times7 = 21\equiv3$.
+> $10^2 = 100\equiv10$, so $10^{22}\equiv10$ and $2\times10 = 20\equiv2$.
+> $3+2-44 = -39\equiv15$.
+! Giving a negative remainder.
+@ m2108272-23|Trigonometry
+$S$ is the sum of all solutions in $[0,4\pi]$ of $\sin^4\theta+\cos^4\theta-\sin\theta\cos\theta = 0$. Find $\dfrac{8S}\pi$.
+= 56
+~ Use $u = \sin2\theta$.
+> $1-\dfrac{u^2}2-\dfrac u2 = 0$ gives $u = 1$, as $u = -2$ is not possible.
+> $\theta = \dfrac\pi4,\dfrac{5\pi}4,\dfrac{9\pi}4,\dfrac{13\pi}4$, so $S = 7\pi$.
+> $\dfrac{8S}\pi = 56$.
+! Taking only the solutions in $[0,2\pi]$.
+@ m2108272-24|Complex numbers
+$z_1$ and $z_2$ satisfy $|z-3| = \operatorname{Re}z$ and $\arg(z_1-z_2) = \dfrac\pi4$. Find the imaginary part of $z_1+z_2$.
+= 6
+~ Write $z = x+iy$ and subtract the conditions for the two points.
+> $(x-3)^2+y^2 = x^2$, so $y^2 = 6x-9$.
+> $(y_1-y_2)(y_1+y_2) = 6(x_1-x_2)$, and $\dfrac{y_1-y_2}{x_1-x_2} = 1$.
+> $y_1+y_2 = 6$.
+! Trying to find $z_1$ and $z_2$ one by one. They are not fixed.
+@ m2108272-25|Permutations and combinations
+How many non-empty subsets of $\{1,2,3,4,5,6,9\}$ have a sum that is not a multiple of $3$?
+= 80
+~ The numbers $3, 6, 9$ do not change the remainder, so they give a factor of $2^3$.
+> Among the subsets of $\{1,2,4,5\}$, a sum that is a multiple of $3$ needs equal numbers of elements from $\{1,4\}$ and $\{2,5\}$: $1+4+1 = 6$.
+> The other $16-6 = 10$ work.
+> $10\times8 = 80$.
+! Forgetting the factor for $3, 6, 9$.
+@ m2108272-26|Three-dimensional geometry
+$S$ is the mirror image of $Q(1,3,4)$ in the plane $2x-y+z+3 = 0$, and $R(3,5,\gamma)$ lies on the plane. Find $SR^2$.
+= 72
+~ Every point of the mirror plane is equally far from $Q$ and its image, so $SR = QR$.
+> $6-5+\gamma+3 = 0$ gives $\gamma = -4$.
+> $QR^2 = 2^2+2^2+8^2 = 72$.
+! Working out the image with a sign error when it is not needed.
+@ m2108272-27|Conic sections
+$A(\sec\theta,\sqrt2\tan\theta)$ and $B(\sec\phi,\sqrt2\tan\phi)$, with $\theta+\phi = \dfrac\pi2$, lie on $2x^2-y^2 = 2$. The normals at $A$ and $B$ meet at $(\alpha,\beta)$. Find $(2\beta)^2$.
+= 18
+~ The normal at $\theta$ is $x\cos\theta+\sqrt2y\cot\theta = 3$.
+> At $\phi = \dfrac\pi2-\theta$ it is $x\sin\theta+\sqrt2y\tan\theta = 3$.
+> Multiply by $\sin\theta$ and $\cos\theta$ and subtract: $\sqrt2y(\cos\theta-\sin\theta) = 3(\sin\theta-\cos\theta)$.
+> $\beta = -\dfrac3{\sqrt2}$ and $(2\beta)^2 = 18$.
+! Using $a^2-b^2$ on the right side of the normal.
+@ m2108272-28|Indefinite integration
+$\displaystyle\int\dfrac{2e^x+3e^{-x}}{4e^x+7e^{-x}}\,dx = \dfrac1{14}\left(ux+v\log_e(4e^x+7e^{-x})\right)+C$. Find $u+v$.
+= 7
+~ Write the top as $A(\text{bottom})+B(\text{derivative of bottom})$.
+> $4A+4B = 2$ and $7A-7B = 3$ give $A = \dfrac{13}{28}$, $B = \dfrac1{28}$.
+> $u = 14A = \dfrac{13}2$ and $v = 14B = \dfrac12$, so $u+v = 7$.
+! A sign error in the derivative of $7e^{-x}$.
+@ m2108272-29|Circles
+Two circles of radius $5$ touch at $(1,2)$, where their common tangent is $4x+3y = 10$. Their centres are $(\alpha,\beta)$ and $(\gamma,\delta)$. Find $|(\alpha+\beta)(\gamma+\delta)|$.
+= 40
+~ The centres are $5$ units from $(1,2)$ on each side, along the normal to the tangent.
+> The unit normal is $\left(\dfrac45,\dfrac35\right)$.
+> The centres are $(5,5)$ and $(-3,-1)$.
+> $|10\times(-4)| = 40$.
+! Moving along the tangent instead of the normal.
