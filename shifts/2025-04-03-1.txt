@@ -1,0 +1,655 @@
+# JEE Main 2025 · 3 Apr, Shift 1
+@ m2504031-1|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|A|=5$. If $\left|2\,\mathrm{adj}\big(3A\,\mathrm{adj}(2A)\big)\right|=2^\alpha3^\beta5^\gamma$, find $\alpha+\beta+\gamma$.
+- $25$
+- $26$
+- $27$
+- $28$
+= 3
+~ $A\,\mathrm{adj}A=|A|I$ turns the inner matrix into a multiple of $I$.
+> $\mathrm{adj}(2A)=2^2\mathrm{adj}A$, so $3A\,\mathrm{adj}(2A)=12|A|I=60I$.
+> $\mathrm{adj}(60I)=3600I$, and twice this is $7200I$.
+> The determinant is $7200^3=(2^5\cdot3^2\cdot5^2)^3=2^{15}3^65^6$.
+> The sum is $15+6+6=27$.
+! For a $3\times3$ matrix a scalar $k$ comes out of the adjoint as $k^2$ and out of the determinant as $k^3$.
+@ m2504031-2|Three-dimensional geometry
+A line through $(4,1,0)$ meets $\dfrac{x-1}{2}=\dfrac{y-2}{3}=\dfrac{z-3}{4}$ at $A(\alpha,\beta,\gamma)$ and $x-6=y=-z+4$ at $B(a,b,c)$. Find $\begin{vmatrix}1&0&1\\\alpha&\beta&\gamma\\a&b&c\end{vmatrix}$.
+- $8$
+- $16$
+- $12$
+- $6$
+= 1
+~ Write $A$ and $B$ with one parameter each. The three points are in line, so the two direction vectors are parallel.
+> $A=(1+2s,2+3s,3+4s)$ and $B=(6+t,t,4-t)$.
+> From $P(4,1,0)$: $(2s-3,\,3s+1,\,4s+3)$ is parallel to $(2+t,\,t-1,\,4-t)$. This holds for $s=-1$, $t=3$: $(-5,-2,-1)$ and $(5,2,1)$.
+> $A=(-1,-1,-1)$ and $B=(9,3,1)$.
+> The determinant is $1(-1+3)+1(-3+9)=8$.
+! $A$ and $B$ need different parameters. Using one letter for both lines gives wrong points.
+@ m2504031-3|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2+\sqrt3x-16=0$ and $\gamma,\delta$ are the roots of $x^2+3x-1=0$. With $P_n=\alpha^n+\beta^n$ and $Q_n=\gamma^n+\delta^n$, find $\dfrac{P_{25}+\sqrt3P_{24}}{2P_{23}}+\dfrac{Q_{25}-Q_{23}}{Q_{24}}$.
+- $3$
+- $4$
+- $5$
+- $7$
+= 3
+~ Each root satisfies its own equation, which gives a relation between the sums of powers.
+> $\alpha^2+\sqrt3\alpha=16$ gives $P_{25}+\sqrt3P_{24}=16P_{23}$. The first part is 8.
+> $\gamma^2-1=-3\gamma$ gives $Q_{25}-Q_{23}=-3Q_{24}$. The second part is $-3$.
+> The total is 5.
+! Watch the sign in the second part: it is $-3$, not $+3$.
+@ m2504031-4|Binomial theorem
+Find the sum of all rational terms in the expansion of $(2+\sqrt3)^8$.
+- $16923$
+- $3763$
+- $33845$
+- $18817$
+= 4
+~ The terms with even powers of $\sqrt3$ are rational. Their sum is half of $(2+\sqrt3)^8+(2-\sqrt3)^8$.
+> $(2+\sqrt3)^2=7+4\sqrt3$, and squaring gives $97+56\sqrt3$.
+> Squaring again, the rational part is $97^2+3\times56^2=9409+9408$.
+> The sum is 18817.
+! The rational part of a square includes $3b^2$ as well as $a^2$.
+@ m2504031-5|Sets and relations
+On $A=\{-3,-2,-1,0,1,2,3\}$, let $x\,R\,y$ when $0\le x^2+2y\le4$. $R$ has $l$ elements, and $m$ is the least number of elements to add to make it reflexive. Find $l+m$.
+- $19$
+- $20$
+- $17$
+- $18$
+= 4
+~ For each $x$ count the values of $y$ with $-\dfrac{x^2}{2}\le y\le2-\dfrac{x^2}{2}$.
+> $x=0$: $y=0,1,2$. $x=\pm1$: $y=0,1$ each. $x=\pm2$: $y=-2,-1,0$ each. $x=\pm3$: $y=-3$ each (also $-4$, which is not in $A$).
+> $l=3+4+6+2=15$.
+> The pairs $(x,x)$ already in $R$ are for $x=-3,-2,0,1$. Three are missing, so $m=3$.
+> $l+m=18$.
+! Check each $(x,x)$ against $0\le x^2+2x\le4$. For $x=-1$ it is $-1$, which fails.
+@ m2504031-6|Conic sections
+A line through $P(\sqrt5,\sqrt5)$ meets the ellipse $\dfrac{x^2}{36}+\dfrac{y^2}{25}=1$ at $A$ and $B$ so that $PA\cdot PB$ is as large as possible. Find $5(PA^2+PB^2)$.
+- $218$
+- $377$
+- $290$
+- $338$
+= 4
+~ Put $(\sqrt5+r\cos\theta,\sqrt5+r\sin\theta)$ in the ellipse. The product of the roots in $r$ gives $PA\cdot PB$.
+> $PA\cdot PB=\dfrac{1-\frac5{36}-\frac5{25}}{\frac{\cos^2\theta}{36}+\frac{\sin^2\theta}{25}}$. The bottom is least when $\theta=0$, so the line is horizontal.
+> At $y=\sqrt5$: $x^2=36\left(1-\dfrac5{25}\right)=\dfrac{144}{5}$.
+> $PA$ and $PB$ are $\sqrt{\tfrac{144}5}\pm\sqrt5$, so $PA^2+PB^2=2\left(\dfrac{144}5+5\right)=\dfrac{338}5$.
+> Five times this is 338.
+! The chord bisected at $P$ is not the one asked for. Here the best chord is parallel to the major axis.
+@ m2504031-7|Sequences and series
+Find the sum of the first 20 terms of $1+3+11+25+45+71+\cdots$
+- $7240$
+- $7130$
+- $6982$
+- $8124$
+= 1
+~ The differences 2, 8, 14, 20, 26 are in arithmetic progression, so the $n$th term is a quadratic in $n$.
+> Half the common difference is 3. Fitting the first terms gives $T_n=3n^2-7n+5$.
+> $\sum n^2=2870$ and $\sum n=210$ for $n=1$ to 20.
+> Sum $=3(2870)-7(210)+5(20)=8610-1470+100=7240$.
+! Check the formula on a later term: $T_4=48-28+5=25$.
+@ m2504031-8|Functions
+The domain of $f(x)=\log_e\left(\dfrac{2x-3}{5+4x}\right)+\sin^{-1}\left(\dfrac{4+3x}{2-x}\right)$ is $[\alpha,\beta)$. Find $\alpha^2+4\beta$.
+- $5$
+- $4$
+- $3$
+- $7$
+= 2
+~ The log needs a positive fraction, and the inverse sine needs a value from $-1$ to 1.
+> Log: $x<-\dfrac54$ or $x>\dfrac32$.
+> Inverse sine: $(4+3x)^2\le(2-x)^2$ gives $(4x+2)(2x+6)\le0$, so $-3\le x\le-\dfrac12$.
+> Together: $-3\le x<-\dfrac54$. So $\alpha=-3$, $\beta=-\dfrac54$.
+> $\alpha^2+4\beta=9-5=4$.
+! Do not multiply an inequality by $2-x$ without knowing its sign. Squaring both sides avoids this.
+@ m2504031-9|Binomial theorem
+If $\displaystyle\sum_{r=1}^{9}\dfrac{r+3}{2^r}\,{}^{9}C_r=\alpha\left(\dfrac32\right)^9-\beta$ with $\alpha,\beta\in\mathbb N$, find $(\alpha+\beta)^2$.
+- $27$
+- $9$
+- $81$
+- $18$
+= 3
+~ Split into $\sum r\,{}^9C_rx^r$ and $3\sum{}^9C_rx^r$ with $x=\dfrac12$.
+> $\sum r\,{}^9C_rx^r=9x(1+x)^8=\dfrac92\left(\dfrac32\right)^8=3\left(\dfrac32\right)^9$.
+> The other part, starting at $r=1$, is $3\left[\left(\dfrac32\right)^9-1\right]$.
+> The total is $6\left(\dfrac32\right)^9-3$, so $(6+3)^2=81$.
+! The sum starts at $r=1$, so the $r=0$ term must be taken away.
+@ m2504031-10|Trigonometry
+How many solutions does $2x+3\tan x=\pi$ have in $[-2\pi,2\pi]$, leaving out $\pm\dfrac\pi2$ and $\pm\dfrac{3\pi}2$?
+- $6$
+- $5$
+- $4$
+- $3$
+= 2
+~ Count where $y=\tan x$ meets the line $y=\dfrac{\pi-2x}{3}$, one branch at a time.
+> $2x+3\tan x$ increases on every branch, so each full branch gives exactly one solution.
+> There are 3 full branches, centred at $-\pi,0,\pi$.
+> Half branch $\left[-2\pi,-\dfrac{3\pi}2\right)$: starts at $-4\pi<\pi$ and rises to $+\infty$, so one solution. Half branch $\left(\dfrac{3\pi}2,2\pi\right]$: ends at $4\pi>\pi$, so one solution.
+> The total is 5.
+! The two half branches at the ends must be checked separately.
+@ m2504031-11|Differential equations
+If $y(x)=\begin{vmatrix}\sin x&\cos x&\sin x+\cos x+1\\27&28&27\\1&1&1\end{vmatrix}$, then $\dfrac{d^2y}{dx^2}+y$ equals
+- $-1$
+- $28$
+- $27$
+- $1$
+= 1
+~ Expand along the top row. Only the constant term survives in $y''+y$.
+> $y=\sin x(28-27)-\cos x(27-27)+(\sin x+\cos x+1)(27-28)$.
+> $y=-\cos x-1$.
+> $y''=\cos x$, so $y''+y=-1$.
+! $\sin x$ and $\cos x$ each satisfy $y''+y=0$, so the answer is just the constant part of $y$.
+@ m2504031-12|Differential equations
+$g$ is differentiable and $\displaystyle\int_0^xg(t)\,dt=x-\int_0^xt\,g(t)\,dt$ for $x\ge0$. On $\left[0,\dfrac\pi2\right)$, $\dfrac{dy}{dx}-y\tan x=2(x+1)\sec x\,g(x)$ with $y(0)=0$. Find $y\left(\dfrac\pi3\right)$.
+- $\dfrac{2\pi}{3\sqrt3}$
+- $\dfrac{4\pi}{3}$
+- $\dfrac{2\pi}{3}$
+- $\dfrac{4\pi}{3\sqrt3}$
+= 2
+~ Differentiate the integral equation to find $g$. The other equation is then linear.
+> $g(x)=1-xg(x)$, so $g(x)=\dfrac1{1+x}$.
+> The equation becomes $y'-y\tan x=2\sec x$, with integrating factor $\cos x$.
+> $(y\cos x)'=2$, so $y=2x\sec x$.
+> $y\left(\dfrac\pi3\right)=\dfrac{2\pi}3\times2=\dfrac{4\pi}3$.
+! The integrating factor is $e^{-\int\tan x\,dx}=\cos x$, not $\sec x$.
+@ m2504031-13|Coordinate geometry
+A line through the origin makes equal angles with the positive axes. It meets $L_1:2x+y+6=0$ at $A$ and $L_2:4x+2y-p=0$ $(p>0)$ at $B$, with $AB=\dfrac9{\sqrt2}$. $M$ is the foot of the perpendicular from $A$ to $L_2$. Find $\dfrac{AM}{BM}$.
+- $5$
+- $4$
+- $2$
+- $3$
+= 4
+~ The ratio $\dfrac{AM}{BM}$ is the tangent of the angle between $AB$ and $L_2$.
+> The line is $y=x$, with slope 1. $L_2$ has slope $-2$.
+> $\dfrac{AM}{BM}=\tan\theta=\left|\dfrac{1-(-2)}{1+1(-2)}\right|=3$.
+> Check with $p=15$: $A(-2,-2)$, $B\left(\dfrac52,\dfrac52\right)$, $AM^2=36.45$, $BM^2=4.05$, whose ratio is 9.
+! $AM$ is the side opposite the angle at $B$. Turning the ratio over gives $\dfrac13$.
+@ m2504031-14|Indefinite integration
+Let $f(x)=\displaystyle\int x^3\sqrt{3-x^2}\,dx$ with $5f(\sqrt2)=-4$. Find $f(1)$.
+- $-\dfrac{2\sqrt2}{5}$
+- $-\dfrac{8\sqrt2}{5}$
+- $-\dfrac{4\sqrt2}{5}$
+- $-\dfrac{6\sqrt2}{5}$
+= 4
+~ Substitute $u=3-x^2$, so $x^3dx=-\dfrac12(3-u)\,du$.
+> $f=-\dfrac12\displaystyle\int(3-u)\sqrt u\,du=-u^{3/2}+\dfrac{u^{5/2}}5+C$.
+> At $x=\sqrt2$, $u=1$: $-1+\dfrac15+C=-\dfrac45$, so $C=0$.
+> At $x=1$, $u=2$: $f(1)=-2\sqrt2+\dfrac{4\sqrt2}5=-\dfrac{6\sqrt2}5$.
+! Always use the given value to find $C$, even when it turns out to be zero.
+@ m2504031-15|Sequences and series
+An increasing geometric progression of positive terms has $a_3a_5=729$ and $a_2+a_4=\dfrac{111}4$. Find $24(a_1+a_2+a_3)$.
+- $131$
+- $130$
+- $129$
+- $128$
+= 3
+~ $a_3a_5=a_4^2$ gives one term at once.
+> $a_4=27$, so $a_2=\dfrac{111}4-27=\dfrac34$.
+> $r^2=\dfrac{27}{3/4}=36$ and $r=6$.
+> $a_1=\dfrac18$, $a_3=\dfrac92$, and $24\left(\dfrac18+\dfrac34+\dfrac92\right)=3+18+108=129$.
+! All terms are positive, so $r=-6$ and $a_4=-27$ are not allowed.
+@ m2504031-16|Definite integration
+The domain of $f(x)=\log_2\log_4\log_6(3+4x-x^2)$ is $(a,b)$. If $\displaystyle\int_0^{b-a}[x^2]\,dx=p-\sqrt q-\sqrt r$ with $p,q,r\in\mathbb N$ and $[\cdot]$ the greatest integer function, find $p+q+r$.
+- $10$
+- $8$
+- $11$
+- $9$
+= 1
+~ Work from the outside in to get the domain, then split the integral where $x^2$ is an integer.
+> $\log_4\log_6(\cdot)>0$ needs $\log_6(3+4x-x^2)>1$, so $x^2-4x+3<0$ and $1<x<3$. Hence $b-a=2$.
+> On $[0,2]$, $[x^2]$ is 0, 1, 2, 3 with changes at $1,\sqrt2,\sqrt3$.
+> Integral $=(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)=5-\sqrt2-\sqrt3$.
+> $p+q+r=5+2+3=10$.
+! The innermost value must be more than 6, not just more than 0.
+@ m2504031-17|Conic sections
+Find the radius of the smallest circle that touches both $y=x^2+2$ and $x=y^2+2$.
+- $\dfrac{7\sqrt2}2$
+- $\dfrac{7\sqrt2}{16}$
+- $\dfrac{7\sqrt2}4$
+- $\dfrac{7\sqrt2}8$
+= 4
+~ The curves are mirror images in $y=x$. The smallest circle has the shortest distance between them as its diameter.
+> The nearest point to $y=x$ is where the slope is 1: $2x=1$, giving $\left(\dfrac12,\dfrac94\right)$.
+> Its distance from $y=x$ is $\dfrac{\frac94-\frac12}{\sqrt2}=\dfrac7{4\sqrt2}=\dfrac{7\sqrt2}8$.
+> The centre lies on $y=x$, so this distance is the radius.
+! The full gap between the curves is the diameter, $\dfrac{7\sqrt2}4$.
+@ m2504031-18|Limits and continuity
+$f(x)=(1+ax)^{1/x}$ for $x<0$, $f(0)=1+b$, and $f(x)=\dfrac{(x+4)^{1/2}-2}{(x+c)^{1/3}-2}$ for $x>0$. If $f$ is continuous at $x=0$, find $e^abc$.
+- $64$
+- $72$
+- $48$
+- $36$
+= 3
+~ Both one-sided limits must equal $1+b$. The right limit exists and is not zero only if the bottom also tends to 0.
+> Left limit: $e^a$.
+> Right: $c^{1/3}=2$ gives $c=8$. The limit is $\dfrac{1/4}{1/12}=3$, using $\sqrt{4+x}-2\approx\dfrac x4$ and $(8+x)^{1/3}-2\approx\dfrac x{12}$.
+> $e^a=3$ and $1+b=3$, so $b=2$.
+> $e^abc=3\times2\times8=48$.
+! The question asks for $e^a$, so there is no need to find $a=\log_e3$.
+@ m2504031-19|Three-dimensional geometry
+$L_1$ passes through $(1,2,3)$ parallel to the $z$-axis and $L_2$ passes through $(\lambda,5,6)$ parallel to the $y$-axis. The shortest distance between them is 3 for $\lambda=\lambda_1$ and $\lambda=\lambda_2$, with $\lambda_2<\lambda_1$. Find the square of the distance of $(\lambda_1,\lambda_2,7)$ from $L_1$.
+- $40$
+- $32$
+- $25$
+- $37$
+= 3
+~ The common perpendicular is parallel to the $x$-axis, so the shortest distance is the gap in $x$.
+> $|\lambda-1|=3$ gives $\lambda_1=4$, $\lambda_2=-2$.
+> The distance of $(4,-2,7)$ from $L_1$ uses only $x$ and $y$: $(4-1)^2+(-2-2)^2=9+16=25$.
+! $L_1$ is parallel to the $z$-axis, so the $z$-coordinate 7 plays no part.
+@ m2504031-20|Probability
+All five-letter arrangements of A, B, C, D, E, each letter used once, are listed in dictionary order as $W_1,W_2,\ldots,W_{120}$. One is chosen with $P(W_n)=2P(W_{n-1})$ for $n>1$. If $P(\text{CDBEA})=\dfrac{2^\alpha}{2^\beta-1}$, find $\alpha+\beta$.
+= 183
+~ The probabilities form a geometric progression with ratio 2. Find the rank of the word.
+> The probabilities add to 1, so $P(W_1)=\dfrac1{2^{120}-1}$ and $P(W_n)=\dfrac{2^{n-1}}{2^{120}-1}$.
+> Words before CDBEA: starting with A or B, 48. Starting with CA or CB, 12. Starting with CDA, 2. Then CDBAE, 1. That is 63.
+> Its rank is 64, so $\alpha=63$, $\beta=120$, and the sum is 183.
+! The power of 2 is $n-1$, one less than the rank.
+@ m2504031-21|Conic sections
+For $P(4,2\sqrt3)$ on the hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$, the product of its distances from the foci is 32. If $p$ is the length of the conjugate axis and $q$ the latus rectum, find $p^2+q^2$.
+= 120
+~ The focal distances are $ex\pm a$, so their product is $e^2x^2-a^2$.
+> $16e^2-a^2=32$ with $e^2=1+\dfrac{b^2}{a^2}$ gives $16b^2=a^2(a^2+16)$.
+> $P$ on the curve: $\dfrac{16}{a^2}-\dfrac{12}{b^2}=1$. Solving, $a^4=64$, so $a^2=8$ and $b^2=12$.
+> $p^2=4b^2=48$ and $q^2=\dfrac{4b^4}{a^2}=72$.
+> $p^2+q^2=120$.
+! The conjugate axis is $2b$, not $b$.
+@ m2504031-22|Vectors
+Let $\vec a=\hat i+\hat j+\hat k$, $\vec b=3\hat i+2\hat j-\hat k$ and $\vec c=\lambda\hat j+\mu\hat k$. $\vec d$ is a unit vector with $\vec a\times\vec d=\vec b\times\vec d$ and $\vec c\cdot\vec d=1$. If $\vec c\perp\vec a$, find $|3\lambda\vec d+\mu\vec c|^2$.
+= 5
+~ $(\vec a-\vec b)\times\vec d=\vec0$ means $\vec d$ is parallel to $\vec a-\vec b$.
+> $\vec a-\vec b=-2\hat i-\hat j+2\hat k$ has length 3, so $\vec d=\pm\dfrac13(-2\hat i-\hat j+2\hat k)$.
+> $\vec c\perp\vec a$ gives $\mu=-\lambda$. Then $\vec c\cdot\vec d=\mp\lambda=1$, so $\lambda^2=1$.
+> $|\vec c|^2=2$. The required value is $9\lambda^2+\mu^2|\vec c|^2+6\lambda\mu(\vec c\cdot\vec d)=9+2-6=5$.
+! $\lambda\mu=-1$, so the cross term is negative.
+@ m2504031-23|Permutations and combinations
+The number of seven-digit numbers whose digits add to an even number is $m\cdot n\cdot10^a$, with $m,n\in\{1,2,\ldots,9\}$ and $a$ a whole number. Find $m+n$.
+= 14
+~ Once the first six digits are fixed, exactly half of the last digits make the sum even.
+> The first digit has 9 choices, the next five have 10 each and the last has 5.
+> The number is $9\times10^5\times5$.
+> So $m$ and $n$ are 9 and 5, and $m+n=14$.
+! The first digit cannot be 0, so there are 9 choices for it.
+@ m2504031-24|Area under curves
+Find the area bounded by $y=\max\{|x|,|x-2|\}$, the $x$-axis and the lines $x=-2$ and $x=4$.
+= 15
+~ $|x|$ and $|x-2|$ are equal at $x=1$. To its left $|x-2|$ is larger, and to its right $|x|$ is larger.
+> From $-2$ to 1: $\displaystyle\int(2-x)\,dx$ is a trapezium with heights 4 and 1 and width 3, area 7.5.
+> From 1 to 4: $\displaystyle\int x\,dx$ has heights 1 and 4 and width 3, area 7.5.
+> The total is 15.
+! $y$ is never 0 here. Its least value is 1, at $x=1$.
+@ p2504031-1|Thermodynamics
+A slab of ice melts at 273 K under atmospheric pressure. Which statement is right?
+- The internal energy of the ice-water system does not change
+- The ice-water system does positive work on the atmosphere
+- The internal energy of the ice-water system decreases
+- The atmosphere does positive work on the ice-water system
+= 4
+~ Ice takes up more room than the water it turns into.
+> The volume falls on melting, so the atmosphere pushes the surface inwards and does positive work on the system.
+> Heat also flows in, so the internal energy rises.
+! A constant temperature does not mean constant internal energy. Latent heat changes it.
+@ p2504031-2|Mechanical properties of fluids
+A full cylindrical tank 1.6 m high has cross-section $0.5\ \mathrm{m^2}$ and a small hole 90 cm above its base. A 50 kg load rests on the water surface. With $g=10\ \mathrm{m/s^2}$, the water leaves the hole at
+- $3$ m/s
+- $5$ m/s
+- $2$ m/s
+- $4$ m/s
+= 4
+~ The load adds a pressure $\dfrac{Mg}{A}$ to the pressure due to the depth of water.
+> The hole is $1.6-0.9=0.7$ m below the surface. The load adds $\dfrac{500}{0.5}=1000$ Pa.
+> $\dfrac12\rho v^2=1000+1000\times10\times0.7=8000$.
+> $v^2=16$ and $v=4$ m/s.
+! The depth is measured from the water surface, not from the base.
+@ p2504031-3|Electromagnetic waves
+A 450 W point source radiates equally in all directions. The radiation pressure on a perfectly reflecting surface 2 m away, facing the source, is about
+- $1.5\times10^{-8}$ Pa
+- $0$
+- $6\times10^{-8}$ Pa
+- $3\times10^{-8}$ Pa
+= 3
+~ A perfect reflector reverses the momentum of the light, so the pressure is $\dfrac{2I}{c}$.
+> $I=\dfrac{450}{4\pi(2)^2}=8.95\ \mathrm{W/m^2}$.
+> $\dfrac{2I}{c}=\dfrac{2\times8.95}{3\times10^8}=5.97\times10^{-8}$ Pa.
+> This is about $6\times10^{-8}$ Pa.
+! $\dfrac Ic=3\times10^{-8}$ Pa is the pressure on a black surface.
+@ p2504031-4|Current electricity
+A wire of length 25 m, cross-section $5\ \mathrm{mm^2}$ and resistivity $2\times10^{-6}\ \Omega\,\mathrm m$ is bent into a full circle. The resistance between two ends of a diameter is
+- $2.5\ \Omega$
+- $5\ \Omega$
+- $10\ \Omega$
+- $1.25\ \Omega$
+= 1
+~ The two halves of the circle are in parallel.
+> The full wire has $R=\dfrac{\rho L}{A}=\dfrac{2\times10^{-6}\times25}{5\times10^{-6}}=10\ \Omega$.
+> Each half is $5\ \Omega$, and two in parallel give $2.5\ \Omega$.
+! The result is $\dfrac R4$, not $\dfrac R2$.
+@ p2504031-5|Oscillations
+A block $m$ rests on a block $M$ $(M>m)$ on a frictionless table. $M$ is tied to a spring of constant $k$, and the coefficient of friction between the blocks is $\mu$. They oscillate together without slipping, $x$ being the displacement. Which are right? (A) $T=2\pi\sqrt{\dfrac{m+M}{k}}$. (B) The size of the acceleration is $\dfrac{kx}{M+m}$. (C) The friction on the upper block is $\dfrac{m\mu|x|}{M+m}$. (D) The largest amplitude without slipping is $\dfrac{\mu(M+m)g}{k}$. (E) The largest possible friction is $\mu(M+m)g$.
+- A, B and D only
+- B, C and D only
+- A, D and E only
+- C, D and E only
+= 1
+~ While they move together, they are one body of mass $M+m$. Friction alone accelerates the upper block.
+> A and B follow from $kx=(M+m)a$.
+> Friction on $m$ is $ma=\dfrac{mk|x|}{M+m}$, so C is wrong.
+> The limit is $\mu mg$, so E is wrong. Setting $\dfrac{mkA}{M+m}=\mu mg$ gives $A=\dfrac{\mu(M+m)g}{k}$, so D is right.
+! The normal force between the blocks is $mg$, not $(M+m)g$.
+@ p2504031-6|Capacitors
+A parallel-plate capacitor of plate area $A$ and separation $d$ is filled in two ways with dielectrics of constants $\varepsilon_1$ and $\varepsilon_2$. First they are two layers, each of thickness $\dfrac d2$ and area $A$ (capacitance $C_1$). Then they stand side by side, each of area $\dfrac A2$ and thickness $d$ (capacitance $C_2$). Find $\dfrac{C_1}{C_2}$.
+- $\dfrac{\varepsilon_1\varepsilon_2}{(\varepsilon_1+\varepsilon_2)^2}$
+- $\dfrac{4\varepsilon_1\varepsilon_2}{(\varepsilon_1+\varepsilon_2)^2}$
+- $\dfrac{\varepsilon_1\varepsilon_2}{\varepsilon_1+\varepsilon_2}$
+- $\dfrac{\varepsilon_1+\varepsilon_2}{2}$
+= 2
+~ Layers act as capacitors in series. Side by side they act in parallel.
+> Layers: $C_1=\dfrac{\varepsilon_0A}{d}\cdot\dfrac{2\varepsilon_1\varepsilon_2}{\varepsilon_1+\varepsilon_2}$.
+> Side by side: $C_2=\dfrac{\varepsilon_0A}{d}\cdot\dfrac{\varepsilon_1+\varepsilon_2}{2}$.
+> $\dfrac{C_1}{C_2}=\dfrac{4\varepsilon_1\varepsilon_2}{(\varepsilon_1+\varepsilon_2)^2}$.
+! Check with $\varepsilon_1=\varepsilon_2$: the ratio must be 1.
+@ p2504031-7|Units and dimensions
+Match each quantity with its dimensions. (A) Gravitational constant (B) Gravitational potential energy (C) Gravitational potential (D) Acceleration due to gravity. (I) $[\mathrm{LT^{-2}}]$ (II) $[\mathrm{L^2T^{-2}}]$ (III) $[\mathrm{ML^2T^{-2}}]$ (IV) $[\mathrm{M^{-1}L^3T^{-2}}]$
+- A-IV, B-III, C-II, D-I
+- A-III, B-II, C-I, D-IV
+- A-II, B-IV, C-III, D-I
+- A-I, B-III, C-IV, D-II
+= 1
+~ Start with the ones you know: energy is III and acceleration is I.
+> $G=\dfrac{Fr^2}{m^2}$ has $[\mathrm{M^{-1}L^3T^{-2}}]$, which is IV.
+> Potential is energy per unit mass, $[\mathrm{L^2T^{-2}}]$, which is II.
+! Potential and potential energy differ by one power of mass.
+@ p2504031-8|Rotational motion
+A force of 49 N acts tangentially at the top of a solid sphere of mass 20 kg on a rough horizontal plane. The sphere rolls without slipping. The acceleration of its centre is
+- $3.5\ \mathrm{m/s^2}$
+- $0.35\ \mathrm{m/s^2}$
+- $2.5\ \mathrm{m/s^2}$
+- $0.25\ \mathrm{m/s^2}$
+= 1
+~ Take torques about the point of contact, where friction has no moment.
+> $F\cdot2R=\dfrac75MR^2\cdot\dfrac aR$.
+> $a=\dfrac{10F}{7M}=\dfrac{10\times49}{7\times20}=3.5\ \mathrm{m/s^2}$.
+! $\dfrac FM=2.45\ \mathrm{m/s^2}$ leaves out friction, which acts forwards here.
+@ p2504031-9|Thermodynamics
+A gas with $\gamma=1.5$ at $27{}^\circ\mathrm{C}$ fills $800\ \mathrm{cm^3}$ in an insulating container. It is compressed adiabatically to $200\ \mathrm{cm^3}$. Its temperature rises by
+- $327$ K
+- $600$ K
+- $522$ K
+- $300$ K
+= 4
+~ In a reversible adiabatic change $TV^{\gamma-1}$ is constant.
+> $T_2=300\left(\dfrac{800}{200}\right)^{0.5}=600$ K.
+> The change is $600-300=300$ K.
+! 600 K is the final temperature, not the change. Work in kelvin.
+@ p2504031-10|Atoms and nuclei
+Match each reaction with its type. (A) $\mathrm{{}^{236}_{92}U\to{}^{94}_{38}Sr+{}^{140}_{54}Xe+2n}$ (B) $\mathrm{2H_2+O_2\to2H_2O}$ (C) $\mathrm{{}^3_1H+{}^2_1H\to{}^4_2He+n}$ (D) $\mathrm{{}^1_1H+{}^3_1H\to{}^2_1H+{}^2_1H}$. (I) Chemical reaction (II) Fusion with positive $Q$ (III) Fission (IV) Reaction of light nuclei with negative $Q$
+- A-II, B-I, C-III, D-IV
+- A-III, B-I, C-II, D-IV
+- A-II, B-I, C-IV, D-III
+- A-III, B-I, C-IV, D-II
+= 2
+~ $Q$ is positive when the products are more tightly bound than the starting nuclei.
+> A splits a heavy nucleus: fission. B changes only the electrons: a chemical reaction.
+> C makes tightly bound helium and releases 17.6 MeV.
+> D ends with two deuterons, binding energy $2\times2.2=4.4$ MeV, from a triton with 8.5 MeV. So $Q\approx-4$ MeV.
+! Light nuclei joining does not always release energy. Compare the binding energies.
+@ p2504031-11|Electrostatics
+A uniformly charged spherical shell of radius 10 cm has a surface potential of 120 V. The potentials at its centre, at 5 cm and at 15 cm from the centre are
+- 120 V, 120 V, 80 V
+- 40 V, 40 V, 80 V
+- 0, 0, 80 V
+- 0, 120 V, 40 V
+= 1
+~ Inside a charged shell the field is zero, so the potential is the same everywhere as on the surface.
+> At the centre and at 5 cm: 120 V.
+> Outside, $V\propto\dfrac1r$: $120\times\dfrac{10}{15}=80$ V.
+! Zero field means constant potential, not zero potential.
+@ p2504031-12|Work, energy and power
+A body is dropped from a height $S$ above the ground. At some point its kinetic energy is three times its potential energy. Its height and speed there are
+- $\dfrac S2,\ \sqrt{\dfrac{3gS}{2}}$
+- $\dfrac S2,\ \dfrac{3gS}{2}$
+- $\dfrac S4,\ \sqrt{\dfrac{3gS}{2}}$
+- $\dfrac S4,\ \dfrac{3gS}{2}$
+= 3
+~ The total energy $mgS$ is shared as 1 part potential and 3 parts kinetic.
+> $mgh=\dfrac{mgS}4$, so $h=\dfrac S4$.
+> $v^2=2g\left(S-\dfrac S4\right)=\dfrac{3gS}2$.
+> $v=\sqrt{\dfrac{3gS}2}$.
+! $\dfrac{3gS}2$ is $v^2$. It does not have the units of speed.
+@ p2504031-13|Errors and measurement
+Masses of 435.42 g, 226.3 g and 0.125 g are added. The total, to the right number of significant figures, is
+- $661.845$ g
+- $662$ g
+- $661.8$ g
+- $661.84$ g
+= 3
+~ A sum keeps only as many decimal places as the least precise number.
+> The plain sum is 661.845 g.
+> 226.3 g has one decimal place, so round to 661.8 g.
+! For sums count decimal places. Counting significant figures is the rule for products.
+@ p2504031-14|Ray optics
+A thin biconvex lens has faces of radii 10 cm and 15 cm and a focal length of 12 cm in air. Its refractive index is
+- $1.2$
+- $1.4$
+- $1.5$
+- $1.8$
+= 3
+~ Use the lens maker's formula with both radii adding up.
+> $\dfrac1{12}=(\mu-1)\left(\dfrac1{10}+\dfrac1{15}\right)=\dfrac{\mu-1}{6}$.
+> $\mu-1=0.5$, so $\mu=1.5$.
+! For a biconvex lens the two terms add, since the second radius is negative.
+@ p2504031-15|Motion in a plane
+A ball is thrown at a fixed speed $u$ at an angle $\phi$ measured from the vertical. How does its maximum height change as $\phi$ goes from $0$ to $90^\circ$?
+- It rises from 0 to $\dfrac{u^2}{2g}$
+- It falls from $\dfrac{u^2}{2g}$ to 0
+- It rises to a largest value at $45^\circ$ and then falls to 0
+- It does not change
+= 2
+~ The vertical part of the velocity is $u\cos\phi$ when the angle is measured from the vertical.
+> $h=\dfrac{u^2\cos^2\phi}{2g}$.
+> At $\phi=0$ (straight up) it is $\dfrac{u^2}{2g}$. It falls steadily to 0 at $\phi=90^\circ$.
+! The usual formula with $\sin^2$ is for an angle measured from the horizontal.
+@ p2504031-16|Ray optics
+Light passes through an equilateral or isosceles glass prism. Which statement about its deviation is NOT right?
+- At minimum deviation the ray inside an equilateral prism is parallel to the base
+- Prisms of the same glass with a larger angle give a smaller minimum deviation
+- At minimum deviation the angles of incidence and emergence are equal
+- Except at minimum deviation, two angles of incidence give the same deviation
+= 2
+~ Minimum deviation is the symmetric case, and it grows with the prism angle.
+> At minimum deviation the path is symmetric, so $i=e$ and the inner ray is parallel to the base.
+> The path can be reversed, so $i$ and $e$ can change places with the same deviation.
+> From $\mu=\dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$, a larger $A$ gives a larger $\delta_m$.
+! For a thin prism $\delta=(\mu-1)A$, which shows the same trend at once.
+@ p2504031-17|Gravitation
+Three identical small spheres of mass $m$ are released from rest at the corners of an equilateral triangle of side $a$. Moved only by their mutual gravity, they collide after 4 s. With side $2a$ and masses $2m$, they would collide after how many seconds?
+= 8
+~ The time can depend only on $G$, $m$ and $a$, so dimensions fix its form.
+> $T\propto\sqrt{\dfrac{a^3}{Gm}}$.
+> $\dfrac{T_2}{T_1}=\sqrt{\dfrac{2^3}{2}}=2$.
+> $T_2=8$ s.
+! The acceleration changes all through the motion, so equations for constant acceleration do not apply.
+@ p2504031-18|Moving charges and magnetism
+A 4.0 cm piece of wire carries 8 A at right angles to a uniform field of 0.15 T. Find the magnetic force on it in mN.
+= 48
+~ For a wire perpendicular to the field, $F=BIl$.
+> $F=0.15\times8\times0.04=0.048$ N.
+> This is 48 mN.
+! Change 4.0 cm to 0.04 m first.
+@ p2504031-19|Wave optics
+Two coherent beams of intensities $4I$ and $9I$ overlap. The difference between the greatest and least intensities is $xI$. Find $x$.
+= 24
+~ Amplitudes add, not intensities. They are in the ratio 2 : 3.
+> Greatest: $(2+3)^2I=25I$.
+> Least: $(3-2)^2I=I$.
+> The difference is $24I$.
+! The difference is always $4\sqrt{I_1I_2}$, which gives $4\times6=24$ as a check.
+@ c2504031-1|Atomic structure
+Which idea in Bohr's model of the hydrogen atom does NOT agree with quantum mechanics?
+- An atom in a stationary state does not emit radiation
+- An atom can have only certain distinct energies
+- A photon is emitted when the atom drops to a lower stationary state
+- The electron moves in a circular path around the nucleus
+= 4
+~ Quantum mechanics replaces definite paths with orbitals.
+> A circular orbit needs exact position and momentum together, which the uncertainty principle forbids.
+> Stationary states, fixed energies and emission of photons all remain in quantum mechanics.
+! Bohr's energies for hydrogen are right. It is the path that is given up.
+@ c2504031-2|p-block elements
+Statement I: The N–N single bond is weaker and longer than the P–P single bond. Statement II: Compounds of all group 15 elements in the +3 state readily disproportionate.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ The N–N bond is short, and its weakness comes from lone pair repulsion.
+> N–N is weaker than P–P, but it is shorter because nitrogen atoms are small. I is false.
+> The +3 state becomes more stable down the group and does not disproportionate for As, Sb and Bi. II is false.
+! Short bonds are usually strong. N–N is an exception because its lone pairs are so close.
+@ c2504031-3|Equilibrium
+Statement I: At constant temperature a catalyst cannot change $K_c$. Statement II: At constant temperature a homogeneous catalyst can change the composition of an equilibrium mixture.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A catalyst speeds up the forward and backward reactions equally.
+> $K_c$ depends only on temperature, so I is true.
+> The position of equilibrium is not moved by any catalyst, homogeneous or not. II is false.
+! A catalyst changes how soon equilibrium is reached, not where it lies.
+@ c2504031-4|d- and f-block elements
+Which of these ions have a spin-only magnetic moment of 4.9 BM? (A) $\mathrm{Cr^{2+}}$ (B) $\mathrm{Fe^{2+}}$ (C) $\mathrm{Fe^{3+}}$ (D) $\mathrm{Co^{2+}}$ (E) $\mathrm{Mn^{2+}}$
+- A, C and E only
+- A and B only
+- B and E only
+- A, B and E only
+= 2
+~ $\sqrt{n(n+2)}=4.9$ gives $n=4$ unpaired electrons.
+> $\mathrm{Cr^{2+}}$ is $3d^4$ and $\mathrm{Fe^{2+}}$ is $3d^6$. Both have 4 unpaired electrons.
+> $\mathrm{Fe^{3+}}$ and $\mathrm{Mn^{2+}}$ are $3d^5$ with 5, giving 5.9 BM. $\mathrm{Co^{2+}}$ is $3d^7$ with 3, giving 3.9 BM.
+! $3d^6$ has one pair and four single electrons, not six single ones.
+@ c2504031-5|Chemical kinetics
+A and B start to decompose at the same moment in separate first-order reactions, with half-lives of 10 min and 40 min. At the start $[\mathrm A]_0=8[\mathrm B]_0$. After how long are the two concentrations equal?
+- $60$ min
+- $80$ min
+- $20$ min
+- $40$ min
+= 4
+~ Write each concentration as a power of $\dfrac12$ and set them equal.
+> $8\times2^{-t/10}=2^{-t/40}$.
+> $3=\dfrac t{10}-\dfrac t{40}=\dfrac{3t}{40}$.
+> $t=40$ min. Check: A falls by 16 to $0.5[\mathrm B]_0$, and B falls by 2 to the same value.
+! Three half-lives of A (30 min) bring A to $[\mathrm B]_0$, but B has also fallen by then.
+@ c2504031-6|Mole concept
+$10^{-10}$ g of each of these metals is taken. Which sample has the most atoms? (Atomic masses: Pb 207, Po 209, Pr 141, Pt 195)
+- Po
+- Pr
+- Pb
+- Pt
+= 2
+~ For equal masses, the number of atoms is $\dfrac{m}{M}N_A$.
+> The lightest atoms give the largest number.
+> Pr has the smallest atomic mass, 141.
+! The actual mass taken does not matter, since it is the same for all.
+@ c2504031-7|Periodic properties
+Which statements are right? (A) Adding an electron to a neutral gaseous atom always releases energy. (B) Removing an electron from an isolated gaseous atom always needs energy. (C) The first ionisation energy of boron is less than that of beryllium. (D) Carbon has electronegativity 2.5 in both $\mathrm{CH_4}$ and $\mathrm{CCl_4}$. (E) Li is the most electropositive metal of group 1.
+- B and C only
+- A, C and D only
+- B and D only
+- B, C and E only
+= 1
+~ Look for exceptions behind the word "always".
+> A is false: noble gases, Be and N, for example, need energy. B is true for every atom.
+> C is true: boron loses a 2p electron, which is easier to remove than the 2s electron of beryllium.
+> D is false, since electronegativity depends on the atoms bonded to carbon. E is false: electropositive character grows down the group.
+! Lithium has the most negative electrode potential in water, but that comes from its hydration energy.
+@ c2504031-8|Organic analysis
+How many of these do NOT give the iodoform test? Ethanol, propan-2-ol, bromoacetone, butan-2-ol, butan-2-one, butanal, pentan-2-one, pentan-3-one, pentanal, pentan-3-ol
+- $5$
+- $4$
+- $3$
+- $2$
+= 2
+~ The test needs a $\mathrm{CH_3CO{-}}$ group, or a $\mathrm{CH_3CH(OH){-}}$ group that is oxidised to it.
+> Ethanol, propan-2-ol and butan-2-ol have $\mathrm{CH_3CH(OH){-}}$. Bromoacetone, butan-2-one and pentan-2-one have $\mathrm{CH_3CO{-}}$.
+> Butanal, pentan-3-one, pentanal and pentan-3-ol have neither.
+> So 4 do not give the test.
+! Ethanal is the only aldehyde that gives the test. Butanal and pentanal do not.
+@ c2504031-9|Coordination compounds
+(A) $[\mathrm{Co(NH_3)_5(H_2O)}]^{3+}$ (B) $[\mathrm{Co(NH_3)_6}]^{3+}$ (C) $[\mathrm{Co(CN)_6}]^{3-}$ (D) $[\mathrm{CoCl(NH_3)_5}]^{2+}$. The order of the wavelength of light absorbed is
+- $\mathrm{D>A>B>C}$
+- $\mathrm{C>B>D>A}$
+- $\mathrm{D>C>B>A}$
+- $\mathrm{C>B>A>D}$
+= 1
+~ A stronger field ligand gives a larger splitting, so light of shorter wavelength is absorbed.
+> The ligands that differ are in the order $\mathrm{CN^->NH_3>H_2O>Cl^-}$.
+> The splitting is greatest for C, then B, A and D.
+> Wavelength runs the other way: $\mathrm{D>A>B>C}$.
+! Energy and wavelength are in inverse order.
+@ c2504031-10|Equilibrium
+$\mathrm{PCl_5(g)\rightleftharpoons PCl_3(g)+Cl_2(g)}$ is at equilibrium. Xenon is added at constant temperature and constant total pressure. Then
+- the concentration of $\mathrm{PCl_5}$ increases
+- the concentration of $\mathrm{Cl_2}$ decreases
+- all three concentrations stay the same
+- the concentration of $\mathrm{PCl_3}$ increases
+= 2
+~ To keep the total pressure fixed the volume must grow, which dilutes all the reacting gases.
+> Dilution shifts the equilibrium towards more moles of gas, so more $\mathrm{PCl_5}$ dissociates.
+> Hence $[\mathrm{PCl_5}]$ falls. Since $K_c=\dfrac{[\mathrm{PCl_3}][\mathrm{Cl_2}]}{[\mathrm{PCl_5}]}$ is fixed and the top two are equal, $[\mathrm{PCl_3}]$ and $[\mathrm{Cl_2}]$ also fall.
+! The moles of $\mathrm{Cl_2}$ rise, but its concentration falls because the volume grows more.
+@ c2504031-11|Solutions
+2 mol of ethylene glycol and 2 mol of glucose are dissolved in 500 g of water. With $K_b=0.52\ \mathrm{K\,kg\,mol^{-1}}$, the solution boils at about
+- $379.2$ K
+- $377.3$ K
+- $375.3$ K
+- $277.3$ K
+= 2
+~ Neither solute splits into ions, so add up the moles of both.
+> Molality $=\dfrac{4}{0.5}=8$ mol/kg.
+> $\Delta T_b=0.52\times8=4.16$ K.
+> Boiling point $=373.15+4.16\approx377.3$ K.
+! Counting only one of the two solutes gives 375.2 K.
+@ c2504031-12|Chemical bonding
+Match each species with the hybridisation of its central atom. (A) $\mathrm{PF_5}$ (B) $\mathrm{SF_6}$ (C) $\mathrm{Ni(CO)_4}$ (D) $[\mathrm{PtCl_4}]^{2-}$. (I) $dsp^2$ (II) $sp^3d$ (III) $sp^3d^2$ (IV) $sp^3$
+- A-II, B-III, C-IV, D-I
+- A-IV, B-I, C-II, D-III
+- A-I, B-II, C-III, D-IV
+- A-III, B-I, C-IV, D-II
+= 1
+~ Count the bonds for the main group molecules and use the shape for the complexes.
+> $\mathrm{PF_5}$ has 5 bond pairs: $sp^3d$. $\mathrm{SF_6}$ has 6: $sp^3d^2$.
+> $\mathrm{Ni(CO)_4}$ has $3d^{10}$ nickel and is tetrahedral: $sp^3$.
+> $[\mathrm{PtCl_4}]^{2-}$ has $5d^8$ platinum and is square planar: $dsp^2$.
+! Chloride is a weak ligand, but $5d$ metals such as Pt have a large splitting, so the complex is still square planar.
+@ c2504031-13|Electrochemistry
+The right order of limiting molar conductivity of these ions in water at 298 K is
+- $\mathrm{H^+>K^+>Ca^{2+}>Mg^{2+}}$
+- $\mathrm{H^+>Ca^{2+}>Mg^{2+}>K^+}$
+- $\mathrm{Mg^{2+}>H^+>Ca^{2+}>K^+}$
+- $\mathrm{H^+>Na^+>Ca^{2+}>Mg^{2+}>K^+}$
+= 2
+~ $\mathrm{H^+}$ is far ahead because protons hop between water molecules. Ions of charge 2 carry twice the charge per mole.
+> Values in $\mathrm{S\,cm^2\,mol^{-1}}$: $\mathrm{H^+}$ 349.6, $\mathrm{Ca^{2+}}$ 119, $\mathrm{Mg^{2+}}$ 106, $\mathrm{K^+}$ 73.5.
+> So $\mathrm{H^+>Ca^{2+}>Mg^{2+}>K^+}$.
+! $\mathrm{Mg^{2+}}$ is smaller than $\mathrm{Ca^{2+}}$ but holds more water around it, so it moves more slowly.
+@ c2504031-14|Organic analysis
+On complete combustion, 0.5 g of an organic compound gives 1.46 g of $\mathrm{CO_2}$ and 0.9 g of $\mathrm{H_2O}$. Find the percentage of carbon, to the nearest integer.
+= 80
+~ All the carbon ends up in $\mathrm{CO_2}$, which is $\dfrac{12}{44}$ carbon by mass.
+> Mass of C $=\dfrac{12}{44}\times1.46=0.398$ g.
+> Percentage $=\dfrac{0.398}{0.5}\times100=79.6$, which rounds to 80.
+! Divide by the mass of the compound, not by the mass of $\mathrm{CO_2}$.
+@ c2504031-15|Coordination compounds
+$\mathrm{FeCl_3}$ reacts with $\mathrm{KOH}$ and $\mathrm{H_2C_2O_4}$ to give a six-coordinate iron(III) complex A with three oxalate ligands. How many optical isomers does A have?
+= 2
+~ A is $\mathrm{K_3[Fe(C_2O_4)_3]}$, an octahedral complex with three chelate rings.
+> A tris-chelate has no plane of symmetry, so it cannot be laid over its mirror image.
+> It exists as one pair of mirror images, $d$ and $l$: 2 optical isomers.
+! Three identical chelating ligands give no cis-trans isomers, only the mirror-image pair.
+@ c2504031-16|d- and f-block elements
+Chromyl chloride vapour $\mathrm{CrO_2Cl_2}$ passed into $\mathrm{NaOH}$ gives a yellow solution of B. With acid, B turns into the orange species C. How many terminal oxygen atoms does the chromium-containing ion of C have?
+= 6
+~ B is sodium chromate and C is the dichromate.
+> $\mathrm{CrO_2Cl_2+4NaOH\to Na_2CrO_4+2NaCl+2H_2O}$.
+> $\mathrm{2CrO_4^{2-}+2H^+\to Cr_2O_7^{2-}+H_2O}$.
+> In $\mathrm{Cr_2O_7^{2-}}$ two tetrahedra share one oxygen. Of the 7 oxygen atoms, 1 is the bridge and 6 are terminal.
+! Counting all 7 includes the bridging oxygen.
