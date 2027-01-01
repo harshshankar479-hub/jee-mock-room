@@ -1,0 +1,718 @@
+# JEE Main 2022 · 29 Jul, Shift 1
+@ m2207291-1|Complex numbers
+$z=2+3i$. Find $z^5+(\bar z)^5$.
+- $244$
+- $224$
+- $245$
+- $265$
+= 1
+~ The sum is twice the real part of $z^5$.
+> $z^2=-5+12i$ and $z^4=-119-120i$.
+> Real part of $z^4\cdot z=-238+360=122$.
+> The sum is 244.
+! $(-120i)(3i)=+360$, because $i^2=-1$.
+@ m2207291-2|Sequences and series
+$\dfrac1{(20-a)(40-a)}+\dfrac1{(40-a)(60-a)}+\dots+\dfrac1{(180-a)(200-a)}=\dfrac1{256}$. The largest value of $a$ is
+- $198$
+- $202$
+- $212$
+- $218$
+= 3
+~ Split each term so that the sum telescopes.
+> The sum is $\dfrac1{20}\left(\dfrac1{20-a}-\dfrac1{200-a}\right)=\dfrac9{(20-a)(200-a)}$.
+> $(20-a)(200-a)=2304$ gives $a^2-220a+1696=0$.
+> $a=\dfrac{220\pm204}2=212$ or $8$.
+! The difference between the factors is 20, so divide by 20.
+@ m2207291-3|Coordinate geometry
+A triangle has vertices $A(a,3)$, $B(b,5)$, $C(a,b)$ with $ab>0$ and circumcentre $P(1,1)$. The line $AP$ meets $BC$ at $Q(k_1,k_2)$. Find $k_1+k_2$.
+- $2$
+- $\dfrac47$
+- $\dfrac27$
+- $4$
+= 2
+~ $PA=PB=PC$ gives $a$ and $b$.
+> $(a-1)^2+4=(b-1)^2+16=(a-1)^2+(b-1)^2$ gives $(b-1)^2=4$ and $(a-1)^2=16$.
+> $a=5,b=3$ would make $A$ and $C$ the same point, so $a=-3$, $b=-1$.
+> $AP$: $x+2y=3$. $BC$: $y=3x+8$. They meet at $\left(-\dfrac{13}7,\dfrac{17}7\right)$, and the sum is $\dfrac47$.
+! Check that the three vertices are different points.
+@ m2207291-4|Conic sections
+A line through $(1,1)$ and through the meeting point of $bx+10y-8=0$ and $2x-3y=0$ ($b\ne\frac43$) touches the circle $17(x^2+y^2)=16$. The eccentricity of $\dfrac{x^2}5+\dfrac{y^2}{b^2}=1$ is
+- $\dfrac2{\sqrt5}$
+- $\sqrt{\dfrac35}$
+- $\dfrac1{\sqrt5}$
+- $\sqrt{\dfrac25}$
+= 2
+~ Write the family of lines through the meeting point and use both conditions.
+> $bx+10y-8+\lambda(2x-3y)=0$ at $(1,1)$ gives $\lambda=b+2$. The line is $(3b+4)x+(4-3b)y-8=0$.
+> Tangent: $\dfrac{64}{(3b+4)^2+(4-3b)^2}=\dfrac{16}{17}$ gives $18b^2+32=68$, so $b^2=2$.
+> $e=\sqrt{1-\dfrac25}=\sqrt{\dfrac35}$.
+! The radius squared is $\dfrac{16}{17}$, not 16.
+@ m2207291-5|Conic sections
+A focal chord of $y^2=4x$ along $y=mx+c$ ($m>0$) meets the parabola at $M$ and $N$, and its line touches $x^2-y^2=4$. $O$ is the vertex of the parabola and $F$ is the focus of the hyperbola on the positive $x$-axis. The area of $OMFN$ is
+- $2\sqrt6$
+- $2\sqrt{14}$
+- $4\sqrt6$
+- $4\sqrt{14}$
+= 2
+~ The line passes through $(1,0)$, so $c=-m$.
+> Tangent to the hyperbola: $c^2=4m^2-4$ gives $m^2=\dfrac43$.
+> With the parabola: $y^2-\dfrac4my-4=0$, so $|y_1-y_2|=\sqrt{\dfrac{16}{m^2}+16}=2\sqrt7$.
+> Area $=\dfrac12\cdot OF\cdot|y_1-y_2|=\dfrac12\cdot2\sqrt2\cdot2\sqrt7=2\sqrt{14}$.
+! $F$ is $(2\sqrt2,0)$, the focus of the hyperbola and not of the parabola.
+@ m2207291-6|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{\alpha e^x+\beta e^{-x}+\gamma\sin x}{x\sin^2x}=\dfrac23$ with $\alpha,\beta,\gamma$ real. Which is not correct?
+- $\alpha^2+\beta^2+\gamma^2=6$
+- $\alpha\beta+\beta\gamma+\gamma\alpha+1=0$
+- $\alpha\beta^2+\beta\gamma^2+\gamma\alpha^2+3=0$
+- $\alpha^2-\beta^2+\gamma^2=4$
+= 3
+~ The bottom behaves like $x^3$, so the lower powers on top must vanish.
+> $\alpha+\beta=0$ and $\alpha-\beta+\gamma=0$.
+> Coefficient of $x^3$: $\dfrac{\alpha-\beta-\gamma}6=\dfrac23$. So $\alpha=1$, $\beta=-1$, $\gamma=-2$.
+> $\alpha\beta^2+\beta\gamma^2+\gamma\alpha^2+3=1-4-2+3=-2\ne0$.
+! $\sin x$ has $-\dfrac{x^3}6$, so $\gamma$ enters with a minus sign.
+@ m2207291-7|Logic
+$(p\wedge q)\Rightarrow(p\wedge r)$ is equivalent to
+- $q\Rightarrow(p\wedge r)$
+- $p\Rightarrow(p\wedge r)$
+- $(p\wedge r)\Rightarrow(p\wedge q)$
+- $(p\wedge q)\Rightarrow r$
+= 4
+~ When $p\wedge q$ is true, $p$ is already true.
+> Then $p\wedge r$ has the same truth value as $r$.
+> So the statement says $(p\wedge q)\Rightarrow r$.
+! Check $p=F$, $q=T$: the given statement is true, but $q\Rightarrow(p\wedge r)$ is false.
+@ m2207291-8|Trigonometry
+$A$ is due north of a tower, and the top of the tower is seen from $A$ at an angle of elevation $\alpha$. $B$ is 9 units due west of $A$, and the angle from $B$ is $\cos^{-1}\dfrac3{\sqrt{13}}$. $B$ is 15 units from the foot of the tower. Find $\cot\alpha$.
+- $\dfrac65$
+- $\dfrac95$
+- $\dfrac43$
+- $\dfrac73$
+= 1
+~ The angle at $A$ on the ground is a right angle.
+> $OA=\sqrt{15^2-9^2}=12$.
+> At $B$ the tangent is $\dfrac23$, so the height is 10.
+> $\cot\alpha=\dfrac{12}{10}=\dfrac65$.
+! 15 is the distance along the ground, not to the top.
+@ m2207291-9|Sets and relations
+$R=\{(a,b):b=pq,\;p,q\ge3\text{ are primes}\}$ is a relation on $\{1,2,\dots,60\}$. The number of elements of $R$ is
+- $600$
+- $660$
+- $540$
+- $720$
+= 2
+~ $a$ is free, so count the values of $b$ and multiply by 60.
+> $3\times$: 9, 15, 21, 33, 39, 51, 57. $5\times$: 25, 35, 55. $7\times$: 49.
+> 11 values, so $60\times11=660$.
+! Count each product once. $3\times5$ and $5\times3$ are the same $b$.
+@ m2207291-10|Matrices and determinants
+$A$ and $B$ are non-zero real $3\times3$ matrices with $AB=O$. Then
+- $AX=0$ has a unique solution
+- $AX=0$ has infinitely many solutions
+- $B$ is invertible
+- $\mathrm{adj}(A)$ is invertible
+= 2
+~ Every column of $B$ is a solution of $AX=0$.
+> $B\ne O$, so there is a non-zero solution.
+> Hence $|A|=0$ and there are infinitely many solutions.
+! If $B$ were invertible, then $A=O$, which is not allowed.
+@ m2207291-11|Differentiation
+At how many points is $f(x)=|x-1|\cos|x-2|\sin|x-1|+(x-3)|x^2-5x+4|$ not differentiable?
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ Simplify the first part before looking at the corners.
+> $|x-1|\sin|x-1|=(x-1)\sin(x-1)$ and $\cos|x-2|=\cos(x-2)$, so the first part is smooth.
+> $(x-3)|(x-1)(x-4)|$ has corners at $x=1$ and $x=4$, since $x-3\ne0$ there.
+> There are 2 points.
+! A modulus sign does not always give a corner.
+@ m2207291-12|Application of derivatives
+For $f(x)=3(x^2-2)^3+4$ consider $P$: $x=0$ is a point of local minimum, $Q$: $x=\sqrt2$ is a point of inflection, $R$: $f'$ is increasing for $x>\sqrt2$. Which are true?
+- $P$ and $Q$ only
+- $P$ and $R$ only
+- $Q$ and $R$ only
+- $P$, $Q$ and $R$
+= 4
+~ Find $f'$ and $f''$ and check their signs.
+> $f'=18x(x^2-2)^2$ goes from negative to positive at 0, so $P$ is true.
+> $f''=18(x^2-2)(5x^2-2)$ changes sign at $\sqrt2$, so $Q$ is true.
+> For $x>\sqrt2$ it is positive, so $R$ is true.
+! $f'(\sqrt2)=0$ does not make it a maximum or minimum, because $f'$ keeps its sign there.
+@ m2207291-13|Definite integration
+$\displaystyle\int_0^{\pi/2}\dfrac{dx}{3+2\sin x+\cos x}$ equals
+- $\tan^{-1}2$
+- $\tan^{-1}2-\dfrac\pi4$
+- $\dfrac12\tan^{-1}2-\dfrac\pi8$
+- $\dfrac12$
+= 2
+~ Put $t=\tan\dfrac x2$.
+> The integral becomes $\displaystyle\int_0^1\dfrac{2\,dt}{2t^2+4t+4}=\int_0^1\dfrac{dt}{(t+1)^2+1}$.
+> $=\tan^{-1}2-\tan^{-1}1$.
+! At the lower limit $t+1=1$, which gives $\dfrac\pi4$ and not 0.
+@ m2207291-14|Definite integration
+$f(\alpha)=\displaystyle\int_1^\alpha\dfrac{\log_{10}t}{1+t}\,dt$ for $\alpha>0$. Find $f(e^3)+f(e^{-3})$.
+- $9$
+- $\dfrac92$
+- $\dfrac9{\log_e10}$
+- $\dfrac9{2\log_e10}$
+= 4
+~ Put $t=\dfrac1u$ in the second integral and add.
+> $f\left(\dfrac1\alpha\right)=\displaystyle\int_1^\alpha\dfrac{\log_{10}u}{u(1+u)}\,du$.
+> The sum is $\displaystyle\int_1^\alpha\dfrac{\log_{10}t}t\,dt=\dfrac{(\log_e\alpha)^2}{2\log_e10}$.
+> At $\alpha=e^3$: $\dfrac9{2\log_e10}$.
+! Change $\log_{10}$ to the natural logarithm before integrating.
+@ m2207291-15|Area under curves
+Find the area of $\{(x,y):|x-1|\le y\le\sqrt{5-x^2}\}$.
+- $\dfrac52\sin^{-1}\dfrac35-\dfrac12$
+- $\dfrac{5\pi}4-\dfrac32$
+- $\dfrac{3\pi}4+\dfrac32$
+- $\dfrac{5\pi}4-\dfrac12$
+= 4
+~ Find the corners and use a sector of the circle.
+> The curves meet at $(2,1)$ and $(-1,2)$. These radii are perpendicular, so the sector is a quarter of the circle: $\dfrac{5\pi}4$.
+> Below the radius to $(2,1)$, add the triangle $O,(1,0),(2,1)$ of area $\dfrac12$. Below the radius to $(-1,2)$, remove the triangle $O,(1,0),(-1,2)$ of area $1$.
+> Area $=\dfrac{5\pi}4+\dfrac12-1=\dfrac{5\pi}4-\dfrac12$.
+! One triangle is added and the other removed, because the vertex of $|x-1|$ is at $(1,0)$ and not at the origin.
+@ m2207291-16|Differential equations
+The solution of $(1+e^{2x})\left(\dfrac{dy}{dx}+y\right)=1$ passes through $\left(0,\dfrac\pi2\right)$. Find $\displaystyle\lim_{x\to\infty}e^xy(x)$.
+- $\dfrac\pi4$
+- $\dfrac{3\pi}4$
+- $\dfrac\pi2$
+- $\dfrac{3\pi}2$
+= 2
+~ The integrating factor is $e^x$.
+> $\dfrac d{dx}(ye^x)=\dfrac{e^x}{1+e^{2x}}$, so $ye^x=\tan^{-1}(e^x)+C$.
+> At $x=0$: $\dfrac\pi2=\dfrac\pi4+C$, so $C=\dfrac\pi4$.
+> The limit is $\dfrac\pi2+\dfrac\pi4=\dfrac{3\pi}4$.
+! Add the constant to the limit of $\tan^{-1}$.
+@ m2207291-17|Vectors
+$\vec a=3\hat i+\hat j$, $\vec b=\hat i+2\hat j+\hat k$ and $\vec a\times(\vec b\times\vec c)=\vec b+\lambda\vec c$, where $\vec b$ and $\vec c$ are not parallel. Find $\lambda$.
+- $-5$
+- $5$
+- $1$
+- $-1$
+= 1
+~ $\vec a\times(\vec b\times\vec c)=(\vec a\cdot\vec c)\vec b-(\vec a\cdot\vec b)\vec c$.
+> Compare the coefficients of $\vec c$: $\lambda=-\vec a\cdot\vec b$.
+> $\vec a\cdot\vec b=3+2=5$, so $\lambda=-5$.
+! Keep the minus sign of the second part.
+@ m2207291-18|Vectors
+$\hat a,\hat b$ are unit vectors with angle $\dfrac\pi4$ between them. $\theta$ is the angle between $\hat a+\hat b$ and $\hat a+2\hat b+2(\hat a\times\hat b)$. Find $164\cos^2\theta$.
+- $90+27\sqrt2$
+- $45+18\sqrt2$
+- $90+3\sqrt2$
+- $54+90\sqrt2$
+= 1
+~ $\hat a\times\hat b$ is perpendicular to both vectors, so it adds nothing to the dot product.
+> Dot product: $1+2+\dfrac3{\sqrt2}=\dfrac{3(2+\sqrt2)}2$.
+> Squared lengths: $2+\sqrt2$, and $1+4+2\sqrt2+2=7+2\sqrt2$.
+> $164\cos^2\theta=\dfrac{369(2+\sqrt2)}{7+2\sqrt2}=9(2+\sqrt2)(7-2\sqrt2)=90+27\sqrt2$.
+! $|2(\hat a\times\hat b)|^2=4\sin^2\dfrac\pi4=2$.
+@ m2207291-19|Three-dimensional geometry
+The foot of the perpendicular from $A(-1,4,3)$ to the plane $2x+my+nz=4$ is $\left(-2,\dfrac72,\dfrac32\right)$. Find the distance of $A$ from the plane measured parallel to a line with direction ratios $3,-1,-4$.
+- $1$
+- $\sqrt{26}$
+- $2\sqrt2$
+- $\sqrt{14}$
+= 2
+~ The line from $A$ to the foot is along the normal.
+> The direction is $\left(1,\dfrac12,\dfrac32\right)$, or $(2,1,3)$, so the plane is $2x+y+3z=4$.
+> Put $(-1+3t,4-t,3-4t)$: $11-7t=4$, so $t=1$.
+> Distance $=\sqrt{9+1+16}=\sqrt{26}$.
+! This is a slant distance, so it is more than the perpendicular distance.
+@ m2207291-20|Probability
+A number $n$ is chosen at random from $1$ to $2022$. The probability that the HCF of $n$ and $2022$ is 1 is
+- $\dfrac{128}{1011}$
+- $\dfrac{166}{1011}$
+- $\dfrac{127}{337}$
+- $\dfrac{112}{337}$
+= 4
+~ Use the prime factors: $2022=2\times3\times337$.
+> The probability is $\left(1-\dfrac12\right)\left(1-\dfrac13\right)\left(1-\dfrac1{337}\right)$.
+> $=\dfrac13\cdot\dfrac{336}{337}=\dfrac{112}{337}$.
+! 337 is a prime, so it must be used too.
+@ m2207291-21|Number theory
+$S=\{4,6,9\}$, $T=\{9,10,\dots,1000\}$, and $A$ is the set of all sums of a finite number of elements of $S$, where an element may be used again. Find the sum of the elements of $T-A$.
+= 11
+~ Find which numbers from 9 cannot be made.
+> 4 and 6 make every even number from 4 on.
+> Adding one 9 makes 9, 13, 15, 17 and every later odd number.
+> Only 11 is missing.
+! $11=9+2$, and 2 cannot be made.
+@ m2207291-22|Sequences and series
+$a_1,a_2,\dots$ are in A.P. and $\displaystyle\sum_{r=1}^\infty\dfrac{a_r}{2^r}=4$. Find $4a_2$.
+= 16
+~ Split the sum into two known series.
+> $\displaystyle\sum\dfrac1{2^r}=1$ and $\displaystyle\sum\dfrac{r-1}{2^r}=1$.
+> The sum is $a_1+d=a_2=4$, so $4a_2=16$.
+! There is no need to find $a_1$ and $d$ separately.
+@ m2207291-23|Sequences and series
+$\dfrac1{2\cdot3\cdot4}+\dfrac1{3\cdot4\cdot5}+\dots+\dfrac1{100\cdot101\cdot102}=\dfrac k{101}$. Find $34k$.
+= 286
+~ $\dfrac1{n(n+1)(n+2)}=\dfrac12\left[\dfrac1{n(n+1)}-\dfrac1{(n+1)(n+2)}\right]$.
+> The sum is $\dfrac12\left(\dfrac16-\dfrac1{101\cdot102}\right)$.
+> $k=\dfrac12\left(\dfrac{101}6-\dfrac1{102}\right)=\dfrac{1716}{204}$.
+> $34k=286$.
+! The sum starts at $n=2$, so the first part is $\dfrac1{2\cdot3}$.
+@ m2207291-24|Binomial theorem
+In $\left(\sqrt[4]2+\dfrac1{\sqrt[4]3}\right)^n$, in increasing powers of $\dfrac1{\sqrt[4]3}$, the 5th term from the start and the 5th term from the end are in the ratio $\sqrt[4]6:1$. The 6th term from the start is $\dfrac\alpha{\sqrt[4]3}$. Find $\alpha$.
+= 84
+~ The binomial coefficients cancel in the ratio.
+> The ratio is $\left(2^{1/4}\cdot3^{1/4}\right)^{n-8}=6^{(n-8)/4}=6^{1/4}$, so $n=9$.
+> $T_6={}^9C_5\cdot2\cdot\dfrac1{3^{5/4}}=\dfrac{126\times2}{3\sqrt[4]3}=\dfrac{84}{\sqrt[4]3}$.
+! $3^{5/4}=3\cdot3^{1/4}$.
+@ m2207291-25|Trigonometry
+$S=\{\theta\in(0,2\pi):7\cos^2\theta-3\sin^2\theta-2\cos^22\theta=2\}$. Find the sum of the roots of all the equations $x^2-2(\tan^2\theta+\cot^2\theta)x+6\sin^2\theta=0$, $\theta\in S$.
+= 16
+~ Write the condition in $c=\cos2\theta$.
+> $\dfrac{7(1+c)}2-\dfrac{3(1-c)}2-2c^2=2$ gives $5c-2c^2=0$, so $c=0$.
+> $\theta$ has 4 values: $\dfrac\pi4,\dfrac{3\pi}4,\dfrac{5\pi}4,\dfrac{7\pi}4$.
+> Each equation has sum of roots $2(1+1)=4$, so the total is 16.
+! $c=\dfrac52$ is not possible.
+@ m2207291-26|Circles
+The mirror image of $x^2+y^2-2x-6y+\alpha=0$ in the line $y=x+1$ is $5x^2+5y^2+10gx+10fy+38=0$, with radius $r$. Find $\alpha+6r^2$.
+= 12
+~ Reflect the centre. The radius does not change.
+> The image of $(1,3)$ in $y=x+1$ is $(2,2)$.
+> $r^2=4+4-\dfrac{38}5=\dfrac25$, and $10-\alpha=\dfrac25$ gives $\alpha=\dfrac{48}5$.
+> $\alpha+6r^2=\dfrac{48+12}5=12$.
+! Divide the second equation by 5 before reading the radius.
+@ m2207291-27|Statistics
+20 observations $x_i$ have mean 15 and variance 9. The mean of $(x_i+\alpha)^2$ is 178. Find the square of the value of $\alpha$ that has the larger size.
+= 784
+~ The mean of squares is the variance plus the square of the mean.
+> $9+(15+\alpha)^2=178$ gives $15+\alpha=\pm13$.
+> $\alpha=-2$ or $-28$, and $28^2=784$.
+! Take both signs of the square root.
+@ m2207291-28|Permutations and combinations
+How many $3\times3$ matrices with entries 0 or 1 have a prime number as the sum of all entries?
+= 282
+~ The sum is the number of ones, from 0 to 9.
+> The primes are 2, 3, 5 and 7.
+> ${}^9C_2+{}^9C_3+{}^9C_5+{}^9C_7=36+84+126+36=282$.
+! 1 and 9 are not primes.
+@ m2207291-29|Matrices and determinants
+$p$ and $p+2$ are primes, and $\Delta=\begin{vmatrix}p!&(p+1)!&(p+2)!\\(p+1)!&(p+2)!&(p+3)!\\(p+2)!&(p+3)!&(p+4)!\end{vmatrix}$. Find the sum of the largest $\alpha$ and $\beta$ for which $p^\alpha$ and $(p+2)^\beta$ divide $\Delta$.
+= 4
+~ Take $p!$, $(p+1)!$ and $(p+2)!$ out of the rows.
+> The determinant left is $2$, so $\Delta=2\,p!\,(p+1)!\,(p+2)!$.
+> $p$ divides each factorial once, so $\alpha=3$.
+> $p+2$ divides only $(p+2)!$, so $\beta=1$. The sum is 4.
+! $p$ is odd here, so the factor 2 does not add to either power.
+@ m2207291-30|Three-dimensional geometry
+A line with direction ratios $a,-4a,-7$ is perpendicular to lines with direction ratios $3,-1,2b$ and $b,a,-2$. The line $\dfrac{x+1}{a^2+b^2}=\dfrac{y-2}{a^2-b^2}=\dfrac z1$ meets the plane $x-y+z=0$ at $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+\gamma$.
+= 10
+~ Two perpendicular conditions give $a^2$ and $b^2$.
+> $7a-14b=0$ gives $a=2b$. Then $ab-4a^2+14=0$ gives $14b^2=14$, so $b^2=1$, $a^2=4$.
+> The line is $(5t-1,3t+2,t)$. In the plane: $3t-3=0$, so $t=1$.
+> The point is $(4,5,1)$, and the sum is 10.
+! Only $a^2$ and $b^2$ are needed, so the signs do not matter.
+@ p2207291-1|Units and dimensions
+Assertion: For an oscillating liquid drop, $T=K\sqrt{\dfrac{\rho r^3}{S^{3/2}}}$ is dimensionally correct ($S$ is surface tension, $\rho$ density, $r$ radius, $K$ a pure number). Reason: Dimensional analysis shows that the right side has dimensions different from those of time.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 4
+~ Work out the dimensions of the right side.
+> $\rho r^3$ is $M$ and $S^{3/2}$ is $M^{3/2}T^{-3}$.
+> The square root is $M^{-1/4}T^{3/2}$, which is not time.
+> So the assertion is false and the reason is true.
+! The correct form is $T=K\sqrt{\dfrac{\rho r^3}S}$.
+@ p2207291-2|Motion in a straight line
+A ball is thrown up and rises to a height $h$. The ratio of the times at which it is at height $\dfrac h3$, going up and coming down, is
+- $\dfrac{\sqrt2-1}{\sqrt2+1}$
+- $\dfrac{\sqrt3-\sqrt2}{\sqrt3+\sqrt2}$
+- $\dfrac{\sqrt3-1}{\sqrt3+1}$
+- $\dfrac13$
+= 2
+~ The times are $\dfrac{u\mp v}g$, where $v$ is the speed at that height.
+> $u^2=2gh$ and $v^2=u^2-\dfrac{2gh}3=\dfrac23u^2$.
+> The ratio is $\dfrac{1-\sqrt{2/3}}{1+\sqrt{2/3}}=\dfrac{\sqrt3-\sqrt2}{\sqrt3+\sqrt2}$.
+! Both times are measured from the throw.
+@ p2207291-3|Motion in a straight line
+The time $t$ and the position $x$ of a particle are related by $t=\sqrt x+4$. Find $\dfrac{dx}{dt}$ at $t=4$.
+- $4$
+- $0$
+- $8$
+- $16$
+= 2
+~ Write $x$ in terms of $t$ first.
+> $x=(t-4)^2$, so $\dfrac{dx}{dt}=2(t-4)$.
+> At $t=4$ it is 0.
+! Do not put $x=4$: the value given is the time.
+@ p2207291-4|Motion in a plane
+A projectile is fired with kinetic energy $E$ at $60^\circ$ to the horizontal. Its kinetic energy at the highest point is
+- zero
+- $\dfrac E2$
+- $\dfrac E4$
+- $E$
+= 3
+~ Only the horizontal velocity $u\cos60^\circ$ is left at the top.
+> $K=E\cos^260^\circ=\dfrac E4$.
+! The energy depends on the square of $\cos60^\circ$.
+@ p2207291-5|Vectors
+Masses of 1 kg and 3 kg are at $\hat i+2\hat j+\hat k$ and $-3\hat i-2\hat j+\hat k$. Which vector has the same magnitude as the position vector of their centre of mass?
+- $\hat i-2\hat j+\hat k$
+- $-3\hat i-2\hat j+\hat k$
+- $-2\hat i+2\hat k$
+- $-2\hat i-\hat j+2\hat k$
+= 1
+~ Find the centre of mass and its length.
+> $\vec R=\dfrac{(1-9)\hat i+(2-6)\hat j+(1+3)\hat k}4=-2\hat i-\hat j+\hat k$.
+> $|\vec R|=\sqrt6$, and $|\hat i-2\hat j+\hat k|=\sqrt6$.
+! Same magnitude does not mean the same direction.
+@ p2207291-6|Mechanical properties of fluids
+Assertion: Clothes with oil or grease stains cannot be cleaned by washing with water alone. Reason: The angle of contact between oil or grease and water is obtuse.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ A liquid wets a surface only if the angle of contact is acute.
+> Water does not wet grease, because the angle is obtuse.
+> So water cannot carry it away, and the reason explains the assertion.
+! Detergent helps by making the angle of contact smaller.
+@ p2207291-7|Current electricity
+Two wires of the same length and the same cross-section have conductivities $\sigma_1$ and $\sigma_2$. They are joined in series. The effective conductivity is
+- $\dfrac{\sigma_1\sigma_2}{\sigma_1+\sigma_2}$
+- $\dfrac{2\sigma_1\sigma_2}{\sigma_1+\sigma_2}$
+- $\dfrac{\sigma_1+\sigma_2}{2\sigma_1\sigma_2}$
+- $\dfrac{\sigma_1+\sigma_2}{\sigma_1\sigma_2}$
+= 2
+~ Resistances add in series, and the total length is $2L$.
+> $\dfrac{2L}{\sigma A}=\dfrac L{\sigma_1A}+\dfrac L{\sigma_2A}$.
+> $\sigma=\dfrac{2\sigma_1\sigma_2}{\sigma_1+\sigma_2}$.
+! Check with $\sigma_1=\sigma_2$: the result must be the same conductivity.
+@ p2207291-8|Oscillations
+A simple pendulum of length $L$ hangs in a vehicle that slides without friction down an incline of angle $\alpha$. Its time period is
+- $2\pi\sqrt{\dfrac L{g\cos\alpha}}$
+- $2\pi\sqrt{\dfrac L{g\sin\alpha}}$
+- $2\pi\sqrt{\dfrac Lg}$
+- $2\pi\sqrt{\dfrac L{g\tan\alpha}}$
+= 1
+~ Use the effective gravity inside the vehicle.
+> The vehicle has acceleration $g\sin\alpha$ along the incline.
+> Taking this away from $\vec g$ leaves $g\cos\alpha$ perpendicular to the incline.
+! The pendulum hangs perpendicular to the incline, not vertically.
+@ p2207291-9|Electrostatics
+For a set of charged conductors in electrostatic equilibrium: Statement I: The potential is constant inside and on the surface of each conductor. Statement II: Just outside a charged conductor the field is perpendicular to the surface at every point.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ In equilibrium no charge moves inside or along the surface.
+> The field inside is zero, so the potential is constant.
+> A field along the surface would move charges, so only the perpendicular part can exist.
+! Different conductors can have different potentials.
+@ p2207291-10|Alternating current
+$E=440\sin(100\pi t)$ volts is applied to a pure inductor of $\dfrac{\sqrt2}\pi$ H. The reading of an AC ammeter is
+- $4.4$ A
+- $1.55$ A
+- $2.2$ A
+- $3.11$ A
+= 3
+~ The ammeter reads the rms current.
+> $X_L=100\pi\times\dfrac{\sqrt2}\pi=100\sqrt2\ \Omega$.
+> $I_{rms}=\dfrac{440/\sqrt2}{100\sqrt2}=2.2$ A.
+! $440$ V is the peak value.
+@ p2207291-11|Electromagnetic induction
+A coil with $L=1$ H and $R=100\ \Omega$ is joined to a 6 V battery. Find the time for the current to reach half its steady value, and the magnetic energy 15 ms after switching on. ($\ln2=0.693$, $e^{-3/2}=0.25$)
+- $10$ ms, $2$ mJ
+- $10$ ms, $1$ mJ
+- $7$ ms, $1$ mJ
+- $7$ ms, $2$ mJ
+= 3
+~ $i=i_0(1-e^{-t/\tau})$ with $\tau=\dfrac LR=10$ ms.
+> Half value: $t=\tau\ln2=6.93\approx7$ ms.
+> At 15 ms: $i=0.06\times0.75=0.045$ A.
+> $U=\dfrac12Li^2=1.01\times10^{-3}$ J $\approx1$ mJ.
+! Use the current at 15 ms, not the steady current.
+@ p2207291-12|Electromagnetic waves
+Match: (a) ultraviolet rays, (b) X-rays, (c) microwaves, (d) infrared waves, with (i) medical diagnosis, (ii) water purification, (iii) radar and communication, (iv) seeing through fog.
+- a-iii, b-ii, c-i, d-iv
+- a-ii, b-i, c-iii, d-iv
+- a-ii, b-iv, c-iii, d-i
+- a-iii, b-i, c-ii, d-iv
+= 2
+~ Recall the main use of each part of the spectrum.
+> Ultraviolet kills germs in water, and X-rays pass through flesh but not bone.
+> Microwaves are used in radar. Infrared waves are scattered less by fog.
+! Longer waves scatter less, which is why infrared works in fog.
+@ p2207291-13|Dual nature of matter
+Light of wavelength $\lambda$ gives photoelectrons of maximum kinetic energy $E$. The wavelength needed to double this energy is
+- $\dfrac{hc}{E\lambda-hc}$
+- $\dfrac{hc\lambda}{E\lambda+hc}$
+- $\dfrac{h\lambda}{E\lambda+hc}$
+- $\dfrac{hc\lambda}{E\lambda-hc}$
+= 2
+~ Write Einstein's equation twice and subtract.
+> $E=\dfrac{hc}\lambda-\phi$ and $2E=\dfrac{hc}{\lambda'}-\phi$.
+> $\dfrac{hc}{\lambda'}=E+\dfrac{hc}\lambda$, so $\lambda'=\dfrac{hc\lambda}{E\lambda+hc}$.
+! Half the wavelength would more than double the kinetic energy.
+@ p2207291-14|Atoms and nuclei
+In hydrogen, the ratio of the photon energies for a jump (i) from the second level to the first and (ii) from the highest level to the first is
+- $3:4$
+- $4:3$
+- $1:4$
+- $4:1$
+= 1
+~ $E=13.6\left(1-\dfrac1{n^2}\right)$ eV for jumps to the first level.
+> $n=2$: $\dfrac34\times13.6$. $n=\infty$: $13.6$.
+> The ratio is $3:4$.
+! The highest level means $n=\infty$.
+@ p2207291-15|Waves and sound
+The amplitude of an amplitude modulated wave changes by 8 V between its greatest and least values, and its greatest amplitude is 9 V. The modulation index is
+- $0.8$
+- $0.5$
+- $0.2$
+- $0.1$
+= 1
+~ $\mu=\dfrac{A_{max}-A_{min}}{A_{max}+A_{min}}$.
+> $A_{min}=9-8=1$ V.
+> $\mu=\dfrac8{10}=0.8$.
+! Divide by the sum of the two amplitudes.
+@ p2207291-16|Errors and measurement
+The main scale of a travelling microscope has 20 divisions per cm. Its vernier has 50 divisions, and 25 vernier divisions equal 24 main scale divisions. The least count is
+- $0.001$ cm
+- $0.002$ mm
+- $0.002$ cm
+- $0.005$ cm
+= 3
+~ Least count is one main division minus one vernier division.
+> 1 MSD $=\dfrac1{20}=0.05$ cm and 1 VSD $=\dfrac{24}{25}$ MSD.
+> Least count $=\dfrac{0.05}{25}=0.002$ cm.
+! The unit is cm, not mm.
+@ p2207291-17|Motion in a plane
+A projectile is fired with speed $u$ for maximum range. Another with the same speed has half that range. Find the smaller possible angle of projection of the second one in degrees.
+= 15
+~ $R=\dfrac{u^2\sin2\theta}g$.
+> Half the maximum range means $\sin2\theta=\dfrac12$.
+> $2\theta=30^\circ$, so $\theta=15^\circ$.
+! $75^\circ$ gives the same range, but the smaller angle is asked.
+@ p2207291-18|Gravitation
+The value of $g$ at a height $h$ equals its value at a depth $\alpha h$, with $h\ll R$. Find $\alpha$.
+= 2
+~ Use the two approximate formulas.
+> Height: $g\left(1-\dfrac{2h}R\right)$. Depth: $g\left(1-\dfrac dR\right)$.
+> $d=2h$, so $\alpha=2$.
+! The fall with height is twice as fast as the fall with depth.
+@ p2207291-19|Thermodynamics
+A diatomic gas ($\gamma=\dfrac75$) is compressed adiabatically so that its density becomes 32 times as large. Find the ratio of the final to the first temperature.
+= 4
+~ $TV^{\gamma-1}$ is constant, so $T\propto d^{\gamma-1}$.
+> $\dfrac{T_2}{T_1}=32^{2/5}=4$.
+! The power is $\gamma-1$ for temperature and $\gamma$ for pressure.
+@ p2207291-20|Kinetic theory
+1 mole of a monoatomic gas is mixed with 3 moles of a diatomic gas without vibration. The molar specific heat of the mixture at constant volume is $\dfrac{\alpha^2}4R$. Find the positive value of $\alpha$.
+= 3
+~ Take the mole-weighted average of $C_v$.
+> $C_v=\dfrac{1\times\frac32R+3\times\frac52R}4=\dfrac94R$.
+> $\alpha^2=9$, so $\alpha=3$.
+! Divide by the total of 4 moles.
+@ p2207291-21|Wave optics
+Two coherent beams have intensities $4I$ and $9I$. They meet with phase difference 0 at $A$ and $\pi$ at $B$. The difference of the intensities at $A$ and $B$ is $nI$. Find $n$.
+= 24
+~ Add or subtract the amplitudes, then square.
+> At $A$: $(3+2)^2I=25I$. At $B$: $(3-2)^2I=I$.
+> The difference is $24I$.
+! Intensities add directly only for beams that are not coherent.
+@ p2207291-22|Moving charges and magnetism
+A closely wound circular coil of 100 turns and radius 5 cm has a field of $37.68\times10^{-4}$ T at its centre. Find the current in amperes. ($\pi=3.14$)
+= 3
+~ $B=\dfrac{\mu_0NI}{2r}$.
+> $I=\dfrac{37.68\times10^{-4}\times2\times0.05}{4\times3.14\times10^{-7}\times100}=3$ A.
+! Include the number of turns.
+@ p2207291-23|Moving charges and magnetism
+A wire 314 cm long carries 14 A and is bent into a circle. Find its magnetic moment in A m$^2$, to the nearest integer. ($\pi=3.14$)
+= 11
+~ Find the radius from the length, then use $M=I\pi r^2$.
+> $2\pi r=3.14$ m gives $r=0.5$ m.
+> $M=14\times3.14\times0.25=10.99\approx11$.
+! Change cm to m.
+@ p2207291-24|Ray optics
+The plane $z=0$ separates medium $M_1$ ($z\ge0$, index $\sqrt2$) from $M_2$ ($z<0$, index $\sqrt3$). A ray in $M_1$ along $4\sqrt3\hat i-3\sqrt3\hat j-5\hat k$ meets the plane. Find the difference, in degrees, between the angle of incidence and the angle of refraction.
+= 15
+~ The normal is along the $z$-axis.
+> The length is $\sqrt{48+27+25}=10$, so $\cos i=\dfrac5{10}$ and $i=60^\circ$.
+> $\sqrt2\sin60^\circ=\sqrt3\sin r$ gives $\sin r=\dfrac1{\sqrt2}$ and $r=45^\circ$.
+> The difference is $15^\circ$.
+! Measure angles from the normal, not from the surface.
+@ p2207291-25|Semiconductors
+The barrier potential of a p-n junction is 0.6 V and its depletion layer is $6\times10^{-6}$ m wide. The field in it is $n\times10^5$ N/C. Find $n$.
+= 1
+~ For a uniform field $E=\dfrac Vd$.
+> $E=\dfrac{0.6}{6\times10^{-6}}=10^5$ N/C.
+! Divide by the full width of the layer.
+@ c2207291-1|Mole concept
+20 g of $\mathrm{N_2}$ is mixed with 5 g of $\mathrm{H_2}$ to make $\mathrm{NH_3}$. The limiting reagent and the moles of $\mathrm{NH_3}$ formed are
+- $\mathrm{H_2}$, $1.42$
+- $\mathrm{H_2}$, $0.71$
+- $\mathrm{N_2}$, $1.42$
+- $\mathrm{N_2}$, $0.71$
+= 3
+~ Compare the moles with the ratio $1:3$.
+> $\mathrm{N_2}$: $\dfrac{20}{28}=0.714$ mol, which needs $2.14$ mol of $\mathrm{H_2}$. There is 2.5 mol.
+> $\mathrm{N_2}$ runs out first and gives $2\times0.714\approx1.42$ mol of $\mathrm{NH_3}$.
+! The smaller mass is not always the limiting reagent.
+@ c2207291-2|Periodic properties
+The first ionisation enthalpies of Na and Mg are 496 and 737 kJ/mol. That of Al is about
+- $487$ kJ/mol
+- $768$ kJ/mol
+- $577$ kJ/mol
+- $856$ kJ/mol
+= 3
+~ Al loses a $3p$ electron, which is easier to remove than a $3s$ electron of Mg.
+> So the value is less than 737.
+> It is still more than that of Na, because of the higher nuclear charge. Only 577 fits.
+! The value does not rise at every step along a period.
+@ c2207291-3|Chemical bonding
+Which pair has one molecule with an odd number of electrons and one with an expanded octet?
+- $\mathrm{BCl_3}$ and $\mathrm{SF_6}$
+- $\mathrm{NO}$ and $\mathrm{H_2SO_4}$
+- $\mathrm{SF_6}$ and $\mathrm{H_2SO_4}$
+- $\mathrm{BCl_3}$ and $\mathrm{NO}$
+= 2
+~ Count the electrons and the bonds of the central atom.
+> $\mathrm{NO}$ has 15 electrons, which is odd.
+> S in $\mathrm{H_2SO_4}$ has 12 electrons around it.
+! $\mathrm{BCl_3}$ has an incomplete octet, which is a different exception.
+@ c2207291-4|Chemical bonding
+The numbers of lone pairs on the central atom in $\mathrm{SCl_2,\ O_3,\ ClF_3,\ SF_6}$ are, in order,
+- $0,1,2,2$
+- $2,1,2,0$
+- $1,2,2,0$
+- $2,1,1,0$
+= 2
+~ Take the valence electrons of the central atom and remove those used in bonds.
+> S in $\mathrm{SCl_2}$: $6-2=4$, so 2 pairs. The central O in $\mathrm{O_3}$: 1 pair.
+> Cl in $\mathrm{ClF_3}$: $7-3=4$, so 2 pairs. S in $\mathrm{SF_6}$: none.
+! Count only the central atom, not the lone pairs of the outer atoms.
+@ c2207291-5|p-block elements
+$\mathrm{LiNO_3}$ and $\mathrm{NaNO_3}$ are heated separately. Apart from gases they give, in order,
+- $\mathrm{LiNO_2,\ NaNO_2}$
+- $\mathrm{Li_2O,\ Na_2O}$
+- $\mathrm{Li_2O,\ NaNO_2}$
+- $\mathrm{LiNO_2,\ Na_2O}$
+= 3
+~ Lithium behaves like magnesium and not like the other alkali metals.
+> $\mathrm{4LiNO_3\rightarrow2Li_2O+4NO_2+O_2}$.
+> $\mathrm{2NaNO_3\rightarrow2NaNO_2+O_2}$.
+! Only lithium nitrate gives brown $\mathrm{NO_2}$ among the alkali metal nitrates.
+@ c2207291-6|p-block elements
+Which pair has only herbicides?
+- aldrin and dieldrin
+- sodium chlorate and aldrin
+- sodium arsenite and dieldrin
+- sodium chlorate and sodium arsenite
+= 4
+~ Herbicides kill weeds, and insecticides kill insects.
+> $\mathrm{NaClO_3}$ and $\mathrm{Na_3AsO_3}$ are herbicides.
+> Aldrin and dieldrin are insecticides.
+! Both kinds are called pesticides, so look for the use.
+@ c2207291-7|States of matter
+Egg albumin is added to 100 mL of a 5% (w/v) $\mathrm{NaCl}$ solution in water and stirred well. This gives a
+- lyophilic sol
+- lyophobic sol
+- emulsion
+- precipitate
+= 1
+~ Proteins mix easily with water.
+> Albumin particles are of colloidal size and attract water, so the sol is lyophilic.
+! Lyophobic sols, such as metal sols, need special methods to prepare.
+@ c2207291-8|d- and f-block elements
+In which pair are both ions colourless in water?
+- $\mathrm{Sc^{3+},\ Zn^{2+}}$
+- $\mathrm{Ti^{4+},\ Cu^{2+}}$
+- $\mathrm{V^{2+},\ Ti^{3+}}$
+- $\mathrm{Zn^{2+},\ Mn^{2+}}$
+= 1
+~ Ions with $d^0$ or $d^{10}$ have no $d$–$d$ transitions.
+> $\mathrm{Sc^{3+}}$ is $3d^0$ and $\mathrm{Zn^{2+}}$ is $3d^{10}$.
+> $\mathrm{Mn^{2+}}$ ($3d^5$) is pale pink, and $\mathrm{Cu^{2+}}$ ($3d^9$) is blue.
+! $\mathrm{Mn^{2+}}$ looks almost colourless, but it is pale pink.
+@ c2207291-9|Redox reactions
+In neutral or faintly alkaline medium $\mathrm{KMnO_4}$ oxidises thiosulphate to sulphate. The oxidation state of Mn changes by
+- $5$
+- $1$
+- $0$
+- $3$
+= 4
+~ The product in this medium is $\mathrm{MnO_2}$.
+> $\mathrm{8MnO_4^-+3S_2O_3^{2-}+H_2O\rightarrow8MnO_2+6SO_4^{2-}+2OH^-}$.
+> Mn goes from $+7$ to $+4$, a change of 3.
+! The change is 5 only in acidic medium, where $\mathrm{Mn^{2+}}$ forms.
+@ c2207291-10|Atomic structure
+An electron is confined to a one-dimensional region of length $2a_0$, with $a_0=52.9$ pm. Find the least uncertainty in its speed in km/s, to the nearest integer. ($m=9.1\times10^{-31}$ kg, $h=6.63\times10^{-34}$ J s)
+= 548
+~ $\Delta v=\dfrac h{4\pi m\Delta x}$.
+> $\Delta x=105.8\times10^{-12}$ m.
+> $\Delta v=\dfrac{6.63\times10^{-34}}{4\pi\times9.1\times10^{-31}\times105.8\times10^{-12}}=5.48\times10^5$ m/s $=548$ km/s.
+! Use the full length $2a_0$ as the uncertainty in position.
+@ c2207291-11|Chemical thermodynamics
+600 mL of 0.2 M $\mathrm{HNO_3}$ is mixed with 400 mL of 0.1 M $\mathrm{NaOH}$. The temperature rises by $x\times10^{-2}\ ^\circ$C. Find $x$ to the nearest integer. (Enthalpy of neutralisation 57 kJ/mol, specific heat of water 4.2 J K$^{-1}$ g$^{-1}$; ignore the heat taken by the flask)
+= 54
+~ Heat depends on the smaller amount.
+> $\mathrm{NaOH}$: 0.04 mol. $\mathrm{HNO_3}$: 0.12 mol. Heat $=0.04\times57000=2280$ J.
+> The mass is about 1000 g: $\Delta T=\dfrac{2280}{4200}=0.543\ ^\circ$C.
+> $x=54$.
+! Use the total volume of 1000 mL.
+@ c2207291-12|Equilibrium
+The $K_{sp}$ of $\mathrm{PbS}$ is $8\times10^{-28}$ at 298 K. Its solubility is $x\times10^{-16}$ mol/L. Find $x$ to the nearest integer. ($\sqrt2=1.41$)
+= 282
+~ For a salt of type AB, $S=\sqrt{K_{sp}}$.
+> $S=\sqrt{8\times10^{-28}}=2\times1.41\times10^{-14}=2.82\times10^{-14}$.
+> This is $282\times10^{-16}$.
+! Keep the power of ten that the question asks for.
+@ c2207291-13|Hydrocarbons
+Propyne is brominated to 1,1,2,2-tetrabromopropane in 27% yield. The mass obtained from 1 g of $\mathrm{Br_2}$ is $x\times10^{-1}$ g. Find $x$ to the nearest integer. (Br = 80, C = 12, H = 1)
+= 3
+~ Two moles of $\mathrm{Br_2}$ give one mole of product.
+> $\mathrm{C_3H_4Br_4}$ has molar mass 360.
+> Full yield: $\dfrac1{160}\times\dfrac12\times360=1.125$ g.
+> $0.27\times1.125=0.304$ g $\approx3\times10^{-1}$ g.
+! Each triple bond takes up two molecules of $\mathrm{Br_2}$.
+@ c2207291-14|States of matter
+$\mathrm{A^+}$ has radius 102 pm and $\mathrm{B^-}$ has radius 181 pm. $\mathrm{B^-}$ forms a cubic close packing and $\mathrm{A^+}$ fills all the octahedral voids. Find the edge of the unit cell in pm.
+= 566
+~ This is the rock salt structure, where ions touch along the edge.
+> $a=2(r_++r_-)=2(102+181)=566$ pm.
+! The ions touch along the edge, not along the face diagonal.
+@ c2207291-15|Solutions
+$\mathrm{O_2}$ is bubbled through water at 303 K at a partial pressure of 0.920 bar. Henry's constant is 46.82 kbar. Find the millimoles of $\mathrm{O_2}$ that dissolve in 1 litre of water, to the nearest integer.
+= 1
+~ $p=K_Hx$, and 1 L of water is 55.5 mol.
+> $x=\dfrac{0.920}{46820}=1.965\times10^{-5}$.
+> Moles $=1.965\times10^{-5}\times55.5=1.09\times10^{-3}$, which is about 1 mmol.
+! Change kbar to bar.
+@ c2207291-16|Electrochemistry
+In the same conductivity cell (cell constant 129 m$^{-1}$), a 74.5 ppm $\mathrm{KCl}$ solution has resistance $100\ \Omega$ and a 149 ppm $\mathrm{KCl}$ solution has $50\ \Omega$. The ratio of their molar conductivities $\dfrac{\Lambda_1}{\Lambda_2}$ is $x\times10^{-3}$. Find $x$.
+= 1000
+~ $\Lambda=\dfrac\kappa c=\dfrac{G^*}{Rc}$.
+> $\dfrac{\Lambda_1}{\Lambda_2}=\dfrac{R_2c_2}{R_1c_1}=\dfrac{50\times149}{100\times74.5}=1$.
+> $1=1000\times10^{-3}$.
+! The cell constant cancels, so it is not needed.
+@ c2207291-17|Chemical kinetics
+A reaction is first order in $X$ and zero order in $Y$. With $[X]=0.1$ M the rate is $2\times10^{-3}$. With $[X]=L$ M it is $4\times10^{-3}$, and with $[X]=0.4$ M it is $M\times10^{-3}$ (all rates in mol L$^{-1}$ min$^{-1}$). Find $\dfrac ML$.
+= 40
+~ The rate is proportional to $[X]$ only.
+> Twice the rate means $L=0.2$.
+> Four times $[X]$ means four times the rate, so $M=8$.
+> $\dfrac ML=\dfrac8{0.2}=40$.
+! Changes in $[Y]$ have no effect on the rate.
+@ c2207291-18|Coordination compounds
+$\mathrm{[Fe(CN)_6]^{3-}}$ is an inner orbital complex. Without the pairing energy, its crystal field stabilisation energy is $-n\Delta_0$. Find $n$.
+= 2
+~ Place the electrons of $\mathrm{Fe^{3+}}$ in the lower set.
+> $\mathrm{Fe^{3+}}$ is $3d^5$, and with strong field $\mathrm{CN^-}$ it is $t_{2g}^5e_g^0$.
+> CFSE $=5\times(-0.4\Delta_0)=-2\Delta_0$.
+! A high spin $d^5$ ion would have zero CFSE.
+@ c2207291-19|Biomolecules
+For a linear tetrapeptide made of different amino acids, find (number of amino acids) $-$ (number of peptide bonds).
+= 1
+~ A chain of $n$ amino acids has $n-1$ peptide bonds.
+> $4-3=1$.
+! In a cyclic peptide the two numbers are equal.
