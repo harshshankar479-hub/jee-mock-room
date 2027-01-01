@@ -1,0 +1,692 @@
+# JEE Main 2022 · 28 Jul, Shift 2
+@ m2207282-1|Sets and relations
+$S=\left\{x\in[-6,3]-\{-2,2\}:\dfrac{|x+3|-1}{|x|-2}\ge0\right\}$ and $T=\{x\in\mathbb Z:x^2-7|x|+9\le0\}$. The number of elements of $S\cap T$ is
+- $7$
+- $5$
+- $4$
+- $3$
+= 4
+~ $T$ has few integers, so find them and test each in $S$.
+> $|x|$ lies between $\dfrac{7-\sqrt{13}}2\approx1.7$ and $\dfrac{7+\sqrt{13}}2\approx5.3$, so $|x|=2,3,4,5$.
+> In $[-6,3]$ without $\pm2$: $-5,-4,-3,3$. The fraction is $\dfrac13,\;0,\;-1,\;5$.
+> So $-5,-4,3$ are left: 3 elements.
+! A value of zero is allowed, so $-4$ counts.
+@ m2207282-2|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2-\sqrt2x+\sqrt6=0$, and $\dfrac1{\alpha^2}+1$, $\dfrac1{\beta^2}+1$ are the roots of $x^2+ax+b=0$. The roots of $x^2-(a+b-2)x+(a+b+2)=0$ are
+- not real
+- real and both negative
+- real and both positive
+- real with exactly one positive
+= 2
+~ Only $a+b$ is needed.
+> $p=\dfrac1{\alpha^2}+\dfrac1{\beta^2}=\dfrac{2-2\sqrt6}6$ and $\dfrac1{\alpha^2\beta^2}=\dfrac16$.
+> $a=-(p+2)$ and $b=\dfrac16+p+1$, so $a+b=-\dfrac56$.
+> $6x^2+17x+7=0$ gives $x=-\dfrac12,-\dfrac73$.
+! $a$ is minus the sum of the roots.
+@ m2207282-3|Matrices and determinants
+$A$ is a symmetric and $B$ a skew-symmetric $3\times3$ matrix. Which is not always true?
+- $A^4-B^4$ is symmetric
+- $AB-BA$ is symmetric
+- $B^5-A^5$ is skew-symmetric
+- $AB+BA$ is skew-symmetric
+= 3
+~ Take the transpose of each, with $A^T=A$ and $B^T=-B$.
+> $(B^5-A^5)^T=-B^5-A^5$, which is not $-(B^5-A^5)$.
+> $(AB-BA)^T=-BA+AB$ and $(AB+BA)^T=-(AB+BA)$, so those are true. Even powers of $B$ are symmetric.
+! The transpose of $AB$ is $B^TA^T$, in the reverse order.
+@ m2207282-4|Quadratic equations
+$f(x)=ax^2+bx+c$ with $f(1)=3$, $f(-2)=\lambda$, $f(3)=4$ and $f(0)+f(1)+f(-2)+f(3)=14$. Find $\lambda$.
+- $-4$
+- $\dfrac{13}2$
+- $\dfrac{23}2$
+- $4$
+= 4
+~ The last condition gives $c=7-\lambda$.
+> $f(3)-f(1)=8a+2b=1$, and $f(1)$ gives $a+b=\lambda-4$.
+> $f(-2)$ gives $4a-2b=2\lambda-7$. Adding to the first: $a=\dfrac{\lambda-3}6$ and $b=\dfrac12-4a$.
+> $a+b=2-\dfrac\lambda2=\lambda-4$, so $\lambda=4$.
+! $f(0)=c$ is the fourth unknown value, so do not skip it.
+@ m2207282-5|Limits and continuity
+$f(x)=\displaystyle\lim_{n\to\infty}\dfrac{\cos2\pi x-x^{2n}\sin(x-1)}{1+x^{2n+1}-x^{2n}}$ is continuous for all $x$ in
+- $\mathbb R-\{-1\}$
+- $\mathbb R-\{-1,1\}$
+- $\mathbb R-\{1\}$
+- $\mathbb R-\{0\}$
+= 2
+~ Find $f$ separately for $|x|<1$ and $|x|>1$.
+> $|x|<1$: $f=\cos2\pi x$. $|x|>1$: $f=-\dfrac{\sin(x-1)}{x-1}$.
+> At $x=1$ the limits are $1$ and $-1$. At $x=-1$ they are $1$ (from inside) and $-\dfrac{\sin2}2$.
+> It breaks at both points.
+! For $|x|>1$ divide by $x^{2n}$ before taking the limit.
+@ m2207282-6|Application of derivatives
+The function $f(x)=xe^{x(1-x)}$ is
+- increasing in $\left(-\dfrac12,1\right)$
+- decreasing in $\left(\dfrac12,2\right)$
+- increasing in $\left(-1,-\dfrac12\right)$
+- decreasing in $\left(-\dfrac12,\dfrac12\right)$
+= 1
+~ The sign of $f'$ depends only on a quadratic.
+> $f'(x)=e^{x(1-x)}(1+x-2x^2)=-e^{x(1-x)}(2x+1)(x-1)$.
+> This is positive for $-\dfrac12<x<1$.
+! Use the product rule and the chain rule together.
+@ m2207282-7|Inverse trigonometric functions
+Find the sum of the absolute maximum and the absolute minimum of $f(x)=\tan^{-1}(\sin x-\cos x)$ on $[0,\pi]$.
+- $0$
+- $\tan^{-1}\dfrac1{\sqrt2}-\dfrac\pi4$
+- $\cos^{-1}\dfrac1{\sqrt3}-\dfrac\pi4$
+- $-\dfrac\pi{12}$
+= 3
+~ $\tan^{-1}$ is increasing, so find the range of $\sin x-\cos x$.
+> $\sqrt2\sin\left(x-\dfrac\pi4\right)$ runs from $-1$ (at 0) to $\sqrt2$ (at $\dfrac{3\pi}4$).
+> The sum is $\tan^{-1}\sqrt2-\dfrac\pi4$, and $\tan^{-1}\sqrt2=\cos^{-1}\dfrac1{\sqrt3}$.
+! The minimum on $[0,\pi]$ is $-1$, not $-\sqrt2$.
+@ m2207282-8|Differentiation
+$x=2\sqrt2\cos t\sqrt{\sin2t}$ and $y=2\sqrt2\sin t\sqrt{\sin2t}$ for $t\in\left(0,\dfrac\pi2\right)$. Find $\dfrac{1+(dy/dx)^2}{d^2y/dx^2}$ at $t=\dfrac\pi4$.
+- $-\dfrac{2\sqrt2}3$
+- $\dfrac23$
+- $\dfrac13$
+- $-\dfrac23$
+= 4
+~ Differentiate with respect to $t$ and simplify the slope.
+> $\dfrac{dx}{dt}=\dfrac{2\sqrt2\cos3t}{\sqrt{\sin2t}}$ and $\dfrac{dy}{dt}=\dfrac{2\sqrt2\sin3t}{\sqrt{\sin2t}}$, so $\dfrac{dy}{dx}=\tan3t$.
+> $\dfrac{d^2y}{dx^2}=\dfrac{3\sec^23t\sqrt{\sin2t}}{2\sqrt2\cos3t}$.
+> The ratio is $\dfrac{2\sqrt2\cos3t}{3\sqrt{\sin2t}}=-\dfrac23$ at $t=\dfrac\pi4$.
+! Divide by $\dfrac{dx}{dt}$ again when finding the second derivative.
+@ m2207282-9|Area under curves
+The area above $y=1$ enclosed by $y=\log_e(x+e^2)$, $x=\log_e\dfrac2y$ and $x=\log_e2$ is
+- $2+e-\log_e2$
+- $1+e-\log_e2$
+- $2+e+\log_e2$
+- $1-e-\log_e2$
+= 2
+~ The first two curves meet at $(0,2)$. Use $y=1$ as the lower boundary.
+> Left part: $\displaystyle\int_{e-e^2}^0\left[\log_e(x+e^2)-1\right]dx=e$.
+> Right part: $\displaystyle\int_0^{\log_e2}(2e^{-x}-1)\,dx=1-\log_e2$.
+> Total $=1+e-\log_e2$.
+! $x=\log_e\dfrac2y$ is the same as $y=2e^{-x}$, which reaches $y=1$ exactly at $x=\log_e2$.
+@ m2207282-10|Differential equations
+$\dfrac{dy}{dx}+\dfrac y{x^2-1}=\left(\dfrac{x-1}{x+1}\right)^{1/2}$ for $x>1$, and the curve passes through $\left(2,\dfrac1{\sqrt3}\right)$. Find $\sqrt7\,y(8)$.
+- $11+6\log_e3$
+- $19$
+- $12-2\log_e3$
+- $19-6\log_e3$
+= 4
+~ The integrating factor is $\sqrt{\dfrac{x-1}{x+1}}$.
+> $y\sqrt{\dfrac{x-1}{x+1}}=\displaystyle\int\dfrac{x-1}{x+1}\,dx=x-2\log_e(x+1)+C$.
+> At $x=2$: $\dfrac13=2-2\log_e3+C$, so $C=2\log_e3-\dfrac53$.
+> At $x=8$: $\dfrac{\sqrt7}3y=8-4\log_e3+2\log_e3-\dfrac53$, so $\sqrt7y=19-6\log_e3$.
+! $\log_e9=2\log_e3$.
+@ m2207282-11|Conic sections
+The hyperbola $H:\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ passes through $(2\sqrt2,-2\sqrt2)$. A parabola has its focus at the focus of $H$ with positive abscissa, and its directrix passes through the other focus. Its latus rectum is $e$ times that of $H$, where $e$ is the eccentricity of $H$. Which point lies on the parabola?
+- $(2\sqrt3,3\sqrt2)$
+- $(3\sqrt3,-6\sqrt2)$
+- $(\sqrt3,-\sqrt6)$
+- $(3\sqrt6,6\sqrt2)$
+= 2
+~ The parabola is $y^2=4ae\,x$.
+> $4ae=e\cdot\dfrac{2b^2}a$ gives $b^2=2a^2$.
+> $\dfrac8{a^2}-\dfrac8{2a^2}=1$ gives $a^2=4$, $b^2=8$, $e=\sqrt3$.
+> $y^2=8\sqrt3x$, and $72=8\sqrt3\cdot3\sqrt3$.
+! The vertex is midway between the two foci, at the origin.
+@ m2207282-12|Probability
+$P(B|A)=\dfrac25$, $P(A|B)=\dfrac17$ and $P(A\cap B)=\dfrac19$. Statement I: $P(A'\cup B)=\dfrac56$. Statement II: $P(A'\cap B')=\dfrac1{18}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Find $P(A)$ and $P(B)$ first.
+> $P(A)=\dfrac5{18}$ and $P(B)=\dfrac79$.
+> $P(A'\cup B)=1-P(A\cap B')=1-\left(\dfrac5{18}-\dfrac19\right)=\dfrac56$.
+> $P(A\cup B)=\dfrac5{18}+\dfrac{14}{18}-\dfrac2{18}=\dfrac{17}{18}$, so $P(A'\cap B')=\dfrac1{18}$.
+! $P(B|A)$ is divided by $P(A)$, not by $P(B)$.
+@ m2207282-13|Differential equations
+The differential equation of all circles through $(0,2)$ and $(0,-2)$ is
+- $2xy\dfrac{dy}{dx}+(x^2-y^2+4)=0$
+- $2xy\dfrac{dy}{dx}+(x^2+y^2-4)=0$
+- $2xy\dfrac{dy}{dx}+(y^2-x^2+4)=0$
+- $2xy\dfrac{dy}{dx}-(x^2-y^2+4)=0$
+= 1
+~ The centres lie on the $x$-axis, so there is one constant.
+> $x^2+y^2+2gx-4=0$, so $\dfrac{x^2+y^2-4}x$ is constant.
+> Differentiate: $x(2x+2yy')-(x^2+y^2-4)=0$.
+> $2xyy'+x^2-y^2+4=0$.
+! Remove $g$ completely from the final equation.
+@ m2207282-14|Circles
+The tangents to $x^2+y^2-4x+3=0$ at $A$ and $B$ meet at the origin $O$. The area of triangle $OAB$ is
+- $\dfrac{3\sqrt3}2$
+- $\dfrac{3\sqrt3}4$
+- $\dfrac3{2\sqrt3}$
+- $\dfrac3{4\sqrt3}$
+= 2
+~ Find the tangent length and the angle between the tangents.
+> The centre is $(2,0)$ and the radius is 1, so $OA=OB=\sqrt3$.
+> The half angle has sine $\dfrac12$, so $\angle AOB=60^\circ$.
+> Area $=\dfrac12\cdot3\cdot\dfrac{\sqrt3}2=\dfrac{3\sqrt3}4$.
+! The triangle $OAB$ does not include the centre of the circle.
+@ m2207282-15|Three-dimensional geometry
+The lines $\dfrac{x-1}\lambda=\dfrac{y-2}1=\dfrac{z-3}2$ and $\dfrac{x+26}{-2}=\dfrac{y+18}3=\dfrac{z+28}\lambda$ are coplanar, and $P$ is their plane. Which point is not on $P$?
+- $(0,-2,-2)$
+- $(-5,0,-1)$
+- $(3,-1,0)$
+- $(0,4,5)$
+= 4
+~ Use the condition for coplanar lines to find $\lambda$.
+> $(27,20,31)$, $(\lambda,1,2)$, $(-2,3,\lambda)$ have zero determinant: $-20(\lambda-3)^2=0$, so $\lambda=3$.
+> The normal is $(3,13,-11)$ and $P$ is $3x+13y-11z+4=0$.
+> At $(0,4,5)$: $52-55+4=1\ne0$. The other three points give 0.
+! Test every point in the final equation of the plane.
+@ m2207282-16|Three-dimensional geometry
+A plane is parallel to lines with direction ratios $-2,1,-3$ and $-1,2,-2$, and passes through $(2,2,-2)$. It cuts the axes at $A,B,C$ with intercepts $\alpha,\beta,\gamma$. $V$ is the volume of the tetrahedron $OABC$ and $p=\alpha+\beta+\gamma$. Then $(V,p)$ is
+- $(48,-13)$
+- $(24,-13)$
+- $(48,11)$
+- $(24,-5)$
+= 2
+~ The normal is the cross product of the two directions.
+> $(-2,1,-3)\times(-1,2,-2)=(4,-1,-3)$, so the plane is $4x-y-3z=12$.
+> The intercepts are $3,-12,-4$, so $p=-13$.
+> $V=\dfrac{|3\cdot12\cdot4|}6=24$.
+! Keep the signs of the intercepts in $p$, but use the absolute value in $V$.
+@ m2207282-17|Trigonometry
+$OAB$ is a horizontal triangle with $AB=16$, and $OP$ is a vertical post. $\angle PAO=\angle PBO=15^\circ$ and $\angle PCO=45^\circ$, where $C$ is the midpoint of $AB$. Find $OP^2$.
+- $\dfrac{32}{\sqrt3}(\sqrt3-1)$
+- $\dfrac{32}{\sqrt3}(2-\sqrt3)$
+- $\dfrac{16}{\sqrt3}(\sqrt3-1)$
+- $\dfrac{16}{\sqrt3}(2-\sqrt3)$
+= 2
+~ $OA=OB$, so $OC\perp AB$.
+> With $OP=h$: $OA=h\cot15^\circ=(2+\sqrt3)h$ and $OC=h$.
+> $OA^2-OC^2=64$ gives $h^2(6+4\sqrt3)=64$.
+> $h^2=\dfrac{32}{\sqrt3(2+\sqrt3)}=\dfrac{32}{\sqrt3}(2-\sqrt3)$.
+! $AC=8$, half of $AB$.
+@ m2207282-18|Logic
+$p$: Ramesh listens to music. $q$: Ramesh is out of his village. $r$: It is Sunday. $s$: It is Saturday. The statement "Ramesh listens to music only if he is in his village and it is Sunday or Saturday" is
+- $((\sim q)\wedge(r\vee s))\Rightarrow p$
+- $(q\wedge(r\vee s))\Rightarrow p$
+- $p\Rightarrow(q\wedge(r\vee s))$
+- $p\Rightarrow((\sim q)\wedge(r\vee s))$
+= 4
+~ "$X$ only if $Y$" means $X\Rightarrow Y$.
+> In his village is $\sim q$, and Sunday or Saturday is $r\vee s$.
+> So it is $p\Rightarrow((\sim q)\wedge(r\vee s))$.
+! "If" and "only if" point in opposite directions.
+@ m2207282-19|Binomial theorem
+For $\beta>0$, the coefficients of the middle terms of $\left(\dfrac1{\sqrt6}+\beta x\right)^4$, $(1-3\beta x)^2$ and $\left(1-\dfrac\beta2x\right)^6$, in this order, are in A.P. with common difference $d$. Find $50-\dfrac{2d}{\beta^2}$.
+= 57
+~ Write the three coefficients and use the A.P. condition.
+> They are $\beta^2$, $-6\beta$ and $-\dfrac52\beta^3$.
+> $-12\beta=\beta^2-\dfrac52\beta^3$ gives $5\beta^2-2\beta-24=0$, so $\beta=\dfrac{12}5$.
+> $d=-6\beta-\beta^2$, so $50-\dfrac{2d}{\beta^2}=52+\dfrac{12}\beta=57$.
+! $(1-3\beta x)^2$ has the middle coefficient $-6\beta$, not $-3\beta$.
+@ m2207282-20|Permutations and combinations
+From $b$ boys and $g$ girls, 3 boys and 2 girls can be chosen in 168 ways. Find $b+3g$.
+= 17
+~ ${}^bC_3\cdot{}^gC_2=168$. Test the possible values of ${}^gC_2$.
+> ${}^gC_2=3$ gives ${}^bC_3=56$, so $g=3$ and $b=8$.
+> The values $1,6,21,28$ give $168,28,8,6$, none of which is a value of ${}^bC_3$.
+> $b+3g=8+9=17$.
+! Check that no other pair works.
+@ m2207282-21|Complex numbers
+$z=a+ib$ with $b\ne0$ satisfies $z^2=\bar z\cdot2^{1-|z|}$. Find the least natural $n$ with $z^n=(z+1)^n$.
+= 6
+~ Take the modulus of both sides first.
+> $|z|=2^{1-|z|}$ gives $|z|=1$. Then $z^2=\bar z$ means $z^3=1$, so $z=\omega$ or $\omega^2$.
+> $1+\omega=-\omega^2$, so $(-\omega^2)^n=\omega^n$, which gives $(-\omega)^n=1$.
+> The least $n$ is 6.
+! $n=3$ gives $-1$, not 1.
+@ m2207282-22|Probability
+A bag has 4 white and 6 black balls. Three are drawn at random, and $X$ is the number of white balls. If $\sigma^2$ is the variance of $X$, find $100\sigma^2$.
+= 56
+~ Use the variance for drawing without replacement.
+> $\sigma^2=n\,\dfrac KN\left(1-\dfrac KN\right)\dfrac{N-n}{N-1}=3\times0.4\times0.6\times\dfrac79=0.56$.
+> $100\sigma^2=56$.
+! Do not leave out the factor $\dfrac{N-n}{N-1}$.
+@ m2207282-23|Definite integration
+Find $\displaystyle\int_0^{\pi/2}\dfrac{60\sin6x}{\sin x}\,dx$.
+= 104
+~ $\dfrac{\sin6x}{\sin x}=2(\cos5x+\cos3x+\cos x)$.
+> The integral of the bracket is $\dfrac15-\dfrac13+1=\dfrac{13}{15}$.
+> $60\times2\times\dfrac{13}{15}=104$.
+! $\sin\dfrac{3\pi}2=-1$ makes the middle part negative.
+@ m2207282-24|Conic sections
+The tangents to $\dfrac{x^2}2+\dfrac{y^2}4=1$ at $P$ and $Q$ meet at $R(\sqrt2,2\sqrt2-2)$. $S$ is the focus on the negative major axis. Find $SP^2+SQ^2$.
+= 13
+~ Use the chord of contact to find $P$ and $Q$.
+> The chord is $\dfrac x{\sqrt2}+\dfrac{(\sqrt2-1)y}2=1$.
+> It meets the ellipse at $P(\sqrt2,0)$ and $Q(1,\sqrt2)$.
+> $S=(0,-\sqrt2)$: $SP^2=2+2=4$ and $SQ^2=1+8=9$, so the sum is 13.
+! The major axis is along $y$, so the foci are $(0,\pm\sqrt2)$.
+@ m2207282-25|Binomial theorem
+$1+\left(2+{}^{49}C_1+{}^{49}C_2+\dots+{}^{49}C_{49}\right)\left({}^{50}C_2+{}^{50}C_4+\dots+{}^{50}C_{50}\right)=2^nm$ with $m$ odd. Find $n+m$.
+= 99
+~ Use the sums of all coefficients and of the even ones.
+> The first bracket is $2^{49}+1$. The second is $2^{49}-1$.
+> $1+2^{98}-1=2^{98}$, so $n=98$ and $m=1$.
+! ${}^{50}C_0$ is missing from the second bracket, so subtract 1.
+@ m2207282-26|Conic sections
+The tangents from $(2,0)$ to the parabola $2y^2=-x$ also touch the circle $(x-5)^2+y^2=r$. Find $17r$.
+= 9
+~ Find the slope of the tangents.
+> $y=m(x-2)$ in $2y^2=-x$: $2m^2(x-2)^2+x=0$ has equal roots when $(1-8m^2)^2=64m^4$, so $m^2=\dfrac1{16}$.
+> The distance from $(5,0)$ to $x-4y-2=0$ is $\dfrac3{\sqrt{17}}$.
+> $r=\dfrac9{17}$, so $17r=9$.
+! Here $r$ is the square of the radius.
+@ m2207282-27|Sequences and series
+$\dfrac6{3^{12}}+\dfrac{10}{3^{11}}+\dfrac{20}{3^{10}}+\dfrac{40}{3^9}+\dots+\dfrac{10240}3=2^nm$ with $m$ odd. Find $mn$.
+= 12
+~ From the second term it is a G.P. with ratio 6.
+> There are 11 such terms: $\dfrac{10}{3^{11}}\cdot\dfrac{6^{11}-1}5=\dfrac{2(6^{11}-1)}{3^{11}}=2^{12}-\dfrac2{3^{11}}$.
+> The first term is $\dfrac6{3^{12}}=\dfrac2{3^{11}}$, so the sum is $2^{12}$.
+> $n=12$, $m=1$.
+! The first term is not part of the G.P.
+@ p2207282-1|Units and dimensions
+The efficiency of an engine is $\eta=\dfrac{\alpha\beta}{\sin\theta}\log_e\dfrac{\beta x}{kT}$, where $T$ is temperature, $k$ Boltzmann's constant, $\theta$ an angle and $x$ a length. Which is not correct?
+- $\beta$ has the dimensions of force
+- $\alpha^{-1}x$ has the dimensions of energy
+- $\eta^{-1}\sin\theta$ has the dimensions of $\alpha\beta$
+- $\alpha$ has the dimensions of $\beta$
+= 4
+~ The logarithm, the sine and the efficiency have no dimensions.
+> $\beta x$ has the dimensions of $kT$, which is energy, so $\beta$ is a force.
+> $\alpha\beta$ has no dimensions, so $\alpha$ is the reciprocal of a force and differs from $\beta$.
+! $kT$ is an energy.
+@ p2207282-2|Motion in a plane
+A particle moves with $x=3t$, $y=5t^3$ and $z=7$ (SI units). Its acceleration at $t=1$ s is
+- $-30\hat j$
+- $30\hat j$
+- $3\hat i+15\hat j$
+- $3\hat i+15\hat j+7\hat k$
+= 2
+~ Differentiate each coordinate twice.
+> $a_x=0$, $a_y=30t$, $a_z=0$.
+> At $t=1$: $30\hat j$.
+! $3\hat i+15\hat j$ is the velocity at $t=1$.
+@ p2207282-3|Conservation of momentum
+Water leaves a horizontal tube of cross-section 10 cm$^2$ at 20 m/s, hits a vertical wall and stops. The force on the wall is (density 1000 kg/m$^3$)
+- $300$ N
+- $500$ N
+- $250$ N
+- $400$ N
+= 4
+~ Force is the momentum lost per second.
+> $F=\rho Av^2=1000\times10^{-3}\times400=400$ N.
+! $10\ \mathrm{cm}^2=10^{-3}\ \mathrm{m}^2$.
+@ p2207282-4|Laws of motion
+A uniform chain of length $L$ hangs over a massless, frictionless pulley. It is released with a length $l$ on one side. If $l=\dfrac Lx$, the acceleration is $\dfrac g2$. Find $x$.
+- $6$
+- $2$
+- $1.5$
+- $4$
+= 4
+~ The extra weight on the longer side moves the whole chain.
+> $a=\dfrac{(L-l)-l}Lg=\left(1-\dfrac2x\right)g$.
+> $1-\dfrac2x=\dfrac12$ gives $x=4$.
+! The moving mass is the whole chain, not only the extra part.
+@ p2207282-5|Gravitation
+Two identical simple pendulum clocks are used, one on the Earth's surface with period 4 s and one at height $h$ with period 6 s. Find $h$. ($R=6400$ km)
+- $1200$ km
+- $1600$ km
+- $3200$ km
+- $4800$ km
+= 3
+~ $T\propto\dfrac1{\sqrt g}$ and $g\propto\dfrac1{(R+h)^2}$, so $T\propto R+h$.
+> $\dfrac{R+h}R=\dfrac64$.
+> $h=\dfrac R2=3200$ km.
+! $h$ is not small, so $1-\dfrac{2h}R$ cannot be used.
+@ p2207282-6|Kinetic theory
+A closed vessel holds 14 g of nitrogen at $27^\circ$C. The heat needed to double the rms speed of its molecules is ($R=8.32$ J mol$^{-1}$ K$^{-1}$)
+- $2229$ J
+- $5616$ J
+- $9360$ J
+- $13104$ J
+= 3
+~ Doubling the rms speed makes the temperature 4 times as large.
+> $T$ goes from 300 K to 1200 K.
+> $Q=nC_v\Delta T=\dfrac12\times\dfrac52\times8.32\times900=9360$ J.
+! The volume is fixed, so use $C_v$ and not $C_p$.
+@ p2207282-7|Capacitors
+A slab of dielectric constant $K$ has the same area as the plates of a capacitor and thickness $\dfrac34d$, where $d$ is the gap. With $C_0$ the capacitance in air, the new capacitance is
+- $\dfrac{4KC_0}{3+K}$
+- $\dfrac{3KC_0}{3+K}$
+- $\dfrac{3+K}{4KC_0}$
+- $\dfrac K{4+K}$
+= 1
+~ $C=\dfrac{\varepsilon_0A}{(d-t)+\frac tK}$.
+> The gap becomes $\dfrac d4+\dfrac{3d}{4K}=\dfrac{d(K+3)}{4K}$.
+> $C=\dfrac{4KC_0}{K+3}$.
+! With $K=1$ the result must be $C_0$.
+@ p2207282-8|Current electricity
+Statement I: A uniform wire of $80\ \Omega$ is cut into four equal parts, and these are joined in parallel. The result is $5\ \Omega$. Statement II: Resistances $2R$ and $3R$ are joined in parallel. The heat produced in $3R$ and $2R$ is in the ratio $3:2$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Use $H=\dfrac{V^2t}R$ for resistors in parallel.
+> Four parts of $20\ \Omega$ in parallel give $5\ \Omega$, so I is true.
+> $H_{3R}:H_{2R}=\dfrac13:\dfrac12=2:3$, so II is false.
+! $3:2$ would be right for a series connection.
+@ p2207282-9|Moving charges and magnetism
+$B_1$ is the field at the centre of a circular current loop of radius $R$, and $B_2$ is the field on its axis at a distance $\sqrt3R$ from the centre. Find $B_1:B_2$.
+- $9:4$
+- $12:\sqrt5$
+- $8:1$
+- $5:\sqrt3$
+= 3
+~ $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$.
+> $\dfrac{B_1}{B_2}=\left(1+\dfrac{x^2}{R^2}\right)^{3/2}=4^{3/2}=8$.
+! The power is $\dfrac32$, not 1.
+@ p2207282-10|Alternating current
+An ideal transformer has 8 kV at the primary and 160 V at the secondary. It feeds a resistive load of 80 kW. The load resistances seen in the primary and secondary circuits are
+- $800\ \Omega$ and $1.06\ \Omega$
+- $10\ \Omega$ and $500\ \Omega$
+- $800\ \Omega$ and $0.32\ \Omega$
+- $1.06\ \Omega$ and $500\ \Omega$
+= 3
+~ The power is the same on both sides, so $R=\dfrac{V^2}P$.
+> Primary: $\dfrac{8000^2}{80000}=800\ \Omega$.
+> Secondary: $\dfrac{160^2}{80000}=0.32\ \Omega$.
+! Use each circuit's own voltage.
+@ p2207282-11|Electromagnetic waves
+Sunlight falls normally on a 36 cm$^2$ surface, is fully absorbed, and exerts an average force of $7.2\times10^{-9}$ N. The energy flux is
+- $25.92\times10^2$ W/cm$^2$
+- $8.64\times10^{-6}$ W/cm$^2$
+- $6.0$ W/cm$^2$
+- $0.06$ W/cm$^2$
+= 4
+~ For full absorption $F=\dfrac{IA}c$.
+> $I=\dfrac{7.2\times10^{-9}\times3\times10^8}{36}=0.06$ W/cm$^2$.
+! For a perfect mirror the force would be twice as large.
+@ p2207282-12|Ray optics
+A biconvex lens of refractive index 1.5 has radii 20 cm and 40 cm. In a certain medium its power is 1.25 m$^{-1}$, taken as $\dfrac1f$. The refractive index of the medium is
+- $1$
+- $\dfrac97$
+- $\dfrac32$
+- $\dfrac43$
+= 2
+~ $\dfrac1f=\left(\dfrac{1.5}\mu-1\right)\left(\dfrac1{R_1}+\dfrac1{R_2}\right)$.
+> $1.25=\left(\dfrac{1.5}\mu-1\right)(5+2.5)$.
+> $\dfrac{1.5}\mu=\dfrac76$, so $\mu=\dfrac97$.
+! Put the radii in metres.
+@ p2207282-13|Dual nature of matter
+Photons of energy 5 times and then 10 times the work function of a metal fall on it. The maximum speeds of the photoelectrons, in that order, are in the ratio
+- $1:2$
+- $1:3$
+- $2:3$
+- $3:2$
+= 3
+~ $\dfrac12mv^2=h\nu-\phi$.
+> The kinetic energies are $4\phi$ and $9\phi$.
+> The speeds are in the ratio $2:3$.
+! Take the square root after subtracting the work function.
+@ p2207282-14|Atoms and nuclei
+In 15 minutes $\dfrac78$ of a radioactive sample decays. Its half-life is
+- $5$ min
+- $7.5$ min
+- $15$ min
+- $30$ min
+= 1
+~ See what is left.
+> $\dfrac18=\left(\dfrac12\right)^3$ is left, so 3 half-lives have passed.
+> Half-life $=5$ min.
+! $\dfrac78$ is the part that decayed, not the part left.
+@ p2207282-15|Waves and sound
+In an FM transmitter the modulating frequency is 20 kHz and the deviation ratio is 10. The bandwidth needed is
+- $220$ kHz
+- $180$ kHz
+- $360$ kHz
+- $440$ kHz
+= 4
+~ Use Carson's rule: $BW=2(\Delta f+f_m)$.
+> $\Delta f=10\times20=200$ kHz.
+> $BW=2(200+20)=440$ kHz.
+! Do not leave out the factor 2.
+@ p2207282-16|Motion in a straight line
+A ball is thrown up at 19.6 m/s from the top of a tower and hits the ground after 6 s. Its greatest height above the ground is $\dfrac k5$ m. Find $k$. ($g=9.8$ m/s$^2$)
+= 392
+~ Divide the motion into going up and falling down.
+> It rises for $\dfrac{19.6}{9.8}=2$ s, so it falls for 4 s.
+> Height $=\dfrac12\times9.8\times16=78.4=\dfrac{392}5$ m.
+! Measure the height from the ground, not from the top of the tower.
+@ p2207282-17|Rotational motion
+A rod $AB$ of length $L$ has linear density $\rho=\rho_0\left(1-\dfrac{x^2}{L^2}\right)$, with $x$ measured from $A$. Its centre of mass is at $\dfrac{3L}\alpha$ from $A$. Find $\alpha$.
+= 8
+~ $x_{cm}=\dfrac{\int x\rho\,dx}{\int\rho\,dx}$.
+> Top: $\rho_0L^2\left(\dfrac12-\dfrac14\right)=\dfrac{\rho_0L^2}4$. Bottom: $\dfrac23\rho_0L$.
+> $x_{cm}=\dfrac38L$, so $\alpha=8$.
+! The rod is heavier near $A$, so the answer must be less than $\dfrac L2$.
+@ p2207282-18|Mechanical properties of solids
+A string of cross-section 4 mm$^2$ and length 0.5 m whirls a 2 kg body in a vertical circle of radius 0.5 m. The speed at the bottom is 5 m/s. The strain in the string there is $n\times10^{-5}$. Find $n$. ($Y=10^{11}$ N/m$^2$, $g=10$ m/s$^2$)
+= 30
+~ Find the tension at the bottom.
+> $T=mg+\dfrac{mv^2}r=20+100=120$ N.
+> Strain $=\dfrac{120}{4\times10^{-6}\times10^{11}}=3\times10^{-4}=30\times10^{-5}$.
+! At the bottom the weight adds to the centripetal force.
+@ p2207282-19|Thermodynamics
+The molecules of a gas have 8 degrees of freedom. The gas does 150 J of work while expanding at constant pressure. Find the heat absorbed in joules.
+= 750
+~ At constant pressure $W=nR\Delta T$ and $Q=nC_p\Delta T$.
+> $C_p=\left(\dfrac82+1\right)R=5R$.
+> $Q=5\times150=750$ J.
+! $Q$ includes the rise in internal energy, $4\times150$ J.
+@ p2207282-20|Oscillations
+A 4 kg particle moves along $x$ with potential energy $U=4(1-\cos4x)$ J. Its period for small oscillations is $\dfrac\pi K$ s. Find $K$.
+= 2
+~ Find the force, and make it linear for small $x$.
+> $F=-16\sin4x\approx-64x$.
+> $\omega=\sqrt{\dfrac{64}4}=4$, so $T=\dfrac{2\pi}4=\dfrac\pi2$.
+! Differentiating and then using $\sin4x\approx4x$ gives two factors of 4.
+@ p2207282-21|Current electricity
+Bulbs marked 220 V, 100 W and 220 V, 60 W are joined in series across 220 V. Find the power used by the 100 W bulb, to the nearest watt.
+= 14
+~ Find the two resistances and the common current.
+> $R_1=484\ \Omega$ and $R_2=806.7\ \Omega$.
+> $I=\dfrac{220}{1290.7}=0.1705$ A.
+> $P_1=I^2R_1=14.06\approx14$ W.
+! In series the 60 W bulb glows brighter.
+@ p2207282-22|Ray optics
+For a convex lens, the distances of the object and the real image, both measured from the foci, have the product 225 cm$^2$. Find the focal length in cm.
+= 15
+~ Use Newton's form of the lens equation.
+> $x_1x_2=f^2=225$.
+> $f=15$ cm.
+! The distances are from the foci, not from the lens.
+@ p2207282-23|Errors and measurement
+$g$ is found with a simple pendulum. Its period of 0.5 s is measured from 100 oscillations with a watch of 1 s resolution, and its length of 10 cm is known to 1 mm. The accuracy of $g$ is $x$%. Find $x$.
+= 5
+~ $\dfrac{\Delta g}g=\dfrac{\Delta l}l+2\dfrac{\Delta t}t$.
+> Length: $\dfrac{0.1}{10}=1\%$. Time: $\dfrac1{50}=2\%$.
+> Total $=1+2\times2=5\%$.
+! Use the total time of 50 s, not the single period.
+@ c2207282-1|Chemical bonding
+Assertion: Zero overlap of orbitals is an out-of-phase overlap. Reason: It results from a different orientation or direction of approach of the orbitals.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 4
+~ Out-of-phase overlap is negative overlap, not zero overlap.
+> In zero overlap the positive and negative parts cancel, for example a $p_x$ orbital with an $s$ orbital coming along $y$.
+> This is due to the direction of approach, so the reason is true.
+! Negative overlap gives an antibonding orbital. Zero overlap gives no interaction.
+@ c2207282-2|d- and f-block elements
+Assertion: The reduction of a metal oxide is easier if the metal is liquid at the temperature of reduction. Reason: $\Delta G^\circ$ is then more negative, because the entropy of a liquid is higher than that of a solid.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Use $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$.
+> A liquid metal makes $\Delta S^\circ$ of the reduction more positive.
+> So $\Delta G^\circ$ becomes more negative and the reduction is easier.
+! Compare the entropy of the products with that of the reactants.
+@ c2207282-3|Redox reactions
+Assertion: Permanganate titrations are not done in the presence of $\mathrm{HCl}$. Reason: $\mathrm{HCl}$ is oxidised to $\mathrm{Cl_2}$.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ $\mathrm{KMnO_4}$ is strong enough to oxidise chloride ions.
+> Some of the permanganate is used up by $\mathrm{Cl^-}$.
+> The reading is then too high, so dilute $\mathrm{H_2SO_4}$ is used in place of $\mathrm{HCl}$.
+! Nitric acid is not used either, because it is itself an oxidising agent.
+@ c2207282-4|Coordination compounds
+Match the complex with its hybridisation: A. $\mathrm{Ni(CO)_4}$, B. $\mathrm{[Ni(CN)_4]^{2-}}$, C. $\mathrm{[Co(CN)_6]^{3-}}$, D. $\mathrm{[CoF_6]^{3-}}$; I. $sp^3$, II. $sp^3d^2$, III. $d^2sp^3$, IV. $dsp^2$.
+- A-IV, B-I, C-III, D-II
+- A-I, B-IV, C-III, D-II
+- A-I, B-IV, C-II, D-III
+- A-IV, B-I, C-II, D-III
+= 2
+~ Find the oxidation state of the metal and the strength of the ligand.
+> $\mathrm{Ni(CO)_4}$ has $\mathrm{Ni(0)}$, $3d^{10}$: $sp^3$. $\mathrm{[Ni(CN)_4]^{2-}}$ is $3d^8$ with a strong ligand: $dsp^2$.
+> $\mathrm{Co^{3+}}$ with $\mathrm{CN^-}$ is $d^2sp^3$, and with the weak ligand $\mathrm{F^-}$ it is $sp^3d^2$.
+! Nickel has oxidation state 0 in the carbonyl and $+2$ in the cyanide.
+@ c2207282-5|p-block elements
+$\mathrm{N_2}$ and $\mathrm{O_2}$ are both in air, but they do not form oxides of nitrogen under ordinary conditions because
+- $\mathrm{N_2}$ does not react with any element
+- oxides of nitrogen are always unstable
+- the reaction needs a catalyst at room temperature
+- the reaction is endothermic and needs a very high temperature
+= 4
+~ Look at the bond that must break.
+> The $\mathrm{N\equiv N}$ bond is very strong, so $\mathrm{N_2+O_2\rightarrow2NO}$ takes in heat.
+> It happens only at about 2000 K, as in lightning or an engine.
+! $\mathrm{N_2}$ does react with some elements, such as Li and Mg.
+@ c2207282-6|Aromatic compounds
+The increasing order of reactivity towards nitration of A. p-xylene, B. bromobenzene, C. mesitylene, D. nitrobenzene, E. benzene is
+- C < D < E < A < B
+- D < B < E < A < C
+- D < C < E < A < B
+- C < D < E < B < A
+= 2
+~ Groups that give electrons speed up nitration, and groups that pull them slow it down.
+> $\mathrm{NO_2}$ slows it strongly and Br weakly.
+> Two methyl groups in p-xylene help, and three in mesitylene help more.
+! Br directs to ortho and para, but it still makes the ring less reactive than benzene.
+@ c2207282-7|Amines
+Assertion: Direct nitration of aniline gives ortho, meta and para nitro derivatives. Reason: The nitrating mixture is strongly acidic.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ In strong acid part of the aniline becomes the anilinium ion.
+> Free $\mathrm{NH_2}$ directs to ortho and para, but $\mathrm{NH_3^+}$ directs to meta.
+> So a large amount of the meta product (about 47%) also forms.
+! To get mainly the para product, the $\mathrm{NH_2}$ group is first protected by acetylation.
+@ c2207282-8|Organic purification
+Assertion: Thin layer chromatography is a kind of adsorption chromatography. Reason: A thin layer of silica gel on a glass plate acts as the adsorbent.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ The parts separate because they stick to the solid to different degrees.
+> The solid layer of silica gel or alumina is the adsorbent.
+> So the reason explains the assertion.
+! Paper chromatography is partition chromatography.
+@ c2207282-9|Periodic properties
+The correct decreasing order of metallic character is
+- $\mathrm{Na>Mg>Be>Si>P}$
+- $\mathrm{P>Si>Be>Mg>Na}$
+- $\mathrm{Si>P>Be>Na>Mg}$
+- $\mathrm{Be>Na>Mg>Si>P}$
+= 1
+~ Metallic character falls along a period and rises down a group.
+> In period 3: $\mathrm{Na>Mg>Si>P}$.
+> Be is above Mg, so it is less metallic than Mg, but it is still a metal, unlike Si.
+! Compare Be with Mg by group and not by period.
+@ c2207282-10|p-block elements
+In Clark's method for temporary hardness, the salts of calcium and magnesium are changed to
+- $\mathrm{CaCO_3}$ and $\mathrm{MgCO_3}$
+- $\mathrm{Ca(OH)_2}$ and $\mathrm{Mg(OH)_2}$
+- $\mathrm{CaCO_3}$ and $\mathrm{Mg(OH)_2}$
+- $\mathrm{Ca(OH)_2}$ and $\mathrm{MgCO_3}$
+= 3
+~ A calculated amount of lime is added to the hard water.
+> $\mathrm{Ca(HCO_3)_2+Ca(OH)_2\rightarrow2CaCO_3+2H_2O}$.
+> $\mathrm{Mg(HCO_3)_2+2Ca(OH)_2\rightarrow2CaCO_3+Mg(OH)_2+2H_2O}$.
+! $\mathrm{Mg(OH)_2}$ is less soluble than $\mathrm{MgCO_3}$, so magnesium comes out as the hydroxide.
+@ c2207282-11|p-block elements
+White phosphorus with thionyl chloride gives
+- $\mathrm{PCl_5,\ SO_2,\ S_2Cl_2}$
+- $\mathrm{PCl_3,\ SO_2,\ S_2Cl_2}$
+- $\mathrm{PCl_3,\ SO_2,\ Cl_2}$
+- $\mathrm{PCl_5,\ SO_2,\ Cl_2}$
+= 2
+~ Recall the balanced equation.
+> $\mathrm{P_4+8SOCl_2\rightarrow4PCl_3+4SO_2+2S_2Cl_2}$.
+! Sulphuryl chloride, $\mathrm{SO_2Cl_2}$, gives $\mathrm{PCl_5}$ instead.
+@ c2207282-12|p-block elements
+Concentrated $\mathrm{HNO_3}$ reacts with iodine to give
+- $\mathrm{HI,\ NO_2,\ H_2O}$
+- $\mathrm{HIO_2,\ N_2O,\ H_2O}$
+- $\mathrm{HIO_3,\ NO_2,\ H_2O}$
+- $\mathrm{HIO_4,\ N_2O,\ H_2O}$
+= 3
+~ Nitric acid oxidises iodine to the $+5$ state.
+> $\mathrm{I_2+10HNO_3\rightarrow2HIO_3+10NO_2+4H_2O}$.
+! Concentrated acid gives $\mathrm{NO_2}$, not $\mathrm{N_2O}$.
+@ c2207282-13|Biomolecules
+Statement I: The action of an enzyme can be stopped only when an inhibitor blocks its active site. Statement II: An inhibitor can form a strong covalent bond with the enzyme.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Inhibitors can act at two kinds of places.
+> Some bind at an allosteric site and change the shape of the active site, so I is false.
+> If the bond is strong and covalent, the enzyme is blocked for good, so II is true.
+! Watch for the word "only".
+@ c2207282-14|Equilibrium
+2 L of 0.2 M $\mathrm{H_2SO_4}$ is mixed with 2 L of 0.1 M $\mathrm{NaOH}$. Find the concentration of $\mathrm{Na_2SO_4}$ formed in millimoles per litre.
+= 25
+~ $\mathrm{H_2SO_4+2NaOH\rightarrow Na_2SO_4+2H_2O}$.
+> $\mathrm{NaOH}$ is 0.2 mol and runs out first, so 0.1 mol of $\mathrm{Na_2SO_4}$ forms.
+> In 4 L this is $0.025$ M $=25$ mM.
+! Use the total volume after mixing.
+@ c2207282-15|Solutions
+A vapour of $A$ and $B$ at a total pressure of 0.8 atm is in equilibrium with their ideal solution. The mole fraction of $A$ is 0.5 in the vapour and 0.2 in the liquid. Find the vapour pressure of pure $A$ in atm.
+= 2
+~ Use Dalton's law for the vapour and Raoult's law for the liquid.
+> $p_A=0.5\times0.8=0.4$ atm.
+> $p_A^\circ=\dfrac{0.4}{0.2}=2$ atm.
+! Keep the two mole fractions apart.
+@ c2207282-16|Equilibrium
+At 600 K, 2 mol of $\mathrm{NO}$ and 1 mol of $\mathrm{O_2}$ reach the equilibrium $\mathrm{2NO(g)+O_2(g)\rightleftharpoons2NO_2(g)}$ at a total pressure of 1 atm. There is 0.6 mol of $\mathrm{O_2}$ at equilibrium. Find $K_p$ in atm$^{-1}$, to the nearest integer.
+= 2
+~ Find all the moles at equilibrium, then the partial pressures.
+> $\mathrm{O_2}$ used: 0.4. So $\mathrm{NO}$ is 1.2, $\mathrm{NO_2}$ is 0.8 and the total is 2.6.
+> $K_p=\left(\dfrac{0.8}{1.2}\right)^2\times\dfrac{2.6}{0.6}=1.93\approx2$.
+! The total number of moles changes, so find it again at equilibrium.
+@ c2207282-17|Organic analysis
+In Dumas' method 0.125 g of an organic compound gave 22.78 mL of nitrogen, collected over $\mathrm{KOH}$ solution at 280 K and 759 mm Hg. The vapour pressure of water at 280 K is 14.2 mm Hg. Find the percentage of nitrogen to the nearest integer. ($R=0.082$ L atm K$^{-1}$ mol$^{-1}$)
+= 22
+~ Take away the vapour pressure of water, then use $pV=nRT$.
+> $p=\dfrac{744.8}{760}=0.98$ atm.
+> $n=\dfrac{0.98\times0.02278}{0.082\times280}=9.72\times10^{-4}$ mol, which is 0.0272 g.
+> Percentage $=\dfrac{0.0272}{0.125}\times100=21.8\approx22$.
+! Nitrogen gas is $\mathrm{N_2}$, so use 28 g/mol.
+@ c2207282-18|Chemical thermodynamics
+How many of these are state variables? Internal energy $U$, volume $V$, heat $q$, enthalpy $H$
+= 3
+~ A state variable does not depend on the path.
+> $U$, $V$ and $H$ depend only on the state.
+> $q$ depends on the path.
+! $q_p=\Delta H$ holds only at constant pressure and does not make $q$ a state variable.
+@ c2207282-19|States of matter
+A metal has an fcc lattice with edge $4.0\times10^{-8}$ cm and density 9.03 g/cm$^3$. Find its atomic mass in g/mol to the nearest integer. ($N_A=6.02\times10^{23}$ mol$^{-1}$)
+= 87
+~ $M=\dfrac{dN_Aa^3}Z$ with $Z=4$.
+> $a^3=6.4\times10^{-23}$ cm$^3$.
+> $M=\dfrac{9.03\times6.02\times10^{23}\times6.4\times10^{-23}}4=86.98\approx87$.
+! An fcc cell has 4 atoms, not 2.
+@ c2207282-20|Redox reactions
+$\mathrm{H_2O_2}$ reacts with $\mathrm{KIO_4}$ and oxygen is given off. Find the oxidation number of iodine in the product.
+= 5
+~ Here $\mathrm{H_2O_2}$ is the reducing agent.
+> $\mathrm{KIO_4+H_2O_2\rightarrow KIO_3+H_2O+O_2}$.
+> Iodine goes from $+7$ to $+5$.
+! $\mathrm{O_2}$ coming out shows that the peroxide is oxidised.
