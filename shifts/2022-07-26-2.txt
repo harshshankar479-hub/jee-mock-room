@@ -1,0 +1,686 @@
+# JEE Main 2022 · 26 Jul, Shift 2
+@ m2207262-1|Quadratic equations
+For real $a$, find the least value of the sum of the squares of the roots of $x^2+(3-a)x+1=2a$.
+- $4$
+- $5$
+- $6$
+- $8$
+= 3
+~ Use the sum and product of the roots.
+> Sum $=a-3$ and product $=1-2a$.
+> Sum of squares $=(a-3)^2-2(1-2a)=a^2-2a+7=(a-1)^2+6$.
+> The least value is 6, at $a=1$.
+! Move $2a$ to the left side before reading off the product.
+@ m2207262-2|Complex numbers
+$z=x+iy$ satisfies $|z|=2$ and $|z-i|=|z+5i|$. Which relation holds?
+- $x+2y-4=0$
+- $x^2+y-4=0$
+- $x+2y+4=0$
+- $x^2-y+3=0$
+= 3
+~ The second condition is the perpendicular bisector of the segment from $i$ to $-5i$.
+> That line is $y=-2$.
+> With $x^2+y^2=4$ this gives $x=0$, so $z=-2i$.
+> $0+2(-2)+4=0$, so the relation is $x+2y+4=0$.
+! Put the point into every option. Only one is satisfied.
+@ m2207262-3|Matrices and determinants
+$A=\begin{bmatrix}1\\1\\1\end{bmatrix}$ and $B=\begin{bmatrix}9^2&-10^2&11^2\\12^2&13^2&-14^2\\-15^2&16^2&17^2\end{bmatrix}$. Find $A^TBA$.
+- $1224$
+- $1042$
+- $540$
+- $539$
+= 4
+~ With a column of ones on both sides, the product is the sum of all entries of $B$.
+> Row 1: $81-100+121=102$. Row 2: $144+169-196=117$. Row 3: $-225+256+289=320$.
+> The sum is $539$.
+! Keep the minus signs outside the squares.
+@ m2207262-4|Conic sections
+$P$ is on the circle $(x-1)^2+(y+1)^2=1$ and $Q$ on the parabola $y=x^2$. When $PQ$ is least, the $x$-coordinate of $P$ lies in
+- $\left(0,\dfrac14\right)$
+- $\left(\dfrac12,\dfrac34\right)$
+- $\left(\dfrac14,\dfrac12\right)$
+- $\left(\dfrac34,1\right)$
+= 3
+~ The shortest join lies along a normal of the parabola that passes through the centre of the circle.
+> The normal at $(t,t^2)$ through $(1,-1)$ gives $2t^3+3t-1=0$, so $t\approx0.313$.
+> From the centre towards $(0.313,0.098)$ the direction is $(-0.687,1.098)$, of length about $1.295$.
+> $x_P=1-\dfrac{0.687}{1.295}\approx0.47$.
+! $0.313$ is the $x$-coordinate of $Q$, not of $P$.
+@ m2207262-5|Limits and continuity
+$\beta=\displaystyle\lim_{x\to0}\dfrac{\alpha x-(e^{3x}-1)}{\alpha x(e^{3x}-1)}$ is finite for some real $\alpha\ne0$. Find $\alpha+\beta$.
+- $\dfrac{14}5$
+- $\dfrac32$
+- $\dfrac52$
+- $\dfrac72$
+= 3
+~ The denominator behaves like $3\alpha x^2$, so the numerator must have no term in $x$.
+> $e^{3x}-1=3x+\dfrac92x^2+\dots$, so $\alpha=3$.
+> $\beta=\dfrac{-9/2}{3\times3}=-\dfrac12$.
+> $\alpha+\beta=\dfrac52$.
+! The term $\dfrac{(3x)^2}2$ is $\dfrac92x^2$, not $\dfrac32x^2$.
+@ m2207262-6|Differentiation
+Find $\ln2\cdot\dfrac d{dx}\left(\log_{\cos x}\mathrm{cosec}\,x\right)$ at $x=\dfrac\pi4$.
+- $-2\sqrt2$
+- $2\sqrt2$
+- $-4$
+- $4$
+= 4
+~ Change the base: $\log_{\cos x}\mathrm{cosec}\,x=-\dfrac{\ln\sin x}{\ln\cos x}$.
+> The derivative is $-\dfrac{\cot x\ln\cos x+\tan x\ln\sin x}{(\ln\cos x)^2}$.
+> At $\dfrac\pi4$ both logarithms are $-\dfrac12\ln2$, so it is $-\dfrac2{-\frac12\ln2}=\dfrac4{\ln2}$.
+> Multiplying by $\ln2$ gives 4.
+! The derivative of $\ln\cos x$ is $-\tan x$, which turns the second term positive inside the bracket.
+@ m2207262-7|Definite integration
+Find $\displaystyle\int_0^{20\pi}(|\sin x|+|\cos x|)^2dx$.
+- $10(\pi+4)$
+- $10(\pi+2)$
+- $20(\pi-2)$
+- $20(\pi+2)$
+= 4
+~ Expand: the integrand is $1+|\sin2x|$, which has period $\dfrac\pi2$.
+> $\displaystyle\int_0^{\pi/2}|\sin2x|\,dx=1$, and there are 40 such periods.
+> The integral is $20\pi+40=20(\pi+2)$.
+! Without the modulus the second part would be zero.
+@ m2207262-8|Differential equations
+For $-1<x<1$, $y=f(x)$ solves $\dfrac{dy}{dx}+\dfrac{xy}{x^2-1}=\dfrac{x^4+2x}{\sqrt{1-x^2}}$ and passes through the origin. Find $\displaystyle\int_{-\sqrt3/2}^{\sqrt3/2}f(x)\,dx$.
+- $\dfrac\pi3-\dfrac14$
+- $\dfrac\pi3-\dfrac{\sqrt3}4$
+- $\dfrac\pi6-\dfrac{\sqrt3}4$
+- $\dfrac\pi6-\dfrac{\sqrt3}2$
+= 2
+~ The integrating factor is $\sqrt{1-x^2}$.
+> $f(x)\sqrt{1-x^2}=\dfrac{x^5}5+x^2$, as the constant is 0.
+> The $x^5$ part is odd and gives 0. The rest is $2\displaystyle\int_0^{\sqrt3/2}\dfrac{x^2}{\sqrt{1-x^2}}\,dx$.
+> With $x=\sin\theta$: $\left[\theta-\sin\theta\cos\theta\right]_0^{\pi/3}=\dfrac\pi3-\dfrac{\sqrt3}4$.
+! For $|x|<1$, $|x^2-1|=1-x^2$, which gives the integrating factor.
+@ m2207262-9|Circles
+The $x$-coordinates of $P$ and $Q$ are the roots of $x^2-4x-6=0$ and their $y$-coordinates are the roots of $y^2+2y-7=0$. $PQ$ is a diameter of $x^2+y^2+2ax+2by+c=0$. Find $a+b-c$.
+- $12$
+- $13$
+- $14$
+- $16$
+= 1
+~ The circle on $PQ$ as diameter is the sum of the two quadratics.
+> $x^2+y^2-4x+2y-13=0$.
+> $a=-2$, $b=1$, $c=-13$, so $a+b-c=12$.
+! The equation has $2a$ and $2b$, so halve the coefficients.
+@ m2207262-10|Conic sections
+The line $x=1$ is a directrix of the hyperbola $kx^2-y^2=6$. The hyperbola passes through
+- $(-2\sqrt5,6)$
+- $(-\sqrt5,3)$
+- $(\sqrt5,-2)$
+- $(2\sqrt5,3\sqrt6)$
+= 3
+~ The directrix is $x=\dfrac ae$.
+> $a^2=\dfrac6k$, $b^2=6$ and $e^2=1+k$.
+> $\dfrac{a^2}{e^2}=1$ gives $k(k+1)=6$, so $k=2$ (it must be positive).
+> $2x^2-y^2=6$ holds for $(\sqrt5,-2)$: $10-4=6$.
+! The directrix is $\dfrac ae$ and the focus is $ae$.
+@ m2207262-11|Inverse trigonometric functions
+For $0<x<\dfrac1{\sqrt2}$, $\dfrac{\sin^{-1}x}\alpha=\dfrac{\cos^{-1}x}\beta$. Then $\sin\dfrac{2\pi\alpha}{\alpha+\beta}$ equals
+- $4\sqrt{1-x^2}(1-2x^2)$
+- $4x\sqrt{1-x^2}(1-2x^2)$
+- $2x\sqrt{1-x^2}(1-4x^2)$
+- $4\sqrt{1-x^2}(1-4x^2)$
+= 2
+~ Add the numerators and denominators: each ratio equals $\dfrac{\pi/2}{\alpha+\beta}$.
+> So $\dfrac{2\pi\alpha}{\alpha+\beta}=4\sin^{-1}x$.
+> With $x=\sin\theta$: $\sin4\theta=2\sin2\theta\cos2\theta=4\sin\theta\cos\theta(1-2\sin^2\theta)$.
+> This is $4x\sqrt{1-x^2}(1-2x^2)$.
+! $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$, not $\pi$.
+@ m2207262-12|Area under curves
+Find the area enclosed by $y=|x^2-1|$ and $y=1$.
+- $\dfrac23(\sqrt2+1)$
+- $\dfrac43(\sqrt2-1)$
+- $2(\sqrt2-1)$
+- $\dfrac83(\sqrt2-1)$
+= 4
+~ The curves meet at $x=0$ and $x=\pm\sqrt2$. Use the symmetry about the $y$-axis.
+> From 0 to 1 the gap is $1-(1-x^2)=x^2$, with area $\dfrac13$.
+> From 1 to $\sqrt2$ it is $2-x^2$, with area $\dfrac{4\sqrt2}3-\dfrac53$.
+> Total: $2\left(\dfrac{4\sqrt2-4}3\right)=\dfrac83(\sqrt2-1)$.
+! The curve changes form at $x=1$, so split the integral there.
+@ m2207262-13|Conic sections
+Find the acute angle between the two tangents from $(1,3)$ to the ellipse $2x^2+3y^2=5$.
+- $\tan^{-1}\dfrac{16}{7\sqrt5}$
+- $\tan^{-1}\dfrac{24}{7\sqrt5}$
+- $\tan^{-1}\dfrac{32}{7\sqrt5}$
+- $\tan^{-1}\dfrac{3+8\sqrt5}{35}$
+= 2
+~ A line $y=mx+c$ is a tangent if $c^2=a^2m^2+b^2$.
+> $(3-m)^2=\dfrac52m^2+\dfrac53$ gives $9m^2+36m-44=0$.
+> $m_1+m_2=-4$ and $m_1m_2=-\dfrac{44}9$, so $|m_1-m_2|=\dfrac{8\sqrt5}3$.
+> $\tan\theta=\dfrac{8\sqrt5/3}{35/9}=\dfrac{24\sqrt5}{35}=\dfrac{24}{7\sqrt5}$.
+! Here $a^2=\dfrac52$ and $b^2=\dfrac53$.
+@ m2207262-14|Conic sections
+Which line touches both $y=x^2$ and $y=-(x-2)^2$?
+- $y=4(x-2)$
+- $y=4(x-1)$
+- $y=4(x+1)$
+- $y=4(x+2)$
+= 2
+~ A line $y=mx+c$ touches $y=x^2$ when $c=-\dfrac{m^2}4$.
+> With $m=4$, $c=-4$, so the line is $y=4x-4$.
+> In the second curve: $4x-4=-x^2+4x-4$ gives $x^2=0$, a double root. So it touches that too.
+! The $x$-axis also touches both curves, but it is not among the options.
+@ m2207262-15|Vectors
+$\vec a$ is parallel to the line where the plane of $\hat i,\ \hat i+\hat j$ meets the plane of $\hat i-\hat j,\ \hat i+\hat k$. Find the obtuse angle between $\vec a$ and $\vec b=\hat i-2\hat j+2\hat k$.
+- $\dfrac{3\pi}4$
+- $\dfrac{2\pi}3$
+- $\dfrac{4\pi}5$
+- $\dfrac{5\pi}6$
+= 1
+~ The line of meeting is perpendicular to both normals.
+> The normals are $\hat i\times(\hat i+\hat j)=\hat k$ and $(\hat i-\hat j)\times(\hat i+\hat k)=-\hat i-\hat j+\hat k$.
+> Their cross product is $\hat i-\hat j$, so $\vec a$ is parallel to it.
+> $|\cos\theta|=\dfrac{1+2}{\sqrt2\times3}=\dfrac1{\sqrt2}$, so the obtuse angle is $\dfrac{3\pi}4$.
+! $\vec a$ can point either way along the line, so both $\dfrac\pi4$ and $\dfrac{3\pi}4$ occur. The obtuse one is asked.
+@ m2207262-16|Probability
+$X$ has a binomial distribution with mean 4 and variance $\dfrac43$. Find $54\,P(X\le2)$.
+- $\dfrac{73}{27}$
+- $\dfrac{146}{27}$
+- $\dfrac{146}{81}$
+- $\dfrac{126}{81}$
+= 2
+~ Divide the variance by the mean to get $q$.
+> $q=\dfrac13$, $p=\dfrac23$ and $n=6$.
+> $P(X\le2)=\dfrac{1+6(2)+15(4)}{3^6}=\dfrac{73}{729}$.
+> $54\times\dfrac{73}{729}=\dfrac{146}{27}$.
+! Include $X=0$ and $X=1$ as well as $X=2$.
+@ m2207262-17|Sets and relations
+$A=\{1,2,3,4,5,6,7\}$ and $B=\{3,6,7,9\}$. How many subsets $C$ of $A$ have at least one element in common with $B$?
+= 112
+~ Count all subsets and take away those with nothing in common with $B$.
+> All subsets: $2^7=128$.
+> Those made only from $\{1,2,4,5\}$: $2^4=16$.
+> $128-16=112$.
+! 9 is not in $A$, so it plays no part.
+@ m2207262-18|Permutations and combinations
+How many numbers between 1000 and 3000 that are divisible by 4 can be made from the digits 1, 2, 3, 4, 5, 6 without repeating a digit?
+= 30
+~ The first digit is 1 or 2, and the last two digits must make a multiple of 4.
+> First digit 1: the endings are 24, 32, 36, 52, 56, 64. Each leaves 3 digits for the hundreds place: 18.
+> First digit 2: the endings are 16, 36, 56, 64. Each leaves 3 digits: 12.
+> The total is 30.
+! An ending cannot use the first digit again, so 24, 32 and 52 are not allowed with first digit 2.
+@ m2207262-19|Statistics
+40 observations have mean 30 and standard deviation 5. Two of them, 12 and 10, were recorded wrongly and are removed. If $\sigma$ is the standard deviation of the other 38, find $38\sigma^2$.
+= 238
+~ Work with the sum and the sum of squares.
+> Sum: $1200-22=1178$, so the new mean is 31.
+> Sum of squares: $40(25+900)-144-100=36756$.
+> $38\sigma^2=36756-38(31)^2=36756-36518=238$.
+! $38\sigma^2$ is the sum of squares minus $38$ times the square of the mean.
+@ m2207262-20|Differential equations
+$y(x)$ solves $\dfrac{dy}{dx}-y=2-e^{-x}$ and has a finite limit as $x\to\infty$. The tangent to the curve at $x=0$ has $x$-intercept $a$ and $y$-intercept $b$. Find $a-4b$.
+= 3
+~ The term with $e^x$ must be absent for the limit to be finite.
+> $y=-2+\dfrac12e^{-x}+Ce^x$, so $C=0$.
+> At $x=0$: $y=-\dfrac32$ and $y'=-\dfrac12$, so the tangent is $y=-\dfrac x2-\dfrac32$.
+> $a=-3$ and $b=-\dfrac32$, so $a-4b=-3+6=3$.
+! Check the special solution in the equation: $-\dfrac12e^{-x}-\dfrac12e^{-x}=-e^{-x}$.
+@ m2207262-21|Sequences and series
+An A.P. has first term 100, last term 199 and an integer common difference. It has at least 3 and at most 33 terms. Find the sum of all possible common differences.
+= 53
+~ If there are $n$ terms, $(n-1)d=99$.
+> $n-1$ is a divisor of 99 from 2 to 32: 3, 9 or 11.
+> $d=33,\ 11,\ 9$.
+> The sum is 53.
+! $n-1=33$ would mean 34 terms, which is too many.
+@ m2207262-22|Matrices and determinants
+How many matrices $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}$ with $a,b,c,d\in\{-1,0,1,2,\dots,10\}$ satisfy $A=A^{-1}$?
+= 50
+~ The condition is $A^2=I$: $a^2+bc=1$, $d^2+bc=1$, $b(a+d)=0$, $c(a+d)=0$.
+> If $a+d\ne0$: $b=c=0$ and $a=d=\pm1$. That is 2 matrices.
+> If $d=-a$, both must be in the set, so $a\in\{-1,0,1\}$.
+> $a=0$: $bc=1$, so $(1,1)$ or $(-1,-1)$: 2 matrices.
+> $a=1$ or $a=-1$: $bc=0$. There are $12+12-1=23$ pairs each: 46 matrices.
+> The total is $2+2+46=50$.
+! For $bc=0$ the pair $(0,0)$ must be counted only once.
+@ m2207262-23|Sequences and series
+$\displaystyle\sum_{k=1}^{10}\dfrac k{k^4+k^2+1}=\dfrac mn$ in lowest terms. Find $m+n$.
+= 166
+~ Use $k^4+k^2+1=(k^2+k+1)(k^2-k+1)$.
+> Each term is $\dfrac12\left(\dfrac1{k^2-k+1}-\dfrac1{k^2+k+1}\right)$.
+> The sum is $\dfrac12\left(1-\dfrac1{111}\right)=\dfrac{55}{111}$.
+> $m+n=166$.
+! Check that 55 and 111 have no common factor.
+@ m2207262-24|Trigonometry
+The solutions in $[0,2\pi]$ common to $2\sin^2\theta-\cos2\theta=0$ and $2\cos^2\theta+3\sin\theta=0$ add to $k\pi$. Find $k$.
+= 3
+~ Solve each equation for $\sin\theta$ and keep what is common.
+> First: $4\sin^2\theta=1$, so $\sin\theta=\pm\dfrac12$.
+> Second: $2\sin^2\theta-3\sin\theta-2=0$, so $\sin\theta=-\dfrac12$.
+> $\theta=\dfrac{7\pi}6,\ \dfrac{11\pi}6$, and the sum is $3\pi$.
+! Solutions with $\sin\theta=\dfrac12$ satisfy only the first equation.
+@ m2207262-25|Three-dimensional geometry
+$L$ is the line $lx-y+3(1-l)z=1,\ x+2y-z=2$. The plane through $L$ perpendicular to $3x+2y+z=6$ is $3x-8y+7z=4$. If $\theta$ is the acute angle between $L$ and the $y$-axis, find $415\cos^2\theta$.
+= 125
+~ The given plane is a combination of the two planes of $L$. That fixes $l$.
+> Let it be $p$(first) $+\,q$(second). The $y$ terms give $-p+2q=-8$ and the constants give $p+2q=4$, so $p=6$, $q=-1$.
+> The $x$ terms give $6l-1=3$, so $l=\dfrac23$.
+> The direction of $L$ is $\left(\dfrac23,-1,1\right)\times(1,2,-1)$, parallel to $(-3,5,7)$.
+> $\cos^2\theta=\dfrac{25}{83}$, and $415\times\dfrac{25}{83}=125$.
+! Check the $z$ terms as well: $6\times3\left(1-\dfrac23\right)+1=7$.
+@ p2207262-1|Motion in a plane
+Two projectiles are fired with the same speed at $45^\circ$ and $30^\circ$ to the horizontal. The ratio of their ranges is
+- $1:\sqrt2$
+- $\sqrt2:1$
+- $2:\sqrt3$
+- $\sqrt3:2$
+= 3
+~ $R=\dfrac{u^2\sin2\theta}g$.
+> $\sin90^\circ:\sin60^\circ=1:\dfrac{\sqrt3}2=2:\sqrt3$.
+! Use the sine of twice the angle.
+@ p2207262-2|Errors and measurement
+In a vernier calipers 10 vernier divisions equal 9 main scale divisions of 1 mm each. With the jaws closed, the vernier zero is to the right of the main zero and the 4th vernier division coincides with a main scale mark. With a body held, the vernier zero is between 30 and 31 main divisions and the 6th vernier division coincides. The diameter of the body is
+- $3.02$ cm
+- $3.06$ cm
+- $3.10$ cm
+- $3.20$ cm
+= 1
+~ Correct the reading for the zero error.
+> Least count $=1-0.9=0.1$ mm. Zero error $=+0.4$ mm.
+> Reading $=30+0.6=30.6$ mm.
+> Diameter $=30.6-0.4=30.2$ mm $=3.02$ cm.
+! A positive zero error is taken away from the reading.
+@ p2207262-3|Conservation of momentum
+A 0.15 kg ball hits a wall at 12 m/s and bounces straight back at the same speed. The wall pushes it with an average force of 100 N. The time of contact is
+- $0.018$ s
+- $0.036$ s
+- $0.009$ s
+- $0.072$ s
+= 2
+~ Force times time equals the change in momentum.
+> $\Delta p=2\times0.15\times12=3.6$ kg m/s.
+> $t=\dfrac{3.6}{100}=0.036$ s.
+! The velocity reverses, so the change is $2mv$.
+@ p2207262-4|Work, energy and power
+Bodies of mass 8 kg and 2 kg have equal kinetic energies. The ratio of their momenta is
+- $1:1$
+- $2:1$
+- $1:4$
+- $4:1$
+= 2
+~ $p=\sqrt{2mK}$.
+> For equal $K$, $p\propto\sqrt m$, so the ratio is $\sqrt{\dfrac82}=2$.
+! Equal kinetic energy does not mean equal speed or equal momentum.
+@ p2207262-5|Electrostatics
+Two charged metal spheres of radii 5 mm and 10 mm are joined by a wire. The ratio of the electric fields at their surfaces, smaller sphere to larger, is
+- $1:2$
+- $2:1$
+- $1:1$
+- $1:4$
+= 2
+~ Joined spheres have the same potential.
+> $E=\dfrac Vr$ at the surface.
+> The ratio is $\dfrac{10}5=2$.
+! The smaller sphere has less charge but a stronger field.
+@ p2207262-6|Electromagnetic waves
+In a medium an electromagnetic wave has $B_y=5\times10^{-6}\sin\left[1000\pi(5x-4\times10^8t)\right]$ T. The amplitude of its electric field is
+- $15\times10^2$ V/m
+- $5\times10^{-6}$ V/m
+- $16\times10^{12}$ V/m
+- $4\times10^2$ V/m
+= 4
+~ $E_0=vB_0$, where $v$ is the speed of this wave.
+> $v=\dfrac\omega k=\dfrac{4\times10^8}5=8\times10^7$ m/s.
+> $E_0=8\times10^7\times5\times10^{-6}=400$ V/m.
+! The wave is not in vacuum, so do not use $3\times10^8$ m/s.
+@ p2207262-7|Ray optics
+Light travels at $1.5\times10^8$ m/s in medium $M_1$ and $2.0\times10^8$ m/s in $M_2$. The critical angle for light going from $M_1$ to $M_2$ is
+- $\tan^{-1}\dfrac3{\sqrt7}$
+- $\tan^{-1}\dfrac23$
+- $\cos^{-1}\dfrac34$
+- $\sin^{-1}\dfrac23$
+= 1
+~ $\sin\theta_c=\dfrac{\mu_2}{\mu_1}=\dfrac{v_1}{v_2}$.
+> $\sin\theta_c=\dfrac{1.5}2=\dfrac34$.
+> So $\tan\theta_c=\dfrac3{\sqrt{16-9}}=\dfrac3{\sqrt7}$.
+! The answer is written with the tangent, so change from the sine.
+@ p2207262-8|Gravitation
+A body is thrown straight up from the Earth with one-third of the escape velocity. With the Earth's radius 6400 km and no air, the greatest height is
+- $800$ km
+- $1600$ km
+- $2133$ km
+- $4800$ km
+= 1
+~ Conserve energy. The escape velocity satisfies $\dfrac12v_e^2=\dfrac{GM}R$.
+> $\dfrac19\cdot\dfrac{GM}R=\dfrac{GM}R-\dfrac{GM}{R+h}$.
+> $\dfrac R{R+h}=\dfrac89$, so $h=\dfrac R8=800$ km.
+! The height is large, so $\dfrac{v^2}{2g}$ cannot be used.
+@ p2207262-9|Dual nature of matter
+A nucleus at rest breaks into two parts of masses $\dfrac{M'}3$ and $\dfrac{2M'}3$. The ratio of their de Broglie wavelengths is
+- $1:2$
+- $2:1$
+- $1:1$
+- $2:3$
+= 3
+~ The total momentum stays zero, so the two parts have equal and opposite momenta.
+> $\lambda=\dfrac hp$.
+> Equal $p$ means equal $\lambda$.
+! The masses and speeds differ, but their products are equal.
+@ p2207262-10|Heat transfer
+An ice block 60 cm × 50 cm × 20 cm at 0 °C is in a box with insulating walls 1 cm thick that fit round it. The room is at 40 °C. The thermal conductivity of the walls is 0.05 W/(m °C) and the latent heat of ice is $3.4\times10^5$ J/kg. The ice melts at about
+- $61\times10^{-3}$ kg/s
+- $61\times10^{-5}$ kg/s
+- $208$ kg/s
+- $30\times10^{-3}$ kg/s
+= 2
+~ Heat comes in through all six faces.
+> Area $=2(0.30+0.10+0.12)=1.04\ \mathrm{m^2}$.
+> Rate of heat $=\dfrac{0.05\times1.04\times40}{0.01}=208$ W.
+> Melting rate $=\dfrac{208}{3.4\times10^5}=61\times10^{-5}$ kg/s.
+! 208 is the rate of heat in watts, not the rate of melting.
+@ p2207262-11|Kinetic theory
+For an ideal gas with $n$ degrees of freedom per molecule, $\dfrac{C_V}{C_P}$ is
+- $\dfrac n{n+2}$
+- $\dfrac{n+2}n$
+- $\dfrac n{2n+2}$
+- $\dfrac n{n-2}$
+= 1
+~ $C_V=\dfrac n2R$ and $C_P=C_V+R$.
+> $C_P=\dfrac{n+2}2R$.
+> The ratio is $\dfrac n{n+2}$.
+! $\gamma$ is the inverse of this ratio.
+@ p2207262-12|Waves and sound
+For the transverse wave $y=2\sin(\omega t-kx)$ cm, the wave speed equals the greatest particle speed when the wavelength in cm is
+- $4\pi$
+- $2\pi$
+- $\pi$
+- $2$
+= 1
+~ The wave speed is $\dfrac\omega k$ and the greatest particle speed is $\omega A$.
+> $\dfrac1k=A=2$ cm.
+> $\lambda=\dfrac{2\pi}k=4\pi$ cm.
+! The frequency cancels, so it is not needed.
+@ p2207262-13|Moving charges and magnetism
+An electron of energy 728 eV moves along $+x$ without bending through crossed fields $\vec E=E\hat k$ and $\vec B=12$ mT along $\hat j$. Take $m_e=9.1\times10^{-31}$ kg. Then $E$ is
+- $192$ kV/m
+- $192$ mV/m
+- $9600$ kV/m
+- $16$ kV/m
+= 1
+~ For no bending $eE=evB$.
+> $v=\sqrt{\dfrac{2\times728\times1.6\times10^{-19}}{9.1\times10^{-31}}}=1.6\times10^7$ m/s.
+> $E=1.6\times10^7\times12\times10^{-3}=192\times10^3$ V/m.
+! Change the energy from eV to joule before finding the speed.
+@ p2207262-14|Laws of motion
+Masses $M_1$ and $M_2$ hang on a string over a frictionless pulley. The acceleration is $a_1$ when $M_2=2M_1$ and $a_2$ when $M_2=3M_1$. Find $\dfrac{a_1}{a_2}$.
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac32$
+- $\dfrac12$
+= 2
+~ $a=\dfrac{M_2-M_1}{M_2+M_1}g$.
+> $a_1=\dfrac g3$ and $a_2=\dfrac g2$.
+> The ratio is $\dfrac23$.
+! Divide by the sum of the masses, not by the heavier mass.
+@ p2207262-15|Mechanical properties of solids
+A crane's steel rope has cross-section $2.5\times10^{-4}\ \mathrm{m^2}$ and can lift 10 metric tons at most. For a limit of 25 metric tons the cross-section of the same kind of rope must be
+- $6.25\times10^{-4}\ \mathrm{m^2}$
+- $10\times10^{-4}\ \mathrm{m^2}$
+- $1\times10^{-4}\ \mathrm{m^2}$
+- $1.67\times10^{-4}\ \mathrm{m^2}$
+= 1
+~ The breaking stress is fixed by the material.
+> The area grows in proportion to the load.
+> $2.5\times10^{-4}\times\dfrac{25}{10}=6.25\times10^{-4}\ \mathrm{m^2}$.
+! It is the area, not the radius, that grows by 2.5 times.
+@ p2207262-16|Atoms and nuclei
+Two nuclei have mass numbers in the ratio $4:3$. The ratio of their densities is
+- $4:3$
+- $\left(\dfrac34\right)^{1/3}$
+- $1:1$
+- $\left(\dfrac43\right)^{1/3}$
+= 3
+~ The radius is $R_0A^{1/3}$, so the volume is proportional to $A$.
+> Mass is also proportional to $A$.
+> So the density is the same for all nuclei.
+! The cube root gives the ratio of the radii.
+@ p2207262-17|Vectors
+Find the size of the component of $\vec A=2\hat i+3\hat j-\hat k$ (metre) along $\vec B=\hat i+2\hat j+2\hat k$ (metre), in metres.
+= 2
+~ The component is $\dfrac{\vec A\cdot\vec B}{|\vec B|}$.
+> $\vec A\cdot\vec B=2+6-2=6$ and $|\vec B|=3$.
+> The component is 2.
+! Divide by the length of $\vec B$, not by that of $\vec A$.
+@ p2207262-18|Rotational motion
+A thin uniform rod is $10\sqrt3$ m long. Find its radius of gyration, in metres, about the axis through its centre at right angles to it.
+= 5
+~ $I=\dfrac{ML^2}{12}=MK^2$.
+> $K=\dfrac L{\sqrt{12}}=\dfrac{10\sqrt3}{2\sqrt3}=5$ m.
+! $\dfrac{L}{\sqrt3}$ is for an axis through one end.
+@ p2207262-19|Ray optics
+Light inside a glass prism (refractive index 1.5) meets a face at an angle of incidence of $60^\circ$. The other side of that face is in a liquid, and the refracted ray just grazes the face. The refractive index of the liquid is $\dfrac{\sqrt x}4$. Find $x$.
+= 27
+~ A grazing ray means that $60^\circ$ is the critical angle.
+> $1.5\sin60^\circ=\mu\sin90^\circ$.
+> $\mu=\dfrac{3\sqrt3}4=\dfrac{\sqrt{27}}4$.
+! The angle of incidence is measured from the normal to the face.
+@ p2207262-20|Atoms and nuclei
+Two nuclei ${}^2_1X$ join to form ${}^4_2Y$. The binding energies per nucleon of $X$ and $Y$ are 1.1 MeV and 7.6 MeV. Find the energy released in MeV.
+= 26
+~ The energy released is the gain in total binding energy.
+> Before: $4\times1.1=4.4$ MeV. After: $4\times7.6=30.4$ MeV.
+> $30.4-4.4=26$ MeV.
+! Multiply by the number of nucleons, since the values are per nucleon.
+@ p2207262-21|Mechanical properties of solids
+A uniform rod of mass 20 kg, length 20 m and cross-section $0.4\ \mathrm{m^2}$ hangs from a fixed support. $Y=2\times10^{11}\ \mathrm{N/m^2}$ and $g=10\ \mathrm{m/s^2}$. Its own weight stretches it by $x\times10^{-9}$ m. Find $x$.
+= 25
+~ The tension falls evenly from $Mg$ at the top to 0 at the bottom, so its average is $\dfrac{Mg}2$.
+> $\Delta L=\dfrac{MgL}{2AY}=\dfrac{20\times10\times20}{2\times0.4\times2\times10^{11}}$.
+> $=2.5\times10^{-8}$ m $=25\times10^{-9}$ m.
+! The factor 2 is there because the weight is spread along the rod.
+@ p2207262-22|Electromagnetic induction
+The flux through a closed coil of resistance $8\ \Omega$ is $\Phi=\dfrac23(9-t^2)$ in SI units. Find the heat produced in the coil, in joules, from $t=0$ until the flux becomes zero.
+= 2
+~ The emf is $-\dfrac{d\Phi}{dt}$, and the heat is $\displaystyle\int\dfrac{e^2}R\,dt$.
+> $e=\dfrac{4t}3$, and $\Phi=0$ at $t=3$ s.
+> $H=\displaystyle\int_0^3\dfrac{16t^2}{9\times8}\,dt=\dfrac29\times9=2$ J.
+! The emf changes with time, so integrate its square.
+@ p2207262-23|Current electricity
+A potentiometer wire 300 cm long is in series with a $780\ \Omega$ resistor and a 4 V cell of no internal resistance. A cell of 20 mV balances at 60 cm. Find the resistance of the wire in ohms.
+= 20
+~ Find the voltage across the whole wire from the balance length.
+> $20\times\dfrac{300}{60}=100$ mV $=0.1$ V.
+> The other 3.9 V is across $780\ \Omega$, so $I=5$ mA.
+> $R=\dfrac{0.1}{0.005}=20\ \Omega$.
+! The voltage across the wire is not 4 V, because of the series resistor.
+@ c2207262-1|Mole concept
+Haemoglobin is 0.34% iron by mass. How many iron atoms are in 3.3 g of it? (Fe = 56, $N_A=6.022\times10^{23}$)
+- $1.21\times10^5$
+- $12.0\times10^{16}$
+- $1.21\times10^{20}$
+- $3.4\times10^{22}$
+= 3
+~ Mass of iron, then moles, then atoms.
+> Iron: $3.3\times0.0034=0.01122$ g, which is $2.0\times10^{-4}$ mol.
+> Atoms: $2.0\times10^{-4}\times6.022\times10^{23}=1.21\times10^{20}$.
+! 0.34% is 0.0034, not 0.34.
+@ c2207262-2|Chemical bonding
+The order of increasing covalent character is
+- $\mathrm{CaCl_2<CaF_2<CaBr_2<CaI_2}$
+- $\mathrm{CaF_2<CaCl_2<CaBr_2<CaI_2}$
+- $\mathrm{CaF_2<CaCl_2<CaI_2<CaBr_2}$
+- $\mathrm{CaF_2<CaBr_2<CaCl_2<CaI_2}$
+= 2
+~ By Fajans' rules, a larger anion is easier to polarise.
+> The size grows from $\mathrm{F^-}$ to $\mathrm{I^-}$.
+> So covalent character grows in the same order.
+! The cation is the same in all, so only the anion matters.
+@ c2207262-3|Equilibrium
+What mass of $\mathrm{NH_4Cl}$ must be added to 1 L of 0.2 M $\mathrm{NH_3}$ to get a buffer of pH 8.26? ($pK_b$ of $\mathrm{NH_3}$ is 4.74, molar mass of $\mathrm{NH_4Cl}$ is 53.5 g/mol)
+- $53.5$ g
+- $72.3$ g
+- $107.0$ g
+- $126.0$ g
+= 3
+~ Use $\mathrm{pOH}=pK_b+\log\dfrac{[\text{salt}]}{[\text{base}]}$.
+> pOH $=14-8.26=5.74$, so $\log\dfrac{[\text{salt}]}{0.2}=1$.
+> $[\text{salt}]=2$ M, which is $2\times53.5=107$ g in 1 L.
+! Use pOH with $pK_b$, not pH.
+@ c2207262-4|Chemical kinetics
+The half-life of a decomposition is 200 s and does not depend on the starting concentration. The time for 80% decomposition is about ($\log2=0.30$)
+- $200$ s
+- $323$ s
+- $467$ s
+- $532$ s
+= 3
+~ A constant half-life means first order.
+> $\dfrac t{200}=\dfrac{\log5}{\log2}=\dfrac{1-0.30}{0.30}$.
+> $t=200\times\dfrac{0.70}{0.30}=467$ s.
+! After 80% decomposition, one-fifth is left.
+@ c2207262-5|Coordination compounds
+Which complex is diamagnetic? (Fe = 26, Cu = 29)
+- $\mathrm{K_3[Cu(CN)_4]}$
+- $\mathrm{K_2[Cu(CN)_4]}$
+- $\mathrm{K_3[Fe(CN)_4]}$
+- $\mathrm{K_4[FeCl_6]}$
+= 1
+~ Find the number of $d$ electrons of the metal ion.
+> In $\mathrm{K_3[Cu(CN)_4]}$ copper is $+1$, which is $d^{10}$ with no unpaired electron.
+> $\mathrm{Cu^{2+}}$ is $d^9$ and iron $+1$ is $d^7$: odd numbers. $\mathrm{Fe^{2+}}$ with the weak ligand $\mathrm{Cl^-}$ has 4 unpaired electrons.
+! An odd number of $d$ electrons always leaves one unpaired.
+@ c2207262-6|Alcohols, phenols and ethers
+Which of these gives phenol when it is warmed with water?
+- cumene
+- benzenediazonium chloride
+- benzal chloride
+- ethylene glycol ketal
+= 2
+~ The diazonium group leaves as nitrogen gas and water takes its place.
+> $\mathrm{C_6H_5N_2^+Cl^-+H_2O\to C_6H_5OH+N_2+HCl}$.
+> Benzal chloride gives benzaldehyde, and a ketal gives back a ketone.
+! Cumene does lead to phenol, but it needs oxidation by air first and not just water.
+@ c2207262-7|Biomolecules
+Animal starch is another name for
+- amylose
+- maltose
+- glycogen
+- amylopectin
+= 3
+~ It is the form in which animals store glucose.
+> Glycogen is found in the liver, the muscles and the brain. Its structure is like that of amylopectin but more branched.
+! Amylose and amylopectin are the two parts of plant starch.
+@ c2207262-8|Equilibrium
+Assertion: phenolphthalein is colourless in acid and pink in a basic medium.
+Reason: phenolphthalein is a weak base.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ It is a weak acid, HPh, in balance with its ion.
+> HPh is colourless and $\mathrm{Ph^-}$ is pink.
+> Acid keeps it as HPh. Base removes $\mathrm{H^+}$ and gives $\mathrm{Ph^-}$.
+! Methyl orange is the common indicator that is a weak base.
+@ c2207262-9|p-block elements
+Which metal has a very low melting point and lies next to a metalloid in the periodic table?
+- Al
+- Ga
+- Se
+- In
+= 2
+~ Look for a metal that melts near room temperature.
+> Gallium melts at about 30 °C, and germanium, a metalloid, is next to it.
+> Aluminium melts at 660 °C and indium at 157 °C. Selenium is not a metal.
+! Indium has a low melting point too, but it is far above that of gallium.
+@ c2207262-10|p-block elements
+Which metal is not obtained from a sulphide ore?
+- aluminium
+- iron
+- lead
+- zinc
+= 1
+~ Aluminium is found in nature joined to oxygen.
+> Its ore is bauxite, $\mathrm{AlO_x(OH)_{3-2x}}$.
+> Lead comes from galena (PbS) and zinc from zinc blende (ZnS). Iron also has a sulphide ore, iron pyrites.
+! Iron is mostly made from its oxide, but a sulphide ore of iron does exist.
+@ c2207262-11|Redox reactions
+Acidified $\mathrm{KMnO_4}$ reacts with $\mathrm{H_2O_2}$ to give
+- $\mathrm{Mn^{4+}}$ and $\mathrm{H_2O}$ only
+- $\mathrm{Mn^{2+}}$ and $\mathrm{H_2O}$ only
+- $\mathrm{Mn^{4+}}$, $\mathrm{H_2O}$ and $\mathrm{O_2}$
+- $\mathrm{Mn^{2+}}$, $\mathrm{H_2O}$ and $\mathrm{O_2}$
+= 4
+~ In acid, permanganate is reduced to $\mathrm{Mn^{2+}}$, and here $\mathrm{H_2O_2}$ is the reducing agent.
+> $\mathrm{2MnO_4^-+6H^++5H_2O_2\to2Mn^{2+}+8H_2O+5O_2}$.
+! $\mathrm{H_2O_2}$ is oxidised to $\mathrm{O_2}$ here. It is not acting as an oxidising agent.
+@ c2207262-12|Chemical bonding
+Assertion: LiF is only slightly soluble in water.
+Reason: the hydration enthalpy of the $\mathrm{Li^+}$ ion is very small.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ Solubility depends on both lattice enthalpy and hydration enthalpy.
+> $\mathrm{Li^+}$ is small, so its hydration enthalpy is high. The reason is false.
+> LiF is poorly soluble because both ions are small and its lattice enthalpy is very high.
+! A salt can be poorly soluble even when its ions are strongly hydrated.
+@ c2207262-13|p-block elements
+Assertion: boric acid is a weak acid.
+Reason: boric acid does not give $\mathrm{H^+}$ on its own. It takes $\mathrm{OH^-}$ from water, and $\mathrm{H^+}$ is set free.
+- Both are true, and the reason explains the assertion
+- Both are true, but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Boric acid is a Lewis acid.
+> $\mathrm{B(OH)_3+2H_2O\rightleftharpoons[B(OH)_4]^-+H_3O^+}$.
+> This goes only a little to the right, so the acid is weak. The reason explains this.
+! It is a monobasic acid, although its formula $\mathrm{H_3BO_3}$ has three H atoms.
+@ c2207262-14|Chemical thermodynamics
+For $\mathrm{H_2F_2(g)\to H_2(g)+F_2(g)}$, $\Delta U=-59.6$ kJ/mol at 27 °C. The enthalpy change is $-x$ kJ/mol. Find $x$ to the nearest integer. ($R=8.314$ J/(K mol))
+= 57
+~ $\Delta H=\Delta U+\Delta n_gRT$.
+> $\Delta n_g=2-1=1$, and $RT=8.314\times300=2.49$ kJ/mol.
+> $\Delta H=-59.6+2.49=-57.1$ kJ/mol, so $x=57$.
+! $R$ is in joules, so change $RT$ to kilojoules.
+@ c2207262-15|Solutions
+A 1 molal solution of a non-volatile solute in a solvent raises its boiling point by 3 K. A 2 molal solution of the same solute in the same solvent lowers the freezing point by 6 K. If $K_b:K_f=1:X$, find $X$.
+= 1
+~ $\Delta T_b=K_bm$ and $\Delta T_f=K_fm$.
+> $K_b=\dfrac31=3$ and $K_f=\dfrac62=3$.
+> So $X=1$.
+! The two solutions have different molalities.
+@ c2207262-16|Redox reactions
+Excess KI and starch are added to 10 mL of a $\mathrm{CuSO_4}$ solution. The iodine set free needs 20 mL of 0.02 M sodium thiosulphate. The molarity of $\mathrm{Cu^{2+}}$ is how many times $10^{-2}$ M?
+= 4
+~ Link $\mathrm{Cu^{2+}}$ to thiosulphate through iodine.
+> $\mathrm{2Cu^{2+}+4I^-\to Cu_2I_2+I_2}$ and $\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$.
+> So 1 mol of $\mathrm{Cu^{2+}}$ needs 1 mol of thiosulphate: $10M=20\times0.02$.
+> $M=0.04=4\times10^{-2}$ M.
+! The factors of 2 in the two steps cancel.
+@ c2207262-17|d- and f-block elements
+Find the spin-only magnetic moment, in BM to the nearest integer, of whichever of $\mathrm{MnF_4}$, $\mathrm{MnF_3}$ and $\mathrm{MnF_2}$ has its manganese ion with the highest standard potential for reduction to $\mathrm{Mn^{2+}}$ by one electron.
+= 5
+~ The step $\mathrm{Mn^{3+}+e^-\to Mn^{2+}}$ has a high potential, $+1.57$ V, since $d^5$ is very stable.
+> The compound is $\mathrm{MnF_3}$, and $\mathrm{Mn^{3+}}$ is $d^4$ with 4 unpaired electrons.
+> $\mu=\sqrt{4\times6}=4.9\approx5$ BM.
+! Use the number of unpaired electrons in $\mathrm{Mn^{3+}}$, not in the $\mathrm{Mn^{2+}}$ that forms.
+@ c2207262-18|Haloalkanes and haloarenes
+How many isomers, counting stereoisomers, can form when one H atom of methylcyclohexane is replaced by Cl?
+= 12
+~ Take each different position and count its stereoisomers.
+> Cl on the $\mathrm{CH_3}$ group: 1. Cl on C1: 1.
+> Cl on C2: two chiral centres, 4. Cl on C3: two chiral centres, 4.
+> Cl on C4: no chiral centre, only cis and trans, 2.
+> Total: $1+1+4+4+2=12$.
+! The 1,4 compound has a plane of symmetry, so it gives 2 and not 4.
+@ c2207262-19|Hydrocarbons
+100 mL of a $\mathrm{CH_3CH_2MgBr}$ solution is treated with methanol and gives 2.24 mL of a gas at STP (22.4 L/mol). Find the mass of the gas in mg.
+= 3
+~ A Grignard reagent takes H from the $\mathrm{-OH}$ group to form an alkane.
+> $\mathrm{C_2H_5MgBr+CH_3OH\to C_2H_6+CH_3OMgBr}$.
+> $\dfrac{2.24}{22400}=10^{-4}$ mol of ethane, which is $10^{-4}\times30=3\times10^{-3}$ g $=3$ mg.
+! The gas is ethane, not methane.
+@ c2207262-20|States of matter
+10 g of a mixture of $\mathrm{H_2}$ and He fills $0.0125\ \mathrm{m^3}$ at 6 bar and 27 °C. Find the mass of He in grams to the nearest integer. ($R=8.3$ J/(K mol))
+= 8
+~ The ideal gas law gives the total moles.
+> $n=\dfrac{6\times10^5\times0.0125}{8.3\times300}=3.01$ mol.
+> With $m$ grams of He: $\dfrac m4+\dfrac{10-m}2=3.01$.
+> $5-\dfrac m4=3.01$, so $m=7.96\approx8$ g.
+! Hydrogen is $\mathrm{H_2}$ with molar mass 2, while helium is a single atom with molar mass 4.
