@@ -1,0 +1,551 @@
+# JEE Main 2025 · 2 Apr, Shift 2
+@ m2504022-1|Three-dimensional geometry
+The point $P(1,0,3)$ is reflected in the line through $A(4,7,1)$ and $B(3,5,3)$. The image is $(\alpha,\beta,\gamma)$. Find $\alpha+\beta+\gamma$.
+- $\dfrac{47}{3}$
+- $\dfrac{46}{3}$
+- $18$
+- $13$
+= 2
+~ The foot of the perpendicular from $P$ is the midpoint of $P$ and its image.
+> The line has direction $(1,2,-2)$, so a general point is $(4+t,\ 7+2t,\ 1-2t)$.
+> Perpendicular: $(3+t) + 2(7+2t) - 2(-2-2t) = 0$ gives $21 + 9t = 0$, so $t = -\dfrac73$.
+> The foot is $\left(\dfrac53,\dfrac73,\dfrac{17}3\right)$.
+> Image $= 2\times$ foot $- P = \left(\dfrac73,\dfrac{14}3,\dfrac{25}3\right)$, with sum $\dfrac{46}3$.
+! Giving the sum for the foot. The image is twice as far from $P$.
+@ m2504022-2|Sequences and series
+An A.P. has an even number of terms. Its terms in odd positions add to $24$ and those in even positions add to $30$. The last term is $\dfrac{21}2$ more than the first. How many of its terms are integers?
+- $4$
+- $10$
+- $6$
+- $8$
+= 1
+~ With $2n$ terms, each even-position term is $d$ more than the one before it.
+> $nd = 30-24 = 6$ and $(2n-1)d = \dfrac{21}2$.
+> Subtract: $12 - d = \dfrac{21}2$, so $d = \dfrac32$ and $n = 4$.
+> Odd positions: $a+(a+2d)+(a+4d)+(a+6d) = 4a+12d = 24$, so $a = \dfrac32$.
+> The terms are $1.5, 3, 4.5, 6, 7.5, 9, 10.5, 12$. Four of them are integers.
+! Stopping at the number of terms, which is $8$.
+@ m2504022-3|Conic sections
+The minor axis of an ellipse is one fourth as long as the distance between its foci. Find its eccentricity.
+- $\dfrac4{\sqrt{17}}$
+- $\dfrac{\sqrt5}{16}$
+- $\dfrac3{\sqrt{19}}$
+- $\dfrac{\sqrt5}7$
+= 1
+~ Use $2b$ for the minor axis, $2ae$ for the distance between foci, and $b^2 = a^2(1-e^2)$.
+> $2b = \dfrac14(2ae)$, so $b = \dfrac{ae}4$.
+> $1-e^2 = \dfrac{e^2}{16}$, so $e^2 = \dfrac{16}{17}$.
+> $e = \dfrac4{\sqrt{17}}$.
+! Mixing the semi-axis with the full axis, for example $b = \dfrac14(2ae)$.
+@ m2504022-4|Three-dimensional geometry
+Line $L_1$ passes through $(7,6,2)$ along $-3\hat i+2\hat j+4\hat k$, and $L_2$ passes through $(5,3,4)$ along $2\hat i+\hat j+3\hat k$. Find the shortest distance between them.
+- $\dfrac{23}{\sqrt{38}}$
+- $\dfrac{21}{\sqrt{57}}$
+- $\dfrac{23}{\sqrt{57}}$
+- $\dfrac{21}{\sqrt{38}}$
+= 1
+~ Project the vector joining the two points on the common perpendicular $\vec b_1\times\vec b_2$.
+> $\vec b_1\times\vec b_2 = (2,17,-7)$, of length $\sqrt{342} = 3\sqrt{38}$.
+> The joining vector is $(7-5,\ 6-3,\ 2-4) = (2,3,-2)$.
+> Dot product: $4+51+14 = 69$.
+> Distance $= \dfrac{69}{3\sqrt{38}} = \dfrac{23}{\sqrt{38}}$.
+! A sign slip in the middle component of the cross product, which is $4\cdot2-(-3)\cdot3 = 17$.
+@ m2504022-5|Matrices and determinants
+The equations $2x+\lambda y+3z = 5$, $3x+2y-z = 7$, $4x+5y+\mu z = 9$ have infinitely many solutions. Find $\lambda^2+\mu^2$.
+- $22$
+- $18$
+- $26$
+- $30$
+= 3
+~ One equation must be a combination of the other two, constants included.
+> Let third $= p\,$(first) $+\ q\,$(second). From $x$: $2p+3q = 4$. From the constants: $5p+7q = 9$.
+> These give $p = -1$, $q = 2$.
+> From $y$: $-\lambda+4 = 5$, so $\lambda = -1$. From $z$: $-3-2 = \mu$, so $\mu = -5$.
+> $\lambda^2+\mu^2 = 1+25 = 26$.
+! Using only $\Delta = 0$. That gives one equation for two unknowns.
+@ m2504022-6|Probability
+Three bags look the same and each holds $10$ balls. Bag I has $3$ red, $2$ blue, $5$ green; bag II has $4$ red, $3$ blue, $3$ green; bag III has $5$ red, $1$ blue, $4$ green. One bag is picked at random and one ball is drawn. Given that it is red, the chance that it came from bag I is $p$. Given that it is green, the chance that it came from bag III is $q$. Find $\dfrac1p+\dfrac1q$.
+- $6$
+- $9$
+- $7$
+- $8$
+= 3
+~ The bags are equally likely and equally full, so Bayes' theorem becomes counting balls of that colour.
+> Red balls: $3+4+5 = 12$, so $p = \dfrac3{12} = \dfrac14$.
+> Green balls: $5+3+4 = 12$, so $q = \dfrac4{12} = \dfrac13$.
+> $\dfrac1p+\dfrac1q = 4+3 = 7$.
+! Using $\dfrac3{10}$ for $p$. That is the chance of red given bag I, the other way round.
+@ m2504022-7|Functions
+The domain of $f(x) = \dfrac1{\sqrt{10+3x-x^2}}$ is $(a,b)$. Find $(1+a)^2+b^2$.
+- $26$
+- $29$
+- $25$
+- $30$
+= 1
+~ The expression under the root must be positive, and not zero because it is in the denominator.
+> $10+3x-x^2>0$ means $(x-5)(x+2)<0$.
+> So $-2<x<5$, which gives $a = -2$, $b = 5$.
+> $(1-2)^2+5^2 = 26$.
+! Dropping the sign of $a$ gives $(1+2)^2+25 = 34$.
+@ m2504022-8|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{\cos2x+a\cos4x-b}{x^4}$ is finite. Find $a+b$.
+- $\dfrac12$
+- $0$
+- $\dfrac34$
+- $-1$
+= 1
+~ For a finite limit, the constant and the $x^2$ term of the numerator must both be zero.
+> $\cos2x = 1-2x^2+\cdots$ and $\cos4x = 1-8x^2+\cdots$.
+> $x^2$ term: $-2-8a = 0$, so $a = -\dfrac14$.
+> Constant: $1+a-b = 0$, so $b = \dfrac34$.
+> $a+b = \dfrac12$.
+! Using only the constant term. That leaves $\dfrac{x^2}{x^4}$, which is not finite.
+@ m2504022-9|Conic sections
+$PQ$ is a focal chord of $y^2 = 16x$ with $P(1,-4)$. The focus divides $PQ$ in the ratio $m:n$, where $m$ and $n$ have no common factor. Find $m^2+n^2$.
+- $17$
+- $10$
+- $37$
+- $26$
+= 1
+~ The ends $(at^2,2at)$ of a focal chord satisfy $t_1t_2 = -1$.
+> $a = 4$ and $8t_1 = -4$, so $t_1 = -\dfrac12$ and $t_2 = 2$.
+> $Q = (16,16)$.
+> The distance from the focus is $x+a$: $PF = 5$ and $QF = 20$.
+> The ratio is $1:4$, so $m^2+n^2 = 17$.
+! Taking $t_2 = -t_1$. That gives the double ordinate, not the focal chord.
+@ m2504022-10|Coordinate geometry
+The line $x+by+c = 0$ makes a triangle of area $48$ with the axes. The perpendicular to it from the origin makes $45^\circ$ with the positive $x$-axis. Find $b^2+c^2$.
+- $90$
+- $93$
+- $97$
+- $83$
+= 3
+~ The normal to the line is along $(1,b)$.
+> The normal is at $45^\circ$, so $b = 1$.
+> The intercepts are both $-c$, so the area is $\dfrac{c^2}2 = 48$ and $c^2 = 96$.
+> $b^2+c^2 = 97$.
+! Taking $45^\circ$ as the angle of the line itself, not of its perpendicular.
+@ m2504022-11|Matrices and determinants
+A $3\times3$ real matrix $A$ satisfies $A^2(A-2I)-4(A-I) = O$. If $A^5 = \alpha A^2+\beta A+\gamma I$, find $\alpha+\beta+\gamma$.
+- $12$
+- $20$
+- $76$
+- $4$
+= 1
+~ Write $A^3$ in lower powers, then raise the power one step at a time.
+> $A^3 = 2A^2+4A-4I$.
+> $A^4 = 2A^3+4A^2-4A = 8A^2+4A-8I$.
+> $A^5 = 8A^3+4A^2-8A = 20A^2+24A-32I$.
+> The sum is $20+24-32 = 12$.
+! Forgetting to replace the new $A^3$ at each step.
+@ m2504022-12|Differential equations
+$\dfrac{dy}{dx}+2y\sec^2x = 2\sec^2x+3\tan x\sec^2x$ and $y(0) = \dfrac54$. Find $12\left(y\!\left(\dfrac\pi4\right)-e^{-2}\right)$.
+- $21$
+- $22$
+- $20$
+- $25$
+= 1
+~ Put $t = \tan x$. Every term then loses its $\sec^2x$.
+> $\dfrac{dy}{dt}+2y = 2+3t$.
+> Multiply by $e^{2t}$ and integrate: $y = \dfrac14+\dfrac{3t}2+Ce^{-2t}$.
+> At $t = 0$, $\dfrac54 = \dfrac14+C$, so $C = 1$.
+> At $x = \dfrac\pi4$, $t = 1$ and $y = \dfrac74+e^{-2}$, so the answer is $12\times\dfrac74 = 21$.
+! Forgetting the part that comes from integrating $3t\,e^{2t}$ by parts.
+@ m2504022-13|Sequences and series
+The sum of the first $10$ terms of $\dfrac{4\cdot1}{1+4\cdot1^4}+\dfrac{4\cdot2}{1+4\cdot2^4}+\dfrac{4\cdot3}{1+4\cdot3^4}+\cdots$ is $\dfrac mn$ in lowest terms. Find $m+n$.
+= 441
+~ $1+4r^4 = (2r^2-2r+1)(2r^2+2r+1)$, so the sum telescopes.
+> $\dfrac{4r}{1+4r^4} = \dfrac1{2r^2-2r+1}-\dfrac1{2r^2+2r+1}$.
+> The second part of each term cancels the first part of the next.
+> Sum $= 1-\dfrac1{2(100)+20+1} = 1-\dfrac1{221} = \dfrac{220}{221}$.
+> $m+n = 441$.
+! Trying to add ten fractions directly. Look for the factors of $1+4r^4$ first.
+@ m2504022-14|Inverse trigonometric functions
+If $y = \cos\left(\dfrac\pi3+\cos^{-1}\dfrac x2\right)$, find $(x-y)^2+3y^2$.
+- $6$
+- $8$
+- $3$
+- $7$
+= 3
+~ Let $\cos^{-1}\dfrac x2 = \theta$, so $x = 2\cos\theta$.
+> $y = \dfrac12\cos\theta-\dfrac{\sqrt3}2\sin\theta = \dfrac x4-\dfrac{\sqrt3}2\sin\theta$.
+> So $4y-x = -2\sqrt3\sin\theta$. Squaring, $16y^2-8xy+x^2 = 12\left(1-\dfrac{x^2}4\right)$.
+> This gives $4x^2-8xy+16y^2 = 12$, so $x^2-2xy+4y^2 = 3$.
+> $(x-y)^2+3y^2 = x^2-2xy+4y^2 = 3$.
+! Forgetting that $x$ is twice $\cos\theta$.
+@ m2504022-15|Application of derivatives
+$A(4,-2)$, $B(1,1)$ and $C(9,-3)$ are the vertices of a triangle. $D$, $E$, $F$ lie on $BC$, $CA$, $AB$ so that $AFDE$ is a parallelogram. Find its greatest possible area.
+- $4$
+- $6$
+- $3$
+- $9$
+= 3
+~ If $D$ divides $BC$ in the ratio $k:(1-k)$, the parallelogram has area $2k(1-k)$ times that of the triangle.
+> Triangle: $\overrightarrow{AB} = (-3,3)$, $\overrightarrow{AC} = (5,-1)$, so the area is $\dfrac12|3-15| = 6$.
+> $2k(1-k)$ is greatest at $k = \dfrac12$, where it is $\dfrac12$.
+> The greatest area is $\dfrac12\times6 = 3$.
+! Giving the area of the triangle itself.
+@ m2504022-16|Quadratic equations
+Both roots of $(1-a)x^2+2(a-3)x+9 = 0$ are positive exactly when $a\in(-\infty,-\alpha]\cup[\beta,\gamma)$. Find $2\alpha+\beta+\gamma$.
+- $7$
+- $10$
+- $3$
+- $9$
+= 1
+~ Both roots are positive when the discriminant is not negative and the sum and product are positive.
+> Product: $\dfrac9{1-a}>0$, so $a<1$.
+> Sum: $\dfrac{2(3-a)}{1-a}>0$, which holds for every $a<1$.
+> Discriminant: $(a-3)^2-9(1-a)\ge0$ gives $a(a+3)\ge0$, so $a\le-3$ or $a\ge0$.
+> The set is $(-\infty,-3]\cup[0,1)$, so $2(3)+0+1 = 7$.
+! Checking only the discriminant. For $a>1$ the product of the roots is negative.
+@ p2504022-1|Electrostatics
+Assertion: with no outside electric field, a polar, linear, isotropic dielectric has a net dipole moment that is not zero. Reason: with no outside field, its permanent dipoles point in random directions. Choose the correct statement.
+- The assertion is true, the reason is false
+- Both are true but the reason does not explain the assertion
+- Both are true and the reason explains the assertion
+- The assertion is false, the reason is true
+= 4
+~ Random directions make the dipoles cancel on the whole.
+> Each molecule of a polar dielectric has its own dipole moment.
+> Heat keeps them pointing in random directions, so the reason is true.
+> Their vector sum is zero until a field lines them up, so the assertion is false.
+! Mixing up the dipole moment of one molecule with that of the whole sample.
+@ p2504022-2|Moving charges and magnetism
+Galvanometer $M_1$ has $R_1 = 5\ \Omega$, $N_1 = 15$, $A_1 = 3.6\times10^{-3}\ \mathrm{m^2}$, $B_1 = 0.25$ T. Galvanometer $M_2$ has $R_2 = 7\ \Omega$, $N_2 = 21$, $A_2 = 1.8\times10^{-3}\ \mathrm{m^2}$, $B_2 = 0.50$ T. Their springs are identical. Find the ratio of their voltage sensitivities.
+- $1 : 1$
+- $1 : 4$
+- $1 : 3$
+- $1 : 2$
+= 1
+~ Voltage sensitivity is $\dfrac{NBA}{kR}$.
+> $\dfrac{N_1B_1A_1}{R_1} = \dfrac{15\times0.25\times3.6\times10^{-3}}5 = 2.7\times10^{-3}$.
+> $\dfrac{N_2B_2A_2}{R_2} = \dfrac{21\times0.50\times1.8\times10^{-3}}7 = 2.7\times10^{-3}$.
+> The ratio is $1 : 1$.
+! Leaving out $R$. That gives the ratio of current sensitivities, $5 : 7$.
+@ p2504022-3|Rotational motion
+A ring has mass $M$ and diameter (not radius) $r$. Find its moment of inertia about a tangent lying in its plane.
+- $\dfrac12Mr^2$
+- $\dfrac38Mr^2$
+- $\dfrac32Mr^2$
+- $2Mr^2$
+= 2
+~ Start from a diameter and use the parallel-axis theorem.
+> The radius is $R = \dfrac r2$.
+> About a diameter, $I = \dfrac12MR^2$. About a tangent in the plane, $I = \dfrac12MR^2+MR^2 = \dfrac32MR^2$.
+> $I = \dfrac32M\cdot\dfrac{r^2}4 = \dfrac38Mr^2$.
+! Reading $r$ as the radius gives $\dfrac32Mr^2$.
+@ p2504022-4|Mechanical properties of fluids
+Two water drops of radius $r$ join into one. The surface tension is $T$. How much surface energy is released?
+- $4\pi r^2T\left[2-2^{2/3}\right]$
+- $4\pi r^2T\left[2^{2/3}-1\right]$
+- $4\pi r^2T\left[2-2^{1/3}\right]$
+- $4\pi r^2T\left[\sqrt2-1\right]$
+= 1
+~ Volume stays the same, surface area falls, and the energy released is $T$ times the fall in area.
+> $\dfrac43\pi R^3 = 2\cdot\dfrac43\pi r^3$, so $R = 2^{1/3}r$.
+> Area before: $2\times4\pi r^2$. Area after: $4\pi R^2 = 4\pi r^2\cdot2^{2/3}$.
+> Energy released $= 4\pi r^2T\left[2-2^{2/3}\right]$.
+! Using $R = 2r$. It is the volume that doubles, not the radius.
+@ p2504022-5|Dual nature of matter
+An electron moving at speed $v_0$ enters a uniform magnetic field. Its de Broglie wavelength on entry is $\lambda_0$. The electron has mass $m$ and the field is $B$. What is its wavelength a time $t$ later?
+- $\dfrac{\lambda_0}{\sqrt{1-e^2B^2t^2/m^2}}$
+- $\dfrac{\lambda_0}{\sqrt{1+e^2B^2t^2/m^2}}$
+- $\lambda_0\sqrt{1+e^2B^2t^2/m^2}$
+- $\lambda_0$
+= 4
+~ A magnetic force is always at right angles to the velocity, so it does no work.
+> The speed stays at $v_0$, and only the direction changes.
+> $\lambda = \dfrac h{mv}$ depends on speed alone, so it stays $\lambda_0$.
+! Treating it like an electric field, which would change the speed.
+@ p2504022-6|Waves and sound
+A sinusoidal wave of wavelength $7.5$ cm moves $1.2$ cm along $+x$ in $0.3$ s. A crest is at $x = 0$ at $t = 0$, and the greatest displacement is $2$ cm. Which equation describes it? ($x$, $y$ in cm, $t$ in s.)
+- $y = 2\cos(0.83x-3.35t)$
+- $y = 2\sin(0.83x-3.5t)$
+- $y = 2\cos(3.35x-0.83t)$
+- $y = 2\cos(0.13x-0.5t)$
+= 1
+~ Find $k = \dfrac{2\pi}\lambda$ and $\omega = kv$. A crest at the origin at $t = 0$ means a cosine.
+> $k = \dfrac{2\pi}{7.5} = 0.84\ \mathrm{cm^{-1}}$, close to $0.83$.
+> $v = \dfrac{1.2}{0.3} = 4$ cm/s, so $\omega = 0.838\times4 = 3.35$ rad/s.
+> With a crest at $x = 0$, $t = 0$: $y = 2\cos(0.83x-3.35t)$.
+! Swapping $k$ and $\omega$. The number with $x$ is the wave number.
+@ p2504022-7|Units and dimensions
+$q$ is a charge, $I$ a current and $\mu_0$ the permeability of free space. Which of these has the dimensions of momentum?
+- $\dfrac{qI}{\mu_0}$
+- $q\mu_0I$
+- $q^2\mu_0I$
+- $\dfrac{q\mu_0}I$
+= 2
+~ Use $F = qvB$ and $B = \dfrac{\mu_0I}{2\pi r}$ in place of long base-unit expansions.
+> $\mu_0I$ has the dimensions of $B\times$ length.
+> So $q\mu_0I$ is $qB\times$ length $= \dfrac Fv\times$ length $= F\times$ time.
+> Force times time is momentum.
+! Forgetting that $I$ already contains charge. $q^2\mu_0I$ has an extra factor of charge.
+@ p2504022-8|Electromagnetic induction
+A long solenoid of cross-section $A$ and length $\ell$ is filled with a material of relative permeability $2$. The magnetic field inside is $B$. How much magnetic energy does it store?
+- $\dfrac{B^2A\ell}{\mu_0}$
+- $\dfrac{B^2A\ell}{2\mu_0}$
+- $\dfrac{2B^2A\ell}{\mu_0}$
+- $\dfrac{B^2A\ell}{4\mu_0}$
+= 4
+~ Energy per unit volume is $\dfrac{B^2}{2\mu}$ with $\mu = \mu_r\mu_0$.
+> $\mu = 2\mu_0$, so the energy density is $\dfrac{B^2}{4\mu_0}$.
+> The volume is $A\ell$, so the energy is $\dfrac{B^2A\ell}{4\mu_0}$.
+! Using $\mu_0$ for the filled solenoid gives twice the right value.
+@ p2504022-9|Thermodynamics
+For an adiabatic process of an ideal monoatomic gas, which statements are right? A. The internal energy stays constant. B. The work done equals the change in internal energy in size. C. $TV$ is constant. D. $PV$ is constant. E. The work needed to change the temperature from $T_1$ to $T_2$ is proportional to $(T_2-T_1)$.
+- A, C and D only
+- A, C and E only
+- B and E only
+- B and D only
+= 3
+~ Adiabatic means $Q = 0$, so the first law links work directly to internal energy.
+> $Q = 0$ gives $|W| = |\Delta U|$, so B is right and A is wrong.
+> $\Delta U = nC_V(T_2-T_1)$, so the work is proportional to $T_2-T_1$. E is right.
+> The constants are $PV^\gamma$ and $TV^{\gamma-1}$ with $\gamma = \dfrac53$, so C and D are wrong.
+! Carrying over $PV = $ constant from the isothermal case.
+@ p2504022-10|Atoms and nuclei
+In Bohr's model the radius of $\mathrm{Li^{2+}}$ in its ground state is $\dfrac1X a_0$, where $a_0$ is the Bohr radius. Find $X$.
+- $2$
+- $1$
+- $3$
+- $9$
+= 3
+~ $r_n = a_0\dfrac{n^2}Z$.
+> Lithium has $Z = 3$, and the ground state is $n = 1$.
+> $r = \dfrac{a_0}3$, so $X = 3$.
+! Using $Z^2 = 9$. The square belongs to the energy formula.
+@ p2504022-11|Ray optics
+A convex and a concave mirror both have radius of curvature $12$ cm. Identical objects stand $18$ cm in front of each. Find the ratio of the image size in the convex mirror to that in the concave mirror.
+- $\dfrac12$
+- $2$
+- $3$
+- $\dfrac13$
+= 1
+~ $m = \dfrac f{f-u}$, with $f = \pm6$ cm.
+> Convex: $f = 6$, $u = -18$, so $m = \dfrac6{24} = \dfrac14$.
+> Concave: $f = -6$, $u = -18$, so $m = \dfrac{-6}{12} = -\dfrac12$.
+> The ratio of sizes is $\dfrac{1/4}{1/2} = \dfrac12$.
+! Using the radius $12$ cm as the focal length.
+@ p2504022-12|Ray optics
+A biconvex lens has both radii equal to $\dfrac16$ cm. It is replaced by another biconvex lens of the same glass and the same power, but with unequal radii. Which pair could they be?
+- $\dfrac13$ cm and $\dfrac13$ cm
+- $\dfrac15$ cm and $\dfrac17$ cm
+- $\dfrac13$ cm and $\dfrac17$ cm
+- $\dfrac16$ cm and $\dfrac19$ cm
+= 2
+~ The power depends on $\dfrac1{R_1}+\dfrac1{R_2}$ for a biconvex lens.
+> The first lens has $6+6 = 12\ \mathrm{cm^{-1}}$.
+> $\dfrac15$ and $\dfrac17$ give $5+7 = 12$, the same power.
+> The other pairs give $6$, $10$ and $15$.
+! Matching the sum of the radii instead of the sum of their reciprocals.
+@ p2504022-13|Units and dimensions
+Find the dimensions of $\dfrac1{\mu_0\varepsilon_0}$.
+- $[LT^{-1}]$
+- $[L^2T^{-2}]$
+- $[L^{-1}T^2]$
+- $[L^{-2}T^2]$
+= 2
+~ The speed of light is $c = \dfrac1{\sqrt{\mu_0\varepsilon_0}}$.
+> So $\dfrac1{\mu_0\varepsilon_0} = c^2$.
+> Its dimensions are $[LT^{-1}]^2 = [L^2T^{-2}]$.
+! Stopping at $c$. There is no square root in the question.
+@ p2504022-14|Thermal properties
+Match each quantity with its unit. A heat capacity, B specific heat capacity, C latent heat, D thermal conductivity. Units: I $\mathrm{J\,kg^{-1}}$, II $\mathrm{J\,K^{-1}}$, III $\mathrm{J\,kg^{-1}\,K^{-1}}$, IV $\mathrm{J\,m^{-1}\,K^{-1}\,s^{-1}}$.
+- A-III, B-I, C-II, D-IV
+- A-II, B-III, C-I, D-IV
+- A-III, B-IV, C-I, D-II
+- A-II, B-I, C-III, D-IV
+= 2
+~ Read each unit from the formula that defines the quantity.
+> Heat capacity is $\dfrac Q{\Delta T}$: $\mathrm{J\,K^{-1}}$.
+> Specific heat capacity is $\dfrac Q{m\Delta T}$: $\mathrm{J\,kg^{-1}\,K^{-1}}$.
+> Latent heat is $\dfrac Qm$: $\mathrm{J\,kg^{-1}}$.
+> Conductivity is $\dfrac{Q\,d}{A\,\Delta T\,t}$: $\mathrm{J\,m^{-1}\,K^{-1}\,s^{-1}}$.
+! Mixing heat capacity with specific heat capacity. Only the second is per kilogram.
+@ p2504022-15|Kinetic theory
+Find the internal energy of the air in a room of $4\ \mathrm{m}\times4\ \mathrm{m}\times3\ \mathrm{m}$ at $1$ atm, as a multiple of $10^6$ J. Treat air as a diatomic gas and take $1$ atm $= 10^5$ Pa.
+= 12
+~ A diatomic gas has $5$ degrees of freedom, so $U = \dfrac52nRT = \dfrac52PV$.
+> $V = 48\ \mathrm{m^3}$.
+> $U = 2.5\times10^5\times48 = 12\times10^6$ J.
+! Using $\dfrac32PV$, which is for a monoatomic gas.
+@ p2504022-16|Ray optics
+A prism of angle $60^\circ$ has refractive index $\sqrt2$. Find the angle of incidence, in degrees, for minimum deviation.
+= 45
+~ At minimum deviation the ray is symmetric, so $r = \dfrac A2$.
+> $r = 30^\circ$.
+> $\sin i = \mu\sin r = \sqrt2\times\dfrac12 = \dfrac1{\sqrt2}$.
+> $i = 45^\circ$.
+! Giving the angle of minimum deviation, $2i-A = 30^\circ$.
+@ p2504022-17|Mechanical properties of solids
+A light elastic string is $1.4$ m long under a tension of $5$ N and $1.56$ m long under $7$ N. Find its natural length in metres.
+= 1
+~ Tension is proportional to the extension, not to the length.
+> $5 = k(1.4-L)$ and $7 = k(1.56-L)$.
+> Divide: $7(1.4-L) = 5(1.56-L)$, so $9.8-7.8 = 2L$.
+> $L = 1$ m.
+! Taking tension proportional to total length.
+@ p2504022-18|Gravitation
+A $1000$ kg satellite circles the Earth at a height of $270$ km. Find its kinetic energy as a multiple of $10^{10}$ J. Take $M_E = 6\times10^{24}$ kg, $R_E = 6.4\times10^6$ m, $G = 6.67\times10^{-11}$ SI units.
+= 3
+~ In a circular orbit $v^2 = \dfrac{GM}r$, so the kinetic energy is $\dfrac{GMm}{2r}$.
+> $r = 6.4\times10^6+0.27\times10^6 = 6.67\times10^6$ m.
+> $K = \dfrac{6.67\times10^{-11}\times6\times10^{24}\times1000}{2\times6.67\times10^6} = 3\times10^{10}$ J.
+! Using the height instead of the distance from the Earth's centre.
+@ c2504022-1|Periodic properties
+Four atoms have the configurations (a) $1s^22s^22p^3$, (b) $1s^22s^22p^4$, (c) $1s^22s^22p^5$, (d) $1s^22s^22p^6$. Arrange them in decreasing order of electronegativity.
+- a > b > c > d
+- c > b > a > d
+- d > c > b > a
+- c > b > d > a
+= 2
+~ Electronegativity rises across the period up to the halogen. The noble gas comes last.
+> The atoms are N, O, F and Ne.
+> On the Pauling scale F is $4.0$, O is $3.5$ and N is $3.0$.
+> Neon has a full shell and does not pull bonding electrons, so it is taken as zero.
+! Carrying the trend on to neon.
+@ c2504022-2|Hydrocarbons
+How many $sp$, $sp^2$ and $sp^3$ carbons, in that order, does 3,3-dimethylhex-1-en-4-yne have?
+- $2, 2, 4$
+- $2, 2, 2$
+- $4, 2, 2$
+- $2, 4, 2$
+= 1
+~ Draw the chain and read each carbon from its bonds.
+> The molecule is $\mathrm{CH_2{=}CH{-}C(CH_3)_2{-}C{\equiv}C{-}CH_3}$.
+> Triple bond: $2$ carbons are $sp$. Double bond: $2$ carbons are $sp^2$.
+> C3, its two methyls and C6 are $sp^3$: $4$ carbons.
+! Leaving out the two methyl branches.
+@ c2504022-3|p-block elements
+What is the chemical nature of $\mathrm{TeO_2}$ and $\mathrm{H_2Te}$, in that order?
+- Oxidising and reducing
+- Strongly acidic and strongly basic
+- Reducing and basic
+- Basic and oxidising
+= 1
+~ Look at the oxidation state of Te and how easily it changes.
+> In $\mathrm{TeO_2}$ tellurium is $+4$. Unlike sulphur, it does not go up to $+6$ easily and is instead reduced to Te, so $\mathrm{TeO_2}$ is an oxidising agent.
+> $\mathrm{H_2Te}$ has the weakest H–E bond among the stable hydrides and gives up hydrogen easily, so it is a reducing agent.
+! Copying the behaviour of $\mathrm{SO_2}$, which is a reducing agent.
+@ c2504022-4|Hydrocarbons
+Statement I: neopentane melts at a higher temperature than n-pentane. Statement II: neopentane gives only one monosubstituted product.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Melting point depends on how well molecules pack. The number of products depends on the kinds of hydrogen.
+> Neopentane is nearly round and packs very well in the crystal, so it melts higher. Statement I is true.
+> All its $12$ hydrogens are equivalent, so replacing any one gives the same product. Statement II is true.
+! Using the boiling point rule. Branching lowers the boiling point, but a symmetrical molecule can melt higher.
+@ c2504022-5|Organic analysis
+Which ion does the sodium nitroprusside test detect?
+- $\mathrm{SO_4^{2-}}$
+- $\mathrm{S^{2-}}$
+- $\mathrm{Na^+}$
+- $\mathrm{PO_4^{3-}}$
+= 2
+~ Nitroprusside gives a violet colour with sulphide ions.
+> $\mathrm{S^{2-}} + [\mathrm{Fe(CN)_5NO}]^{2-} \to [\mathrm{Fe(CN)_5NOS}]^{4-}$.
+> The product is violet, which confirms sulphide.
+! Choosing sodium because of the reagent's name.
+@ c2504022-6|d- and f-block elements
+Which is the correct order of enthalpy of atomisation?
+- $\mathrm{Ni > Cu > Mn > Zn}$
+- $\mathrm{Zn > Cu > Mn > Ni}$
+- $\mathrm{Cu > Mn > Ni > Zn}$
+- $\mathrm{Mn > Ni > Cu > Zn}$
+= 1
+~ More $d$ electrons taking part in metallic bonding mean a higher enthalpy of atomisation. Mn is unusually low and Zn is lowest.
+> The values in kJ/mol are about: Ni $430$, Cu $339$, Mn $281$, Zn $126$.
+> So the order is $\mathrm{Ni > Cu > Mn > Zn}$.
+! Putting Mn high because it has five unpaired electrons. Its stable half-filled $3d^5$ set bonds weakly.
+@ c2504022-7|Chemical bonding
+Which species has a lone pair on the central atom and also bonds of unequal length?
+- $\mathrm{XeF_4}$
+- $\mathrm{XeF_2}$
+- $\mathrm{SF_4}$
+- $\mathrm{PF_5}$
+= 3
+~ Find the shape, then see whether all the bonds are in equivalent places.
+> $\mathrm{SF_4}$ is a see-saw with one lone pair. Its two axial bonds are longer than its two equatorial bonds.
+> $\mathrm{XeF_4}$ (square planar) and $\mathrm{XeF_2}$ (linear) have lone pairs, but all their bonds are equal.
+> $\mathrm{PF_5}$ has unequal bonds but no lone pair on P.
+! Checking only one of the two conditions.
+@ c2504022-8|Coordination compounds
+Ignoring pairing energy, which complex has the highest crystal field stabilisation energy?
+- $[\mathrm{CoF_6}]^{3-}$
+- $[\mathrm{Mn(H_2O)_6}]^{2+}$
+- $[\mathrm{Zn(H_2O)_6}]^{2+}$
+- $[\mathrm{Co(en)_3}]^{3+}$
+= 4
+~ A strong ligand and a filled $t_{2g}$ set give the largest stabilisation.
+> $[\mathrm{Co(en)_3}]^{3+}$ is low-spin $d^6$: $t_{2g}^6$, which gives $-2.4\,\Delta_o$.
+> $[\mathrm{CoF_6}]^{3-}$ is high-spin $d^6$: $-0.4\,\Delta_o$ with a small $\Delta_o$.
+> High-spin $d^5$ ($\mathrm{Mn^{2+}}$) and $d^{10}$ ($\mathrm{Zn^{2+}}$) give zero.
+! Judging only by the charge on the metal. Both cobalt complexes have $\mathrm{Co^{3+}}$.
+@ c2504022-9|Organic purification
+Match each mixture with the best way to separate it. A glycerol from spent lye, B aniline and water, C petrol and diesel, D aniline and chloroform. Methods: I steam distillation, II fractional distillation, III distillation under reduced pressure, IV simple distillation.
+- A-IV, B-I, C-II, D-III
+- A-III, B-II, C-I, D-IV
+- A-IV, B-II, C-I, D-III
+- A-III, B-I, C-II, D-IV
+= 4
+~ Choose by boiling points, by whether the liquid breaks down on heating, and by whether it mixes with water.
+> Glycerol breaks down near its boiling point, so it is distilled under reduced pressure: A-III.
+> Aniline is steam volatile and does not mix with water: B-I.
+> Petrol and diesel are fractions with close boiling points: C-II.
+> Aniline and chloroform boil far apart: D-IV.
+! Using fractional distillation for every pair of liquids.
+@ c2504022-10|Biomolecules
+How many different tetrapeptides can be made from four different amino acids if each must be used once?
+- $8$
+- $16$
+- $24$
+- $32$
+= 3
+~ A peptide has a free amino end and a free carboxyl end, so order matters.
+> Each order of the four amino acids gives a different peptide.
+> Number of orders: $4! = 24$.
+! Dividing by $2$ as if a chain and its reverse were the same. They are different peptides.
+@ c2504022-11|Equilibrium
+For $\mathrm{A(g) \rightleftharpoons B(g)+C(g)}$ at a fixed temperature, $\alpha$ is the degree of dissociation at total pressure $P_T$. Which statement is right?
+- $\alpha$ is close to $1$ when $P_T \gg K_p$
+- $\alpha$ falls when $P_T$ rises
+- $\alpha$ rises when $P_T$ rises
+- $\alpha$ is close to $0$ when $K_p \gg P_T$
+= 2
+~ $K_p = \dfrac{\alpha^2P_T}{1-\alpha^2}$, which gives $\alpha = \sqrt{\dfrac{K_p}{K_p+P_T}}$.
+> A larger $P_T$ makes the denominator larger, so $\alpha$ falls.
+> If $P_T\gg K_p$, $\alpha$ goes to $0$. If $K_p\gg P_T$, it goes to $1$.
+! Thinking that $K_p$ changes with pressure. It depends only on temperature, so $\alpha$ must change.
+@ c2504022-12|Coordination compounds
+How many unpaired electrons does $[\mathrm{Mn(CN)_6}]^{3-}$ have, and what is its hybridisation?
+- $4$, $d^2sp^3$
+- $4$, $sp^3d^2$
+- $2$, $d^2sp^3$
+- $2$, $sp^3d^2$
+= 3
+~ Cyanide is a strong ligand, so it pairs the $d$ electrons where it can.
+> Mn is $+3$, so it is $3d^4$.
+> All four electrons go into the three $t_{2g}$ orbitals: $t_{2g}^4$ has $2$ unpaired electrons.
+> Two $3d$ orbitals are left empty, so the hybridisation is $d^2sp^3$.
+! Leaving the four electrons unpaired, as they would be with a weak ligand.
+@ c2504022-13|Organic analysis
+In the Dumas method, $0.5$ g of an organic compound gives $60$ mL of nitrogen, collected over water at $300$ K and $715$ mm Hg. The vapour pressure of water is $15$ mm Hg. Find the percentage of nitrogen to the nearest integer.
+= 13
+~ Take away the water vapour pressure first, then use the gas law.
+> $P = 715-15 = 700$ mm Hg.
+> Volume at STP $= \dfrac{700\times60\times273}{300\times760} = 50.3$ mL.
+> Mass of nitrogen $= \dfrac{28\times50.3}{22400} = 0.0629$ g.
+> Percentage $= \dfrac{0.0629}{0.5}\times100 = 12.6 \approx 13$.
+! Using $715$ mm Hg as the pressure of dry nitrogen.
+@ c2504022-14|Electrochemistry
+A $0.2\%$ (w/v) solution of NaOH has resistivity $870$ m$\Omega$ m. Find its molar conductivity in $\mathrm{S\,cm^2\,mol^{-1}}$, to the nearest integer. (Molar mass of NaOH $= 40$ g/mol.)
+= 230
+~ $\Lambda_m = \dfrac{1000\,\kappa}{C}$ with $\kappa$ in S/cm and $C$ in mol/L.
+> $0.2$ g in $100$ mL is $2$ g/L, so $C = 0.05$ M.
+> $\kappa = \dfrac1{0.870} = 1.149$ S/m $= 0.01149$ S/cm.
+> $\Lambda_m = \dfrac{1000\times0.01149}{0.05} = 230$.
+! Forgetting to change S/m to S/cm.
