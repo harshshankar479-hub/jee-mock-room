@@ -1,0 +1,731 @@
+# JEE Main 2024 · 29 Jan, Shift 2
+@ m2401292-1|Permutations and combinations
+Eight identical books are to be placed on four identical shelves, and shelves may be left empty. In how many ways can this be done?
+- $18$
+- $16$
+- $12$
+- $15$
+= 4
+~ Books and shelves are both identical, so only the sizes of the groups matter. Count the ways to write 8 as a sum of at most 4 positive integers.
+> One part: 1 way. Two parts: $7+1,\ 6+2,\ 5+3,\ 4+4$, so 4 ways.
+> Three parts: $6+1+1,\ 5+2+1,\ 4+3+1,\ 4+2+2,\ 3+3+2$, so 5 ways.
+> Four parts: $5+1+1+1,\ 4+2+1+1,\ 3+3+1+1,\ 3+2+2+1,\ 2+2+2+2$, so 5 ways.
+> The total is $1+4+5+5=15$.
+! ${}^{11}C_3$ would be right only if the shelves were different.
+@ m2401292-2|Coordinate geometry
+Lines $3x+2y=14$ and $5x-y=6$ meet at $A$. Lines $4x+3y=8$ and $6x+y=5$ meet at $B$. How far is $P(5,-2)$ from the line $AB$?
+- $\dfrac{13}2$
+- $8$
+- $\dfrac52$
+- $6$
+= 4
+~ Find both points, then the line, then use the distance formula.
+> $A=(2,4)$ and $B=\left(\dfrac12,2\right)$.
+> The slope is $\dfrac{4-2}{2-\frac12}=\dfrac43$, so the line is $4x-3y+4=0$.
+> Distance $=\dfrac{|20+6+4|}5=6$.
+! $-3y$ at $y=-2$ is $+6$, not $-6$.
+@ m2401292-3|Coordinate geometry
+Starting at $(2,3)$ and moving parallel to the line $\sqrt3x-y+1=0$, how far is it to the line $2x-3y+28=0$?
+- $4\sqrt2$
+- $6\sqrt3$
+- $3+4\sqrt2$
+- $4+6\sqrt3$
+= 4
+~ The direction has slope $\sqrt3$, that is an angle of $60^\circ$. Use the parametric form of the line.
+> A point at distance $r$ is $\left(2+\dfrac r2,\ 3+\dfrac{\sqrt3r}2\right)$.
+> Put it in the line: $4+r-9-\dfrac{3\sqrt3r}2+28=0$, so $r\left(\dfrac{3\sqrt3}2-1\right)=23$.
+> $r=\dfrac{46}{3\sqrt3-2}=\dfrac{46(3\sqrt3+2)}{23}=4+6\sqrt3$.
+! The perpendicular distance is not what is asked.
+@ m2401292-4|Vectors
+A unit vector $\hat u$ makes angles $\dfrac\pi2,\ \dfrac\pi3,\ \dfrac{2\pi}3$ with $\dfrac{\hat i+\hat k}{\sqrt2},\ \dfrac{\hat j+\hat k}{\sqrt2},\ \dfrac{\hat i+\hat j}{\sqrt2}$ in that order. If $\vec v=\dfrac{\hat i+\hat j+\hat k}{\sqrt2}$, find $|\hat u-\vec v|^2$.
+- $\dfrac{11}2$
+- $\dfrac52$
+- $9$
+- $7$
+= 2
+~ All the given vectors are unit vectors, so each dot product equals the cosine of the angle.
+> With $\hat u=(x,y,z)$: $x+z=0$, $y+z=\dfrac1{\sqrt2}$, $x+y=-\dfrac1{\sqrt2}$.
+> These give $x=-\dfrac1{\sqrt2},\ y=0,\ z=\dfrac1{\sqrt2}$.
+> $\hat u-\vec v=\left(-\sqrt2,-\dfrac1{\sqrt2},0\right)$, and its square is $2+\dfrac12=\dfrac52$.
+! $\vec v$ is not a unit vector: $|\vec v|^2=\dfrac32$.
+@ m2401292-5|Application of derivatives
+For $x\ne-2,8$ let $f(x)=\dfrac x{x^2-6x-16}$. Then $f$ is
+- decreasing on $(-2,8)$ and increasing on $(-\infty,-2)\cup(8,\infty)$
+- decreasing on each of $(-\infty,-2)$, $(-2,8)$ and $(8,\infty)$
+- decreasing on $(-\infty,-2)$ and increasing on $(8,\infty)$
+- increasing on each of $(-\infty,-2)$, $(-2,8)$ and $(8,\infty)$
+= 2
+~ The sign of the derivative is the sign of its numerator.
+> $f'(x)=\dfrac{x^2-6x-16-x(2x-6)}{(x^2-6x-16)^2}=\dfrac{-(x^2+16)}{(x^2-6x-16)^2}$.
+> The numerator is always negative, so $f$ falls on every interval of its domain.
+! $f$ still jumps at $-2$ and $8$, so it is decreasing on each interval and not on the whole domain at once.
+@ m2401292-6|Sets and relations
+$R$ is the smallest equivalence relation on $\{1,2,3,4\}$ that contains $(1,2)$ and $(1,3)$. How many pairs are in $R$?
+- $10$
+- $12$
+- $8$
+- $15$
+= 1
+~ An equivalence relation splits the set into classes. A class of size $n$ gives $n^2$ pairs.
+> 1, 2 and 3 must be in one class, and 4 can stay alone.
+> Pairs: $3^2+1^2=10$.
+! Do not forget $(4,4)$, nor $(2,3)$ and $(3,2)$, which transitivity forces.
+@ m2401292-7|Statistics
+Five observations have mean $\dfrac{24}5$ and variance $\dfrac{194}{25}$. The first four have mean $\dfrac72$. Find the variance of the first four.
+- $\dfrac45$
+- $\dfrac{77}{12}$
+- $\dfrac54$
+- $\dfrac{105}4$
+= 3
+~ Find the fifth observation, then the sum of squares of the other four.
+> The sums are 24 and 14, so the fifth observation is 10.
+> Sum of all squares $=5\left(\dfrac{194}{25}+\dfrac{576}{25}\right)=154$. Without the fifth it is $154-100=54$.
+> Variance $=\dfrac{54}4-\dfrac{49}4=\dfrac54$.
+! The mean to subtract at the end is that of the four values, not of all five.
+@ m2401292-8|Three-dimensional geometry
+For the points $P(3,2,3)$, $Q(4,6,2)$ and $R(7,3,2)$, find $\angle QPR$.
+- $\dfrac\pi6$
+- $\cos^{-1}\dfrac7{18}$
+- $\cos^{-1}\dfrac1{18}$
+- $\dfrac\pi3$
+= 4
+~ Use the dot product of the two vectors starting at $P$.
+> $\vec{PQ}=(1,4,-1)$ and $\vec{PR}=(4,1,-1)$.
+> Their dot product is $4+4+1=9$ and each has length $\sqrt{18}$.
+> $\cos\theta=\dfrac9{18}=\dfrac12$, so $\theta=\dfrac\pi3$.
+! The angle is at $P$, so both vectors must start there.
+@ m2401292-9|Differentiation
+Let $y=\ln\dfrac{1-x^2}{1+x^2}$ for $-1<x<1$. Find $225(y'-y'')$ at $x=\dfrac12$.
+- $732$
+- $746$
+- $742$
+- $736$
+= 4
+~ Split the logarithm before differentiating.
+> $y'=\dfrac{-2x}{1-x^2}-\dfrac{2x}{1+x^2}=\dfrac{-4x}{1-x^4}$. At $\dfrac12$ it is $-\dfrac{32}{15}$.
+> $y''=\dfrac{-4(1+3x^4)}{(1-x^4)^2}$. At $\dfrac12$ it is $-\dfrac{1216}{225}$.
+> $225(y'-y'')=-480+1216=736$.
+! Both derivatives are negative, so watch the sign when subtracting $y''$.
+@ m2401292-10|Sequences and series
+$\ln a,\ \ln b,\ \ln c$ are in A.P. So are $\ln a-\ln2b,\ \ln2b-\ln3c,\ \ln3c-\ln a$. Find $a:b:c$.
+- $9:6:4$
+- $16:4:1$
+- $25:10:4$
+- $6:3:2$
+= 1
+~ The three terms of the second A.P. add to zero, so its middle term is zero.
+> $\ln2b-\ln3c=0$ gives $2b=3c$.
+> The first A.P. gives $b^2=ac$. With $b=\dfrac{3c}2$, $a=\dfrac{9c}4$.
+> $a:b:c=9:6:4$.
+! $\ln a,\ln b,\ln c$ in A.P. means $a,b,c$ are in G.P., not in A.P.
+@ m2401292-11|Differential equations
+The solution of $x\cos\dfrac yx\,\dfrac{dy}{dx}=y\cos\dfrac yx+x$ with $y(1)=\dfrac\pi3$ is $\sin\dfrac yx=\ln|x|+\dfrac\alpha2$. Find $\alpha^2$.
+- $3$
+- $12$
+- $4$
+- $9$
+= 1
+~ The equation is homogeneous, so put $y=vx$. Only the constant is needed.
+> It becomes $x\cos v\dfrac{dv}{dx}=1$, so $\sin v=\ln|x|+C$, which matches the given form.
+> At $x=1$: $\sin\dfrac\pi3=\dfrac\alpha2$, so $\alpha=\sqrt3$ and $\alpha^2=3$.
+! The constant is $\dfrac\alpha2$, not $\alpha$.
+@ m2401292-12|Probability
+One integer is picked at random from 1 to 50. Find the probability that 4, 6 or 7 divides it.
+- $\dfrac8{25}$
+- $\dfrac{21}{50}$
+- $\dfrac9{50}$
+- $\dfrac{14}{25}$
+= 2
+~ Use inclusion and exclusion.
+> Multiples of 4, 6, 7: $12,\ 8,\ 7$.
+> Multiples of both 4 and 6 (that is, 12): 4. Of 28: 1. Of 42: 1. Of 84: 0.
+> $27-6=21$, so the probability is $\dfrac{21}{50}$.
+! The common multiples of 4 and 6 are those of 12, not of 24.
+@ m2401292-13|Vectors
+$\vec{OA}=\vec a$, $\vec{OB}=12\vec a+4\vec b$ and $\vec{OC}=\vec b$. $S$ is the parallelogram with sides $OA$ and $OC$. Find the ratio of the area of quadrilateral $OABC$ to the area of $S$.
+- $6$
+- $10$
+- $7$
+- $8$
+= 4
+~ The area of a quadrilateral is half the size of the cross product of its diagonals.
+> Diagonals: $\vec{OB}=12\vec a+4\vec b$ and $\vec{AC}=\vec b-\vec a$.
+> $(12\vec a+4\vec b)\times(\vec b-\vec a)=12\,\vec a\times\vec b+4\,\vec a\times\vec b=16\,\vec a\times\vec b$.
+> The area is $8|\vec a\times\vec b|$ and that of $S$ is $|\vec a\times\vec b|$, so the ratio is 8.
+! $-4\,\vec b\times\vec a=+4\,\vec a\times\vec b$, so the two parts add.
+@ m2401292-14|Application of derivatives
+On the real line, $f(x)=2x+3x^{2/3}$ has
+- exactly one local minimum and no local maximum
+- exactly one local maximum and no local minimum
+- exactly one local maximum and exactly one local minimum
+- exactly two local maxima and exactly one local minimum
+= 3
+~ Check the points where $f'=0$ and also where $f'$ does not exist.
+> $f'(x)=2+\dfrac2{x^{1/3}}=\dfrac{2(x^{1/3}+1)}{x^{1/3}}$.
+> $f'>0$ for $x<-1$, $f'<0$ for $-1<x<0$, and $f'>0$ for $x>0$.
+> So there is a maximum at $x=-1$ and a minimum at $x=0$.
+! $f$ is not differentiable at 0, but it is continuous there and has a minimum.
+@ m2401292-15|Sequences and series
+A G.P. has first term $\dfrac18$ and a different second term. Every term is the arithmetic mean of the next two terms. If $S_n$ is the sum of $n$ terms, find $S_{20}-S_{18}$.
+- $2^{15}$
+- $-2^{18}$
+- $2^{18}$
+- $-2^{15}$
+= 4
+~ The condition fixes the common ratio, and the difference is just two terms.
+> $2a=ar+ar^2$ gives $r^2+r-2=0$, so $r=-2$ (since $r\ne1$).
+> $S_{20}-S_{18}=a_{19}+a_{20}=\dfrac18(-2)^{18}(1-2)$.
+> This is $-2^{15}$.
+! The 19th term has the power $r^{18}$, not $r^{19}$.
+@ m2401292-16|Complex numbers
+Write $z=2-2i\tan\dfrac{5\pi}8$ in polar form with modulus $r$ and argument $\theta$. Then $(r,\theta)$ is
+- $\left(2\sec\dfrac{3\pi}8,\dfrac{3\pi}8\right)$
+- $\left(2\sec\dfrac{3\pi}8,\dfrac{5\pi}8\right)$
+- $\left(2\sec\dfrac{5\pi}8,\dfrac{3\pi}8\right)$
+- $\left(2\sec\dfrac{11\pi}8,\dfrac{11\pi}8\right)$
+= 1
+~ The modulus must be positive, so change to an acute angle first.
+> $\tan\dfrac{5\pi}8=-\tan\dfrac{3\pi}8$, so $z=2+2i\tan\dfrac{3\pi}8$.
+> $r=2\sqrt{1+\tan^2\dfrac{3\pi}8}=2\sec\dfrac{3\pi}8$.
+> The point is in the first quadrant, so $\theta=\dfrac{3\pi}8$.
+! $\sec\dfrac{5\pi}8$ is negative, so it cannot be part of a modulus.
+@ m2401292-17|Trigonometry
+Find the sum of the real solutions of $\dfrac{3\cos2x+\cos^32x}{\cos^6x-\sin^6x}=x^3-x^2+6$.
+- $0$
+- $1$
+- $-1$
+- $3$
+= 3
+~ The left side turns out to be a constant.
+> $\cos^6x-\sin^6x=\cos2x(1-\sin^2x\cos^2x)=\dfrac{\cos2x(3+\cos^22x)}4$.
+> So the left side is 4, and $x^3-x^2+2=0$, that is $(x+1)(x^2-2x+2)=0$.
+> The quadratic has no real roots, so the only solution is $x=-1$, where $\cos2x\ne0$.
+! The sum of all the roots of the cubic is 1, but two of them are not real.
+@ m2401292-18|Inverse trigonometric functions
+$x=\dfrac mn$, with $m,n$ coprime natural numbers, satisfies $\cos(2\sin^{-1}x)=\dfrac19$. Let $\alpha>\beta$ be the roots of $mx^2-nx-m+n=0$. The point $(\alpha,\beta)$ is on the line
+- $3x+2y=2$
+- $5x-8y=-9$
+- $3x-2y=-2$
+- $5x+8y=9$
+= 4
+~ Use $\cos2\theta=1-2\sin^2\theta$.
+> $1-2x^2=\dfrac19$ gives $x=\dfrac23$, so $m=2$ and $n=3$.
+> $2x^2-3x+1=0$ has roots $\alpha=1$ and $\beta=\dfrac12$.
+> $5(1)+8\left(\dfrac12\right)=9$.
+! $\alpha$ is the larger root. Swapping the two roots gives a different point.
+@ m2401292-19|Matrices and determinants
+$A=\begin{bmatrix}2&1&2\\6&2&11\\3&3&2\end{bmatrix}$ and $P=\begin{bmatrix}1&2&0\\5&0&2\\7&1&5\end{bmatrix}$. Find the sum of the prime factors of $|P^{-1}AP-2I|$.
+- $26$
+- $27$
+- $66$
+- $23$
+= 1
+~ $P^{-1}AP-2I=P^{-1}(A-2I)P$, so $P$ does not affect the determinant.
+> $|A-2I|=\begin{vmatrix}0&1&2\\6&0&11\\3&3&0\end{vmatrix}=-1(0-33)+2(18-0)=69$.
+> $69=3\times23$, and $3+23=26$.
+! There is no need to find $P^{-1}$.
+@ m2401292-20|Three-dimensional geometry
+$M$ lies on $\dfrac{x-5}4=\dfrac{y-4}1=\dfrac{z-5}3$ and $N$ on $\dfrac{x+8}{12}=\dfrac{y+2}5=\dfrac{z+11}9$, such that $MN$ is the shortest distance between the lines. With $O$ the origin, find $\vec{OM}\cdot\vec{ON}$.
+= 9
+~ $MN$ is perpendicular to both lines. That gives two equations for the two parameters.
+> $M=(5+4s,4+s,5+3s)$ and $N=(-8+12t,-2+5t,-11+9t)$.
+> The two conditions are $80t-26s=106$ and $250t-80s=330$, so $t=1$ and $s=-1$.
+> $M=(1,3,2)$ and $N=(4,3,-2)$, so the dot product is $4+9-4=9$.
+! Use different parameters for the two lines.
+@ m2401292-21|Area under curves
+$A$ is the area of the region $0\le x\le3$, $0\le y\le\min\{x^2+2,\ 2x+2\}$. Find $12A$.
+= 164
+~ Find which curve is lower on each part.
+> They meet at $x=0$ and $x=2$. The parabola is lower for $0<x<2$, the line for $x>2$.
+> $A=\displaystyle\int_0^2(x^2+2)\,dx+\int_2^3(2x+2)\,dx=\dfrac{20}3+7=\dfrac{41}3$.
+> $12A=164$.
+! Using one curve for the whole interval is the common slip.
+@ m2401292-22|Number theory
+$C$ is the set of pairs $(x,y)$ of natural numbers with $x^2-2^y=2023$. Find the sum of $x+y$ over all pairs in $C$.
+= 46
+~ Look at remainders on dividing by 4.
+> If $y\ge2$, then $x^2=2023+2^y$ leaves remainder 3, which no square does.
+> So $y=1$, $x^2=2025$ and $x=45$.
+> The sum is $45+1=46$.
+! Squares leave only 0 or 1 when divided by 4, so there is no need to test many values.
+@ m2401292-23|Complex numbers
+$\alpha$ and $\beta$ are the roots of $x^2-\sqrt6x+3=0$, with $\alpha$ having the greater imaginary part. $\dfrac{\alpha^{99}}\beta+\alpha^{98}=3^n(a+ib)$, where $n$ is a natural number and $a,b$ are integers not divisible by 3. Find $n+a+b$.
+= 49
+~ Write the roots in polar form.
+> $\alpha=\sqrt3e^{i\pi/4}$ and $\beta=\sqrt3e^{-i\pi/4}$, so $\dfrac\alpha\beta=i$.
+> The expression is $\alpha^{98}(i+1)=3^{49}e^{i98\pi/4}(1+i)=3^{49}\cdot i(1+i)=3^{49}(-1+i)$.
+> $n+a+b=49-1+1=49$.
+! $\dfrac{98\pi}4=24\pi+\dfrac\pi2$, so the factor is $i$.
+@ m2401292-24|Matrices and determinants
+For every three distinct consecutive terms $a,b,c$ of an A.P., the line $ax+by+c=0$ passes through a fixed point $P$. $Q(\alpha,\beta)$ is such that $x+y+z=6$, $2x+5y+\alpha z=\beta$, $x+2y+3z=4$ have infinitely many solutions. Find $PQ^2$.
+= 113
+~ $a-2b+c=0$ gives $P$ directly. For $Q$, the second equation must be a combination of the other two.
+> Comparing $a-2b+c=0$ with $ax+by+c=0$ gives $P=(1,-2)$.
+> Let the second equation be $p$(first) $+\,q$(third): $p+q=2$ and $p+2q=5$, so $q=3$, $p=-1$.
+> $\alpha=-1+9=8$ and $\beta=-6+12=6$.
+> $PQ^2=7^2+8^2=113$.
+! A zero determinant fixes only $\alpha$. The constants fix $\beta$.
+@ m2401292-25|Conic sections
+$P(\alpha,\beta)$ is on $y^2=4x$ and also on the chord of $x^2=8y$ whose midpoint is $\left(1,\dfrac54\right)$. Find $(\alpha-28)(\beta-8)$.
+= 192
+~ The chord with a given midpoint is $T=S_1$.
+> $x-4\left(y+\dfrac54\right)=1-10$, so $x-4y+4=0$.
+> With $y^2=4x$: $y^2-16y+16=0$, so $\beta=8\pm4\sqrt3$ and $\alpha=4\beta-4=28\pm16\sqrt3$.
+> The product is $16\sqrt3\times4\sqrt3=192$ for either point.
+! The signs go together, so the product is positive in both cases.
+@ m2401292-26|Number theory
+What is the remainder when $64^{32^{32}}$ is divided by 9?
+= 1
+~ Reduce the base first.
+> $64=63+1$, so it leaves remainder 1 on division by 9.
+> Any power of it also leaves $1$.
+! The size of the exponent does not matter here.
+@ m2401292-27|Definite integration
+$\displaystyle\int_{\pi/6}^{\pi/3}\sqrt{1-\sin2x}\,dx=\alpha+\beta\sqrt2+\gamma\sqrt3$ with $\alpha,\beta,\gamma$ rational. Find $3\alpha+4\beta-\gamma$.
+= 6
+~ $\sqrt{1-\sin2x}=|\sin x-\cos x|$, which changes form at $\dfrac\pi4$.
+> The integrand is symmetric about $\dfrac\pi4$, so the integral is $2\displaystyle\int_{\pi/6}^{\pi/4}(\cos x-\sin x)\,dx$.
+> $=2\left(\sqrt2-\dfrac{1+\sqrt3}2\right)=2\sqrt2-1-\sqrt3$.
+> $3(-1)+4(2)-(-1)=6$.
+! Without the modulus the two halves cancel and give 0.
+@ p2401292-1|Mechanical properties of fluids
+A drop of radius $R$ and surface tension $T$ is broken into 27 equal droplets. The work needed is
+- $8\pi R^2T$
+- $3\pi R^2T$
+- $\dfrac18\pi R^2T$
+- $4\pi R^2T$
+= 1
+~ The work equals $T$ times the gain in surface area.
+> The volume is unchanged, so $r=\dfrac R3$.
+> New area $=27\times4\pi\dfrac{R^2}9=12\pi R^2$. The gain is $8\pi R^2$.
+> $W=8\pi R^2T$.
+! Subtract the area of the original drop.
+@ p2401292-2|Errors and measurement
+$Q=\dfrac{a^4b^3}{c^2}$, and the errors in $a$, $b$, $c$ are 3%, 4% and 5%. The greatest percentage error in $Q$ is
+- $66\%$
+- $43\%$
+- $34\%$
+- $14\%$
+= 3
+~ Multiply each error by its power and add them all.
+> $4(3)+3(4)+2(5)=12+12+10=34\%$.
+! The error in $c$ is added even though $c$ is in the denominator.
+@ p2401292-3|Circular motion
+A 900 g stone on a string moves in a vertical circle of radius 1 m at 10 revolutions per minute. Taking $\pi^2=9.8$ and $g=9.8\ \mathrm{m/s^2}$, the tension at the lowest point is
+- $97$ N
+- $9.8$ N
+- $8.82$ N
+- $17.8$ N
+= 2
+~ At the lowest point $T-mg=m\omega^2r$.
+> $\omega=\dfrac{10\times2\pi}{60}=\dfrac\pi3$, so $\omega^2=\dfrac{9.8}9$.
+> $T=0.9\times9.8+0.9\times\dfrac{9.8}9=8.82+0.98=9.8$ N.
+! $8.82$ N is the weight alone.
+@ p2401292-4|Work, energy and power
+A bob on a light string is given the smallest horizontal speed at its lowest point $A$ that just takes it to the top point $B$ of the circle. Find the ratio of its kinetic energy at $A$ to that at $B$.
+- $3:2$
+- $5:1$
+- $2:5$
+- $1:5$
+= 2
+~ At the top the string is just slack, so gravity alone gives the centripetal force.
+> At $B$: $v_B^2=gL$.
+> Energy: $v_A^2=v_B^2+4gL=5gL$.
+> The ratio is $5:1$.
+! The speed at the top is not zero for a string.
+@ p2401292-5|Electrostatics
+Find the flux of $\vec E=(6\hat i+5\hat j+3\hat k)$ N/C through a flat area $30\hat i\ \mathrm{m^2}$ lying in the $YZ$ plane, in $\mathrm{N\,m^2/C}$.
+- $90$
+- $150$
+- $180$
+- $60$
+= 3
+~ Flux is $\vec E\cdot\vec A$.
+> Only the $x$ part of the field counts: $6\times30=180$.
+! The area vector is normal to the surface, so an area in the $YZ$ plane points along $x$.
+@ p2401292-6|Gravitation
+A planet goes round its star in 200 days. If its distance from the star became one-fourth, the period would be
+- $25$ days
+- $50$ days
+- $100$ days
+- $20$ days
+= 1
+~ Kepler's third law: $T\propto r^{3/2}$.
+> $\left(\dfrac14\right)^{3/2}=\dfrac18$.
+> $\dfrac{200}8=25$ days.
+! $T$ is not proportional to $r$, so 50 days is wrong.
+@ p2401292-7|Mechanical properties of solids
+A wire of radius $r$ fixed at one end stretches by $l$ under a pull $F$. If both the radius and the pull are halved while the length stays the same, the new extension is
+- $3l$
+- $\dfrac32l$
+- $4l$
+- $2l$
+= 4
+~ $l=\dfrac{FL}{\pi r^2Y}$, so $l\propto\dfrac F{r^2}$.
+> The factor is $\dfrac{1/2}{1/4}=2$.
+! Halving the radius makes the area one-fourth, not half.
+@ p2401292-8|Kinetic theory
+A gas at 1.38 atm has $2.0\times10^{25}$ molecules per $\mathrm{m^3}$. Taking $k=1.38\times10^{-23}$ J/K, its temperature is about
+- $500$ K
+- $200$ K
+- $100$ K
+- $300$ K
+= 1
+~ Use $P=nkT$, where $n$ is the number of molecules per unit volume.
+> $P\approx1.38\times10^5$ Pa.
+> $T=\dfrac{1.38\times10^5}{2\times10^{25}\times1.38\times10^{-23}}=500$ K.
+! Change the pressure to pascal first.
+@ p2401292-9|Ray optics
+A curved mirror forms a virtual image twice as large as the object, and the image is 15 cm from the object. The focal length is
+- $15$ cm
+- $-12$ cm
+- $-10$ cm
+- $\dfrac{10}3$ cm
+= 3
+~ An enlarged virtual image needs a concave mirror, with the image behind it.
+> If $u=-x$, then $v=+2x$. The gap is $3x=15$, so $x=5$ cm.
+> $\dfrac1f=\dfrac1{10}-\dfrac15=-\dfrac1{10}$, so $f=-10$ cm.
+! Object and image are on opposite sides of the mirror, so the distances add.
+@ p2401292-10|Electromagnetic waves
+A 35 MHz plane wave travels through vacuum along $+X$. At some point and time $\vec E=9.6\hat j$ V/m. The magnetic field there is
+- $3.2\times10^{-8}\hat k$ T
+- $3.2\times10^{-8}\hat i$ T
+- $9.6\hat j$ T
+- $9.6\times10^{-8}\hat k$ T
+= 1
+~ $B=\dfrac Ec$, and $\vec E\times\vec B$ points along the direction of travel.
+> $B=\dfrac{9.6}{3\times10^8}=3.2\times10^{-8}$ T.
+> $\hat j\times\hat k=\hat i$, so $\vec B$ is along $\hat k$.
+! The frequency is not needed.
+@ p2401292-11|Alternating current
+In an AC circuit $V=100\sin(100t)$ volt and $I=100\sin\left(100t+\dfrac\pi3\right)$ mA. The average power over a cycle is
+- $5$ W
+- $10$ W
+- $2.5$ W
+- $25$ W
+= 3
+~ $P=\dfrac12V_0I_0\cos\phi$.
+> $\dfrac12\times100\times0.1\times\cos60^\circ=2.5$ W.
+! The values given are peak values, and the current is in milliampere.
+@ p2401292-12|Motion in a straight line
+A particle has $x=t^3-6t^2+20t+15$ (metre, second). Its velocity at the moment its acceleration is zero is
+- $4$ m/s
+- $8$ m/s
+- $10$ m/s
+- $6$ m/s
+= 2
+~ Differentiate twice to find the time, then put it in the velocity.
+> $a=6t-12=0$ at $t=2$ s.
+> $v=3t^2-12t+20=12-24+20=8$ m/s.
+! Zero acceleration does not mean zero velocity.
+@ p2401292-13|Work, energy and power
+A simple pendulum 10 m long is let go from the horizontal position. Air resistance takes 10% of its energy on the way down. With $g=10\ \mathrm{m/s^2}$, its speed at the lowest point is
+- $6\sqrt5$ m/s
+- $5\sqrt6$ m/s
+- $5\sqrt5$ m/s
+- $2\sqrt5$ m/s
+= 1
+~ 90% of the lost potential energy becomes kinetic.
+> $\dfrac12v^2=0.9\times10\times10=90$.
+> $v=\sqrt{180}=6\sqrt5$ m/s.
+! The 10% is taken off the energy, not off the speed.
+@ p2401292-14|Kinetic theory
+$N$ moles of a polyatomic gas with 6 degrees of freedom are mixed with 2 moles of a monatomic gas. The mixture behaves like a rigid diatomic gas. Find $N$.
+- $6$
+- $3$
+- $4$
+- $2$
+= 3
+~ The average number of degrees of freedom per mole must be 5.
+> $\dfrac{6N+3(2)}{N+2}=5$.
+> $6N+6=5N+10$, so $N=4$.
+! Average the degrees of freedom by moles. Averaging $\gamma$ directly is wrong.
+@ p2401292-15|Wave optics
+In Young's experiment the path difference at a point is $\dfrac{7\lambda}4$. The ratio of the intensity there to the maximum intensity is
+- $\dfrac12$
+- $\dfrac34$
+- $\dfrac13$
+- $\dfrac14$
+= 1
+~ $I=I_{max}\cos^2\dfrac\phi2$ with $\phi=\dfrac{2\pi}\lambda\Delta x$.
+> $\phi=\dfrac{7\pi}2$, so $\dfrac\phi2=\dfrac{7\pi}4$.
+> $\cos^2\dfrac{7\pi}4=\dfrac12$.
+! Use half the phase difference inside the cosine.
+@ p2401292-16|Atoms and nuclei
+Statement I: in Rutherford's model, nearly all the mass and all the positive charge of an atom are in a small nucleus, with the electrons going round it.
+Statement II: the model of an atom as a sphere of positive charge with electrons set in it is a special case of Rutherford's model.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The second statement describes Thomson's model.
+> Statement I is Rutherford's nuclear model, so it is true.
+> Thomson's model came earlier and has no nucleus, so it is not a case of Rutherford's. Statement II is false.
+! Thomson's model describes an atom, but the scattering experiment ruled it out.
+@ p2401292-17|Dual nature of matter
+Two lamps of 200 W each give out light of wavelength 300 nm and 500 nm. The ratio of the number of photons they emit per second, in that order, is
+- $1:5$
+- $1:3$
+- $5:3$
+- $3:5$
+= 4
+~ $n=\dfrac{P\lambda}{hc}$, so for equal power $n\propto\lambda$.
+> The ratio is $300:500=3:5$.
+! Photons of longer wavelength carry less energy, so more of them are needed.
+@ p2401292-18|Moving charges and magnetism
+Particles $X$ and $Y$ have the same charge and are accelerated through the same potential difference. In a uniform magnetic field they then move on circles of radius $R_1$ and $R_2$. The ratio of the mass of $X$ to that of $Y$ is
+- $\left(\dfrac{R_2}{R_1}\right)^2$
+- $\left(\dfrac{R_1}{R_2}\right)^2$
+- $\dfrac{R_1}{R_2}$
+- $\dfrac{R_2}{R_1}$
+= 2
+~ $R=\dfrac{\sqrt{2mqV}}{qB}$.
+> With $q,V,B$ equal, $R\propto\sqrt m$, so $m\propto R^2$.
+! The speeds are not equal, so $R=\dfrac{mv}{qB}$ does not give $m\propto R$ here.
+@ p2401292-19|Wave optics
+Light of wavelength 6000 Å falls on a single slit. On a screen 50 cm away the first and third minima on the same side are 3 mm apart. The slit width is how many times $10^{-4}$ m?
+= 2
+~ The $n$th minimum is at $y=\dfrac{n\lambda D}a$.
+> The gap is $\dfrac{2\lambda D}a=3\times10^{-3}$ m.
+> $a=\dfrac{2\times6\times10^{-7}\times0.5}{3\times10^{-3}}=2\times10^{-4}$ m.
+! From the first to the third minimum is two fringe widths, not three.
+@ p2401292-20|Rotational motion
+A 5 kg body moves along the line $y=x+4$ (metre) at a steady $3\sqrt2$ m/s. Find the size of its angular momentum about the origin in $\mathrm{kg\,m^2/s}$.
+= 60
+~ $L=mv\times$ (perpendicular distance of the origin from the line).
+> Distance $=\dfrac4{\sqrt2}=2\sqrt2$ m.
+> $L=5\times3\sqrt2\times2\sqrt2=60$.
+! Use the perpendicular distance, not the intercept 4 m.
+@ p2401292-21|Atoms and nuclei
+Electrons accelerated through a potential difference hit hydrogen atoms that are in the ground state. The least potential difference for which a Balmer line can appear is $\dfrac\alpha{10}$ volt. Find $\alpha$ to the nearest integer, with the ground state energy $-13.6$ eV.
+= 121
+~ A Balmer line ends at $n=2$, so the atom must first reach at least $n=3$.
+> The energy from $n=1$ to $n=3$ is $13.6\left(1-\dfrac19\right)=12.09$ eV.
+> $\dfrac\alpha{10}=12.09$, so $\alpha\approx121$.
+! 10.2 eV only reaches $n=2$, which gives a Lyman line and no Balmer line.
+@ p2401292-22|Oscillations
+A body in simple harmonic motion has amplitude $A$ and period $6\pi$ s. It takes $\dfrac\pi x$ seconds to go from $x=A$ to $x=\dfrac{\sqrt3}2A$ for the first time. Find the number $x$ in $\dfrac\pi x$.
+= 2
+~ From the extreme position the displacement is $A\cos\omega t$.
+> $\omega=\dfrac{2\pi}{6\pi}=\dfrac13$ rad/s.
+> $\cos\omega t=\dfrac{\sqrt3}2$ gives $\omega t=\dfrac\pi6$, so $t=\dfrac\pi2$ s.
+! $\sin^{-1}\dfrac{\sqrt3}2$ gives the time from the mean position instead.
+@ p2401292-23|Mechanical properties of solids
+Wires $P$ and $Q$ are of the same material and have the same volume. Their areas of cross-section are as $4:1$. Forces $F_1$ on $P$ and $F_2$ on $Q$ give equal extensions. Find $\dfrac{F_1}{F_2}$.
+= 16
+~ For a fixed volume the length is $\dfrac VA$.
+> Extension $=\dfrac{FL}{AY}=\dfrac{FV}{A^2Y}$.
+> Equal extensions need $F\propto A^2$, so the ratio is $4^2=16$.
+! The lengths differ, so $F\propto A$ is not enough.
+@ p2401292-24|Circular motion
+A particle moves on a circle of radius 50 cm. Its normal and tangential accelerations are always equal in size, and its speed is 4 m/s and rising at $t=0$. The first revolution takes $\dfrac1\alpha\left(1-e^{-2\pi}\right)$ s. Find $\alpha$.
+= 8
+~ Use $a_t=v\dfrac{dv}{ds}$ to relate speed to angle.
+> $\dfrac{v\,dv}{R\,d\theta}=\dfrac{v^2}R$ gives $v=4e^\theta$.
+> $t=\displaystyle\int_0^{2\pi}\dfrac{R\,d\theta}{4e^\theta}=\dfrac{0.5}4\left(1-e^{-2\pi}\right)$.
+> $\dfrac1\alpha=\dfrac18$, so $\alpha=8$.
+! The speed is not constant, so $t=\dfrac{2\pi R}v$ does not work.
+@ p2401292-25|Moving charges and magnetism
+A charge of $4.0\ \mu$C moves at $4.0\times10^6$ m/s along $+y$ in a field $\vec B=2\hat k$ T. The force on it is $x\hat i$ newton. Find $x$.
+= 32
+~ $\vec F=q\vec v\times\vec B$.
+> $\hat j\times\hat k=\hat i$.
+> $x=4\times10^{-6}\times4\times10^6\times2=32$.
+! Keep the order $\vec v\times\vec B$, or the sign is reversed.
+@ p2401292-26|Electromagnetic induction
+A horizontal wire 5 m long falls at 10 m/s at right angles to the horizontal part of the Earth's field, $0.60\times10^{-4}\ \mathrm{Wb/m^2}$. The emf across it at that moment is how many times $10^{-3}$ V?
+= 3
+~ The wire, its velocity and the field are all perpendicular, so $e=Blv$.
+> $e=0.60\times10^{-4}\times5\times10=3\times10^{-3}$ V.
+! Only the speed at that moment matters, not the height it fell.
+@ c2401292-1|p-block elements
+Which gas gives a brown precipitate with Nessler's reagent?
+- $\mathrm{H_2S}$
+- $\mathrm{CO_2}$
+- $\mathrm{NH_3}$
+- $\mathrm{Cl_2}$
+= 3
+~ Nessler's reagent, alkaline $\mathrm{K_2[HgI_4]}$, is the test for ammonia.
+> Ammonia reacts with it to form the iodide of Millon's base, a brown solid.
+! A very small amount of ammonia gives only a yellow or brown colour.
+@ c2401292-2|Biomolecules
+The units that build starch, cellulose, nucleic acids and proteins, in that order, are
+- $\alpha$-glucose, nucleotide, $\beta$-glucose, $\alpha$-amino acid
+- $\alpha$-amino acid, $\alpha$-glucose, nucleotide, $\beta$-glucose
+- nucleotide, $\beta$-glucose, $\alpha$-amino acid, $\alpha$-glucose
+- $\alpha$-glucose, $\beta$-glucose, nucleotide, $\alpha$-amino acid
+= 4
+~ Starch and cellulose are both polymers of glucose, but of its different forms.
+> Starch has $\alpha$-D-glucose units and cellulose has $\beta$-D-glucose units.
+> Nucleic acids are chains of nucleotides, and proteins are chains of $\alpha$-amino acids.
+! Do not swap $\alpha$ and $\beta$ for starch and cellulose.
+@ c2401292-3|d- and f-block elements
+Which of these ions is a strong reducing agent? (Atomic numbers: Ce 58, Eu 63, Gd 64, Lu 71)
+- $\mathrm{Lu^{3+}}$
+- $\mathrm{Gd^{3+}}$
+- $\mathrm{Eu^{2+}}$
+- $\mathrm{Ce^{4+}}$
+= 3
+~ The common state of lanthanoids is $+3$. An ion in the $+2$ state tends to lose an electron to reach it.
+> $\mathrm{Eu^{2+}}$ goes to $\mathrm{Eu^{3+}}$, so it reduces other species.
+> $\mathrm{Ce^{4+}}$ gains an electron to reach $+3$, so it is an oxidising agent. The other two are already $+3$.
+! $\mathrm{Eu^{2+}}$ has a half-filled $4f^7$ shell but is still a strong reducing agent.
+@ c2401292-4|Periodic properties
+Statement I: fluorine has the most negative electron gain enthalpy in its group.
+Statement II: oxygen has the least negative electron gain enthalpy in its group.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The second-period atoms are very small, so an added electron is strongly repelled.
+> Group 17: chlorine has a more negative value than fluorine, so Statement I is false.
+> Group 16: oxygen has the least negative value, about $-141$ kJ/mol, so Statement II is true.
+! The highest electronegativity does not mean the most negative electron gain enthalpy.
+@ c2401292-5|Organic analysis
+A six-membered carbon ring has an $\mathrm{-OH}$ group on one carbon. The only double bond starts at the carbon next to it, going away from it. The IUPAC name is
+- cyclohex-1-en-2-ol
+- 1-hydroxyhex-2-ene
+- cyclohex-1-en-3-ol
+- cyclohex-2-en-1-ol
+= 4
+~ The $\mathrm{-OH}$ group is the main group, so it gets the lowest number.
+> The carbon with $\mathrm{-OH}$ is C1.
+> Number towards the double bond, which is then between C2 and C3.
+! The double bond does not get first choice of number when an alcohol is present.
+@ c2401292-6|Atomic structure
+The Lyman, Balmer, Paschen and Pfund series of hydrogen lie, in that order, in the
+- infrared, visible, ultraviolet and infrared regions
+- ultraviolet, infrared, visible and infrared regions
+- ultraviolet, visible, infrared and infrared regions
+- visible, ultraviolet, infrared and infrared regions
+= 3
+~ The lower the final level, the greater the energy of the photons.
+> Lyman ends at $n=1$: ultraviolet. Balmer ends at $n=2$: visible.
+> Paschen ($n=3$) and Pfund ($n=5$) are both infrared.
+! Only the Balmer series has lines in the visible region.
+@ c2401292-7|Periodic properties
+Which of these elements has the highest first ionisation enthalpy?
+- Si
+- Al
+- N
+- C
+= 3
+~ Ionisation enthalpy rises across a period and falls down a group.
+> N and C are in the second period, above Si and Al.
+> N is to the right of C and has a stable half-filled $2p^3$ shell, so it is the highest.
+! Compare the period first, then the position in it.
+@ c2401292-8|d- and f-block elements
+Consider these statements about Zn, Cd and Hg.
+A. Their enthalpies of atomisation are high because the $d$ subshell is full.
+B. Zn and Cd do not show variable oxidation states, but Hg shows $+1$ and $+2$.
+C. Their compounds are paramagnetic.
+D. They are called soft metals.
+The correct ones are
+- B and D only
+- B and C only
+- A and D only
+- C and D only
+= 1
+~ A full $d^{10}$ shell takes little part in metallic bonding.
+> A is false: the metallic bonds are weak, so the atomisation enthalpies are low. C is false: $d^{10}$ has no unpaired electron.
+> B is true, and D follows from the weak bonding.
+! A full shell makes the metallic bonding weaker, not stronger.
+@ c2401292-9|Coordination compounds
+The IUPAC name of $\mathrm{K_2MnO_4}$ is
+- potassium tetraoxopermanganate(VI)
+- potassium tetraoxidomanganate(VI)
+- dipotassium tetraoxidomanganate(VII)
+- potassium tetraoxidomanganese(VI)
+= 2
+~ Find the oxidation state of Mn and name the ion as a complex anion.
+> $2+x-8=0$ gives $x=+6$.
+> The ligand name is oxido, and the metal in an anion ends in "-ate": tetraoxidomanganate(VI).
+! The number of potassium ions is not stated in the name.
+@ c2401292-10|Organic purification
+Which of these depend on differential adsorption: (A) column chromatography, (B) thin layer chromatography, (C) paper chromatography?
+- B only
+- A only
+- A and B only
+- C only
+= 3
+~ Adsorption uses a solid surface. Partition uses two liquids.
+> In A and B the substances are held by silica gel or alumina, which are adsorbents.
+> In C they are shared between the water held in the paper and the moving solvent, which is partition.
+! In paper chromatography the stationary phase is the trapped water, not the paper itself.
+@ c2401292-11|p-block elements
+Oxygen differs from the rest of its group mainly because of its
+- large size and high electronegativity
+- small size and low electronegativity
+- small size and high electronegativity
+- large size and low electronegativity
+= 3
+~ The first member of a group is unusually small and has no $d$ orbitals.
+> Oxygen is the smallest atom in group 16 and, after fluorine, the most electronegative element.
+> This leads to strong hydrogen bonds and $p\pi$-$p\pi$ double bonds.
+! Size increases down the group, so oxygen is the smallest.
+@ c2401292-12|Coordination compounds
+Which reagent gives a bright red precipitate with $\mathrm{Ni^{2+}}$ ions in a basic medium?
+- sodium nitroprusside
+- neutral $\mathrm{FeCl_3}$
+- meta-dinitrobenzene
+- dimethylglyoxime
+= 4
+~ This is the usual test for nickel.
+> In ammonia solution, two dimethylglyoximate ions bind to $\mathrm{Ni^{2+}}$ to give the red complex $\mathrm{[Ni(dmg)_2]}$.
+! Sodium nitroprusside is for sulphide ions, where it gives a violet colour.
+@ c2401292-13|Alcohols, phenols and ethers
+Phenol is heated with $\mathrm{CHCl_3}$ and aqueous NaOH, and the mixture is then acidified. The main product is
+- salicylic acid
+- benzene-1,2-diol
+- benzene-1,3-diol
+- 2-hydroxybenzaldehyde
+= 4
+~ This is the Reimer-Tiemann reaction, which adds a $\mathrm{-CHO}$ group.
+> $\mathrm{CHCl_3}$ and NaOH form dichlorocarbene, which attacks the ring next to the $\mathrm{-O^-}$ group.
+> The $\mathrm{-CHCl_2}$ group is hydrolysed to $\mathrm{-CHO}$, giving salicylaldehyde.
+! Salicylic acid comes from $\mathrm{CO_2}$ (Kolbe's reaction) or from $\mathrm{CCl_4}$.
+@ c2401292-14|Alcohols, phenols and ethers
+The $pK_a$ values of ethanol, phenol, m-nitrophenol and p-nitrophenol, in that order, are
+- $10.0,\ 15.9,\ 7.1,\ 8.3$
+- $8.3,\ 10.0,\ 15.9,\ 7.1$
+- $7.1,\ 8.3,\ 10.0,\ 15.9$
+- $15.9,\ 10.0,\ 8.3,\ 7.1$
+= 4
+~ The stronger the acid, the smaller its $pK_a$.
+> Ethanol is the weakest acid, as its anion has no resonance. Phenol is next.
+> A nitro group makes phenol more acidic. At the para position it also works by resonance, so p-nitrophenol is the strongest.
+! A meta nitro group acts only through its inductive effect, so it helps less.
+@ c2401292-15|Haloalkanes and haloarenes
+Which reagent turns an alkyl halide mainly into an alkyl isocyanide?
+- $\mathrm{NaCN}$
+- $\mathrm{NH_4CN}$
+- $\mathrm{KCN}$
+- $\mathrm{AgCN}$
+= 4
+~ The cyanide ion can attack through carbon or nitrogen.
+> AgCN is mainly covalent, so its carbon is not free and the nitrogen attacks, giving $\mathrm{R-NC}$.
+> The ionic cyanides give free $\mathrm{CN^-}$, which attacks through carbon to give $\mathrm{R-CN}$.
+! KCN gives nitriles, not isocyanides.
+@ c2401292-16|Chemical bonding
+How many of these molecules have zero dipole moment: $\mathrm{CH_4,\ BF_3,\ H_2O,\ HF,\ NH_3,\ CO_2,\ SO_2}$?
+= 3
+~ The bond dipoles cancel in a symmetrical shape with no lone pair on the central atom.
+> $\mathrm{CH_4}$ (tetrahedral), $\mathrm{BF_3}$ (trigonal planar) and $\mathrm{CO_2}$ (linear) have zero dipole moment.
+> $\mathrm{H_2O}$ and $\mathrm{SO_2}$ are bent, $\mathrm{NH_3}$ is a pyramid, and HF has a single polar bond.
+! $\mathrm{SO_2}$ is bent, unlike $\mathrm{CO_2}$.
+@ c2401292-17|Chemical thermodynamics
+The enthalpy of vaporisation of $\mathrm{CCl_4}$ is $30.5$ kJ/mol. How much heat, in kJ, vaporises 284 g of it at constant temperature? Give the nearest integer. (C = 12, Cl = 35.5)
+= 56
+~ Heat is the number of moles times the molar enthalpy.
+> $M=12+4(35.5)=154$ g/mol.
+> $\dfrac{284}{154}\times30.5=56.2$ kJ.
+! The enthalpy is per mole, so the mass has to be changed to moles.
+@ c2401292-18|Mole concept
+50 mL of 0.5 M oxalic acid exactly neutralises 25 mL of an NaOH solution. How many grams of NaOH are in 50 mL of that NaOH solution?
+= 4
+~ One mole of oxalic acid needs two moles of NaOH.
+> Oxalic acid: $0.05\times0.5=0.025$ mol, so NaOH: $0.05$ mol in 25 mL.
+> 50 mL has $0.1$ mol, which is $0.1\times40=4$ g.
+! Forgetting that the acid is dibasic gives 2 g.
