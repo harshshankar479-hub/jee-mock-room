@@ -1,0 +1,738 @@
+# JEE Main 2022 · 25 Jun, Shift 2
+@ p2206252-1|Motion in a plane
+Balls A and B are thrown with the same speed $u$ at two different angles and have the same range $R$. Their greatest heights are $h_1$ and $h_2$.
+Assertion A: $R = 4\sqrt{h_1h_2}$.
+Reason R: $h_1h_2 = \dfrac{u^2\sin^2\theta}{2g}\cdot\dfrac{u^2\cos^2\theta}{2g}$.
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 1
+~ Equal ranges at the same speed mean that the angles are $\theta$ and $90^\circ-\theta$.
+> $\sqrt{h_1h_2} = \dfrac{u^2\sin\theta\cos\theta}{2g}$.
+> $R = \dfrac{2u^2\sin\theta\cos\theta}g = 4\sqrt{h_1h_2}$, so R leads to A.
+! Using the same angle for both balls.
+@ p2206252-2|Motion in a straight line
+Two buses start together from one point. Their positions are $x_P = \alpha t+\beta t^2$ and $x_Q = ft-t^2$. When are their velocities equal?
+- $\dfrac{\alpha-f}{1+\beta}$
+- $\dfrac{\alpha+f}{2(\beta-1)}$
+- $\dfrac{\alpha+f}{2(1+\beta)}$
+- $\dfrac{f-\alpha}{2(1+\beta)}$
+= 4
+~ Differentiate both positions and set them equal.
+> $\alpha+2\beta t = f-2t$.
+> $t = \dfrac{f-\alpha}{2(1+\beta)}$.
+! Setting the positions equal instead.
+@ p2206252-3|Circular motion
+A beaker stands at a distance $R$ from the centre of a disc turning at angular speed $\omega$. The coefficient of static friction is $\mu$. The beaker turns with the disc without slipping if
+- $R\le\dfrac{\mu g}{2\omega^2}$
+- $R\le\dfrac{\mu g}{\omega^2}$
+- $R\ge\dfrac{\mu g}{2\omega^2}$
+- $R\ge\dfrac{\mu g}{\omega^2}$
+= 2
+~ Static friction gives the centripetal force.
+> $m\omega^2R\le\mu mg$.
+> $R\le\dfrac{\mu g}{\omega^2}$.
+! Turning the inequality round. Slipping starts far from the centre.
+@ p2206252-4|Thermal properties
+A metal cube has a total surface area of $24\ \mathrm{m^2}$. It is warmed by $10\ {}^\circ\mathrm C$. Find the increase in its volume. ($\alpha = 5.0\times10^{-4}\ {}^\circ\mathrm C^{-1}$)
+- $2.4\times10^6\ \mathrm{cm^3}$
+- $1.2\times10^5\ \mathrm{cm^3}$
+- $6.0\times10^4\ \mathrm{cm^3}$
+- $4.8\times10^5\ \mathrm{cm^3}$
+= 2
+~ $\Delta V = 3\alpha V\Delta T$.
+> $6a^2 = 24$, so $a = 2$ m and $V = 8\ \mathrm{m^3}$.
+> $\Delta V = 3\times5\times10^{-4}\times8\times10 = 0.12\ \mathrm{m^3} = 1.2\times10^5\ \mathrm{cm^3}$.
+! Using $\alpha$ in place of $3\alpha$.
+@ p2206252-5|Thermal properties
+A $5.0$ kg copper block at $500\ {}^\circ\mathrm C$ is put on a large block of ice at $0\ {}^\circ\mathrm C$. What is the most ice that can melt? (Specific heat of copper $0.39\ \mathrm{J\,g^{-1}\,{}^\circ C^{-1}}$, latent heat of ice $335\ \mathrm{J\,g^{-1}}$)
+- $1.5$ kg
+- $5.8$ kg
+- $2.9$ kg
+- $3.8$ kg
+= 3
+~ The heat lost by the copper melts the ice.
+> Heat $= 5000\times0.39\times500 = 9.75\times10^5$ J.
+> Ice $= \dfrac{9.75\times10^5}{335}\approx2900$ g.
+! Mixing up grams and kilograms.
+@ p2206252-6|Kinetic theory
+For a gas whose molecules have $f$ degrees of freedom, $\dfrac{C_p}{C_V}$ is
+- $1+\dfrac f3$
+- $1+\dfrac2f$
+- $1+\dfrac f2$
+- $1+\dfrac1f$
+= 2
+~ $C_V = \dfrac f2R$ and $C_p = C_V+R$.
+> $\dfrac{C_p}{C_V} = 1+\dfrac R{fR/2} = 1+\dfrac2f$.
+! Turning the fraction upside down.
+@ p2206252-7|Circular motion
+A particle moves with constant speed $v$ on a circle of radius $R$ centred at the origin. At point $P$ its position makes angle $\theta$ with the $+x$ axis. Its acceleration at $P$ is
+- $-\dfrac{v^2}R\sin\theta\,\hat i+\dfrac{v^2}R\cos\theta\,\hat j$
+- $-\dfrac{v^2}R\cos\theta\,\hat i+\dfrac{v^2}R\sin\theta\,\hat j$
+- $-\dfrac{v^2}R\cos\theta\,\hat i-\dfrac{v^2}R\sin\theta\,\hat j$
+- $-\dfrac{v^2}R\,\hat i+\dfrac{v^2}R\,\hat j$
+= 3
+~ The acceleration points from $P$ to the centre.
+> The outward unit vector is $\cos\theta\,\hat i+\sin\theta\,\hat j$.
+> Multiply it by $-\dfrac{v^2}R$.
+! Giving the direction of the velocity.
+@ p2206252-8|Capacitors
+A metal sheet of thickness $\dfrac d2$ and the same area as the plates is put into a parallel-plate capacitor with plate gap $d$. Find the ratio of the new capacitance to the old one.
+- $2:1$
+- $1:2$
+- $1:4$
+- $4:1$
+= 1
+~ The metal has no field inside, so the gap is reduced by its thickness.
+> The new gap is $\dfrac d2$.
+> $C\propto\dfrac1{\text{gap}}$, so the capacitance doubles.
+! Treating the metal as a dielectric with $K = 1$.
+@ p2206252-9|Current electricity
+Two cells of the same emf with internal resistances $r_1$ and $r_2$ are joined in series to a resistance $R$. For which $R$ is the potential difference across the second cell zero?
+- $r_2-r_1$
+- $r_1-r_2$
+- $r_1$
+- $r_2$
+= 1
+~ Zero terminal voltage means $E = Ir_2$.
+> $I = \dfrac{2E}{R+r_1+r_2} = \dfrac E{r_2}$.
+> $R = r_2-r_1$.
+! Applying the condition to the wrong cell.
+@ p2206252-10|Magnetism and matter
+Statement I: the susceptibility of paramagnetic and ferromagnetic materials rises as the temperature falls.
+Statement II: diamagnetism comes from the orbital motion of electrons, which gives magnetic moments opposite to the applied field.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Heat disturbs the lining up of magnetic moments.
+> Less heat motion means better alignment, so $\chi$ rises on cooling (Curie's law for paramagnets). I is true.
+> The field changes the orbital motion so that the induced moment opposes it. II is true.
+! Applying Curie's law to diamagnetic materials too.
+@ p2206252-11|Moving charges and magnetism
+A long solenoid has field $B$ inside. The current is doubled and the number of turns per cm is halved. The new field is
+- $B$
+- $2B$
+- $4B$
+- $\dfrac B2$
+= 1
+~ $B = \mu_0nI$.
+> $n$ is halved and $I$ is doubled, so the product does not change.
+! Changing only one of the two.
+@ p2206252-12|Alternating current
+A voltage $210\sin3000t$ V is applied to a series circuit with $L = 10$ mH, $C = 25\ \mathrm{\mu F}$ and $R = 100\ \Omega$. Find the phase difference between voltage and current.
+- $\tan^{-1}(0.17)$
+- $\tan^{-1}(9.46)$
+- $\tan^{-1}(0.30)$
+- $\tan^{-1}(13.33)$
+= 1
+~ $\tan\phi = \dfrac{X_L-X_C}R$.
+> $X_L = 3000\times0.01 = 30\ \Omega$.
+> $X_C = \dfrac1{3000\times25\times10^{-6}} = 13.3\ \Omega$.
+> $\tan\phi = \dfrac{16.7}{100}\approx0.17$.
+! Leaving out $X_C$, which gives $0.30$.
+@ p2206252-13|Electromagnetic waves
+An electromagnetic wave travels at $2.0\times10^8$ m/s in a medium of relative permeability $1.0$. Find its relative permittivity.
+- $2.25$
+- $4.25$
+- $6.25$
+- $8.25$
+= 1
+~ $v = \dfrac c{\sqrt{\mu_r\varepsilon_r}}$.
+> $\sqrt{\varepsilon_r} = \dfrac32$.
+> $\varepsilon_r = 2.25$.
+! Giving $1.5$, the refractive index.
+@ p2206252-14|Wave optics
+Two coherent sources have intensities in the ratio $4:1$. If $\dfrac{I_{max}+I_{min}}{I_{max}-I_{min}} = \dfrac5x$, find $x$.
+- $3$
+- $4$
+- $2$
+- $1$
+= 2
+~ The amplitudes are in the ratio $2:1$.
+> $I_{max}:I_{min} = 3^2:1^2 = 9:1$.
+> $\dfrac{9+1}{9-1} = \dfrac54$, so $x = 4$.
+! Using intensities in place of amplitudes.
+@ p2206252-15|Dual nature of matter
+A proton, a neutron, an electron and an alpha particle have the same kinetic energy. Which relation between their de Broglie wavelengths is right?
+- $\lambda_p = \lambda_n>\lambda_e>\lambda_\alpha$
+- $\lambda_\alpha<\lambda_n<\lambda_p<\lambda_e$
+- $\lambda_e<\lambda_p = \lambda_n>\lambda_\alpha$
+- $\lambda_e = \lambda_p = \lambda_n = \lambda_\alpha$
+= 2
+~ $\lambda = \dfrac h{\sqrt{2mK}}$, so the heaviest particle has the shortest wavelength.
+> $m_\alpha>m_n>m_p>m_e$.
+> So $\lambda_\alpha<\lambda_n<\lambda_p<\lambda_e$.
+! Treating the proton and neutron masses as exactly equal.
+@ p2206252-16|Moving charges and magnetism
+A galvanometer of resistance $G$ has figure of merit $K$ (current per division). With a shunt $S$ it shows $n$ divisions. Find the total current.
+- $\dfrac{KS}{S+G}$
+- $\dfrac{G+S}{nKS}$
+- $\dfrac{nKS}{G+S}$
+- $\dfrac{nK(G+S)}S$
+= 4
+~ The galvanometer current is $I_g = nK$, and the shunt has the same voltage.
+> $I_gG = (I-I_g)S$.
+> $I = I_g\dfrac{G+S}S = \dfrac{nK(G+S)}S$.
+! Giving the current in the galvanometer alone.
+@ p2206252-17|Errors and measurement
+$z = a^2x^3y^{1/2}$, where $a$ is an exact constant. The errors in $x$ and $y$ are $4\%$ and $12\%$. Find the percentage error in $z$.
+= 18
+~ Multiply each error by its power and add.
+> $3\times4+\dfrac12\times12$.
+> $= 18\%$.
+! Adding an error for the constant $a$.
+@ p2206252-18|Circular motion
+On a level curve of radius $75$ m the greatest safe speed is $30$ m/s. With the same friction, find it for a radius of $48$ m, in m/s.
+= 24
+~ $v = \sqrt{\mu Rg}$.
+> $\dfrac v{30} = \sqrt{\dfrac{48}{75}} = \dfrac45$.
+> $v = 24$ m/s.
+! Taking $v\propto R$.
+@ p2206252-19|Rotational motion
+Four bodies each have mass $M$ and radius $2R$. $I_1$ is for a solid sphere about a diameter, $I_2$ for a solid cylinder about its axis, $I_3$ for a disc about a diameter and $I_4$ for a thin ring about a diameter. If $2(I_2+I_3)+I_4 = xI_1$, find $x$.
+= 5
+~ Let $a = 2R$ and write each one as a multiple of $Ma^2$.
+> $I_1 = \dfrac25$, $I_2 = \dfrac12$, $I_3 = \dfrac14$, $I_4 = \dfrac12$.
+> $2\left(\dfrac34\right)+\dfrac12 = 2 = \dfrac25x$, so $x = 5$.
+! Using the values about the central axis for the disc and the ring.
+@ p2206252-20|Gravitation
+Two satellites move in circles of radii $R_1 = 3200$ km and $R_2 = 800$ km round the same planet. Their speeds are in the ratio $1:x$. Find $x$.
+= 2
+~ $v = \sqrt{\dfrac{GM}r}$.
+> $\dfrac{v_1}{v_2} = \sqrt{\dfrac{800}{3200}} = \dfrac12$.
+! Thinking that the outer satellite is faster.
+@ p2206252-21|Kinetic theory
+Warming a gas in a closed rigid vessel by $1\ {}^\circ\mathrm C$ raises its pressure by $0.4\%$. Find its starting temperature in kelvin.
+= 250
+~ At constant volume $\dfrac{\Delta P}P = \dfrac{\Delta T}T$.
+> $\dfrac{0.4}{100} = \dfrac1T$.
+> $T = 250$ K.
+! Giving the answer in Celsius.
+@ p2206252-22|Electrostatics
+$27$ equal drops, each at a potential of $22$ V, join into one big drop. Find its potential in volts.
+= 198
+~ Charge adds, and the volume fixes the new radius.
+> $Q = 27q$ and $R = 3r$.
+> $V = \dfrac{27}3\times22 = 198$ V.
+! Multiplying by $27$.
+@ p2206252-23|Current electricity
+A wire is stretched to twice its length. By what percentage does its resistance rise?
+= 300
+~ The volume stays the same, so the area is halved.
+> $R = \dfrac{\rho l}A$ becomes $4$ times as large.
+> The rise is $300\%$.
+! Giving $400\%$.
+@ p2206252-24|Alternating current
+A series circuit has $L = 100$ mH, $C = 100\ \mathrm{\mu F}$ and $R = 10\ \Omega$ with a $220$ V, $50$ Hz supply. Find the current in amperes to the nearest whole number.
+= 22
+~ Compare the two reactances first.
+> $X_L = 2\pi\times50\times0.1 = 31.4\ \Omega$ and $X_C = \dfrac1{2\pi\times50\times10^{-4}} = 31.8\ \Omega$.
+> They nearly cancel, so $Z\approx10\ \Omega$ and $I\approx22$ A.
+! Adding $X_L$ and $X_C$.
+@ c2206252-1|Atomic structure
+The threshold frequency of platinum is $1.3\times10^{15}\ \mathrm{s^{-1}}$. Find the least photon energy that gives the photoelectric effect. ($h = 6.6\times10^{-34}$ J s)
+- $3.21\times10^{-14}$ J
+- $6.24\times10^{-16}$ J
+- $8.58\times10^{-19}$ J
+- $9.76\times10^{-20}$ J
+= 3
+~ $E = h\nu_0$.
+> $6.6\times10^{-34}\times1.3\times10^{15}$.
+> $= 8.58\times10^{-19}$ J.
+! A slip in the powers of ten.
+@ c2206252-2|Chemical thermodynamics
+The enthalpies of combustion of benzene(l) and acetylene(g) are $-3268$ and $-1300$ kJ/mol. Find $\Delta H$ for $\mathrm{3C_2H_2(g)\to C_6H_6(l)}$ in kJ.
+- $+324$
+- $+632$
+- $-632$
+- $-732$
+= 3
+~ With combustion data, $\Delta H$ = reactants minus products.
+> $3(-1300)-(-3268)$.
+> $= -632$ kJ.
+! Using products minus reactants.
+@ c2206252-3|Solutions
+A solute of molar mass $93$ g/mol forms pairs in water. $0.7$ g of it in $42.0$ g of water lowers the freezing point by $0.2\ {}^\circ\mathrm C$. Find the percentage that is associated. ($K_f = 1.86\ \mathrm{K\,kg\,mol^{-1}}$)
+- $50\%$
+- $60\%$
+- $70\%$
+- $80\%$
+= 4
+~ For pairing, $i = 1-\dfrac\alpha2$.
+> $m = \dfrac{0.7/93}{0.042} = 0.179$, so the expected fall is $0.333\ {}^\circ\mathrm C$.
+> $i = \dfrac{0.2}{0.333} = 0.6$.
+> $\alpha = 2(1-0.6) = 0.8$.
+! Using $i = 1-\alpha$.
+@ c2206252-4|Equilibrium
+At $298$ K the solubility product of $\mathrm{Bi_2S_3}$ is $1.08\times10^{-73}$. Find its solubility in mol/L.
+- $1.0\times10^{-15}$
+- $2.7\times10^{-12}$
+- $3.2\times10^{-10}$
+- $4.2\times10^{-8}$
+= 1
+~ $K_{sp} = (2s)^2(3s)^3 = 108s^5$.
+> $s^5 = \dfrac{1.08\times10^{-73}}{108} = 10^{-75}$.
+> $s = 10^{-15}$ mol/L.
+! Leaving out the factor $108$.
+@ c2206252-5|Biomolecules
+Match each enzyme with its source.
+A. Zymase, B. Diastase, C. Urease, D. Pepsin
+I. Stomach, II. Yeast, III. Malt, IV. Soyabean
+- A-II, B-III, C-I, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-IV, D-I
+- A-III, B-II, C-I, D-IV
+= 2
+~ Link each enzyme with the process it is known for.
+> Zymase in yeast ferments glucose. Diastase in malt breaks down starch.
+> Urease is found in soyabean. Pepsin digests protein in the stomach.
+! Swapping zymase and diastase.
+@ c2206252-6|Periodic properties
+Arrange Cl, F, Te and Po by electron gain enthalpy, with its sign, from the most negative to the least negative.
+- $\mathrm{F<Cl<Te<Po}$
+- $\mathrm{Po<Te<F<Cl}$
+- $\mathrm{Te<Po<Cl<F}$
+- $\mathrm{Cl<F<Te<Po}$
+= 4
+~ Chlorine has the most negative value of all elements.
+> Values in kJ/mol: Cl $-349$, F $-328$, Te $-190$, Po $-174$.
+> So $\mathrm{Cl<F<Te<Po}$ when the sign is kept.
+! Placing F before Cl.
+@ c2206252-7|Electrochemistry
+Statement I: during its electrolytic refining, blister copper leaves precious metals as a deposit.
+Statement II: in this process blister copper is used as the anode.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The impure metal is the anode and dissolves.
+> Copper goes into solution and plates on the cathode.
+> Less reactive metals such as Ag and Au do not dissolve. They settle as anode mud.
+! Thinking that the precious metals plate on the cathode.
+@ c2206252-8|Equilibrium
+Assertion A: the amphoteric nature of water is explained by the Lewis acid and base concept.
+Reason R: water acts as an acid with $\mathrm{NH_3}$ and as a base with $\mathrm{H_2S}$.
+- Both are true and R explains A
+- Both are true but R does not explain A
+- A is true but R is false
+- A is false but R is true
+= 4
+~ The reactions of water here are transfers of a proton.
+> Proton transfer is the Bronsted-Lowry concept, not the Lewis one, so A is false.
+> Water gives $\mathrm{H^+}$ to $\mathrm{NH_3}$ and takes $\mathrm{H^+}$ from $\mathrm{H_2S}$, so R is true.
+! Mixing up the two concepts.
+@ c2206252-9|Electrochemistry
+Arrange these by reduction potential, highest first.
+(A) $\mathrm{Cl_2/Cl^-}$, (B) $\mathrm{I_2/I^-}$, (C) $\mathrm{Ag^+/Ag}$, (D) $\mathrm{Na^+/Na}$, (E) $\mathrm{Li^+/Li}$
+- $A>C>B>D>E$
+- $A>B>C>D>E$
+- $A>C>B>E>D$
+- $A>B>C>E>D$
+= 1
+~ Use the standard values.
+> $1.36$, $0.80$, $0.54$, $-2.71$ and $-3.05$ V for $\mathrm{Cl_2}$, $\mathrm{Ag^+}$, $\mathrm{I_2}$, $\mathrm{Na^+}$ and $\mathrm{Li^+}$.
+> So the order is $A>C>B>D>E$.
+! Placing Na below Li. Lithium has the lowest value because its ion is strongly hydrated.
+@ c2206252-10|p-block elements
+$\mathrm{Pb(NO_3)_2}$ heated at $673$ K gives a brown gas A, PbO and $\mathrm{O_2}$. A pairs up to form B. How many bridging oxygen atoms does B have?
+- $0$
+- $1$
+- $2$
+- $3$
+= 1
+~ A is $\mathrm{NO_2}$ and B is $\mathrm{N_2O_4}$.
+> In $\mathrm{N_2O_4}$ the two halves are joined by an N-N bond.
+> No oxygen lies between the nitrogen atoms.
+! Giving it the bridge of $\mathrm{N_2O_5}$.
+@ c2206252-11|d- and f-block elements
+Which gaseous ion has the lowest spin-only magnetic moment?
+- $\mathrm{V^{2+}}$
+- $\mathrm{Ni^{2+}}$
+- $\mathrm{Cr^{2+}}$
+- $\mathrm{Fe^{2+}}$
+= 2
+~ Fewer unpaired electrons mean a lower moment.
+> $\mathrm{V^{2+}}$ ($d^3$): $3$. $\mathrm{Ni^{2+}}$ ($d^8$): $2$. $\mathrm{Cr^{2+}}$ ($d^4$): $4$. $\mathrm{Fe^{2+}}$ ($d^6$): $4$.
+! Counting electrons in the neutral atoms.
+@ c2206252-12|Organic purification
+Assertion A: pure benzoic acid can be separated from its mixture with naphthalene by dissolving in benzene.
+Reason R: benzoic acid dissolves in hot water.
+- Both are correct and R explains A
+- Both are correct but R does not explain A
+- A is correct but R is not
+- A is not correct but R is correct
+= 4
+~ A good solvent for separation must dissolve only one of the two.
+> Both benzoic acid and naphthalene dissolve in benzene, so A is wrong.
+> Hot water dissolves benzoic acid but not naphthalene, so R is right and hot water is the one to use.
+! Assuming that benzene dissolves only one of them.
+@ c2206252-13|Organic analysis
+In the test for halogens, why is the sodium fusion extract first boiled with concentrated $\mathrm{HNO_3}$?
+- To remove unreacted sodium
+- To destroy cyanide or sulphide of sodium
+- To take the halogen out of the organic compound
+- To keep the pH of the extract steady
+= 2
+~ Cyanide and sulphide ions also form precipitates with $\mathrm{AgNO_3}$.
+> Boiling with $\mathrm{HNO_3}$ drives them off as HCN and $\mathrm{H_2S}$.
+> Then only the silver halide can precipitate.
+! Thinking that the acid frees the halogen. Fusion with sodium has already done that.
+@ c2206252-14|Mole concept
+A protein contains $0.30\%$ glycine ($75$ g/mol) by mass. Its least possible molar mass is $x\times10^3$ g/mol. Find $x$.
+= 25
+~ The molecule must have at least one glycine unit.
+> $\dfrac{0.30}{100}M = 75$.
+> $M = 25000$ g/mol.
+! Dividing by $0.30$ and forgetting the percentage.
+@ c2206252-15|States of matter
+A rigid tank holds $\mathrm{N_2}$ at $30$ atm and $27\ {}^\circ\mathrm C$. What is the pressure in atm at $45\ {}^\circ\mathrm C$, to the nearest whole number?
+= 32
+~ At constant volume $P\propto T$ in kelvin.
+> $P = 30\times\dfrac{318}{300} = 31.8$ atm.
+! Using Celsius temperatures, which gives $50$ atm.
+@ c2206252-16|Chemical bonding
+How many of $\mathrm{BeF_2, BF_3, H_2O, NH_3, CCl_4, HCl}$ have a net dipole moment that is not zero?
+= 3
+~ Symmetric shapes cancel their bond dipoles.
+> $\mathrm{BeF_2}$ (linear), $\mathrm{BF_3}$ (planar) and $\mathrm{CCl_4}$ (tetrahedral) have zero.
+> $\mathrm{H_2O}$, $\mathrm{NH_3}$ and HCl do not, so the count is $3$.
+! Counting $\mathrm{BF_3}$ as pyramidal like $\mathrm{NH_3}$.
+@ c2206252-17|Chemical kinetics
+A gas decomposes at $345$ K. Its half-life is $340$ s at a starting pressure of $55.5$ kPa and $170$ s at $27.8$ kPa. What is the order of the reaction?
+= 0
+~ $t_{1/2}\propto P_0^{1-n}$.
+> Halving the pressure halves the half-life.
+> So $1-n = 1$ and $n = 0$.
+! Choosing order $1$, where the half-life would not change.
+@ c2206252-18|Electrochemistry
+A solution of $\mathrm{Fe_2(SO_4)_3}$ is electrolysed with $1.5$ A to deposit $0.3482$ g of Fe. Find the time in minutes to the nearest whole number. ($F = 96500$ C/mol, Fe $= 56$ g/mol)
+= 20
+~ $\mathrm{Fe^{3+}}$ needs $3$ electrons per atom.
+> Moles of Fe $= \dfrac{0.3482}{56} = 6.218\times10^{-3}$.
+> Charge $= 3\times6.218\times10^{-3}\times96500 = 1800$ C.
+> Time $= \dfrac{1800}{1.5} = 1200$ s $= 20$ min.
+! Using $2$ electrons.
+@ c2206252-19|p-block elements
+Complete hydrolysis of $\mathrm{PCl_3}$ gives HCl and an acid B. How many ionisable protons does B have?
+= 2
+~ $\mathrm{PCl_3+3H_2O\to H_3PO_3+3HCl}$.
+> $\mathrm{H_3PO_3}$ has two P-OH groups and one P-H bond.
+> Only the H atoms on oxygen ionise, so it has $2$.
+! Counting all three H atoms.
+@ c2206252-20|Biomolecules
+How many of these give a positive biuret test: glycine, glycylalanine, a tripeptide, biuret?
+= 2
+~ The test needs at least two peptide-type ($\mathrm{CO-NH}$) links in the molecule.
+> Glycine has none and glycylalanine has one, so both fail.
+> A tripeptide has two, and so does biuret, $\mathrm{H_2NCONHCONH_2}$.
+! Counting the dipeptide.
+@ c2206252-21|Redox reactions
+$10$ mL of $0.1$ M acid A is exactly neutralised by $30$ mL of $0.05$ M $\mathrm{M(OH)_2}$. Find the basicity of A.
+= 3
+~ Equivalents of acid and base are equal.
+> Base: $30\times0.05\times2 = 3$ meq.
+> Acid: $10\times0.1\times n = n$ meq, so $n = 3$.
+! Forgetting that the base gives two $\mathrm{OH^-}$.
+@ m2206252-1|Sets and relations
+Let $A = \{x\in\mathbb R: |x+1|<2\}$ and $B = \{x\in\mathbb R: |x-1|\ge2\}$. Which statement is not true?
+- $A-B = (-1,1)$
+- $B-A = \mathbb R-(-3,1)$
+- $A\cap B = (-3,-1]$
+- $A\cup B = \mathbb R-[1,3)$
+= 2
+~ Write both sets as intervals.
+> $A = (-3,1)$ and $B = (-\infty,-1]\cup[3,\infty)$.
+> $B-A = (-\infty,-3]\cup[3,\infty) = \mathbb R-(-3,3)$.
+> So the second set given is wrong, and the other three match.
+! Forgetting that $[1,3)$ is not in $B$.
+@ m2206252-2|Quadratic equations
+$ax^2-2bx+15 = 0$ has a repeated root $\alpha$. The roots of $x^2-2bx+21 = 0$ are $\alpha$ and $\beta$. Find $\alpha^2+\beta^2$.
+- $37$
+- $58$
+- $68$
+- $92$
+= 2
+~ A repeated root means $b^2 = 15a$ and $\alpha = \dfrac ba = \dfrac{15}b$.
+> Put $\alpha = \dfrac{15}b$ in the second equation: $\dfrac{225}{b^2}-30+21 = 0$, so $b^2 = 25$.
+> $\alpha^2+\beta^2 = (2b)^2-42 = 100-42 = 58$.
+! Using $-2b$ as the sum and then not squaring it.
+@ m2206252-3|Matrices and determinants
+For which real $k$ is the system $-kx+3y-14z = 25$, $-15x+4y-kz = 3$, $-4x+y+3z = 4$ consistent?
+- All of $\mathbb R$
+- $\mathbb R-\{-11,13\}$
+- $\mathbb R-\{13\}$
+- $\mathbb R-\{-11,11\}$
+= 4
+~ Find where the determinant is zero, then test those values.
+> The determinant is $121-k^2$, so for $k\ne\pm11$ there is a unique solution.
+> For $k = 11$ and $k = -11$ the equations contradict each other.
+! Assuming that a zero determinant always means no solution, without testing.
+@ m2206252-4|Limits and continuity
+Evaluate $\displaystyle\lim_{x\to\pi/2}\tan^2x\left[(2\sin^2x+3\sin x+4)^{1/2}-(\sin^2x+6\sin x+2)^{1/2}\right]$.
+- $\dfrac1{12}$
+- $-\dfrac1{18}$
+- $-\dfrac1{12}$
+- $\dfrac16$
+= 1
+~ Rationalise the difference of square roots.
+> The top becomes $\sin^2x-3\sin x+2 = (1-\sin x)(2-\sin x)$, and the bottom tends to $3+3 = 6$.
+> $\tan^2x(1-\sin x) = \dfrac{\sin^2x}{1+\sin x}\to\dfrac12$.
+> Limit $= \dfrac12\times\dfrac{1}{6} = \dfrac1{12}$.
+! Cancelling before using $\cos^2x = (1-\sin x)(1+\sin x)$.
+@ m2206252-5|Area under curves
+Find the area enclosed between $y^2 = 2x-1$ and $y^2 = 4x-3$.
+- $\dfrac13$
+- $\dfrac16$
+- $\dfrac23$
+- $\dfrac34$
+= 1
+~ Integrate along $y$.
+> The curves meet at $x = 1$, $y = \pm1$.
+> Area $= \displaystyle\int_{-1}^1\left(\dfrac{y^2+3}4-\dfrac{y^2+1}2\right)dy = \int_{-1}^1\dfrac{1-y^2}4\,dy = \dfrac13$.
+! Integrating only from $0$ to $1$.
+@ m2206252-6|Binomial theorem
+Find the coefficient of $x^{101}$ in $(5+x)^{500}+x(5+x)^{499}+x^2(5+x)^{498}+\dots+x^{500}$, where $x>0$.
+- ${}^{501}C_{101}\,5^{399}$
+- ${}^{501}C_{101}\,5^{400}$
+- ${}^{501}C_{100}\,5^{400}$
+- ${}^{500}C_{101}\,5^{399}$
+= 1
+~ It is a geometric series with ratio $\dfrac x{5+x}$.
+> The sum is $\dfrac{(5+x)^{501}-x^{501}}5$.
+> The coefficient is $\dfrac{{}^{501}C_{101}\,5^{400}}5 = {}^{501}C_{101}\,5^{399}$.
+! Forgetting to divide by $5$.
+@ m2206252-7|Sequences and series
+Find $1+2\cdot3+3\cdot3^2+\dots+10\cdot3^9$.
+- $\dfrac{2\cdot3^{12}+10}4$
+- $\dfrac{19\cdot3^{10}+1}4$
+- $5\cdot3^{10}-2$
+- $\dfrac{9\cdot3^{10}+1}2$
+= 2
+~ Multiply by $3$ and subtract.
+> $S-3S = (1+3+\dots+3^9)-10\cdot3^{10}$.
+> $-2S = \dfrac{3^{10}-1}2-10\cdot3^{10}$.
+> $S = \dfrac{19\cdot3^{10}+1}4$.
+! Losing the last term $10\cdot3^{10}$.
+@ m2206252-8|Three-dimensional geometry
+Plane $P$ passes through $(2,1,-2)$ and the line where $\vec r\cdot(\hat i+3\hat j-\hat k) = 5$ and $\vec r\cdot(2\hat i-\hat j+\hat k) = 3$ meet. Points $X$ and $Y$ have position vectors $\hat i-2\hat j+4\hat k$ and $5\hat i-\hat j+2\hat k$. Then
+- $X$ and $X+Y$ are on the same side of $P$
+- $Y$ and $Y-X$ are on opposite sides of $P$
+- $X$ and $Y$ are on opposite sides of $P$
+- $X+Y$ and $X-Y$ are on the same side of $P$
+= 3
+~ Find the plane from the family, then compare signs.
+> At $(2,1,-2)$ the two expressions are $+2$ and $-2$, so add them: $3x+2y-8 = 0$.
+> $X$: $-9$. $Y$: $+5$. $X+Y$: $+4$. $Y-X$: $+6$. $X-Y$: $-22$.
+> Only $X$ and $Y$ being on opposite sides matches the list.
+! Forgetting the constant $-8$ for $X+Y$.
+@ m2206252-9|Circles
+A circle touches the $y$-axis and the line $x+y = 0$. Its centre lies on
+- $y = \sqrt2x$
+- $x = \sqrt2y$
+- $y^2-x^2 = 2xy$
+- $x^2-y^2 = 2xy$
+= 4
+~ The centre is equally far from both lines.
+> $|x| = \dfrac{|x+y|}{\sqrt2}$.
+> $2x^2 = x^2+2xy+y^2$, so $x^2-y^2 = 2xy$.
+! Using the distance to the $x$-axis.
+@ m2206252-10|Application of derivatives
+Water runs at $1\ \mathrm{cm^3/s}$ into an inverted cone of height $35$ cm and diameter $14$ cm. When the water is $10$ cm deep, how fast does the wet curved surface grow, in $\mathrm{cm^2/s}$?
+- $5$
+- $\dfrac{\sqrt{21}}5$
+- $\dfrac{\sqrt{26}}5$
+- $\dfrac{\sqrt{26}}{10}$
+= 3
+~ Write everything in terms of the depth $h$, with $r = \dfrac h5$.
+> $V = \dfrac{\pi h^3}{75}$, so $\dfrac{dh}{dt} = \dfrac{25}{\pi h^2} = \dfrac1{4\pi}$.
+> $S = \pi rl = \dfrac{\sqrt{26}\,\pi h^2}{25}$.
+> $\dfrac{dS}{dt} = \dfrac{2\sqrt{26}\,\pi h}{25}\cdot\dfrac1{4\pi} = \dfrac{\sqrt{26}}5$.
+! Using $r = \dfrac{2h}5$ from the diameter.
+@ m2206252-11|Definite integration
+Let $b_n = \displaystyle\int_0^{\pi/2}\dfrac{\cos^2nx}{\sin x}\,dx$, used only through the differences $b_{n+1}-b_n$. Then $\dfrac1{b_3-b_2},\ \dfrac1{b_4-b_3},\ \dfrac1{b_5-b_4}$ are in
+- AP with common difference $2$
+- AP with common difference $-2$
+- GP with common ratio $2$
+- GP with common ratio $-2$
+= 2
+~ Combine the two integrands before integrating.
+> $\cos^2(n+1)x-\cos^2nx = -\sin(2n+1)x\,\sin x$.
+> $b_{n+1}-b_n = -\displaystyle\int_0^{\pi/2}\sin(2n+1)x\,dx = -\dfrac1{2n+1}$.
+> The reciprocals are $-5,-7,-9$.
+! Dropping the minus sign.
+@ m2206252-12|Differential equations
+$2x^2\dfrac{dy}{dx}-2xy+3y^2 = 0$ and $y(e) = \dfrac e3$. Find $y(1)$.
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac32$
+- $3$
+= 2
+~ Put $y = vx$.
+> $x\dfrac{dv}{dx} = -\dfrac32v^2$, so $\dfrac1v = \dfrac32\ln x+C$.
+> At $x = e$, $v = \dfrac13$: $C = \dfrac32$.
+> At $x = 1$, $v = \dfrac23$ and $y = \dfrac23$.
+! Losing the constant.
+@ m2206252-13|Application of derivatives
+For $x = 12(t+\sin t\cos t)$, $y = 12(1+\sin t)^2$ with $0<t<\dfrac\pi2$, the tangent at $(x_0,y_0)$ makes an angle $\dfrac\pi3$ with the positive $x$-axis. Find $y_0$.
+- $6(3+2\sqrt2)$
+- $3(7+4\sqrt3)$
+- $27$
+- $48$
+= 3
+~ Find $\dfrac{dy}{dx}$ from the two derivatives.
+> $\dfrac{dx}{dt} = 24\cos^2t$ and $\dfrac{dy}{dt} = 24(1+\sin t)\cos t$.
+> $\dfrac{1+\sin t}{\cos t} = \sqrt3$ gives $t = \dfrac\pi6$.
+> $y_0 = 12\left(\dfrac32\right)^2 = 27$.
+! Using $\dfrac1{\sqrt3}$ as the slope.
+@ m2206252-14|Trigonometry
+$2\sin12^\circ-\sin72^\circ$ equals
+- $\dfrac{\sqrt5(1-\sqrt3)}4$
+- $\dfrac{1-\sqrt5}8$
+- $\dfrac{\sqrt3(1-\sqrt5)}2$
+- $\dfrac{\sqrt3(1-\sqrt5)}4$
+= 4
+~ Split one $\sin12^\circ$ off and use the sum-to-product formula.
+> $\sin12^\circ-\sin72^\circ = -2\cos42^\circ\sin30^\circ = -\cos42^\circ = -\sin48^\circ$.
+> $\sin12^\circ-\sin48^\circ = -2\cos30^\circ\sin18^\circ$.
+> $= -\sqrt3\cdot\dfrac{\sqrt5-1}4$.
+! Using the value of $\cos36^\circ$ for $\sin18^\circ$.
+@ m2206252-15|Probability
+A biased die has faces $2, 4, 8, 16, 32, 32$, and a face marked $n$ shows with probability $\dfrac1n$. It is thrown three times. Find the probability that the sum is $48$.
+- $\dfrac7{2^{11}}$
+- $\dfrac7{2^{12}}$
+- $\dfrac3{2^{10}}$
+- $\dfrac{13}{2^{12}}$
+= 4
+~ List the ways to make $48$.
+> $16+16+16$: $\left(\dfrac1{16}\right)^3 = \dfrac1{2^{12}}$.
+> $32+8+8$: $32$ has probability $\dfrac2{32} = \dfrac1{16}$, so $3\times\dfrac1{16}\times\dfrac1{64} = \dfrac{12}{2^{12}}$.
+> The total is $\dfrac{13}{2^{12}}$.
+! Forgetting that two faces show $32$.
+@ m2206252-16|Logic
+The negation of $((\sim q)\wedge p)\Rightarrow((\sim p)\vee q)$ is equivalent to
+- $p\Rightarrow q$
+- $q\Rightarrow p$
+- $\sim(p\Rightarrow q)$
+- $\sim(q\Rightarrow p)$
+= 3
+~ Note that $(\sim p)\vee q$ is $p\Rightarrow q$ and $(\sim q)\wedge p$ is its negation.
+> With $X = (p\Rightarrow q)$, the statement is $\sim X\Rightarrow X$, which is the same as $X$.
+> Its negation is $\sim(p\Rightarrow q)$.
+! Giving the statement instead of its negation.
+@ m2206252-17|Conic sections
+The line $y = 4+kx$ with $k>0$ touches the parabola $y = x-x^2$ at $P$. If $V$ is the vertex of the parabola, find the slope of $PV$.
+- $\dfrac32$
+- $\dfrac{26}9$
+- $\dfrac52$
+- $\dfrac{23}6$
+= 3
+~ Tangency means a zero discriminant.
+> $x^2+(k-1)x+4 = 0$ gives $k-1 = \pm4$, so $k = 5$.
+> $P = (-2,-6)$ and $V = \left(\dfrac12,\dfrac14\right)$.
+> Slope $= \dfrac{25/4}{5/2} = \dfrac52$.
+! Keeping $k = -3$.
+@ m2206252-18|Inverse trigonometric functions
+Evaluate $\tan^{-1}\left(\dfrac{\cos\frac{15\pi}4-1}{\sin\frac\pi4}\right)$.
+- $-\dfrac\pi4$
+- $-\dfrac\pi8$
+- $-\dfrac{5\pi}{12}$
+- $-\dfrac{4\pi}9$
+= 2
+~ $\cos\dfrac{15\pi}4 = \cos\dfrac\pi4$.
+> The fraction is $-\dfrac{1-\cos\frac\pi4}{\sin\frac\pi4} = -\tan\dfrac\pi8$.
+> The value is $-\dfrac\pi8$.
+! Taking $\cos\dfrac{15\pi}4$ as negative.
+@ m2206252-19|Conic sections
+The line $y = x+1$ meets $\dfrac{x^2}4+\dfrac{y^2}2 = 1$ at $P$ and $Q$. The circle with diameter $PQ$ has radius $r$. Find $(3r)^2$.
+- $20$
+- $12$
+- $11$
+- $8$
+= 1
+~ Find the length of $PQ$ from the difference of the roots.
+> $3x^2+4x-2 = 0$, so the roots differ by $\dfrac{\sqrt{40}}3$.
+> $PQ = \sqrt2\cdot\dfrac{\sqrt{40}}3 = \dfrac{\sqrt{80}}3$ and $r = \dfrac{\sqrt{20}}3$.
+> $(3r)^2 = 20$.
+! Using $PQ$ as the radius.
+@ m2206252-20|Matrices and determinants
+Let $A = \begin{bmatrix}2&-2\\1&-1\end{bmatrix}$ and $B = \begin{bmatrix}-1&2\\-1&2\end{bmatrix}$. How many pairs $(n,m)$ with $n,m\in\{1,2,\dots,10\}$ satisfy $nA^n+mB^m = I$?
+= 1
+~ Check $A^2$ and $B^2$ first.
+> $A^2 = A$ and $B^2 = B$, so the condition is $nA+mB = I$.
+> The top right entry gives $-2n+2m = 0$ and the top left gives $2n-m = 1$.
+> So $n = m = 1$, which is one pair.
+! Assuming that every $n = m$ works.
+@ m2206252-21|Limits and continuity
+Let $f(x) = [2x^2+1]$, with $[t]$ the greatest integer not above $t$, and $g(x) = 2x-3$ for $x<0$, $2x+3$ for $x\ge0$. At how many points of $(-1,1)$ is $f(g(x))$ discontinuous?
+= 62
+~ $2g^2+1$ runs through whole numbers. Each one crossed inside the interval gives a jump.
+> On $(0,1)$ $g$ goes from $3$ to $5$, so $2g^2+1$ goes from $19$ to $51$ and crosses $20,\dots,50$: $31$ points.
+> On $(-1,0)$ it goes from $51$ to $19$: another $31$ points.
+> At $x = 0$ the value and both limits are $19$, so there is no jump. Total $= 62$.
+! Counting $x = 0$ because $g$ jumps there.
+@ m2206252-22|Definite integration
+For which $b>3$ is $12\displaystyle\int_3^b\dfrac{dx}{(x^2-1)(x^2-4)} = \log_e\dfrac{49}{40}$?
+= 6
+~ Use partial fractions: $\dfrac1{(x^2-1)(x^2-4)} = \dfrac13\left[\dfrac1{x^2-4}-\dfrac1{x^2-1}\right]$.
+> The left side is $\left[\log_e\dfrac{(x-2)(x+1)^2}{(x+2)(x-1)^2}\right]_3^b$. At $x = 3$ the fraction is $\dfrac45$.
+> So the fraction at $b$ is $\dfrac{49}{40}\times\dfrac45 = \dfrac{49}{50}$.
+> $b = 6$ gives $\dfrac{4\times49}{8\times25} = \dfrac{49}{50}$.
+! Swapping the two parts of the partial fractions.
+@ m2206252-23|Binomial theorem
+The sum of the coefficients of all the positive even powers of $x$ in $\left(2x^3+\dfrac3x\right)^{10}$ is $5^{10}-\beta\cdot3^9$. Find $\beta$.
+= 83
+~ The powers are $30-4r$, which are all even. Take away the ones that are not positive.
+> $30-4r>0$ for $r\le7$, so the terms with $r = 8, 9, 10$ are left out.
+> They are $45\cdot4\cdot3^8+10\cdot2\cdot3^9+3^{10} = 3^9(60+20+3)$.
+> The sum of all coefficients is $5^{10}$, so $\beta = 83$.
+! Leaving out only the term with $r = 10$.
+@ m2206252-24|Statistics
+For odd $n$ the mean deviation about the mean of $1, 2, 3,\dots, n$ is $\dfrac{5(n+1)}n$. Find $n$.
+= 21
+~ For odd $n$ the mean is the middle number.
+> The distances add to $2\left(1+2+\dots+\dfrac{n-1}2\right) = \dfrac{n^2-1}4$.
+> $\dfrac{n^2-1}{4n} = \dfrac{5(n+1)}n$ gives $n-1 = 20$.
+! Using the formula $\dfrac n4$, which is for even $n$.
+@ m2206252-25|Vectors
+Let $\vec b = \hat i+\hat j+\lambda\hat k$. If $\vec a\times\vec b = 13\hat i-\hat j-4\hat k$ and $\vec a\cdot\vec b+21 = 0$, find $(\vec b-\vec a)\cdot(\hat k-\hat j)+(\vec b+\vec a)\cdot(\hat i-\hat k)$.
+= 14
+~ $\vec a\times\vec b$ is perpendicular to $\vec b$, which gives $\lambda$.
+> $13-1-4\lambda = 0$, so $\lambda = 3$.
+> Solving the cross and dot product equations gives $\vec a = (-2,2,-7)$.
+> The expression is $\vec b\cdot(\hat i-\hat j)+\vec a\cdot(\hat i+\hat j-2\hat k) = 0+14 = 14$.
+! Sign slips when collecting the terms in $\vec a$.
+@ m2206252-26|Permutations and combinations
+How many three-digit numbers have exactly one digit that appears exactly twice?
+= 243
+~ Use the complement: take away the numbers with all digits different and all digits the same.
+> Total $900$, all different $9\times9\times8 = 648$, all the same $9$.
+> $900-648-9 = 243$.
+! Counting numbers that begin with $0$.
+@ m2206252-27|Application of derivatives
+Let $f(x) = |(x-1)(x^2-2x-3)|+x-3$. Find the total number of local maxima and local minima of $f$ in $(0,4)$.
+= 3
+~ $x^2-2x-3 = (x-3)(x+1)$, so the sign changes at $x = 1$ and $x = 3$.
+> On $(0,1)$ and $(3,4)$, $f = x^3-3x^2$. On $(1,3)$, $f = -x^3+3x^2+2x-6$.
+> $f$ falls before $1$ and rises after it, which is a minimum. It has a maximum at $x = 1+\sqrt{\dfrac53}$.
+> At $3$ it changes from falling to rising, which is another minimum. The total is $3$.
+! Looking only for points where $f' = 0$ and missing the corners.
+@ m2206252-28|Conic sections
+The hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$ has eccentricity $\dfrac54$. Its normal at $\left(\dfrac8{\sqrt5},\dfrac{12}5\right)$ is $8\sqrt5x+\beta y = \lambda$. Find $\lambda-\beta$.
+= 85
+~ Find $a^2$ and $b^2$, then use $\dfrac{a^2x}{x_0}+\dfrac{b^2y}{y_0} = a^2+b^2$.
+> $b^2 = \dfrac9{16}a^2$ and the point give $a^2 = \dfrac{64}{25}$, $b^2 = \dfrac{36}{25}$.
+> The normal is $\dfrac{8\sqrt5}{25}x+\dfrac35y = 4$, which is $8\sqrt5x+15y = 100$.
+> $\lambda-\beta = 85$.
+! Writing the tangent instead of the normal.
+@ m2206252-29|Three-dimensional geometry
+A line $l_1$ in the $xy$-plane has $x$ and $y$ intercepts $\dfrac18$ and $\dfrac1{4\sqrt2}$. A line $l_2$ in the $zx$-plane has $x$ and $z$ intercepts $-\dfrac18$ and $-\dfrac1{6\sqrt3}$. If $d$ is the shortest distance between them, find $d^{-2}$.
+= 51
+~ Find the plane that contains $l_1$ and is parallel to $l_2$.
+> $l_1$: $8x+4\sqrt2y = 1$, $z = 0$. $l_2$: $8x+6\sqrt3z = -1$, $y = 0$.
+> The plane is $8x+4\sqrt2y+6\sqrt3z = 1$, and every point of $l_2$ gives $-1$ on the left.
+> $d = \dfrac2{\sqrt{64+32+108}} = \dfrac2{\sqrt{204}}$, so $d^{-2} = 51$.
+! Using $1$ in place of $2$ on the top.
