@@ -1,0 +1,404 @@
+# JEE Main 2025 · 23 Jan, Shift 1
+@ m2501231-1|Sequences and series
+An A.P. has first term 3. The sum of its first four terms is one fifth of the sum of the next four. Find the sum of its first 20 terms.
+- $1080$
+- $364$
+- $-1080$
+- $-364$
+= 3
+~ The sum of the next four terms is $S_8-S_4$.
+> $5S_4=S_8-S_4$, so $S_8=6S_4$.
+> $24+28d=6(12+6d)$ gives $8d=-48$, so $d=-6$.
+> $S_{20}=\dfrac{20}{2}\left[2(3)+19(-6)\right]=10(-108)=-1080$.
+! Writing $S_4=\dfrac15S_8$ treats all eight terms as "the next four".
+@ m2501231-2|Matrices and determinants
+The system $(\lambda-4)x+(\lambda-2)y+\lambda z=0$, $2x+3y+5z=0$, $x+2y+6z=0$ has infinitely many solutions. Find $\lambda^2+\lambda$.
+= 90
+~ A homogeneous system has non-zero solutions only when its determinant is zero.
+> Expand along the first row: $(\lambda-4)(18-10)-(\lambda-2)(12-5)+\lambda(4-3)=0$.
+> $8\lambda-32-7\lambda+14+\lambda=0$, so $2\lambda=18$ and $\lambda=9$.
+> $\lambda^2+\lambda=90$.
+! The middle term of the expansion takes a minus sign.
+@ m2501231-3|Trigonometry
+Find the value of $\sin70^\circ(\cot10^\circ\cot70^\circ-1)$.
+= 1
+~ Multiply the bracket out and write everything over $\sin10^\circ$.
+> $\sin70^\circ\cot10^\circ\cot70^\circ=\cot10^\circ\cos70^\circ$.
+> The expression is $\dfrac{\cos10^\circ\cos70^\circ-\sin10^\circ\sin70^\circ}{\sin10^\circ}=\dfrac{\cos80^\circ}{\sin10^\circ}$.
+> $\cos80^\circ=\sin10^\circ$, so the value is 1.
+! The numerator is $\cos(A+B)$, not $\cos(A-B)$.
+@ m2501231-4|Inverse trigonometric functions
+For $x\in\left[\dfrac{\pi}{2},\pi\right]$, $\cos^{-1}\left(\dfrac{12}{13}\cos x+\dfrac{5}{13}\sin x\right)$ equals
+- $x+\tan^{-1}\dfrac{12}{13}$
+- $x-\tan^{-1}\dfrac{12}{13}$
+- $x-\tan^{-1}\dfrac{5}{12}$
+- $x+\tan^{-1}\dfrac45$
+= 3
+~ Write the bracket as the cosine of a difference, then check that the angle is in $[0,\pi]$.
+> Let $\cos\alpha=\dfrac{12}{13}$ and $\sin\alpha=\dfrac{5}{13}$, so $\alpha=\tan^{-1}\dfrac{5}{12}$.
+> The bracket is $\cos(x-\alpha)$.
+> Since $0<\alpha<\dfrac{\pi}{2}$, $x-\alpha$ lies in $[0,\pi]$. So the value is $x-\tan^{-1}\dfrac{5}{12}$.
+! $\cos^{-1}(\cos\theta)=\theta$ only for $\theta$ in $[0,\pi]$. Always check the range.
+@ m2501231-5|Area under curves
+The circle $x^2+y^2=25$ is cut into two parts by $y=|x-1|$. The area of the larger part is $\dfrac{\alpha\pi+\beta}{4}$, with $\alpha,\beta$ natural numbers. Find $\alpha+\beta$.
+= 77
+~ Find the smaller part, above the V, and subtract it from the whole circle.
+> For $y=x-1$ and $y=1-x$, the points on the circle with $y\ge0$ are $P(4,3)$ and $Q(-3,4)$. The radii to them are perpendicular.
+> The area between the arc $PQ$ and the chord $PQ$ is $\dfrac{25\pi}{4}-\dfrac{25}{2}$.
+> The triangle with vertices $(1,0)$, $P$, $Q$ has area $\dfrac12|3\cdot4-3\cdot(-4)|=12$.
+> Smaller part $=\dfrac{25\pi}{4}-\dfrac12$. Larger part $=25\pi-\dfrac{25\pi}{4}+\dfrac12=\dfrac{75\pi+2}{4}$.
+> $\alpha+\beta=77$.
+! The vertex of the V is at $(1,0)$, not at the centre, so the smaller part is not a plain quarter circle.
+@ m2501231-6|Permutations and combinations
+In how many arrangements of all the letters of DAUGHTER are no two vowels next to each other?
+= 14400
+~ Place the consonants first, then put the vowels in the gaps.
+> The consonants D, G, H, T, R can be arranged in $5!=120$ ways. They leave 6 gaps.
+> The vowels A, U, E go into 3 different gaps in ${}^{6}P_3=120$ ways.
+> Total $=120\times120=14400$.
+! $8!-6!\,3!$ only removes the cases with all three vowels together. Two together is also not allowed.
+@ m2501231-7|Probability
+One die has faces 1, 1, 2, 2, 3, 4 and another has faces 2, 2, 4, 4, 1, 3. Both are thrown, and every face is equally likely. The probability that the sum is 4 or 5 is
+- $\dfrac12$
+- $\dfrac49$
+- $\dfrac23$
+- $\dfrac35$
+= 2
+~ Count pairs of faces out of 36, giving each number its weight.
+> Sum 4: $(1,3)$ in $2\times1$, $(2,2)$ in $2\times2$, $(3,1)$ in $1\times1$ ways. That is 7.
+> Sum 5: $(1,4)$ in $2\times2$, $(2,3)$ in $2\times1$, $(3,2)$ in $1\times2$, $(4,1)$ in $1\times1$ ways. That is 9.
+> Probability $=\dfrac{16}{36}=\dfrac49$.
+! Counting each number pair once ignores the repeated faces.
+@ m2501231-8|Sets and relations
+$R=\{(1,2),(2,3),(3,3)\}$ is a relation on $\{1,2,3,4\}$. What is the least number of ordered pairs that must be added to make it an equivalence relation?
+= 7
+~ An equivalence relation splits the set into classes. 1, 2 and 3 are linked, so they must be in one class.
+> The smallest choice has classes $\{1,2,3\}$ and $\{4\}$.
+> It contains $3^2+1^2=10$ pairs.
+> 3 are already there, so 7 must be added.
+! Do not forget $(4,4)$. Reflexivity covers every element of the set.
+@ m2501231-9|Binomial theorem
+Find the sum of the rational terms in the expansion of $\left(1+2^{1/3}+3^{1/2}\right)^6$.
+= 612
+~ The general term is $\dfrac{6!}{a!\,b!\,c!}\,2^{b/3}3^{c/2}$ with $a+b+c=6$. It is rational when $b$ is a multiple of 3 and $c$ is even.
+> $b=0$: $c=0,2,4,6$ give $1+15\cdot3+15\cdot9+27=208$.
+> $b=3$: $c=0$ gives $20\cdot2=40$, and $c=2$ gives $60\cdot2\cdot3=360$. That is 400.
+> $b=6$: $2^2=4$.
+> The sum is $208+400+4=612$.
+! For $b=3$, $c=2$ the coefficient is $\dfrac{6!}{1!\,3!\,2!}=60$, not a binomial coefficient.
+@ m2501231-10|Complex numbers
+The equation $\left|\dfrac{z}{z+i}\right|=2$ represents a circle with centre $P$. The distance of $P$ from the point $(1,5)$ is
+- $\dfrac{\sqrt{370}}{3}$
+- $\dfrac{\sqrt{130}}{3}$
+- $\dfrac{19}{3}$
+- $\sqrt{37}$
+= 1
+~ Put $z=x+iy$ and square.
+> $x^2+y^2=4\left[x^2+(y+1)^2\right]$ gives $3x^2+3y^2+8y+4=0$.
+> The centre is $P\left(0,-\dfrac43\right)$.
+> Distance $=\sqrt{1^2+\left(5+\dfrac43\right)^2}=\sqrt{1+\dfrac{361}{9}}=\dfrac{\sqrt{370}}{3}$.
+! Divide by 3 before reading off the centre. Otherwise you get $(0,-4)$.
+@ m2501231-11|Quadratic equations
+The equation $a(b-c)x^2+b(c-a)x+c(a-b)=0$ has equal roots. If $a+c=5$ and $b=\dfrac{16}{5}$, find $a^2+c^2$.
+= 9
+~ The coefficients add to zero, so $x=1$ is a root. Equal roots means both are 1.
+> Product of the roots: $\dfrac{c(a-b)}{a(b-c)}=1$, so $ac-bc=ab-ac$ and $2ac=b(a+c)$.
+> $2ac=\dfrac{16}{5}\times5=16$, so $ac=8$.
+> $a^2+c^2=(a+c)^2-2ac=25-16=9$.
+! Expanding the discriminant works too, but it takes much longer.
+@ m2501231-12|Sequences and series
+How many A.P.s with at least three terms can be formed from the numbers $1,2,\dots,1000$ if the first term is 1 and the last term is 1000?
+= 7
+~ The common difference must divide $1000-1=999$.
+> $1000=1+(n-1)d$, so $(n-1)d=999=3^3\times37$.
+> 999 has $4\times2=8$ positive divisors, and each is a possible $d$.
+> $d=999$ gives only two terms, 1 and 1000, so leave it out. There are 7.
+! Without the condition of at least three terms the count would be 8.
+@ m2501231-13|Matrices and determinants
+$A$ and $B$ are non-singular $3\times3$ matrices with $AB=BA$. Then $A\left[(\operatorname{adj}A^{-1})(\operatorname{adj}B^{-1})\right]^{-1}B$ equals
+- $|A||B|\,I$
+- $\dfrac{1}{|A||B|}\,I$
+- $|A||B|\,AB$
+- $AB$
+= 1
+~ For a non-singular matrix, $\operatorname{adj}M=|M|M^{-1}$. Use it with $M=A^{-1}$ and $M=B^{-1}$.
+> $\operatorname{adj}A^{-1}=\dfrac{A}{|A|}$ and $\operatorname{adj}B^{-1}=\dfrac{B}{|B|}$.
+> Their product is $\dfrac{AB}{|A||B|}$, and its inverse is $|A||B|\,(AB)^{-1}=|A||B|\,(BA)^{-1}=|A||B|\,A^{-1}B^{-1}$.
+> Multiplying by $A$ on the left and $B$ on the right gives $|A||B|\,I$.
+! In general $(AB)^{-1}=B^{-1}A^{-1}$. The order can be changed here only because $A$ and $B$ commute.
+@ m2501231-14|Functions
+Let $f(x)=\ln x$ and $g(x)=\dfrac{2x^4-2x^3-x^2+2x-1}{2x^2-2x+1}$ for $x>0$. The domain of $f(g(x))$ is
+- $(0,\infty)$
+- $(1,\infty)$
+- $[1,\infty)$
+- $(0,1)$
+= 2
+~ $\ln g(x)$ needs $g(x)>0$. Divide the polynomials first.
+> $(2x^2-2x+1)(x^2-1)=2x^4-2x^3-x^2+2x-1$, so $g(x)=x^2-1$.
+> The denominator has discriminant $4-8<0$, so it is never zero.
+> $x^2-1>0$ with $x>0$ gives $x>1$.
+! At $x=1$, $g=0$ and its logarithm is not defined. So 1 is not included.
+@ m2501231-15|Differential equations
+A curve satisfies $\dfrac{dy}{dx}=\dfrac{6-2e^{2x}y}{1+e^{2x}}$ and passes through $(0,0)$ and $(\ln2,k)$. Then $k$ equals
+- $\dfrac65\ln2$
+- $\dfrac53\ln2$
+- $6\ln2$
+- $\dfrac{6}{5}$
+= 1
+~ The equation is linear, and its left side is an exact derivative.
+> $(1+e^{2x})\dfrac{dy}{dx}+2e^{2x}y=6$, that is $\dfrac{d}{dx}\left[(1+e^{2x})y\right]=6$.
+> So $(1+e^{2x})y=6x+C$, and $(0,0)$ gives $C=0$.
+> At $x=\ln2$, $e^{2x}=4$: $5k=6\ln2$, so $k=\dfrac65\ln2$.
+! $e^{2\ln2}$ is 4, not 2.
+@ m2501231-16|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(x-1)^{11/13}(x+15)^{15/13}}$ equals
+- $\dfrac{13}{32}\left(\dfrac{x-1}{x+15}\right)^{2/13}+C$
+- $\dfrac{13}{2}\left(\dfrac{x-1}{x+15}\right)^{2/13}+C$
+- $\dfrac{1}{16}\left(\dfrac{x-1}{x+15}\right)^{2/13}+C$
+- $\dfrac{13}{32}\left(\dfrac{x+15}{x-1}\right)^{2/13}+C$
+= 1
+~ The two powers add to 2. That suggests the substitution $t=\dfrac{x-1}{x+15}$.
+> $dt=\dfrac{16}{(x+15)^2}\,dx$.
+> The integrand is $\dfrac{1}{(x+15)^2}\,t^{-11/13}$, so the integral is $\dfrac{1}{16}\displaystyle\int t^{-11/13}\,dt$.
+> This is $\dfrac{1}{16}\cdot\dfrac{13}{2}\,t^{2/13}+C=\dfrac{13}{32}\left(\dfrac{x-1}{x+15}\right)^{2/13}+C$.
+! Keep the 16 from $dt$. Leaving it out gives $\dfrac{13}{2}$ as the coefficient.
+@ m2501231-17|Permutations and combinations
+Five different letters are chosen from the English alphabet and written in alphabetical order. In how many cases is M the middle letter?
+= 5148
+~ Once the letters are chosen, their order is fixed. So only the choices count.
+> M is the 13th letter. There are 12 letters before it and 13 after it.
+> Choose 2 from before and 2 from after: ${}^{12}C_2\times{}^{13}C_2=66\times78=5148$.
+! The order is fixed, so do not multiply by any factorial.
+@ p2501231-1|Units and dimensions
+Electric flux is written as $\phi=\alpha\lambda+\beta\sigma$, where $\lambda$ is charge per unit length and $\sigma$ is charge per unit area. The dimensions of $\dfrac{\beta}{\alpha}$ are
+- $[L]$
+- $[L^{-1}]$
+- $[L^2]$
+- $[M^0L^0T^0]$
+= 1
+~ Terms that are added must have the same dimensions.
+> $[\alpha\lambda]=[\beta\sigma]$, so $\left[\dfrac\beta\alpha\right]=\left[\dfrac\lambda\sigma\right]$.
+> $\dfrac{QL^{-1}}{QL^{-2}}=[L]$.
+! There is no need to work out the dimensions of flux.
+@ p2501231-2|Units and dimensions
+The displacement of a particle is $x(t)=A\sin\omega t+B\cos^2\omega t+Ct^2+D$. The dimensions of $\dfrac{ABC}{D}$ are
+- $[L^2]$
+- $[L^2T^{-2}]$
+- $[LT^{-2}]$
+- $[L^3T]$
+= 2
+~ Every term on the right must be a length. Sine and cosine have no dimensions.
+> So $[A]=[B]=[D]=[L]$.
+> $[Ct^2]=[L]$ gives $[C]=[LT^{-2}]$.
+> $\left[\dfrac{ABC}{D}\right]=\dfrac{L\cdot L\cdot LT^{-2}}{L}=[L^2T^{-2}]$.
+! $C$ is not a length. It has the dimensions of acceleration.
+@ p2501231-3|Thermodynamics
+Match each process of an ideal gas with its description.
+(P) volume does not change, (Q) pressure does not change, (R) no heat is exchanged, (S) work done by the gas equals the heat given to it
+(i) $\Delta W=0$, (ii) $\Delta Q=0$, (iii) isobaric, (iv) isothermal
+- P-i, Q-iii, R-ii, S-iv
+- P-ii, Q-iii, R-i, S-iv
+- P-i, Q-iv, R-ii, S-iii
+- P-iii, Q-i, R-iv, S-ii
+= 1
+~ Use $\Delta Q=\Delta U+\Delta W$ for each process.
+> At constant volume no work is done: $\Delta W=0$. Constant pressure is isobaric by definition.
+> No exchange of heat means $\Delta Q=0$ (adiabatic).
+> If $\Delta W=\Delta Q$, then $\Delta U=0$. For an ideal gas the temperature is then constant: isothermal.
+! In an isothermal process heat does flow. It is $\Delta U$ that is zero.
+@ p2501231-4|Electromagnetic waves
+The electric field of an electromagnetic wave is $\vec E=E_0(4\hat i-3\hat j)\cos(\omega t-kz)$. Its magnetic field is
+- $\dfrac{E_0}{c}(3\hat i+4\hat j)\cos(\omega t-kz)$
+- $\dfrac{E_0}{c}(4\hat i-3\hat j)\cos(\omega t-kz)$
+- $\dfrac{E_0}{c}(3\hat i-4\hat j)\cos(\omega t-kz)$
+- $\dfrac{E_0}{c}(-3\hat i-4\hat j)\cos(\omega t-kz)$
+= 1
+~ For a wave moving along $\hat n$, $\vec B=\dfrac{\hat n\times\vec E}{c}$.
+> The phase $\omega t-kz$ shows that the wave moves along $+\hat k$.
+> $\hat k\times(4\hat i-3\hat j)=4\hat j+3\hat i$.
+> So $\vec B=\dfrac{E_0}{c}(3\hat i+4\hat j)\cos(\omega t-kz)$.
+! $\vec E\cdot\vec B=0$ alone allows two directions. Check $\vec E\times\vec B$ to choose the sign.
+@ p2501231-5|Oscillations
+A cube of side 10 cm and mass 10 g floats in water and is pushed down slightly and let go. Ignoring the mass of moving water, its time period is ($\rho_w=10^3\ \mathrm{kg/m^3}$, $g=10\ \mathrm{m/s^2}$)
+- $0.02\pi$ s
+- $0.01\pi$ s
+- $0.2\pi$ s
+- $2\pi$ s
+= 1
+~ The extra upthrust is proportional to the extra depth, which gives SHM with force constant $\rho_wAg$.
+> $A=0.1\times0.1=10^{-2}\ \mathrm{m^2}$, so $\rho_wAg=10^3\times10^{-2}\times10=100$ N/m.
+> $T=2\pi\sqrt{\dfrac{m}{\rho_wAg}}=2\pi\sqrt{\dfrac{0.01}{100}}=0.02\pi$ s, about 0.063 s.
+! Convert 10 g to 0.01 kg, and use the area of one face.
+@ p2501231-6|Thermodynamics
+A gas with $\gamma=\dfrac32$ at $0^\circ$C is compressed adiabatically to one fourth of its volume. Its new temperature is
+- $273^\circ$C
+- $546^\circ$C
+- $0^\circ$C
+- $819^\circ$C
+= 1
+~ In an adiabatic change $TV^{\gamma-1}$ is constant, with $T$ in kelvin.
+> $T_2=273\times4^{1/2}=546$ K.
+> In Celsius: $546-273=273^\circ$C.
+! 546 is the temperature in kelvin. Check the unit in the choices.
+@ p2501231-7|Thermal properties
+A bullet with 125 J of kinetic energy hits a lead block and stops in it. Half of the energy heats the block, whose temperature rises by $50^\circ$C. If the mass of the block is $m$ gram and the specific heat of lead is $0.1\ \mathrm{J\,g^{-1}\,{}^\circ C^{-1}}$, find $2m$.
+= 25
+~ Heat taken in by the block is half of the bullet's kinetic energy.
+> Heat $=\dfrac{125}{2}=62.5$ J.
+> $m\times0.1\times50=62.5$, so $m=12.5$ g.
+> $2m=25$.
+! Using all 125 J gives $m=25$, which hides the mistake because 25 is also the final answer. The question asks for $2m$.
+@ p2501231-8|Ray optics
+Two objects are at equal distances from the surface of a glass sphere of radius $R$ and refractive index $\mu$, on opposite sides along a diameter. The image of one forms exactly at the other. The distance of each from the surface is
+- $\dfrac{R}{\mu-1}$
+- $\dfrac{R}{\mu+1}$
+- $\dfrac{\mu R}{\mu-1}$
+- $\dfrac{R}{2(\mu-1)}$
+= 1
+~ The arrangement is symmetrical, so the rays must be parallel to the axis inside the sphere.
+> At the first surface: $\dfrac{\mu}{v}-\dfrac{1}{u}=\dfrac{\mu-1}{R}$ with $u=-x$ and $v=\infty$.
+> $\dfrac1x=\dfrac{\mu-1}{R}$, so $x=\dfrac{R}{\mu-1}$.
+! $\dfrac{\mu R}{\mu-1}$ is the image distance inside the glass for parallel light falling on the surface. That is the reverse case.
+@ p2501231-9|Atoms and nuclei
+Samples of two radioactive elements $A_1$ and $A_2$ start with the same number of nuclei. The decay constant of $A_2$ is 3 times that of $A_1$. After one half-life of $A_2$, the ratio of the number of nuclei of $A_1$ to that of $A_2$ is
+- $2^{2/3}$
+- $2^{1/3}$
+- $2^{3/2}$
+- $4$
+= 1
+~ The half-life of $A_1$ is 3 times that of $A_2$.
+> After one half-life of $A_2$: $N_2=\dfrac{N_0}{2}$.
+> For $A_1$ this is one third of a half-life: $N_1=N_0\,2^{-1/3}$.
+> $\dfrac{N_1}{N_2}=\dfrac{2^{-1/3}}{2^{-1}}=2^{2/3}$.
+! A larger decay constant means a shorter half-life, so $A_2$ decays faster.
+@ c2501231-1|Periodic properties
+Which of these elements is not in the same period as the other three?
+- Osmium
+- Iridium
+- Palladium
+- Platinum
+= 3
+~ Recall the three transition series under groups 8, 9 and 10.
+> Period 5 has Ru, Rh and Pd. Period 6 has Os, Ir and Pt.
+> So palladium is in period 5 and the other three are in period 6.
+! Pd and Pt are in the same group (10), which is not the same as the same period.
+@ c2501231-2|d- and f-block elements
+In which pair do both ions have the same colour in water?
+- $\mathrm{Ti^{4+}}$, $\mathrm{V^{3+}}$
+- $\mathrm{Cr^{2+}}$, $\mathrm{Cu^{2+}}$
+- $\mathrm{Cr^{3+}}$, $\mathrm{Ni^{2+}}$
+- $\mathrm{Mn^{3+}}$, $\mathrm{Fe^{2+}}$
+= 2
+~ Recall the colours of the aqua ions of the first transition series.
+> $\mathrm{Cr^{2+}}$ and $\mathrm{Cu^{2+}}$ are both blue.
+> $\mathrm{Ti^{4+}}$ is colourless and $\mathrm{V^{3+}}$ is green. $\mathrm{Cr^{3+}}$ is violet and $\mathrm{Ni^{2+}}$ is green. $\mathrm{Mn^{3+}}$ is violet and $\mathrm{Fe^{2+}}$ is pale green.
+! $\mathrm{Ti^{4+}}$ has no $d$ electrons, so it cannot show a colour from $d$–$d$ transitions.
+@ c2501231-3|Organic analysis
+Which of these react with Hinsberg's reagent?
+(A) aniline, (B) N,N-dimethylaniline, (C) methylamine, (D) diphenylamine, $\mathrm{C_6H_5NHC_6H_5}$
+- A only
+- A and C only
+- A, C and D
+- A and B only
+= 3
+~ Hinsberg's reagent, benzenesulphonyl chloride, needs an N–H bond to form a sulphonamide.
+> Aniline and methylamine are primary amines, so they react.
+> Diphenylamine is a secondary amine with one N–H bond, so it reacts too.
+> N,N-Dimethylaniline is tertiary with no N–H bond, so it does not.
+! Both primary and secondary amines react. The difference is that only the product from a primary amine dissolves in alkali.
+@ c2501231-4|Coordination compounds
+Which complex can show facial–meridional isomerism?
+- $\mathrm{[Co(en)_2Cl_2]^+}$
+- $\mathrm{[Co(NH_3)_4Cl_2]^+}$
+- $\mathrm{[Co(H_2O)_6]^{3+}}$
+- $\mathrm{[Co(NH_3)_3Cl_3]}$
+= 4
+~ This isomerism needs an octahedral complex of the type $\mathrm{[MA_3B_3]}$.
+> $\mathrm{[Co(NH_3)_3Cl_3]}$ has three of each ligand. The three like ligands can share one face (fac) or lie in a plane through the metal (mer).
+> $\mathrm{[Co(en)_2Cl_2]^+}$ and $\mathrm{[Co(NH_3)_4Cl_2]^+}$ show cis–trans isomerism.
+! Both types are geometrical isomerism, but the 3 : 3 pattern of ligands is needed for fac and mer.
+@ c2501231-5|Mole concept
+When $10^{21}$ molecules are taken out of $x$ mg of $\mathrm{CO_2}$, $2.4\times10^{-3}$ mol is left. Find $x$ to the nearest integer. ($N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$)
+= 179
+~ Add the moles taken out to the moles left.
+> Moles taken out $=\dfrac{10^{21}}{6.02\times10^{23}}=1.66\times10^{-3}$.
+> Total $=4.06\times10^{-3}$ mol.
+> Mass $=4.061\times10^{-3}\times44=0.1787$ g $=178.7$ mg, or 179.
+! Check the unit: $x$ is in milligrams.
+@ c2501231-6|Chemical thermodynamics
+For a reaction at $25^\circ$C, $\Delta H=55$ kJ/mol and $\Delta S=175\ \mathrm{J\,K^{-1}mol^{-1}}$. Find $\Delta G$ in J/mol. (Take 298 K.)
+= 2850
+~ $\Delta G=\Delta H-T\Delta S$, with both terms in joules.
+> $T\Delta S=298\times175=52150$ J/mol.
+> $\Delta G=55000-52150=2850$ J/mol.
+! $\Delta H$ is in kJ and $\Delta S$ is in J. Convert before subtracting.
+@ c2501231-7|Organic analysis
+In a Carius estimation, 160 g of an organic compound would give 466 g of barium sulphate. Find the percentage of sulphur in the compound. ($\mathrm{BaSO_4}=233$ g/mol, $\mathrm{S}=32$)
+= 40
+~ One mole of $\mathrm{BaSO_4}$ comes from one mole of sulphur.
+> Moles of $\mathrm{BaSO_4}=\dfrac{466}{233}=2$.
+> Mass of sulphur $=2\times32=64$ g.
+> Percentage $=\dfrac{64}{160}\times100=40\%$.
+! Use 32 for S, not 96 for the sulphate ion.
+@ c2501231-8|Coordination compounds
+An octahedral complex of $\mathrm{Co^{2+}}$ has a spin-only magnetic moment of 3.87 BM. Its $d$-electron configuration is
+- $t_{2g}^6e_g^1$
+- $t_{2g}^5e_g^2$
+- $t_{2g}^4e_g^3$
+- $t_{2g}^3e_g^4$
+= 2
+~ $\mu=\sqrt{n(n+2)}$ gives the number of unpaired electrons.
+> $\sqrt{15}=3.87$, so $n=3$.
+> $\mathrm{Co^{2+}}$ is $d^7$. With 3 unpaired electrons it is high spin: $t_{2g}^5e_g^2$.
+> The low-spin arrangement $t_{2g}^6e_g^1$ has only 1 unpaired electron, $\mu=1.73$ BM.
+! Some other fillings are possible on paper, but electrons fill $t_{2g}$ first and then follow Hund's rule.
+@ c2501231-9|Organic analysis
+Consider two statements.
+I: In Lassaigne's test, elements that are covalently bonded in the compound are changed into ionic form.
+II: $\mathrm{Na_4[Fe(CN)_6]}$ gives a Prussian blue colour with $\mathrm{Fe_2(SO_4)_3}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Fusion with sodium gives ionic salts that dissolve in water and can be tested.
+> N, S and halogens become $\mathrm{NaCN}$, $\mathrm{Na_2S}$ and $\mathrm{NaX}$. So I is true.
+> Ferric ions react with ferrocyanide to give $\mathrm{Fe_4[Fe(CN)_6]_3}$, which is Prussian blue. So II is true.
+! The blue colour needs $\mathrm{Fe^{3+}}$ with ferrocyanide. $\mathrm{Fe^{3+}}$ with ferricyanide gives only a brown solution.
+@ c2501231-10|Chemical kinetics
+The reaction $\mathrm{A(g)\to2B(g)}$ is first order with $k=4.606\times10^{-2}\ \mathrm{s^{-1}}$. It starts with pure A at 0.6 atm at constant volume. The total pressure after 100 s is
+- $1.194$ atm
+- $1.2$ atm
+- $0.606$ atm
+- $0.006$ atm
+= 1
+~ Find the pressure of A that is left, then add the pressure of B formed.
+> $kt=4.606=2.303\times2$, so $\dfrac{p_0}{p_A}=10^2$ and $p_A=0.006$ atm.
+> A used up $=0.594$ atm, which gives $2\times0.594=1.188$ atm of B.
+> Total $=0.006+1.188=1.194$ atm.
+! 0.006 atm is the pressure of A alone. The question asks for the total.
+@ c2501231-11|Biomolecules
+Consider two statements.
+I: Fructose gives a positive Tollens' test although it has no aldehyde group.
+II: In a basic medium, fructose rearranges to sugars that have an aldehyde group.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Tollens' reagent is basic, and a base lets an $\alpha$-hydroxy ketone change into an aldehyde.
+> Fructose has a keto group at carbon 2 and OH groups on the carbons next to it.
+> In base it forms an enediol, which changes into glucose and mannose. These reduce Tollens' reagent.
+> So both statements are true, and II explains I.
+! Ordinary ketones do not give this test. The OH group next to the carbonyl is what makes it possible.
+@ c2501231-12|Atomic structure
+A line of wavelength 656 nm in the hydrogen spectrum comes from the transition
+- $n=3\to n=2$, Balmer series
+- $n=4\to n=2$, Balmer series
+- $n=2\to n=1$, Lyman series
+- $n=4\to n=3$, Paschen series
+= 1
+~ 656 nm is visible light, so the line is in the Balmer series.
+> $\dfrac1\lambda=1.097\times10^7\left(\dfrac14-\dfrac19\right)=1.524\times10^6\ \mathrm{m^{-1}}$ for $3\to2$.
+> $\lambda=6.56\times10^{-7}$ m $=656$ nm.
+! The $4\to2$ line is at 486 nm. The smallest jump in a series has the longest wavelength.
