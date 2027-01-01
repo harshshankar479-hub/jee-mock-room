@@ -1,0 +1,638 @@
+# JEE Main 2026 · 23 Jan, Shift 2
+@ m2601232-1|Matrices and determinants
+For the system $x+y+z=6$, $2x+5y+az=36$, $x+2y+3z=b$, which statement is correct?
+- It has infinitely many solutions if $a=8$, $b=14$
+- It has infinitely many solutions if $a=8$, $b=16$
+- It has a unique solution if $a=8$, $b=16$
+- It has a unique solution if $a=8$, $b=14$
+= 1
+~ Remove $x$ and compare the two equations left in $y$ and $z$.
+> Second minus twice the first: $3y+(a-2)z=24$.
+> Third minus the first: $y+2z=b-6$.
+> With $a=8$ the first becomes $y+2z=8$. The two agree only if $b-6=8$, so $b=14$.
+! With $a=8$ and any other $b$ there is no solution at all.
+@ m2601232-2|Indefinite integration
+Let $I(x)=\displaystyle\int\dfrac{3\,dx}{(4x+6)\sqrt{4x^2+8x+3}}$ with $I(0)=\dfrac{\sqrt3}4+20$. If $I\left(\dfrac12\right)=\dfrac{a\sqrt2}b+c$, where $a,b,c$ are natural numbers and $a,b$ have no common factor, then $a+b+c$ is:
+- $29$
+- $28$
+- $30$
+- $31$
+= 4
+~ Put $u=2x+2$. The root becomes $\sqrt{u^2-1}$ and the linear factor becomes $2(u+1)$.
+> $I=\dfrac34\displaystyle\int\dfrac{du}{(u+1)\sqrt{u^2-1}}=\dfrac34\sqrt{\dfrac{u-1}{u+1}}+k$.
+> $x=0$, $u=2$: $\dfrac34\cdot\dfrac1{\sqrt3}=\dfrac{\sqrt3}4$, so $k=20$.
+> $x=\dfrac12$, $u=3$: $\dfrac34\cdot\dfrac1{\sqrt2}=\dfrac{3\sqrt2}8$.
+> $a+b+c=3+8+20=31$.
+! Do not lose the factor $\frac12$ from $dx=\frac{du}2$.
+@ m2601232-3|Conic sections
+An equilateral triangle $OAB$ is inscribed in $y^2=4x$ with $O$ at the vertex. A circle is drawn on $AB$ as diameter. Its least distance from the origin is:
+- $4(6+\sqrt3)$
+- $4(3-\sqrt3)$
+- $2(8-3\sqrt3)$
+- $2(3+\sqrt3)$
+= 2
+~ By symmetry $OA$ makes $30^\circ$ with the axis. Then subtract the radius from the distance to the centre.
+> On $y=\dfrac x{\sqrt3}$: $\dfrac{x^2}3=4x$, so $x=12$, $y=4\sqrt3$.
+> Centre $(12,0)$, radius $4\sqrt3$.
+> The origin is outside the circle, so the least distance is $12-4\sqrt3=4(3-\sqrt3)$.
+! The side is $8\sqrt3$. The radius is half of it.
+@ m2601232-4|Logarithms
+The sum of all real solutions of $\log_{(x+3)}(6x^2+28x+30)=5-2\log_{(6x+10)}(x^2+6x+9)$ is:
+- $1$
+- $0$
+- $2$
+- $4$
+= 2
+~ Factorise. Both logs can be written with $t=\log_{(x+3)}(6x+10)$.
+> $6x^2+28x+30=(6x+10)(x+3)$ and $x^2+6x+9=(x+3)^2$.
+> The equation becomes $1+t=5-\dfrac4t$, so $(t-2)^2=0$ and $t=2$.
+> $6x+10=(x+3)^2$ gives $x^2=1$, so $x=\pm1$.
+> Both keep the bases positive and not equal to $1$. Sum $=0$.
+! Always test the bases: here they are $4,16$ and $2,4$.
+@ m2601232-5|Trigonometry
+The least value of $\cos^2\theta-6\sin\theta\cos\theta+3\sin^2\theta+2$ is:
+- $-1$
+- $4+\sqrt{10}$
+- $4-\sqrt{10}$
+- $1$
+= 3
+~ Change to $2\theta$, then use the range of $a\cos2\theta+b\sin2\theta$.
+> $\cos^2\theta+3\sin^2\theta=2-\cos2\theta$.
+> The expression is $4-\cos2\theta-3\sin2\theta$.
+> $\cos2\theta+3\sin2\theta$ has greatest value $\sqrt{10}$, so the least value is $4-\sqrt{10}$.
+! $6\sin\theta\cos\theta$ is $3\sin2\theta$, not $6\sin2\theta$.
+@ m2601232-6|Sets and relations
+On $A=\{0,1,2,\dots,9\}$ define $x\,R\,y$ when $|x-y|$ is a multiple of $3$.
+Statement I: $R$ has $36$ elements.
+Statement II: $R$ is an equivalence relation.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ $x\,R\,y$ means $x$ and $y$ leave the same remainder on division by $3$.
+> Having the same remainder is reflexive, symmetric and transitive. II is true.
+> Class sizes: remainder $0$ has $4$ numbers, remainders $1$ and $2$ have $3$ each.
+> $n(R)=16+9+9=34$, so I is false.
+! $0$ is a multiple of $3$, so each $(x,x)$ counts.
+@ m2601232-7|Area under curves
+The area common to the discs bounded by $x^2+y^2=4$ and $x^2+(y-2)^2=4$ is:
+- $\dfrac43(2\pi-3\sqrt3)$
+- $\dfrac23(4\pi-3\sqrt3)$
+- $\dfrac43(2\pi-\sqrt3)$
+- $\dfrac23(2\pi-3\sqrt3)$
+= 2
+~ The line joining the common points cuts the region into two equal segments.
+> The circles meet on $y=1$, at $x=\pm\sqrt3$. The chord makes $120^\circ$ at each centre.
+> One segment: $\dfrac12\cdot4\left(\dfrac{2\pi}3-\dfrac{\sqrt3}2\right)=\dfrac{4\pi}3-\sqrt3$.
+> Two segments: $\dfrac{8\pi}3-2\sqrt3=\dfrac23(4\pi-3\sqrt3)$.
+! Take away the triangle from each sector.
+@ m2601232-8|Probability
+Bag A has $9$ white and $8$ black balls. Bag B has $6$ white and $4$ black. A ball is moved at random from B to A, and then a ball is drawn from A. The chance that it is white is $\dfrac pq$ in lowest terms. Then $p+q$ is:
+- $23$
+- $22$
+- $21$
+- $24$
+= 1
+~ Split by the colour of the ball that was moved.
+> White moved: $\dfrac6{10}\cdot\dfrac{10}{18}$. Black moved: $\dfrac4{10}\cdot\dfrac9{18}$.
+> Total $=\dfrac{60+36}{180}=\dfrac8{15}$.
+> $p+q=23$.
+! Bag A has $18$ balls when the draw is made, not $17$.
+@ m2601232-9|Circles
+The common points of $x^2+2y^2-6x-12y+23=0$ and $4x^2+2y^2-20x-12y+35=0$ lie on a circle with centre $(a,b)$ and radius $r$. The value of $ab+18r^2$ is:
+- $53$
+- $51$
+- $55$
+- $52$
+= 3
+~ Any combination $S_1+\lambda S_2=0$ passes through the common points. Choose $\lambda$ to make the $x^2$ and $y^2$ coefficients equal.
+> $1+4\lambda=2+2\lambda$ gives $\lambda=\dfrac12$.
+> $3x^2+3y^2-16x-18y+\dfrac{81}2=0$.
+> Centre $\left(\dfrac83,3\right)$, $r^2=\dfrac{64}9+9-\dfrac{27}2=\dfrac{47}{18}$.
+> $ab+18r^2=8+47=55$.
+! Divide by $3$ before you read off the centre and radius.
+@ m2601232-10|Limits and continuity
+Let $f(x)=\dfrac{a|x|+x^2-2\sin|x|\cos|x|}x$ for $x\ne0$ and $f(0)=b$. If $f$ is continuous at $0$, then $a+b$ is:
+- $0$
+- $1$
+- $4$
+- $2$
+= 4
+~ Work out the limits from the right and the left. They must be equal.
+> Near $0$, $2\sin|x|\cos|x|=\sin2|x|\approx2|x|$.
+> Right limit: $a-2$. Left limit: $-(a-2)$.
+> Equal only if $a=2$, and the limit is then $0$, so $b=0$.
+> $a+b=2$.
+! $|x|/x$ changes sign at $0$. Do not replace it by $1$.
+@ m2601232-11|Vectors
+Vectors satisfy $\vec a\times\vec b=2(\vec a\times\vec c)$ with $|\vec a|=1$, $|\vec b|=4$, $|\vec c|=2$, and the angle between $\vec b$ and $\vec c$ is $60^\circ$. Then $|\vec b-2\vec c|$ is:
+- $4$
+- $2$
+- $0$
+- $1$
+= 1
+~ The length follows from the dot product of $\vec b$ and $\vec c$.
+> $\vec b\cdot\vec c=4\cdot2\cdot\dfrac12=4$.
+> $|\vec b-2\vec c|^2=16-4(4)+4(4)=16$.
+> So the length is $4$.
+! The cross product condition says only that $\vec b-2\vec c$ is parallel to $\vec a$. It does not make it zero.
+@ m2601232-12|Conic sections
+$PQ$ is a chord of the hyperbola $\dfrac{x^2}4-\dfrac{y^2}{b^2}=1$ at right angles to the $x$-axis. The triangle $OPQ$, with $O$ the centre, is equilateral. If the eccentricity is $\sqrt3$, the area of $OPQ$ is:
+- $\dfrac{11}5$
+- $\dfrac95$
+- $\dfrac{8\sqrt3}5$
+- $2\sqrt3$
+= 3
+~ $OP$ makes $30^\circ$ with the $x$-axis, so $y=\dfrac x{\sqrt3}$ at $P$.
+> $b^2=4(3-1)=8$.
+> $\dfrac{x^2}4-\dfrac{x^2}{24}=1$, so $x^2=\dfrac{24}5$.
+> Area $=\dfrac12\cdot2y\cdot x=\dfrac{x^2}{\sqrt3}=\dfrac{24}{5\sqrt3}=\dfrac{8\sqrt3}5$.
+! The $60^\circ$ angle at $O$ is split equally by the axis.
+@ m2601232-13|Complex numbers
+If $z=\dfrac{\sqrt3}2+\dfrac i2$, then $\left(z^{201}-i\right)^8$ is:
+- $0$
+- $256$
+- $-1$
+- $1$
+= 2
+~ $z$ has modulus $1$ and argument $30^\circ$, so $z^{12}=1$.
+> $201=12\times16+9$, so $z^{201}=z^9$, with argument $270^\circ$: $-i$.
+> $(-i-i)^8=(-2i)^8=2^8\cdot i^8=256$.
+! If $z^{201}$ were $i$ the answer would be $0$. Check the remainder carefully.
+@ m2601232-14|Coordinate geometry
+In a rhombus $ABCD$, $A=(1,2)$ and $C=(-3,-6)$. The side $AD$ is parallel to $7x-y=14$. If $B=(\alpha,\beta)$ and $D=(\gamma,\delta)$, then $|\alpha+\beta+\gamma+\delta|$ is:
+- $6$
+- $1$
+- $9$
+- $3$
+= 1
+~ The diagonals of a rhombus bisect each other, so $A+C=B+D$.
+> $\alpha+\gamma=1-3=-2$.
+> $\beta+\delta=2-6=-4$.
+> The sum is $-6$, so its modulus is $6$.
+! The slope of $AD$ fixes $B$ and $D$ themselves, but the sum does not need it.
+@ m2601232-15|Sequences and series
+For a sequence, $\displaystyle\sum_{k=1}^na_k=\alpha n^2+\beta n$. If $a_{10}=59$ and $a_6=7a_1$, then $\alpha+\beta$ is:
+- $3$
+- $5$
+- $7$
+- $12$
+= 2
+~ $a_n=S_n-S_{n-1}=\alpha(2n-1)+\beta$.
+> $19\alpha+\beta=59$.
+> $11\alpha+\beta=7(\alpha+\beta)$, so $2\alpha=3\beta$.
+> Solving: $\alpha=3$, $\beta=2$. The sum is $5$.
+! $\alpha+\beta$ is just $a_1$.
+@ m2601232-16|Permutations and combinations
+In how many ways can $16$ identical oranges be shared among $4$ children so that each gets at least one?
+- $403$
+- $384$
+- $429$
+- $455$
+= 4
+~ Place the oranges in a row and choose $3$ of the gaps between them as dividers.
+> There are $15$ gaps.
+> ${}^{15}C_3=455$.
+! ${}^{19}C_3$ would allow a child to get none.
+@ m2601232-17|Permutations and combinations
+Let $S$ be the set of four-digit numbers whose digits strictly decrease from left to right. Let $P$ be the set of five-digit numbers whose digits have product $20$. Find $n(S)+n(P)$.
+= 260
+~ In $S$ each choice of four digits gives one number. In $P$ first list the digit sets.
+> $n(S)={}^{10}C_4=210$.
+> Product $20$: $\{5,4,1,1,1\}$ gives $\dfrac{5!}{3!}=20$ numbers.
+> $\{5,2,2,1,1\}$ gives $\dfrac{5!}{2!\,2!}=30$ numbers.
+> Total $=210+20+30=260$.
+! $0$ is allowed in $S$: it just falls in the last place.
+@ m2601232-18|Three-dimensional geometry
+The image of $P(a,2,a)$ in the line $\dfrac x2=\dfrac{y+a}1=\dfrac z1$ is $Q$. The image of $Q$ in the line $\dfrac{x-2b}2=\dfrac{y-a}1=\dfrac{z+2b}{-5}$ is $P$. Find $a+b$.
+= 3
+~ The midpoint $M$ of $PQ$ lies on both lines, and $PM$ is perpendicular to both.
+> $M=(2t,\ t-a,\ t)$ and $\vec{PM}=(2t-a,\ t-a-2,\ t-a)$.
+> Perpendicular to $(2,1,1)$: $6t-4a-2=0$. Perpendicular to $(2,1,-5)$: $2a-2=0$.
+> So $a=1$, $t=1$ and $M=(2,0,1)$.
+> On the second line: $s=-1$ from $y$, then $2b-2=2$ gives $b=2$, and $-4+5=1$ agrees. $a+b=3$.
+! Use both perpendicular conditions. One alone does not fix $a$.
+@ m2601232-19|Matrices and determinants
+Let $A=\begin{bmatrix}0&2&-3\\-2&0&1\\3&-1&0\end{bmatrix}$ and let $B$ satisfy $B(I-A)=I+A$. Find the sum of the diagonal entries of $B^TB$.
+= 3
+~ $A$ is skew-symmetric. Then $B=(I+A)(I-A)^{-1}$ is orthogonal.
+> $B^T=(I-A^T)^{-1}(I+A^T)=(I+A)^{-1}(I-A)$.
+> $B^TB=(I+A)^{-1}(I-A)(I+A)(I-A)^{-1}$.
+> $I-A$ and $I+A$ commute, so this is $I$. Its trace is $3$.
+! Finding $B$ by hand is long and not needed.
+@ m2601232-20|Definite integration
+How many $x$ in $[0,100]$ satisfy $\displaystyle\int_0^xt^2\sin(x-t)\,dt=x^2$?
+= 16
+~ Work out the integral by parts. The equation then reduces to one in $\cos x$.
+> Integrating by parts twice: the integral is $x^2-2+2\cos x$.
+> Setting it equal to $x^2$ gives $\cos x=1$.
+> $x=2k\pi\le100$ gives $k=0,1,\dots,15$, which is $16$ values.
+! Count $x=0$ as well.
+@ m2601232-21|Differential equations
+The curve $y=f(x)$, $x>2$, satisfies $(x^2-4)\dfrac{dy}{dx}-2xy+2x(4-x^2)^2=0$ and passes through $(3,15)$. Find the local maximum value of $f$.
+= 16
+~ Divide by $(x^2-4)^2$. The left side becomes the derivative of a quotient.
+> $\dfrac d{dx}\left(\dfrac y{x^2-4}\right)=-2x$, so $y=(x^2-4)(C-x^2)$.
+> At $(3,15)$: $5(C-9)=15$, so $C=12$.
+> With $u=x^2$: $y=(u-4)(12-u)$, greatest at $u=8$: $4\times4=16$.
+! $x=2\sqrt2$ lies in $x>2$, so the maximum is allowed.
+@ p2601232-1|Mechanical properties of fluids
+A metal ball of diameter $2$ mm and density $10.5$ g/cm³ falls in glycerine of viscosity $10$ poise and density $1.5$ g/cm³. With $g=10$ m/s², its terminal speed in cm/s is:
+- $1.5$
+- $2.0$
+- $3.0$
+- $1.0$
+= 2
+~ $v=\dfrac{2r^2(\rho-\sigma)g}{9\eta}$. Poise is a CGS unit, so work in CGS.
+> $r=0.1$ cm, $\rho-\sigma=9$ g/cm³, $g=1000$ cm/s².
+> $v=\dfrac{2\times0.01\times9\times1000}{9\times10}=2$ cm/s.
+! Use the radius, not the diameter.
+@ p2601232-2|Kinetic theory
+A bubble of volume $2.9$ cm³ leaves the bottom of a pool $5$ m deep, where the water is at $17^\circ$C. At the surface the water is at $27^\circ$C. With atmospheric pressure $10^5$ Pa and $g=10$ m/s², its volume at the surface in cm³ is:
+- $2.0$
+- $3.0$
+- $4.5$
+- $4.2$
+= 3
+~ $\dfrac{PV}T$ stays constant for the gas in the bubble.
+> Pressure at the bottom: $10^5+1000\times10\times5=1.5\times10^5$ Pa.
+> $V=2.9\times1.5\times\dfrac{300}{290}=4.5$ cm³.
+! Change both temperatures to kelvin.
+@ p2601232-3|Electromagnetic induction
+A circular wire loop of radius $7$ cm lies at right angles to a uniform field of $0.2$ T. In $0.5$ s it is reshaped into a square. Taking $\pi=\dfrac{22}7$, the average e.m.f. in mV is:
+- $13.2$
+- $8.25$
+- $6.6$
+- $1.32$
+= 4
+~ The length of wire is fixed, so the area falls when a circle becomes a square.
+> Circle: $\dfrac{22}7\times49=154$ cm². Perimeter $44$ cm.
+> Square: side $11$ cm, area $121$ cm².
+> e.m.f. $=\dfrac{0.2\times33\times10^{-4}}{0.5}=1.32\times10^{-3}$ V $=1.32$ mV.
+! Keep the perimeter the same, not the area.
+@ p2601232-4|Conservation of momentum
+A body of mass $14$ kg at rest bursts into three parts with masses in the ratio $2:2:3$. The two equal parts move at right angles to each other, each at $18$ m/s. The speed of the heaviest part in m/s is:
+- $12\sqrt2$
+- $12$
+- $10\sqrt2$
+- $24\sqrt2$
+= 1
+~ The total momentum stays zero, so the third part balances the other two.
+> Masses: $4$, $4$ and $6$ kg.
+> Momentum of the equal parts together: $\sqrt{72^2+72^2}=72\sqrt2$.
+> Speed $=\dfrac{72\sqrt2}6=12\sqrt2$ m/s.
+! Add the two momenta as vectors, not as numbers.
+@ p2601232-5|Atoms and nuclei
+Which pair of nuclei are isobars?
+- ${}^{236}_{92}\mathrm U$ and ${}^{238}_{92}\mathrm U$
+- ${}^2_1\mathrm H$ and ${}^3_1\mathrm H$
+- ${}^3_1\mathrm H$ and ${}^3_2\mathrm{He}$
+- ${}^{198}_{80}\mathrm{Hg}$ and ${}^{197}_{79}\mathrm{Au}$
+= 3
+~ Isobars have the same mass number but different atomic numbers.
+> ${}^3_1\mathrm H$ and ${}^3_2\mathrm{He}$ both have $A=3$.
+> The uranium pair and the hydrogen pair are isotopes.
+> ${}^{198}\mathrm{Hg}$ and ${}^{197}\mathrm{Au}$ both have $118$ neutrons, so they are isotones.
+! The upper number is the mass number.
+@ p2601232-6|Electromagnetic waves
+A medium has dielectric constant $3$ and permeability $2\mu_0$. The speed of light in vacuum to that in the medium is:
+- $\sqrt6:1$
+- $6:1$
+- $36:1$
+- $3:2$
+= 1
+~ The speed in a medium is $\dfrac1{\sqrt{\mu\varepsilon}}$.
+> $\dfrac cv=\sqrt{\mu_r\varepsilon_r}=\sqrt{2\times3}$.
+> The ratio is $\sqrt6:1$.
+! Take the square root of the product.
+@ p2601232-7|Capacitors
+A parallel plate capacitor with plates $5$ mm apart stays connected to a battery. When a mica sheet $2$ mm thick is put between the plates, the capacitor draws $25\%$ more charge. The dielectric constant of the mica is:
+- $2.0$
+- $1.0$
+- $1.5$
+- $2.5$
+= 1
+~ At fixed voltage, $25\%$ more charge means the capacitance is $1.25$ times as large.
+> With a slab, $C=\dfrac{\varepsilon_0A}{d-t+\frac tK}$.
+> $\dfrac5{5-2+\frac2K}=1.25$, so $3+\dfrac2K=4$.
+> $K=2$.
+! Only $2$ mm of the gap is filled. The rest stays air.
+@ p2601232-8|Electrostatics
+Charges of $7\ \mu$C and $-2\ \mu$C sit at $(-9,0,0)$ cm and $(9,0,0)$ cm in an external field $\vec E=\dfrac A{r^2}\hat r$ with $A=9\times10^5$ N m²/C. With zero potential at infinity, the electrostatic energy of the arrangement in joules is:
+- $24.3$
+- $49.3$
+- $-90.7$
+- $1.4$
+= 2
+~ Add the energy of each charge in the external field to their mutual energy.
+> External potential: $V=\dfrac Ar=\dfrac{9\times10^5}{0.09}=10^7$ V at both places.
+> $(7-2)\times10^{-6}\times10^7=50$ J.
+> Mutual: $\dfrac{9\times10^9\times7\times10^{-6}\times(-2\times10^{-6})}{0.18}=-0.7$ J.
+> Total $=49.3$ J.
+! The two charges are $18$ cm apart, not $9$ cm.
+@ p2601232-9|Electromagnetic induction
+A long solenoid with $500$ turns per metre carries $I=10\sin(1000t)$ A. Well inside it, and coaxial with it, a loop of radius $1$ cm and resistance $10\ \Omega$ moves slowly along the axis. The r.m.s. current in the loop is $\dfrac\alpha{\sqrt2}\ \mu$A. Take $\pi^2=9.87$. The value of $\alpha$ is nearest to:
+- $197$
+- $100$
+- $80$
+- $280$
+= 1
+~ The field inside a long solenoid is uniform, so moving along the axis does not change the flux. Only the changing current does.
+> Flux $=\mu_0nI\cdot\pi r^2$, so the peak e.m.f. is $\mu_0n\pi r^2I_0\omega$.
+> $=4\pi\times10^{-7}\times500\times\pi\times10^{-4}\times10\times1000=1.97\times10^{-3}$ V.
+> Peak current $=1.97\times10^{-4}$ A $=197\ \mu$A, and r.m.s. is $\dfrac{197}{\sqrt2}\ \mu$A.
+! Use the loop's radius for the area, not the solenoid's.
+@ p2601232-10|Moving charges and magnetism
+An equilateral triangle of wire with side $4\sqrt3$ cm carries $2$ A. The magnetic field at its centroid is $\alpha\times10^{-5}$ T. Then $\alpha$ is:
+- $3\sqrt3$
+- $2\sqrt3$
+- $\sqrt3$
+- $\dfrac{\sqrt3}2$
+= 1
+~ All three sides give equal fields in the same direction. Use the finite wire formula.
+> Distance from centroid to a side: $\dfrac{4\sqrt3}{2\sqrt3}=2$ cm.
+> One side: $\dfrac{\mu_0I}{4\pi d}(2\sin60^\circ)=\dfrac{10^{-7}\times2}{0.02}\sqrt3=\sqrt3\times10^{-5}$ T.
+> Three sides: $3\sqrt3\times10^{-5}$ T.
+! Each end of a side makes $60^\circ$ at the centroid, measured from the perpendicular.
+@ p2601232-11|Atoms and nuclei
+Each fission of ${}^{235}\mathrm U$ releases $190$ MeV on average. All the nuclei in $47$ g of pure ${}^{235}\mathrm U$ undergo fission and release $\alpha\times10^{23}$ MeV. With $N_A=6\times10^{23}$ per mole, find $\alpha$.
+= 228
+~ Count the nuclei, then multiply by the energy of one fission.
+> Moles $=\dfrac{47}{235}=0.2$.
+> Nuclei $=0.2\times6\times10^{23}=1.2\times10^{23}$.
+> Energy $=1.2\times190\times10^{23}=228\times10^{23}$ MeV.
+! Use the mass of one mole, $235$ g, not the atomic number.
+@ p2601232-12|Units and dimensions
+A ball of radius $r$ and density $\rho$ falls in a liquid of density $\sigma$ and viscosity $\eta$. The time scale for it to reach terminal speed is written $t=A\rho^ar^b\eta^c\sigma^d$, where $A$ is a pure number. Find $\dfrac{b+c}{a+d}$.
+= 1
+~ Match the powers of mass, length and time. The two densities act together as $a+d$.
+> $[\rho]=[\sigma]=[ML^{-3}]$ and $[\eta]=[ML^{-1}T^{-1}]$.
+> Time: $-c=1$, so $c=-1$.
+> Mass: $a+d+c=0$, so $a+d=1$.
+> Length: $-3(a+d)+b-c=0$, so $b=2$. The ratio is $\dfrac{2-1}1=1$.
+! You cannot find $a$ and $d$ separately, and you do not need to.
+@ p2601232-13|Waves and sound
+The speed of sound in air at $a^\circ$C is twice its value at $0^\circ$C. Taking $0^\circ$C $=273$ K, find $a$.
+= 819
+~ The speed of sound varies as the square root of the absolute temperature.
+> Doubling the speed needs $4$ times the temperature: $4\times273=1092$ K.
+> $a=1092-273=819$.
+! Change back to Celsius at the end.
+@ p2601232-14|Ray optics
+A thin lens gives images of the same size when an object is $8$ cm and then $24$ cm away from it. Find the focal length in cm.
+= 16
+~ Equal sizes at two distances means one image is virtual and the other real: the magnifications are equal and opposite.
+> $|m|=\dfrac f{|u-f|}$ for object distance $u$.
+> $f-8=24-f$.
+> $f=16$ cm.
+! The lens is convex. A concave lens cannot give equal sizes at two different distances.
+@ c2601232-1|Organic analysis
+Statement I: propylbenzene gives aniline when treated in order with acidic $\mathrm{KMnO_4}$, then ammonia with heating, then bromine and alkali.
+Statement II: aniline gives 1,3,5-tribromobenzene when treated in order with bromine water, then $\mathrm{NaNO_2/HCl}$ at $0$–$5^\circ$C, then $\mathrm{H_3PO_2}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Follow the product of each step.
+> I: propylbenzene $\to$ benzoic acid $\to$ benzamide $\to$ aniline (Hofmann bromamide). True.
+> II: aniline $\to$ 2,4,6-tribromoaniline $\to$ its diazonium salt $\to$ 1,3,5-tribromobenzene, as $\mathrm{H_3PO_2}$ replaces the diazonium group by hydrogen. True.
+! $\mathrm{KMnO_4}$ cuts the whole side chain down to one carbon, whatever its length.
+@ c2601232-2|Organic analysis
+In the Carius method, $0.2425$ g of an organic compound gives $0.5253$ g of $\mathrm{AgCl}$. The percentage of chlorine is nearest to:
+- $37.57\%$
+- $34.79\%$
+- $53.58\%$
+- $87.65\%$
+= 3
+~ All the chlorine ends up in $\mathrm{AgCl}$, and $143.5$ g of it holds $35.5$ g of chlorine.
+> Chlorine $=\dfrac{35.5}{143.5}\times0.5253=0.12995$ g.
+> Percentage $=\dfrac{0.12995}{0.2425}\times100\approx53.6\%$.
+! Divide by the mass of the compound, not of $\mathrm{AgCl}$.
+@ c2601232-3|p-block elements
+$\mathrm{Pb^{2+}}$ is more stable than $\mathrm{Pb^{4+}}$, but $\mathrm{Sn^{2+}}$ is less stable than $\mathrm{Sn^{4+}}$. Consider $\mathrm{PbO_2+Pb\to2PbO}$ with $\Delta G_1^\circ$ and $\mathrm{SnO_2+Sn\to2SnO}$ with $\Delta G_2^\circ$. Then:
+- $\Delta G_1^\circ>0,\ \Delta G_2^\circ<0$
+- $\Delta G_1^\circ<0,\ \Delta G_2^\circ>0$
+- $\Delta G_1^\circ>0,\ \Delta G_2^\circ>0$
+- $\Delta G_1^\circ<0,\ \Delta G_2^\circ<0$
+= 2
+~ A reaction that leads to the more stable oxidation state is spontaneous.
+> The first makes $\mathrm{Pb^{2+}}$ from $\mathrm{Pb^{4+}}$, the favoured direction: $\Delta G_1^\circ<0$.
+> The second makes $\mathrm{Sn^{2+}}$ from the more stable $\mathrm{Sn^{4+}}$: $\Delta G_2^\circ>0$.
+! The inert pair effect is strong for lead and weaker for tin.
+@ c2601232-4|Atomic structure
+Metals $M_A$ and $M_B$ have work functions in the ratio $1:2$. With photons of $6$ eV, the greatest kinetic energies of the electrons are in the ratio $2.642:1$. The work functions of $M_A$ and $M_B$ in eV are:
+- $2.3,\ 4.6$
+- $3.1,\ 6.2$
+- $1.4,\ 2.8$
+- $1.5,\ 3.0$
+= 1
+~ Kinetic energy is photon energy minus work function.
+> $\dfrac{6-\phi}{6-2\phi}=2.642$.
+> $6-\phi=15.852-5.284\phi$, so $4.284\phi=9.852$.
+> $\phi\approx2.3$ eV, and $2\phi=4.6$ eV.
+! A work function of $6.2$ eV would give no electrons at all.
+@ c2601232-5|Chemical kinetics
+Reaction I is first order: $\mathrm{A\to}$ products. Reaction II is $\mathrm{5Br^-+BrO_3^-+6H^+\to3Br_2+3H_2O}$. At one moment their rates are equal, $[\mathrm A]=10^{-2}$ mol/L, and $-\dfrac{d[\mathrm{Br^-}]}{dt}=2\times10^{-4}$ mol L⁻¹ min⁻¹. The rate constant of reaction I in min⁻¹ is:
+- $2\times10^{-3}$
+- $4\times10^{-3}$
+- $10^{-2}$
+- $10^{-3}$
+= 2
+~ The rate of a reaction is the rate of loss of a reactant divided by its coefficient.
+> Rate of II $=\dfrac{2\times10^{-4}}5=4\times10^{-5}$ mol L⁻¹ min⁻¹.
+> Rate of I $=k[\mathrm A]$, so $k=\dfrac{4\times10^{-5}}{10^{-2}}=4\times10^{-3}$ min⁻¹.
+! Leaving out the $5$ gives $2\times10^{-2}$.
+@ c2601232-6|Hydrocarbons
+Statement I: $\mathrm{(CH_3)_3C^+}$ is more stable than $\mathrm{CH_3CH_2^+}$, as it has nine C–H bonds that can take part in hyperconjugation.
+Statement II: $\mathrm{CH_3^+}$ is less stable than $\mathrm{(CH_3)_3C^+}$, as it has only three hyperconjugation interactions.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Hyperconjugation needs C–H bonds on the carbon next to the positive one.
+> $\mathrm{(CH_3)_3C^+}$ has nine such bonds and $\mathrm{CH_3CH_2^+}$ has three. I is true.
+> $\mathrm{CH_3^+}$ has no neighbouring carbon, so it has none, not three. II is false.
+! The bonds on the positive carbon itself lie in the plane at right angles to the empty orbital and do not count.
+@ c2601232-7|Chemical bonding
+Which statements about $\mathrm{XeO_2F_2}$ are not true?
+(A) It has a see-saw shape.
+(B) The valence shell of Xe holds $5$ electron pairs in all, counting every bond pair and lone pair.
+(C) The O–Xe–O angle is close to $180^\circ$.
+(D) The F–Xe–F angle is close to $180^\circ$.
+(E) The valence shell of Xe holds $16$ electrons.
+- B and D only
+- B, C and E only
+- A and C only
+- B, D and E only
+= 2
+~ Xe has two Xe=O bonds, two Xe–F bonds and one lone pair.
+> Electrons around Xe: $4+4+2+2+2=14$, which is $7$ pairs. So B and E are not true.
+> There are five regions of electrons: a trigonal bipyramid with the lone pair in the middle plane. The shape is see-saw, so A is true.
+> The F atoms take the axial places, near $180^\circ$ apart. The O atoms lie in the plane, well below $180^\circ$. So D is true and C is not.
+! Five regions of electrons are not five pairs when there are double bonds.
+@ c2601232-8|Atomic structure
+Which statements are incorrect?
+(A) ${}^{24}_{12}\mathrm{Mg}$ has $24$ protons and $12$ neutrons.
+(B) Radiation of frequency $4.5\times10^{15}$ s⁻¹ has wavelength $6.7\times10^{-8}$ m.
+(C) Photons of wavelength $900$ nm and $300$ nm have energies in the ratio $3:1$.
+(D) About $1.006\times10^{16}$ photons of wavelength $2000$ pm carry $1$ J.
+- A and D only
+- A and C only
+- A and B only
+- C and D only
+= 2
+~ Use $c=\nu\lambda$ and $E=\dfrac{hc}\lambda$.
+> A: it has $12$ protons and $12$ neutrons. Incorrect.
+> B: $\dfrac{3\times10^8}{4.5\times10^{15}}=6.7\times10^{-8}$ m. Correct.
+> C: energy varies as $\dfrac1\lambda$, so the ratio is $1:3$. Incorrect.
+> D: one photon has $\dfrac{6.626\times10^{-34}\times3\times10^8}{2\times10^{-9}}=9.94\times10^{-17}$ J, so $1$ J needs $1.006\times10^{16}$. Correct.
+! A longer wavelength means less energy per photon.
+@ c2601232-9|Biomolecules
+DNA and RNA are chiral molecules because of their:
+- Base units
+- Chiral phosphate units
+- L-sugar component
+- D-sugar component
+= 4
+~ The chiral carbons are in the sugar.
+> RNA has $\beta$-D-ribose and DNA has $\beta$-D-2-deoxyribose.
+> The bases are flat, and the phosphate groups are not the source of the chirality.
+! Natural sugars in nucleic acids are D, while natural amino acids are L.
+@ c2601232-10|d- and f-block elements
+Acidified $\mathrm{K_2Cr_2O_7}$ is treated with $\mathrm{KI}$. The oxidation state of chromium in the final product is:
+- $+3$
+- $+6$
+- $+2$
+- $+4$
+= 1
+~ Dichromate oxidises iodide to iodine and is itself reduced.
+> $\mathrm{Cr_2O_7^{2-}+14H^++6I^-\to2Cr^{3+}+7H_2O+3I_2}$.
+> Chromium goes from $+6$ to $+3$.
+! The change to chromate in alkali keeps chromium at $+6$. That is not a redox change.
+@ c2601232-11|Electrochemistry
+A cell has two electrodes of the same metal M, where $\mathrm{M\rightleftharpoons M^++e^-}$. The solutions have $\mathrm{M^+}$ concentrations $c_1$ and $c_2$. In which case is the cell potential positive?
+- $c_1$ at the anode, $c_1>c_2$
+- $c_1$ at the cathode, $c_1>c_2$
+- $c_1$ at the anode, $c_1=c_2$
+- $c_1$ at the cathode, $c_1<c_2$
+= 2
+~ In a concentration cell $E^\circ=0$, so $E=\dfrac{RT}F\ln\dfrac{c_{cathode}}{c_{anode}}$.
+> $E>0$ needs the cathode solution to be more concentrated.
+> So $c_1$ is at the cathode with $c_1>c_2$.
+! Ions are used up at the cathode, so the cell runs to make the two concentrations equal.
+@ c2601232-12|Organic analysis
+An aromatic amine $\mathrm{C_6H_7N}$, sparingly soluble in water, reacts with benzenesulphonyl chloride to give Z, which dissolves in alkali. How many different kinds of hydrogen atom does Z have?
+- $5$
+- $4$
+- $8$
+- $7$
+= 4
+~ A product that dissolves in alkali comes from a primary amine, here aniline.
+> Z is $\mathrm{C_6H_5SO_2NHC_6H_5}$.
+> Each ring has three kinds of H: ortho, meta and para. The two rings differ, so $3+3=6$.
+> The N–H hydrogen makes $7$.
+! The two rings are not equivalent: one is joined to S, the other to N.
+@ c2601232-13|Aldehydes and ketones
+Which statements are true?
+(A) $\mathrm{NaOCl}$ with $\mathrm{KI}$ gives $\mathrm{KOI}$.
+(B) $\mathrm{KOI}$ acts as a reducing agent.
+(C) $\mathrm{CH_3CH{=}CHCOCH_3}$ gives the iodoform reaction.
+(D) Propan-2-ol does not give the iodoform test.
+(E) Methanoic acid gives a positive iodoform test.
+- A, B and C only
+- B, D and E only
+- A and C only
+- A, C and E only
+= 3
+~ The iodoform test needs $\mathrm{CH_3CO{-}}$, or $\mathrm{CH_3CH(OH){-}}$ which is oxidised to it, joined to H or carbon.
+> A is true: $\mathrm{NaOCl}$ with $\mathrm{KI}$ is used for this reason. $\mathrm{KOI}$ is an oxidising agent, so B is false.
+> C is true: it is a methyl ketone.
+> D is false: propan-2-ol is oxidised to propanone. E is false: methanoic acid has no methyl group.
+! A C=C bond next to the ketone does not stop the reaction.
+@ c2601232-14|Periodic properties
+X and Y are group 15 elements. The electronegativity difference between X and phosphorus is greater than that between phosphorus and Y. X and Y can be:
+- As and Bi
+- Bi and N
+- As and Sb
+- N and As
+= 4
+~ Pauling values: N $3.0$, P $2.1$, As $2.0$, Sb $1.9$, Bi $1.9$.
+> N and P differ by $0.9$. P and As differ by $0.1$.
+> So X is N and Y is As.
+> As and Bi, or As and Sb, give $0.1$ against $0.2$. Bi and N give $0.2$ against $0.9$.
+! The big drop in the group is from N to P. Below that the values hardly change.
+@ c2601232-15|Aldehydes and ketones
+For which pairs can the iodoform test tell the two compounds apart?
+(A) Methanol and ethanol
+(B) $\mathrm{CH_3COOH}$ and $\mathrm{CH_3CH_2COOH}$
+(C) Cyclohexene and cyclohexanone
+(D) Diethyl ether and pentan-3-one
+(E) Anisole and acetone
+- B, C and E only
+- A, B and E only
+- A and E only
+- A and D only
+= 3
+~ Exactly one member of the pair must give the test.
+> A: ethanol gives it, methanol does not.
+> E: acetone gives it, anisole does not.
+> B, C and D: neither member gives it.
+! Acetic acid has $\mathrm{CH_3CO{-}}$ but it is joined to OH, so the test fails.
+@ c2601232-16|Coordination compounds
+Which descriptions are correct?
+(A) $[\mathrm{Co(NH_3)_6}]^{3+}$: inner orbital, $d^2sp^3$
+(B) $[\mathrm{MnCl_6}]^{3-}$: outer orbital, $sp^3d^2$
+(C) $[\mathrm{CoF_6}]^{3-}$: outer orbital, $d^2sp^3$
+(D) $[\mathrm{FeF_6}]^{3-}$: outer orbital, $sp^3d^2$
+(E) $[\mathrm{Ni(CN)_4}]^{2-}$: inner orbital, $sp^3$
+- A, B, C, D and E
+- C and D only
+- A, B and D only
+- A, C and E only
+= 3
+~ Outer orbital octahedral complexes are $sp^3d^2$ and inner orbital ones are $d^2sp^3$.
+> A is right. B and D have weak halide ligands and are $sp^3d^2$, so both are right.
+> C is wrong: an outer orbital complex must be $sp^3d^2$.
+> E is wrong: $[\mathrm{Ni(CN)_4}]^{2-}$ is square planar, $dsp^2$.
+! The order of the letters tells you which $d$ orbitals are used.
+@ c2601232-17|Periodic properties
+Statement I: the second ionisation enthalpy of sodium is larger than that of magnesium.
+Statement II: the ionic radius of $\mathrm{O^{2-}}$ is larger than that of $\mathrm{F^-}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Look at which electron is removed, and compare nuclear charge in ions with equal numbers of electrons.
+> $\mathrm{Na^+}$ has a noble gas core, so taking a second electron is very hard. $\mathrm{Mg^+}$ still has a $3s$ electron. I is true.
+> $\mathrm{O^{2-}}$ and $\mathrm{F^-}$ both have $10$ electrons. Oxygen has the smaller nuclear charge, so its ion is larger. II is true.
+! For the first ionisation enthalpy the order is the other way: Mg is higher than Na.
+@ c2601232-18|Coordination compounds
+Find the total number of unpaired electrons on the metals in $[\mathrm{Ni(CO)_4}]$, $[\mathrm{NiCl_4}]^{2-}$, $[\mathrm{PtCl_2(NH_3)_2}]$, $[\mathrm{Ni(CN)_4}]^{2-}$ and $[\mathrm{Pt(CN)_4}]^{2-}$.
+= 2
+~ Square planar $d^8$ complexes have no unpaired electrons. Tetrahedral $d^8$ has two.
+> $[\mathrm{Ni(CO)_4}]$: $\mathrm{Ni^0}$, $3d^{10}$, none.
+> $[\mathrm{NiCl_4}]^{2-}$: tetrahedral $d^8$, two.
+> Both platinum complexes and $[\mathrm{Ni(CN)_4}]^{2-}$ are square planar: none.
+> Total $=2$.
+! $\mathrm{Pt^{2+}}$ is square planar even with weak ligands such as chloride.
+@ c2601232-19|Redox reactions
+In acidic solution, $200$ mL of $x\times10^{-3}$ M $\mathrm{K_2Cr_2O_7}$ exactly oxidises $750$ mL of $0.6$ M Mohr's salt. Find $x$.
+= 375
+~ Each $\mathrm{Cr_2O_7^{2-}}$ takes $6$ electrons and each $\mathrm{Fe^{2+}}$ gives one.
+> Moles of $\mathrm{Fe^{2+}}=0.75\times0.6=0.45$.
+> Moles of dichromate $=\dfrac{0.45}6=0.075$.
+> Concentration $=\dfrac{0.075}{0.2}=0.375$ M, so $x=375$.
+! Mohr's salt holds one $\mathrm{Fe^{2+}}$ per formula unit.
+@ c2601232-20|Equilibrium
+For $\mathrm{X_2(g)+Y_2(g)\rightleftharpoons2Z(g)}$ in a $1$ L vessel, the equilibrium amounts are $3$ mol $\mathrm{X_2}$, $3$ mol $\mathrm{Y_2}$ and $9$ mol Z. Then $10$ mol of Z are added at the same temperature. Find the new equilibrium amount of Z in moles.
+= 15
+~ Find $K$ from the first equilibrium. Adding Z pushes the reaction backward.
+> $K=\dfrac{9^2}{3\times3}=9$.
+> Let $x$ mol of each reactant form: $\dfrac{(19-2x)^2}{(3+x)^2}=9$.
+> $19-2x=3(3+x)$, so $x=2$.
+> Z $=19-4=15$ mol.
+! Two moles of Z are used up for each mole of $\mathrm{X_2}$ formed.
