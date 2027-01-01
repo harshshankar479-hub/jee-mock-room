@@ -1,0 +1,648 @@
+# JEE Main 2021 · 17 Mar, Shift 1
+@ p2103171-1|Errors and measurement
+A vernier calliper has a least count of $0.01$ cm and a zero error of $+0.2$ mm. While measuring a length, the vernier zero falls between $8.5$ cm and $8.6$ cm and the sixth vernier division coincides with a main scale mark. The correct length is:
+- $8.36$ cm
+- $8.56$ cm
+- $8.58$ cm
+- $8.54$ cm
+= 4
+~ Read the scale first, then subtract a positive zero error.
+> Observed reading $= 8.5+6\times0.01 = 8.56$ cm.
+> Zero error $= +0.2$ mm $= +0.02$ cm.
+> Correct length $= 8.56-0.02 = 8.54$ cm.
+! Adding a positive zero error gives $8.58$ cm. A positive error is always subtracted.
+@ p2103171-2|Oscillations
+A body performs SHM of amplitude $A$. At what displacement from the mean position are its kinetic and potential energies equal?
+- $\pm\dfrac A2$
+- $0$
+- $\pm A$
+- $\pm\dfrac A{\sqrt2}$
+= 4
+~ Potential energy is then half of the total energy.
+> $\tfrac12kx^2 = \tfrac12\left(\tfrac12kA^2\right)$.
+> $x^2=\dfrac{A^2}2$, so $x=\pm\dfrac A{\sqrt2}$.
+! At $x=A/2$ the potential energy is only a quarter of the total.
+@ p2103171-3|Dual nature of matter
+A non-relativistic electron of mass $m$ and a photon have the same energy $E$. With $c$ the speed of light, the ratio of the electron's de Broglie wavelength to the photon's wavelength is:
+- $\left(\dfrac E{2m}\right)^{1/2}$
+- $c(2mE)^{1/2}$
+- $\dfrac1c\left(\dfrac E{2m}\right)^{1/2}$
+- $\dfrac1c\left(\dfrac{2E}m\right)^{1/2}$
+= 3
+~ Use $\lambda=h/p$ for the electron and $\lambda=hc/E$ for the photon.
+> Electron: $\lambda_e = \dfrac h{\sqrt{2mE}}$.
+> Photon: $\lambda_p = \dfrac{hc}E$.
+> $\dfrac{\lambda_e}{\lambda_p} = \dfrac E{c\sqrt{2mE}} = \dfrac1c\sqrt{\dfrac E{2m}}$.
+! Do not use $E=pc$ for the electron. It has mass and moves slowly.
+@ p2103171-4|Motion in a straight line
+A car starts from rest, speeds up at a constant rate $\alpha$, then slows at a constant rate $\beta$ until it stops. The whole trip lasts a time $t$. The distance covered is:
+- $\dfrac{\alpha\beta t^2}{2(\alpha+\beta)}$
+- $\dfrac{\alpha\beta t^2}{4(\alpha+\beta)}$
+- $\dfrac{4\alpha\beta t^2}{\alpha+\beta}$
+- $\dfrac{2\alpha\beta t^2}{\alpha+\beta}$
+= 1
+~ The velocity-time graph is a triangle. Its area is the distance.
+> If the top speed is $v$, the two times are $\dfrac v\alpha$ and $\dfrac v\beta$.
+> $t = v\left(\dfrac1\alpha+\dfrac1\beta\right)$, so $v=\dfrac{\alpha\beta t}{\alpha+\beta}$.
+> Distance $=\tfrac12vt = \dfrac{\alpha\beta t^2}{2(\alpha+\beta)}$.
+! Do not drop the $\tfrac12$. The car is at top speed only for an instant.
+@ p2103171-5|Thermodynamics
+A Carnot engine works between $800$ K and $400$ K and gives $1200$ J of work per cycle. The heat it takes from the source in each cycle is:
+- $1800$ J
+- $3200$ J
+- $2400$ J
+- $1600$ J
+= 3
+~ Efficiency is $1-T_2/T_1$, and it also equals work divided by heat taken in.
+> $\eta = 1-\dfrac{400}{800} = 0.5$.
+> $Q_1 = \dfrac W\eta = \dfrac{1200}{0.5} = 2400$ J.
+! The heat rejected is $1200$ J. The question asks for the heat supplied.
+@ p2103171-6|Kinetic theory
+Two ideal polyatomic gases at temperatures $T_1$ and $T_2$ are mixed without loss of energy. Their molecules have $F_1$ and $F_2$ degrees of freedom, and there are $n_1$ and $n_2$ molecules. The temperature of the mixture is:
+- $\dfrac{n_1F_1T_1+n_2F_2T_2}{n_1F_1+n_2F_2}$
+- $\dfrac{n_1F_1T_1+n_2F_2T_2}{F_1+F_2}$
+- $\dfrac{n_1F_1T_1+n_2F_2T_2}{n_1+n_2}$
+- $\dfrac{n_1T_1+n_2T_2}{n_1+n_2}$
+= 1
+~ The total internal energy stays the same, and each molecule has $\tfrac F2kT$.
+> Before mixing: $\tfrac k2(n_1F_1T_1+n_2F_2T_2)$.
+> After mixing: $\tfrac k2(n_1F_1+n_2F_2)T$.
+> Equating gives $T=\dfrac{n_1F_1T_1+n_2F_2T_2}{n_1F_1+n_2F_2}$.
+! Weighting by molecule numbers alone is right only when $F_1=F_2$.
+@ p2103171-7|Circular motion
+A racing car of mass $m$ goes round a flat circular track of radius $R$ at speed $v$, and is just about to slip. The coefficient of static friction is $\mu_s$. Air flow pushes the car down with a force $F_L$ (negative lift). Then $F_L$ equals:
+- $m\left(\dfrac{v^2}{\mu_sR}-g\right)$
+- $m\left(\dfrac{v^2}{\mu_sR}+g\right)$
+- $m\left(g-\dfrac{v^2}{\mu_sR}\right)$
+- $-m\left(g+\dfrac{v^2}{\mu_sR}\right)$
+= 1
+~ The downward push raises the normal force, and so raises the greatest friction.
+> Vertical balance: $N = mg+F_L$.
+> At the limit: $\mu_sN = \dfrac{mv^2}R$.
+> $F_L = \dfrac{mv^2}{\mu_sR}-mg = m\left(\dfrac{v^2}{\mu_sR}-g\right)$.
+! Writing $N=mg-F_L$ treats the force as upward lift and flips the sign.
+@ p2103171-8|Ray optics
+A plano-convex lens is $6$ cm across and $3$ mm thick at its centre. Light travels at $2\times10^8$ m/s in its material. Its focal length in air is:
+- $0.30$ cm
+- $1.5$ cm
+- $15$ cm
+- $30$ cm
+= 4
+~ Get the radius of the curved face from the geometry, then use the lens maker's formula.
+> For a thin lens, $R\approx\dfrac{r^2}{2t} = \dfrac{3^2}{2\times0.3} = 15$ cm.
+> $n=\dfrac{3\times10^8}{2\times10^8} = 1.5$.
+> $f=\dfrac R{n-1} = \dfrac{15}{0.5} = 30$ cm.
+! $15$ cm is the radius of curvature, not the focal length.
+@ p2103171-9|Atoms and nuclei
+In the Bohr model of hydrogen, the electron's speed $v_n$ in the $n$th orbit varies as:
+- $v_n\propto n$
+- $v_n\propto\dfrac1n$
+- $v_n\propto n^2$
+- $v_n\propto\dfrac1{n^2}$
+= 2
+~ Combine $mvr = nh/2\pi$ with $r\propto n^2$.
+> $v=\dfrac{nh}{2\pi mr}$.
+> $r_n\propto n^2$, so $v_n\propto\dfrac n{n^2} = \dfrac1n$.
+! The energy varies as $1/n^2$. The speed does not.
+@ p2103171-10|Alternating current
+A current $I = I_1\sin\omega t+I_2\cos\omega t$ passes through a hot-wire ammeter. The ammeter reads:
+- $\dfrac{I_1+I_2}{\sqrt2}$
+- $\sqrt{\dfrac{I_1^2+I_2^2}2}$
+- $\sqrt{\dfrac{I_1^2-I_2^2}2}$
+- $\dfrac{I_1+I_2}{2\sqrt2}$
+= 2
+~ A hot-wire ammeter shows the rms current. The two parts are $90^\circ$ out of phase.
+> The peak value is $I_0=\sqrt{I_1^2+I_2^2}$.
+> $I_{rms} = \dfrac{I_0}{\sqrt2} = \sqrt{\dfrac{I_1^2+I_2^2}2}$.
+! The peaks do not occur together, so you cannot add $I_1$ and $I_2$ directly.
+@ p2103171-11|Heat transfer
+Two metal rods of the same length and cross-section have thermal conductivities $K_1$ and $K_2$. They are joined end to end. The effective conductivity of the combination is:
+- $\dfrac{2K_1K_2}{K_1+K_2}$
+- $\dfrac{K_1+K_2}{K_1K_2}$
+- $\dfrac{K_1+K_2}{2K_1K_2}$
+- $\dfrac{K_1K_2}{K_1+K_2}$
+= 1
+~ Thermal resistances in series add, and the joined rod has length $2l$.
+> $\dfrac{2l}{KA} = \dfrac l{K_1A}+\dfrac l{K_2A}$.
+> $\dfrac2K = \dfrac{K_1+K_2}{K_1K_2}$.
+> $K=\dfrac{2K_1K_2}{K_1+K_2}$.
+! Forgetting that the total length is $2l$ loses the factor $2$.
+@ p2103171-12|Work, energy and power
+A $0.5$ kg ball slides at $20$ m/s on a smooth floor. After it is deflected by an obstacle, it keeps only $5\%$ of its kinetic energy. Its new speed is about:
+- $14.41$ m/s
+- $1.00$ m/s
+- $19.0$ m/s
+- $4.47$ m/s
+= 4
+~ Kinetic energy varies as the square of the speed.
+> $\dfrac{v^2}{20^2} = 0.05$.
+> $v=\sqrt{20}\approx4.47$ m/s.
+! Taking $5\%$ of the speed gives $1$ m/s, which is wrong.
+@ p2103171-13|Kinetic theory
+The molecules of a polyatomic ideal gas have $3$ translational, $3$ rotational and $24$ vibrational modes, all active. Its $\gamma$ is closest to:
+- $1.03$
+- $1.30$
+- $10.3$
+- $1.37$
+= 1
+~ Each vibrational mode counts as two degrees of freedom.
+> $f = 3+3+2\times24 = 54$.
+> $\gamma = 1+\dfrac2f = 1+\dfrac2{54}\approx1.037$.
+> The closest listed value is $1.03$.
+! Counting each vibration once gives $f=30$ and $\gamma\approx1.07$.
+@ p2103171-14|Current electricity
+A wire of cross-section $5$ mm² carries $10$ A. The drift speed of its electrons is $2\times10^{-3}$ m/s. The number of free electrons per cubic metre is:
+- $1\times10^{23}$
+- $2\times10^6$
+- $2\times10^{25}$
+- $625\times10^{25}$
+= 4
+~ Use $I=neAv_d$.
+> $n=\dfrac I{eAv_d} = \dfrac{10}{1.6\times10^{-19}\times5\times10^{-6}\times2\times10^{-3}}$.
+> $=\dfrac{10}{1.6\times10^{-27}} = 6.25\times10^{27}$.
+> This is $625\times10^{25}$ per m³.
+! $1$ mm² is $10^{-6}$ m², not $10^{-3}$ m².
+@ p2103171-15|Magnetism and matter
+A solenoid with $1000$ turns per metre has a core of relative permeability $500$ and carries $5$ A. With $\mu_0=4\pi\times10^{-7}$ H/m, the field inside is:
+- $2\pi\times10^{-3}$ T
+- $\dfrac\pi5$ T
+- $\pi\times10^{-4}$ T
+- $\pi$ T
+= 4
+~ The core multiplies the field of an empty solenoid by $\mu_r$.
+> $B=\mu_0\mu_rnI$.
+> $=4\pi\times10^{-7}\times500\times1000\times5$.
+> $=\pi$ T.
+! Without the core the field is only $2\pi\times10^{-3}$ T.
+@ p2103171-16|Mechanical properties of fluids
+Two soap bubbles of radii $a$ and $b$ ($b>a$) stick together. The radius of curvature of their common surface is:
+- $\dfrac{b-a}{ab}$
+- $\dfrac{ab}{b-a}$
+- $\dfrac{ab}{a+b}$
+- $\dfrac{a+b}{ab}$
+= 2
+~ The pressure difference across the shared film equals the difference of the two excess pressures.
+> $\dfrac{4S}r = \dfrac{4S}a-\dfrac{4S}b$.
+> $\dfrac1r = \dfrac{b-a}{ab}$.
+> $r=\dfrac{ab}{b-a}$.
+! Adding the excess pressures gives $ab/(a+b)$. They act against each other.
+@ p2103171-17|Capacitors
+A $14$ pF parallel plate capacitor is charged to $12$ V and then disconnected from the battery. A plate of dielectric constant $7$ that just fills the gap is placed inside, released, and moves to and fro without friction. Find the constant mechanical energy of the plate in pJ.
+= 864
+~ The charge is fixed. The fall in stored energy when the plate is fully inside appears as the plate's energy.
+> Energy without the plate: $\tfrac12CV^2 = \tfrac12\times14\times144 = 1008$ pJ.
+> With the plate fully inside, energy falls to $\dfrac{1008}7 = 144$ pJ.
+> Mechanical energy $=1008-144 = 864$ pJ.
+! The battery is disconnected, so the charge is constant and not the voltage.
+@ p2103171-18|Electromagnetic waves
+Light falls normally on a fully absorbing surface of area $30$ cm² and exerts an average force of $2.5\times10^{-6}$ N. Find the energy flux of the light in W/cm². Take $c=3\times10^8$ m/s.
+= 25
+~ For full absorption, force equals power divided by $c$.
+> Power $=Fc = 2.5\times10^{-6}\times3\times10^8 = 750$ W.
+> Flux $=\dfrac{750}{30} = 25$ W/cm².
+! The factor $2$ applies to a perfect reflector, not to an absorber.
+@ p2103171-19|Rotational motion
+A ring, a disc, a solid cylinder and a solid sphere, all of the same mass and radius, are released together from the top of an incline and roll without slipping. Which reaches the bottom first?
+- the ring
+- the disc
+- the solid cylinder
+- the solid sphere
+= 4
+~ The body with the smallest $I/mR^2$ has the largest acceleration.
+> $a=\dfrac{g\sin\theta}{1+I/mR^2}$.
+> $I/mR^2$ is $1$ for the ring, $\tfrac12$ for the disc and cylinder, and $\tfrac25$ for the sphere.
+> The sphere has the largest $a$, so it arrives first.
+! Equal mass does not mean equal time. How the mass is spread decides it.
+@ p2103171-20|Electromagnetic waves
+A VHF transmitting tower is $30$ m high and the receiving aerial is at ground level. Taking the Earth's radius as $6400$ km and $\pi=3.14$, find the largest area served, in km², to the nearest integer.
+= 1206
+~ The range is $d=\sqrt{2Rh}$, and the area served is $\pi d^2$.
+> $d^2 = 2Rh = 2\times6400\times0.03 = 384$ km².
+> Area $=3.14\times384 = 1205.76\approx1206$ km².
+! Change the tower height to km before multiplying.
+@ p2103171-21|Oscillations
+A mass $M$ hung from one light spring of constant $k$ has period $T_a$. Hung from two such springs in series it has period $T_b$. If $\dfrac{T_b}{T_a}=\sqrt x$, find $x$.
+= 2
+~ Two equal springs in series are half as stiff as one.
+> $k_s=\dfrac k2$.
+> $T=2\pi\sqrt{\dfrac Mk}$, so $\dfrac{T_b}{T_a} = \sqrt{\dfrac k{k/2}} = \sqrt2$.
+> So $x=2$.
+! In parallel the stiffness doubles. In series it halves.
+@ p2103171-22|Laws of motion
+A $0.5$ kg block rests on a $4.5$ kg block that lies on a smooth table. The coefficient of static friction between the blocks is $\dfrac37$. With $g=9.8$ m/s², find the greatest horizontal force in newtons that can act on the larger block with both still moving together.
+= 21
+~ Friction alone moves the top block, so its acceleration cannot pass $\mu g$.
+> $a_{max} = \mu g = \dfrac37\times9.8 = 4.2$ m/s².
+> $F=(0.5+4.5)\times4.2 = 21$ N.
+! The force moves both blocks, so use the total mass.
+@ p2103171-23|Gravitation
+To what radius in km must the Earth (radius $6400$ km) be squeezed, with its mass unchanged, for its escape velocity to become $10$ times as large?
+= 64
+~ Escape velocity varies as $1/\sqrt R$ when the mass is fixed.
+> $v=\sqrt{\dfrac{2GM}R}$.
+> $10=\sqrt{\dfrac{6400}{R'}}$, so $R'=\dfrac{6400}{100} = 64$ km.
+! Dividing by $10$ instead of $100$ misses the square root.
+@ p2103171-24|Current electricity
+Two resistors give a resistance $s$ in series and $p$ in parallel, with $s=np$. Find the smallest possible value of $n$.
+= 4
+~ Write $n$ in terms of the two resistances and find its least value.
+> $n=\dfrac{R_1+R_2}{R_1R_2/(R_1+R_2)} = \dfrac{(R_1+R_2)^2}{R_1R_2}$.
+> $=\dfrac{R_1}{R_2}+\dfrac{R_2}{R_1}+2\ge4$.
+> Equality holds when $R_1=R_2$.
+! $n$ has no upper limit. Only the smallest value is fixed.
+@ p2103171-25|Rotational motion
+The speed of a truck's wheels rises uniformly from $900$ rpm to $2460$ rpm in $26$ s. How many turns do the wheels make in this time?
+= 728
+~ With uniform angular acceleration, turns equal average speed times time.
+> Average speed $=\dfrac{900+2460}2 = 1680$ rpm $=28$ turns per second.
+> Turns $=28\times26 = 728$.
+! Convert rpm to turns per second. The time is in seconds.
+@ c2103171-1|p-block elements
+Consider these statements about heavy water: (A) it is used as a moderator in nuclear reactors; (B) it is a by-product of the fertiliser industry; (C) it is used to study reaction mechanisms; (D) its dielectric constant is higher than that of ordinary water. Which are incorrect?
+- (B) only
+- (B) and (D) only
+- (C) only
+- (D) only
+= 4
+~ Only the statement about the dielectric constant is wrong.
+> Heavy water slows neutrons, and it is used as a tracer, so (A) and (C) are right.
+> It is got from the electrolysis plants of some fertiliser factories, so (B) is right.
+> Its dielectric constant (about $78.06$) is slightly below that of water (about $78.39$), so (D) is wrong.
+! Heavy water has higher density, viscosity and boiling point, but not a higher dielectric constant.
+@ c2103171-2|d- and f-block elements
+Statement I: Heating $\mathrm{KMnO_4}$ at $573$ K gives potassium manganate. Statement II: $\mathrm{KMnO_4}$ and $\mathrm{K_2MnO_4}$ both have tetrahedral anions and both are paramagnetic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Count the $d$ electrons on manganese in each anion.
+> $\mathrm{2KMnO_4\to K_2MnO_4+MnO_2+O_2}$, so statement I is true.
+> In $\mathrm{MnO_4^-}$, Mn is $+7$ ($d^0$) and diamagnetic.
+> In $\mathrm{MnO_4^{2-}}$, Mn is $+6$ ($d^1$) and paramagnetic. Statement II is false.
+! Both anions are tetrahedral, but only the manganate has an unpaired electron.
+@ c2103171-3|Organic purification
+Statement I: The $R_f$ value is measured in metres or centimetres. Statement II: The $R_f$ value of a compound is the same in every solvent.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ $R_f$ is a ratio of two distances, and it depends on the solvent used.
+> $R_f=\dfrac{\text{distance moved by the substance}}{\text{distance moved by the solvent front}}$.
+> A ratio of distances has no unit, so statement I is false.
+> A change of solvent changes how far the substance moves, so statement II is false.
+! The distances are measured in cm, but the unit cancels in $R_f$.
+@ c2103171-4|Aldehydes and ketones
+The common name mesityl oxide stands for:
+- 3-methylcyclohexanecarbaldehyde
+- 4-methylpent-3-en-2-one
+- 2,4-dimethylpentan-3-one
+- 2-methylcyclohexanone
+= 2
+~ It is the aldol condensation product of two molecules of acetone.
+> Aldol addition of acetone gives diacetone alcohol, $\mathrm{(CH_3)_2C(OH)CH_2COCH_3}$.
+> Loss of water gives $\mathrm{(CH_3)_2C{=}CHCOCH_3}$.
+> This is 4-methylpent-3-en-2-one.
+! Despite the word oxide, it is an unsaturated ketone.
+@ c2103171-5|d- and f-block elements
+The spin-only magnetic moment of the $\mathrm{M^{2+}}$ ion in water, for the metal of atomic number $25$, is:
+- $5.92$ BM
+- $5.26$ BM
+- zero
+- $5.0$ BM
+= 1
+~ The ion is $\mathrm{Mn^{2+}}$, a high spin $d^5$ ion in water.
+> $\mathrm{Mn^{2+}}$: $[\mathrm{Ar}]3d^5$, with $5$ unpaired electrons.
+> $\mu=\sqrt{n(n+2)} = \sqrt{35}\approx5.92$ BM.
+! Remove the $4s$ electrons first, not the $3d$ ones.
+@ c2103171-6|Chemical bonding
+A central atom has three single bonds and two lone pairs. The molecule's shape is:
+- trigonal pyramidal
+- T-shaped
+- see-saw
+- planar triangular
+= 2
+~ Five electron pairs sit in a trigonal bipyramid, with the lone pairs in equatorial positions.
+> Total pairs $=3+2=5$, so the arrangement is trigonal bipyramidal.
+> Two lone pairs take equatorial places.
+> The three bonds left form a T, as in $\mathrm{ClF_3}$.
+! Three bonds with one lone pair gives a trigonal pyramid. Here there are two lone pairs.
+@ c2103171-7|Electrochemistry
+The correct order of ionic conductivity in water is:
+- $\mathrm{Cs^+>Rb^+>K^+>Na^+}$
+- $\mathrm{K^+>Na^+>Cs^+>Rb^+}$
+- $\mathrm{Rb^+>Na^+>K^+>Li^+}$
+- $\mathrm{Na^+>K^+>Rb^+>Cs^+}$
+= 1
+~ The smaller the bare ion, the more water it holds and the slower it moves.
+> Bare size rises from $\mathrm{Na^+}$ to $\mathrm{Cs^+}$.
+> Hydrated size falls in the same order.
+> So $\mathrm{Cs^+}$ moves fastest and $\mathrm{Na^+}$ slowest.
+! Judging by the bare ion size gives the reverse order.
+@ c2103171-8|Periodic properties
+The magnitude of electron gain enthalpy of the halogens follows the order:
+- $\mathrm{I>Br>Cl>F}$
+- $\mathrm{F>Cl>Br>I}$
+- $\mathrm{Cl>F>Br>I}$
+- $\mathrm{Cl>Br>F>I}$
+= 3
+~ Chlorine beats fluorine because the small fluorine atom repels the added electron.
+> The values are about F $-333$, Cl $-349$, Br $-325$, I $-296$ kJ/mol.
+> So the order is $\mathrm{Cl>F>Br>I}$.
+! Fluorine is the most electronegative, but it does not have the largest electron gain enthalpy.
+@ c2103171-9|Amines
+Which change is an example of ammonolysis?
+- $\mathrm{C_6H_5CH_2CN\to C_6H_5CH_2CH_2NH_2}$
+- $\mathrm{C_6H_5COCl+C_6H_5NH_2\to C_6H_5CONHC_6H_5}$
+- $\mathrm{C_6H_5CH_2Cl+NH_3\to C_6H_5CH_2NH_2}$
+- $\mathrm{C_6H_5NH_2\to C_6H_5NH_3^+Cl^-}$
+= 3
+~ In ammonolysis, ammonia breaks a C–X bond.
+> In benzyl chloride, $\mathrm{NH_3}$ replaces chlorine and gives benzylamine.
+> The nitrile change is a reduction, the acid chloride change is an acylation, and the last is salt formation.
+! A product with nitrogen is not enough. The reagent that breaks the C–X bond must be ammonia.
+@ c2103171-10|p-block elements
+Reducing (classical) smog is a mixture of smoke, fog and:
+- $\mathrm{N_2O_3}$
+- $\mathrm{O_3}$
+- $\mathrm{SO_2}$
+- $\mathrm{CH_2{=}CHCHO}$
+= 3
+~ Classical smog forms in cool, humid air from coal burning.
+> It contains smoke, fog and sulphur dioxide.
+> $\mathrm{SO_2}$ is a reducing agent, which gives the smog its name.
+! Ozone and acrolein belong to photochemical smog, which is oxidising.
+@ c2103171-11|Biomolecules
+Which statement about drugs and enzymes is wrong?
+- An allosteric inhibitor competes for the enzyme's active site
+- A competitive inhibitor binds to the active site
+- A non-competitive inhibitor can bind to the allosteric site
+- An allosteric inhibitor changes the shape of the active site
+= 1
+~ An allosteric site is separate from the active site.
+> A competitive inhibitor fights the substrate for the active site.
+> An allosteric inhibitor binds elsewhere and changes the shape of the active site.
+> So it does not compete for the active site.
+! Both kinds block the enzyme, but only the competitive kind sits in the active site.
+@ c2103171-12|Chemical bonding
+Which molecule cannot act as a Lewis base?
+- $\mathrm{ClF_3}$
+- $\mathrm{PCl_5}$
+- $\mathrm{NF_3}$
+- $\mathrm{SF_4}$
+= 2
+~ A Lewis base needs a lone pair on the central atom to donate.
+> $\mathrm{ClF_3}$ has two lone pairs on Cl. $\mathrm{NF_3}$ and $\mathrm{SF_4}$ have one each.
+> In $\mathrm{PCl_5}$, all five valence electrons of P are used in bonds.
+> It has no lone pair on P and acts as a Lewis acid.
+! $\mathrm{NF_3}$ is a weak base, but it still has a lone pair.
+@ c2103171-13|Atomic structure
+How many radial nodes does an orbital with $n=4$ and $m_l=-3$ have?
+= 0
+~ $m_l=-3$ needs $l\ge3$, and $n=4$ allows at most $l=3$.
+> So $l=3$, a $4f$ orbital.
+> Radial nodes $=n-l-1 = 4-3-1 = 0$.
+! The $4f$ orbital does have $3$ angular nodes. Only the radial ones are asked for.
+@ c2103171-14|Redox reactions
+In acid, $15$ mL of an $\mathrm{Fe^{2+}}$ solution reacts exactly with $20$ mL of $0.03$ M $\mathrm{Cr_2O_7^{2-}}$. The molarity of the $\mathrm{Fe^{2+}}$ solution is $x\times10^{-2}$ M. Find $x$.
+= 24
+~ One dichromate ion accepts $6$ electrons, and each $\mathrm{Fe^{2+}}$ gives one.
+> Dichromate: $20\times0.03 = 0.6$ mmol.
+> $\mathrm{Fe^{2+}}$: $6\times0.6 = 3.6$ mmol.
+> Molarity $=\dfrac{3.6}{15} = 0.24 = 24\times10^{-2}$ M.
+! Using a 1:1 ratio gives $0.04$ M, which ignores the electron count.
+@ c2103171-15|Solutions
+Oxygen above water has a partial pressure of $20$ kPa. Henry's constant is $8.0\times10^4$ kPa and the solution's density is $1.0$ kg dm⁻³. The molar solubility of oxygen is $x\times10^{-5}$ mol dm⁻³. Find $x$ to the nearest integer (molar mass of water $=18$ g/mol).
+= 1389
+~ Henry's law gives the mole fraction. Multiply it by the moles of water in one litre.
+> $x_{O_2} = \dfrac{20}{8.0\times10^4} = 2.5\times10^{-4}$.
+> One litre has $\dfrac{1000}{18} = 55.56$ mol of water.
+> Solubility $=2.5\times10^{-4}\times55.56 = 1.389\times10^{-2} = 1389\times10^{-5}$ mol dm⁻³.
+! The mole fraction is not the molarity.
+@ c2103171-16|Chemical thermodynamics
+The standard enthalpies of formation of $\mathrm{Al_2O_3}$ and $\mathrm{CaO}$ are $-1675$ and $-635$ kJ/mol. Find $\Delta_rH^\circ$ in kJ for $\mathrm{3CaO+2Al\to3Ca+Al_2O_3}$.
+= 230
+~ Products minus reactants. Elements in their standard states count as zero.
+> Products: $-1675$ kJ.
+> Reactants: $3\times(-635) = -1905$ kJ.
+> $\Delta_rH^\circ = -1675+1905 = +230$ kJ.
+! Multiply the value for $\mathrm{CaO}$ by $3$.
+@ c2103171-17|Chemical kinetics
+In a first-order reaction, $32\%$ of the reactant is left after $570$ s. The rate constant is $x\times10^{-3}$ s⁻¹. Find $x$ to the nearest integer. ($\log2=0.301$, $\ln10=2.303$)
+= 2
+~ Use $k=\dfrac{2.303}t\log\dfrac{[A]_0}{[A]}$.
+> $\log\dfrac{100}{32} = 2-5\times0.301 = 0.495$.
+> $k=\dfrac{2.303\times0.495}{570} = 2.0\times10^{-3}$ s⁻¹.
+! $32\%$ is the part left, not the part used up.
+@ c2103171-18|States of matter
+A $10$ L vessel at $27^\circ$C holds $6.4$ g of methane and $8.8$ g of carbon dioxide. Find the total pressure in kPa to the nearest integer. ($R=8.314$ J mol⁻¹ K⁻¹)
+= 150
+~ For ideal gases, only the total number of moles matters.
+> Methane: $\dfrac{6.4}{16} = 0.4$ mol. Carbon dioxide: $\dfrac{8.8}{44} = 0.2$ mol.
+> $P=\dfrac{0.6\times8.314\times300}{10\times10^{-3}} = 1.4965\times10^5$ Pa.
+> This is about $150$ kPa.
+! With $R$ in joules, the volume must be in m³.
+@ c2103171-19|Mole concept
+The mole fraction of the solute in a $100$ molal aqueous solution is $x\times10^{-2}$. Find $x$ to the nearest integer.
+= 64
+~ $100$ molal means $100$ mol of solute in $1000$ g of water.
+> Water: $\dfrac{1000}{18} = 55.56$ mol.
+> Mole fraction $=\dfrac{100}{100+55.56} = 0.643$.
+> So $x\approx64$.
+! Do not leave the solute out of the total moles.
+@ c2103171-20|Mole concept
+Nitration of $3.9$ g of benzene gives $4.92$ g of nitrobenzene. Find the percentage yield. (C $=12$, H $=1$, N $=14$, O $=16$)
+= 80
+~ One mole of benzene gives one mole of nitrobenzene.
+> Benzene: $\dfrac{3.9}{78} = 0.05$ mol.
+> Nitrobenzene: $\dfrac{4.92}{123} = 0.04$ mol.
+> Yield $=\dfrac{0.04}{0.05}\times100 = 80\%$.
+! Compare moles, not masses.
+@ c2103171-21|Equilibrium
+$0.01$ mol of a weak acid HA ($K_a=2.0\times10^{-6}$) is dissolved in $1.0$ L of $0.1$ M HCl. Its degree of dissociation is $x\times10^{-5}$. Find $x$.
+= 2
+~ The strong acid fixes $[\mathrm{H^+}]$ at about $0.1$ M, a common ion effect.
+> $K_a=\dfrac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}\approx0.1\,\alpha$.
+> $\alpha = \dfrac{2.0\times10^{-6}}{0.1} = 2\times10^{-5}$.
+! $\alpha=\sqrt{K_a/C}$ does not hold here, because nearly all the $\mathrm{H^+}$ comes from HCl.
+@ m2103171-1|Differential equations
+If $\dfrac{dy}{dx} = xy-1+x-y$ and $y(0)=0$, then $y(1)$ equals:
+- $1$
+- $e^{1/2}-1$
+- $e^{1/2}-e^{-1/2}$
+- $e^{-1/2}-1$
+= 4
+~ The right side factorises, so the variables separate.
+> $xy+x-y-1 = (x-1)(y+1)$.
+> $\ln(y+1) = \dfrac{x^2}2-x+C$, and $y(0)=0$ gives $C=0$.
+> At $x=1$: $y+1 = e^{-1/2}$, so $y=e^{-1/2}-1$.
+! Look for factors before reaching for an integrating factor.
+@ m2103171-2|Matrices and determinants
+The system $kx+y+z=1$, $x+ky+z=k$, $x+y+kz=k^2$ has no solution when $k$ equals:
+- $-2$
+- $-1$
+- $1$
+- $0$
+= 1
+~ The determinant must vanish, and the equations must then contradict each other.
+> The determinant is $(k-1)^2(k+2)$, so test $k=1$ and $k=-2$.
+> For $k=1$, all three equations are the same, so there are infinitely many solutions.
+> For $k=-2$, adding the equations gives $0=1-2+4=3$, which is impossible.
+! A zero determinant alone does not prove there is no solution.
+@ m2103171-3|Circles
+For the circles $x^2+y^2-10x-10y+41=0$ and $x^2+y^2-16x-10y+80=0$, which statement is incorrect?
+- The distance between the centres is the average of the radii
+- The circles meet at two points
+- Each centre lies inside the other circle
+- Each circle passes through the centre of the other
+= 3
+~ Find both centres and radii, then compare the distance with the radii.
+> First circle: centre $(5,5)$, radius $\sqrt{50-41}=3$.
+> Second circle: centre $(8,5)$, radius $\sqrt{89-80}=3$.
+> The distance is $3$, equal to each radius, so each centre lies on the other circle and not inside it.
+! On the circle and inside the circle are different. The distance must be less than $3$ to be inside.
+@ m2103171-4|Vectors
+Let $\vec a=2\hat i-3\hat j+4\hat k$ and $\vec b=7\hat i+\hat j-6\hat k$. If $\vec r\times\vec a=\vec r\times\vec b$ and $\vec r\cdot(\hat i+2\hat j+\hat k)=-3$, then $\vec r\cdot(2\hat i-3\hat j+\hat k)$ is:
+- $10$
+- $13$
+- $12$
+- $8$
+= 3
+~ $\vec r\times(\vec a-\vec b)=\vec0$ means $\vec r$ is parallel to $\vec a-\vec b$.
+> $\vec a-\vec b = -5\hat i-4\hat j+10\hat k$, so $\vec r=\lambda(-5,-4,10)$.
+> $\lambda(-5-8+10)=-3$, so $\lambda=1$.
+> $\vec r\cdot(2,-3,1) = -10+12+10 = 12$.
+! Equal cross products do not mean $\vec a=\vec b$.
+@ m2103171-5|Three-dimensional geometry
+The plane that contains the $y$-axis and passes through $(1,2,3)$ is:
+- $3x+z=6$
+- $3x-z=0$
+- $x+3z=10$
+- $x+3z=0$
+= 2
+~ A plane that contains the $y$-axis has no $y$ term and no constant.
+> Take $ax+cz=0$.
+> At $(1,2,3)$: $a+3c=0$, so $a=-3c$.
+> The plane is $3x-z=0$.
+! The equations with a non-zero constant miss the origin, which lies on the $y$-axis.
+@ m2103171-6|Circles
+The line $2x-y+1=0$ touches a circle at $(2,5)$. The centre lies on $x-2y=4$. The radius is:
+- $4\sqrt5$
+- $3\sqrt5$
+- $5\sqrt3$
+- $5\sqrt4$
+= 2
+~ The centre lies on the normal at the point of contact.
+> The normal through $(2,5)$ has slope $-\tfrac12$: $x+2y=12$.
+> With $x-2y=4$, this gives $x=8$, $y=2$.
+> Radius $=\sqrt{6^2+3^2} = \sqrt{45} = 3\sqrt5$.
+! The normal's slope is $-\tfrac12$, not $2$.
+@ m2103171-7|Permutations and combinations
+Team A has $7$ boys and $n$ girls. Team B has $4$ boys and $6$ girls. If every boy of A plays every boy of B once and every girl of A plays every girl of B once, $52$ matches are held. Then $n$ is:
+- $5$
+- $6$
+- $2$
+- $4$
+= 4
+~ Count the boys' matches and the girls' matches, and add.
+> Boys: $7\times4=28$. Girls: $6n$.
+> $28+6n=52$, so $n=4$.
+! Boys do not play girls, so do not multiply the full team sizes.
+@ m2103171-8|Coordinate geometry
+In triangle $PQR$, $P$ is $(-2,4)$ and $Q$ is $(4,-2)$. The perpendicular bisector of $PR$ is $2x-y+2=0$. The circumcentre is:
+- $(-2,-2)$
+- $(0,2)$
+- $(-1,0)$
+- $(1,4)$
+= 1
+~ The circumcentre is where two perpendicular bisectors meet.
+> The midpoint of $PQ$ is $(1,1)$ and its slope is $-1$, so its bisector is $y=x$.
+> Put $y=x$ in $2x-y+2=0$ to get $x=-2$.
+> The circumcentre is $(-2,-2)$.
+! Every option satisfies the given bisector, so you must use $PQ$ as well.
+@ m2103171-9|Inverse trigonometric functions
+If $\cot^{-1}\alpha = \cot^{-1}2+\cot^{-1}8+\cot^{-1}18+\cot^{-1}32+\cdots$ (to $100$ terms), then $\alpha$ is:
+- $1.03$
+- $1.00$
+- $1.01$
+- $1.02$
+= 3
+~ The $n$th term is $\cot^{-1}(2n^2)$. Write it as a difference so that the sum collapses.
+> $\tan^{-1}\dfrac1{2n^2} = \tan^{-1}\dfrac{(2n+1)-(2n-1)}{1+(2n+1)(2n-1)}$.
+> Sum $=\tan^{-1}201-\tan^{-1}1 = \tan^{-1}\dfrac{200}{202}$.
+> $\alpha=\dfrac{202}{200} = 1.01$.
+! $\dfrac{200}{202}$ is the tangent of the sum. $\alpha$ is its reciprocal.
+@ m2103171-10|Probability
+Two fair dice each have the numbers $1,2,3,5,7,11$ on their faces. The probability that the sum of the top faces is at most $8$ is:
+- $\dfrac{17}{36}$
+- $\dfrac49$
+- $\dfrac5{12}$
+- $\dfrac12$
+= 1
+~ Go through the first die and count the allowed values on the second.
+> First $1$: $5$ values. First $2$: $4$. First $3$: $4$.
+> First $5$: $3$. First $7$: $1$. First $11$: $0$.
+> Total $17$ out of $36$.
+! A sum equal to $8$ is allowed, so count $(1,7)$, $(7,1)$, $(3,5)$ and $(5,3)$.
+@ m2103171-11|Complex numbers
+For a complex number $z$, the area of the triangle with vertices $z$, $iz$ and $z+iz$ is:
+- $\dfrac12|z+iz|^2$
+- $1$
+- $\dfrac12$
+- $\dfrac12|z|^2$
+= 4
+~ The vertex $z+iz$ completes a square with $0$, $z$ and $iz$.
+> The sides from $z+iz$ are $iz$ and $z$, both of length $|z|$.
+> Multiplying by $i$ turns through $90^\circ$, so these sides are perpendicular.
+> Area $=\tfrac12|z|\cdot|z| = \tfrac12|z|^2$.
+! $|z+iz|^2=2|z|^2$, so the option with $|z+iz|^2$ is twice too large.
+@ m2103171-12|Three-dimensional geometry
+A plane passes through the line where $2x-7y+4z-3=0$ and $3x-5y+4z+11=0$ meet, and through $(-2,1,3)$. Its equation is $ax+by+cz-7=0$. Find $2a+b+c-7$.
+= 4
+~ Use the family $P_1+\lambda P_2=0$ and the given point.
+> At $(-2,1,3)$: $P_1=-4-7+12-3=-2$ and $P_2=-6-5+12+11=12$.
+> So $\lambda=\dfrac16$, and $6P_1+P_2=0$ gives $15x-47y+28z-7=0$.
+> $2a+b+c-7 = 30-47+28-7 = 4$.
+! Scale the equation so that its constant is $-7$ before reading $a$, $b$ and $c$.
+@ m2103171-13|Circles
+$P_1$ lies on $x^2+y^2-10x-10y+41=0$ and $P_2$ lies on $x^2+y^2-24x-10y+160=0$. Find the least distance $P_1P_2$.
+= 1
+~ For two separate circles, the least distance is the centre distance minus both radii.
+> Centres $(5,5)$ and $(12,5)$. Radii $3$ and $\sqrt{169-160}=3$.
+> The centres are $7$ apart.
+> Least distance $=7-3-3 = 1$.
+! Adding the radii gives the greatest distance, $13$.
+@ m2103171-14|Number theory
+Find the remainder when $2021^{3762}$ is divided by $17$.
+= 4
+~ Reduce the base first, then use the cycle of powers.
+> $2021=17\times118+15$, so $2021\equiv-2\pmod{17}$.
+> The power is even, so this is $2^{3762}$, and $2^4\equiv-1$ gives $2^8\equiv1$.
+> $3762=8\times470+2$, so the remainder is $2^2=4$.
+! An odd power would keep the minus sign. Here the power is even.
+@ m2103171-15|Limits and continuity
+$f(x)=\dfrac{\cos(\sin x)-\cos x}{x^4}$ for $x\ne0$, and $f(0)=\dfrac1k$. If $f$ is continuous at $0$, find $k$.
+= 6
+~ Turn the difference of cosines into a product.
+> $\cos(\sin x)-\cos x = 2\sin\dfrac{x+\sin x}2\,\sin\dfrac{x-\sin x}2$.
+> Near $0$: $x+\sin x\approx2x$ and $x-\sin x\approx\dfrac{x^3}6$.
+> The limit is $2\cdot x\cdot\dfrac{x^3}{12}\cdot\dfrac1{x^4} = \dfrac16$, so $k=6$.
+! Replacing $\sin x$ by $x$ straight away gives $0$. The cubic term matters.
+@ m2103171-16|Application of derivatives
+Find, to the nearest integer, the maximum of $z=6xy+y^2$ when $3x+4y\le100$, $4x+3y\le75$, $x\ge0$ and $y\ge0$.
+= 904
+~ $z$ grows with both $x$ and $y$, so the maximum lies on the boundary.
+> On $4x+3y=75$: $z = \tfrac32y(75-3y)+y^2 = \dfrac{225y}2-\dfrac{7y^2}2$.
+> This is greatest at $y=\dfrac{225}{14}\approx16.07$, $x\approx6.70$, where $3x+4y\approx84<100$.
+> $z=\dfrac{225^2}{56}\approx904.02$, and the other edge ($y\ge21$) gives less.
+! Checking only the corner points fails here, because $z$ is not linear.
+@ m2103171-17|Vectors
+Let $\vec a=\alpha\hat i+\beta\hat j+3\hat k$, $\vec b=-\beta\hat i-\alpha\hat j-\hat k$ and $\vec c=\hat i-2\hat j-\hat k$. If $\vec a\cdot\vec b=1$ and $\vec b\cdot\vec c=-3$, find $\dfrac13\left[(\vec a\times\vec b)\cdot\vec c\right]$.
+= 2
+~ The two dot products fix $\alpha$ and $\beta$. Then work out the triple product.
+> $-2\alpha\beta-3=1$, so $\alpha\beta=-2$. Also $-\beta+2\alpha+1=-3$, so $\beta=2\alpha+4$.
+> $2\alpha^2+4\alpha+2=0$ gives $\alpha=-1$, $\beta=2$.
+> $\vec a\times\vec b = (-5,-7,3)$, and its dot product with $\vec c$ is $-5+14-3=6$.
+> One third of this is $2$.
+! Keep the sign of each component of $\vec b$ while crossing.
