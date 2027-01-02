@@ -1,0 +1,567 @@
+# JEE Main 2022 · 28 Jun, Shift 1
+@ p2206281-1|Units and dimensions
+Assertion: Pressure multiplied by time has the same dimensions as the coefficient of viscosity.
+Reason: The coefficient of viscosity equals force divided by velocity gradient.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ Viscosity is force per unit area divided by velocity gradient.
+> $[Pt] = [ML^{-1}T^{-2}][T] = [ML^{-1}T^{-1}]$.
+> $\eta = \dfrac{F}{A\,(dv/dx)}$ also has dimensions $[ML^{-1}T^{-1}]$, so the assertion is true.
+> The reason leaves out the area, so it is false.
+! Not noticing that the area is missing in the reason.
+@ p2206281-2|Motion in a plane
+A particle moves so that $x = 4\sin\left(\dfrac\pi2-\omega t\right)$ m and $y = 4\sin\omega t$ m. Its path is
+- a circle
+- a helix
+- a parabola
+- an ellipse with unequal axes
+= 1
+~ Remove the time by squaring and adding.
+> $x = 4\cos\omega t$ and $y = 4\sin\omega t$.
+> $x^2+y^2 = 16$, a circle of radius $4$ m.
+! Choosing an ellipse without comparing the two amplitudes.
+@ p2206281-3|Circular motion
+A body of mass $m$ moves on a circle of fixed radius $r$ with centripetal acceleration $k^2rt^2$, where $k$ is constant. The power delivered to it by the force at time $t$ is
+- zero
+- $2mk^2r^2t$
+- $mk^2r^2t$
+- $2mk^2rt$
+= 3
+~ Only the tangential force delivers power.
+> $\dfrac{v^2}r = k^2rt^2$ gives $v = krt$.
+> The tangential acceleration is $kr$, so $P = m(kr)(krt) = mk^2r^2t$.
+! Answering zero, which holds only when the speed is constant.
+@ p2206281-4|Rotational motion
+Each body has mass $M$ and radius $R$. Match the moments of inertia.
+A: solid sphere about a tangent; B: hollow sphere about a tangent; C: ring about a diameter; D: disc about a diameter.
+I: $\frac53MR^2$; II: $\frac75MR^2$; III: $\frac14MR^2$; IV: $\frac12MR^2$.
+- A-II, B-I, C-IV, D-III
+- A-I, B-II, C-IV, D-III
+- A-II, B-I, C-III, D-IV
+- A-I, B-II, C-III, D-IV
+= 1
+~ Use the parallel axis theorem for the tangents and the perpendicular axis theorem for the diameters.
+> Solid sphere: $\frac25+1 = \frac75$. Hollow sphere: $\frac23+1 = \frac53$.
+> Ring: half of $MR^2$. Disc: half of $\frac12MR^2$, which is $\frac14MR^2$.
+! Swapping the values of the ring and the disc.
+@ p2206281-5|Gravitation
+Planets A and B move on circular orbits of radii $r_A$ and $r_B$ around the same star, and the period of A is twice that of B. Then
+- $2r_A^2 = r_B^3$
+- $r_A^3 = 2r_B^3$
+- $r_A^3 = 4r_B^3$
+- $r_B^3 = 4r_A^3$
+= 3
+~ Kepler's third law: $T^2\propto r^3$.
+> $\dfrac{r_A^3}{r_B^3} = \left(\dfrac{T_A}{T_B}\right)^2 = 4$.
+! Forgetting to square the ratio of periods.
+@ p2206281-6|Mechanical properties of fluids
+A water drop of diameter $2$ cm is split into $64$ equal droplets. With surface tension $0.075$ N/m, the gain in surface energy is about
+- $2.8\times10^{-4}$ J
+- $1.5\times10^{-3}$ J
+- $1.9\times10^{-4}$ J
+- $9.4\times10^{-5}$ J
+= 1
+~ The volume is fixed, so each droplet has radius $R/4$ and the total area becomes $4$ times larger.
+> Gain in area $= 4\pi R^2(4-1)$ with $R = 1$ cm, which is $3.77\times10^{-3}\ \mathrm{m^2}$.
+> Gain in energy $= 0.075\times3.77\times10^{-3} = 2.8\times10^{-4}$ J.
+! Using the diameter as the radius.
+@ p2206281-7|Electromagnetic waves
+A radar wave in a medium has peak fields $E_0 = 2.25$ V/m and $B_0 = 1.5\times10^{-8}$ T. It is reflected by a target $3$ km away. The echo comes back after
+- $2.0\times10^{-5}$ s
+- $4.0\times10^{-5}$ s
+- $1.0\times10^{-5}$ s
+- $8.0\times10^{-5}$ s
+= 2
+~ The speed of the wave in the medium is $E_0/B_0$.
+> $v = \dfrac{2.25}{1.5\times10^{-8}} = 1.5\times10^8$ m/s.
+> $t = \dfrac{2\times3000}{1.5\times10^8} = 4\times10^{-5}$ s.
+! Using the speed of light in vacuum.
+@ p2206281-8|Waves and sound
+Sound waves of wavelengths $4.08$ m and $4.16$ m in the same gas give $40$ beats in $12$ s. The speed of sound in the gas is
+- $282.8$ m/s
+- $175.5$ m/s
+- $353.6$ m/s
+- $707.2$ m/s
+= 4
+~ The beat frequency is $v\left(\dfrac1{\lambda_1}-\dfrac1{\lambda_2}\right)$.
+> Beat frequency $= \dfrac{40}{12} = \dfrac{10}3$ Hz.
+> $v = \dfrac{10}3\times\dfrac{4.08\times4.16}{0.08} = 707.2$ m/s.
+! Taking $40$ as the beat frequency.
+@ p2206281-9|Ray optics
+The refractive index of a prism of angle $A$ is $\cot\dfrac A2$. Its angle of minimum deviation is
+- $180^\circ-2A$
+- $90^\circ-A$
+- $180^\circ+2A$
+- $180^\circ-3A$
+= 1
+~ $\mu = \dfrac{\sin\frac{A+\delta}2}{\sin\frac A2}$.
+> So $\sin\dfrac{A+\delta}2 = \cos\dfrac A2 = \sin\left(90^\circ-\dfrac A2\right)$.
+> $A+\delta = 180^\circ-A$, giving $\delta = 180^\circ-2A$.
+! Stopping at $A+\delta$ and not subtracting $A$.
+@ p2206281-10|Wave optics
+A telescope has an objective of aperture $24.4$ cm and uses light of wavelength $2440$ Å. Its resolving power is about
+- $8.1\times10^6$
+- $10.0\times10^7$
+- $8.2\times10^5$
+- $1.0\times10^{-8}$
+= 3
+~ Resolving power $= \dfrac D{1.22\lambda}$.
+> $\dfrac{0.244}{1.22\times2.44\times10^{-7}} = 8.2\times10^5$.
+! Leaving out the factor $1.22$.
+@ p2206281-11|Dual nature of matter
+An electron and a photon have the same kinetic energy. Their wavelengths $\lambda_e$ and $\lambda_p$ are related by
+- $\lambda_p\propto\lambda_e^2$
+- $\lambda_p\propto\lambda_e$
+- $\lambda_p\propto\sqrt{\lambda_e}$
+- $\lambda_p\propto\dfrac1{\sqrt{\lambda_e}}$
+= 1
+~ Write each wavelength in terms of the common energy $E$.
+> $\lambda_e = \dfrac h{\sqrt{2mE}}$, so $\dfrac1E\propto\lambda_e^2$.
+> $\lambda_p = \dfrac{hc}E\propto\lambda_e^2$.
+! Using $h/\sqrt{2mE}$ for the photon too.
+@ p2206281-12|Atoms and nuclei
+A projectile of kinetic energy $K$ starts a nuclear reaction whose $Q$-value is $Q$. For the reaction to be possible on energy grounds,
+- $Q = K$
+- $K+Q<0$
+- $Q<K$
+- $K+Q>0$
+= 4
+~ The products must come out with positive kinetic energy.
+> Energy conservation gives the kinetic energy of the products as $K+Q$.
+> This must be positive.
+! Thinking that $Q$ itself must be positive.
+@ p2206281-13|Motion in a plane
+The position of a $1$ kg body is $(3\hat i-\hat j)$ m and its velocity is $(3\hat j+\hat k)$ m/s. The size of its angular momentum about the origin is $\sqrt x$ N m s. Find $x$.
+= 91
+~ $\vec L = m\,\vec r\times\vec v$.
+> $(3,-1,0)\times(0,3,1) = (-1,-3,9)$.
+> $|\vec L|^2 = 1+9+81 = 91$.
+! Dropping one component of the cross product.
+@ p2206281-14|Work, energy and power
+A bob of mass $200$ g hangs from a light string of length $250$ cm. It is let go with the string taut at $60^\circ$ to the vertical. With $g = 10\ \mathrm{m/s^2}$, find its greatest speed in m/s.
+= 5
+~ Energy is conserved and the speed is greatest at the lowest point.
+> Drop in height $= 2.5(1-\cos60^\circ) = 1.25$ m.
+> $v = \sqrt{2\times10\times1.25} = 5$ m/s.
+! Using the full length as the drop in height.
+@ p2206281-15|Conservation of momentum
+A $60$ kg man running along a level road jumps into a trolley of mass $120$ kg at rest. The trolley then moves at $2$ m/s with him in it. Find his speed in m/s when he jumped.
+= 6
+~ Horizontal momentum is conserved.
+> $60u = (60+120)\times2$.
+> $u = 6$ m/s.
+! Using only the mass of the trolley after the jump.
+@ p2206281-16|Kinetic theory
+Find the total internal energy, in J, of two moles of a monoatomic ideal gas at $300$ K. Take $R = 8.31\ \mathrm{J\,mol^{-1}K^{-1}}$.
+= 7479
+~ $U = \dfrac32nRT$ for a monoatomic gas.
+> $U = 1.5\times2\times8.31\times300 = 7479$ J.
+! Using $\dfrac52$, which is for a diatomic gas.
+@ p2206281-17|Moving charges and magnetism
+A singly charged magnesium ion ($A = 24$) of kinetic energy $5$ keV moves at right angles to a field of $0.5$ T. Find the radius of its path in cm, to the nearest integer.
+= 10
+~ $r = \dfrac{\sqrt{2mK}}{qB}$.
+> $2mK = 2\times24\times1.67\times10^{-27}\times8\times10^{-16} = 6.41\times10^{-41}$, whose root is $8.0\times10^{-21}$.
+> $r = \dfrac{8.0\times10^{-21}}{1.6\times10^{-19}\times0.5} = 0.10$ m.
+! Leaving the energy in eV.
+@ p2206281-18|Alternating current
+A telegraph line $100$ km long has a capacitance of $0.01\ \mu$F per km and carries a current of frequency $0.5$ kHz. Taking $\pi^2 = 10$, find the series inductance in mH that makes the impedance least.
+= 100
+~ The impedance is least at resonance, $\omega^2LC = 1$.
+> $C = 100\times0.01 = 1\ \mu$F and $\omega = 2\pi\times500 = 1000\pi$.
+> $L = \dfrac1{10^6\times10\times10^{-6}} = 0.1$ H.
+! Using the capacitance of one kilometre only.
+@ c2206281-1|Periodic properties
+Element E is in period $4$ and group $16$. The valence shell configuration of the element just above it in the group is
+- $3s^23p^4$
+- $3d^{10}4s^24p^4$
+- $4d^{10}5s^25p^4$
+- $2s^22p^4$
+= 1
+~ The element above is in period $3$.
+> E is selenium, and sulphur is just above it.
+> Sulphur has the valence shell $3s^23p^4$.
+! Giving the configuration of E itself.
+@ c2206281-2|p-Block elements
+Which compound gives nitrogen gas when it is heated?
+- $\mathrm{Ba(NO_3)_2}$
+- $\mathrm{Ba(N_3)_2}$
+- $\mathrm{NaNO_2}$
+- $\mathrm{NaNO_3}$
+= 2
+~ Metal azides break up into the metal and very pure nitrogen.
+> $\mathrm{Ba(N_3)_2\rightarrow Ba+3N_2}$.
+> The nitrates give oxygen, with nitrogen dioxide or the nitrite.
+! Picking the nitrite: ammonium nitrite gives nitrogen, not sodium nitrite.
+@ c2206281-3|p-Block elements
+Statement I: For a group 15 element E, the oxide $\mathrm{E_2O_5}$ is less acidic than $\mathrm{E_2O_3}$.
+Statement II: The acidic nature of the oxides $\mathrm{E_2O_3}$ falls down the group.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A higher oxidation state makes an oxide more acidic; more metallic character makes it less acidic.
+> In $\mathrm{E_2O_5}$ the element is $+5$, so it is the more acidic oxide. Statement I is false.
+> $\mathrm{N_2O_3}$ is acidic while $\mathrm{Bi_2O_3}$ is basic, so statement II is true.
+! Linking more oxygen with less acidity.
+@ c2206281-4|d- and f-block elements
+Which lanthanoid has the most stable $+2$ ion?
+- Ce $(Z = 58)$
+- Sm $(Z = 62)$
+- Eu $(Z = 63)$
+- Yb $(Z = 70)$
+= 3
+~ Compare the reduction potentials of $\mathrm{M^{3+}/M^{2+}}$; a half-filled $4f$ shell helps.
+> $\mathrm{Eu^{2+}}$ is $4f^7$ and has the least negative $E^\circ$, about $-0.35$ V.
+> $\mathrm{Yb^{2+}}$ is $4f^{14}$ but is a stronger reducing agent.
+! Choosing Yb because its $4f$ shell is full.
+@ c2206281-5|Coordination compounds
+Statement I: $\mathrm{[Ni(CN)_4]^{2-}}$ is square planar and diamagnetic, while $\mathrm{[Ni(CO)_4]}$ is tetrahedral and paramagnetic.
+Statement II: $\mathrm{[NiCl_4]^{2-}}$ and $\mathrm{[Ni(CO)_4]}$ have the same number of $d$ electrons and are both paramagnetic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Nickel is $+2$ in the two ions and $0$ in the carbonyl.
+> In $\mathrm{[Ni(CO)_4]}$ nickel is $3d^{10}$, so the complex is diamagnetic. Statement I is false.
+> In $\mathrm{[NiCl_4]^{2-}}$ nickel is $3d^8$ with two unpaired electrons, so the two differ. Statement II is false.
+! Taking every tetrahedral complex as paramagnetic.
+@ c2206281-6|Haloalkanes and haloarenes
+Which compound does not react by the $\mathrm{S_N1}$ path?
+- $\mathrm{(CH_3)_3CCl}$
+- $\mathrm{CH_2{=}CHCH_2Cl}$
+- 1-Chlorobicyclo[2.2.1]heptane
+- $\mathrm{C_6H_5CH(Cl)CH_3}$
+= 3
+~ $\mathrm{S_N1}$ needs a carbocation that can become flat.
+> A bridgehead carbon in a small bicyclic ring cannot become planar, so its cation does not form.
+> The others give tertiary, allylic and benzylic cations.
+! Judging the bridgehead chloride as reactive because its carbon is tertiary.
+@ c2206281-7|Amines
+A primary aliphatic amine is treated with nitrous acid at $273$ K and the mixture is then warmed to $298$ K. The main organic product is
+- a nitrile
+- an alcohol
+- a stable diazonium salt
+- a secondary amine
+= 2
+~ Aliphatic diazonium salts are unstable and lose nitrogen.
+> $\mathrm{RNH_2\xrightarrow{HNO_2}RN_2^+\rightarrow R^++N_2}$.
+> Water takes up the cation to give $\mathrm{ROH}$.
+! Expecting a stable salt, which only aromatic amines give in the cold.
+@ c2206281-8|Biomolecules
+The $\alpha$-helix of a protein is held together mainly by
+- dipole interactions
+- hydrogen bonds
+- van der Waals forces
+- $\pi$-stacking
+= 2
+~ In the helix, the N–H of each residue is bonded to the C=O of a residue one turn away.
+> These regular hydrogen bonds within one chain keep the coil stable.
+! Mixing this up with the forces that hold the tertiary structure.
+@ c2206281-9|Organic analysis
+In Lassaigne's test for sulphur, sodium nitroprusside gives a purple colour because of
+- $\mathrm{NaFe[Fe(CN)_6]}$
+- $\mathrm{Na[Cr(NH_3)_2(NCS)_4]}$
+- $\mathrm{Na_2[Fe(CN)_5(NO)]}$
+- $\mathrm{Na_4[Fe(CN)_5(NOS)]}$
+= 4
+~ The sulphide ion adds to the NO ligand.
+> $\mathrm{Na_2S+Na_2[Fe(CN)_5NO]\rightarrow Na_4[Fe(CN)_5(NOS)]}$, which is purple.
+! Giving the formula of the reagent.
+@ c2206281-10|Redox reactions
+A $2.0$ g sample containing $\mathrm{MnO_2}$ is treated with HCl and the chlorine is passed into KI solution. The iodine set free needs $60.0$ mL of $0.1$ M $\mathrm{Na_2S_2O_3}$. Find the percentage of $\mathrm{MnO_2}$ in the sample, to the nearest integer. (Mn $= 55$, O $= 16$)
+= 13
+~ One mole of $\mathrm{MnO_2}$ gives one mole of $\mathrm{Cl_2}$, then one of $\mathrm{I_2}$, which needs two of thiosulphate.
+> Thiosulphate $= 6$ mmol, so $\mathrm{MnO_2} = 3$ mmol.
+> Mass $= 3\times87 = 261$ mg, which is $\dfrac{0.261}{2.0}\times100 = 13.05\%$.
+! Missing the $1:2$ ratio of iodine to thiosulphate.
+@ c2206281-11|Atomic structure
+The work function of a metal is $6.63\times10^{-19}$ J. Find the longest wavelength, in nm, that can eject an electron. ($h = 6.63\times10^{-34}$ J s, $c = 3\times10^8$ m/s)
+= 300
+~ At the longest wavelength the photon energy equals the work function.
+> $\lambda = \dfrac{hc}\phi = \dfrac{6.63\times10^{-34}\times3\times10^8}{6.63\times10^{-19}} = 3\times10^{-7}$ m.
+! Slipping in the change from m to nm.
+@ c2206281-12|Solutions
+At $25\ ^\circ$C the vapour pressures of liquids A and B are $50$ and $100$ torr. In an ideal mixture the mole fraction of A is $0.3$. The mole fraction of B in the vapour is $\dfrac x{17}$. Find $x$.
+= 14
+~ Use Raoult's law, then divide partial pressure by total pressure.
+> $p_A = 0.3\times50 = 15$ and $p_B = 0.7\times100 = 70$ torr.
+> $y_B = \dfrac{70}{85} = \dfrac{14}{17}$.
+! Giving the mole fraction in the liquid.
+@ c2206281-13|Electrochemistry
+The salt $\mathrm{A_2X_3}$ has $K_{sp} = 1.1\times10^{-23}$ and its saturated solution has conductivity $3\times10^{-5}$ S/m. Its limiting molar conductivity is $x\times10^{-3}\ \mathrm{S\,m^2\,mol^{-1}}$. Find $x$ to the nearest integer.
+= 3
+~ Find the solubility, then use $\Lambda_m = \kappa/c$ with $c$ in $\mathrm{mol/m^3}$.
+> $K_{sp} = 108s^5$, so $s^5 = 1.02\times10^{-25}$ and $s = 1.0\times10^{-5}$ M $= 1.0\times10^{-2}\ \mathrm{mol/m^3}$.
+> $\Lambda_m = \dfrac{3\times10^{-5}}{1.0\times10^{-2}} = 3\times10^{-3}$.
+! Forgetting to change mol/L into $\mathrm{mol/m^3}$.
+@ c2206281-14|Electrochemistry
+How many faradays are needed to reduce $1$ mol of $\mathrm{Cr_2O_7^{2-}}$ to $\mathrm{Cr^{3+}}$?
+= 6
+~ Each chromium goes from $+6$ to $+3$.
+> Two chromium atoms take $2\times3 = 6$ electrons, so $6$ F is needed.
+! Counting one chromium atom.
+@ c2206281-15|Chemical kinetics
+For a first order reaction, the time for $67\%$ completion is $x\times10^{-1}$ times the half-life. Find $x$ to the nearest integer.
+= 16
+~ $\dfrac t{t_{1/2}} = \dfrac{\log(a/(a-x))}{\log2}$, and it does not depend on $k$.
+> $\dfrac{\log(100/33)}{0.301} = \dfrac{0.4815}{0.301} = 1.6$.
+> So $x = 16$.
+! Giving $1.6$ and missing the factor $10^{-1}$.
+@ c2206281-16|Organic purification
+In the Carius method, $0.5$ g of an organic compound gives $0.40$ g of AgBr. Find the percentage of bromine to the nearest integer. (Ag $= 108$, Br $= 80$)
+= 34
+~ The share of bromine in AgBr is $\dfrac{80}{188}$.
+> Bromine $= 0.40\times\dfrac{80}{188} = 0.1702$ g.
+> $\dfrac{0.1702}{0.5}\times100 = 34\%$.
+! Dividing by the mass of AgBr in the last step.
+@ m2206281-1|Functions
+Let $f:\mathbb N\to\mathbb N$ be given by $f(n) = 2n$ for even $n$, $f(n) = n-1$ for $n = 3,7,11,\ldots$ and $f(n) = \dfrac{n+1}2$ for $n = 1,5,9,\ldots$. Then $f$ is
+- one-one but not onto
+- onto but not one-one
+- neither one-one nor onto
+- one-one and onto
+= 4
+~ List the values that each rule gives.
+> Even $n$ give $4,8,12,\ldots$; $n = 3,7,\ldots$ give $2,6,10,\ldots$; $n = 1,5,9,\ldots$ give $1,3,5,\ldots$.
+> The three lists do not overlap and together cover $\mathbb N$.
+! Checking only one rule and missing that the others fill the gaps.
+@ m2206281-2|Matrices and determinants
+The system $2x+3y-z = -2$, $x+y+z = 4$, $x-y+|\lambda|z = 4\lambda-4$ has no solution when
+- $\lambda = 7$
+- $\lambda = -7$
+- $\lambda = 8$
+- $\lambda^2 = 1$
+= 2
+~ The determinant must be zero and the right sides must not fit.
+> The determinant is $7-|\lambda|$, so $\lambda = \pm7$.
+> The third left side is then $-2$ times the first plus $5$ times the second, which needs a right side of $4+20 = 24$.
+> $\lambda = 7$ gives $24$ (infinitely many solutions) and $\lambda = -7$ gives $-32$ (none).
+! Accepting both values without checking the right side.
+@ m2206281-3|Permutations and combinations
+How many $5$-digit multiples of $6$ can be formed from the digits $1,2,3,5,6,7$ without repeating a digit?
+- $36$
+- $48$
+- $60$
+- $72$
+= 4
+~ The number must be even with digit sum divisible by $3$.
+> The six digits add to $24$, so the digit left out is $3$ or $6$.
+> Without $3$: the last digit is $2$ or $6$, giving $2\times4! = 48$.
+> Without $6$: the last digit is $2$, giving $4! = 24$. The total is $72$.
+! Missing one of the two cases.
+@ m2206281-4|Sequences and series
+In an increasing geometric progression of positive terms, $A_1A_3A_5A_7 = \dfrac1{1296}$ and $A_2+A_4 = \dfrac7{36}$. Then $A_6+A_8+A_{10}$ equals
+- $33$
+- $37$
+- $43$
+- $47$
+= 3
+~ The product is $A_4^4$.
+> $A_4 = \dfrac16$, so $A_2 = \dfrac7{36}-\dfrac6{36} = \dfrac1{36}$ and $r^2 = 6$.
+> $A_6+A_8+A_{10} = 1+6+36 = 43$.
+! Using $r = 6$ in place of $r^2 = 6$.
+@ m2206281-5|Definite integration
+With $[t]$ the greatest integer function, $\displaystyle\int_0^1[-8x^2+6x-1]\,dx$ equals
+- $-1$
+- $-\dfrac54$
+- $\dfrac{\sqrt{17}-13}8$
+- $\dfrac{\sqrt{17}-16}8$
+= 3
+~ Find where the quadratic passes $0$, $-1$ and $-2$.
+> It is $0$ at $\frac14,\frac12$; $-1$ at $0,\frac34$; $-2$ at $c = \dfrac{3+\sqrt{17}}8$; its greatest value is $\frac18$.
+> The bracket is $-1,0,-1,-2,-3$ on the successive intervals.
+> Sum: $-\frac14+0-\frac14-2\left(c-\frac34\right)-3(1-c) = c-2 = \dfrac{\sqrt{17}-13}8$.
+! Missing the last piece, where the value is $-3$.
+@ m2206281-6|Area under curves
+The area of the region $y^2\le8x$, $y\ge\sqrt2x$, $x\ge1$ is
+- $\dfrac{13\sqrt2}6$
+- $\dfrac{11\sqrt2}6$
+- $\dfrac{5\sqrt2}6$
+- $\dfrac{19\sqrt2}6$
+= 2
+~ The curves meet where $2x^2 = 8x$, at $x = 4$.
+> Area $= \displaystyle\int_1^4(2\sqrt2\sqrt x-\sqrt2x)\,dx$.
+> $= \dfrac{28\sqrt2}3-\dfrac{15\sqrt2}2 = \dfrac{11\sqrt2}6$.
+! Starting the integral at $0$.
+@ m2206281-7|Differential equations
+A curve satisfies $x(1-x^2)\dfrac{dy}{dx}+3x^2y-y-4x^3 = 0$ for $x>1$ and $y(2) = -2$. Then $y(3)$ equals
+- $-18$
+- $-12$
+- $-6$
+- $-3$
+= 1
+~ It is linear, with integrating factor $\dfrac1{x^3-x}$.
+> $\dfrac d{dx}\left(\dfrac y{x^3-x}\right) = -\dfrac{4x}{(x^2-1)^2}$, so $\dfrac y{x^3-x} = \dfrac2{x^2-1}+C$.
+> At $x = 2$: $-\frac13 = \frac23+C$, so $C = -1$.
+> At $x = 3$: $y = 24\left(\frac14-1\right) = -18$.
+! A sign error when dividing by $x(1-x^2)$.
+@ m2206281-8|Application of derivatives
+The number of real roots of $x^7+5x^3+3x+1 = 0$ is
+- $0$
+- $1$
+- $3$
+- $5$
+= 2
+~ Look at the sign of the derivative.
+> $7x^6+15x^2+3>0$, so the function always increases.
+> Its degree is odd, so it crosses zero exactly once.
+! Assuming that degree $7$ means many real roots.
+@ m2206281-9|Probability
+A $3$-digit number is chosen at random. The probability that at least two of its digits are odd is
+- $\dfrac{19}{36}$
+- $\dfrac{15}{36}$
+- $\dfrac{13}{36}$
+- $\dfrac{23}{36}$
+= 1
+~ Count by which digits are odd, and remember that the first digit is not $0$.
+> All odd: $5^3 = 125$.
+> Exactly two odd: even first digit $4\times25 = 100$; odd first digit $5\times2\times25 = 250$.
+> $\dfrac{475}{900} = \dfrac{19}{36}$.
+! Allowing $0$ as the first digit.
+@ m2206281-10|Binomial theorem
+If $\displaystyle\sum_{k=1}^{31}{}^{31}C_k\,{}^{31}C_{k-1}-\sum_{k=1}^{30}{}^{30}C_k\,{}^{30}C_{k-1} = \dfrac{\alpha\,(60!)}{(30!)(31!)}$, then $16\alpha$ equals
+- $1411$
+- $1320$
+- $1615$
+- $1855$
+= 1
+~ $\displaystyle\sum_k{}^nC_k\,{}^nC_{k-1} = {}^{2n}C_{n-1}$.
+> The sums are $\dfrac{62!}{30!\,32!}$ and $\dfrac{60!}{29!\,31!}$.
+> $\alpha = \dfrac{62\times61}{32}-30$.
+> $16\alpha = 1891-480 = 1411$.
+! Using ${}^{2n}C_n$ for the sums.
+@ m2206281-11|Matrices and determinants
+$A$ is a $3\times3$ matrix with $\det A = 2$. Then $\det\big((\det A)\,\mathrm{adj}(5\,\mathrm{adj}(A^3))\big)$ equals
+- $512\times10^6$
+- $256\times10^6$
+- $1024\times10^6$
+- $256\times10^{11}$
+= 1
+~ For order $3$: $\det(kM) = k^3\det M$ and $\det(\mathrm{adj}M) = (\det M)^2$.
+> $\det(\mathrm{adj}A^3) = 8^2 = 64$, so $\det(5\,\mathrm{adj}A^3) = 125\times64 = 8000$.
+> The adjoint of that has determinant $8000^2 = 64\times10^6$.
+> The factor $2$ gives $8\times64\times10^6 = 512\times10^6$.
+! Taking a constant out once and not cubed.
+@ m2206281-12|Conic sections
+The hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$ has eccentricity $\sqrt{\dfrac52}$ and latus rectum $6\sqrt2$. If $y = 2x+c$ touches it, then $c^2$ equals
+- $18$
+- $20$
+- $24$
+- $32$
+= 2
+~ The line touches when $c^2 = a^2m^2-b^2$.
+> $b^2 = \frac32a^2$, and $\dfrac{2b^2}a = 3a = 6\sqrt2$ gives $a^2 = 8$, $b^2 = 12$.
+> $c^2 = 32-12 = 20$.
+! Using the ellipse condition $a^2m^2+b^2$.
+@ m2206281-13|Circles
+Tangents to $x^2+y^2-2x-4y = 0$ at $O(0,0)$ and $P(1+\sqrt5,2)$ meet at $Q$. The area of triangle $OPQ$ is
+- $\dfrac{3+\sqrt5}2$
+- $\dfrac{4+2\sqrt5}2$
+- $\dfrac{5+3\sqrt5}2$
+- $\dfrac{7+3\sqrt5}2$
+= 3
+~ Write the two tangents and find $Q$.
+> The tangent at $O$ is $x+2y = 0$, and at $P$ it is $x = 1+\sqrt5$.
+> So $Q = \left(1+\sqrt5,-\dfrac{1+\sqrt5}2\right)$ and $PQ = 2+\dfrac{1+\sqrt5}2 = \dfrac{5+\sqrt5}2$.
+> Area $= \dfrac12\cdot\dfrac{5+\sqrt5}2(1+\sqrt5) = \dfrac{10+6\sqrt5}4 = \dfrac{5+3\sqrt5}2$.
+! Using $PQ$ as the height as well as the base.
+@ m2206281-14|Three-dimensional geometry
+Points $Q$ and $R$ lie on the line where $-x+2y-z = 0$ meets $3x-5y+2z = 0$, and $PQ = PR = \sqrt{18}$ for $P(1,-2,3)$. The area of triangle $PQR$ is
+- $\dfrac23\sqrt{38}$
+- $\dfrac43\sqrt{38}$
+- $\dfrac83\sqrt{38}$
+- $\sqrt{\dfrac{152}3}$
+= 2
+~ The line passes through the origin along $(1,1,1)$.
+> The distance $d$ from $P$ satisfies $d^2 = 14-\dfrac{2^2}3 = \dfrac{38}3$.
+> Half of $QR$ is $\sqrt{18-\dfrac{38}3} = \dfrac4{\sqrt3}$.
+> Area $= \dfrac4{\sqrt3}\sqrt{\dfrac{38}3} = \dfrac43\sqrt{38}$.
+! Halving the area again after already using half of $QR$.
+@ m2206281-15|Three-dimensional geometry
+Two planes pass through the line common to $5x+8y+13z = 29$ and $8x-7y+z = 20$. One contains $(2,1,3)$ and the other $(0,1,2)$. The acute angle between them is
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+- $\dfrac\pi6$
+- $\dfrac\pi{12}$
+= 1
+~ Use the family $S_1+\lambda S_2 = 0$ for each point.
+> At $(2,1,3)$: $S_1 = 28$, $S_2 = -8$, so $2S_1+7S_2 = 0$ with normal along $(2,-1,1)$.
+> At $(0,1,2)$: $S_1 = 5$, $S_2 = -25$, so $5S_1+S_2 = 0$ with normal along $(1,1,2)$.
+> $\cos\theta = \dfrac{2-1+2}6 = \dfrac12$.
+! Forgetting the constant terms when putting in the points.
+@ m2206281-16|Trigonometry
+Two vertical poles $AB$ and $PQ$ have their feet $B$ and $Q$ $160$ m apart, and $PQ$ is twice as tall as $AB$. From the midpoint of $BQ$ the angles of elevation of $P$ and $A$ are $\dfrac\pi8$ and $\theta$. Then $\tan^2\theta$ equals
+- $\dfrac{3-2\sqrt2}2$
+- $\dfrac{3+\sqrt2}2$
+- $\dfrac{3-2\sqrt2}4$
+- $\dfrac{3-\sqrt2}4$
+= 3
+~ Both poles are $80$ m from the midpoint.
+> $\tan\theta = \dfrac12\tan\dfrac\pi8 = \dfrac{\sqrt2-1}2$.
+> $\tan^2\theta = \dfrac{3-2\sqrt2}4$.
+! Halving the angle in place of its tangent.
+@ m2206281-17|Quadratic equations
+Find the number of real solutions of $e^{4x}+4e^{3x}-58e^{2x}+4e^x+1 = 0$.
+= 2
+~ Divide by $e^{2x}$ and put $u = e^x+e^{-x}$.
+> $u^2+4u-60 = 0$, so $u = 6$ or $u = -10$.
+> Only $u = 6$ is possible as $u\ge2$, and it gives two values of $x$.
+! Counting the root $u = -10$.
+@ m2206281-18|Statistics
+Fifteen observations had mean $8$ and standard deviation $3$, but one value $20$ had been read as $5$. Find the correct variance.
+= 17
+~ Correct the sum and the sum of squares.
+> Sum: $120-5+20 = 135$, so the mean is $9$.
+> Sum of squares: $15(9+64)-25+400 = 1470$.
+> Variance $= 98-81 = 17$.
+! Keeping the old mean.
+@ m2206281-19|Vectors
+$\vec a = 2\hat i+\hat j+3\hat k$, $\vec b = 3\hat i+3\hat j+\hat k$ and $\vec c = c_1\hat i+c_2\hat j+c_3\hat k$ are coplanar, with $\vec a\cdot\vec c = 5$ and $\vec b\perp\vec c$. Find $122(c_1+c_2+c_3)$.
+= 150
+~ Write $\vec c = \lambda\vec a+\mu\vec b$.
+> $14\lambda+12\mu = 5$ and $12\lambda+19\mu = 0$ give $\lambda = \dfrac{95}{122}$, $\mu = -\dfrac{60}{122}$.
+> $c_1+c_2+c_3 = 6\lambda+7\mu = \dfrac{570-420}{122}$.
+! Arithmetic slips in $\vec a\cdot\vec b = 12$.
+@ m2206281-20|Sequences and series
+$A = \{1,a_1,\ldots,a_{18},77\}$ is a set of integers with $1<a_1<\cdots<a_{18}<77$. If $A+A = \{x+y:x,y\in A\}$ has exactly $39$ elements, find $a_1+\cdots+a_{18}$.
+= 702
+~ A set of $n$ numbers has at least $2n-1$ sums, and equality means an arithmetic progression.
+> Here $n = 20$ and $2n-1 = 39$, so $A$ is an AP from $1$ to $77$.
+> Total $= \dfrac{20}2(1+77) = 780$, and $780-78 = 702$.
+! Forgetting to remove $1$ and $77$.
+@ m2206281-21|Complex numbers
+Find the number of complex numbers $z = a+ib$ with integers $a,b$ and $1<|z-3+2i|<4$.
+= 40
+~ Count the lattice points with $1<p^2+q^2<16$, where $p = a-3$ and $q = b+2$.
+> The possible values $2,4,5,8,9,10,13$ give $4,4,8,4,4,8,8$ points.
+> The total is $40$.
+! Counting the points on the circles $|z-3+2i| = 1$ or $4$.
+@ m2206281-22|Application of derivatives
+A normal to $y = 2x^2+x+2$ at the point $P$ passes through $Q(6,4)$. With $O$ the origin, find the area of triangle $OPQ$.
+= 13
+~ Use the slope of the normal, $-\dfrac1{4x+1}$.
+> $(2x^2+x-2)(4x+1) = 6-x$, which has the only real root $x = 1$, so $P = (1,5)$.
+> Area $= \dfrac12|1\times4-6\times5| = 13$.
+! Using the slope of the tangent.
+@ m2206281-23|Circles
+The lines $y+2x = \sqrt{11}+7\sqrt7$ and $2y+x = 2\sqrt{11}+6\sqrt7$ are normals to $(x-h)^2+(y-k)^2 = r^2$, and $\sqrt{11}y-3x = \dfrac{5\sqrt{77}}3+11$ is a tangent. Find $(5h-8k)^2+5r^2$.
+= 816
+~ Normals of a circle meet at its centre.
+> Solving, $h = \dfrac{8\sqrt7}3$ and $k = \sqrt{11}+\dfrac{5\sqrt7}3$, so $5h-8k = -8\sqrt{11}$.
+> $r = \dfrac{|\sqrt{11}k-3h-\frac{5\sqrt{77}}3-11|}{\sqrt{20}} = \dfrac{8\sqrt7}{\sqrt{20}}$, so $5r^2 = 112$.
+> $704+112 = 816$.
+! Dropping the root terms too early.
+@ m2206281-24|Coordinate geometry
+A ray from $P(2,3)$ reflects off the $x$-axis at $A$ and passes through $Q(5,4)$. $R$ divides $AQ$ internally in the ratio $2:1$, and $(\alpha,\beta)$ is the foot of the perpendicular from $R$ to the bisector of $\angle PAQ$. Find $7\alpha+3\beta$.
+= 31
+~ The bisector of the angle between the two rays is the normal to the mirror, $x = $ constant.
+> Joining $(2,-3)$ to $(5,4)$ gives $A = \left(\dfrac{23}7,0\right)$.
+> The height of $R$ is $\dfrac23\times4 = \dfrac83$, so the foot is $\left(\dfrac{23}7,\dfrac83\right)$.
+> $7\alpha+3\beta = 23+8 = 31$.
+! Taking the ratio from $Q$ and getting height $\frac43$.
