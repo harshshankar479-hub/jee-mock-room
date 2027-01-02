@@ -1,0 +1,353 @@
+# JEE Advanced 2025 · Paper 1
+@ madv251-1|Functions
+$f(x)=x^4+a_3x^3+a_2x^2+10x+a_1$ and $g(x)=x^4+b_3x^3+b_2x^2+3x+b_1$ have real coefficients, and $f(x)\ne g(x)$ for every real $x$. The coefficient of $x^3$ in $h(x)=f(x+1)-g(x+2)$ is:
+* 3 -1
+- $-4$
+- $-6$
+- $2$
+- $8$
+= 1
+~ If $a_3\ne b_3$, then $f-g$ is a cubic and must have a real root.
+> So $a_3=b_3$.
+> The $x^3$ coefficient of $f(x+1)$ is $a_3+4$, and that of $g(x+2)$ is $b_3+8$.
+> The difference is $-4$.
+! $(x+2)^4$ gives $4\cdot2=8$ for the coefficient of $x^3$.
+@ madv251-2|Probability
+Students $S_1,S_2,S_3$ work on a problem independently. The chance that at least one solves it is $\dfrac12$. The chance that $S_1$ solves it, given that neither $S_2$ nor $S_3$ does, is $\dfrac1{10}$. The chance that $S_2$ solves it and $S_3$ does not is $\dfrac1{12}$. The chance that $S_3$ solves it is:
+* 3 -1
+- $\dfrac{13}{36}$
+- $\dfrac13$
+- $\dfrac{19}{60}$
+- $\dfrac14$
+= 1
+~ Independence makes the conditional chance equal to $P(S_1)=\dfrac1{10}$.
+> Let $b=P(S_2)$ and $t=P(S_3)$. Then $b(1-t)=\dfrac1{12}$.
+> Nobody solves it: $\dfrac9{10}(1-b)(1-t)=\dfrac12$, so $(1-t)-\dfrac1{12}=\dfrac59$.
+> $1-t=\dfrac{23}{36}$.
+! Expand $(1-b)(1-t)$ as $(1-t)-b(1-t)$ to use the given product.
+@ madv251-3|Application of derivatives
+$f(0)=2$ and $f(x)=2-2x^2-x^2\sin\dfrac1x$ for $x\ne0$. Which statement is true?
+* 3 -1
+- For every $\delta>0$, $f$ is not increasing on $(-\delta,0)$
+- $f$ is not differentiable at $x=0$
+- There is a $\delta>0$ for which $f$ is decreasing on $(0,\delta)$
+- $x=0$ is a point of local minimum of $f$
+= 1
+~ Look at the sign of $f'$ close to $0$.
+> $f'(x)=-4x-2x\sin\dfrac1x+\cos\dfrac1x$ for $x\ne0$.
+> Near $0$ the cosine term swings between $1$ and $-1$, so $f'$ takes both signs on each side.
+> $2-f(x)=x^2\left(2+\sin\dfrac1x\right)\ge0$, so $0$ is a local maximum, and $f'(0)=0$.
+! A local maximum does not need the function to rise steadily before it.
+@ madv251-4|Matrices and determinants
+$P=\begin{pmatrix}2&0&0\\0&2&0\\0&0&3\end{pmatrix}$. How many $3\times3$ matrices $Q$ with integer entries satisfy $Q^{-1}=Q^T$ and $PQ=QP$?
+* 3 -1
+- $16$
+- $8$
+- $24$
+- $32$
+= 1
+~ An integer orthogonal matrix has one entry $\pm1$ in each row and column, and zeros elsewhere.
+> $PQ=QP$ gives $(p_i-p_j)q_{ij}=0$, so $q_{13}=q_{23}=q_{31}=q_{32}=0$.
+> The top left $2\times2$ block has $2\times4=8$ choices, and $q_{33}=\pm1$ has $2$.
+! The block can be diagonal or anti-diagonal, with any signs.
+@ madv251-5|Three-dimensional geometry
+$L_1$ is the line where $2x+3y+z=4$ and $x+2y+z=5$ meet. $L_2$ passes through $P(2,-1,3)$ and is parallel to $L_1$. It meets the plane $M:\ 2x+y-2z=6$ at $Q$, and $R$ is the foot of the perpendicular from $P$ to $M$. Which are true?
+* 4 -2 adv
+- $PQ=9\sqrt3$
+- $QR=15$
+- The area of triangle $PQR$ is $\dfrac32\sqrt{234}$
+- The acute angle between $PQ$ and $PR$ is $\cos^{-1}\dfrac1{2\sqrt3}$
+=m 1,3
+~ The direction of $L_1$ is the cross product of the two normals, $(1,-1,1)$.
+> $(2+s,-1-s,3+s)$ on $M$: $-3-s=6$, so $s=-9$ and $PQ=9\sqrt3$.
+> $PR=\dfrac{|4-1-6-6|}3=3$, so $QR=\sqrt{243-9}=\sqrt{234}$.
+> Area $=\dfrac12\cdot3\sqrt{234}$. The cosine is $\dfrac3{9\sqrt3}=\dfrac1{3\sqrt3}$.
+! $\sqrt{234}\approx15.3$, which is not exactly $15$.
+@ madv251-6|Functions
+$f:\mathbb N\to\mathbb Z$ has $f(n)=\dfrac{n+1}2$ for odd $n$ and $\dfrac{4-n}2$ for even $n$. $g:\mathbb Z\to\mathbb N$ has $g(n)=3+2n$ for $n\ge0$ and $-2n$ for $n<0$. Which are true?
+* 4 -2 adv
+- $g\circ f$ is neither one-one nor onto
+- $f\circ g$ is not one-one but is onto
+- $g$ is one-one and onto
+- $f$ is not one-one but is onto
+=m 1,4
+~ Write out the first few values of each.
+> $f(1)=f(2)=1$. The odd inputs give $1,2,3,\dots$ and the even ones $1,0,-1,\dots$, so $f$ is onto.
+> $g$ gives $3,5,7,\dots$ and $2,4,6,\dots$. It never gives $1$.
+> $f(g(n))=n+2$ for every $n$, which is one-one and onto.
+! $g$ misses only one value, but that is enough to stop it being onto.
+@ madv251-7|Complex numbers
+$z_1=1+2i$ and $z_2=3i$. The points $x+iy$ with $|x+iy-z_1|=2|x+iy-z_2|$ form a circle. Which are true?
+* 4 -2 adv
+- Its centre is $\left(-\dfrac13,\dfrac{10}3\right)$
+- Its centre is $\left(\dfrac13,\dfrac83\right)$
+- Its radius is $\dfrac{\sqrt2}3$
+- Its radius is $\dfrac{2\sqrt2}3$
+=m 1,4
+~ Square both sides and collect the terms.
+> $(x-1)^2+(y-2)^2=4x^2+4(y-3)^2$ gives $3x^2+3y^2+2x-20y+31=0$.
+> Centre $\left(-\dfrac13,\dfrac{10}3\right)$ and $r^2=\dfrac{1+100}9-\dfrac{31}3=\dfrac89$.
+! Square the factor $2$ as well.
+@ madv251-8|Sets and relations
+How many relations on a set of $6$ elements are reflexive and symmetric and have exactly $10$ ordered pairs?
+* 4 0
+= 105
+~ The $6$ pairs $(x,x)$ must be there. The rest come in twos.
+> $10-6=4$ pairs make $2$ unordered pairs.
+> There are ${}^6C_2=15$ unordered pairs, and ${}^{15}C_2=105$.
+! $(a,b)$ and $(b,a)$ are chosen together, so they count as one choice.
+@ madv251-9|Vectors
+$S$ is a point inside triangle $PQR$ with $\overrightarrow{SP}+5\overrightarrow{SQ}+6\overrightarrow{SR}=\vec0$. $E$ and $F$ are the midpoints of $PR$ and $QR$. Find $\dfrac{EF}{ES}$.
+* 4 0
+= 1.2
+~ $S$ has position vector $\dfrac{\vec p+5\vec q+6\vec r}{12}$.
+> $\overrightarrow{ES}=\dfrac{\vec p+5\vec q+6\vec r-6\vec p-6\vec r}{12}=\dfrac5{12}(\vec q-\vec p)$.
+> $\overrightarrow{EF}=\dfrac12(\vec q-\vec p)$.
+> The ratio is $\dfrac12\cdot\dfrac{12}5=1.2$.
+! $E$ is the midpoint of $PR$, not of $PQ$.
+@ madv251-10|Permutations and combinations
+$S$ is the set of seven-digit numbers that use only the digits $0$, $1$ and $2$ and do not start with $0$. How many numbers in $S$ have at least one of the digits $0$ and $1$ appearing exactly twice?
+* 4 0
+= 762
+~ Use $n(A)+n(B)-n(A\cap B)$, where $A$ has exactly two $0$s and $B$ has exactly two $1$s.
+> $A$: the $0$s go in the last six places, ${}^6C_2\cdot2^5=480$.
+> $B$: if the first digit is $1$, $6\cdot2^5=192$. If it is $2$, ${}^6C_2\cdot2^4=240$. Total $432$.
+> Both: ${}^6C_2$ for the $0$s and ${}^5C_2$ for the $1$s, which is $150$.
+> $480+432-150=762$.
+! A number cannot start with $0$, so treat the first place separately.
+@ madv251-11|Limits and continuity
+$\alpha$ and $\beta$ are real numbers with $\displaystyle\lim_{x\to0}\dfrac1{x^3}\left(\dfrac\alpha2\int_0^x\dfrac{dt}{1-t^2}+\beta x\cos x\right)=2$. Find $\alpha+\beta$.
+* 4 0
+= 2.4
+~ Expand both parts up to $x^3$.
+> $\displaystyle\int_0^x\dfrac{dt}{1-t^2}=x+\dfrac{x^3}3+\cdots$ and $x\cos x=x-\dfrac{x^3}2+\cdots$
+> The $x$ term must vanish: $\dfrac\alpha2+\beta=0$.
+> $\dfrac\alpha6-\dfrac\beta2=2$ gives $\alpha=4.8$ and $\beta=-2.4$.
+! The limit exists only if the coefficient of $x$ is zero.
+@ madv251-12|Sequences and series
+$f:\mathbb R\to\mathbb R$ is positive and $f(x+y)=f(x)f(y)$. The numbers $a_1,\dots,a_{50}$ are in A.P., $f(a_{31})=64f(a_{25})$ and $\displaystyle\sum_{i=1}^{50}f(a_i)=3(2^{25}+1)$. Find $\displaystyle\sum_{i=6}^{30}f(a_i)$.
+* 4 0
+= 96
+~ $f$ turns an A.P. into a G.P.
+> The common ratio $r$ satisfies $r^6=64$ and $r>0$, so $r=2$.
+> $f(a_1)(2^{50}-1)=3(2^{25}+1)$ gives $f(a_1)=\dfrac3{2^{25}-1}$.
+> The sum wanted is $2^5f(a_1)(2^{25}-1)=96$.
+! From $6$ to $30$ there are $25$ terms, not $24$.
+@ madv251-13|Differential equations
+For $x>0$: $y_1'=y_1\sin^2x$ with $y_1(1)=5$; $y_2'=y_2\cos^2x$ with $y_2(1)=\dfrac13$; and $y_3'=\dfrac{2-x^3}{x^3}y_3$ with $y_3(1)=\dfrac3{5e}$. Find $\displaystyle\lim_{x\to0^+}\dfrac{y_1y_2y_3+2x}{e^{3x}\sin x}$.
+* 4 0
+= 2
+~ Find the product of the three functions as a whole.
+> $\dfrac{(y_1y_2y_3)'}{y_1y_2y_3}=\sin^2x+\cos^2x+\dfrac2{x^3}-1=\dfrac2{x^3}$.
+> So $y_1y_2y_3=Ce^{-1/x^2}$. At $x=1$ the product is $\dfrac1e$, so $C=1$.
+> $\dfrac{e^{-1/x^2}}{\sin x}\to0$ and $\dfrac{2x}{\sin x}\to2$.
+! $e^{-1/x^2}$ goes to $0$ faster than any power of $x$.
+@ madv251-14|Statistics
+The values $4,5,8,9,6,12,11$ have frequencies $5,f_1,f_2,2,1,1,3$. The total frequency is $19$ and the median is $6$. $\alpha$ and $\beta$ are the mean deviations about the mean and the median, and $\sigma^2$ is the variance. The values of $7f_1+9f_2$, $19\alpha$, $19\beta$ and $19\sigma^2$, in this order, are:
+* 4 -1
+- $55,\ 48,\ 47,\ 146$
+- $55,\ 48,\ 47,\ 145$
+- $55,\ 47,\ 48,\ 146$
+- $48,\ 47,\ 55,\ 145$
+= 1
+~ The median is the $10$th value in order, and there is only one $6$.
+> $5+f_1=9$, so $f_1=4$. Then $f_2=3$, and $28+27=55$.
+> The mean is $\dfrac{133}{19}=7$.
+> $\sum f|x-7|=48$, $\sum f|x-6|=47$ and $\sum f(x-7)^2=146$.
+! Put the values in order before finding the median.
+@ madv251-15|Functions
+$[\,\cdot\,]$ is the greatest integer function and $n$ is a natural number.
+P: the least $n$ for which $\left[\dfrac{10x^3-45x^2+60x+35}n\right]$ is continuous on $[1,2]$.
+Q: the least $n$ for which $(2n^2-13n-15)(x^3+3x)$ is increasing on $\mathbb R$.
+R: the least $n>5$ for which $x=3$ is a local minimum of $(x^2-9)^n(x^2+2x+3)$.
+S: the number of points where $\displaystyle\sum_{k=0}^4\left(\sin|x-k|+\cos\left|x-k+\tfrac12\right|\right)$ is not differentiable.
+The values of P, Q, R and S, in this order, are:
+* 4 -1
+- $9,\ 8,\ 6,\ 5$
+- $8,\ 5,\ 9,\ 10$
+- $10,\ 8,\ 6,\ 5$
+- $9,\ 5,\ 8,\ 10$
+= 1
+~ Take the four parts one at a time.
+> P: the cubic falls from $60$ to $55$ on $[1,2]$. $n=9$ is the first value with no whole number crossed: $6.67$ to $6.11$.
+> Q: $(2n-15)(n+1)>0$ gives $n\ge8$.
+> R: near $3$ the factor $(x-3)^n$ must be positive on both sides, so $n$ is even and $n=6$.
+> S: $\cos|u|=\cos u$ is smooth. $\sin|x-k|$ has a corner at $x=k$, for $5$ values of $k$.
+! $\cos|u|$ never has a corner, but $\sin|u|$ does.
+@ padv251-6|Errors and measurement
+A strip measures $10.5$ cm by $0.05$ mm by $6.0\,\mu$m. Which values give its volume in cm³ with the right number of significant figures?
+* 4 -2 adv
+- $3.2\times10^{-5}$
+- $32.0\times10^{-6}$
+- $3.0\times10^{-5}$
+- $3\times10^{-5}$
+=m 4
+~ A product keeps as many significant figures as the least exact factor.
+> $10.5\times0.005\times6.0\times10^{-4}=3.15\times10^{-5}$ cm³.
+> $0.05$ mm has one significant figure, so the answer is $3\times10^{-5}$.
+! The zeros in $0.05$ are not significant.
+@ padv251-8|Laws of motion
+A person in a lift holds a $50$ kg object. The height of the lift is $y=8\left[1+\sin\dfrac{2\pi t}T\right]$ m with $T=40\pi$ s. Find the difference, in N, between the greatest and least apparent weights of the object.
+* 4 0
+= 2
+~ Apparent weight is $m(g+a)$, where $a$ is the acceleration of the lift.
+> $\omega=\dfrac{2\pi}{40\pi}=0.05$ rad/s.
+> $a_{\max}=8\omega^2=0.02$ m/s².
+> The weight varies by $\pm50\times0.02=\pm1$ N, a spread of $2$ N.
+! The change goes both ways, so the spread is twice $ma_{\max}$.
+@ padv251-9|Electromagnetic waves
+A cube of unit volume (1 m³) holds $35\times10^7$ photons of frequency $10^{15}$ Hz. Their total energy equals the average energy of the electromagnetic waves in that volume. The amplitude of the magnetic field is $\alpha\times10^{-9}$ T. Take $\mu_0=4\pi\times10^{-7}$ T m/A, $h=6\times10^{-34}$ J s and $\pi=\dfrac{22}7$. Find $\alpha$ to two decimal places.
+* 4 0
+= 22.98
+~ The average energy density of a wave is $\dfrac{B_0^2}{2\mu_0}$.
+> Energy $=35\times10^7\times6\times10^{-34}\times10^{15}=2.1\times10^{-10}$ J.
+> $B_0^2=2\times4\times\dfrac{22}7\times10^{-7}\times2.1\times10^{-10}=5.28\times10^{-16}$.
+> $B_0=22.98\times10^{-9}$ T.
+! The electric and magnetic parts together give $\dfrac{B_0^2}{2\mu_0}$. Each alone gives half of it.
+@ padv251-12|Errors and measurement
+In single-slit diffraction, $\dfrac{bd}D=m\lambda$. Here $b$ is the slit width, $D$ is the distance to the screen and $d$ is the distance from the centre to the $m$th point. $\lambda=600$ nm and $m=3$ are exact. $D=1$ m is read with least count $1$ cm, and $d=5$ mm with least count $1$ mm. Adding the fractional errors, find the absolute error in $b$ in $\mu$m.
+* 4 0
+= 75.6
+~ $b=\dfrac{m\lambda D}d$, so the fractional errors of $D$ and $d$ add.
+> $b=\dfrac{3\times600\times10^{-9}\times1}{5\times10^{-3}}=360\ \mu$m.
+> $\dfrac{\Delta b}b=\dfrac1{100}+\dfrac15=0.21$.
+> $\Delta b=0.21\times360=75.6\ \mu$m.
+! The errors add even though $d$ is in the denominator.
+@ padv251-13|Dual nature of matter
+An electron is in the $n=3$ orbit of a hydrogen-like atom of atomic number $Z$. A neutron of thermal energy $k_BT$ has the same de Broglie wavelength. If $T=\dfrac{Z^2h^2}{\alpha\pi^2a_0^2m_Nk_B}$, where $a_0$ is the first Bohr radius and $m_N$ is the neutron mass, find $\alpha$.
+* 4 0
+= 72
+~ The $n$th orbit holds $n$ whole waves.
+> $2\pi\cdot\dfrac{9a_0}Z=3\lambda$ gives $\lambda=\dfrac{6\pi a_0}Z$.
+> For the neutron $k_BT=\dfrac{h^2}{2m_N\lambda^2}$.
+> $T=\dfrac{Z^2h^2}{72\pi^2a_0^2m_Nk_B}$.
+! The energy is given as $k_BT$, not $\dfrac32k_BT$.
+@ padv251-16|Atoms and nuclei
+Four energies depend on the atomic number $Z$ as: (P) $\propto Z^2$, (Q) $\propto(Z-1)^2$, (R) $\propto Z(Z-1)$, (S) nearly independent of $Z$. They belong to: (1) characteristic X-rays, (2) the electrostatic part of the nuclear binding energy, (3) continuous X-rays, (4) the average binding energy per nucleon for mass numbers $30$ to $170$, (5) electron jumps in hydrogen-like atoms. The right match is:
+* 4 -1
+- P-5, Q-1, R-2, S-4
+- P-5, Q-2, R-1, S-4
+- P-4, Q-3, R-1, S-2
+- P-3, Q-2, R-1, S-5
+= 1
+~ Recall the formula for each energy.
+> Hydrogen-like levels go as $Z^2$.
+> Moseley's law for the $K_\alpha$ line uses $(Z-1)^2$.
+> $Z$ protons form $\dfrac{Z(Z-1)}2$ repelling pairs.
+> The binding energy per nucleon stays near $8$ MeV.
+! $(Z-1)^2$ comes from screening and $Z(Z-1)$ from counting pairs.
+@ cadv251-1|p-block elements
+$\mathrm{NH_4NO_2}$ heated at $60$–$70\,{}^\circ$C gives a nitrogen compound or element $X$, and $\mathrm{NH_4NO_3}$ heated at $200$–$250\,{}^\circ$C gives $Y$. They are:
+* 3 -1
+- $\mathrm{N_2}$ and $\mathrm{N_2O}$
+- $\mathrm{NH_3}$ and $\mathrm{NO_2}$
+- $\mathrm{NO}$ and $\mathrm{N_2O}$
+- $\mathrm{N_2}$ and $\mathrm{NH_3}$
+= 1
+~ Each salt loses two molecules of water.
+> $\mathrm{NH_4NO_2\to N_2+2H_2O}$.
+> $\mathrm{NH_4NO_3\to N_2O+2H_2O}$.
+! The nitrate has one more oxygen atom, which stays with the nitrogen.
+@ cadv251-2|Coordination compounds
+The right order of the wavelength of greatest absorption in the UV-visible spectrum is:
+* 3 -1
+- $\mathrm{[Co(CN)_6]^{3-}<[Co(NH_3)_6]^{3+}<[Co(NH_3)_5(H_2O)]^{3+}<[Co(NH_3)_5Cl]^{2+}}$
+- $\mathrm{[Co(NH_3)_5Cl]^{2+}<[Co(NH_3)_5(H_2O)]^{3+}<[Co(NH_3)_6]^{3+}<[Co(CN)_6]^{3-}}$
+- $\mathrm{[Co(CN)_6]^{3-}<[Co(NH_3)_5Cl]^{2+}<[Co(NH_3)_5(H_2O)]^{3+}<[Co(NH_3)_6]^{3+}}$
+- $\mathrm{[Co(NH_3)_6]^{3+}<[Co(CN)_6]^{3-}<[Co(NH_3)_5Cl]^{2+}<[Co(NH_3)_5(H_2O)]^{3+}}$
+= 1
+~ A stronger field means a larger gap and a shorter wavelength.
+> Field strength: $\mathrm{CN^->NH_3>H_2O>Cl^-}$.
+> So the cyanide complex absorbs at the shortest wavelength and the chloride one at the longest.
+! Wavelength and energy run in opposite orders.
+@ cadv251-3|d- and f-block elements
+When permanganate reacts with iodide in neutral aqueous solution, one product is:
+* 3 -1
+- $\mathrm{IO_3^-}$
+- $\mathrm{I_2}$
+- $\mathrm{IO_4^-}$
+- $\mathrm{IO_2^-}$
+= 1
+~ In neutral or weakly alkaline solution $\mathrm{MnO_4^-}$ is reduced to $\mathrm{MnO_2}$.
+> $\mathrm{2MnO_4^-+H_2O+I^-\to2MnO_2+2OH^-+IO_3^-}$.
+! Iodine is the product in acidic solution.
+@ cadv251-5|Chemical bonding
+About the molecular orbitals of homonuclear diatomic species, which statements are INCORRECT?
+* 4 -2 adv
+- The bond order of $\mathrm{Ne_2}$ is zero
+- The highest occupied orbital of $\mathrm{F_2}$ is of $\sigma$ type
+- The bond energy of $\mathrm{O_2^+}$ is smaller than that of $\mathrm{O_2}$
+- The bond length of $\mathrm{Li_2}$ is larger than that of $\mathrm{B_2}$
+=m 2,3
+~ Fill the orbitals and check each statement.
+> In $\mathrm{F_2}$ the last electrons are in $\pi^*2p$.
+> $\mathrm{O_2^+}$ has bond order $2.5$ against $2$ for $\mathrm{O_2}$, so its bond is stronger.
+> $\mathrm{Li_2}$ bonds through the large $2s$ orbitals and has a longer bond than $\mathrm{B_2}$.
+! The question asks for the statements that are wrong.
+@ cadv251-6|d- and f-block elements
+In which pairs are both ions diamagnetic?
+* 4 -2 adv
+- $\mathrm{La^{3+}}$ and $\mathrm{Ce^{4+}}$
+- $\mathrm{Yb^{2+}}$ and $\mathrm{Lu^{3+}}$
+- $\mathrm{La^{2+}}$ and $\mathrm{Ce^{3+}}$
+- $\mathrm{Yb^{3+}}$ and $\mathrm{Lu^{2+}}$
+=m 1,2
+~ Look for $4f^0$ or $4f^{14}$ with no other unpaired electron.
+> $\mathrm{La^{3+}}$ and $\mathrm{Ce^{4+}}$ are $4f^0$.
+> $\mathrm{Yb^{2+}}$ and $\mathrm{Lu^{3+}}$ are $4f^{14}$.
+> The other four ions each have one unpaired electron.
+! $\mathrm{Yb^{3+}}$ is $4f^{13}$.
+@ cadv251-8|Electrochemistry
+Dichromate is reduced to $\mathrm{Cr^{3+}}$ in acidic solution. What steady current, in A, makes $1$ mol of $\mathrm{Cr^{3+}}$ in $48.25$ minutes? ($1$ F $=96500$ C/mol.)
+* 4 0
+= 100
+~ Each chromium atom goes from $+6$ to $+3$.
+> Charge $=3\times96500=289500$ C.
+> Time $=48.25\times60=2895$ s.
+> Current $=100$ A.
+! One dichromate ion takes $6$ electrons but gives $2$ chromium ions.
+@ cadv251-9|Equilibrium
+A weak monobasic acid has $K_a=4.00\times10^{-11}$. In its $1.00\times10^{-3}$ M solution at $25\,{}^\circ$C, $[\mathrm H^+]=X\times10^{-7}$ M. With $K_w=1.00\times10^{-14}$, find $X$ to two decimal places.
+* 4 0
+= 2.24
+~ The acid is so weak that the ions of water cannot be ignored.
+> Charge balance: $[\mathrm H^+]=[\mathrm A^-]+[\mathrm{OH^-}]$.
+> $[\mathrm H^+]^2\approx K_aC+K_w=4\times10^{-14}+1\times10^{-14}$.
+> $[\mathrm H^+]=\sqrt5\times10^{-7}=2.24\times10^{-7}$ M.
+! Leaving out water gives $2.00$, which is wrong.
+@ cadv251-10|States of matter
+The van der Waals equation is written as a cubic in the molar volume $V_m$. For a gas with $a=6.0$ dm⁶ atm mol⁻² and $b=0.060$ dm³ mol⁻¹ at $300$ K and $300$ atm, find the ratio (in mol dm⁻³) of the coefficient of $V_m^2$ to the coefficient of $V_m$. Take $R=0.082$ dm³ atm K⁻¹ mol⁻¹.
+* 4 0
+= -7.1
+~ Multiply $\left(P+\dfrac a{V_m^2}\right)(V_m-b)=RT$ by $V_m^2$.
+> $PV_m^3-(Pb+RT)V_m^2+aV_m-ab=0$.
+> $\dfrac{-(Pb+RT)}a=-\dfrac{18+24.6}6=-7.1$.
+! Keep the minus sign.
+@ cadv251-11|Chemical thermodynamics
+$144$ g of water is fully electrolysed at constant pressure and $300$ K. The gases are ideal and the volume of liquid water is ignored. Find the size of the work of expansion in kJ, to two decimal places. ($R=8.3$ J K⁻¹ mol⁻¹, H $=1$, O $=16$.)
+* 4 0
+= 29.88
+~ At constant pressure, $|w|=\Delta n_gRT$.
+> $144$ g is $8$ mol of water, which gives $8$ mol of $\mathrm{H_2}$ and $4$ mol of $\mathrm{O_2}$.
+> $|w|=12\times8.3\times300=29880$ J.
+! Count both gases.
+@ cadv251-12|Amines
+The monomer $X$ of nylon 6,6 gives a positive carbylamine test. If $10$ mol of $X$ is analysed by the Dumas method, find the mass of nitrogen gas given off, in g. (N $=14$.)
+* 4 0
+= 280
+~ The carbylamine test shows a primary amine, so $X$ is $\mathrm{H_2N(CH_2)_6NH_2}$.
+> Each molecule has two nitrogen atoms and gives one $\mathrm{N_2}$.
+> $10\times28=280$ g.
+! The other monomer, adipic acid, has no nitrogen.
+@ cadv251-14|Coordination compounds
+In the qualitative analysis of cations, the group reagents are: (P) $\mathrm{H_2S}$ with $\mathrm{NH_4OH}$, (Q) $\mathrm{(NH_4)_2CO_3}$ with $\mathrm{NH_4OH}$, (R) $\mathrm{NH_4OH}$ with $\mathrm{NH_4Cl}$, (S) $\mathrm{H_2S}$ with dilute $\mathrm{HCl}$. The ions precipitated by P, Q, R and S, in this order, are:
+* 4 -1
+- $\mathrm{Mn^{2+},\ Ba^{2+},\ Al^{3+},\ Cu^{2+}}$
+- $\mathrm{Ba^{2+},\ Al^{3+},\ Mn^{2+},\ Cu^{2+}}$
+- $\mathrm{Mn^{2+},\ Ba^{2+},\ Cu^{2+},\ Mg^{2+}}$
+- $\mathrm{Mg^{2+},\ Mn^{2+},\ Al^{3+},\ Ba^{2+}}$
+= 1
+~ Match each reagent to its group.
+> S is group II ($\mathrm{CuS}$). R is group III ($\mathrm{Al(OH)_3}$).
+> P is group IV ($\mathrm{MnS}$). Q is group V ($\mathrm{BaCO_3}$).
+! $\mathrm{Mg^{2+}}$ is not precipitated by the group V reagent.
