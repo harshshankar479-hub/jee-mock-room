@@ -1,0 +1,612 @@
+# JEE Main 2020 · 7 Jan, Shift 1
+@ p2001071-1|Work, energy and power
+A $60$ HP motor lifts an elevator whose greatest total load is $2000$ kg, against a friction force of $4000$ N. With $1$ HP $= 746$ W and $g = 10\ \mathrm{m/s^2}$, its speed at full load is about
+- $1.5$ m/s
+- $1.7$ m/s
+- $1.9$ m/s
+- $2.2$ m/s
+= 3
+~ At steady speed $P = Fv$, where the motor pulls against both weight and friction.
+> $F = 20000+4000 = 24000$ N.
+> $v = \dfrac{60\times746}{24000} = 1.87$ m/s.
+! Leaving out friction, which gives $2.2$ m/s.
+@ p2001071-2|Moving charges and magnetism
+A circular coil with a steady current lies in an infinite plane. The magnetic flux through the area of the coil is $\phi_0$, and the flux through the rest of the plane is $\phi_i$. Then
+- $\phi_i = \phi_0$
+- $\phi_i > \phi_0$
+- $\phi_i < \phi_0$
+- $\phi_i = -\phi_0$
+= 4
+~ Magnetic field lines are closed loops.
+> Every line that goes up through the coil comes back down through the plane outside it.
+> The total flux through the plane is zero, so $\phi_i = -\phi_0$.
+! Leaving out the sign. The two fluxes have opposite directions.
+@ p2001071-3|Wave optics
+Unpolarised light has passed a polariser, and the analyser now lets through $10\%$ of the light that reaches it. Neither absorbs any light. To cut the output to zero, the analyser must be turned further by
+- $18.4^\circ$
+- $45^\circ$
+- $71.6^\circ$
+- $90^\circ$
+= 1
+~ By Malus's law $I = I_0\cos^2\theta$, and the output is zero at $\theta = 90^\circ$.
+> $\cos^2\theta = 0.1$ gives $\cos\theta = 0.316$ and $\theta = 71.6^\circ$.
+> Further turn: $90^\circ-71.6^\circ = 18.4^\circ$.
+! Giving $71.6^\circ$, the present angle.
+@ p2001071-4|Electromagnetic induction
+A long solenoid carries a current $I(t) = I_0t(1-t)$. A ring of larger radius is placed around its middle, on the same axis. During $0\le t\le1$ the induced current in the ring
+- keeps one direction and is largest at $t = 0.5$
+- keeps one direction and is zero at $t = 0.25$
+- changes direction at $t = 0.5$, where it is zero
+- changes direction at $t = 0.25$, where it is zero
+= 3
+~ The induced emf is proportional to $-\dfrac{dI}{dt}$.
+> $\dfrac{dI}{dt} = I_0(1-2t)$.
+> This is positive before $t = 0.5$, zero at $t = 0.5$ and negative after it, so the current reverses there.
+! Taking the emf as largest where the current is largest. There the flux is not changing.
+@ p2001071-5|Rotational motion
+The radius of gyration of a uniform rod of length $l$, about an axis at right angles to it through a point $\dfrac l4$ from its centre, is
+- $\dfrac l4$
+- $\sqrt{\dfrac7{48}}\,l$
+- $\sqrt{\dfrac38}\,l$
+- $\dfrac l8$
+= 2
+~ Use the parallel axis theorem, $k^2 = \dfrac{l^2}{12}+d^2$.
+> $k^2 = \dfrac{l^2}{12}+\dfrac{l^2}{16} = \dfrac{7l^2}{48}$.
+! Measuring $\dfrac l4$ from the end. Here that gives the same point, but in general it does not.
+@ p2001071-6|Kinetic theory
+Two moles of a gas with $\dfrac{C_p}{C_v} = \dfrac53$ are mixed with three moles of a gas with $\dfrac{C_p}{C_v} = \dfrac43$. For the mixture, $\dfrac{C_p}{C_v}$ is
+- $1.50$
+- $1.47$
+- $1.45$
+- $1.42$
+= 4
+~ Add the heat capacities, not the ratios. $C_v = \dfrac R{\gamma-1}$.
+> $C_v$ is $\dfrac32R$ for the first gas and $3R$ for the second.
+> Total: $2\times\dfrac32R+3\times3R = 12R$ at constant volume, and $12R+5R = 17R$ at constant pressure.
+> $\gamma = \dfrac{17}{12} = 1.42$.
+! Averaging the two values of $\gamma$, which gives $1.47$.
+@ p2001071-7|Mechanical properties of solids
+Transverse waves travel at $90$ m/s on a stretched wire of mass $6.0$ g, length $60$ cm, cross-section $1.0\ \mathrm{mm^2}$ and Young's modulus $16\times10^{11}\ \mathrm{N/m^2}$. Its extension is about
+- $0.01$ mm
+- $0.02$ mm
+- $0.03$ mm
+- $0.04$ mm
+= 3
+~ Get the tension from $v = \sqrt{T/\mu}$, then use $\Delta l = \dfrac{Tl}{AY}$.
+> $\mu = \dfrac{6\times10^{-3}}{0.6} = 0.01$ kg/m, so $T = 0.01\times8100 = 81$ N.
+> $\Delta l = \dfrac{81\times0.6}{10^{-6}\times16\times10^{11}} = 3.0\times10^{-5}$ m.
+! Changing $1\ \mathrm{mm^2}$ to $10^{-3}\ \mathrm{m^2}$.
+@ p2001071-8|Atoms and nuclei
+An electron in the ground state of hydrogen goes round once in $1.6\times10^{-16}$ s. In the first excited state its frequency of revolution is about
+- $5.6\times10^{12}\ \mathrm{s^{-1}}$
+- $1.6\times10^{14}\ \mathrm{s^{-1}}$
+- $7.8\times10^{14}\ \mathrm{s^{-1}}$
+- $6.2\times10^{15}\ \mathrm{s^{-1}}$
+= 3
+~ In Bohr's model $r\propto n^2$ and $v\propto\dfrac1n$, so the period goes as $n^3$.
+> For $n = 2$: $T = 8\times1.6\times10^{-16} = 1.28\times10^{-15}$ s.
+> $f = \dfrac1T = 7.8\times10^{14}\ \mathrm{s^{-1}}$.
+! Using $n^2$ for the period, or the frequency of the ground state.
+@ p2001071-9|Gravitation
+A satellite of mass $m$ is fired straight up from the Earth's surface at speed $u$. At height $R$, the Earth's radius, it throws out a rocket of mass $\dfrac m{10}$ and the rest moves into a circular orbit. The kinetic energy of the rocket just then is
+- $5m\left(u^2-\dfrac{119}{200}\dfrac{GM}R\right)$
+- $\dfrac m{20}\left(u^2+\dfrac{113}{200}\dfrac{GM}R\right)$
+- $\dfrac{3m}8\left(u+\sqrt{\dfrac{5GM}{6R}}\right)^2$
+- $\dfrac m{20}\left(u-\sqrt{\dfrac{2GM}{3R}}\right)^2$
+= 1
+~ Conserve momentum along the radius and along the orbit separately.
+> At height $R$: $v^2 = u^2-\dfrac{GM}R$, along the radius. Orbital speed there: $v_0^2 = \dfrac{GM}{2R}$.
+> The orbiting part has no radial velocity, so the rocket has radial velocity $10v$ and tangential velocity $9v_0$.
+> $K = \dfrac12\cdot\dfrac m{10}\left[100\left(u^2-\dfrac{GM}R\right)+\dfrac{81GM}{2R}\right] = 5m\left(u^2-\dfrac{119GM}{200R}\right)$.
+! Leaving out the tangential recoil of the rocket.
+@ p2001071-10|Ray optics
+A compound microscope has tube length $150$ mm, an objective of focal length $5$ mm and a magnification of $375$, with the image at the near point, $25$ cm. The focal length of the eyepiece is about
+- $2$ mm
+- $12$ mm
+- $22$ mm
+- $33$ mm
+= 3
+~ $M = \dfrac L{f_o}\left(1+\dfrac D{f_e}\right)$.
+> $375 = 30\left(1+\dfrac{250}{f_e}\right)$, so $\dfrac{250}{f_e} = 11.5$.
+> $f_e = 21.7$ mm.
+! Mixing centimetres and millimetres for $D$ and $f_e$.
+@ p2001071-11|Rotational motion
+A string wound on a disc-shaped flywheel of mass $m$ and radius $r$ carries a bob, also of mass $m$. The bob is let go from rest. When it has fallen a height $h$, the angular speed of the wheel is
+- $r\sqrt{\dfrac3{2gh}}$
+- $\dfrac1r\sqrt{\dfrac{4gh}3}$
+- $\dfrac1r\sqrt{\dfrac{2gh}3}$
+- $r\sqrt{\dfrac3{4gh}}$
+= 2
+~ The potential energy lost becomes kinetic energy of the bob and of the wheel.
+> $mgh = \dfrac12m(r\omega)^2+\dfrac12\cdot\dfrac12mr^2\omega^2 = \dfrac34mr^2\omega^2$.
+> $\omega = \dfrac1r\sqrt{\dfrac{4gh}3}$.
+! Leaving out the energy of the wheel.
+@ p2001071-12|Alternating current
+An LCR circuit is compared with a mass $m$ on a spring of constant $k$ with damping constant $b$. The matching quantities are
+- $L\leftrightarrow\dfrac1b,\ C\leftrightarrow\dfrac1m,\ R\leftrightarrow\dfrac1k$
+- $L\leftrightarrow k,\ C\leftrightarrow b,\ R\leftrightarrow m$
+- $L\leftrightarrow m,\ C\leftrightarrow k,\ R\leftrightarrow b$
+- $L\leftrightarrow m,\ C\leftrightarrow\dfrac1k,\ R\leftrightarrow b$
+= 4
+~ Compare the two equations term by term, with charge in place of displacement.
+> Spring: $m\ddot x+b\dot x+kx = 0$.
+> Circuit: $L\ddot q+R\dot q+\dfrac qC = 0$.
+! Matching $C$ with $k$. It is $\dfrac1C$ that acts like $k$.
+@ p2001071-13|Electromagnetic waves
+In a plane electromagnetic wave in vacuum $\vec B = 3\times10^{-8}\sin(1.6\times10^3x+48\times10^{10}t)\,\hat j$ T. The electric field, in V/m, is
+- $9\sin(1.6\times10^3x+48\times10^{10}t)\,\hat k$
+- $-9\sin(1.6\times10^3x+48\times10^{10}t)\,\hat k$
+- $3\times10^{-8}\sin(1.6\times10^3x+48\times10^{10}t)\,\hat i$
+- $9\sin(1.6\times10^3x-48\times10^{10}t)\,\hat k$
+= 1
+~ $E_0 = cB_0$, and $\vec E\times\vec B$ points along the direction of travel.
+> $E_0 = 3\times10^8\times3\times10^{-8} = 9$ V/m.
+> The $+$ sign between $x$ and $t$ means the wave travels along $-x$.
+> $\hat k\times\hat j = -\hat i$, so $\vec E$ is along $+\hat k$.
+! Taking the wave as travelling along $+x$.
+@ p2001071-14|Wave optics
+Light falls normally on a single slit and the second diffraction minimum is at $60^\circ$ from the centre. The first minimum is at about
+- $20^\circ$
+- $26^\circ$
+- $30^\circ$
+- $45^\circ$
+= 2
+~ Minima are at $a\sin\theta = n\lambda$.
+> $a\sin60^\circ = 2\lambda$, so $\dfrac\lambda a = 0.433$.
+> $\sin\theta_1 = 0.433$ gives $\theta_1 = 25.7^\circ$.
+! Halving the angle. It is the sine that is halved.
+@ p2001071-15|Capacitors
+A parallel-plate capacitor of plate area $A$ and gap $d$ is filled with a material of dielectric constant $K(1+\alpha x)$, $x$ being the distance from one plate. If $\alpha d\ll1$, the capacitance is best given by
+- $\dfrac{A\varepsilon_0K}d(1+\alpha d)$
+- $\dfrac{A\varepsilon_0K}d\left(1+\dfrac{\alpha^2d^2}2\right)$
+- $\dfrac{A\varepsilon_0K}d\left(1+\dfrac{\alpha d}2\right)$
+- $\dfrac{AK\varepsilon_0}d$
+= 3
+~ The thin slices are in series, so add the values of $\dfrac1{dC} = \dfrac{dx}{\varepsilon_0AK(1+\alpha x)}$.
+> $\dfrac1C = \dfrac{\ln(1+\alpha d)}{\varepsilon_0AK\alpha}\approx\dfrac d{\varepsilon_0AK}\left(1-\dfrac{\alpha d}2\right)$.
+> So $C\approx\dfrac{A\varepsilon_0K}d\left(1+\dfrac{\alpha d}2\right)$.
+! Stopping at $\ln(1+\alpha d)\approx\alpha d$, which loses the correction.
+@ p2001071-16|Thermodynamics
+One litre of dry air at STP expands adiabatically to $3$ litres. With $\gamma = 1.40$ and $3^{1.4} = 4.6555$, the work done by the air is about
+- $48$ J
+- $60.7$ J
+- $90$ J
+- $100.8$ J
+= 3
+~ $W = \dfrac{P_1V_1-P_2V_2}{\gamma-1}$.
+> $P_1V_1 = 101.3$ J and $P_2 = \dfrac{P_1}{4.6555}$, so $P_2V_2 = \dfrac{3\times101.3}{4.6555} = 65.3$ J.
+> $W = \dfrac{101.3-65.3}{0.4} = 90$ J.
+! Using the isothermal formula, which gives $111$ J.
+@ p2001071-17|Thermal properties
+A metal cube has linear expansion coefficient $5\times10^{-5}\ \mathrm{/^\circ C}$ along $x$ and $5\times10^{-6}\ \mathrm{/^\circ C}$ along $y$ and $z$. Its coefficient of volume expansion is $C\times10^{-6}\ \mathrm{/^\circ C}$. Find $C$.
+= 60
+~ For small changes, the volume coefficient is the sum of the three linear ones.
+> $\gamma = \alpha_x+\alpha_y+\alpha_z = (50+5+5)\times10^{-6}$.
+> $C = 60$.
+! Using $3\alpha$, which holds only when all three directions are alike.
+@ p2001071-18|Work, energy and power
+A $1$ kg particle slides from rest down a smooth track from a height of $2$ m, leaves the other end of the track and then moves as a projectile. At the highest point of its flight it is $1$ m above the ground. With $g = 10\ \mathrm{m/s^2}$, find its kinetic energy there in joules.
+= 10
+~ Only gravity does work all the way, so mechanical energy is conserved.
+> $K = mg(2-1) = 1\times10\times1 = 10$ J.
+! Taking the kinetic energy as zero at the highest point. The horizontal velocity remains.
+@ p2001071-19|Dual nature of matter
+Radiation of wavelength $310$ nm and intensity $6.4\times10^{-5}\ \mathrm{W/cm^2}$ falls normally on $1\ \mathrm{cm^2}$ of a metal of work function $2$ eV. One photon in $10^3$ ejects an electron. If $10^x$ electrons are ejected per second, find $x$. ($hc = 1240$ eV nm, $1$ eV $= 1.6\times10^{-19}$ J.)
+= 11
+~ Number of photons per second $= \dfrac{\text{power}}{\text{energy of one photon}}$.
+> Photon energy: $\dfrac{1240}{310} = 4$ eV $= 6.4\times10^{-19}$ J, which is more than $2$ eV.
+> Photons per second: $\dfrac{6.4\times10^{-5}}{6.4\times10^{-19}} = 10^{14}$.
+> Electrons per second: $\dfrac{10^{14}}{10^3} = 10^{11}$.
+! Dividing by the photon energy less the work function.
+@ p2001071-20|Electromagnetic induction
+A closed wire loop goes through $A(0,0,0)$, $B(5,0,0)$, $C(5,5,0)$, $D(0,5,0)$, $E(0,5,5)$, $F(0,0,5)$ and back to $A$, with lengths in metres. The field is $\vec B = (3\hat i+4\hat k)$ T. Find the magnitude of the flux through the loop, in Wb.
+= 175
+~ Split the loop into two flat squares that share the side $AD$.
+> $ABCD$ in the $xy$-plane has area vector $25\hat k$, and gives $4\times25 = 100$ Wb.
+> $ADEF$ in the $yz$-plane has area vector $25\hat i$, and gives $3\times25 = 75$ Wb.
+> Going round the loop in order makes both positive: $175$ Wb.
+! Using only one of the two squares.
+@ c2001071-1|Mole concept
+Which statement was not part of Dalton's atomic theory?
+- Matter is made of atoms that cannot be divided
+- Equal volumes of gases at the same temperature and pressure hold equal numbers of molecules
+- All atoms of one element have the same mass and properties
+- A chemical reaction only rearranges atoms
+= 2
+~ Dalton's theory is about atoms and how they combine. It does not explain the volumes of gases.
+> The statement on equal volumes is Avogadro's law, which came later.
+> The other three are Dalton's own points, although some of them had to be changed later.
+! Choosing a statement because it is now known to be wrong. The question asks what Dalton said.
+@ c2001071-2|Coordination compounds
+The bonding in $[\mathrm{Ni(CO)_4}]$ is explained most fully by
+- Werner's theory
+- valence bond theory
+- crystal field theory
+- molecular orbital theory
+= 4
+~ The metal–carbon bond has a $\sigma$ part and a $\pi$ part, by back donation.
+> Crystal field theory treats ligands as point charges, and valence bond theory leaves out back donation.
+> Molecular orbital theory covers both CO $\to$ Ni $\sigma$ donation and Ni $\to$ CO $\pi^*$ donation.
+! Choosing crystal field theory, which cannot explain why a neutral ligand like CO is so strong.
+@ c2001071-3|Redox reactions
+The oxidation numbers of potassium in $\mathrm{K_2O}$, $\mathrm{K_2O_2}$ and $\mathrm{KO_2}$ are
+- $+1, +2$ and $+4$
+- $+2, +1$ and $+\dfrac12$
+- $+1, +1$ and $+1$
+- $+1, +4$ and $+2$
+= 3
+~ An alkali metal is always $+1$ in its compounds. It is oxygen that changes.
+> Oxygen is $-2$ in the oxide, $-1$ in the peroxide and $-\dfrac12$ in the superoxide.
+> Potassium is $+1$ in all three.
+! Fixing oxygen at $-2$ everywhere.
+@ c2001071-4|d- and f-block elements
+The atomic radius of silver is closest to that of
+- Cu
+- Hg
+- Au
+- Ni
+= 3
+~ The lanthanoid contraction makes the $4d$ and $5d$ elements of a group almost the same size.
+> The filled $4f$ shell shields poorly, which cancels the increase in size expected for a new shell.
+> Ag and Au both have a radius of about $144$ pm.
+! Choosing Cu, which is in the same group but is clearly smaller.
+@ c2001071-5|Solutions
+At $35$ °C the vapour pressures of $\mathrm{CS_2}$ and acetone are $512$ and $344$ mm Hg. A solution of the two has a vapour pressure of $600$ mm Hg. Which statement is false?
+- Raoult's law is not obeyed by this system
+- $\mathrm{CS_2}$ and acetone attract each other less than they attract their own kind
+- Heat must be absorbed to make the solution at $35$ °C
+- $100$ mL of each liquid mix to give less than $200$ mL
+= 4
+~ An ideal solution would lie between $344$ and $512$ mm Hg. A value of $600$ means a positive deviation.
+> In a positive deviation the unlike molecules attract weakly, so they escape easily.
+> Mixing then absorbs heat, and the volume grows to more than $200$ mL.
+! Taking this as a negative deviation, where the volume does shrink.
+@ c2001071-6|Organic purification
+m-Chloroaniline, m-chlorophenol and m-chlorobenzoic acid are dissolved in ethyl acetate. Shaking with saturated $\mathrm{NaHCO_3}$ takes out A. Shaking what is left with dilute NaOH takes out B, and C stays in the organic layer. A, B and C are
+- m-chlorobenzoic acid, m-chlorophenol, m-chloroaniline
+- m-chlorophenol, m-chlorobenzoic acid, m-chloroaniline
+- m-chloroaniline, m-chlorobenzoic acid, m-chlorophenol
+- m-chlorobenzoic acid, m-chloroaniline, m-chlorophenol
+= 1
+~ The stronger the acid, the weaker the base that can take it into water.
+> $\mathrm{NaHCO_3}$ reacts with the carboxylic acid only.
+> NaOH reacts with the phenol, which is a weaker acid.
+> The amine is a base and stays in the organic layer.
+! Thinking that $\mathrm{NaHCO_3}$ also takes out the phenol.
+@ c2001071-7|Alcohols, phenols and ethers
+Methyloxirane (1-methyl ethylene oxide) is treated with excess HBr. The product is
+- 2-bromopropan-1-ol
+- 1,2-dibromopropane
+- 1,1-dibromopropane
+- 1,3-dibromopropane
+= 2
+~ HBr opens the ring to a bromo alcohol, and excess HBr then replaces the OH group.
+> Protonation and attack by $\mathrm{Br^-}$ open the strained ring.
+> The OH on the next carbon is also replaced by Br, which gives $\mathrm{CH_3CHBrCH_2Br}$.
+! Stopping at the bromo alcohol and missing the word excess.
+@ c2001071-8|Periodic properties
+The electron gain enthalpies of F, Cl, Br and I, in kJ/mol, are in that order
+- $-296, -325, -333, -349$
+- $-333, -349, -325, -296$
+- $-349, -333, -325, -296$
+- $-333, -325, -349, -296$
+= 2
+~ The values become less negative down the group, except that chlorine beats fluorine.
+> Fluorine is so small that the added electron is pushed back strongly by those already there.
+> So Cl has the most negative value, then F, Br and I.
+! Putting fluorine highest because it is the most electronegative.
+@ c2001071-9|Coordination compounds
+The IUPAC name of $[\mathrm{Pt(NH_3)_2Cl(NH_2CH_3)}]\mathrm{Cl}$ is
+- diamminechlorido(methanamine)platinum(II) chloride
+- bisammine(methanamine)chloridoplatinum(II) chloride
+- diammine(methanamine)chloridoplatinum(II) chloride
+- diamminechlorido(aminomethane)platinum(IV) chloride
+= 1
+~ Name the ligands in alphabetical order, leaving out prefixes such as di, and then the metal with its oxidation state.
+> Order: ammine, chlorido, methanamine.
+> The ion has charge $+1$: $x-1 = +1$, so platinum is $+2$.
+! Putting chlorido after methanamine, or using bis for a simple ligand like ammonia.
+@ c2001071-10|States of matter
+The order of decreasing strength of these forces is
+- ion–dipole $>$ ion–ion $>$ dipole–dipole
+- dipole–dipole $>$ ion–dipole $>$ ion–ion
+- ion–ion $>$ ion–dipole $>$ dipole–dipole
+- ion–dipole $>$ dipole–dipole $>$ ion–ion
+= 3
+~ The force grows with the amount of charge taking part.
+> Ions have full charges and dipoles only partial ones.
+> So two ions attract most strongly and two dipoles least.
+! Placing ion–dipole highest because it dissolves salts. Many dipoles act together there.
+@ c2001071-11|Biomolecules
+Riboflavin, thiamine, pyridoxine and ascorbic acid prevent, in that order
+- cheilosis, beriberi, convulsions, scurvy
+- beriberi, cheilosis, scurvy, convulsions
+- cheilosis, convulsions, beriberi, scurvy
+- scurvy, beriberi, convulsions, cheilosis
+= 1
+~ Turn each name into its vitamin letter first.
+> Riboflavin is $\mathrm{B_2}$: cheilosis. Thiamine is $\mathrm{B_1}$: beriberi.
+> Pyridoxine is $\mathrm{B_6}$: convulsions. Ascorbic acid is C: scurvy.
+! Mixing up $\mathrm{B_1}$ and $\mathrm{B_2}$.
+@ c2001071-12|Chemical bonding
+The dipole moments of $\mathrm{CCl_4}$, $\mathrm{CHCl_3}$ and $\mathrm{CH_4}$ follow the order
+- $\mathrm{CHCl_3 < CH_4 = CCl_4}$
+- $\mathrm{CCl_4 < CH_4 < CHCl_3}$
+- $\mathrm{CH_4 < CCl_4 < CHCl_3}$
+- $\mathrm{CH_4 = CCl_4 < CHCl_3}$
+= 4
+~ In a regular tetrahedron with four equal bonds the bond dipoles cancel.
+> $\mathrm{CCl_4}$ and $\mathrm{CH_4}$ have zero dipole moment.
+> $\mathrm{CHCl_3}$ is not symmetrical, so it has a dipole moment of about $1$ D.
+! Giving $\mathrm{CCl_4}$ a dipole because each C–Cl bond is polar.
+@ c2001071-13|Haloalkanes and haloarenes
+Which reaction does not give the Saytzeff alkene as the main product?
+- $\mathrm{(CH_3)_3C-CH(OH)CH_3}$ with concentrated $\mathrm{H_2SO_4}$
+- $\mathrm{(CH_3)_2CH-CHBr-CH_3}$ with alcoholic KOH
+- $\mathrm{(CH_3)_2CH-CHBr-CH_3}$ with potassium tert-butoxide
+- $\mathrm{(CH_3)_2C(OH)-CH_2-CHO}$ on heating
+= 3
+~ A bulky base takes the hydrogen that is easiest to reach, and gives the less substituted alkene.
+> Potassium tert-butoxide removes H from the end $\mathrm{CH_3}$ and forms mainly 3-methylbut-1-ene.
+> Alcoholic KOH gives 2-methylbut-2-ene.
+> The acid route goes through a rearranged tertiary cation to 2,3-dimethylbut-2-ene, and the aldol loses water to form the conjugated alkene.
+! Treating all strong bases alike and missing the size of the base.
+@ c2001071-14|Electrochemistry
+Given $E^\circ(\mathrm{Cu^{2+}/Cu}) = 0.34$ V and $E^\circ(\mathrm{Cu^+/Cu}) = 0.522$ V, $E^\circ(\mathrm{Cu^{2+}/Cu^+})$ is
+- $-0.182$ V
+- $0.158$ V
+- $0.182$ V
+- $-0.158$ V
+= 2
+~ Add $nE^\circ$, not $E^\circ$, because it is $\Delta G^\circ = -nFE^\circ$ that adds up.
+> $\mathrm{Cu^{2+}+2e^-\to Cu}$: $nE^\circ = 0.68$. $\mathrm{Cu^++e^-\to Cu}$: $nE^\circ = 0.522$.
+> Their difference is $\mathrm{Cu^{2+}+e^-\to Cu^+}$, with $E^\circ = 0.68-0.522 = 0.158$ V.
+! Taking the plain difference, $0.34-0.522 = -0.182$ V.
+@ c2001071-15|Atomic structure
+How many orbitals are linked with $n = 5$ and can hold an electron of $m_s = +\dfrac12$?
+- $11$
+- $15$
+- $25$
+- $50$
+= 3
+~ A shell has $n^2$ orbitals, and each can hold one electron of each spin.
+> $n^2 = 25$.
+> Every one of them can hold an electron with $m_s = +\dfrac12$.
+! Giving $50$, the number of electrons.
+@ c2001071-16|Equilibrium
+Solution A has $4$ g of NaOH in $100$ L of water, and solution B has $9.8$ g of $\mathrm{H_2SO_4}$ in $100$ L. $40$ L of A is mixed with $10$ L of B. Find the pH of the mixture, to one decimal place. ($\log2 = 0.3$.)
+= 10.6
+~ Compare the moles of $\mathrm{OH^-}$ and $\mathrm{H^+}$, then divide the excess by the total volume.
+> Both solutions are $10^{-3}$ M. $\mathrm{OH^-}$: $0.04$ mol. $\mathrm{H^+}$: $2\times0.01 = 0.02$ mol.
+> Left: $0.02$ mol of $\mathrm{OH^-}$ in $50$ L, which is $4\times10^{-4}$ M.
+> pOH $= 4-0.6 = 3.4$, so pH $= 10.6$.
+! Counting only one $\mathrm{H^+}$ from each $\mathrm{H_2SO_4}$.
+@ c2001071-17|Chemical thermodynamics
+For $\mathrm{A(l)\to2B(g)}$ at $300$ K, $\Delta U = 2.1$ kcal and $\Delta S = 20\ \mathrm{cal\,K^{-1}}$. With $R = 2\ \mathrm{cal\,K^{-1}mol^{-1}}$, find $\Delta G$ in kcal.
+= -2.7
+~ First $\Delta H = \Delta U+\Delta n_gRT$, then $\Delta G = \Delta H-T\Delta S$.
+> $\Delta n_g = 2$, so $\Delta H = 2.1+\dfrac{2\times2\times300}{1000} = 3.3$ kcal.
+> $\Delta G = 3.3-\dfrac{300\times20}{1000} = -2.7$ kcal.
+! Using $\Delta U$ in place of $\Delta H$, which gives $-3.9$ kcal.
+@ c2001071-18|Chemical kinetics
+$^{90}\mathrm{Sr}$ has a half-life of $6.93$ years. If $1\ \mu$g of it is taken up by bone and lost only by decay, how many years does it take to fall by $90\%$? Take $\ln10 = 2.303$ and $\ln2 = 0.693$, and round to the nearest integer.
+= 23
+~ Decay is first order, and $10\%$ is left at the end.
+> $k = \dfrac{0.693}{6.93} = 0.1$ per year.
+> $t = \dfrac{\ln10}k = 23.03$ years.
+! Using $90\%$ as the part that is left.
+@ c2001071-19|p-block elements
+Chlorine reacts with hot concentrated NaOH to give X and Y, and X gives a white precipitate with $\mathrm{AgNO_3}$. Find the average Cl–O bond order in the anion of Y, to two decimal places.
+= 1.67
+~ Hot concentrated alkali gives chloride and chlorate.
+> $\mathrm{3Cl_2+6NaOH\to5NaCl+NaClO_3+3H_2O}$, so X is NaCl and Y is $\mathrm{NaClO_3}$.
+> $\mathrm{ClO_3^-}$ has two double bonds and one single bond shared over three links: $\dfrac53 = 1.67$.
+! Taking Y as NaOCl, which forms in cold dilute alkali.
+@ m2001071-1|Differentiation
+If $x^k+y^k = a^k$ $(a, k > 0)$ and $\dfrac{dy}{dx}+\left(\dfrac yx\right)^{1/3} = 0$, then $k$ is
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac32$
+- $\dfrac43$
+= 2
+~ Differentiate the curve and compare the powers.
+> $kx^{k-1}+ky^{k-1}\dfrac{dy}{dx} = 0$ gives $\dfrac{dy}{dx} = -\left(\dfrac yx\right)^{1-k}$.
+> $1-k = \dfrac13$, so $k = \dfrac23$.
+! Writing the power as $k-1$, which gives $\dfrac43$.
+@ m2001071-2|Matrices and determinants
+$\alpha$ is a root of $x^2+x+1 = 0$ and $A = \dfrac1{\sqrt3}\begin{bmatrix}1&1&1\\1&\alpha&\alpha^2\\1&\alpha^2&\alpha^4\end{bmatrix}$. Then $A^{31}$ equals
+- $A$
+- $A^2$
+- $A^3$
+- $I_3$
+= 3
+~ Use $\alpha^3 = 1$ and $1+\alpha+\alpha^2 = 0$ to find the small powers.
+> $A^2 = \begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix}$, which swaps two rows, so $A^4 = I$.
+> $31 = 4\times7+3$, so $A^{31} = A^3$.
+! Taking $A^2 = I$.
+@ m2001071-3|Trigonometry
+$\alpha$ and $\beta$ are roots for $x$ of $(k+1)\tan^2x-\sqrt2\lambda\tan x = 1-k$, where $k\ne-1$ and $\lambda$ is real. If $\tan^2(\alpha+\beta) = 50$, a value of $\lambda$ is
+- $5$
+- $10$
+- $5\sqrt2$
+- $10\sqrt2$
+= 2
+~ $\tan\alpha$ and $\tan\beta$ are the roots of a quadratic, so use their sum and product.
+> Sum $= \dfrac{\sqrt2\lambda}{k+1}$ and product $= \dfrac{k-1}{k+1}$.
+> $\tan(\alpha+\beta) = \dfrac{\sqrt2\lambda/(k+1)}{2/(k+1)} = \dfrac\lambda{\sqrt2}$.
+> $\dfrac{\lambda^2}2 = 50$, so $\lambda = \pm10$.
+! A wrong sign for the product of the roots.
+@ m2001071-4|Vectors
+$\vec a = \alpha\hat i+2\hat j+\beta\hat k$ lies in the plane of $\vec b = \hat i+\hat j$ and $\vec c = \hat i-\hat j+4\hat k$, and it lies along the internal bisector of the angle between them. Find $\alpha+\beta$.
+= 8
+~ The internal bisector is along $\hat b+\hat c$, the sum of the unit vectors.
+> $|\vec b| = \sqrt2$ and $|\vec c| = 3\sqrt2$, so $\hat b+\hat c = \dfrac{3\vec b+\vec c}{3\sqrt2} = \dfrac{4\hat i+2\hat j+4\hat k}{3\sqrt2}$.
+> The $\hat j$ part must be $2$, so $\alpha = 4$ and $\beta = 4$.
+! Adding $\vec b$ and $\vec c$ without making them unit vectors.
+@ m2001071-5|Complex numbers
+If $\mathrm{Re}\left(\dfrac{z-1}{2z+i}\right) = 1$ with $z = x+iy$, then $(x, y)$ lies on a
+- straight line of slope $-\dfrac23$
+- straight line of slope $\dfrac32$
+- circle with centre $\left(-\dfrac12, -\dfrac32\right)$
+- circle of diameter $\dfrac{\sqrt5}2$
+= 4
+~ Multiply by the conjugate of the denominator and take the real part.
+> $2x(x-1)+y(2y+1) = 4x^2+(2y+1)^2$.
+> This gives $x^2+y^2+x+\dfrac32y+\dfrac12 = 0$, with centre $\left(-\dfrac12, -\dfrac34\right)$.
+> $r^2 = \dfrac14+\dfrac9{16}-\dfrac12 = \dfrac5{16}$, so the diameter is $\dfrac{\sqrt5}2$.
+! Halving the coefficient of $y$ wrongly when finding the centre.
+@ m2001071-6|Permutations and combinations
+How many six-digit numbers use only the digits $1, 3, 5, 7, 9$, with each of them appearing at least once?
+- $6!$
+- $\dfrac12(6!)$
+- $5^6$
+- $\dfrac52(6!)$
+= 4
+~ Six places and five digits, so exactly one digit appears twice.
+> Choose the repeated digit in $5$ ways.
+> Arrange in $\dfrac{6!}{2!}$ ways. Total $\dfrac52(6!) = 1800$.
+! Forgetting to divide by $2!$ for the repeated digit.
+@ m2001071-7|Conic sections
+An ellipse has $6$ units between its foci and $12$ units between its directrices. Its latus rectum is
+- $\sqrt3$
+- $2\sqrt3$
+- $3\sqrt2$
+- $\dfrac3{\sqrt2}$
+= 3
+~ $2ae = 6$ and $\dfrac{2a}e = 12$.
+> Multiply $ae = 3$ and $\dfrac ae = 6$: $a^2 = 18$.
+> $b^2 = a^2-a^2e^2 = 18-9 = 9$.
+> Latus rectum $= \dfrac{2b^2}a = \dfrac{18}{3\sqrt2} = 3\sqrt2$.
+! Giving $\dfrac{b^2}a$, which is half the latus rectum.
+@ m2001071-8|Area under curves
+The area inside $x^2+y^2 = 2$ but outside the region bounded by $y^2 = x$ and $y = x$ is
+- $\dfrac16(24\pi-1)$
+- $\dfrac13(6\pi-1)$
+- $\dfrac13(12\pi-1)$
+- $\dfrac16(12\pi-1)$
+= 4
+~ The small region lies fully inside the circle, so subtract its area from the area of the circle.
+> The parabola and line meet at $(0, 0)$ and $(1, 1)$, and $(1, 1)$ is on the circle.
+> Small area: $\displaystyle\int_0^1(\sqrt x-x)\,dx = \frac23-\frac12 = \frac16$.
+> Answer: $2\pi-\dfrac16$.
+! Taking the area of the circle as $4\pi$.
+@ m2001071-9|Probability
+A fair coin is tossed $5$ times. $X = k$ if the longest run of heads is $k$ for $k = 3, 4, 5$, and $X = -1$ otherwise. The expected value of $X$ is
+- $\dfrac18$
+- $\dfrac3{16}$
+- $-\dfrac18$
+- $-\dfrac3{16}$
+= 1
+~ Count the sequences out of $32$ for each value.
+> Longest run $3$: $5$ sequences. Run $4$: $2$. Run $5$: $1$. The other $24$ give $-1$.
+> $E(X) = \dfrac{15+8+5-24}{32} = \dfrac18$.
+! Counting HHHTH and HTHHH only once, or leaving them out.
+@ m2001071-10|Number theory
+The greatest positive integer $k$ for which $49^k+1$ divides $49^{125}+49^{124}+\dots+49^2+49+1$ is
+- $32$
+- $60$
+- $63$
+- $65$
+= 3
+~ Sum the geometric series and factorise it as a difference of squares.
+> Sum $= \dfrac{49^{126}-1}{48} = \dfrac{(49^{63}-1)}{48}(49^{63}+1)$.
+> $48$ divides $49^{63}-1$, so $49^{63}+1$ is a factor and $k = 63$.
+! Counting $125$ terms in place of $126$.
+@ m2001071-11|Functions
+If $g(x) = x^2+x-1$ and $g(f(x)) = 4x^2-10x+5$, then $f\left(\dfrac54\right)$ is
+- $\dfrac32$
+- $-\dfrac12$
+- $\dfrac12$
+- $-\dfrac32$
+= 2
+~ Put $x = \dfrac54$ and solve for $f$.
+> $g(f) = \dfrac{25}4-\dfrac{25}2+5 = -\dfrac54$.
+> $f^2+f-1 = -\dfrac54$ gives $\left(f+\dfrac12\right)^2 = 0$, so $f = -\dfrac12$.
+! Putting $\dfrac54$ into $g$ and not into $g(f(x))$.
+@ m2001071-12|Definite integration
+For fixed positive $a$ and $b$, $f(a+b+1-x) = f(x)$ for all $x$. Then $\dfrac1{a+b}\displaystyle\int_a^bx\big(f(x)+f(x+1)\big)dx$ equals
+- $\displaystyle\int_a^bf(x)\,dx$
+- $\displaystyle\int_{a+1}^{b+1}f(x+1)\,dx$
+- $2\displaystyle\int_a^bf(x)\,dx$
+- $\displaystyle\int_{a-1}^{b-1}f(x)\,dx$
+= 1
+~ Replace $x$ by $a+b-x$ and add the two forms.
+> $f(a+b-x) = f(x+1)$ and $f(a+b-x+1) = f(x)$, so the bracket does not change.
+> Adding: $2I = \displaystyle\int_a^b\big(f(x)+f(x+1)\big)dx$.
+> The same change of variable shows that $\displaystyle\int_a^bf(x+1)\,dx = \int_a^bf(x)\,dx$, so $I = \displaystyle\int_a^bf(x)\,dx$.
+! Forgetting to divide by $2$ at the end.
+@ m2001071-13|Matrices and determinants
+For distinct non-zero real $a, b, c$, the system $2x+2ay+az = 0$, $2x+3by+bz = 0$, $2x+4cy+cz = 0$ has a non-zero solution. Then
+- $a+b+c = 0$
+- $a, b, c$ are in A.P.
+- $\dfrac1a, \dfrac1b, \dfrac1c$ are in A.P.
+- $a, b, c$ are in G.P.
+= 3
+~ The determinant of the coefficients must be zero.
+> Subtract the first row: $(3b-2a)(c-a)-(4c-2a)(b-a) = 0$.
+> This becomes $2ac = ab+bc$, or $\dfrac2b = \dfrac1a+\dfrac1c$.
+! Dividing too early and reading the condition as an A.P. of $a, b, c$.
+@ m2001071-14|Differentiation
+For $\alpha\in\left(\dfrac{3\pi}4, \pi\right)$, $y = \sqrt{2\left(\dfrac{\tan\alpha+\cot\alpha}{1+\tan^2\alpha}\right)+\dfrac1{\sin^2\alpha}}$. At $\alpha = \dfrac{5\pi}6$, $\dfrac{dy}{d\alpha}$ is
+- $-\dfrac14$
+- $\dfrac43$
+- $4$
+- $-4$
+= 3
+~ Simplify under the root to a perfect square, and mind its sign.
+> $\dfrac{\tan\alpha+\cot\alpha}{1+\tan^2\alpha} = \cot\alpha$, so $y = \sqrt{(1+\cot\alpha)^2} = |1+\cot\alpha|$.
+> Here $\cot\alpha < -1$, so $y = -1-\cot\alpha$ and $\dfrac{dy}{d\alpha} = \mathrm{cosec}^2\alpha = 4$.
+! Dropping the modulus, which gives $-4$.
+@ m2001071-15|Differential equations
+If $e^y\left(\dfrac{dy}{dx}-1\right) = e^x$ and $y(0) = 0$, then $y(1)$ is
+- $\log_e2$
+- $2+\log_e2$
+- $2e$
+- $1+\log_e2$
+= 4
+~ Put $t = e^y$ to get a linear equation.
+> $\dfrac{dt}{dx}-t = e^x$, and the integrating factor is $e^{-x}$.
+> $te^{-x} = x+C$, with $C = 1$ from $y(0) = 0$.
+> $e^y = e^x(x+1)$, so $y(1) = 1+\log_e2$.
+! Forgetting the constant of integration.
+@ m2001071-16|Sequences and series
+Five numbers in A.P. have sum $25$ and product $2520$, and one of them is $-\dfrac12$. The greatest of them is
+- $\dfrac{21}2$
+- $7$
+- $16$
+- $27$
+= 3
+~ Take the numbers as $5-2d, 5-d, 5, 5+d, 5+2d$.
+> $(25-d^2)(25-4d^2) = 504$ gives $4d^4-125d^2+121 = 0$, so $d^2 = 1$ or $\dfrac{121}4$.
+> $-\dfrac12$ appears only for $d = \dfrac{11}2$.
+> The greatest is $5+11 = 16$.
+! Taking $d = 1$, which gives $7$ but has no $-\dfrac12$.
+@ m2001071-17|Limits and continuity
+$S$ is the set of points where $f(x) = |2-|x-3||$ is not differentiable. Find $\displaystyle\sum_{x\in S}f(f(x))$.
+= 3
+~ The corners are where an expression inside a modulus is zero.
+> $x = 3$, and $|x-3| = 2$ gives $x = 1, 5$.
+> $f(1) = f(5) = 0$ and $f(3) = 2$.
+> $f(0) = 1$ and $f(2) = 1$, so the sum is $1+1+1 = 3$.
+! Adding $f(x)$ in place of $f(f(x))$.
+@ m2001071-18|Coordinate geometry
+$P$ is a point inside the triangle $A(1, 0)$, $B(6, 2)$, $C\left(\dfrac32, 6\right)$ such that triangles $APC$, $APB$ and $BPC$ have equal areas. If $Q = \left(-\dfrac76, -\dfrac13\right)$, find $PQ$.
+= 5
+~ The point that splits a triangle into three equal areas is its centroid.
+> $P = \left(\dfrac{1+6+1.5}3, \dfrac{0+2+6}3\right) = \left(\dfrac{17}6, \dfrac83\right)$.
+> $PQ = \sqrt{4^2+3^2} = 5$.
+! Using the incentre or circumcentre.
+@ m2001071-19|Statistics
+The first $n$ natural numbers have variance $10$, and the first $m$ even natural numbers have variance $16$. Find $m+n$.
+= 18
+~ The variance of $1, 2, \dots, n$ is $\dfrac{n^2-1}{12}$. Doubling the numbers multiplies it by $4$.
+> $\dfrac{n^2-1}{12} = 10$ gives $n = 11$.
+> $\dfrac{4(m^2-1)}{12} = 16$ gives $m = 7$.
+! Multiplying the variance by $2$ for the even numbers.
+@ m2001071-20|Limits and continuity
+Find $\displaystyle\lim_{x\to2}\frac{3^x+3^{3-x}-12}{3^{-x/2}-3^{1-x}}$.
+= 36
+~ Put $t = 3^{x/2}$, which tends to $3$.
+> The fraction becomes $\dfrac{t^4-12t^2+27}{t-3} = \dfrac{(t^2-3)(t^2-9)}{t-3}$.
+> This is $(t^2-3)(t+3)\to6\times6 = 36$.
+! A slip in clearing $\dfrac1t-\dfrac3{t^2}$.
