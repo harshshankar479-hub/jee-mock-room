@@ -1,0 +1,696 @@
+# JEE Main 2019 · 10 Apr, Shift 2
+@ p1904102-1|Units and dimensions
+In the relation $X=5YZ^2$, $X$ is a capacitance and $Z$ is a magnetic field. The dimensions of $Y$ are:
+- $[M^{-3}L^{-2}T^8A^4]$
+- $[M^{-1}L^{-2}T^4A^2]$
+- $[M^{-2}L^0T^{-4}A^{-2}]$
+- $[M^{-2}L^{-2}T^6A^3]$
+= 1
+~ $[Y]=[X]/[Z]^2$.
+> Capacitance: $[M^{-1}L^{-2}T^4A^2]$. Magnetic field: $[MT^{-2}A^{-1}]$.
+> $[Y]=\dfrac{M^{-1}L^{-2}T^4A^2}{M^2T^{-4}A^{-2}}=M^{-3}L^{-2}T^8A^4$.
+! Square the dimensions of $Z$ before dividing.
+@ p1904102-2|Work, energy and power
+A $20$ g bullet moving at $1$ m/s goes through a mud wall $20$ cm thick. The wall offers a mean resistance of $2.5\times10^{-2}$ N. Its speed on coming out is close to:
+- $0.7$ m/s
+- $0.3$ m/s
+- $0.1$ m/s
+- $0.4$ m/s
+= 1
+~ The work done against the resistance equals the loss of kinetic energy.
+> Retardation $=\dfrac{2.5\times10^{-2}}{0.02}=1.25$ m/s².
+> $v^2=1-2(1.25)(0.2)=0.5$, so $v\approx0.7$ m/s.
+! $0.5$ is $v^2$, not $v$.
+@ p1904102-3|Motion in a plane
+A plane rises at $30^\circ$ to the horizontal. From its foot a particle is thrown up the plane at $2$ m/s, at $15^\circ$ to the plane. With $g=10$ m/s², it lands on the plane at a distance from the foot close to:
+- $20$ cm
+- $18$ cm
+- $14$ cm
+- $26$ cm
+= 1
+~ Take axes along and across the plane.
+> Time of flight $=\dfrac{2u\sin15^\circ}{g\cos30^\circ}$.
+> Distance $=\dfrac{2u^2\sin15^\circ\cos45^\circ}{g\cos^230^\circ}=\dfrac{8\times0.259\times0.707}{7.5}\approx0.195$ m.
+! The launch angle with the horizontal is $45^\circ$, but $15^\circ$ is the angle with the plane.
+@ p1904102-4|Laws of motion
+Block A ($1$ kg) lies on block B ($3$ kg), which lies on a table. The friction coefficient is $0.2$ at both surfaces, and $g=10$ m/s². The largest horizontal force on B for which A does not slide over B is:
+- $16$ N
+- $12$ N
+- $40$ N
+- $8$ N
+= 1
+~ Only friction from B moves A, so A can accelerate at most at $\mu g$.
+> $a_{\max}=0.2\times10=2$ m/s².
+> Friction from the table $=0.2\times4\times10=8$ N.
+> $F-8=4\times2$, so $F=16$ N.
+! Do not forget the friction between B and the table.
+@ p1904102-5|Rotational motion
+A uniform solid sphere of mass $M$ and radius $R$ is divided into two parts. The part of mass $\dfrac{7M}8$ is made into a uniform disc of radius $2R$, and the rest into a uniform solid sphere. $I_1$ is the disc's moment of inertia about its axis and $I_2$ the new sphere's about its axis. $I_1/I_2$ is:
+- $140$
+- $185$
+- $65$
+- $285$
+= 1
+~ The density stays the same, so mass $M/8$ gives radius $R/2$.
+> $I_1=\tfrac12\cdot\tfrac{7M}8(2R)^2=\tfrac74MR^2$.
+> $I_2=\tfrac25\cdot\tfrac M8\left(\tfrac R2\right)^2=\tfrac{MR^2}{80}$.
+> Ratio $=\tfrac74\times80=140$.
+! One eighth of the mass means half the radius, not one eighth.
+@ p1904102-7|Rotational motion
+A particle of mass $2$ kg has position $\vec r=2t\,\hat i-3t^2\,\hat j$ (SI units). Its angular momentum about the origin at $t=2$ s, in SI units, is:
+- $-48\hat k$
+- $36\hat k$
+- $48(\hat i+\hat j)$
+- $-34(\hat k-\hat i)$
+= 1
+~ $\vec L=m\,\vec r\times\vec v$.
+> At $t=2$: $\vec r=4\hat i-12\hat j$ and $\vec v=2\hat i-12\hat j$.
+> $\vec r\times\vec v=(-48+24)\hat k=-24\hat k$.
+> $\vec L=2(-24\hat k)=-48\hat k$.
+! Both $\vec r$ and $\vec v$ lie in the $xy$-plane, so $\vec L$ can only be along $z$.
+@ p1904102-8|Gravitation
+A spacecraft circles a planet $20$ km above its surface under gravity alone. The planet has mass $8\times10^{22}$ kg and radius $2\times10^6$ m, and $G=6.67\times10^{-11}$ SI units. The number of full orbits in $24$ hours is:
+- $11$
+- $17$
+- $9$
+- $13$
+= 1
+~ $T=2\pi\sqrt{\dfrac{r^3}{GM}}$ with $r=R+h$.
+> $r=2.02\times10^6$ m and $GM=5.34\times10^{12}$.
+> $T=2\pi\sqrt{1.545\times10^6}\approx7.8\times10^3$ s.
+> $\dfrac{86400}{7800}\approx11$.
+! Convert the height to metres before adding it to the radius.
+@ p1904102-9|Mechanical properties of solids
+Brass has an elastic limit of $379$ MPa. The smallest diameter of a brass rod that carries a $400$ N load within this limit is about:
+- $1.16$ mm
+- $1.00$ mm
+- $1.36$ mm
+- $0.90$ mm
+= 1
+~ Stress $=\dfrac{F}{\pi d^2/4}$ must not exceed the limit.
+> $A=\dfrac{400}{379\times10^6}=1.055\times10^{-6}$ m².
+> $d=\sqrt{\dfrac{4A}\pi}\approx1.16\times10^{-3}$ m.
+! The formula gives the area first. Do not stop at the radius.
+@ p1904102-10|Mechanical properties of solids
+A brass wire and a steel wire, each $1$ m long with cross-section $1$ mm², are joined end to end and one end is fixed. ($Y_{steel}=120\times10^9$, $Y_{brass}=60\times10^9$ N/m².) The stress, in N/m², needed for a total stretch of $0.2$ mm is:
+- $8.0\times10^6$
+- $1.2\times10^6$
+- $0.2\times10^6$
+- $1.8\times10^6$
+= 1
+~ In series with equal areas, both wires have the same stress and their stretches add.
+> $\sigma L\left(\dfrac1{Y_s}+\dfrac1{Y_b}\right)=0.2\times10^{-3}$.
+> $\sigma\left(\dfrac{3}{120\times10^9}\right)=0.2\times10^{-3}$, so $\sigma=8\times10^6$ N/m².
+! The stretches differ. The stress is what is common.
+@ p1904102-11|Mechanical properties of fluids
+A cube of side $0.5$ m floats in water (density $10^3$ kg/m³) with $30\%$ of its volume submerged. The largest mass that can be put on it without wetting that mass is:
+- $87.5$ kg
+- $65.4$ kg
+- $30.1$ kg
+- $46.3$ kg
+= 1
+~ The added weight equals the extra water pushed aside when the cube just sinks to its top.
+> Remaining volume $=0.7\times0.125=0.0875$ m³.
+> Mass $=10^3\times0.0875=87.5$ kg.
+! Use the $70\%$ still above water, not the whole cube.
+@ p1904102-12|Mechanical properties of fluids
+Water leaves a tap of area $10^{-4}$ m² vertically downwards at $1$ m/s. Taking streamline flow at constant pressure and $g=10$ m/s², the area of the stream $0.15$ m below the tap is:
+- $5\times10^{-5}$ m²
+- $1\times10^{-5}$ m²
+- $5\times10^{-4}$ m²
+- $2\times10^{-5}$ m²
+= 1
+~ The water speeds up as it falls, and $Av$ stays constant.
+> $v^2=1+2(10)(0.15)=4$, so $v=2$ m/s.
+> $A=\dfrac{10^{-4}\times1}2=5\times10^{-5}$ m².
+! The stream becomes narrower, so the area must fall.
+@ p1904102-14|Thermodynamics
+One mole of an ideal gas follows $P=P_0\left[1-\dfrac12\left(\dfrac{V_0}V\right)^2\right]$. As the volume goes from $V_0$ to $2V_0$, the temperature rises by:
+- $\dfrac54\dfrac{P_0V_0}R$
+- $\dfrac12\dfrac{P_0V_0}R$
+- $\dfrac14\dfrac{P_0V_0}R$
+- $\dfrac34\dfrac{P_0V_0}R$
+= 1
+~ Find $T=\dfrac{PV}R$ at each end.
+> At $V_0$: $P=\dfrac{P_0}2$, $T_1=\dfrac{P_0V_0}{2R}$.
+> At $2V_0$: $P=\dfrac{7P_0}8$, $T_2=\dfrac{7P_0V_0}{4R}$.
+> $T_2-T_1=\dfrac54\dfrac{P_0V_0}R$.
+! The pressure changes too, so $T$ is not simply doubled.
+@ p1904102-15|Thermodynamics
+Heat $Q$ raises the temperature of a diatomic gas of rigid molecules by $\Delta T$ at constant volume. At constant pressure the same rise needs:
+- $\dfrac75Q$
+- $\dfrac32Q$
+- $\dfrac53Q$
+- $\dfrac23Q$
+= 1
+~ The ratio of the two heats is $\dfrac{C_p}{C_v}=\gamma$.
+> For a rigid diatomic gas $C_v=\tfrac52R$ and $C_p=\tfrac72R$.
+> $Q_p=\dfrac75Q$.
+! $\dfrac53$ is for a monatomic gas.
+@ p1904102-16|Waves and sound
+A source moving at $50$ m/s towards a person at rest is heard at $1000$ Hz. Sound travels at $350$ m/s. After it passes the person and moves away, the frequency heard is:
+- $750$ Hz
+- $857$ Hz
+- $1143$ Hz
+- $807$ Hz
+= 1
+~ The source frequency is the same before and after.
+> $1000=f\dfrac{350}{300}$ and $f'=f\dfrac{350}{400}$.
+> $f'=1000\times\dfrac{300}{400}=750$ Hz.
+! $1000$ Hz is the heard frequency, not the source's own frequency.
+@ p1904102-18|Oscillations
+A simple pendulum of length $L$ has a bob of mass $m$ and charge $q$. It swings between the vertical plates of a capacitor, where the field $E$ is uniform and horizontal. Its period for small swings is:
+- $2\pi\sqrt{\dfrac{L}{\sqrt{g^2+\frac{q^2E^2}{m^2}}}}$
+- $2\pi\sqrt{\dfrac{L}{g+\frac{qE}m}}$
+- $2\pi\sqrt{\dfrac{L}{g-\frac{qE}m}}$
+- $2\pi\sqrt{\dfrac{L}{\sqrt{g^2-\frac{q^2E^2}{m^2}}}}$
+= 1
+~ Replace $g$ with the effective acceleration from gravity and the electric force together.
+> Gravity gives $g$ downwards and the field gives $\dfrac{qE}m$ sideways.
+> They are at right angles, so $g_{eff}=\sqrt{g^2+\dfrac{q^2E^2}{m^2}}$.
+! Direct addition $g+\dfrac{qE}m$ holds only for a vertical field.
+@ p1904102-20|Current electricity
+Two concentric conducting spheres have radii $a$ and $b$ ($a<b$). The space between them is filled with a material of resistivity $\rho$. The resistance between the spheres is:
+- $\dfrac{\rho}{4\pi}\left(\dfrac1a-\dfrac1b\right)$
+- $\dfrac{\rho}{4\pi}\left(\dfrac1a+\dfrac1b\right)$
+- $\dfrac{\rho}{2\pi}\left(\dfrac1a+\dfrac1b\right)$
+- $\dfrac{\rho}{2\pi}\left(\dfrac1a-\dfrac1b\right)$
+= 1
+~ Add the resistances of thin shells in series.
+> A shell of radius $r$ has $dR=\dfrac{\rho\,dr}{4\pi r^2}$.
+> $R=\displaystyle\int_a^b\dfrac{\rho\,dr}{4\pi r^2}=\dfrac\rho{4\pi}\left(\dfrac1a-\dfrac1b\right)$.
+! Current crosses the full sphere area $4\pi r^2$.
+@ p1904102-21|Moving charges and magnetism
+A square loop carrying a steady current has magnetic dipole moment $m$. The wire is reshaped into a circle with the same current. The new dipole moment is:
+- $\dfrac{4m}\pi$
+- $\dfrac{3m}\pi$
+- $\dfrac{2m}\pi$
+- $\dfrac m\pi$
+= 1
+~ The length of wire is fixed, and the moment is $I\times$ area.
+> Side $a$: $2\pi r=4a$, so $r=\dfrac{2a}\pi$.
+> Area $=\pi r^2=\dfrac{4a^2}\pi$, which is $\dfrac4\pi$ times the square.
+! For a fixed length the circle has the larger area, so the answer must be above $m$.
+@ p1904102-22|Moving charges and magnetism
+An equilateral triangular loop of side $1$ m carries $10$ A. With $\mu_0=4\pi\times10^{-7}$ SI units, the magnetic field at its centre is:
+- $18\ \mu$T
+- $3\ \mu$T
+- $1\ \mu$T
+- $9\ \mu$T
+= 1
+~ Add the equal fields of three finite wires.
+> The centre is $d=\dfrac1{2\sqrt3}$ m from each side, with end angles of $60^\circ$.
+> One side: $\dfrac{\mu_0I}{4\pi d}(2\sin60^\circ)=10^{-6}\times2\sqrt3\times\sqrt3=6\ \mu$T.
+> Three sides: $18\ \mu$T.
+! Multiply by $3$ at the end.
+@ p1904102-23|Electromagnetic induction
+A coil of inductance $10$ mH and resistance $0.1\,\Omega$ is connected to a battery of internal resistance $0.9\,\Omega$. With $\ln5=1.6$, the current reaches $80\%$ of its final value in:
+- $0.016$ s
+- $0.103$ s
+- $0.002$ s
+- $0.324$ s
+= 1
+~ $I=I_0(1-e^{-t/\tau})$ with $\tau=L/R_{total}$.
+> $\tau=\dfrac{0.01}{0.1+0.9}=0.01$ s.
+> $0.2=e^{-t/\tau}$, so $t=\tau\ln5=0.016$ s.
+! Include the battery's internal resistance.
+@ p1904102-25|Wave optics
+In Young's experiment the slit widths are in the ratio $4:1$. The ratio of maximum to minimum intensity near the central fringe is:
+- $9:1$
+- $25:9$
+- $(\sqrt3+1)^4:16$
+- $4:1$
+= 1
+~ Intensity from a slit is proportional to its width, so amplitude goes as its square root.
+> Amplitudes are in the ratio $2:1$.
+> $\dfrac{I_{\max}}{I_{\min}}=\left(\dfrac{2+1}{2-1}\right)^2=9$.
+! $25:9$ comes from using the widths as amplitudes.
+@ p1904102-26|Electromagnetic waves
+Light of energy flux $25$ W/cm² falls normally on a perfectly absorbing surface of area $25$ cm² for $40$ minutes. The momentum transferred is:
+- $5.0\times10^{-3}$ N s
+- $6.3\times10^{-4}$ N s
+- $3.5\times10^{-6}$ N s
+- $1.4\times10^{-6}$ N s
+= 1
+~ For full absorption $p=\dfrac Uc$.
+> $U=25\times25\times2400=1.5\times10^6$ J.
+> $p=\dfrac{1.5\times10^6}{3\times10^8}=5\times10^{-3}$ N s.
+! The factor $2$ is only for a perfect reflector.
+@ p1904102-27|Dual nature of matter
+A $2$ mW laser emits light of wavelength $500$ nm. With $h=6.6\times10^{-34}$ J s and $c=3\times10^8$ m/s, the photons emitted per second number about:
+- $5\times10^{15}$
+- $1.5\times10^{16}$
+- $2\times10^{16}$
+- $1\times10^{16}$
+= 1
+~ Number per second $=\dfrac{P\lambda}{hc}$.
+> $\dfrac{2\times10^{-3}\times5\times10^{-7}}{1.98\times10^{-25}}\approx5\times10^{15}$.
+! $2$ mW is $2\times10^{-3}$ W.
+@ p1904102-28|Atoms and nuclei
+An electron in the first orbit of $\mathrm{Li^{2+}}$ is excited by radiation of wavelength $\lambda$. On returning to the ground state in all possible ways, it gives six spectral lines. $\lambda$ is close to:
+- $10.8$ nm
+- $9.4$ nm
+- $11.4$ nm
+- $12.3$ nm
+= 1
+~ Six lines mean $\dfrac{n(n-1)}2=6$, so $n=4$.
+> $\Delta E=13.6\times9\left(1-\dfrac1{16}\right)=114.75$ eV.
+> $\lambda=\dfrac{1240}{114.75}\approx10.8$ nm.
+! Use $Z^2=9$ for lithium.
+@ p1904102-29|Atoms and nuclei
+Substances A and B have decay constants $5\lambda$ and $\lambda$. They start with equal numbers of nuclei. The ratio $N_A:N_B$ becomes $\dfrac1{e^2}$ after a time:
+- $\dfrac1{2\lambda}$
+- $\dfrac1\lambda$
+- $\dfrac2\lambda$
+- $\dfrac1{4\lambda}$
+= 1
+~ Divide the two decay laws.
+> $\dfrac{N_A}{N_B}=e^{-5\lambda t+\lambda t}=e^{-4\lambda t}$.
+> $4\lambda t=2$, so $t=\dfrac1{2\lambda}$.
+! Subtract the decay constants. Do not add them.
+@ p1904102-30|Semiconductors
+A battery whose voltage varies from $8$ V to $16$ V feeds a $6$ V Zener diode through a $1$ k$\Omega$ series resistor. A $4$ k$\Omega$ load is connected across the diode. The least and greatest Zener currents are:
+- $0.5$ mA and $8.5$ mA
+- $0.5$ mA and $6$ mA
+- $1$ mA and $8.5$ mA
+- $1.5$ mA and $8.5$ mA
+= 1
+~ The load always has $6$ V across it, so its current is fixed.
+> Load current $=\dfrac6{4}=1.5$ mA.
+> At $8$ V the series current is $2$ mA, so $I_Z=0.5$ mA.
+> At $16$ V it is $10$ mA, so $I_Z=8.5$ mA.
+! Subtract the load current from the series current.
+@ c1904102-31|Mole concept
+Which reaction uses the least mass of $\mathrm{O_2}$ per gram of the other reactant? (Fe $=56$, O $=16$, Mg $=24$, P $=31$, C $=12$, H $=1$)
+- $\mathrm{4Fe(s)+3O_2(g)\to2Fe_2O_3(s)}$
+- $\mathrm{P_4(s)+5O_2(g)\to P_4O_{10}(s)}$
+- $\mathrm{2Mg(s)+O_2(g)\to2MgO(s)}$
+- $\mathrm{C_3H_8(g)+5O_2(g)\to3CO_2(g)+4H_2O(l)}$
+= 1
+~ Compare mass of oxygen divided by mass of reactant.
+> Fe: $\dfrac{96}{224}=0.43$. Mg: $\dfrac{32}{48}=0.67$.
+> $\mathrm{P_4}$: $\dfrac{160}{124}=1.29$. Propane: $\dfrac{160}{44}=3.64$.
+! Fewest moles of $\mathrm{O_2}$ in the equation does not mean least mass per gram.
+@ c1904102-32|Atomic structure
+The shortest wavelengths of two spectral series of hydrogen are in the ratio of about $9$. The two series are:
+- Lyman and Paschen
+- Balmer and Brackett
+- Paschen and Pfund
+- Brackett and Pfund
+= 1
+~ The series limit is $\lambda=\dfrac{n_1^2}{R}$.
+> The ratio of two limits is the ratio of $n_1^2$.
+> $\dfrac{3^2}{1^2}=9$: Paschen ($n_1=3$) and Lyman ($n_1=1$).
+! Shortest wavelength means a jump from infinity, not from the next level.
+@ c1904102-33|Periodic properties
+The correct order of first ionisation enthalpy is:
+- $\mathrm{Ti<Mn<Ni<Zn}$
+- $\mathrm{Ti<Mn<Zn<Ni}$
+- $\mathrm{Mn<Ti<Zn<Ni}$
+- $\mathrm{Zn<Ni<Mn<Ti}$
+= 1
+~ It rises slowly across the 3d series, with a jump at zinc.
+> Approximate values in kJ/mol: Ti $656$, Mn $717$, Ni $737$, Zn $906$.
+> Zinc is highest because of its filled $3d^{10}4s^2$ shells.
+! Nickel does not beat zinc.
+@ c1904102-35|Chemical thermodynamics
+One mole of liquid heptane burns completely at temperature $T$, giving $\mathrm{CO_2}$ gas and liquid water. $\Delta H-\Delta U$ equals:
+- $-4RT$
+- $3RT$
+- $4RT$
+- $-3RT$
+= 1
+~ $\Delta H-\Delta U=\Delta n_gRT$.
+> $\mathrm{C_7H_{16}(l)+11O_2(g)\to7CO_2(g)+8H_2O(l)}$.
+> $\Delta n_g=7-11=-4$.
+! Leave liquid heptane and liquid water out of $\Delta n_g$.
+@ c1904102-36|Equilibrium
+For $\mathrm{2SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$, $\Delta H=-57.2$ kJ/mol and $K_c=1.7\times10^{16}$. Which statement is incorrect?
+- So large a $K_c$ means that no catalyst is needed.
+- Raising the pressure moves the equilibrium forward.
+- $K_c$ falls as the temperature rises.
+- Adding an inert gas at constant volume leaves the equilibrium as it is.
+= 1
+~ $K_c$ tells how far a reaction goes, not how fast.
+> The reaction is slow, so industry uses a catalyst such as $\mathrm{V_2O_5}$.
+> The other statements follow from Le Chatelier's principle for an exothermic reaction with fewer moles of gas in the products.
+! Extent and rate are separate questions.
+@ c1904102-37|Equilibrium
+For $\mathrm{NH_4OH}$, $K_b=10^{-5}$. With $\log2=0.301$, the pH of $0.02$ M $\mathrm{NH_4Cl}$ is:
+- $5.35$
+- $4.65$
+- $2.65$
+- $4.35$
+= 1
+~ A salt of a strong acid and a weak base: $\mathrm{pH}=7-\tfrac12pK_b-\tfrac12\log C$.
+> $\log0.02=-1.699$.
+> $\mathrm{pH}=7-2.5+0.85=5.35$.
+! $\log C$ is negative, so its term raises the pH.
+@ c1904102-38|Hydrogen
+Consider these statements.
+(a) Saline hydrides give hydrogen with water.
+(b) $\mathrm{LiAlH_4}$ and $\mathrm{BF_3}$ give $\mathrm{B_2H_6}$.
+(c) $\mathrm{PH_3}$ is electron-rich and $\mathrm{CH_4}$ is electron-precise.
+(d) HF and $\mathrm{CH_4}$ are molecular hydrides.
+The correct ones are:
+- (a), (b), (c) and (d)
+- (a), (b) and (c) only
+- (a), (c) and (d) only
+- (c) and (d) only
+= 1
+~ Check each statement alone.
+> (a) $\mathrm{H^-+H_2O\to H_2+OH^-}$. (b) This is a standard way to make diborane.
+> (c) $\mathrm{PH_3}$ has a lone pair, and $\mathrm{CH_4}$ has just enough electrons for its bonds.
+> (d) Both are covalent molecules.
+! HF is a molecular hydride although its bond is very polar.
+@ c1904102-40|p-block elements
+The number of pentagons in $\mathrm{C_{60}}$ and of triangular faces in a $\mathrm{P_4}$ molecule are, in that order:
+- $12$ and $4$
+- $12$ and $3$
+- $20$ and $4$
+- $20$ and $3$
+= 1
+~ $\mathrm{C_{60}}$ looks like a football, and $\mathrm{P_4}$ is a tetrahedron.
+> $\mathrm{C_{60}}$ has $12$ five-membered and $20$ six-membered rings.
+> A tetrahedron has $4$ triangular faces.
+! $20$ is the number of hexagons.
+@ c1904102-42|Organic purification
+Which statement about $R_f$ in chromatography is incorrect?
+- A higher $R_f$ means stronger adsorption.
+- $R_f$ can never be more than $1$.
+- $R_f$ depends on the type of chromatography.
+- $R_f$ depends on the mobile phase.
+= 1
+~ $R_f=\dfrac{\text{distance moved by the substance}}{\text{distance moved by the solvent}}$.
+> A strongly adsorbed substance moves less.
+> So stronger adsorption means a lower $R_f$.
+! A large $R_f$ shows weak adsorption.
+@ c1904102-47|Solutions
+Solvents A and B have ebullioscopic constants in the ratio $1:5$. One gram of the same non-volatile non-electrolyte is dissolved in $100$ g of each. The ratio $\dfrac{\Delta T_b(A)}{\Delta T_b(B)}$ is:
+- $1:5$
+- $5:1$
+- $10:1$
+- $1:0.2$
+= 1
+~ $\Delta T_b=K_bm$.
+> The molality is the same in both solvents.
+> So the ratio is that of the constants, $1:5$.
+! $1:0.2$ is the same as $5:1$, which is the inverse.
+@ c1904102-49|Chemical kinetics
+For $\mathrm{H_2+I_2\to2HI}$ the rate constant is $2.5\times10^{-4}$ dm³ mol⁻¹ s⁻¹ at $327^\circ$C and $1.0$ dm³ mol⁻¹ s⁻¹ at $527^\circ$C. With $R=8.314$ J/K mol, the activation energy in kJ/mol is about:
+- $166$
+- $59$
+- $72$
+- $150$
+= 1
+~ $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $\ln4000=8.29$, with $T_1=600$ K and $T_2=800$ K.
+> $E_a=8.314\times8.29\times2400\approx1.66\times10^5$ J/mol.
+! Use temperatures in kelvin.
+@ c1904102-52|d- and f-block elements
+The highest oxidation states shown by uranium and plutonium are, in that order:
+- $6$ and $7$
+- $4$ and $6$
+- $7$ and $6$
+- $6$ and $4$
+= 1
+~ Early actinoids can use all their $5f$, $6d$ and $7s$ electrons.
+> U has $6$ such electrons, so its maximum is $+6$.
+> Np and Pu reach $+7$.
+! The maximum rises from Ac to Np and Pu, then falls.
+@ c1904102-54|Coordination compounds
+The crystal field stabilisation energies of $\mathrm{[Fe(H_2O)_6]Cl_2}$ and $\mathrm{K_2[NiCl_4]}$ are, in that order:
+- $-0.4\Delta_o$ and $-0.8\Delta_t$
+- $-0.4\Delta_o$ and $-1.2\Delta_t$
+- $-2.4\Delta_o$ and $-1.2\Delta_t$
+- $-0.6\Delta_o$ and $-0.8\Delta_t$
+= 1
+~ Water and chloride are weak-field ligands, so both ions are high spin.
+> $\mathrm{Fe^{2+}}$ is $d^6$: $t_{2g}^4e_g^2$ gives $4(-0.4)+2(0.6)=-0.4\Delta_o$.
+> $\mathrm{Ni^{2+}}$ is $d^8$ and tetrahedral: $e^4t_2^4$ gives $4(-0.6)+4(0.4)=-0.8\Delta_t$.
+! In a tetrahedral field the $e$ level is the lower one.
+@ c1904102-58|Amines
+Which method does not turn benzonitrile into benzylamine?
+- (i) $\mathrm{HCl/H_2O}$, (ii) $\mathrm{NaBH_4}$
+- $\mathrm{H_2/Ni}$
+- (i) $\mathrm{SnCl_2+HCl(g)}$, (ii) $\mathrm{NaBH_4}$
+- (i) $\mathrm{LiAlH_4}$, (ii) $\mathrm{H_3O^+}$
+= 1
+~ The $\mathrm{C\equiv N}$ group must be reduced and keep its nitrogen.
+> With $\mathrm{HCl/H_2O}$ it is hydrolysed to benzoic acid, so the nitrogen is lost.
+> $\mathrm{NaBH_4}$ then does not reduce the acid.
+> The other three reduce the nitrile or its imine.
+! Hydrolysis is not reduction.
+@ c1904102-59|Polymers
+Match the polymers (a) high density polythene, (b) polyacrylonitrile, (c) novolac, (d) nylon-6 with their conditions: (I) peroxide catalyst, (II) condensation at high temperature and pressure, (III) Ziegler-Natta catalyst, (IV) acid or base catalyst.
+- a-III, b-I, c-IV, d-II
+- a-IV, b-II, c-I, d-III
+- a-III, b-I, c-II, d-IV
+- a-II, b-IV, c-I, d-III
+= 1
+~ Start with the surest pair: high density polythene needs a Ziegler-Natta catalyst.
+> Polyacrylonitrile forms by free-radical addition with a peroxide.
+> Novolac is phenol-formaldehyde made with an acid or base catalyst.
+> Nylon-6 is made by heating caprolactam at high temperature.
+! Peroxide gives low density polythene, not high density.
+@ c1904102-60|Biomolecules
+The number of stereocentres in the open-chain and cyclic forms of glucose are, in that order:
+- $4$ and $5$
+- $4$ and $4$
+- $5$ and $5$
+- $5$ and $4$
+= 1
+~ Ring closure makes one more stereocentre.
+> In the open chain, C-2 to C-5 are stereocentres.
+> In the ring, C-1 (the anomeric carbon) becomes one as well.
+! C-1 of the open chain is a $\mathrm{CHO}$ carbon, so it is not a stereocentre.
+@ m1904102-63|Permutations and combinations
+Twenty equal pillars stand on the edge of a circular stadium. The top of each is joined by a beam to the top of every pillar not next to it. The number of beams is:
+- $170$
+- $180$
+- $210$
+- $190$
+= 1
+~ Count the diagonals of a 20-sided polygon.
+> All pairs: ${}^{20}C_2=190$.
+> Adjacent pairs: $20$, so $190-20=170$.
+! Each beam joins two pillars, so count it once.
+@ m1904102-64|Sequences and series
+Find $1+\dfrac{1^3+2^3}{1+2}+\dfrac{1^3+2^3+3^3}{1+2+3}+\dots+\dfrac{1^3+\dots+15^3}{1+\dots+15}-\dfrac12(1+2+\dots+15)$.
+- $620$
+- $1240$
+- $1860$
+- $660$
+= 1
+~ The sum of cubes is the square of the sum, so the $k$th term is $\dfrac{k(k+1)}2$.
+> $\displaystyle\sum_{k=1}^{15}\dfrac{k(k+1)}2=\dfrac{15\cdot16\cdot17}6=680$.
+> Subtract $\tfrac12(120)=60$ to get $620$.
+! Do not forget the last subtraction.
+@ m1904102-65|Sequences and series
+An arithmetic progression has sixth term $2$. The product $a_1a_4a_5$, as a function of the common difference $d$, has a local maximum at $d=$
+- $\dfrac85$
+- $\dfrac23$
+- $\dfrac32$
+- $\dfrac65$
+= 1
+~ Write every term using $a_6=2$, then differentiate.
+> $f(d)=(2-5d)(2-2d)(2-d)=8-32d+34d^2-10d^3$.
+> $f'(d)=0$ gives $15d^2-34d+16=0$, so $d=\dfrac23$ or $\dfrac85$.
+> $f''(d)=68-60d$ is negative at $d=\dfrac85$.
+! $d=\dfrac23$ gives a minimum.
+@ m1904102-66|Sequences and series
+$a,b,c$ are in geometric progression with ratio $r$, where $a\ne0$ and $0<r\le\dfrac12$. If $3a,7b,15c$ are the first three terms of an arithmetic progression, its fourth term is:
+- $a$
+- $\dfrac73a$
+- $5a$
+- $\dfrac23a$
+= 1
+~ Use $2(7b)=3a+15c$ with $b=ar$, $c=ar^2$.
+> $15r^2-14r+3=0$ gives $r=\dfrac13$ or $\dfrac35$. Only $\dfrac13$ is allowed.
+> The terms are $3a,\dfrac73a,\dfrac53a$, so the next is $a$.
+! Reject $r=\dfrac35$, which is more than $\dfrac12$.
+@ m1904102-67|Binomial theorem
+In the expansion of $\left(x^2+\dfrac1{x^3}\right)^n$ the coefficient of $x$ is ${}^nC_{23}$. The smallest such natural number $n$ is:
+- $38$
+- $58$
+- $35$
+- $23$
+= 1
+~ The term in $x$ has $2n-5r=1$, and ${}^nC_r={}^nC_{23}$ allows $r=23$ or $r=n-23$.
+> $r=23$: $n=58$.
+> $r=n-23$: $2n-5n+115=1$, so $n=38$.
+! Remember ${}^nC_r={}^nC_{n-r}$.
+@ m1904102-68|Coordinate geometry
+Lines are drawn parallel to $4x-3y+2=0$ at distance $\dfrac35$ from the origin. Which point lies on one of them?
+- $\left(-\dfrac14,\dfrac23\right)$
+- $\left(\dfrac14,-\dfrac13\right)$
+- $\left(-\dfrac14,-\dfrac23\right)$
+- $\left(\dfrac14,\dfrac13\right)$
+= 1
+~ The lines are $4x-3y+c=0$ with $\dfrac{|c|}5=\dfrac35$.
+> So $4x-3y=\pm3$.
+> $\left(-\tfrac14,\tfrac23\right)$ gives $-1-2=-3$.
+! There are two such lines, one on each side of the origin.
+@ m1904102-69|Circles
+A circle in the first quadrant touches the $y$-axis and touches $x^2+y^2=1$ externally. The locus of its centre is:
+- $y=\sqrt{1+2x},\ x\ge0$
+- $y=\sqrt{1+4x},\ x\ge0$
+- $x=\sqrt{1+2y},\ y\ge0$
+- $x=\sqrt{1+4y},\ y\ge0$
+= 1
+~ If the centre is $(x,y)$, the radius is $x$.
+> External contact: $\sqrt{x^2+y^2}=1+x$.
+> Squaring: $y^2=1+2x$.
+! Touching the $y$-axis makes the radius $x$, not $y$.
+@ m1904102-71|Conic sections
+The tangent and the normal to $3x^2+5y^2=32$ at $P(2,2)$ meet the $x$-axis at $Q$ and $R$. The area of triangle $PQR$ is:
+- $\dfrac{68}{15}$
+- $\dfrac{16}3$
+- $\dfrac{14}3$
+- $\dfrac{34}{15}$
+= 1
+~ The base $QR$ is on the $x$-axis and the height is the $y$-coordinate of $P$.
+> Tangent $3x+5y=16$: $Q=\left(\tfrac{16}3,0\right)$.
+> The normal has slope $\tfrac53$: $R=\left(\tfrac45,0\right)$.
+> Area $=\tfrac12\cdot\tfrac{68}{15}\cdot2=\tfrac{68}{15}$.
+! The normal's slope is the negative reciprocal of $-\tfrac35$.
+@ m1904102-73|Limits and continuity
+If $\displaystyle\lim_{x\to1}\dfrac{x^2-ax+b}{x-1}=5$, then $a+b$ equals:
+- $-7$
+- $1$
+- $5$
+- $-4$
+= 1
+~ The numerator must vanish at $x=1$, and its derivative there is the limit.
+> $2-a=5$ gives $a=-3$.
+> $1-a+b=0$ gives $b=-4$.
+> $a+b=-7$.
+! Both conditions are needed.
+@ m1904102-75|Statistics
+Fifty observations have mean $16$ and standard deviation $16$. The mean of $(x_i-4)^2$ over them is:
+- $400$
+- $525$
+- $480$
+- $380$
+= 1
+~ The mean square about any point is variance $+$ (shift of the mean)².
+> About $4$ the shift is $16-4=12$.
+> $16^2+12^2=256+144=400$.
+! Square the standard deviation to get the variance.
+@ m1904102-77|Matrices and determinants
+The sum of the real roots of $\begin{vmatrix}x&-6&-1\\2&-3x&x-3\\-3&2x&x+2\end{vmatrix}=0$ is:
+- $0$
+- $-4$
+- $6$
+- $1$
+= 1
+~ Expand, then read the sum of roots from the cubic.
+> The determinant is $-5x^3+35x-30$.
+> So $x^3-7x+6=0$, with roots $1,2,-3$.
+> Their sum is $0$.
+! There is no $x^2$ term, but check that all the roots are real.
+@ m1904102-78|Matrices and determinants
+The system $x+y+z=6$, $4x+\lambda y-\lambda z=\lambda-2$, $3x+2y-4z=-5$ has infinitely many solutions for a real $\lambda$ that is a root of:
+- $\lambda^2-\lambda-6=0$
+- $\lambda^2+3\lambda-4=0$
+- $\lambda^2-3\lambda-4=0$
+- $\lambda^2+\lambda-6=0$
+= 1
+~ The determinant must be zero and the equations must agree.
+> $\begin{vmatrix}1&1&1\\4&\lambda&-\lambda\\3&2&-4\end{vmatrix}=24-8\lambda=0$ gives $\lambda=3$.
+> Then $4x+3y-3z=1$ is the first equation plus the third, and $6+(-5)=1$.
+> $3$ is a root of $\lambda^2-\lambda-6=0$.
+! Check consistency as well as the zero determinant.
+@ m1904102-82|Application of derivatives
+An iron ball of radius $10$ cm has an even coat of ice that melts at $50$ cm³/min. When the ice is $5$ cm thick, its thickness falls, in cm/min, at:
+- $\dfrac1{18\pi}$
+- $\dfrac1{9\pi}$
+- $\dfrac1{36\pi}$
+- $\dfrac5{6\pi}$
+= 1
+~ The outer radius changes, and the iron does not.
+> $V=\tfrac43\pi(r^3-10^3)$ with $r=15$.
+> $50=4\pi r^2\dfrac{dr}{dt}=900\pi\dfrac{dr}{dt}$.
+> $\dfrac{dr}{dt}=\dfrac1{18\pi}$.
+! Use $r=15$, not $5$ or $10$.
+@ m1904102-83|Indefinite integration
+If $\displaystyle\int x^5e^{-x^2}\,dx=g(x)e^{-x^2}+c$, then $g(-1)$ equals:
+- $-\dfrac52$
+- $-1$
+- $1$
+- $-\dfrac12$
+= 1
+~ Put $t=x^2$ and integrate by parts.
+> $\tfrac12\displaystyle\int t^2e^{-t}dt=-\tfrac12(t^2+2t+2)e^{-t}$.
+> $g(x)=-\tfrac12(x^4+2x^2+2)$, so $g(-1)=-\tfrac52$.
+! $dx$ brings a factor $\tfrac12$.
+@ m1904102-84|Definite integration
+$\displaystyle\int_{\pi/6}^{\pi/3}\sec^{2/3}x\,\mathrm{cosec}^{4/3}x\,dx$ equals:
+- $3^{7/6}-3^{5/6}$
+- $3^{4/3}-3^{1/3}$
+- $3^{5/6}-3^{2/3}$
+- $3^{5/3}-3^{1/3}$
+= 1
+~ The powers add up to $2$, so write it in terms of $\tan x$.
+> The integrand is $\dfrac{\sec^2x}{\tan^{4/3}x}$.
+> An antiderivative is $-3\tan^{-1/3}x$.
+> The value is $-3\left(3^{-1/6}-3^{1/6}\right)=3^{7/6}-3^{5/6}$.
+! $\tan^{-1/3}$ falls as $x$ rises, so the result is positive.
+@ m1904102-85|Area under curves
+The area in the first quadrant enclosed by $y=2^x$ and $y=x+1$ is:
+- $\dfrac32-\dfrac1{\ln2}$
+- $\dfrac12$
+- $\ln2+\dfrac32$
+- $\dfrac32$
+= 1
+~ The curves meet at $x=0$ and $x=1$, with the line above between them.
+> $\displaystyle\int_0^1(x+1)\,dx=\dfrac32$.
+> $\displaystyle\int_0^12^x\,dx=\dfrac1{\ln2}$.
+! $\int2^x\,dx=\dfrac{2^x}{\ln2}$: divide, do not multiply.
+@ m1904102-86|Differential equations
+On $\left(-\dfrac\pi2,\dfrac\pi2\right)$, $y(x)$ satisfies $\dfrac{dy}{dx}+y\tan x=2x+x^2\tan x$ with $y(0)=1$. Then:
+- $y'\left(\tfrac\pi4\right)-y'\left(-\tfrac\pi4\right)=\pi-\sqrt2$
+- $y'\left(\tfrac\pi4\right)+y'\left(-\tfrac\pi4\right)=-\sqrt2$
+- $y'\left(\tfrac\pi4\right)-y'\left(-\tfrac\pi4\right)=\sqrt2$
+- $y'\left(\tfrac\pi4\right)+y'\left(-\tfrac\pi4\right)=\dfrac{\pi^2}2+2$
+= 1
+~ The integrating factor is $\sec x$.
+> $\dfrac{d}{dx}(y\sec x)=\dfrac d{dx}(x^2\sec x)$, so $y=x^2+\cos x$.
+> $y'=2x-\sin x$.
+> The difference is $2\left(\tfrac\pi2-\tfrac1{\sqrt2}\right)=\pi-\sqrt2$.
+! $y'$ is odd, so the sum of the two values is $0$.
+@ m1904102-87|Three-dimensional geometry
+A line through $(2,3,-4)$ is parallel to $6\hat i+3\hat j-4\hat k$. The distance of $(-1,2,6)$ from it is:
+- $7$
+- $4\sqrt3$
+- $6$
+- $2\sqrt{13}$
+= 1
+~ Distance² $=|\vec{AP}|^2-(\text{projection on the line})^2$.
+> $\vec{AP}=(-3,-1,10)$ and $|\vec{AP}|^2=110$.
+> Projection² $=\dfrac{(-18-3-40)^2}{61}=61$.
+> $\sqrt{110-61}=7$.
+! Divide the dot product by $|\vec d|$, not $|\vec d|^2$, before squaring.
+@ m1904102-88|Three-dimensional geometry
+The plane $2x-y+2z+3=0$ is at distances $\dfrac13$ and $\dfrac23$ from $4x-2y+4z+\lambda=0$ and $2x-y+2z+\mu=0$. The greatest value of $\lambda+\mu$ is:
+- $13$
+- $9$
+- $15$
+- $5$
+= 1
+~ Make the normals the same before using the distance formula.
+> $\dfrac{|\lambda/2-3|}3=\dfrac13$ gives $\lambda=8$ or $4$.
+> $\dfrac{|\mu-3|}3=\dfrac23$ gives $\mu=5$ or $1$.
+> The greatest sum is $13$.
+! Halve the plane with $\lambda$ first.
+@ m1904102-90|Probability
+The fewest tosses of a fair coin for which the chance of at least one head is above $99\%$ is:
+- $7$
+- $8$
+- $6$
+- $5$
+= 1
+~ Use the complement: no head at all.
+> $1-\dfrac1{2^n}>0.99$ means $2^n>100$.
+> $2^6=64$ and $2^7=128$, so $n=7$.
+! $n=6$ gives only $98.4\%$.
