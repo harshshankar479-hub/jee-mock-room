@@ -1,0 +1,609 @@
+# JEE Main 2020 · 5 Sep, Shift 2
+@ p2009052-1|Oscillations
+A thin circular ring hangs from a nail in a wall and oscillates without slipping. Its period is $T_1$ when it swings in its own plane and $T_2$ when it swings back and forth at right angles to its plane. The ratio $\dfrac{T_1}{T_2}$ is:
+- $\dfrac3{\sqrt2}$
+- $\dfrac{\sqrt2}3$
+- $\dfrac2{\sqrt3}$
+- $\dfrac23$
+= 3
+~ $T=2\pi\sqrt{\dfrac I{mgd}}$ with the same $d=R$ in both cases, so only the moments of inertia differ.
+> In its plane, the axis through the nail is normal to the ring: $I_1=mR^2+mR^2=2mR^2$.
+> At right angles, the axis is a tangent in the plane of the ring: $I_2=\tfrac12mR^2+mR^2=\tfrac32mR^2$.
+> $\dfrac{T_1}{T_2}=\sqrt{\dfrac{2}{3/2}}=\dfrac2{\sqrt3}$.
+! The moment of inertia about a diameter is $\tfrac12mR^2$, not $mR^2$.
+@ p2009052-2|Electromagnetic waves
+Match the waves with typical wavelengths.
+(a) Microwaves, (b) Gamma rays, (c) AM radio waves, (d) X-rays
+(i) $100$ m, (ii) $10^{-15}$ m, (iii) $10^{-10}$ m, (iv) $10^{-3}$ m
+- a-ii, b-i, c-iv, d-iii
+- a-iii, b-ii, c-i, d-iv
+- a-iv, b-ii, c-i, d-iii
+- a-i, b-iii, c-iv, d-ii
+= 3
+~ Order the waves from long to short: radio, microwave, X-ray, gamma.
+> AM radio has the longest wavelength, $100$ m.
+> Microwaves are of the order of millimetres, $10^{-3}$ m.
+> X-rays are near atomic size, $10^{-10}$ m, and gamma rays are shorter still.
+! Gamma rays have shorter wavelengths than X-rays, not longer.
+@ p2009052-3|Mechanical properties of fluids
+A small ball of radius $r$ falls from rest through a height $h$ in air and enters a tank of water. Its speed at entry equals its terminal speed in water. Air resistance is ignored, and the densities are fixed. Then $h$ is proportional to:
+- $r^4$
+- $r$
+- $r^3$
+- $r^2$
+= 1
+~ Equate the free-fall speed to the terminal speed from Stokes' law.
+> Terminal speed $v=\dfrac{2r^2(\rho-\sigma)g}{9\eta}$, so $v\propto r^2$.
+> Free fall gives $v^2=2gh$, so $h\propto v^2$.
+> Hence $h\propto r^4$.
+! $r^2$ is how the speed varies. The height varies as its square.
+@ p2009052-4|Electrostatics
+Ten charges are placed at equal spacing round a circle of radius $R$. Those numbered $1,3,5,7,9$ are $+q$ each, and those numbered $2,4,6,8,10$ are $-q$ each. At the centre, the potential $V$ (zero at infinity) and the field $E$ are:
+- $V=0$, $E=0$
+- $V=\dfrac{10q}{4\pi\varepsilon_0R}$, $E=\dfrac{10q}{4\pi\varepsilon_0R^2}$
+- $V=0$, $E=\dfrac{10q}{4\pi\varepsilon_0R^2}$
+- $V=\dfrac{10q}{4\pi\varepsilon_0R}$, $E=0$
+= 1
+~ Potential needs only the total charge. For the field, use the symmetry of each set of five.
+> Total charge $=5q-5q=0$, all at distance $R$, so $V=0$.
+> The five $+q$ charges form a regular pentagon, so their fields at the centre cancel.
+> The same holds for the five $-q$ charges. So $E=0$.
+! Charges opposite each other have opposite signs here, so they do not cancel in pairs. The pentagons do.
+@ p2009052-5|Conservation of momentum
+A spaceship moves through free space and sweeps up dust that is at rest. Its mass grows at the rate $\dfrac{dM}{dt}=bv^2(t)$, where $v$ is its speed at that instant. Its acceleration is:
+- $-bv^3(t)$
+- $-\dfrac{bv^3}{M(t)}$
+- $-\dfrac{2bv^3}{M(t)}$
+- $-\dfrac{bv^3}{2M(t)}$
+= 2
+~ No external force acts, so $Mv$ stays constant.
+> $\dfrac{d(Mv)}{dt}=M\dfrac{dv}{dt}+v\dfrac{dM}{dt}=0$.
+> $\dfrac{dv}{dt}=-\dfrac vM\cdot bv^2=-\dfrac{bv^3}M$.
+! Kinetic energy is not conserved, since the dust sticks to the ship.
+@ p2009052-6|Thermal properties
+Two wires of lengths $L_1$ and $L_2$ have coefficients of linear expansion $\alpha_1$ and $\alpha_2$. They are joined end to end. The effective coefficient of linear expansion of the joined wire is:
+- $\dfrac{\alpha_1L_1+\alpha_2L_2}{L_1+L_2}$
+- $2\sqrt{\alpha_1\alpha_2}$
+- $\dfrac{4\alpha_1\alpha_2}{\alpha_1+\alpha_2}\cdot\dfrac{L_1L_2}{(L_1+L_2)^2}$
+- $\dfrac{\alpha_1+\alpha_2}2$
+= 1
+~ The extensions of the two wires add.
+> $\Delta L=\alpha_1L_1\Delta T+\alpha_2L_2\Delta T$.
+> Set this equal to $\alpha(L_1+L_2)\Delta T$.
+> $\alpha=\dfrac{\alpha_1L_1+\alpha_2L_2}{L_1+L_2}$.
+! The simple average is right only when the two lengths are equal.
+@ p2009052-7|Thermodynamics
+A diatomic gas with rigid molecules is compressed adiabatically until its density is $32$ times the initial value. The pressure becomes $n$ times the initial pressure. The value of $n$ is:
+- $32$
+- $\dfrac1{32}$
+- $64$
+- $128$
+= 4
+~ In an adiabatic process $P\propto\rho^\gamma$, with $\gamma=\tfrac75$ here.
+> $n=32^{7/5}=\left(2^5\right)^{7/5}=2^7$.
+> $n=128$.
+! $n=32$ would hold at constant temperature.
+@ p2009052-8|Moving charges and magnetism
+A current of $6$ mA through a galvanometer gives a deflection of $2$ divisions. Its figure of merit is:
+- $6\times10^{-3}$ A/div
+- $3\times10^{-3}$ A/div
+- $666$ A/div
+- $333$ A/div
+= 2
+~ The figure of merit is the current needed for a deflection of one division.
+> $k=\dfrac i\theta=\dfrac{6\times10^{-3}}2=3\times10^{-3}$ A/div.
+! $\dfrac\theta i\approx333$ div/A is the current sensitivity, which is the inverse.
+@ p2009052-9|Capacitors
+A parallel-plate capacitor has plates of length $l$ and width $w$, a distance $d$ apart. It stays connected to a battery of emf $V$. A slab of thickness $d$ and dielectric constant $4$ is slid in along the length. What length of slab is inside when the stored energy is twice its first value?
+- $\dfrac{2l}3$
+- $\dfrac l2$
+- $\dfrac l4$
+- $\dfrac l3$
+= 4
+~ At constant $V$ the energy is $\tfrac12CV^2$, so the capacitance must double.
+> With length $x$ filled, $C=\dfrac{\varepsilon_0w}d\left[(l-x)+4x\right]=\dfrac{\varepsilon_0w}d(l+3x)$.
+> $l+3x=2l$ gives $x=\dfrac l3$.
+! The battery stays connected, so $V$ is fixed and not the charge.
+@ p2009052-10|Atoms and nuclei
+A radioactive nucleus can decay in two ways, with half-lives $10$ s and $100$ s. Its effective half-life is close to:
+- $55$ s
+- $6$ s
+- $12$ s
+- $9$ s
+= 4
+~ The decay constants add, so the reciprocals of the half-lives add.
+> $\dfrac1T=\dfrac1{10}+\dfrac1{100}=\dfrac{11}{100}$.
+> $T=9.1$ s, close to $9$ s.
+! The answer must be less than the smaller half-life. An average cannot be right.
+@ p2009052-11|Waves and sound
+A car drives straight towards a wall and sounds a horn of frequency $440$ Hz. The driver hears the echo at $480$ Hz. The speed of sound is $345$ m/s. The speed of the car is:
+- $24$ km/h
+- $36$ km/h
+- $54$ km/h
+- $18$ km/h
+= 3
+~ For the echo, the car acts as a moving source and then as a moving listener.
+> $480=440\cdot\dfrac{345+v}{345-v}$, so $\dfrac{345+v}{345-v}=\dfrac{12}{11}$.
+> $v=\dfrac{345}{23}=15$ m/s $=54$ km/h.
+! Using the Doppler shift only once gives about twice the speed.
+@ p2009052-12|Magnetism and matter
+An iron rod of volume $10^{-3}$ m³ and relative permeability $1000$ is the core of a solenoid with $10$ turns per cm. The current is $0.5$ A. The magnetic moment of the rod is close to:
+- $0.5\times10^2$ A m²
+- $50\times10^2$ A m²
+- $5\times10^2$ A m²
+- $500\times10^2$ A m²
+= 3
+~ Magnetisation is $(\mu_r-1)H$ with $H=nI$. Multiply it by the volume.
+> $n=1000$ turns/m, so $H=1000\times0.5=500$ A/m.
+> $M_z=(1000-1)\times500\approx5\times10^5$ A/m.
+> Moment $=5\times10^5\times10^{-3}=5\times10^2$ A m².
+! Change $10$ turns per cm to $1000$ turns per metre first.
+@ p2009052-13|Units and dimensions
+Let $x=\dfrac1{\sqrt{\mu_0\varepsilon_0}}$, $y=\dfrac EB$ and $z=\dfrac L{CR}$, where $C$ is capacitance, $R$ resistance, $L$ length, and $E$ and $B$ are the electric and magnetic fields. Which of them have the same dimensions?
+- Only $y$ and $z$
+- $x$, $y$ and $z$
+- Only $x$ and $y$
+- Only $x$ and $z$
+= 2
+~ Check whether each one is a speed.
+> $x$ is the speed of light in vacuum.
+> $E=vB$ gives $y$ the dimensions of speed.
+> $CR$ is a time, so $z$ is length over time, again a speed.
+! Here $L$ is a length, not an inductance.
+@ p2009052-14|Gravitation
+The acceleration due to gravity at the poles is $g$, the Earth's radius is $R$ and its angular speed is $\omega$. A spring balance gives the same reading for an object at the equator and at a height $h$ above a pole, with $h\ll R$. Then $h$ is:
+- $\dfrac{R^2\omega^2}g$
+- $\dfrac{R^2\omega^2}{8g}$
+- $\dfrac{R^2\omega^2}{4g}$
+- $\dfrac{R^2\omega^2}{2g}$
+= 4
+~ Equate the drop in $g$ due to rotation at the equator to the drop due to height at the pole.
+> Equator: $g'=g-R\omega^2$.
+> Height $h$ at the pole: $g'=g\left(1-\dfrac{2h}R\right)$.
+> $\dfrac{2gh}R=R\omega^2$, so $h=\dfrac{R^2\omega^2}{2g}$.
+! For height the factor is $\dfrac{2h}R$. The factor $\dfrac dR$ is for depth.
+@ p2009052-15|Kinetic theory
+At what temperature in K is the rms speed of H$_2$ molecules equal to that of N$_2$ molecules at $300^\circ$C? The molar masses are $2$ g and $28$ g. Round to the nearest whole number.
+= 41
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$, so $\dfrac TM$ must be the same for both.
+> Nitrogen is at $300+273=573$ K.
+> $T=573\times\dfrac2{28}=40.9\approx41$ K.
+! Convert to kelvin before taking the ratio.
+@ p2009052-16|Dual nature of matter
+Light of photon energy $4$ eV and then $2.5$ eV falls on the same metal. The maximum speeds of the photoelectrons are in the ratio $2:1$. Find the work function in eV.
+= 2
+~ The maximum kinetic energies are in the ratio of the speeds squared, $4:1$.
+> $4-\phi=4(2.5-\phi)$.
+> $3\phi=6$, so $\phi=2$ eV.
+! The ratio of energies is $4$, not $2$.
+@ p2009052-17|Ray optics
+A thin prism has angle $1^\circ$ and refractive index $1.5$. Its minimum deviation is about $\dfrac N{10}$ degrees. Find $N$.
+= 5
+~ For a thin prism, $\delta=(\mu-1)A$.
+> $\delta=(1.5-1)\times1^\circ=0.5^\circ$.
+> $\dfrac N{10}=0.5$, so $N=5$.
+! The answer asked for is $N$, not the angle.
+@ p2009052-18|Work, energy and power
+An engine gives a constant power of $1$ J/s to a body of mass $2$ kg that starts from rest and moves in a straight line. Find the distance in metres covered in the first $9$ s.
+= 18
+~ The work done in time $t$ is $Pt$, and it all becomes kinetic energy.
+> $\tfrac12(2)v^2=1\cdot t$, so $v=\sqrt t$.
+> $s=\displaystyle\int_0^9\sqrt t\,dt=\tfrac23\cdot27=18$ m.
+! The acceleration is not constant, so $s=\tfrac12at^2$ does not apply.
+@ c2009052-1|p-block elements
+Which describes pure hydrogen peroxide?
+- Linear and blue
+- Linear and almost colourless
+- Non-planar and almost colourless
+- Planar and blue
+= 3
+~ Each oxygen carries two lone pairs, and the two O–H bonds lie in different planes.
+> The molecule has an open-book shape, so it is not planar.
+> The pure liquid is almost colourless, with a very pale blue tint.
+! The pale tint does not make it a blue liquid. No option with "planar" or "linear" can be right.
+@ c2009052-2|d- and f-block elements
+Boron and silicon of very high purity are obtained by:
+- Liquation
+- Electrolytic refining
+- Zone refining
+- Vapour phase refining
+= 3
+~ Semiconductor-grade elements are purified by making use of how impurities dissolve in the melt.
+> Impurities are more soluble in the molten zone than in the solid.
+> A moving heater carries them to one end of the rod. This is used for B, Si, Ge, Ga and In.
+! Vapour phase refining is for metals such as Ni, Ti and Zr.
+@ c2009052-3|Chemical bonding
+Which hydride has the largest H–M–H bond angle?
+- CH$_4$
+- H$_2$S
+- NH$_3$
+- H$_2$O
+= 1
+~ Lone pairs push bond pairs closer together.
+> CH$_4$ has no lone pair on carbon: $109.5^\circ$.
+> NH$_3$ is about $107^\circ$, H$_2$O about $104.5^\circ$ and H$_2$S about $92^\circ$.
+! More lone pairs mean a smaller angle, not a larger one.
+@ c2009052-4|Atomic structure
+Leaving out points infinitely far from the nucleus, which statement about probability density is right?
+- It can be zero for a $3p$ orbital
+- It can be zero for a $1s$ orbital
+- It can never be zero for a $2s$ orbital
+- It can be negative for a $2p$ orbital
+= 1
+~ $|\psi|^2$ is zero only at nodes, and it is never negative.
+> $3p$ has one angular node and one radial node, so $|\psi|^2=0$ there.
+> $1s$ has no node. $2s$ has one radial node, so its density can be zero.
+> A square cannot be negative.
+! $\psi$ can be negative, but $|\psi|^2$ cannot.
+@ c2009052-5|Chemical thermodynamics
+The lattice enthalpy of NaCl is $788$ kJ/mol and its enthalpy of solution is $4$ kJ/mol. Its hydration enthalpy in kJ/mol is:
+- $-780$
+- $784$
+- $-784$
+- $780$
+= 3
+~ Dissolving is the breaking of the lattice followed by hydration of the ions.
+> $\Delta H_{sol}=\Delta H_{lattice}+\Delta H_{hyd}$.
+> $\Delta H_{hyd}=4-788=-784$ kJ/mol.
+! Hydration gives out heat, so the sign must be negative.
+@ c2009052-6|p-block elements
+Ammonia reacts with excess chlorine to give:
+- NH$_4$Cl and N$_2$
+- NH$_4$Cl and HCl
+- NCl$_3$ and HCl
+- NCl$_3$ and NH$_4$Cl
+= 3
+~ The product depends on which reactant is in excess.
+> With excess Cl$_2$: $\mathrm{NH_3+3Cl_2\to NCl_3+3HCl}$.
+> With excess NH$_3$: $\mathrm{8NH_3+3Cl_2\to6NH_4Cl+N_2}$.
+! NH$_4$Cl and N$_2$ form only when ammonia is in excess.
+@ c2009052-7|Biomolecules
+Which polymer is not made by condensation polymerisation?
+- Bakelite
+- Nylon 6
+- Buna-N
+- Nylon 6,6
+= 3
+~ Addition polymers form from monomers with C=C bonds and lose no small molecule.
+> Buna-N forms by addition of buta-1,3-diene and acrylonitrile.
+> Bakelite and the nylons are classed as condensation polymers.
+! Being a copolymer does not make a polymer a condensation polymer.
+@ c2009052-8|Coordination compounds
+A is trans-$[\mathrm{Co(en)_2Cl_2}]^+$ and B is cis-$[\mathrm{Co(en)_2Cl_2}]^+$. Which is right about optical activity?
+- Both A and B can be optically active
+- A can be optically active, but B cannot
+- Neither A nor B can be optically active
+- A cannot be optically active, but B can
+= 4
+~ A complex with a plane of symmetry is not optically active.
+> The trans form has a plane of symmetry, so it is inactive.
+> The cis form has none and exists as two mirror images that do not match.
+! Having two chelate rings is not enough. The position of the Cl ligands decides.
+@ c2009052-9|States of matter
+An element crystallises in an fcc lattice with edge $a$. The distance between the centres of two nearest octahedral voids is:
+- $a$
+- $\dfrac a2$
+- $\sqrt2a$
+- $\dfrac a{\sqrt2}$
+= 4
+~ Octahedral voids in fcc sit at the body centre and at the middle of each edge.
+> Body centre: $\left(\tfrac a2,\tfrac a2,\tfrac a2\right)$. A nearest edge centre: $\left(\tfrac a2,0,0\right)$.
+> Distance $=\sqrt{\tfrac{a^2}4+\tfrac{a^2}4}=\dfrac a{\sqrt2}$.
+! $\dfrac a2$ is the distance from the body centre to a face centre, which holds an atom and not a void.
+@ c2009052-10|Periodic properties
+Which order of ionic radii is right?
+- N$^{3-}$ < O$^{2-}$ < F$^-$ < Na$^+$ < Mg$^{2+}$ < Al$^{3+}$
+- N$^{3-}$ < F$^-$ < O$^{2-}$ < Mg$^{2+}$ < Na$^+$ < Al$^{3+}$
+- Al$^{3+}$ < Na$^+$ < Mg$^{2+}$ < O$^{2-}$ < F$^-$ < N$^{3-}$
+- Al$^{3+}$ < Mg$^{2+}$ < Na$^+$ < F$^-$ < O$^{2-}$ < N$^{3-}$
+= 4
+~ All six ions have $10$ electrons, so the one with the most protons is the smallest.
+> Protons: N $7$, O $8$, F $9$, Na $11$, Mg $12$, Al $13$.
+> Radius falls as the number of protons rises, so Al$^{3+}$ is the smallest and N$^{3-}$ the largest.
+! Do not use the trend of neutral atoms for ions with equal electrons.
+@ c2009052-11|p-block elements
+Which method does not remove permanent hardness of water?
+- Ion-exchange method
+- Calgon's method
+- Treatment with sodium carbonate
+- Clark's method
+= 4
+~ Permanent hardness comes from chlorides and sulphates of Ca and Mg.
+> Clark's method adds lime, which removes only hydrogencarbonates, the cause of temporary hardness.
+> Ion exchange, Calgon and washing soda all take out the Ca$^{2+}$ and Mg$^{2+}$ ions themselves.
+! Clark's method and Calgon's method sound alike but do different jobs.
+@ c2009052-12|Equilibrium
+For $\mathrm{X+Y\rightleftharpoons2Z}$, $1.0$ mol X, $1.5$ mol Y and $0.5$ mol Z are put in a $1$ L vessel. At equilibrium $[\mathrm Z]=1.0$ mol/L. The equilibrium constant is $\dfrac x{15}$. Find $x$.
+= 16
+~ Use the change in Z to find the changes in X and Y.
+> Z rises by $0.5$, so X and Y each fall by $0.25$.
+> $[\mathrm X]=0.75$ and $[\mathrm Y]=1.25$.
+> $K=\dfrac{1^2}{0.75\times1.25}=\dfrac{16}{15}$, so $x=16$.
+! Two moles of Z form for each mole of X used.
+@ c2009052-13|Redox reactions
+What volume in mL of $0.02$ M K$_2$Cr$_2$O$_7$ reacts fully with $0.288$ g of ferrous oxalate in acid? The iron becomes Fe$^{3+}$ and the oxalate becomes CO$_2$. Molar mass of Fe $=56$ g/mol.
+= 50
+~ Equate electrons lost and gained. Both the iron and the oxalate are oxidised.
+> FeC$_2$O$_4$ has molar mass $144$, so $0.288$ g is $0.002$ mol.
+> Each unit loses $1+2=3$ electrons: $0.006$ mol in all.
+> Each dichromate gains $6$: $0.001$ mol needed. Volume $=\dfrac{0.001}{0.02}=0.05$ L $=50$ mL.
+! Counting only Fe$^{2+}$ gives one third of the right volume.
+@ c2009052-14|Coordination compounds
+In $[\mathrm{Ru(H_2O)_6}]^{2+}$, $\Delta_0$ is greater than the pairing energy $P$. Find its spin-only magnetic moment in BM.
+= 0
+~ When $\Delta_0>P$, electrons pair up in the lower set of orbitals.
+> Ru$^{2+}$ is $4d^6$.
+> The configuration is $t_{2g}^6e_g^0$, with no unpaired electron, so $\mu=0$.
+! Water is usually a weak ligand, but the question gives $\Delta_0>P$.
+@ c2009052-15|Biomolecules
+How many chiral carbon atoms are there in one molecule of sucrose?
+= 9
+~ Count them in each ring as it is in sucrose, with the anomeric carbons included.
+> In the glucose ring, C1 to C5 are chiral: $5$.
+> In the fructose ring, C2 to C5 are chiral: $4$.
+> Total $=9$.
+! The open-chain forms have only $4$ and $3$. Ring closing makes the anomeric carbons chiral.
+@ m2009052-1|Application of derivatives
+Let $f(x)=(3x^2+ax-2-a)e^x$ have a critical point at $x=1$. Then:
+- $x=1$ is a local minimum and $x=-\dfrac23$ is a local maximum
+- $x=1$ is a local maximum and $x=-\dfrac23$ is a local minimum
+- Both $x=1$ and $x=-\dfrac23$ are local minima
+- Both $x=1$ and $x=-\dfrac23$ are local maxima
+= 1
+~ Find $a$ from $f'(1)=0$, then read the sign of $f'$.
+> $f'(x)=\left(3x^2+(a+6)x-2\right)e^x$.
+> $f'(1)=0$ gives $a=-7$, so $f'(x)=(3x+2)(x-1)e^x$.
+> $f'$ goes from $+$ to $-$ at $-\tfrac23$ and from $-$ to $+$ at $1$.
+! Differentiate the product fully. The derivative of the bracket alone is not enough.
+@ m2009052-2|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\dfrac{x\left(e^{(\sqrt{1+x^2+x^4}-1)/x}-1\right)}{\sqrt{1+x^2+x^4}-1}$.
+- It equals $\sqrt e$
+- It equals $1$
+- It equals $0$
+- It does not exist
+= 2
+~ Put $t=\dfrac{\sqrt{1+x^2+x^4}-1}x$ and use $\dfrac{e^t-1}t\to1$.
+> As $x\to0$, $\sqrt{1+x^2+x^4}-1\approx\dfrac{x^2}2$, so $t\approx\dfrac x2\to0$.
+> The expression is $\dfrac{x(e^t-1)}{xt}=\dfrac{e^t-1}t\to1$.
+! Check that $t\to0$ from both sides before using the standard limit.
+@ m2009052-3|Logic
+The statement $(p\to(q\to p))\to(p\to(p\lor q))$ is:
+- Equivalent to $(p\lor q)\land\neg p$
+- Equivalent to $(p\land q)\lor\neg p$
+- A contradiction
+- A tautology
+= 4
+~ Look at the part after the main arrow first.
+> $p\to(p\lor q)$ is $\neg p\lor p\lor q$, which is always true.
+> An implication with a true conclusion is always true.
+! An implication is false only when its first part is true and its second part is false.
+@ m2009052-4|Trigonometry
+Let $L=\sin^2\dfrac\pi{16}-\sin^2\dfrac\pi8$ and $M=\cos^2\dfrac\pi{16}-\sin^2\dfrac\pi8$. Then:
+- $M=\dfrac1{2\sqrt2}+\dfrac12\cos\dfrac\pi8$
+- $M=\dfrac1{4\sqrt2}+\dfrac14\cos\dfrac\pi8$
+- $L=-\dfrac1{2\sqrt2}+\dfrac12\cos\dfrac\pi8$
+- $L=\dfrac1{4\sqrt2}-\dfrac14\cos\dfrac\pi8$
+= 1
+~ Write each square with a double angle.
+> $M=\dfrac{1+\cos\frac\pi8}2-\dfrac{1-\cos\frac\pi4}2=\dfrac12\cos\dfrac\pi8+\dfrac1{2\sqrt2}$.
+> $L=\dfrac{\cos\frac\pi4-\cos\frac\pi8}2=\dfrac1{2\sqrt2}-\dfrac12\cos\dfrac\pi8$, which matches none of the options for $L$.
+! Watch the sign: $\sin^2\theta=\dfrac{1-\cos2\theta}2$.
+@ m2009052-5|Permutations and combinations
+A paper has $3$ sections of $5$ questions each. A student must answer $5$ questions in all, with at least one from each section. In how many ways can the questions be chosen?
+- $2250$
+- $2255$
+- $1500$
+- $3000$
+= 1
+~ The split over the sections is $3,1,1$ or $2,2,1$.
+> $3,1,1$: $3\times{}^5C_3\,{}^5C_1\,{}^5C_1=3\times250=750$.
+> $2,2,1$: $3\times{}^5C_2\,{}^5C_2\,{}^5C_1=3\times500=1500$.
+> Total $=2250$.
+! Choosing one from each section first and then any two more counts the same choice many times.
+@ m2009052-6|Statistics
+The data $3,5,7,a,b$ have mean $5$ and standard deviation $2$. The numbers $a$ and $b$ are the roots of:
+- $x^2-20x+18=0$
+- $x^2-10x+19=0$
+- $2x^2-20x+19=0$
+- $x^2-10x+18=0$
+= 2
+~ The mean gives $a+b$ and the variance gives $a^2+b^2$.
+> $a+b=25-15=10$.
+> $\dfrac{9+25+49+a^2+b^2}5-25=4$, so $a^2+b^2=62$.
+> $ab=\dfrac{100-62}2=19$.
+! The variance is $4$, the square of the standard deviation.
+@ m2009052-7|Differentiation
+The derivative of $\tan^{-1}\left(\dfrac{\sqrt{1+x^2}-1}x\right)$ with respect to $\tan^{-1}\left(\dfrac{2x\sqrt{1-x^2}}{1-2x^2}\right)$ at $x=\dfrac12$ is:
+- $\dfrac{2\sqrt3}3$
+- $\dfrac{2\sqrt3}5$
+- $\dfrac{\sqrt3}{12}$
+- $\dfrac{\sqrt3}{10}$
+= 4
+~ Put $x=\tan\theta$ in the first and $x=\sin\phi$ in the second.
+> First: $u=\tfrac12\tan^{-1}x$, so $u'=\dfrac1{2(1+x^2)}=\dfrac25$ at $x=\tfrac12$.
+> Second: $v=2\sin^{-1}x$ near $x=\tfrac12$, so $v'=\dfrac2{\sqrt{1-x^2}}=\dfrac4{\sqrt3}$.
+> $\dfrac{du}{dv}=\dfrac25\cdot\dfrac{\sqrt3}4=\dfrac{\sqrt3}{10}$.
+! Use two different substitutions. One does not simplify both.
+@ m2009052-8|Indefinite integration
+If $\displaystyle\int\dfrac{\cos\theta}{5+7\sin\theta-2\cos^2\theta}\,d\theta=A\log_e|B(\theta)|+C$, then $\dfrac{B(\theta)}A$ can be:
+- $\dfrac{5(2\sin\theta+1)}{\sin\theta+3}$
+- $\dfrac{5(\sin\theta+3)}{2\sin\theta+1}$
+- $\dfrac{2\sin\theta+1}{\sin\theta+3}$
+- $\dfrac{2\sin\theta+1}{5(\sin\theta+3)}$
+= 1
+~ Put $s=\sin\theta$ and factor the quadratic.
+> The denominator is $2s^2+7s+3=(2s+1)(s+3)$.
+> $\dfrac1{(2s+1)(s+3)}=\dfrac15\left(\dfrac2{2s+1}-\dfrac1{s+3}\right)$.
+> The integral is $\dfrac15\log_e\left|\dfrac{2s+1}{s+3}\right|+C$, so $A=\dfrac15$ and $\dfrac BA=\dfrac{5(2\sin\theta+1)}{\sin\theta+3}$.
+! Dividing by $A=\tfrac15$ multiplies by $5$.
+@ m2009052-9|Circles
+The line $y-2x=3$ cuts the circle $x^2+y^2=r^2$ in a chord of length $r$. Then $r^2$ equals:
+- $12$
+- $\dfrac{24}5$
+- $\dfrac95$
+- $\dfrac{12}5$
+= 4
+~ The half chord, the distance from the centre and the radius form a right triangle.
+> Distance from the centre: $d=\dfrac3{\sqrt5}$, so $d^2=\dfrac95$.
+> $r^2=\dfrac95+\dfrac{r^2}4$, so $r^2=\dfrac{12}5$.
+! Use half the chord, $\dfrac r2$, in the triangle.
+@ m2009052-10|Quadratic equations
+If $\alpha$ and $\beta$ are the roots of $7x^2-3x-2=0$, then $\dfrac\alpha{1-\alpha^2}+\dfrac\beta{1-\beta^2}$ equals:
+- $\dfrac{27}{32}$
+- $\dfrac1{24}$
+- $\dfrac{27}{16}$
+- $\dfrac38$
+= 3
+~ Write everything with $s=\alpha+\beta=\tfrac37$ and $p=\alpha\beta=-\tfrac27$.
+> Numerator: $\alpha+\beta-\alpha\beta(\alpha+\beta)=s(1-p)=\dfrac37\cdot\dfrac97=\dfrac{27}{49}$.
+> Denominator: $1-(s^2-2p)+p^2=1-\dfrac{37}{49}+\dfrac4{49}=\dfrac{16}{49}$.
+> Value $=\dfrac{27}{16}$.
+! $p$ is negative, so $1-p=\tfrac97$, not $\tfrac57$.
+@ m2009052-11|Sequences and series
+In a G.P. of positive terms, the 2nd, 3rd and 4th terms add to $3$, and the 6th, 7th and 8th terms add to $243$. The sum of the first $50$ terms is:
+- $\dfrac2{13}(3^{50}-1)$
+- $\dfrac1{26}(3^{49}-1)$
+- $\dfrac1{13}(3^{50}-1)$
+- $\dfrac1{26}(3^{50}-1)$
+= 4
+~ The second sum is $r^4$ times the first.
+> $r^4=81$, so $r=3$ as the terms are positive.
+> $ar(1+r+r^2)=39a=3$, so $a=\dfrac1{13}$.
+> $S_{50}=\dfrac1{13}\cdot\dfrac{3^{50}-1}2=\dfrac1{26}(3^{50}-1)$.
+! Do not forget to divide by $r-1=2$.
+@ m2009052-12|Conic sections
+The line $y=mx+c$ touches both the hyperbola $\dfrac{x^2}{100}-\dfrac{y^2}{64}=1$ and the circle $x^2+y^2=36$. Then:
+- $4c^2=369$
+- $c^2=369$
+- $8m+5=0$
+- $5m=4$
+= 1
+~ Write the tangency condition for each curve and equate $c^2$.
+> Hyperbola: $c^2=100m^2-64$. Circle: $c^2=36(1+m^2)$.
+> $64m^2=100$, so $m^2=\dfrac{25}{16}$.
+> $c^2=36\cdot\dfrac{41}{16}=\dfrac{369}4$, so $4c^2=369$.
+! $m=\pm\tfrac54$, so $8m+5=0$ and $5m=4$ have the fraction wrong.
+@ m2009052-13|Area under curves
+The area of the region $\{(x,y):(x-1)[x]\le y\le2\sqrt x,\ 0\le x\le2\}$, where $[\cdot]$ is the greatest integer function, is:
+- $\dfrac43\sqrt2-\dfrac12$
+- $\dfrac83\sqrt2-\dfrac12$
+- $\dfrac83\sqrt2-1$
+- $\dfrac43\sqrt2+1$
+= 2
+~ The lower curve is $0$ on $[0,1)$ and $x-1$ on $[1,2)$.
+> $\displaystyle\int_0^22\sqrt x\,dx=\dfrac43\cdot2\sqrt2=\dfrac83\sqrt2$.
+> $\displaystyle\int_1^2(x-1)\,dx=\dfrac12$.
+> Area $=\dfrac83\sqrt2-\dfrac12$.
+! On $[0,1)$ the lower curve is $y=0$, not $y=x-1$.
+@ m2009052-14|Matrices and determinants
+Let $a+x=b+y=c+z+1$, where $a,b,c,x,y,z$ are distinct non-zero real numbers. Then $\begin{vmatrix}x&a+y&x+a\\y&b+y&y+b\\z&c+y&z+c\end{vmatrix}$ equals:
+- $y(a-b)$
+- $0$
+- $y(b-a)$
+- $y(a-c)$
+= 1
+~ Clear the columns with column operations, then use the given equal sums.
+> $C_3\to C_3-C_1$ makes it $(a,b,c)$. Then $C_2\to C_2-C_3$ makes it $(y,y,y)$.
+> Take $y$ out of $C_2$, then $C_1\to C_1+C_3$ gives $(k,k,k-1)$ with $k=a+x$.
+> $C_1\to C_1-kC_2$ gives $(0,0,-1)$. Expanding: $y\cdot(-1)(b-a)=y(a-b)$.
+! The third sum is $k-1$, not $k$. Treating all three as equal gives $0$.
+@ m2009052-15|Three-dimensional geometry
+For some real $\alpha$, the lines $L_1:\dfrac{x+1}2=\dfrac{y-2}{-1}=\dfrac{z-1}1$ and $L_2:\dfrac{x+2}\alpha=\dfrac{y+1}{5-\alpha}=\dfrac{z+1}1$ lie in one plane. Which point is on $L_2$?
+- $(2,-10,-2)$
+- $(10,-2,-2)$
+- $(10,2,2)$
+- $(-2,10,2)$
+= 1
+~ The scalar triple product of the joining vector and the two directions must be zero.
+> Joining vector: $(-1,-3,-2)$. The determinant with $(2,-1,1)$ and $(\alpha,5-\alpha,1)$ is $-8-2\alpha$.
+> So $\alpha=-4$, and $L_2$ has direction $(-4,9,1)$.
+> Points are $(-2-4t,-1+9t,-1+t)$. With $t=-1$ we get $(2,-10,-2)$.
+! Find $\alpha$ first, then test the points with the same $t$ in all three coordinates.
+@ m2009052-16|Complex numbers
+The value of $\left(\dfrac{-1+i\sqrt3}{1-i}\right)^{30}$ is:
+- $2^{15}i$
+- $-2^{15}$
+- $-2^{15}i$
+- $2^{15}$
+= 3
+~ Use polar form for both parts.
+> $-1+i\sqrt3=2e^{2\pi i/3}$, and its 30th power is $2^{30}e^{20\pi i}=2^{30}$.
+> $(1-i)^2=-2i$, so $(1-i)^{30}=(-2i)^{15}=-2^{15}i^{15}=2^{15}i$.
+> The value is $\dfrac{2^{30}}{2^{15}i}=-2^{15}i$.
+! $i^{15}=-i$, so $(-2i)^{15}$ is $+2^{15}i$.
+@ m2009052-17|Differential equations
+Let $\cos x\dfrac{dy}{dx}+2y\sin x=\sin2x$ for $0<x<\dfrac\pi2$, with $y\left(\dfrac\pi3\right)=0$. Then $y\left(\dfrac\pi4\right)$ is:
+- $2+\sqrt2$
+- $\sqrt2-2$
+- $\dfrac1{\sqrt2}-1$
+- $2-\sqrt2$
+= 2
+~ Divide by $\cos x$ to get a linear equation.
+> $y'+2y\tan x=2\sin x$, with integrating factor $\sec^2x$.
+> $y\sec^2x=\displaystyle\int2\sin x\sec^2x\,dx=2\sec x+C$.
+> $y\left(\tfrac\pi3\right)=0$ gives $C=-4$. At $\tfrac\pi4$: $2y=2\sqrt2-4$, so $y=\sqrt2-2$.
+! The integrating factor is $e^{2\int\tan x\,dx}=\sec^2x$, not $\sec x$.
+@ m2009052-18|Matrices and determinants
+For some real $k$, the system $x+y+3z=0$, $x+3y+k^2z=0$, $3x+y+3z=0$ has a non-zero solution $(x,y,z)$. Then $x+\dfrac yz$ equals:
+- $-9$
+- $9$
+- $-3$
+- $3$
+= 3
+~ The first and third equations already fix the ratio of $x$, $y$ and $z$.
+> Subtract the first from the third: $2x=0$, so $x=0$.
+> Then $y=-3z$, and $z\ne0$ for a non-zero solution.
+> $x+\dfrac yz=0-3=-3$. The second equation gives $k^2=9$, which is possible.
+! There is no need to find $k$ before the ratio.
+@ m2009052-19|Application of derivatives
+The tangent to the curve $x^4e^y+2\sqrt{y+1}=3$ at $(1,0)$ passes through:
+- $(2,6)$
+- $(2,2)$
+- $(-2,6)$
+- $(-2,4)$
+= 3
+~ Differentiate implicitly and put in the point.
+> $4x^3e^y+x^4e^yy'+\dfrac{y'}{\sqrt{y+1}}=0$.
+> At $(1,0)$: $4+2y'=0$, so $y'=-2$.
+> The tangent is $y=-2(x-1)$, and $x=-2$ gives $y=6$.
+! Use the product rule on $x^4e^y$.
+@ m2009052-20|Functions
+Let $A=\{a,b,c\}$ and $B=\{1,2,3,4\}$. How many functions $f:A\to B$ have $2$ in the range and are not one-one?
+= 19
+~ Count all functions with $2$ in the range, then take away the one-one functions.
+> With $2$ in the range: $4^3-3^3=37$.
+> One-one with $2$ in the range: $3$ places for the value $2$, then $3\times2$ for the others, giving $18$.
+> $37-18=19$.
+! Take away only the one-one functions that use the value $2$, not all $24$.
+@ m2009052-21|Binomial theorem
+Find the coefficient of $x^4$ in $(1+x+x^2+x^3)^6$.
+= 120
+~ Factor the bracket as $(1+x)(1+x^2)$.
+> The expression is $(1+x)^6(1+x^2)^6$.
+> Coefficient $={}^6C_4\cdot1+{}^6C_2\cdot{}^6C_1+1\cdot{}^6C_2$.
+> $=15+90+15=120$.
+! Powers from the second factor are even, so count $x^2$ and $x^4$ there as its first and second powers of $x^2$.
+@ m2009052-22|Vectors
+Let $|\vec a|=2$, $|\vec b|=4$ and $|\vec c|=4$. The projection of $\vec b$ on $\vec a$ equals the projection of $\vec c$ on $\vec a$, and $\vec b\perp\vec c$. Find $|\vec a+\vec b-\vec c|$.
+= 6
+~ Square the length and use the two conditions.
+> Equal projections give $\vec a\cdot\vec b=\vec a\cdot\vec c$, and $\vec b\cdot\vec c=0$.
+> $|\vec a+\vec b-\vec c|^2=4+16+16+2(\vec a\cdot\vec b-\vec a\cdot\vec c-\vec b\cdot\vec c)=36$.
+> The length is $6$.
+! Take the square root at the end.
+@ m2009052-23|Application of derivatives
+The lines $x+y=a$ and $x-y=b$ touch the curve $y=x^2-3x+2$ at the points where it meets the $x$-axis. Find $\dfrac ab$.
+= 0.5
+~ Find where the curve meets the axis and its slope at those points.
+> The curve meets the axis at $x=1$ and $x=2$, and $y'=2x-3$.
+> At $(1,0)$ the slope is $-1$: the line is $x+y=1$, so $a=1$.
+> At $(2,0)$ the slope is $1$: the line is $x-y=2$, so $b=2$. Hence $\dfrac ab=0.5$.
+! Match each line to its point by the slope.
+@ m2009052-24|Probability
+Each bomb hits a target with probability $0.5$, independently. At least two hits are needed to destroy it. Find the least number of bombs for which the chance of destroying it is at least $99\%$.
+= 11
+~ The target survives with zero hits or one hit.
+> $P(\text{survives})=\dfrac{1+n}{2^n}\le0.01$.
+> $n=10$: $\dfrac{11}{1024}=0.0107$, too large.
+> $n=11$: $\dfrac{12}{2048}=0.0059$, which works.
+! Include the case of exactly one hit, which also fails.
