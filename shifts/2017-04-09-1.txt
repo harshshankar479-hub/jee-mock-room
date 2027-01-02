@@ -1,0 +1,617 @@
+# JEE Main 2017 · 9 Apr, Shift 1
+@ p1704091-1|Errors and measurement
+$P = a^{1/2}b^2c^3d^{-4}$, and $a, b, c, d$ are measured with relative errors of $2\%$, $1\%$, $3\%$ and $5\%$. The relative error in $P$ is
+- $8\%$
+- $12\%$
+- $25\%$
+- $32\%$
+= 4
+~ Multiply each relative error by the size of its power and add.
+> $\dfrac12(2)+2(1)+3(3)+4(5) = 1+2+9+20$.
+> The total is $32\%$.
+! Subtracting the part for $d$ because its power is negative.
+@ p1704091-2|Motion in a straight line
+A car stands $200$ m behind a bus. Both start at the same moment in the same direction, the bus with an acceleration of $2\ \mathrm{m/s^2}$ and the car with $4\ \mathrm{m/s^2}$. The car catches the bus after
+- $10\sqrt2$ s
+- $\sqrt{110}$ s
+- $\sqrt{120}$ s
+- $15$ s
+= 1
+~ Use the motion of the car relative to the bus.
+> Relative acceleration: $2\ \mathrm{m/s^2}$, from relative rest.
+> $200 = \dfrac12\times2\times t^2$ gives $t = \sqrt{200} = 10\sqrt2$ s.
+! Leaving out the motion of the bus.
+@ p1704091-3|Thermal properties
+A steel rail $5$ m long with a cross-section of $40\ \mathrm{cm^2}$ is kept from expanding while it warms by $10$ degrees Celsius. With $\alpha = 1.2\times10^{-5}\ \mathrm{K^{-1}}$ and $Y = 2\times10^{11}\ \mathrm{N/m^2}$, the force in it is about
+- $2\times10^7$ N
+- $1\times10^5$ N
+- $2\times10^9$ N
+- $3\times10^{-5}$ N
+= 2
+~ $F = YA\alpha\,\Delta T$, and the length does not matter.
+> $2\times10^{11}\times40\times10^{-4}\times1.2\times10^{-4} = 9.6\times10^4$ N.
+! Multiplying by the length of the rail.
+@ p1704091-4|Mechanical properties of fluids
+Two tubes of radii $r_1, r_2$ and lengths $l_1, l_2$ are joined end to end and carry a streamline flow. The pressure differences across them are $P_1$ and $P_2$. If $P_2 = 4P_1$ and $l_2 = \dfrac{l_1}4$, then $r_2$ is
+- $r_1$
+- $2r_1$
+- $4r_1$
+- $\dfrac{r_1}2$
+= 4
+~ The flow rate $\dfrac{\pi Pr^4}{8\eta l}$ is the same in both tubes.
+> $\dfrac{P_1r_1^4}{l_1} = \dfrac{4P_1r_2^4}{l_1/4}$.
+> $r_1^4 = 16r_2^4$, so $r_2 = \dfrac{r_1}2$.
+! Using $r^2$ in place of $r^4$.
+@ p1704091-5|Kinetic theory
+A cylinder holds $N$ moles of a diatomic gas at temperature $T$. Heat is given so that the temperature stays the same but $n$ moles of the gas split into atoms. The total kinetic energy of the gas changes by
+- $0$
+- $\dfrac12nRT$
+- $\dfrac32nRT$
+- $\dfrac52nRT$
+= 2
+~ Splitting $n$ moles of molecules gives $2n$ moles of single atoms.
+> Before: $n\cdot\dfrac52RT$. After: $2n\cdot\dfrac32RT = 3nRT$.
+> Change: $\dfrac12nRT$.
+! Taking $n$ moles of atoms, which would make the energy fall.
+@ p1704091-6|Waves and sound
+A standing wave is $y = 0.5\sin\left(\dfrac{5\pi}4x\right)\cos(200\pi t)$, with $x$ and $y$ in metres and $t$ in seconds. The travelling waves that form it have speed
+- $180$ m/s
+- $160$ m/s
+- $120$ m/s
+- $90$ m/s
+= 2
+~ $v = \dfrac\omega k$ for each of the two waves.
+> $\dfrac{200\pi}{5\pi/4} = 160$ m/s.
+! Dividing $k$ by $\omega$.
+@ p1704091-7|Current electricity
+A wire of length $l$ and radius $r$ has a resistance of $100\ \Omega$. It is melted and drawn into a wire of radius $\dfrac r2$. The new resistance is
+- $200\ \Omega$
+- $400\ \Omega$
+- $800\ \Omega$
+- $1600\ \Omega$
+= 4
+~ The volume is fixed, so $R\propto\dfrac1{r^4}$.
+> The area becomes $\dfrac14$ and the length $4$ times as large.
+> $R$ becomes $16$ times as large: $1600\ \Omega$.
+! Changing the area only, which gives $400\ \Omega$.
+@ p1704091-8|Moving charges and magnetism
+A negative charge moves near a long straight wire that carries a current. The force on it is parallel to the direction of the current. The charge is moving
+- away from the wire
+- towards the wire
+- parallel to the wire along the current
+- parallel to the wire against the current
+= 2
+~ $\vec F = q\vec v\times\vec B$, and $\vec B$ goes round the wire.
+> Let the current be along $+z$ and the charge on the $+x$ side, where $\vec B$ is along $+y$.
+> For motion towards the wire $\vec v\times\vec B$ is along $(-\hat i)\times\hat j = -\hat k$.
+> The negative charge turns this into $+\hat k$, along the current.
+! Forgetting that the charge is negative.
+@ p1704091-9|Alternating current
+A source of peak value $283$ V and angular frequency $320\ \mathrm{s^{-1}}$ feeds $R = 5\ \Omega$, $L = 25$ mH and $C = 1000\ \mu$F in series. The impedance and the phase difference between the source voltage and the current are about
+- $10\ \Omega$ and $\tan^{-1}\dfrac53$
+- $7\ \Omega$ and $45^\circ$
+- $10\ \Omega$ and $\tan^{-1}\dfrac83$
+- $7\ \Omega$ and $\tan^{-1}\dfrac53$
+= 2
+~ $Z = \sqrt{R^2+(X_L-X_C)^2}$ and $\tan\phi = \dfrac{X_L-X_C}R$.
+> $X_L = 320\times0.025 = 8\ \Omega$ and $X_C = \dfrac1{0.32} = 3.1\ \Omega$.
+> $X_L-X_C = 4.9\ \Omega$, so $Z = 7\ \Omega$ and $\phi\approx45^\circ$.
+! Adding $X_L$ and $X_C$.
+@ p1704091-10|Electromagnetic waves
+The electric field of an electromagnetic standing wave in vacuum is $\vec E = 2E_0\hat i\cos kz\cos\omega t$. Its magnetic field is
+- $\dfrac{2E_0}c\hat j\cos kz\cos\omega t$
+- $-\dfrac{2E_0}c\hat j\sin kz\sin\omega t$
+- $\dfrac{2E_0}c\hat j\sin kz\cos\omega t$
+- $\dfrac{2E_0}c\hat j\sin kz\sin\omega t$
+= 4
+~ Faraday's law gives $\dfrac{\partial E_x}{\partial z} = -\dfrac{\partial B_y}{\partial t}$.
+> $\dfrac{\partial E_x}{\partial z} = -2E_0k\sin kz\cos\omega t$.
+> So $\dfrac{\partial B_y}{\partial t} = 2E_0k\sin kz\cos\omega t$.
+> Integrating, $B_y = \dfrac{2E_0k}\omega\sin kz\sin\omega t = \dfrac{2E_0}c\sin kz\sin\omega t$.
+! Giving $\vec B$ the same form as $\vec E$, which holds only for a travelling wave.
+@ p1704091-11|Ray optics
+A convex lens of focal length $15$ cm stands $5$ cm in front of a convex mirror on the same axis. An object $20$ cm in front of the lens coincides with its own image. The focal length of the mirror is
+- $20$ cm
+- $25$ cm
+- $27.5$ cm
+- $30.5$ cm
+= 3
+~ The light must fall on the mirror at right angles, so the lens forms its image at the centre of curvature.
+> $\dfrac1v = \dfrac1{15}-\dfrac1{20} = \dfrac1{60}$, so $v = 60$ cm from the lens.
+> Radius of the mirror: $60-5 = 55$ cm, so $f = 27.5$ cm.
+! Giving the radius, or adding the $5$ cm.
+@ p1704091-12|Wave optics
+Light of wavelength $6000$ Å falls on a slit $0.1$ mm wide. On a screen $0.5$ m away the third dark band is from the centre of the bright band at
+- $3$ mm
+- $4.5$ mm
+- $9$ mm
+- $9$ cm
+= 3
+~ Dark bands are at $y = \dfrac{n\lambda D}a$.
+> $\dfrac{3\times6\times10^{-7}\times0.5}{10^{-4}} = 9\times10^{-3}$ m.
+! Using $\left(n-\dfrac12\right)$, as for the dark fringes of two slits.
+@ p1704091-13|Dual nature of matter
+A laser for eye surgery works at $660$ nm with pulses of $60$ ms and a power of $0.5$ kW. With $h = 6.62\times10^{-34}$ J s, the number of photons in a pulse is about
+- $10^{18}$
+- $10^{19}$
+- $10^{20}$
+- $10^{22}$
+= 3
+~ Number $= \dfrac{\text{energy of the pulse}}{hc/\lambda}$.
+> Energy: $500\times0.06 = 30$ J.
+> One photon: $3.0\times10^{-19}$ J, so there are about $10^{20}$.
+! Reading ms as $\mu$s.
+@ p1704091-14|Atoms and nuclei
+The acceleration of the electron in the first orbit of hydrogen is about
+- $9\times10^{22}\ \mathrm{m/s^2}$
+- $9\times10^{18}\ \mathrm{m/s^2}$
+- $4\times10^{16}\ \mathrm{m/s^2}$
+- $2\times10^{24}\ \mathrm{m/s^2}$
+= 1
+~ The acceleration is $\dfrac{v^2}r$ with the values from Bohr's model.
+> $v = 2.19\times10^6$ m/s and $r = 0.529\times10^{-10}$ m.
+> $\dfrac{4.8\times10^{12}}{5.29\times10^{-11}} = 9\times10^{22}\ \mathrm{m/s^2}$.
+! Forgetting to square the speed.
+@ p1704091-15|Atoms and nuclei
+In a reactor mass is turned fully into energy at a power of $10^9$ W. The mass used in one hour is
+- $0.04$ g
+- $0.8$ g
+- $0.72$ g
+- $0.96$ g
+= 1
+~ $m = \dfrac{Pt}{c^2}$.
+> $Pt = 10^9\times3600 = 3.6\times10^{12}$ J.
+> $m = \dfrac{3.6\times10^{12}}{9\times10^{16}} = 4\times10^{-5}$ kg $= 0.04$ g.
+! Giving $4\times10^{-5}$ g and not kg.
+@ p1704091-16|Oscillations
+Two bobs of radii $r_1$ and $r_2$ hang in turn from the same $1$ m pendulum thread, so the length changes only by the difference of the radii. The periods differ by a fraction $5\times10^{-4}$. Then $|r_1-r_2|$ is
+- $0.01$ cm
+- $0.05$ cm
+- $0.1$ cm
+- $0.5$ cm
+= 3
+~ $T\propto\sqrt l$, so $\dfrac{\Delta T}T = \dfrac12\dfrac{\Delta l}l$.
+> $\Delta l = 2\times5\times10^{-4}\times1 = 10^{-3}$ m.
+> $|r_1-r_2| = 0.1$ cm.
+! Leaving out the factor $2$.
+@ p1704091-17|Circular motion
+The bob of a conical pendulum moves in a level circle of radius $0.4$ m with its string at $45^\circ$ to the vertical. With $g = 10\ \mathrm{m/s^2}$, its speed is
+- $0.2$ m/s
+- $0.4$ m/s
+- $2$ m/s
+- $4$ m/s
+= 3
+~ $T\sin\theta = \dfrac{mv^2}r$ and $T\cos\theta = mg$.
+> $v^2 = rg\tan\theta = 0.4\times10\times1 = 4$.
+> $v = 2$ m/s.
+! Giving $v^2$.
+@ p1704091-18|Gravitation
+A sphere of radius $R$ has density $\rho = \dfrac kr$ at a distance $r\le R$ from its centre, with $k$ constant, and there is nothing outside. The acceleration of a test particle
+- rises with $r$ up to $R$, then falls as $\dfrac1{r^2}$
+- falls as $\dfrac1r$ up to $R$, then as $\dfrac1{r^2}$
+- is constant up to $R$, then falls as $\dfrac1{r^2}$
+- is zero up to $R$, then falls as $\dfrac1{r^2}$
+= 3
+~ Inside, only the mass within $r$ counts: $a = \dfrac{GM(r)}{r^2}$.
+> $M(r) = \displaystyle\int_0^r\frac kx4\pi x^2\,dx = 2\pi kr^2$.
+> $a = 2\pi Gk$ inside, which is constant. Outside the whole mass acts as if at the centre.
+! Using the result $a\propto r$, which is for a uniform sphere.
+@ p1704091-19|Capacitors
+A parallel-plate capacitor holds a fixed charge. When a slab $3$ mm thick is put between its plates, the plates must be moved $2.4$ mm further apart to bring back the same potential difference. The dielectric constant of the slab is
+- $3$
+- $4$
+- $5$
+- $6$
+= 3
+~ A slab of thickness $t$ acts like an air gap of only $\dfrac tK$.
+> The lost gap is $t\left(1-\dfrac1K\right) = 2.4$ mm.
+> $1-\dfrac1K = 0.8$, so $K = 5$.
+! Setting $\dfrac tK = 2.4$, which gives $K = 1.25$.
+@ p1704091-20|Current electricity
+In a meter bridge a resistance $P = 4\ \Omega$ in the left gap gives a null point at $60$ cm from the left end. When an unknown $R$ is joined in series with $P$, the null point moves to $80$ cm. Then $R$ is
+- $\dfrac{33}5\ \Omega$
+- $6\ \Omega$
+- $7\ \Omega$
+- $\dfrac{20}3\ \Omega$
+= 4
+~ The ratio of the gaps equals the ratio of the lengths.
+> $\dfrac4Q = \dfrac{60}{40}$ gives $Q = \dfrac83\ \Omega$.
+> $\dfrac{4+R}{8/3} = \dfrac{80}{20} = 4$ gives $4+R = \dfrac{32}3$.
+> $R = \dfrac{20}3\ \Omega$.
+! Giving the total, $\dfrac{32}3\ \Omega$.
+@ c1704091-1|Equilibrium
+$50$ mL of $0.2$ M $\mathrm{NH_3}$ is mixed with $25$ mL of $0.2$ M HCl. With $pK_b(\mathrm{NH_3}) = 4.75$, the pH is
+- $3.75$
+- $4.75$
+- $8.25$
+- $9.25$
+= 4
+~ Half of the base is neutralised, which leaves a buffer.
+> $\mathrm{NH_3}$ left: $5$ mmol. $\mathrm{NH_4^+}$ formed: $5$ mmol.
+> pOH $= 4.75+\log1 = 4.75$, so pH $= 9.25$.
+! Giving the pOH.
+@ c1704091-2|Atomic structure
+Electrons in hydrogen atoms drop from higher orbits to the orbit of radius $211.6$ pm. The lines belong to the
+- Lyman series
+- Paschen series
+- Balmer series
+- Brackett series
+= 3
+~ $r_n = 52.9n^2$ pm.
+> $n^2 = \dfrac{211.6}{52.9} = 4$, so $n = 2$.
+> Lines that end at $n = 2$ form the Balmer series.
+! Taking $n = 4$, by forgetting the square.
+@ c1704091-3|Mole concept
+A $45\%$ solution of an acid is mixed with a $20\%$ solution to give $800$ mL of a $29.875\%$ solution. The volume of the $45\%$ solution used is
+- $300$ mL
+- $316$ mL
+- $320$ mL
+- $325$ mL
+= 2
+~ The amount of acid is the same before and after mixing.
+> $0.45V+0.20(800-V) = 0.29875\times800 = 239$.
+> $0.25V = 79$, so $V = 316$ mL.
+! Taking the mixture as an average of equal volumes.
+@ c1704091-4|Electrochemistry
+The cell $\mathrm{M|M^{3+}(0.001\,M)||Ag^+(0.01\,M)|Ag}$ has an emf of $0.421$ V at $298$ K. With $E^\circ(\mathrm{Ag^+/Ag}) = 0.80$ V, $E^\circ(\mathrm{M^{3+}/M})$ is
+- $0.16$ V
+- $0.32$ V
+- $0.38$ V
+- $0.66$ V
+= 2
+~ The reaction is $\mathrm{M+3Ag^+\to M^{3+}+3Ag}$, with $n = 3$.
+> $Q = \dfrac{10^{-3}}{(10^{-2})^3} = 10^3$, so the correction is $\dfrac{0.059}3\times3 = 0.059$ V.
+> $0.421 = E^\circ_{cell}-0.059$ gives $E^\circ_{cell} = 0.48$ V.
+> $E^\circ(\mathrm{M^{3+}/M}) = 0.80-0.48 = 0.32$ V.
+! Forgetting to cube the silver ion concentration.
+@ c1704091-5|Chemical thermodynamics
+A gas goes from state A to B, taking in $5$ J of heat and doing $8$ J of work. It returns to A by another path and gives out $3$ J of heat. On the way back
+- $6$ J of work is done on the gas
+- $6$ J of work is done by the gas
+- $10$ J of work is done on the gas
+- $10$ J of work is done by the gas
+= 1
+~ $\Delta U$ depends only on the two states.
+> A to B: $\Delta U = 5-8 = -3$ J. So B to A: $\Delta U = +3$ J.
+> $3 = -3+w$ gives $w = +6$ J, which is work done on the gas.
+! Keeping the same sign of $\Delta U$ for the way back.
+@ c1704091-6|Chemical kinetics
+The rate of a reaction becomes $4$ times as large when the temperature goes from $300$ K to $310$ K. With $\ln2 = 0.693$ and $R = 8.314\ \mathrm{J\,mol^{-1}K^{-1}}$, its activation energy is about
+- $53.6$ kJ/mol
+- $107.2$ kJ/mol
+- $214.4$ kJ/mol
+- $26.8$ kJ/mol
+= 2
+~ $\ln\dfrac{k_2}{k_1} = \dfrac{E_a}R\cdot\dfrac{T_2-T_1}{T_1T_2}$.
+> $\ln4 = 1.386$.
+> $E_a = \dfrac{1.386\times8.314\times300\times310}{10} = 1.072\times10^5$ J/mol.
+! Using $\ln2$, which gives half the value.
+@ c1704091-7|Solutions
+$8.5$ g of $\mathrm{CH_2Cl_2}$ is mixed with $11.95$ g of $\mathrm{CHCl_3}$. At $298$ K their vapour pressures are $415$ and $200$ mm Hg. The mole fraction of $\mathrm{CHCl_3}$ in the vapour is
+- $0.162$
+- $0.325$
+- $0.486$
+- $0.675$
+= 2
+~ Find the moles, then use Raoult's law.
+> $\dfrac{8.5}{85} = 0.1$ mol and $\dfrac{11.95}{119.5} = 0.1$ mol, so each mole fraction is $0.5$.
+> Partial pressures: $207.5$ and $100$ mm Hg.
+> $\dfrac{100}{307.5} = 0.325$.
+! Giving the value for $\mathrm{CH_2Cl_2}$, $0.675$.
+@ c1704091-8|Periodic properties
+Which configuration belongs to the element with the highest first ionisation enthalpy?
+- $[\mathrm{Ne}]\,3s^23p^1$
+- $[\mathrm{Ne}]\,3s^23p^2$
+- $[\mathrm{Ne}]\,3s^23p^3$
+- $[\mathrm{Ar}]\,3d^{10}4s^24p^3$
+= 3
+~ Ionisation enthalpy rises along a period and falls down a group.
+> The first three are Al, Si and P, and P is the highest, with a half-filled $3p$ subshell.
+> The last is As, which is below P in the same group and so is lower.
+! Choosing the largest configuration.
+@ c1704091-9|Equilibrium
+In a blast furnace $\mathrm{Fe_2O_3(s)+3CO(g)\rightleftharpoons2Fe(l)+3CO_2(g)}$ is at equilibrium at a fixed temperature. Which change does not disturb it?
+- removing $\mathrm{CO_2}$
+- removing CO
+- adding $\mathrm{Fe_2O_3}$
+- adding $\mathrm{CO_2}$
+= 3
+~ A pure solid or liquid does not appear in the equilibrium constant.
+> $K = \dfrac{[\mathrm{CO_2}]^3}{[\mathrm{CO}]^3}$.
+> Adding solid $\mathrm{Fe_2O_3}$ changes neither concentration.
+! Applying Le Chatelier's principle to a solid.
+@ c1704091-10|Redox reactions
+Which of these is a normal oxide, and not a peroxide or superoxide?
+- $\mathrm{KO_2}$
+- $\mathrm{BaO_2}$
+- $\mathrm{CsO_2}$
+- $\mathrm{SiO_2}$
+= 4
+~ Look at the oxidation state of oxygen.
+> In $\mathrm{SiO_2}$ silicon is $+4$ and oxygen $-2$: a normal oxide.
+> $\mathrm{KO_2}$ and $\mathrm{CsO_2}$ are superoxides, and $\mathrm{BaO_2}$ is a peroxide.
+! Judging by the formula $\mathrm{MO_2}$, which all four share.
+@ c1704091-11|Chemical bonding
+In which set do all the species have a trigonal planar shape?
+- $\mathrm{CO_3^{2-}, NO_3^-, SO_3}$
+- $\mathrm{NCl_3, BCl_3, SO_3}$
+- $\mathrm{NH_3, SO_3, CO_3^{2-}}$
+- $\mathrm{BF_3, NF_3, CO_3^{2-}}$
+= 1
+~ Three bonded atoms and no lone pair on the central atom give a flat triangle.
+> In $\mathrm{CO_3^{2-}}$, $\mathrm{NO_3^-}$ and $\mathrm{SO_3}$ the central atom is $sp^2$ with no lone pair.
+> $\mathrm{NCl_3}$, $\mathrm{NH_3}$ and $\mathrm{NF_3}$ have a lone pair and are pyramidal.
+! Counting atoms only and missing the lone pair.
+@ c1704091-12|d- and f-block elements
+Which ion does not set free hydrogen from dilute acids?
+- $\mathrm{Ti^{2+}}$
+- $\mathrm{V^{2+}}$
+- $\mathrm{Cr^{2+}}$
+- $\mathrm{Mn^{2+}}$
+= 4
+~ The ion must reduce $\mathrm{H^+}$, so $E^\circ(\mathrm{M^{3+}/M^{2+}})$ must be negative.
+> The values for Ti, V and Cr are negative.
+> For Mn it is about $+1.5$ V, as $\mathrm{Mn^{2+}}$ has the stable $d^5$ configuration.
+! Using the values for $\mathrm{M^{2+}/M}$, which are about the metal and not the ion.
+@ c1704091-13|Coordination compounds
+The bridged form of $[\mathrm{Co_2(CO)_8}]$ has
+- one Co–Co bond, six terminal CO and two bridging CO
+- one Co–Co bond, four terminal CO and four bridging CO
+- no Co–Co bond, six terminal CO and two bridging CO
+- no Co–Co bond, four terminal CO and four bridging CO
+= 1
+~ Count the electrons around each cobalt atom up to $18$.
+> Co has $9$. Three terminal CO give $6$, two bridging CO give $1$ each, and the Co–Co bond gives $1$.
+> $9+6+2+1 = 18$.
+! Leaving out the metal–metal bond, which gives only $17$.
+@ m1704091-1|Functions
+$f:\mathbf N\to\mathbf N$ is given by $f(x) = x-5\left[\dfrac x5\right]$, where $[\cdot]$ is the greatest integer function and $\mathbf N$ is taken to include $0$ in the codomain. Then $f$ is
+- one-one and onto
+- neither one-one nor onto
+- one-one but not onto
+- onto but not one-one
+= 2
+~ $f(x)$ is the remainder when $x$ is divided by $5$.
+> $f(1) = f(6) = 1$, so $f$ is not one-one.
+> It takes only the values $0$ to $4$, so it is not onto.
+! Testing only the numbers from $1$ to $4$.
+@ m1704091-2|Quadratic equations
+The sum of all real $x$ with $2^{(x-1)(x^2+5x-50)} = 1$ is
+- $16$
+- $14$
+- $-4$
+- $-5$
+= 3
+~ $2^t = 1$ only for $t = 0$.
+> $(x-1)(x+10)(x-5) = 0$ gives $x = 1, -10, 5$.
+> The sum is $-4$.
+! Leaving out $x = 1$ and giving $-5$.
+@ m1704091-3|Complex numbers
+$\mathrm{Im}\left(\dfrac{iz-2}{z-i}\right)+1 = 0$, $z\ne i$, represents part of a circle of radius
+- $2$
+- $1$
+- $\dfrac34$
+- $\dfrac12$
+= 3
+~ Put $z = x+iy$ and multiply by the conjugate of the bottom.
+> The imaginary part is $\dfrac{x^2+(y+2)(y-1)}{x^2+(y-1)^2}$.
+> Setting it to $-1$: $2x^2+2y^2-y-1 = 0$.
+> Centre $\left(0, \dfrac14\right)$ and $r^2 = \dfrac1{16}+\dfrac12 = \dfrac9{16}$.
+! Forgetting to divide by $2$ before reading off the centre.
+@ m1704091-4|Matrices and determinants
+$A$ and $B$ are $3\times3$ matrices with $A+B = 2B^T$ and $3A+2B = I_3$. Then
+- $5A+10B = 2I_3$
+- $10A+5B = 3I_3$
+- $B+2A = I_3$
+- $3A+6B = 2I_3$
+= 2
+~ Get an equation in $B$ alone and compare it with its transpose.
+> Three times the first minus the second: $B = 6B^T-I$.
+> Its transpose is $B^T = 6B-I$. Subtracting, $B = B^T$, so $B = \dfrac15I$ and $A = \dfrac15I$.
+> $10A+5B = 2I+I = 3I$.
+! Cancelling $B$ with $B^T$ at the start without a reason.
+@ m1704091-5|Permutations and combinations
+$5$ boys and $3$ girls sit round a table so that a certain boy $B_1$ and a certain girl $G_1$ are never next to each other. The number of ways is
+- $5\times6!$
+- $6\times6!$
+- $7!$
+- $5\times7!$
+= 1
+~ Count all round arrangements and take away those with the two together.
+> All: $7!$. Together: $2\times6!$.
+> $7\times6!-2\times6! = 5\times6!$.
+! Using $8!$, as for a row.
+@ m1704091-6|Binomial theorem
+For $x\ne0, 1$, the coefficient of $x^{-5}$ in $\left(\dfrac{x+1}{x^{2/3}-x^{1/3}+1}-\dfrac{x-1}{x-x^{1/2}}\right)^{10}$ is
+- $1$
+- $4$
+- $-4$
+- $-1$
+= 1
+~ Simplify both fractions before expanding.
+> The first is $x^{1/3}+1$ and the second is $1+x^{-1/2}$, so the bracket is $x^{1/3}-x^{-1/2}$.
+> The power of $x$ is $\dfrac{10-r}3-\dfrac r2 = -5$, so $r = 10$.
+> The coefficient is ${}^{10}C_{10}(-1)^{10} = 1$.
+! Expanding without simplifying.
+@ m1704091-7|Sequences and series
+Positive numbers $a, b, c$ are in A.P. and $abc = 8$. The least possible value of $b$ is
+- $4^{1/3}$
+- $4^{2/3}$
+- $2$
+- $4$
+= 3
+~ $b$ is the arithmetic mean of $a$, $b$ and $c$.
+> AM $\ge$ GM: $b = \dfrac{a+b+c}3\ge(abc)^{1/3} = 2$.
+> Equality holds for $a = b = c = 2$.
+! Looking for a case with different numbers, which is not asked.
+@ m1704091-8|Limits and continuity
+$f(x) = \left(\dfrac45\right)^{\frac{\tan4x}{\tan5x}}$ for $0 < x < \dfrac\pi2$, and $f\left(\dfrac\pi2\right) = k+\dfrac25$. $f$ is continuous at $\dfrac\pi2$ if $k$ is
+- $\dfrac{17}{20}$
+- $\dfrac25$
+- $-\dfrac25$
+- $\dfrac35$
+= 4
+~ Find the limit of the power as $x\to\dfrac\pi2$.
+> $\tan4x\to\tan2\pi = 0$, while $|\tan5x|\to\infty$.
+> The power tends to $0$ and $f$ to $1$.
+> $k+\dfrac25 = 1$ gives $k = \dfrac35$.
+! Taking the limit of the power as $\dfrac45$, which is for $x\to0$.
+@ m1704091-9|Differentiation
+$2x = y^{1/5}+y^{-1/5}$ and $(x^2-1)\dfrac{d^2y}{dx^2}+\lambda x\dfrac{dy}{dx}+ky = 0$. Then $\lambda+k$ is
+- $26$
+- $-24$
+- $-23$
+- $-26$
+= 2
+~ Solve for $y^{1/5}$ and differentiate twice.
+> $y^{1/5} = x\pm\sqrt{x^2-1}$, which gives $(x^2-1)\left(\dfrac{dy}{dx}\right)^2 = 25y^2$.
+> Differentiating: $(x^2-1)y''+xy'-25y = 0$.
+> $\lambda = 1$ and $k = -25$, so the sum is $-24$.
+! Giving $k$ the sign $+$.
+@ m1704091-10|Application of derivatives
+The function $f(x) = x^3-3x^2+5x+7$ is
+- increasing on $\mathbf R$
+- decreasing on $\mathbf R$
+- decreasing on $(0, \infty)$ and increasing on $(-\infty, 0)$
+- increasing on $(0, \infty)$ and decreasing on $(-\infty, 0)$
+= 1
+~ Check the sign of $f'$.
+> $f'(x) = 3x^2-6x+5 = 3(x-1)^2+2$.
+> This is always positive.
+! Assuming that a cubic must have turning points.
+@ m1704091-11|Differentiation
+A polynomial $f$, not identically zero, satisfies $f(3x) = f'(x)f''(x)$ for all real $x$. Then
+- $f(2)+f'(2) = 28$
+- $f''(2)-f'(2) = 0$
+- $f''(2)-f(2) = 4$
+- $f(2)-f'(2)+f''(2) = 10$
+= 2
+~ Compare the degrees first, then the coefficients.
+> $n = (n-1)+(n-2)$ gives $n = 3$. The leading terms give $27a = 18a^2$, so $a = \dfrac32$, and the other coefficients come out as $0$.
+> $f(x) = \dfrac32x^3$: $f(2) = 12$, $f'(2) = 18$ and $f''(2) = 18$.
+! Comparing $a$ on the left and forgetting the factor $27$.
+@ m1704091-12|Indefinite integration
+$f\left(\dfrac{3x-4}{3x+4}\right) = x+2$ for $x\ne-\dfrac43$, and $\displaystyle\int f(x)\,dx = A\log|1-x|+Bx+C$. Then $(A, B)$ is
+- $\left(\dfrac83, \dfrac23\right)$
+- $\left(-\dfrac83, \dfrac23\right)$
+- $\left(-\dfrac83, -\dfrac23\right)$
+- $\left(\dfrac83, -\dfrac23\right)$
+= 2
+~ Put $t = \dfrac{3x-4}{3x+4}$ and find $f(t)$.
+> $x = \dfrac{4(1+t)}{3(1-t)}$, so $f(t) = 2+\dfrac{4(1+t)}{3(1-t)} = \dfrac23+\dfrac8{3(1-t)}$.
+> The integral is $\dfrac23t-\dfrac83\log|1-t|+C$.
+! Losing the minus sign that comes from $1-t$.
+@ m1704091-13|Definite integration
+If $\displaystyle\int_1^2\frac{dx}{(x^2-2x+4)^{3/2}} = \frac k{k+5}$, then $k$ is
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ Write the bracket as $(x-1)^2+3$ and put $x-1 = \sqrt3\tan\theta$.
+> The integral becomes $\dfrac13\displaystyle\int_0^{\pi/6}\cos\theta\,d\theta = \dfrac16$.
+> $\dfrac k{k+5} = \dfrac16$ gives $k = 1$.
+! Leaving the limits in $x$ after the substitution.
+@ m1704091-14|Coordinate geometry
+A square of side $2$ lies above the $x$-axis with one corner at the origin. One side through the origin makes $30^\circ$ with the positive $x$-axis. The sum of the $x$-coordinates of its corners is
+- $2\sqrt3-1$
+- $2\sqrt3-2$
+- $\sqrt3-2$
+- $\sqrt3-1$
+= 2
+~ The sides from the origin are at $30^\circ$ and $120^\circ$.
+> Their ends have $x = 2\cos30^\circ = \sqrt3$ and $x = 2\cos120^\circ = -1$.
+> The fourth corner has $x = \sqrt3-1$.
+> Sum: $2(\sqrt3-1)$.
+! Leaving out the corner opposite the origin.
+@ m1704091-15|Circles
+A line through $P(4, 7)$ cuts $x^2+y^2 = 9$ at $A$ and $B$. Then $PA\cdot PB$ is
+- $53$
+- $56$
+- $65$
+- $74$
+= 2
+~ The product equals the power of the point, whatever the line.
+> $4^2+7^2-9 = 56$.
+! Forgetting to take away the radius squared.
+@ m1704091-16|Conic sections
+An ellipse centred at the origin, with its axes along the coordinate axes, passes through $(4, -1)$ and $(-2, 2)$. Its eccentricity is
+- $\dfrac12$
+- $\dfrac2{\sqrt5}$
+- $\dfrac{\sqrt3}2$
+- $\dfrac{\sqrt3}4$
+= 3
+~ Solve for $\dfrac1{a^2}$ and $\dfrac1{b^2}$.
+> $\dfrac{16}{a^2}+\dfrac1{b^2} = 1$ and $\dfrac4{a^2}+\dfrac4{b^2} = 1$ give $a^2 = 20$ and $b^2 = 5$.
+> $e^2 = 1-\dfrac5{20} = \dfrac34$.
+! Giving $e^2$ in place of $e$.
+@ m1704091-17|Vectors
+$\vec b = 3\hat j+4\hat k$ is written as $\vec b_1+\vec b_2$, with $\vec b_1$ parallel and $\vec b_2$ perpendicular to $\vec a = \hat i+\hat j$. Then $\vec b_1\times\vec b_2$ is
+- $-3\hat i+3\hat j-9\hat k$
+- $6\hat i-6\hat j+\dfrac92\hat k$
+- $-6\hat i+6\hat j-\dfrac92\hat k$
+- $3\hat i-3\hat j+9\hat k$
+= 2
+~ $\vec b_1$ is the projection of $\vec b$ on $\vec a$.
+> $\vec b_1 = \dfrac{\vec b\cdot\vec a}{|\vec a|^2}\vec a = \dfrac32(\hat i+\hat j)$.
+> $\vec b_1\times\vec b_2 = \vec b_1\times\vec b$, as $\vec b_1\times\vec b_1 = \vec0$.
+> $\dfrac32(\hat i+\hat j)\times(3\hat j+4\hat k) = 6\hat i-6\hat j+\dfrac92\hat k$.
+! Taking the product in the reverse order.
+@ m1704091-18|Probability
+Committees of four, each with at least one woman, are formed from $10$ men and $5$ women. The probability that such a committee has more women than men is
+- $\dfrac1{11}$
+- $\dfrac2{23}$
+- $\dfrac{21}{220}$
+- $\dfrac3{11}$
+= 1
+~ Count the committees with at least one woman first.
+> ${}^{15}C_4-{}^{10}C_4 = 1365-210 = 1155$.
+> More women: ${}^5C_3\cdot10+{}^5C_4 = 100+5 = 105$.
+> $\dfrac{105}{1155} = \dfrac1{11}$.
+! Dividing by all $1365$ committees.
+@ m1704091-19|Probability
+$E$ and $F$ are independent. Both happen with probability $\dfrac1{12}$ and neither with probability $\dfrac12$. A value of $\dfrac{P(E)}{P(F)}$ is
+- $\dfrac43$
+- $\dfrac32$
+- $\dfrac13$
+- $\dfrac5{12}$
+= 1
+~ Find the sum and the product of the two probabilities.
+> $(1-P(E))(1-P(F)) = \dfrac12$ gives $P(E)+P(F) = \dfrac7{12}$.
+> With product $\dfrac1{12}$ they are $\dfrac13$ and $\dfrac14$.
+> The ratio is $\dfrac43$ or $\dfrac34$.
+! Taking the chance of neither as $1-P(E)-P(F)$.
+@ m1704091-20|Statistics
+$100$ observations have sum $400$ and sum of squares $2475$. Three of them, $3, 4$ and $5$, are found to be wrong and are left out. The variance of the rest is
+- $8.00$
+- $8.25$
+- $9.00$
+- $8.50$
+= 3
+~ Work out the new sum, the new sum of squares and the new count.
+> Sum: $388$. Squares: $2475-50 = 2425$. Count: $97$.
+> Variance $= \dfrac{2425}{97}-4^2 = 25-16 = 9$.
+! Still dividing by $100$.
+@ m1704091-21|Inverse trigonometric functions
+A value of $x$ with $\sin[\cot^{-1}(1+x)] = \cos[\tan^{-1}x]$ is
+- $-\dfrac12$
+- $-1$
+- $0$
+- $\dfrac12$
+= 1
+~ Turn both sides into algebra with right triangles.
+> $\dfrac1{\sqrt{1+(1+x)^2}} = \dfrac1{\sqrt{1+x^2}}$.
+> $(1+x)^2 = x^2$ gives $x = -\dfrac12$.
+! Writing $\sin(\cot^{-1}t)$ as $\dfrac t{\sqrt{1+t^2}}$.
+@ m1704091-22|Trigonometry
+Two adjacent sides of a cyclic quadrilateral are $2$ and $5$, with $60^\circ$ between them. Its area is $4\sqrt3$. Its perimeter is
+- $12$
+- $12.5$
+- $13$
+- $13.2$
+= 1
+~ The opposite angle is $120^\circ$. Let the other sides be $c$ and $d$.
+> Area: $\dfrac{\sqrt3}4(10+cd) = 4\sqrt3$, so $cd = 6$.
+> The diagonal: $4+25-10 = 19 = c^2+d^2+cd$, so $c^2+d^2 = 13$.
+> $(c+d)^2 = 25$, and the perimeter is $2+5+5 = 12$.
+! Using $60^\circ$ for the opposite angle too.

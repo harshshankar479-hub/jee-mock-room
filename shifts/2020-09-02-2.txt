@@ -514,8 +514,8 @@ Which statement is a tautology?
 - $[(\sim q)\vee(p\wedge q)]\to q$
 = 3
 ~ Look for values that make each one false.
-> If $p$ is false and $p\vee q$ is true, then $q$ must be true, so $[(\sim p)\wedge(p\vee q)]\to q$, never fails.
-> With $p$ false and $q$ true $(p\to q)\wedge(q\to p)$ and $(q\to p)\vee\sim(p\to q)$, are false.
+> If $p$ is false and $p\vee q$ is true, then $q$ must be true, so $[(\sim p)\wedge(p\vee q)]\to q$ never fails.
+> With $p$ false and $q$ true, $(p\to q)\wedge(q\to p)$ and $(q\to p)\vee\sim(p\to q)$ are false.
 > With $q$ false, $[(\sim q)\vee(p\wedge q)]\to q$ is false.
 ! Testing only the case in which both are true.
 @ m2009022-13|Quadratic equations
