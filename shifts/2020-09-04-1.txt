@@ -1,0 +1,597 @@
+# JEE Main 2020 · 4 Sep, Shift 1
+@ p2009041-1|Kinetic theory
+Match each ideal gas with its $\dfrac{C_p}{C_v}$. Gases: (A) monatomic, (B) rigid diatomic, (C) diatomic that also vibrates, (D) rigid triatomic. Values: (I) $\dfrac75$, (II) $\dfrac97$, (III) $\dfrac43$, (IV) $\dfrac53$.
+- A-III, B-IV, C-II, D-I
+- A-II, B-III, C-I, D-IV
+- A-IV, B-II, C-I, D-III
+- A-IV, B-I, C-II, D-III
+= 4
+~ $\gamma=1+\dfrac2f$, where $f$ is the number of degrees of freedom.
+> Monatomic: $f=3$, $\gamma=\dfrac53$. Rigid diatomic: $f=5$, $\gamma=\dfrac75$.
+> Vibrating diatomic: $f=7$, $\gamma=\dfrac97$. Rigid triatomic: $f=6$, $\gamma=\dfrac43$.
+! One vibration adds 2 to $f$, for kinetic and potential energy.
+@ p2009041-2|Dual nature of matter
+Particle A of mass $\dfrac m2$ moves with speed $v_0$ and makes an elastic head-on collision with particle B of mass $\dfrac m3$ at rest. If A's de Broglie wavelength was $\lambda_0$ before the collision, its change is:
+- $2\lambda_0$
+- $\dfrac32\lambda_0$
+- $\dfrac52\lambda_0$
+- $4\lambda_0$
+= 4
+~ Find A's new speed. Its wavelength is inversely proportional to it.
+> $v_A=\dfrac{\frac m2-\frac m3}{\frac m2+\frac m3}v_0=\dfrac{v_0}5$.
+> The new wavelength is $5\lambda_0$, so the change is $4\lambda_0$.
+! $5\lambda_0$ is the new wavelength, not the change.
+@ p2009041-3|Gravitation
+On the $x$-axis the gravitational field at distance $x$ from the origin is $\dfrac{Ax}{(x^2+a^2)^{3/2}}$ along $x$. Taking zero potential at infinity, the size of the potential at $x$ is:
+- $\dfrac A{(x^2+a^2)^{3/2}}$
+- $A(x^2+a^2)^{1/2}$
+- $A(x^2+a^2)^{3/2}$
+- $\dfrac A{(x^2+a^2)^{1/2}}$
+= 4
+~ The potential is the integral of the field from infinity to the point.
+> $|V|=\displaystyle\int_x^\infty\dfrac{Ax\,dx}{(x^2+a^2)^{3/2}}$.
+> $=\left[-\dfrac A{(x^2+a^2)^{1/2}}\right]_x^\infty=\dfrac A{(x^2+a^2)^{1/2}}$.
+! The field of a ring has the same form, which is a quick check.
+@ p2009041-4|Mechanical properties of fluids
+An air bubble of radius $1$ cm moves up in water with acceleration $9.8$ cm/s². Water has density $1$ g/cm³, drag is negligible and $g=980$ cm/s². The mass of the bubble is about:
+- $3.15$ g
+- $1.52$ g
+- $4.51$ g
+- $4.15$ g
+= 4
+~ Buoyant force minus weight equals mass times acceleration.
+> $\dfrac43\pi(1)^3\times1\times g-mg=ma$.
+> $m=\dfrac{4.19\times980}{980+9.8}=4.15$ g.
+! Put $g+a$ in the denominator, because the bubble moves up.
+@ p2009041-5|Electromagnetic waves
+Which order of wavelengths is right?
+- radio > micro > visible > X-ray
+- visible > X-ray > radio > micro
+- X-ray < micro < radio < visible
+- visible < micro < radio < X-ray
+= 1
+~ Wavelength falls as you go from radio waves to gamma rays.
+> Radio: above about $0.1$ m. Microwave: mm to cm.
+> Visible: 400 to 700 nm. X-ray: about $0.01$ to $10$ nm.
+! Energy and frequency go the opposite way.
+@ p2009041-6|Motion in a plane
+A particle leaves the origin at $t=0$ with velocity $5\hat j$ m/s and has a constant acceleration $(10\hat i+4\hat j)$ m/s². At time $t$ it is at $(20\text{ m},y_0)$. Find $t$ and $y_0$.
+- $4$ s, $52$ m
+- $5$ s, $25$ m
+- $2$ s, $18$ m
+- $2$ s, $24$ m
+= 3
+~ Treat the $x$ and $y$ motions separately.
+> $x$: $20=\dfrac12(10)t^2$, so $t=2$ s.
+> $y_0=5(2)+\dfrac12(4)(2)^2=18$ m.
+! There is no starting velocity along $x$.
+@ p2009041-7|Waves and sound
+On a transverse wave, the distance between one crest and another is $5$ m, and the distance between one crest and a trough is $1.5$ m. The possible wavelengths in metres are:
+- $1,2,3,\dots$
+- $\dfrac11,\dfrac13,\dfrac15,\dots$
+- $\dfrac12,\dfrac14,\dfrac16,\dots$
+- $1,3,5,\dots$
+= 2
+~ Crest to crest is a whole number of wavelengths. Crest to trough is an odd number of half wavelengths.
+> $5=n\lambda$ and $1.5=(2k+1)\dfrac\lambda2$.
+> The second gives $\lambda=\dfrac3{2k+1}=3,1,\dfrac35,\dfrac37,\dfrac13,\dots$
+> Only values with $\dfrac5\lambda$ a whole number stay: $1,\dfrac13,\dfrac15,\dots$
+! The crest and trough need not be next to each other.
+@ p2009041-8|Units and dimensions
+The dimensional formula of thermal conductivity, with K for temperature, is:
+- $\mathrm{MLT^{-2}K}$
+- $\mathrm{MLT^{-3}K}$
+- $\mathrm{MLT^{-3}K^{-1}}$
+- $\mathrm{MLT^{-2}K^{-2}}$
+= 3
+~ Use $\dfrac Qt=\dfrac{kA\,\Delta T}L$.
+> $k=\dfrac{(Q/t)L}{A\,\Delta T}$ and $\dfrac Qt$ is power, $\mathrm{ML^2T^{-3}}$.
+> $k=\dfrac{\mathrm{ML^2T^{-3}\cdot L}}{\mathrm{L^2K}}=\mathrm{MLT^{-3}K^{-1}}$.
+! $\dfrac Qt$ is power, not energy.
+@ p2009041-9|Thermal properties
+$100$ g of ice at $0^\circ$C is put into $200$ g of water at $25^\circ$C. How much ice, in grams, has melted when the water reaches $0^\circ$C? (Water: $4200$ J kg⁻¹ K⁻¹. Latent heat of ice: $3.4\times10^5$ J/kg.) It is closest to:
+- $61.7$
+- $69.3$
+- $64.6$
+- $63.8$
+= 1
+~ The heat given by the water melts the ice.
+> Heat $=0.2\times4200\times25=21000$ J.
+> Mass melted $=\dfrac{21000}{3.4\times10^5}=0.0617$ kg.
+! Only part of the ice melts, so the final temperature stays at $0^\circ$C.
+@ p2009041-10|Magnetism and matter
+A bar magnet at $30^\circ$ to a field of $0.06$ T feels a torque of $0.018$ N m. The least work needed to turn it from stable to unstable equilibrium is:
+- $7.2\times10^{-2}$ J
+- $11.7\times10^{-3}$ J
+- $9.2\times10^{-3}$ J
+- $6.4\times10^{-2}$ J
+= 1
+~ Energy is $-mB\cos\theta$, so the work is $2mB$.
+> $mB\sin30^\circ=0.018$ gives $mB=0.036$ J.
+> $W=2\times0.036=0.072$ J.
+! Stable to unstable is a turn of $180^\circ$, not $90^\circ$.
+@ p2009041-11|Conservation of momentum
+Blocks of mass $m,2m,4m,8m$ stand in a line in this order on a smooth floor. Another block of mass $m$ moving at speed $v$ along the line hits the first block $m$. All collisions are perfectly inelastic. By the time the $8m$ block starts to move, the percentage of the original energy lost is about:
+- $37$
+- $94$
+- $87$
+- $77$
+= 2
+~ Momentum stays the same while the moving mass grows.
+> In the end the moving mass is $m+m+2m+4m+8m=16m$.
+> $K=\dfrac{p^2}{2M}$, so $\dfrac{K_f}{K_i}=\dfrac1{16}$.
+> Loss $=\dfrac{15}{16}=93.75\%$.
+! Include the block that was moving at first.
+@ p2009041-12|Current electricity
+A battery of e.m.f. $3.0$ V is joined to a resistor that uses $0.5$ W. The terminal voltage is $2.5$ V. The power lost in the internal resistance is:
+- $0.10$ W
+- $0.072$ W
+- $0.125$ W
+- $0.50$ W
+= 1
+~ The same current flows in both resistances.
+> $I=\dfrac{0.5}{2.5}=0.2$ A.
+> The voltage lost inside is $3.0-2.5=0.5$ V.
+> $P=0.5\times0.2=0.10$ W.
+! Find the current from the terminal voltage, not from 3.0 V.
+@ p2009041-13|Wave optics
+Plane-polarised light of intensity $3.3$ W/m² falls normally on a polariser of area $3\times10^{-4}$ m², which spins about its axis at $31.4$ rad/s. The energy that passes in one turn is about:
+- $1.5\times10^{-4}$ J
+- $1.0\times10^{-4}$ J
+- $5.0\times10^{-4}$ J
+- $1.0\times10^{-5}$ J
+= 2
+~ By Malus's law $I=I_0\cos^2\theta$, and its average over a turn is $\dfrac{I_0}2$.
+> Time of a turn $=\dfrac{2\pi}{31.4}=0.2$ s.
+> Energy $=\dfrac{3.3}2\times3\times10^{-4}\times0.2\approx1.0\times10^{-4}$ J.
+! Without the factor $\dfrac12$ the answer is twice as large.
+@ p2009041-14|Electrostatics
+Charges $4q$ and $-q$ are fixed on the $x$-axis at $x=-\dfrac d2$ and $x=\dfrac d2$. A third charge $q$ is moved from the origin to $x=d$ along a semicircle. Its energy:
+- falls by $\dfrac{q^2}{4\pi\varepsilon_0d}$
+- falls by $\dfrac{4q^2}{3\pi\varepsilon_0d}$
+- rises by $\dfrac{3q^2}{4\pi\varepsilon_0d}$
+- rises by $\dfrac{2q^2}{3\pi\varepsilon_0d}$
+= 2
+~ The change depends only on the two end points, not on the path.
+> At the origin: $U=\dfrac{q^2}{4\pi\varepsilon_0}\left(\dfrac4{d/2}-\dfrac1{d/2}\right)=\dfrac{q^2}{4\pi\varepsilon_0}\cdot\dfrac6d$.
+> At $x=d$: $U=\dfrac{q^2}{4\pi\varepsilon_0}\left(\dfrac4{3d/2}-\dfrac1{d/2}\right)=\dfrac{q^2}{4\pi\varepsilon_0}\cdot\dfrac2{3d}$.
+> Change $=-\dfrac{q^2}{4\pi\varepsilon_0}\cdot\dfrac{16}{3d}=-\dfrac{4q^2}{3\pi\varepsilon_0d}$.
+! The distance from $4q$ to the end point is $\dfrac{3d}2$.
+@ p2009041-15|Ray optics
+In a compound microscope the final virtual image is $25$ cm from the eyepiece. The objective has focal length $1$ cm, the tube length is $20$ cm and the magnification is $100$. Find the focal length of the eyepiece in cm.
+= 6.25
+~ $M=\dfrac L{f_o}\left(1+\dfrac D{f_e}\right)$ when the image is at the near point.
+> $100=20\left(1+\dfrac{25}{f_e}\right)$.
+> $\dfrac{25}{f_e}=4$, so $f_e=6.25$ cm.
+! Do not drop the 1. It is there because the image is at 25 cm.
+@ p2009041-16|Kinetic theory
+A closed, insulated vessel holds $0.1$ mol of a monatomic ideal gas at $200$ K. $0.05$ mol of the same gas at $400$ K is added. Find the final temperature in K, to the nearest integer.
+= 267
+~ The total internal energy does not change.
+> $n_1T_1+n_2T_2=(n_1+n_2)T$.
+> $T=\dfrac{20+20}{0.15}=266.7$ K.
+! Weigh the temperatures by moles. The simple average is wrong.
+@ p2009041-17|Rotational motion
+$ABC$ is a uniform equilateral triangular plate with centroid $G$. $D$ and $E$ are the midpoints of $AB$ and $AC$. Its moment of inertia about the axis through $G$ normal to its plane is $I_0$. When the part $ADE$ is cut away, the rest has moment of inertia $\dfrac{NI_0}{16}$ about the same axis. Find $N$.
+= 11
+~ Subtract the part $ADE$, using the parallel axis theorem for it.
+> For side $a$, $I_0=\dfrac{Ma^2}{12}$. $ADE$ has mass $\dfrac M4$ and side $\dfrac a2$, so about its own centroid it has $\dfrac{I_0}{16}$.
+> Its centroid is $\dfrac a{2\sqrt3}$ from $G$, which adds $\dfrac M4\cdot\dfrac{a^2}{12}=\dfrac{I_0}4$.
+> Left: $I_0\left(1-\dfrac1{16}-\dfrac4{16}\right)=\dfrac{11}{16}I_0$.
+! $ADE$ is not centred on $G$, so the shift term is needed.
+@ p2009041-18|Atoms and nuclei
+In hydrogen the longest and shortest wavelengths of the Lyman series differ by $304$ Å. Find the same difference for the Paschen series in Å, to the nearest integer.
+= 10553
+~ The shortest wavelength is the series limit. The longest is from the next level.
+> Lyman: $\dfrac4{3R}-\dfrac1R=\dfrac1{3R}=304$, so $\dfrac1R=912$ Å.
+> Paschen: $\dfrac{144}{7R}-\dfrac9R=\dfrac{81}{7R}$.
+> $=\dfrac{81\times912}7\approx10553$ Å.
+! For Paschen the longest line is $4\to3$.
+@ p2009041-19|Rotational motion
+A disc of mass $M$ and radius $R$ spins at $\omega_1$. A disc at rest, of mass $M$ and radius $\dfrac R2$, is dropped on it so that the axes coincide, and both reach the same speed. What percentage of the starting energy is lost?
+= 20
+~ Angular momentum is conserved, and $K=\dfrac{L^2}{2I}$.
+> $I_1=\dfrac{MR^2}2$, and the total is $\dfrac{MR^2}2+\dfrac{MR^2}8=\dfrac54I_1$.
+> $\dfrac{K_f}{K_i}=\dfrac{I_1}{\frac54I_1}=\dfrac45$.
+> Loss $=20\%$.
+! Half the radius makes the moment of inertia a quarter.
+@ c2009041-1|Periodic properties
+When Li, Na and K burn in plenty of air, the main oxides formed are:
+- $\mathrm{Li_2O_2,\ Na_2O_2,\ K_2O_2}$
+- $\mathrm{Li_2O,\ Na_2O_2,\ K_2O}$
+- $\mathrm{Li_2O,\ Na_2O_2,\ KO_2}$
+- $\mathrm{Li_2O,\ Na_2O,\ K_2O_2}$
+= 3
+~ A larger cation makes a larger anion stable.
+> Small $\mathrm{Li^+}$ goes with $\mathrm{O^{2-}}$.
+> $\mathrm{Na^+}$ goes with the peroxide ion $\mathrm{O_2^{2-}}$, and $\mathrm{K^+}$ with the superoxide ion $\mathrm{O_2^-}$.
+! Potassium gives the superoxide, not the peroxide.
+@ c2009041-2|d- and f-block elements
+The elements with atomic numbers $101$ and $104$ belong to:
+- actinoids and Group 6
+- actinoids and Group 4
+- Group 11 and Group 4
+- Group 6 and actinoids
+= 2
+~ The actinoid series ends at $Z=103$.
+> $101$ is an actinoid (mendelevium).
+> $104$ comes just after the series, under Ti, Zr and Hf, so it is in Group 4.
+! The d-block goes on from $104$, one step after Group 3.
+@ c2009041-3|Coordination compounds
+How many isomers can $[\mathrm{Pt(en)(NO_2)_2}]$ have?
+- $4$
+- $3$
+- $1$
+- $2$
+= 2
+~ $\mathrm{NO_2^-}$ can bind through N or through O.
+> The complex is square planar, and en must take neighbouring places, so there is no cis-trans pair.
+> Linkage isomers: both through N, one through N and one through O, or both through O. That is 3.
+! en cannot stretch across to trans places.
+@ c2009041-4|Atomic structure
+The lines of the Balmer series of hydrogen are seen in which region?
+- Infrared
+- Ultraviolet
+- Microwave
+- Visible
+= 4
+~ Balmer lines come from jumps that end at $n=2$.
+> The first lines are at 656, 486, 434 and 410 nm.
+> These lie in the visible region.
+! Lyman lines are ultraviolet, and Paschen lines are infrared.
+@ c2009041-5|Biomolecules
+Which functional groups are present in maltose?
+- One acetal and one hemiacetal
+- One ketal and one hemiketal
+- Two acetals
+- One acetal and one ketal
+= 1
+~ Maltose is two glucose units joined by a 1,4 link.
+> C1 of the first unit is in the link, so it is an acetal.
+> C1 of the second unit still has a free OH, so it is a hemiacetal.
+! This free hemiacetal is why maltose is a reducing sugar.
+@ c2009041-6|p-block elements
+$\mathrm{Pb(NO_3)_2}$ gives a brown gas A on heating. On cooling, A becomes a colourless liquid or solid B. B heated with $\mathrm{NO}$ gives a blue solid C. The oxidation number of N in C is:
+- $+2$
+- $+3$
+- $+4$
+- $+5$
+= 2
+~ Follow the nitrogen oxides.
+> A is $\mathrm{NO_2}$ and B is $\mathrm{N_2O_4}$.
+> $\mathrm{2NO+N_2O_4\to2N_2O_3}$, so C is $\mathrm{N_2O_3}$, a blue solid.
+> N in $\mathrm{N_2O_3}$ is $+3$.
+! C is the mixed product of $+2$ and $+4$ nitrogen.
+@ c2009041-7|Coordination compounds
+Which pair has the same spin-only magnetic moment?
+- $[\mathrm{Cr(H_2O)_6}]^{2+}$ and $[\mathrm{CoCl_4}]^{2-}$
+- $[\mathrm{Co(OH)_4}]^{2-}$ and $[\mathrm{Fe(NH_3)_6}]^{2+}$
+- $[\mathrm{Cr(H_2O)_6}]^{2+}$ and $[\mathrm{Fe(H_2O)_6}]^{2+}$
+- $[\mathrm{Mn(H_2O)_6}]^{2+}$ and $[\mathrm{Cr(H_2O)_6}]^{2+}$
+= 3
+~ Equal moments need equal numbers of unpaired electrons.
+> $\mathrm{Cr^{2+}}$ ($d^4$, high spin) has 4. $\mathrm{Fe^{2+}}$ ($d^6$, high spin with water) has 4.
+> Tetrahedral $\mathrm{Co^{2+}}$ ($d^7$) has 3, and $\mathrm{Mn^{2+}}$ has 5.
+! Water is a weak ligand, so these ions stay high spin.
+@ c2009041-8|Electrochemistry
+A Daniell cell has $E^\circ(\mathrm{Cu^{2+}/Cu})=+0.34$ V and $E^\circ(\mathrm{Zn^{2+}/Zn})=-0.76$ V. An outside voltage $E_{ext}$ opposes it. Which statement is wrong?
+- For $E_{ext}<1.1$ V, Zn dissolves at the anode and Cu deposits at the cathode
+- For $E_{ext}=1.1$ V, no current flows
+- For $E_{ext}>1.1$ V, Zn dissolves at the Zn electrode and Cu deposits at the Cu electrode
+- For $E_{ext}>1.1$ V, electrons flow from Cu to Zn
+= 3
+~ The cell e.m.f. is $0.34+0.76=1.1$ V. A larger opposing voltage reverses the reaction.
+> Above $1.1$ V, Cu dissolves and Zn is deposited.
+> So electrons go from Cu to Zn, the reverse of the normal cell.
+! Above $1.1$ V it works as an electrolytic cell.
+@ c2009041-9|Chemical thermodynamics
+Which statement is false for one mole of an ideal gas?
+- $U$ and $H$ each depend only on temperature
+- The compressibility factor $z$ is not equal to 1
+- $C_{p,m}-C_{v,m}=R$
+- $dU=C_v\,dT$ for any process
+= 2
+~ For an ideal gas $pV=RT$ always holds.
+> $z=\dfrac{pV}{RT}=1$.
+> There are no forces between molecules, so $U$ and $H$ depend only on $T$, and $dU=C_vdT$ in every process.
+! $dU=C_vdT$ is not limited to constant volume for an ideal gas.
+@ c2009041-10|Biomolecules
+Which two compounds both react with $\mathrm{CHCl_3}$ and alcoholic KOH?
+- Thymine and proline
+- Adenine and lysine
+- Adenine and thymine
+- Adenine and proline
+= 2
+~ This is the carbylamine test, which needs a primary amine group.
+> Adenine has an $\mathrm{-NH_2}$ group, and lysine has two.
+> Proline is a secondary amine, and thymine has only ring NH groups.
+! Any N–H is not enough. It must be $\mathrm{-NH_2}$.
+@ c2009041-11|Periodic properties
+The correct order of ionic radii is:
+- $\mathrm{O^{2-}>F^->Na^+>Mg^{2+}}$
+- $\mathrm{Mg^{2+}>Na^+>F^->O^{2-}}$
+- $\mathrm{F^->O^{2-}>Na^+>Mg^{2+}}$
+- $\mathrm{O^{2-}>F^->Mg^{2+}>Na^+}$
+= 1
+~ All four ions have 10 electrons.
+> The more protons, the tighter the pull and the smaller the ion.
+> Protons: O 8, F 9, Na 11, Mg 12.
+! For ions with equal electrons, only the nuclear charge matters.
+@ c2009041-12|Solutions
+At 300 K a solution of $1$ mol of n-hexane and $3$ mol of n-heptane has vapour pressure $550$ mm Hg. When $1$ more mole of n-heptane is added, it rises by $10$ mm Hg. Find the vapour pressure of pure n-heptane in mm Hg.
+= 600
+~ Use Raoult's law for both mixtures.
+> $\dfrac{p_1+3p_2}4=550$ gives $p_1+3p_2=2200$.
+> $\dfrac{p_1+4p_2}5=560$ gives $p_1+4p_2=2800$.
+> $p_2=600$ mm Hg.
+! The total number of moles changes from 4 to 5.
+@ c2009041-13|Mole concept
+$2.8$ kg of $\mathrm{N_2}$ is made to react fully with $1$ kg of $\mathrm{H_2}$. Find the mass of $\mathrm{NH_3}$ formed, in grams.
+= 3400
+~ Find the limiting reagent in $\mathrm{N_2+3H_2\to2NH_3}$.
+> $\mathrm{N_2}$: 100 mol. $\mathrm{H_2}$: 500 mol, but only 300 mol is needed.
+> $\mathrm{NH_3}=200$ mol $=3400$ g.
+! Adding the two masses is wrong, because hydrogen is left over.
+@ c2009041-14|Chemical kinetics
+A first-order reaction is $75\%$ complete in $90$ minutes. How many minutes does it take to be $60\%$ complete? ($\log2=0.30$, $\log2.5=0.40$)
+= 60
+~ $75\%$ completion is two half-lives.
+> $t_{1/2}=45$ min, so $k=\dfrac{2.303\times0.30}{45}$.
+> $t=\dfrac{2.303}k\log\dfrac{100}{40}=45\times\dfrac{0.40}{0.30}=60$ min.
+! Use the part left, $40\%$, inside the log.
+@ c2009041-15|Redox reactions
+A $20.0$ mL solution with $0.2$ g of impure $\mathrm{H_2O_2}$ reacts exactly with $0.316$ g of $\mathrm{KMnO_4}$ in acid. Find the percentage purity of the $\mathrm{H_2O_2}$. (Molar masses: 34 and 158)
+= 85
+~ Two moles of $\mathrm{MnO_4^-}$ react with five moles of $\mathrm{H_2O_2}$ in acid.
+> $\mathrm{KMnO_4}=\dfrac{0.316}{158}=0.002$ mol.
+> $\mathrm{H_2O_2}=0.005$ mol $=0.17$ g.
+> Purity $=\dfrac{0.17}{0.2}\times100=85\%$.
+! Mn gains 5 electrons and $\mathrm{H_2O_2}$ loses 2.
+@ m2009041-1|Application of derivatives
+$f$ is twice differentiable on $(1,6)$, with $f(2)=8$, $f'(2)=5$, $f'(x)\ge1$ and $f''(x)\ge4$ throughout. Which must be true?
+- $f(5)+f'(5)\ge28$
+- $f(5)+f'(5)\le26$
+- $f'(5)+f''(5)\le20$
+- $f(5)\le10$
+= 1
+~ Integrate the two inequalities from 2 to 5.
+> $f'(5)\ge5+4\times3=17$.
+> $f(5)\ge8+1\times3=11$.
+> So $f(5)+f'(5)\ge28$, and the other three cannot hold.
+! Lower bounds on derivatives give lower bounds on $f$, never upper ones.
+@ m2009041-2|Logic
+$S_1$: $(q\vee p)\to(p\leftrightarrow\sim q)$ is a tautology. $S_2$: $\sim q\wedge(\sim p\leftrightarrow q)$ is a fallacy. Then:
+- both are correct
+- only $S_1$ is correct
+- both are wrong
+- only $S_2$ is correct
+= 3
+~ One counterexample is enough for each claim.
+> $S_1$: with $p,q$ both true, $q\vee p$ is true but $p\leftrightarrow\sim q$ is false. It is not a tautology.
+> $S_2$: with $p$ true and $q$ false, $\sim q$ is true and $\sim p\leftrightarrow q$ is true. It is not a fallacy.
+! A fallacy must be false in every row.
+@ m2009041-3|Differentiation
+$(a+\sqrt2\,b\cos x)(a-\sqrt2\,b\cos y)=a^2-b^2$ with $a>b>0$. Find $\dfrac{dx}{dy}$ at $\left(\dfrac\pi4,\dfrac\pi4\right)$.
+- $\dfrac{a+b}{a-b}$
+- $\dfrac{a-2b}{a+2b}$
+- $\dfrac{a-b}{a+b}$
+- $\dfrac{2a+b}{2a-b}$
+= 1
+~ Differentiate with respect to $y$, and then put in the point.
+> $-\sqrt2b\sin x\,\dfrac{dx}{dy}(a-\sqrt2b\cos y)+(a+\sqrt2b\cos x)\sqrt2b\sin y=0$.
+> At the point this is $-b(a-b)\dfrac{dx}{dy}+b(a+b)=0$.
+> $\dfrac{dx}{dy}=\dfrac{a+b}{a-b}$.
+! The question asks for $\dfrac{dx}{dy}$, not $\dfrac{dy}{dx}$.
+@ m2009041-4|Indefinite integration
+$\displaystyle\int\left(\dfrac x{x\sin x+\cos x}\right)^2dx$ equals (with constant $C$):
+- $\sec x+\dfrac{x\tan x}{x\sin x+\cos x}+C$
+- $\tan x+\dfrac{x\sec x}{x\sin x+\cos x}+C$
+- $\sec x-\dfrac{x\tan x}{x\sin x+\cos x}+C$
+- $\tan x-\dfrac{x\sec x}{x\sin x+\cos x}+C$
+= 4
+~ The derivative of $x\sin x+\cos x$ is $x\cos x$. Integrate by parts.
+> Write the integrand as $\dfrac x{\cos x}\cdot\dfrac{x\cos x}{(x\sin x+\cos x)^2}$.
+> $I=-\dfrac{x\sec x}{x\sin x+\cos x}+\displaystyle\int\dfrac{(x\sec x)'}{x\sin x+\cos x}dx$.
+> $(x\sec x)'=\sec^2x\,(\cos x+x\sin x)$, so the last integral is $\tan x$.
+! Multiply and divide by $\cos x$ first. Without it the parts do not work.
+@ m2009041-5|Matrices and determinants
+$A=\begin{bmatrix}\cos\theta&i\sin\theta\\i\sin\theta&\cos\theta\end{bmatrix}$ with $\theta=\dfrac\pi{24}$ and $i=\sqrt{-1}$. If $A^5=\begin{bmatrix}a&b\\c&d\end{bmatrix}$, which is not true?
+- $0\le a^2+b^2\le1$
+- $a^2-c^2=1$
+- $a^2-b^2=\dfrac12$
+- $a^2-d^2=0$
+= 3
+~ $A^n$ has the same form with $n\theta$ in place of $\theta$.
+> $a=d=\cos5\theta$ and $b=c=i\sin5\theta$.
+> $a^2-b^2=\cos^25\theta+\sin^25\theta=1$, not $\dfrac12$.
+> $a^2+b^2=\cos10\theta=\cos75^\circ$, which is between 0 and 1.
+! $b^2$ is negative because of $i^2$.
+@ m2009041-6|Coordinate geometry
+Triangle $ABC$ lies in the first quadrant, with $A(1,2)$, $B(3,1)$, $\angle BAC=90^\circ$ and area $5\sqrt5$. The $x$-coordinate of $C$ is:
+- $1+2\sqrt5$
+- $1+\sqrt5$
+- $2\sqrt5-1$
+- $2+\sqrt5$
+= 1
+~ Find $AC$ from the area, then go from $A$ at right angles to $AB$.
+> $AB=\sqrt5$, so $AC=\dfrac{2\times5\sqrt5}{\sqrt5}=10$.
+> $AB$ has slope $-\dfrac12$, so $AC$ has slope $2$ and $\cos\phi=\dfrac1{\sqrt5}$.
+> $x=1+\dfrac{10}{\sqrt5}=1+2\sqrt5$.
+! The other direction gives a negative $x$, outside the first quadrant.
+@ m2009041-7|Binomial theorem
+$\displaystyle\sum_{r=0}^{20}{}^{50-r}C_6$ equals:
+- ${}^{51}C_7+{}^{30}C_7$
+- ${}^{50}C_7-{}^{30}C_7$
+- ${}^{51}C_7-{}^{30}C_7$
+- ${}^{50}C_6-{}^{30}C_6$
+= 3
+~ ${}^nC_6={}^{n+1}C_7-{}^nC_7$, so the sum telescopes.
+> The terms run from ${}^{50}C_6$ down to ${}^{30}C_6$.
+> Sum $={}^{51}C_7-{}^{30}C_7$.
+! The smallest term is ${}^{30}C_6$, so what is left over is ${}^{30}C_7$.
+@ m2009041-8|Conic sections
+$P(3,3)$ lies on $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$, and the normal at $P$ cuts the $x$-axis at $(9,0)$. With $e$ the eccentricity, $(a^2,e^2)$ is:
+- $(9,3)$
+- $\left(\dfrac32,2\right)$
+- $\left(\dfrac92,3\right)$
+- $\left(\dfrac92,2\right)$
+= 3
+~ The normal at $(x_1,y_1)$ cuts the $x$-axis at $x=e^2x_1$.
+> $3e^2=9$, so $e^2=3$ and $b^2=a^2(e^2-1)=2a^2$.
+> $\dfrac9{a^2}-\dfrac9{2a^2}=1$ gives $a^2=\dfrac92$.
+! For a hyperbola $b^2=a^2(e^2-1)$.
+@ m2009041-9|Differential equations
+For $x>0$, $xy'-y=x^2(x\cos x+\sin x)$ and $y(\pi)=\pi$. Then $y''\left(\dfrac\pi2\right)+y\left(\dfrac\pi2\right)$ is:
+- $2+\dfrac\pi2$
+- $2+\dfrac\pi2+\dfrac{\pi^2}4$
+- $1+\dfrac\pi2+\dfrac{\pi^2}4$
+- $1+\dfrac\pi2$
+= 1
+~ Divide by $x^2$: the left side becomes $\left(\dfrac yx\right)'$.
+> $\left(\dfrac yx\right)'=x\cos x+\sin x=(x\sin x)'$, so $y=x^2\sin x+Cx$, and $C=1$.
+> $y\left(\dfrac\pi2\right)=\dfrac{\pi^2}4+\dfrac\pi2$.
+> $y''=2\sin x+4x\cos x-x^2\sin x$, which is $2-\dfrac{\pi^2}4$ at $\dfrac\pi2$. The sum is $2+\dfrac\pi2$.
+! The $\dfrac{\pi^2}4$ terms cancel.
+@ m2009041-10|Functions
+With $[t]$ the greatest integer not above $t$, the equation $[x]^2+2[x+2]-7=0$ has:
+- exactly two solutions
+- exactly four integer solutions
+- infinitely many solutions
+- no integer solution
+= 3
+~ $[x+2]=[x]+2$, so this is a quadratic in $[x]$.
+> $[x]^2+2[x]-3=0$ gives $[x]=1$ or $[x]=-3$.
+> So $1\le x<2$ or $-3\le x<-2$: infinitely many values.
+! The quadratic has two roots for $[x]$, not for $x$.
+@ m2009041-11|Sets and relations
+In a city $63\%$ of people read newspaper A and $76\%$ read B. If $x\%$ read both, a possible value of $x$ is:
+- $55$
+- $37$
+- $29$
+- $65$
+= 1
+~ The overlap has a lower and an upper limit.
+> The total cannot pass $100\%$, so $x\ge63+76-100=39$.
+> The overlap cannot be more than the smaller set, so $x\le63$.
+! Check both limits. $65$ passes only one of them.
+@ m2009041-12|Definite integration
+$f(x)=|x-2|$ and $g(x)=f(f(x))$ for $0\le x\le4$. Then $\displaystyle\int_0^3(g(x)-f(x))\,dx$ is:
+- $\dfrac32$
+- $1$
+- $0$
+- $\dfrac12$
+= 2
+~ Write $g$ in pieces.
+> For $0\le x\le2$, $f=2-x$ and $g=x$. For $2\le x\le4$, $f=x-2$ and $g=4-x$.
+> $\displaystyle\int_0^3g=2+\dfrac32=\dfrac72$ and $\displaystyle\int_0^3f=2+\dfrac12=\dfrac52$.
+> The difference is $1$.
+! $g(x)=||x-2|-2|$, so the inner value changes at $x=2$.
+@ m2009041-13|Vectors
+$\vec a=x\hat i-2\hat j+3\hat k$, $\vec b=-2\hat i+x\hat j-\hat k$ and $\vec c=7\hat i-2\hat j+x\hat k$. $x_0$ is the point of local maximum of $\vec a\cdot(\vec b\times\vec c)$. Then $\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a$ at $x=x_0$ is:
+- $-4$
+- $-30$
+- $-22$
+- $14$
+= 3
+~ Expand the determinant and find where its derivative changes from + to −.
+> $f(x)=x^3-27x+26$, so $f'=3(x^2-9)$ and the maximum is at $x_0=-3$.
+> The sum is $(-4x-3)+(-3x-14)+(10x+4)=3x-13$.
+> At $x=-3$ it is $-22$.
+! $x=3$ is the local minimum and gives $-4$.
+@ m2009041-14|Trigonometry
+Two upright poles $AB=15$ m and $CD=10$ m stand with $A$ and $C$ on level ground. $BC$ and $AD$ meet at $P$. The height of $P$ above $AC$, in metres, is:
+- $\dfrac{10}3$
+- $\dfrac{20}3$
+- $5$
+- $6$
+= 4
+~ Two pairs of similar triangles give $\dfrac1h=\dfrac1{15}+\dfrac1{10}$.
+> $\dfrac h{15}$ and $\dfrac h{10}$ are two parts of $AC$ that add up to 1.
+> $h=\dfrac{150}{25}=6$ m.
+! The distance between the poles does not matter.
+@ m2009041-15|Conic sections
+The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\ (a>b)$ has latus rectum $10$. Its eccentricity equals the greatest value of $\phi(t)=\dfrac5{12}+t-t^2$. Then $a^2+b^2$ is:
+- $116$
+- $126$
+- $145$
+- $135$
+= 2
+~ The greatest value of $t-t^2$ is $\dfrac14$.
+> $e=\dfrac5{12}+\dfrac14=\dfrac23$, so $b^2=\dfrac59a^2$.
+> $\dfrac{2b^2}a=10$ gives $b^2=5a$, so $a=9$ and $b^2=45$.
+> $a^2+b^2=81+45=126$.
+! $\dfrac{b^2}a$ is only half of the latus rectum.
+@ m2009041-16|Sequences and series
+$1+(1-2^2\cdot1)+(1-4^2\cdot3)+(1-6^2\cdot5)+\dots+(1-20^2\cdot19)=\alpha-220\beta$. Then $(\alpha,\beta)$ is:
+- $(10,103)$
+- $(11,103)$
+- $(10,97)$
+- $(11,97)$
+= 2
+~ The general bracket is $1-(2r)^2(2r-1)$ for $r=1$ to $10$.
+> The ones add up to $11$.
+> $\displaystyle\sum(8r^3-4r^2)=8(3025)-4(385)=22660=220\times103$.
+! Count the first 1 as well: $1+10=11$.
+@ m2009041-17|Statistics
+Eight observations have mean $10$ and variance $13.5$. Six of them are $5,7,10,12,14,15$. The difference between the other two is:
+- $5$
+- $9$
+- $3$
+- $7$
+= 4
+~ The mean gives the sum and the variance gives the sum of squares.
+> Sum: $80-63=17$.
+> Squares: $8(13.5+100)-739=169$.
+> $2xy=17^2-169=120$, so $(x-y)^2=169-120=49$ and the difference is $7$.
+! Add the square of the mean to the variance before you multiply by 8.
+@ m2009041-18|Definite integration
+$f(x)=\displaystyle\int\dfrac{\sqrt x}{(1+x)^2}dx$ for $x\ge0$. Then $f(3)-f(1)$ is:
+- $\dfrac\pi6+\dfrac12-\dfrac{\sqrt3}4$
+- $-\dfrac\pi{12}+\dfrac12-\dfrac{\sqrt3}4$
+- $\dfrac\pi{12}+\dfrac12-\dfrac{\sqrt3}4$
+- $-\dfrac\pi6+\dfrac12-\dfrac{\sqrt3}4$
+= 3
+~ Put $x=\tan^2\theta$.
+> The integral becomes $\displaystyle\int2\sin^2\theta\,d\theta=\theta-\dfrac12\sin2\theta$.
+> The limits are $\dfrac\pi4$ and $\dfrac\pi3$.
+> $\left(\dfrac\pi3-\dfrac{\sqrt3}4\right)-\left(\dfrac\pi4-\dfrac12\right)=\dfrac\pi{12}+\dfrac12-\dfrac{\sqrt3}4$.
+! Change the limits with $\tan\theta=\sqrt x$.
+@ m2009041-19|Three-dimensional geometry
+A plane $P$ passes through the line where $x+4y-z+7=0$ and $3x+y+5z=8$ meet. Its equation is $ax+by+6z=15$ with $a,b$ real. Find the distance of $(3,2,-1)$ from $P$.
+= 3
+~ Write the family of planes and match the ratio of the $z$ term and the constant.
+> $(1+3\lambda)x+(4+\lambda)y+(5\lambda-1)z=8\lambda-7$.
+> $\dfrac{5\lambda-1}{8\lambda-7}=\dfrac6{15}$ gives $\lambda=-1$, and the plane is $2x-3y+6z=15$.
+> Distance $=\dfrac{|6-6-6-15|}7=3$.
+! Put the constants on the correct side first.
+@ m2009041-20|Binomial theorem
+$(2x^2+3x+4)^{10}=\displaystyle\sum_{r=0}^{20}a_rx^r$. Find $\dfrac{a_7}{a_{13}}$.
+= 8
+~ Replace $x$ by $\dfrac2x$. The same quadratic comes back.
+> $\dfrac8{x^2}+\dfrac6x+4=\dfrac2{x^2}(2x^2+3x+4)$.
+> Comparing the two expansions, $a_r2^r=2^{10}a_{20-r}$.
+> With $r=7$: $\dfrac{a_7}{a_{13}}=2^3=8$.
+! There is no need to find either coefficient.
+@ m2009041-21|Differentiation
+$f(x+y)=f(x)+f(y)+xy^2+x^2y$ for all real $x,y$, and $\displaystyle\lim_{x\to0}\dfrac{f(x)}x=1$. Find $f'(3)$.
+= 10
+~ Use the definition of the derivative.
+> $\dfrac{f(x+h)-f(x)}h=\dfrac{f(h)}h+xh+x^2$.
+> As $h\to0$, $f'(x)=1+x^2$.
+> $f'(3)=10$.
+! The term $xh$ goes to zero, but $x^2$ stays.
+@ m2009041-22|Matrices and determinants
+The system $x-2y+3z=9$, $2x+y+z=b$, $x-7y+az=24$ has infinitely many solutions. Find $a-b$.
+= 5
+~ The third equation must be a combination of the first two.
+> $p+2q=1$ and $-2p+q=-7$ give $p=3$, $q=-1$.
+> $a=3(3)-1=8$, and $24=27-b$ gives $b=3$.
+> $a-b=5$.
+! Match the constants too, not only the coefficients.
+@ m2009041-23|Probability
+The chance of hitting a target with one shot is $\dfrac1{10}$. Find the least number of shots for which the chance of at least one hit is more than $\dfrac14$.
+= 3
+~ Work with the chance of no hit at all.
+> $1-(0.9)^n>\dfrac14$ means $(0.9)^n<0.75$.
+> $0.9^2=0.81$ and $0.9^3=0.729$, so $n=3$.
+! Multiplying $\dfrac1{10}$ by $n$ overcounts and is not exact.
