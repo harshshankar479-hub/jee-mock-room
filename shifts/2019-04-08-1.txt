@@ -1,0 +1,461 @@
+# JEE Main 2019 · 8 Apr, Shift 1
+@ m1904081-1|Coordinate geometry
+A point on the line $3x+5y=15$ is equally far from both coordinate axes. In which quadrants can it lie?
+- First quadrant only
+- First and second quadrants only
+- First, second and fourth quadrants
+- Fourth quadrant only
+= 2
+~ Equal distance from the axes means $y=x$ or $y=-x$.
+> $y=x$: $8x=15$, so the point is $\left(\dfrac{15}{8},\dfrac{15}{8}\right)$ in the first quadrant.
+> $y=-x$: $-2x=15$, so the point is $\left(-\dfrac{15}{2},\dfrac{15}{2}\right)$ in the second quadrant.
+! Looking only at $y=x$.
+@ m1904081-2|Statistics
+Seven observations have mean $8$ and variance $16$. Five of them are $2,4,10,12,14$. Find the product of the other two.
+- $45$
+- $49$
+- $40$
+- $48$
+= 4
+~ The mean gives the sum of the two, and the variance gives the sum of their squares.
+> Sum: $56-42=14$.
+> Sum of squares: $7(16+64)-460=100$.
+> $2xy=14^2-100=96$, so $xy=48$.
+! Forgetting to add the square of the mean to the variance.
+@ m1904081-3|Application of derivatives
+For $f(x)=9x^4+12x^3-36x^2+25$, $S_1$ is the set of points of local minimum and $S_2$ the set of points of local maximum. Then
+- $S_1=\{-2\},\ S_2=\{0,1\}$
+- $S_1=\{-2,1\},\ S_2=\{0\}$
+- $S_1=\{-1\},\ S_2=\{0,2\}$
+- $S_1=\{-2,0\},\ S_2=\{1\}$
+= 2
+~ Factorise $f'$ and follow its sign.
+> $f'(x)=36x^3+36x^2-72x=36x(x+2)(x-1)$.
+> The sign runs $-,+,-,+$ across $-2,0,1$.
+> So there are minima at $-2$ and $1$ and a maximum at $0$.
+! Mixing up a change from $-$ to $+$ with a maximum.
+@ m1904081-4|Conic sections
+$O(0,0)$ and $A(0,1)$ are fixed. $P$ moves so that triangle $AOP$ has perimeter $4$. Find the locus of $P$.
+- $8x^2-9y^2+9y=18$
+- $9x^2-8y^2+8y=16$
+- $8x^2+9y^2-9y=18$
+- $9x^2+8y^2-8y=16$
+= 4
+~ $OP+AP=4-1=3$, so $P$ is on an ellipse with foci $O$ and $A$.
+> $2a=3$ and the distance between the foci is $2c=1$, so $b^2=\dfrac94-\dfrac14=2$.
+> The centre is $\left(0,\dfrac12\right)$ and the major axis is along $y$: $\dfrac{x^2}{2}+\dfrac{4(y-\frac12)^2}{9}=1$.
+> This simplifies to $9x^2+8y^2-8y=16$.
+! Taking $OP+AP=4$ and forgetting the side $OA$.
+@ m1904081-5|Number theory
+Find the sum of all natural numbers $n$ with $100<n<200$ and H.C.F.$(91,n)>1$.
+- $3121$
+- $3303$
+- $3203$
+- $3221$
+= 1
+~ $91=7\times13$, so $n$ must be a multiple of $7$ or of $13$.
+> Multiples of $7$: $105$ to $196$, $14$ terms, sum $2107$.
+> Multiples of $13$: $104$ to $195$, $8$ terms, sum $1196$.
+> $182$ is in both lists. Sum $=2107+1196-182=3121$.
+! Counting $182$ twice, which gives $3303$.
+@ m1904081-6|Probability
+$A$ and $B$ are events of non-zero probability with $A\subset B$. Which is always correct?
+- $P(A|B)=1$
+- $P(A|B)=P(B)-P(A)$
+- $P(A|B)\le P(A)$
+- $P(A|B)\ge P(A)$
+= 4
+~ If $A\subset B$, then $A\cap B=A$.
+> $P(A|B)=\dfrac{P(A)}{P(B)}$.
+> $0<P(B)\le1$, so this is at least $P(A)$.
+! Mixing it up with $P(B|A)$, which is $1$.
+@ m1904081-7|Area under curves
+Find the area of the region $0\le x\le3$, $0\le y\le4$, $y\le x^2+3x$.
+- $\dfrac{53}{6}$
+- $\dfrac{59}{6}$
+- $8$
+- $\dfrac{26}{3}$
+= 2
+~ The upper edge is the parabola until it reaches $y=4$, then the line $y=4$.
+> $x^2+3x=4$ at $x=1$.
+> Area $=\displaystyle\int_0^1(x^2+3x)\,dx+4(3-1)=\dfrac{11}{6}+8=\dfrac{59}{6}$.
+! Integrating the parabola all the way to $x=3$.
+@ m1904081-8|Application of derivatives
+$f:[0,2]\to\mathbb R$ is twice differentiable with $f''(x)>0$ on $(0,2)$. Let $\phi(x)=f(x)+f(2-x)$. Then $\phi$ is
+- increasing on $(0,2)$
+- decreasing on $(0,2)$
+- decreasing on $(0,1)$ and increasing on $(1,2)$
+- increasing on $(0,1)$ and decreasing on $(1,2)$
+= 3
+~ $f''>0$ means that $f'$ is increasing.
+> $\phi'(x)=f'(x)-f'(2-x)$.
+> For $x<1$, $x<2-x$, so $\phi'(x)<0$. For $x>1$, $\phi'(x)>0$.
+! Missing the minus sign from differentiating $f(2-x)$.
+@ m1904081-9|Circles
+Find the sum of the squares of the lengths of the chords cut on the lines $x+y=n$, $n\in\mathbb N$, by the circle $x^2+y^2=16$.
+- $320$
+- $105$
+- $160$
+- $210$
+= 4
+~ The chord exists when the line's distance from the centre is less than $4$.
+> The distance is $\dfrac{n}{\sqrt2}<4$, so $n\le5$.
+> Length squared $=4\left(16-\dfrac{n^2}{2}\right)=64-2n^2$.
+> The sum for $n=1$ to $5$ is $320-2(55)=210$.
+! Using half-chords, which gives a quarter of the right value.
+@ m1904081-10|Permutations and combinations
+All the digits $1,1,2,2,2,2,3,4,4$ are used to make nine-digit numbers. In how many of them are the odd digits in even places?
+- $180$
+- $175$
+- $160$
+- $162$
+= 1
+~ Place the three odd digits first, then the six even digits.
+> There are $4$ even places. Choose $3$ of them in $4$ ways and arrange $1,1,3$ in $\dfrac{3!}{2!}=3$ ways.
+> The other six places take $2,2,2,2,4,4$ in $\dfrac{6!}{4!\,2!}=15$ ways.
+> Total $=4\times3\times15=180$.
+! Treating equal digits as different.
+@ m1904081-11|Matrices and determinants
+Find the greatest real $c$ for which $x-cy-cz=0$, $cx-y+cz=0$, $cx+cy-z=0$ has a non-trivial solution.
+- $2$
+- $\dfrac12$
+- $-1$
+- $0$
+= 2
+~ The determinant must be zero.
+> $\begin{vmatrix}1&-c&-c\\c&-1&c\\c&c&-1\end{vmatrix}=1-3c^2-2c^3$.
+> $2c^3+3c^2-1=(c+1)^2(2c-1)=0$.
+> $c=-1$ or $c=\dfrac12$, and the greatest is $\dfrac12$.
+! Finding $c=-1$ by inspection and stopping.
+@ m1904081-12|Trigonometry
+$\cos(\alpha+\beta)=\dfrac35$, $\sin(\alpha-\beta)=\dfrac{5}{13}$ and $0<\alpha,\beta<\dfrac\pi4$. Find $\tan2\alpha$.
+- $\dfrac{21}{16}$
+- $\dfrac{63}{52}$
+- $\dfrac{33}{52}$
+- $\dfrac{63}{16}$
+= 4
+~ $2\alpha=(\alpha+\beta)+(\alpha-\beta)$.
+> $\alpha+\beta$ is acute, so $\tan(\alpha+\beta)=\dfrac43$. Also $\tan(\alpha-\beta)=\dfrac{5}{12}$.
+> $\tan2\alpha=\dfrac{\frac43+\frac{5}{12}}{1-\frac43\cdot\frac{5}{12}}=\dfrac{7/4}{4/9}=\dfrac{63}{16}$.
+! Finding $\tan2\beta$ by subtracting the angles.
+@ p1904081-1|Electrostatics
+A pendulum bob of mass $2$ g and charge $5.0\ \mu$C hangs at rest in a uniform horizontal field of $2000$ V/m. What angle does the string make with the vertical? Take $g=10\ \mathrm{m/s^2}$.
+- $\tan^{-1}2.0$
+- $\sin^{-1}0.5$
+- $\tan^{-1}5.0$
+- $\tan^{-1}0.5$
+= 4
+~ The tension balances the weight and the horizontal electric force.
+> $qE=5\times10^{-6}\times2000=0.01$ N, and $mg=0.02$ N.
+> $\tan\theta=\dfrac{0.01}{0.02}=0.5$.
+! Inverting the ratio, which gives the angle with the horizontal.
+@ p1904081-2|Mechanical properties of fluids
+Water leaves a pipe of radius $5$ cm at $100$ litres per minute. Its density is $1000\ \mathrm{kg/m^3}$ and its viscosity is $1$ mPa s. What is the order of the Reynolds number?
+- $10^3$
+- $10^4$
+- $10^2$
+- $10^6$
+= 2
+~ $R_e=\dfrac{\rho vD}{\eta}$ with $v=\dfrac{Q}{\pi r^2}$.
+> $Q=\dfrac{0.1}{60}=1.67\times10^{-3}\ \mathrm{m^3/s}$, so $v=0.212$ m/s.
+> $R_e=\dfrac{1000\times0.212\times0.10}{10^{-3}}=2.1\times10^4$.
+! Leaving the flow in litres per minute.
+@ p1904081-3|Mechanical properties of solids
+A catapult uses a rubber cord $42$ cm long and $6$ mm in diameter, of negligible mass. It is stretched by $20$ cm and throws a $0.02$ kg stone at $20$ m/s. Ignore any change in the area. Young's modulus of the rubber is closest to
+- $10^4\ \mathrm{N/m^2}$
+- $10^8\ \mathrm{N/m^2}$
+- $10^6\ \mathrm{N/m^2}$
+- $10^3\ \mathrm{N/m^2}$
+= 3
+~ The elastic energy $\dfrac12\cdot\dfrac{YA}{L}x^2$ becomes the kinetic energy of the stone.
+> Kinetic energy $=\dfrac12(0.02)(400)=4$ J.
+> $A=\pi(3\times10^{-3})^2=2.83\times10^{-5}\ \mathrm{m^2}$.
+> $Y=\dfrac{2\times4\times0.42}{2.83\times10^{-5}\times0.04}=3\times10^6\ \mathrm{N/m^2}$.
+! Using the diameter as the radius.
+@ p1904081-4|Capacitors
+A capacitor is to be rated at $500$ V with capacitance $15$ pF and plate area $10^{-4}\ \mathrm{m^2}$. Its dielectric can stand a field of at most $10^6$ V/m. Take $\varepsilon_0=8.86\times10^{-12}\ \mathrm{C^2N^{-1}m^{-2}}$. What dielectric constant is needed?
+- $3.8$
+- $8.5$
+- $4.5$
+- $6.2$
+= 2
+~ The greatest field fixes the smallest gap, $d=\dfrac VE$.
+> $d=\dfrac{500}{10^6}=5\times10^{-4}$ m.
+> $K=\dfrac{Cd}{\varepsilon_0A}=\dfrac{15\times10^{-12}\times5\times10^{-4}}{8.86\times10^{-16}}=8.5$.
+! Slips with the powers of ten.
+@ p1904081-5|Electromagnetic induction
+A $20$ H inductor in series with a $10\ \Omega$ resistor is joined to a battery at $t=0$. When is the rate of heating in the resistor equal to the rate at which energy is stored in the inductor?
+- $2\ln2$ s
+- $\ln2$ s
+- $\dfrac12\ln2$ s
+- $\dfrac{2}{\ln2}$ s
+= 1
+~ Set $i^2R=Li\dfrac{di}{dt}$.
+> So $iR=L\dfrac{di}{dt}$. The two add up to the emf, so each is half of it, and the current is half its final value.
+> $1-e^{-t/\tau}=\dfrac12$ with $\tau=\dfrac LR=2$ s.
+> $t=2\ln2$ s.
+! Setting the stored energy equal to the heat instead of comparing their rates.
+@ p1904081-6|Electromagnetic induction
+A conducting strip $10$ cm long, mass $50$ g and resistance $10\ \Omega$, slides without friction on a U-shaped wire of negligible resistance. A spring of constant $0.5$ N/m is fixed to it, and a field of $0.1$ T is at right angles to the loop. The strip is pulled and let go. About how many oscillations does it make before the amplitude falls by a factor $e$?
+- $1000$
+- $10000$
+- $50000$
+- $5000$
+= 4
+~ The induced current gives a damping force $\dfrac{B^2l^2}{R}v$.
+> $b=\dfrac{(0.1)^2(0.1)^2}{10}=10^{-5}$ kg/s.
+> The amplitude falls as $e^{-bt/2m}$, so $t=\dfrac{2m}{b}=10^4$ s.
+> $T=2\pi\sqrt{\dfrac{0.05}{0.5}}=2$ s, so the number is about $5000$.
+! Using $e^{-bt/m}$, which is for the energy.
+@ p1904081-7|Rotational motion
+A thin circular plate of mass $M$ and radius $R$ has surface density $\sigma(r)=\sigma_0r$. Its moment of inertia about an axis through its edge, perpendicular to it, is $aMR^2$. Find $a$.
+- $\dfrac12$
+- $\dfrac35$
+- $\dfrac85$
+- $\dfrac32$
+= 3
+~ Find the value about the centre with rings, then use the parallel axis theorem.
+> $M=\displaystyle\int_0^R\sigma_0r\,2\pi r\,dr=\dfrac{2\pi\sigma_0R^3}{3}$.
+> $I_c=\displaystyle\int_0^R\sigma_0r\,2\pi r^3\,dr=\dfrac{2\pi\sigma_0R^5}{5}=\dfrac35MR^2$.
+> $I=\dfrac35MR^2+MR^2=\dfrac85MR^2$.
+! Using $\dfrac12MR^2$, which is for a uniform disc.
+@ p1904081-8|Electrostatics
+A solid conducting sphere with charge $Q$ is inside an uncharged conducting hollow shell. The potential difference between the sphere and the outer surface of the shell is $V$. The shell is now given a charge $-4Q$. What is the new potential difference between the same surfaces?
+- $-2V$
+- $2V$
+- $4V$
+- $V$
+= 4
+~ The potential difference depends only on the field between them, which comes from the inner charge.
+> Charge put on the shell changes the potential of the sphere and the shell by the same amount.
+> The difference stays $V$.
+! Adding the effect of the shell's charge to only one of the two.
+@ p1904081-9|Waves and sound
+Wires A and B, of equal length and the same material but of radii $r$ and $2r$, are joined end to end and stretched. In the standing wave the joint is a node. A has $p$ antinodes and B has $q$. Find $p:q$.
+- $1:2$
+- $3:5$
+- $4:9$
+- $1:4$
+= 1
+~ The tension and frequency are the same in both, but the wave speed is not.
+> $v=\sqrt{\dfrac{T}{\rho\pi r^2}}\propto\dfrac1r$, so $v_A=2v_B$.
+> $f=\dfrac{p\,v_A}{2L}=\dfrac{q\,v_B}{2L}$.
+> $\dfrac pq=\dfrac{v_B}{v_A}=\dfrac12$.
+! Taking the speed as inversely proportional to the area.
+@ p1904081-10|Gravitation
+Four particles of mass $M$ are at the corners of a square of side $a$ and move along the circle through the corners under their mutual gravitation. Find the speed of each.
+- $1.35\sqrt{\dfrac{GM}{a}}$
+- $1.16\sqrt{\dfrac{GM}{a}}$
+- $1.21\sqrt{\dfrac{GM}{a}}$
+- $1.41\sqrt{\dfrac{GM}{a}}$
+= 2
+~ The net pull towards the centre supplies the centripetal force, with radius $\dfrac{a}{\sqrt2}$.
+> $F=\dfrac{GM^2}{a^2}\left(\sqrt2+\dfrac12\right)$.
+> $\dfrac{Mv^2}{a/\sqrt2}=F$ gives $v^2=\dfrac{GM}{a}\left(1+\dfrac{1}{2\sqrt2}\right)=1.354\dfrac{GM}{a}$.
+> $v=1.16\sqrt{\dfrac{GM}{a}}$.
+! Forgetting the square root, which gives $1.35$.
+@ p1904081-11|Electromagnetic waves
+A plane electromagnetic wave travels in free space along $+x$. At one point and time $\vec E=6$ V/m along $+y$. What is $\vec B$ there?
+- $2\times10^{-8}$ T along $+y$
+- $6\times10^{-8}$ T along $+z$
+- $6\times10^{-8}$ T along $+x$
+- $2\times10^{-8}$ T along $+z$
+= 4
+~ $B=\dfrac Ec$, and $\vec E\times\vec B$ points along the direction of travel.
+> $B=\dfrac{6}{3\times10^8}=2\times10^{-8}$ T.
+> $\hat j\times\hat k=\hat i$, so $\vec B$ is along $+z$.
+! Choosing a direction parallel to $\vec E$.
+@ p1904081-12|Atoms and nuclei
+Radiation from the $n=2\to n=1$ transition of hydrogen falls on $\mathrm{He^+}$ ions in the states $n=1$ and $n=2$. Which transition can it cause?
+- $n=1\to n=4$
+- $n=2\to n=5$
+- $n=2\to n=4$
+- $n=2\to n=3$
+= 3
+~ The energy gap of $\mathrm{He^+}$ must equal the photon energy, $10.2$ eV.
+> The levels of $\mathrm{He^+}$ are $-\dfrac{54.4}{n^2}$ eV: $-54.4,\ -13.6,\ -6.04,\ -3.4$.
+> From $n=2$ to $n=4$: $13.6-3.4=10.2$ eV, which fits.
+> From $n=1$ even the smallest jump needs $40.8$ eV.
+! Using the energy levels of hydrogen for helium.
+@ p1904081-13|Dual nature of matter
+Two particles move at right angles with de Broglie wavelengths $\lambda_1$ and $\lambda_2$ and stick together when they collide. The wavelength $\lambda$ of the combined particle satisfies
+- $\lambda=\dfrac{\lambda_1+\lambda_2}{2}$
+- $\dfrac{1}{\lambda^2}=\dfrac{1}{\lambda_1^2}+\dfrac{1}{\lambda_2^2}$
+- $\dfrac2\lambda=\dfrac{1}{\lambda_1}+\dfrac{1}{\lambda_2}$
+- $\lambda=\sqrt{\lambda_1\lambda_2}$
+= 2
+~ Momentum is conserved, and the two momenta are at right angles.
+> $p^2=p_1^2+p_2^2$ with $p=\dfrac h\lambda$.
+> So $\dfrac{1}{\lambda^2}=\dfrac{1}{\lambda_1^2}+\dfrac{1}{\lambda_2^2}$.
+! Adding the sizes of the momenta as numbers.
+@ p1904081-14|Thermal properties
+An insulated vessel holds $150$ g of water at $0\ ^\circ$C. Air is pumped out adiabatically, so some water evaporates and the rest freezes at $0\ ^\circ$C. Take $L_v=2.10\times10^6$ J/kg and $L_f=3.36\times10^5$ J/kg. The mass that evaporates is closest to
+- $150$ g
+- $20$ g
+- $130$ g
+- $35$ g
+= 2
+~ The heat taken by evaporation comes from the water that freezes.
+> $m(2.10\times10^6)=(150-m)(3.36\times10^5)$.
+> $m=150\times\dfrac{3.36}{24.36}=20.7$ g, closest to $20$ g.
+! Giving the mass that freezes, about $130$ g.
+@ p1904081-15|Alternating current
+A voltage $v=220\sin(100\pi t)$ V is applied to a $50\ \Omega$ resistor. How long does the current take to rise from half its peak to its peak?
+- $5$ ms
+- $2.2$ ms
+- $7.2$ ms
+- $3.3$ ms
+= 4
+~ In a resistor the current is in phase with the voltage.
+> Half the peak is at phase $\dfrac\pi6$, and the peak is at $\dfrac\pi2$.
+> The phase change is $\dfrac\pi3$, so $t=\dfrac{\pi/3}{100\pi}=\dfrac{1}{300}$ s $=3.3$ ms.
+! Taking half of the quarter period. The sine curve is not a straight line.
+@ p1904081-16|Kinetic theory
+$10^{22}$ gas molecules, each of mass $10^{-26}$ kg, hit an area of $1\ \mathrm{m^2}$ each second at right angles with speed $10^4$ m/s and bounce back elastically. Find the pressure.
+- $2\ \mathrm{N/m^2}$
+- $1\ \mathrm{N/m^2}$
+- $2\times10^{4}\ \mathrm{N/m^2}$
+- $0.5\ \mathrm{N/m^2}$
+= 1
+~ Pressure is the momentum given to unit area each second.
+> Each molecule gives $2mv=2\times10^{-26}\times10^4=2\times10^{-22}$ kg m/s.
+> $10^{22}\times2\times10^{-22}=2\ \mathrm{N/m^2}$.
+! Using $mv$, which is for molecules that stick to the surface.
+@ c1904081-1|Biomolecules
+What does maltose give on treatment with dilute $\mathrm{HCl}$?
+- D-Fructose only
+- D-Glucose only
+- D-Glucose and D-fructose
+- D-Galactose only
+= 2
+~ Maltose is made of two glucose units.
+> The acid breaks the $\alpha$-1,4-glycosidic bond between them.
+> The only product is D-glucose.
+! Confusing it with sucrose, which gives glucose and fructose.
+@ c1904081-2|Organic analysis
+An organic compound does not react with neutral $\mathrm{FeCl_3}$ or with Fehling's solution. It reacts with a Grignard reagent and gives a positive iodoform test. Which compound fits?
+- 2-Hydroxybenzaldehyde
+- Phenol
+- Benzaldehyde
+- 1-Phenylethanol
+= 4
+~ Use each test to rule out a group.
+> No colour with $\mathrm{FeCl_3}$: no phenol group, which rules out phenol and 2-hydroxybenzaldehyde.
+> A positive iodoform test needs $\mathrm{CH_3CO{-}}$ or $\mathrm{CH_3CH(OH){-}}$. Benzaldehyde has neither.
+> 1-Phenylethanol, $\mathrm{C_6H_5CH(OH)CH_3}$, gives iodoform, and its acidic $\mathrm{OH}$ hydrogen reacts with a Grignard reagent.
+! Choosing benzaldehyde because aromatic aldehydes do not reduce Fehling's solution.
+@ c1904081-3|Chemical thermodynamics
+For silver $C_p=(23+0.01T)\ \mathrm{J\,K^{-1}mol^{-1}}$. Three moles are heated from $300$ K to $1000$ K at $1$ atm. $\Delta H$ is close to
+- $21$ kJ
+- $16$ kJ
+- $62$ kJ
+- $13$ kJ
+= 3
+~ $\Delta H=n\displaystyle\int C_p\,dT$.
+> $\displaystyle\int_{300}^{1000}(23+0.01T)\,dT=16100+0.005(10^6-9\times10^4)=20650$ J/mol.
+> For three moles: $61950$ J $\approx62$ kJ.
+! Forgetting to multiply by three, which gives $21$ kJ.
+@ c1904081-4|Solutions
+Liquids A and B have vapour pressures of $400$ and $600$ mm Hg at $298$ K and form an ideal solution. The mole fraction of B in the liquid is $0.5$. Find the total vapour pressure and the mole fractions of A and B in the vapour.
+- $450$ mm Hg, $0.4$, $0.6$
+- $500$ mm Hg, $0.5$, $0.5$
+- $450$ mm Hg, $0.5$, $0.5$
+- $500$ mm Hg, $0.4$, $0.6$
+= 4
+~ Use Raoult's law for the pressures and Dalton's law for the vapour.
+> $P=0.5(400)+0.5(600)=500$ mm Hg.
+> $y_A=\dfrac{200}{500}=0.4$ and $y_B=\dfrac{300}{500}=0.6$.
+! Assuming that the vapour has the same composition as the liquid.
+@ c1904081-5|Equilibrium
+The solubility product of $\mathrm{Zr_3(PO_4)_4}$ is $K_{sp}$ and its molar solubility is $S$. Find $S$.
+- $\left(\dfrac{K_{sp}}{144}\right)^{1/6}$
+- $\left(\dfrac{K_{sp}}{6912}\right)^{1/7}$
+- $\left(\dfrac{K_{sp}}{929}\right)^{1/9}$
+- $\left(\dfrac{K_{sp}}{216}\right)^{1/7}$
+= 2
+~ One formula unit gives three $\mathrm{Zr^{4+}}$ and four $\mathrm{PO_4^{3-}}$.
+> $K_{sp}=(3S)^3(4S)^4=27\times256\,S^7=6912S^7$.
+> $S=\left(\dfrac{K_{sp}}{6912}\right)^{1/7}$.
+! Leaving the coefficients out of the brackets when raising to a power.
+@ c1904081-6|Periodic properties
+$\mathrm{Cl^-}$, $\mathrm{Ar}$ and $\mathrm{Ca^{2+}}$ have the same number of electrons. What makes their sizes different?
+- The principal quantum number of the valence shell
+- The azimuthal quantum number of the valence shell
+- The nuclear charge
+- The repulsion between outer electrons only
+= 3
+~ All three have the configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^6$.
+> The number of protons is $17$, $18$ and $20$.
+> More protons pull the same $18$ electrons in more strongly, so the size falls from $\mathrm{Cl^-}$ to $\mathrm{Ca^{2+}}$.
+! Looking for a difference in the shells. They are the same.
+@ c1904081-7|Redox reactions
+One mole each of $\mathrm{FeC_2O_4}$, $\mathrm{Fe_2(C_2O_4)_3}$, $\mathrm{FeSO_4}$ and $\mathrm{Fe_2(SO_4)_3}$ is oxidised by $\mathrm{KMnO_4}$ in acid. How many moles of $\mathrm{KMnO_4}$ are needed?
+- $1$
+- $2$
+- $3$
+- $1.5$
+= 2
+~ Add up the electrons lost, then divide by five.
+> $\mathrm{FeC_2O_4}$: $1$ from $\mathrm{Fe^{2+}}$ and $2$ from oxalate, which makes $3$.
+> $\mathrm{Fe_2(C_2O_4)_3}$: $6$ from three oxalates. $\mathrm{FeSO_4}$: $1$. $\mathrm{Fe_2(SO_4)_3}$: $0$.
+> Total $10$, so $\dfrac{10}{5}=2$ mol.
+! Counting $\mathrm{Fe^{3+}}$ as if it could be oxidised.
+@ c1904081-8|Chemical kinetics
+For $\mathrm{2A+B\to C}$ the initial rates in $\mathrm{mol\,L^{-1}s^{-1}}$ are: $0.045$ at $[\mathrm A]=0.05$, $[\mathrm B]=0.05$; $0.090$ at $[\mathrm A]=0.10$, $[\mathrm B]=0.05$; $0.72$ at $[\mathrm A]=0.20$, $[\mathrm B]=0.10$. Find the rate law.
+- Rate $=k[\mathrm A][\mathrm B]$
+- Rate $=k[\mathrm A]^2[\mathrm B]$
+- Rate $=k[\mathrm A]^2[\mathrm B]^2$
+- Rate $=k[\mathrm A][\mathrm B]^2$
+= 4
+~ Compare two runs at a time.
+> Runs 1 and 2: $[\mathrm A]$ doubles and the rate doubles, so the order in A is $1$.
+> Runs 2 and 3: both double and the rate becomes $8$ times as large. A accounts for $2$, so B accounts for $4$, and its order is $2$.
+> Rate $=k[\mathrm A][\mathrm B]^2$.
+! Reading the orders from the coefficients of the equation.
+@ c1904081-9|Coordination compounds
+Arrange these low-spin complexes in decreasing order of spin-only magnetic moment: $\mathrm{[V(CN)_6]^{4-}}$, $\mathrm{[Fe(CN)_6]^{4-}}$, $\mathrm{[Ru(NH_3)_6]^{3+}}$, $\mathrm{[Cr(NH_3)_6]^{2+}}$.
+- V > Cr > Ru > Fe
+- Cr > V > Ru > Fe
+- V > Ru > Cr > Fe
+- Cr > Ru > Fe > V
+= 1
+~ Count the unpaired electrons in the $t_{2g}$ orbitals.
+> $\mathrm{V^{2+}}$ is $d^3$: $3$ unpaired. $\mathrm{Cr^{2+}}$ is $d^4$: $t_{2g}^4$ has $2$.
+> $\mathrm{Ru^{3+}}$ is $d^5$: $t_{2g}^5$ has $1$. $\mathrm{Fe^{2+}}$ is $d^6$: $t_{2g}^6$ has $0$.
+! Using the high-spin value of $4$ for $\mathrm{Cr^{2+}}$.
+@ c1904081-10|d- and f-block elements
+Which of these ions is coloured?
+- $\mathrm{La^{3+}}$
+- $\mathrm{Lu^{3+}}$
+- $\mathrm{Sm^{3+}}$
+- $\mathrm{Gd^{3+}}$
+= 3
+~ Colour in lanthanoid ions comes from f-f transitions.
+> $\mathrm{La^{3+}}$ is $4f^0$ and $\mathrm{Lu^{3+}}$ is $4f^{14}$, so no such transition is possible.
+> $\mathrm{Gd^{3+}}$ is the half-filled $4f^7$ ion and is colourless.
+> $\mathrm{Sm^{3+}}$ is $4f^5$ and is yellow.
+! Choosing $\mathrm{Gd^{3+}}$ because it has the most unpaired electrons.
+@ c1904081-11|Atomic structure
+Four electrons of a many-electron atom have these values of $n$ and $l$: (I) $4,2$; (II) $3,2$; (III) $4,1$; (IV) $3,1$. Arrange them in increasing order of energy.
+- IV < II < III < I
+- I < III < II < IV
+- IV < III < II < I
+- I < II < III < IV
+= 1
+~ Energy rises with $n+l$; for equal $n+l$, the smaller $n$ is lower.
+> I: $6$. II: $5$. III: $5$. IV: $4$.
+> II has the smaller $n$, so it is below III.
+> The order is IV < II < III < I.
+! Ordering by $n$ alone.
+@ c1904081-12|Amines
+Which amine can be made by the Gabriel phthalimide synthesis?
+- Aniline
+- Triethylamine
+- N-Methylbenzylamine
+- Benzylamine
+= 4
+~ The method makes primary amines from alkyl halides that undergo $\mathrm{S_N2}$ reactions.
+> Benzyl halides react easily with potassium phthalimide, and hydrolysis gives $\mathrm{C_6H_5CH_2NH_2}$.
+> Aniline would need an aryl halide, which does not react in this way.
+> Secondary and tertiary amines cannot be made by this method.
+! Choosing aniline because it is a primary amine.
