@@ -1,0 +1,492 @@
+# JEE Main 2020 · 4 Sep, Shift 2
+@ m2009042-1|Complex numbers
+$\alpha=\dfrac{-1+i\sqrt3}2$ and $(2+\alpha)^4=a+b\alpha$ with $a,b$ real. Find $a+b$.
+- $33$
+- $57$
+- $9$
+- $24$
+= 3
+~ $\alpha$ is a cube root of 1, so $\alpha^2=-1-\alpha$.
+> $(2+\alpha)^2=4+4\alpha+\alpha^2=3+3\alpha$.
+> $(3+3\alpha)^2=9(1+2\alpha+\alpha^2)=9\alpha$.
+> $a=0$, $b=9$ and $a+b=9$.
+! $1+2\alpha+\alpha^2=\alpha$, not 0.
+@ m2009042-2|Three-dimensional geometry
+Find the distance of $(1,-2,3)$ from the plane $x-y+z=5$, measured parallel to a line with direction ratios $2,3,-6$.
+- $\dfrac17$
+- $7$
+- $\dfrac75$
+- $1$
+= 4
+~ Move from the point along the direction until you reach the plane.
+> A point on this path is $(1+2t,-2+3t,3-6t)$.
+> In the plane: $6-7t=5$, so $t=\dfrac17$.
+> Distance $=|t|\sqrt{4+9+36}=\dfrac17\times7=1$.
+! $t$ is not the distance. Multiply by the length of the direction vector.
+@ m2009042-3|Logic
+The contrapositive of "If $f$ is differentiable at $a$, then it is continuous at $a$" is
+- If $f$ is not continuous at $a$, then it is not differentiable at $a$
+- If $f$ is continuous at $a$, then it is differentiable at $a$
+- If $f$ is continuous at $a$, then it is not differentiable at $a$
+- If $f$ is not continuous at $a$, then it is differentiable at $a$
+= 1
+~ The contrapositive of $p\Rightarrow q$ is $\sim q\Rightarrow\sim p$.
+> Change the order and negate both parts.
+! Changing the order alone gives the converse, which is false here.
+@ m2009042-4|Coordinate geometry
+$P(1,4)$ and $Q(k,3)$ are two points. The perpendicular bisector of $PQ$ has $y$-intercept $-4$. A possible value of $k$ is
+- $-2$
+- $15$
+- $14$
+- $-4$
+= 4
+~ The point $(0,-4)$ is at equal distances from $P$ and $Q$.
+> $1+64=k^2+49$.
+> $k^2=16$, so $k=\pm4$.
+> The listed value is $-4$.
+! Both signs of $k$ are possible. Look for either one.
+@ m2009042-5|Application of derivatives
+A rectangle has two corners on the $x$-axis and the other two on $y=x^2-1$ below the axis. Its largest area is
+- $\dfrac2{3\sqrt3}$
+- $\dfrac43$
+- $\dfrac1{3\sqrt3}$
+- $\dfrac4{3\sqrt3}$
+= 4
+~ By symmetry the corners are at $\pm x$.
+> Area $=2x(1-x^2)$ for $0<x<1$.
+> The derivative $2-6x^2$ is 0 at $x=\dfrac1{\sqrt3}$.
+> Area $=\dfrac2{\sqrt3}\times\dfrac23=\dfrac4{3\sqrt3}$.
+! The width is $2x$, not $x$.
+@ m2009042-6|Matrices and determinants
+The system $x+y+z=2$, $2x+4y-z=6$, $3x+2y+\lambda z=\mu$ has infinitely many solutions. Then
+- $\lambda-2\mu=-5$
+- $2\lambda+\mu=14$
+- $\lambda+2\mu=14$
+- $2\lambda-\mu=5$
+= 2
+~ The third equation must be a combination $a(1)+b(2)$ of the other two.
+> $a+2b=3$ and $a+4b=2$ give $b=-\dfrac12$ and $a=4$.
+> $\lambda=a-b=\dfrac92$ and $\mu=2a+6b=5$.
+> $2\lambda+\mu=14$.
+! Check all the relations with $\lambda=4.5$ and $\mu=5$.
+@ m2009042-7|Probability
+A and B throw a pair of fair dice in turn, and A starts. A wins by throwing a sum of 6 before B throws a sum of 7, and B wins by throwing 7 before A throws 6. Find the probability that A wins.
+- $\dfrac5{31}$
+- $\dfrac{31}{61}$
+- $\dfrac{30}{61}$
+- $\dfrac56$
+= 3
+~ Add a geometric series over the rounds.
+> P(sum 6) $=\dfrac5{36}$ and P(sum 7) $=\dfrac16$.
+> One round without a winner has probability $\dfrac{31}{36}\times\dfrac56=\dfrac{155}{216}$.
+> P $=\dfrac{5/36}{1-155/216}=\dfrac{30}{61}$.
+! B throws only if A has failed in that round.
+@ m2009042-8|Binomial theorem
+In $(1+x)^{n+5}$, three consecutive coefficients are in the ratio $5:10:14$. The largest coefficient in the expansion is
+- $792$
+- $252$
+- $462$
+- $330$
+= 3
+~ Use $\dfrac{{}^NC_r}{{}^NC_{r-1}}=\dfrac{N-r+1}r$ with $N=n+5$.
+> $\dfrac{N-r+1}r=2$ gives $N=3r-1$.
+> $\dfrac{N-r}{r+1}=\dfrac75$ gives $5(2r-1)=7r+7$, so $r=4$ and $N=11$.
+> The largest coefficient is ${}^{11}C_5=462$.
+! The power is $n+5=11$, not $n$.
+@ m2009042-9|Trigonometry
+$P$ is 200 m above the surface of a lake. From $P$ the angle of elevation of a cloud $C$ is $30^\circ$, and the angle of depression of its image in the lake is $60^\circ$. Find $PC$ in metres.
+- $200\sqrt3$
+- $400\sqrt3$
+- $400$
+- $100$
+= 3
+~ The image is as far below the surface as the cloud is above it.
+> Let the cloud be $d$ above the level of $P$, at a horizontal distance $x$. The image is $d+400$ below $P$.
+> $d=\dfrac x{\sqrt3}$ and $d+400=\sqrt3x=3d$, so $d=200$.
+> $PC=\dfrac d{\sin30^\circ}=400$ m.
+! The image is $(200+d)+200$ below $P$.
+@ m2009042-10|Sets and relations
+$\displaystyle\bigcup_{i=1}^{50}X_i=\bigcup_{i=1}^nY_i=T$. Each $X_i$ has 10 elements and each $Y_i$ has 5. Every element of $T$ is in exactly 20 of the $X_i$ and exactly 6 of the $Y_i$. Find $n$.
+- $15$
+- $30$
+- $50$
+- $45$
+= 2
+~ Count the memberships in two ways.
+> $50\times10=20|T|$, so $|T|=25$.
+> $5n=6\times25$, so $n=30$.
+! The sets overlap, so $|T|$ is not 500.
+@ m2009042-11|Conic sections
+An ellipse has its centre at the origin, eccentricity $\dfrac12$ and one directrix $x=4$. $P(1,\beta)$ with $\beta>0$ is on it. The normal at $P$ is
+- $8x-2y=5$
+- $4x-2y=1$
+- $7x-4y=1$
+- $4x-3y=2$
+= 2
+~ Find $a$ and $b$ first.
+> $\dfrac ae=4$ gives $a=2$, and $b^2=4\left(1-\dfrac14\right)=3$.
+> $\dfrac14+\dfrac{\beta^2}3=1$ gives $\beta=\dfrac32$.
+> Normal: $\dfrac{4x}1-\dfrac{3y}{3/2}=4-3$, which is $4x-2y=1$.
+! The equation with $\dfrac{xx_1}{a^2}$ is the tangent, not the normal.
+@ m2009042-12|Sequences and series
+An A.P. with integer common difference has first term 1 and $n$th term 300, with $15\le n\le50$. Then $(S_{n-4},a_{n-4})$ is
+- $(2480,248)$
+- $(2480,249)$
+- $(2490,249)$
+- $(2490,248)$
+= 4
+~ $(n-1)d=299=13\times23$.
+> $n-1$ is between 14 and 49, so $n-1=23$, $n=24$ and $d=13$.
+> $a_{20}=1+19\times13=248$.
+> $S_{20}=\dfrac{20}2(1+248)=2490$.
+! $n-1=13$ gives $n=14$, which is too small.
+@ m2009042-13|Circles
+A circle passes through the common points of $x^2+y^2-6x=0$ and $x^2+y^2-4y=0$, and its centre is on $2x-3y+12=0$. It also passes through
+- $(-1,3)$
+- $(1,-3)$
+- $(-3,6)$
+- $(-3,1)$
+= 3
+~ Use the family $x^2+y^2-6x+\lambda(6x-4y)=0$.
+> The centre is $(3-3\lambda,2\lambda)$.
+> $2(3-3\lambda)-6\lambda+12=0$ gives $\lambda=\dfrac32$.
+> The circle is $x^2+y^2+3x-6y=0$, and $(-3,6)$ gives $9+36-9-36=0$.
+! Adding a multiple of the common chord keeps the coefficients of $x^2$ and $y^2$ equal to 1.
+@ m2009042-14|Definite integration
+$\{x\}$ and $[x]$ are the fractional part and the greatest integer. For a natural number $n>1$, $\displaystyle\int_0^n\{x\}dx$, $\displaystyle\int_0^n[x]dx$ and $10(n^2-n)$ are consecutive terms of a G.P. Find $n$.
+= 21
+~ Find both integrals by adding unit intervals.
+> $\displaystyle\int_0^n\{x\}dx=\dfrac n2$ and $\displaystyle\int_0^n[x]dx=\dfrac{n(n-1)}2$.
+> $\dfrac{n^2(n-1)^2}4=\dfrac n2\times10n(n-1)$.
+> $n-1=20$, so $n=21$.
+! The sum of $[x]$ goes only up to $n-1$.
+@ m2009042-15|Permutations and combinations
+A test has 6 questions with 4 choices each, and one choice is right. In how many ways can a student who answers all of them get exactly 4 right?
+= 135
+~ Choose the right ones, then count the wrong choices for the rest.
+> ${}^6C_4=15$.
+> Each of the 2 wrong answers can be chosen in 3 ways: $3^2=9$.
+> $15\times9=135$.
+! A wrong answer has 3 choices, not 1.
+@ m2009042-16|Circles
+$PQ$ is a diameter of $x^2+y^2=9$. $\alpha$ and $\beta$ are the distances of $P$ and $Q$ from $x+y=2$. Find the greatest value of $\alpha\beta$.
+= 7
+~ If $P=(x_1,y_1)$, then $Q=(-x_1,-y_1)$.
+> With $s=x_1+y_1$: $\alpha\beta=\dfrac{|s-2||-s-2|}2=\dfrac{|4-s^2|}2$.
+> $s^2$ goes from 0 to 18.
+> The greatest value is $\dfrac{18-4}2=7$.
+! At $s=0$ the value is only 2. Check both ends.
+@ m2009042-17|Statistics
+The classes 10–20, 20–30 and 30–40 have frequencies 2, $x$ and 2. The variance is 50. Find $x$.
+= 4
+~ By symmetry the mean is 25.
+> The class marks are 15, 25 and 35.
+> Variance $=\dfrac{2(100)+0+2(100)}{4+x}=50$.
+> $4+x=8$, so $x=4$.
+! The middle class adds nothing to the top but still counts below.
+@ p2009042-1|Capacitors
+A capacitor $C$ is charged to $V_0$ and taken off the source. It is then joined in parallel with an uncharged capacitor $\dfrac C2$. The energy lost is
+- $\dfrac14CV_0^2$
+- $\dfrac12CV_0^2$
+- $\dfrac13CV_0^2$
+- $\dfrac16CV_0^2$
+= 4
+~ The charge stays the same and the capacitance grows.
+> First energy: $\dfrac12CV_0^2$.
+> Final energy: $\dfrac{(CV_0)^2}{2\times\frac32C}=\dfrac13CV_0^2$.
+> Loss $=\dfrac12-\dfrac13=\dfrac16$ of $CV_0^2$.
+! $\dfrac13CV_0^2$ is what is left, not what is lost.
+@ p2009042-2|Magnetism and matter
+A paramagnetic sample has magnetisation 6 A/m in a field of 0.4 T at 4 K. Find the magnetisation in 0.3 T at 24 K.
+- 4 A/m
+- 2.25 A/m
+- 1 A/m
+- 0.75 A/m
+= 4
+~ Curie's law: $M\propto\dfrac BT$.
+> $M_2=6\times\dfrac{0.3}{0.4}\times\dfrac4{24}$.
+> $=0.75$ A/m.
+! A higher temperature makes the magnetisation smaller.
+@ p2009042-3|Units and dimensions
+$X=\dfrac{IFv^2}{WL^4}$, where $I$ is moment of inertia, $F$ force, $v$ speed, $W$ work and $L$ length. $X$ has the dimensions of
+- force constant
+- Planck's constant
+- energy density
+- coefficient of viscosity
+= 3
+~ Put in the dimensions of each quantity.
+> Top: $ML^2\cdot MLT^{-2}\cdot L^2T^{-2}=M^2L^5T^{-4}$.
+> Bottom: $ML^2T^{-2}\cdot L^4=ML^6T^{-2}$.
+> $X=ML^{-1}T^{-2}$, which is energy per volume.
+! Viscosity is $ML^{-1}T^{-1}$.
+@ p2009042-4|Work, energy and power
+A box is pushed with a force of 200 N for the first 15 m. The force then falls linearly with distance to 100 N at 30 m. Find the total work done by it.
+- 5250 J
+- 5690 J
+- 2780 J
+- 3280 J
+= 1
+~ Work is the area under the force–distance graph.
+> First part: $200\times15=3000$ J.
+> Second part: $\dfrac{200+100}2\times15=2250$ J.
+> Total: 5250 J.
+! The second part is a trapezium. Use the average force.
+@ p2009042-5|Waves and sound
+A bus moves towards a wall and sounds a horn of 420 Hz. The driver hears the echo at 490 Hz. The speed of sound is 330 m/s. Find the speed of the bus.
+- 81 km/h
+- 71 km/h
+- 61 km/h
+- 91 km/h
+= 4
+~ The source and the listener both move towards the wall at $v$.
+> $490=420\times\dfrac{330+v}{330-v}$.
+> $7(330-v)=6(330+v)$, so $v=\dfrac{330}{13}=25.4$ m/s.
+> $25.4\times3.6\approx91$ km/h.
+! The Doppler effect works twice here.
+@ p2009042-6|Atoms and nuclei
+Find the binding energy per nucleon of ${}^{120}_{50}\mathrm{Sn}$, whose mass is 119.902199 u. (Hydrogen 1.00783 u, neutron 1.00867 u, 1 u = 931 MeV)
+- 8.0 MeV
+- 9.0 MeV
+- 8.5 MeV
+- 7.5 MeV
+= 3
+~ Find the mass defect, change it to energy and divide by 120.
+> $50(1.00783)+70(1.00867)=120.9984$ u.
+> $\Delta m=1.0962$ u, which is 1020.6 MeV.
+> $\dfrac{1020.6}{120}\approx8.5$ MeV.
+! Divide by the number of nucleons, not of protons.
+@ p2009042-7|Ray optics
+A screen is 100 cm from an object. A convex lens gives a sharp image on it at two positions 40 cm apart. The power of the lens is $\dfrac N{100}$ dioptre. Find $N$ to the nearest integer.
+= 476
+~ Displacement method: $f=\dfrac{D^2-d^2}{4D}$.
+> $f=\dfrac{10000-1600}{400}=21$ cm.
+> $P=\dfrac{100}{21}=4.76$ D, so $N=476$.
+! Change $f$ to metres for the power.
+@ p2009042-8|Kinetic theory
+An ideal gas is at 300 K and 2 atm. A small pressure change $\Delta P$ at constant temperature changes its volume by the same amount as a small temperature change $\Delta T$ at constant pressure. If $|\Delta T|=C|\Delta P|$, find $C$ in K/atm.
+= 150
+~ Write the fractional change of volume in both cases.
+> At constant temperature $\dfrac{|\Delta V|}V=\dfrac{|\Delta P|}P$. At constant pressure $\dfrac{|\Delta V|}V=\dfrac{|\Delta T|}T$.
+> $C=\dfrac TP=\dfrac{300}2=150$ K/atm.
+! Use the kelvin temperature.
+@ p2009042-9|Thermodynamics
+Match the process with what is true for an ideal gas. (I) Adiabatic, (II) isothermal, (III) isochoric, (IV) isobaric. (1) $\Delta W=0$, (2) $\Delta Q=0$, (3) none of $\Delta U,\Delta W,\Delta Q$ is zero, (4) $\Delta U=0$.
+- I-1, II-1, III-2, IV-3
+- I-1, II-2, III-4, IV-4
+- I-2, II-4, III-1, IV-3
+- I-2, II-1, III-4, IV-3
+= 3
+~ Use the meaning of each process with $\Delta Q=\Delta U+\Delta W$.
+> Adiabatic: no heat passes, so $\Delta Q=0$.
+> Isothermal: the temperature is fixed, so $\Delta U=0$.
+> Isochoric: the volume is fixed, so $\Delta W=0$.
+> Isobaric: all three are non-zero.
+! Adiabatic and isothermal are different. In an adiabatic process the temperature changes.
+@ p2009042-10|Work, energy and power
+A body of mass $m$ is thrown straight up with speed $u$. Besides gravity, air resists it with a force $mkv^2$. The greatest height is
+- $\dfrac1k\tan^{-1}\dfrac{ku^2}{2g}$
+- $\dfrac1{2k}\ln\left(1+\dfrac{ku^2}g\right)$
+- $\dfrac1{2k}\ln\left(1+\dfrac{ku^2}{2g}\right)$
+- $\dfrac1{2k}\tan^{-1}\dfrac{ku^2}g$
+= 2
+~ Use $a=v\dfrac{dv}{dy}=-(g+kv^2)$.
+> $H=\displaystyle\int_0^u\dfrac{v\,dv}{g+kv^2}$.
+> $=\dfrac1{2k}\ln\dfrac{g+ku^2}g$.
+! For small $k$ the result must become $\dfrac{u^2}{2g}$. This is a quick check.
+@ p2009042-11|Rotational motion
+Two uniform discs of the same material and thickness have radii $R$ and $\alpha R$. Their moments of inertia about their axes are in the ratio $1:16$. Find $\alpha$.
+- $\sqrt2$
+- $2$
+- $2\sqrt2$
+- $4$
+= 2
+~ The mass also grows with the radius.
+> $m\propto R^2$, so $I=\dfrac12mR^2\propto R^4$.
+> $\alpha^4=16$, so $\alpha=2$.
+! Equal masses would give 4, but the masses are not equal here.
+@ p2009042-12|Electromagnetic induction
+A coil of inductance $L$ and resistance $R$ is joined to a cell at $t=0$. When does the energy in the inductor reach $\dfrac1n$ of its greatest value?
+- $\dfrac LR\ln\dfrac{\sqrt n}{\sqrt n+1}$
+- $\dfrac LR\ln\dfrac{\sqrt n}{\sqrt n-1}$
+- $\dfrac LR\ln\dfrac{\sqrt n+1}{\sqrt n-1}$
+- $\dfrac LR\ln\dfrac{\sqrt n-1}{\sqrt n}$
+= 2
+~ Energy $\propto i^2$, so the current is $\dfrac{I_0}{\sqrt n}$.
+> $1-e^{-Rt/L}=\dfrac1{\sqrt n}$.
+> $e^{-Rt/L}=\dfrac{\sqrt n-1}{\sqrt n}$, so $t=\dfrac LR\ln\dfrac{\sqrt n}{\sqrt n-1}$.
+! The time must be positive, so the number inside $\ln$ must be more than 1.
+@ p2009042-13|Electromagnetic waves
+The electric field of a wave in vacuum is $\vec E=E_0(\hat x+\hat y)\sin(kz-\omega t)$. Its magnetic field is
+- $\dfrac{E_0}c(\hat x+\hat y)\sin(kz-\omega t)$
+- $\dfrac{E_0}c(\hat x-\hat y)\sin(kz-\omega t)$
+- $\dfrac{E_0}c(\hat x-\hat y)\cos(kz-\omega t)$
+- $\dfrac{E_0}c(-\hat x+\hat y)\sin(kz-\omega t)$
+= 4
+~ $\vec B=\dfrac1c\,\hat k\times\vec E$, where $\hat k$ is the direction of travel.
+> The wave travels along $+\hat z$.
+> $\hat z\times(\hat x+\hat y)=\hat y-\hat x$.
+> $\vec B$ is in phase with $\vec E$.
+! Check that $\vec E\times\vec B$ points along $+\hat z$.
+@ p2009042-14|Mechanical properties of solids
+A metal cube with bulk modulus $8\times10^{10}$ Pa is under a hydrostatic pressure of 4 GPa. The percentage change in the length of its side is close to
+- $0.6$
+- $20$
+- $1.67$
+- $5$
+= 3
+~ The change in side is one third of the change in volume.
+> $\dfrac{\Delta V}V=\dfrac{4\times10^9}{8\times10^{10}}=5\%$.
+> $\dfrac{\Delta l}l=\dfrac53=1.67\%$.
+! 5% is the change in volume.
+@ p2009042-15|Gravitation
+A satellite is in a low circular orbit, of radius about equal to the radius $R$ of its planet. Find the ratio of its orbital speed to the escape speed from the planet.
+- $2$
+- $\sqrt2$
+- $1$
+- $\dfrac1{\sqrt2}$
+= 4
+~ Compare the two formulas at the same radius.
+> $v_o=\sqrt{\dfrac{GM}R}$ and $v_e=\sqrt{\dfrac{2GM}R}$.
+> The ratio is $\dfrac1{\sqrt2}$.
+! The escape speed is always the larger one.
+@ p2009042-16|Electrostatics
+A charge $q$ of mass $m$ starts from rest at $x=0$ in the field $E=E_0(1-ax^2)$ along $x$. At what other distance from the origin is its kinetic energy zero?
+- $\sqrt{\dfrac2a}$
+- $a$
+- $\sqrt{\dfrac3a}$
+- $\sqrt{\dfrac1a}$
+= 3
+~ The total work done by the field must be zero.
+> $\displaystyle\int_0^xqE_0(1-ax^2)dx=qE_0\left(x-\dfrac{ax^3}3\right)=0$.
+> $x^2=\dfrac3a$.
+! At $x=\dfrac1{\sqrt a}$ the force is zero, but the speed is greatest there.
+@ p2009042-17|Mechanical properties of fluids
+Two equal cylindrical vessels of base area $S$ stand on the ground, with liquid of density $d$ up to heights $x_1$ and $x_2$. A thin pipe near the bottom joins them and the levels become equal. The loss in potential energy is
+- $gdS(x_2+x_1)^2$
+- $gdS(x_2^2+x_1^2)$
+- $\dfrac14gdS(x_2-x_1)^2$
+- $\dfrac34gdS(x_2-x_1)^2$
+= 3
+~ The centre of mass of a column is at half its height.
+> Before: $\dfrac12gdS(x_1^2+x_2^2)$.
+> After, both heights are $\dfrac{x_1+x_2}2$: $\dfrac14gdS(x_1+x_2)^2$.
+> The difference is $\dfrac14gdS(x_2-x_1)^2$.
+! If $x_1=x_2$ nothing moves, so the result must be zero then.
+@ c2009042-1|Periodic properties
+Which process is not endothermic?
+- $\mathrm{H(g)+e^-\rightarrow H^-(g)}$
+- $\mathrm{Na(g)\rightarrow Na^+(g)+e^-}$
+- $\mathrm{Ar(g)+e^-\rightarrow Ar^-(g)}$
+- $\mathrm{O^-(g)+e^-\rightarrow O^{2-}(g)}$
+= 1
+~ Look for a gain of an electron that gives out energy.
+> Hydrogen gives out about 73 kJ/mol when it gains an electron.
+> Removing an electron always needs energy.
+> Argon has a full shell, and $\mathrm{O^-}$ repels another electron, so both need energy.
+! The second electron gain of oxygen takes in energy.
+@ c2009042-2|Chemical thermodynamics
+5 moles of an ideal gas at 298 K expand freely into a vacuum until the volume doubles. The work done is
+- zero
+- $C_v(T_2-T_1)$
+- $-RT(V_2-V_1)$
+- $-RT\ln\dfrac{V_2}{V_1}$
+= 1
+~ $w=-p_{ext}\Delta V$.
+> In a vacuum $p_{ext}=0$, so $w=0$.
+! The logarithm formula is for a reversible expansion.
+@ c2009042-3|Atomic structure
+$\lambda_1$ is the shortest wavelength in the Lyman series of hydrogen. The longest wavelength in the Balmer series of $\mathrm{He^+}$ is
+- $\dfrac{9\lambda_1}5$
+- $\dfrac{27\lambda_1}5$
+- $\dfrac{36\lambda_1}5$
+- $\dfrac{5\lambda_1}9$
+= 1
+~ The shortest wavelength starts from $n=\infty$. The longest is the first line.
+> $\dfrac1{\lambda_1}=R$.
+> $\dfrac1\lambda=4R\left(\dfrac14-\dfrac19\right)=\dfrac{5R}9$.
+> $\lambda=\dfrac{9\lambda_1}5$.
+! Put $Z^2=4$ for $\mathrm{He^+}$.
+@ c2009042-4|Coordination compounds
+For $[\mathrm{CoF_3(H_2O)_3}]$ with $\Delta_o<P$, the crystal field stabilisation energy is
+- $-0.8\Delta_o$
+- $-0.8\Delta_o+2P$
+- $-0.4\Delta_o+P$
+- $-0.4\Delta_o$
+= 4
+~ $\Delta_o<P$ means high spin.
+> $\mathrm{Co^{3+}}$ is $d^6$: $t_{2g}^4e_g^2$.
+> $4(-0.4)+2(0.6)=-0.4$.
+! High-spin $d^6$ has no more pairs than the free ion, so there is no $P$ term.
+@ c2009042-5|Chemical bonding
+Which species uses only one $d$ orbital of its central atom in hybridisation?
+- $[\mathrm{CrF_6}]^{3-}$
+- $\mathrm{XeF_4}$
+- $\mathrm{BrF_5}$
+- $[\mathrm{Ni(CN)_4}]^{2-}$
+= 4
+~ Write the hybridisation of each.
+> $[\mathrm{Ni(CN)_4}]^{2-}$ is $dsp^2$: one $d$ orbital.
+> $[\mathrm{CrF_6}]^{3-}$ is $d^2sp^3$, and $\mathrm{XeF_4}$ and $\mathrm{BrF_5}$ are $sp^3d^2$: two $d$ orbitals each.
+! Count the lone pairs on Xe and Br.
+@ c2009042-6|d- and f-block elements
+Statements: (a) W(VI) is more stable than Cr(VI). (b) Titrations with permanganate work well in the presence of HCl. (c) Some lanthanoid oxides are used as phosphors. Which are incorrect?
+- (a) only
+- (b) and (c) only
+- (a) and (b) only
+- (b) only
+= 4
+~ Permanganate oxidises chloride.
+> (a) is true: down a group the higher oxidation states become more stable.
+> (b) is false: $\mathrm{MnO_4^-}$ changes HCl to $\mathrm{Cl_2}$, so the reading is too high.
+> (c) is true: they are used in screens.
+! Use dilute $\mathrm{H_2SO_4}$ in permanganate titrations.
+@ c2009042-7|Periodic properties
+An alkaline earth metal M has a sulphate that dissolves in water and a hydroxide that does not. Its oxide is very stable to heat and does not have the rock-salt structure. M is
+- Ca
+- Be
+- Mg
+- Sr
+= 2
+~ The oxide that is not rock-salt is the key.
+> BeO has the wurtzite structure. MgO, CaO and SrO have the rock-salt structure.
+> $\mathrm{BeSO_4}$ dissolves, and $\mathrm{Be(OH)_2}$ does not.
+! Mg fits the sulphate and hydroxide facts, but MgO is rock-salt.
+@ c2009042-8|Solutions
+1 L of NaCl solution with osmotic pressure $0.10$ atm is mixed with 2 L of glucose solution with osmotic pressure $0.20$ atm at the same temperature. The osmotic pressure of the mixture is $x\times10^{-3}$ atm. Find $x$ to the nearest integer.
+= 167
+~ The number of particles is proportional to $\pi V$, and it adds up.
+> $\pi=\dfrac{0.10\times1+0.20\times2}3$.
+> $=0.167$ atm $=167\times10^{-3}$ atm.
+! The given pressure already includes the splitting of NaCl. Do not use $i=2$ again.
+@ c2009042-9|Chemical kinetics
+The number of molecules with energy above the threshold becomes 5 times when the temperature rises from $27^\circ$C to $42^\circ$C. Find the activation energy in kJ/mol, to the nearest integer. ($\ln5=1.6094$, $R=8.314\ \mathrm{J\,K^{-1}mol^{-1}}$)
+= 84
+~ The fraction is $e^{-E_a/RT}$.
+> $\ln5=\dfrac{E_a}R\left(\dfrac1{300}-\dfrac1{315}\right)$.
+> $E_a=\dfrac{1.6094\times8.314}{1.587\times10^{-4}}=8.43\times10^4$ J/mol.
+> This is 84 kJ/mol.
+! Use kelvin in both fractions.
+@ c2009042-10|Mole concept
+$1.43$ g of $\mathrm{Na_2CO_3\cdot xH_2O}$ is dissolved to make 100 mL of a $0.1$ N solution. Find $x$.
+= 10
+~ For $\mathrm{Na_2CO_3}$, 1 mole is 2 equivalents.
+> Equivalents $=0.1\times0.1=0.01$, so moles $=0.005$.
+> Molar mass $=\dfrac{1.43}{0.005}=286$.
+> $106+18x=286$, so $x=10$.
+! Normality is twice the molarity here.
+@ c2009042-11|Redox reactions
+$\mathrm{2Fe^{2+}+H_2O_2\rightarrow xA+yB}$ in basic solution, and $\mathrm{2MnO_4^-+6H^++5H_2O_2\rightarrow x'C+y'D+z'E}$ in acid. Find $x+y+x'+y'+z'$.
+= 19
+~ Balance each equation.
+> $\mathrm{2Fe^{2+}+H_2O_2\rightarrow2Fe^{3+}+2OH^-}$: sum 4.
+> $\mathrm{2MnO_4^-+6H^++5H_2O_2\rightarrow2Mn^{2+}+8H_2O+5O_2}$: sum 15.
+> Total 19.
+! $\mathrm{H_2O_2}$ is the oxidant in the first and the reductant in the second.
+@ c2009042-12|Biomolecules
+How many chiral centres are there in threonine, $\mathrm{CH_3-CH(OH)-CH(NH_2)-COOH}$?
+= 2
+~ A chiral carbon has four different groups.
+> The $\alpha$ carbon has H, $\mathrm{NH_2}$, COOH and $\mathrm{CH(OH)CH_3}$.
+> The next carbon has H, OH, $\mathrm{CH_3}$ and the $\alpha$ carbon.
+> Both are chiral.
+! Most common amino acids have only one chiral centre. Threonine is an exception.
