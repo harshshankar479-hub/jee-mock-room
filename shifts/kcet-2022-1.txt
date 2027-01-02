@@ -1,0 +1,804 @@
+# KCET 2022 · Full paper
+@ mkcet221-2|Probability
+$P(A)=\dfrac12$, $P(B)=\dfrac12$ and $P(A|B)=\dfrac14$. Then $P(A'\cap B')$ is:
+- $\dfrac18$
+- $\dfrac14$
+- $\dfrac78$
+- $\dfrac1{16}$
+= 1
+~ Neither happens when the union does not happen.
+> $P(A\cap B)=\dfrac14\cdot\dfrac12=\dfrac18$.
+> $P(A\cup B)=1-\dfrac18=\dfrac78$, so the answer is $\dfrac18$.
+! The events are not independent, so do not multiply $P(A')$ and $P(B')$.
+@ mkcet221-3|Probability
+The chance of a lockdown is $0.7$. A disease is controlled in one month with probability $0.8$ if there is a lockdown and $0.3$ if there is not. The chance that it is controlled in one month is:
+- $0.65$
+- $0.56$
+- $1.1$
+- $0.55$
+= 1
+~ Use total probability.
+> $0.7\times0.8+0.3\times0.3=0.56+0.09=0.65$.
+! Add the part without a lockdown.
+@ mkcet221-4|Probability
+$A$ and $B$ are independent, $P(A')=0.75$, $P(A\cup B)=0.65$ and $P(B)=x$. Then $x$ is:
+- $\dfrac8{15}$
+- $\dfrac9{14}$
+- $\dfrac25$
+- $\dfrac7{15}$
+= 1
+~ $P(A'\cap B')=P(A')P(B')$.
+> $0.35=0.75(1-x)$, so $1-x=\dfrac7{15}$.
+> $x=\dfrac8{15}$.
+! $0.65-0.25=0.40$ would be right only for events that cannot happen together.
+@ mkcet221-6|Functions
+The domain of $f(x)=\dfrac1{\log_{10}(1-x)}+\sqrt{x+2}$ is:
+- $[-2,0)\cup(0,1)$
+- $[-2,1)$
+- $(-2,1)$
+- $[-2,0)$
+= 1
+~ Check each part.
+> The log needs $x<1$, and the root needs $x\ge-2$.
+> $\log_{10}(1-x)\ne0$ means $x\ne0$.
+! Do not forget that the denominator cannot be zero.
+@ mkcet221-8|Trigonometry
+For $0\le\theta\le\dfrac\pi8$, $\sqrt{2+\sqrt{2+\sqrt{2+2\cos8\theta}}}$ equals:
+- $2\cos\theta$
+- $2\sin\theta$
+- $2\cos2\theta$
+- $\sin2\theta$
+= 1
+~ $2+2\cos2A=4\cos^2A$.
+> The innermost root is $2\cos4\theta$, the next is $2\cos2\theta$ and the outer one is $2\cos\theta$.
+> All these cosines are positive or zero in the given range.
+! Each root halves the angle once, so three roots take $8\theta$ to $\theta$.
+@ mkcet221-10|Permutations and combinations
+All arrangements of the letters of MASK are listed in dictionary order. The 19th word is:
+- SAKM
+- AKMS
+- KAMS
+- SAMK
+= 1
+~ The order of letters is A, K, M, S, and each first letter begins $3!=6$ words.
+> Words starting with A, K and M fill places $1$ to $18$.
+> The 19th is the first word with S: SAKM.
+! After S, put the other letters in alphabetical order.
+@ mkcet221-12|Coordinate geometry
+The line $2x-3y+17=0$ is perpendicular to the line through $(7,17)$ and $(15,\beta)$. Then $\beta$ is:
+- $5$
+- $-5$
+- $29$
+- $\dfrac{35}3$
+= 1
+~ The slopes multiply to $-1$.
+> The given slope is $\dfrac23$, so $\dfrac{\beta-17}8=-\dfrac32$.
+> $\beta=5$.
+! Use the negative reciprocal, not just the negative.
+@ mkcet221-13|Limits and continuity
+$f(x)=x^2-1$ for $0<x<2$ and $f(x)=2x+3$ for $2\le x<3$. The quadratic equation whose roots are the left and right limits of $f$ at $x=2$ is:
+- $x^2-10x+21=0$
+- $x^2-6x+9=0$
+- $x^2-14x+49=0$
+- $x^2+10x+21=0$
+= 1
+~ Use one formula on each side of $2$.
+> Left limit: $4-1=3$. Right limit: $4+3=7$.
+> Sum $10$, product $21$.
+! The sum of the roots enters with a minus sign.
+@ mkcet221-15|Statistics
+The standard deviation of $-1,0,1,k$ is $\sqrt5$, with $k>0$. Then $k$ is:
+- $2\sqrt6$
+- $2\sqrt{\dfrac{10}3}$
+- $4\sqrt{\dfrac53}$
+- $\sqrt6$
+= 1
+~ Variance $=\overline{x^2}-\bar x^2=5$.
+> $\dfrac{2+k^2}4-\dfrac{k^2}{16}=5$.
+> $8+3k^2=80$, so $k^2=24$.
+! The mean is $\dfrac k4$, not zero.
+@ mkcet221-19|Matrices and determinants
+For $A=\begin{pmatrix}2&-1\\3&-2\end{pmatrix}$, the inverse of $A^3$ is:
+- $A$
+- $-A$
+- $I$
+- $-I$
+= 1
+~ First find $A^2$.
+> $A^2=I$, so $A^3=A$.
+> $A^{-1}=A$.
+! A matrix can be its own inverse.
+@ mkcet221-21|Matrices and determinants
+For $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ and a natural number $n$, $(aI+bA)^n$ is:
+- $a^nI+na^{n-1}bA$
+- $a^nI+na^nbA$
+- $a^nI+b^nA$
+- $a^nI+na^{n-1}b^nA$
+= 1
+~ $A^2=O$, so the binomial expansion stops after two terms.
+> $(aI)^n+n(aI)^{n-1}(bA)$.
+! The binomial theorem works here because $I$ and $A$ commute.
+@ mkcet221-22|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|5\,\mathrm{adj}\,A|=5$. Then $|A|$ is:
+- $\pm\dfrac15$
+- $\pm5$
+- $\pm1$
+- $\pm\dfrac1{25}$
+= 1
+~ $|5\,\mathrm{adj}A|=5^3|A|^2$.
+> $125|A|^2=5$, so $|A|^2=\dfrac1{25}$.
+! Take out $5^3$, not $5$.
+@ mkcet221-23|Matrices and determinants
+The sum of the two values of $a$ for which $\begin{vmatrix}1&-2&5\\2&a&-1\\0&4&2a\end{vmatrix}=86$ is:
+- $-4$
+- $4$
+- $5$
+- $-21$
+= 1
+~ Expand and use the sum of roots.
+> $(2a^2+4)+2(4a)+5(8)=2a^2+8a+44$.
+> $a^2+4a-21=0$, whose roots add up to $-4$.
+! $-21$ is the product of the values.
+@ mkcet221-25|Inverse trigonometric functions
+With $[x]$ the greatest integer not above $x$, the domain of $\cos^{-1}[x]$ is:
+- $[-1,2)$
+- $[-1,1]$
+- $(-1,2]$
+- $[-1,2]$
+= 1
+~ $[x]$ must be $-1$, $0$ or $1$.
+> $[x]=-1$ starts at $x=-1$, and $[x]=1$ lasts until just before $x=2$.
+! At $x=2$, $[x]=2$, which is not allowed.
+@ mkcet221-26|Differentiation
+$f(1)=1$ and $f'(1)=3$. The derivative of $f(f(f(x)))+(f(x))^2$ at $x=1$ is:
+- $33$
+- $15$
+- $12$
+- $27$
+= 1
+~ Use the chain rule. Since $f(1)=1$, every inner value is $1$.
+> First part: $3\times3\times3=27$.
+> Second part: $2f(1)f'(1)=6$.
+! Do not leave out the second part.
+@ mkcet221-27|Differentiation
+If $y=x^{\sin x}+(\sin x)^x$, then $\dfrac{dy}{dx}$ at $x=\dfrac\pi2$ is:
+- $1$
+- $\dfrac4\pi$
+- $\pi\log\dfrac\pi2$
+- $\dfrac{\pi^2}4$
+= 1
+~ Differentiate each part through its log.
+> First: $x^{\sin x}\left(\cos x\log x+\dfrac{\sin x}x\right)=\dfrac\pi2\cdot\dfrac2\pi=1$.
+> Second: $(\sin x)^x(\log\sin x+x\cot x)=0$.
+! Both the base and the power change, so neither simple rule works.
+@ mkcet221-29|Application of derivatives
+$f(x)=\log(1+x)-\dfrac{2x}{2+x}$ is increasing on:
+- $(-1,\infty)$
+- $(-\infty,0)$
+- $(-\infty,\infty)$
+- $(-2,-1)$
+= 1
+~ The function exists only for $x>-1$.
+> $f'(x)=\dfrac1{1+x}-\dfrac4{(2+x)^2}=\dfrac{x^2}{(1+x)(2+x)^2}\ge0$.
+! $f'$ is zero only at $x=0$, which does not stop the increase.
+@ mkcet221-30|Application of derivatives
+On $\sqrt x+\sqrt y=6$, the tangent makes equal angles with the axes at:
+- $(9,9)$
+- $(4,16)$
+- $(16,4)$
+- $(36,0)$
+= 1
+~ The slope must be $\pm1$.
+> $\dfrac{dy}{dx}=-\sqrt{\dfrac yx}=-1$, so $x=y$.
+> $2\sqrt x=6$ gives $x=9$.
+! $(4,16)$ is on the curve, but its slope is $-2$.
+@ mkcet221-31|Definite integration
+$\displaystyle\int_0^8[x]\,dx$, with $[x]$ the greatest integer not above $x$, is:
+- $28$
+- $36$
+- $32$
+- $29$
+= 1
+~ The integral is a sum of rectangles of width $1$.
+> $0+1+2+\dots+7=28$.
+! The value on $[7,8)$ is $7$, so $8$ is not added.
+@ mkcet221-32|Definite integration
+$\displaystyle\int_0^{\pi/2}\sqrt{\sin\theta}\cos^3\theta\,d\theta$ equals:
+- $\dfrac8{21}$
+- $\dfrac7{23}$
+- $\dfrac{20}{21}$
+- $\dfrac8{23}$
+= 1
+~ Put $t=\sin\theta$ and save one $\cos\theta$ for $dt$.
+> $\displaystyle\int_0^1t^{1/2}(1-t^2)\,dt=\dfrac23-\dfrac27=\dfrac8{21}$.
+! $\cos^3\theta=(1-t^2)\cos\theta$.
+@ mkcet221-33|Differentiation
+If $e^y+xy=e$, then $\left(\dfrac{dy}{dx},\dfrac{d^2y}{dx^2}\right)$ at $x=0$ is:
+- $\left(-\dfrac1e,\dfrac1{e^2}\right)$
+- $\left(\dfrac1e,\dfrac1{e^2}\right)$
+- $\left(-\dfrac1e,-\dfrac1{e^2}\right)$
+- $\left(\dfrac1e,-\dfrac1{e^2}\right)$
+= 1
+~ At $x=0$, $e^y=e$, so $y=1$.
+> $e^yy'+y+xy'=0$ gives $y'=-\dfrac1e$.
+> $e^yy'^2+e^yy''+2y'+xy''=0$ gives $\dfrac1e+ey''-\dfrac2e=0$, so $y''=\dfrac1{e^2}$.
+! The term $xy$ gives $2y'$ in the second derivative.
+@ mkcet221-35|Definite integration
+$\displaystyle\int_0^1\dfrac{xe^x}{(2+x)^3}\,dx$ equals:
+- $\dfrac e9-\dfrac14$
+- $\dfrac e9+\dfrac14$
+- $\dfrac e{27}-\dfrac18$
+- $\dfrac e{27}+\dfrac18$
+= 1
+~ Look for the form $e^x(f+f')$.
+> $\dfrac x{(2+x)^3}=\dfrac1{(2+x)^2}-\dfrac2{(2+x)^3}$, and the second term is the derivative of the first.
+> So the integral is $\left[\dfrac{e^x}{(2+x)^2}\right]_0^1=\dfrac e9-\dfrac14$.
+! Write $x=(2+x)-2$ to split the fraction.
+@ mkcet221-36|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(x+2)(x^2+1)}=a\log|1+x^2|+b\tan^{-1}x+\dfrac15\log|x+2|+C$. Then:
+- $a=-\dfrac1{10},\ b=\dfrac25$
+- $a=\dfrac1{10},\ b=-\dfrac25$
+- $a=-\dfrac1{10},\ b=-\dfrac25$
+- $a=\dfrac1{10},\ b=\dfrac25$
+= 1
+~ Use partial fractions.
+> $\dfrac1{(x+2)(x^2+1)}=\dfrac{1/5}{x+2}+\dfrac{-\frac x5+\frac25}{x^2+1}$.
+> $-\dfrac15\cdot\dfrac x{x^2+1}$ integrates to $-\dfrac1{10}\log(1+x^2)$.
+! Integrating $\dfrac x{x^2+1}$ brings a factor $\dfrac12$.
+@ mkcet221-38|Definite integration
+$\displaystyle\int_0^{\pi/2}\dfrac{\sin x\cos x}{1+\sin x}\,dx$ equals:
+- $1-\log2$
+- $\log2-1$
+- $\log2$
+- $-\log2$
+= 1
+~ Put $t=\sin x$.
+> $\displaystyle\int_0^1\dfrac t{1+t}\,dt=\int_0^1\left(1-\dfrac1{1+t}\right)dt=1-\log2$.
+! The integrand is positive, so the answer must be positive.
+@ mkcet221-39|Differential equations
+If $\dfrac{dy}{dx}+\dfrac yx=x^2$, then $2y(2)-y(1)$ is:
+- $\dfrac{15}4$
+- $\dfrac{11}4$
+- $\dfrac94$
+- $\dfrac{13}4$
+= 1
+~ The integrating factor is $x$.
+> $xy=\dfrac{x^4}4+C$.
+> $2y(2)-y(1)=(4+C)-\left(\dfrac14+C\right)=\dfrac{15}4$.
+! The constant cancels, so no extra condition is needed.
+@ mkcet221-41|Vectors
+$|\vec a|=2$, $|\vec b|=3$, and the angle between them is $120^\circ$. Then $\left|\dfrac12\vec a-\dfrac13\vec b\right|^2$ is:
+- $3$
+- $1$
+- $\dfrac16$
+- $2$
+= 1
+~ The two scaled vectors are unit vectors.
+> $1+1-2\cos120^\circ=3$.
+! The cosine is negative, so the last term adds.
+@ ckcet221-1|Equilibrium
+$1$ mol of HI is heated in a closed $2$ L vessel. At equilibrium half of it has dissociated. $K_c$ for $\mathrm{2HI\rightleftharpoons H_2+I_2}$ is:
+- $0.25$
+- $0.5$
+- $1$
+- $4$
+= 1
+~ Two moles of HI give one mole each of $\mathrm{H_2}$ and $\mathrm{I_2}$.
+> HI left: $0.5$ mol. $\mathrm{H_2}$ and $\mathrm{I_2}$: $0.25$ mol each.
+> $K_c=\dfrac{0.25^2}{0.5^2}=0.25$. The volume cancels.
+! Each product gets only half of the moles of HI that reacted.
+@ ckcet221-3|Solid state
+A cubic unit cell has one atom at each corner and two atoms on each body diagonal (inside the cell). The number of atoms per cell is:
+- $9$
+- $8$
+- $6$
+- $16$
+= 1
+~ A cube has four body diagonals.
+> Inside: $4\times2=8$ atoms, which count fully.
+> Corners: $8\times\dfrac18=1$. Total $9$.
+! Atoms inside the cell are not shared.
+@ ckcet221-4|Solutions
+$1.8$ g of glucose ($180$ g/mol) in $100$ g of a solvent raises its boiling point by $0.1^\circ$C. The molal elevation constant in K kg/mol is:
+- $1$
+- $10$
+- $2$
+- $0.1$
+= 1
+~ $K_b=\dfrac{\Delta T_b}m$.
+> Molality $=\dfrac{0.01}{0.1}=0.1$ mol/kg.
+> $K_b=\dfrac{0.1}{0.1}=1$.
+! Change $100$ g to $0.1$ kg.
+@ ckcet221-5|Solutions
+$3$ g of glucose ($180$ g/mol) is dissolved in water to make $60$ mL of solution at $15^\circ$C. With $R=0.0821$ L atm/K mol, its osmotic pressure is about:
+- $6.57$ atm
+- $0.34$ atm
+- $0.65$ atm
+- $5.57$ atm
+= 1
+~ $\Pi=\dfrac nVRT$.
+> $n=\dfrac3{180}=\dfrac1{60}$ mol and $V=0.06$ L.
+> $\Pi=0.278\times0.0821\times288=6.57$ atm.
+! Use $288$ K. With $15$ the answer is $0.34$ atm.
+@ ckcet221-6|Solutions
+Which colligative property is best for finding the molar mass of proteins and polymers?
+- Osmotic pressure
+- Elevation of boiling point
+- Depression of freezing point
+- Relative lowering of vapour pressure
+= 1
+~ The molar masses are large, so the solutions have very few moles.
+> Osmotic pressure is still large enough to measure, and it is measured near room temperature.
+> The other effects are too small to read well.
+! Heating can also spoil proteins, which rules out the boiling point method.
+@ ckcet221-7|Chemical kinetics
+The half-life of a reaction varies inversely as the fifth power of the starting concentration. Its order is:
+- $6$
+- $5$
+- $4$
+- $2$
+= 1
+~ $t_{1/2}\propto\dfrac1{[R]_0^{n-1}}$.
+> $n-1=5$, so $n=6$.
+! The power is $n-1$, not $n$.
+@ ckcet221-8|Chemical kinetics
+A first-order reaction is half complete in $45$ minutes. The time for $99.9\%$ completion is about:
+- $7.5$ hours
+- $5$ hours
+- $10$ hours
+- $20$ hours
+= 1
+~ $99.9\%$ completion takes about ten half-lives, since $2^{10}\approx1000$.
+> $10\times45=450$ min $=7.5$ h.
+! $99.9\%$ complete means $\dfrac1{1000}$ is left.
+@ ckcet221-10|Electrochemistry
+The specific conductance of $0.1$ M $\mathrm{HNO_3}$ is $6.3\times10^{-2}$ Ω⁻¹ cm⁻¹. Its molar conductance in Ω⁻¹ cm² mol⁻¹ is:
+- $630$
+- $63$
+- $6.3$
+- $315$
+= 1
+~ $\Lambda_m=\dfrac{1000\kappa}M$.
+> $\dfrac{1000\times6.3\times10^{-2}}{0.1}=630$.
+! The factor $1000$ changes litres to cm³.
+@ ckcet221-11|p-block elements
+Heating $\mathrm{(NH_4)_2Cr_2O_7}$ gives a gas. The same gas is formed by:
+- heating $\mathrm{NH_4NO_2}$
+- heating $\mathrm{NH_4NO_3}$
+- heating $\mathrm{Pb(NO_3)_2}$
+- warming $\mathrm{NH_4Cl}$ with NaOH
+= 1
+~ $\mathrm{(NH_4)_2Cr_2O_7\to N_2+Cr_2O_3+4H_2O}$.
+> $\mathrm{NH_4NO_2\to N_2+2H_2O}$ also gives nitrogen.
+> The others give $\mathrm{N_2O}$, $\mathrm{NO_2}$ with $\mathrm{O_2}$, and $\mathrm{NH_3}$.
+! Ammonium nitrite gives $\mathrm{N_2}$, but ammonium nitrate gives $\mathrm{N_2O}$.
+@ ckcet221-12|p-block elements
+$\mathrm{H_3PO_2}$ is a strong reducing agent because it has:
+- two P–H bonds
+- one P–OH bond
+- phosphorus in the $+5$ state
+- two P–OH bonds
+= 1
+~ Hydrogen joined directly to phosphorus gives the reducing power.
+> $\mathrm{H_3PO_2}$ has two P–H bonds and one P–OH bond, with phosphorus at $+1$.
+! The O–H hydrogen makes it an acid, not a reducing agent.
+@ ckcet221-13|d- and f-block elements
+The magnetic moment of $\mathrm{Fe}^{x+}$ is $\sqrt{24}$ BM. Then $x$ is: (Fe = 26)
+- $2$
+- $3$
+- $0$
+- $1$
+= 1
+~ $\mu=\sqrt{n(n+2)}$.
+> $n(n+2)=24$ gives $n=4$.
+> $\mathrm{Fe^{2+}}$ is $3d^6$ with four unpaired electrons.
+! $\mathrm{Fe^{3+}}$ has five and gives $\sqrt{35}$ BM. The atom ($3d^64s^2$) also has four, but it is not an ion.
+@ ckcet221-14|d- and f-block elements
+All copper(II) halides are known except the iodide, because:
+- $\mathrm{Cu^{2+}}$ oxidises $\mathrm{I^-}$ to iodine
+- $\mathrm{Cu^{2+}}$ reduces $\mathrm{I^-}$
+- iodide is a weak base
+- $\mathrm{Cu^{2+}}$ is too large for iodide
+= 1
+~ Iodide is easily oxidised.
+> $\mathrm{2Cu^{2+}+4I^-\to Cu_2I_2+I_2}$.
+> So copper(I) iodide forms in place of $\mathrm{CuI_2}$.
+! $\mathrm{Cu^{2+}}$ itself is reduced here.
+@ ckcet221-15|Coordination compounds
+The IUPAC name of cisplatin is:
+- cis-diamminedichloridoplatinum(II)
+- cis-diamminedichloridoplatinum(IV)
+- cis-dichloridodiammineplatinum(II)
+- cis-diamminedichloroplatinate(II)
+= 1
+~ Cisplatin is $\mathrm{[Pt(NH_3)_2Cl_2]}$.
+> Two chlorides balance platinum at $+2$.
+> Ligands are in alphabetical order, so ammine comes before chlorido. The complex is neutral, so the metal name does not change.
+! The ending "-ate" is only for complex anions.
+@ ckcet221-16|Coordination compounds
+The crystal field splitting of $\mathrm{[CoCl_6]^{4-}}$ is $18000$ cm⁻¹. For $\mathrm{[CoCl_4]^{2-}}$ it is:
+- $8000$ cm⁻¹
+- $18000$ cm⁻¹
+- $16000$ cm⁻¹
+- $2000$ cm⁻¹
+= 1
+~ For the same metal ion and ligand, $\Delta_t=\dfrac49\Delta_o$.
+> $\dfrac49\times18000=8000$ cm⁻¹.
+! The tetrahedral splitting is the smaller one.
+@ ckcet221-17|Coordination compounds
+How many ions does one formula unit of hexaammineplatinum(IV) chloride give in water?
+- $5$
+- $4$
+- $3$
+- $2$
+= 1
+~ The ammonia ligands carry no charge.
+> The salt is $\mathrm{[Pt(NH_3)_6]Cl_4}$.
+> It gives one complex ion and four $\mathrm{Cl^-}$ ions.
+! The six ammonia molecules stay joined to platinum.
+@ ckcet221-19|Haloalkanes and haloarenes
+An alkyl halide RX gives A as the main product with AgCN and B with KCN. A and B are:
+- RNC and RCN
+- RCN and RNC
+- RCN and RCN
+- RNC and RNC
+= 1
+~ The cyanide ion can attack through C or N.
+> AgCN is mostly covalent, so nitrogen attacks and gives the isocyanide.
+> KCN is ionic, and the free $\mathrm{CN^-}$ attacks through carbon.
+! The C–C bond made in the nitrile is the more stable one.
+@ ckcet221-20|Alcohols, phenols and ethers
+$\mathrm{C_7H_8O}$ dissolves in aqueous NaOH, gives a colour with $\mathrm{FeCl_3}$, and forms $\mathrm{C_7H_5OBr_3}$ with bromine water. It is:
+- m-cresol
+- o-cresol
+- p-cresol
+- benzyl alcohol
+= 1
+~ The tests show a phenol. Bromine enters the ortho and para places to OH.
+> Three bromine atoms need all three places (2, 4 and 6) free.
+> Only in m-cresol is the methyl group at place 3.
+! o- and p-Cresol have one of these places blocked and take only two bromine atoms.
+@ ckcet221-21|Alcohols, phenols and ethers
+Which pair reacts in Kolbe's reaction?
+- Sodium phenoxide and $\mathrm{CO_2}$
+- Phenol and $\mathrm{CHCl_3}$ with NaOH
+- Sodium phenoxide and $\mathrm{CH_3I}$
+- Phenol and zinc dust
+= 1
+~ The product is salicylic acid.
+> $\mathrm{CO_2}$, a weak electrophile, attacks the ring of the phenoxide ion, and acid then gives 2-hydroxybenzoic acid.
+! With $\mathrm{CHCl_3}$ it is the Reimer–Tiemann reaction.
+@ ckcet221-22|Alcohols, phenols and ethers
+Anisole is heated with HI. The products are:
+- phenol and $\mathrm{CH_3I}$
+- iodobenzene and methanol
+- phenol and methanol
+- iodobenzene and $\mathrm{CH_3I}$
+= 1
+~ The bond between oxygen and the methyl carbon breaks.
+> The ring–oxygen bond has partial double-bond character and is strong.
+> $\mathrm{I^-}$ attacks the small methyl group by $S_N2$.
+! Phenol does not change further to iodobenzene.
+@ ckcet221-23|Aldehydes and ketones
+Pentan-2-one and pentan-3-one can be told apart by:
+- the iodoform test
+- Tollens' test
+- Fehling's test
+- the 2,4-DNP test
+= 1
+~ Only a methyl ketone gives yellow $\mathrm{CHI_3}$.
+> Pentan-2-one has the $\mathrm{CH_3CO-}$ group, and pentan-3-one does not.
+> Both are ketones, so Tollens' and Fehling's tests fail with both, and 2,4-DNP works with both.
+! A useful test must give different results.
+@ ckcet221-24|Amines
+The foul-smelling product of the carbylamine test for primary amines is an:
+- isocyanide
+- alkyl cyanide
+- isocyanate
+- amide
+= 1
+~ A primary amine is warmed with $\mathrm{CHCl_3}$ and alcoholic KOH.
+> $\mathrm{RNH_2+CHCl_3+3KOH\to RNC+3KCl+3H_2O}$.
+! RNC and RCN are different compounds.
+@ ckcet221-25|Aldehydes and ketones
+Ethanoic acid gives the Hell–Volhard–Zelinsky reaction but methanoic acid does not, because methanoic acid has:
+- no α-hydrogen atom
+- a stronger acid group
+- an aldehyde-like C–H bond
+- a lower boiling point
+= 1
+~ The reaction replaces hydrogen on the α-carbon by halogen.
+> HCOOH has no α-carbon at all.
+! The hydrogen on the carboxyl carbon is not an α-hydrogen.
+@ ckcet221-27|States of matter
+$2.8$ g of CO at $27^\circ$C and $0.821$ atm has a volume of: ($R=0.0821$ L atm/K mol)
+- $3$ L
+- $0.3$ L
+- $30$ L
+- $1.5$ L
+= 1
+~ $PV=nRT$.
+> $n=\dfrac{2.8}{28}=0.1$ mol.
+> $V=\dfrac{0.1\times0.0821\times300}{0.821}=3$ L.
+! The molar mass of CO is $28$ g/mol.
+@ ckcet221-28|Chemical thermodynamics
+$2$ mol of an ideal gas expands reversibly at $300$ K from $1$ L to $10$ L. With $R=0.0083$ kJ/K mol, the work done on the gas is:
+- $-11.47$ kJ
+- $-4.98$ kJ
+- $-5.74$ kJ
+- $11.47$ kJ
+= 1
+~ $w=-2.303nRT\log\dfrac{V_2}{V_1}$.
+> $-2.303\times2\times0.0083\times300\times1=-11.47$ kJ.
+! Work done on an expanding gas is negative.
+@ pkcet221-1|Alternating current
+A series circuit has $R=300$ Ω, $L=0.9$ H, $C=2.0$ μF and $\omega=1000$ rad/s. Its impedance is:
+- $500$ Ω
+- $1300$ Ω
+- $400$ Ω
+- $900$ Ω
+= 1
+~ $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+> $X_L=900$ Ω, $X_C=\dfrac1{1000\times2\times10^{-6}}=500$ Ω.
+> $Z=\sqrt{300^2+400^2}=500$ Ω.
+! Subtract the reactances before squaring.
+@ pkcet221-2|Ray optics
+An equi-concave lens of power $-4.5$ D is made of glass of refractive index $1.6$. Each face has a radius of curvature of about:
+- $26.7$ cm
+- $44.4$ cm
+- $13.3$ cm
+- $36.6$ cm
+= 1
+~ For equal faces, $|P|=\dfrac{2(n-1)}R$.
+> $R=\dfrac{2\times0.6}{4.5}=0.267$ m.
+! Both faces add to the power, which gives the factor $2$.
+@ pkcet221-3|Ray optics
+A ray passes through an equilateral prism with the angle of incidence equal to the angle of emergence, each $\dfrac34$ of the prism angle. The deviation is:
+- $30^\circ$
+- $45^\circ$
+- $60^\circ$
+- $20^\circ$
+= 1
+~ $\delta=i+e-A$.
+> $i=e=45^\circ$, $A=60^\circ$.
+> $\delta=90-60=30^\circ$.
+! Subtract the angle of the prism.
+@ pkcet221-4|Ray optics
+A convex lens between an object and a screen that are $x$ apart gives an image of magnification $m$ (in size). Its focal length is:
+- $\dfrac{mx}{(m+1)^2}$
+- $\dfrac{mx}{m+1}$
+- $\dfrac{(m+1)^2x}m$
+- $\dfrac{x}{(m+1)^2}$
+= 1
+~ With object distance $u$ and image distance $v$, $u+v=x$ and $v=mu$.
+> $u=\dfrac x{m+1}$, $v=\dfrac{mx}{m+1}$.
+> $f=\dfrac{uv}{u+v}=\dfrac{mx}{(m+1)^2}$.
+! Use the sizes of $u$ and $v$ for a real image.
+@ pkcet221-6|Ray optics
+A glass slab ($n=1.5$) is silvered on its back. A ray falls on the front face at $45^\circ$. After it comes out, its total deviation is:
+- $90^\circ$
+- $45^\circ$
+- $0^\circ$
+- $120^\circ$
+= 1
+~ The two refractions cancel, and the slab acts like a plane mirror.
+> The ray leaves at $45^\circ$ on the other side of the normal.
+> $\delta=180^\circ-2\times45^\circ=90^\circ$.
+! The refractive index does not change the angle.
+@ pkcet221-7|Dual nature of matter
+The greatest kinetic energy of photoelectrons rises by $0.52$ eV when the light changes from $500$ nm to another wavelength. This wavelength is about: ($hc=1240$ eV nm)
+- $413$ nm
+- $633$ nm
+- $700$ nm
+- $350$ nm
+= 1
+~ The work function is the same, so the photon energy rises by $0.52$ eV.
+> $\dfrac{1240}{500}=2.48$ eV, and $2.48+0.52=3.00$ eV.
+> $\lambda=\dfrac{1240}3=413$ nm.
+! More energy means a shorter wavelength.
+@ pkcet221-10|Atoms and nuclei
+The Earth ($6\times10^{24}$ kg) moves round the Sun at $3\times10^4$ m/s in an orbit of radius $1.5\times10^{11}$ m. If Bohr's rule applied, its quantum number would be about: ($h=6.6\times10^{-34}$ J s)
+- $2.57\times10^{74}$
+- $2.57\times10^{38}$
+- $8.57\times10^{64}$
+- $5.98\times10^{86}$
+= 1
+~ $mvr=\dfrac{nh}{2\pi}$.
+> $mvr=2.7\times10^{40}$ J s.
+> $n=\dfrac{2\pi\times2.7\times10^{40}}{6.6\times10^{-34}}=2.57\times10^{74}$.
+! Such a huge number is why quantum steps are not seen for planets.
+@ pkcet221-11|Dual nature of matter
+In a photoelectric experiment both the frequency and the intensity (power per area) of the light are doubled. The saturation current:
+- stays the same
+- is doubled
+- becomes four times
+- is halved
+= 1
+~ The saturation current depends on the number of photons per second.
+> Number $\propto\dfrac{\text{intensity}}{h\nu}$, and both are doubled.
+> So the number of photons does not change (taking the same yield of electrons).
+! The stopping potential rises, but that is a different quantity.
+@ pkcet221-12|Moving charges and magnetism
+A rod of mass $0.5$ kg per metre lies across a smooth slope of $30^\circ$ in a vertical field of $0.25$ T. To stay at rest it needs a current of about: ($g=9.8$ m/s²)
+- $11.32$ A
+- $14.76$ A
+- $5.98$ A
+- $7.14$ A
+= 1
+~ The magnetic force is horizontal. Balance forces along the slope.
+> $BIl\cos30^\circ=mg\sin30^\circ$.
+> $I=\dfrac{0.5\times9.8\times\tan30^\circ}{0.25}=11.32$ A.
+! The force is not along the slope, so $\tan$ and not $\sin$ appears.
+@ pkcet221-13|Atoms and nuclei
+A reactor gives $10^9$ W. The mass changed into energy in one hour is:
+- $0.04$ g
+- $0.4$ g
+- $4$ g
+- $40$ g
+= 1
+~ $E=mc^2$.
+> $E=10^9\times3600=3.6\times10^{12}$ J.
+> $m=\dfrac{3.6\times10^{12}}{9\times10^{16}}=4\times10^{-5}$ kg $=0.04$ g.
+! Change kg to g at the end.
+@ pkcet221-16|Circular motion
+A car goes round a level circle of radius $10$ m at $10$ m/s. A bob hangs from its roof on a light wire. With $g=10$ m/s², the wire makes with the vertical an angle of:
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+- $\dfrac\pi6$
+- $0$
+= 1
+~ The tension gives both the weight support and the centripetal force.
+> $\tan\theta=\dfrac{v^2}{rg}=\dfrac{100}{100}=1$.
+! The length of the wire is small next to $10$ m and is ignored.
+@ pkcet221-19|Mechanical properties of solids
+A wire breaks at a strain of $0.2\%$, and its Young's modulus is $7\times10^9$ N/m². The least cross-section needed to hold a load of $10^4$ N is about:
+- $7.1\times10^{-4}$ m²
+- $7.1\times10^{-6}$ m²
+- $7.1\times10^{-2}$ m²
+- $1.4\times10^{-3}$ m²
+= 1
+~ Stress $=Y\times$ strain.
+> Greatest stress $=7\times10^9\times0.002=1.4\times10^7$ N/m².
+> $A=\dfrac{10^4}{1.4\times10^7}=7.1\times10^{-4}$ m².
+! $0.2\%$ is $0.002$.
+@ pkcet221-20|Electrostatics
+An oil drop is held at rest by a field of $\dfrac{81}7\pi\times10^5$ V/m. With the field off it falls at a steady $2\times10^{-3}$ m/s. With $g=9.8$ m/s², $\eta=1.8\times10^{-5}$ N s/m² and oil density $900$ kg/m³ (air buoyancy ignored), the size of its charge is:
+- $8\times10^{-19}$ C
+- $1.6\times10^{-19}$ C
+- $3.2\times10^{-19}$ C
+- $4.8\times10^{-19}$ C
+= 1
+~ The steady fall gives the radius, and the balance gives the charge.
+> $r^2=\dfrac{9\eta v}{2\rho g}=1.84\times10^{-11}$ m², so $r=4.29\times10^{-6}$ m.
+> $q=\dfrac{\frac43\pi r^3\rho g}E=8\times10^{-19}$ C.
+! Check: the answer should be a whole multiple of $1.6\times10^{-19}$ C. Here it is $5e$.
+@ pkcet221-21|Work, energy and power
+A uniform chain of length $2$ m and mass $4$ kg lies on a table with $60$ cm hanging over the edge. With $g=10$ m/s², the work needed to pull the hanging part onto the table is:
+- $3.6$ J
+- $7.2$ J
+- $12$ J
+- $1.2$ J
+= 1
+~ The centre of the hanging part rises by half its length.
+> Hanging mass $=2\times0.6=1.2$ kg.
+> $W=1.2\times10\times0.3=3.6$ J.
+! Use $0.3$ m, not $0.6$ m.
+@ pkcet221-22|Electrostatics
+Charges $+q,+2q,+q,-2q$ are at the corners A, B, C, D (in order) of a square. The force on a unit positive charge at the centre O is:
+- towards D
+- towards B
+- zero
+- at right angles to AC only through A
+= 1
+~ The charges at A and C are equal and opposite each other, so their forces cancel.
+> B ($+2q$) pushes the unit charge towards D.
+> D ($-2q$) pulls it towards D.
+! The forces of B and D add. They do not cancel.
+@ pkcet221-24|Electrostatics
+A particle of mass $m$ and charge $q$ starts from rest in a uniform field $E$. Without gravity, its kinetic energy after time $t$ is:
+- $\dfrac{E^2q^2t^2}{2m}$
+- $\dfrac{Eq^2m}{2t^2}$
+- $\dfrac{2E^2t^2}{mq}$
+- $\dfrac{Eqm}{t}$
+= 1
+~ The momentum gained is force times time.
+> $p=qEt$, and $K=\dfrac{p^2}{2m}$.
+! The kinetic energy grows as $t^2$.
+@ pkcet221-25|Electrostatics
+At a large distance $r$ from a small electric dipole, the field $E$ and the potential $V$ vary as:
+- $r^{-3}$ and $r^{-2}$
+- $r^{-2}$ and $r^{-1}$
+- $r^{-2}$ and $r^{-3}$
+- $r^{-3}$ and $r^{-1}$
+= 1
+~ The two opposite charges almost cancel, which adds one more power of $\dfrac1r$.
+> A point charge gives $r^{-2}$ and $r^{-1}$. A dipole gives $r^{-3}$ and $r^{-2}$.
+! $E$ always falls one power faster than $V$.
+@ pkcet221-27|Capacitors
+A parallel plate capacitor is charged by a battery and disconnected. A glass slab is then put between the plates. Which pair of quantities decreases?
+- Potential difference and stored energy
+- Capacitance and charge
+- Charge and potential difference
+- Stored energy and capacitance
+= 1
+~ With the battery removed, the charge cannot change.
+> $C$ rises, so $V=\dfrac QC$ and $U=\dfrac{Q^2}{2C}$ both fall.
+! If the battery stayed connected, the energy would rise.
+@ pkcet221-29|Current electricity
+Ten identical cells, each of emf $E$ and internal resistance $r$, are joined in series to form a closed circuit with no other resistance. An ideal voltmeter across any three cells reads:
+- $0$
+- $3E$
+- $10E$
+- $13E$
+= 1
+~ The cells drive a current through their own resistances only.
+> $I=\dfrac{10E}{10r}=\dfrac Er$.
+> Across three cells: $3E-3Ir=0$.
+! The voltmeter would read $3E$ only if no current flowed.
+@ pkcet221-33|Moving charges and magnetism
+A proton moves at $5\times10^6\,\hat j$ m/s in $\vec E=4\times10^6(2\hat i+0.2\hat j+0.1\hat k)$ V/m and $\vec B=0.2(\hat i+0.2\hat j+\hat k)$ T. The net force on it is about:
+- $1.45\times10^{-12}$ N
+- $1.45\times10^{-13}$ N
+- $5\times10^{-13}$ N
+- $2.2\times10^{-12}$ N
+= 1
+~ $\vec F=q(\vec E+\vec v\times\vec B)$.
+> $\vec v\times\vec B=10^6(\hat i-\hat k)$.
+> $\vec E+\vec v\times\vec B=10^6(9\hat i+0.8\hat j-0.6\hat k)$, of size $9.06\times10^6$.
+> $F=1.6\times10^{-19}\times9.06\times10^6=1.45\times10^{-12}$ N.
+! $\hat j\times\hat i=-\hat k$.
+@ pkcet221-34|Moving charges and magnetism
+A solenoid $50$ cm long with $100$ turns carries $2.5$ A. The field at one end is about:
+- $3.14\times10^{-4}$ T
+- $6.28\times10^{-4}$ T
+- $1.57\times10^{-4}$ T
+- $9.42\times10^{-4}$ T
+= 1
+~ At the end of a long solenoid the field is half of that in the middle.
+> $n=200$ turns/m.
+> $B=\dfrac12\mu_0nI=\dfrac12\times4\pi\times10^{-7}\times200\times2.5=3.14\times10^{-4}$ T.
+! $6.28\times10^{-4}$ T is the field in the middle.
+@ pkcet221-35|Current electricity
+A galvanometer of $50$ Ω with $2950$ Ω in series on a $3$ V battery shows a full deflection of $30$ divisions. For $20$ divisions the series resistance must be:
+- $4450$ Ω
+- $4500$ Ω
+- $5050$ Ω
+- $1950$ Ω
+= 1
+~ Deflection is proportional to current.
+> Total resistance now $=3000$ Ω. For $\dfrac23$ of the current it must be $4500$ Ω.
+> Series resistance $=4500-50=4450$ Ω.
+! Take away the resistance of the galvanometer.
+@ pkcet221-36|Moving charges and magnetism
+A coil of $n$ turns and radius $r$ carries current $I$. The field on its axis at $\sqrt3\,r$ from the centre is:
+- $\dfrac{\mu_0nI}{16r}$
+- $\dfrac{\mu_0nI}{8r}$
+- $\dfrac{\mu_0nI}{4r}$
+- $\dfrac{\mu_0nI}{32r}$
+= 1
+~ $B=\dfrac{\mu_0nIr^2}{2(r^2+x^2)^{3/2}}$.
+> $r^2+3r^2=4r^2$, and $(4r^2)^{3/2}=8r^3$.
+> $B=\dfrac{\mu_0nI}{16r}$.
+! This is one eighth of the field at the centre.
+@ pkcet221-38|Alternating current
+A capacitor $C$ with charge $q_0$ is joined to an ideal coil $L$ at $t=0$. The electric and magnetic energies are first equal at:
+- $\dfrac\pi4\sqrt{LC}$
+- $2\pi\sqrt{LC}$
+- $\pi\sqrt{LC}$
+- $\dfrac\pi2\sqrt{LC}$
+= 1
+~ The charge varies as $q=q_0\cos\omega t$.
+> Equal energies mean $q^2=\dfrac{q_0^2}2$, so $\omega t=\dfrac\pi4$.
+> $\omega=\dfrac1{\sqrt{LC}}$.
+! At $\dfrac\pi2\sqrt{LC}$ all the energy is magnetic.
+@ pkcet221-40|Alternating current
+The rms value of $i=i_1\sin\omega t+i_2\cos\omega t$ is:
+- $\sqrt{\dfrac{i_1^2+i_2^2}2}$
+- $\dfrac{i_1+i_2}{\sqrt2}$
+- $\dfrac{i_1+i_2}2$
+- $\sqrt{i_1^2+i_2^2}$
+= 1
+~ The two parts differ in phase by $90^\circ$.
+> The peak is $\sqrt{i_1^2+i_2^2}$.
+> Divide by $\sqrt2$ for the rms value.
+! The peaks cannot simply be added.
