@@ -1,0 +1,646 @@
+# JEE Main 2021 · 24 Feb, Shift 2
+@ p2102242-1|Oscillations
+A body performs simple harmonic motion. What is the shape of the graph of its velocity against its displacement?
+- A circle for every value of $\omega$
+- An ellipse
+- A parabola
+- A straight line
+= 2
+~ Remove time from the equations of $x$ and $v$.
+> $x=A\sin\omega t$ and $v=A\omega\cos\omega t$.
+> $\dfrac{x^2}{A^2}+\dfrac{v^2}{A^2\omega^2}=1$, which is an ellipse.
+! It looks like a circle only when $\omega=1$ in the units used.
+@ p2102242-2|Oscillations
+Two electrons are fixed a distance $2d$ apart. A proton of mass $m$ and charge $q$ sits at the midpoint. It is moved a small distance $x\ (x\ll d)$ at right angles to the line joining them and released. Its angular frequency is:
+- $\left(\dfrac{2q^2}{\pi\varepsilon_0md^3}\right)^{1/2}$
+- $\left(\dfrac{\pi\varepsilon_0md^3}{2q^2}\right)^{1/2}$
+- $\left(\dfrac{q^2}{2\pi\varepsilon_0md^3}\right)^{1/2}$
+- $\left(\dfrac{2\pi\varepsilon_0md^3}{q^2}\right)^{1/2}$
+= 3
+~ Add the parts of the two attractions that point back to the centre.
+> Each electron pulls with about $\dfrac{q^2}{4\pi\varepsilon_0d^2}$, and the part towards the centre is $\dfrac xd$ of it.
+> $F=-2\cdot\dfrac{q^2}{4\pi\varepsilon_0d^2}\cdot\dfrac xd=-\dfrac{q^2}{2\pi\varepsilon_0d^3}x$.
+> $\omega=\sqrt{\dfrac km}=\left(\dfrac{q^2}{2\pi\varepsilon_0md^3}\right)^{1/2}$.
+! The distance from each electron is $d$, not $2d$.
+@ p2102242-3|Kinetic theory
+According to the kinetic theory, a gas presses on the walls of its container because its molecules:
+- lose energy all the time until they reach the wall
+- are attracted by the walls
+- stick to the walls
+- change their momentum when they hit the walls
+= 4
+~ Pressure is force per area, and force is the rate of change of momentum.
+> A molecule that rebounds has its momentum reversed by the wall.
+> The equal and opposite push of very many molecules is the pressure.
+! The collisions are elastic, so no energy is lost in them.
+@ p2102242-4|Magnetism and matter
+A soft ferromagnetic material is placed in an external magnetic field. Its magnetic domains:
+- grow in size but do not turn
+- are not affected by the field
+- shrink in size and turn
+- may grow or shrink in size and may turn
+= 4
+~ A field acts on domains in two ways: the walls move and the domains rotate.
+> Domains lined up with the field grow, and the others shrink.
+> In stronger fields the domains also turn towards the field.
+! Not every domain grows. The badly aligned ones get smaller.
+@ p2102242-5|Errors and measurement
+$g$ is found from $T=2\pi\sqrt{\dfrac Lg}$. The length is $1.0$ m, read on a scale with 1 mm divisions. The period is $1.95$ s, read on a watch with $0.01$ s resolution. The percentage error in $g$ is about:
+- $1.13\%$
+- $1.03\%$
+- $1.33\%$
+- $1.30\%$
+= 1
+~ $g=\dfrac{4\pi^2L}{T^2}$, so $\dfrac{\Delta g}g=\dfrac{\Delta L}L+2\dfrac{\Delta T}T$.
+> $\dfrac{\Delta L}L=\dfrac{0.001}{1.0}=0.1\%$.
+> $2\dfrac{\Delta T}T=2\times\dfrac{0.01}{1.95}=1.03\%$.
+> Total $\approx1.13\%$.
+! The error in $T$ counts twice because $T$ is squared.
+@ p2102242-6|Semiconductors
+I: Two p-n junction diodes joined back to back work as a transistor. II: The current gain $\beta$ is the ratio of the collector current to the base current.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A transistor needs one thin, lightly doped base shared by both junctions.
+> Two separate diodes have no such base, so carriers cannot cross from emitter to collector. I is false.
+> $\beta=\dfrac{I_C}{I_B}$ by definition. II is true.
+! A diode pair has the same symbol layout but not the same action.
+@ p2102242-7|Dual nature of matter
+A proton and an $\alpha$-particle have equal de Broglie wavelengths. The ratio of the proton's speed to the $\alpha$-particle's speed is:
+- $4:3$
+- $4:1$
+- $4:2$
+- $1:4$
+= 2
+~ Equal wavelength means equal momentum, since $\lambda=\dfrac hp$.
+> $m_pv_p=m_\alpha v_\alpha$.
+> $\dfrac{v_p}{v_\alpha}=\dfrac{m_\alpha}{m_p}=\dfrac41$.
+! Charge plays no part when the wavelength itself is given.
+@ p2102242-8|Dual nature of matter
+An X-ray tube works at $1.24$ million volts. The shortest wavelength of the photons it gives out is about:
+- $10^{-3}$ nm
+- $10^{-1}$ nm
+- $10^{-2}$ nm
+- $10^{-4}$ nm
+= 1
+~ The most energetic photon takes all of one electron's energy.
+> $\lambda_{\min}=\dfrac{hc}{eV}=\dfrac{1240\text{ eV nm}}{1.24\times10^6\text{ eV}}$.
+> $\lambda_{\min}=10^{-3}$ nm.
+! $12400$ goes with ångströms and $1240$ with nanometres.
+@ p2102242-9|Waves and sound
+Which equation stands for a travelling wave?
+- $y=A\sin(15x-2t)$
+- $y=Ae^{-x^2}(vt+\theta)$
+- $y=Ae^x\cos(\omega t-\theta)$
+- $y=A\sin x\cos\omega t$
+= 1
+~ A travelling wave depends on $x$ and $t$ only through $ax\pm bt$, and stays finite.
+> $A\sin(15x-2t)$ has this form and moves along $+x$.
+> In the others $x$ and $t$ sit in separate factors.
+! $A\sin x\cos\omega t$ is a standing wave.
+@ p2102242-10|Atoms and nuclei
+In which of these electron jumps in hydrogen is the emitted frequency the highest?
+- $n=4$ to $n=3$
+- $n=2$ to $n=1$
+- $n=5$ to $n=4$
+- $n=3$ to $n=2$
+= 2
+~ Frequency is proportional to the energy gap $13.6\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$ eV.
+> $2\to1$ gives $10.2$ eV.
+> $3\to2$ gives $1.89$ eV, $4\to3$ gives $0.66$ eV, and $5\to4$ gives $0.31$ eV.
+! Levels crowd together as $n$ grows, so high levels give small gaps.
+@ p2102242-11|Wave optics
+In Young's experiment a red source is replaced by a violet one. What happens?
+- Neighbouring fringes come closer
+- The central bright fringe turns dark
+- The fringes become brighter
+- The intensity at the minima rises
+= 1
+~ Fringe width is $\beta=\dfrac{\lambda D}d$.
+> Violet light has a shorter wavelength than red light.
+> So $\beta$ becomes smaller.
+! The path difference at the centre is zero for every colour, so it stays bright.
+@ p2102242-12|Semiconductors
+Zener breakdown takes place in a p-n junction whose p and n sides are:
+- lightly doped, with a wide depletion layer
+- heavily doped, with a narrow depletion layer
+- lightly doped, with a narrow depletion layer
+- heavily doped, with a wide depletion layer
+= 2
+~ Zener breakdown needs a very strong field across the junction.
+> Heavy doping makes the depletion layer very thin.
+> A small voltage across a thin layer gives a field strong enough to pull electrons out of bonds.
+! Light doping with a wide layer leads to avalanche breakdown.
+@ p2102242-13|Work, energy and power
+A particle is given a speed $v_0$ along the $x$-axis from $x=0$. A damping force gives it an acceleration $a=-\alpha x^2$. At what distance from the start does it stop?
+- $\left(\dfrac{3v_0^2}{2\alpha}\right)^{1/2}$
+- $\left(\dfrac{2v_0}{3\alpha}\right)^{1/3}$
+- $\left(\dfrac{2v_0^2}{3\alpha}\right)^{1/2}$
+- $\left(\dfrac{3v_0^2}{2\alpha}\right)^{1/3}$
+= 4
+~ The acceleration depends on $x$, so use $a=v\dfrac{dv}{dx}$.
+> $\displaystyle\int_{v_0}^0v\,dv=-\int_0^x\alpha x^2dx$.
+> $\dfrac{v_0^2}2=\dfrac{\alpha x^3}3$.
+> $x=\left(\dfrac{3v_0^2}{2\alpha}\right)^{1/3}$.
+! $v^2=u^2+2as$ works only for constant acceleration.
+@ p2102242-14|Gravitation
+A body weighs $49$ N on a spring balance at the north pole. What does the same balance read at the equator? ($\dfrac{GM}{R^2}=9.8$ m/s², $R=6400$ km)
+- $49$ N
+- $48.83$ N
+- $49.83$ N
+- $49.17$ N
+= 2
+~ At the equator the Earth's spin lowers the reading by $m\omega^2R$.
+> $m=\dfrac{49}{9.8}=5$ kg and $\omega=\dfrac{2\pi}{86400}=7.27\times10^{-5}$ rad/s.
+> $m\omega^2R=5\times(7.27\times10^{-5})^2\times6.4\times10^6\approx0.17$ N.
+> Reading $=49-0.17=48.83$ N.
+! At the poles the spin has no effect, so 49 N is the true pull.
+@ p2102242-15|Mechanical properties of solids
+A wire stretches by $0.04$ m under a force $F$. Another wire of the same material has twice the length and twice the diameter, and carries the same force. Find its extension in cm.
+= 2
+~ $\Delta L=\dfrac{FL}{AY}$.
+> $L$ becomes 2 times and the area becomes 4 times.
+> The extension becomes $\dfrac24$ of 4 cm, which is 2 cm.
+! Doubling the diameter makes the area four times, not two.
+@ p2102242-16|Current electricity
+A cylindrical wire of radius $0.5$ mm has conductivity $5\times10^7$ S/m. The field inside it is $10$ mV/m. The current is $x^3\pi$ mA. Find $x$.
+= 5
+~ $J=\sigma E$ and $I=JA$.
+> $J=5\times10^7\times10^{-2}=5\times10^5$ A/m².
+> $I=5\times10^5\times\pi(0.5\times10^{-3})^2=0.125\pi$ A $=125\pi$ mA.
+> $x^3=125$, so $x=5$.
+! Use the radius as given. It is not the diameter.
+@ p2102242-17|Rotational motion
+A thin uniform bar of mass $6$ kg and length $2.4$ m is bent into a regular hexagon. Its moment of inertia about the axis through the centre and normal to the plane is $n\times10^{-1}$ kg m². Find $n$.
+= 8
+~ Treat the hexagon as six rods and use the parallel axis theorem for each.
+> Each side has mass 1 kg and length $0.4$ m, and is $0.4\cdot\dfrac{\sqrt3}2$ m from the centre.
+> One side: $\dfrac{0.16}{12}+0.12=0.1333$ kg m².
+> Total $=6\times0.1333=0.8$ kg m², so $n=8$.
+! Do not leave out the $\dfrac{m\ell^2}{12}$ of each side.
+@ p2102242-18|Work, energy and power
+Bodies A ($1$ kg) and B ($2$ kg) have equal momenta. The ratio of their kinetic energies $K_A:K_B$ is $n:1$. Find $n$.
+= 2
+~ $K=\dfrac{p^2}{2m}$.
+> For the same $p$, $K$ is inversely proportional to the mass.
+> $\dfrac{K_A}{K_B}=\dfrac{m_B}{m_A}=2$.
+! The lighter body has more kinetic energy here.
+@ p2102242-19|Kinetic theory
+The rms speed of the molecules of a gas is $200$ m/s at $27^\circ$C and $1$ atm. At $127^\circ$C and $2$ atm it is $\dfrac x{\sqrt3}$ m/s. Find $x$.
+= 400
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$ depends on temperature, not on pressure.
+> $\dfrac{v_2}{200}=\sqrt{\dfrac{400}{300}}=\dfrac2{\sqrt3}$.
+> $v_2=\dfrac{400}{\sqrt3}$ m/s.
+! Change to kelvin first, and ignore the pressure.
+@ p2102242-20|Alternating current
+A series LCR circuit has its resonance at $10^5$ rad/s. At resonance it takes $16$ W from a $120$ V source. Find its resistance in ohm.
+= 900
+~ At resonance the circuit acts as a pure resistor.
+> $P=\dfrac{V^2}R$.
+> $R=\dfrac{120^2}{16}=900\ \Omega$.
+! The resonant frequency is extra data and is not needed.
+@ p2102242-21|Waves and sound
+Two cars move towards each other, each at $7.2$ km/h. Each sounds a horn of $676$ Hz. The speed of sound is $340$ m/s. Find the beat frequency heard by each driver, in Hz.
+= 8
+~ Each driver hears his own horn and the raised pitch of the other.
+> $7.2$ km/h $=2$ m/s.
+> $f'=676\times\dfrac{340+2}{340-2}=684$ Hz.
+> Beats $=684-676=8$ Hz.
+! Both the source and the listener move, so both terms are needed.
+@ p2102242-22|Electromagnetic waves
+A wave of frequency $3$ GHz goes from vacuum into a non-magnetic dielectric of relative permittivity $2.25$. Its wavelength there is $n\times10^{-2}$ cm. Find $n$ to the nearest integer.
+= 667
+~ The frequency stays the same and the speed falls by $\sqrt{\varepsilon_r}$.
+> In vacuum $\lambda=\dfrac{3\times10^8}{3\times10^9}=0.1$ m $=10$ cm.
+> In the medium $\lambda=\dfrac{10}{\sqrt{2.25}}=6.67$ cm $=667\times10^{-2}$ cm.
+! Divide by $\sqrt{\varepsilon_r}=1.5$, not by $2.25$.
+@ c2102242-1|Amines
+Which order of reagents turns nitrobenzene into 1,3-dibromobenzene?
+- $\mathrm{NaNO_2}$; $\mathrm{HCl}$; $\mathrm{KBr}$; $\mathrm{H^+}$
+- $\mathrm{Br_2/Fe}$; $\mathrm{Sn/HCl}$; $\mathrm{NaNO_2/HCl}$; $\mathrm{CuBr/HBr}$
+- $\mathrm{Sn/HCl}$; $\mathrm{KBr}$; $\mathrm{Br_2}$; $\mathrm{H^+}$
+- $\mathrm{Sn/HCl}$; $\mathrm{Br_2}$; $\mathrm{NaNO_2}$; $\mathrm{NaBr}$
+= 2
+~ Put the first bromine in while the meta-directing $\mathrm{NO_2}$ group is still there.
+> $\mathrm{Br_2/Fe}$ gives m-bromonitrobenzene.
+> $\mathrm{Sn/HCl}$ reduces it to m-bromoaniline, and $\mathrm{NaNO_2/HCl}$ makes the diazonium salt.
+> $\mathrm{CuBr/HBr}$ (Sandmeyer) puts bromine in place of $\mathrm{N_2^+}$.
+! If the nitro group is reduced first, $\mathrm{NH_2}$ sends bromine to ortho and para.
+@ c2102242-2|Atomic structure
+In Bohr's theory: (a) kinetic energy of the electron $\propto\dfrac{Z^2}{n^2}$; (b) the product $vn\propto Z^2$; (c) frequency of revolution $\propto\dfrac{Z^3}{n^3}$; (d) Coulomb force on the electron $\propto\dfrac{Z^3}{n^4}$. Which are correct?
+- (c) only
+- (a) and (d) only
+- (a) only
+- (a), (c) and (d) only
+= 2
+~ Start from $v\propto\dfrac Zn$ and $r\propto\dfrac{n^2}Z$.
+> $K\propto v^2\propto\dfrac{Z^2}{n^2}$, so (a) is right. $vn\propto Z$, so (b) is wrong.
+> Frequency $\propto\dfrac vr\propto\dfrac{Z^2}{n^3}$, so (c) is wrong.
+> Force $\propto\dfrac Z{r^2}\propto\dfrac{Z^3}{n^4}$, so (d) is right.
+! The force has one $Z$ from the nucleus and two more from $r^2$.
+@ c2102242-3|d- and f-block elements
+Which is the correct order of density?
+- $\mathrm{Cr<Zn<Co<Cu<Fe}$
+- $\mathrm{Zn<Cu<Co<Fe<Cr}$
+- $\mathrm{Zn<Cr<Fe<Co<Cu}$
+- $\mathrm{Cr<Fe<Co<Cu<Zn}$
+= 3
+~ Density rises from Cr to Cu as atoms get heavier and smaller, and zinc falls back.
+> In g/cm³: Zn $7.1$, Cr $7.19$, Fe $7.8$, Co $8.7$, Cu $8.9$.
+! Zinc has a large atomic volume, so it is lighter than chromium.
+@ c2102242-4|d- and f-block elements
+Which statement is wrong?
+- $\mathrm{VOSO_4}$ is a reducing agent
+- $\mathrm{Cr_2O_3}$ is an amphoteric oxide
+- $\mathrm{RuO_4}$ is an oxidising agent
+- The red colour of ruby comes from $\mathrm{Co^{3+}}$ ions
+= 4
+~ Ruby is $\mathrm{Al_2O_3}$ with a trace of another metal ion.
+> That ion is $\mathrm{Cr^{3+}}$, not $\mathrm{Co^{3+}}$.
+> $\mathrm{V^{4+}}$ can go up to $\mathrm{V^{5+}}$, $\mathrm{Cr_2O_3}$ reacts with acids and bases, and Ru in $\mathrm{RuO_4}$ is +8 and takes electrons easily.
+! Cobalt ions in glass and minerals usually give blue.
+@ c2102242-5|Chemical bonding
+The shape and the I–I–I angle of $\mathrm{I_3^-}$ are:
+- distorted trigonal planar; $135^\circ$ and $90^\circ$
+- T-shaped; $180^\circ$ and $90^\circ$
+- trigonal planar; $120^\circ$
+- linear; $180^\circ$
+= 4
+~ Count the electron pairs on the central iodine.
+> It has 2 bond pairs and 3 lone pairs, so it is $sp^3d$.
+> The three lone pairs take the equatorial places, and the two iodine atoms sit on the axis.
+! The electron geometry is trigonal bipyramidal, but the shape counts atoms only.
+@ c2102242-6|Chemical bonding
+Choose the line where both pairs are in the right order of melting point.
+- $\mathrm{LiF>LiCl}$; $\mathrm{MgO>NaCl}$
+- $\mathrm{LiCl>LiF}$; $\mathrm{NaCl>MgO}$
+- $\mathrm{LiF>LiCl}$; $\mathrm{NaCl>MgO}$
+- $\mathrm{LiCl>LiF}$; $\mathrm{MgO>NaCl}$
+= 1
+~ A larger lattice energy gives a higher melting point.
+> $\mathrm{F^-}$ is smaller than $\mathrm{Cl^-}$, so LiF is held more strongly than LiCl.
+> MgO has charges of 2+ and 2−, so it is held far more strongly than NaCl.
+! Charge matters more than size when the two differ.
+@ c2102242-7|p-block elements
+Among $\alpha$-sulphur, $\beta$-sulphur and the $\mathrm{S_2}$ form, how many are paramagnetic?
+= 1
+~ Paramagnetism needs unpaired electrons.
+> $\alpha$- and $\beta$-sulphur are made of $\mathrm{S_8}$ rings with all electrons paired.
+> $\mathrm{S_2}$ is like $\mathrm{O_2}$, with two unpaired electrons in $\pi^*$ orbitals.
+! $\alpha$ and $\beta$ differ only in the packing of the rings.
+@ c2102242-8|Hydrocarbons
+A gaseous hydrocarbon $\mathrm{C_xH_y}$ needs 6 times its own volume of $\mathrm{O_2}$ to burn fully and gives 4 times its own volume of $\mathrm{CO_2}$. Find $y$.
+= 8
+~ Gas volumes are in the ratio of moles.
+> $\mathrm{C_xH_y}+\left(x+\dfrac y4\right)\mathrm{O_2}\to x\,\mathrm{CO_2}+\dfrac y2\mathrm{H_2O}$.
+> $x=4$ and $4+\dfrac y4=6$, so $y=8$.
+! Oxygen is used for both $\mathrm{CO_2}$ and water.
+@ c2102242-9|States of matter
+Find the volume in litres of $4.75$ g of acetylene at $50^\circ$C and $740$ mmHg, to the nearest integer. ($R=0.0826$ L atm K⁻¹ mol⁻¹)
+= 5
+~ Use $V=\dfrac{nRT}P$.
+> $n=\dfrac{4.75}{26}=0.1827$ mol, $T=323$ K, $P=\dfrac{740}{760}=0.974$ atm.
+> $V=\dfrac{0.1827\times0.0826\times323}{0.974}\approx5.0$ L.
+! Change mmHg to atm to match the units of $R$.
+@ c2102242-10|Solutions
+Benzene freezes at $5.5^\circ$C and has $K_f=5.12$ °C/m. Find the freezing point in °C of a solution of $10$ g of $\mathrm{C_4H_{10}}$ in $200$ g of benzene, to the nearest integer.
+= 1
+~ $\Delta T_f=K_fm$.
+> Moles $=\dfrac{10}{58}=0.172$, so $m=\dfrac{0.172}{0.2}=0.862$.
+> $\Delta T_f=5.12\times0.862=4.41^\circ$C.
+> $T_f=5.5-4.41=1.09\approx1^\circ$C.
+! Subtract from $5.5^\circ$C, not from zero.
+@ c2102242-11|Electrochemistry
+For the $\mathrm{MnO_4^-/Mn^{2+}}$ couple at 25 °C, $[\mathrm{H^+}]$ falls from $1$ M to $10^{-4}$ M while the other concentrations stay equal. The electrode potential changes by $x\times10^{-4}$ V in size. Find $x$. $\left(\dfrac{2.303RT}F=0.059\right)$
+= 3776
+~ The half reaction uses $8\mathrm{H^+}$ and 5 electrons.
+> $\mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}$.
+> $|\Delta E|=\dfrac{0.059}5\log\dfrac1{(10^{-4})^8}=\dfrac{0.059\times32}5$.
+> $=0.3776$ V $=3776\times10^{-4}$ V.
+! $[\mathrm{H^+}]$ is raised to the power 8 in the Nernst equation.
+@ c2102242-12|Equilibrium
+$K_{sp}$ of $\mathrm{PbI_2}$ is $8.0\times10^{-9}$. Its solubility in $0.1$ M lead nitrate is $x\times10^{-6}$ mol/L. Find $x$ to the nearest integer. ($\sqrt2=1.41$)
+= 141
+~ The common ion $\mathrm{Pb^{2+}}$ fixes $[\mathrm{Pb^{2+}}]\approx0.1$ M.
+> $0.1\times(2s)^2=8\times10^{-9}$.
+> $s^2=2\times10^{-8}$, so $s=1.41\times10^{-4}=141\times10^{-6}$ mol/L.
+! Iodide is $2s$, so its square gives $4s^2$.
+@ c2102242-13|Chemical kinetics
+The acid hydrolysis of sucrose is first order with a half-life of $3.33$ h at 25 °C. After $9$ h a fraction $f$ of the sucrose is left. $\log_{10}\dfrac1f=n\times10^{-2}$. Find $n$ to the nearest integer. ($\ln10=2.303$, $\ln2=0.693$)
+= 81
+~ For first order, $\ln\dfrac1f=kt$.
+> $k=\dfrac{0.693}{3.33}=0.208$ h⁻¹.
+> $\log\dfrac1f=\dfrac{0.208\times9}{2.303}=0.813\approx81\times10^{-2}$.
+! Divide by $2.303$ to go from natural log to base 10.
+@ c2102242-14|Amines
+$1.86$ g of aniline is changed completely to acetanilide, but $10\%$ of the product is lost in purification. The mass left is $n\times10^{-2}$ g. Find $n$.
+= 243
+~ One mole of aniline gives one mole of acetanilide.
+> Moles $=\dfrac{1.86}{93}=0.02$.
+> Acetanilide ($M=135$) $=2.70$ g.
+> After the loss, $0.9\times2.70=2.43$ g.
+! Take off the 10% from the product, and use $135$ for acetanilide.
+@ c2102242-15|Chemical thermodynamics
+For $\mathrm{3C_2H_2(g)\rightleftharpoons C_6H_6(l)}$ at 25 °C, take $\Delta_fG^\circ$ as $-2.04\times10^5$ J/mol for $\mathrm{C_2H_2}$ and $-1.24\times10^5$ J/mol for $\mathrm{C_6H_6}$. The size of $\log_{10}K$ is $x\times10^{-1}$. Find $x$ to the nearest integer. ($R=8.314$ J K⁻¹ mol⁻¹, $T=298$ K)
+= 855
+~ $\Delta G^\circ=-2.303RT\log K$.
+> $\Delta G^\circ=-1.24\times10^5-3(-2.04\times10^5)=4.88\times10^5$ J/mol.
+> $|\log K|=\dfrac{4.88\times10^5}{2.303\times8.314\times298}=85.5$.
+! Multiply the value for acetylene by 3.
+@ m2102242-1|Logic
+Consider (a) $(\sim q\wedge(p\to q))\to\sim p$ and (b) $((p\vee q)\wedge\sim p)\to q$. Then:
+- neither is a tautology
+- both are tautologies
+- only (a) is a tautology
+- only (b) is a tautology
+= 2
+~ An implication fails only when its first part is true and its second part is false.
+> (a) If $q$ is false and $p\to q$ is true, then $p$ must be false. It never fails.
+> (b) If $p\vee q$ is true and $p$ is false, then $q$ must be true. It never fails.
+! Check only the rows where the first part is true.
+@ m2102242-2|Three-dimensional geometry
+The mirror image of $P(a,6,9)$ in the line $\dfrac{x-3}7=\dfrac{y-2}5=\dfrac{z-1}{-9}$ is $(20,b,-a-9)$. Find $|a+b|$.
+- $88$
+- $86$
+- $84$
+- $90$
+= 1
+~ The midpoint of a point and its image lies on the line.
+> Midpoint: $\left(\dfrac{a+20}2,\dfrac{b+6}2,-\dfrac a2\right)=(3+7t,\,2+5t,\,1-9t)$.
+> The first gives $a=14t-14$ and the third gives $a=18t-2$, so $t=-3$ and $a=-56$.
+> $b=10t-2=-32$, so $|a+b|=88$.
+! The midpoint is on the line, not the image itself.
+@ m2102242-3|Three-dimensional geometry
+Find the plane through the line of intersection of $\vec r\cdot(\hat i+\hat j+\hat k)=1$ and $\vec r\cdot(\hat i-2\hat j)=-2$ that contains the point $(1,0,2)$.
+- $\vec r\cdot(\hat i+7\hat j+3\hat k)=\dfrac73$
+- $\vec r\cdot(3\hat i+7\hat j+3\hat k)=7$
+- $\vec r\cdot(\hat i+7\hat j+3\hat k)=7$
+- $\vec r\cdot(\hat i-7\hat j+3\hat k)=\dfrac73$
+= 3
+~ Write the family $P_1+\lambda P_2=0$ and use the point.
+> $(x+y+z-1)+\lambda(x-2y+2)=0$.
+> At $(1,0,2)$: $2+3\lambda=0$, so $\lambda=-\dfrac23$.
+> Multiply by 3: $x+7y+3z=7$.
+! Keep the constant terms on the same side when forming the family.
+@ m2102242-4|Application of derivatives
+Which point of $y=x^2+4$ is nearest to the line $y=4x-1$?
+- $(3,13)$
+- $(1,5)$
+- $(-2,8)$
+- $(2,8)$
+= 4
+~ At the nearest point the tangent is parallel to the line.
+> $2x=4$, so $x=2$.
+> $y=4+4=8$.
+! First check that the line does not cut the curve: $x^2-4x+5=0$ has no real root.
+@ m2102242-5|Trigonometry
+A plane flies at a constant height at $432$ km/h. From a point A on the ground its elevation is $60^\circ$, and after $20$ s it is $30^\circ$. Its height is:
+- $1800\sqrt3$ m
+- $3600\sqrt3$ m
+- $2400\sqrt3$ m
+- $1200\sqrt3$ m
+= 4
+~ The horizontal distance covered is $h(\cot30^\circ-\cot60^\circ)$.
+> $432$ km/h $=120$ m/s, so the distance is $2400$ m.
+> $h\left(\sqrt3-\dfrac1{\sqrt3}\right)=\dfrac{2h}{\sqrt3}=2400$.
+> $h=1200\sqrt3$ m.
+! Change the speed to m/s before you use 20 s.
+@ m2102242-6|Binomial theorem
+For $n\ge2$, the sum ${}^{n+1}C_2+2\left({}^2C_2+{}^3C_2+\dots+{}^nC_2\right)$ equals:
+- $\dfrac{n(n-1)(2n+1)}6$
+- $\dfrac{n(n+1)(2n+1)}6$
+- $\dfrac{n(2n+1)(3n+1)}6$
+- $\dfrac{n(n+1)^2(n+2)}{12}$
+= 2
+~ ${}^2C_2+{}^3C_2+\dots+{}^nC_2={}^{n+1}C_3$.
+> Sum $=\dfrac{(n+1)n}2+\dfrac{(n+1)n(n-1)}3$.
+> $=\dfrac{n(n+1)}6(3+2n-2)=\dfrac{n(n+1)(2n+1)}6$.
+! Test with $n=2$: $3+2=5$.
+@ m2102242-7|Application of derivatives
+$f(x)=-55x$ for $x<-5$, $f(x)=2x^3-3x^2-120x$ for $-5\le x\le4$, and $f(x)=2x^3-3x^2-36x-336$ for $x>4$. On which set is $f$ increasing?
+- $(-\infty,-5)\cup(4,\infty)$
+- $(-5,\infty)$
+- $(-\infty,-5)\cup(-4,\infty)$
+- $(-5,-4)\cup(4,\infty)$
+= 4
+~ Find the sign of $f'$ on each piece.
+> $x<-5$: $f'=-55<0$.
+> $-5<x<4$: $f'=6(x-5)(x+4)$, which is positive only for $x<-4$.
+> $x>4$: $f'=6(x-3)(x+2)>0$.
+! Use each derivative only inside its own interval.
+@ m2102242-8|Differential equations
+$f$ is twice differentiable with $f(0)=1$, $f'(0)=2$ and $f'(x)\ne0$ for all real $x$. If $\begin{vmatrix}f(x)&f'(x)\\f'(x)&f''(x)\end{vmatrix}=0$ for all $x$, then $f(1)$ lies in:
+- $(9,12)$
+- $(6,9)$
+- $(0,3)$
+- $(3,6)$
+= 2
+~ The determinant gives $\dfrac{f''}{f'}=\dfrac{f'}f$.
+> Integrating, $f'=cf$, and $c=\dfrac{f'(0)}{f(0)}=2$.
+> $f(x)=e^{2x}$, so $f(1)=e^2\approx7.39$.
+! Use both starting values: one fixes $c$ and the other fixes the constant in front.
+@ m2102242-9|Conic sections
+The line $x+\sqrt3\,y=2\sqrt3$ touches one of these curves at $\left(\dfrac{3\sqrt3}2,\dfrac12\right)$. Which one?
+- $x^2+y^2=7$
+- $y^2=\dfrac x{6\sqrt3}$
+- $2x^2-18y^2=9$
+- $x^2+9y^2=9$
+= 4
+~ The point must be on the curve, and the slope there must be $-\dfrac1{\sqrt3}$.
+> For $x^2+9y^2=9$: $\dfrac{27}4+\dfrac94=9$, so the point is on it.
+> Its tangent is $\dfrac{3\sqrt3}2x+\dfrac92y=9$, which is $x+\sqrt3y=2\sqrt3$.
+> The parabola and the hyperbola also pass through the point, but their slopes there are positive.
+! Checking that the point is on the curve is not enough.
+@ m2102242-10|Definite integration
+$\displaystyle\int_1^3[x^2-2x-2]\,dx$, where $[\cdot]$ is the greatest integer function, equals:
+- $-\sqrt2-\sqrt3+1$
+- $-\sqrt2-\sqrt3-1$
+- $-5$
+- $-4$
+= 2
+~ Write the bracket as $[(x-1)^2]-3$ and put $t=x-1$.
+> $\displaystyle\int_0^2[t^2]dt=1(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)=5-\sqrt2-\sqrt3$.
+> Subtract $3\times2=6$ to get $-1-\sqrt2-\sqrt3$.
+! Break the interval where $t^2$ becomes $1,2,3$.
+@ m2102242-11|Inverse trigonometric functions
+A value of $\tan\left(\dfrac14\sin^{-1}\dfrac{\sqrt{63}}8\right)$ is:
+- $\dfrac1{\sqrt7}$
+- $2\sqrt2-1$
+- $\sqrt7-1$
+- $\dfrac1{2\sqrt2}$
+= 1
+~ Use the half-angle formulas twice.
+> Let $\sin\theta=\dfrac{\sqrt{63}}8$, so $\cos\theta=\dfrac18$.
+> $\cos\dfrac\theta2=\sqrt{\dfrac{1+\frac18}2}=\dfrac34$.
+> $\tan\dfrac\theta4=\sqrt{\dfrac{1-\frac34}{1+\frac34}}=\dfrac1{\sqrt7}$.
+! Two halvings are needed, not one.
+@ m2102242-12|Logic
+The negation of $\sim p\wedge(p\vee q)$ is:
+- $\sim p\vee q$
+- $p\vee\sim q$
+- $\sim p\wedge q$
+- $p\wedge\sim q$
+= 2
+~ Simplify first: $\sim p\wedge(p\vee q)\equiv\,\sim p\wedge q$.
+> By De Morgan's law, $\sim(\sim p\wedge q)\equiv p\vee\sim q$.
+! The negation changes "and" to "or".
+@ m2102242-13|Coordinate geometry
+The curve $y=ax^2+bx+c$ passes through $(1,2)$, and its tangent at the origin is $y=x$. Then:
+- $a=\dfrac12,\ b=\dfrac12,\ c=1$
+- $a=1,\ b=0,\ c=1$
+- $a=1,\ b=1,\ c=0$
+- $a=-1,\ b=1,\ c=1$
+= 3
+~ A tangent at the origin means the curve passes through the origin.
+> $c=0$, and the slope at $x=0$ is $b=1$.
+> $a+b+c=2$ gives $a=1$.
+! Do not miss $c=0$. It is given by the word "origin".
+@ m2102242-14|Area under curves
+The area of $\{(x,y):5x^2\le y\le2x^2+9\}$ in square units is:
+- $11\sqrt3$
+- $12\sqrt3$
+- $9\sqrt3$
+- $6\sqrt3$
+= 2
+~ Find where the curves meet and integrate the gap.
+> $5x^2=2x^2+9$ gives $x=\pm\sqrt3$.
+> Area $=2\displaystyle\int_0^{\sqrt3}(9-3x^2)dx=2(9\sqrt3-3\sqrt3)=12\sqrt3$.
+! $6\sqrt3$ is only the right half.
+@ m2102242-15|Differential equations
+A curve $y=f(x)$ through $(1,2)$ satisfies $x\dfrac{dy}{dx}+y=bx^4$. For which $b$ is $\displaystyle\int_1^2f(x)\,dx=\dfrac{62}5$?
+- $5$
+- $10$
+- $\dfrac{62}5$
+- $\dfrac{31}5$
+= 2
+~ The left side is $\dfrac{d}{dx}(xy)$.
+> $xy=\dfrac{bx^5}5+C$, with $C=2-\dfrac b5$.
+> $\displaystyle\int_1^2f\,dx=\dfrac b5\cdot\dfrac{31}5+C\ln2=\dfrac{62}5$.
+> $b=10$ gives $C=0$ and $\dfrac{62}5$, as needed.
+! Keep the constant $C$. Here it turns out to be zero.
+@ m2102242-16|Definite integration
+$f$ is differentiable on $[0,2]$, $f'(x)=f'(2-x)$ for $0<x<2$, $f(0)=1$ and $f(2)=e^2$. Then $\displaystyle\int_0^2f(x)\,dx$ is:
+- $1-e^2$
+- $1+e^2$
+- $2(1-e^2)$
+- $2(1+e^2)$
+= 2
+~ Integrate the given relation to link $f(x)$ and $f(2-x)$.
+> $f(x)=-f(2-x)+C$, and $x=0$ gives $C=1+e^2$.
+> $2I=\displaystyle\int_0^2[f(x)+f(2-x)]dx=2(1+e^2)$.
+> $I=1+e^2$.
+! The integral of $f'(2-x)$ is $-f(2-x)$. Keep the minus sign.
+@ m2102242-17|Matrices and determinants
+$A$ is a real symmetric and $B$ a real skew-symmetric matrix, both $3\times3$. How many solutions does $(A^2B^2-B^2A^2)X=O$ have, where $X$ is a column of 3 unknowns?
+- None
+- Exactly two
+- Infinitely many
+- Only one
+= 3
+~ A skew-symmetric matrix of odd order has determinant zero.
+> $A^2$ and $B^2$ are both symmetric.
+> $(A^2B^2-B^2A^2)^T=B^2A^2-A^2B^2$, so the matrix is skew-symmetric.
+> Its determinant is $0$, so there are infinitely many solutions.
+! $B^2$ is symmetric even though $B$ is not.
+@ m2102242-18|Quadratic equations
+$a,b,c$ are in A.P. The triangle with vertices $(a,c)$, $(2,b)$, $(a,b)$ has centroid $\left(\dfrac{10}3,\dfrac73\right)$. If $\alpha,\beta$ are the roots of $ax^2+bx+1=0$, then $\alpha^2+\beta^2-\alpha\beta$ is:
+- $\dfrac{71}{256}$
+- $\dfrac{69}{256}$
+- $-\dfrac{69}{256}$
+- $-\dfrac{71}{256}$
+= 4
+~ $\alpha^2+\beta^2-\alpha\beta=(\alpha+\beta)^2-3\alpha\beta$.
+> $2a+2=10$ gives $a=4$. Also $c+2b=7$ and $2b=4+c$, so $c=\dfrac32$ and $b=\dfrac{11}4$.
+> $\alpha+\beta=-\dfrac{11}{16}$ and $\alpha\beta=\dfrac14$.
+> Value $=\dfrac{121}{256}-\dfrac34=-\dfrac{71}{256}$.
+! A negative value is possible because the roots are not real.
+@ m2102242-19|Matrices and determinants
+For $x-2y=1$, $x-y+kz=-2$, $ky+4z=6$ with $k$ real, consider: (A) one solution if $k\ne\pm2$; (B) one solution if $k=-2$; (C) one solution if $k=2$; (D) no solution if $k=2$; (E) infinitely many solutions if $k\ne-2$. Which are correct?
+- C and D only
+- B and E only
+- A and E only
+- A and D only
+= 4
+~ Find the determinant of the coefficients first.
+> $\Delta=1(-4-k^2)+2(4)=4-k^2$, so the solution is unique when $k\ne\pm2$.
+> $k=2$: subtracting the first equation from the second gives $y+2z=-3$, but the third gives $y+2z=3$. There is no solution.
+> $k=-2$: both give $y-2z=-3$, so there are infinitely many.
+! $\Delta=0$ does not by itself mean "no solution". Check each value.
+@ m2102242-20|Probability
+Two subsets of $\{1,2,3,4,5\}$ are chosen at random. The probability that they have exactly two elements in common is:
+- $\dfrac{65}{2^7}$
+- $\dfrac{65}{2^8}$
+- $\dfrac{135}{2^9}$
+- $\dfrac{35}{2^7}$
+= 3
+~ Each element has 4 equally likely places: both sets, only the first, only the second, or neither.
+> Choose the two common elements: ${}^5C_2=10$ ways.
+> Each other element has 3 choices: $3^3=27$.
+> $P=\dfrac{270}{4^5}=\dfrac{135}{2^9}$.
+! The other elements may be in one set, or in neither.
+@ m2102242-21|Three-dimensional geometry
+$\lambda$ is an integer. The shortest distance between $x-\lambda=2y-1=-2z$ and $x=y+2\lambda=z-\lambda$ is $\dfrac{\sqrt7}{2\sqrt2}$. Find $|\lambda|$.
+= 1
+~ Write both lines in standard form and use $\dfrac{|(\vec a-\vec b)\cdot(\vec p\times\vec q)|}{|\vec p\times\vec q|}$.
+> Directions are $(2,1,-1)$ and $(1,1,1)$, and the cross product is $(2,-3,1)$.
+> Points are $\left(\lambda,\dfrac12,0\right)$ and $(0,-2\lambda,\lambda)$.
+> $\dfrac{|2\lambda-3(\frac12+2\lambda)-\lambda|}{\sqrt{14}}=\dfrac{|5\lambda+\frac32|}{\sqrt{14}}=\dfrac{\sqrt7}{2\sqrt2}$, so $\left|5\lambda+\dfrac32\right|=\dfrac72$.
+> $\lambda=-1$ is the only integer.
+! Divide by the coefficient of $y$ before you read the direction.
+@ m2102242-22|Functions
+$a+\alpha=1$, $b+\beta=2$ and $af(x)+\alpha f\left(\dfrac1x\right)=bx+\dfrac\beta x$ for $x\ne0$. Find $\dfrac{f(x)+f(1/x)}{x+1/x}$.
+= 2
+~ Replace $x$ by $\dfrac1x$ and add.
+> $af\left(\dfrac1x\right)+\alpha f(x)=\dfrac bx+\beta x$.
+> Adding: $(a+\alpha)\left[f(x)+f\left(\dfrac1x\right)\right]=(b+\beta)\left(x+\dfrac1x\right)$.
+> The ratio is $\dfrac21=2$.
+! You do not need to find $f$ itself.
+@ m2102242-23|Circles
+The distance of $P$ from $(5,0)$ is three times its distance from $(-5,0)$. $P$ moves on a circle of radius $r$. Find $4r^2$.
+= 56.25
+~ Square the distance relation.
+> $(x-5)^2+y^2=9[(x+5)^2+y^2]$ gives $x^2+y^2+\dfrac{25}2x+25=0$.
+> $r^2=\dfrac{625}{16}-25=\dfrac{225}{16}$.
+> $4r^2=56.25$.
+! Square the 3 as well.
+@ m2102242-24|Circles
+The tangent and the normal to $(x-2)^2+(y-3)^2=25$ at $(5,7)$ form a triangle of area $A$ with the $x$-axis. Find $24A$.
+= 1225
+~ Find where the two lines cut the $x$-axis.
+> The normal joins $(2,3)$ and $(5,7)$, so its slope is $\dfrac43$ and it cuts the axis at $x=-\dfrac14$.
+> The tangent has slope $-\dfrac34$ and cuts the axis at $x=\dfrac{43}3$.
+> $A=\dfrac12\cdot\dfrac{175}{12}\cdot7=\dfrac{1225}{24}$.
+! The height of the triangle is the $y$-coordinate 7.
+@ m2102242-25|Statistics
+Nine of 10 natural numbers are $1$ and the tenth is $k$. The variance is less than $10$. Find the greatest possible $k$.
+= 11
+~ Shift the data by 1. The variance does not change.
+> The data become nine zeros and $d=k-1$.
+> Variance $=\dfrac{d^2}{10}-\dfrac{d^2}{100}=\dfrac{9d^2}{100}<10$.
+> $d^2<111.1$, so $d\le10$ and $k\le11$.
+! Divide by 10, not by 9.
+@ m2102242-26|Sequences and series
+The first four terms of a G.P. add up to $\dfrac{65}{12}$ and their reciprocals add up to $\dfrac{65}{18}$. The product of the first three terms is $1$. If the third term is $\alpha$, find $2\alpha$.
+= 3
+~ The product of three terms of a G.P. is the cube of the middle one.
+> The second term is 1, so the terms are $\dfrac1r,1,r,r^2$.
+> The sum divided by the sum of reciprocals is the product of the first and fourth terms: $r=\dfrac{65/12}{65/18}=\dfrac32$.
+> $\alpha=r=\dfrac32$, so $2\alpha=3$.
+! Check: $\dfrac23+1+\dfrac32+\dfrac94=\dfrac{65}{12}$.
+@ m2102242-27|Permutations and combinations
+Ten students are split into named groups A, B and C. Each group gets at least one student and C gets at most three. In how many ways can this be done?
+= 31650
+~ Choose group C first, then share the rest between A and B with neither empty.
+> If C has $r$ students, the others can be split in $2^{10-r}-2$ ways.
+> ${}^{10}C_1(2^9-2)+{}^{10}C_2(2^8-2)+{}^{10}C_3(2^7-2)$.
+> $=5100+11430+15120=31650$.
+! Take away 2 each time, for A empty and for B empty.
+@ m2102242-28|Quadratic equations
+How many real roots does $(x+1)^2+|x-5|=\dfrac{27}4$ have?
+= 2
+~ Take the two cases of the modulus.
+> $x\ge5$: the left side is at least 36, so there is no root.
+> $x<5$: $x^2+x-\dfrac34=0$ gives $x=\dfrac12,-\dfrac32$. Both are less than 5.
+! Check that each root belongs to its case.
