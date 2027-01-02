@@ -1,0 +1,844 @@
+# NEET 2026 · Re-exam
+@ pneet262-1|Kinetic theory
+Gas A has half the mean free path of gas B, and its molecules have twice the diameter of those of B. The number densities are related by:
+- $n_A=\dfrac{n_B}2$
+- $n_A=n_B$
+- $n_A=2n_B$
+- $n_A=\dfrac{n_B}4$
+= 1
+~ The mean free path is $\lambda=\dfrac1{\sqrt2\,\pi d^2n}$, so $n\propto\dfrac1{\lambda d^2}$.
+> $\dfrac{n_A}{n_B}=\dfrac{\lambda_B}{\lambda_A}\left(\dfrac{d_B}{d_A}\right)^2=2\times\dfrac14=\dfrac12$.
+! The diameter enters as a square.
+@ pneet262-2|Electromagnetic induction
+A long solenoid of length $l$ and radius $r$ has $n$ turns per unit length. Its self-inductance is:
+- $2\mu_0\pi n^2r^2l$
+- $\mu_0\pi n^2r^2l$
+- $\mu_0n^2r^2l$
+- $\dfrac{\mu_0}{2\pi}n^2r^2l$
+= 2
+~ Self-inductance is the total flux linkage per unit current.
+> $B=\mu_0nI$, and the flux through one turn is $\mu_0nI\,\pi r^2$.
+> There are $nl$ turns, so $L=\mu_0\pi n^2r^2l$.
+! Here $n$ is turns per unit length, not the total number of turns.
+@ pneet262-3|Motion in a straight line
+A particle has position $s=\alpha t^2-\beta t+\gamma$ with $\alpha=1$ m/s², $\beta=6$ m/s and $\gamma=5$ m. Its average speed from $t=0$ to $t=6$ s is:
+- $0$
+- $12$ m/s
+- $6$ m/s
+- $3$ m/s
+= 4
+~ Average speed uses distance, so look for the moment it turns back.
+> $v=2t-6=0$ at $t=3$ s.
+> $s(0)=5$, $s(3)=-4$, $s(6)=5$, so the distance is $9+9=18$ m.
+> Average speed $=\dfrac{18}6=3$ m/s.
+! The displacement is zero, but the distance is not.
+@ pneet262-4|Atoms and nuclei
+${}^{238}\mathrm U$ decays to ${}^{234}\mathrm{Th}$ and ${}^4\mathrm{He}$. The masses are $238.050$ u, $234.043$ u and $4.003$ u, and $1$ u $=931.5$ MeV/$c^2$. The energy released is:
+- $3726$ keV
+- $3730$ keV
+- $3736$ keV
+- $3740$ keV
+= 1
+~ The energy released is the lost mass times $c^2$.
+> $\Delta m=238.050-234.043-4.003=0.004$ u.
+> $Q=0.004\times931.5=3.726$ MeV $=3726$ keV.
+! Change MeV to keV at the end.
+@ pneet262-5|Dual nature of matter
+In a photoelectric experiment the frequency is fixed while the power of the source falls steadily (linearly) with time. The photocurrent $I$ and the size of the stopping potential $|V|$ behave as:
+- both stay constant
+- $I$ falls linearly and $|V|$ stays constant
+- both fall linearly
+- $I$ stays constant and $|V|$ falls linearly
+= 2
+~ Power sets the number of photons, and frequency sets the energy of each photon.
+> Fewer photons per second give fewer electrons, so $I$ falls in step with the power.
+> $e|V|=h\nu-\phi$ does not contain the power.
+! A dimmer source does not make slower electrons.
+@ pneet262-6|Mechanical properties of fluids
+Water flows steadily through a horizontal pipe. The cross-section is $40$ cm² at P and $20$ cm² at Q, and the pressure at P is $15$ N/m² higher than at Q. With density $1000$ kg/m³, the flow rate in cm³/s is:
+- $400$
+- $100$
+- $200$
+- $300$
+= 1
+~ Use continuity with Bernoulli's equation.
+> Half the area means $v_Q=2v_P$.
+> $15=\dfrac12(1000)(4v_P^2-v_P^2)$, so $v_P=0.1$ m/s $=10$ cm/s.
+> Flow rate $=40\times10=400$ cm³/s.
+! The pressure is lower where the pipe is narrow, because the water is faster there.
+@ pneet262-7|Gravitation
+Two planets have equal masses, and their radii are $R_1$ and $R_2=\dfrac{R_1}2$. The ratio of escape speeds $\dfrac{v_2}{v_1}$ is:
+- $2$
+- $\dfrac1{\sqrt2}$
+- $1$
+- $\sqrt2$
+= 4
+~ $v=\sqrt{\dfrac{2GM}R}$.
+> With the same mass, $v\propto\dfrac1{\sqrt R}$.
+> $\dfrac{v_2}{v_1}=\sqrt{\dfrac{R_1}{R_2}}=\sqrt2$.
+! The smaller planet has the larger escape speed here.
+@ pneet262-8|Moving charges and magnetism
+A long wire A with mass per unit length $\lambda$ lies on an insulated floor and carries current $I$. A parallel wire B at height $h$ above it carries $2I$ in the same direction. The least $h$ for which A does not lift off is:
+- $\dfrac{4\mu_0I^2}{\pi\lambda g}$
+- $\dfrac{\mu_0I^2}{2\pi\lambda g}$
+- $\dfrac{\mu_0I^2}{\pi\lambda g}$
+- $\dfrac{2\mu_0I^2}{\pi\lambda g}$
+= 3
+~ Currents in the same direction attract. A lifts when the pull is more than its weight.
+> Pull per unit length $=\dfrac{\mu_0(I)(2I)}{2\pi h}=\dfrac{\mu_0I^2}{\pi h}$.
+> At the limit this equals $\lambda g$, so $h=\dfrac{\mu_0I^2}{\pi\lambda g}$.
+! The force is the same on both wires, whichever current is larger.
+@ pneet262-9|Thermodynamics
+One mole of a monatomic ideal gas ($\gamma=\dfrac53$) expands adiabatically and cools from $60$ K to $50$ K. With $R=8.3$ J/mol K, the work done by the gas is:
+- $166$ J
+- $41.5$ J
+- $83$ J
+- $124.5$ J
+= 4
+~ No heat enters, so the work comes from the internal energy.
+> $W=-\Delta U=\dfrac32nR(T_1-T_2)$.
+> $W=1.5\times8.3\times10=124.5$ J.
+! Use $C_V$, not $C_P$.
+@ pneet262-10|Experimental skills
+For which experiment must the index correction be found?
+- Resistance of a wire with a metre bridge
+- $g$ with a simple pendulum
+- Focal length of a lens on an optical bench
+- Speed of sound with a resonance tube
+= 3
+~ The index marks on the stands may not lie exactly above the lens centre and the needle tip.
+> On an optical bench the distance read on the scale can differ from the real distance between lens and needle.
+> The difference is the index correction.
+! A resonance tube needs an end correction, which is a different thing.
+@ pneet262-11|Thermal properties
+A solid metal sphere of radius $R$ and linear expansion coefficient $\alpha$ is heated by $\Delta T$. Its volume grows by about:
+- $2\pi R^3\alpha\,\Delta T$
+- $3\pi R^3\alpha\,\Delta T$
+- $4\pi R^3\alpha\,\Delta T$
+- $6\pi R^3\alpha\,\Delta T$
+= 3
+~ The volume coefficient is $3\alpha$.
+> $\Delta V=V(3\alpha)\Delta T=\dfrac43\pi R^3\times3\alpha\,\Delta T=4\pi R^3\alpha\,\Delta T$.
+! Do not use $\alpha$ itself for the volume.
+@ pneet262-12|Oscillations
+A floating cylindrical cork bobs with period $T$ in a liquid of density $\rho_1$ and with period $2T$ in a liquid of density $\rho_2$. Then $\dfrac{\rho_2}{\rho_1}$ is:
+- $4$
+- $2$
+- $\dfrac12$
+- $\dfrac14$
+= 4
+~ The extra upthrust for a small push $x$ is $\rho Agx$.
+> So $T=2\pi\sqrt{\dfrac m{\rho Ag}}\propto\dfrac1{\sqrt\rho}$.
+> Twice the period needs one quarter of the density.
+! A denser liquid gives a stiffer "spring" and a shorter period.
+@ pneet262-13|Errors and measurement
+A vernier calliper has $1$ mm main scale divisions and $10$ vernier divisions equal to $9$ main scale divisions. With the jaws closed, the vernier zero is to the right of the main scale zero and the fourth vernier line coincides. A wire reads $1.00$ cm. Its true length is:
+- $0.60$ cm
+- $0.96$ cm
+- $1.00$ cm
+- $1.04$ cm
+= 2
+~ True length = reading − zero error.
+> Least count $=0.1$ mm, so the zero error is $+0.4$ mm $=0.04$ cm.
+> True length $=1.00-0.04=0.96$ cm.
+! A positive zero error is subtracted.
+@ pneet262-14|Rotational motion
+A solid sphere A (radius $R$, mass $M$) is joined to a smaller solid sphere B (radius $r$, mass $m$) so that they touch. $I_A$ and $I_B$ are the moments of inertia of the pair about parallel axes through the centres of A and B, at right angles to the line of centres. Then $I_A-I_B$ is:
+- $(M-m)(R+r)^2$
+- $(m-M)(R+r)^2$
+- $(m-M)(R-r)^2$
+- $0$
+= 2
+~ Use the parallel axis theorem for the sphere that is not on the axis.
+> $I_A=\dfrac25MR^2+\dfrac25mr^2+m(R+r)^2$.
+> $I_B=\dfrac25mr^2+\dfrac25MR^2+M(R+r)^2$.
+> The difference is $(m-M)(R+r)^2$.
+! The distance between the centres is $R+r$, not $R-r$.
+@ pneet262-15|Oscillations
+A mass $m$ on a spring of constant $k$ moves in simple harmonic motion. Its graph of $v$ against $x$, in SI units with equal scales, is a circle. Then, in numbers:
+- $k=\dfrac1m$
+- $k=m$
+- $k=m^2$
+- $k=\sqrt m$
+= 2
+~ $v^2=\omega^2(A^2-x^2)$, which is an ellipse in general.
+> It is a circle only when $\omega=1$.
+> $\omega^2=\dfrac km=1$ gives $k=m$.
+! The usual shape is an ellipse. Equal half-axes need $\omega A=A$.
+@ pneet262-16|Ray optics
+A convex lens ($f=10$ cm) and a concave lens ($f=-10$ cm) are $3$ cm apart on one axis. An object is $30$ cm in front of the convex lens, on its left. The final image is:
+- $20$ cm to the left of the concave lens
+- $60$ cm to the left of the concave lens
+- $30$ cm to the right of the concave lens
+- $60$ cm to the right of the concave lens
+= 2
+~ The image of the first lens is the object of the second.
+> First lens: $\dfrac1v=\dfrac1{10}-\dfrac1{30}$, so $v=15$ cm.
+> This is $12$ cm beyond the concave lens, so $u=+12$ cm.
+> $\dfrac1{v'}=\dfrac1{12}-\dfrac1{10}=-\dfrac1{60}$, so $v'=-60$ cm.
+! A virtual object has a positive $u$.
+@ pneet262-17|Alternating current
+A supply $V=220\sin(2\times10^3t)$ volt drives a series circuit with $L=10$ mH, $C=25$ μF and $R=100$ Ω. The current amplitude is:
+- $2.2$ A
+- $5.5$ A
+- $11.0$ A
+- $22.0$ A
+= 1
+~ Compare the two reactances first.
+> $X_L=2000\times0.01=20$ Ω and $X_C=\dfrac1{2000\times25\times10^{-6}}=20$ Ω.
+> They cancel, so $Z=R=100$ Ω and $I_0=\dfrac{220}{100}=2.2$ A.
+! $220$ V is already the peak value here.
+@ pneet262-18|Electrostatics
+An insulating sphere of radius $R$ has a uniform charge $+Q$ and is fixed. A point charge $-q$ of mass $m$ is released from rest at distance $3R$ from its centre. Its speed on reaching the surface is:
+- $\sqrt{\dfrac{3Qq}{4\pi\varepsilon_0mR}}$
+- $\sqrt{\dfrac{2Qq}{3\pi\varepsilon_0mR}}$
+- $\sqrt{\dfrac{Qq}{3\pi\varepsilon_0mR}}$
+- $\sqrt{\dfrac{Qq}{4\pi\varepsilon_0mR}}$
+= 3
+~ Outside the sphere it acts like a point charge, so use energy.
+> $\dfrac12mv^2=\dfrac{Qq}{4\pi\varepsilon_0}\left(\dfrac1R-\dfrac1{3R}\right)=\dfrac{Qq}{6\pi\varepsilon_0R}$.
+> $v=\sqrt{\dfrac{Qq}{3\pi\varepsilon_0mR}}$.
+! Distances are taken from the centre, not from the surface.
+@ pneet262-19|Units and dimensions
+$\sigma$ is the Stefan–Boltzmann constant, $k_B$ the Boltzmann constant and $b$ Wien's constant. The dimensions of $\sigma k_B^{-1}b$ are:
+- $[\mathrm{L^{-1}T^{-1}K^{-2}}]$
+- $[\mathrm{L^{-1}K^{-2}}]$
+- $[\mathrm{L^{-1}T^{-1}K^{-3}}]$
+- $[\mathrm{L^{-1}T^{-1}K^{-4}}]$
+= 1
+~ Write each constant from its law.
+> $[\sigma]=\mathrm{MT^{-3}K^{-4}}$, $[k_B]=\mathrm{ML^2T^{-2}K^{-1}}$, $[b]=\mathrm{LK}$.
+> $\dfrac{[\sigma][b]}{[k_B]}=\mathrm{L^{1-2}\,T^{-3+2}\,K^{-4+1+1}}$.
+> This is $\mathrm{L^{-1}T^{-1}K^{-2}}$.
+! Dividing by $\mathrm K^{-1}$ adds one to the power of K.
+@ pneet262-20|Circular motion
+A car takes a circular track of radius $50$ m at $10$ m/s. For no sideways friction on the tyres, the track must be banked at: ($g=10$ m/s²)
+- $\tan^{-1}\dfrac15$
+- $\tan^{-1}\dfrac25$
+- $\tan^{-1}\dfrac{\sqrt3}2$
+- $\tan^{-1}2\sqrt3$
+= 1
+~ Without friction, the sideways part of the normal force bends the path.
+> $\tan\theta=\dfrac{v^2}{rg}=\dfrac{100}{50\times10}=\dfrac15$.
+! The mass of the car does not matter.
+@ pneet262-21|Conservation of momentum
+A bob of mass $m$ hangs at rest on a $10$ m string. A small ball of mass $m$ moving horizontally at $10$ m/s hits it head-on and elastically. With $g=10$ m/s², the bob rises by:
+- $8$ m
+- $7$ m
+- $5$ m
+- $2.5$ m
+= 3
+~ Equal masses swap velocities in a head-on elastic collision.
+> The bob starts with $10$ m/s.
+> $h=\dfrac{v^2}{2g}=\dfrac{100}{20}=5$ m, which is less than the string length.
+! If they stuck together the speed would be halved, but this collision is elastic.
+@ pneet262-22|Kinetic theory
+The molecules of an ideal gas have 3 translational, 3 rotational and $f$ vibrational modes. If $\dfrac{C_P}{C_V}=\dfrac87$, then $f$ is:
+- $4$
+- $3$
+- $2$
+- $1$
+= 1
+~ Each vibrational mode counts as two degrees of freedom.
+> $C_V=(3+f)R$ and $C_P=(4+f)R$.
+> $\dfrac{4+f}{3+f}=\dfrac87$ gives $f=4$.
+! A vibrational mode has both kinetic and potential energy.
+@ cneet262-1|Coordination compounds
+I: $\mathrm{[Fe(C_2O_4)_3]^{3-}}$ is chiral. II: $trans$-$\mathrm{[Cr(H_2O)_2(C_2O_4)_2]^-}$ is chiral.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A complex with a plane of symmetry is not chiral.
+> Three chelate rings form a propeller shape with two mirror-image forms, so I is true.
+> The trans complex has a mirror plane through the metal and both oxalate rings, so II is false.
+! The cis form of the chromium complex would be chiral.
+@ cneet262-2|s-block elements
+In potash alum the ratio of $\mathrm{K^+}$ to $\mathrm{SO_4^{2-}}$ ions is:
+- $1:2$
+- $2:1$
+- $2:3$
+- $3:2$
+= 1
+~ Potash alum is $\mathrm{K_2SO_4\cdot Al_2(SO_4)_3\cdot24H_2O}$.
+> It has $2$ potassium ions and $1+3=4$ sulphate ions.
+> The ratio is $1:2$.
+! Count the sulphate of both salts.
+@ cneet262-3|Biomolecules
+Which statement about proteins is correct?
+- Every protein with a tertiary structure has two or more subunits
+- Only proteins with a quaternary structure are active
+- Strands of a β-pleated sheet are held by intermolecular hydrogen bonds
+- The α-helix is a left-handed screw
+= 3
+~ In a β-sheet, stretched chains lie side by side and bond to each other.
+> Subunits belong to the quaternary structure, and many active proteins are single chains.
+> The α-helix is right-handed.
+! The α-helix has hydrogen bonds inside one chain, and the β-sheet has them between chains.
+@ cneet262-4|Mole concept
+$17.0145$ and $21.0235$ are rounded off to three decimal places. The results are:
+- $17.014$ and $21.023$
+- $17.015$ and $21.023$
+- $17.014$ and $21.024$
+- $17.015$ and $21.024$
+= 3
+~ When the digit dropped is exactly $5$, the digit before it is made even.
+> In $17.0145$ the digit before is $4$, which is even, so it stays.
+> In $21.0235$ it is $3$, which is odd, so it becomes $4$.
+! A final 5 is not always rounded up.
+@ cneet262-5|Periodic properties
+The correct order for how much energy is released when the atom gains an electron is:
+- $\mathrm{F>Cl>Br>I}$
+- $\mathrm{Br>Cl>F>I}$
+- $\mathrm{Cl>F>Br>I}$
+- $\mathrm{I>Br>Cl>F}$
+= 3
+~ The value usually falls down a group, but fluorine is an exception.
+> In the small F atom the new electron is strongly repelled by the electrons already in the $2p$ level.
+> So chlorine releases the most energy, and F lies between Cl and Br.
+! Fluorine is the most electronegative, but it does not have the largest electron gain enthalpy.
+@ cneet262-6|Solutions
+Assertion: for an ideal solution of P and Q, $\Delta_{mix}H=0$ and $\Delta_{mix}V=0$. Reason: there are no forces between the molecules of P and Q.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 3
+~ In an ideal solution the P–Q forces are nearly equal to the P–P and Q–Q forces.
+> Equal forces mean no heat change and no volume change on mixing.
+> The forces are present, so the reason is false.
+! Ideal solutions are not like ideal gases, where the forces are zero.
+@ cneet262-7|Organic analysis
+Which amino acid gives a red or violet colour with sodium nitroprusside in its sodium fusion extract?
+- Leucine
+- Threonine
+- Methionine
+- Serine
+= 3
+~ This is a test for sulphur.
+> Methionine has a $\mathrm{-SCH_3}$ group. Fusion with sodium changes its sulphur to $\mathrm{Na_2S}$.
+> The other three contain no sulphur.
+! Cysteine would also give the test, but it is not listed.
+@ cneet262-8|Electrochemistry
+$E^\circ(\mathrm{Fe^{3+}/Fe})=-0.04$ V and $E^\circ(\mathrm{Fe^{2+}/Fe})=-0.44$ V. $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}})$ is:
+- $+0.40$ V
+- $+0.76$ V
+- $-0.48$ V
+- $+0.92$ V
+= 2
+~ Add $nE^\circ$ values, not the potentials themselves.
+> $1\times E^\circ=3(-0.04)-2(-0.44)$.
+> $=-0.12+0.88=+0.76$ V.
+! Taking a plain difference gives $0.40$ V, which is wrong.
+@ cneet262-9|Redox reactions
+In acid, $10$ mL of $0.25$ M oxalic acid needs $10$ mL of $\mathrm{KMnO_4}$ solution. The molarity of the $\mathrm{KMnO_4}$ is:
+- $0.10$ M
+- $0.20$ M
+- $0.25$ M
+- $0.15$ M
+= 1
+~ $2\mathrm{MnO_4^-}$ react with $5\mathrm{H_2C_2O_4}$.
+> Oxalic acid: $2.5$ mmol, so $\mathrm{KMnO_4}=2.5\times\dfrac25=1$ mmol.
+> $\dfrac{1}{10}=0.10$ M.
+! The ratio is not $1:1$.
+@ cneet262-10|Chemical thermodynamics
+Two moles of an ideal gas expand freely from $10$ L to $100$ L at $300$ K. $\Delta S$ of the system and of the surroundings are:
+- $0$ and $0$
+- $-4.606R$ and $-4.606R$
+- $0$ and $4.606R$
+- $4.606R$ and $0$
+= 4
+~ Entropy is a state function, so use the reversible formula for the system.
+> $\Delta S_{sys}=nR\ln\dfrac{V_2}{V_1}=2R\times2.303=4.606R$.
+> In a free expansion $q=0$, so the surroundings do not change.
+! $q=0$ does not make $\Delta S$ of the system zero, because the change is irreversible.
+@ cneet262-11|Chemical kinetics
+For $2A\to B$ the rate, $-\dfrac12\dfrac{d[A]}{dt}$, is constant at $1.0$ mol L⁻¹ min⁻¹. Starting from $[A]=2$ M, the time for $75\%$ of A to react is:
+- $1.5$ min
+- $0.75$ min
+- $1.0$ min
+- $2.0$ min
+= 2
+~ The reaction is of zero order, so $[A]$ falls at a steady speed.
+> $-\dfrac{d[A]}{dt}=2\times1.0=2$ M/min.
+> $75\%$ of $2$ M is $1.5$ M, so $t=\dfrac{1.5}2=0.75$ min.
+! Remember the factor $2$ from the equation.
+@ cneet262-12|d- and f-block elements
+Assertion: 3d transition metals mostly have high melting points. Reason: the 3d electrons, as well as the 4s electrons, take part in metallic bonding.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 1
+~ More electrons shared between atoms mean stronger metallic bonds.
+> Strong bonds need more heat to break, so the melting points are high.
+! Zinc is the exception: its d level is full, and it melts easily.
+@ cneet262-13|Electrochemistry
+For a strong electrolyte XY at $298$ K, $\Lambda_m$ plotted against $\sqrt c$ has slope $-90.0$, and $\Lambda_m=145.0$ at $0.01$ M. If $\lambda^\circ(\mathrm X^+)=74.0$, then $\lambda^\circ(\mathrm Y^-)$ is: (conductivities in S cm² mol⁻¹, $c$ in mol/L)
+- $80.0$
+- $100.0$
+- $90.0$
+- $76.0$
+= 1
+~ $\Lambda_m=\Lambda_m^\circ-A\sqrt c$.
+> $\Lambda_m^\circ=145.0+90.0\times0.1=154.0$.
+> $\lambda^\circ(\mathrm Y^-)=154.0-74.0=80.0$.
+! Use $\sqrt{0.01}=0.1$, not $0.01$.
+@ cneet262-14|Mole concept
+Complete burning of $116$ g of butane gives how much $\mathrm{CO_2}$? (H = 1, C = 12, O = 16)
+- $352$ g
+- $322$ g
+- $176$ g
+- $362$ g
+= 1
+~ One mole of $\mathrm{C_4H_{10}}$ gives four moles of $\mathrm{CO_2}$.
+> $\dfrac{116}{58}=2$ mol of butane.
+> $2\times4\times44=352$ g.
+! $176$ g comes from only one mole of butane.
+@ cneet262-15|p-block elements
+I: when NaCl is heated with $\mathrm{MnO_2}$ and concentrated $\mathrm{H_2SO_4}$, manganese is oxidised. II: when NaI is used in place of NaCl, manganese is reduced.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The halide ion is oxidised to the halogen, so manganese must be reduced.
+> $\mathrm{MnO_2}$ (Mn is $+4$) becomes $\mathrm{Mn^{2+}}$ in both cases.
+! $\mathrm{MnO_2}$ is the oxidising agent, and an oxidising agent is itself reduced.
+@ cneet262-16|Coordination compounds
+Which complex ion has the highest spin-only magnetic moment?
+- $\mathrm{[Mn(CN)_6]^{3-}}$
+- $\mathrm{[Fe(CN)_6]^{3-}}$
+- $\mathrm{[Co(NH_3)_6]^{3+}}$
+- $\mathrm{[Ti(H_2O)_6]^{3+}}$
+= 1
+~ Count the unpaired electrons. $\mathrm{CN^-}$ gives low-spin complexes.
+> $\mathrm{Mn^{3+}}$: $t_{2g}^4$, two unpaired. $\mathrm{Fe^{3+}}$: $t_{2g}^5$, one unpaired.
+> $\mathrm{Co^{3+}}$: $t_{2g}^6$, none. $\mathrm{Ti^{3+}}$: $d^1$, one.
+! Free $\mathrm{Fe^{3+}}$ has five unpaired electrons, but not in this complex.
+@ cneet262-17|d- and f-block elements
+Which ion has four unpaired electrons? (Ce = 58, Nd = 60, Tb = 65, Ho = 67)
+- $\mathrm{Nd^{3+}}$
+- $\mathrm{Ce^{3+}}$
+- $\mathrm{Tb^{3+}}$
+- $\mathrm{Ho^{3+}}$
+= 4
+~ For these $\mathrm{M^{3+}}$ ions the number of 4f electrons is $Z-57$.
+> Ce: $4f^1$, Nd: $4f^3$, Tb: $4f^8$, Ho: $4f^{10}$.
+> With 7 orbitals, $4f^{10}$ has $3$ pairs and $4$ unpaired electrons.
+! $4f^8$ has $6$ unpaired electrons.
+@ cneet262-18|Coordination compounds
+The formula of tetraammineaquachloridocobalt(III) chloride is:
+- $\mathrm{[Co(NH_3)_4Cl_2]\cdot H_2O}$
+- $\mathrm{[Co(NH_3)_4]Cl_3\cdot H_2O}$
+- $\mathrm{[Co(NH_3)_4(H_2O)Cl]Cl}$
+- $\mathrm{[Co(NH_3)_4(H_2O)Cl]Cl_2}$
+= 4
+~ Find the charge of the complex ion first.
+> $\mathrm{Co^{3+}}$ with one $\mathrm{Cl^-}$ inside has charge $+2$.
+> So two chloride ions are needed outside.
+! With only one chloride outside, cobalt would be $+2$.
+@ cneet262-19|Periodic properties
+Assertion: the first ionisation enthalpy of O is lower than that of N and of F. Reason: losing one electron gives O a stable half-filled 2p level.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true but the reason is false
+- The assertion is false but the reason is true
+= 1
+~ O has the configuration $2p^4$, with one paired set.
+> Removing the paired electron leaves $2p^3$, which is half-filled and stable.
+> So it is easier than for N ($2p^3$) or F, which has a larger nuclear charge.
+! The general rise across a period breaks at oxygen.
+@ cneet262-20|Solutions
+A: An ideal solution obeys Raoult's law at all compositions. B: Chloroform with acetone shows negative deviation. C: Aniline with phenol shows positive deviation. The correct ones are:
+- A and B
+- B and C
+- A only
+- A and C
+= 1
+~ Stronger forces between unlike molecules lower the vapour pressure.
+> Chloroform and acetone form hydrogen bonds with each other, so B is true.
+> Phenol and aniline also do so, which gives negative deviation, so C is false.
+! Positive deviation needs weaker unlike forces, as in ethanol with acetone.
+@ cneet262-21|Chemical bonding
+Which statement is correct?
+- The greatest covalency of boron is 4
+- Beryllium has three valence orbitals
+- The greatest covalency of magnesium is 4
+- Aluminium has five valence orbitals
+= 1
+~ The second period has only $2s$ and $2p$ orbitals, which makes four.
+> Boron can therefore form at most four bonds, as in $\mathrm{BF_4^-}$.
+> Beryllium also has four. Magnesium and aluminium have $3d$ orbitals too, so they can go beyond four.
+! $\mathrm{AlF_6^{3-}}$ exists, but $\mathrm{BF_6^{3-}}$ does not.
+@ cneet262-22|Chemical thermodynamics
+At $60^\circ$C the folded and unfolded forms of a protein are present in equal amounts at equilibrium. If $\Delta H=666$ kJ/mol for unfolding, $\Delta S$ in kJ K⁻¹ mol⁻¹ is closest to:
+- $2.0$
+- $2000.0$
+- $333.0$
+- $11.1$
+= 1
+~ Equal amounts mean $K=1$, so $\Delta G=\Delta G^\circ=0$.
+> $\Delta S=\dfrac{\Delta H}T=\dfrac{666}{333}=2.0$ kJ K⁻¹ mol⁻¹.
+! Use kelvin: dividing by $60$ gives $11.1$.
+@ cneet262-23|Amines
+I: oxidising p-nitrotoluene with acidic $\mathrm{KMnO_4}$ gives an acid stronger than benzoic acid. II: reducing p-nitrotoluene with Sn and HCl, then neutralising, gives an amine more basic than aniline.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A nitro group pulls electrons, and a methyl group pushes them.
+> I gives p-nitrobenzoic acid, whose anion is made stable by the nitro group.
+> II gives p-toluidine, where the methyl group makes the nitrogen lone pair more available.
+! Tin and acid reduce the nitro group and leave the methyl group alone.
+@ cneet262-24|d- and f-block elements
+Heating $\mathrm{KMnO_4}$ at $513$ K gives a green paramagnetic compound. It is:
+- $\mathrm{K_2MnO_4}$
+- $\mathrm{Mn_3O_4}$
+- $\mathrm{MnO}$
+- $\mathrm{KO_2}$
+= 1
+~ $2\mathrm{KMnO_4\to K_2MnO_4+MnO_2+O_2}$.
+> In $\mathrm{K_2MnO_4}$ manganese is $+6$, which is $d^1$.
+> One unpaired electron makes it paramagnetic, and the manganate ion is green.
+! Permanganate itself is $d^0$ and purple.
+@ cneet262-25|Chemical bonding
+In $\mathrm{Ne_2}$, treated by molecular orbital theory, the highest occupied orbital is:
+- $\pi_{2p}$
+- $\sigma_{2p}$
+- $\pi^*_{2p}$
+- $\sigma^*_{2p}$
+= 4
+~ $\mathrm{Ne_2}$ has 20 electrons, enough to fill every orbital made from $2s$ and $2p$.
+> The top one of these is $\sigma^*_{2p}$.
+> The bond order is zero, so the molecule is not stable.
+! In $\mathrm{F_2}$ the highest filled orbital is $\pi^*_{2p}$.
+@ bneet262-1|Cell: the unit of life
+Which of these are found in prokaryotic cells? (a) ribosomes with 50S and 30S subunits, (b) plasmids, (c) mesosomes, (d) peroxisomes
+- b and c only
+- a and c only
+- a, c and d only
+- a, b and c only
+= 4
+~ Prokaryotes have no membrane-bound organelles.
+> Their ribosomes are 70S, made of 50S and 30S subunits.
+> Plasmids and mesosomes are typical of bacteria. Peroxisomes are bound by a membrane, so they are absent.
+! Ribosomes have no membrane, so prokaryotes can have them.
+@ bneet262-2|Neural control and coordination
+Which of these is NOT a covering of the central nervous system?
+- Arachnoid
+- Dura mater
+- Pia mater
+- Pericardium
+= 4
+~ The brain and spinal cord are covered by three meninges.
+> From outside in, these are the dura mater, the arachnoid and the pia mater.
+> The pericardium covers the heart.
+! The word "peri-cardium" means around the heart.
+@ bneet262-3|Cell: the unit of life
+Match. A: cristae, B: cisternae, C: thylakoids, D: phospholipids. I: flat sacs in the stroma of a chloroplast, II: infoldings in mitochondria, III: cell membrane, IV: disc-shaped sacs of the Golgi body.
+- A-III, B-IV, C-I, D-II
+- A-II, B-IV, C-I, D-III
+- A-II, B-IV, C-III, D-I
+- A-IV, B-III, C-I, D-II
+= 2
+~ Link each name with its organelle.
+> Cristae belong to mitochondria, cisternae to the Golgi body and thylakoids to chloroplasts.
+> Phospholipids form the double layer of the cell membrane.
+! Cristae and cisternae sound alike but are in different organelles.
+@ bneet262-4|Cell: the unit of life
+Xanthophylls are stored in:
+- chloroplasts only when they are green
+- chromoplasts
+- aleuroplasts
+- amyloplasts
+= 2
+~ Chromoplasts hold fat-soluble carotenoid pigments.
+> These include carotene and xanthophylls, which give yellow, orange or red colours.
+> Aleuroplasts store proteins and amyloplasts store starch. Both are colourless leucoplasts.
+! Leucoplasts store food, not pigments.
+@ bneet262-5|Chemical coordination and integration
+About the human pituitary gland: (a) it has two parts, the adenohypophysis and the neurohypophysis, (b) it secretes FSH, (c) it secretes MSH, (d) it does not secrete prolactin. The correct ones are:
+- a and b only
+- a, b and c only
+- c and d only
+- b and c only
+= 2
+~ The pituitary makes many hormones in its anterior part.
+> The pars distalis secretes GH, PRL, TSH, ACTH, LH and FSH, and the pars intermedia secretes MSH.
+> Prolactin is on this list, so (d) is wrong.
+! MSH comes from the pituitary, while melatonin comes from the pineal gland.
+@ bneet262-6|Photosynthesis in higher plants
+In photorespiration, RuBisCO joins RuBP with $\mathrm{O_2}$ to form 3-phosphoglycerate and:
+- phosphoenolpyruvate
+- 2-phosphoglycolate
+- oxaloacetate
+- malate
+= 2
+~ RuBP has five carbon atoms, and $\mathrm{O_2}$ adds none.
+> Five carbons split into a 3-carbon PGA and a 2-carbon phosphoglycolate.
+! With $\mathrm{CO_2}$ the products are two molecules of PGA.
+@ bneet262-7|Biological classification
+Mad cow disease (BSE) is caused by:
+- prions
+- viroids
+- a species of Aspergillus
+- a species of Mycoplasma
+= 1
+~ Prions are wrongly folded proteins that can spread disease.
+> They are about the size of viruses and cause BSE in cattle and CJD in humans.
+! Viroids are free RNA, without a protein coat, and cause plant diseases.
+@ bneet262-8|Photosynthesis in higher plants
+The reaction centre of photosystem I absorbs best at $700$ nm. Its pigment is:
+- chlorophyll b
+- chlorophyll a
+- a xanthophyll
+- a carotenoid
+= 2
+~ In both photosystems the reaction centre is a special form of chlorophyll a.
+> It is called P700 in PS I and P680 in PS II.
+> The other pigments pass light energy to it.
+! Accessory pigments do not form the reaction centre.
+@ bneet262-9|Animal kingdom
+When a frog is in water, it takes in oxygen mainly through its:
+- skin
+- buccal cavity
+- lungs
+- trachea
+= 1
+~ The moist skin of a frog lets gases pass.
+> In water, dissolved oxygen enters by diffusion through the skin.
+> On land the buccal cavity, skin and lungs are used.
+! Lungs are not used under water.
+@ bneet262-10|Locomotion and movement
+The bones of the human lower limb, in order from the hip downwards, are:
+- femur, tibia, patella, tarsals
+- patella, femur, tibia, tarsals
+- femur, patella, tibia, tarsals
+- femur, tarsals, patella, tibia
+= 3
+~ The patella, or kneecap, lies between the thigh and the shank.
+> Femur (thigh), patella (knee), tibia (shank), tarsals (ankle).
+! The tarsals are in the foot. The wrist bones are the carpals.
+@ bneet262-11|Morphology of flowering plants
+Phyllotaxy is the arrangement of:
+- leaves on a stem or branch
+- flowers on an axis
+- fruits on a branch
+- sepals in a bud
+= 1
+~ "Phyllo" means leaf.
+> It can be alternate, opposite or whorled.
+! Flowers on an axis make an inflorescence, and sepals in a bud show aestivation.
+@ bneet262-12|Biomolecules
+Match. A: starch, B: antibody, C: concanavalin A, D: GLUT-4. I: fights infection, II: stores energy, III: carries glucose into cells, IV: a lectin.
+- A-I, B-II, C-IV, D-III
+- A-II, B-I, C-IV, D-III
+- A-II, B-I, C-III, D-IV
+- A-I, B-II, C-III, D-IV
+= 2
+~ Link each molecule with its job.
+> Starch is the energy store of plants, and antibodies fight infection.
+> Concanavalin A is a lectin, and GLUT-4 lets glucose enter cells.
+! Concanavalin A is a secondary metabolite, not a transporter.
+@ bneet262-13|Cell: the unit of life
+The endomembrane system is made of:
+- ER, Golgi body, lysosomes and vacuoles
+- ER, chloroplasts, peroxisomes and vacuoles
+- mitochondria, chloroplasts, peroxisomes and vacuoles
+- Golgi body, chloroplasts, peroxisomes and vacuoles
+= 1
+~ Its members work together and pass material to one another.
+> Mitochondria, chloroplasts and peroxisomes work separately, so they are left out.
+! Having a membrane is not enough to belong to this system.
+@ bneet262-14|Respiration in plants
+How many pyruvate molecules are made by glycolysis of $206$ glucose molecules?
+- $206$
+- $309$
+- $103$
+- $412$
+= 4
+~ One 6-carbon glucose gives two 3-carbon pyruvates.
+> $206\times2=412$.
+! The number of ATP molecules is not asked.
+@ bneet262-15|Plant growth and development
+Which growth regulator is widely used to kill broad-leaved weeds?
+- 2,4-D
+- Kinetin
+- Abscisic acid
+- Gibberellin
+= 1
+~ 2,4-D is a synthetic auxin.
+> In high amounts it kills dicot weeds but does little harm to mature monocots such as grasses.
+! Abscisic acid slows growth, but it is not the common weed killer.
+@ bneet262-16|Plant kingdom
+I: in gymnosperms the male and female gametophytes stay inside the sporangia on the sporophyte. II: the seeds of gymnosperms are naked.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Gymnosperm gametophytes do not live freely, and the ovules have no ovary wall around them.
+> The pollen grain and the female gametophyte develop inside the sporangia, so I is true.
+> Without an ovary no fruit covers the seed, so II is true.
+! In ferns the gametophyte lives freely, unlike here.
+@ bneet262-17|Biological classification
+Match the bacteria. A: spherical, B: rod-shaped, C: comma-shaped, D: spiral. I: vibrio, II: cocci, III: spirilla, IV: bacilli.
+- A-I, B-III, C-II, D-IV
+- A-III, B-II, C-I, D-IV
+- A-II, B-I, C-IV, D-III
+- A-II, B-IV, C-I, D-III
+= 4
+~ Bacteria are grouped by shape.
+> Coccus is a sphere, bacillus a rod, vibrio a comma and spirillum a spiral.
+! Vibrio is the curved, comma-like form, not the full spiral.
+@ bneet262-18|Morphology of flowering plants
+Which are features of Solanaceae? (a) bisexual, actinomorphic flowers, (b) five united sepals, (c) five epipetalous stamens, (d) inferior ovary
+- a, b and c only
+- d only
+- a and b only
+- b, c and d only
+= 1
+~ The potato family has a superior ovary.
+> Its flowers are bisexual and regular, with five fused sepals and five stamens joined to the petals.
+! The ovary has two carpels placed obliquely, but it is still superior.
+@ bneet262-19|Body fluids and circulation
+In a healthy resting adult the SA node sends out about how many action potentials each minute?
+- $28$ to $30$
+- $70$ to $75$
+- $100$ to $110$
+- $120$ to $140$
+= 2
+~ The SA node is the pacemaker, so its rate is the heart rate.
+> The normal heart rate is about $72$ beats per minute.
+! The AV node can also produce impulses, but at a lower rate.
+@ bneet262-20|Photosynthesis in higher plants
+How many turns of the Calvin cycle are needed to make three molecules of glucose?
+- $6$
+- $3$
+- $1$
+- $18$
+= 4
+~ Each turn fixes one $\mathrm{CO_2}$.
+> One glucose has six carbons, so it needs $6$ turns.
+> Three need $3\times6=18$ turns.
+! $6$ turns make only one glucose.
+@ bneet262-21|Body fluids and circulation
+Which statement about blood clotting is NOT correct?
+- Blood clots in response to an injury
+- A clot is mainly a network of fibrin threads
+- Fibrin is formed from fibrinogen
+- Fibrinogen is formed from fibrin
+= 4
+~ Fibrinogen is the soluble form and fibrin is the insoluble form.
+> Thrombin changes fibrinogen of the plasma into fibrin threads.
+! The ending "-ogen" marks the inactive starting form.
+@ bneet262-22|The living world
+Match the taxa of mango. A: family, B: genus, C: class, D: division, E: order. I: Sapindales, II: Dicotyledonae, III: Anacardiaceae, IV: Angiospermae, V: Mangifera.
+- A-I, B-V, C-II, D-IV, E-III
+- A-II, B-I, C-III, D-IV, E-V
+- A-II, B-III, C-V, D-I, E-IV
+- A-III, B-V, C-II, D-IV, E-I
+= 4
+~ Plant family names end in "-aceae" and orders end in "-ales".
+> So Anacardiaceae is the family and Sapindales is the order.
+> Mangifera is the genus, Dicotyledonae the class and Angiospermae the division.
+! Do not swap the family and the order.
+@ bneet262-23|The living world
+The correct order of taxa from the lowest to the highest is:
+- species, genus, family, order, class, phylum, kingdom
+- genus, order, phylum, species, kingdom, class, family
+- species, order, phylum, class, family, genus, kingdom
+- kingdom, order, class, species, phylum, family, genus
+= 1
+~ Each higher group holds more organisms with fewer shared features.
+> Species is the smallest group and kingdom the largest.
+! Order comes below class.
+@ bneet262-24|Morphology of flowering plants
+Match the placentation. A: marginal, B: axile, C: parietal, D: free central. I: Argemone, II: tomato, III: primrose, IV: pea.
+- A-II, B-IV, C-I, D-III
+- A-IV, B-II, C-III, D-I
+- A-IV, B-III, C-II, D-I
+- A-IV, B-II, C-I, D-III
+= 4
+~ Placentation is the way ovules are arranged in the ovary.
+> Pea is marginal, tomato is axile, Argemone is parietal and primrose is free central.
+! Mustard is parietal like Argemone.
+@ bneet262-25|Photosynthesis in higher plants
+About photorespiration: (a) it does not occur in C₃ plants, (b) it uses $\mathrm{CO_2}$ and gives out $\mathrm{O_2}$, (c) phosphoglycolate is formed, (d) no ATP or NADPH is made. The correct ones are:
+- a and d
+- c and d
+- b and d
+- a and b
+= 2
+~ It happens in C₃ plants when RuBisCO binds $\mathrm{O_2}$.
+> It uses $\mathrm{O_2}$ and releases $\mathrm{CO_2}$, so (a) and (b) are wrong.
+> Phosphoglycolate forms, and the pathway uses ATP but makes neither ATP nor NADPH.
+! It is C₄ plants that avoid it.
+@ bneet262-26|Cell: the unit of life
+Smooth endoplasmic reticulum is:
+- covered with ribosomes
+- the main site of lipid synthesis
+- active in making proteins
+- the site of photosynthesis
+= 2
+~ "Smooth" means without ribosomes.
+> It makes lipids, and in animal cells steroid hormones too.
+> Rough ER carries ribosomes and takes part in protein synthesis.
+! Only the rough type makes proteins.
+@ bneet262-27|Chemical coordination and integration
+Which statement is NOT correct?
+- The α-cells of the pancreas secrete glucagon
+- The α-cells of the pancreas secrete insulin
+- Glucagon stimulates glycogenolysis
+- The β-cells of the pancreas secrete insulin
+= 2
+~ The islets of Langerhans have two main types of cell.
+> α-cells make glucagon, which raises blood glucose by breaking down glycogen.
+> β-cells make insulin, which lowers it.
+! The two hormones have opposite effects.
+@ bneet262-28|Plant growth and development
+Which growth regulator makes the internodes of cabbage lengthen just before flowering?
+- ABA
+- Gibberellin
+- IBA
+- Ethephon
+= 2
+~ This sudden lengthening is called bolting.
+> Gibberellins cause it in rosette plants such as beet and cabbage.
+! Ethephon releases ethylene, which speeds up ripening.
+@ bneet262-29|Cell cycle and cell division
+Match. A: fusion of the protoplasms of two gametes, B: fusion of two nuclei, C: formation of haploid spores. I: meiosis, II: plasmogamy, III: karyogamy.
+- A-II, B-III, C-I
+- A-II, B-I, C-III
+- A-III, B-II, C-I
+- A-I, B-III, C-II
+= 1
+~ These are the three steps of the sexual cycle in fungi.
+> "Plasmo-" refers to protoplasm and "karyo-" to the nucleus.
+> Meiosis in the zygote then gives haploid spores.
+! Plasmogamy comes before karyogamy.
+@ bneet262-30|Animal kingdom
+I: the name Reptilia refers to their creeping or crawling way of moving. II: every reptile has a three-chambered heart.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ There is an exception to the usual reptile heart.
+> The Latin word "repere" means to creep, so I is true.
+> Crocodiles have a four-chambered heart, so II is false.
+! "Every" makes the second statement false.
+@ bneet262-31|Cell cycle and cell division
+I: by the end of prophase I the chromosomes are fully condensed. II: meiosis II resembles a normal mitosis.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Prophase I ends with diakinesis.
+> In diakinesis the chromosomes are fully condensed and the spindle is formed, so I is true.
+> In meiosis II sister chromatids separate, just as in mitosis, so II is true.
+! It is meiosis I, not meiosis II, that halves the chromosome number.
