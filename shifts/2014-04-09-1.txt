@@ -1,0 +1,735 @@
+# JEE Main 2014 · 9 Apr, Shift 1
+@ m1404091-1|Sets and relations
+On the set of real numbers where the functions exist, $a\,P\,b$ means $\sec^2a-\tan^2b=1$. Then $P$ is
+- reflexive and symmetric but not transitive
+- symmetric and transitive but not reflexive
+- an equivalence relation
+- reflexive and transitive but not symmetric
+= 3
+~ Use $\sec^2a=1+\tan^2a$.
+> The condition becomes $\tan^2a=\tan^2b$.
+> Equality of $\tan^2$ is clearly reflexive, symmetric and transitive.
+! Judging the symmetry from the original form, where $a$ and $b$ look different.
+@ m1404091-2|Complex numbers
+$w$ is a complex number with non-zero imaginary part. Find the set of all $z$ with $w-\bar w z=k(1-z)$ for some real $k$.
+- $\{z:|z|=1\}$
+- $\{z:z=\bar z\}$
+- $\{z:z\ne1\}$
+- $\{z:|z|=1,\ z\ne1\}$
+= 4
+~ Solve for $z$ and look at its modulus.
+> $z=\dfrac{w-k}{\bar w-k}$. As $k$ is real, the bottom is the conjugate of the top, so $|z|=1$.
+> $z=1$ would need $w=\bar w$, which is not allowed.
+! Forgetting to leave out $z=1$.
+@ m1404091-3|Quadratic equations
+$ax^2+bx+c=0$ with real $a,b,c$, $a\ne0$, and $2x^2+3x+4=0$ have a common root. Find $a:b:c$.
+- $2:3:4$
+- $1:2:3$
+- $4:3:2$
+- $3:2:1$
+= 1
+~ The second equation has non-real roots, which come in conjugate pairs.
+> Its discriminant is $9-32<0$.
+> With real coefficients, one common non-real root means that both roots are common.
+> So the coefficients are proportional: $2:3:4$.
+! Assuming only one root is shared.
+@ m1404091-4|Quadratic equations
+$\dfrac{1}{\sqrt\alpha}$ and $\dfrac{1}{\sqrt\beta}$ are the roots of $ax^2+bx+1=0$, $a\ne0$. Then $x(x+b^3)+(a^3-3abx)=0$ has the roots
+- $\alpha^{3/2}$ and $\beta^{3/2}$
+- $\alpha\beta^{1/2}$ and $\alpha^{1/2}\beta$
+- $\sqrt{\alpha\beta}$ and $\alpha\beta$
+- $\alpha^{-3/2}$ and $\beta^{-3/2}$
+= 1
+~ Write $a$ and $b$ in terms of $u=\sqrt\alpha$ and $v=\sqrt\beta$.
+> The product $\dfrac{1}{uv}=\dfrac1a$ gives $uv=a$. The sum $\dfrac{u+v}{uv}=-\dfrac ba$ gives $u+v=-b$.
+> The second equation is $x^2-(3ab-b^3)x+a^3=0$.
+> $u^3+v^3=(u+v)^3-3uv(u+v)=-b^3+3ab$ and $u^3v^3=a^3$.
+> So the roots are $u^3=\alpha^{3/2}$ and $v^3=\beta^{3/2}$.
+! Taking $u+v=b$ without the minus sign.
+@ m1404091-5|Matrices and determinants
+$a,b,c$ are non-zero real numbers and the system $(a-1)x=y+z$, $(b-1)y=z+x$, $(c-1)z=x+y$ has a non-trivial solution. Find $ab+bc+ca$.
+- $a+b+c$
+- $abc$
+- $1$
+- $-1$
+= 2
+~ Add $x$, $y$, $z$ to the two sides of the three equations in turn.
+> Each becomes $ax=by=cz=s$, where $s=x+y+z$.
+> If $s=0$ then $x=y=z=0$, so $s\ne0$.
+> $s=\dfrac sa+\dfrac sb+\dfrac sc$ gives $\dfrac1a+\dfrac1b+\dfrac1c=1$, so $ab+bc+ca=abc$.
+! Expanding the determinant and losing a sign. The sum method is shorter.
+@ m1404091-6|Matrices and determinants
+$B$ is a $3\times3$ matrix with $B^2=0$. Find $\det\left[(I+B)^{50}-50B\right]$.
+- $1$
+- $2$
+- $3$
+- $50$
+= 1
+~ In the binomial expansion every term with $B^2$ or higher vanishes.
+> $I$ and $B$ commute, so $(I+B)^{50}=I+50B$.
+> $\det(I+50B-50B)=\det I=1$.
+! Taking the determinant of each part separately.
+@ m1404091-7|Binomial theorem
+How many terms are there in the expansion of $(1+x)^{101}(1+x^2-x)^{100}$ in powers of $x$?
+- $302$
+- $301$
+- $202$
+- $101$
+= 3
+~ Pair $(1+x)$ with $(1-x+x^2)$.
+> The product is $(1+x)(1+x^3)^{100}$.
+> $(1+x^3)^{100}$ has $101$ terms with powers that are multiples of $3$.
+> Multiplying by $x$ gives $101$ more terms with different powers, so there are $202$.
+! Adding the highest power and one, as if no term were missing.
+@ m1404091-8|Permutations and combinations
+Four-digit numbers are made with the digits $3,4,5,6$ without repetition. Find the sum of the unit digits of all these numbers.
+- $432$
+- $108$
+- $36$
+- $18$
+= 2
+~ Each digit is in the units place equally often.
+> There are $4!=24$ numbers, so each digit is there $6$ times.
+> Sum $=6(3+4+5+6)=108$.
+! Multiplying the sum of the digits by $24$.
+@ m1404091-9|Sequences and series
+In an AP of positive integers the sum of the first nine terms is between $200$ and $220$, and the second term is $12$. Find the fourth term.
+- $8$
+- $16$
+- $20$
+- $24$
+= 3
+~ The sum of nine terms is nine times the fifth term.
+> $200<9T_5<220$ gives $T_5=23$ or $24$.
+> $T_5-T_2=3d$ is $11$ or $12$. As $d$ is a whole number, $d=4$.
+> $T_4=12+2\times4=20$.
+! Not checking that $d$ must be a whole number.
+@ m1404091-10|Limits and continuity
+$f$ is continuous and $f\!\left(\dfrac92\right)=\dfrac29$. Find $\displaystyle\lim_{x\to0}f\!\left(\dfrac{1-\cos3x}{x^2}\right)$.
+- $\dfrac92$
+- $\dfrac29$
+- $0$
+- $\dfrac89$
+= 2
+~ For a continuous function the limit can be taken inside.
+> $\dfrac{1-\cos3x}{x^2}\to\dfrac{9}{2}$.
+> So the limit is $f\!\left(\dfrac92\right)=\dfrac29$.
+! Giving the inner limit $\dfrac92$.
+@ m1404091-11|Differentiation
+If $y=e^{nx}$, find $\left(\dfrac{d^2y}{dx^2}\right)\left(\dfrac{d^2x}{dy^2}\right)$.
+- $ne^{nx}$
+- $ne^{-nx}$
+- $1$
+- $-ne^{-nx}$
+= 4
+~ Find each second derivative on its own; they are not reciprocals.
+> $\dfrac{d^2y}{dx^2}=n^2e^{nx}$.
+> $x=\dfrac{\ln y}{n}$, so $\dfrac{d^2x}{dy^2}=-\dfrac{1}{ny^2}=-\dfrac{e^{-2nx}}{n}$.
+> The product is $-ne^{-nx}$.
+! Assuming that the product is $1$, as for first derivatives.
+@ m1404091-12|Functions
+Let $f(x)=\left(\dfrac35\right)^x+\left(\dfrac45\right)^x-1$ for real $x$. The equation $f(x)=0$ has
+- no solution
+- more than two solutions
+- exactly one solution
+- exactly two solutions
+= 3
+~ A strictly decreasing function can be zero at most once.
+> Both powers have bases less than $1$, so $f$ is strictly decreasing.
+> $f(2)=\dfrac{9}{25}+\dfrac{16}{25}-1=0$.
+> So $x=2$ is the only solution.
+! Finding $x=2$ and not checking whether there are others.
+@ m1404091-13|Indefinite integration
+Find $\displaystyle\int\dfrac{\sin^8x-\cos^8x}{1-2\sin^2x\cos^2x}\,dx$.
+- $\dfrac12\sin2x+c$
+- $-\dfrac12\sin2x+c$
+- $-\dfrac12\sin x+c$
+- $-\sin^2x+c$
+= 2
+~ Factorise the top as a difference of squares.
+> $\sin^8x-\cos^8x=(\sin^4x+\cos^4x)(\sin^2x-\cos^2x)$.
+> $\sin^4x+\cos^4x=1-2\sin^2x\cos^2x$ cancels the bottom.
+> What is left is $\displaystyle\int-\cos2x\,dx=-\dfrac12\sin2x+c$.
+! Losing the minus sign in $\sin^2x-\cos^2x=-\cos2x$.
+@ m1404091-14|Definite integration
+Evaluate $\displaystyle\int_0^{1/2}\dfrac{\ln(1+2x)}{1+4x^2}\,dx$.
+- $\dfrac\pi4\ln2$
+- $\dfrac\pi8\ln2$
+- $\dfrac{\pi}{16}\ln2$
+- $\dfrac{\pi}{32}\ln2$
+= 3
+~ Put $2x=\tan\theta$ to reach a standard integral.
+> It becomes $\dfrac12\displaystyle\int_0^{\pi/4}\ln(1+\tan\theta)\,d\theta$.
+> Replacing $\theta$ by $\dfrac\pi4-\theta$ shows that the integral of $\ln(1+\tan\theta)$ is $\dfrac\pi8\ln2$.
+> The answer is $\dfrac{\pi}{16}\ln2$.
+! Forgetting the factor $\dfrac12$ from $dx$.
+@ m1404091-15|Area under curves
+Find the area of $\{(x,y):y^2\le4x,\ y-2x\ge-4\}$.
+- $8$
+- $9$
+- $10$
+- $11$
+= 2
+~ Integrate along $y$, from the parabola to the line.
+> They meet where $\dfrac{y^2}{4}=\dfrac{y+4}{2}$, so $y=-2$ and $y=4$.
+> Area $=\displaystyle\int_{-2}^4\left(\dfrac{y+4}{2}-\dfrac{y^2}{4}\right)dy=9$.
+! Integrating along $x$ with one formula for the whole region.
+@ m1404091-16|Coordinate geometry
+$a$ and $b$ vary so that $\dfrac{1}{a^2}+\dfrac{1}{b^2}=\dfrac14$. Find the locus of the foot of the perpendicular from the origin to $\dfrac xa+\dfrac yb=1$.
+- A circle of radius $2$
+- A circle of radius $4$
+- A hyperbola
+- An ellipse that is not a circle
+= 1
+~ Find the distance of the line from the origin.
+> The distance is $\dfrac{1}{\sqrt{\frac{1}{a^2}+\frac{1}{b^2}}}=2$.
+> The foot is always $2$ units from the origin, so it is on $x^2+y^2=4$.
+! Giving $4$, the square of the radius.
+@ m1404091-17|Coordinate geometry
+$P$ is $(5,3)$ and $R$ is on the $x$-axis. The line $RQ$ is $x-2y=2$ and $PQ$ is parallel to the $x$-axis. On which line is the centroid of triangle $PQR$?
+- $2x+y-9=0$
+- $x-2y+1=0$
+- $5x-2y=0$
+- $2x-5y=0$
+= 4
+~ Find $R$ and $Q$ from the given line.
+> $R$: $y=0$ gives $(2,0)$. $Q$: $y=3$ gives $(8,3)$.
+> The centroid is $\left(\dfrac{5+8+2}{3},\dfrac{3+3+0}{3}\right)=(5,2)$.
+> $2(5)-5(2)=0$, so it is on $2x-5y=0$.
+! Taking $PQ$ parallel to the $y$-axis.
+@ m1404091-18|Circles
+The point $(1,4)$ is inside $x^2+y^2-6x-10y+p=0$, and the circle neither touches nor cuts the axes. In which interval is $p$?
+- $(0,25)$
+- $(25,39)$
+- $(9,25)$
+- $(25,29)$
+= 4
+~ Use one condition for the point and one for the nearer axis.
+> The point is inside: $1+16-6-40+p<0$, so $p<29$.
+> The centre is $(3,5)$ and $r^2=34-p$. The nearer axis is at distance $3$, so $34-p<9$ and $p>25$.
+> So $25<p<29$.
+! Using the farther axis, at distance $5$, which gives $p>9$.
+@ m1404091-19|Conic sections
+$OB$ is the semi-minor axis of an ellipse with foci $F_1$ and $F_2$, and angle $F_1BF_2$ is a right angle. Find the square of the eccentricity.
+- $\dfrac12$
+- $\dfrac{1}{\sqrt2}$
+- $\dfrac14$
+- $\dfrac{1}{2\sqrt2}$
+= 1
+~ Triangle $F_1BF_2$ is isosceles and right-angled, so $OB=OF_1$.
+> $b=c=ae$.
+> $b^2=a^2(1-e^2)=a^2e^2$, so $e^2=\dfrac12$.
+! Giving $e$ instead of $e^2$.
+@ m1404091-20|Three-dimensional geometry
+A line in space makes the same angle $\theta$, $0<\theta\le\dfrac\pi2$, with both the $x$-axis and the $y$-axis. Find the set of all values of $\theta$.
+- $\left(0,\dfrac\pi4\right]$
+- $\left[\dfrac\pi6,\dfrac\pi3\right]$
+- $\left[\dfrac\pi4,\dfrac\pi2\right]$
+- $\left(\dfrac\pi3,\dfrac\pi2\right]$
+= 3
+~ The squares of the direction cosines add up to $1$.
+> $2\cos^2\theta+n^2=1$, and $n^2\ge0$.
+> So $\cos^2\theta\le\dfrac12$, which gives $\dfrac\pi4\le\theta\le\dfrac\pi2$.
+! Reversing the inequality when going from cosine to angle.
+@ m1404091-21|Vectors
+$|\vec a|=2$, $|\vec b|=3$ and $|2\vec a-\vec b|=5$. Find $|2\vec a+\vec b|$.
+- $17$
+- $7$
+- $5$
+- $1$
+= 3
+~ Use $|2\vec a+\vec b|^2+|2\vec a-\vec b|^2=2\left(4|\vec a|^2+|\vec b|^2\right)$.
+> The right side is $2(16+9)=50$.
+> $|2\vec a+\vec b|^2=50-25=25$, so the value is $5$.
+! Adding the lengths as numbers, $4+3=7$.
+@ m1404091-22|Statistics
+In a set of $2n$ distinct observations, each one below the median is increased by $5$ and each of the others is decreased by $3$. The mean of the new set
+- increases by $1$
+- increases by $2$
+- decreases by $1$
+- decreases by $2$
+= 1
+~ Exactly half of the observations are below the median.
+> The change in the total is $5n-3n=2n$.
+> The change in the mean is $\dfrac{2n}{2n}=+1$.
+! Dividing by $n$ instead of $2n$.
+@ m1404091-23|Probability
+$A$ and $B$ are events with $P(A\cup B)=P(A\cap B)$. Which statement need not be true?
+- $P(A)=P(B)$
+- $P(A\cap B')=0$
+- $P(A)+P(B)=1$
+- $P(A'\cap B)=0$
+= 3
+~ The union is made of the intersection and the two "only" parts.
+> $P(A\cup B)=P(A\cap B)+P(A\cap B')+P(A'\cap B)$.
+> So both "only" parts have probability $0$, and then $P(A)=P(B)$.
+> Nothing fixes the sum $P(A)+P(B)$, so it need not be $1$.
+! Mixing it up with the rule $P(A)+P(A')=1$.
+@ m1404091-24|Trigonometry
+If $\mathrm{cosec}\,\theta=\dfrac{p+q}{p-q}$ with $p,q>0$ and $p\ne q$, find $\left|\cot\left(\dfrac\pi4+\dfrac\theta2\right)\right|$.
+- $\sqrt{\dfrac pq}$
+- $\sqrt{\dfrac qp}$
+- $\sqrt{pq}$
+- $pq$
+= 2
+~ $\cot^2\left(\dfrac\pi4+\dfrac\theta2\right)=\dfrac{1-\sin\theta}{1+\sin\theta}$.
+> $\sin\theta=\dfrac{p-q}{p+q}$.
+> $\dfrac{1-\sin\theta}{1+\sin\theta}=\dfrac{2q}{2p}=\dfrac qp$.
+> The value is $\sqrt{\dfrac qp}$.
+! Using the formula for the tangent, which gives the reciprocal.
+@ p1404091-1|Errors and measurement
+In a pendulum experiment $100$ oscillations take $90.0$ s on a watch of least count $1$ s. The length is $20.0$ cm on a scale of least count $1$ mm. Find the error in $g$.
+- $1.7\%$
+- $2.7\%$
+- $4.4\%$
+- $2.27\%$
+= 2
+~ $g\propto\dfrac{l}{T^2}$, so the error in time counts twice.
+> Length: $\dfrac{0.1}{20.0}=0.5\%$. Time: $\dfrac{1}{90}=1.11\%$.
+> $0.5+2(1.11)=2.7\%$.
+! Dividing the error of $1$ s by $100$ but not the time as well.
+@ p1404091-2|Motion in a plane
+A projectile leaves the origin at $t=0$. At $t=2$ s it is at $(40\hat i+50\hat j)$ m. Take $g=10\ \mathrm{m/s^2}$. At what angle to the horizontal was it thrown?
+- $\tan^{-1}\dfrac23$
+- $\tan^{-1}\dfrac32$
+- $\tan^{-1}\dfrac45$
+- $\tan^{-1}\dfrac74$
+= 4
+~ Find the two components of the starting velocity.
+> $u_x=\dfrac{40}{2}=20$ m/s.
+> $50=2u_y-\dfrac12(10)(4)$ gives $u_y=35$ m/s.
+> $\tan\theta=\dfrac{35}{20}=\dfrac74$.
+! Using $\dfrac{50}{40}$, the direction of the position.
+@ p1404091-3|Mechanical properties of fluids
+Water flows at $1.5$ m/s out of a horizontal tube of cross-section $10^{-2}\ \mathrm{m^2}$ and is stopped by a palm. The density of water is $10^3\ \mathrm{kg/m^3}$. What force must the palm give?
+- $15$ N
+- $22.5$ N
+- $33.7$ N
+- $45$ N
+= 2
+~ The force is the momentum destroyed per second, $\rho Av^2$.
+> $10^3\times10^{-2}\times(1.5)^2=22.5$ N.
+! Using $\rho Av$, which is the mass per second.
+@ p1404091-4|Laws of motion
+Block A ($4$ kg) rests on block B ($5$ kg), and B is on a smooth table. When A is pushed, the greatest horizontal force for which both move together is $12$ N. What is the greatest horizontal force on B for which both move together?
+- $30$ N
+- $25$ N
+- $27$ N
+- $15$ N
+= 4
+~ The limiting friction $f$ between the blocks is the same in both cases.
+> Force on A: $12=9a$, so $a=\dfrac43$, and friction alone moves B: $f=5\times\dfrac43=\dfrac{20}{3}$ N.
+> Force on B: friction alone moves A, so $a=\dfrac f4=\dfrac53\ \mathrm{m/s^2}$.
+> $F=9\times\dfrac53=15$ N.
+! Assuming the same force works in both cases.
+@ p1404091-5|Oscillations
+A $1$ kg mass is joined by a light vertical spring to a $4$ kg mass that rests on the ground. The smaller mass oscillates with angular frequency $25$ rad/s and amplitude $1.6$ cm. Take $g=10\ \mathrm{m/s^2}$. What is the greatest force on the floor?
+- $20$ N
+- $10$ N
+- $60$ N
+- $40$ N
+= 3
+~ The force on the floor is the total weight plus the greatest extra push of the spring.
+> The extra push is $m\omega^2A=1\times625\times0.016=10$ N.
+> The weight is $5\times10=50$ N.
+> The greatest force is $60$ N.
+! Leaving out the weight of one of the masses.
+@ p1404091-6|Rotational motion
+A solid cylinder and a solid sphere roll without slipping down two inclines at angles $\theta_c$ and $\theta_s$, with equal accelerations. Find $\dfrac{\sin\theta_c}{\sin\theta_s}$.
+- $\sqrt{\dfrac87}$
+- $\sqrt{\dfrac{15}{14}}$
+- $\dfrac87$
+- $\dfrac{15}{14}$
+= 4
+~ $a=\dfrac{g\sin\theta}{1+I/(MR^2)}$.
+> Cylinder: $a=\dfrac23g\sin\theta_c$. Sphere: $a=\dfrac57g\sin\theta_s$.
+> $\dfrac{\sin\theta_c}{\sin\theta_s}=\dfrac57\times\dfrac32=\dfrac{15}{14}$.
+! Bringing in the masses. They cancel.
+@ p1404091-7|Gravitation
+A spacecraft goes from the Earth's orbit to that of Mars along half an ellipse that touches both orbits. The orbit radii are $1.5\times10^{11}$ m and $2.28\times10^{11}$ m. Estimate the time of travel.
+- $500$ days
+- $320$ days
+- $260$ days
+- $220$ days
+= 3
+~ Use Kepler's third law with the semi-major axis of the transfer ellipse.
+> The semi-major axis is $\dfrac{1.5+2.28}{2}\times10^{11}=1.89\times10^{11}$ m.
+> The period is $\left(\dfrac{1.89}{1.5}\right)^{3/2}=1.41$ years.
+> Half of this is $0.71$ year, about $260$ days.
+! Giving the full period of about $516$ days.
+@ p1404091-8|Mechanical properties of fluids
+Water rises to a height $x$ in a capillary tube at the Earth's surface, and to a height $y$ in the same tube at the bottom of a mine of depth $d$. Find $\dfrac xy$. ($R$ is the Earth's radius.)
+- $1-\dfrac{2d}{R}$
+- $1-\dfrac dR$
+- $\dfrac{R-d}{R+d}$
+- $\dfrac{R+d}{R-d}$
+= 2
+~ The capillary rise $\dfrac{2S\cos\theta}{r\rho g}$ varies as $\dfrac1g$.
+> At depth $d$, $g'=g\left(1-\dfrac dR\right)$.
+> $\dfrac xy=\dfrac{g'}{g}=1-\dfrac dR$.
+! Using the formula for height above the surface.
+@ p1404091-9|Thermal properties
+Water of volume $2$ L in a closed container is heated by a $1$ kW coil, while the container loses $160$ J each second. How long does the water take to warm from $27\ ^\circ$C to $77\ ^\circ$C? The specific heat of water is $4.2\ \mathrm{kJ\,kg^{-1}K^{-1}}$.
+- $8$ min $20$ s
+- $6$ min $2$ s
+- $7$ min
+- $14$ min
+= 1
+~ Only the net power warms the water.
+> Heat needed $=2\times4200\times50=4.2\times10^5$ J.
+> Net power $=1000-160=840$ W.
+> Time $=\dfrac{4.2\times10^5}{840}=500$ s $=8$ min $20$ s.
+! Ignoring the loss, which gives $7$ min.
+@ p1404091-10|Thermodynamics
+A gas obeys $PV=nRT+\alpha V$, with $\alpha$ a positive constant. One mole starts at $T_0$ and $P_0$ and its temperature is doubled at constant pressure. Find the work done by the gas.
+- $\dfrac{P_0T_0R}{P_0-\alpha}$
+- $\dfrac{P_0T_0R}{P_0+\alpha}$
+- $P_0T_0R\ln2$
+- $P_0T_0R$
+= 1
+~ At constant pressure the work is $P_0\,\Delta V$.
+> $V(P_0-\alpha)=RT$, so $V=\dfrac{RT}{P_0-\alpha}$.
+> $\Delta V=\dfrac{RT_0}{P_0-\alpha}$.
+> $W=\dfrac{P_0RT_0}{P_0-\alpha}$.
+! Using the ideal gas result $RT_0$.
+@ p1404091-11|Kinetic theory
+A very good vacuum has a pressure of $4.0\times10^{-15}$ atm at $300$ K. What is the order of the mean distance between the gas molecules? Take $R=8.3\ \mathrm{J\,K^{-1}mol^{-1}}$, $1$ atm $=10^5$ Pa and $N_A=6\times10^{23}\ \mathrm{mol^{-1}}$.
+- $0.2\ \mu$m
+- $0.2$ mm
+- $0.2$ cm
+- $0.2$ nm
+= 2
+~ Find the number of molecules per unit volume, then take the cube root of the volume for each.
+> $n=\dfrac{PN_A}{RT}=\dfrac{4\times10^{-10}\times6\times10^{23}}{8.3\times300}=9.6\times10^{10}\ \mathrm{m^{-3}}$.
+> Mean distance $=n^{-1/3}=2.2\times10^{-4}$ m $\approx0.2$ mm.
+! Taking a square root in place of the cube root.
+@ p1404091-12|Oscillations
+A particle has two motions at right angles: $x=a_1\cos\omega t$ and $y=a_2\cos2\omega t$. What curve does it trace?
+- A circle
+- An ellipse
+- A parabola
+- A straight line
+= 3
+~ Remove $t$ by using $\cos2\omega t=2\cos^2\omega t-1$.
+> $y=a_2\left(\dfrac{2x^2}{a_1^2}-1\right)$.
+> This is (part of) a parabola.
+! Assuming that two perpendicular oscillations always give an ellipse. That needs equal frequencies.
+@ p1404091-13|Waves and sound
+A transverse wave is $y=\dfrac{10}{\pi}\sin\left(\dfrac{2\pi}{T}t-\dfrac{2\pi}{\lambda}x\right)$. For what $\lambda$ is the wave speed twice the greatest particle speed (same length units)?
+- $40$
+- $20$
+- $10$
+- $60$
+= 1
+~ The wave speed is $\dfrac\lambda T$, and the greatest particle speed is $A\omega$.
+> $A\omega=\dfrac{10}{\pi}\cdot\dfrac{2\pi}{T}=\dfrac{20}{T}$.
+> $\dfrac\lambda T=\dfrac{40}{T}$, so $\lambda=40$.
+! Setting the two speeds equal, which gives $20$.
+@ p1404091-14|Electrostatics
+The electric field near the Earth's surface is about $150$ N/C and points towards the centre. Find the net charge on the surface. Take $\varepsilon_0=8.85\times10^{-12}\ \mathrm{C^2N^{-1}m^{-2}}$ and $R_E=6.37\times10^6$ m.
+- $+660$ kC
+- $-660$ kC
+- $-680$ kC
+- $+680$ kC
+= 3
+~ Gauss's law gives $Q=\varepsilon_0E\cdot4\pi R_E^2$, and an inward field means a negative charge.
+> $4\pi R_E^2=5.10\times10^{14}\ \mathrm{m^2}$.
+> $Q=8.85\times10^{-12}\times150\times5.10\times10^{14}=6.8\times10^5$ C.
+> The charge is $-680$ kC.
+! Missing the sign.
+@ p1404091-15|Capacitors
+Three capacitors of $3\ \mu$F each are joined, using all three. Which total capacitance cannot be obtained?
+- $1\ \mu$F
+- $2\ \mu$F
+- $4.5\ \mu$F
+- $6\ \mu$F
+= 4
+~ List the possible ways of joining three equal capacitors.
+> All in series: $1$. All in parallel: $9$.
+> Two in series, with the third in parallel: $1.5+3=4.5$.
+> Two in parallel, with the third in series: $\dfrac{6\times3}{9}=2$.
+> $6\ \mu$F is not in the list.
+! Getting $6$ from two in parallel and leaving the third one out.
+@ p1404091-16|Current electricity
+A DC supply of $220$ V is joined through a $1\ \Omega$ resistance to the terminals of a storage battery of emf $200$ V, in order to charge it. A resistor $R$ is also joined across the battery's terminals. Above what value of $R$, in ohms, does current begin to flow into the battery?
+= 10
+~ The battery charges when the voltage across its terminals would be more than its emf.
+> With no current in the battery, the voltage across $R$ is $\dfrac{220R}{R+1}$.
+> At the limit $\dfrac{220R}{R+1}=200$, so $20R=200$.
+> $R=10\ \Omega$.
+! Setting the current in $R$ to zero instead of the current in the battery.
+@ p1404091-17|Magnetism and matter
+Two small magnetic dipoles lie along the same line, end to end, with centres a distance $x$ apart. The force between them varies as $x^{-n}$. Find $n$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 4
+~ The force is the rate of change of the interaction energy with distance.
+> The axial field of a dipole varies as $\dfrac{1}{x^3}$, and so does the energy $-\vec m\cdot\vec B$.
+> Differentiating, $F\propto\dfrac{1}{x^4}$, so $n=4$.
+! Giving $3$, the power for the field.
+@ p1404091-18|Alternating current
+In a series $LCR$ circuit the rms voltages are in the ratio $V_L:V_C:V_R=1:2:3$. The source has an rms voltage of $100$ V. Find $V_R$, nearly.
+- $50$ V
+- $70$ V
+- $90$ V
+- $95$ V
+= 4
+~ $V^2=V_R^2+(V_L-V_C)^2$.
+> With $V_L=k$: $100=k\sqrt{9+1}$, so $k=31.6$ V.
+> $V_R=3k=95$ V.
+! Adding the three voltages as numbers, which gives $50$ V.
+@ p1404091-19|Ray optics
+A diver looks up from $15$ cm below a still water surface. The refractive index of water is $\dfrac43$. What is the radius of the circle on the surface through which he sees the whole sky?
+- $15\times3\times\sqrt5$ cm
+- $15\times3\sqrt7$ cm
+- $\dfrac{15\times\sqrt7}{3}$ cm
+- $\dfrac{15\times3}{\sqrt7}$ cm
+= 4
+~ Light from the horizon enters at the critical angle.
+> $\sin C=\dfrac34$, so $\tan C=\dfrac{3}{\sqrt7}$.
+> $r=15\tan C=\dfrac{45}{\sqrt7}=17$ cm.
+! Using $\sin C$ in place of $\tan C$.
+@ p1404091-20|Ray optics
+A Galilean telescope has an objective of focal length $30$ cm and a concave eye lens of focal length $3.0$ cm. The final virtual erect image of a distant object is $25$ cm from the eye lens. Find the size of the magnifying power.
+- $11.2$
+- $8.8$
+- $10$
+- $12.5$
+= 2
+~ For a concave eye lens $M=\dfrac{f_o}{f_e}\left(1-\dfrac{f_e}{D}\right)$.
+> Object distance for the eye lens: $\dfrac{1}{u_e}=\dfrac13-\dfrac{1}{25}=\dfrac{22}{75}$.
+> $M=\dfrac{f_o}{u_e}=30\times\dfrac{22}{75}=8.8$.
+! Using the plus sign, which belongs to a convex eyepiece.
+@ p1404091-21|Dual nature of matter
+For which of these, moving at similar speeds, is the de Broglie relation hardest to check by experiment?
+- An electron
+- A proton
+- An $\alpha$-particle
+- A dust particle
+= 4
+~ $\lambda=\dfrac{h}{mv}$ is very small for a heavy body.
+> A dust particle is heavier than the others by many powers of ten.
+> Its wavelength is far too small to show diffraction.
+! Thinking that larger bodies show larger wave effects.
+@ p1404091-22|Atoms and nuclei
+The binding energy of the electron in a hydrogen atom is $13.6$ eV. How much energy removes the electron from the first excited state of $\mathrm{Li^{2+}}$?
+- $122.4$ eV
+- $30.6$ eV
+- $13.6$ eV
+- $3.4$ eV
+= 2
+~ $E_n=\dfrac{13.6Z^2}{n^2}$ eV with $Z=3$ and $n=2$.
+> $\dfrac{13.6\times9}{4}=30.6$ eV.
+! Using $n=1$, which gives $122.4$ eV.
+@ c1404091-1|Electrochemistry
+The standard reduction potentials of metals A, B, C and D ($\mathrm{M^+/M}$) are $-1.2$ V, $0.6$ V, $0.85$ V and $-0.76$ V. In what order are they deposited as the applied voltage is raised?
+- A, C, B, D
+- B, D, C, A
+- C, B, D, A
+- D, A, B, C
+= 3
+~ The ion with the highest reduction potential is reduced first.
+> The order of the potentials is $0.85>0.6>-0.76>-1.2$.
+> So the metals are deposited in the order C, B, D, A.
+! Starting with the most negative potential.
+@ c1404091-2|Equilibrium
+At a certain temperature $50\%$ of $\mathrm{HI}$ is dissociated into $\mathrm{H_2}$ and $\mathrm{I_2}$ at equilibrium. Find the equilibrium constant for $\mathrm{2HI\rightleftharpoons H_2+I_2}$.
+- $1.0$
+- $3.0$
+- $0.5$
+- $0.25$
+= 4
+~ Start with $1$ mol of $\mathrm{HI}$.
+> At equilibrium: $\mathrm{HI}$ $0.5$, $\mathrm{H_2}$ $0.25$, $\mathrm{I_2}$ $0.25$.
+> $K=\dfrac{0.25\times0.25}{(0.5)^2}=0.25$.
+! Taking $0.5$ mol each of $\mathrm{H_2}$ and $\mathrm{I_2}$.
+@ c1404091-3|Solutions
+$120$ g of a compound of molar mass $60$ g/mol is dissolved in $1000$ g of water, and the solution has density $1.12$ g/mL. Find its molarity.
+- $1.00$ M
+- $2.00$ M
+- $2.50$ M
+- $4.00$ M
+= 2
+~ Find the volume from the total mass and the density.
+> Mass of solution $=1120$ g, so the volume is $\dfrac{1120}{1.12}=1000$ mL.
+> Moles $=\dfrac{120}{60}=2$, so the molarity is $2.00$ M.
+! Using the mass of water alone to find the volume.
+@ c1404091-4|Chemical kinetics
+A first-order reaction has a half-life of $15$ min. What fraction is left after $1$ h?
+- $\dfrac14$
+- $\dfrac18$
+- $\dfrac{1}{16}$
+- $\dfrac{1}{32}$
+= 3
+~ Count the half-lives.
+> $\dfrac{60}{15}=4$ half-lives.
+> $\left(\dfrac12\right)^4=\dfrac{1}{16}$.
+! Dividing by $4$ instead of halving four times.
+@ c1404091-5|Electrochemistry
+A current of $10.0$ A for $2.00$ h through a molten salt of metal X deposits $0.250$ mol of X. What is the oxidation state of X in the salt? ($F=96500$ C)
+- $1+$
+- $2+$
+- $3+$
+- $4+$
+= 3
+~ Divide the moles of electrons by the moles of metal.
+> Charge $=10.0\times7200=72000$ C, which is $0.746$ mol of electrons.
+> $\dfrac{0.746}{0.250}=2.98\approx3$.
+! Leaving the time in minutes.
+@ c1404091-6|Chemical thermodynamics
+The enthalpy of formation of $\mathrm{NH_3}$ is $-46.0$ kJ/mol. The enthalpies of formation of $\mathrm{H_2}$ and $\mathrm{N_2}$ from their atoms are $-436$ and $-712$ kJ/mol. Find the average N–H bond enthalpy in $\mathrm{NH_3}$.
+- $+352$ kJ/mol
+- $-1102$ kJ/mol
+- $-964$ kJ/mol
+- $+1056$ kJ/mol
+= 1
+~ Break the bonds in $\mathrm{\frac12N_2+\frac32H_2}$, then make three N–H bonds.
+> $-46=\dfrac12(712)+\dfrac32(436)-3x$.
+> $3x=356+654+46=1056$.
+> $x=352$ kJ/mol.
+! Giving the total for three bonds.
+@ c1404091-7|Mole concept
+What mass of oxygen is there in $3.6$ mol of water?
+- $28.8$ g
+- $18.4$ g
+- $115.2$ g
+- $57.6$ g
+= 4
+~ Each mole of water has one mole of oxygen atoms.
+> $3.6\times16=57.6$ g.
+! Using $32$ g/mol, the value for $\mathrm{O_2}$.
+@ c1404091-8|p-block elements
+$\mathrm{CaF_2}$ and $\mathrm{SiO_2}$ are heated with concentrated $\mathrm{H_2SO_4}$. The gas that comes off gives a white gelatinous precipitate with water. What is the precipitate?
+- Calcium fluorosilicate
+- Silicic acid
+- Hydrofluorosilicic acid
+- Calcium silicate
+= 2
+~ The gas is silicon tetrafluoride.
+> $\mathrm{CaF_2+H_2SO_4\to CaSO_4+2HF}$, and $\mathrm{SiO_2+4HF\to SiF_4+2H_2O}$.
+> $\mathrm{3SiF_4+4H_2O\to H_4SiO_4\downarrow+2H_2SiF_6}$.
+> $\mathrm{H_4SiO_4}$, silicic acid, is the white gelatinous solid.
+! Choosing $\mathrm{H_2SiF_6}$, which stays in solution.
+@ c1404091-9|d- and f-block elements
+A chloride of vanadium ($Z=23$) has a spin-only magnetic moment of $1.73$ BM. Find its formula.
+- $\mathrm{VCl_2}$
+- $\mathrm{VCl_3}$
+- $\mathrm{VCl_4}$
+- $\mathrm{VCl_5}$
+= 3
+~ $\sqrt{n(n+2)}=1.73$ gives one unpaired electron.
+> Vanadium is $3d^34s^2$.
+> One d electron is left in $\mathrm{V^{4+}}$, so the chloride is $\mathrm{VCl_4}$.
+! Giving $\mathrm{VCl_2}$, which has three unpaired electrons.
+@ c1404091-10|Coordination compounds
+An octahedral complex of $\mathrm{Co^{3+}}$ is diamagnetic. What is the hybridisation of the cobalt?
+- $sp^3d^2$
+- $dsp^2$
+- $sp^3$
+- $d^2sp^3$
+= 4
+~ $\mathrm{Co^{3+}}$ is $3d^6$; no unpaired electrons means that all six are paired.
+> The six electrons fill three $3d$ orbitals, which leaves two $3d$ orbitals empty.
+> These two join with one $4s$ and three $4p$ orbitals: $d^2sp^3$.
+! Choosing $sp^3d^2$, which would leave four unpaired electrons.
+@ c1404091-11|Redox reactions
+Which of these is not formed when $\mathrm{H_2S}$ reacts with acidic $\mathrm{K_2Cr_2O_7}$ solution?
+- $\mathrm{K_2SO_4}$
+- $\mathrm{Cr_2(SO_4)_3}$
+- $\mathrm{S}$
+- $\mathrm{CrSO_4}$
+= 4
+~ Dichromate is reduced to chromium(III) and $\mathrm{H_2S}$ is oxidised to sulphur.
+> $\mathrm{K_2Cr_2O_7+4H_2SO_4+3H_2S\to K_2SO_4+Cr_2(SO_4)_3+3S+7H_2O}$.
+> Chromium(II) sulphate does not form.
+! Thinking that the reduction goes on to $+2$.
+@ c1404091-12|Chemical bonding
+Which of these species has an unpaired electron?
+- $\mathrm{N_2}$
+- $\mathrm{F_2}$
+- $\mathrm{O_2^{2-}}$
+- $\mathrm{O_2^-}$
+= 4
+~ A species with an odd number of electrons must have an unpaired one.
+> $\mathrm{O_2^-}$ has $17$ electrons, with one unpaired in a $\pi^*$ orbital.
+> $\mathrm{N_2}$, $\mathrm{F_2}$ and $\mathrm{O_2^{2-}}$ have all their electrons paired.
+! Thinking that peroxide is paramagnetic like $\mathrm{O_2}$.
+@ c1404091-13|Chemical bonding
+Calcium carbide contains the ion $\mathrm{C_2^{2-}}$. What bonds join its two carbon atoms?
+- One $\sigma$ and one $\pi$
+- Two $\sigma$ and one $\pi$
+- Two $\sigma$ and two $\pi$
+- One $\sigma$ and two $\pi$
+= 4
+~ $\mathrm{C_2^{2-}}$ has $14$ electrons, the same as $\mathrm{N_2}$.
+> Its bond order is $3$, so it has a triple bond.
+> A triple bond is one $\sigma$ and two $\pi$ bonds.
+! Counting two $\sigma$ bonds between the same two atoms, which is not possible.
+@ c1404091-14|Coordination compounds
+Which statement about $\mathrm{[Fe(CN)_6]^{3-}}$ and $\mathrm{[FeF_6]^{3-}}$ ($Z=26$ for Fe) is correct?
+- Both are paramagnetic
+- Both are diamagnetic
+- Only $\mathrm{[FeF_6]^{3-}}$ is paramagnetic
+- Only $\mathrm{[Fe(CN)_6]^{3-}}$ is paramagnetic
+= 1
+~ $\mathrm{Fe^{3+}}$ is $3d^5$, so it always has at least one unpaired electron.
+> With the strong ligand $\mathrm{CN^-}$ it is $t_{2g}^5$, with one unpaired electron.
+> With the weak ligand $\mathrm{F^-}$ it is $t_{2g}^3e_g^2$, with five.
+! Assuming that a low-spin complex must be diamagnetic.
+@ c1404091-15|Aldehydes and ketones
+Which reaction does not form a carbon–carbon bond?
+- Aldol condensation
+- Cannizzaro reaction
+- Wurtz reaction
+- Reimer–Tiemann reaction
+= 2
+~ Look at what joins what in each reaction.
+> The aldol, Wurtz and Reimer–Tiemann reactions all join two carbon atoms.
+> In the Cannizzaro reaction a hydride moves from one aldehyde molecule to another. One is oxidised and the other is reduced.
+! Forgetting that the Reimer–Tiemann reaction adds a $\mathrm{CHO}$ group to the ring.
+@ c1404091-16|Hydrocarbons
+Propene is treated with diborane and then with $\mathrm{H_2O_2}$ and $\mathrm{NaOH}$. What is the organic product?
+- $\mathrm{CH_3CH_2OH}$
+- $\mathrm{CH_3CH(OH)CH_3}$
+- $\mathrm{CH_3CH_2CH_2OH}$
+- $\mathrm{(CH_3)_3COH}$
+= 3
+~ Hydroboration followed by oxidation adds water against Markovnikov's rule.
+> Boron goes to the end carbon, which is less crowded.
+> Oxidation puts $\mathrm{OH}$ in place of boron and gives propan-1-ol.
+! Giving propan-2-ol, which comes from acid-catalysed addition of water.
+@ c1404091-17|Haloalkanes and haloarenes
+Arrange $\mathrm{CH_3F}$, $\mathrm{CH_3Cl}$, $\mathrm{CH_3Br}$ and $\mathrm{CH_3I}$ in increasing order of carbon–halogen bond length.
+- CH₃F < CH₃Cl < CH₃Br < CH₃I
+- CH₃F < CH₃Br < CH₃Cl < CH₃I
+- CH₃F < CH₃I < CH₃Br < CH₃Cl
+- CH₃Cl < CH₃Br < CH₃F < CH₃I
+= 1
+~ A larger halogen atom makes a longer bond.
+> The atomic radius rises in the order F < Cl < Br < I.
+> The bond length follows the same order.
+! Mixing it up with the order of bond strength, which is the reverse.
+@ c1404091-18|Alcohols, phenols and ethers
+Which pair is heated together to make allyl phenyl ether?
+- $\mathrm{C_6H_5Br}$ and $\mathrm{CH_2{=}CHCH_2ONa}$
+- $\mathrm{CH_2{=}CHCH_2Br}$ and $\mathrm{C_6H_5ONa}$
+- $\mathrm{C_6H_5CH{=}CHBr}$ and $\mathrm{CH_3ONa}$
+- $\mathrm{CH_2{=}CHBr}$ and $\mathrm{C_6H_5CH_2ONa}$
+= 2
+~ Williamson synthesis needs an alkyl or allyl halide that undergoes substitution easily.
+> The phenoxide ion attacks allyl bromide and gives $\mathrm{C_6H_5OCH_2CH{=}CH_2}$.
+> Bromobenzene does not undergo this substitution.
+! Choosing the pair with bromobenzene, which looks right on paper.
+@ c1404091-19|Aldehydes and ketones
+Acetone is heated with iodine and aqueous $\mathrm{KOH}$. Besides potassium acetate, which organic product forms?
+- Iodoform
+- Acetophenone
+- Iodoacetone only
+- Acetic anhydride
+= 1
+~ Methyl ketones give the haloform reaction.
+> The three hydrogens of one $\mathrm{CH_3}$ group are replaced to give $\mathrm{CH_3COCI_3}$.
+> Hydroxide then splits it into $\mathrm{CHI_3}$, a yellow solid, and acetate.
+! Stopping at the first substitution. In base it goes on to all three hydrogens.
