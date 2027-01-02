@@ -1,0 +1,636 @@
+# JEE Main 2022 · 30 Jun, Shift 1
+@ p2206301-1|Motion in a plane
+A truck starts from rest and moves along $+x$ at $5$ m/s². At $t = 20$ s a ball is let go from its top, and it hits the ground $1$ s later. With $g = 10$ m/s² and $\hat j$ pointing up, the velocity of the ball in m/s as it hits the ground is
+- $100\hat i$
+- $-10\hat j$
+- $10\hat i-100\hat j$
+- $100\hat i-10\hat j$
+= 4
+~ The ball keeps the horizontal velocity that the truck had when it was let go.
+> Horizontal: $5\times20 = 100$ m/s, and it does not change.
+> Vertical: $gt = 10$ m/s downwards.
+! Letting the ball go on speeding up with the truck.
+@ p2206301-2|Errors and measurement
+On a vernier scale $n$ divisions of the main scale match $n+1$ divisions of the vernier. Each centimetre of the main scale has $5$ equal parts. The least count is
+- $\dfrac5{n+1}$ mm
+- $\dfrac2{n+1}$ mm
+- $\dfrac{2n}{n+1}$ mm
+- $\dfrac{5n}{n+1}$ mm
+= 2
+~ Least count $=$ one main division minus one vernier division.
+> One main division: $\dfrac{10}5 = 2$ mm.
+> One vernier division: $\dfrac{2n}{n+1}$ mm.
+> Difference: $2-\dfrac{2n}{n+1} = \dfrac2{n+1}$ mm.
+! Giving the size of a vernier division.
+@ p2206301-3|Gravitation
+The radii of planets A and B are in the ratio $2:3$ and their densities in the ratio $3:5$. The ratio of the gravitational accelerations at their surfaces is
+- $2:5$
+- $9:4$
+- $9:8$
+- $9:10$
+= 1
+~ $g = \dfrac{GM}{R^2} = \dfrac43\pi G\rho R$.
+> Ratio: $\dfrac{2\times3}{3\times5} = \dfrac25$.
+! Using $g\propto\rho/R^2$ and forgetting that the mass grows with $R^3$.
+@ p2206301-4|Mechanical properties of fluids
+An air bubble of radius $r$ and negligible weight rises at a steady speed $v$ through a liquid of density $\sigma$. The viscosity of the liquid is
+- $\dfrac{4r\sigma g}{9v}$
+- $\dfrac{2\pi r^2\sigma g}{9v}$
+- $\dfrac{2r^2\sigma g}{9v}$
+- $\dfrac{2r^2\sigma g}{3\pi v}$
+= 3
+~ At a steady speed the upthrust equals the viscous drag.
+> $\dfrac43\pi r^3\sigma g = 6\pi\eta rv$.
+> $\eta = \dfrac{2r^2\sigma g}{9v}$.
+! Leaving a factor of $\pi$ in the answer. It cancels.
+@ p2206301-5|Laws of motion
+A $2$ kg block is pressed against a vertical wall by a horizontal force of $50$ N. The coefficient of static friction is $0.5$. With $g = 10$ m/s², the largest upward force that can act on the block without moving it up is
+- $10$ N
+- $20$ N
+- $25$ N
+- $45$ N
+= 4
+~ When the block is about to move up, friction acts downwards at its limit.
+> Limiting friction: $0.5\times50 = 25$ N. Weight: $20$ N.
+> $F = 20+25 = 45$ N.
+! Taking friction upwards, which gives the smallest force and not the largest.
+@ p2206301-6|Work, energy and power
+Bodies A ($5$ kg) and B ($8$ kg) move so that the momentum of B is twice that of A. The ratio of their kinetic energies, A to B, is
+- $4:5$
+- $2:5$
+- $5:4$
+- $5:2$
+= 2
+~ $K = \dfrac{p^2}{2m}$.
+> $\dfrac{K_A}{K_B} = \dfrac{p^2/5}{4p^2/8} = \dfrac{1/5}{1/2} = \dfrac25$.
+! Forgetting to square the ratio of the momenta.
+@ p2206301-7|Thermal properties
+A constant-volume gas thermometer reads $100$ cm of mercury in melting ice and $180$ cm in a hot liquid. With $0$ °C $= 273$ K, the temperature of the liquid is about
+- $491$ K
+- $300$ K
+- $400$ K
+- $600$ K
+= 1
+~ At constant volume $p\propto T$.
+> $T = 273\times\dfrac{180}{100} = 491$ K.
+! Scaling the Celsius temperature.
+@ p2206301-8|Moving charges and magnetism
+A flat spiral coil of $n$ closely wound turns has inner radius $r_1$ and outer radius $r_2$ and carries a current $I$. The magnetic field at its centre is
+- $\dfrac{\mu_0nI}{r_2}$
+- $\dfrac{\mu_0nI}{2(r_2-r_1)}$
+- $\dfrac{\mu_0nI}{2(r_2-r_1)}\ln\dfrac{r_2}{r_1}$
+- $\dfrac{\mu_0nI}{r_2-r_1}\ln\dfrac{r_1}{r_2}$
+= 3
+~ Add up the fields $\dfrac{\mu_0I}{2r}$ of thin rings.
+> A ring of width $dr$ holds $\dfrac n{r_2-r_1}dr$ turns.
+> $B = \displaystyle\int_{r_1}^{r_2}\dfrac{\mu_0I}{2r}\cdot\dfrac n{r_2-r_1}dr$.
+> $= \dfrac{\mu_0nI}{2(r_2-r_1)}\ln\dfrac{r_2}{r_1}$.
+! Using the average radius for all the turns.
+@ p2206301-9|Capacitors
+A parallel plate capacitor has capacitance $C_0$ with air. A slab of relative permittivity $\varepsilon_r$, as thick as the gap, now covers half the area of the plates. The new capacitance is
+- $C_0(1+\varepsilon_r)$
+- $\dfrac{C_0\varepsilon_r}2$
+- $C_0+\varepsilon_r$
+- $\dfrac{C_0(1+\varepsilon_r)}2$
+= 4
+~ The two halves have the same voltage, so they are in parallel.
+> Air half: $\dfrac{C_0}2$. Filled half: $\dfrac{\varepsilon_rC_0}2$.
+> Sum: $\dfrac{C_0(1+\varepsilon_r)}2$.
+! Combining the halves in series, which is for slabs stacked across the gap.
+@ p2206301-10|Thermodynamics
+A monatomic ideal gas at $75$ kPa is compressed adiabatically from $1200$ cm³ to $150$ cm³. The work done on the gas is
+- $79$ J
+- $405$ J
+- $4050$ J
+- $9590$ J
+= 2
+~ Work on the gas $= \dfrac{p_2V_2-p_1V_1}{\gamma-1}$ with $\gamma = \dfrac53$.
+> $p_1V_1 = 75000\times1.2\times10^{-3} = 90$ J.
+> $p_2V_2 = 90\times8^{2/3} = 360$ J.
+> $W = \dfrac{270}{2/3} = 405$ J.
+! Using $8^{5/3}$ for the ratio of $pV$. That is the ratio of the pressures.
+@ p2206301-11|Waves and sound
+A wave of wavelength $4.0$ cm and frequency $100$ Hz travels along $+x$. With $x$ in cm and $t$ in s, its equation can be
+- $y = A\sin\pi(0.5x-200t)$
+- $y = A\sin(0.50\pi x-100\pi t)$
+- $y = A\sin2\pi(0.25x-50t)$
+- $y = A\sin\left(\dfrac{2\pi}4x-\dfrac{2\pi}{100}t\right)$
+= 1
+~ The form is $A\sin(kx-\omega t)$.
+> $k = \dfrac{2\pi}4 = 0.5\pi$ cm⁻¹.
+> $\omega = 2\pi\times100 = 200\pi$ s⁻¹.
+! Using $\omega = \pi f$.
+@ p2206301-12|Electromagnetic waves
+The electric field of a wave in a medium has an amplitude of $300$ V/m. Its wave number is $5\pi\times10^3$ m⁻¹ and its angular frequency is $3\pi\times10^{11}$ s⁻¹. The amplitude of its magnetic field is
+- $1\times10^{-6}$ T
+- $18\times10^{-9}$ T
+- $5\times10^{-6}$ T
+- $21\times10^{-9}$ T
+= 3
+~ $B_0 = \dfrac{E_0}v$, where $v$ is the speed in the medium.
+> $v = \dfrac\omega k = \dfrac{3\times10^{11}}{5\times10^3} = 6\times10^7$ m/s.
+> $B_0 = \dfrac{300}{6\times10^7} = 5\times10^{-6}$ T.
+! Dividing by $3\times10^8$ m/s, which is for a vacuum.
+@ p2206301-13|Current electricity
+A cable made of one copper wire of radius $9$ mm has a resistance of $14\ \Omega$. It is replaced by seven insulated copper wires of the same length, each of radius $3$ mm, in parallel. The new resistance is
+- $9\ \Omega$
+- $18\ \Omega$
+- $28\ \Omega$
+- $126\ \Omega$
+= 2
+~ $R\propto\dfrac1{\text{area}}$.
+> One thin wire: $14\times\dfrac{81}9 = 126\ \Omega$.
+> Seven in parallel: $\dfrac{126}7 = 18\ \Omega$.
+! Comparing radii in place of areas.
+@ p2206301-14|Alternating current
+In a series RLC circuit both $L$ and $C$ are doubled and $R$ stays the same. The resonant frequency $f$ and the quality factor $Q$ become
+- $2f$ and $Q$
+- $f$ and $2Q$
+- $\dfrac f2$ and $\dfrac Q2$
+- $\dfrac f2$ and $Q$
+= 4
+~ $f = \dfrac1{2\pi\sqrt{LC}}$ and $Q = \dfrac1R\sqrt{\dfrac LC}$.
+> $LC$ becomes $4$ times as large, so $f$ is halved.
+> $\dfrac LC$ stays the same, so $Q$ does not change.
+! Using $Q = \dfrac{\omega L}R$ and forgetting that $\omega$ is halved.
+@ p2206301-15|Wave optics
+In Young's experiment the widths of the slits are in the ratio $9:16$, and the intensity from a slit is proportional to its width. The ratio of the greatest to the least intensity is
+- $49:1$
+- $7:1$
+- $4:3$
+- $16:9$
+= 1
+~ The amplitude is the square root of the intensity.
+> Amplitudes: $3:4$.
+> Ratio: $\left(\dfrac{4+3}{4-3}\right)^2 = 49$.
+! Forgetting to square, which gives $7:1$.
+@ p2206301-16|Dual nature of matter
+A source gives out $9\times10^{20}$ photons each second at $600$ nm. At the same power, the number of photons each second at $800$ nm is
+- $6\times10^{20}$
+- $9\times10^{20}$
+- $12\times10^{20}$
+- $24\times10^{20}$
+= 3
+~ The energy of a photon is $\dfrac{hc}\lambda$, so at fixed power the number grows with $\lambda$.
+> $N = 9\times10^{20}\times\dfrac{800}{600} = 12\times10^{20}$.
+! Turning the ratio upside down.
+@ p2206301-17|Atoms and nuclei
+A hydrogen atom in its ground state absorbs $12.09$ eV. The angular momentum of its electron increases by
+- $1.05\times10^{-34}$ J s
+- $2.11\times10^{-34}$ J s
+- $3.16\times10^{-34}$ J s
+- $4.22\times10^{-34}$ J s
+= 2
+~ Find the new level, then use $L = \dfrac{nh}{2\pi}$.
+> $-13.6+12.09 = -1.51$ eV, which is $n = 3$.
+> $\Delta L = (3-1)\dfrac h{2\pi} = 2\times1.055\times10^{-34}$ J s.
+! Giving the new angular momentum in place of the increase.
+@ p2206301-18|Moving charges and magnetism
+A cyclotron works at $10$ MHz and its dees have a radius of $60$ cm. The greatest kinetic energy it can give a proton ($m = 1.67\times10^{-27}$ kg) is about
+- $7.4$ MeV
+- $14.9$ MeV
+- $7.4$ GeV
+- $704$ GeV
+= 1
+~ At the edge $v = 2\pi fR$.
+> $v = 2\pi\times10^7\times0.6 = 3.77\times10^7$ m/s.
+> $K = \dfrac12mv^2 = 1.19\times10^{-12}$ J.
+> Divide by $1.6\times10^{-13}$ J per MeV: $7.4$ MeV.
+! Leaving out the $\dfrac12$, which gives $14.9$ MeV.
+@ p2206301-19|Communication systems
+A carrier of amplitude $44$ V is amplitude modulated by a signal of amplitude $11$ V. The smallest amplitude of the modulated wave is
+- $8.25$ V
+- $13.75$ V
+- $55$ V
+- $33$ V
+= 4
+~ The amplitude swings between $A_c-A_m$ and $A_c+A_m$.
+> Smallest: $44-11 = 33$ V.
+! Giving the largest value, $55$ V.
+@ p2206301-20|Mechanical properties of fluids
+The pressure inside a liquid drop of radius $2$ mm is $500$ N/m² more than outside. Its surface tension is $x\times10^{-3}$ N/m. Find $x$.
+= 500
+~ A drop has one surface, so the excess pressure is $\dfrac{2T}r$.
+> $T = \dfrac{500\times2\times10^{-3}}2 = 0.5$ N/m.
+> $0.5 = 500\times10^{-3}$, so $x = 500$.
+! Using $\dfrac{4T}r$, which is for a soap bubble.
+@ p2206301-21|Electrostatics
+Eight equal charged drops of mercury, each at $12$ V, join into one drop. The electrical potential energy of the big drop is how many times that of one small drop?
+= 32
+~ The energy of a charged drop is $\dfrac{kQ^2}{2R}$.
+> Charge: $8$ times. Radius: $8^{1/3} = 2$ times.
+> Energy: $\dfrac{64}2 = 32$ times.
+! Multiplying by $8$ only, as if the energy just added up.
+@ p2206301-22|Alternating current
+A series LCR circuit has $R = \dfrac{250}{11}\ \Omega$ and $X_L = \dfrac{70}{11}\ \Omega$ and is joined to a $220$ V, $50$ Hz supply. Find, in $\mu$F, the capacitance that gives the largest average power. Take $\pi = \dfrac{22}7$.
+= 500
+~ The average power is largest at resonance, when $X_C = X_L$.
+> $C = \dfrac1{2\pi fX_L} = \dfrac1{100\times\frac{22}7\times\frac{70}{11}}$.
+> $= \dfrac1{2000}$ F $= 500\ \mu$F.
+! Setting $X_C$ equal to $R$.
+@ p2206301-23|Atoms and nuclei
+A hydrogen atom in its first excited state absorbs a photon and goes to a state in which the potential energy of the electron is $-1.08$ eV. The energy of the photon is about
+- $0.54$ eV
+- $2.86$ eV
+- $2.32$ eV
+- $3.40$ eV
+= 2
+~ The potential energy is twice the total energy.
+> New total energy: about $-0.54$ eV, which is $n = 5$.
+> First excited state: $-3.4$ eV.
+> Photon: $3.4-0.544 = 2.86$ eV.
+! Using $-1.08$ eV as the total energy.
+@ p2206301-24|Semiconductors
+A Zener diode with a breakdown voltage of $10$ V can take at most $0.4$ W. The supply can go up to $15$ V. Ignoring the load, the series resistance in ohm that protects the diode is
+= 125
+~ The resistor takes the extra voltage at the largest allowed current.
+> Largest current: $\dfrac{0.4}{10} = 0.04$ A.
+> Voltage on the resistor: $15-10 = 5$ V.
+> $R = \dfrac5{0.04} = 125\ \Omega$.
+! Dividing the full $15$ V by the current.
+@ p2206301-25|Waves and sound
+A car moves straight away from a factory at $72$ km/h. A wind blows in the same direction at $72$ km/h. The factory siren has a frequency of $720$ Hz and sound travels at $340$ m/s in still air. The frequency heard in the car, in Hz, is
+= 680
+~ The wind adds to the speed of sound.
+> $72$ km/h $= 20$ m/s. Speed of sound along the wind: $360$ m/s.
+> $f' = 720\times\dfrac{360-20}{360} = 680$ Hz.
+! Leaving out the wind, which gives about $678$ Hz.
+@ c2206301-1|Atomic structure
+The numbers of radial nodes and of all nodes of a $4p$ orbital are
+- $2$ and $2$
+- $3$ and $4$
+- $4$ and $4$
+- $2$ and $3$
+= 4
+~ Radial nodes: $n-l-1$. All nodes: $n-1$.
+> Radial: $4-1-1 = 2$.
+> Total: $4-1 = 3$, so there is one angular node.
+! Counting only the radial nodes in the total.
+@ c2206301-2|Equilibrium
+$2\mathrm A(g)\rightleftharpoons2\mathrm B(g)+\mathrm C(g)$ has equilibrium constant $K_1$, and $\mathrm A(g)\rightleftharpoons\mathrm B(g)+\dfrac12\mathrm C(g)$ has $K_2$. Then
+- $K_1 = \sqrt{K_2}$
+- $K_2 = \sqrt{K_1}$
+- $K_2 = K_1^{3/4}$
+- $K_1 = K_2^{3/4}$
+= 2
+~ Multiplying an equation by a number raises its constant to that power.
+> The second equation is half of the first.
+> $K_2 = K_1^{1/2}$.
+! Halving the constant itself.
+@ c2206301-3|Electrochemistry
+The potential of which half-cell depends on the pH?
+- $\mathrm{MnO_4^-\,|\,Mn^{2+}}$
+- $\mathrm{Fe^{3+},Fe^{2+}\,|\,Pt}$
+- $\mathrm{Cl^-\,|\,AgCl\,|\,Ag}$
+- $\mathrm{F_2\,|\,F^-}$
+= 1
+~ Look for $\mathrm{H^+}$ in the half-reaction.
+> $\mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}$.
+> The other three half-reactions have no $\mathrm{H^+}$.
+! Forgetting the $\mathrm{H^+}$ that turns the oxygen into water.
+@ c2206301-4|Periodic properties
+The order of the size of the (negative) electron gain enthalpy in group 16 is
+- $\mathrm{O>S>Se>Te}$
+- $\mathrm{O<S<Se<Te}$
+- $\mathrm{O<S>Se>Te}$
+- $\mathrm{O<S>Se<Te}$
+= 3
+~ Oxygen is so small that the added electron is strongly repelled.
+> Values in kJ/mol: $\mathrm O\ 141$, $\mathrm S\ 200$, $\mathrm{Se}\ 195$, $\mathrm{Te}\ 190$.
+> It jumps from O to S and then falls slowly.
+! Assuming a steady fall from oxygen.
+@ c2206301-5|p-block elements
+Red phosphorus is made by heating A at $573$ K in an inert gas, and it changes to B when heated in a sealed tube at $803$ K. A and B are
+- $\alpha$-black phosphorus and white phosphorus
+- $\beta$-black phosphorus and white phosphorus
+- white phosphorus and $\beta$-black phosphorus
+- white phosphorus and $\alpha$-black phosphorus
+= 4
+~ White phosphorus is the least stable form and black the most stable.
+> White phosphorus at $573$ K turns to red.
+> Red phosphorus at $803$ K in a sealed tube gives $\alpha$-black.
+! Choosing $\beta$-black, which is made from white phosphorus at $473$ K under high pressure.
+@ c2206301-6|Coordination compounds
+Which compound gives a white precipitate with $\mathrm{BaCl_2}$ solution but none with $\mathrm{AgNO_3}$?
+- $[\mathrm{Co(NH_3)_5Br}]\mathrm{SO_4}$
+- $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Br}$
+- $[\mathrm{Pt(NH_3)_4Cl_2}]\mathrm{Br_2}$
+- $[\mathrm{Pt(NH_3)_4Br_2}]\mathrm{Cl_2}$
+= 1
+~ Only the ions outside the bracket react.
+> White with $\mathrm{BaCl_2}$ means free $\mathrm{SO_4^{2-}}$.
+> The $\mathrm{Br}$ is bound to cobalt, so $\mathrm{AgNO_3}$ gives nothing.
+! Counting the bromine inside the bracket as a free ion.
+@ c2206301-7|Biomolecules
+The sugar that DNA gives on complete hydrolysis is
+- a hexose
+- a pentose
+- a disaccharide
+- a polysaccharide
+= 2
+~ The sugar of DNA is 2-deoxyribose, with five carbons.
+> Full hydrolysis gives this sugar, phosphoric acid and four bases.
+! Thinking of glucose, a hexose.
+@ c2206301-8|Organic analysis
+Neutral $\mathrm{FeCl_3}$ solution is a test for
+- the sulphide ion and the alcoholic $\mathrm{OH}$ group
+- the sulphide ion and the phenolic $\mathrm{OH}$ group
+- the acetate ion and the phenolic $\mathrm{OH}$ group
+- the acetate ion and the alcoholic $\mathrm{OH}$ group
+= 3
+~ $\mathrm{Fe^{3+}}$ forms coloured complexes.
+> With acetate it gives a deep red colour.
+> With phenols it gives violet, blue or green colours.
+! Including alcohols. They give no colour with $\mathrm{FeCl_3}$.
+@ c2206301-9|Solid state
+An element has a body-centred cubic cell of edge $200$ pm and a density of $5$ g/cm³. The number of atoms in $300$ g of it is ($N_A = 6.0\times10^{23}$ per mol)
+- $5N_A$
+- $6N_A$
+- $15N_A$
+- $25N_A$
+= 4
+~ Find the mass of a cell, which holds $2$ atoms.
+> Volume of a cell: $(2\times10^{-8})^3 = 8\times10^{-24}$ cm³. Mass: $4\times10^{-23}$ g.
+> Cells in $300$ g: $7.5\times10^{24}$.
+> Atoms: $1.5\times10^{25} = 25N_A$.
+! Counting one atom per cell.
+@ c2206301-10|Hydrogen
+Match each hydride with its description.
+(a) sodium hydride, (b) silane, (c) vanadium hydride, (d) aluminium hydride
+(i) Lewis acid, (ii) saline hydride, (iii) molecular hydride, (iv) non-stoichiometric hydride
+- a–ii, b–iii, c–iv, d–i
+- a–ii, b–iv, c–iii, d–i
+- a–iii, b–ii, c–i, d–iv
+- a–i, b–iii, c–iv, d–ii
+= 1
+~ The type of hydride depends on the type of element.
+> Sodium is an s-block metal: ionic (saline).
+> Silicon is a non-metal: molecular.
+> Vanadium is a d-block metal: non-stoichiometric.
+> $\mathrm{AlH_3}$ has an incomplete octet: Lewis acid.
+! Calling silane a Lewis acid. Its octet is complete.
+@ c2206301-11|s-block elements
+Which statement about the oxygen compounds of alkali metals is right?
+- The peroxides are coloured
+- The superoxides are paramagnetic
+- The normal oxides are paramagnetic
+- The peroxides are coloured and paramagnetic
+= 2
+~ Look for unpaired electrons in the anion.
+> $\mathrm{O_2^-}$ has one unpaired electron, so superoxides are paramagnetic and coloured.
+> $\mathrm{O^{2-}}$ and $\mathrm{O_2^{2-}}$ have none, so they are diamagnetic and colourless when pure.
+! Mixing up peroxide and superoxide ions.
+@ c2206301-12|Environmental chemistry
+Which substance is not used for dry cleaning of clothes?
+- Tetrachloroethene
+- Liquid carbon dioxide
+- Ethanol
+- Hydrogen peroxide
+= 3
+~ Dry cleaning needs a solvent for grease or a safe bleach.
+> Tetrachloroethene was the old solvent.
+> Liquid $\mathrm{CO_2}$ with a detergent and $\mathrm{H_2O_2}$ are the cleaner choices of green chemistry.
+> Ethanol is not used.
+! Rejecting liquid $\mathrm{CO_2}$ because it sounds unlikely.
+@ c2206301-13|Organic purification
+On a silica plate the $R_f$ values of A, B and C are $0.72$, $0.48$ and $0.20$. They are then separated on a silica column. Which statement is wrong?
+- A is the least polar
+- A comes out first
+- C is held most strongly by the silica
+- C is the most soluble in the moving solvent
+= 4
+~ A large $R_f$ means that the compound moves easily with the solvent.
+> A moves farthest: it is the least polar, the most soluble in the solvent and the first to come out.
+> C moves least, because silica holds it strongly.
+! Reading a small $R_f$ as high solubility in the solvent.
+@ c2206301-14|Mole concept
+$2.86\times10^3$ g of $\mathrm{Cu_2O}$ is heated with $4.77\times10^3$ g of $\mathrm{Cu_2S}$: $\mathrm{2Cu_2O+Cu_2S\to6Cu+SO_2}$. Find the mass of copper formed in grams. (Cu $= 63.5$, S $= 32$, O $= 16$)
+= 3810
+~ Find which reactant runs out first.
+> $\mathrm{Cu_2O}$: $\dfrac{2860}{143} = 20$ mol. $\mathrm{Cu_2S}$: $\dfrac{4770}{159} = 30$ mol.
+> $20$ mol of $\mathrm{Cu_2O}$ needs only $10$ mol of $\mathrm{Cu_2S}$, so $\mathrm{Cu_2O}$ is the limit.
+> Copper: $60$ mol $= 3810$ g.
+! Working from $\mathrm{Cu_2S}$, which is left over.
+@ c2206301-15|Chemical bonding
+How many of these molecules have a net dipole moment? $\mathrm{NF_3,\ BF_3,\ BeF_2,\ CHCl_3,\ H_2S,\ SiF_4,\ CCl_4,\ PF_5}$
+= 3
+~ In a symmetrical molecule the bond dipoles cancel.
+> $\mathrm{BF_3}$, $\mathrm{BeF_2}$, $\mathrm{SiF_4}$, $\mathrm{CCl_4}$ and $\mathrm{PF_5}$ are symmetrical.
+> $\mathrm{NF_3}$ (pyramid), $\mathrm{CHCl_3}$ and $\mathrm{H_2S}$ (bent) are not.
+! Leaving out $\mathrm{NF_3}$ because its dipole is small.
+@ c2206301-16|Chemical kinetics
+A first-order reaction has $A = 4\times10^{13}$ s⁻¹ and $E_a = 8.3$ kJ/mol. With $R = 8.3$ J/(K mol), $\ln10 = 2.3$ and $\log2 = 0.30$, its rate constant is $2\times10^{-6}$ s⁻¹ at about
+- $22.5$ K
+- $44.4$ K
+- $225$ K
+- $51.8$ K
+= 1
+~ $\ln\dfrac Ak = \dfrac{E_a}{RT}$.
+> $\dfrac Ak = 2\times10^{19}$, and its natural log is $2.3\times19.3 = 44.4$.
+> $\dfrac{E_a}R = 1000$ K.
+> $T = \dfrac{1000}{44.4} = 22.5$ K.
+! Using the log to base $10$ without the factor $2.3$.
+@ c2206301-17|Coordination compounds
+In the brown complex $[\mathrm{Fe(H_2O)_5(NO)}]^{2+}$ of the ring test for nitrate, the oxidation state of iron is $+x$, with $\mathrm{NO}$ counted as $\mathrm{NO^+}$. Find $x$.
+= 1
+~ Water is neutral and $\mathrm{NO}$ is counted as $\mathrm{NO^+}$.
+> $x+0+1 = 2$.
+> $x = 1$.
+! Treating $\mathrm{NO}$ as neutral, which gives $+2$.
+@ c2206301-18|Organic purification
+An organic compound has $51.6\%$ sulphur. In a Carius tube a sample of it gives $0.752$ g of $\mathrm{BaSO_4}$ ($233$ g/mol, S $= 32$). The mass of the sample is $x\times10^{-1}$ g. Find $x$ to the nearest whole number.
+= 2
+~ All the sulphur ends up in $\mathrm{BaSO_4}$.
+> Sulphur: $0.752\times\dfrac{32}{233} = 0.103$ g.
+> Sample: $\dfrac{0.103}{0.516} = 0.20$ g.
+> So $x = 2$.
+! Giving the mass of sulphur.
+@ c2206301-19|Hydrocarbons
+A hydrocarbon X has a molar mass of $80$ g/mol. $10.0$ mg of X takes up $8.40$ mL of $\mathrm{H_2}$ at STP ($22.4$ L/mol). Its ozonolysis gives only formaldehyde and a dialdehyde. How many molecules in all form from the ozonolysis of one molecule of X?
+= 4
+~ The $\mathrm{H_2}$ gives the number of double bonds.
+> X: $0.125$ mmol. $\mathrm{H_2}$: $0.375$ mmol. So there are three $\mathrm{C{=}C}$ bonds and X is $\mathrm{C_6H_8}$.
+> Only formaldehyde and a dialdehyde form, so X is $\mathrm{CH_2{=}CH{-}CH{=}CH{-}CH{=}CH_2}$.
+> It gives $2\,\mathrm{HCHO}+2\,\mathrm{OHC{-}CHO}$, which is $4$ molecules.
+! Counting the kinds of products, which is $2$.
+@ c2206301-20|Surface chemistry
+$100$ mL of $0.3$ M acetic acid ($60$ g/mol) is shaken with $0.8$ g of charcoal. The concentration falls to $0.125$ M. The mass of acid taken up per gram of charcoal is $x\times10^{-4}$ g. Find $x$.
+= 13125
+~ Find the acid lost from the solution.
+> Moles lost: $0.1\times(0.3-0.125) = 0.0175$.
+> Mass: $0.0175\times60 = 1.05$ g.
+> Per gram: $\dfrac{1.05}{0.8} = 1.3125$ g $= 13125\times10^{-4}$ g.
+! Forgetting to divide by $0.8$ g.
+@ m2206301-1|Sets and relations
+$S_1 = \left\{x\in\mathbb R-\{1,2\}:\dfrac{(x+2)(x^2+3x+5)}{-2+3x-x^2}\ge0\right\}$ and $S_2 = \{x\in\mathbb R:3^{2x}-3^{x+1}-3^{x+2}+27\le0\}$. Then $S_1\cup S_2$ is
+- $(-\infty,-2]\cup(1,2)$
+- $(-\infty,-2]\cup[1,2]$
+- $(-2,1]\cup[2,\infty)$
+- $(-\infty,2]$
+= 2
+~ Solve each inequality separately.
+> $x^2+3x+5>0$ always, and the denominator is $-(x-1)(x-2)$.
+> So $\dfrac{x+2}{(x-1)(x-2)}\le0$: $S_1 = (-\infty,-2]\cup(1,2)$.
+> With $t = 3^x$: $t^2-12t+27\le0$, so $3\le t\le9$ and $S_2 = [1,2]$.
+> The union is $(-\infty,-2]\cup[1,2]$.
+! Forgetting to turn the sign round when the minus is taken out.
+@ m2206301-2|Complex numbers
+The real part of $\dfrac{(1+2i)^8(1-2i)^2}{(3+2i)(4+6i)}$ is
+- $\dfrac{500}{13}$
+- $\dfrac{110}{13}$
+- $\dfrac{55}6$
+- $\dfrac{550}{13}$
+= 4
+~ Pair $(1+2i)^2$ with $(1-2i)^2$, which gives $25$.
+> $(1+2i)^6 = (-3+4i)^3 = 117+44i$.
+> Denominator: $12+18i+8i-12 = 26i$.
+> $\dfrac{25(117+44i)}{26i}$ has real part $\dfrac{25\times44}{26} = \dfrac{550}{13}$.
+! Taking the real part of the top before dividing by $26i$.
+@ m2206301-3|Matrices and determinants
+$A = \begin{bmatrix}1&-2&\alpha\\\alpha&2&-1\end{bmatrix}$ and $B = \begin{bmatrix}2&\alpha\\-1&2\\4&-5\end{bmatrix}$, with $\alpha\in\mathbb C$. The absolute value of the sum of all $\alpha$ for which $\det(AB) = 0$ is
+- $3$
+- $4$
+- $2$
+- $5$
+= 1
+~ Find the $2\times2$ matrix $AB$, then use the sum of the roots.
+> $AB = \begin{bmatrix}4+4\alpha&-4-4\alpha\\2\alpha-6&\alpha^2+9\end{bmatrix}$.
+> $\det = 4(1+\alpha)(\alpha^2+2\alpha+3)$.
+> Sum of the roots: $-1-2 = -3$, so the answer is $3$.
+! Leaving out the complex roots.
+@ m2206301-4|Binomial theorem
+$a$ and $b$ are positive with $\dfrac1{a^2}+\dfrac1{b^3} = 4$. The smallest value of the constant term in $\left(ax^{1/8}+bx^{-1/12}\right)^{10}$ is
+- $\dfrac{105}2$
+- $\dfrac{105}4$
+- $\dfrac{105}8$
+- $\dfrac{105}{16}$
+= 3
+~ Find the constant term, then use AM $\ge$ GM.
+> $\dfrac{10-r}8 = \dfrac r{12}$ gives $r = 6$: the term is ${}^{10}C_6a^4b^6 = 210a^4b^6$.
+> $2\ge\sqrt{\dfrac1{a^2b^3}}$, so $a^2b^3\ge\dfrac14$.
+> Smallest value: $210\times\dfrac1{16} = \dfrac{105}8$.
+! Using $a^2b^3$ in place of its square.
+@ m2206301-5|Application of derivatives
+The function $f(x) = 4x^3-11x^2+8x-5$
+- has a local minimum at $x = \dfrac12$
+- has a local minimum at $x = \dfrac34$
+- is increasing in $\left(\dfrac12,\dfrac34\right)$
+- is decreasing in $\left(\dfrac12,\dfrac43\right)$
+= 4
+~ Look at the sign of $f'(x)$.
+> $f'(x) = 12x^2-22x+8 = 2(2x-1)(3x-4)$.
+> It is negative between $\dfrac12$ and $\dfrac43$.
+> So $x = \dfrac12$ is a local maximum and $x = \dfrac43$ a local minimum.
+! Writing the second root as $\dfrac34$.
+@ m2206301-6|Inverse trigonometric functions
+$f(x) = \sin^{-1}(2x)+\sin2x+\cos^{-1}(2x)+\cos2x$ on $\left[0,\dfrac\pi8\right]$ has least value $m$ and greatest value $M$. Then $m+M$ is
+- $\pi+\sqrt2$
+- $1+\sqrt2+\pi$
+- $(1+\sqrt2)\pi$
+- $1+\pi$
+= 2
+~ $\sin^{-1}t+\cos^{-1}t = \dfrac\pi2$.
+> $f(x) = \dfrac\pi2+\sqrt2\sin\left(2x+\dfrac\pi4\right)$.
+> $2x+\dfrac\pi4$ goes from $\dfrac\pi4$ to $\dfrac\pi2$, so $m = \dfrac\pi2+1$ and $M = \dfrac\pi2+\sqrt2$.
+> Sum: $1+\sqrt2+\pi$.
+! Taking the least value as $\dfrac\pi2-\sqrt2$ without checking the interval.
+@ m2206301-7|Inverse trigonometric functions
+$\alpha = \tan\left(\dfrac{5\pi}{16}\sin\left(2\cos^{-1}\dfrac1{\sqrt5}\right)\right)$ and $\beta = \cos\left(\sin^{-1}\dfrac45+\sec^{-1}\dfrac53\right)$. The equation with roots $\alpha$ and $\beta$ is
+- $25x^2-18x-7 = 0$
+- $15x^2-8x-7 = 0$
+- $5x^2-12x+7 = 0$
+- $25x^2-32x+7 = 0$
+= 1
+~ Work out each inner angle first.
+> $\cos\theta = \dfrac1{\sqrt5}$ gives $\sin2\theta = 2\cdot\dfrac2{\sqrt5}\cdot\dfrac1{\sqrt5} = \dfrac45$, so $\alpha = \tan\dfrac\pi4 = 1$.
+> $\sin^{-1}\dfrac45 = \sec^{-1}\dfrac53 = \phi$, so $\beta = \cos2\phi = 2\cdot\dfrac9{25}-1 = -\dfrac7{25}$.
+> Sum $\dfrac{18}{25}$ and product $-\dfrac7{25}$.
+! Losing the minus sign of $\beta$.
+@ m2206301-8|Sequences and series
+The sum $1+\dfrac1{1+2}+\dfrac1{1+2+3}+\dots+\dfrac1{1+2+\dots+11}$ is
+- $\dfrac{20}{11}$
+- $\dfrac{21}{11}$
+- $\dfrac{11}6$
+- $\dfrac{241}{132}$
+= 3
+~ The $n$th term is $\dfrac2{n(n+1)}$.
+> $= 2\left(\dfrac1n-\dfrac1{n+1}\right)$.
+> Sum: $2\left(1-\dfrac1{12}\right) = \dfrac{11}6$.
+! Ending at $\dfrac1{11}$, which gives $\dfrac{20}{11}$.
+@ m2206301-9|Definite integration
+$\displaystyle\lim_{n\to\infty}\sum_{r=1}^n\dfrac r{2r^2-7rn+6n^2}$ equals
+- $\log_e\dfrac{\sqrt3}2$
+- $\log_e\dfrac{3\sqrt3}4$
+- $\log_e\dfrac{27}4$
+- $\log_e\dfrac43$
+= 2
+~ Put $x = \dfrac rn$ to change the sum into an integral.
+> $\displaystyle\int_0^1\dfrac{x\,dx}{(2x-3)(x-2)}$.
+> Partial fractions: $\dfrac2{x-2}-\dfrac3{2x-3}$.
+> $\left[2\ln|x-2|-\dfrac32\ln|2x-3|\right]_0^1 = -2\ln2+\dfrac32\ln3$.
+> $= \ln\dfrac{3\sqrt3}4$.
+! Forgetting the $\dfrac12$ from integrating $\dfrac1{2x-3}$.
+@ m2206301-10|Probability
+$X$ is binomial, $B(5,p)$ with $0<p<1$, and $P(X=0) = P(X=1)$. Then $\dfrac{P(X=2)}{P(X=3)}$ is
+- $1$
+- $10$
+- $25$
+- $5$
+= 4
+~ Write both conditions with $q = 1-p$.
+> $q^5 = 5pq^4$ gives $q = 5p$.
+> $\dfrac{10p^2q^3}{10p^3q^2} = \dfrac qp = 5$.
+! Turning the ratio upside down.
+@ m2206301-11|Logic
+The statement $\big((p\wedge q)\to(\sim p\vee r)\big)\vee\big((\sim p\vee r)\to(p\wedge q)\big)$ is
+- a tautology
+- a contradiction
+- equivalent to $p\wedge q$
+- equivalent to $\sim p\vee r$
+= 1
+~ It has the form $(a\to b)\vee(b\to a)$.
+> If $a$ is false, $a\to b$ is true.
+> If $a$ is true, $b\to a$ is true.
+> So the statement is always true.
+! Starting a long truth table for $p$, $q$ and $r$.
+@ m2206301-12|Permutations and combinations
+How many $6$-digit numbers divisible by $15$ can be made from the digits $1$ to $7$ with no digit repeated?
+= 360
+~ The last digit must be $5$ and the digit sum must be a multiple of $3$.
+> All seven digits add to $28$, so the digit left out must be $1$, $4$ or $7$.
+> With $5$ last, the other five digits can be arranged in $5! = 120$ ways.
+> $3\times120 = 360$.
+! Letting any digit be left out.
+@ m2206301-13|Differential equations
+A hostel has $100$ students. An infection spreads at a rate proportional to the product of the numbers of infected and uninfected students. $2$ are infected on day $0$ and $30$ on day $4$. How many are infected on day $8$?
+= 90
+~ The ratio infected : uninfected grows by a fixed factor in equal times.
+> From $\dfrac{dx}{dt} = kx(100-x)$: $\dfrac x{100-x} = Ce^{100kt}$.
+> Day $0$: $\dfrac2{98} = \dfrac1{49}$. Day $4$: $\dfrac{30}{70} = \dfrac37$. The factor is $21$.
+> Day $8$: $\dfrac37\times21 = 9$, so $x = 90$.
+! Assuming that the number itself grows by a fixed factor.
+@ m2206301-14|Conic sections
+$PQ$ is a focal chord of $y^2 = 4x$ of length $6.25$ and $O$ is the vertex. Find $10$ times the area of triangle $POQ$.
+= 25
+~ For the ends $t$ and $-\dfrac1t$ the focal chord has length $\left(t+\dfrac1t\right)^2$ when $a = 1$.
+> $t+\dfrac1t = 2.5$.
+> The focus is $1$ from $O$, so the area is $\dfrac12\cdot1\cdot\left|2t+\dfrac2t\right| = 2.5$.
+> $10\times2.5 = 25$.
+! Using the chord length as the height difference of its ends.
+@ m2206301-15|Probability
+$X$ takes the values $0,1,2,3$ with probabilities $\dfrac{1-d}4,\ \dfrac{1+2d}4,\ \dfrac{1-4d}4,\ \dfrac{1+3d}4$. For the smallest possible $d$, find $60$ times the mean of $X$.
+= 75
+~ Every probability must be at least zero.
+> $1+3d\ge0$ gives $d\ge-\dfrac13$, and the others allow this value.
+> Mean: $\dfrac{(1+2d)+2(1-4d)+3(1+3d)}4 = \dfrac{6+3d}4 = \dfrac54$.
+> $60\times\dfrac54 = 75$.
+! Using $d\ge-\dfrac12$ from the term $1+2d$ only.
+@ m2206301-16|Sequences and series
+$f(x) = a_0x^2+a_1x+a_2$ has $f'(0) = 1$ and $f'(1) = 0$. The numbers $a_0, a_1, a_2$ have the form $a,\ (a+1)\cdot2,\ (a+2)\cdot4$: each is a term of an AP with common difference $1$ times a term of the GP $1, 2, 4$. Find $f(4)$.
+= 2
+~ The derivative conditions give $a_0$ and $a_1$.
+> $f'(x) = 2a_0x+a_1$, so $a_1 = 1$ and $a_0 = -\dfrac12$.
+> So $a = -\dfrac12$. Check: $2\left(-\dfrac12+1\right) = 1$.
+> $a_2 = 4\left(-\dfrac12+2\right) = 6$.
+> $f(4) = -8+4+6 = 2$.
+! Treating the three numbers as a plain AP.
