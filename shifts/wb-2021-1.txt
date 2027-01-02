@@ -1,0 +1,503 @@
+# WBJEE 2021 · Full paper
+@ mwb211-11|Area under curves
+A line through the origin halves the area bounded by $y=2x-x^2$, $y=0$ and $x=1$. Its equation is:
+- $3y=2x$
+- $2y=3x$
+- $y=x$
+- $y=2x$
+= 1
+~ Find the whole area, then match half of it with a triangle.
+> $\displaystyle\int_0^1(2x-x^2)\,dx=\dfrac23$.
+> Under $y=mx$ up to $x=1$: $\dfrac m2=\dfrac13$, so $m=\dfrac23$.
+! The line stays below the curve up to $x=1$, so the triangle is fully inside.
+@ mwb211-13|Application of derivatives
+A bulb is at the centre of a circular track of radius $10$ m. A straight wall touches the track at $P$. A man runs along the track from $P$ at $10$ m/s. When the line from the bulb to him makes $60^\circ$ with the line to $P$, his shadow moves along the wall at:
+- $40$ m/s
+- $20$ m/s
+- $10$ m/s
+- $30$ m/s
+= 1
+~ The shadow is at a distance $10\tan\theta$ from $P$.
+> $\dfrac{d\theta}{dt}=\dfrac vr=1$ rad/s.
+> Speed $=10\sec^2\theta\cdot1=10\times4=40$ m/s.
+! $\sec60^\circ=2$, and it is squared.
+@ mwb211-20|Complex numbers
+$A=\{(z,w):|z|=|w|\}$ and $B=\{(z,w):z^2=w^2\}$ with $z,w$ complex. Then:
+- $B\subset A$ and $A\ne B$
+- $A\subset B$ and $A\ne B$
+- $A=B$
+- $A\cap B=\varnothing$
+= 1
+~ $z^2=w^2$ means $z=\pm w$.
+> Then $|z|=|w|$, so every element of $B$ is in $A$.
+> $(1,i)$ is in $A$ but not in $B$.
+! Equal modulus does not fix the argument.
+@ mwb211-23|Permutations and combinations
+Words of five different letters are made from EQUATION with exactly three vowels and two consonants. The number in which the three vowels are together is:
+- $1080$
+- $3600$
+- $1800$
+- $180$
+= 1
+~ EQUATION has $5$ vowels and $3$ consonants.
+> Choose: ${}^5C_3\times{}^3C_2=30$.
+> Arrange the vowel block with two consonants: $3!\times3!=36$.
+> $30\times36=1080$.
+! Arrange the vowels inside the block too.
+@ mwb211-24|Permutations and combinations
+The number of ways to give $10$ marks in whole numbers to $4$ questions, with at least $2$ for each, is:
+- $10$
+- $20$
+- $84$
+- $4$
+= 1
+~ Give $2$ marks to each first.
+> $2$ marks are left for $4$ questions: ${}^{2+3}C_3=10$.
+! Some questions may get none of the extra marks.
+@ mwb211-25|Number theory
+The units digit of $1!+2!+3!+\dots+99!$ is:
+- $3$
+- $0$
+- $1$
+- $7$
+= 1
+~ From $5!$ on, every factorial ends in $0$.
+> $1+2+6+24=33$.
+! Only the first four terms matter.
+@ mwb211-26|Matrices and determinants
+$M$ is a $3\times3$ matrix with $(0\ 1\ 2)M=(1\ 0\ 0)$ and $(3\ 4\ 5)M=(0\ 1\ 0)$. Then $(6\ 7\ 8)M$ is:
+- $(-1\ 2\ 0)$
+- $(1\ 2\ 0)$
+- $(2\ -1\ 0)$
+- $(0\ 0\ 1)$
+= 1
+~ Write $(6\ 7\ 8)$ with the two given rows.
+> $(6\ 7\ 8)=2(3\ 4\ 5)-(0\ 1\ 2)$.
+> So the product is $2(0\ 1\ 0)-(1\ 0\ 0)$.
+! There is no need to find $M$.
+@ mwb211-32|Probability
+A, B, C and D throw a fair die in turn, in this order, until someone gets an even number and wins. The probability that A wins is:
+- $\dfrac8{15}$
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac4{15}$
+= 1
+~ A can win at throws $1,5,9,\dots$
+> $\dfrac12+\dfrac12\cdot\dfrac1{16}+\dots=\dfrac{1/2}{1-1/16}=\dfrac8{15}$.
+! Four failures in a row bring the turn back to A.
+@ mwb211-33|Probability
+A binomial distribution has mean $4$ and variance $2$. The probability of exactly two successes is:
+- $\dfrac7{64}$
+- $\dfrac{21}{128}$
+- $\dfrac7{32}$
+- $\dfrac9{32}$
+= 1
+~ $np=4$ and $npq=2$.
+> $q=\dfrac12$, $p=\dfrac12$, $n=8$.
+> ${}^8C_2\cdot\dfrac1{2^8}=\dfrac{28}{256}=\dfrac7{64}$.
+! Dividing variance by mean gives $q$, not $p$.
+@ mwb211-36|Conic sections
+$A$ is $(0,4)$ and $B$ moves on the $x$-axis. $M$ is the mid-point of $AB$, and the perpendicular bisector of $AB$ meets the $y$-axis at $R$. The locus of the mid-point of $MR$ is:
+- $y+x^2=2$
+- $x^2+(y-2)^2=\dfrac14$
+- $(y-2)^2-x^2=\dfrac14$
+- $x^2+y^2=16$
+= 1
+~ Let $B=(b,0)$.
+> $M=\left(\dfrac b2,2\right)$, and the bisector $y-2=\dfrac b4\left(x-\dfrac b2\right)$ gives $R=\left(0,2-\dfrac{b^2}8\right)$.
+> The mid-point is $\left(\dfrac b4,2-\dfrac{b^2}{16}\right)$.
+! Remove $b$ with $b=4x$.
+@ mwb211-37|Conic sections
+A moving line meets $x+y=0$ at $A$ and $x-y=0$ at $B$. The area of triangle $OAB$ has a constant value $C$, with $O$ the origin. The locus of the mid-point of $AB$ is:
+- $(x^2-y^2)^2=C^2$
+- $(x^2+y^2)^2=C^2$
+- $(x+y)^2=C^2$
+- $(x-y)^2=C^2$
+= 1
+~ Take $A=(a,-a)$ and $B=(b,b)$.
+> The area is $|ab|=C$.
+> Mid-point: $x=\dfrac{a+b}2$, $y=\dfrac{b-a}2$, so $x^2-y^2=ab$.
+! $ab$ may be positive or negative, hence the squares.
+@ mwb211-40|Circles
+Tangents from $M(4,0)$ touch $x^2+y^2=4$ at $A$ and $B$. With $O$ the centre, the area of $MAOB$ is:
+- $4\sqrt3$
+- $2\sqrt3$
+- $\sqrt3$
+- $3\sqrt3$
+= 1
+~ It is made of two equal right-angled triangles.
+> Tangent length: $\sqrt{16-4}=2\sqrt3$.
+> $2\times\tfrac12\times2\times2\sqrt3=4\sqrt3$.
+! Count both triangles.
+@ mwb211-42|Three-dimensional geometry
+From $P(a,b,c)$ perpendiculars $PA$ and $PB$ are drawn to the $YZ$ and $ZX$ planes. The plane $OAB$, with $O$ the origin, is:
+- $bcx+cay-abz=0$
+- $bcx+cay+abz=0$
+- $bcx-cay+abz=0$
+- $bcx-cay-abz=0$
+= 1
+~ $A=(0,b,c)$ and $B=(a,0,c)$.
+> The normal is $\vec{OA}\times\vec{OB}=(bc,ca,-ab)$.
+! Check with $A$: $cab-abc=0$.
+@ mwb211-43|Conic sections
+For the ellipse $x^2+2y^2=4$, the point on the auxiliary circle with eccentric angle $60^\circ$ is:
+- $(1,\sqrt3)$
+- $(\sqrt3,1)$
+- $\left(1,\sqrt{\dfrac32}\right)$
+- $(1,1)$
+= 1
+~ The auxiliary circle is $x^2+y^2=a^2$ with $a=2$.
+> The point is $(2\cos60^\circ,2\sin60^\circ)$.
+! $\left(1,\sqrt{\tfrac32}\right)$ is the point on the ellipse itself.
+@ mwb211-48|Application of derivatives
+For $x>0$, the graphs of $f_1(x)=x$ and $f_2(x)=2+\ln x$ meet:
+- twice
+- once
+- never
+- three times
+= 1
+~ Study $h(x)=x-2-\ln x$.
+> $h'(x)=1-\dfrac1x$, so $h$ is least at $x=1$, where it is $-1$.
+> $h\to\infty$ at both ends, so there are two zeros.
+! One zero is between $0$ and $1$ and is easy to miss.
+@ mwb211-49|Functions
+The equation $6^x+8^x=10^x$ has:
+- exactly one real solution
+- no real solution
+- exactly two real solutions
+- infinitely many real solutions
+= 1
+~ Divide by $10^x$: $(0.6)^x+(0.8)^x=1$.
+> The left side always falls as $x$ rises, so there is at most one solution.
+> $x=2$ works: $36+64=100$.
+! Show that there are no others, not just that $2$ works.
+@ mwb211-59|Binomial theorem
+The coefficient of $a^3b^4c^5$ in $(bc+ca+ab)^6$ is:
+- $60$
+- $20$
+- $120$
+- $30$
+= 1
+~ Let $bc,ca,ab$ be taken $p,q,r$ times.
+> $p+q+r=6$, $q+r=3$, $p+r=4$, so $p=3$, $r=1$, $q=2$.
+> $\dfrac{6!}{3!\,2!\,1!}=60$.
+! Check $c$: $p+q=5$.
+@ mwb211-71|Circles
+$P$ moves on a circle $C$, and $Q$ is a fixed point outside $C$. The mid-point of $PQ$ moves on:
+- a circle
+- an ellipse
+- a parabola
+- a straight line
+= 1
+~ The mid-point map halves all distances from $Q$.
+> A circle of radius $r$ becomes a circle of radius $\dfrac r2$.
+! Its centre is the mid-point of $Q$ and the centre of $C$.
+@ pwb211-3|Atoms and nuclei
+Electrons of energy $12.5$ eV hit hydrogen atoms in the ground state. The highest level to which the atoms can be excited is:
+- $n=3$
+- $n=2$
+- $n=4$
+- $n=1$
+= 1
+~ The energy needed is $13.6\left(1-\dfrac1{n^2}\right)$ eV.
+> $n=3$: $12.09$ eV. $n=4$: $12.75$ eV.
+> $12.5$ eV is enough only up to $n=3$.
+! An electron may give up part of its energy, unlike a photon.
+@ pwb211-4|Atoms and nuclei
+In Bohr's model the electron has orbit radius $r$, speed $v$ and total energy $E$ in the $n$th state. Which is proportional to $n$?
+- $rv$
+- $rE$
+- $vE$
+- $\dfrac rv$
+= 1
+~ $r\propto n^2$, $v\propto\dfrac1n$, $E\propto\dfrac1{n^2}$.
+> $rv\propto n$, which also follows from $mvr=\dfrac{nh}{2\pi}$.
+> $rE$ is constant, $vE\propto n^{-3}$ and $\dfrac rv\propto n^3$.
+! Angular momentum is the quantity that Bohr quantised.
+@ pwb211-11|Circular motion
+The greatest tension in the string of a swinging simple pendulum is twice the least. If the bob has mass $m$, the greatest tension is:
+- $\dfrac{3mg}2$
+- $2mg$
+- $3mg$
+- $\dfrac{5mg}4$
+= 1
+~ The tension is greatest at the bottom and least at the ends.
+> $T_{\max}=mg(3-2\cos\theta_0)$ and $T_{\min}=mg\cos\theta_0$.
+> $3-2\cos\theta_0=2\cos\theta_0$, so $\cos\theta_0=\dfrac34$.
+> $T_{\max}=\dfrac32mg$.
+! At the ends the tension is $mg\cos\theta_0$, not zero.
+@ pwb211-13|Rotational motion
+A uniform thin rod of mass $m$ and length $L$ lies on a smooth table. A horizontal impulse $P$ is given at one end, at right angles to the rod. Its total energy is then:
+- $\dfrac{2P^2}m$
+- $\dfrac{P^2}{2m}$
+- $\dfrac{3P^2}{2m}$
+- $\dfrac{P^2}m$
+= 1
+~ The rod both moves and turns about its centre.
+> Moving: $\dfrac{P^2}{2m}$.
+> Turning: $\dfrac{(PL/2)^2}{2\cdot mL^2/12}=\dfrac{3P^2}{2m}$.
+! Add both parts.
+@ pwb211-15|Mechanical properties of fluids
+A body of density $1.2\times10^3$ kg/m³ falls from rest through $1$ m into a liquid of density $2.4\times10^3$ kg/m³. Without any loss of energy, the greatest depth it reaches is:
+- $1$ m
+- $2$ m
+- $0.5$ m
+- $0.1$ m
+= 1
+~ Find the retardation in the liquid.
+> Buoyancy is twice the weight, so the net upward acceleration is $g$.
+> It stops in the same distance in which it gained its speed.
+! Subtract the weight from the buoyancy.
+@ pwb211-19|Thermal properties
+$300$ g of water at $25^\circ$C is added to $100$ g of ice at $0^\circ$C. (Latent heat of ice $80$ cal/g.) The final temperature is:
+- $0^\circ$C
+- $12.5^\circ$C
+- $5^\circ$C
+- $-1^\circ$C
+= 1
+~ First check whether all the ice melts.
+> The water can give $300\times25=7500$ cal.
+> All the ice needs $8000$ cal, so some ice is left.
+! When ice and water are both present, the temperature is $0^\circ$C.
+@ pwb211-21|Electrostatics
+A metal sphere of radius $R$ carries charge $q$. Around it is a thick metal shell of inner radius $a$ and outer radius $b$, and the shell is grounded. The potential at the centre is:
+- $\dfrac q{4\pi\varepsilon_0}\left(\dfrac1R-\dfrac1a\right)$
+- $\dfrac q{4\pi\varepsilon_0}\left(\dfrac1R-\dfrac1a+\dfrac1b\right)$
+- $\dfrac q{4\pi\varepsilon_0R}$
+- $0$
+= 1
+~ Add the potentials of all the charges.
+> The inner face of the shell has $-q$. After grounding, the outer face has none.
+> Sphere: $\dfrac q{4\pi\varepsilon_0R}$. Inner face: $-\dfrac q{4\pi\varepsilon_0a}$.
+! Without grounding, the term with $\dfrac1b$ would be there.
+@ pwb211-32|Current electricity
+Two metal wires of the same size, with conductivities $\sigma_1$ and $\sigma_2$, are joined in series. The effective conductivity is:
+- $\dfrac{2\sigma_1\sigma_2}{\sigma_1+\sigma_2}$
+- $\dfrac{\sigma_1\sigma_2}{\sigma_1+\sigma_2}$
+- $\dfrac{\sigma_1+\sigma_2}2$
+- $\dfrac{\sigma_1+\sigma_2}{\sigma_1\sigma_2}$
+= 1
+~ Add the resistances. The total length is $2l$.
+> $\dfrac{2l}{\sigma A}=\dfrac l{\sigma_1A}+\dfrac l{\sigma_2A}$.
+! If $\sigma_1=\sigma_2$, the answer must be $\sigma_1$, which is a quick check.
+@ pwb211-34|Kinetic theory
+An ideal gas of molar mass $M$ is in a very tall vertical column at temperature $T$, in uniform gravity $g$. The height of its centre of gravity is:
+- $\dfrac{RT}{Mg}$
+- $\dfrac{RT}g$
+- $\dfrac{MgR}T$
+- $RTg$
+= 1
+~ The density falls as $e^{-Mgh/RT}$.
+> Mean height $=\dfrac{\int_0^\infty he^{-kh}dh}{\int_0^\infty e^{-kh}dh}=\dfrac1k$ with $k=\dfrac{Mg}{RT}$.
+! Only $\dfrac{RT}{Mg}$ has the unit of length.
+@ pwb211-35|Mechanical properties of fluids
+Two soap bubbles of radii $a$ and $b$ join at constant temperature into one of radius $c$. The outside pressure is $p$. The surface tension is:
+- $\dfrac{p(c^3-a^3-b^3)}{4(a^2+b^2-c^2)}$
+- $\dfrac{p(c^3-a^3-b^3)}{2(a^2+b^2-c^2)}$
+- $\dfrac{p(c^2-a^2-b^2)}{4(a^3+b^3-c^3)}$
+- $\dfrac{p(a^3+b^3-c^3)}{4(a^2+b^2-c^2)}$
+= 1
+~ The amount of air is unchanged, so the values of $PV$ add up.
+> $\left(p+\dfrac{4S}a\right)a^3+\left(p+\dfrac{4S}b\right)b^3=\left(p+\dfrac{4S}c\right)c^3$.
+> $4S(a^2+b^2-c^2)=p(c^3-a^3-b^3)$.
+! A bubble has two surfaces, hence the $4S$.
+@ cwb211-1|Hydrocarbons
+The correct order of boiling points is:
+- isopentane < n-pentane < butanone < 1-butanol
+- n-pentane < isopentane < butanone < 1-butanol
+- isopentane < n-pentane < 1-butanol < butanone
+- butanone < 1-butanol < isopentane < n-pentane
+= 1
+~ All four have nearly equal molar masses, so compare the forces.
+> 1-Butanol has hydrogen bonds, and butanone has only dipole forces.
+> Branching lowers the boiling point of isopentane.
+! Hydrogen bonds outweigh the dipole of the $\mathrm{C=O}$ group.
+@ cwb211-2|Chemical bonding
+The greatest number of atoms that can lie in one plane in p-nitrobenzonitrile is:
+- $15$
+- $12$
+- $13$
+- $10$
+= 1
+~ The ring, the nitro group and the nitrile group can all be in one plane.
+> Ring with its hydrogens: $6+4=10$. $\mathrm{NO_2}$: $3$. $\mathrm{CN}$: $2$.
+! All $15$ atoms of the molecule are counted.
+@ cwb211-3|Hydrocarbons
+Cyclo[18]carbon, $\mathrm{C_{18}}$, is a ring with single and triple bonds in turn. The number of triple bonds in it is:
+- $9$
+- $10$
+- $12$
+- $6$
+= 1
+~ A ring of $18$ atoms has $18$ bonds.
+> Half of them are triple.
+! Each carbon has one single and one triple bond, which makes four.
+@ cwb211-6|Alcohols, phenols and ethers
+The order of acid strength is:
+- acetic acid > p-nitrophenol > ethanol > acetylene
+- p-nitrophenol > acetic acid > ethanol > acetylene
+- acetic acid > p-nitrophenol > acetylene > ethanol
+- acetic acid > ethanol > p-nitrophenol > acetylene
+= 1
+~ Compare the $pK_a$ values.
+> About $4.8$, $7.1$, $16$ and $25$.
+! The nitro group makes phenol much stronger, but not as strong as acetic acid.
+@ cwb211-11|Solid state
+An element has a bcc lattice with edge $200$ pm and density $5.0$ g/cm³. The number of atoms in $100$ g of it is:
+- $5\times10^{24}$
+- $2.5\times10^{24}$
+- $1\times10^{25}$
+- $5\times10^{23}$
+= 1
+~ Find the number of unit cells in $100$ g.
+> Volume: $20$ cm³. One cell: $(2\times10^{-8})^3=8\times10^{-24}$ cm³.
+> Cells: $2.5\times10^{24}$, with $2$ atoms each.
+! A bcc cell has two atoms.
+@ cwb211-13|Solutions
+$20$ g of naphthoic acid ($\mathrm{C_{11}H_8O_2}$) in $50$ g of benzene lowers the freezing point by $2$ K. ($K_f=1.72$ K kg/mol.) The van't Hoff factor is:
+- $0.5$
+- $1$
+- $2$
+- $3$
+= 1
+~ $i=\dfrac{\text{observed}}{\text{calculated}}$.
+> Molality: $\dfrac{20/172}{0.05}=2.33$.
+> Calculated lowering: $1.72\times2.33=4$ K, so $i=\dfrac24$.
+! $i=0.5$ means that the acid forms dimers.
+@ cwb211-15|Chemical kinetics
+A substance at $1.386$ mol/dm³ takes $40$ s to fall to half by first-order kinetics and $20$ s by zero-order kinetics. The ratio $\dfrac{k_1}{k_0}$ is:
+- $0.5$ dm³ mol⁻¹
+- $1.0$ dm³ mol⁻¹
+- $1.5$ dm³ mol⁻¹
+- $2.0$ dm³ mol⁻¹
+= 1
+~ The half-lives are $\dfrac{0.693}{k_1}$ and $\dfrac{[A]_0}{2k_0}$.
+> $k_1=\dfrac{0.693}{40}$ and $k_0=\dfrac{1.386}{40}$.
+! The two rate constants have different units.
+@ cwb211-17|p-block elements
+$\mathrm{Na_2S}$ heated with $n$ S $(n=1$ to $8)$ gives X, and $\mathrm{Na_2SO_3}$ heated with S gives Y. X and Y are:
+- $\mathrm{Na_2S_{n+1}}$ and $\mathrm{Na_2S_2O_3}$
+- $\mathrm{Na_2S_n}$ and $\mathrm{Na_2S_2O_4}$
+- $\mathrm{Na_2S_2O_3}$ and $\mathrm{Na_2S_2O_6}$
+- $\mathrm{Na_2S_{n+1}}$ and $\mathrm{Na_2S_2O_7}$
+= 1
+~ Sulphur adds to both salts.
+> $\mathrm{Na_2S+nS\to Na_2S_{n+1}}$ (a polysulphide).
+> $\mathrm{Na_2SO_3+S\to Na_2S_2O_3}$ (thiosulphate).
+! One sulphur is there already, so the subscript is $n+1$.
+@ cwb211-19|Equilibrium
+At one temperature the solubility products of MX, $\mathrm{MX_2}$ and $\mathrm{M_3X}$ are $4.0\times10^{-8}$, $3.2\times10^{-14}$ and $2.7\times10^{-15}$. The order of their molar solubilities is:
+- $\mathrm{MX>M_3X>MX_2}$
+- $\mathrm{MX>MX_2>M_3X}$
+- $\mathrm{M_3X>MX_2>MX}$
+- $\mathrm{MX_2>M_3X>MX}$
+= 1
+~ The link between $K_{sp}$ and $S$ depends on the type of salt.
+> MX: $S^2$, so $S=2\times10^{-4}$.
+> $\mathrm{MX_2}$: $4S^3$, so $S=2\times10^{-5}$.
+> $\mathrm{M_3X}$: $27S^4$, so $S=1\times10^{-4}$.
+! Do not compare the $K_{sp}$ values directly.
+@ cwb211-22|Coordination compounds
+Aqueous $\mathrm{Co(NO_3)_2}$ and excess $\mathrm{NaNO_2}$ in $50\%$ acetic acid are mixed. A salt of metal M then gives a yellow precipitate. M is:
+- potassium
+- magnesium
+- calcium
+- zinc
+= 1
+~ The mixture holds sodium cobaltinitrite.
+> $\mathrm{[Co(NO_2)_6]^{3-}+3K^+\to K_3[Co(NO_2)_6]}$, which is yellow.
+! The sodium salt dissolves, but the potassium salt does not.
+@ cwb211-24|s-block elements
+A colourless, odourless gas X is passed into ammoniacal brine and gives a white solid Y. Y loses about $37\%$ of its weight on heating and leaves a white basic residue Z. X, Y and Z are:
+- $\mathrm{CO_2,\ NaHCO_3,\ Na_2CO_3}$
+- $\mathrm{CO_2,\ Na_2CO_3,\ Na_2O}$
+- $\mathrm{CO_2,\ NH_4HCO_3,\ (NH_4)_2CO_3}$
+- $\mathrm{NH_3,\ NH_4Cl,\ NaCl}$
+= 1
+~ This is the Solvay process.
+> $\mathrm{2NaHCO_3\to Na_2CO_3+H_2O+CO_2}$.
+> Loss: $\dfrac{18+44}{168}=37\%$.
+! The loss in weight confirms the bicarbonate.
+@ cwb211-26|Chemical bonding
+The shape of $\mathrm{H_3O^+}$ is:
+- trigonal pyramidal
+- trigonal planar
+- tetrahedral
+- T-shaped
+= 1
+~ Oxygen has three bond pairs and one lone pair.
+> It is like $\mathrm{NH_3}$, which has the same number of electrons.
+! The electron pairs are tetrahedral, but the shape counts only the atoms.
+@ cwb211-28|d- and f-block elements
+$\mathrm{NaNO_3}$ warmed with zinc dust and A gives ammonia. A can be:
+- caustic soda
+- common salt
+- dilute sulphuric acid
+- sodium sulphate
+= 1
+~ Zinc reduces nitrate to ammonia in strong alkali.
+> $\mathrm{NO_3^-+4Zn+7OH^-\to4ZnO_2^{2-}+NH_3+2H_2O}$.
+! In acid, ammonia would stay as $\mathrm{NH_4^+}$ and not come off as gas.
+@ cwb211-29|Coordination compounds
+The numbers of unpaired electrons in $\mathrm{K_3[Fe(CN)_6]}$ and $\mathrm{K_4[Fe(CN)_6]}$ are:
+- $1$ and $0$
+- $5$ and $4$
+- $5$ and $0$
+- $0$ and $1$
+= 1
+~ Cyanide is a strong-field ligand, so both are low spin.
+> $\mathrm{Fe^{3+}}$: $t_{2g}^5$, one unpaired. $\mathrm{Fe^{2+}}$: $t_{2g}^6$, none.
+! $5$ and $4$ are for weak-field ligands.
+@ cwb211-30|Coordination compounds
+Which ion has the same spin-only magnetic moment as $\mathrm{[Cr(H_2O)_6]^{3+}}$?
+- $\mathrm{[Co(H_2O)_6]^{2+}}$
+- $\mathrm{[Fe(H_2O)_6]^{2+}}$
+- $\mathrm{[Mn(H_2O)_6]^{2+}}$
+- $\mathrm{[Cu(H_2O)_6]^{2+}}$
+= 1
+~ $\mathrm{Cr^{3+}}$ is $d^3$, with three unpaired electrons.
+> $\mathrm{Co^{2+}}$ is $d^7$ and high spin with water: three unpaired.
+! Water is a weak ligand for $\mathrm{Co^{2+}}$, so its electrons do not pair up fully.
+@ cwb211-31|Haloalkanes and haloarenes
+Methoxymethyl, benzyl, neopentyl and propyl chlorides are hydrolysed with aqueous NaOH. The fastest and the slowest are:
+- methoxymethyl chloride and neopentyl chloride
+- benzyl chloride and propyl chloride
+- methoxymethyl chloride and propyl chloride
+- benzyl chloride and neopentyl chloride
+= 1
+~ Look for help from a neighbouring atom, and for crowding.
+> The lone pair on oxygen makes $\mathrm{CH_3O=CH_2^+}$ very stable, so methoxymethyl chloride is the fastest.
+> The bulky t-butyl group next to the carbon blocks attack on neopentyl chloride.
+! Neopentyl chloride is primary, but very crowded.
+@ cwb211-34|Solutions
+The mole fraction of a solute in a solution is $0.1$. At $298$ K its molarity equals its molality, and the density of the solution is $2.0$ g/cm³. The ratio of the molar mass of the solute to that of the solvent is:
+- $9$
+- $10$
+- $\dfrac19$
+- $1$
+= 1
+~ If molarity equals molality, one litre of solution has $1$ kg of solvent.
+> One litre weighs $2000$ g, so the solute also weighs $1000$ g.
+> Equal masses with moles in the ratio $1:9$ give molar masses in the ratio $9:1$.
+! The mole fraction $0.1$ means $1$ mole of solute to $9$ of solvent.
+@ cwb211-35|Periodic properties
+The ionisation energy of sodium is $490$ kJ/mol and its atomic mass is $23$. The energy needed to ionise $5.75$ mg of sodium vapour is:
+- $122.5$ J
+- $1.96$ kJ
+- $2817$ J
+- $12.25$ J
+= 1
+~ Energy $=$ moles $\times$ ionisation energy.
+> $\dfrac{5.75\times10^{-3}}{23}=2.5\times10^{-4}$ mol.
+> $2.5\times10^{-4}\times490\times10^3=122.5$ J.
+! Change mg to g.
+@ cwb211-39|p-block elements
+Silver nitrate solution is treated with phosphorous acid. The product seen is:
+- metallic silver
+- silver phosphite
+- silver oxide
+- silver phosphate
+= 1
+~ $\mathrm{H_3PO_3}$ has a P–H bond, which makes it a reducing agent.
+> $\mathrm{2AgNO_3+H_3PO_3+H_2O\to2Ag+2HNO_3+H_3PO_4}$.
+! Phosphoric acid, with no P–H bond, cannot do this.
