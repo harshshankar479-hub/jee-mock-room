@@ -1,0 +1,620 @@
+# JEE Main 2018 · 15 Apr, Shift 1
+@ m1804151-1|Sets and relations
+On $A=\{a,b,c\}$ let $R_1=\{(c,a),(b,b),(a,c),(c,c),(b,c),(a,a)\}$ and $R_2=\{(a,b),(b,a),(c,c),(c,a),(a,a),(b,b),(a,c)\}$. Which is true?
+- Both are transitive
+- $R_1$ is transitive but $R_2$ is not
+- $R_1$ is not symmetric but it is transitive
+- $R_2$ is symmetric but it is not transitive
+= 4
+~ Check each pair for its reverse, then look for a broken chain.
+> $R_1$ has $(b,c)$ but not $(c,b)$, so it is not symmetric. It has $(b,c)$ and $(c,a)$ but not $(b,a)$, so it is not transitive.
+> Every pair in $R_2$ has its reverse, so it is symmetric.
+> $R_2$ has $(b,a)$ and $(a,c)$ but not $(b,c)$, so it is not transitive.
+! Testing transitivity with only one chain.
+@ m1804151-2|Quadratic equations
+For real $\lambda$, the sum of the cubes of the roots of $x^2+(2-\lambda)x+(10-\lambda)=0$ is least (local minimum). Find the magnitude of the difference of the roots.
+- $20$
+- $2\sqrt5$
+- $2\sqrt7$
+- $4\sqrt2$
+= 2
+~ Write the sum of cubes in terms of $\lambda$ and differentiate.
+> $S=\lambda-2$ and $P=10-\lambda$, so the sum of cubes is $(\lambda-2)^3-3(\lambda-2)(10-\lambda)$.
+> Its derivative is $3(\lambda^2-2\lambda-8)=3(\lambda-4)(\lambda+2)$, so the minimum is at $\lambda=4$.
+> The equation is $x^2-2x+6=0$, with roots $1\pm i\sqrt5$.
+> The difference has magnitude $2\sqrt5$.
+! Using $\lambda=-2$, which is the local maximum.
+@ m1804151-3|Complex numbers
+Find all real $\alpha$ for which $w=\dfrac{1+(1-8\alpha)z}{1-z}$ is purely imaginary for every $z$ with $|z|=1$ and $\mathrm{Re}\,z\ne1$.
+- $\left\{0,\dfrac14,-\dfrac14\right\}$
+- All real numbers
+- $\{0\}$
+- An empty set
+= 3
+~ Multiply by the conjugate of the denominator and find the real part.
+> Let $\beta=1-8\alpha$ and $z=\cos\theta+i\sin\theta$.
+> The real part of $(1+\beta z)(1-\bar z)$ is $1-\cos\theta+\beta\cos\theta-\beta=(1-\cos\theta)(1-\beta)$.
+> It is zero for every such $z$ only if $\beta=1$, so $\alpha=0$.
+! Solving for one value of $z$ only.
+@ m1804151-4|Matrices and determinants
+$A\begin{bmatrix}1&2\\0&3\end{bmatrix}$ is a scalar matrix and $|3A|=108$. Find $A^2$.
+- $\begin{bmatrix}4&-32\\0&36\end{bmatrix}$
+- $\begin{bmatrix}36&0\\-32&4\end{bmatrix}$
+- $\begin{bmatrix}4&0\\-32&36\end{bmatrix}$
+- $\begin{bmatrix}36&-32\\0&4\end{bmatrix}$
+= 4
+~ $A$ is a number times the inverse of the given matrix.
+> $A=\dfrac k3\begin{bmatrix}3&-2\\0&1\end{bmatrix}$ and $|A|=\dfrac{k^2}{3}$.
+> $|3A|=9|A|=3k^2=108$, so $k^2=36$.
+> $A^2=\dfrac{36}{9}\begin{bmatrix}9&-8\\0&1\end{bmatrix}=\begin{bmatrix}36&-32\\0&4\end{bmatrix}$.
+! Taking $|3A|$ as $3|A|$. For a $2\times2$ matrix it is $9|A|$.
+@ m1804151-5|Matrices and determinants
+For which real $k$ does $x+y+z=2$, $2x+y-z=3$, $3x+2y+kz=4$ have a unique solution?
+- Only $k=0$
+- All $k\ne0$
+- All real $k$
+- No real $k$
+= 2
+~ A unique solution needs a non-zero determinant.
+> $\begin{vmatrix}1&1&1\\2&1&-1\\3&2&k\end{vmatrix}=(k+2)-(2k+3)+1=-k$.
+> This is non-zero for every $k\ne0$.
+! A sign slip in the middle term of the expansion.
+@ m1804151-6|Permutations and combinations
+$n$-digit numbers are made from the digits $2,5,7$ with repetition allowed. What is the smallest $n$ for which $900$ different numbers can be made?
+- $6$
+- $7$
+- $8$
+- $9$
+= 2
+~ Each place has $3$ choices, so there are $3^n$ numbers.
+> $3^6=729<900$ and $3^7=2187\ge900$.
+> The smallest $n$ is $7$.
+! Using $3n$ or $n^3$ in place of $3^n$.
+@ m1804151-7|Sequences and series
+$x_1,x_2,\dots,x_n$ and $\dfrac{1}{h_1},\dfrac{1}{h_2},\dots,\dfrac{1}{h_n}$ are two APs with $x_3=h_2=8$ and $x_8=h_7=20$. Find $x_5\cdot h_{10}$.
+- $2560$
+- $2650$
+- $3200$
+- $1600$
+= 1
+~ Treat the two APs separately.
+> $5d=12$, so $d=\dfrac{12}{5}$ and $x_5=8+\dfrac{24}{5}=\dfrac{64}{5}$.
+> $\dfrac1{20}-\dfrac18=5D$, so $D=-\dfrac{3}{200}$.
+> $\dfrac{1}{h_{10}}=\dfrac{1}{20}-\dfrac{9}{200}=\dfrac{1}{200}$, so $h_{10}=200$.
+> The product is $\dfrac{64}{5}\times200=2560$.
+! Treating the $h$ values themselves as an AP.
+@ m1804151-8|Sequences and series
+$b$ is the first term of an infinite GP whose sum is $5$. In which interval must $b$ lie?
+- $(-\infty,-10]$
+- $(-10,0)$
+- $[10,\infty)$
+- $(0,10)$
+= 4
+~ The sum exists only when $|r|<1$.
+> $\dfrac{b}{1-r}=5$ gives $b=5(1-r)$.
+> For $-1<r<1$, $0<b<10$.
+! Assuming that $r$ is positive, which gives only $(0,5)$.
+@ m1804151-9|Matrices and determinants
+$f(x)=\begin{vmatrix}\cos x&x&1\\2\sin x&x^2&2x\\\tan x&x&1\end{vmatrix}$. Find $\displaystyle\lim_{x\to0}\dfrac{f'(x)}{x}$.
+- $2$
+- $-2$
+- $1$
+- $0$
+= 2
+~ Subtract the third row from the first to simplify the determinant.
+> The first row becomes $(\cos x-\tan x,\,0,\,0)$.
+> $f(x)=(\cos x-\tan x)(x^2-2x^2)=x^2(\tan x-\cos x)$.
+> $\dfrac{f'(x)}{x}=2(\tan x-\cos x)+x(\sec^2x+\sin x)\to-2$.
+! Expanding everything and losing a sign.
+@ m1804151-10|Differentiation
+If $x^2+y^2+\sin y=4$, find $\dfrac{d^2y}{dx^2}$ at $(-2,0)$.
+- $-34$
+- $-32$
+- $4$
+- $-2$
+= 1
+~ Differentiate twice, putting in the point each time.
+> $2x+2yy'+\cos y\,y'=0$. At $(-2,0)$: $-4+y'=0$, so $y'=4$.
+> $2+2y'^2+2yy''-\sin y\,y'^2+\cos y\,y''=0$.
+> At the point: $2+32+y''=0$, so $y''=-34$.
+! Forgetting the term $2y'^2$.
+@ m1804151-11|Limits and continuity
+$f(t)=\left(|\lambda|e^{|t|}-\mu\right)\sin(2|t|)$ is differentiable for all real $t$. What condition must the real numbers $\lambda,\mu$ satisfy?
+- $\mu=-|\lambda|$
+- $\mu=|\lambda|$
+- $\lambda=0$ only
+- $\mu=0$ only
+= 2
+~ Only $t=0$ can cause trouble, so compare the slopes on its two sides.
+> For small $t>0$, $f(t)\approx(|\lambda|-\mu)\,2t$, so the right slope is $2(|\lambda|-\mu)$.
+> $f$ is even, so the left slope is $-2(|\lambda|-\mu)$.
+> They are equal only when $\mu=|\lambda|$.
+! Checking only continuity, which holds for all $\lambda$ and $\mu$.
+@ m1804151-12|Application of derivatives
+A right circular cone of the greatest volume is placed inside a sphere of radius $3$ cm. Find its curved surface area in $\mathrm{cm^2}$.
+- $6\sqrt2\,\pi$
+- $8\sqrt2\,\pi$
+- $6\sqrt3\,\pi$
+- $8\sqrt3\,\pi$
+= 4
+~ Write the radius of the cone in terms of its height.
+> $r^2=9-(h-3)^2=6h-h^2$, so $V=\dfrac\pi3(6h^2-h^3)$.
+> $12h-3h^2=0$ gives $h=4$ and $r^2=8$.
+> The slant height is $\sqrt{16+8}=\sqrt{24}$.
+> Area $=\pi\sqrt8\sqrt{24}=8\sqrt3\,\pi$.
+! Giving the total surface area.
+@ m1804151-13|Indefinite integration
+$f\!\left(\dfrac{x-4}{x+2}\right)=2x+1$ for $x\ne1,-2$. Find $\displaystyle\int f(x)\,dx$.
+- $12\ln|1-x|-3x+c$
+- $-12\ln|1-x|-3x+c$
+- $12\ln|1-x|+3x+c$
+- $-12\ln|1-x|+3x+c$
+= 2
+~ Find $f$ first by solving for $x$.
+> $t=\dfrac{x-4}{x+2}$ gives $x=\dfrac{2t+4}{1-t}$.
+> $f(t)=2x+1=\dfrac{3t+9}{1-t}=-3+\dfrac{12}{1-t}$.
+> The integral is $-3x-12\ln|1-x|+c$.
+! Missing the minus sign when integrating $\dfrac{1}{1-x}$.
+@ m1804151-14|Area under curves
+Find the area of the region $x\ge0$, $y\ge0$, $y\ge x-2$, $y\le\sqrt x$.
+- $\dfrac{13}{3}$
+- $\dfrac83$
+- $\dfrac{10}{3}$
+- $\dfrac53$
+= 3
+~ Take the triangle under the line away from the area under the root curve.
+> $\sqrt x=x-2$ at $x=4$.
+> Area under $\sqrt x$ from $0$ to $4$: $\dfrac{16}{3}$.
+> Triangle under $y=x-2$ from $2$ to $4$: $2$.
+> The area is $\dfrac{16}{3}-2=\dfrac{10}{3}$.
+! Integrating $\sqrt x-(x-2)$ from $0$, which also counts the part below the $x$-axis.
+@ m1804151-15|Definite integration
+Evaluate $\displaystyle\int_{-\pi/2}^{\pi/2}\sin^4x\left(1+\ln\dfrac{2+\sin x}{2-\sin x}\right)dx$.
+- $\dfrac{3\pi}{8}$
+- $0$
+- $\dfrac34$
+- $\dfrac{3\pi}{16}$
+= 1
+~ The logarithm is an odd function of $x$.
+> Replacing $x$ by $-x$ changes its sign, so that part integrates to $0$.
+> What is left is $2\displaystyle\int_0^{\pi/2}\sin^4x\,dx=2\cdot\dfrac34\cdot\dfrac12\cdot\dfrac\pi2=\dfrac{3\pi}{8}$.
+! Forgetting the factor $2$.
+@ m1804151-16|Differential equations
+$\dfrac{dy}{dx}+2y=f(x)$, where $f(x)=1$ on $[0,1]$ and $0$ elsewhere, and $y(0)=0$. The solution $y$ is continuous. Find $y\!\left(\dfrac32\right)$.
+- $\dfrac{e^2+1}{2e^4}$
+- $\dfrac{1}{2e}$
+- $\dfrac{e^2-1}{e^3}$
+- $\dfrac{e^2-1}{2e^3}$
+= 4
+~ Solve on $[0,1]$, then carry the value at $x=1$ forward.
+> On $[0,1]$: $y=\dfrac12(1-e^{-2x})$, so $y(1)=\dfrac12(1-e^{-2})$.
+> For $x>1$: $y=y(1)e^{-2(x-1)}$.
+> $y\!\left(\dfrac32\right)=\dfrac12(1-e^{-2})e^{-1}=\dfrac{e^2-1}{2e^3}$.
+! Using the first formula beyond $x=1$.
+@ m1804151-17|Coordinate geometry
+In triangle $ABC$, $A$ is $(1,2)$, and the medians through $B$ and $C$ lie on $x+y=5$ and $x=4$. Find its area.
+- $4$
+- $5$
+- $9$
+- $12$
+= 3
+~ The medians meet at the centroid, and the midpoint of $AC$ is on the median through $B$.
+> The centroid is $(4,1)$. Let $C=(4,c)$.
+> The midpoint of $AC$, $\left(\dfrac52,\dfrac{2+c}{2}\right)$, is on $x+y=5$, so $c=3$.
+> From the centroid, $B=(12-1-4,\ 3-2-3)=(7,-2)$.
+> Area $=\dfrac12|(6)(1)-(3)(-4)|=9$.
+! Taking the given lines as sides or altitudes.
+@ m1804151-18|Conic sections
+A tangent to the hyperbola $4y^2=x^2+1$ meets the axes at different points $A$ and $B$. Find the locus of the midpoint of $AB$.
+- $x^2-4y^2+16x^2y^2=0$
+- $4x^2-y^2+16x^2y^2=0$
+- $4x^2-y^2-16x^2y^2=0$
+- $x^2-4y^2-16x^2y^2=0$
+= 4
+~ Write the tangent at $(x_1,y_1)$ and find its intercepts.
+> The tangent is $4yy_1-xx_1=1$, so $A=\left(-\dfrac{1}{x_1},0\right)$ and $B=\left(0,\dfrac{1}{4y_1}\right)$.
+> The midpoint is $h=-\dfrac{1}{2x_1}$, $k=\dfrac{1}{8y_1}$.
+> Putting $x_1,y_1$ in the curve: $\dfrac{1}{16k^2}=\dfrac{1}{4h^2}+1$.
+> So $h^2-4k^2-16h^2k^2=0$.
+! Forgetting to halve the intercepts.
+@ m1804151-19|Vectors
+$\vec a,\vec b,\vec c$ are unit vectors with $\vec a+2\vec b+2\vec c=\vec 0$. Find $|\vec a\times\vec c|$.
+- $\dfrac14$
+- $\dfrac{\sqrt{15}}{4}$
+- $\dfrac{15}{16}$
+- $\dfrac{\sqrt{15}}{16}$
+= 2
+~ Move $2\vec b$ to the other side and square.
+> $|\vec a+2\vec c|^2=4$ gives $1+4+4\,\vec a\cdot\vec c=4$.
+> $\vec a\cdot\vec c=-\dfrac14$.
+> $|\vec a\times\vec c|=\sqrt{1-\dfrac{1}{16}}=\dfrac{\sqrt{15}}{4}$.
+! Giving the dot product as the answer.
+@ m1804151-20|Statistics
+Thirty observations have mean $75$. Each is multiplied by a non-zero $\lambda$ and then reduced by $25$, and the mean does not change. Find $\lambda$.
+- $\dfrac43$
+- $\dfrac13$
+- $\dfrac23$
+- $\dfrac{10}{3}$
+= 1
+~ The mean changes in the same way as each observation.
+> $75\lambda-25=75$, so $\lambda=\dfrac43$.
+! Bringing in the number of observations. It is not needed.
+@ m1804151-21|Probability
+Box A has $2$ white, $3$ red and $2$ black balls. Box B has $4$ white, $2$ red and $3$ black balls. A box is picked at random and two balls are drawn from it without replacement. One is white and one is red. What is the probability that they came from box B?
+- $\dfrac{9}{16}$
+- $\dfrac78$
+- $\dfrac{9}{32}$
+- $\dfrac{7}{16}$
+= 4
+~ Use Bayes' theorem with equal prior probabilities.
+> Box A: $\dfrac{2\times3}{{}^7C_2}=\dfrac{6}{21}=\dfrac27$.
+> Box B: $\dfrac{4\times2}{{}^9C_2}=\dfrac{8}{36}=\dfrac29$.
+> $\dfrac{2/9}{2/9+2/7}=\dfrac{7}{16}$.
+! Giving the probability for box A.
+@ m1804151-22|Trigonometry
+$\tan A$ and $\tan B$ are the roots of $3x^2-10x-25=0$. Find $3\sin^2(A+B)-10\sin(A+B)\cos(A+B)-25\cos^2(A+B)$.
+- $25$
+- $-25$
+- $-10$
+- $10$
+= 2
+~ Find $t=\tan(A+B)$ and write the expression in terms of $t$.
+> The sum is $\dfrac{10}{3}$ and the product is $-\dfrac{25}{3}$, so $t=\dfrac{10/3}{1+25/3}=\dfrac{5}{14}$.
+> The expression is $\dfrac{3t^2-10t-25}{1+t^2}=\dfrac{75-700-4900}{196+25}$.
+> This is $\dfrac{-5525}{221}=-25$.
+! Saying the value is $0$, as if $\tan(A+B)$ were a root of the equation.
+@ p1804151-1|Errors and measurement
+The relative error in the surface area of a sphere is $\alpha$. What is the relative error in its volume?
+- $\alpha$
+- $\dfrac23\alpha$
+- $\dfrac32\alpha$
+- $\dfrac52\alpha$
+= 3
+~ $S\propto r^2$ and $V\propto r^3$.
+> $\dfrac{\Delta r}{r}=\dfrac\alpha2$.
+> $\dfrac{\Delta V}{V}=3\cdot\dfrac\alpha2=\dfrac32\alpha$.
+! Inverting the ratio of the powers.
+@ p1804151-2|Laws of motion
+A body takes $n$ times as long to slide down a rough $45^\circ$ incline as down a smooth $45^\circ$ incline of the same length. Find the coefficient of kinetic friction.
+- $1-\dfrac{1}{n^2}$
+- $\dfrac{1}{1-n^2}$
+- $\sqrt{1-\dfrac{1}{n^2}}$
+- $\sqrt{\dfrac{1}{1-n^2}}$
+= 1
+~ For the same distance from rest, $a\propto\dfrac{1}{t^2}$.
+> Smooth: $a_1=\dfrac{g}{\sqrt2}$. Rough: $a_2=\dfrac{g}{\sqrt2}(1-\mu)$.
+> $\dfrac{a_2}{a_1}=1-\mu=\dfrac{1}{n^2}$, so $\mu=1-\dfrac{1}{n^2}$.
+! Taking the acceleration as proportional to $\dfrac1t$.
+@ p1804151-3|Motion in a straight line
+A car moving at $40$ km/h can be stopped in $40$ m. What is the least stopping distance at $80$ km/h with the same brakes?
+- $75$ m
+- $160$ m
+- $100$ m
+- $150$ m
+= 2
+~ At the same deceleration the stopping distance varies as the square of the speed.
+> The speed is doubled, so the distance is $4\times40=160$ m.
+! Doubling the distance only.
+@ p1804151-4|Gravitation
+A body of mass $m$ is in a circular orbit of radius $R$ about a planet of mass $M$. It splits into two equal parts, which move in circular orbits of radii $\dfrac R2$ and $\dfrac{3R}{2}$. Find the final total energy minus the initial total energy.
+- $-\dfrac{GMm}{6R}$
+- $-\dfrac{GMm}{2R}$
+- $+\dfrac{GMm}{6R}$
+- $\dfrac{GMm}{2R}$
+= 1
+~ The energy in a circular orbit is $-\dfrac{GMm}{2r}$.
+> Initial: $-\dfrac{GMm}{2R}$.
+> Final: $-\dfrac{GM(m/2)}{2(R/2)}-\dfrac{GM(m/2)}{2(3R/2)}=-\dfrac{GMm}{2R}-\dfrac{GMm}{6R}$.
+> The difference is $-\dfrac{GMm}{6R}$.
+! Using the full mass $m$ for each part.
+@ p1804151-5|Gravitation
+The Moon is $0.4\times10^6$ km away with mass $8\times10^{22}$ kg, and the Sun is $150\times10^6$ km away with mass $2\times10^{30}$ kg. $\Delta F_1$ and $\Delta F_2$ are the differences in the pull of the Moon and of the Sun between the nearest and farthest points of the Earth. Which is closest to $\dfrac{\Delta F_1}{\Delta F_2}$?
+- $6$
+- $10^{-2}$
+- $2$
+- $0.6$
+= 3
+~ The difference across the Earth varies as $\dfrac{M}{r^3}$.
+> $\dfrac{\Delta F_1}{\Delta F_2}=\dfrac{8\times10^{22}}{2\times10^{30}}\left(\dfrac{150}{0.4}\right)^3$.
+> This is $4\times10^{-8}\times5.27\times10^7=2.1$.
+! Using $\dfrac{M}{r^2}$, which compares the forces themselves.
+@ p1804151-6|Mechanical properties of fluids
+A thin uniform tube bent into a vertical circle of radius $r$ is half filled with equal volumes of two liquids of densities $\rho_1>\rho_2$ that do not mix. What angle $\theta$ does the radius through their interface make with the vertical?
+- $\tan^{-1}\dfrac{\rho_1+\rho_2}{\rho_1-\rho_2}$
+- $\tan^{-1}\left[\dfrac\pi2\left(\dfrac{\rho_1-\rho_2}{\rho_1+\rho_2}\right)\right]$
+- $\tan^{-1}\dfrac{\rho_1-\rho_2}{\rho_1+\rho_2}$
+- $\tan^{-1}\left[\dfrac\pi2\left(\dfrac{\rho_1+\rho_2}{\rho_1-\rho_2}\right)\right]$
+= 3
+~ At the interface both liquids must give the same pressure. Each fills a quarter of the circle.
+> The free end of the lighter liquid is $r(\cos\theta+\sin\theta)$ above the interface.
+> The free end of the heavier liquid is $r(\cos\theta-\sin\theta)$ above it.
+> $\rho_1(\cos\theta-\sin\theta)=\rho_2(\cos\theta+\sin\theta)$, so $\tan\theta=\dfrac{\rho_1-\rho_2}{\rho_1+\rho_2}$.
+! Expecting $\theta$ to grow when the densities get closer. With equal densities it must be zero.
+@ p1804151-7|Thermodynamics
+One mole of an ideal gas is compressed isothermally at $27\ ^\circ$C until its pressure doubles. How much work is done on it?
+- $300R\ln6$
+- $300R$
+- $300R\ln7$
+- $300R\ln2$
+= 4
+~ For an isothermal change the work on the gas is $nRT\ln\dfrac{P_2}{P_1}$.
+> $T=300$ K and $\dfrac{P_2}{P_1}=2$.
+> $W=300R\ln2$.
+! Using the temperature in celsius.
+@ p1804151-8|Oscillations
+A mass $M$ with charge $q$ oscillates on a spring of constant $k$ about $x=0$. A uniform electric field $E$ is applied along $+x$. What happens to the motion?
+- The mean position moves to $\dfrac{qE}{k}$ and the frequency stays the same
+- The mean position moves to $\dfrac{2qE}{k}$ and the frequency stays the same
+- The mean position stays at $x=0$ and the frequency rises
+- The mean position moves to $\dfrac{qE}{k}$ and the frequency falls
+= 1
+~ A constant force moves the equilibrium point but does not change the stiffness.
+> Equilibrium: $kx=qE$, so $x_0=\dfrac{qE}{k}$.
+> About this point the net force is $-k(x-x_0)$, so $\omega=\sqrt{\dfrac kM}$ as before.
+! Giving $\dfrac{2qE}{k}$, the farthest stretch if it starts from rest at $x=0$.
+@ p1804151-9|Waves and sound
+A tuning fork of $256$ Hz gives one beat per second with the third normal mode of an open pipe. The speed of sound is $340$ m/s. The length of the pipe is
+- $190$ cm
+- $180$ cm
+- $220$ cm
+- $200$ cm
+= 4
+~ The third mode of an open pipe is $\dfrac{3v}{2L}$, and its frequency is $255$ or $257$ Hz.
+> $L=\dfrac{3\times340}{2f}=\dfrac{510}{f}$.
+> For $f=255$: $L=2.00$ m. For $f=257$: $L=1.98$ m.
+> Of the given values only $200$ cm fits.
+! Using the formula for a closed pipe.
+@ p1804151-10|Electromagnetic waves
+A light wave in vacuum travels along $\dfrac{\hat i+\hat j}{\sqrt2}$ with its electric field along $\hat k$. Along which direction is its magnetic field (when $\vec E$ is along $+\hat k$)?
+- $\dfrac{\hat i-\hat j}{\sqrt2}$
+- $\dfrac{\hat i+\hat j}{\sqrt2}$
+- $\hat k$
+- $\dfrac{\hat j-\hat i}{\sqrt2}$
+= 1
+~ $\vec B$ is along $\hat n\times\vec E$, where $\hat n$ is the direction of travel.
+> $(\hat i+\hat j)\times\hat k=-\hat j+\hat i$.
+> So $\vec B$ is along $\dfrac{\hat i-\hat j}{\sqrt2}$.
+! Taking $\vec E\times\hat n$, which gives the opposite direction.
+@ p1804151-11|Ray optics
+A plano-convex lens acts as a concave mirror of focal length $28$ cm when its plane face is silvered, and of focal length $10$ cm when its curved face is silvered. Find its refractive index.
+- $1.75$
+- $1.51$
+- $1.55$
+- $1.50$
+= 3
+~ The light passes the lens twice and the mirror once, so the powers add.
+> Plane face silvered: $\dfrac{1}{28}=\dfrac{2(\mu-1)}{R}$.
+> Curved face silvered: $\dfrac{1}{10}=\dfrac{2(\mu-1)}{R}+\dfrac2R=\dfrac{2\mu}{R}$.
+> Dividing, $\dfrac{\mu-1}{\mu}=\dfrac{10}{28}$, so $\mu=\dfrac{28}{18}=1.55$.
+! Counting the lens only once.
+@ p1804151-12|Wave optics
+Light of wavelength $550$ nm falls normally on a slit $22.0\times10^{-5}$ cm wide. Find the angular position of the second minimum from the central maximum.
+- $\dfrac\pi4$
+- $\dfrac\pi8$
+- $\dfrac\pi{12}$
+- $\dfrac\pi6$
+= 4
+~ The minima of a single slit are at $a\sin\theta=n\lambda$.
+> $\sin\theta=\dfrac{2\times550\times10^{-9}}{22.0\times10^{-7}}=\dfrac12$.
+> $\theta=\dfrac\pi6$.
+! Using $\left(n+\dfrac12\right)\lambda$, which is for the maxima.
+@ p1804151-13|Dual nature of matter
+Two electrons move at right angles to each other at non-relativistic speeds with de Broglie wavelengths $\lambda_1$ and $\lambda_2$. What is the wavelength of each in their centre of mass frame?
+- $\dfrac{\lambda_1+\lambda_2}{2}$
+- $\dfrac{2\lambda_1\lambda_2}{\sqrt{\lambda_1^2+\lambda_2^2}}$
+- $\dfrac{\lambda_1\lambda_2}{\sqrt{\lambda_1^2+\lambda_2^2}}$
+- $\sqrt{\lambda_1\lambda_2}$
+= 2
+~ In the centre of mass frame each electron has momentum equal to half the difference of the two momenta.
+> $|\vec{p}'|=\dfrac{|\vec p_1-\vec p_2|}{2}=\dfrac{\sqrt{p_1^2+p_2^2}}{2}$.
+> With $p=\dfrac h\lambda$: $\lambda'=\dfrac{2}{\sqrt{\frac{1}{\lambda_1^2}+\frac{1}{\lambda_2^2}}}=\dfrac{2\lambda_1\lambda_2}{\sqrt{\lambda_1^2+\lambda_2^2}}$.
+! Forgetting the factor $\dfrac12$ in the momentum.
+@ p1804151-14|Atoms and nuclei
+The energy needed to remove the electron from singly ionised helium is $2.2$ times that needed to remove one electron from a neutral helium atom. Find the energy needed to ionise a helium atom completely.
+- $20$ eV
+- $79$ eV
+- $109$ eV
+- $34$ eV
+= 2
+~ $\mathrm{He^+}$ is like hydrogen with $Z=2$.
+> Second step: $13.6\times4=54.4$ eV.
+> First step: $\dfrac{54.4}{2.2}=24.7$ eV.
+> Total $=79.1\approx79$ eV.
+! Using $2\times54.4$, which ignores the repulsion between the electrons.
+@ p1804151-15|Errors and measurement
+Five turns of a screw gauge move the screw $0.25$ cm, and one main scale division equals the pitch. The circular scale has $100$ divisions. A wire gives $4$ main scale divisions and $30$ circular divisions, and there is no zero error. What is its thickness?
+- $0.4300$ cm
+- $0.3150$ cm
+- $0.0430$ cm
+- $0.2150$ cm
+= 4
+~ The reading is the main scale value plus the circular divisions times the least count.
+> Pitch $=\dfrac{0.25}{5}=0.05$ cm. Least count $=\dfrac{0.05}{100}=0.0005$ cm.
+> Thickness $=4(0.05)+30(0.0005)=0.2150$ cm.
+! Taking one main scale division as $0.1$ cm.
+@ p1804151-16|Ray optics
+A particle oscillates along the axis of a concave mirror of focal length $5$ cm with amplitude $2$ cm about a point $10$ cm from the pole. Which statements about its image are correct? (A) The motion is periodic. (B) The motion is not periodic. (C) Its turning points are not symmetric about the image of the point at $10$ cm. (D) Its turning points are $\dfrac{100}{21}$ cm apart.
+- A and D only
+- B and D only
+- A, C and D
+- B and C only
+= 3
+~ Find the image for the two extreme positions of the object, $12$ cm and $8$ cm.
+> $u=12$: $v=\dfrac{60}{7}$ cm. $u=8$: $v=\dfrac{40}{3}$ cm. $u=10$: $v=10$ cm.
+> The turning points are $\dfrac{40}{3}-\dfrac{60}{7}=\dfrac{100}{21}$ cm apart.
+> They are $3.33$ cm and $1.43$ cm from the image of the mean position, so they are not symmetric.
+> The image repeats its motion with the object, so it is periodic.
+! Thinking that the image must also be in simple harmonic motion.
+@ p1804151-17|Electrostatics
+A charge $Q$ is at a height $\dfrac a2$ above the centre of a flat square of side $a$. What is the electric flux through the square?
+- $\dfrac{Q}{6\varepsilon_0}$
+- $\dfrac{Q}{2\varepsilon_0}$
+- $\dfrac{Q}{3\varepsilon_0}$
+- $\dfrac{Q}{\varepsilon_0}$
+= 1
+~ Think of the square as one face of a cube of side $a$ with the charge at its centre.
+> The total flux through the cube is $\dfrac{Q}{\varepsilon_0}$.
+> All six faces are alike, so each gets $\dfrac{Q}{6\varepsilon_0}$.
+! Giving half the flux, which is for an infinite plane.
+@ p1804151-18|Current electricity
+In a meter bridge, $X$ is in the left gap (the side of end A) and $Y=12.5\ \Omega$ is in the right gap. The balance point is $39.5$ cm from A. $X$ and $Y$ are then interchanged, and the new balance point is $l_2$ from A. Find $X$ and $l_2$.
+- $8.16\ \Omega$ and $60.5$ cm
+- $19.15\ \Omega$ and $39.5$ cm
+- $8.16\ \Omega$ and $39.5$ cm
+- $19.15\ \Omega$ and $60.5$ cm
+= 1
+~ At balance the resistances are in the ratio of the wire lengths.
+> $\dfrac{X}{12.5}=\dfrac{39.5}{60.5}$, so $X=8.16\ \Omega$.
+> Interchanging the two gaps interchanges the lengths, so $l_2=60.5$ cm.
+! Inverting the ratio of the lengths, which gives $19.15\ \Omega$.
+@ p1804151-19|Moving charges and magnetism
+Two coaxial loops, each of $N$ turns and radius $R$, are a distance $R$ apart and carry the same current $I$ in the same direction. Find the field on the axis midway between them.
+- $\dfrac{4N\mu_0I}{5^{1/2}R}$
+- $\dfrac{4N\mu_0I}{5^{3/2}R}$
+- $\dfrac{8N\mu_0I}{5^{3/2}R}$
+- $\dfrac{8N\mu_0I}{5^{1/2}R}$
+= 3
+~ The two fields are equal and in the same direction at the midpoint.
+> For one loop at $x=\dfrac R2$: $B=\dfrac{\mu_0NIR^2}{2\left(R^2+\frac{R^2}{4}\right)^{3/2}}=\dfrac{4\mu_0NI}{5^{3/2}R}$.
+> Two loops give $\dfrac{8\mu_0NI}{5^{3/2}R}$.
+! Using only one loop.
+@ p1804151-20|Electromagnetic induction
+A $0.2\ \mu$F capacitor is charged to $10$ V, taken off the battery and joined to an ideal $0.5$ mH inductor. What is the current when the capacitor's voltage is $5$ V?
+- $0.15$ A
+- $0.17$ A
+- $0.34$ A
+- $0.25$ A
+= 2
+~ The energy lost by the capacitor is stored in the inductor.
+> $\dfrac12C(10^2-5^2)=\dfrac12LI^2$.
+> $I=\sqrt{\dfrac{0.2\times10^{-6}\times75}{0.5\times10^{-3}}}=\sqrt{0.03}=0.17$ A.
+! Using $(10-5)^2$ in place of $10^2-5^2$.
+@ c1804151-1|Mole concept
+$\mathrm{NaClO_3}$ is heated until it becomes $\mathrm{NaCl}$, losing $0.16$ g of oxygen. The $\mathrm{NaCl}$ is then changed fully into $\mathrm{AgCl}$. Find the mass of $\mathrm{AgCl}$ (molar mass $143.5$ g/mol).
+- $0.54$ g
+- $0.35$ g
+- $0.41$ g
+- $0.48$ g
+= 4
+~ $\mathrm{2NaClO_3\to2NaCl+3O_2}$.
+> Moles of $\mathrm{O_2}=\dfrac{0.16}{32}=0.005$.
+> Moles of $\mathrm{NaCl}=\dfrac23\times0.005=0.00333$, and the same for $\mathrm{AgCl}$.
+> Mass $=0.00333\times143.5=0.48$ g.
+! Using a $1:1$ ratio of oxygen to sodium chloride.
+@ c1804151-2|Equilibrium
+What is the least volume of water that dissolves $0.1$ g of $\mathrm{PbCl_2}$ to give a saturated solution? $K_{sp}=3.2\times10^{-8}$; take Pb $207$, Cl $35.5$.
+- $0.18$ L
+- $0.36$ L
+- $17.98$ L
+- $1.798$ L
+= 1
+~ Find the molar solubility from $K_{sp}=4S^3$.
+> $S^3=8\times10^{-9}$, so $S=2\times10^{-3}$ M.
+> Moles $=\dfrac{0.1}{278}=3.6\times10^{-4}$.
+> Volume $=\dfrac{3.6\times10^{-4}}{2\times10^{-3}}=0.18$ L.
+! Using $K_{sp}=S^2$.
+@ c1804151-3|Electrochemistry
+When acidified water was electrolysed for $965$ s, $112$ mL of $\mathrm{H_2}$ (at STP, $22.4$ L/mol) collected at the cathode. What was the current?
+- $2.0$ A
+- $0.1$ A
+- $0.5$ A
+- $1.0$ A
+= 4
+~ Each molecule of $\mathrm{H_2}$ needs two electrons.
+> Moles of $\mathrm{H_2}=\dfrac{112}{22400}=0.005$.
+> Charge $=2\times0.005\times96500=965$ C.
+> Current $=\dfrac{965}{965}=1.0$ A.
+! Using one electron per molecule, which gives $0.5$ A.
+@ c1804151-4|Chemical kinetics
+$\mathrm{N_2O_5}$ decomposes to $\mathrm{NO_2}$ and $\mathrm{O_2}$ by a first-order reaction at constant temperature and volume. The pressure rises from $50$ to $87.5$ mm Hg in $50$ min. What is the total pressure after $100$ min?
+- $116.25$ mm Hg
+- $175.0$ mm Hg
+- $106.25$ mm Hg
+- $136.25$ mm Hg
+= 3
+~ $\mathrm{N_2O_5\to2NO_2+\frac12O_2}$: each unit of pressure that reacts adds $1.5$ units.
+> $1.5x=37.5$, so $x=25$ mm Hg. Half has reacted, so the half-life is $50$ min.
+> After $100$ min, $12.5$ is left and $37.5$ has reacted.
+> Total $=50+1.5\times37.5=106.25$ mm Hg.
+! Assuming that the pressure rises by the same amount in the second $50$ min.
+@ c1804151-5|Dual nature of matter
+Light of wavelength $250$ nm falls on a metal, and the stopping potential is $0.5$ V. Find the work function, nearly. Take $hc=1240$ eV nm.
+- $4$ eV
+- $5.5$ eV
+- $4.5$ eV
+- $5$ eV
+= 3
+~ $\phi=\dfrac{hc}{\lambda}-eV_0$.
+> The photon energy is $\dfrac{1240}{250}=4.96$ eV.
+> $\phi=4.96-0.5=4.46\approx4.5$ eV.
+! Adding the stopping potential.
+@ c1804151-6|Periodic properties
+Arrange $\mathrm{Na^+}$, $\mathrm{Mg^{2+}}$, $\mathrm{F^-}$ and $\mathrm{O^{2-}}$ in increasing order of ionic radius.
+- O²⁻ < F⁻ < Na⁺ < Mg²⁺
+- Na⁺ < Mg²⁺ < F⁻ < O²⁻
+- Mg²⁺ < Na⁺ < F⁻ < O²⁻
+- Mg²⁺ < O²⁻ < Na⁺ < F⁻
+= 3
+~ All four have $10$ electrons, so the nuclear charge decides.
+> The numbers of protons are Mg $12$, Na $11$, F $9$ and O $8$.
+> More protons pull the same electrons in more, so the radius is smaller.
+! Ordering by the size of the neutral atoms.
+@ c1804151-7|Chemical bonding
+How many electrons are in the $\sigma2p_z$ molecular orbital of $\mathrm{N_2^+}$?
+- $0$
+- $2$
+- $3$
+- $1$
+= 4
+~ In $\mathrm{N_2}$ the $\sigma2p_z$ orbital is above the $\pi2p$ orbitals.
+> $\mathrm{N_2}$ ends with $\pi2p^4\,\sigma2p_z^2$.
+> The electron lost comes from the highest filled orbital, $\sigma2p_z$, so $1$ is left.
+! Using the order for $\mathrm{O_2}$, where $\sigma2p_z$ is below $\pi2p$.
+@ c1804151-8|Chemical bonding
+What is the percentage of p-character in the hybrid orbitals of carbon in graphite and in diamond, in order?
+- $33$ and $25$
+- $67$ and $75$
+- $50$ and $75$
+- $33$ and $75$
+= 2
+~ Find the hybridisation in each form.
+> Graphite is $sp^2$: $\dfrac23=67\%$ p.
+> Diamond is $sp^3$: $\dfrac34=75\%$ p.
+! Giving the s-character.
+@ c1804151-9|Chemical bonding
+Arrange $\mathrm{BF_3}$, $\mathrm{NH_3}$, $\mathrm{PF_3}$ and $\mathrm{I_3^-}$ in decreasing order of bond angle.
+- I₃⁻ > BF₃ > NH₃ > PF₃
+- BF₃ > I₃⁻ > PF₃ > NH₃
+- BF₃ > NH₃ > PF₃ > I₃⁻
+- I₃⁻ > NH₃ > PF₃ > BF₃
+= 1
+~ Find each shape, then compare the two pyramidal molecules.
+> $\mathrm{I_3^-}$ is linear, $180^\circ$. $\mathrm{BF_3}$ is trigonal planar, $120^\circ$.
+> $\mathrm{NH_3}$ is about $107^\circ$.
+> In $\mathrm{PF_3}$ the bonding pairs are pulled towards fluorine, so they repel less, and the angle is about $98^\circ$.
+! Treating $\mathrm{I_3^-}$ as bent because of its lone pairs. The three lone pairs lie around the middle.
+@ c1804151-10|Chemical thermodynamics
+An ideal gas goes round the cycle A → B → C → A. In kJ/mol, $q_{AB}=2$, $w_{AB}=-5$, $\Delta U_{BC}=-5$ and $w_{CA}=3$, where $w$ is work done on the gas. Find the heat absorbed in C → A.
+- $+5$ kJ/mol
+- $+18$ kJ/mol
+- $-5$ kJ/mol
+- $-18$ kJ/mol
+= 1
+~ The internal energy change round a full cycle is zero.
+> $\Delta U_{AB}=2-5=-3$.
+> $\Delta U_{CA}=-(-3-5)=+8$.
+> $q_{CA}=\Delta U_{CA}-w_{CA}=8-3=+5$ kJ/mol.
+! Adding $w_{CA}$ instead of subtracting it.
+@ c1804151-11|Organic purification
+Match each mixture with its method. (A) coloured impurity, (B) o-nitrophenol and p-nitrophenol, (C) crude naphtha, (D) glycerol and sugars. (P) steam distillation, (Q) fractional distillation, (R) charcoal treatment, (S) distillation under reduced pressure.
+- A-R, B-S, C-P, D-Q
+- A-P, B-S, C-R, D-Q
+- A-R, B-P, C-S, D-Q
+- A-R, B-P, C-Q, D-S
+= 4
+~ Match the property that each method uses.
+> Charcoal adsorbs coloured impurities, A-R.
+> o-Nitrophenol is steam volatile and the para isomer is not, B-P.
+> Naphtha is a mixture of liquids with close boiling points, C-Q.
+> Glycerol decomposes near its boiling point, so it is distilled at low pressure, D-S.
+! Swapping steam distillation with distillation under reduced pressure.
