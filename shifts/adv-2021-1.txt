@@ -1,0 +1,408 @@
+# JEE Advanced 2021 · Paper 1
+@ padv211-4|Atoms and nuclei
+A nucleus has a half-life of $20$ minutes. It decays by $\alpha$ emission with chance $60\%$ and by $\beta$ emission with chance $40\%$. A sample starts with $1000$ nuclei. The number of $\alpha$ decays in the first hour is:
+* 3 -1
+- $525$
+- $350$
+- $75$
+- $50$
+= 1
+~ The half-life already counts both kinds of decay.
+> One hour is three half-lives, so $125$ nuclei are left.
+> $875$ have decayed, and $0.6\times875=525$.
+! Take $60\%$ of the nuclei that decayed, not of those left.
+@ padv211-5|Conservation of momentum
+A projectile is thrown from $O$ on level ground at $45^\circ$ with speed $5\sqrt2$ m/s. At its highest point it splits into two equal parts. One falls straight down and lands $0.5$ s after the split. The other lands $t$ seconds after the split. With $g=10$ m/s², find $t$.
+* 2 0
+= 0.5
+~ Check the vertical speed of each part just after the split.
+> The top is at $\dfrac{5^2}{20}=1.25$ m, and a fall from rest takes $\sqrt{\dfrac{2\times1.25}{10}}=0.5$ s.
+> So the first part starts with no vertical speed.
+> Momentum then gives the second part none either, so it also takes $0.5$ s.
+! At the top the vertical momentum is zero.
+@ padv211-6|Conservation of momentum
+A projectile is thrown from $O$ on level ground at $45^\circ$ with speed $5\sqrt2$ m/s. At its highest point it splits into two equal parts. One falls straight down and lands $0.5$ s after the split. The other lands $x$ metres from $O$. With $g=10$ m/s², find $x$.
+* 2 0
+= 7.5
+~ The horizontal momentum is shared by the two parts.
+> The horizontal speed before the split is $5$ m/s. The first part has none after it, so the second has $10$ m/s.
+> The top is $5\times0.5=2.5$ m from $O$.
+> $x=2.5+10\times0.5=7.5$ m.
+! Each part has half the mass, so the speed doubles.
+@ padv211-9|Electrostatics
+Charges $-Q$ at the origin and $+\dfrac Q{\sqrt3}$ at $(2,0)$ make the potential zero on a circle of radius $R$ centred at $(b,0)$. Lengths are in metres. Find $R$ to two decimal places.
+* 2 0
+= 1.73
+~ Set the two potentials equal in size.
+> $\dfrac1{r_1}=\dfrac1{\sqrt3\,r_2}$, so $r_1^2=3r_2^2$.
+> $x^2+y^2=3(x-2)^2+3y^2$ gives $(x-3)^2+y^2=3$.
+> $R=\sqrt3$.
+! Square the factor $\sqrt3$ when you square the distances.
+@ padv211-10|Electrostatics
+Charges $-Q$ at the origin and $+\dfrac Q{\sqrt3}$ at $(2,0)$ make the potential zero on a circle centred at $(b,0)$. Lengths are in metres. Find $b$.
+* 2 0
+= 3
+~ The points satisfy $r_1=\sqrt3\,r_2$.
+> $x^2+y^2=3(x-2)^2+3y^2$.
+> $x^2+y^2-6x+6=0$, so the centre is $(3,0)$.
+! The centre is not at either charge, nor between them.
+@ padv211-11|Rotational motion
+A horizontal force $F$ acts at the centre of a cylinder of mass $m$ and radius $R$ on rough ground with friction coefficient $\mu$. The cylinder rolls without slipping, and its centre has acceleration $a$. Which are true?
+* 4 -2 adv
+- For the same $F$, $a$ is the same for solid and hollow cylinders
+- For a solid cylinder, the greatest possible $a$ is $2\mu g$
+- The friction force always has size $\mu mg$
+- For a thin-walled hollow cylinder, $a=\dfrac F{2m}$
+=m 2,4
+~ Friction alone turns the cylinder: $fR=I\dfrac aR$.
+> $F-f=ma$ gives $a=\dfrac F{m+I/R^2}$, which depends on $I$.
+> Solid: $f=\dfrac{ma}2\le\mu mg$, so $a\le2\mu g$.
+> Hollow: $I=mR^2$, so $a=\dfrac F{2m}$.
+! In pure rolling, static friction takes whatever value is needed, up to $\mu mg$.
+@ padv211-12|Ray optics
+Two flat parallel layers of indices $n_1$ and $n_2$ are in contact, with air on the other side of the second layer. Light in the first layer meets the second at an angle $\theta$, with $\sin\theta$ slightly more than $\dfrac1{n_1}$. Which are true?
+* 4 -2 adv
+- The light enters the air if $n_2=n_1$
+- The light finally returns to the first layer if $n_2<n_1$
+- The light finally returns to the first layer if $n_2>n_1$
+- The light is reflected back into the first layer if $n_2=1$
+=m 2,3,4
+~ $n\sin\theta$ is the same in every parallel layer.
+> Here $n_1\sin\theta>1$, so the sine in air would have to be more than $1$.
+> The light can never enter the air, whatever $n_2$ is.
+> It must turn back at one of the two surfaces.
+! A middle layer does not change what happens at the end for parallel surfaces.
+@ padv211-13|Rotational motion
+A particle of mass $0.2$ kg starts from rest at $(-l,-h)$ with $l=10$ m and $h=1$ m. It moves with constant acceleration $10$ m/s² along $+x$. $\vec L$ and $\vec\tau$ are its angular momentum and the torque on it about the origin, in SI units. Which are true?
+* 4 -2 adv
+- It reaches $(l,-h)$ at $t=2$ s
+- $\vec\tau=2\hat k$ when it passes $(l,-h)$
+- $\vec L=4\hat k$ when it passes $(l,-h)$
+- $\vec\tau=\hat k$ when it passes $(0,-h)$
+=m 1,2,3
+~ The line of motion is always $1$ m from the origin.
+> $20=\dfrac12\times10t^2$ gives $t=2$ s and $v=20$ m/s.
+> $\tau=-yF=1\times2=2$ at every point.
+> $L=-y\,mv=0.2\times20\times1=4$.
+! The torque stays the same, as both the force and its distance from the origin are constant.
+@ padv211-14|Atomic structure
+Which statements about the spectrum of hydrogen are true?
+* 4 -2 adv
+- The ratio of the longest to the shortest wavelength in the Balmer series is $\dfrac95$
+- The wavelength ranges of the Balmer and Paschen series overlap
+- The Lyman wavelengths are $\left(1+\dfrac1{m^2}\right)\lambda_0$, where $\lambda_0$ is the shortest one and $m$ is an integer
+- The wavelength ranges of the Lyman and Balmer series do not overlap
+=m 1,4
+~ Use $\dfrac1\lambda=R\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Balmer runs from $\dfrac4R$ to $\dfrac{36}{5R}$, a ratio of $\dfrac95$.
+> Paschen starts at $\dfrac9R$, above $\dfrac{7.2}R$. Lyman ends at $\dfrac4{3R}$, below $\dfrac4R$.
+> Lyman: $\lambda=\dfrac{\lambda_0}{1-1/m^2}$.
+! The shortest wavelength of a series comes from $n_2=\infty$.
+@ padv211-15|Electromagnetic induction
+A long wire carries $2$ A. A semicircular rod slides at a steady $3.0$ m/s on two rails parallel to the wire. Its ends are $1$ cm and $4$ cm from the wire. The rails are joined through $R=1.4\,\Omega$ in series with $C_0=5.0\,\mu$F, which has no charge at $t=0$. Take $\mu_0=4\pi\times10^{-7}$ SI units and $\ln2=0.7$. Which are true?
+* 4 -2 adv
+- The greatest current in $R$ is $1.2\times10^{-6}$ A
+- The greatest current in $R$ is $3.8\times10^{-6}$ A
+- The greatest charge on $C_0$ is $8.4\times10^{-12}$ C
+- The greatest charge on $C_0$ is $2.4\times10^{-12}$ C
+=m 1,3
+~ The shape of the rod does not matter, only the distances of its ends from the wire.
+> $\mathcal E=\dfrac{\mu_0Iv}{2\pi}\ln\dfrac41=2\times10^{-7}\times2\times3\times1.4=1.68\times10^{-6}$ V.
+> At the start $I=\dfrac{\mathcal E}R=1.2\times10^{-6}$ A.
+> At the end $q=C_0\mathcal E=8.4\times10^{-12}$ C.
+! An uncharged capacitor acts like a plain wire at the start.
+@ padv211-17|Moving charges and magnetism
+An $\alpha$ particle ($4$ amu) and a singly charged sulphur ion ($32$ amu) are accelerated from rest through the same potential. They then enter a uniform magnetic field at right angles to it. Find the ratio of the radius of the sulphur ion's path to that of the $\alpha$ particle.
+* 4 0
+= 4
+~ $r=\dfrac{\sqrt{2mqV}}{qB}$, so $r\propto\sqrt{\dfrac mq}$.
+> Sulphur: $\dfrac{32}1$. Alpha: $\dfrac42=2$.
+> $\sqrt{\dfrac{32}2}=4$.
+! The $\alpha$ particle has charge $2e$.
+@ padv211-18|Rotational motion
+A thin rod of mass $M$ and length $a$ turns in a horizontal plane about a vertical axis through its end $O$. A thin disc of mass $M$ and radius $\dfrac a4$ is pivoted on it, with its centre $\dfrac a4$ from the free end. Seen from outside, the rod turns at $\Omega$ and the disc spins about its own vertical axis at $4\Omega$, both the same way. The total angular momentum about $O$ is $\dfrac{Ma^2\Omega}{48}n$. Find $n$.
+* 4 0
+= 49
+~ Add the rod, the motion of the disc's centre and the disc's spin.
+> Rod: $\dfrac{Ma^2\Omega}3$.
+> Centre of the disc: $M\left(\dfrac{3a}4\right)^2\Omega=\dfrac9{16}Ma^2\Omega$.
+> Spin: $\dfrac12M\dfrac{a^2}{16}\cdot4\Omega=\dfrac18Ma^2\Omega$.
+> The sum is $\dfrac{16+27+6}{48}=\dfrac{49}{48}$.
+! $4\Omega$ is already the spin seen from outside, so do not add $\Omega$.
+@ padv211-19|Heat transfer
+A small black object is at the centre of a large hollow sphere kept at $0$ K, with no air inside. It cools from $200$ K at $t=0$ to $100$ K at $t_1$ and $50$ K at $t_2$. Its heat capacity is constant. Find $\dfrac{t_2}{t_1}$.
+* 4 0
+= 9
+~ With surroundings at $0$ K, $\dfrac{dT}{dt}\propto-T^4$.
+> $t\propto\dfrac1{T^3}-\dfrac1{200^3}$.
+> In units of $\dfrac1{200^3}$: $t_1\propto8-1=7$ and $t_2\propto64-1=63$.
+! Newton's law of cooling does not hold for such large temperature differences.
+@ cadv211-4|Coordination compounds
+The spin-only magnetic moments (in BM) of $\mathrm{[Cr(NH_3)_6]^{3+}}$ and $\mathrm{[CuF_6]^{3-}}$ are, in order:
+* 3 -1
+- $3.87$ and $2.84$
+- $4.90$ and $1.73$
+- $3.87$ and $1.73$
+- $4.90$ and $2.84$
+= 1
+~ Find the oxidation state and count the unpaired electrons.
+> $\mathrm{Cr^{3+}}$ is $d^3$, with three unpaired electrons: $\sqrt{15}=3.87$.
+> In $\mathrm{[CuF_6]^{3-}}$ copper is $+3$, which is $d^8$, with two: $\sqrt8=2.84$.
+! Copper is $+3$ here, not the usual $+2$.
+@ cadv211-9|Solutions
+The boiling point of a $0.1$ molal solution of $\mathrm{AgNO_3}$ in water is $x\,{}^\circ$C. The salt splits up fully, $K_b=0.5$ K kg mol⁻¹ and pure water boils at $100\,{}^\circ$C. Find $x$.
+* 2 0
+= 100.1
+~ $\Delta T_b=iK_bm$.
+> $i=2$, so $\Delta T_b=2\times0.5\times0.1=0.1$.
+! Add the rise to $100$.
+@ cadv211-10|Solutions
+Solution A is $0.1$ molal $\mathrm{AgNO_3}$ in water. An equal volume of $0.1$ molal $\mathrm{BaCl_2}$ is added to it to give solution B. Both have the density of water, the salts split up fully and $K_b=0.5$ K kg mol⁻¹. The boiling points of A and B differ by $y\times10^{-2}\,{}^\circ$C. Find $|y|$.
+* 2 0
+= 2.5
+~ $\mathrm{AgCl}$ precipitates, and this removes ions.
+> After mixing: $\mathrm{Ag^+}$ $0.05$, $\mathrm{NO_3^-}$ $0.05$, $\mathrm{Ba^{2+}}$ $0.05$, $\mathrm{Cl^-}$ $0.10$ molal.
+> After precipitation $0.05+0.05+0.05=0.15$ molal of ions are left.
+> The rise is $0.075\,{}^\circ$C, against $0.1\,{}^\circ$C for A. The difference is $2.5\times10^{-2}$.
+! Mixing equal volumes halves every concentration.
+@ cadv211-13|Surface chemistry
+Which statements about colloids are true?
+* 4 -2 adv
+- Precipitating a sol with an electrolyte is called peptisation
+- A colloidal solution freezes at a higher temperature than a true solution of the same concentration
+- Surfactants form micelles above the critical micelle concentration, which depends on temperature
+- Micelles are macromolecular colloids
+=m 2,3
+~ Colloids have few particles, so their colligative effects are small.
+> The freezing point falls less than in a true solution.
+> Precipitation by an electrolyte is coagulation. Micelles are associated colloids.
+! Peptisation is the reverse: it turns a fresh precipitate into a sol.
+@ cadv211-15|Metallurgy
+Which statements about the extraction of metals are true?
+* 4 -2 adv
+- A mixture of $\mathrm{PbS}$ and $\mathrm{PbO}$ reduces itself to $\mathrm{Pb}$ and $\mathrm{SO_2}$
+- In getting copper from copper pyrites, silica is added to make copper silicate
+- Partly roasting the sulphide ore of copper, followed by self-reduction, gives blister copper
+- In the cyanide process, zinc powder precipitates gold from $\mathrm{Na[Au(CN)_2]}$
+=m 1,3,4
+~ Check what each added substance does.
+> $\mathrm{PbS+2PbO\to3Pb+SO_2}$ and $\mathrm{2Cu_2O+Cu_2S\to6Cu+SO_2}$.
+> Silica removes iron oxide as the slag $\mathrm{FeSiO_3}$.
+> Zinc is more reactive than gold, so it displaces it.
+! Copper must not go into the slag.
+@ cadv211-19|Coordination compounds
+Find the total number of possible isomers of $\mathrm{[Pt(NH_3)_4Cl_2]Br_2}$.
+* 4 0
+= 6
+~ Combine ionisation isomerism with cis–trans isomerism.
+> Three complex ions are possible: $\mathrm{[Pt(NH_3)_4Cl_2]^{2+}}$, $\mathrm{[Pt(NH_3)_4ClBr]^{2+}}$ and $\mathrm{[Pt(NH_3)_4Br_2]^{2+}}$.
+> Each has a cis and a trans form, and none is optically active.
+> $3\times2=6$.
+! A cis $\mathrm{MA_4XY}$ complex has a mirror plane.
+@ madv211-1|Circles
+Two sides of a triangle lie on the $x$-axis and on $x+y+1=0$. Its orthocentre is $(1,1)$. The circle through its corners is:
+* 3 -1
+- $x^2+y^2+x+3y=0$
+- $x^2+y^2-3x+y=0$
+- $x^2+y^2+2y-1=0$
+- $x^2+y^2+x+y=0$
+= 1
+~ The mirror image of the orthocentre in a side lies on the circumcircle.
+> The image in the $x$-axis is $(1,-1)$, and in $x+y+1=0$ it is $(-2,-2)$.
+> The two sides meet at $(-1,0)$.
+> The circle through these three points is $x^2+y^2+x+3y=0$.
+! Check all three points: $1+1+1-3=0$, $4+4-2-6=0$ and $1-1=0$.
+@ madv211-2|Area under curves
+The area of the region $0\le x\le\dfrac94$, $0\le y\le1$, $x\ge3y$, $x+y\ge2$ is:
+* 3 -1
+- $\dfrac{11}{32}$
+- $\dfrac{35}{96}$
+- $\dfrac{37}{96}$
+- $\dfrac{13}{32}$
+= 1
+~ Integrate along $y$. The left edge changes where $2-y=3y$, at $y=\dfrac12$.
+> $0\le y\le\dfrac12$: width $\dfrac14+y$, area $\dfrac14$.
+> $\dfrac12\le y\le\dfrac34$: width $\dfrac94-3y$, area $\dfrac3{32}$.
+> The total is $\dfrac{11}{32}$.
+! $y$ stops at $\dfrac34$, where $3y=\dfrac94$, before it gets to $1$.
+@ madv211-3|Probability
+$E_1=\{1,2,3\}$, $F_1=\{1,3,4\}$, $G_1=\{2,3,4,5\}$. Two elements are drawn at random from $E_1$ without replacement and form $S_1$. Let $E_2=E_1-S_1$ and $F_2=F_1\cup S_1$. Two are drawn in the same way from $F_2$ to form $S_2$, and $G_2=G_1\cup S_2$. Two are drawn from $G_2$ to form $S_3$, and $E_3=E_2\cup S_3$. Given that $E_1=E_3$, the chance that $S_1=\{1,2\}$ is:
+* 3 -1
+- $\dfrac15$
+- $\dfrac35$
+- $\dfrac12$
+- $\dfrac25$
+= 1
+~ $E_3=E_1$ happens exactly when $S_3=S_1$.
+> $S_1=\{1,2\}$: $F_2=\{1,2,3,4\}$. $1$ must be in $S_2$ (chance $\dfrac12$), then $G_2$ has $5$ elements: $\dfrac12\cdot\dfrac1{10}=\dfrac1{20}$.
+> $S_1=\{1,3\}$: $F_2=\{1,3,4\}$, chance $\dfrac23\cdot\dfrac1{10}=\dfrac1{15}$.
+> $S_1=\{2,3\}$: $F_2=\{1,2,3,4\}$. $G_2$ has $5$ elements if $1\in S_2$ and $4$ if not: $\dfrac12\cdot\dfrac1{10}+\dfrac12\cdot\dfrac16=\dfrac2{15}$.
+> $\dfrac{1/20}{1/20+1/15+2/15}=\dfrac15$.
+! $1$ is not in $G_1$, so it can only come in through $S_2$.
+@ madv211-4|Complex numbers
+$\theta_1,\dots,\theta_{10}$ are positive angles with sum $2\pi$. $z_1=e^{i\theta_1}$ and $z_k=z_{k-1}e^{i\theta_k}$ for $k=2,\dots,10$.
+P: $|z_2-z_1|+|z_3-z_2|+\cdots+|z_{10}-z_9|+|z_1-z_{10}|\le2\pi$.
+Q: $|z_2^2-z_1^2|+|z_3^2-z_2^2|+\cdots+|z_{10}^2-z_9^2|+|z_1^2-z_{10}^2|\le4\pi$.
+* 3 -1
+- both P and Q are true
+- P is true and Q is false
+- Q is true and P is false
+- both P and Q are false
+= 1
+~ A chord is never longer than its arc.
+> Each $|z_k-z_{k-1}|=2\sin\dfrac{\theta_k}2\le\theta_k$, and the angles add up to $2\pi$.
+> Squaring doubles the angles, so the second sum is at most $4\pi$.
+! The last chord, from $z_{10}$ to $z_1$, covers the angle $\theta_1$.
+@ madv211-5|Probability
+Three numbers are drawn one after another, with replacement, from $1,2,\dots,100$. $p_1$ is the chance that the largest is at least $81$. Find $\dfrac{625}4p_1$.
+* 2 0
+= 76.25
+~ Work with the opposite event: all three are at most $80$.
+> $p_1=1-\left(\dfrac45\right)^3=\dfrac{61}{125}$.
+> $\dfrac{625}4\times\dfrac{61}{125}=76.25$.
+! "At least $81$" leaves out $80$ itself.
+@ madv211-6|Probability
+Three numbers are drawn one after another, with replacement, from $1,2,\dots,100$. $p_2$ is the chance that the smallest is at most $40$. Find $\dfrac{125}4p_2$.
+* 2 0
+= 24.5
+~ The opposite event is that all three are at least $41$.
+> $p_2=1-\left(\dfrac35\right)^3=\dfrac{98}{125}$.
+> $\dfrac{125}4\times\dfrac{98}{125}=24.5$.
+! There are $60$ numbers from $41$ to $100$.
+@ madv211-7|Matrices and determinants
+The system $x+2y+3z=\alpha$, $4x+5y+6z=\beta$, $7x+8y+9z=\gamma-1$ has a solution. Find the determinant of $\begin{pmatrix}\alpha&2&\gamma\\\beta&1&0\\-1&0&1\end{pmatrix}$.
+* 2 0
+= 1
+~ First row minus twice the second plus the third is zero on the left side.
+> So $\alpha-2\beta+\gamma-1=0$.
+> The determinant is $\alpha-2\beta+\gamma=1$.
+! Expand along the last row or column, where there is a zero.
+@ madv211-8|Three-dimensional geometry
+The system $x+2y+3z=\alpha$, $4x+5y+6z=\beta$, $7x+8y+9z=\gamma-1$ has a solution only if $(\alpha,\beta,\gamma)$ lies on a plane $P$. Find the square of the distance from $(0,1,0)$ to $P$.
+* 2 0
+= 1.5
+~ The rows satisfy $R_1-2R_2+R_3=0$.
+> $P$ is $\alpha-2\beta+\gamma=1$.
+> Distance squared $=\dfrac{(-2-1)^2}{1+4+1}=\dfrac96$.
+! The question asks for the square, so no root is needed.
+@ madv211-9|Coordinate geometry
+$L_1:\ x\sqrt2+y-1=0$ and $L_2:\ x\sqrt2-y+1=0$. $C$ is the locus of points whose distances from $L_1$ and $L_2$ have the product $\lambda^2$. The line $y=2x+1$ meets $C$ at $R$ and $S$, with $RS=\sqrt{270}$. Find $\lambda^2$.
+* 2 0
+= 9
+~ The product of the distances is $\dfrac{|2x^2-(y-1)^2|}3$.
+> On $y-1=2x$ it is $\dfrac{2x^2}3=\lambda^2$, so $x=\pm\lambda\sqrt{\dfrac32}$.
+> $RS^2=(2x)^2(1+4)=20x^2=30\lambda^2=270$.
+! Keep the modulus: $2x^2-4x^2$ is negative.
+@ madv211-10|Coordinate geometry
+$C$ is the locus of points whose distances from $x\sqrt2+y-1=0$ and $x\sqrt2-y+1=0$ have the product $9$. The line $y=2x+1$ meets $C$ at $R$ and $S$. The perpendicular bisector of $RS$ meets $C$ at $R'$ and $S'$. Find $(R'S')^2$ to two decimal places.
+* 2 0
+= 77.14
+~ By symmetry the midpoint of $RS$ is $(0,1)$.
+> The bisector is $y-1=-\dfrac x2$.
+> $\dfrac{|2x^2-\frac{x^2}4|}3=9$ gives $x^2=\dfrac{108}7$.
+> $(R'S')^2=4x^2\left(1+\dfrac14\right)=\dfrac{540}7=77.14$.
+! The slope changes, so the length factor is now $1+\dfrac14$.
+@ madv211-11|Matrices and determinants
+$E=\begin{pmatrix}1&2&3\\2&3&4\\8&13&18\end{pmatrix}$, $P=\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}$, $F=\begin{pmatrix}1&3&2\\8&18&13\\2&4&3\end{pmatrix}$ and $Q$ is a nonsingular $3\times3$ matrix. Which are true?
+* 4 -2 adv
+- $F=PEP$ and $P^2=I$
+- $|EQ+PFQ^{-1}|=|EQ|+|PFQ^{-1}|$
+- $|(EF)^3|>|EF|^2$
+- The sum of the diagonal entries of $P^{-1}EP+F$ equals that of $E+P^{-1}FP$
+=m 1,2,4
+~ $P$ swaps the second and third rows or columns, and $|E|=0$.
+> $PEP$ is $E$ with both swaps, which is $F$. So $|F|=0$ too.
+> $PF=EP$, so $EQ+PFQ^{-1}=E(Q+PQ^{-1})$ has determinant $0$. Both parts on the right are $0$.
+> $0>0$ is false. The trace does not change under $P^{-1}(\cdot)P$.
+! In general the determinant of a sum is not the sum of determinants.
+@ madv211-12|Application of derivatives
+$f:\mathbb R\to\mathbb R$, $f(x)=\dfrac{x^2-3x-6}{x^2+2x+4}$. Which are true?
+* 4 -2 adv
+- $f$ is decreasing on $(-2,-1)$
+- $f$ is increasing on $(1,2)$
+- $f$ is onto
+- The range of $f$ is $\left[-\dfrac32,2\right]$
+=m 1,2
+~ The derivative has the sign of $5x(x+4)$.
+> It is negative on $(-4,0)$ and positive for $x>0$ and $x<-4$.
+> The extreme values are $f(-4)=\dfrac{11}6$ and $f(0)=-\dfrac32$, and $f\to1$ at both ends.
+> The range is $\left[-\dfrac32,\dfrac{11}6\right]$.
+! The bottom is never zero, so $f$ has a limited range.
+@ madv211-13|Probability
+$P(E)=\dfrac18$, $P(F)=\dfrac16$, $P(G)=\dfrac14$ and $P(E\cap F\cap G)=\dfrac1{10}$. A bar stands for the complement. Which are true?
+* 4 -2 adv
+- $P(E\cap F\cap\bar G)\le\dfrac1{40}$
+- $P(\bar E\cap F\cap G)\le\dfrac1{15}$
+- $P(E\cup F\cup G)\le\dfrac{13}{24}$
+- $P(\bar E\cap\bar F\cap\bar G)\le\dfrac5{12}$
+=m 1,2,3
+~ Each part is at most the smallest event that holds it, minus $\dfrac1{10}$.
+> $\dfrac18-\dfrac1{10}=\dfrac1{40}$ and $\dfrac16-\dfrac1{10}=\dfrac1{15}$.
+> The union is at most $\dfrac18+\dfrac16+\dfrac14=\dfrac{13}{24}$.
+> So the chance of none is at least $\dfrac{11}{24}$, which is more than $\dfrac5{12}$.
+! The chance of a union never passes the sum of the chances.
+@ madv211-14|Matrices and determinants
+$E$ and $F$ are $3\times3$ matrices, $I-EF$ is invertible and $G=(I-EF)^{-1}$. Which are true?
+* 4 -2 adv
+- $|FE|=|I-FE|\,|FGE|$
+- $(I-FE)(I+FGE)=I$
+- $EFG=GEF$
+- $(I-FE)(I-FGE)=I$
+=m 1,2,3
+~ $G(I-EF)=(I-EF)G=I$ gives $GEF=EFG=G-I$.
+> $(I-FE)FGE=F(I-EF)GE=FE$. Taking determinants gives the first statement.
+> $(I-FE)(I+FGE)=I-FE+FE=I$.
+> With a minus sign the product is $I-2FE$, which is not $I$ in general.
+! Move $F$ through the bracket: $(I-FE)F=F(I-EF)$.
+@ madv211-15|Inverse trigonometric functions
+For $x>0$ let $S_n(x)=\displaystyle\sum_{k=1}^n\cot^{-1}\left(\dfrac{1+k(k+1)x^2}x\right)$, with $\cot^{-1}$ in $(0,\pi)$. Which are true?
+* 4 -2 adv
+- $S_{10}(x)=\dfrac\pi2-\tan^{-1}\left(\dfrac{1+11x^2}{10x}\right)$ for all $x>0$
+- $\displaystyle\lim_{n\to\infty}\cot(S_n(x))=x$ for all $x>0$
+- $S_3(x)=\dfrac\pi4$ has a root in $(0,\infty)$
+- $\tan(S_n(x))\le\dfrac12$ for all $n\ge1$ and $x>0$
+=m 1,2
+~ Each term is $\tan^{-1}(k+1)x-\tan^{-1}kx$.
+> $\tan S_n=\dfrac{nx}{1+(n+1)x^2}$.
+> $n=10$ gives the first statement. As $n\to\infty$, $\cot S_n\to x$.
+> $\dfrac{3x}{1+4x^2}=1$ gives $4x^2-3x+1=0$, which has no real root.
+> The greatest value of $\tan S_n$ is $\dfrac n{2\sqrt{n+1}}$, which grows with $n$.
+! $n=1$ alone obeys the last bound, but large $n$ does not.
+@ madv211-16|Complex numbers
+$\alpha$ and $\beta$ are real. Every $z=x+iy$ with $\arg\left(\dfrac{z+\alpha}{z+\beta}\right)=\dfrac\pi4$ has $(x,y)$ on the circle $x^2+y^2+5x-3y+4=0$. Which are true?
+* 4 -2 adv
+- $\alpha=-1$
+- $\alpha\beta=4$
+- $\alpha\beta=-4$
+- $\beta=4$
+=m 2,4
+~ The circle passes through $-\alpha$ and $-\beta$ on the real axis.
+> $y=0$ gives $x^2+5x+4=0$, so $x=-1,-4$ and $\alpha\beta=4$.
+> The centre $\left(-\dfrac52,\dfrac32\right)$ is above the axis, so the points $z$ lie on the larger arc above it.
+> There $\arg(z+\alpha)>\arg(z+\beta)$ means $-\alpha$ is to the right of $-\beta$, so $\alpha=1$, $\beta=4$.
+! The angle of a point seen from a place further right is larger for points above the axis.
+@ madv211-17|Quadratic equations
+Find the number of real roots of $3x^2-4|x^2-1|+x-1=0$.
+* 4 0
+= 4
+~ Split at $|x|=1$.
+> $|x|\ge1$: $x^2-x-3=0$ gives $x\approx2.30$ and $-1.30$. Both are allowed.
+> $|x|<1$: $7x^2+x-5=0$ gives $x\approx0.78$ and $-0.92$. Both are allowed.
+! Check each root against its own range.
+@ madv211-18|Trigonometry
+In triangle $ABC$, $AB=\sqrt{23}$, $BC=3$ and $CA=4$. Find $\dfrac{\cot A+\cot C}{\cot B}$.
+* 4 0
+= 2
+~ $\cot A=\dfrac{b^2+c^2-a^2}{4\Delta}$, and the others are similar.
+> $\cot A+\cot C=\dfrac{2b^2}{4\Delta}$.
+> The ratio is $\dfrac{2b^2}{a^2+c^2-b^2}=\dfrac{32}{9+23-16}=2$.
+! $b=CA$ is the side opposite $B$.
+@ madv211-19|Vectors
+$\vec u$ and $\vec v$ are unit vectors that are not perpendicular. $\vec u\cdot\vec w=\vec v\cdot\vec w=1$ and $\vec w\cdot\vec w=4$. The box with sides $\vec u,\vec v,\vec w$ has volume $\sqrt2$. Find $|3\vec u+5\vec v|$.
+* 4 0
+= 7
+~ The square of the volume is the determinant of the dot products.
+> With $k=\vec u\cdot\vec v$: $\begin{vmatrix}1&k&1\\k&1&1\\1&1&4\end{vmatrix}=2+2k-4k^2=2$.
+> $k\ne0$, so $k=\dfrac12$.
+> $|3\vec u+5\vec v|^2=9+25+30k=49$.
+! $k=0$ also solves the equation, but the vectors are not perpendicular.

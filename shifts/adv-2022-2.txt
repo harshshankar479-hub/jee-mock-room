@@ -1,0 +1,361 @@
+# JEE Advanced 2022 · Paper 2
+@ madv222-1|Trigonometry
+$-\dfrac\pi4<\beta<0<\alpha<\dfrac\pi4$, $\sin(\alpha+\beta)=\dfrac13$ and $\cos(\alpha-\beta)=\dfrac23$. Find the greatest integer not above $\left(\dfrac{\sin\alpha}{\cos\beta}+\dfrac{\cos\beta}{\sin\alpha}+\dfrac{\cos\alpha}{\sin\beta}+\dfrac{\sin\beta}{\cos\alpha}\right)^2$.
+* 3 -1
+= 1
+~ Pair the terms that share $\alpha$ or $\beta$ below the line.
+> The sum is $\cos(\alpha-\beta)\left(\dfrac2{\sin2\beta}+\dfrac2{\sin2\alpha}\right)=\dfrac{4\cos^2(\alpha-\beta)\sin(\alpha+\beta)}{\sin2\alpha\sin2\beta}$.
+> $\sin2\alpha\sin2\beta=\dfrac12[\cos2(\alpha-\beta)-\cos2(\alpha+\beta)]=\dfrac12\left(-\dfrac19-\dfrac79\right)=-\dfrac49$.
+> The sum is $-\dfrac43$ and its square is $\dfrac{16}9$.
+! $\dfrac{\sin\alpha}{\cos\beta}$ goes with $\dfrac{\cos\alpha}{\sin\beta}$, not with its reciprocal.
+@ madv222-2|Differential equations
+$y(x)$ satisfies $x\,dy-(y^2-4y)\,dx=0$ for $x>0$ with $y(1)=2$, and its slope is never zero. Find $10\,y(\sqrt2)$.
+* 3 -1
+= 8
+~ Separate the variables and use partial fractions.
+> $\dfrac14\ln\left|\dfrac{y-4}y\right|=\ln x+C$, and $y(1)=2$ gives $C=0$.
+> $\dfrac{4-y}y=x^4$, so $y=\dfrac4{1+x^4}$.
+> $y(\sqrt2)=\dfrac45$.
+! $y$ starts between $0$ and $4$, so $y-4$ is negative.
+@ madv222-3|Definite integration
+Find the greatest integer not above $\displaystyle\int_1^2\log_2(x^3+1)\,dx+\int_1^{\log_29}(2^x-1)^{1/3}\,dx$.
+* 3 -1
+= 5
+~ The two integrands are inverse functions of each other.
+> If $f(x)=\log_2(x^3+1)$, then $f(1)=1$, $f(2)=\log_29$ and $f^{-1}(x)=(2^x-1)^{1/3}$.
+> The sum is $2\log_29-1\times1$.
+> This is $6.34-1=5.34$.
+! Use $\displaystyle\int_a^bf+\int_{f(a)}^{f(b)}f^{-1}=bf(b)-af(a)$.
+@ madv222-4|Logarithms
+Find the product of all positive real $x$ with $x^{16(\log_5x)^3-68\log_5x}=5^{-16}$.
+* 3 -1
+= 1
+~ Take logs to base $5$ and put $t=\log_5x$.
+> $16t^4-68t^2+16=0$, so $t^2=4$ or $\dfrac14$.
+> The four values of $t$ add up to $0$.
+> The product of the $x$ values is $5^0$.
+! Adding the logs is the same as multiplying the numbers.
+@ madv222-5|Limits and continuity
+$\beta=\displaystyle\lim_{x\to0}\dfrac{e^{x^3}-(1-x^3)^{1/3}+\left((1-x^2)^{1/2}-1\right)\sin x}{x\sin^2x}$. Find $6\beta$.
+* 3 -1
+= 5
+~ Expand everything up to $x^3$.
+> $e^{x^3}-(1-x^3)^{1/3}\approx x^3+\dfrac{x^3}3=\dfrac43x^3$.
+> $\left((1-x^2)^{1/2}-1\right)\sin x\approx-\dfrac{x^3}2$.
+> $\beta=\dfrac43-\dfrac12=\dfrac56$.
+! The bottom behaves as $x^3$.
+@ madv222-6|Matrices and determinants
+$\beta$ is real and $A=\begin{pmatrix}\beta&0&1\\2&1&-2\\3&1&-2\end{pmatrix}$. If $A^7-(\beta-1)A^6-\beta A^5$ is singular, find $9\beta$.
+* 3 -1
+= 3
+~ The expression is $A^5(A+I)(A-\beta I)$.
+> $|A|=-1$ and $|A+I|=-4$, so neither is singular.
+> $|A-\beta I|=\begin{vmatrix}0&0&1\\2&1-\beta&-2\\3&1&-2-\beta\end{vmatrix}=3\beta-1=0$.
+> $\beta=\dfrac13$.
+! Factorise first. Working out $A^7$ is not needed.
+@ madv222-7|Conic sections
+The hyperbola $\dfrac{x^2}{100}-\dfrac{y^2}{64}=1$ has foci $S$ (on the positive $x$-axis) and $S_1$. $P$ is on it in the first quadrant and $\alpha=\angle SPS_1<\dfrac\pi2$. The line through $S$ parallel to the tangent at $P$ meets $S_1P$ at $P_1$. $\delta$ is the distance of $P$ from $SP_1$ and $\beta=S_1P$. Find the greatest integer not above $\dfrac{\beta\delta}9\sin\dfrac\alpha2$.
+* 3 -1
+= 7
+~ The tangent at $P$ bisects $\angle SPS_1$.
+> So $\delta$, the distance from $S$ to the tangent, is $SP\sin\dfrac\alpha2$.
+> The expression is $\dfrac{S_1P\cdot SP\sin^2\frac\alpha2}9$.
+> The cosine rule with $|S_1P-SP|=2a$ gives $S_1P\cdot SP\sin^2\dfrac\alpha2=b^2=64$, and $\dfrac{64}9=7.1$.
+! The product of the distances from the two foci to a tangent is $b^2$.
+@ madv222-8|Area under curves
+$f(x)=x^2+\dfrac5{12}$. $g(x)=2\left(1-\dfrac{4|x|}3\right)$ for $|x|\le\dfrac34$ and $0$ otherwise. $\alpha$ is the area of the region $|x|\le\dfrac34$, $0\le y\le\min\{f(x),g(x)\}$. Find $9\alpha$.
+* 3 -1
+= 6
+~ Find where $f=g$ for $x>0$ and use symmetry.
+> $x^2+\dfrac83x-\dfrac{19}{12}=0$ gives $x=\dfrac12$.
+> $\displaystyle\int_0^{1/2}\left(x^2+\dfrac5{12}\right)dx=\dfrac14$ and $\displaystyle\int_{1/2}^{3/4}\left(2-\dfrac{8x}3\right)dx=\dfrac1{12}$.
+> $\alpha=2\left(\dfrac14+\dfrac1{12}\right)=\dfrac23$.
+! $f$ is the smaller one near $0$ and $g$ is the smaller one near the ends.
+@ madv222-10|Application of derivatives
+$\alpha=\displaystyle\sum_{k=1}^\infty\sin^{2k}\dfrac\pi6$ and $g(x)=2^{\alpha x}+2^{\alpha(1-x)}$ on $[0,1]$. Which are true?
+* 4 -2 adv
+- The least value of $g$ is $2^{7/6}$
+- The greatest value of $g$ is $1+2^{1/3}$
+- $g$ takes its greatest value at more than one point
+- $g$ takes its least value at more than one point
+=m 1,2,3
+~ $\alpha=\dfrac{1/4}{1-1/4}=\dfrac13$.
+> By AM-GM $g\ge2\cdot2^{1/6}=2^{7/6}$, with equality only at $x=\dfrac12$.
+> $g$ falls up to $\dfrac12$ and then rises, so the greatest value is at the ends: $g(0)=g(1)=1+2^{1/3}$.
+! A function curving upwards has its greatest value at the ends of the interval.
+@ madv222-11|Complex numbers
+$z$ is a nonzero complex number, and both the real and imaginary parts of $(\bar z)^2+\dfrac1{z^2}$ are integers. Which can be $|z|$?
+* 4 -2 adv
+- $\left(\dfrac{43+3\sqrt{205}}2\right)^{1/4}$
+- $\left(\dfrac{7+\sqrt{33}}4\right)^{1/4}$
+- $\left(\dfrac{9+\sqrt{65}}4\right)^{1/4}$
+- $\left(\dfrac{7+\sqrt{13}}6\right)^{1/4}$
+=m 1
+~ $\dfrac1{z^2}=\dfrac{(\bar z)^2}{|z|^4}$, so the two terms point the same way.
+> The square of the modulus is $|z|^4+\dfrac1{|z|^4}+2=m^2+n^2$ with integers $m,n$.
+> The first value gives $43+2=45=6^2+3^2$.
+> The others give $\dfrac72+2$, $\dfrac92+2$ and $\dfrac73+2$, which are not integers.
+! If $t=\dfrac{N+\sqrt{N^2-4}}2$, then $t+\dfrac1t=N$.
+@ madv222-12|Circles
+A circle $G$ has radius $R$. $n$ circles of radius $r$ each touch $G$ from outside, and each touches the next, with the last one touching the first. Which are true?
+* 4 -2 adv
+- If $n=4$, then $(\sqrt2-1)r<R$
+- If $n=5$, then $r<R$
+- If $n=8$, then $(\sqrt2-1)r<R$
+- If $n=12$, then $\sqrt2(\sqrt3+1)r>R$
+=m 3,4
+~ The centres form a regular polygon: $\sin\dfrac\pi n=\dfrac r{R+r}$.
+> $n=4$: $R=(\sqrt2-1)r$ exactly.
+> $n=5$: $R=\left(\dfrac1{0.588}-1\right)r=0.70r$.
+> $n=8$: $R=1.61r$. $n=12$: $R=2.86r$, and $\sqrt2(\sqrt3+1)=3.86$.
+! In the case $n=4$ the two sides are equal, so "less than" is false.
+@ madv222-13|Vectors
+$\vec a=3\hat i+\hat j-\hat k$, $\vec b=\hat i+b_2\hat j+b_3\hat k$ and $\vec c=c_1\hat i+c_2\hat j+c_3\hat k$ are real vectors with $b_2b_3>0$, $\vec a\cdot\vec b=0$ and $\vec c\times\vec b=\vec a-\vec c$. Which are true?
+* 4 -2 adv
+- $\vec a\cdot\vec c=0$
+- $\vec b\cdot\vec c=0$
+- $|\vec b|>\sqrt{10}$
+- $|\vec c|\le\sqrt{11}$
+=m 2,3,4
+~ Take the dot product of the relation with $\vec b$ and with $\vec c$.
+> With $\vec b$: $0=0-\vec b\cdot\vec c$.
+> With $\vec c$: $\vec a\cdot\vec c=|\vec c|^2$, so $|\vec c|\le|\vec a|=\sqrt{11}$. Also $\vec c\ne\vec0$.
+> $b_3=b_2+3$ and $b_2b_3>0$ give $b_2>0$ or $b_2<-3$, so $b_2^2+b_3^2>9$.
+! $\vec a\cdot\vec c=0$ would need $\vec c=\vec0$, and then $\vec a=\vec0$.
+@ madv222-14|Differential equations
+$y(x)$ solves $\dfrac{dy}{dx}+12y=\cos\dfrac{\pi x}{12}$ with $y(0)=0$. Which are true?
+* 4 -2 adv
+- $y$ is an increasing function
+- $y$ is a decreasing function
+- There is a real $\beta$ for which the line $y=\beta$ meets the curve at infinitely many points
+- $y$ is periodic
+=m 3
+~ The solution is a steady wave plus a part that dies out.
+> $y=\dfrac{12\cos kx+k\sin kx}{144+k^2}-\dfrac{12}{144+k^2}e^{-12x}$ with $k=\dfrac\pi{12}$.
+> For large $x$ it keeps going up and down, so $y=0$ cuts it again and again.
+> The term $e^{-12x}$ stops it from being periodic.
+! The curve only looks periodic once $x$ is large.
+@ madv222-15|Permutations and combinations
+Each of $4$ boxes holds $3$ red and $2$ blue balls, and all $20$ balls are different. In how many ways can $10$ balls be chosen so that at least one red and one blue ball come from each box?
+* 3 -1
+- $21816$
+- $85536$
+- $12096$
+- $156816$
+= 1
+~ From one box, $2$, $3$ or $4$ balls can be taken in $6$, $9$ or $5$ ways.
+> $3$ balls: ${}^3C_2\cdot2+3\cdot1=9$. $4$ balls: ${}^3C_3\cdot2+{}^3C_2\cdot1=5$.
+> Pattern $4,2,2,2$: $4\times5\times6^3=4320$.
+> Pattern $3,3,2,2$: $6\times9^2\times6^2=17496$.
+! Choosing one ball of each colour first and then two more counts the same set many times.
+@ madv222-16|Matrices and determinants
+$M=\begin{pmatrix}\frac52&\frac32\\-\frac32&-\frac12\end{pmatrix}$. Then $M^{2022}$ is:
+* 3 -1
+- $\begin{pmatrix}3034&3033\\-3033&-3032\end{pmatrix}$
+- $\begin{pmatrix}3034&-3033\\3033&-3032\end{pmatrix}$
+- $\begin{pmatrix}3033&3032\\-3032&-3031\end{pmatrix}$
+- $\begin{pmatrix}3032&3031\\-3031&-3030\end{pmatrix}$
+= 1
+~ Write $M=I+\dfrac32N$ with $N=\begin{pmatrix}1&1\\-1&-1\end{pmatrix}$.
+> $N^2=O$, so $M^n=I+\dfrac{3n}2N$.
+> $\dfrac{3\times2022}2=3033$.
+! Add $I$ at the end, which changes only the diagonal.
+@ madv222-17|Probability
+Box I has $8$ red, $3$ blue and $5$ green balls. Box II has $24$ red, $9$ blue and $15$ green. Box III has $1$ blue, $12$ green and $3$ yellow. Box IV has $10$ green, $16$ orange and $6$ white. A ball is drawn from box I. If it is red, blue or green, a second ball is drawn from box II, III or IV in turn. Given that at least one of the two balls is green, the chance that one of them is white is:
+* 3 -1
+- $\dfrac5{52}$
+- $\dfrac{15}{256}$
+- $\dfrac3{16}$
+- $\dfrac18$
+= 1
+~ A white ball can come only after a green one.
+> Green and white: $\dfrac5{16}\cdot\dfrac6{32}=\dfrac{15}{256}$.
+> At least one green: $\dfrac8{16}\cdot\dfrac{15}{48}+\dfrac3{16}\cdot\dfrac{12}{16}+\dfrac5{16}=\dfrac{156}{256}$.
+> The ratio is $\dfrac{15}{156}=\dfrac5{52}$.
+! If the first ball is green, the condition already holds.
+@ madv222-18|Definite integration
+For a positive integer $n$, $f(n)=n+\dfrac{16+5n-3n^2}{4n+3n^2}+\dfrac{32+n-3n^2}{8n+3n^2}+\dfrac{48-3n-3n^2}{12n+3n^2}+\cdots+\dfrac{25n-7n^2}{7n^2}$. Then $\displaystyle\lim_{n\to\infty}f(n)$ is:
+* 3 -1
+- $4-\dfrac34\ln\dfrac73$
+- $4-\dfrac43\ln\dfrac73$
+- $3+\dfrac43\ln7$
+- $3+\dfrac34\ln7$
+= 1
+~ Share the $n$ among the $n$ fractions, adding $1$ to each.
+> The $r$th one becomes $\dfrac{16r+9n}{4rn+3n^2}$.
+> The sum tends to $\displaystyle\int_0^1\dfrac{16x+9}{4x+3}dx=\int_0^1\left(4-\dfrac3{4x+3}\right)dx$.
+> This is $4-\dfrac34\ln\dfrac73$.
+! Divide before integrating: $16x+9=4(4x+3)-3$.
+@ padv222-4|Units and dimensions
+The dimensions of a magnetic field are written as $[B]=[e]^\alpha[m_e]^\beta[h]^\gamma[k]^\delta$. Here $e$ is the electron's charge, $m_e$ its mass, $h$ is Planck's constant and $k=\dfrac1{4\pi\varepsilon_0}$. Find $\alpha+\beta+\gamma+\delta$.
+* 3 -1
+= 4
+~ Compare the powers of mass, length, time and current.
+> $B:\mathrm{MT^{-2}A^{-1}}$, $h:\mathrm{ML^2T^{-1}}$, $k:\mathrm{ML^3T^{-4}A^{-2}}$, $e:\mathrm{AT}$.
+> A: $\alpha-2\delta=-1$. L: $2\gamma+3\delta=0$. T: $\alpha-\gamma-4\delta=-2$. M: $\beta+\gamma+\delta=1$.
+> $\delta=2$, $\gamma=-3$, $\alpha=3$, $\beta=2$.
+! $\gamma$ is negative, and so is its share of the sum.
+@ padv222-7|Oscillations
+A bob of mass $0.1$ kg on a smooth table is tied to a fixed point by a spring of natural length $0.1$ m. The spring constant is $0.009$ N/m when it is stretched and $0.016$ N/m when it is compressed. The bob is let go from a length of $0.15$ m. The period of a full oscillation is $n\pi$ seconds. Find the integer closest to $n$.
+* 3 -1
+= 6
+~ Each half of the motion is half of a different simple harmonic motion.
+> $\omega_1=\sqrt{0.09}=0.3$ and $\omega_2=\sqrt{0.16}=0.4$ rad/s.
+> $T=\dfrac\pi{0.3}+\dfrac\pi{0.4}=5.83\pi$.
+! Use half of each period, not the average of the spring constants.
+@ padv222-8|Ray optics
+An object moves at $15$ cm/s towards a concave mirror of focal length $10$ cm, along its axis. The mirror also moves along the axis at a steady speed. When the object is $30$ cm from the mirror, its image is at rest for a moment in the lab frame. Find the speed of the mirror in cm/s.
+* 3 -1
+= 3
+~ Relative to the mirror, image speed is $m^2$ times object speed, in the opposite direction.
+> $u=30$, $f=10$ gives $v=15$ cm and $m^2=\dfrac14$.
+> Let the mirror move at $V$ in the same direction as the object. The object nears it at $15-V$, so the image moves away from it at $\dfrac{15-V}4$.
+> In the lab the image is at rest when $V=\dfrac{15-V}4$, so $V=3$.
+! The formula with $m^2$ holds only relative to the mirror.
+@ padv222-16|Dual nature of matter
+Light of a certain wavelength falls on a metal, and the stopping potential is $6.0$ V. With light of four times the wavelength and half the intensity it is $0.6$ V. With $hc=1.24\times10^{-6}$ eV m, the first wavelength and the work function are:
+* 3 -1
+- $1.72\times10^{-7}$ m and $1.20$ eV
+- $1.72\times10^{-7}$ m and $5.60$ eV
+- $3.78\times10^{-7}$ m and $5.60$ eV
+- $3.78\times10^{-7}$ m and $1.20$ eV
+= 1
+~ The intensity has no effect on the stopping potential.
+> If $E$ is the first photon energy, $E-\phi=6.0$ and $\dfrac E4-\phi=0.6$.
+> $\dfrac34E=5.4$ gives $E=7.2$ eV and $\phi=1.2$ eV.
+> $\lambda=\dfrac{1.24\times10^{-6}}{7.2}=1.72\times10^{-7}$ m.
+! Four times the wavelength means one quarter of the energy.
+@ padv222-17|Experimental skills
+The main scale of a screw gauge has divisions of $0.5$ mm and its circular scale has $100$ divisions. One full turn moves it by two main scale divisions. With the jaws closed the reading is $0$ main and $4$ circular divisions. With a wire it reads $4$ main and $20$ circular divisions in one try, and $4$ main and $16$ circular in another. The diameter and the area of cross-section of the wire are:
+* 3 -1
+- $2.14\pm0.02$ mm, $\pi(1.14\pm0.02)$ mm²
+- $2.14\pm0.01$ mm, $\pi(1.14\pm0.01)$ mm²
+- $2.22\pm0.02$ mm, $\pi(1.23\pm0.02)$ mm²
+- $2.22\pm0.01$ mm, $\pi(1.23\pm0.01)$ mm²
+= 1
+~ The pitch is $1$ mm, so the least count is $0.01$ mm.
+> The zero error is $+0.04$ mm.
+> The readings are $2.20-0.04=2.16$ and $2.16-0.04=2.12$ mm. The mean is $2.14$ and the mean error is $0.02$.
+> $\dfrac{d^2}4=1.14$, and its error is $2\times\dfrac{0.02}{2.14}\times1.14=0.02$.
+! Subtract a positive zero error.
+@ cadv222-1|Equilibrium
+A solution has $1$ M $\mathrm{H_2SO_4}$ and $1.8\times10^{-2}$ M $\mathrm{Na_2SO_4}$. The molar solubility of $\mathrm{PbSO_4}$ in it is $X\times10^{-Y}$ M with $1\le X<10$. $K_{sp}=1.6\times10^{-8}$. For $\mathrm{H_2SO_4}$, $K_{a1}$ is very large and $K_{a2}=1.2\times10^{-2}$. Find $Y$.
+* 3 -1
+= 6
+~ First find the free sulphate from the second dissociation step.
+> At the start $[\mathrm{H^+}]=[\mathrm{HSO_4^-}]=1$ M and $[\mathrm{SO_4^{2-}}]=0.018$ M, which is above $K_{a2}$.
+> Some sulphate picks up $\mathrm{H^+}$ until $[\mathrm{SO_4^{2-}}]\approx0.012$ M.
+> $s=\dfrac{1.6\times10^{-8}}{0.012}=1.3\times10^{-6}$ M.
+! Most of the acid stays as $\mathrm{HSO_4^-}$, so do not take $[\mathrm{SO_4^{2-}}]=1$ M.
+@ cadv222-2|Solutions
+$0.1$ mol of an ionic salt in $1.8$ kg of water at $35\,{}^\circ$C is $90\%$ dissociated. The vapour pressure of the solution is $59.724$ mm Hg and that of water is $60.000$ mm Hg. Find the number of ions in one formula unit.
+* 3 -1
+= 5
+~ The fractional drop in vapour pressure is $\dfrac{in}{N}$ for a dilute solution.
+> $\dfrac{0.276}{60}=0.0046$ and $N=100$ mol of water.
+> $i=\dfrac{0.0046\times100}{0.1}=4.6$.
+> $1+0.9(z-1)=4.6$ gives $z=5$.
+! $90\%$ dissociation gives $i=1+0.9(z-1)$, not $0.9z$.
+@ cadv222-4|p-block elements
+$\mathrm{Xe}$ reacts with $\mathrm{O_2F_2}$ at low temperature to give a xenon compound P. How many moles of $\mathrm{HF}$ form when $1$ mol of P is completely hydrolysed?
+* 3 -1
+= 4
+~ P is $\mathrm{XeF_4}$: $\mathrm{Xe+2O_2F_2\to XeF_4+2O_2}$.
+> $\mathrm{6XeF_4+12H_2O\to4Xe+2XeO_3+24HF+3O_2}$.
+> That is $4$ mol of $\mathrm{HF}$ for each mole of P.
+! All the fluorine ends up as $\mathrm{HF}$.
+@ cadv222-5|Chemical bonding
+Heating $\mathrm{AgNO_3}$ gives two paramagnetic gases. Find the total number of electrons in antibonding molecular orbitals in the gas that has more unpaired electrons.
+* 3 -1
+= 6
+~ $\mathrm{2AgNO_3\to2Ag+2NO_2+O_2}$.
+> $\mathrm{NO_2}$ has one unpaired electron and $\mathrm{O_2}$ has two.
+> In $\mathrm{O_2}$: $\sigma^*1s^2$, $\sigma^*2s^2$ and two electrons in $\pi^*2p$.
+! Count the antibonding electrons of the $1s$ level too.
+@ cadv222-10|Chemical thermodynamics
+Which statements about entropy are true? ($R$ is the gas constant and $F$ is the Faraday constant.)
+* 4 -2 adv
+- For $\mathrm{M(s)+2H^+\to H_2(g)+M^{2+}}$, if $\dfrac{dE_{cell}}{dT}=\dfrac RF$, the entropy change of the reaction is $R$
+- The cell $\mathrm{Pt|H_2(1\,bar)|H^+(0.01\,M)||H^+(0.1\,M)|H_2(1\,bar)|Pt}$ is driven by entropy
+- For the racemisation of an optically active compound, $\Delta S>0$
+- For $\mathrm{[Ni(H_2O)_6]^{2+}+3en\to[Ni(en)_3]^{2+}+6H_2O}$, $\Delta S>0$
+=m 2,3,4
+~ $\Delta S=nF\dfrac{dE}{dT}$.
+> In the first reaction $n=2$, so $\Delta S=2R$.
+> In a concentration cell $\Delta H=0$, so only entropy drives it.
+> Racemisation is a mixing process. Chelation turns $4$ particles into $7$.
+! Do not forget the number of electrons.
+@ cadv222-11|p-block elements
+Which substances react with $\mathrm{NH_3}$ to give boron nitride?
+* 4 -2 adv
+- $\mathrm B$
+- $\mathrm{B_2H_6}$
+- $\mathrm{B_2O_3}$
+- $\mathrm{HBF_4}$
+=m 1,2,3
+~ Each needs strong heating with ammonia.
+> $\mathrm{2B+2NH_3\to2BN+3H_2}$.
+> $\mathrm{B_2H_6}$ with excess $\mathrm{NH_3}$ at high temperature gives $\mathrm{BN}$.
+> $\mathrm{B_2O_3+2NH_3\to2BN+3H_2O}$.
+! $\mathrm{HBF_4}$ is an acid and just gives the salt $\mathrm{NH_4BF_4}$.
+@ cadv222-12|Metallurgy
+Which statements about the blast furnace for iron, in the range $900$–$1500$ K, are true?
+* 4 -2 adv
+- Limestone is used to remove silicate impurities
+- Pig iron from the furnace has about $4\%$ carbon
+- Coke turns $\mathrm{CO_2}$ into $\mathrm{CO}$
+- The exhaust gases are $\mathrm{NO_2}$ and $\mathrm{CO}$
+=m 1,2,3
+~ Follow the limestone, the coke and the gases.
+> $\mathrm{CaO+SiO_2\to CaSiO_3}$ is the slag.
+> $\mathrm{CO_2+C\to2CO}$.
+> The exhaust has $\mathrm{CO}$, $\mathrm{CO_2}$ and $\mathrm{N_2}$.
+! Nitrogen from the air passes through mostly unchanged.
+@ cadv222-14|Polymers
+Which statements about polymers are true?
+* 4 -2 adv
+- Chloroprene polymerises to natural rubber
+- Teflon is made by heating tetrafluoroethene with a persulphate catalyst at high pressure
+- PVC is a thermoplastic
+- Ethene at $350$–$570$ K and $1000$–$2000$ atm with a peroxide gives high density polythene
+=m 2,3
+~ Match each polymer with its monomer and conditions.
+> Chloroprene gives neoprene. Natural rubber comes from isoprene.
+> Very high pressure with a peroxide gives low density polythene.
+! High density polythene needs a Ziegler–Natta catalyst and low pressure.
+@ cadv222-15|Solid state
+Atoms of X occupy the fcc lattice points and also alternate tetrahedral voids of the same lattice. The packing efficiency, in percent, is closest to:
+* 3 -1
+- $35$
+- $25$
+- $55$
+- $75$
+= 1
+~ This is the structure of diamond, with $4+4=8$ atoms in a cell.
+> Neighbours touch along a quarter of the body diagonal: $2r=\dfrac{\sqrt3a}4$.
+> $\dfrac{8\times\frac43\pi r^3}{a^3}=\dfrac{\sqrt3\pi}{16}=0.34$.
+! The atoms no longer touch along the face diagonal.
+@ cadv222-16|p-block elements
+$\mathrm{HClO_3}$ reacts with $\mathrm{HCl}$ to give a paramagnetic gas. This gas reacts with ozone to give:
+* 3 -1
+- $\mathrm{Cl_2O_6}$
+- $\mathrm{Cl_2O}$
+- $\mathrm{ClO_2}$
+- $\mathrm{Cl_2O_7}$
+= 1
+~ The paramagnetic gas is $\mathrm{ClO_2}$, which has an odd number of electrons.
+> $\mathrm{2HClO_3+2HCl\to2ClO_2+Cl_2+2H_2O}$.
+> $\mathrm{2ClO_2+2O_3\to Cl_2O_6+2O_2}$.
+! $\mathrm{ClO_2}$ is the gas itself, not the product with ozone.
+@ cadv222-17|p-block elements
+Mixing $\mathrm{Pb(NO_3)_2}$ and $\mathrm{NaCl}$ in water gives a precipitate. It dissolves when $\mathrm{HCl}$ of suitable concentration is added. This is because of the formation of:
+* 3 -1
+- $\mathrm{[PbCl_4]^{2-}}$
+- $\mathrm{[PbCl_6]^{2-}}$
+- $\mathrm{PbCl_4}$
+- $\mathrm{PbCl_2}$
+= 1
+~ Extra chloride turns the solid into a soluble complex ion.
+> $\mathrm{PbCl_2+2Cl^-\to[PbCl_4]^{2-}}$.
+> Lead stays in the $+2$ state.
+! $\mathrm{[PbCl_6]^{2-}}$ would need lead in the $+4$ state.
