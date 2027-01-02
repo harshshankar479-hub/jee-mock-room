@@ -1,0 +1,895 @@
+# WBJEE 2023 · Full paper
+@ mwb231-1|Matrices and determinants
+For $M_r=\begin{pmatrix}r&r-1\\r-1&r\end{pmatrix}$, the sum $|M_1|+|M_2|+\dots+|M_{2008}|$ is:
+- $2007$
+- $2008$
+- $2008^2$
+- $2007^2$
+= 3
+~ Each determinant is an odd number.
+> $|M_r|=r^2-(r-1)^2=2r-1$.
+> The sum of the first $2008$ odd numbers is $2008^2$.
+! The sum of determinants is not the determinant of the sum.
+@ mwb231-2|Quadratic equations
+$\alpha,\beta$ are the roots of $ax^2+bx+c=0$ with real coefficients, and $s_n=\alpha^n+\beta^n$. If $\begin{vmatrix}3&1+s_1&1+s_2\\1+s_1&1+s_2&1+s_3\\1+s_2&1+s_3&1+s_4\end{vmatrix}=k\,\dfrac{(a+b+c)^2}{a^4}$, then $k$ is:
+- $b^2-4ac$
+- $b^2+4ac$
+- $b^2+2ac$
+- $4ac-b^2$
+= 1
+~ The matrix is $VV^T$, where $V$ has rows $(1,1,1)$, $(1,\alpha,\beta)$, $(1,\alpha^2,\beta^2)$.
+> So the determinant is $[(\alpha-1)(\beta-1)(\alpha-\beta)]^2$.
+> $(1-\alpha)(1-\beta)=\dfrac{a+b+c}a$ and $(\alpha-\beta)^2=\dfrac{b^2-4ac}{a^2}$.
+! $3$ is $1+s_0$, which shows the pattern.
+@ mwb231-3|Matrices and determinants
+For $A=\begin{pmatrix}2&0&3\\4&7&11\\5&4&8\end{pmatrix}$, $|A|$ is:
+- divisible by $11$
+- not divisible by $11$
+- zero
+- equal to $1$
+= 1
+~ Expand along the first row.
+> $2(56-44)+3(16-35)=24-57=-33$.
+! Keep the sign of the last bracket.
+@ mwb231-4|Probability
+$A$ and $B$ are independent, $P(A\cap B)=\dfrac1{12}$, and the chance that neither happens is $\dfrac12$. $P(A)$ and $P(B)$ can be:
+- $\dfrac13,\ \dfrac14$
+- $\dfrac12,\ \dfrac16$
+- $\dfrac16,\ \dfrac12$
+- $\dfrac23,\ \dfrac18$
+= 1
+~ Let the chances be $a$ and $b$.
+> $ab=\dfrac1{12}$ and $(1-a)(1-b)=\dfrac12$, so $a+b=\dfrac7{12}$.
+> The pair $\dfrac13,\dfrac14$ fits both.
+! Every pair listed has product $\dfrac1{12}$. The sum decides.
+@ mwb231-5|Trigonometry
+If $\dfrac16\sin\theta$, $\cos\theta$, $\tan\theta$ are in G.P., then $\theta$ is ($n$ an integer):
+- $2n\pi\pm\dfrac\pi6$
+- $2n\pi\pm\dfrac\pi3$
+- $n\pi+(-1)^n\dfrac\pi3$
+- $n\pi+\dfrac\pi3$
+= 2
+~ The square of the middle term is the product of the other two.
+> $\cos^2\theta=\dfrac{\sin^2\theta}{6\cos\theta}$, so $6c^3+c^2-1=0$ with $c=\cos\theta$.
+> $c=\dfrac12$ is the only real root, since $6c^3+c^2-1=(2c-1)(3c^2+2c+1)$.
+> $\theta=2n\pi\pm\dfrac\pi3$.
+! The other factor has no real root.
+@ mwb231-6|Coordinate geometry
+In polar form, $r^2\cos^2\left(\theta-\dfrac\pi3\right)=2$ is:
+- a parabola
+- a hyperbola
+- a circle
+- a pair of straight lines
+= 4
+~ $r\cos(\theta-\alpha)=p$ is a straight line.
+> Here $r\cos\left(\theta-\dfrac\pi3\right)=\pm\sqrt2$.
+> These are two parallel lines.
+! Taking the square root gives both signs.
+@ mwb231-7|Probability
+Two fair dice are thrown, and $p_k$ is the chance that the product of the numbers is $k$. Which is right?
+- $p_1<p_{10}<p_4$
+- $p_2<p_8<p_{14}$
+- $p_4<p_8<p_{17}$
+- $p_2<p_{16}<p_5$
+= 1
+~ Count ordered pairs.
+> $1$: one way. $10$: $(2,5),(5,2)$, two ways. $4$: $(1,4),(4,1),(2,2)$, three ways.
+> $14$ and $17$ cannot occur, and $16$ has only one way.
+! $(2,2)$ counts once, but $(1,4)$ and $(4,1)$ are two ways.
+@ mwb231-8|Coordinate geometry
+If $4a^2+9b^2-c^2+12ab=0$, the line $ax+by+c=0$ always passes through:
+- $(2,3)$ or $(-2,-3)$
+- $(-2,3)$ or $(2,3)$
+- $(3,2)$ or $(-3,2)$
+- $(-3,2)$ or $(2,3)$
+= 1
+~ The condition is $(2a+3b)^2=c^2$.
+> $c=-(2a+3b)$ gives $a(x-2)+b(y-3)=0$, through $(2,3)$.
+> $c=2a+3b$ gives $a(x+2)+b(y+3)=0$, through $(-2,-3)$.
+! Take both signs of the square root.
+@ mwb231-9|Coordinate geometry
+$A$ is $(0,4)$ and $B$ is $(2t,0)$. $L$ is the midpoint of $AB$, the perpendicular bisector of $AB$ meets the y-axis at $M$, and $N$ is the midpoint of $LM$. The locus of $N$ is:
+- a circle
+- a parabola
+- a straight line
+- a hyperbola
+= 2
+~ Write $N$ in terms of $t$ and remove $t$.
+> $L=(t,2)$, and the bisector has slope $\dfrac t2$, so $M=\left(0,2-\dfrac{t^2}2\right)$.
+> $N=\left(\dfrac t2,2-\dfrac{t^2}4\right)$, which gives $y=2-x^2$.
+! The slope of the bisector is the negative reciprocal of $-\dfrac2t$.
+@ mwb231-10|Conic sections
+The tangent to $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ at $(a\cos\theta,b\sin\theta)$, $0<\theta<\dfrac\pi2$, cuts the axes at $T$ and $T_1$. The least value of $OT\cdot OT_1$ is:
+- $ab$
+- $2ab$
+- $0$
+- $1$
+= 2
+~ $OT=\dfrac a{\cos\theta}$ and $OT_1=\dfrac b{\sin\theta}$.
+> The product is $\dfrac{2ab}{\sin2\theta}$.
+> It is least when $\sin2\theta=1$: $2ab$.
+! $\sin\theta\cos\theta$ is at most $\dfrac12$, not $1$.
+@ mwb231-11|Trigonometry
+In triangle $ABC$, $AB=AC=15$ and $BC=10$. $O$ is the incentre and $P$ the midpoint of $BC$. $OP$ is:
+- $\dfrac{\sqrt5}{\sqrt2}$
+- $\dfrac5{\sqrt2}$
+- $2\sqrt5$
+- $5\sqrt2$
+= 2
+~ In an isosceles triangle the incircle touches the base at its midpoint, so $OP$ is the inradius.
+> Height $=\sqrt{225-25}=10\sqrt2$, area $=50\sqrt2$.
+> $r=\dfrac{\text{area}}{s}=\dfrac{50\sqrt2}{20}=\dfrac5{\sqrt2}$.
+! $s$ is half the perimeter, $20$.
+@ mwb231-12|Conic sections
+The lines from the two foci of $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ $(a>b)$ to an end of the minor axis make $60^\circ$ with the major axis. The eccentricity is:
+- $\dfrac{\sqrt3}2$
+- $\dfrac12$
+- $\dfrac{\sqrt7}3$
+- $\dfrac1{\sqrt3}$
+= 2
+~ A focus is at distance $a$ from an end of the minor axis.
+> $\cos60^\circ=\dfrac{ae}a=e$.
+> $e=\dfrac12$.
+! The slant length is $a$, not $b$.
+@ mwb231-13|Three-dimensional geometry
+The plane $x-2y+z=k$ is at distance $\sqrt6$ from the plane that contains the lines $\dfrac{x-1}2=\dfrac{y-2}3=\dfrac{z-3}4$ and $\dfrac{x-2}3=\dfrac{y-3}4=\dfrac{z-4}5$. Then $|k|$ is:
+- $36$
+- $12$
+- $6$
+- $2\sqrt3$
+= 3
+~ Find the plane of the two lines first.
+> $(2,3,4)\times(3,4,5)=(-1,2,-1)$, and $(1,2,3)$ lies on it, so the plane is $x-2y+z=0$.
+> $\dfrac{|k|}{\sqrt6}=\sqrt6$, so $|k|=6$.
+! Divide by the length of the normal, $\sqrt6$.
+@ mwb231-14|Three-dimensional geometry
+The angle between the x-axis and a normal to the plane $2x-y+2z-1=0$ is:
+- $\cos^{-1}\dfrac23$
+- $\cos^{-1}\dfrac15$
+- $\cos^{-1}\dfrac34$
+- $\cos^{-1}\dfrac13$
+= 1
+~ The normal is along $(2,-1,2)$, of length $3$.
+> Its direction cosine along x is $\dfrac23$.
+! $\dfrac13$ is the size of the direction cosine along y.
+@ mwb231-15|Limits and continuity
+For positive numbers $a_1,\dots,a_n$, $\displaystyle\lim_{x\to\infty}\left\{x-\sqrt[n]{(x-a_1)(x-a_2)\cdots(x-a_n)}\right\}$ is:
+- non-existent
+- $\dfrac{a_1+a_2+\dots+a_n}n$
+- $\sqrt[n]{a_1a_2\cdots a_n}$
+- $\dfrac n{a_1+a_2+\dots+a_n}$
+= 2
+~ Take $x$ out of the root and expand in $\dfrac1x$.
+> $\left(1-\dfrac{\sum a_i}x+\dots\right)^{1/n}\approx1-\dfrac{\sum a_i}{nx}$.
+> So the difference tends to $\dfrac{\sum a_i}n$.
+! Both parts go to infinity, but their difference does not.
+@ mwb231-16|Differentiation
+$f$ is differentiable with $f'(2)=6$ and $f'(1)=4$. $\displaystyle\lim_{h\to0}\dfrac{f(2+2h+h^2)-f(2)}{f(1+h-h^2)-f(1)}$ is:
+- non-existent
+- $-3$
+- $3$
+- $\dfrac32$
+= 3
+~ For small $h$, the change in $f$ is $f'$ times the change in the input.
+> Top $\approx6\times2h$. Bottom $\approx4\times h$.
+> The ratio is $3$.
+! Do not miss the factor $2$ in $2h$.
+@ mwb231-17|Differential equations
+If $\cos^{-1}\dfrac yb=\log_e\left(\dfrac xn\right)^n$, then $y$ satisfies:
+- $2y_2+x^2y_1+ny=0$
+- $x^2y_2+xy_1+n^2y=0$
+- $xy_2+2xy_1+(3n+1)y=0$
+- $x^2y_2+3xy_1+2ny=0$
+= 2
+~ $y=b\cos\left(n\log\dfrac xn\right)$.
+> $xy_1=-bn\sin\left(n\log\dfrac xn\right)$.
+> Differentiate again and multiply by $x$: $x^2y_2+xy_1=-n^2y$.
+! Keep $xy_1$ together before the second differentiation.
+@ mwb231-18|Application of derivatives
+$f$ is continuous on $[1,3]$ and $f'(x)=[f(x)]^2+4$ on $(1,3)$. Then:
+- $f(3)-f(1)=5$ is true
+- $f(3)-f(1)=5$ is false
+- $f(3)-f(1)=3$ is true
+- $f(3)-f(1)=4$ is true
+= 2
+~ Use the mean value theorem.
+> $f(3)-f(1)=2f'(c)$ for some $c$ in $(1,3)$.
+> $f'(c)\ge4$, so the difference is at least $8$.
+! The interval has length $2$, so multiply by $2$.
+@ mwb231-19|Indefinite integration
+If $\displaystyle\int\dfrac{dx}{(x+1)(x-2)(x-3)}=\dfrac1k\log_e\left\{\dfrac{|x-3|^3|x+1|}{(x-2)^4}\right\}+c$, then $k$ is:
+- $4$
+- $6$
+- $8$
+- $12$
+= 4
+~ Use partial fractions.
+> The coefficients of $\dfrac1{x+1}$, $\dfrac1{x-2}$, $\dfrac1{x-3}$ are $\dfrac1{12}$, $-\dfrac13$, $\dfrac14$.
+> Taking out $\dfrac1{12}$ leaves the powers $1,-4,3$.
+! Check with the powers inside the log.
+@ mwb231-20|Definite integration
+For a natural number $n$, with $[x]$ the integer part and $\{x\}$ the fractional part, $\dfrac{\int_0^n[x]\,dx}{\int_0^n\{x\}\,dx}$ is:
+- $\dfrac1{n-1}$
+- $\dfrac1n$
+- $n$
+- $n-1$
+= 4
+~ Add the parts over unit intervals.
+> Top: $0+1+\dots+(n-1)=\dfrac{n(n-1)}2$.
+> Bottom: $n\times\dfrac12$.
+> The ratio is $n-1$.
+! On $[0,1)$ the integer part is $0$.
+@ mwb231-21|Indefinite integration
+If $\displaystyle\int\dfrac{x^2\,dx}{(x\sin x+\cos x)^2}=f(x)+\tan x+c$, then $f(x)$ is:
+- $\dfrac{\sin x}{x\sin x+\cos x}$
+- $\dfrac1{(x\sin x+\cos x)^2}$
+- $\dfrac{-x}{\cos x(x\sin x+\cos x)}$
+- $\dfrac1{\sin x(x\cos x+\sin x)}$
+= 3
+~ The derivative of $x\sin x+\cos x$ is $x\cos x$.
+> Write the integrand as $\dfrac x{\cos x}\cdot\dfrac{x\cos x}{(x\sin x+\cos x)^2}$ and integrate by parts.
+> First part: $-\dfrac x{\cos x(x\sin x+\cos x)}$.
+> Since $\left(\dfrac x{\cos x}\right)'=\dfrac{\cos x+x\sin x}{\cos^2x}$, the rest is $\displaystyle\int\sec^2x\,dx=\tan x$.
+! Keep the minus sign of the first part.
+@ mwb231-22|Definite integration
+If $I_n=\displaystyle\int_0^{\pi/2}\cos^nx\cos nx\,dx$, then $I_1,I_2,I_3,\dots$ are in:
+- A.P.
+- G.P.
+- H.P.
+- none of these
+= 2
+~ Find a link between $I_n$ and $I_{n-1}$.
+> Integration by parts gives $I_n=\displaystyle\int_0^{\pi/2}\cos^{n-1}x\sin x\sin nx\,dx$.
+> Adding $I_n$ to this gives $2I_n=\displaystyle\int_0^{\pi/2}\cos^{n-1}x\cos(n-1)x\,dx=I_{n-1}$.
+> So the ratio is $\dfrac12$, and $I_n=\dfrac\pi{2^{n+1}}$.
+! Check with $I_1=\dfrac\pi4$ and $I_2=\dfrac\pi8$.
+@ mwb231-23|Differential equations
+The number of values of $k$ for which $y=e^{kx}$ satisfies $\left(\dfrac{d^2y}{dx^2}+\dfrac{dy}{dx}\right)\left(\dfrac{dy}{dx}-y\right)=y\dfrac{dy}{dx}$ is:
+- exactly one
+- two
+- three
+- infinitely many
+= 3
+~ Put $y=e^{kx}$ and cancel $e^{2kx}$.
+> $(k^2+k)(k-1)=k$, so $k(k^2-2)=0$.
+> $k=0,\pm\sqrt2$.
+! Do not divide by $k$, or $k=0$ is lost.
+@ mwb231-24|Differential equations
+With $z=\log_e\tan\dfrac x2$, the equation $\dfrac{d^2y}{dx^2}+\cot x\dfrac{dy}{dx}+4y\,\mathrm{cosec}^2x=0$ becomes:
+- $\dfrac{d^2y}{dz^2}+\dfrac3y=0$
+- $2\dfrac{d^2y}{dz^2}+e^y=0$
+- $\dfrac{d^2y}{dz^2}-4y=0$
+- $\dfrac{d^2y}{dz^2}+4y=0$
+= 4
+~ $\dfrac{dz}{dx}=\mathrm{cosec}\,x$.
+> $y'=\mathrm{cosec}\,x\,\dfrac{dy}{dz}$ and $y''=\mathrm{cosec}^2x\dfrac{d^2y}{dz^2}-\mathrm{cosec}\,x\cot x\dfrac{dy}{dz}$.
+> The first-order terms cancel, and dividing by $\mathrm{cosec}^2x$ leaves the result.
+! Differentiate $\mathrm{cosec}\,x$ as well in $y''$.
+@ mwb231-25|Conic sections
+A hyperbola with foci $(\pm2,0)$ passes through $P(\sqrt2,\sqrt3)$. The tangent at $P$ is:
+- $y=x\sqrt6-\sqrt3$
+- $y=x\sqrt3-\sqrt6$
+- $y=x\sqrt6+\sqrt3$
+- $y=x\sqrt3+\sqrt6$
+= 1
+~ Find $a^2$ and $b^2$ from $a^2+b^2=4$ and $\dfrac2{a^2}-\dfrac3{b^2}=1$.
+> $a^2=1$, $b^2=3$.
+> Tangent: $\sqrt2x-\dfrac{\sqrt3y}3=1$, which is $y=\sqrt6x-\sqrt3$.
+! Check that the line passes through $P$: $\sqrt{12}-\sqrt3=\sqrt3$.
+@ mwb231-26|Sequences and series
+If $1$, $\log_9(3^{1-x}+2)$ and $\log_3(4\cdot3^x-1)$ are in A.P., then $x$ is:
+- $\log_34$
+- $1-\log_34$
+- $1-\log_43$
+- $\log_43$
+= 2
+~ Twice the middle term is $\log_3(3^{1-x}+2)$.
+> $3^{1-x}+2=3(4\cdot3^x-1)$.
+> With $u=3^x$: $12u^2-5u-3=0$, so $u=\dfrac34$ (the other root is negative).
+> $x=\log_3\dfrac34=1-\log_34$.
+! $2\log_9N=\log_3N$.
+@ mwb231-27|Permutations and combinations
+The letters of VERTICAL are arranged so that the vowels keep their order. The number of arrangements is:
+- $6!\cdot3!$
+- $\dfrac{8!}3$
+- $6!\cdot3$
+- $\dfrac{8!}{3!}$
+= 4
+~ The vowels E, I, A can stand in $3!$ orders, and only one is allowed.
+> $\dfrac{8!}{3!}=6720$.
+! The vowels need not be next to each other.
+@ mwb231-28|Quadratic equations
+One root of $x^2+px-q^2=0$ ($p,q$ real) is less than $2$ and the other is greater than $2$. Then:
+- $4+2p+q^2>0$
+- $4+2p+q^2<0$
+- $4+2p-q^2>0$
+- $4+2p-q^2<0$
+= 4
+~ The parabola opens upwards, so it is negative between its roots.
+> $2$ lies between the roots, so $f(2)=4+2p-q^2<0$.
+! $f(2)<0$ alone is enough. No condition on the discriminant is needed.
+@ mwb231-29|Permutations and combinations
+$A$ has $n$ elements. The number of pairs $(P,Q)$ of subsets of $A$ in which $Q$ has exactly one element more than $P$ is:
+- ${}^{2n}C_{n-1}$
+- ${}^{2n}C_n$
+- ${}^{2n}C_{n+2}$
+- $2^{2n+1}$
+= 1
+~ Sum over the size of $P$.
+> $\displaystyle\sum_r{}^nC_r\,{}^nC_{r+1}=\sum_r{}^nC_r\,{}^nC_{n-r-1}={}^{2n}C_{n-1}$.
+! Check with $n=1$: only $P=\varnothing$, $Q=A$, which gives $1$.
+@ mwb231-30|Sequences and series
+$\left(\dfrac1{2\cdot3}+\dfrac1{2^2\cdot3}\right)+\left(\dfrac1{2^2\cdot3^2}+\dfrac1{2^3\cdot3^2}\right)+\dots$ to infinity is:
+- $\dfrac38$
+- $\dfrac3{10}$
+- $\dfrac3{14}$
+- $\dfrac3{16}$
+= 2
+~ The $n$th bracket is $\dfrac1{2^n3^n}\left(1+\dfrac12\right)$.
+> $\dfrac32\displaystyle\sum\dfrac1{6^n}=\dfrac32\cdot\dfrac15=\dfrac3{10}$.
+! The sum of $\dfrac1{6^n}$ from $n=1$ is $\dfrac15$, not $\dfrac65$.
+@ mwb231-31|Sequences and series
+$a,b,c$ are positive and $ax^2+2bx+c=0$ has no real root. Then $a,b,c$:
+- cannot be in A.P. or H.P. but can be in G.P.
+- cannot be in G.P. or H.P. but can be in A.P.
+- cannot be in A.P. or G.P. but can be in H.P.
+- cannot be in A.P., G.P. or H.P.
+= 3
+~ No real root means $b^2<ac$, so $b$ is less than the geometric mean.
+> In an A.P. $b\ge\sqrt{ac}$, and in a G.P. $b=\sqrt{ac}$. Both fail.
+> In an H.P. with $a\ne c$, $b<\sqrt{ac}$, which is allowed.
+! The middle coefficient is $2b$, so the condition is $b^2<ac$.
+@ mwb231-32|Sets and relations
+$R$ and $R_1$ are equivalence relations on a set $A$. Which must also be equivalence relations?
+- $R^{-1}$
+- $R\cup R_1$
+- $R\cap R_1$
+- $R\setminus R_1$
+=m 1,3
+~ Check the three properties for each.
+> $R^{-1}=R$ because $R$ is symmetric.
+> An intersection keeps all three properties.
+> A union may not be transitive, and $R\setminus R_1$ has no pair $(x,x)$.
+! $(a,b)\in R$ and $(b,c)\in R_1$ need not give $(a,c)$ in the union.
+@ mwb231-33|Motion in a straight line
+A balloon rises from rest at the ground with acceleration $4$ ft/s². After $5$ s a stone is dropped from it. The stone takes $T$ to reach the ground, and the balloon is then at height $H$. With $g=32$ ft/s², which are true?
+- $T=6$ s
+- $H=112.5$ ft
+- $T=\dfrac52$ s
+- $H=225$ ft
+=m 2,3
+~ The stone starts with the upward speed of the balloon.
+> At $5$ s: height $50$ ft and speed $20$ ft/s.
+> $50+20T-16T^2=0$ gives $T=\dfrac52$ s.
+> Balloon at $7.5$ s: $H=\dfrac12\cdot4\cdot7.5^2=112.5$ ft.
+! "Dropped" does not mean at rest relative to the ground.
+@ mwb231-34|Application of derivatives
+For $f(x)=3\sqrt[3]{x^2}-x^2$, which are true?
+- It has no maximum or minimum point
+- It has maxima at $x=1$ and $x=-1$
+- It has a minimum at $x=0$
+- It has a maximum at $x=1$ only
+=m 2,3
+~ Look at where $f'$ is zero and where it does not exist.
+> $f'(x)=2x^{-1/3}-2x$, which is zero at $x=\pm1$, and $f(\pm1)=2$ are maxima.
+> At $x=0$, $f'$ does not exist, but it changes from negative to positive, so there is a minimum.
+! A minimum can be at a sharp point, where there is no derivative.
+@ mwb231-35|Complex numbers
+$\left|\dfrac{z_1+z_2}{z_1-z_2}\right|=1$. Then $\dfrac{z_1}{z_2}$ may be:
+- real and positive
+- real and negative
+- zero
+- purely imaginary
+=m 3,4
+~ With $w=\dfrac{z_1}{z_2}$, $|w+1|=|w-1|$.
+> So $w$ is at equal distances from $-1$ and $1$, which means it is on the imaginary axis.
+> That axis includes $0$.
+! $z_1=0$ also satisfies the condition.
+@ mwb231-36|Permutations and combinations
+A lock has three rings with $15$ letters each. $N$ is the greatest number of unsuccessful tries. Which are true?
+- $482$ divides $N$
+- $N$ is a product of two distinct primes
+- $N$ is a product of three distinct primes
+- $16$ divides $N$
+=m 1,3
+~ Only one setting opens the lock.
+> $N=15^3-1=3374=2\times7\times241$.
+> $482=2\times241$ divides it.
+! Subtract the one successful setting.
+@ pwb231-1|Kinetic theory
+Six gas molecules have speeds $1,3,5,5,6,5$ m/s. $V$ is their mean speed and $V_{rms}$ their rms speed. Then:
+- $V=5$ m/s
+- $V_{rms}>V$
+- $V_{rms}<V$
+- $V_{rms}=V$
+= 2
+~ The rms value is larger than the mean unless all speeds are equal.
+> $V=\dfrac{25}6=4.17$ m/s.
+> $V_{rms}=\sqrt{\dfrac{121}6}=4.49$ m/s.
+! $5$ m/s is the most common speed, not the mean.
+@ pwb231-2|Mechanical properties of fluids
+A horizontal pump has a piston of area $A$ pushed at steady speed by a force $F$. Liquid of density $\rho$ leaves through a very small hole of area $a$ ($A\gg a$). The speed of the liquid is:
+- $\sqrt{\dfrac{2F}{\rho A}}$
+- $\sqrt{\dfrac{F}{\rho A}}$
+- $\sqrt{\dfrac{2F}{\rho a}}$
+- $\dfrac F{\rho A}$
+= 1
+~ Apply Bernoulli's equation along the horizontal.
+> The piston adds pressure $\dfrac FA$, and the liquid behind it is almost at rest.
+> $\dfrac FA=\dfrac12\rho v^2$.
+! The force acts on the large area $A$, not on the hole.
+@ pwb231-3|Thermodynamics
+A gas goes from A to C directly, doing $200$ J of work and taking in $280$ J of heat. By another path A→B→C it does $80$ J of work. The heat taken in on this path is:
+- $80$ J
+- $0$
+- $160$ J
+- $120$ J
+= 3
+~ The change in internal energy is the same for both paths.
+> $\Delta U=280-200=80$ J.
+> $Q=80+80=160$ J.
+! Heat and work depend on the path, but $\Delta U$ does not.
+@ pwb231-4|Electrostatics
+Two large parallel conducting plates of equal area have charges $12$ μC and $6$ μC. The charges on the surfaces, from the outer face of the first plate to the outer face of the second, are (in μC):
+- $9,3,-3,9$
+- $3,9,-9,3$
+- $6,6,-6,12$
+- $6,6,3,3$
+= 1
+~ The two outer faces share the total charge equally.
+> Outer faces: $\dfrac{12+6}2=9$ each.
+> Inner face of the first plate: $12-9=3$. Facing it on the second: $6-9=-3$.
+! Inner faces always carry equal and opposite charges.
+@ pwb231-5|Moving charges and magnetism
+A wire along $y=A\sin\dfrac{2\pi x}\lambda$ in the x-y plane carries a steady current $I$ in a uniform field $B$ along z. The size of the force on the part from $x=0$ to $x=\lambda$ is:
+- $0$
+- $2IB\lambda$
+- $IB\lambda$
+- $\dfrac{IB\lambda}2$
+= 3
+~ In a uniform field, only the straight line between the ends of the wire matters.
+> The ends are $(0,0)$ and $(\lambda,0)$, which are $\lambda$ apart.
+> $F=IB\lambda$.
+! The curved length is not needed.
+@ pwb231-6|Electrostatics
+A dipole of moment $p$ is at the origin and points along z. The work done in taking a charge $q$ slowly from $(a,0,0)$ to $(0,0,a)$ is:
+- $\dfrac{pq}{4\pi\varepsilon_0a^2}$
+- $0$
+- $\dfrac{pq}{4\pi\varepsilon_0a}$
+- $\dfrac{pq}{2\pi\varepsilon_0a^2}$
+= 1
+~ $V=\dfrac{p\cos\theta}{4\pi\varepsilon_0r^2}$.
+> On the x-axis $\theta=90^\circ$, so $V=0$.
+> On the z-axis $V=\dfrac p{4\pi\varepsilon_0a^2}$. $W=q\Delta V$.
+! The potential on the equator is zero, though the field is not.
+@ pwb231-7|Electromagnetic waves
+A plane wave has $\vec E=E_0(\hat i+\hat j)\sin(kz-\omega t)$. Its magnetic field is along:
+- $\hat k$
+- $-\hat i+\hat j$
+- $-\hat i-\hat j$
+- $\hat i-\hat k$
+= 2
+~ $\vec E\times\vec B$ points along the direction of travel, here $+\hat k$.
+> $\vec B$ is along $\hat k\times(\hat i+\hat j)=\hat j-\hat i$.
+! $\hat i-\hat j$ would describe a wave going along $-\hat k$.
+@ pwb231-8|Moving charges and magnetism
+A charged particle leaves the origin with $\vec v=(3\hat i+4\hat k)$ m/s in a field $\vec B=B_0\hat k$. Its path, and the time at which it is $2$ m above the x-y plane, are:
+- circular, $\dfrac12$ s
+- helical, $\dfrac12$ s
+- circular, $\dfrac23$ s
+- helical, $\dfrac23$ s
+= 2
+~ The part of the velocity along $\vec B$ does not change.
+> The x part makes a circle and the z part moves it along, so the path is a helix.
+> $4t=2$ gives $t=\dfrac12$ s.
+! Use only the z part of the velocity for the height.
+@ pwb231-9|Wave optics
+Two coherent sources have intensities in the ratio $n:1$. $\dfrac{I_{max}}{I_{min}}$ is greatest when $n$ is:
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ $\dfrac{I_{max}}{I_{min}}=\left(\dfrac{\sqrt n+1}{\sqrt n-1}\right)^2$.
+> For $n=1$ the dark fringes are fully dark, so the ratio has no limit.
+! Equal sources give the best contrast.
+@ pwb231-10|Ray optics
+Three identical convex lenses of focal length $f$ stand on one axis, each $f$ from the next. An object is $\dfrac f2$ in front of the first lens. The final image and the magnification are:
+- $\dfrac f2$ behind the last lens, $-1$
+- $\dfrac f2$ behind the last lens, $+1$
+- $f$ behind the last lens, $-1$
+- $f$ behind the last lens, $+1$
+= 1
+~ Take the lenses one at a time.
+> First: $u=-\dfrac f2$ gives $v=-f$, $m=2$.
+> Second: $u=-2f$ gives $v=2f$, $m=-1$.
+> Third: $u=+f$ gives $v=\dfrac f2$, $m=\dfrac12$. Total $m=2\times(-1)\times\dfrac12=-1$.
+! For the third lens the object is virtual.
+@ pwb231-11|Atoms and nuclei
+If the potential energy of the hydrogen atom in its first excited state is taken as zero, the total energy of the state $n=\infty$ is:
+- $3.4$ eV
+- $6.8$ eV
+- $0$
+- $\infty$
+= 2
+~ Changing the zero of potential energy shifts every energy by the same amount.
+> For $n=2$ the total energy is $-3.4$ eV and the potential energy is $-6.8$ eV.
+> Making it zero adds $6.8$ eV to everything, so $0$ becomes $6.8$ eV.
+! Shift by the potential energy, not by the total energy.
+@ pwb231-12|Circular motion
+A $2$ kg body moves in a horizontal circle of radius $5$ m. At one moment its speed is $2\sqrt5$ m/s and is increasing at $3$ m/s². The force on it in the plane of the circle is:
+- $6$ N
+- $8$ N
+- $14$ N
+- $10$ N
+= 4
+~ The acceleration has two parts at right angles.
+> Towards the centre: $\dfrac{20}5=4$ m/s². Along the path: $3$ m/s².
+> $F=2\sqrt{4^2+3^2}=10$ N.
+! Add the parts as vectors. Plain adding gives $14$ N.
+@ pwb231-13|Rotational motion
+A mouse of mass $m$ jumps, without any spin about the axis, onto the outer edge of a freely turning fan of radius $R$ and moment of inertia $I$. The fraction of angular velocity lost is:
+- $\dfrac{mR^2}{I+mR^2}$
+- $\dfrac I{I+mR^2}$
+- $\dfrac{mR^2}I$
+- $\dfrac{I-mR^2}I$
+= 1
+~ Angular momentum is conserved.
+> $I\omega=(I+mR^2)\omega'$.
+> $\dfrac{\omega-\omega'}\omega=1-\dfrac I{I+mR^2}=\dfrac{mR^2}{I+mR^2}$.
+! $\dfrac I{I+mR^2}$ is the fraction that is left.
+@ pwb231-14|Work, energy and power
+A uniform rope of length $4$ m and mass $0.4$ kg lies on a smooth table with $0.6$ m hanging over the edge. With $g=10$ m/s², the work needed to pull the hanging part up is:
+- $0.36$ J
+- $0.24$ J
+- $0.12$ J
+- $0.18$ J
+= 4
+~ Only the hanging part rises, and its centre rises by half its length.
+> Hanging mass $=0.1\times0.6=0.06$ kg.
+> $W=0.06\times10\times0.3=0.18$ J.
+! Using $0.6$ m as the rise gives $0.36$ J.
+@ pwb231-15|Conservation of momentum
+$n$ elastic balls of masses $m,\dfrac m2,\dfrac m{2^2},\dots,\dfrac m{2^{n-1}}$ rest in a line on a smooth plane. The first is given speed $v_0$ towards the second. The $n$th ball moves off with speed:
+- $\left(\dfrac43\right)^{n-1}v_0$
+- $\left(\dfrac43\right)^nv_0$
+- $\left(\dfrac34\right)^{n-1}v_0$
+- $v_0$
+= 1
+~ In a head-on elastic collision with a ball at rest, $v_2=\dfrac{2m_1}{m_1+m_2}v_1$.
+> With $m_2=\dfrac{m_1}2$, $v_2=\dfrac43v_1$.
+> There are $n-1$ collisions.
+! The power is the number of collisions, not of balls.
+@ pwb231-16|Gravitation
+A satellite close to the Earth's surface and one close to the Moon's surface have nearly the same period. The mean densities of the Moon ($\rho_m$) and the Earth ($\rho_e$) then satisfy:
+- $\rho_m<\rho_e$
+- $\rho_m>\rho_e$
+- $\rho_m=\rho_e$
+- nothing can be said
+= 3
+~ For a low orbit the period depends only on the density.
+> $T=2\pi\sqrt{\dfrac{R^3}{GM}}=\sqrt{\dfrac{3\pi}{G\rho}}$.
+> Equal periods mean equal densities.
+! The radius cancels out.
+@ pwb231-17|Current electricity
+A charge $Q$ passes through a coil of resistance $R$ while the current falls uniformly to zero in time $T$. The heat produced is:
+- $\dfrac{4Q^2R}{3T}$
+- $\dfrac{2QR}{3T}$
+- $\dfrac{Q^2R}{T}$
+- $\dfrac{Q^2R}{3T}$
+= 1
+~ The charge is the area under the current–time line.
+> $Q=\dfrac12I_0T$, so $I_0=\dfrac{2Q}T$.
+> $H=\displaystyle\int_0^TI_0^2\left(1-\dfrac tT\right)^2R\,dt=\dfrac{I_0^2RT}3=\dfrac{4Q^2R}{3T}$.
+! Using the mean current gives $\dfrac{Q^2R}T$, which is too small.
+@ pwb231-18|Atoms and nuclei
+An electron (charge $q$, mass $m$) moves in a circle at right angles to a uniform field $B$, and its angular momentum is $n\dfrac h{2\pi}$. Which are true?
+- The radius is proportional to $n$
+- The least possible speed is $\dfrac{qB}m$
+- The kinetic energy is proportional to $n$
+- The frequency of the jump between neighbouring levels does not depend on $n$
+=m 3,4
+~ Use $mvr=n\hbar$ with $r=\dfrac{mv}{qB}$.
+> $r^2=\dfrac{n\hbar}{qB}$, so $r\propto\sqrt n$.
+> $E=\dfrac{q^2B^2r^2}{2m}=\dfrac{n\hbar qB}{2m}$, which grows in equal steps.
+> Equal steps give the same photon frequency for every $n$.
+! $\dfrac{qB}m$ is an angular frequency, not a speed.
+@ cwb231-1|Amines
+The order of boiling points of N-ethylethanamine (I), ethoxyethane (II) and butan-2-ol (III) is:
+- III < II < I
+- II < III < I
+- II < I < III
+- III < I < II
+= 3
+~ The molecular masses are close, so hydrogen bonding decides.
+> The ether has no O–H or N–H, so it boils lowest.
+> O–H bonds are more polar than N–H bonds, so the alcohol boils highest.
+! A secondary amine still has one N–H and can form hydrogen bonds.
+@ cwb231-2|Atomic structure
+Two balls of masses $100$ g and $50$ g move steadily, the second $1.5$ times as fast as the first. Their de Broglie wavelengths $\lambda_1:\lambda_2$ are in the ratio:
+- $4:3$
+- $3:4$
+- $2:1$
+- $1:2$
+= 2
+~ $\lambda=\dfrac h{mv}$.
+> $\dfrac{\lambda_1}{\lambda_2}=\dfrac{m_2v_2}{m_1v_1}=\dfrac{50\times1.5}{100}=\dfrac34$.
+! The wavelength ratio is the reverse of the momentum ratio.
+@ cwb231-3|Solid state
+An element crystallises in a body-centred cubic lattice, and its atomic radius is $75$ pm. The edge of the unit cell is:
+- $170$ pm
+- $175$ pm
+- $178$ pm
+- $173.2$ pm
+= 4
+~ In bcc the atoms touch along the body diagonal: $\sqrt3a=4r$.
+> $a=\dfrac{4\times75}{\sqrt3}=173.2$ pm.
+! For fcc the relation is $\sqrt2a=4r$.
+@ cwb231-4|States of matter
+The rms speed of $\mathrm{X_2}$ gas at some temperature is $x$ m/s. The absolute temperature is doubled and all the molecules split into atoms. The new rms speed is:
+- $\dfrac x2$
+- $x$
+- $2x$
+- $4x$
+= 3
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$.
+> $T$ is doubled and $M$ is halved, so $\dfrac TM$ is $4$ times as large.
+> The speed is doubled.
+! Take the square root of $4$.
+@ cwb231-5|Mole concept
+Arrange in order of increasing mass: I. $1$ mol $\mathrm{N_2}$, II. $0.5$ mol $\mathrm{O_3}$, III. $3.011\times10^{23}$ molecules of $\mathrm{O_2}$, IV. $0.5$ gram-atom of oxygen.
+- IV < III < II < I
+- IV < I < III < II
+- III < II < IV < I
+- I < III < II < IV
+= 1
+~ Change each amount to grams.
+> I: $28$ g. II: $24$ g. III: $0.5$ mol, $16$ g. IV: $0.5\times16=8$ g.
+! A gram-atom counts atoms, so use $16$, not $32$.
+@ cwb231-6|Electrochemistry
+Equivalent conductances at infinite dilution at $25^\circ$C, in S cm² eq⁻¹, are NaCl $126.45$, HCl $426.16$ and $\mathrm{CH_3COONa}$ $91$. For acetic acid the value is:
+- $461.61$
+- $390.71$
+- not possible to find
+- $208.71$
+= 2
+~ Kohlrausch's law: each ion adds its own part.
+> $\mathrm{CH_3COOH=CH_3COONa+HCl-NaCl}$.
+> $91+426.16-126.45=390.71$.
+! Subtract NaCl, which removes both extra ions.
+@ cwb231-7|Chemical kinetics
+For $\mathrm{A+B\to C}$, the values of ($[\mathrm A]$, $[\mathrm B]$, rate) are $(1,10,100)$, $(1,1,1)$ and $(10,1,10)$. The reaction is:
+- of an order that cannot be found
+- first order in both
+- first order in A and second order in B
+- second order in A and first order in B
+= 3
+~ Compare two runs in which only one concentration changes.
+> With $[\mathrm A]=1$, B goes up $10$ times and the rate $100$ times: order $2$ in B.
+> With $[\mathrm B]=1$, A goes up $10$ times and the rate $10$ times: order $1$ in A.
+! Read which column changes before finding the order.
+@ cwb231-8|Redox reactions
+In $\mathrm{2Cr(OH)_3+4OH^-+KIO_3\to2CrO_4^{2-}+5H_2O+KI}$, the equivalent weight of $\mathrm{KIO_3}$ (molar mass $M$) is:
+- $M$
+- $\dfrac M2$
+- $\dfrac M6$
+- $\dfrac M8$
+= 3
+~ Divide the molar mass by the electrons gained by each formula unit.
+> Iodine goes from $+5$ to $-1$, which takes $6$ electrons.
+! Check with chromium: $2\times3=6$ electrons are lost.
+@ cwb231-9|Equilibrium
+The pH of pure water is $7.0$ at $298$ K. With $R=1.987$ cal/K mol, $\Delta G^\circ$ for $\mathrm{H_2O\rightleftharpoons H^++OH^-}$ is about:
+- $20301$ cal/mol
+- $19091$ cal/mol
+- $20096$ cal/mol
+- $21301$ cal/mol
+= 2
+~ $\Delta G^\circ=-2.303RT\log K_w$, with $K_w=10^{-14}$.
+> $2.303\times1.987\times298\times14=19091$ cal/mol.
+! Use $K_w=10^{-14}$, not $10^{-7}$.
+@ cwb231-10|s-block elements
+$\mathrm{Na_2CO_3}$ is made by the Solvay process, but $\mathrm{K_2CO_3}$ is not, because:
+- $\mathrm{K_2CO_3}$ is very soluble in water
+- $\mathrm{KHCO_3}$ is only slightly soluble
+- $\mathrm{KHCO_3}$ is too soluble to separate out
+- $\mathrm{KHCO_3}$ breaks up at once
+= 3
+~ The process needs the hydrogencarbonate to come out as a solid.
+> $\mathrm{NaHCO_3}$ is only slightly soluble in the brine and precipitates.
+> $\mathrm{KHCO_3}$ stays in solution.
+! The solubility of the hydrogencarbonate matters, not that of the carbonate.
+@ cwb231-11|Atoms and nuclei
+The half-life and the decay constant of a radioactive isotope have the same numerical value. That value is:
+- $\dfrac{0.693}2$
+- $(0.693)^{1/2}$
+- $(0.693)^2$
+- $0.693$
+= 2
+~ $T_{1/2}=\dfrac{0.693}\lambda$.
+> With $T_{1/2}=\lambda$, $\lambda^2=0.693$.
+! Take the square root at the end.
+@ cwb231-12|Periodic properties
+A mixture of He, Ne, Ar and Kr is exposed to photons with just enough energy to ionise Ar. The ions present are:
+- $\mathrm{Ar^+}$ only
+- $\mathrm{Ar^+}$ and $\mathrm{Kr^+}$
+- $\mathrm{Ar^+}$, $\mathrm{He^+}$ and $\mathrm{Ne^+}$
+- $\mathrm{He^+}$, $\mathrm{Ar^+}$ and $\mathrm{Kr^+}$
+= 2
+~ Ionisation enthalpy falls down the group.
+> Kr needs less energy than Ar, so it is ionised too.
+> He and Ne need more, so they are not.
+! The photon energy is a lowest limit, so easier atoms also lose electrons.
+@ cwb231-13|Solutions
+$4$ g of a polymer in $4.0$ L of solution at $27^\circ$C has an osmotic pressure of $3.0\times10^{-4}$ atm. Its molar mass is about:
+- $820000$ g/mol
+- $82000$ g/mol
+- $8200$ g/mol
+- $820$ g/mol
+= 2
+~ $M=\dfrac{wRT}{\Pi V}$.
+> $M=\dfrac{4\times0.082\times300}{3.0\times10^{-4}\times4.0}=82000$ g/mol.
+! Use kelvin for the temperature.
+@ cwb231-14|Chemical bonding
+The shapes of $\mathrm{SF_4}$, $\mathrm{CF_4}$ and $\mathrm{XeF_4}$, and the lone pairs on their central atoms, are:
+- the same; $2,0,1$
+- the same; $1,1,1$
+- different; $0,1,2$
+- different; $1,0,2$
+= 4
+~ Lone pairs $=\dfrac{\text{valence electrons}-4}2$ for four single bonds to F.
+> S: $\dfrac{6-4}2=1$, see-saw. C: $0$, tetrahedral. Xe: $\dfrac{8-4}2=2$, square planar.
+! The same formula type does not mean the same shape.
+@ cwb231-15|Chemical bonding
+In which species is nitrogen $sp$ hybridised?
+- $\mathrm{NO_3^-}$
+- $\mathrm{NO_2}$
+- $\mathrm{NO_2^+}$
+- $\mathrm{NO_2^-}$
+= 3
+~ A linear shape with no lone pair on N means $sp$.
+> $\mathrm{NO_2^+}$ has the same number of electrons as $\mathrm{CO_2}$ and is linear.
+> The other three are bent or flat, with $sp^2$ nitrogen.
+! $\mathrm{NO_2^-}$ has a lone pair on N, which makes it bent.
+@ cwb231-16|Coordination compounds
+Which is true of $\mathrm{[Fe(CN)_6]^{3-}}$ and $\mathrm{[FeF_6]^{3-}}$?
+- Both are paramagnetic
+- Both are diamagnetic
+- Only $\mathrm{[FeF_6]^{3-}}$ is paramagnetic
+- Only $\mathrm{[Fe(CN)_6]^{3-}}$ is paramagnetic
+= 1
+~ Both have $\mathrm{Fe^{3+}}$, which is $d^5$.
+> With $\mathrm{CN^-}$ one electron is unpaired. With $\mathrm{F^-}$ five are.
+! An odd number of d electrons can never be fully paired.
+@ cwb231-17|p-block elements
+The self-ionisation of liquid $\mathrm{BrF_3}$ is:
+- $\mathrm{2BrF_3\rightleftharpoons BrF^++BrF_5^-}$
+- $\mathrm{2BrF_3\rightleftharpoons BrF_2^++BrF_4^-}$
+- $\mathrm{2BrF_3\rightleftharpoons BrF_4^++BrF_2^-}$
+- $\mathrm{2BrF_3\rightleftharpoons BrF_3^++BrF_3^-}$
+= 2
+~ One molecule gives a fluoride ion to another.
+> Losing $\mathrm{F^-}$ gives $\mathrm{BrF_2^+}$, and gaining it gives $\mathrm{BrF_4^-}$.
+! The particle that moves is $\mathrm{F^-}$, not an electron.
+@ cwb231-18|d- and f-block elements
+Which species has the configuration $4f^2$?
+- $\mathrm{Pr}$
+- $\mathrm{Pr^{3+}}$
+- $\mathrm{Nd^{3+}}$
+- $\mathrm{Pm^{3+}}$
+= 2
+~ For $\mathrm{M^{3+}}$ ions of lanthanoids, the number of 4f electrons is $Z-57$.
+> Pr has $Z=59$, so $\mathrm{Pr^{3+}}$ is $4f^2$.
+> $\mathrm{Nd^{3+}}$ is $4f^3$ and $\mathrm{Pm^{3+}}$ is $4f^4$. The Pr atom is $4f^36s^2$.
+! The atom and its ion have different numbers of 4f electrons.
+@ cwb231-19|Coordination compounds
+Which statement is NOT correct?
+- $\mathrm{[VF_6]^{3-}}$ is paramagnetic with 2 unpaired electrons
+- $\mathrm{[CuCl_4]^{2-}}$ is paramagnetic with 1 unpaired electron
+- $\mathrm{[Co(NH_3)_6]^{3+}}$ is diamagnetic
+- $\mathrm{[CoF_6]^{3-}}$ is paramagnetic with 2 unpaired electrons
+= 4
+~ Fluoride is a weak ligand, so $d^6$ stays high-spin.
+> $\mathrm{[CoF_6]^{3-}}$ has $t_{2g}^4e_g^2$, which has $4$ unpaired electrons.
+> $\mathrm{V^{3+}}$ is $d^2$, $\mathrm{Cu^{2+}}$ is $d^9$ and $\mathrm{[Co(NH_3)_6]^{3+}}$ is low-spin $d^6$, so the others are right.
+! The same metal ion can be high-spin or low-spin.
+@ cwb231-20|Chemical bonding
+In which molecule can all the atoms lie in one plane?
+- 4-Nitrobenzaldehyde
+- 4-Methoxybenzaldehyde
+- 4-Methylnitrobenzene
+- 4-Nitroacetophenone
+= 1
+~ An $sp^3$ carbon with hydrogen atoms cannot be flat.
+> The ring, $\mathrm{CHO}$ and $\mathrm{NO_2}$ contain only $sp^2$ centres.
+> The other three have a $\mathrm{CH_3}$ group.
+! The question is about all the atoms, hydrogen included.
+@ cwb231-21|Aldehydes and ketones
+The IUPAC name of $\mathrm{CH_3CH=C(CHO)CH_2CH_3}$ is:
+- 3-formylpent-2-ene
+- 2-ethylbut-2-enal
+- 3-ethylbut-3-enal
+- 2-ethylcrotonaldehyde
+= 2
+~ The aldehyde carbon is C-1 of the main chain.
+> The chain with both CHO and the double bond is $\mathrm{OHC-C=CH-CH_3}$: but-2-enal.
+> An ethyl group is on C-2.
+! The longest carbon chain leaves out CHO, so it is not the main chain.
+@ cwb231-22|States of matter
+Case 1: an ideal gas of molar mass $M$ at temperature $T$. Case 2: an ideal gas of molar mass $2M$ at $\dfrac T2$. In case 2, compared with case 1:
+- mean kinetic energy and mean speed are the same
+- both are halved
+- both are doubled
+- only the mean speed is halved
+= 2
+~ Mean kinetic energy varies as $T$, and mean speed as $\sqrt{\dfrac TM}$.
+> Kinetic energy: $\dfrac12$.
+> Speed: $\sqrt{\dfrac{1/2}{2}}=\dfrac12$.
+! Kinetic energy per molecule does not depend on the molar mass.
+@ cwb231-23|Mole concept
+$63$ g of a compound ($126$ g/mol) is dissolved in $500$ g of water. The solution has density $1.126$ g/mL. Its molarity is:
+- $1.25$ M
+- $1.0$ M
+- $0.75$ M
+- $1.1$ M
+= 2
+~ Molarity needs the volume of the whole solution.
+> Mass of solution $=563$ g, volume $=\dfrac{563}{1.126}=500$ mL.
+> $\dfrac{0.5}{0.5}=1.0$ M.
+! Add the mass of the solute before dividing by the density.
+@ cwb231-24|Coordination compounds
+Nickel and a ligand $\mathrm{X^-}$ (one donor atom, charge $-1$) form paramagnetic $\mathrm{[NiX_4]^{2-}}$. The hybridisation of Ni and its number of unpaired electrons are:
+- $sp^3$, two
+- $dsp^2$, zero
+- $dsp^2$, one
+- $sp^3$, one
+= 1
+~ The metal is $\mathrm{Ni^{2+}}$, which is $3d^8$.
+> If the complex were $dsp^2$, all electrons would be paired.
+> Since it is paramagnetic, it is $sp^3$ with two unpaired electrons.
+! Eight d electrons cannot give one unpaired electron.
+@ cwb231-25|Aromatic compounds
+Which routes give benzoic acid from benzene?
+- $\mathrm{Br_2/Fe}$; Mg in dry ether; $\mathrm{CO_2}$; $\mathrm{H_3O^+}$
+- $\mathrm{Br_2/Fe}$; $\mathrm{NH_3}$ at $25^\circ$C; $\mathrm{NaNO_2}$ with dilute HCl at $0$–$5^\circ$C; CuCN/KCN; dilute HCl
+- $\mathrm{CH_3Cl}$ with anhydrous $\mathrm{AlCl_3}$; alkaline $\mathrm{KMnO_4}$; $\mathrm{H_3O^+}$
+- $\mathrm{CH_3COCl}$ with anhydrous $\mathrm{AlCl_3}$; $\mathrm{Br_2/NaOH}$; $\mathrm{H_3O^+}$
+=m 1,3,4
+~ Check each step in turn.
+> The Grignard reagent adds $\mathrm{CO_2}$ and gives the acid.
+> Toluene is oxidised at its side chain to benzoate.
+> Acetophenone gives benzoate and bromoform in the haloform reaction.
+> Bromobenzene does not react with $\mathrm{NH_3}$ at $25^\circ$C, so the other route stops there.
+! Halogen on a benzene ring is hard to replace.
+@ cwb231-26|States of matter
+Above its critical temperature, for a substance:
+- the gas cannot be liquefied by pressure
+- the surface tension of the liquid is very high
+- liquid and gas phases cannot be told apart
+- the density changes smoothly with pressure or volume
+=m 1,3,4
+~ Above this temperature there is only one fluid phase.
+> Without two phases there is no boundary, so there is no surface tension and no sudden jump in density.
+! The surface tension falls to zero at the critical point. It does not rise.
+@ cwb231-27|Equilibrium
+Which mixtures in water act as buffers?
+- NaOH and $\mathrm{CH_3COOH}$, $1:1$ by moles
+- $\mathrm{NH_4OH}$ and HCl, $2:1$ by moles
+- $\mathrm{CH_3COOH}$ and NaOH, $2:1$ by moles
+- $\mathrm{CH_3COOH}$ and NaOH, $1:2$ by moles
+=m 2,3
+~ A buffer needs a weak acid or base together with its salt.
+> $\mathrm{NH_4OH}$ and HCl in the ratio $2:1$ leave equal amounts of $\mathrm{NH_4OH}$ and $\mathrm{NH_4Cl}$.
+> $\mathrm{CH_3COOH}$ and NaOH in the ratio $2:1$ leave equal amounts of acid and acetate.
+> $1:1$ leaves only the salt, and $1:2$ leaves the salt with extra NaOH.
+! The weak part must be in excess.
+@ cwb231-28|Atomic structure
+Which sets $(n,l,m_l)$ are possible for an electron in a $5d$ orbital?
+- $(5,2,1)$
+- $(5,1,-1)$
+- $(5,0,1)$
+- $(5,2,-1)$
+=m 1,4
+~ $5d$ means $n=5$ and $l=2$.
+> $m_l$ can be from $-2$ to $2$, so $1$ and $-1$ are both allowed.
+! $l=1$ is a p orbital and $l=0$ is an s orbital.
