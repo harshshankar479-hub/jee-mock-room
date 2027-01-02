@@ -1,0 +1,705 @@
+# JEE Main 2021 · 16 Mar, Shift 1
+@ m2103161-1|Statistics
+Three observations $a, b, c$ satisfy $b = a+c$. The standard deviation of $a+2$, $b+2$, $c+2$ is $d$. Which is true?
+- $b^2 = a^2+c^2+3d^2$
+- $b^2 = 3(a^2+c^2)-9d^2$
+- $b^2 = 3(a^2+c^2)+9d^2$
+- $b^2 = 3(a^2+c^2+d^2)$
+= 2
+~ Adding $2$ to every value does not change the standard deviation.
+> The mean of $a, b, c$ is $\dfrac{2b}3$.
+> $d^2 = \dfrac{a^2+b^2+c^2}3-\dfrac{4b^2}9$.
+> $9d^2 = 3(a^2+c^2)-b^2$.
+! Adding $2$ or $4$ to the variance.
+@ m2103161-2|Vectors
+$\sqrt3\hat i+\hat j$ is turned by $45^\circ$ anticlockwise about the origin and becomes $\alpha\hat i+\beta\hat j$. Find the area of the triangle with vertices $(\alpha,\beta)$, $(0,\beta)$ and $(0,0)$.
+- $1$
+- $\dfrac12$
+- $\dfrac1{\sqrt2}$
+- $2\sqrt2$
+= 2
+~ Turning keeps the length $2$ and adds $45^\circ$ to the angle $30^\circ$.
+> $\alpha = 2\cos75^\circ$ and $\beta = 2\sin75^\circ$.
+> Area $= \dfrac12\alpha\beta = 2\sin75^\circ\cos75^\circ = \sin150^\circ = \dfrac12$.
+! Taking the first angle as $60^\circ$.
+@ m2103161-3|Three-dimensional geometry
+$A(a,-2a,3)$ with $a>0$ and $B(0,4,5)$ are points. Their feet of perpendicular on the plane $lx+my+nz = 0$ are $C(0,-a,-1)$ and $D$. Find $CD$.
+- $\sqrt{41}$
+- $\sqrt{55}$
+- $\sqrt{31}$
+- $\sqrt{66}$
+= 4
+~ $\vec{CA}$ is normal to the plane, and $C$ lies on it.
+> $\vec{CA} = (a,-a,4)$. Putting $C$ in the plane: $a^2-4 = 0$, so $a = 2$ and the unit normal is $\dfrac{(1,-1,2)}{\sqrt6}$.
+> $\vec{CB} = (0,6,6)$, whose part along the normal is $\dfrac6{\sqrt6} = \sqrt6$.
+> $CD = \sqrt{72-6} = \sqrt{66}$.
+! Giving $CB$ instead of its projection on the plane.
+@ m2103161-4|Limits and continuity
+$f(x) = x+2$ for $x<0$ and $x^2$ for $x\ge0$. $g(x) = x^3$ for $x<1$ and $3x-2$ for $x\ge1$. At how many points is $f(g(x))$ not differentiable?
+- $1$
+- $2$
+- $3$
+- $0$
+= 1
+~ Write $f(g(x))$ in pieces and test the joining points.
+> It is $x^3+2$ for $x<0$, $x^6$ for $0\le x<1$ and $(3x-2)^2$ for $x\ge1$.
+> At $0$ it jumps from $2$ to $0$, so it is not differentiable.
+> At $1$ both pieces give value $1$ and slope $6$, so it is differentiable.
+! Counting $x = 1$ because $g$ changes its rule there.
+@ m2103161-5|Complex numbers
+$z$ is a complex number with $|z|\ne1$ and $\log_{1/\sqrt2}\left(\dfrac{|z|+11}{(|z|-1)^2}\right)\le2$. Find the largest value of $|z|$.
+- $5$
+- $8$
+- $6$
+- $7$
+= 4
+~ The base is less than $1$, so the inequality turns round.
+> $\dfrac{|z|+11}{(|z|-1)^2}\ge\dfrac12$.
+> $|z|^2-4|z|-21\le0$, that is $(|z|-7)(|z|+3)\le0$.
+> So $|z|\le7$.
+! Keeping the sign $\le$ when the logarithm is removed.
+@ m2103161-6|Probability
+One card is missing from a pack of $52$. Two cards drawn at random from the rest are both spades. Find the probability that the missing card is not a spade.
+- $\dfrac34$
+- $\dfrac{52}{867}$
+- $\dfrac{39}{50}$
+- $\dfrac{22}{425}$
+= 3
+~ Use Bayes' theorem. Or note that the missing card is a random one of the $50$ cards other than the two drawn.
+> Not a spade: $\dfrac34\cdot\dfrac{13\cdot12}{51\cdot50}$. A spade: $\dfrac14\cdot\dfrac{12\cdot11}{51\cdot50}$.
+> Ratio: $\dfrac{3\cdot13}{3\cdot13+11} = \dfrac{39}{50}$.
+! Giving $\dfrac34$ without using the two drawn cards.
+@ m2103161-7|Binomial theorem
+$n$ is the number of irrational terms in the expansion of $\left(3^{1/4}+5^{1/8}\right)^{60}$. Which number divides $n-1$?
+- $8$
+- $26$
+- $7$
+- $30$
+= 2
+~ A term is rational only when both powers are whole numbers.
+> The term with $5^{r/8}$ and $3^{(60-r)/4}$ needs $r$ to be a multiple of $8$. Then $60-r$ is a multiple of $4$.
+> $r = 0, 8, \dots, 56$ gives $8$ rational terms out of $61$.
+> $n-1 = 53-1 = 52 = 2\cdot26$.
+! Taking $60$ terms instead of $61$.
+@ m2103161-8|Three-dimensional geometry
+$P$ and $Q$ have position vectors $3\hat i-\hat j+2\hat k$ and $\hat i+2\hat j-4\hat k$. Lines through $P$ along $(4,-1,2)$ and through $Q$ along $(-2,1,-2)$ meet at $T$. $TA$ is perpendicular to both lines and has length $\sqrt5$. Find the length of the position vector of $A$.
+- $\sqrt5$
+- $\sqrt{171}$
+- $\sqrt{227}$
+- $\sqrt{482}$
+= 2
+~ Find $T$ first, then move $\sqrt5$ along the cross product of the directions.
+> $(3+4s,-1-s,2+2s) = (1-2t,2+t,-4-2t)$ gives $s = 2$, $t = -5$ and $T = (11,-3,6)$.
+> The common normal is along $(0,2,1)$, which has length $\sqrt5$.
+> $A = (11,-1,7)$ or $(11,-5,5)$, and both give $\sqrt{171}$.
+! Using the dot product of the directions in place of the cross product.
+@ m2103161-9|Conic sections
+Three different normals of $y^2 = 2x$ pass through $(a,0)$. Then $a$ must be greater than
+- $1$
+- $\dfrac12$
+- $-\dfrac12$
+- $-1$
+= 1
+~ Write the normal in slope form for $y^2 = 4kx$ with $k = \dfrac12$.
+> $y = mx-2km-km^3$. Through $(a,0)$: $m\left(a-1-\dfrac{m^2}2\right) = 0$.
+> Two more real values of $m$ need $m^2 = 2(a-1)>0$, so $a>1$.
+! Using $4k = 2$ as $k = 2$.
+@ m2103161-10|Inverse trigonometric functions
+Find $\displaystyle\sum_{r=1}^\infty\tan^{-1}\left(\dfrac{6^r}{2^{2r+1}+3^{2r+1}}\right)$.
+- $\tan^{-1}\dfrac32$
+- $\cot^{-1}\dfrac32$
+- $\dfrac\pi2$
+- $\tan^{-1}3$
+= 2
+~ Divide by $2^{2r}$ and write each term as a difference.
+> With $u = \left(\dfrac32\right)^r$ the term is $\tan^{-1}\dfrac u{2+3u^2} = \tan^{-1}\dfrac{\frac32u-u}{1+\frac32u\cdot u}$.
+> This is $\tan^{-1}\left(\dfrac32\right)^{r+1}-\tan^{-1}\left(\dfrac32\right)^r$.
+> The sum is $\dfrac\pi2-\tan^{-1}\dfrac32 = \cot^{-1}\dfrac32$.
+! Forgetting to subtract the first term of the telescoping sum.
+@ m2103161-11|Trigonometry
+How many solutions does $81^{\sin^2x}+81^{\cos^2x} = 30$ have in $[0,\pi]$?
+- $3$
+- $2$
+- $4$
+- $8$
+= 3
+~ Put $t = 81^{\sin^2x}$, so the other term is $\dfrac{81}t$.
+> $t^2-30t+81 = 0$ gives $t = 3$ or $27$.
+> $\sin^2x = \dfrac14$ or $\dfrac34$.
+> $x = \dfrac\pi6, \dfrac{5\pi}6, \dfrac\pi3, \dfrac{2\pi}3$: four solutions.
+! Leaving out the angles between $\dfrac\pi2$ and $\pi$.
+@ m2103161-12|Logic
+Which is always true?
+- $(p\wedge q)\wedge(p\to q)$
+- $(p\wedge q)\vee(p\vee q)$
+- $(p\wedge q)\vee(p\to q)$
+- $(p\wedge q)\to(p\to q)$
+= 4
+~ An "if" statement is false only when its first part is true and its second part is false.
+> If $p\wedge q$ is true, then $p\to q$ is true too, so the last statement can never be false.
+> The first two are false when $p$ and $q$ are false. The third is false when $p$ is true and $q$ is false.
+! Checking only the row in which both are true.
+@ m2103161-13|Matrices and determinants
+$A = \begin{pmatrix}i&-i\\-i&i\end{pmatrix}$ with $i = \sqrt{-1}$. The system $A^8\begin{pmatrix}x\\y\end{pmatrix} = \begin{pmatrix}8\\64\end{pmatrix}$ has
+- no solution
+- exactly two solutions
+- one solution
+- infinitely many solutions
+= 1
+~ Write $A = iB$, where $B^2 = 2B$.
+> $B = \begin{pmatrix}1&-1\\-1&1\end{pmatrix}$ gives $B^8 = 2^7B$, and $i^8 = 1$.
+> The equations are $128(x-y) = 8$ and $-128(x-y) = 64$.
+> They need $x-y = \dfrac1{16}$ and $-\dfrac12$ at once, which is impossible.
+! Saying "infinitely many" as soon as the determinant is zero.
+@ m2103161-14|Trigonometry
+For $0<x<\dfrac\pi2$, $\log_{10}\sin x+\log_{10}\cos x = -1$ and $\log_{10}(\sin x+\cos x) = \dfrac12(\log_{10}n-1)$. Find $n$.
+- $16$
+- $20$
+- $12$
+- $9$
+= 3
+~ Use $(\sin x+\cos x)^2 = 1+2\sin x\cos x$.
+> $\sin x\cos x = \dfrac1{10}$.
+> $(\sin x+\cos x)^2 = \dfrac n{10}$.
+> $1+\dfrac2{10} = \dfrac n{10}$, so $n = 12$.
+! Forgetting to square when the $\dfrac12$ is removed.
+@ m2103161-15|Conic sections
+Chords of $x^2+y^2 = 25$ touch the hyperbola $\dfrac{x^2}9-\dfrac{y^2}{16} = 1$. Find the locus of their midpoints.
+- $(x^2+y^2)^2-16x^2+9y^2 = 0$
+- $(x^2+y^2)^2-9x^2+144y^2 = 0$
+- $(x^2+y^2)^2-9x^2-16y^2 = 0$
+- $(x^2+y^2)^2-9x^2+16y^2 = 0$
+= 4
+~ The chord with midpoint $(h,k)$ is $hx+ky = h^2+k^2$.
+> A line $lx+my = n$ touches the hyperbola when $9l^2-16m^2 = n^2$.
+> $9h^2-16k^2 = (h^2+k^2)^2$.
+! Using the ellipse condition with a plus sign.
+@ m2103161-16|Binomial theorem
+$(1-x+x^3)^n = a_0+a_1x+\dots+a_{3n}x^{3n}$. $E$ is the sum of all $a_j$ with $j$ even and $O$ the sum with $j$ odd. Find $E+4O$.
+- $1$
+- $n$
+- $2n-1$
+- $2$
+= 1
+~ Put $x = 1$ and $x = -1$.
+> $x = 1$: $E+O = 1$.
+> $x = -1$: $E-O = (1+1-1)^n = 1$.
+> So $E = 1$, $O = 0$ and $E+4O = 1$.
+! Taking $(-1)^3$ as $+1$.
+@ m2103161-17|Quadratic equations
+How many real $x$ satisfy $(|x|-3)\,|x+4| = 6$?
+- $2$
+- $1$
+- $3$
+- $4$
+= 1
+~ Split at $x = -4$ and $x = 0$.
+> $x\ge0$: $x^2+x-18 = 0$ has one root in this range.
+> $-4\le x<0$: $x^2+7x+18 = 0$ has no real root.
+> $x<-4$: $x^2+7x+6 = 0$ gives $-6$, while $-1$ is outside the range. Total $2$.
+! Counting $x = -1$.
+@ m2103161-18|Definite integration
+$f(x) = \log_2\left(1+\tan\dfrac{\pi x}4\right)$. Find $\displaystyle\lim_{n\to\infty}\dfrac2n\left[f\left(\dfrac1n\right)+f\left(\dfrac2n\right)+\dots+f(1)\right]$.
+= 1
+~ The limit is $2\displaystyle\int_0^1f(x)\,dx$.
+> Replace $x$ by $1-x$: $1+\tan\left(\dfrac\pi4-\theta\right) = \dfrac2{1+\tan\theta}$, so $f(1-x) = 1-f(x)$.
+> The integral is $\dfrac12$, and the limit is $1$.
+! Forgetting the factor $2$ in front.
+@ m2103161-19|Permutations and combinations
+How many $3\times3$ matrices $A$ with entries from $\{0,1,2,3\}$ have the sum of the diagonal entries of $AA^T$ equal to $9$?
+= 766
+~ That sum is the sum of the squares of all nine entries.
+> Nine $1$s: $1$. One $3$ and the rest $0$: $9$.
+> Two $2$s and one $1$: ${}^9C_2\cdot7 = 252$.
+> One $2$ and five $1$s: $9\cdot{}^8C_5 = 504$.
+> Total $766$.
+! Missing one of the ways to write $9$ as a sum of squares.
+@ m2103161-20|Definite integration
+$f$ is continuous on $\mathbb R$ and $f(x)+f(x+1) = 2$ for all $x$. Find $\displaystyle\int_0^8f(x)\,dx+2\int_{-1}^3f(x)\,dx$.
+= 16
+~ The integral of $f$ over any length of $2$ is the same.
+> $\displaystyle\int_a^{a+2}f\,dx = \int_a^{a+1}(f(x)+f(x+1))\,dx = 2$.
+> The first integral is $4\cdot2 = 8$ and the second is $2\cdot2 = 4$.
+> $8+2\cdot4 = 16$.
+! Taking the integral over one unit as $2$.
+@ m2103161-21|Sequences and series
+An AP and a GP each have their first four terms in the set $\{11, 8, 21, 16, 26, 32, 4\}$. Each goes on up to its largest four-digit term. How many terms do they have in common?
+= 3
+~ Find the two sequences, then see which powers of $2$ are in the AP.
+> AP: $11, 16, 21, 26, \dots$, which are the numbers from $11$ up that leave remainder $1$ on division by $5$.
+> GP: $4, 8, 16, 32, \dots, 8192$.
+> $2^k$ leaves remainder $1$ when $k$ is a multiple of $4$: $16, 256, 4096$.
+! Including $1$ or $65536$.
+@ m2103161-22|Application of derivatives
+The normal to $y = \displaystyle\int_0^x(2t^2-15t+10)\,dt$ at $(a,b)$, where $a>1$, is parallel to $x+3y = -5$. Find $|a+6b|$.
+= 406
+~ The normal has slope $-\dfrac13$, so the tangent has slope $3$.
+> $2a^2-15a+10 = 3$ gives $a = 7$ or $\dfrac12$, so $a = 7$.
+> $b = \dfrac{2\cdot343}3-\dfrac{15\cdot49}2+70 = -\dfrac{413}6$.
+> $|a+6b| = |7-413| = 406$.
+! Setting the derivative equal to $-\dfrac13$.
+@ m2103161-23|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{ae^x-b\cos x+ce^{-x}}{x\sin x} = 2$. Find $a+b+c$.
+= 4
+~ The bottom behaves like $x^2$, so the lower powers on top must vanish.
+> Constant term: $a-b+c = 0$. Term in $x$: $a-c = 0$.
+> Term in $x^2$: $\dfrac{a+b+c}2 = 2$.
+> So $a+b+c = 4$.
+! Taking the $x^2$ term of $-b\cos x$ as $-\dfrac b2$.
+@ m2103161-24|Circles
+$ABCD$ is a square of side $1$. Circle $C_1$ has centre $A$ and radius $1$. Circle $C_2$ touches $C_1$ from inside and also touches $AD$ and $AB$. The tangent from $C$ to $C_2$ that meets side $AB$ meets it at $E$. If $EB = \alpha+\sqrt3\beta$ with integers $\alpha$, $\beta$, find $\alpha+\beta$.
+= 1
+~ Find the angle between $CA$ and the tangent.
+> Let $C_2$ have radius $r$ and centre $(r,r)$ from $A$. Then $\sqrt2r+r = 1$, so $r = \sqrt2-1$.
+> The distance from $C$ to this centre is $\sqrt2(1-r) = 2r$, so the tangent makes $30^\circ$ with $CA$.
+> $\angle BCE = 45^\circ-30^\circ = 15^\circ$, and $EB = \tan15^\circ = 2-\sqrt3$.
+! Using the distance from $A$ instead of from $C$.
+@ m2103161-25|Complex numbers
+$z$ satisfies $\left|\dfrac{z+i}{z-3i}\right| = 1$, and $w = z\bar z-2z+2$. For the $z$ that makes $\operatorname{Re}(w)$ least, find the smallest natural number $n$ for which $w^n$ is real.
+= 4
+~ The condition says $z$ is equally far from $-i$ and $3i$.
+> So $z = x+i$ and $w = x^2+1-2x-2i+2$.
+> $\operatorname{Re}(w) = (x-1)^2+2$ is least at $x = 1$, giving $w = 2-2i$.
+> Its argument is $-\dfrac\pi4$, so $w^n$ is first real at $n = 4$.
+! Forgetting that $-2z$ gives $w$ an imaginary part.
+@ m2103161-26|Differential equations
+A curve satisfies $\dfrac{dy}{dx} = 2(x+1)$, and the area between it and the $x$-axis is $\dfrac{4\sqrt8}3$. Find $y(1)$.
+= 2
+~ The curve is a parabola $y = (x+1)^2-k$.
+> It cuts the axis at $x = -1\pm\sqrt k$, so the area is $\dfrac43k^{3/2}$.
+> $k^{3/2} = \sqrt8$ gives $k = 2$.
+> $y(1) = 4-2 = 2$.
+! Using $\dfrac23k^{3/2}$, which is only half of the area.
+@ p2103161-1|Communication systems
+An antenna $25$ m long stands on top of a $75$ m tower. About what wavelength, in metres, is the signal it sends?
+- $200$
+- $400$
+- $100$
+- $300$
+= 3
+~ A good antenna is about one quarter of the wavelength long.
+> $\lambda = 4\times25 = 100$ m.
+> The height of the tower changes the range, not the wavelength.
+! Adding the height of the tower to the length.
+@ p2103161-2|Laws of motion
+A block of mass $m$ on a rough floor is pulled by a force $F$ at angle $\theta$ above the horizontal. The coefficient of kinetic friction is $\mu_K$, and the block slides. Find its acceleration.
+- $\dfrac Fm\cos\theta-\mu_K\left(g-\dfrac Fm\sin\theta\right)$
+- $\dfrac Fm\cos\theta-\mu_K\left(g+\dfrac Fm\sin\theta\right)$
+- $\dfrac Fm\cos\theta+\mu_K\left(g-\dfrac Fm\sin\theta\right)$
+- $-\dfrac Fm\cos\theta-\mu_K\left(g-\dfrac Fm\sin\theta\right)$
+= 1
+~ The upward part of the pull lowers the normal force.
+> $N = mg-F\sin\theta$.
+> $ma = F\cos\theta-\mu_KN$.
+! Taking $N = mg$.
+@ p2103161-3|Rotational motion
+Four equal point masses $m$ are at the corners of a square $ABCD$ of side $l$. Find the moment of inertia about the axis through $A$ parallel to $DB$.
+- $ml^2$
+- $3ml^2$
+- $\sqrt3ml^2$
+- $2ml^2$
+= 2
+~ Use the perpendicular distance of each corner from the axis.
+> $A$ is on the axis. $B$ and $D$ are at $\dfrac l{\sqrt2}$, and $C$ is at $\sqrt2l$.
+> $I = m\left(\dfrac{l^2}2+\dfrac{l^2}2+2l^2\right) = 3ml^2$.
+! Using the distances from the point $A$ instead of from the axis.
+@ p2103161-4|Dual nature of matter
+In the photoelectric effect, on which property of the light does the stopping potential depend?
+- Amplitude
+- Phase
+- Frequency
+- Intensity
+= 3
+~ $eV_0 = h\nu-W$.
+> For a given metal only $\nu$ can change $V_0$.
+> Intensity and amplitude change the number of electrons, not their greatest energy.
+! Choosing intensity, which sets the saturation current.
+@ p2103161-5|Experimental skills
+In a vernier calliper one main scale division is $a$ cm, and $n$ vernier divisions equal $n-1$ main scale divisions. Find the least count in mm.
+- $\dfrac{(n-1)a}{10n}$
+- $\dfrac{10a}n$
+- $\dfrac{10na}{n-1}$
+- $\dfrac{10a}{n-1}$
+= 2
+~ Least count $=$ one main scale division $-$ one vernier division.
+> $a-\dfrac{n-1}na = \dfrac an$ cm.
+> This is $\dfrac{10a}n$ mm.
+! Forgetting to change centimetres to millimetres.
+@ p2103161-6|Electromagnetic waves
+A plane wave of frequency $500$ MHz travels in vacuum along $+y$. At one point $\vec B = 8.0\times10^{-8}\hat z$ T. Find $\vec E$ there. ($c = 3\times10^8$ m/s)
+- $2.6\hat x$ V/m
+- $-2.6\hat y$ V/m
+- $24\hat x$ V/m
+- $-24\hat x$ V/m
+= 4
+~ $E = cB$, and $\vec E\times\vec B$ points along the direction of travel.
+> $E = 3\times10^8\times8\times10^{-8} = 24$ V/m.
+> $\hat x\times\hat z = -\hat y$, so $\vec E$ must be along $-\hat x$.
+! Getting the direction from $\vec B\times\vec E$.
+@ p2103161-7|Gravitation
+A comet is $1.6\times10^{12}$ m from the Sun at its farthest and $8.0\times10^{10}$ m at its nearest, where its speed is $6\times10^4$ m/s. Find its speed at the farthest point.
+- $1.5\times10^3$ m/s
+- $4.5\times10^3$ m/s
+- $3.0\times10^3$ m/s
+- $6.0\times10^3$ m/s
+= 3
+~ Angular momentum about the Sun is conserved.
+> $v_1r_1 = v_2r_2$, because velocity is at right angles to the radius at both points.
+> $v = 6\times10^4\times\dfrac{8\times10^{10}}{1.6\times10^{12}} = 3\times10^3$ m/s.
+! Using the circular orbit formula at both points.
+@ p2103161-8|Circular motion
+A $200$ g block moves at steady speed in a smooth horizontal circular groove of radius $20$ cm with vertical side walls. One round takes $40$ s. Find the normal force of the side wall.
+- $6.28\times10^{-3}$ N
+- $0.0314$ N
+- $9.859\times10^{-2}$ N
+- $9.859\times10^{-4}$ N
+= 4
+~ The side wall gives the centripetal force.
+> $\omega = \dfrac{2\pi}{40} = 0.157$ rad/s.
+> $N = m\omega^2r = 0.2\times0.02465\times0.2 = 9.86\times10^{-4}$ N.
+! Using $mg$, which is balanced by the floor of the groove.
+@ p2103161-9|Thermodynamics
+In thermodynamics, heat and work are
+- intensive state variables
+- extensive state variables
+- path functions
+- point functions
+= 3
+~ A state variable depends only on the present state.
+> Heat and work depend on how the system goes from one state to the other.
+> Only their difference, $\Delta U = Q-W$, is the same for every path.
+! Treating heat as something stored in the system.
+@ p2103161-10|Current electricity
+A wire of length $l$, area $A$ and resistivity $\rho$ is connected across a voltage $V$. Its length is doubled and its area halved, with the same material and voltage. Find the new current.
+- $\dfrac14\cdot\dfrac{\rho l}{VA}$
+- $\dfrac34\cdot\dfrac{VA}{\rho l}$
+- $4\cdot\dfrac{VA}{\rho l}$
+- $\dfrac14\cdot\dfrac{VA}{\rho l}$
+= 4
+~ $R = \dfrac{\rho l}A$.
+> The new resistance is $\dfrac{\rho(2l)}{A/2} = \dfrac{4\rho l}A$.
+> $I = \dfrac{VA}{4\rho l}$.
+! Letting the two changes cancel.
+@ p2103161-11|Mechanical properties of fluids
+The pressure on a submarine at some depth is $3\times10^5$ Pa. Its depth is doubled. Find the percentage rise in pressure. (Atmospheric pressure is $1\times10^5$ Pa.)
+- $\dfrac{200}3\%$
+- $\dfrac5{200}\%$
+- $\dfrac{200}5\%$
+- $\dfrac3{200}\%$
+= 1
+~ Only the part due to the water doubles.
+> The water gives $2\times10^5$ Pa at first and $4\times10^5$ Pa later.
+> The new pressure is $5\times10^5$ Pa, a rise of $\dfrac23\times100 = \dfrac{200}3\%$.
+! Doubling the whole pressure.
+@ p2103161-12|Magnetism and matter
+A $14$ cm bar magnet lies in the magnetic meridian with its north pole towards geographic north. A neutral point is $18$ cm from its centre. The horizontal field of the Earth is $0.4$ G. Find the magnetic moment.
+- $28.80$ J/T
+- $2.880$ J/T
+- $2.880\times10^3$ J/T
+- $2.880\times10^2$ J/T
+= 2
+~ With the north pole to the north, the neutral points are on the equatorial line.
+> $\dfrac{\mu_0}{4\pi}\cdot\dfrac m{(r^2+l^2)^{3/2}} = B_H$ with $r = 0.18$ m and $l = 0.07$ m.
+> $m = \dfrac{0.4\times10^{-4}}{10^{-7}}\times(0.0373)^{3/2} = 2.88$ J/T.
+! Using the axial formula.
+@ p2103161-13|Kinetic theory
+A vessel of volume $V$ holds $16$ g of $\mathrm{O_2}$, $28$ g of $\mathrm{N_2}$ and $44$ g of $\mathrm{CO_2}$ at temperature $T$. Find the pressure of the ideal mixture.
+- $\dfrac{4RT}V$
+- $\dfrac{88RT}V$
+- $\dfrac{5RT}{2V}$
+- $\dfrac{3RT}V$
+= 3
+~ Add the moles of the gases.
+> $\dfrac{16}{32}+\dfrac{28}{28}+\dfrac{44}{44} = \dfrac52$ mol.
+> $P = \dfrac{5RT}{2V}$.
+! Taking $16$ g of oxygen as one mole.
+@ p2103161-14|Capacitors
+A slab of dielectric constant $K$ and thickness $\dfrac34d$ covers the full area of a parallel plate capacitor of plate separation $d$ and capacitance $C_0$. Find the new capacitance.
+- $\dfrac{4K}{K+3}C_0$
+- $\dfrac4{3+K}C_0$
+- $\dfrac{3+K}{4K}C_0$
+- $\dfrac{4+K}3C_0$
+= 1
+~ The slab and the air gap act as two capacitors in series.
+> $C = \dfrac{\epsilon_0A}{\frac d4+\frac{3d}{4K}}$.
+> This is $\dfrac{4K}{K+3}C_0$.
+! Adding the two parts as if they were in parallel.
+@ p2103161-15|Oscillations
+A simple pendulum has period $T$ in a lift at rest. The lift accelerates upward at $\dfrac g2$. Find the new period.
+- $\sqrt{\dfrac32}\,T$
+- $\dfrac T{\sqrt3}$
+- $\sqrt{\dfrac23}\,T$
+- $\sqrt3\,T$
+= 3
+~ In the lift, gravity seems to be $g+a$.
+> $g' = \dfrac32g$.
+> $T' = T\sqrt{\dfrac g{g'}} = \sqrt{\dfrac23}\,T$.
+! Using $g-a$, which is for downward acceleration.
+@ p2103161-16|Ray optics
+For light going through an isosceles prism, which of these hold at minimum deviation?<br>A. The incident and emergent rays are symmetric about the prism<br>B. The ray inside is parallel to the base<br>C. The angles of incidence and emergence are equal<br>D. The angle of emergence is twice the angle of incidence
+- Only D
+- A, B and C
+- B and C only
+- A and B only
+= 2
+~ At minimum deviation the light path is symmetric.
+> Then $i = e$ and $r_1 = r_2$, so the ray inside is parallel to the base.
+> D contradicts C.
+! Leaving out A, which says the same as C in other words.
+@ p2103161-17|Wave optics
+In a double slit experiment the fringe width is $6$ mm, the slits are $1$ mm apart and the screen is $10$ m away. Find the wavelength in nm.
+= 600
+~ $\beta = \dfrac{\lambda D}d$.
+> $\lambda = \dfrac{6\times10^{-3}\times10^{-3}}{10} = 6\times10^{-7}$ m $= 600$ nm.
+! Mixing millimetres and metres.
+@ p2103161-18|Errors and measurement
+$V = (50\pm2)$ V and $I = (20\pm0.2)$ A. Find the percentage error in $R = \dfrac VI$.
+= 5
+~ Relative errors add in a quotient.
+> $\dfrac2{50} = 4\%$ and $\dfrac{0.2}{20} = 1\%$.
+> The total is $5\%$.
+! Subtracting the errors because $R$ is a quotient.
+@ p2103161-19|Alternating current
+A series LCR circuit with $R = 8\ \Omega$, $L = 24$ mH and $C = 60\ \mu$F has a source of peak voltage $250$ V. Find the average power at resonance in kW, to the nearest whole number.
+= 4
+~ At resonance the impedance is $R$, and power uses the rms voltage.
+> $P = \dfrac{V_0^2}{2R} = \dfrac{62500}{16} = 3906$ W.
+> This is about $4$ kW.
+! Using the peak voltage without the factor $\dfrac12$.
+@ p2103161-20|Conservation of momentum
+A $10$ kg ball moving at $10\sqrt3$ m/s along $x$ hits a $20$ kg ball at rest and stops. The second ball breaks into two equal parts. One moves along $y$ at $10$ m/s and the other at $20$ m/s, at an angle $\theta$ to the $x$-axis. Find $\theta$ in degrees.
+= 30
+~ Momentum is conserved along each axis.
+> Along $x$: $10\cdot10\sqrt3 = 10\cdot20\cos\theta$, so $\cos\theta = \dfrac{\sqrt3}2$.
+> Along $y$: $10\cdot10 = 10\cdot20\sin\theta$, so $\sin\theta = \dfrac12$. Both give $30^\circ$.
+! Using $20$ kg for each part.
+@ p2103161-21|Rotational motion
+A uniform disc of mass $20$ kg and radius $0.2$ m turns freely about its centre. A light string around its rim is pulled with a steady force of $20$ N, starting from rest. How many turns does it make before reaching $50$ rad/s? Give the nearest whole number.
+= 20
+~ Find the angular acceleration, then use $\omega^2 = 2\alpha\theta$.
+> $I = \dfrac12MR^2 = 0.4$ kg m$^2$ and the torque is $4$ N m, so $\alpha = 10$ rad/s$^2$.
+> $\theta = \dfrac{2500}{20} = 125$ rad.
+> $\dfrac{125}{6.28} = 19.9$, about $20$ turns.
+! Giving the angle in radians as the number of turns.
+@ p2103161-22|Atoms and nuclei
+$\lambda_1$ and $\lambda_3$ are the wavelengths of the first and third Balmer lines of hydrogen. $\dfrac{\lambda_1}{\lambda_3} = x\times10^{-1}$. Find $x$ to the nearest whole number.
+= 15
+~ $\dfrac1\lambda = R\left(\dfrac14-\dfrac1{n^2}\right)$ with $n = 3$ and $n = 5$.
+> $\dfrac1{\lambda_1} = \dfrac{5R}{36}$ and $\dfrac1{\lambda_3} = \dfrac{21R}{100}$.
+> The ratio is $\dfrac{21}{100}\cdot\dfrac{36}5 = 1.512$, so $x = 15$.
+! Using $n = 4$ for the third line.
+@ c2103161-1|p-block elements
+Match each acid with the oxidation state of phosphorus.<br>A. Hypophosphorous acid<br>B. Orthophosphoric acid<br>C. Hypophosphoric acid<br>D. Orthophosphorous acid<br>I. $+5$, II. $+4$, III. $+3$, IV. $+2$, V. $+1$
+- A-IV, B-V, C-II, D-III
+- A-V, B-IV, C-II, D-III
+- A-V, B-I, C-II, D-III
+- A-IV, B-I, C-II, D-III
+= 3
+~ Write the formulas and count.
+> $\mathrm{H_3PO_2}$: $+1$. $\mathrm{H_3PO_4}$: $+5$.
+> $\mathrm{H_4P_2O_6}$: $+4$. $\mathrm{H_3PO_3}$: $+3$.
+! Mixing up hypophosphorous with hypophosphoric acid.
+@ c2103161-2|d- and f-block elements
+Assertion: $\mathrm{Bk^{3+}}$ is smaller than $\mathrm{Np^{3+}}$. Reason: This is due to the lanthanoid contraction.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ Both elements are actinoids.
+> $\mathrm{Np}$ ($Z = 93$) comes before $\mathrm{Bk}$ ($Z = 97$), and the ions shrink along the series.
+> The cause is the actinoid contraction, from the poor shielding of $5f$ electrons.
+! Not noticing that the reason names the wrong series.
+@ c2103161-3|General chemistry
+Match each process with its product or use.<br>A. Haber's process<br>B. Ostwald's process<br>C. Contact process<br>D. Hall-Heroult process<br>I. $\mathrm{HNO_3}$, II. Aluminium, III. $\mathrm{NH_3}$, IV. $\mathrm{H_2SO_4}$
+- A-IV, B-I, C-II, D-III
+- A-III, B-I, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-II, B-III, C-IV, D-I
+= 2
+~ Recall the starting materials of each process.
+> Haber: $\mathrm{N_2+H_2}$ to ammonia. Ostwald: ammonia to nitric acid.
+> Contact: $\mathrm{SO_2}$ to sulphuric acid. Hall-Heroult: electrolysis of alumina.
+! Swapping the Ostwald and contact processes.
+@ c2103161-4|p-block elements
+Which group $15$ element has the hydride that is the strongest reducing agent in the group?
+- $\mathrm{Sb}$
+- $\mathrm{P}$
+- $\mathrm{Bi}$
+- $\mathrm{As}$
+= 3
+~ The weaker the $\mathrm{E{-}H}$ bond, the stronger the reducing agent.
+> Bond strength falls down the group as the atom gets larger.
+> $\mathrm{BiH_3}$ has the weakest bond.
+! Linking reducing power with basic strength, which falls down the group.
+@ c2103161-5|Organic purification
+Purifying a compound by chromatography does not depend on
+- the length of the column or TLC plate
+- how fast the solvent moves
+- the solubility of the compound
+- the physical state of the pure compound
+= 4
+~ Separation depends on how the compound shares itself between the two phases.
+> The compound is used in solution, so it does not matter if the pure form is a solid or a liquid.
+> Plate length, solvent flow and solubility all change the separation.
+! Thinking that only solids can be separated this way.
+@ c2103161-6|Aldehydes and ketones
+Assertion: The enol form of acetone is less than $0.1\%$, while that of acetylacetone is about $15\%$ or more. Reason: The enol of acetylacetone is stabilised by an intramolecular hydrogen bond, which the enol of acetone cannot form.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Look at the ring that the enol can form.
+> The enol $\mathrm{OH}$ of acetylacetone bonds to the other $\mathrm{C{=}O}$ in a six-membered ring.
+> Acetone has only one oxygen, so its enol has no such bond.
+! Forgetting that the second carbonyl group is needed.
+@ c2103161-7|d- and f-block elements
+I. $E^\circ$ for $\mathrm{Ce^{4+}/Ce^{3+}}$ is $+1.74$ V.<br>II. In water, $\mathrm{Ce}$ is more stable as $\mathrm{Ce^{4+}}$ than as $\mathrm{Ce^{3+}}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ A large positive $E^\circ$ means the ion is easily reduced.
+> $\mathrm{Ce^{4+}}$ readily takes an electron and is a strong oxidising agent.
+> So $\mathrm{Ce^{3+}}$ is the more stable state.
+! Choosing $\mathrm{Ce^{4+}}$ because of its noble gas configuration.
+@ c2103161-8|Hydrocarbons
+Lindlar's catalyst is
+- cold dilute $\mathrm{KMnO_4}$
+- $\mathrm{Na}$ in liquid $\mathrm{NH_3}$
+- partly deactivated palladised charcoal
+- $\mathrm{ZnCl_2}$ and $\mathrm{HCl}$
+= 3
+~ It stops the addition of hydrogen to an alkyne at the alkene.
+> Poisons such as sulphur compounds or quinoline make the palladium less active.
+> The product is the cis alkene.
+! Choosing sodium in liquid ammonia, which gives the trans alkene.
+@ c2103161-9|Chemical bonding
+Assertion: The $\mathrm{H{-}O{-}H}$ angle in water is $104.5^\circ$. Reason: Repulsion between two lone pairs is greater than between two bond pairs.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Use VSEPR theory.
+> Oxygen has two bond pairs and two lone pairs in a tetrahedral arrangement.
+> The lone pairs push the bond pairs closer, from $109.5^\circ$ to $104.5^\circ$.
+! Counting only one lone pair on oxygen.
+@ c2103161-10|Environmental chemistry
+Which kind of pollution grows stronger in the daytime and involves $\mathrm{O_3}$?
+- Oxidising smog
+- Reducing smog
+- Global warming
+- Acid rain
+= 1
+~ Sunlight is needed to make this smog.
+> Light acts on $\mathrm{NO_2}$ and hydrocarbons and forms ozone, which is an oxidising agent.
+> Reducing smog contains $\mathrm{SO_2}$ and forms in cool, damp weather.
+! Mixing up the two kinds of smog.
+@ c2103161-11|Metallurgy
+Which process removes sulphur from an ore?
+- Roasting
+- Leaching
+- Smelting
+- Refining
+= 1
+~ Sulphide ores are heated in plenty of air.
+> The sulphur leaves as $\mathrm{SO_2}$, for example $\mathrm{2ZnS+3O_2\to2ZnO+2SO_2}$.
+! Choosing smelting, in which the oxide is reduced to metal.
+@ c2103161-12|Biomolecules
+Which pair of vitamins can stay stored in the body for a fairly long time?
+- Vitamin A and vitamin D
+- Thiamine and vitamin A
+- Thiamine and ascorbic acid
+- Ascorbic acid and vitamin D
+= 1
+~ Fat-soluble vitamins are stored in the liver and fatty tissue.
+> A and D are fat-soluble.
+> Thiamine ($\mathrm{B_1}$) and ascorbic acid (C) dissolve in water and leave in the urine.
+! Forgetting that thiamine is a B vitamin.
+@ c2103161-13|Hydrogen
+I. $\mathrm{H_2O_2}$ can act as an oxidising and as a reducing agent in basic medium.<br>II. In the hydrogen economy, energy is carried in the form of dihydrogen.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Oxygen in $\mathrm{H_2O_2}$ is $-1$, so it can go up or down.
+> In base it oxidises $\mathrm{Mn^{2+}}$ to $\mathrm{Mn^{4+}}$ and reduces $\mathrm{I_2}$ to $\mathrm{I^-}$.
+> The hydrogen economy means storing and moving energy as liquid or gaseous dihydrogen.
+! Thinking that $\mathrm{H_2O_2}$ is only an oxidising agent.
+@ c2103161-14|Coordination compounds
+How many equivalents of ethylenediamine are needed to replace all the neutral ligands in the coordination sphere of trans-$\mathrm{CoCl_3\cdot4NH_3}$?
+= 2
+~ The complex is $[\mathrm{Co(NH_3)_4Cl_2}]\mathrm{Cl}$.
+> It has four $\mathrm{NH_3}$ ligands.
+> Each ethylenediamine holds two places, so two are needed.
+! Counting one ethylenediamine for each ammonia.
+@ c2103161-15|Solutions
+A $6.50$ molal aqueous $\mathrm{KOH}$ solution has density $1.89$ g/cm$^3$. Find its molarity to the nearest whole number. ($\mathrm K = 39$, $\mathrm O = 16$, $\mathrm H = 1$)
+= 9
+~ Take $1000$ g of water and find the volume of the solution.
+> $\mathrm{KOH}$: $6.5\times56 = 364$ g, so the solution is $1364$ g.
+> Volume $= \dfrac{1364}{1.89} = 721.7$ mL.
+> Molarity $= \dfrac{6.5}{0.7217} = 9.0$.
+! Taking $1000$ g as the mass of the solution.
+@ c2103161-16|Atomic structure
+Light of $248$ nm falls on a metal of threshold energy $3.0$ eV. Find the de Broglie wavelength of the fastest electrons in Å, to the nearest whole number. ($h = 6.63\times10^{-34}$ J s, $m_e = 9.1\times10^{-31}$ kg, $c = 3\times10^8$ m/s, $1$ eV $= 1.6\times10^{-19}$ J)
+= 9
+~ Find the kinetic energy, then $\lambda = \dfrac h{\sqrt{2mK}}$.
+> Photon energy $= \dfrac{hc}\lambda = 8.02\times10^{-19}$ J, about $5$ eV.
+> $K\approx2$ eV $= 3.2\times10^{-19}$ J.
+> $\lambda = \dfrac{6.63\times10^{-34}}{\sqrt{2\times9.1\times10^{-31}\times3.2\times10^{-19}}} = 8.7\times10^{-10}$ m, about $9$ Å.
+! Using the photon energy as the kinetic energy.
+@ c2103161-17|Equilibrium
+$\mathrm{A(g)\rightleftharpoons B(g)}$ has $\Delta G^\circ = -9.478$ kJ/mol at $495$ K. A closed vessel starts with $22$ mmol of $\mathrm A$. How many mmol of $\mathrm B$ are there at equilibrium? ($R = 8.314$ J/mol K, $\ln10 = 2.303$)
+= 20
+~ $\Delta G^\circ = -RT\ln K$.
+> $\ln K = \dfrac{9478}{8.314\times495} = 2.303$, so $K = 10$.
+> $\dfrac x{22-x} = 10$ gives $x = 20$.
+! Giving the amount of $\mathrm A$ left.
+@ c2103161-18|Chemical kinetics
+A first order reaction has $k = 1.0\times10^{-3}$ s$^{-1}$ at $300$ K and $E_a = 11.488$ kJ/mol. At $200$ K, $k = x\times10^{-5}$ s$^{-1}$. Find $x$ to the nearest whole number. ($R = 8.314$ J/mol K)
+= 10
+~ Use the Arrhenius equation at two temperatures.
+> $\ln\dfrac{k_{300}}{k_{200}} = \dfrac{11488}{8.314}\left(\dfrac1{200}-\dfrac1{300}\right) = 2.303$.
+> So $k$ falls ten times, to $1.0\times10^{-4} = 10\times10^{-5}$ s$^{-1}$.
+! Writing $1$ and missing the power $10^{-5}$.
+@ c2103161-19|Redox reactions
+$\mathrm{2MnO_4^-}+b\,\mathrm{C_2O_4^{2-}}+c\,\mathrm{H^+}\to x\,\mathrm{Mn^{2+}}+y\,\mathrm{CO_2}+z\,\mathrm{H_2O}$ is balanced with whole numbers. Find $c$.
+= 16
+~ Balance the electrons first, then the charge.
+> $\mathrm{2MnO_4^-}$ takes $10$ electrons, and each oxalate gives $2$, so $b = 5$.
+> Charge: $-2-10+c = 2\cdot2$, so $c = 16$.
+! Giving $8$, which is for one $\mathrm{MnO_4^-}$.
+@ c2103161-20|Solid state
+An element has a bcc cell of edge $27$ Å. If the same atoms formed an fcc lattice, what would the edge be in Å, to the nearest whole number? ($\sqrt3 = 1.73$, $\sqrt2 = 1.41$)
+= 33
+~ The atomic radius stays the same.
+> bcc: $r = \dfrac{\sqrt3}4\times27 = 11.7$ Å.
+> fcc: $a = 2\sqrt2\,r = 33$ Å.
+! Keeping the edge or the volume of the cell the same.
+@ c2103161-21|Solutions
+$\mathrm{AB_2}$ is $10\%$ dissociated in water into $\mathrm{A^{2+}}$ and $\mathrm{2B^-}$. Find the boiling point, in $^\circ$C, of its $10.0$ molal solution. ($K_b = 0.5$ K kg/mol)
+= 106
+~ $\Delta T_b = iK_bm$.
+> $i = 1+2\alpha = 1.2$.
+> $\Delta T_b = 1.2\times0.5\times10 = 6$, so it boils at $106^\circ$C.
+! Using $i = 3$ as for full dissociation.
+@ c2103161-22|Equilibrium
+Salts $\mathrm{A_2X}$ and $\mathrm{MX}$ both have $K_{sp} = 4.0\times10^{-12}$. Find the ratio of their molar solubilities, $\dfrac{S(\mathrm{A_2X})}{S(\mathrm{MX})}$.
+= 50
+~ The two salts need different formulas.
+> $4S^3 = 4\times10^{-12}$, so $S(\mathrm{A_2X}) = 10^{-4}$.
+> $S^2 = 4\times10^{-12}$, so $S(\mathrm{MX}) = 2\times10^{-6}$.
+> The ratio is $50$.
+! Saying the solubilities are equal because $K_{sp}$ is equal.
+@ c2103161-23|Organic analysis
+Burning $750$ g of an organic compound gives $420$ g of $\mathrm{CO_2}$ and $210$ g of $\mathrm{H_2O}$. Find the percentage of hydrogen to the nearest whole number.
+= 3
+~ $18$ g of water holds $2$ g of hydrogen.
+> Hydrogen $= \dfrac2{18}\times210 = 23.3$ g.
+> Percentage $= \dfrac{23.3}{750}\times100 = 3.1$.
+! Dividing by the mass of water.
