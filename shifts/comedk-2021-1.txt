@@ -1,0 +1,812 @@
+# COMEDK 2021 · Full paper
+@ mcomedk211-1|Application of derivatives
+The greatest value of $x+y$ with $3x+4y\le12$ and $x,y\ge0$ is reached at:
+- $(4,0)$
+- $(0,3)$
+- $(0,0)$
+- $(2,1)$
+= 1
+~ Check the corners of the region.
+> $(4,0)$: $4$. $(0,3)$: $3$. $(0,0)$: $0$.
+! The greatest value is at a corner, not at an inside point.
+@ mcomedk211-2|Vectors
+Which vector must be added to $\hat i-3\hat j+2\hat k$ and $3\hat i+6\hat j-7\hat k$ so that the sum is a unit vector along the x-axis?
+- $-3\hat i-3\hat j+5\hat k$
+- $3\hat i+3\hat j-5\hat k$
+- $-4\hat i-3\hat j+5\hat k$
+- $-3\hat i+3\hat j-5\hat k$
+= 1
+~ The total must be $\hat i$.
+> The two vectors add to $4\hat i+3\hat j-5\hat k$.
+> $\hat i-(4\hat i+3\hat j-5\hat k)=-3\hat i-3\hat j+5\hat k$.
+! The sum must be $\hat i$, not zero.
+@ mcomedk211-3|Vectors
+For $\vec a=2\hat i+3\hat j+\hat k$, $\vec b=\hat i-2\hat j+\hat k$, $\vec c=-3\hat i+\hat j+2\hat k$, $[\vec a\,\vec b\,\vec c]$ is:
+- $-30$
+- $30$
+- $0$
+- $-20$
+= 1
+~ It is the determinant of the three rows.
+> $2(-4-1)-3(2+3)+1(1-6)=-10-15-5=-30$.
+! Keep the minus sign of the middle term.
+@ mcomedk211-4|Matrices and determinants
+For $A=\begin{pmatrix}2&-2\\-2&2\end{pmatrix}$, $A^2=pA$. Then $p$ is:
+- $4$
+- $2$
+- $8$
+- $-4$
+= 1
+~ Multiply and compare one entry.
+> The first entry of $A^2$ is $4+4=8=4\times2$.
+! $p$ is the ratio of entries, not the entry itself.
+@ mcomedk211-5|Matrices and determinants
+For a $3\times3$ matrix, $A(\mathrm{adj}A)=\begin{pmatrix}-2&0&0\\0&-2&0\\0&0&-2\end{pmatrix}$. Then $|\mathrm{adj}A|$ is:
+- $4$
+- $-8$
+- $-2$
+- $2$
+= 1
+~ $A(\mathrm{adj}A)=|A|I$, so $|A|=-2$.
+> $|\mathrm{adj}A|=|A|^2=4$.
+! $-8$ is the determinant of the matrix shown.
+@ mcomedk211-6|Probability
+$a,b,c$ are the results of three throws of a die. The chance that $ax^2+bx+c=0$ has equal roots is:
+- $\dfrac5{216}$
+- $\dfrac1{36}$
+- $\dfrac7{216}$
+- $\dfrac1{72}$
+= 1
+~ Equal roots need $b^2=4ac$, so $b$ is even.
+> $b=2$: $ac=1$, one way. $b=4$: $ac=4$, three ways. $b=6$: $ac=9$, one way.
+> Total $5$ out of $216$.
+! For $ac=4$ count $(1,4),(4,1),(2,2)$.
+@ mcomedk211-7|Application of derivatives
+The normal to $y=(1+x)^y+\sin^{-1}(\sin^2x)$ at $x=0$ is:
+- $x+y=1$
+- $x-y=1$
+- $x+y=2$
+- $y=x+1$
+= 1
+~ At $x=0$, $y=1$.
+> Write $(1+x)^y=e^{y\log(1+x)}$. Its derivative at $x=0$ is $y=1$.
+> The second part has derivative $0$ at $x=0$.
+> The slope of the curve is $1$, so the normal has slope $-1$.
+! $y=x+1$ is the tangent.
+@ mcomedk211-8|Limits and continuity
+$L=\displaystyle\lim_{x\to0}\dfrac{a-\sqrt{a^2-x^2}-\frac{x^2}4}{x^4}$ with $a>0$. If $L$ is finite, then:
+- $a=2$ and $L=\dfrac1{64}$
+- $a=1$ and $L=\dfrac1{64}$
+- $a=2$ and $L=\dfrac1{32}$
+- $a=4$ and $L=\dfrac1{64}$
+= 1
+~ Expand the root for small $x$.
+> $a-\sqrt{a^2-x^2}=\dfrac{x^2}{2a}+\dfrac{x^4}{8a^3}+\dots$
+> The $x^2$ terms must cancel: $\dfrac1{2a}=\dfrac14$.
+> $L=\dfrac1{8a^3}=\dfrac1{64}$.
+! Go as far as the $x^4$ term.
+@ mcomedk211-9|Application of derivatives
+For $f(x)=x^3-7x^2+15$, the approximate value of $f(5.001)$ is:
+- $-34.995$
+- $-35.005$
+- $-34.95$
+- $-30$
+= 1
+~ $f(x+h)\approx f(x)+hf'(x)$.
+> $f(5)=125-175+15=-35$.
+> $f'(5)=75-70=5$, so the value is $-35+0.005$.
+! The function is increasing at $5$, so the value rises.
+@ mcomedk211-10|Circles
+The radius of the circle $2x^2+2y^2+3x+4y+\dfrac98=0$ is:
+- $1$
+- $\dfrac54$
+- $\dfrac34$
+- $2$
+= 1
+~ Divide by $2$ first.
+> Centre $\left(-\dfrac34,-1\right)$ and constant $\dfrac9{16}$.
+> $r^2=\dfrac9{16}+1-\dfrac9{16}=1$.
+! The formula needs the coefficient of $x^2$ to be $1$.
+@ mcomedk211-11|Application of derivatives
+The greatest value of $\dfrac1{4x^2+2x+1}$ is:
+- $\dfrac43$
+- $\dfrac34$
+- $1$
+- $\dfrac23$
+= 1
+~ Make the denominator as small as possible.
+> $4x^2+2x+1=\left(2x+\dfrac12\right)^2+\dfrac34$.
+! $\dfrac34$ is the least value of the denominator.
+@ mcomedk211-12|Limits and continuity
+$f(x)=ax+3$ for $x\le2$ and $f(x)=a^2x-1$ for $x>2$. It is continuous for:
+- $a=2$ or $a=-1$
+- $a=-2$ or $a=1$
+- $a=2$ or $a=1$
+- $a=1$ only
+= 1
+~ Both formulas must agree at $x=2$.
+> $2a+3=2a^2-1$, so $a^2-a-2=0$.
+! Keep both roots.
+@ mcomedk211-13|Limits and continuity
+For $a,b,c>0$, $\displaystyle\lim_{x\to0}\left(\dfrac{a^x+b^x+c^x}3\right)^{2/x}$ is:
+- $(abc)^{2/3}$
+- $(abc)^{1/3}$
+- $abc$
+- $(abc)^{3/2}$
+= 1
+~ The form is $1^\infty$.
+> The log of the limit is $\lim\dfrac2x\cdot\dfrac{(a^x-1)+(b^x-1)+(c^x-1)}3=\dfrac23\log(abc)$.
+! Keep the $2$ of the power.
+@ mcomedk211-14|Three-dimensional geometry
+A plane passes through the line of intersection of $x+2y+3z=2$ and $x-y+z=3$, and is at distance $\dfrac2{\sqrt3}$ from $(3,1,-1)$. Its equation is:
+- $5x-11y+z=17$
+- $\sqrt2x+y=3\sqrt2-1$
+- $x+y+z=\sqrt3$
+- $5x+11y-z=17$
+= 1
+~ Take $x+2y+3z-2+k(x-y+z-3)=0$.
+> At $(3,1,-1)$ the left side is $-2k$.
+> $\dfrac{4k^2}{3k^2+4k+14}=\dfrac43$ gives $k=-\dfrac72$.
+! The $k^2$ terms cancel, which leaves one value of $k$.
+@ mcomedk211-15|Three-dimensional geometry
+The angle between the lines $2x=3y=-z$ and $6x=-y=-4z$ is:
+- $90^\circ$
+- $0^\circ$
+- $30^\circ$
+- $45^\circ$
+= 1
+~ Find the directions.
+> $(3,2,-6)$ and $(2,-12,-3)$.
+> $6-24+18=0$.
+! Divide by a common number to read the direction: it is not $(2,3,-1)$.
+@ mcomedk211-16|Three-dimensional geometry
+The lines $\dfrac{x-1}2=\dfrac{y-2}3=\dfrac{z-3}4$ and $\dfrac{x-4}5=\dfrac{y-1}2=z$ meet at:
+- $(-1,-1,-1)$
+- $(1,1,1)$
+- $(0,0,0)$
+- $(-1,-1,1)$
+= 1
+~ Take general points and match them.
+> $1+2s=4+5t$ and $3+4s=t$ give $s=-1$, $t=-1$.
+> The y-coordinates are $-1$ in both.
+! Check the third coordinate too.
+@ mcomedk211-17|Probability
+Three of the six corners of a regular hexagon are chosen at random. The chance that they form an equilateral triangle is:
+- $\dfrac1{10}$
+- $\dfrac15$
+- $\dfrac12$
+- $\dfrac1{20}$
+= 1
+~ Only every second corner works.
+> There are $2$ such triangles out of ${}^6C_3=20$.
+! Do not count the same triangle from each of its corners.
+@ mcomedk211-18|Probability
+Five people A, B, C, D, E stand in a queue at random. The chance that A and E are next to each other is:
+- $\dfrac25$
+- $\dfrac15$
+- $\dfrac35$
+- $\dfrac12$
+= 1
+~ Treat A and E as one block.
+> $\dfrac{4!\times2}{5!}=\dfrac25$.
+! They can stand in two orders in the block.
+@ mcomedk211-19|Probability
+A question has five choices with one correct. A student knows the answer with probability $p$ and otherwise guesses. If the answer is right, the chance that it was not a guess is:
+- $\dfrac{5p}{4p+1}$
+- $\dfrac{4p}{5p+1}$
+- $\dfrac{5p}{p+4}$
+- $\dfrac p{4p+1}$
+= 1
+~ Use Bayes' theorem.
+> $P(\text{right})=p+\dfrac{1-p}5=\dfrac{4p+1}5$.
+> $\dfrac p{(4p+1)/5}$.
+! A guess can also be right, with chance $\dfrac15$.
+@ mcomedk211-20|Trigonometry
+$x,y$ are acute, $\cos x+\cos y=\dfrac32$ and $\sin x+\sin y=\dfrac34$. Then $\sin(x+y)$ is:
+- $\dfrac45$
+- $\dfrac35$
+- $\dfrac34$
+- $\dfrac25$
+= 1
+~ Divide the two sums.
+> $\tan\dfrac{x+y}2=\dfrac12$.
+> $\sin(x+y)=\dfrac{2\cdot\frac12}{1+\frac14}=\dfrac45$.
+! The ratio gives the half-angle, not $x+y$.
+@ mcomedk211-21|Trigonometry
+$\dfrac{\tan A}{1-\cot A}+\dfrac{\cot A}{1-\tan A}$ equals:
+- $1+\sec A\,\mathrm{cosec}A$
+- $\sec A\,\mathrm{cosec}A$
+- $\sin A\cos A+1$
+- $\tan A+\cot A$
+= 1
+~ Put $t=\tan A$.
+> $\dfrac{t^2}{t-1}-\dfrac1{t(t-1)}=\dfrac{t^3-1}{t(t-1)}=t+1+\dfrac1t$.
+> $t+\dfrac1t=\sec A\,\mathrm{cosec}A$.
+! Do not drop the $1$.
+@ mcomedk211-22|Functions
+$2f(x)+f(1-x)=x^2$ for all real $x$. Then $f(x)$ is:
+- $\dfrac{x^2+2x-1}3$
+- $\dfrac{x^2+2x+1}3$
+- $\dfrac{x^2-2x+1}3$
+- $\dfrac{x^2-1}3$
+= 1
+~ Replace $x$ by $1-x$ to get a second equation.
+> $2f(1-x)+f(x)=(1-x)^2$.
+> Twice the first minus the second: $3f(x)=2x^2-(1-x)^2$.
+! Expand $(1-x)^2$ with care for the signs.
+@ mcomedk211-23|Complex numbers
+The argument of $\dfrac{(1+i)(2+i)}{3-i}$ is:
+- $\dfrac\pi2$
+- $0$
+- $\dfrac\pi4$
+- $-\dfrac\pi2$
+= 1
+~ Simplify first.
+> $(1+i)(2+i)=1+3i=i(3-i)$.
+> The value is $i$.
+! Multiplying $3-i$ by $i$ gives $3i+1$.
+@ mcomedk211-24|Complex numbers
+$\left[i^{18}+\left(\dfrac1i\right)^{25}\right]^3$ equals:
+- $2-2i$
+- $2+2i$
+- $-2+2i$
+- $-2-2i$
+= 1
+~ $i^{18}=-1$ and $\left(\dfrac1i\right)^{25}=-i$.
+> $(-1-i)^3=-(1+i)^3=-(-2+2i)$.
+! $\dfrac1i=-i$.
+@ mcomedk211-25|Sequences and series
+$a_0=1$ and $a_{n+1}=3n^2+n+a_n$ for $n\ge0$. Then $a_n$ is:
+- $n^3-n^2+1$
+- $n^3+n^2+1$
+- $n^3-n+1$
+- $n^3+1$
+= 1
+~ Check the change from $n$ to $n+1$.
+> $(n+1)^3-(n+1)^2-n^3+n^2=3n^2+n$.
+> At $n=0$ it gives $1$.
+! Test with $a_1=1$ and $a_2=5$.
+@ mcomedk211-26|Differential equations
+The solution of $(1+y^2)+\left(x-e^{\tan^{-1}y}\right)\dfrac{dy}{dx}=0$ is:
+- $2xe^{\tan^{-1}y}=e^{2\tan^{-1}y}+C$
+- $xe^{\tan^{-1}y}=\tan^{-1}y+C$
+- $xe^{2\tan^{-1}y}=e^{\tan^{-1}y}+C$
+- $(x-2)=Ce^{-\tan^{-1}y}$
+= 1
+~ Take $x$ as a function of $y$.
+> $\dfrac{dx}{dy}+\dfrac x{1+y^2}=\dfrac{e^{\tan^{-1}y}}{1+y^2}$, with factor $e^{\tan^{-1}y}$.
+> $xe^{t}=\dfrac12e^{2t}+C'$, where $t=\tan^{-1}y$.
+! Multiply by $2$ on both sides, constant included.
+@ mcomedk211-27|Sequences and series
+$1\cdot1!+2\cdot2!+\dots+n\cdot n!$ equals:
+- $(n+1)!-1$
+- $(n+1)!$
+- $n!-1$
+- $(n+1)!+1$
+= 1
+~ $k\cdot k!=(k+1)!-k!$.
+> The sum telescopes to $(n+1)!-1!$.
+! Check with $n=1$: $2-1=1$.
+@ mcomedk211-28|Sequences and series
+$a,b,c$ are in A.P. and $b-a,\ c-b,\ a$ are in G.P. (all different, non-zero). Then $a:b:c$ is:
+- $1:2:3$
+- $1:3:5$
+- $2:3:4$
+- $1:2:4$
+= 1
+~ $b-a=c-b=d$.
+> $d,d,a$ in G.P. gives $a=d$.
+> The numbers are $d,2d,3d$.
+! Equal first two terms of a G.P. make all its terms equal.
+@ mcomedk211-29|Permutations and combinations
+$220$ triangles can be formed from the corners of a regular polygon with $n+3$ sides. Then $n$ is:
+- $9$
+- $12$
+- $10$
+- $8$
+= 1
+~ ${}^{n+3}C_3=220$.
+> $\dfrac{12\cdot11\cdot10}6=220$, so $n+3=12$.
+! $12$ is the number of sides.
+@ mcomedk211-30|Permutations and combinations
+How many numbers greater than $40000$ can be formed with all the digits $2,4,5,5,7$?
+- $48$
+- $96$
+- $60$
+- $36$
+= 1
+~ The first digit cannot be $2$.
+> All numbers: $\dfrac{5!}{2!}=60$. Starting with $2$: $\dfrac{4!}{2!}=12$.
+! The two fives are the same.
+@ mcomedk211-31|Coordinate geometry
+One of the pairs $x^2-2mxy-y^2=0$ and $x^2-2nxy-y^2=0$ bisects the angles between the other. Then:
+- $mn=-1$
+- $mn=1$
+- $m+n=0$
+- $m=n$
+= 1
+~ The bisectors of $x^2-2mxy-y^2=0$ are $\dfrac{x^2-y^2}{2}=\dfrac{xy}{-m}$.
+> That is $x^2+\dfrac2mxy-y^2=0$, so $-2n=\dfrac2m$.
+! Use $h=-m$ in the formula.
+@ mcomedk211-32|Coordinate geometry
+The distance of $(1,2)$ from $x+y+5=0$, measured along a line parallel to $3x-y=7$, is:
+- $2\sqrt{10}$
+- $4\sqrt2$
+- $4\sqrt{10}$
+- $40$
+= 1
+~ Move $r$ along the direction $\dfrac1{\sqrt{10}}(1,3)$.
+> $1+2+5+\dfrac{4r}{\sqrt{10}}=0$, so $|r|=2\sqrt{10}$.
+! $4\sqrt2$ is the perpendicular distance.
+@ mcomedk211-33|Coordinate geometry
+The slopes of the lines that make $45^\circ$ with $3x-y=-5$ are:
+- $\dfrac12$ and $-2$
+- $-\dfrac12$ and $2$
+- $1$ and $-\dfrac12$
+- $\dfrac12$ and $2$
+= 1
+~ $\left|\dfrac{m-3}{1+3m}\right|=1$.
+> $m-3=1+3m$ gives $-2$, and $m-3=-1-3m$ gives $\dfrac12$.
+! The two lines are at right angles, so the product of slopes is $-1$.
+@ mcomedk211-34|Binomial theorem
+The number of terms in $(x+a)^{53}+(x-a)^{53}$ after simplifying is:
+- $27$
+- $54$
+- $26$
+- $53$
+= 1
+~ Terms with odd powers of $a$ cancel.
+> The powers left are $0,2,\dots,52$, which are $27$ in number.
+! Count the power $0$.
+@ mcomedk211-35|Binomial theorem
+The coefficient of $x^{10}$ in $1+(1+x)+(1+x)^2+\dots+(1+x)^{20}$ is:
+- ${}^{21}C_{11}$
+- ${}^{20}C_{10}$
+- ${}^{21}C_{9}$
+- ${}^{20}C_{11}$
+= 1
+~ Add the G.P.: $\dfrac{(1+x)^{21}-1}x$.
+> The coefficient of $x^{11}$ in $(1+x)^{21}$ is needed.
+! Dividing by $x$ shifts the power by one.
+@ ccomedk211-1|Biomolecules
+Sucrose is formed from:
+- α-D-glucose and β-D-fructose
+- β-D-glucose and α-D-fructose
+- two α-D-glucose units
+- β-D-galactose and β-D-glucose
+= 1
+~ The link joins C-1 of glucose to C-2 of fructose.
+> Both reducing groups are used, so sucrose is a non-reducing sugar.
+! Galactose and glucose give lactose.
+@ ccomedk211-2|d- and f-block elements
+Aqueous X with $\mathrm{H_2O_2}$ in ice-cold acid turns the ether layer blue. X can be:
+- $\mathrm{K_2Cr_2O_7}$
+- $\mathrm{KMnO_4}$
+- $\mathrm{CuSO_4}$
+- KI
+= 1
+~ The blue compound is $\mathrm{CrO_5}$.
+> Ether takes it up and keeps it from breaking down too fast.
+! In $\mathrm{CrO_5}$ chromium is still $+6$, because of its peroxide links.
+@ ccomedk211-3|Chemical kinetics
+A first-order reaction has $t_{1/2}=1402$ s. Its rate constant is about:
+- $4.94\times10^{-4}$ s⁻¹
+- $0.49\times10^{-4}$ s⁻¹
+- $9.72\times10^2$ s⁻¹
+- $7.13\times10^{-4}$ s⁻¹
+= 1
+~ $k=\dfrac{0.693}{t_{1/2}}$.
+> $\dfrac{0.693}{1402}=4.94\times10^{-4}$ s⁻¹.
+! $7.13\times10^{-4}$ is $\dfrac1{1402}$, without the $0.693$.
+@ ccomedk211-4|Solid state
+Sodium has a body-centred cubic cell of edge $4.29$ Å. The radius of its atom is about:
+- $1.86$ Å
+- $2.15$ Å
+- $1.52$ Å
+- $3.72$ Å
+= 1
+~ $4r=\sqrt3a$.
+> $r=\dfrac{1.732\times4.29}4=1.86$ Å.
+! $3.72$ Å is the distance between neighbours.
+@ ccomedk211-5|Chemical bonding
+The order of C–O bond length is:
+- $\mathrm{CO<CO_2<CO_3^{2-}}$
+- $\mathrm{CO_3^{2-}<CO_2<CO}$
+- $\mathrm{CO_2<CO<CO_3^{2-}}$
+- $\mathrm{CO<CO_3^{2-}<CO_2}$
+= 1
+~ A higher bond order means a shorter bond.
+> The orders are $3$, $2$ and $1\dfrac13$.
+! In the carbonate ion the double bond is shared over three bonds.
+@ ccomedk211-6|Equilibrium
+For $\mathrm{AB\rightleftharpoons A+B}$ at equilibrium, the concentration of A is doubled while that of AB is kept the same. The concentration of B becomes:
+- half
+- double
+- one fourth
+- unchanged
+= 1
+~ $K=\dfrac{[\mathrm A][\mathrm B]}{[\mathrm{AB}]}$ is constant.
+> With $[\mathrm{AB}]$ fixed, $[\mathrm B]\propto\dfrac1{[\mathrm A]}$.
+! $K$ changes only with temperature.
+@ ccomedk211-7|Haloalkanes and haloarenes
+$\mathrm{ArN_2^+Cl^-}$ with copper powder and HCl gives ArCl. This is the:
+- Gattermann reaction
+- Sandmeyer reaction
+- Wurtz–Fittig reaction
+- Balz–Schiemann reaction
+= 1
+~ The Gattermann reaction uses copper metal.
+> The Sandmeyer reaction uses copper(I) chloride, $\mathrm{Cu_2Cl_2}$, in HCl.
+! The products are the same, so look at the form of copper.
+@ ccomedk211-8|d- and f-block elements
+In the 3d series the metal with the lowest melting point is:
+- Zn
+- Cu
+- Mn
+- Sc
+= 1
+~ Strong metallic bonds need unpaired d electrons.
+> Zinc has a full $3d$ level, so its bonds are weak.
+! Mn also has a dip, but its melting point is far above that of Zn.
+@ ccomedk211-9|Equilibrium
+For $\mathrm{2NOCl(g)\rightleftharpoons2NO(g)+Cl_2(g)}$, $K_c=3.75\times10^{-6}$ at $1069$ K. $K_p$ is about: ($R=0.0831$ L bar/K mol)
+- $3.33\times10^{-4}$
+- $3.75\times10^{-6}$
+- $4.2\times10^{-8}$
+- $2.96\times10^{-2}$
+= 1
+~ $K_p=K_c(RT)^{\Delta n}$ with $\Delta n=1$.
+> $3.75\times10^{-6}\times0.0831\times1069=3.33\times10^{-4}$.
+! $\Delta n=3-2=1$.
+@ ccomedk211-10|Chemistry in everyday life
+The order of increasing sweetness is:
+- aspartame < saccharin < sucralose < alitame
+- saccharin < aspartame < sucralose < alitame
+- aspartame < sucralose < saccharin < alitame
+- alitame < sucralose < saccharin < aspartame
+= 1
+~ Compare with cane sugar as $1$.
+> Aspartame $100$, saccharin $550$, sucralose $600$, alitame $2000$.
+! Alitame is so sweet that it is hard to control.
+@ ccomedk211-11|Electrochemistry
+Limiting molar conductances in Ω⁻¹ cm² mol⁻¹ are $\mathrm{Ba(OH)_2}$ $523.28$, $\mathrm{BaCl_2}$ $280.0$ and $\mathrm{NH_4Cl}$ $129.8$. For $\mathrm{NH_4OH}$ it is:
+- $251.44$
+- $373.08$
+- $113.5$
+- $243.28$
+= 1
+~ $\mathrm{NH_4OH=NH_4Cl+\frac12Ba(OH)_2-\frac12BaCl_2}$.
+> $129.8+261.64-140.0=251.44$.
+! Halve both barium values.
+@ ccomedk211-12|Biomolecules
+Xerophthalmia is caused by a lack of vitamin:
+- A
+- C
+- D
+- K
+= 1
+~ It is a drying and hardening of the cornea.
+> Night blindness comes from the same lack.
+! Vitamin C prevents scurvy, and vitamin D rickets.
+@ ccomedk211-13|Chemistry in everyday life
+Dettol is a mixture of:
+- chloroxylenol and terpineol
+- phenol and iodine
+- chloramphenicol and glycerol
+- bithionol and soap
+= 1
+~ Dettol is an antiseptic.
+> Chloroxylenol kills microbes, and terpineol adds smell and helps the action.
+! Bithionol is added to soaps.
+@ ccomedk211-14|Amines
+Hinsberg's reagent is:
+- $\mathrm{C_6H_5SO_2Cl}$
+- $\mathrm{C_6H_5SO_3H}$
+- $\mathrm{C_6H_5COCl}$
+- $\mathrm{C_6H_5N_2Cl}$
+= 1
+~ It is benzenesulphonyl chloride.
+> It tells primary, secondary and tertiary amines apart.
+! $\mathrm{C_6H_5COCl}$ is benzoyl chloride, used in the Schotten–Baumann reaction.
+@ ccomedk211-15|Periodic properties
+The order of atomic radius in group 13 is:
+- $\mathrm{B<Ga<Al<In<Tl}$
+- $\mathrm{B<Al<Ga<In<Tl}$
+- $\mathrm{B<Ga<In<Al<Tl}$
+- $\mathrm{Ga<B<Al<In<Tl}$
+= 1
+~ The radius grows down the group, with one exception.
+> Ga comes after ten 3d elements. The d electrons shield poorly, so Ga is slightly smaller than Al.
+! Do not apply the simple trend to Al and Ga.
+@ ccomedk211-16|Chemical thermodynamics
+A system takes in $500$ cal of heat and does $350$ cal of work on its surroundings. Its internal energy changes by:
+- $+150$ cal
+- $-150$ cal
+- $+850$ cal
+- $-850$ cal
+= 1
+~ $\Delta U=q+w$.
+> $500-350=150$ cal.
+! Work done by the system is negative here.
+@ ccomedk211-17|States of matter
+At the same temperature gas A has three times the density of gas B, and $M_B=2M_A$. Then $\dfrac{P_B}{P_A}$ is:
+- $\dfrac16$
+- $6$
+- $\dfrac23$
+- $\dfrac32$
+= 1
+~ $P=\dfrac{\rho RT}M$.
+> $\dfrac{P_B}{P_A}=\dfrac13\times\dfrac12$.
+! A larger molar mass means a lower pressure for the same density.
+@ ccomedk211-18|Electrochemistry
+$1.0$ g of $\mathrm{BaCl_2}$ ($208$ g/mol) is in $200$ cm³ of solution of conductivity $0.0058$ S cm⁻¹. Its molar and equivalent conductivities in S cm² are about:
+- $241$ and $121$
+- $121$ and $241$
+- $241$ and $482$
+- $48$ and $24$
+= 1
+~ $\Lambda_m=\dfrac{1000\kappa}M$.
+> $M=\dfrac{1/208}{0.2}=0.0240$ mol/L, so $\Lambda_m=241$.
+> $\mathrm{BaCl_2}$ has two equivalents per mole, so $\Lambda_{eq}=121$.
+! The equivalent value is the smaller one.
+@ ccomedk211-19|p-block elements
+The order of reducing power of the group 15 hydrides is:
+- $\mathrm{BiH_3>SbH_3>AsH_3>PH_3>NH_3}$
+- $\mathrm{NH_3>PH_3>AsH_3>SbH_3>BiH_3}$
+- $\mathrm{PH_3>NH_3>AsH_3>SbH_3>BiH_3}$
+- $\mathrm{BiH_3>AsH_3>SbH_3>PH_3>NH_3}$
+= 1
+~ A weaker E–H bond gives up hydrogen more easily.
+> The bond gets longer and weaker down the group.
+! The order of basic strength is the reverse.
+@ ccomedk211-20|Redox reactions
+In acid, how many moles of $\mathrm{H_2O_2}$ decolourise one mole of $\mathrm{KMnO_4}$?
+- $2.5$
+- $1$
+- $5$
+- $1.5$
+= 1
+~ $\mathrm{2MnO_4^-+5H_2O_2+6H^+\to2Mn^{2+}+5O_2+8H_2O}$.
+> $\dfrac52=2.5$.
+! $\mathrm{MnO_4^-}$ takes $5$ electrons, and $\mathrm{H_2O_2}$ gives $2$.
+@ ccomedk211-21|Aldehydes and ketones
+Benzene with CO and HCl in the presence of anhydrous $\mathrm{AlCl_3}$ gives:
+- benzaldehyde
+- benzoic acid
+- chlorobenzene
+- benzoyl chloride
+= 1
+~ This is the Gattermann–Koch reaction.
+> CO and HCl act like formyl chloride, HCOCl, and put a CHO group on the ring.
+! Benzoyl chloride would need $\mathrm{COCl_2}$.
+@ ccomedk211-22|Equilibrium
+For the phosphorylation of glucose $\Delta G^\circ=13.8$ kJ/mol. $K_c$ at $298$ K is about:
+- $3.8\times10^{-3}$
+- $2.6\times10^2$
+- $5.6$
+- $3.8\times10^{-6}$
+= 1
+~ $\ln K=-\dfrac{\Delta G^\circ}{RT}$.
+> $-\dfrac{13800}{8.314\times298}=-5.57$, so $K=e^{-5.57}=3.8\times10^{-3}$.
+! A positive $\Delta G^\circ$ means $K<1$.
+@ pcomedk211-1|Thermodynamics
+For an adiabatic change with $\gamma=\dfrac32$, the pressure rises by $\dfrac23\%$. The volume falls by:
+- $\dfrac49\%$
+- $\dfrac23\%$
+- $1\%$
+- $\dfrac94\%$
+= 1
+~ $PV^\gamma=$ constant gives $\dfrac{\Delta P}P=-\gamma\dfrac{\Delta V}V$.
+> $\dfrac{2/3}{3/2}=\dfrac49$.
+! Divide by $\gamma$, do not multiply.
+@ pcomedk211-2|Ray optics
+Converging lenses of focal lengths $20$ cm and $40$ cm are in contact. Their power together is:
+- $7.5$ D
+- $2.5$ D
+- $5$ D
+- $1.67$ D
+= 1
+~ Powers add.
+> $\dfrac1{0.2}+\dfrac1{0.4}=5+2.5=7.5$ D.
+! Use metres for the focal length.
+@ pcomedk211-3|Motion in a straight line
+A particle moves as $x=ae^{-pt}+be^{qt}$ with $a,b,p,q$ positive. Its velocity:
+- increases with time
+- decreases with time
+- does not depend on $p$ and $q$
+- is always zero
+= 1
+~ Look at the sign of the acceleration.
+> $v=-ape^{-pt}+bqe^{qt}$.
+> $\dfrac{dv}{dt}=ap^2e^{-pt}+bq^2e^{qt}>0$.
+! The first term of $v$ is negative but is dying away.
+@ pcomedk211-4|Motion in a plane
+A projectile has greatest height $H$ and range $R$. Its angle of projection is:
+- $\tan^{-1}\dfrac{4H}R$
+- $\tan^{-1}\dfrac{2H}R$
+- $\tan^{-1}\dfrac HR$
+- $\tan^{-1}\dfrac R{4H}$
+= 1
+~ Divide the two formulas.
+> $\dfrac HR=\dfrac{u^2\sin^2\theta/2g}{2u^2\sin\theta\cos\theta/g}=\dfrac{\tan\theta}4$.
+! The factor is $4$.
+@ pcomedk211-5|Alternating current
+To keep the same resonant frequency when $L$ is changed to $\dfrac L3$, $C$ must be changed to:
+- $3C$
+- $\dfrac C3$
+- $9C$
+- $\sqrt3C$
+= 1
+~ $f=\dfrac1{2\pi\sqrt{LC}}$.
+> $LC$ must not change.
+! The square root covers both, so no square is needed.
+@ pcomedk211-6|Dual nature of matter
+A proton has one fourth of the momentum of an electron. The ratio of the de Broglie wavelengths, electron to proton, is:
+- $1:4$
+- $4:1$
+- $1:2$
+- $1:1$
+= 1
+~ $\lambda=\dfrac hp$.
+> The electron has four times the momentum and one fourth of the wavelength.
+! The masses are not needed.
+@ pcomedk211-7|Kinetic theory
+At constant pressure the coefficient of volume expansion of an ideal gas at temperature $T$ is:
+- $\dfrac1T$
+- $T$
+- $\dfrac1{T^2}$
+- the same at all temperatures
+= 1
+~ $V=\dfrac{nR}PT$.
+> $\dfrac1V\dfrac{dV}{dT}=\dfrac1T$.
+! $\dfrac1{273}$ is only its value at $0^\circ$C.
+@ pcomedk211-8|Moving charges and magnetism
+Particles with $(m,q)$ and $(2m,2q)$ enter a uniform magnetic field at right angles with equal speeds. The ratio of the forces on them is:
+- $1:2$
+- $1:1$
+- $2:1$
+- $1:4$
+= 1
+~ $F=qvB$.
+> Only the charge matters here.
+! Their path radii are equal, but the forces are not.
+@ pcomedk211-9|Current electricity
+A wire of resistance $R$ is melted and drawn out to $n$ times its length. Its new resistance is:
+- $n^2R$
+- $nR$
+- $\dfrac R{n^2}$
+- $\dfrac Rn$
+= 1
+~ The volume stays the same.
+> The length is $n$ times and the area $\dfrac1n$.
+! Both changes raise the resistance.
+@ pcomedk211-10|Wave optics
+Unpolarised light of intensity $I_0$ passes through two polarisers with axes at $60^\circ$. The intensity that comes out is:
+- $\dfrac{I_0}8$
+- $\dfrac{I_0}4$
+- $\dfrac{I_0}2$
+- $\dfrac{3I_0}8$
+= 1
+~ The first polariser lets half through, and Malus' law gives the rest.
+> $\dfrac{I_0}2\cos^260^\circ=\dfrac{I_0}8$.
+! Do not forget the first half.
+@ pcomedk211-11|Atoms and nuclei
+An electron in hydrogen falls from $n=3$ to $n=2$. With $R$ the Rydberg constant and $c$ the speed of light, the frequency sent out is:
+- $\dfrac{5Rc}{36}$
+- $\dfrac{3Rc}4$
+- $\dfrac{8Rc}9$
+- $\dfrac{Rc}{25}$
+= 1
+~ $\nu=Rc\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> $\dfrac14-\dfrac19=\dfrac5{36}$.
+! Without the $c$ it would be a wavenumber.
+@ pcomedk211-12|Gravitation
+For a satellite in a circular orbit, potential energy $=r\times$ kinetic energy. Then $r$ is:
+- $-2$
+- $2$
+- $-\dfrac12$
+- $-1$
+= 1
+~ $K=\dfrac{GMm}{2R}$ and $U=-\dfrac{GMm}R$.
+> $\dfrac UK=-2$.
+! $-1$ is the ratio of total to kinetic energy.
+@ pcomedk211-13|Moving charges and magnetism
+A solenoid has $20$ turns per cm. The current that gives $20$ mT inside it is about:
+- $8$ A
+- $4$ A
+- $2$ A
+- $80$ A
+= 1
+~ $B=\mu_0nI$.
+> $I=\dfrac{0.02}{4\pi\times10^{-7}\times2000}=7.96$ A.
+! Change turns per cm to turns per metre.
+@ pcomedk211-15|Laws of motion
+A particle of mass $m$ moves as $y=ut+\dfrac12gt^2$. The force on it is:
+- $mg$
+- $mu$
+- $2mg$
+- zero
+= 1
+~ Differentiate twice.
+> $\dfrac{d^2y}{dt^2}=g$.
+! The steady part $ut$ needs no force.
+@ pcomedk211-16|Atoms and nuclei
+${}^{122}\mathrm{Ba}$ has a half-life of $2$ min. An experiment starts $10$ min after $80$ g was prepared. The amount left at the start is:
+- $2.5$ g
+- $5$ g
+- $10$ g
+- $20$ g
+= 1
+~ $10$ min is $5$ half-lives.
+> $\dfrac{80}{2^5}=2.5$ g.
+! Divide by $32$, not by $5$.
+@ pcomedk211-17|Atoms and nuclei
+If the speed of light were $\dfrac23$ of its present value, the energy set free by a given loss of mass would fall by the fraction:
+- $\dfrac59$
+- $\dfrac49$
+- $\dfrac13$
+- $\dfrac23$
+= 1
+~ $E=mc^2$.
+> The new energy is $\dfrac49$ of the old, so the fall is $\dfrac59$.
+! The question asks for the fall, not for what is left.
+@ pcomedk211-18|Alternating current
+A pure inductor on a $220$ V, $50$ Hz supply carries a peak current of $0.9$ A. Its self-inductance is about:
+- $1.1$ H
+- $0.78$ H
+- $2.2$ H
+- $0.11$ H
+= 1
+~ Peak voltage $=\omega L\times$ peak current.
+> $L=\dfrac{220\sqrt2}{314\times0.9}=1.1$ H.
+! $0.78$ H comes from mixing rms voltage with peak current.
+@ pcomedk211-19|Ray optics
+A telescope set for parallel rays has magnifying power $9$, and its lenses are $20$ cm apart. The focal lengths of the objective and eyepiece are:
+- $18$ cm and $2$ cm
+- $11$ cm and $9$ cm
+- $10$ cm and $10$ cm
+- $15$ cm and $5$ cm
+= 1
+~ $\dfrac{f_o}{f_e}=9$ and $f_o+f_e=20$ cm.
+> $10f_e=20$.
+! The objective has the longer focal length.
+@ pcomedk211-20|Conservation of momentum
+Masses of $1$ g and $9$ g have equal kinetic energies. Their momenta are in the ratio:
+- $1:3$
+- $1:9$
+- $3:1$
+- $1:1$
+= 1
+~ $p=\sqrt{2mK}$.
+> $\sqrt1:\sqrt9$.
+! Equal energy does not mean equal momentum.
+@ pcomedk211-21|Magnetism and matter
+A bar magnet swings in the Earth's field with period $T$. Its mass is made four times as large with the same size and magnetic moment. The motion is:
+- still simple harmonic, with period $2T$
+- still simple harmonic, with period $4T$
+- still simple harmonic, with period $\dfrac T2$
+- no longer simple harmonic
+= 1
+~ $T=2\pi\sqrt{\dfrac I{mB}}$, where $I$ is the moment of inertia.
+> $I$ is four times as large, so the period doubles.
+! Small swings stay simple harmonic whatever the mass.
+@ pcomedk211-22|Magnetism and matter
+Iron has relative permeability $6000$. Its magnetic susceptibility is:
+- $5999$
+- $6001$
+- $6000\times10^{-7}$
+- $6\times10^{-3}$
+= 1
+~ $\mu_r=1+\chi$.
+> $\chi=6000-1$.
+! For weak materials $\chi$ is tiny, but not for iron.
+@ pcomedk211-23|Errors and measurement
+The relative errors of $(1.02\pm0.01)$ cm and $(9.89\pm0.01)$ cm are about:
+- $\pm1\%$ and $\pm0.1\%$
+- $\pm1\%$ and $\pm1\%$
+- $\pm0.1\%$ and $\pm1\%$
+- $\pm0.01\%$ and $\pm0.01\%$
+= 1
+~ Divide the error by the reading.
+> $\dfrac{0.01}{1.02}=1\%$ and $\dfrac{0.01}{9.89}=0.1\%$.
+! Equal absolute errors give unequal relative errors.
