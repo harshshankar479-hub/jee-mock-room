@@ -1,0 +1,640 @@
+# JEE Main 2019 · 11 Jan, Shift 1
+@ m1901111-1|Definite integration
+$[x]$ is the greatest integer not more than $x$. Evaluate $\displaystyle\int_{-2}^{2}\dfrac{\sin^2x}{\left[\frac x\pi\right]+\frac12}\,dx$.
+- $4$
+- $4-\sin4$
+- $\sin4$
+- $0$
+= 4
+~ The denominator takes only two values on the range.
+> For $-2\le x<0$, $\left[\dfrac x\pi\right]=-1$, so the denominator is $-\dfrac12$.
+> For $0\le x\le2$ it is $0+\dfrac12=\dfrac12$.
+> The two halves are $-2\displaystyle\int\sin^2x$ and $+2\displaystyle\int\sin^2x$ over ranges of equal size, and they cancel.
+! Taking $[x/\pi]=0$ for small negative $x$.
+@ m1901111-2|Functions
+$f(x)=-1$ for $-2\le x<0$ and $f(x)=x^2-1$ for $0\le x\le2$. Let $g(x)=|f(x)|+f(|x|)$. On $(-2,2)$, $g$ is
+- not continuous
+- not differentiable at exactly one point
+- not differentiable at exactly two points
+- differentiable at all points
+= 2
+~ Write $g$ in pieces.
+> For $x<0$: $g=1+x^2-1=x^2$.
+> For $0\le x<1$: $g=(1-x^2)+(x^2-1)=0$. For $x\ge1$: $g=2(x^2-1)$.
+> At $0$ both slopes are $0$. At $1$ the slopes are $0$ and $4$.
+> So $g$ fails to be differentiable only at $x=1$.
+! Assuming that a modulus always makes a corner at $0$.
+@ m1901111-3|Sequences and series
+An infinite GP of positive terms has sum $3$, and the sum of the cubes of its terms is $\dfrac{27}{19}$. Find its common ratio.
+- $\dfrac23$
+- $\dfrac49$
+- $\dfrac29$
+- $\dfrac13$
+= 1
+~ The cubes form a GP with first term $a^3$ and ratio $r^3$.
+> $a=3(1-r)$ and $\dfrac{a^3}{1-r^3}=\dfrac{27}{19}$.
+> $19(1-r)^2=1+r+r^2$, so $6r^2-13r+6=0$.
+> $r=\dfrac23$ or $\dfrac32$; only $\dfrac23$ is below $1$.
+! Cubing only the first term and not the ratio.
+@ m1901111-4|Matrices and determinants
+The system $2x+2y+3z=a$, $3x-y+5z=b$, $x-3y+2z=c$, with $a,b,c$ non-zero, has more than one solution. Then
+- $b-c-a=0$
+- $a+b+c=0$
+- $b+c-a=0$
+- $b-c+a=0$
+= 1
+~ Look for a relation between the left sides.
+> The second minus the third is $2x+2y+3z$, the same as the first.
+> So the right sides must satisfy $b-c=a$.
+> With this, there are two independent equations in three unknowns, so there are many solutions.
+! Stopping after finding that the determinant is zero.
+@ m1901111-5|Indefinite integration
+$\displaystyle\int\dfrac{\sqrt{1-x^2}}{x^4}\,dx=A(x)\left(\sqrt{1-x^2}\right)^m+C$ for $0<x<1$. Find $(A(x))^m$.
+- $\dfrac{1}{9x^4}$
+- $-\dfrac{1}{3x^3}$
+- $-\dfrac{1}{27x^9}$
+- $\dfrac{1}{27x^6}$
+= 3
+~ Take $x^2$ out of the square root.
+> The integrand is $\dfrac{1}{x^3}\sqrt{\dfrac{1}{x^2}-1}$. Put $t=\dfrac{1}{x^2}-1$, so $dt=-\dfrac{2}{x^3}dx$.
+> The integral is $-\dfrac12\cdot\dfrac23t^{3/2}=-\dfrac{(1-x^2)^{3/2}}{3x^3}$.
+> So $m=3$ and $A=-\dfrac{1}{3x^3}$, giving $A^3=-\dfrac{1}{27x^9}$.
+! Giving $A(x)$ instead of its cube.
+@ m1901111-6|Binomial theorem
+The middle term in the expansion of $\left(\dfrac{x^3}{3}+\dfrac3x\right)^8$ is $5670$. Find the sum of the real values of $x$.
+- $0$
+- $6$
+- $8$
+- $4$
+= 1
+~ With power $8$ the middle term is the fifth.
+> $T_5={}^8C_4\left(\dfrac{x^3}{3}\right)^4\left(\dfrac3x\right)^4=70x^8$.
+> $x^8=81$, so $x=\pm\sqrt3$.
+> The sum is $0$.
+! Forgetting the negative value.
+@ m1901111-7|Vectors
+$\vec a=\hat i+2\hat j+4\hat k$, $\vec b=\hat i+\lambda\hat j+4\hat k$ and $\vec c=2\hat i+4\hat j+(\lambda^2-1)\hat k$ are coplanar, and $\vec a\times\vec c$ is not zero. Find $\vec a\times\vec c$.
+- $-14\hat i-5\hat j$
+- $-10\hat i-5\hat j$
+- $-14\hat i+5\hat j$
+- $-10\hat i+5\hat j$
+= 4
+~ Set the scalar triple product to zero and throw out the values that make $\vec c$ parallel to $\vec a$.
+> The product gives $(\lambda-2)(\lambda^2-9)=0$.
+> $\lambda=\pm3$ gives $\vec c=2\vec a$ and a zero cross product, so $\lambda=2$.
+> $\vec c=2\hat i+4\hat j+3\hat k$, and $\vec a\times\vec c=(6-16)\hat i+(8-3)\hat j+0=-10\hat i+5\hat j$.
+! A sign slip in the $\hat j$ component.
+@ m1901111-8|Application of derivatives
+Find the greatest value of $f(x)=3x^3-18x^2+27x-40$ on $S=\{x\in\mathbb R:x^2+30\le11x\}$.
+- $-222$
+- $-122$
+- $122$
+- $222$
+= 3
+~ Find the interval first, then see whether $f$ rises or falls on it.
+> $(x-5)(x-6)\le0$, so $S=[5,6]$.
+> $f'(x)=9(x-1)(x-3)>0$ on $S$, so the greatest value is at $6$.
+> $f(6)=648-648+162-40=122$.
+! Using the critical points $1$ and $3$, which are outside $S$.
+@ m1901111-9|Statistics
+Of $30$ items, $10$ have the value $\dfrac12-d$, $10$ have $\dfrac12$ and $10$ have $\dfrac12+d$. The variance is $\dfrac43$. Find $|d|$.
+- $2$
+- $\dfrac{\sqrt5}{2}$
+- $\dfrac23$
+- $\sqrt2$
+= 4
+~ The values are symmetric about the mean $\dfrac12$.
+> Variance $=\dfrac{10d^2+0+10d^2}{30}=\dfrac{2d^2}{3}$.
+> $\dfrac{2d^2}{3}=\dfrac43$ gives $d^2=2$, so $|d|=\sqrt2$.
+! Dividing by $20$ and leaving out the middle group.
+@ m1901111-10|Circles
+The line $x+2y=1$ meets the axes at $A$ and $B$. A circle passes through $A$, $B$ and the origin. Find the sum of the distances of $A$ and $B$ from the tangent to the circle at the origin.
+- $\dfrac{\sqrt5}{4}$
+- $\dfrac{\sqrt5}{2}$
+- $2\sqrt5$
+- $4\sqrt5$
+= 2
+~ The angle at the origin is a right angle, so $AB$ is a diameter.
+> $A=(1,0)$ and $B=\left(0,\dfrac12\right)$; the circle is $x^2+y^2-x-\dfrac y2=0$.
+> The tangent at the origin is $2x+y=0$.
+> The distances are $\dfrac{2}{\sqrt5}$ and $\dfrac{1}{2\sqrt5}$, which add up to $\dfrac{5}{2\sqrt5}=\dfrac{\sqrt5}{2}$.
+! Taking the sum as the radius. It equals the diameter.
+@ m1901111-11|Quadratic equations
+One real root of $81x^2+kx+256=0$ is the cube of the other. A value of $k$ is
+- $-81$
+- $100$
+- $144$
+- $-300$
+= 4
+~ Let the roots be $\alpha$ and $\alpha^3$ and use their product.
+> $\alpha^4=\dfrac{256}{81}$, so $\alpha=\pm\dfrac43$.
+> The sum is $\pm\left(\dfrac43+\dfrac{64}{27}\right)=\pm\dfrac{100}{27}$.
+> $k=-81\times$ sum $=\mp300$.
+! Giving $\dfrac{100}{27}$, the sum of the roots, without multiplying by $81$.
+@ m1901111-12|Circles
+A square with sides parallel to the axes is inscribed in $x^2+y^2-6x+8y-103=0$. How far is its nearest vertex from the origin?
+- $6$
+- $\sqrt{137}$
+- $\sqrt{41}$
+- $13$
+= 3
+~ The vertices are at $\left(h\pm\dfrac{r}{\sqrt2},\,k\pm\dfrac{r}{\sqrt2}\right)$.
+> The centre is $(3,-4)$ and $r=\sqrt{9+16+103}=8\sqrt2$.
+> The vertices are $(11,4),(-5,4),(11,-12),(-5,-12)$.
+> The nearest is $(-5,4)$, at $\sqrt{25+16}=\sqrt{41}$.
+! Using $r$ in place of $\dfrac{r}{\sqrt2}$.
+@ m1901111-13|Differential equations
+$y$ solves $\dfrac{dy}{dx}+\left(\dfrac{2x+1}{x}\right)y=e^{-2x}$ for $x>0$, with $y(1)=\dfrac12e^{-2}$. Which is true?
+- $y(\ln2)=\ln4$
+- $y(x)$ is decreasing on $(0,1)$
+- $y(\ln2)=\dfrac{\ln2}{4}$
+- $y(x)$ is decreasing on $\left(\dfrac12,1\right)$
+= 4
+~ The integrating factor is $e^{2x+\ln x}=xe^{2x}$.
+> $\dfrac{d}{dx}(xe^{2x}y)=x$, so $xe^{2x}y=\dfrac{x^2}{2}+C$, and $y(1)$ gives $C=0$.
+> $y=\dfrac x2e^{-2x}$ and $y'=\dfrac12e^{-2x}(1-2x)$.
+> This is negative for $x>\dfrac12$. Also $y(\ln2)=\dfrac{\ln2}{8}$.
+! Forgetting the factor $x$ in the integrating factor.
+@ m1901111-14|Limits and continuity
+$[x]$ is the greatest integer not more than $x$. Then $\displaystyle\lim_{x\to0}\dfrac{\tan(\pi\sin^2x)+\left(|x|-\sin(x[x])\right)^2}{x^2}$
+- equals $\pi$
+- equals $\pi+1$
+- does not exist
+- equals $0$
+= 3
+~ The first part is the same on both sides, but $[x]$ is not.
+> $\dfrac{\tan(\pi\sin^2x)}{x^2}\to\pi$.
+> Right side: $[x]=0$, so the second part is $\dfrac{x^2}{x^2}=1$ and the limit is $\pi+1$.
+> Left side: $[x]=-1$, so the bracket is $-x+\sin x$, and the second part tends to $0$. The limit is $\pi$.
+> The two are different, so the limit does not exist.
+! Checking only the right side.
+@ m1901111-15|Matrices and determinants
+$A=\begin{bmatrix}0&2q&r\\p&q&-r\\p&-q&r\end{bmatrix}$ and $AA^T=I_3$. Find $|p|$.
+- $\dfrac{1}{\sqrt2}$
+- $\dfrac{1}{\sqrt5}$
+- $\dfrac{1}{\sqrt6}$
+- $\dfrac{1}{\sqrt3}$
+= 1
+~ $A$ is orthogonal, so its columns are unit vectors too.
+> The first column gives $0+p^2+p^2=1$.
+> $|p|=\dfrac{1}{\sqrt2}$.
+! Working through all the row products, which is right but much longer.
+@ m1901111-16|Differentiation
+If $x\ln(\ln x)-x^2+y^2=4$ with $y>0$, find $\dfrac{dy}{dx}$ at $x=e$.
+- $\dfrac{e}{\sqrt{4+e^2}}$
+- $\dfrac{1+2e}{2\sqrt{4+e^2}}$
+- $\dfrac{2e-1}{2\sqrt{4+e^2}}$
+- $\dfrac{1+2e}{\sqrt{4+e^2}}$
+= 3
+~ Differentiate implicitly, and find $y$ at $x=e$ from the equation.
+> $\ln(\ln x)+\dfrac{1}{\ln x}-2x+2y\dfrac{dy}{dx}=0$.
+> At $x=e$: $\ln(\ln e)=0$, so $y^2=4+e^2$.
+> $0+1-2e+2y\dfrac{dy}{dx}=0$ gives $\dfrac{dy}{dx}=\dfrac{2e-1}{2\sqrt{4+e^2}}$.
+! Taking the derivative of $\ln(\ln x)$ as $\dfrac{1}{\ln x}$ without the factor $\dfrac1x$.
+@ m1901111-17|Area under curves
+Find the area bounded by $x^2=4y$ and $x=4y-2$.
+- $\dfrac54$
+- $\dfrac98$
+- $\dfrac34$
+- $\dfrac78$
+= 2
+~ Integrate the line minus the parabola between their meeting points.
+> $x^2=x+2$ gives $x=-1$ and $x=2$.
+> Area $=\dfrac14\displaystyle\int_{-1}^2(x+2-x^2)\,dx=\dfrac14\cdot\dfrac92=\dfrac98$.
+! Forgetting the factor $\dfrac14$.
+@ m1901111-18|Functions
+Find the range of $f(x)=\dfrac{x}{1+x^2}$ for real $x$.
+- $\mathbb R-\left[-\dfrac12,\dfrac12\right]$
+- $(-1,1)-\{0\}$
+- $\mathbb R-[-1,1]$
+- $\left[-\dfrac12,\dfrac12\right]$
+= 4
+~ Write it as a quadratic in $x$ and ask for real roots.
+> $yx^2-x+y=0$. For $y\ne0$ it needs $1-4y^2\ge0$.
+> So $-\dfrac12\le y\le\dfrac12$, and $y=0$ comes from $x=0$.
+! Leaving out $y=0$.
+@ m1901111-19|Sequences and series
+$a_1,a_2,\dots,a_{10}$ is a GP with $\dfrac{a_3}{a_1}=25$. Find $\dfrac{a_9}{a_5}$.
+- $5^3$
+- $2(5^2)$
+- $4(5^2)$
+- $5^4$
+= 4
+~ The ratio of two terms depends only on how many places apart they are.
+> $r^2=25$.
+> $\dfrac{a_9}{a_5}=r^4=25^2=5^4$.
+! Multiplying $25$ by $2$ instead of squaring it.
+@ m1901111-20|Trigonometry
+$f_k(x)=\dfrac1k\left(\sin^kx+\cos^kx\right)$. Find $f_4(x)-f_6(x)$.
+- $\dfrac{5}{12}$
+- $-\dfrac{1}{12}$
+- $\dfrac14$
+- $\dfrac{1}{12}$
+= 4
+~ Write both in terms of $s=\sin^2x\cos^2x$.
+> $\sin^4x+\cos^4x=1-2s$ and $\sin^6x+\cos^6x=1-3s$.
+> $\dfrac{1-2s}{4}-\dfrac{1-3s}{6}=\dfrac14-\dfrac16=\dfrac{1}{12}$.
+! Subtracting in the wrong order.
+@ m1901111-21|Complex numbers
+$\left(-2-\dfrac i3\right)^3=\dfrac{x+iy}{27}$ with $x,y$ real. Find $y-x$.
+- $-85$
+- $85$
+- $-91$
+- $91$
+= 4
+~ Take the factor $-\dfrac13$ out of the bracket.
+> $-2-\dfrac i3=-\dfrac{6+i}{3}$, so $x+iy=-(6+i)^3$.
+> $(6+i)^3=216+108i-18-i=198+107i$.
+> $x=-198$ and $y=-107$, so $y-x=91$.
+! Losing the minus sign, which gives $-91$.
+@ m1901111-22|Probability
+Two different integers are chosen at random from $1$ to $11$. Given that their sum is even, what is the probability that both are even?
+- $\dfrac{7}{10}$
+- $\dfrac12$
+- $\dfrac25$
+- $\dfrac35$
+= 3
+~ The sum is even when both are even or both are odd.
+> There are $5$ even and $6$ odd numbers.
+> Both even: ${}^5C_2=10$. Both odd: ${}^6C_2=15$.
+> Probability $=\dfrac{10}{25}=\dfrac25$.
+! Dividing by all ${}^{11}C_2=55$ pairs.
+@ p1901111-1|Oscillations
+A particle has $x=A\sin\dfrac{\pi t}{90}$, with $t$ in seconds. Find the ratio of its kinetic energy to its potential energy at $t=210$ s.
+- $\dfrac19$
+- $1$
+- $2$
+- $\dfrac13$
+= 4
+~ Kinetic energy varies as $\cos^2$ and potential energy as $\sin^2$ of the phase.
+> The phase is $\dfrac{210\pi}{90}=\dfrac{7\pi}{3}$, the same as $\dfrac\pi3$.
+> The ratio is $\cot^2\dfrac\pi3=\dfrac13$.
+! Giving $\tan^2$, which is $3$.
+@ p1901111-2|Kinetic theory
+A mixture has $3$ moles of oxygen and $5$ moles of argon at temperature $T$. Count only translational and rotational modes. Find its internal energy.
+- $15RT$
+- $12RT$
+- $4RT$
+- $20RT$
+= 1
+~ Each degree of freedom gives $\dfrac12RT$ per mole.
+> Oxygen has $5$: $3\times\dfrac52RT=7.5RT$.
+> Argon has $3$: $5\times\dfrac32RT=7.5RT$.
+> Total $=15RT$.
+! Giving argon rotational modes. It is monoatomic.
+@ p1901111-3|Thermal properties
+Ice at $-20\ ^\circ$C is added to $50$ g of water at $40\ ^\circ$C. When the mixture reaches $0\ ^\circ$C, $20$ g of ice is still not melted. Take the specific heats of water and ice as $4.2$ and $2.1$ J/(g $^\circ$C) and the heat of fusion as $334$ J/g. About how much ice was added?
+- $50$ g
+- $40$ g
+- $60$ g
+- $100$ g
+= 2
+~ The heat lost by the water warms all the ice and melts all but $20$ g.
+> $50\times4.2\times40=8400$ J.
+> $m(2.1)(20)+(m-20)(334)=8400$.
+> $376m=15080$, so $m\approx40$ g.
+! Melting all of the ice in the heat balance.
+@ p1901111-4|Wave optics
+In Young's experiment the path difference at a point is one eighth of a wavelength. Find the ratio of the intensity there to that at the centre of a bright fringe, nearly.
+- $0.80$
+- $0.94$
+- $0.74$
+- $0.85$
+= 4
+~ $I=I_{max}\cos^2\dfrac\phi2$.
+> $\phi=\dfrac{2\pi}{8}=\dfrac\pi4$.
+> $\cos^2\dfrac\pi8=\dfrac{1+\cos45^\circ}{2}=0.85$.
+! Using $\cos^2\phi$, which gives $0.5$.
+@ p1901111-5|Thermodynamics
+A rigid diatomic ideal gas follows $TV^x=$ constant in an adiabatic process. Find $x$.
+- $\dfrac53$
+- $\dfrac23$
+- $\dfrac25$
+- $\dfrac35$
+= 3
+~ For an adiabatic process $TV^{\gamma-1}$ is constant.
+> For a rigid diatomic gas $\gamma=\dfrac75$.
+> $x=\gamma-1=\dfrac25$.
+! Using $\gamma$ itself, which goes with $PV^\gamma$.
+@ p1901111-6|Gravitation
+A satellite is in a circular orbit at a height much less than the Earth's radius $R$. What is the least increase in its speed that lets it escape?
+- $\sqrt{2gR}$
+- $\sqrt{gR}$
+- $\sqrt{\dfrac{gR}{2}}$
+- $\sqrt{gR}\,(\sqrt2-1)$
+= 4
+~ Subtract the orbital speed from the escape speed at the same place.
+> Orbital speed $=\sqrt{gR}$. Escape speed $=\sqrt{2gR}$.
+> The increase is $\sqrt{gR}\,(\sqrt2-1)$.
+! Giving the full escape speed.
+@ p1901111-7|Moving charges and magnetism
+An electron is accelerated from rest through $500$ V and then enters a $100$ mT field at right angles to it. Find the radius of its path. Take $e=1.6\times10^{-19}$ C and $m=9.1\times10^{-31}$ kg.
+- $7.5$ m
+- $7.5\times10^{-2}$ m
+- $7.5\times10^{-4}$ m
+- $7.5\times10^{-3}$ m
+= 3
+~ $r=\dfrac{mv}{eB}=\dfrac1B\sqrt{\dfrac{2mV}{e}}$.
+> $\dfrac{2\times9.1\times10^{-31}\times500}{1.6\times10^{-19}}=5.69\times10^{-9}$, whose root is $7.5\times10^{-5}$.
+> Dividing by $0.1$ gives $7.5\times10^{-4}$ m.
+! Forgetting to change millitesla to tesla.
+@ p1901111-8|Atoms and nuclei
+A hydrogen atom in its ground state absorbs a photon of wavelength $980$ Å. Find the radius of the excited atom in terms of the Bohr radius $a_0$. Take $hc=12500$ eV Å.
+- $25a_0$
+- $9a_0$
+- $4a_0$
+- $16a_0$
+= 4
+~ Find the level reached from the photon energy, then use $r=n^2a_0$.
+> $E=\dfrac{12500}{980}=12.76$ eV.
+> $-13.6+12.76=-0.84$ eV, and $\dfrac{13.6}{n^2}=0.85$ for $n=4$.
+> $r=16a_0$.
+! Giving $4a_0$ by forgetting to square $n$.
+@ p1901111-9|Ray optics
+An object is $20$ m from a convex lens of focal length $0.3$ m and moves away from it at $5$ m/s. What is the speed of the image, and which way does it move?
+- $1.16\times10^{-3}$ m/s, towards the lens
+- $2.26\times10^{-3}$ m/s, away from the lens
+- $0.92\times10^{-3}$ m/s, away from the lens
+- $3.22\times10^{-3}$ m/s, towards the lens
+= 1
+~ The image speed is $\left(\dfrac vu\right)^2$ times the object speed.
+> $v=\dfrac{0.3\times20}{19.7}=0.3046$ m.
+> $\left(\dfrac{0.3046}{20}\right)^2\times5=1.16\times10^{-3}$ m/s.
+> As the object moves far away the image moves towards the focus, so it comes nearer to the lens.
+! Using the magnification once instead of squared.
+@ p1901111-10|Dual nature of matter
+The de Broglie wavelength of an electron is $10^{-3}$ times the wavelength of a photon of frequency $6\times10^{14}$ Hz. Find its speed. Take $h=6.63\times10^{-34}$ J s, $c=3\times10^8$ m/s and $m=9.1\times10^{-31}$ kg.
+- $1.1\times10^6$ m/s
+- $1.7\times10^6$ m/s
+- $1.8\times10^6$ m/s
+- $1.45\times10^6$ m/s
+= 4
+~ Find the photon's wavelength, then the electron's, then use $v=\dfrac{h}{m\lambda}$.
+> Photon: $\dfrac{3\times10^8}{6\times10^{14}}=5\times10^{-7}$ m. Electron: $5\times10^{-10}$ m.
+> $v=\dfrac{6.63\times10^{-34}}{9.1\times10^{-31}\times5\times10^{-10}}=1.46\times10^6$ m/s, nearest to $1.45\times10^6$.
+! Multiplying by $10^3$ instead of $10^{-3}$.
+@ p1901111-11|Motion in a plane
+A particle moves round a circle at a steady $10$ m/s. What is the size of the change in its velocity when it turns through $60^\circ$ about the centre?
+- $10\sqrt3$ m/s
+- $0$
+- $10\sqrt2$ m/s
+- $10$ m/s
+= 4
+~ The velocity turns through the same angle as the radius.
+> $|\Delta\vec v|=2v\sin\dfrac\theta2=2\times10\times\sin30^\circ=10$ m/s.
+! Saying the change is zero because the speed is constant.
+@ p1901111-12|Electromagnetic induction
+Two long coaxial solenoids have equal length. The inner one has radius $r_1$ and $n_1$ turns per metre, and the outer one has radius $r_2$ and $n_2$ turns per metre. Find the ratio of their mutual inductance to the self-inductance of the inner one.
+- $\dfrac{n_2}{n_1}\cdot\dfrac{r_1}{r_2}$
+- $\dfrac{n_2}{n_1}$
+- $\dfrac{n_1}{n_2}$
+- $\dfrac{n_2}{n_1}\cdot\dfrac{r_2^2}{r_1^2}$
+= 2
+~ Both depend on the area of the inner solenoid.
+> $M=\mu_0n_1n_2\pi r_1^2l$.
+> $L_1=\mu_0n_1^2\pi r_1^2l$.
+> $\dfrac{M}{L_1}=\dfrac{n_2}{n_1}$.
+! Using the area of the outer solenoid for the mutual inductance.
+@ p1901111-13|Units and dimensions
+A force is given by $F=\alpha\beta\,e^{-\frac{x^2}{\alpha kT}}$, where $x$ is distance, $k$ the Boltzmann constant and $T$ temperature. Find the dimensions of $\beta$.
+- $[\mathrm{M^0L^2T^{-4}}]$
+- $[\mathrm{MLT^{-2}}]$
+- $[\mathrm{M^2LT^{-4}}]$
+- $[\mathrm{M^2L^2T^{-2}}]$
+= 3
+~ The power of $e$ has no dimensions, and $\alpha\beta$ is a force.
+> $[\alpha]=\dfrac{\mathrm{L^2}}{\mathrm{ML^2T^{-2}}}=[\mathrm{M^{-1}T^2}]$.
+> $[\beta]=\dfrac{\mathrm{MLT^{-2}}}{\mathrm{M^{-1}T^2}}=[\mathrm{M^2LT^{-4}}]$.
+! Taking $kT$ as a temperature. It is an energy.
+@ p1901111-14|Current electricity
+Two equal resistors in series across a battery use $60$ W. How much power do they use in parallel across the same battery, which has no internal resistance?
+- $60$ W
+- $240$ W
+- $120$ W
+- $30$ W
+= 2
+~ At a fixed voltage $P=\dfrac{V^2}{R_{eq}}$.
+> Series: $R_{eq}=2R$. Parallel: $R_{eq}=\dfrac R2$.
+> The resistance is $4$ times smaller, so the power is $4\times60=240$ W.
+! Only doubling the power.
+@ p1901111-15|Mechanical properties of fluids
+A jet of liquid of density $\rho$ and speed $v$ hits a mesh at right angles. Half of it passes through unaffected, a quarter loses all its momentum and a quarter bounces back at the same speed. Find the pressure on the mesh.
+- $\rho v^2$
+- $\dfrac12\rho v^2$
+- $\dfrac14\rho v^2$
+- $\dfrac34\rho v^2$
+= 4
+~ Pressure is the change of momentum per second per unit area.
+> The momentum arriving per second per unit area is $\rho v^2$.
+> The part that stops gives $\dfrac14\rho v^2$, and the part that bounces back gives $2\times\dfrac14\rho v^2$.
+> Total $=\dfrac34\rho v^2$.
+! Counting the reflected part once instead of twice.
+@ p1901111-16|Work, energy and power
+A $1$ kg body falls $100$ m onto a $3$ kg platform fixed on a spring of constant $1.25\times10^6$ N/m, and sticks to it. Take $g=10\ \mathrm{m/s^2}$. By about how much does this further compress the spring?
+- $2$ cm
+- $4$ cm
+- $8$ cm
+- $1$ cm
+= 1
+~ Momentum is conserved as the body sticks. Then kinetic energy goes into the spring.
+> Speed on landing $=\sqrt{2\times10\times100}=44.7$ m/s, so the common speed is $\dfrac{44.7}{4}=11.2$ m/s.
+> $\dfrac12(4)(125)=250$ J.
+> $\dfrac12kx^2\approx250$ gives $x=0.02$ m $=2$ cm. The effect of the weight is negligible here.
+! Putting the whole $1000$ J into the spring, which gives $4$ cm. Energy is lost when the body sticks.
+@ p1901111-17|Motion in a plane
+A body is thrown at $10$ m/s at $60^\circ$ to the horizontal. Take $g=10\ \mathrm{m/s^2}$. What is the radius of curvature of its path at $t=1$ s, nearly?
+- $2.8$ m
+- $2.5$ m
+- $10.3$ m
+- $5.1$ m
+= 1
+~ $R=\dfrac{v^2}{g_\perp}$, where $g_\perp$ is the part of $g$ at right angles to the velocity.
+> $v_x=5$ and $v_y=8.66-10=-1.34$ m/s, so $v^2=26.8$ and $v=5.18$ m/s.
+> $g_\perp=g\dfrac{v_x}{v}=9.66\ \mathrm{m/s^2}$.
+> $R=\dfrac{26.8}{9.66}=2.8$ m.
+! Using $\dfrac{v_x^2}{g}=2.5$ m, which is the value at the highest point.
+@ p1901111-18|Waves and sound
+A wave on a string of linear density $5$ g/m is $y=0.03\sin(450t-9x)$ in SI units. Find the tension in the string.
+- $7.5$ N
+- $5$ N
+- $12.5$ N
+- $10$ N
+= 3
+~ The wave speed is $\dfrac\omega k$, and the tension is $\mu v^2$.
+> $v=\dfrac{450}{9}=50$ m/s.
+> $T=5\times10^{-3}\times2500=12.5$ N.
+! Leaving the density in grams.
+@ p1901111-19|Electromagnetic waves
+An electromagnetic wave enters a non-magnetic medium of refractive index $n$ with no loss of intensity. Find the ratios of the electric field amplitudes and of the magnetic field amplitudes, before to after entering.
+- $\sqrt n$ and $\sqrt n$
+- $\dfrac{1}{\sqrt n}$ and $\sqrt n$
+- $\dfrac{1}{\sqrt n}$ and $\dfrac{1}{\sqrt n}$
+- $\sqrt n$ and $\dfrac{1}{\sqrt n}$
+= 4
+~ The intensity is $\dfrac12\varepsilon vE^2$, and $B=\dfrac Ev$.
+> In the medium $\varepsilon=n^2\varepsilon_0$ and $v=\dfrac cn$, so $I=\dfrac12n\varepsilon_0cE^2$.
+> Equal intensity gives $E_0^2=nE^2$, so $\dfrac{E_0}{E}=\sqrt n$.
+> $\dfrac{B_0}{B}=\dfrac{E_0/c}{nE/c}=\dfrac{\sqrt n}{n}=\dfrac{1}{\sqrt n}$.
+! Assuming both fields change in the same way.
+@ p1901111-20|Current electricity
+A Wheatstone bridge has ratio arms $P$ and $Q$ that are nearly equal, a known resistance $R$ and an unknown $X$. It balances at $R=400\ \Omega$. With $P$ and $Q$ interchanged it balances at $R=405\ \Omega$. Find $X$, nearly.
+- $401.5\ \Omega$
+- $404.5\ \Omega$
+- $403.5\ \Omega$
+- $402.5\ \Omega$
+= 4
+~ Multiply the two balance conditions so that $P$ and $Q$ cancel.
+> $X=\dfrac QP(400)$ and $X=\dfrac PQ(405)$.
+> $X^2=400\times405$, so $X=402.5\ \Omega$.
+! Taking $P=Q$ exactly, which would make the two readings equal.
+@ p1901111-21|Rotational motion
+A uniform thin plate is an equilateral triangle with moment of inertia $I_0$ about the axis through its centroid at right angles to it. The triangle formed by joining the midpoints of its sides is cut out. What is the moment of inertia of the rest about the same axis?
+- $\dfrac{15}{16}I_0$
+- $\dfrac34I_0$
+- $\dfrac{9}{16}I_0$
+- $\dfrac14I_0$
+= 1
+~ For similar plates of the same thickness, $I\propto(\text{side})^4$.
+> The inner triangle has half the side and the same centroid, so its moment of inertia is $\dfrac{I_0}{16}$.
+> The rest has $I_0-\dfrac{I_0}{16}=\dfrac{15}{16}I_0$.
+! Scaling only the mass, which gives $\dfrac34I_0$.
+@ c1901111-1|Chemical kinetics
+A reaction follows the Arrhenius equation. The plot of $\ln k$ against $\dfrac{1}{RT}$ is a straight line with gradient $-y$. What is its activation energy?
+- $y$
+- $-y$
+- $yR$
+- $\dfrac yR$
+= 1
+~ Compare the Arrhenius equation with a straight line.
+> $\ln k=\ln A-E_a\cdot\dfrac{1}{RT}$.
+> With $\dfrac{1}{RT}$ on the horizontal axis the gradient is $-E_a$, so $E_a=y$.
+! Multiplying by $R$, which is needed only when the axis is $\dfrac1T$.
+@ c1901111-2|Coordination compounds
+Match each metal with a substance that contains it. (A) Co, (B) Zn, (C) Rh, (D) Mg. (i) Wilkinson catalyst, (ii) chlorophyll, (iii) vitamin B₁₂, (iv) carbonic anhydrase.
+- A-i, B-ii, C-iii, D-iv
+- A-iv, B-iii, C-i, D-ii
+- A-iii, B-iv, C-i, D-ii
+- A-ii, B-i, C-iv, D-iii
+= 3
+~ These are standard examples of metal complexes in catalysis and biology.
+> Vitamin B₁₂ contains cobalt, and carbonic anhydrase contains zinc.
+> Wilkinson catalyst is $\mathrm{[RhCl(PPh_3)_3]}$.
+> Chlorophyll contains magnesium.
+! Swapping cobalt and zinc. Carbonic anhydrase is a zinc enzyme.
+@ c1901111-3|d- and f-block elements
+Which element usually does not show variable oxidation states?
+- Ti
+- V
+- Cu
+- Sc
+= 4
+~ Look for an element with one clearly stable ion.
+> $\mathrm{Sc}$ is $3d^14s^2$. Losing three electrons gives the noble gas configuration.
+> So scandium shows almost only $+3$. The others show two or more states.
+! Choosing copper, which shows both $+1$ and $+2$.
+@ c1901111-4|Mole concept
+A $10$ mg effervescent tablet with sodium bicarbonate and oxalic acid gives $0.25$ mL of $\mathrm{CO_2}$ at $298.15$ K and $1$ bar. The molar volume of $\mathrm{CO_2}$ there is $25.0$ L and the molar mass of $\mathrm{NaHCO_3}$ is $84$ g/mol. What is the percentage of sodium bicarbonate?
+- $0.84$
+- $33.6$
+- $16.8$
+- $8.4$
+= 4
+~ Each mole of $\mathrm{NaHCO_3}$ gives one mole of $\mathrm{CO_2}$.
+> Moles of $\mathrm{CO_2}=\dfrac{0.25\times10^{-3}}{25.0}=10^{-5}$.
+> Mass of $\mathrm{NaHCO_3}=84\times10^{-5}$ g $=0.84$ mg.
+> Percentage $=\dfrac{0.84}{10}\times100=8.4$.
+! Giving the mass in mg as the percentage.
+@ c1901111-5|Periodic properties
+Arrange C, Cs, Al and S in increasing order of atomic radius.
+- S < C < Al < Cs
+- C < S < Cs < Al
+- C < S < Al < Cs
+- S < C < Cs < Al
+= 3
+~ Radius falls across a period and rises down a group.
+> C is in period 2 and is the smallest.
+> Al and S are in period 3, and S is further right, so S < Al.
+> Cs is in period 6 and is by far the largest.
+! Placing S below C. S has one more shell.
+@ c1901111-6|Equilibrium
+For $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$ the equilibrium constant is $K_p$. Pure ammonia is left to dissociate until the total pressure is $P$, with $p_{NH_3}\ll P$. Find $p_{NH_3}$.
+- $\dfrac{3^{3/2}K_p^{1/2}P^2}{4}$
+- $\dfrac{K_p^{1/2}P^2}{16}$
+- $\dfrac{3^{3/2}K_p^{1/2}P^2}{16}$
+- $\dfrac{K_p^{1/2}P^2}{4}$
+= 3
+~ Nearly all the gas is nitrogen and hydrogen in the ratio $1:3$.
+> $p_{N_2}\approx\dfrac P4$ and $p_{H_2}\approx\dfrac{3P}{4}$.
+> $K_p=\dfrac{p_{NH_3}^2}{\frac P4\left(\frac{3P}{4}\right)^3}=\dfrac{256\,p_{NH_3}^2}{27P^4}$.
+> $p_{NH_3}=\dfrac{3^{3/2}K_p^{1/2}P^2}{16}$.
+! Forgetting to cube the $\dfrac34$.
+@ c1901111-7|Chemical thermodynamics
+For $\mathrm{X\rightleftharpoons Y}$, $\Delta_rG^\circ=120-\dfrac38T$ in kJ/mol, with $T$ in kelvin. Which is the major component of the equilibrium mixture?
+- Y at $T=280$ K
+- X at $T=315$ K
+- X at $T=350$ K
+- Y at $T=300$ K
+= 2
+~ X is the major component when $\Delta_rG^\circ>0$, and Y when it is negative.
+> $\Delta_rG^\circ=0$ at $T=\dfrac{120\times8}{3}=320$ K.
+> Below $320$ K it is positive, so X is the major component. Above it Y is.
+> Only "X at $315$ K" fits.
+! Reading a positive $\Delta_rG^\circ$ as favouring the product.
+@ c1901111-8|Atomic structure
+Radiation of about $900$ nm is used to treat muscle pain. Which line of hydrogen suits this? Take $R_H=1\times10^5\ \mathrm{cm^{-1}}$.
+- Paschen, $\infty\to3$
+- Paschen, $5\to3$
+- Balmer, $\infty\to2$
+- Lyman, $\infty\to1$
+= 1
+~ Find the wavelength from $\dfrac1\lambda=R_H\left(\dfrac{1}{n_1^2}-\dfrac{1}{n_2^2}\right)$.
+> $\infty\to3$: $\lambda=\dfrac{9}{10^5}$ cm $=900$ nm.
+> $\infty\to2$ gives $400$ nm and $\infty\to1$ gives $100$ nm.
+> $5\to3$ gives about $1400$ nm.
+! A slip in changing centimetres to nanometres.
+@ c1901111-9|Organic purification
+Match each mixture with the best method of separation. (A) water and sugar, (B) water and aniline, (C) water and toluene. (P) sublimation, (Q) recrystallisation, (R) steam distillation, (S) differential extraction.
+- A-S, B-R, C-P
+- A-Q, B-R, C-S
+- A-R, B-P, C-S
+- A-Q, B-R, C-P
+= 2
+~ Use how each substance behaves with water.
+> Sugar is a solid that crystallises from water, A-Q.
+> Aniline is steam volatile and does not mix with water, B-R.
+> Toluene forms a separate layer, so it is removed with a separating funnel, C-S.
+! Using sublimation for a liquid.
+@ c1901111-10|Solutions
+Diluted milk freezes at $-0.2\ ^\circ$C. Pure milk freezes at $-0.5\ ^\circ$C. How much water was added to the milk?
+- $1$ cup of water to $2$ cups of pure milk
+- $3$ cups of water to $2$ cups of pure milk
+- $1$ cup of water to $3$ cups of pure milk
+- $2$ cups of water to $3$ cups of pure milk
+= 2
+~ The amount of solute stays the same, so $\Delta T_f$ varies inversely with the amount of water.
+> $\dfrac{w_2}{w_1}=\dfrac{0.5}{0.2}=\dfrac52$.
+> $2$ cups became $5$ cups, so $3$ cups of water were added to $2$ cups of milk.
+! Taking $\dfrac52$ as the ratio of added water to milk.
+@ c1901111-11|Organic analysis
+In Dumas' method an organic compound gives $6$ mol of $\mathrm{CO_2}$, $4$ mol of $\mathrm{H_2O}$ and $1$ mol of $\mathrm{N_2}$ per mole. Find its formula.
+- $\mathrm{C_6H_8N}$
+- $\mathrm{C_{12}H_8N}$
+- $\mathrm{C_{12}H_8N_2}$
+- $\mathrm{C_6H_8N_2}$
+= 4
+~ Count the atoms of each element in the products.
+> $6$ mol of $\mathrm{CO_2}$ has $6$ C. $4$ mol of $\mathrm{H_2O}$ has $8$ H. $1$ mol of $\mathrm{N_2}$ has $2$ N.
+> The formula is $\mathrm{C_6H_8N_2}$.
+! Counting one hydrogen per water or one nitrogen per $\mathrm{N_2}$.
+@ c1901111-12|Chemical thermodynamics
+Two blocks of the same metal, each of heat capacity $C_p$, are at temperatures $T_1$ and $T_2$. They are put in contact and reach equilibrium at constant pressure, with no heat lost. Find the entropy change.
+- $2C_p\ln\dfrac{T_1+T_2}{4T_1T_2}$
+- $C_p\ln\dfrac{(T_1+T_2)^2}{4T_1T_2}$
+- $2C_p\ln\dfrac{T_1+T_2}{2T_1T_2}$
+- $2C_p\ln\left[\dfrac{(T_1+T_2)^{1/2}}{T_1T_2}\right]$
+= 2
+~ The final temperature is the average, and $\Delta S=C_p\ln\dfrac{T_f}{T_i}$ for each block.
+> $T_f=\dfrac{T_1+T_2}{2}$.
+> $\Delta S=C_p\ln\dfrac{T_f}{T_1}+C_p\ln\dfrac{T_f}{T_2}=C_p\ln\dfrac{T_f^2}{T_1T_2}$.
+> This is $C_p\ln\dfrac{(T_1+T_2)^2}{4T_1T_2}$.
+! Choosing a form whose logarithm has units. It must be a ratio of equal units.
