@@ -1,0 +1,731 @@
+# JEE Main 2016 · 9 Apr, Shift 1
+@ p1604091-1|Oscillations
+Two particles do simple harmonic motion about the same point, each with amplitude $A$ and period $T$. At $t=0$ one is at $+A$ and the other is at $-\dfrac A2$, and they move towards each other. They cross after:
+- $\dfrac T6$
+- $\dfrac T4$
+- $\dfrac T3$
+- $\dfrac{5T}6$
+= 1
+~ Give each particle a phase.
+> The first is $A\cos\omega t$.
+> The second starts at $-\dfrac A2$ moving up, so it is $A\cos\left(\omega t-\dfrac{2\pi}3\right)$.
+> They are equal when $\omega t=\dfrac{2\pi}3-\omega t$, so $\omega t=\dfrac\pi3$ and $t=\dfrac T6$.
+! Check the direction of the second particle before you fix its phase.
+@ p1604091-4|Oscillations
+A simple pendulum hangs by a light metal wire and has a period of $2$ s at $0\,{}^\circ$C. The change in its period is plotted against the temperature in $^\circ$C, and the graph is a straight line of slope $S$. If $\alpha$ is the coefficient of linear expansion, $S$ is:
+- $\alpha$
+- $\dfrac\alpha2$
+- $2\alpha$
+- $\dfrac1\alpha$
+= 1
+~ For a small change, $\dfrac{\Delta T}T=\dfrac12\alpha\theta$.
+> With $T=2$ s, $\Delta T=\alpha\theta$.
+> The slope is $\alpha$.
+! The factor $\dfrac12$ is cancelled by the $2$ s period.
+@ p1604091-5|Thermodynamics
+A monatomic ideal gas is heated at constant pressure. The ratio of the work it does to the heat it takes in is:
+- $\dfrac25$
+- $\dfrac35$
+- $\dfrac23$
+- $\dfrac32$
+= 1
+~ $W=nR\Delta T$ and $Q=nC_p\Delta T$.
+> For a monatomic gas $C_p=\dfrac52R$.
+> $\dfrac WQ=\dfrac25$.
+! $\dfrac35$ is the share that goes into internal energy.
+@ p1604091-7|Mechanical properties of solids
+A wire of length $L$ and Young's modulus $Y$ tapers evenly from radius $3R$ at the bottom to $R$ at the top. Its top is fixed and a mass $M$ hangs from the bottom. Ignoring the weight of the wire, its length is now:
+- $L\left(1+\dfrac{Mg}{3\pi YR^2}\right)$
+- $L\left(1+\dfrac{2Mg}{3\pi YR^2}\right)$
+- $L\left(1+\dfrac{Mg}{9\pi YR^2}\right)$
+- $L\left(1+\dfrac{2Mg}{9\pi YR^2}\right)$
+= 1
+~ Add up the stretch of thin slices: $d\ell=\dfrac{Mg\,dx}{\pi r^2Y}$.
+> With $r=R+\dfrac{2Rx}L$, $\displaystyle\int_0^L\dfrac{dx}{r^2}=\dfrac L{2R}\left(\dfrac1R-\dfrac1{3R}\right)=\dfrac L{3R^2}$.
+> Stretch $=\dfrac{MgL}{3\pi YR^2}$.
+! The result uses the product of the end radii, $R\times3R$, not their average.
+@ p1604091-9|Wave optics
+In Young's experiment the screen is $1.0$ m away and the light has wavelength $600$ nm. An observer standing near the slits can just resolve an angle of $\dfrac1{60}$ degree. The fringes can no longer be seen when the slit separation reaches about:
+- $2$ mm
+- $1$ mm
+- $3$ mm
+- $4$ mm
+= 1
+~ The angular width of a fringe is $\dfrac\lambda d$.
+> $\dfrac1{60}$ degree $=2.9\times10^{-4}$ rad.
+> $d=\dfrac{6\times10^{-7}}{2.9\times10^{-4}}\approx2\times10^{-3}$ m.
+! Change degrees to radians.
+@ p1604091-13|Laws of motion
+A rocket moves straight up with acceleration $2g$. Inside it, a small mass rests on an incline that makes an angle $\theta$ with the horizontal. The least coefficient of friction that keeps the mass from sliding is:
+- $\tan\theta$
+- $2\tan\theta$
+- $3\tan\theta$
+- $\tan2\theta$
+= 1
+~ In the rocket, gravity is simply replaced by $g'=g+2g=3g$.
+> $mg'\sin\theta\le\mu mg'\cos\theta$.
+> $g'$ cancels.
+! The stronger effective gravity raises the normal force too.
+@ p1604091-14|Waves and sound
+Two engines move towards each other, each at $30$ m/s. One sounds a whistle of $540$ Hz. If sound travels at $330$ m/s, the driver of the other engine hears, before they pass:
+- $648$ Hz
+- $540$ Hz
+- $450$ Hz
+- $270$ Hz
+= 1
+~ Both the source and the listener move towards each other.
+> $f'=540\times\dfrac{330+30}{330-30}$.
+> $f'=540\times1.2=648$ Hz.
+! Both speeds raise the pitch, so add on top and subtract below.
+@ p1604091-15|Electrostatics
+The potential depends only on $z$: $V=30-5z^2$ for $|z|\le1$ m and $V=35-10|z|$ for $|z|\ge1$ m (in volts). The charge density is:
+- $10\varepsilon_0$ for $|z|\le1$ m and zero elsewhere
+- $20\varepsilon_0$ for $|z|\le1$ m and zero elsewhere
+- $20\varepsilon_0$ everywhere
+- $40\varepsilon_0$ everywhere
+= 1
+~ $E=-\dfrac{dV}{dz}$ and $\rho=\varepsilon_0\dfrac{dE}{dz}$.
+> Inside, $E=10z$, so $\rho=10\varepsilon_0$.
+> Outside, $E=\pm10$ is constant, so $\rho=0$.
+! A constant field means there is no charge in that region.
+@ p1604091-16|Communication systems
+An amplitude-modulated signal carries speech from $200$ Hz to $2700$ Hz and music from $10200$ Hz to $15200$ Hz. The ratio of the bandwidth needed for both together to that needed for speech alone is:
+- $6$
+- $5$
+- $3$
+- $2$
+= 1
+~ Take the full spread of the signal, from its lowest to its highest frequency.
+> Both: $15200-200=15000$ Hz.
+> Speech: $2700-200=2500$ Hz. The ratio is $6$.
+! The gap between speech and music is part of the band.
+@ p1604091-18|Capacitors
+Three capacitors of $4\,\mu$F each must give a total of $6\,\mu$F. They should be joined with:
+- two in series, and the third in parallel with them
+- two in parallel, and the third in series with them
+- all three in series
+- all three in parallel
+= 1
+~ Work out the value of each arrangement.
+> Two in series give $2\,\mu$F, and $2+4=6\,\mu$F.
+> The others give $\dfrac83$, $\dfrac43$ and $12\,\mu$F.
+! Capacitors in parallel add directly, unlike resistors.
+@ p1604091-19|Current electricity
+To find the resistance $G$ of a galvanometer, a cell is joined through a resistance $R$ and gives a deflection $\theta$. A shunt $S$ across the galvanometer brings this down to $\dfrac\theta2$. Then:
+- $S(R+G)=RG$
+- $2S(R+G)=RG$
+- $2S=G$
+- $2G=S$
+= 1
+~ Write the galvanometer current in both cases.
+> Before: $\dfrac E{R+G}$. After: $\dfrac{ES}{R(G+S)+GS}$.
+> $2S(R+G)=RG+RS+GS$.
+> $S(R+G)=RG$.
+! $S=G$ holds only when $R$ is very large.
+@ p1604091-21|Atomic structure
+A hydrogen atom drops from $n=2$ to $n=1$. The photon completely removes the electron from an excited $\mathrm{Li^{2+}}$ ion. The least quantum number of that excited state is:
+- $4$
+- $3$
+- $2$
+- $5$
+= 1
+~ The photon carries $13.6\left(1-\dfrac14\right)=10.2$ eV.
+> The electron in $\mathrm{Li^{2+}}$ is bound by $\dfrac{13.6\times9}{n^2}=\dfrac{122.4}{n^2}$ eV.
+> $\dfrac{122.4}{n^2}\le10.2$ gives $n^2\ge12$, so $n=4$.
+! $n=3$ needs $13.6$ eV, which is too much.
+@ p1604091-22|Thermal properties
+$200$ g of water is heated from $40\,{}^\circ$C to $60\,{}^\circ$C. Its specific heat is $4184$ J kg⁻¹ K⁻¹. Ignoring its small expansion, the rise in internal energy is about:
+- $16.7$ kJ
+- $167.4$ kJ
+- $8.4$ kJ
+- $4.2$ kJ
+= 1
+~ With no expansion there is no work, so $\Delta U=Q$.
+> $0.2\times4184\times20=16736$ J.
+! Change grams to kilograms.
+@ p1604091-25|Magnetism and matter
+A magnetic dipole feels two uniform fields at $75^\circ$ to each other. One of them is $15$ mT. The dipole settles at $30^\circ$ to this field, between the two. The other field is about:
+- $11$ mT
+- $36$ mT
+- $1$ mT
+- $21$ mT
+= 1
+~ The two torques balance.
+> The dipole makes $75^\circ-30^\circ=45^\circ$ with the other field.
+> $B_2=\dfrac{15\sin30^\circ}{\sin45^\circ}=10.6$ mT.
+! Use the angle with each field, not the angle between the fields.
+@ p1604091-26|Current electricity
+A $50\,\Omega$ resistor is joined to a $5$ V cell. A galvanometer of resistance $100\,\Omega$ is to measure the current, changing it by no more than $1\%$. One should add a resistance of:
+- $0.5\,\Omega$ in parallel with the galvanometer
+- $0.5\,\Omega$ in series with the galvanometer
+- $1\,\Omega$ in series with the galvanometer
+- $1\,\Omega$ in parallel with the galvanometer
+= 1
+~ The meter's resistance must be at most about $1\%$ of $50\,\Omega$.
+> $100\,\Omega$ and $0.5\,\Omega$ in parallel give $0.498\,\Omega$, which is within $0.5\,\Omega$.
+> $1\,\Omega$ in parallel gives $0.99\,\Omega$, which is about $2\%$.
+! An ammeter needs a small resistance, so the extra one goes in parallel.
+@ p1604091-27|Dual nature of matter
+For light of wavelengths $\lambda_1$ and $\lambda_2$ the stopping potentials of a metal are $V$ and $3V$. For wavelength $\lambda_3$ the stopping potential is:
+- $\dfrac{hc}e\left[\dfrac1{\lambda_3}+\dfrac1{2\lambda_2}-\dfrac3{2\lambda_1}\right]$
+- $\dfrac{hc}e\left[\dfrac1{\lambda_3}+\dfrac1{\lambda_2}-\dfrac1{\lambda_1}\right]$
+- $\dfrac{hc}e\left[\dfrac1{\lambda_3}-\dfrac1{2\lambda_2}-\dfrac1{\lambda_1}\right]$
+- $\dfrac{hc}e\left[\dfrac1{\lambda_3}+\dfrac1{\lambda_2}-\dfrac1{2\lambda_1}\right]$
+= 1
+~ Find the work function from the first two facts.
+> $eV=\dfrac{hc}{\lambda_1}-\phi$ and $3eV=\dfrac{hc}{\lambda_2}-\phi$.
+> Removing $V$: $\phi=hc\left[\dfrac3{2\lambda_1}-\dfrac1{2\lambda_2}\right]$.
+> The stopping potential is $\dfrac1e\left(\dfrac{hc}{\lambda_3}-\phi\right)$.
+! Multiply the first equation by $3$ before you subtract.
+@ p1604091-28|Units and dimensions
+The dimensions of electrical conductivity are:
+- $\mathrm{M^{-1}L^{-3}T^3I^2}$
+- $\mathrm{M^{-1}L^3T^3I}$
+- $\mathrm{ML^{-3}T^{-3}I^2}$
+- $\mathrm{M^{-1}L^{-3}T^3I}$
+= 1
+~ $\sigma=\dfrac{\ell}{RA}$.
+> $R=\dfrac{\text{power}}{I^2}$ has dimensions $\mathrm{ML^2T^{-3}I^{-2}}$.
+> $\sigma$ is $\dfrac1{R\cdot\mathrm L}$, which is $\mathrm{M^{-1}L^{-3}T^3I^2}$.
+! Conductance and conductivity differ by one length.
+@ p1604091-30|Semiconductors
+A gate gives output $0$ only when both inputs are $0$. For every other input pair it gives $1$. It is:
+- OR
+- AND
+- NOR
+- NAND
+= 1
+~ The output is $1$ when at least one input is $1$.
+> That is $Y=A+B$.
+! NAND gives $0$ only when both inputs are $1$.
+@ m1604091-1|Probability
+$P(A)=\dfrac25$ and $P(A\cap B)=\dfrac3{20}$. Then $P(A\mid A'\cup B')$ is:
+- $\dfrac5{17}$
+- $\dfrac8{17}$
+- $\dfrac14$
+- $\dfrac{11}{20}$
+= 1
+~ $A'\cup B'$ is everything outside $A\cap B$.
+> Its chance is $1-\dfrac3{20}=\dfrac{17}{20}$.
+> $A\cap(A'\cup B')=A\cap B'$ has chance $\dfrac25-\dfrac3{20}=\dfrac5{20}$.
+> The ratio is $\dfrac5{17}$.
+! Divide by $\dfrac{17}{20}$; $\dfrac14$ is only the top part.
+@ m1604091-2|Functions
+$f_0(x)=\dfrac1{1-x}$ and $f_{n+1}(x)=f_0(f_n(x))$ for $x\ne0,1$. Then $f_{100}(3)+f_1\left(\dfrac32\right)+f_2\left(\dfrac23\right)$ is:
+- $\dfrac53$
+- $\dfrac43$
+- $\dfrac13$
+- $\dfrac83$
+= 1
+~ The functions repeat after three steps.
+> $f_1(x)=\dfrac{x-1}x$, $f_2(x)=x$ and $f_3=f_0$.
+> $100=3\cdot33+1$, so $f_{100}=f_1$.
+> $\dfrac23+\dfrac13+\dfrac23=\dfrac53$.
+! The count starts at $f_0$, so $f_3$, not $f_4$, equals $f_0$.
+@ m1604091-3|Three-dimensional geometry
+A plane passes through $(1,2,2)$ and is perpendicular to both $x-y+2z=3$ and $2x-2y+z+12=0$. The distance of $(1,-2,4)$ from it is:
+- $2\sqrt2$
+- $\sqrt2$
+- $2$
+- $\dfrac1{\sqrt2}$
+= 1
+~ The normal is the cross product of the two given normals.
+> $(1,-1,2)\times(2,-2,1)=(3,3,0)$.
+> The plane is $x+y=3$.
+> Distance $=\dfrac{|1-2-3|}{\sqrt2}=2\sqrt2$.
+! The coefficient of $z$ is zero, so $z$ does not matter.
+@ m1604091-4|Quadratic equations
+$x^2+bx-1=0$ and $x^2+x+b=0$ share a root other than $-1$. Then $|b|$ is:
+- $\sqrt3$
+- $\sqrt2$
+- $3$
+- $2$
+= 1
+~ Subtract the equations to find the shared root.
+> $(b-1)x=b+1$, so $x=\dfrac{b+1}{b-1}$.
+> Putting this in the second gives $b^3+3b=0$.
+> $b=0$ gives the root $-1$, which is not allowed. So $b^2=-3$ and $|b|=\sqrt3$.
+! $b$ is not real here, and the question asks for its modulus.
+@ m1604091-5|Definite integration
+Given that $2\displaystyle\int_0^1\tan^{-1}x\,dx=\int_0^1\cot^{-1}(1-x+x^2)\,dx$, the value of $\displaystyle\int_0^1\tan^{-1}(1-x+x^2)\,dx$ is:
+- $\ln2$
+- $\dfrac12\ln2$
+- $\ln4$
+- $\dfrac\pi2+\ln2$
+= 1
+~ $\tan^{-1}u=\dfrac\pi2-\cot^{-1}u$.
+> $\displaystyle\int_0^1\tan^{-1}x\,dx=\dfrac\pi4-\dfrac12\ln2$.
+> The integral is $\dfrac\pi2-2\left(\dfrac\pi4-\dfrac12\ln2\right)=\ln2$.
+! The two $\dfrac\pi2$ terms cancel.
+@ m1604091-6|Matrices and determinants
+$P$ is a real $2\times2$ matrix with $P^TP=I$, $A=\begin{pmatrix}1&0\\1&1\end{pmatrix}$ and $Q=PAP^T$. Then $P^TQ^{2015}P$ is:
+- $\begin{pmatrix}1&0\\2015&1\end{pmatrix}$
+- $\begin{pmatrix}1&2015\\0&1\end{pmatrix}$
+- $\begin{pmatrix}2015&0\\1&2015\end{pmatrix}$
+- $\begin{pmatrix}2015&1\\0&2015\end{pmatrix}$
+= 1
+~ In $Q^{2015}$ every inner $P^TP$ is $I$.
+> $Q^{2015}=PA^{2015}P^T$, so the expression is $A^{2015}$.
+> Each multiplication by $A$ adds $1$ to the lower left entry.
+! The diagonal entries stay $1$.
+@ m1604091-7|Indefinite integration
+$\displaystyle\int\dfrac{dx}{\cos^3x\sqrt{2\sin2x}}=(\tan x)^A+C(\tan x)^B+k$. Then $A+B+C$ is:
+- $\dfrac{16}5$
+- $\dfrac{21}5$
+- $\dfrac7{10}$
+- $\dfrac{27}{10}$
+= 1
+~ Turn everything into $t=\tan x$.
+> $\sqrt{2\sin2x}=2\cos x\sqrt{\tan x}$.
+> The integral is $\dfrac12\displaystyle\int(1+t^2)t^{-1/2}dt=t^{1/2}+\dfrac15t^{5/2}+k$.
+> $\dfrac12+\dfrac52+\dfrac15=\dfrac{16}5$.
+! $\sec^4x\,dx=(1+t^2)dt$.
+@ m1604091-8|Coordinate geometry
+The point $(2,1)$ is moved $2\sqrt3$ units parallel to $x-y=4$ and lands on $Q$ in the third quadrant. The line through $Q$ perpendicular to $x-y=4$ is:
+- $x+y=3-2\sqrt6$
+- $x+y=2-\sqrt6$
+- $x+y=3-3\sqrt6$
+- $2x+2y=1-\sqrt6$
+= 1
+~ Moving along a line of slope $1$ changes $x$ and $y$ by the same amount.
+> The change is $-\dfrac{2\sqrt3}{\sqrt2}=-\sqrt6$ in each.
+> $Q=(2-\sqrt6,\,1-\sqrt6)$.
+> The line $x+y=\text{constant}$ through $Q$ has constant $3-2\sqrt6$.
+! The third quadrant fixes the minus sign.
+@ m1604091-10|Binomial theorem
+The value of $\displaystyle\sum_{r=1}^{15}r^2\,\dfrac{{}^{15}C_r}{{}^{15}C_{r-1}}$ is:
+- $680$
+- $560$
+- $1085$
+- $1240$
+= 1
+~ $\dfrac{{}^{15}C_r}{{}^{15}C_{r-1}}=\dfrac{16-r}r$.
+> The sum is $\sum r(16-r)=16\times120-1240$.
+> This is $680$.
+! $\sum r^2$ up to $15$ is $1240$, which is only the part taken away.
+@ m1604091-12|Limits and continuity
+$\displaystyle\lim_{x\to\infty}\left(1+\dfrac ax-\dfrac4{x^2}\right)^{2x}=e^3$. Then $a$ is:
+- $\dfrac32$
+- $\dfrac23$
+- $2$
+- $\dfrac12$
+= 1
+~ For a $1^\infty$ form, the limit is $e^L$ with $L=\lim 2x\left(\dfrac ax-\dfrac4{x^2}\right)$.
+> $L=2a$.
+> $2a=3$.
+! The $\dfrac4{x^2}$ term vanishes in the limit.
+@ m1604091-13|Trigonometry
+The number of $x$ in $[0,2\pi]$ with $\left|\sqrt{2\sin^4x+18\cos^2x}-\sqrt{2\cos^4x+18\sin^2x}\right|=1$ is:
+- $8$
+- $6$
+- $4$
+- $2$
+= 1
+~ The difference of the two quantities under the roots is simple.
+> Let the roots be $u$ and $v$. $u^2-v^2=2(\sin^2x-\cos^2x)+18(\cos^2x-\sin^2x)=16\cos2x$.
+> Also $u^2+v^2=2(1-2s)+18=20-4s$ with $s=\sin^2x\cos^2x=\dfrac{1-\cos^22x}4$, so $u^2+v^2=19+\cos^22x$.
+> With $u-v=\pm1$, $u+v=\pm16\cos2x$, so $1+256c^2=2(19+c^2)$ and $c^2=\cos^22x=\dfrac{37}{254}$.
+> $\cos2x$ has two values of opposite sign, each taken $4$ times in $[0,2\pi]$.
+! $2x$ covers two full turns, so each value of $\cos2x$ gives four solutions.
+@ m1604091-14|Trigonometry
+$M$ and $m$ are the greatest and least values of $4+\dfrac12\sin^22x-2\cos^4x$. Then $M-m$ is:
+- $\dfrac94$
+- $\dfrac74$
+- $\dfrac{15}4$
+- $\dfrac14$
+= 1
+~ Write everything in $c=\cos^2x$, where $0\le c\le1$.
+> $\dfrac12\sin^22x=2c(1-c)$, so the expression is $4+2c-4c^2$.
+> The greatest value is $\dfrac{17}4$ at $c=\dfrac14$. The least is $2$ at $c=1$.
+! Check both ends of the range of $c$: $c=0$ gives $4$.
+@ m1604091-15|Coordinate geometry
+A line through the meeting point of $\dfrac x3+\dfrac y4=1$ and $\dfrac x4+\dfrac y3=1$ cuts the axes at $A$ and $B$ $(A\ne B)$. The midpoint of $AB$ lies on:
+- $7xy=6(x+y)$
+- $6xy=7(x+y)$
+- $4(x+y)^2-28(x+y)+49=0$
+- $14(x+y)^2-97(x+y)+168=0$
+= 1
+~ If the midpoint is $(h,k)$, the line is $\dfrac x{2h}+\dfrac y{2k}=1$.
+> The two lines meet at $\left(\dfrac{12}7,\dfrac{12}7\right)$.
+> $\dfrac67\left(\dfrac1h+\dfrac1k\right)=1$ gives $6(h+k)=7hk$.
+! The intercepts are $2h$ and $2k$, not $h$ and $k$.
+@ m1604091-16|Differential equations
+$f$ is differentiable on $(0,\infty)$ with $f(1)=1$ and $\displaystyle\lim_{t\to x}\dfrac{t^2f(x)-x^2f(t)}{t-x}=1$ for every $x>0$. Then $f\left(\dfrac32\right)$ is:
+- $\dfrac{31}{18}$
+- $\dfrac{23}{18}$
+- $\dfrac{13}6$
+- $\dfrac{25}9$
+= 1
+~ The limit is the derivative with respect to $t$ at $t=x$.
+> $2xf(x)-x^2f'(x)=1$, so $\left(\dfrac{f}{x^2}\right)'=-\dfrac1{x^4}$.
+> $f(x)=\dfrac1{3x}+Cx^2$ and $f(1)=1$ gives $C=\dfrac23$.
+> $f\left(\dfrac32\right)=\dfrac29+\dfrac32=\dfrac{31}{18}$.
+! Only $t$ changes in the limit. $x$ is fixed.
+@ m1604091-17|Application of derivatives
+On the curve $x=4t^2+3$, $y=8t^3-1$, the tangent at the point with parameter $t$ meets the curve again at $Q$. Then $Q$ is:
+- $(t^2+3,\,-t^3-1)$
+- $(t^2+3,\,t^3-1)$
+- $(16t^2+3,\,-64t^3-1)$
+- $(4t^2+3,\,-8t^3-1)$
+= 1
+~ The slope is $\dfrac{24t^2}{8t}=3t$.
+> For parameter $s$ at $Q$: $8(s^3-t^3)=3t\cdot4(s^2-t^2)$.
+> Dividing by $4(s-t)$: $2s^2-st-t^2=0$, so $s=-\dfrac t2$.
+> Put $s$ into $x$ and $y$.
+! $s=t$ is the point of contact itself.
+@ m1604091-18|Conic sections
+A tangent to $\dfrac{x^2}{27}+\dfrac{y^2}3=1$ meets the axes at $A$ and $B$. With $O$ the origin, the least area of triangle $OAB$ is:
+- $9$
+- $\dfrac92$
+- $9\sqrt3$
+- $3\sqrt3$
+= 1
+~ At the point with angle $\theta$ the intercepts are $\dfrac a{\cos\theta}$ and $\dfrac b{\sin\theta}$.
+> Area $=\dfrac{ab}{|\sin2\theta|}\ge ab$.
+> $ab=\sqrt{27\times3}=9$.
+! The half in the area cancels with $2\sin\theta\cos\theta=\sin2\theta$.
+@ m1604091-19|Complex numbers
+The point $2+i$ moves $1$ unit east, then $2$ units north, then $2\sqrt2$ units south-west. It is now at:
+- $1+i$
+- $2+2i$
+- $-1-i$
+- $-2-2i$
+= 1
+~ Add the moves as complex numbers.
+> $2+i+1+2i=3+3i$.
+> South-west by $2\sqrt2$ is $-2-2i$.
+! The south-west move splits equally into west and south.
+@ m1604091-21|Matrices and determinants
+The number of different real roots of $\begin{vmatrix}\cos x&\sin x&\sin x\\\sin x&\cos x&\sin x\\\sin x&\sin x&\cos x\end{vmatrix}=0$ in $\left[-\dfrac\pi4,\dfrac\pi4\right]$ is:
+- $2$
+- $1$
+- $3$
+- $4$
+= 1
+~ The determinant factorises.
+> It is $(\cos x+2\sin x)(\cos x-\sin x)^2$.
+> $\tan x=-\dfrac12$ gives one root and $\tan x=1$ gives $x=\dfrac\pi4$.
+! A repeated factor still counts as one different root.
+@ m1604091-24|Conic sections
+The eccentricity of a hyperbola satisfies $9e^2-18e+5=0$. One focus is $(5,0)$ and the matching directrix is $5x=9$. If $a$ and $b$ are the semi-transverse and semi-conjugate axes, $a^2-b^2$ is:
+- $-7$
+- $-5$
+- $5$
+- $7$
+= 1
+~ A hyperbola needs $e>1$.
+> The roots are $\dfrac13$ and $\dfrac53$, so $e=\dfrac53$.
+> $ae=5$ gives $a=3$, and $\dfrac ae=\dfrac95$ agrees.
+> $b^2=a^2(e^2-1)=16$, so $a^2-b^2=-7$.
+! Reject $e=\dfrac13$, which belongs to an ellipse.
+@ m1604091-25|Logic
+$P$: "If $7$ is odd, then $7$ is divisible by $2$." $Q$: "If $7$ is prime, then $7$ is odd." The truth values of the contrapositives of $P$ and $Q$, in order, are:
+- F, T
+- T, F
+- F, F
+- T, T
+= 1
+~ A statement and its contrapositive always have the same truth value.
+> $P$ is true $\to$ false, which is false.
+> $Q$ is true $\to$ true, which is true.
+! There is no need to write out the contrapositives.
+@ m1604091-26|Application of derivatives
+The least distance from the origin to the curve $y=x^2-4$ is:
+- $\dfrac{\sqrt{15}}2$
+- $\dfrac{\sqrt{19}}2$
+- $\sqrt{\dfrac{15}2}$
+- $\sqrt{\dfrac{19}2}$
+= 1
+~ Make the squared distance smallest, using $u=x^2$.
+> $D^2=u+(u-4)^2=u^2-7u+16$.
+> At $u=\dfrac72$, $D^2=16-\dfrac{49}4=\dfrac{15}4$.
+! Take the square root at the end.
+@ m1604091-27|Sequences and series
+$x,y,z$ are positive with $x+y+z=12$ and $x^3y^4z^5=0.1\times600^3$. Then $x^3+y^3+z^3$ is:
+- $216$
+- $258$
+- $270$
+- $342$
+= 1
+~ Use weighted AM-GM on three parts $\dfrac x3$, four parts $\dfrac y4$ and five parts $\dfrac z5$.
+> The twelve parts add up to $12$, so their mean is $1$ and $x^3y^4z^5\le3^34^45^5=21600000$.
+> The given product is exactly this, so every part is $1$.
+> $x=3$, $y=4$, $z=5$ and $27+64+125=216$.
+! Equality in AM-GM forces all the parts to be equal.
+@ m1604091-28|Statistics
+The mean deviation from the mean of $1,\,1+d,\,1+2d,\dots,1+100d$ is $255$. Then $d$ (positive) is:
+- $10.1$
+- $5.05$
+- $20.2$
+- $10$
+= 1
+~ The mean is the middle term, $1+50d$.
+> The sum of deviations is $2d(1+2+\cdots+50)=2550d$.
+> $\dfrac{2550d}{101}=255$ gives $d=10.1$.
+! There are $101$ terms, not $100$.
+@ m1604091-29|Binomial theorem
+$(1+x)^{2016}+x(1+x)^{2015}+x^2(1+x)^{2014}+\cdots+x^{2016}=\displaystyle\sum_{i=0}^{2016}a_ix^i$. Then $a_{17}$ is:
+- $\dfrac{2017!}{17!\,2000!}$
+- $\dfrac{2016!}{17!\,1999!}$
+- $\dfrac{2017!}{2000!}$
+- $\dfrac{2016!}{16!}$
+= 1
+~ This is a G.P. with ratio $\dfrac x{1+x}$.
+> Its sum is $(1+x)^{2017}-x^{2017}$.
+> The coefficient of $x^{17}$ is ${}^{2017}C_{17}$.
+! The power goes up by one when the G.P. is added.
+@ m1604091-30|Area under curves
+The area of the region $y\ge x^2-5x+4$, $x+y\ge1$, $y\le0$ is:
+- $\dfrac{19}6$
+- $\dfrac{17}6$
+- $\dfrac{13}6$
+- $\dfrac72$
+= 1
+~ The lower edge is the higher of the line $y=1-x$ and the parabola.
+> They meet at $x=1$ and $x=3$. Between these the line is higher.
+> $\displaystyle\int_1^3(x-1)dx+\int_3^4(-x^2+5x-4)dx=2+\dfrac76$.
+> The total is $\dfrac{19}6$.
+! The lower edge changes from the line to the parabola at $x=3$.
+@ c1604091-1|Chemistry in everyday life
+Which artificial sweetener is the sweetest compared with cane sugar?
+- Alitame
+- Saccharin
+- Sucralose
+- Aspartame
+= 1
+~ Recall the approximate values.
+> Aspartame $100$, saccharin $550$, sucralose $600$, alitame $2000$ times.
+! Alitame is so sweet that its sweetness is hard to control in food.
+@ c1604091-2|p-block elements
+Which non-metal never shows a positive oxidation state?
+- Fluorine
+- Oxygen
+- Chlorine
+- Iodine
+= 1
+~ Fluorine is the most electronegative element.
+> In compounds it always takes the shared electrons and shows $-1$.
+! Oxygen is $+2$ in $\mathrm{OF_2}$.
+@ c1604091-3|Chemical kinetics
+Chlorine atoms break down ozone in two steps: $\mathrm{O_3+Cl\to O_2+ClO}$ with $k_1=5.2\times10^9$ and $\mathrm{ClO+O\to O_2+Cl}$ with $k_2=2.6\times10^{10}$, both in L mol⁻¹ s⁻¹. The rate constant for $\mathrm{O_3+O\to2O_2}$ is closest to:
+- $5.2\times10^9$
+- $2.6\times10^{10}$
+- $3.1\times10^{10}$
+- $1.4\times10^{20}$
+= 1
+~ The slowest step sets the overall rate.
+> $k_1$ is smaller, so the first step is the slow one.
+! Rate constants of steps are not added or multiplied.
+@ c1604091-4|Mole concept
+$5$ L of an alkane needs $25$ L of oxygen to burn completely, both at the same temperature and pressure. The alkane is:
+- propane
+- ethane
+- butane
+- isobutane
+= 1
+~ Gas volumes are in the ratio of moles.
+> One mole of $\mathrm{C_nH_{2n+2}}$ needs $\dfrac{3n+1}2$ moles of oxygen.
+> $\dfrac{3n+1}2=5$ gives $n=3$.
+! Butane needs $6.5$ volumes of oxygen.
+@ c1604091-5|p-block elements
+The common uses of silica gel, silicon, silicone and a silicate (zeolite), in this order, are:
+- drying agent, transistor, sealant, ion exchanger
+- ion exchanger, transistor, sealant, drying agent
+- sealant, transistor, ion exchanger, drying agent
+- ion exchanger, sealant, transistor, drying agent
+= 1
+~ Match each material to its key property.
+> Silica gel takes up moisture. Silicon is a semiconductor.
+> Silicones repel water. Zeolites swap ions, as in softening water.
+! Silicon is the element, and silicone is a polymer.
+@ c1604091-6|Chemical bonding
+In which set do all three species have the same shape?
+- $\mathrm{ClF_3,\ XeOF_2,\ XeF_3^+}$
+- $\mathrm{PCl_5,\ IF_5,\ XeO_2F_2}$
+- $\mathrm{BF_3,\ PCl_3,\ XeO_3}$
+- $\mathrm{SF_4,\ XeF_4,\ CCl_4}$
+= 1
+~ Count bonded atoms and lone pairs on the central atom.
+> $\mathrm{ClF_3}$, $\mathrm{XeOF_2}$ and $\mathrm{XeF_3^+}$ each have three bonded atoms and two lone pairs, so they are T-shaped.
+> $\mathrm{BF_3}$ is planar, but $\mathrm{PCl_3}$ is a pyramid.
+! The same number of atoms does not mean the same shape.
+@ c1604091-8|Equilibrium
+For $\mathrm{A(g)+B(g)\rightleftharpoons C(g)+D(g)}$, $\Delta H^\circ=-29.8$ kJ mol⁻¹ and $\Delta S^\circ=-0.100$ kJ K⁻¹ mol⁻¹ at $298$ K. The equilibrium constant at $298$ K is:
+- $1$
+- $10$
+- $1.0\times10^{10}$
+- $1.0\times10^{-10}$
+= 1
+~ $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ=-RT\ln K$.
+> $\Delta G^\circ=-29.8+298\times0.100=0$.
+> $\ln K=0$, so $K=1$.
+! $\Delta G^\circ=0$ gives $K=1$, not $K=0$.
+@ c1604091-10|Hydrocarbons
+A hydrocarbon with seven carbon atoms is made of a neopentyl group and a vinyl group. It is:
+- 4,4-dimethylpent-1-ene
+- 3,3-dimethylpent-1-ene
+- 4,4-dimethylpent-2-ene
+- 2-methylhex-1-ene
+= 1
+~ Neopentyl is $\mathrm{(CH_3)_3C{-}CH_2{-}}$ and vinyl is $\mathrm{{-}CH{=}CH_2}$.
+> Together: $\mathrm{(CH_3)_3C{-}CH_2{-}CH{=}CH_2}$.
+> Number from the double bond: the two methyl groups are on carbon $4$.
+! The double bond gets the lowest number.
+@ c1604091-11|Haloalkanes and haloarenes
+$\mathrm{CH_3MgBr}$ is warmed with methanol. The gas given off is:
+- methane
+- ethane
+- propane
+- $\mathrm{HBr}$
+= 1
+~ The Grignard reagent acts as a strong base.
+> $\mathrm{CH_3MgBr+CH_3OH\to CH_4+Mg(OCH_3)Br}$.
+! An acidic hydrogen is taken before any new C–C bond can form.
+@ c1604091-14|Coordination compounds
+One mole of each complex is treated with $\mathrm{AgNO_3}$ solution. Which uses the most?
+- $\mathrm{[Cr(H_2O)_6]Cl_3}$
+- $\mathrm{[Cr(H_2O)_5Cl]Cl_2}$
+- $\mathrm{Na_3[CrCl_6]}$
+- $\mathrm{Na_2[CrCl_5(H_2O)]}$
+= 1
+~ Only chloride outside the bracket is precipitated.
+> The numbers of free chloride ions are $3$, $2$, $0$ and $0$.
+! The six chlorines in $\mathrm{[CrCl_6]^{3-}}$ are bound to chromium.
+@ c1604091-15|States of matter
+At very high pressure, the compressibility factor of one mole of a van der Waals gas is:
+- $1+\dfrac{Pb}{RT}$
+- $1-\dfrac{Pb}{RT}$
+- $\dfrac{Pb}{RT}$
+- $1-\dfrac b{VRT}$
+= 1
+~ At high pressure $\dfrac a{V^2}$ is small compared with $P$.
+> $P(V-b)=RT$.
+> $\dfrac{PV}{RT}=1+\dfrac{Pb}{RT}$.
+! $Z>1$ here, because the size of the molecules matters most.
+@ c1604091-16|Chemical thermodynamics
+A reaction at $1$ bar does not go by itself at low temperature but does at high temperature. For this reaction:
+- $\Delta H$ and $\Delta S$ are both positive
+- $\Delta H$ and $\Delta S$ are both negative
+- $\Delta H$ is negative and $\Delta S$ is positive
+- $\Delta H$ is positive and $\Delta S$ is negative
+= 1
+~ The sign of $\Delta G=\Delta H-T\Delta S$ must change from plus to minus as $T$ rises.
+> At low $T$, $\Delta G\approx\Delta H>0$.
+> At high $T$, $-T\Delta S$ must be negative, so $\Delta S>0$.
+! If both are negative, the reaction goes at low temperature instead.
+@ c1604091-17|States of matter
+Xenon can be liquefied mainly because of:
+- instantaneous dipole–induced dipole forces
+- dipole–dipole forces
+- ion–dipole forces
+- ionic forces
+= 1
+~ Xenon atoms have no charge and no permanent dipole.
+> Only dispersion (London) forces act between them.
+> Xenon is large and easy to polarise, so these are fairly strong.
+! London forces act between all atoms and molecules.
+@ c1604091-19|Surface chemistry
+Adsorption on a surface is due to van der Waals forces and is reversible. Which statement fits it?
+- The activation energy is low
+- The enthalpy of adsorption is over $100$ kJ mol⁻¹
+- It forms a single layer only
+- It increases as the temperature rises
+= 1
+~ This describes physical adsorption.
+> No chemical bonds form, so the activation energy is small.
+> It gives out about $20$–$40$ kJ mol⁻¹, forms many layers and falls with temperature.
+! The other statements describe chemical adsorption.
+@ c1604091-21|Environmental chemistry
+BOD stands for:
+- Biochemical Oxygen Demand
+- Biochemical Oxidation Demand
+- Bacterial Oxidation Demand
+- Bacterial Oxygen Deficit
+= 1
+~ It is the oxygen that bacteria need to break down the organic matter in a sample of water.
+> Clean water has a BOD below $5$ ppm. Badly polluted water has $17$ ppm or more.
+! A high BOD means more pollution.
+@ c1604091-22|Electrochemistry
+A block of copper is dropped into $1$ M $\mathrm{ZnSO_4}$ solution. What happens?
+- There is no reaction
+- Copper dissolves and zinc is deposited
+- Copper dissolves and hydrogen is given off
+- Copper dissolves and oxygen is given off
+= 1
+~ Compare the standard reduction potentials.
+> $E^\circ$ is $+0.34$ V for $\mathrm{Cu^{2+}/Cu}$ and $-0.76$ V for $\mathrm{Zn^{2+}/Zn}$.
+> Copper cannot reduce $\mathrm{Zn^{2+}}$: the cell potential would be $-1.10$ V.
+! Zinc in copper sulphate does react.
+@ c1604091-23|Amines
+Which reagent can tell primary, secondary and tertiary amines apart?
+- $\mathrm{C_6H_5SO_2Cl}$
+- $\mathrm{CHCl_3}$ with alcoholic $\mathrm{KOH}$
+- $\mathrm{CS_2}$ with $\mathrm{HgCl_2}$
+- $\mathrm{CuCl}$ with $\mathrm{HCl}$
+= 1
+~ This is the Hinsberg test.
+> A primary amine gives a product that dissolves in alkali.
+> A secondary amine gives one that does not. A tertiary amine does not react.
+! The carbylamine test with $\mathrm{CHCl_3}$ only shows primary amines.
+@ c1604091-24|Atomic structure
+The total number of orbitals with principal quantum number $5$ is:
+- $25$
+- $20$
+- $10$
+- $5$
+= 1
+~ The shell $n$ has $n^2$ orbitals.
+> $1+3+5+7+9=25$.
+! It can hold $50$ electrons, two in each orbital.
+@ c1604091-25|s-block elements
+The solubility of the sulphates in water follows the order:
+- $\mathrm{Mg>Ca>Sr>Ba}$
+- $\mathrm{Mg<Ca<Sr<Ba}$
+- $\mathrm{Mg>Sr>Ca>Ba}$
+- $\mathrm{Mg<Sr<Ca<Ba}$
+= 1
+~ Going down the group, hydration energy falls faster than lattice energy.
+> The sulphate ion is large, so the lattice energy changes little.
+> $\mathrm{MgSO_4}$ dissolves well and $\mathrm{BaSO_4}$ hardly at all.
+! Hydroxides go the other way.
+@ c1604091-26|Mole concept
+An organic compound of C, H and S contains $8\%$ sulphur by mass. Its least possible molar mass is (S $=32$):
+- $400$ g mol⁻¹
+- $200$ g mol⁻¹
+- $300$ g mol⁻¹
+- $600$ g mol⁻¹
+= 1
+~ A molecule has at least one sulphur atom.
+> $\dfrac{32}M=0.08$ gives $M=400$.
+! More sulphur atoms would give multiples of $400$.
+@ c1604091-27|Alcohols, phenols and ethers
+Bouveault–Blanc reduction uses:
+- an ester with $\mathrm{Na}$ and $\mathrm{C_2H_5OH}$
+- an anhydride with $\mathrm{LiAlH_4}$
+- a carbonyl compound with $\mathrm{Na/Hg}$ and $\mathrm{HCl}$
+- an acyl halide with $\mathrm{H_2/Pd}$
+= 1
+~ It turns an ester into two alcohols.
+> $\mathrm{RCOOR'\to RCH_2OH+R'OH}$ with sodium in ethanol.
+! An acyl halide with $\mathrm{H_2/Pd}$ is the Rosenmund reduction.
+@ c1604091-29|Mole concept
+$35.5$ g of arsenic acid, $\mathrm{H_3AsO_4}$, is treated with excess $\mathrm{H_2S}$ in concentrated $\mathrm{HCl}$ and reacts fully. The amount of $\mathrm{As_2S_5}$ formed is (As $=75$):
+- $0.125$ mol
+- $0.25$ mol
+- $0.333$ mol
+- $0.50$ mol
+= 1
+~ Arsenic is conserved.
+> $M(\mathrm{H_3AsO_4})=3+75+64=142$, so there is $0.25$ mol.
+> Two moles of the acid give one of $\mathrm{As_2S_5}$.
+! Halve the moles, since the product has two arsenic atoms.
+@ c1604091-30|Solutions
+At $300$ K, $0.01$ g of nitrogen dissolves in a litre of water when its partial pressure is $500$ torr. At $750$ torr the solubility is:
+- $0.015$ g/L
+- $0.02$ g/L
+- $0.0075$ g/L
+- $0.005$ g/L
+= 1
+~ By Henry's law, solubility is in proportion to partial pressure.
+> $0.01\times\dfrac{750}{500}=0.015$ g/L.
+! The law holds only at a fixed temperature.
