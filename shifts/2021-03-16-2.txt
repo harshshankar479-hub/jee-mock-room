@@ -1,0 +1,577 @@
+# JEE Main 2021 · 16 Mar, Shift 2
+@ m2103162-1|Differential equations
+$y$ solves $\dfrac{dy}{dx}+(\tan x)\,y=\sin x$ for $0\le x\le\dfrac{\pi}{3}$, with $y(0)=0$. Find $y\!\left(\dfrac{\pi}{4}\right)$.
+- $\dfrac14\ln2$
+- $\dfrac{1}{2\sqrt2}\ln2$
+- $\ln2$
+- $\dfrac12\ln2$
+= 2
+~ It is linear, with integrating factor $\sec x$.
+> $\dfrac{d}{dx}(y\sec x)=\sin x\sec x=\tan x$.
+> $y\sec x=\ln\sec x+C$, and $y(0)=0$ gives $C=0$.
+> $y=\cos x\,\ln\sec x$. At $\dfrac\pi4$ this is $\dfrac{1}{\sqrt2}\cdot\dfrac12\ln2=\dfrac{\ln2}{2\sqrt2}$.
+! Forgetting the factor $\cos x$ at the end.
+@ m2103162-2|Application of derivatives
+On which set is $f(x)=3\ln\left|\dfrac{x-1}{x+1}\right|-\dfrac{2}{x-1}$ increasing?
+- $(-\infty,-1)\cup\left[\dfrac12,\infty\right)-\{1\}$
+- $\left(-1,\dfrac12\right]$
+- $(-\infty,\infty)-\{-1,1\}$
+- $\left(-\infty,\dfrac12\right]-\{-1\}$
+= 1
+~ Find the sign of $f'$ after joining it into one fraction.
+> $f'(x)=\dfrac{6}{x^2-1}+\dfrac{2}{(x-1)^2}=\dfrac{6(x-1)+2(x+1)}{(x-1)^2(x+1)}=\dfrac{4(2x-1)}{(x-1)^2(x+1)}$.
+> The sign is that of $\dfrac{2x-1}{x+1}$.
+> It is not negative for $x<-1$ or $x\ge\dfrac12$, with $x\ne1$.
+! Cancelling $(x+1)$ or forgetting that it is negative for $x<-1$.
+@ m2103162-3|Vectors
+Let $\vec a=\hat i+2\hat j-3\hat k$ and $\vec b=2\hat i-3\hat j+5\hat k$. If $\vec r\times\vec a=\vec b\times\vec r$, $\vec r\cdot(\alpha\hat i+2\hat j+\hat k)=3$ and $\vec r\cdot(2\hat i+5\hat j-\alpha\hat k)=-1$, find $\alpha+|\vec r|^2$.
+- $9$
+- $15$
+- $13$
+- $11$
+= 2
+~ The cross product condition makes $\vec r$ parallel to $\vec a+\vec b$.
+> $\vec r\times(\vec a+\vec b)=\vec 0$, so $\vec r=\lambda(3,-1,2)$.
+> First dot product: $3\alpha\lambda-2\lambda+2\lambda=3$, so $\alpha\lambda=1$.
+> Second: $6\lambda-5\lambda-2\alpha\lambda=-1$, so $\lambda=1$ and $\alpha=1$.
+> $\alpha+|\vec r|^2=1+14=15$.
+! Taking $\vec r$ parallel to $\vec a-\vec b$. Note $\vec b\times\vec r=-\vec r\times\vec b$.
+@ m2103162-4|Three-dimensional geometry
+The foot of the perpendicular from $(4,3,8)$ to $L_1:\dfrac{x-a}{l}=\dfrac{y-2}{3}=\dfrac{z-b}{4}$ is $(3,5,7)$. Find the shortest distance between $L_1$ and $L_2:\dfrac{x-2}{3}=\dfrac{y-4}{4}=\dfrac{z-5}{5}$.
+- $\dfrac12$
+- $\sqrt{\dfrac23}$
+- $\dfrac{1}{\sqrt6}$
+- $\dfrac{1}{\sqrt3}$
+= 3
+~ Find $l$ from the right angle, then use the formula for skew lines.
+> The perpendicular has direction $(1,-2,1)$, so $l-6+4=0$ and $l=2$.
+> At $(3,5,7)$ the parameter is $1$, so $a=1$ and $b=3$.
+> $(2,3,4)\times(3,4,5)=(-1,2,-1)$, of length $\sqrt6$.
+> Join $(1,2,3)$ to $(2,4,5)$: $(1,2,2)$. Distance $=\dfrac{|-1+4-2|}{\sqrt6}=\dfrac{1}{\sqrt6}$.
+! Finding $a$ and $b$ without checking the parameter at the foot.
+@ m2103162-5|Permutations and combinations
+Sides $AB$, $CD$, $BC$, $DA$ of a rectangle have $5,7,6,9$ points inside them. $\alpha$ is the number of triangles with vertices at these points on different sides, and $\beta$ is the number of such quadrilaterals. Find $\beta-\alpha$.
+- $795$
+- $1173$
+- $1890$
+- $717$
+= 4
+~ Pick one point from each side used.
+> $\alpha=5\cdot6\cdot7+5\cdot6\cdot9+5\cdot7\cdot9+6\cdot7\cdot9=210+270+315+378=1173$.
+> $\beta=5\cdot6\cdot7\cdot9=1890$.
+> $\beta-\alpha=717$.
+! Counting triangles with two vertices on the same side.
+@ m2103162-6|Differentiation
+$f:(0,\infty)\to(0,\infty)$ is twice differentiable with $f(x+1)=x f(x)$, and $g(x)=\ln f(x)$. Find $|g''(5)-g''(1)|$.
+- $\dfrac{205}{144}$
+- $\dfrac{197}{144}$
+- $\dfrac{187}{144}$
+- $1$
+= 1
+~ Taking logs turns the rule into a difference equation for $g$.
+> $g(x+1)-g(x)=\ln x$, so $g''(x+1)-g''(x)=-\dfrac{1}{x^2}$.
+> Adding for $x=1,2,3,4$: $g''(5)-g''(1)=-\left(1+\dfrac14+\dfrac19+\dfrac{1}{16}\right)$.
+> The size is $\dfrac{144+36+16+9}{144}=\dfrac{205}{144}$.
+! Going one term too far and adding $\dfrac{1}{25}$.
+@ m2103162-7|Definite integration
+$[x]$ is the greatest integer not more than $x$. Evaluate $\displaystyle\int_0^{10}\dfrac{[x]\,e^{[x]}}{e^{x-1}}\,dx$.
+- $9(e-1)$
+- $45(e+1)$
+- $45(e-1)$
+- $9(1+e)$
+= 3
+~ Split the range at the whole numbers, where $[x]$ is constant.
+> On $[n,n+1)$: $n\displaystyle\int_n^{n+1}e^{n+1-x}\,dx=n(e-1)$.
+> Adding for $n=0$ to $9$: $(e-1)(0+1+\dots+9)=45(e-1)$.
+! Adding up to $n=10$. The last interval is $[9,10)$.
+@ m2103162-8|Area under curves
+Curve $C_1$ solves $2xy\,\dfrac{dy}{dx}=y^2-x^2$ and $C_2$ solves $\dfrac{dy}{dx}=\dfrac{2xy}{x^2-y^2}$, with $x>0$. Both pass through $(1,1)$. Find the area enclosed by them.
+- $\pi-1$
+- $\dfrac{\pi}{2}-1$
+- $\pi+1$
+- $\dfrac{\pi}{4}+1$
+= 2
+~ Both curves are circles of radius $1$ that pass through the origin.
+> For $C_1$: $\dfrac{2xy\,dy-y^2dx}{x^2}=-dx$, so $\dfrac{y^2}{x}=-x+C$. Through $(1,1)$: $x^2+y^2=2x$.
+> $C_2$ is the same equation with $x$ and $y$ swapped, so it is $x^2+y^2=2y$.
+> The common part is two equal segments, each cut off by a right angle at the centre: $2\left(\dfrac\pi4-\dfrac12\right)=\dfrac\pi2-1$.
+! Counting only one of the two segments.
+@ m2103162-9|Definite integration
+$P(x)=x^2+bx+c$ with real $b,c$. $\displaystyle\int_0^1P(x)\,dx=1$, and $P(x)$ leaves remainder $5$ on division by $x-2$. Find $9(b+c)$.
+- $9$
+- $15$
+- $7$
+- $11$
+= 3
+~ The two conditions are two linear equations in $b$ and $c$.
+> $\dfrac13+\dfrac b2+c=1$, so $3b+6c=4$.
+> $P(2)=4+2b+c=5$, so $c=1-2b$.
+> $3b+6-12b=4$ gives $b=\dfrac29$ and $c=\dfrac59$.
+> $9(b+c)=7$.
+! Using $P(-2)$ for the remainder.
+@ m2103162-10|Sets and relations
+Let $A=\{2,3,4,\dots,30\}$. On $A\times A$, $(a,b)\simeq(c,d)$ means $ad=bc$. How many ordered pairs are equivalent to $(4,3)$, counting itself?
+- $5$
+- $6$
+- $8$
+- $7$
+= 4
+~ The condition says the two pairs have the same ratio.
+> $4d=3c$, so $(c,d)=(4k,3k)$.
+> $2\le3k$ and $4k\le30$ give $k=1,2,\dots,7$.
+> There are $7$ pairs.
+! Limiting $k$ with $3k\le30$. The larger entry $4k$ decides.
+@ m2103162-11|Complex numbers
+Find the least value of $|z|$ that satisfies $2^{\frac{(|z|+3)(|z|-1)}{|z|+1}}\ge\log_{\sqrt2}\left|5\sqrt7+9i\right|$.
+- $2$
+- $3$
+- $8$
+- $\sqrt5$
+= 2
+~ Work out the right side first; it is a power of $2$.
+> $|5\sqrt7+9i|=\sqrt{175+81}=16$, and $\log_{\sqrt2}16=8=2^3$.
+> With $r=|z|$: $\dfrac{(r+3)(r-1)}{r+1}\ge3$, so $r^2-r-6\ge0$.
+> $(r-3)(r+2)\ge0$ with $r\ge0$ gives $r\ge3$.
+! Taking $\log_{\sqrt2}16$ as $4$. The base is $\sqrt2$, so it is $8$.
+@ m2103162-12|Limits and continuity
+Let $\{x\}=x-[x]$ and $f(x)=\dfrac{\cos^{-1}(1-\{x\}^2)\,\sin^{-1}(1-\{x\})}{\{x\}-\{x\}^3}$ for non-zero $x$ near $0$, with $f(0)=\alpha$. For which $\alpha$ is $f$ continuous at $0$?
+- $\alpha=\dfrac{\pi}{\sqrt2}$
+- $\alpha=0$
+- $\alpha=\dfrac{\pi}{4}$
+- No such $\alpha$ exists
+= 4
+~ Find the two one-sided limits separately, as $\{x\}\to0$ on the right and $\{x\}\to1$ on the left.
+> Right: $\dfrac{\cos^{-1}(1-t^2)}{t}\to\sqrt2$ and $\sin^{-1}(1-t)\to\dfrac\pi2$, so the limit is $\dfrac{\pi}{\sqrt2}$.
+> Left: put $\{x\}=1-h$. $\cos^{-1}(1-(1-h)^2)\to\dfrac\pi2$, and $\dfrac{\sin^{-1}h}{(1-h)\,h\,(2-h)}\to\dfrac12$, so the limit is $\dfrac\pi4$.
+> They are different, so no $\alpha$ works.
+! Using $\{x\}\to0$ on both sides. Just to the left of $0$, $\{x\}$ is close to $1$.
+@ m2103162-13|Inverse trigonometric functions
+How many real $x$ satisfy $\sin^{-1}\dfrac{3x}{5}+\sin^{-1}\dfrac{4x}{5}=\sin^{-1}x$, with principal values?
+- $3$
+- $2$
+- $1$
+- $0$
+= 1
+~ Take the sine of both sides, then check each root in the original equation.
+> $\dfrac{3x}{25}\sqrt{25-16x^2}+\dfrac{4x}{25}\sqrt{25-9x^2}=x$.
+> Either $x=0$, or $3\sqrt{25-16x^2}+4\sqrt{25-9x^2}=25$.
+> The left side of the second falls as $x^2$ grows, and $x^2=1$ gives $9+16=25$. So $x=\pm1$.
+> All three, $0,1,-1$, satisfy the original equation.
+! Cancelling $x$ and losing the root $x=0$.
+@ m2103162-14|Circles
+The circle $x^2+y^2+ax+2ay+c=0$ with $a<0$ cuts chords of length $2\sqrt2$ and $2\sqrt5$ on the $x$-axis and $y$-axis. Find the shortest distance from the origin to a tangent of this circle that is perpendicular to $x+2y=0$.
+- $\sqrt{11}$
+- $\sqrt7$
+- $\sqrt6$
+- $\sqrt{10}$
+= 3
+~ The intercept lengths are $2\sqrt{g^2-c}$ and $2\sqrt{f^2-c}$.
+> $\dfrac{a^2}{4}-c=2$ and $a^2-c=5$, so $a^2=4$, $a=-2$ and $c=-1$.
+> The centre is $(1,2)$ and $r^2=1+4+1=6$.
+> The tangent is $y=2x+k$. Its distance from $(1,2)$ is $\dfrac{|k|}{\sqrt5}=\sqrt6$.
+> Its distance from the origin is also $\dfrac{|k|}{\sqrt5}=\sqrt6$.
+! Giving the tangent the slope $-\dfrac12$ of the given line.
+@ m2103162-15|Coordinate geometry
+Triangle $ABC$ has $A(-1,1)$, $B(3,4)$ and $C(2,0)$. The line $y=mx$, $m>0$, meets $AC$ at $P$ and $BC$ at $Q$. The area of $ABC$ is $3$ times the area of $PQC$. Find $m$.
+- $\dfrac{4}{15}$
+- $1$
+- $2$
+- $3$
+= 2
+~ The triangles share the angle at $C$, so the area ratio is $\dfrac{CP}{CA}\cdot\dfrac{CQ}{CB}$.
+> On $AC$, $y=\dfrac{2-x}{3}$ gives $y_P=\dfrac{2m}{3m+1}$, so $\dfrac{CP}{CA}=\dfrac{2m}{3m+1}$.
+> On $BC$, $y=4(x-2)$ gives $y_Q=\dfrac{8m}{4-m}$, so $\dfrac{CQ}{CB}=\dfrac{2m}{4-m}$.
+> $\dfrac{4m^2}{(3m+1)(4-m)}=\dfrac13$ becomes $15m^2-11m-4=0$.
+> The positive root is $m=1$.
+! Keeping the root $m=-\dfrac{4}{15}$ with its sign dropped.
+@ m2103162-16|Probability
+A six-digit number is made from the digits $0$ to $6$ without repetition. Find the probability that it is divisible by $3$.
+- $\dfrac{9}{56}$
+- $\dfrac49$
+- $\dfrac37$
+- $\dfrac{11}{27}$
+= 2
+~ One digit is left out, and the sum of the rest must be a multiple of $3$.
+> All seven digits add up to $21$, so the digit left out must be $0$, $3$ or $6$.
+> Leaving out $0$: $6!=720$ numbers. Leaving out $3$ or $6$: $5\times5!=600$ each.
+> Total with no condition: $6\times6\times5\times4\times3\times2=4320$.
+> Probability $=\dfrac{1920}{4320}=\dfrac49$.
+! Giving $\dfrac37$ by treating the seven choices as equally likely. Numbers cannot start with $0$.
+@ m2103162-17|Sequences and series
+$\dfrac{1}{16},a,b$ are in GP and $\dfrac1a,\dfrac1b,6$ are in AP, with $a,b>0$. Find $72(a+b)$.
+= 14
+~ Write $b$ in terms of $a$ from the GP and put it in the AP condition.
+> $a^2=\dfrac{b}{16}$, so $b=16a^2$.
+> $\dfrac2b=\dfrac1a+6$ becomes $\dfrac{1}{8a^2}=\dfrac1a+6$, so $48a^2+8a-1=0$.
+> The positive root is $a=\dfrac{1}{12}$, and $b=\dfrac19$.
+> $72\left(\dfrac{1}{12}+\dfrac19\right)=6+8=14$.
+! Keeping the negative root $a=-\dfrac14$.
+@ m2103162-18|Indefinite integration
+For $x>0$, $\displaystyle\int\dfrac{(x^2-1)+\tan^{-1}\left(\frac{x^2+1}{x}\right)}{(x^4+3x^2+1)\tan^{-1}\left(\frac{x^2+1}{x}\right)}dx=\alpha\ln\left(\tan^{-1}\dfrac{x^2+1}{x}\right)+\beta\tan^{-1}\dfrac{\gamma(x^2-1)}{x}+\delta\tan^{-1}\dfrac{x^2+1}{x}+C$. Find $10(\alpha+\beta\gamma+\delta)$.
+= 6
+~ Split the integral in two and use $u=x+\dfrac1x$, for which $u^2+1=\dfrac{x^4+3x^2+1}{x^2}$.
+> First part: $\displaystyle\int\dfrac{du}{(u^2+1)\tan^{-1}u}=\ln(\tan^{-1}u)$, so $\alpha=1$.
+> Second part: $\displaystyle\int\dfrac{dx}{x^4+3x^2+1}=\dfrac12\int\dfrac{\left(1+\frac{1}{x^2}\right)-\left(1-\frac{1}{x^2}\right)}{x^2+3+\frac{1}{x^2}}dx$.
+> With $v=x-\dfrac1x$ this is $\dfrac{1}{2\sqrt5}\tan^{-1}\dfrac{v}{\sqrt5}-\dfrac12\tan^{-1}u$.
+> So $\beta\gamma=\dfrac{1}{2\sqrt5}\cdot\dfrac{1}{\sqrt5}=\dfrac{1}{10}$ and $\delta=-\dfrac12$.
+> $10\left(1+\dfrac{1}{10}-\dfrac12\right)=6$.
+! Losing the minus sign on $\delta$.
+@ m2103162-19|Limits and continuity
+$f(x)=x+a$ for $x<0$ and $|x-1|$ for $x\ge0$. $g(x)=x+1$ for $x<0$ and $(x-1)^2+b$ for $x\ge0$. Here $a,b\ge0$, and $g(f(x))$ is continuous for all real $x$. Find $a+b$.
+= 1
+~ Check the points where $f$ jumps and where $f$ changes sign.
+> At $x=0$ the left value of $f$ is $a$ and the right value is $1$. So $g(a)=g(1)$, which gives $(a-1)^2+b=b$ and $a=1$.
+> At $x=-a=-1$, $f$ goes from negative to positive through $0$. So $g$ must be continuous at $0$: $1=1+b$ and $b=0$.
+> $a+b=1$.
+! Checking only $x=0$ and missing the point where $f(x)=0$.
+@ m2103162-20|Statistics
+One set of $10$ observations has mean $2$ and variance $2$. Another set of $n$ observations has mean $3$ and variance $1$. Together they have variance $\dfrac{17}{9}$. Find $n$.
+= 5
+~ The combined variance is $\dfrac{n_1\sigma_1^2+n_2\sigma_2^2}{n_1+n_2}+\dfrac{n_1n_2(\bar x_1-\bar x_2)^2}{(n_1+n_2)^2}$.
+> $\dfrac{20+n}{10+n}+\dfrac{10n}{(10+n)^2}=\dfrac{17}{9}$.
+> $9\left[(20+n)(10+n)+10n\right]=17(10+n)^2$ becomes $8n^2-20n-100=0$.
+> $2n^2-5n-25=0$ gives $n=5$.
+! Leaving out the term for the difference of the means.
+@ m2103162-21|Matrices and determinants
+$A=XB$, where $A=\begin{bmatrix}a_1\\a_2\end{bmatrix}$, $B=\begin{bmatrix}b_1\\b_2\end{bmatrix}$ and $X=\dfrac{1}{\sqrt3}\begin{bmatrix}1&-1\\1&k\end{bmatrix}$. If $a_1^2+a_2^2=\dfrac23(b_1^2+b_2^2)$ for all real $b_1,b_2$, find $k$.
+= 1
+~ Write $a_1$ and $a_2$ in terms of $b_1,b_2$ and compare coefficients.
+> $a_1=\dfrac{b_1-b_2}{\sqrt3}$ and $a_2=\dfrac{b_1+kb_2}{\sqrt3}$.
+> $a_1^2+a_2^2=\dfrac13\left[2b_1^2+(1+k^2)b_2^2+2(k-1)b_1b_2\right]$.
+> The product term must vanish, so $k=1$. Then $1+k^2=2$ also matches.
+! Using only $k^2=1$ and keeping $k=-1$ as well.
+@ p2103162-1|Circular motion
+Statement I: a cyclist at $7$ km/h takes a sharp circular turn of radius $2$ m on a level road with $\mu_s=0.2$ and does not slip. Statement II: if the road is banked at $45^\circ$, the cyclist can go round the same turn at $18.5$ km/h without slipping. Take $g=9.8\ \mathrm{m/s^2}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Compare $v^2$ with the limits set by friction.
+> Level road: the limit is $v^2=\mu rg=0.2\times2\times9.8=3.92$. Here $v=1.94$ m/s and $v^2=3.78$, so there is no slipping.
+> Banked at $45^\circ$: the upper limit is $v^2=rg\dfrac{1+\mu}{1-\mu}=19.6\times1.5=29.4$, and the lower limit is $19.6\times\dfrac{0.8}{1.2}=13.1$.
+> $18.5$ km/h is $5.14$ m/s and $v^2=26.4$, which is between the limits.
+> Both statements are true.
+! Checking the banked road with $v^2=rg\tan\theta=19.6$ only. Friction allows more.
+@ p2103162-2|Conservation of momentum
+A $10$ g bullet hits and sticks in a $5.99$ kg block hung by two long cords. They swing up through a vertical height of $9.8$ cm. Take $g=9.8\ \mathrm{m/s^2}$. What was the speed of the bullet?
+- $841.4$ m/s
+- $811.4$ m/s
+- $831.4$ m/s
+- $821.4$ m/s
+= 3
+~ Use momentum for the collision and energy for the swing.
+> After the collision $V=\sqrt{2gh}=\sqrt{2\times9.8\times0.098}=1.386$ m/s.
+> Momentum: $0.01\,v=6.00\times1.386$.
+> $v\approx831$ m/s.
+! Using energy conservation for the collision. Much of the energy is lost there.
+@ p2103162-3|Motion in a plane
+A mosquito moves with velocity $\vec v=0.5t^2\,\hat i+3t\,\hat j+9\,\hat k$ m/s. What angle does its velocity make with the $x$-axis at $t=2$ s?
+- $\cos^{-1}\dfrac{2}{11}$
+- $\cos^{-1}\dfrac{6}{11}$
+- $\cos^{-1}\dfrac{9}{11}$
+- $\tan^{-1}\dfrac{2}{11}$
+= 1
+~ The cosine of the angle with an axis is that component divided by the speed.
+> At $t=2$: $\vec v=2\hat i+6\hat j+9\hat k$.
+> $|\vec v|=\sqrt{4+36+81}=11$ m/s.
+> $\cos\theta=\dfrac{2}{11}$.
+! Leaving out the constant $9\hat k$ when finding the speed.
+@ p2103162-4|Dual nature of matter
+How does red light differ from blue light?
+- It has a longer wavelength and more energetic photons
+- It has a shorter wavelength and more energetic photons
+- It has a shorter wavelength and less energetic photons
+- It has a longer wavelength and less energetic photons
+= 4
+~ Photon energy is $E=\dfrac{hc}{\lambda}$.
+> Red light is at the long wavelength end of the visible range.
+> A longer wavelength means a lower photon energy.
+! Linking a long wavelength with high energy.
+@ p2103162-5|Dual nature of matter
+An electron and a proton are each accelerated from rest through $100$ V. Their masses are $0.00055$ u and $1.00727$ u. Find the ratio of their de Broglie wavelengths, electron to proton, nearly.
+- $1830:1$
+- $43:1$
+- $1:43$
+- $1:1830$
+= 2
+~ At equal charge and voltage, $\lambda\propto\dfrac{1}{\sqrt m}$.
+> $\dfrac{\lambda_e}{\lambda_p}=\sqrt{\dfrac{1.00727}{0.00055}}=\sqrt{1831}\approx43$.
+! Forgetting the square root, which gives $1830$.
+@ p2103162-6|Kinetic theory
+What is the mean free path of oxygen molecules at $27\ ^\circ$C and $1.01\times10^5$ Pa? The molecular diameter is $0.3$ nm and $k=1.38\times10^{-23}$ J/K.
+- $58$ nm
+- $32$ nm
+- $86$ nm
+- $102$ nm
+= 4
+~ $\lambda=\dfrac{kT}{\sqrt2\,\pi d^2P}$.
+> $kT=1.38\times10^{-23}\times300=4.14\times10^{-21}$ J.
+> $\sqrt2\,\pi d^2P=1.414\times3.1416\times9\times10^{-20}\times1.01\times10^5=4.04\times10^{-14}$.
+> $\lambda=1.02\times10^{-7}$ m $=102$ nm.
+! Using the radius in place of the diameter.
+@ p2103162-7|Moving charges and magnetism
+A charge $Q$ moves through a small displacement $d\vec l$ in a magnetic field $\vec B$. What work does the magnetic field do on it?
+- $QBv\,dl$
+- Zero
+- $\dfrac{QB}{dl}$
+- $QB\,dl$
+= 2
+~ The magnetic force is always at right angles to the velocity.
+> $\vec F=Q\,\vec v\times\vec B$, and $d\vec l$ is along $\vec v$.
+> $dW=\vec F\cdot d\vec l=0$.
+! Multiplying the size of the force by the distance and ignoring the angle.
+@ p2103162-8|Errors and measurement
+Young's modulus is found by loading a wire. Measured values and least counts: radius $0.2$ cm ($0.001$ cm), length $1$ m ($1$ mm), load $1$ kg ($1$ g), extension $0.5$ cm ($0.001$ cm). Find the largest percentage error in Young's modulus.
+- $0.14\%$
+- $0.9\%$
+- $1.4\%$
+- $9\%$
+= 3
+~ $Y=\dfrac{MgL}{\pi r^2l}$, so the relative errors add, with that of $r$ doubled.
+> Load: $\dfrac{1}{1000}=0.1\%$. Length: $\dfrac{1}{1000}=0.1\%$.
+> Radius: $2\times\dfrac{0.001}{0.2}=1.0\%$. Extension: $\dfrac{0.001}{0.5}=0.2\%$.
+> Total $=1.4\%$.
+! Not doubling the error of the radius, which gives $0.9\%$.
+@ p2103162-9|Current electricity
+A resistor gives out $500$ J in $20$ s when it carries $1.5$ A. How much energy does it give out in $20$ s when it carries $3$ A?
+- $500$ J
+- $1000$ J
+- $1500$ J
+- $2000$ J
+= 4
+~ $H=I^2Rt$, so at fixed $R$ and $t$ the heat varies as $I^2$.
+> The current is doubled, so the heat is $4$ times as large.
+> $H=4\times500=2000$ J.
+! Doubling the heat instead of multiplying by four.
+@ p2103162-10|Electrostatics
+A long uniform line charge of $8$ nC/m lies along the $z$-axis. Find the electric flux density $D=\varepsilon_0E$ where the plane $x=3$ m cuts the $x$-axis.
+- $0.424\ \mathrm{nC/m^2}$
+- $47.88\ \mathrm{nC/m^2}$
+- $0.07\ \mathrm{nC/m^2}$
+- $4.0\ \mathrm{nC/m^2}$
+= 1
+~ Gauss's law for a cylinder of radius $r$ around the line gives $D=\dfrac{\lambda}{2\pi r}$.
+> The point is at $r=3$ m.
+> $D=\dfrac{8}{2\pi\times3}=0.424\ \mathrm{nC/m^2}$.
+! Calculating $E$ in V/m ($47.9$) and giving it the unit of $D$.
+@ p2103162-11|Electromagnetic induction
+The magnetic field in a region is $\vec B=B_0\left(\dfrac xa\right)\hat k$. A square loop of side $d$ lies in the $xy$-plane with sides parallel to the axes, and moves with constant velocity $v_0\hat i$. Find the emf induced in it.
+- $\dfrac{B_0v_0d^2}{2a}$
+- $\dfrac{B_0v_0d^2}{a}$
+- $\dfrac{B_0v_0^2d}{2a}$
+- $\dfrac{B_0v_0d}{2a}$
+= 2
+~ Only the two sides at right angles to the motion have an emf, and the field is different at each.
+> Let the left side be at $x$. Its emf is $B_0\dfrac xa\,dv_0$. For the right side it is $B_0\dfrac{x+d}{a}\,dv_0$.
+> The two oppose each other round the loop, so the net emf is $\dfrac{B_0v_0d^2}{a}$.
+! Saying the emf is zero because the loop moves at constant velocity. The field is not uniform.
+@ p2103162-12|Rotational motion
+A solid disc rolls without slipping down an incline of angle $\theta$. Its acceleration is $\dfrac2b\,g\sin\theta$. Find $b$.
+= 3
+~ For rolling, $a=\dfrac{g\sin\theta}{1+I/(mr^2)}$.
+> For a disc $\dfrac{I}{mr^2}=\dfrac12$.
+> $a=\dfrac{g\sin\theta}{3/2}=\dfrac23g\sin\theta$, so $b=3$.
+! Using the value $\dfrac25$ of a solid sphere.
+@ p2103162-13|Current electricity
+A resistor carrying $2$ mA gives out $10$ mJ of heat in $1$ s. Find its resistance in ohms.
+= 2500
+~ The heat per second is $I^2R$.
+> $R=\dfrac{10\times10^{-3}}{(2\times10^{-3})^2}=\dfrac{10^{-2}}{4\times10^{-6}}=2500\ \Omega$.
+! Squaring $2$ but not the $10^{-3}$.
+@ p2103162-14|Capacitors
+A parallel-plate capacitor has plates of area $2\ \mathrm{m^2}$ that are $1$ m apart. A dielectric slab of the same area, thickness $0.5$ m and dielectric constant $3.2$ is put between them. The capacitance is $x\varepsilon_0$ in SI units. Find $x$ to the nearest integer, ignoring edge effects.
+= 3
+~ A slab of thickness $t$ acts like an air gap of $\dfrac{t}{K}$.
+> $C=\dfrac{\varepsilon_0A}{(d-t)+\frac tK}=\dfrac{2\varepsilon_0}{0.5+0.156}$.
+> $C=3.05\,\varepsilon_0$, so $x=3$.
+! Adding the two halves as capacitors in parallel. They are in series.
+@ p2103162-15|Gravitation
+Treat the Earth as a uniform sphere of mass $M$ and radius $R$. The energy needed to take all its mass apart to infinity is $\dfrac x5\cdot\dfrac{GM^2}{R}$. Find $x$.
+= 3
+~ Build the sphere shell by shell and add up the energies.
+> With mass $m=M\dfrac{r^3}{R^3}$ already in place, a shell $dm=\dfrac{3Mr^2}{R^3}dr$ adds $-\dfrac{Gm\,dm}{r}$.
+> The total is $-\displaystyle\int_0^R\dfrac{3GM^2r^4}{R^6}\,dr=-\dfrac35\dfrac{GM^2}{R}$.
+> So $x=3$.
+! Using $\dfrac{GM^2}{R}$, as if all the mass were moved together.
+@ p2103162-16|Motion in a plane
+A force $(2\hat i+3\hat j+5\hat k)$ N acts on a $2$ kg body that starts from rest at the origin. At $t=4$ s it is at $(8,b,20)$ m. Find $b$.
+= 12
+~ With constant acceleration from rest, $\vec r=\dfrac12\vec at^2$.
+> $a_y=\dfrac32=1.5\ \mathrm{m/s^2}$.
+> $b=\dfrac12\times1.5\times16=12$ m.
+! Forgetting to divide the force by the mass.
+@ p2103162-17|Waves and sound
+A closed pipe of length $L$ holds gas of density $\rho_1$, and an open pipe holds gas of density $\rho_2$. The gases have equal compressibility, and the pipes have the same first overtone frequency. The open pipe's length is $\dfrac x3L\sqrt{\dfrac{\rho_1}{\rho_2}}$. Find $x$.
+= 4
+~ The first overtone is the third harmonic of a closed pipe and the second harmonic of an open one.
+> $\dfrac{3v_1}{4L}=\dfrac{2v_2}{2L'}$, so $L'=\dfrac43L\cdot\dfrac{v_2}{v_1}$.
+> At equal compressibility $v\propto\dfrac{1}{\sqrt\rho}$, so $\dfrac{v_2}{v_1}=\sqrt{\dfrac{\rho_1}{\rho_2}}$.
+> So $x=4$.
+! Using the second harmonic for the closed pipe. It has only odd harmonics.
+@ p2103162-18|Motion in a plane
+A swimmer can swim at $12$ km/h in still water. A river flows at $6$ km/h. At what angle to the direction of flow, in degrees, must he swim to land at the point directly opposite?
+= 120
+~ His velocity component along the river must cancel the flow.
+> Let $\theta$ be the angle from the flow direction: $12\cos\theta=-6$.
+> $\cos\theta=-\dfrac12$, so $\theta=120^\circ$.
+! Giving $30^\circ$, which is measured from the straight line across.
+@ c2103162-1|Organic analysis
+Match the test or reagent with what it detects. (a) Lassaigne's test, (b) copper(II) oxide, (c) silver nitrate, (d) sodium fusion extract with acetic acid and lead acetate gives a black precipitate. (i) carbon, (ii) sulphur, (iii) N, S, P and halogens, (iv) halogens only.
+- a-iii, b-i, c-ii, d-iv
+- a-i, b-iv, c-iii, d-ii
+- a-iii, b-i, c-iv, d-ii
+- a-i, b-ii, c-iv, d-iii
+= 3
+~ Recall the reaction behind each test.
+> The sodium fusion extract is used to detect N, S, P and halogens, a-iii.
+> $\mathrm{CuO}$ oxidises carbon to $\mathrm{CO_2}$, which turns lime water milky, b-i.
+> Silver nitrate gives silver halide precipitates, c-iv.
+> Lead acetate gives black $\mathrm{PbS}$ with sulphide, d-ii.
+! Linking silver nitrate with sulphur. Its use here is for halide ions.
+@ c2103162-2|p-block elements
+What volumes of $1$ M $\mathrm{NaOH}$ neutralise (i) $50$ mL of $1$ M $\mathrm{H_3PO_3}$ and (ii) $100$ mL of $2$ M $\mathrm{H_3PO_2}$?
+- $100$ mL and $100$ mL
+- $100$ mL and $200$ mL
+- $50$ mL and $50$ mL
+- $150$ mL and $600$ mL
+= 2
+~ Only hydrogen atoms bonded to oxygen are acidic.
+> $\mathrm{H_3PO_3}$ has two P–OH groups, so $50$ mmol needs $100$ mmol of $\mathrm{NaOH}$: $100$ mL.
+> $\mathrm{H_3PO_2}$ has one P–OH group, so $200$ mmol needs $200$ mmol of $\mathrm{NaOH}$: $200$ mL.
+! Counting all three hydrogens as acidic.
+@ c2103162-3|Periodic properties
+Elements X, Y and Z have atomic numbers $33$, $53$ and $83$. They are, in order,
+- a metalloid, a non-metal and a metal
+- a metal, a metalloid and a non-metal
+- a non-metal, a metalloid and a metal
+- a metalloid, a metal and a non-metal
+= 1
+~ Name the elements first.
+> $33$ is arsenic, a metalloid.
+> $53$ is iodine, a non-metal.
+> $83$ is bismuth, a metal.
+! Calling bismuth a metalloid. Metallic character grows down group 15.
+@ c2103162-4|Amines
+An alkyl halide is heated with ammonia, and the mixture is then treated with $\mathrm{NaOH}$ to give primary, secondary and tertiary amines. What is the $\mathrm{NaOH}$ for?
+- To make the alkyl halide more reactive
+- To remove unreacted alkyl halide
+- To make ammonia a stronger nucleophile
+- To set the free amines loose from their ammonium salts
+= 4
+~ The reaction first gives substituted ammonium halides.
+> $\mathrm{RX+NH_3\to RNH_3^+X^-}$, and further alkylation gives the salts of the other amines.
+> $\mathrm{NaOH}$ takes a proton from each salt: $\mathrm{RNH_3^+X^-+NaOH\to RNH_2+H_2O+NaX}$.
+! Thinking that the base takes part in the substitution step.
+@ c2103162-5|Biomolecules
+Which force mainly holds the secondary structure of a protein in place?
+- Peptide bonds
+- Hydrogen bonds
+- Glycosidic bonds
+- Disulphide bonds
+= 2
+~ The secondary structure is the $\alpha$-helix or the $\beta$-pleated sheet.
+> Both are held by hydrogen bonds between the $\mathrm{C{=}O}$ and $\mathrm{N{-}H}$ groups of the peptide chain.
+> Peptide bonds make the primary structure. Disulphide bonds help to hold the tertiary structure.
+! Choosing peptide bonds, which join the amino acids in order.
+@ c2103162-6|Periodic properties
+Two elements have first and second ionisation energies in kJ/mol: X has $495$ and $4563$, Y has $731$ and $1450$. Identify them.
+- X is Mg, Y is Na
+- X is Na, Y is K
+- X is Na, Y is Mg
+- X is Mg, Y is Al
+= 3
+~ A very large jump shows that a noble gas core has been reached.
+> For X the second value is over nine times the first, so X has one valence electron: Na.
+> For Y there is no large jump between the two, so Y has at least two valence electrons: Mg.
+! Comparing only the first ionisation energies.
+@ c2103162-7|d- and f-block elements
+Arrange these in increasing order of spin-only magnetic moment: (a) $\mathrm{(NH_4)_2[Ce(NO_3)_6]}$, (b) $\mathrm{Gd(NO_3)_3}$, (c) $\mathrm{Eu(NO_3)_3}$. Atomic numbers: Ce $58$, Eu $63$, Gd $64$.
+- a < b < c
+- a < c < b
+- b < a < c
+- c < a < b
+= 2
+~ Find the number of $4f$ electrons in each ion; all are high spin.
+> $\mathrm{Ce^{4+}}$ is $4f^0$, with no unpaired electrons.
+> $\mathrm{Eu^{3+}}$ is $4f^6$, with $6$ unpaired. $\mathrm{Gd^{3+}}$ is $4f^7$, with $7$.
+> The order is a < c < b.
+! Taking cerium as $+3$. Two $\mathrm{NH_4^+}$ and six $\mathrm{NO_3^-}$ make it $+4$.
+@ c2103162-8|Amines
+Statement I: sodium hydride can be used as an oxidising agent. Statement II: the lone pair on the nitrogen of pyridine makes it basic.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ Look at what the hydride ion does, and at where pyridine's lone pair sits.
+> $\mathrm{H^-}$ in $\mathrm{NaH}$ gives up electrons, so $\mathrm{NaH}$ is a reducing agent and a strong base. Statement I is false.
+> The lone pair of pyridine is in an $sp^2$ orbital, outside the aromatic $\pi$ system, so it can accept a proton. Statement II is true.
+! Mixing up pyridine with pyrrole, whose lone pair is part of the ring's aromatic system.
+@ c2103162-9|Coordination compounds
+$\mathrm{[Ti(H_2O)_6]^{3+}}$ absorbs light of $498$ nm in a d-d transition. Its octahedral splitting energy is $x\times10^{-19}$ J. Find $x$ to the nearest integer. Take $h=6.626\times10^{-34}$ J s and $c=3\times10^8$ m/s.
+= 4
+~ For a $d^1$ ion the photon energy equals $\Delta_o$.
+> $\Delta_o=\dfrac{hc}{\lambda}=\dfrac{6.626\times10^{-34}\times3\times10^8}{498\times10^{-9}}=3.99\times10^{-19}$ J.
+> So $x=4$.
+! A slip in changing nanometres to metres.
+@ c2103162-10|Electrochemistry
+A $5.0\ \mathrm{mmol\,dm^{-3}}$ solution of $\mathrm{KCl}$ has a conductance of $0.55$ mS in a cell of cell constant $1.3\ \mathrm{cm^{-1}}$. Find its molar conductivity in $\mathrm{mS\,m^2\,mol^{-1}}$ to the nearest integer.
+= 14
+~ First $\kappa=G\times$ cell constant, then $\Lambda_m=\dfrac{\kappa}{c}$ in SI units.
+> $\kappa=0.55\times1.3=0.715\ \mathrm{mS/cm}=71.5\ \mathrm{mS/m}$.
+> $c=5.0\ \mathrm{mmol/dm^3}=5.0\ \mathrm{mol/m^3}$.
+> $\Lambda_m=\dfrac{71.5}{5.0}=14.3\ \mathrm{mS\,m^2\,mol^{-1}}$.
+! Changing $\mathrm{cm^{-1}}$ to $\mathrm{m^{-1}}$ by dividing by $100$ instead of multiplying.
+@ c2103162-11|Chemical thermodynamics
+$50$ g of iron reacts fully with $\mathrm{HCl}$ at $298$ K to give $\mathrm{FeCl_2}$ and hydrogen, which expands against a constant pressure of $1$ bar. How much work, in joules, does the gas do on the surroundings? Round to the nearest integer. Take $R=8.314\ \mathrm{J\,K^{-1}mol^{-1}}$ and Fe $55.85$.
+= 2218
+~ The work against constant pressure is $P\Delta V=\Delta n_gRT$.
+> $\mathrm{Fe+2HCl\to FeCl_2+H_2}$, so moles of $\mathrm{H_2}=\dfrac{50}{55.85}=0.8953$.
+> Work $=0.8953\times8.314\times298\approx2218$ J.
+! Using the formula for reversible expansion, with a logarithm.
+@ c2103162-12|Atomic structure
+How many orbitals have $n=5$ and $m_l=+2$?
+= 3
+~ $m_l=+2$ needs $l\ge2$, and $l$ can go up to $n-1$.
+> With $n=5$, $l$ can be $2$, $3$ or $4$.
+> Each of these subshells has exactly one orbital with $m_l=+2$, so the answer is $3$.
+! Counting electrons, which would be $6$.
+@ c2103162-13|Chemical kinetics
+A and B decompose by first-order kinetics with half-lives of $54.0$ min and $18.0$ min. Equal concentrations are mixed and they do not react with each other. After how many minutes is $[\mathrm A]$ sixteen times $[\mathrm B]$?
+= 108
+~ Write each concentration as a power of $\dfrac12$ and divide.
+> $\dfrac{[\mathrm A]}{[\mathrm B]}=2^{\,t/18-t/54}=2^{\,t/27}$.
+> $2^{t/27}=16=2^4$, so $t=108$ min.
+! Subtracting the half-lives instead of their reciprocals.
+@ c2103162-14|Organic analysis
+In Dumas' method, $0.1840$ g of an organic compound gives $30$ mL of nitrogen collected over water at $287$ K and $758$ mm Hg. The aqueous tension is $14$ mm Hg. Find the percentage of nitrogen to the nearest integer.
+= 19
+~ Take away the water vapour pressure, change to STP, then find the mass.
+> The dry gas pressure is $758-14=744$ mm Hg.
+> $V_{STP}=\dfrac{744\times30}{287}\times\dfrac{273}{760}=27.94$ mL.
+> $\%\mathrm N=\dfrac{28}{22400}\times\dfrac{27.94}{0.1840}\times100=18.98\approx19$.
+! Forgetting the aqueous tension.
+@ c2103162-15|Mole concept
+$35$ mL of $0.15$ M lead nitrate is mixed with $20$ mL of $0.12$ M chromium(III) sulphate. The lead sulphate formed is $x\times10^{-5}$ mol. Find $x$.
+= 525
+~ Find the limiting ion for $\mathrm{Pb^{2+}+SO_4^{2-}\to PbSO_4}$.
+> $\mathrm{Pb^{2+}}$: $35\times0.15=5.25$ mmol.
+> $\mathrm{SO_4^{2-}}$: $3\times20\times0.12=7.2$ mmol, as each $\mathrm{Cr_2(SO_4)_3}$ gives three.
+> Lead is limiting: $5.25$ mmol $=525\times10^{-5}$ mol.
+! Taking $2.4$ mmol of sulphate by forgetting the factor $3$.
+@ c2103162-16|Equilibrium
+For $\mathrm{H_2SO_3}$, $K_{a1}=1.7\times10^{-2}$ and $K_{a2}=6.4\times10^{-8}$. Find the pH of a $0.588$ M solution, to the nearest integer.
+= 1
+~ The second step adds almost no $\mathrm{H^+}$, so use only the first.
+> $\dfrac{x^2}{0.588-x}=0.017$, so $x^2+0.017x-0.0100=0$.
+> $x=0.092$ M.
+> $\mathrm{pH}=-\log0.092=1.04\approx1$.
+! Taking the first step as complete, which gives $[\mathrm{H^+}]=0.588$ M and a pH of about $0.2$.
+@ c2103162-17|Solutions
+At $363$ K pure A has a vapour pressure of $21$ kPa and pure B of $18$ kPa. One mole of A is mixed with two moles of B to make an ideal solution. Find its vapour pressure in kPa.
+= 19
+~ Raoult's law: $P=x_AP_A^\circ+x_BP_B^\circ$.
+> $x_A=\dfrac13$ and $x_B=\dfrac23$.
+> $P=7+12=19$ kPa.
+! Taking the simple average, which needs equal moles.
