@@ -1,0 +1,636 @@
+# JEE Main 2020 · 6 Sep, Shift 2
+@ p2009062-1|Electromagnetic waves
+In a plane wave $\vec B = 1.2\times10^{-7}\sin(0.5\times10^3x+1.5\times10^{11}t)\,\hat k$ T. The electric field in V/m is ($c = 3\times10^8$ m/s)
+- $36\sin(10^3x+1.5\times10^{11}t)\,\hat i$
+- $36\sin(0.5\times10^3x+1.5\times10^{11}t)\,\hat k$
+- $36\sin(10^3x+0.5\times10^{11}t)\,\hat j$
+- $-36\sin(0.5\times10^3x+1.5\times10^{11}t)\,\hat j$
+= 4
+~ $E_0 = cB_0$, and $\vec E\times\vec B$ gives the direction of travel.
+> $E_0 = 36$ V/m with the same phase as $\vec B$.
+> The wave goes along $-x$, and $(-\hat j)\times\hat k = -\hat i$.
+! Taking the plus sign in the phase as travel along $+x$.
+@ p2009062-2|Conservation of momentum
+Particle A of mass $m_1$ moving at $(\sqrt3\hat i+\hat j)$ m/s hits B of mass $m_2$ at rest, where $m_1 = 2m_2$. After the collision A moves at $(\hat i+\sqrt3\hat j)$ m/s. The angle between the final velocities is
+- $105^\circ$
+- $15^\circ$
+- $45^\circ$
+- $60^\circ$
+= 1
+~ Find the velocity of B from momentum.
+> $\vec v_B = 2(\sqrt3-1)(\hat i-\hat j)$, which points at $-45^\circ$.
+> A moves at $+60^\circ$, so the angle is $105^\circ$.
+! Subtracting the two angles without their signs.
+@ p2009062-3|Motion in a plane
+Rain falls vertically for a car at rest. When the car moves at $v$, the rain seems to come at $60^\circ$ to the horizontal. At speed $(1+\beta)v$ the angle is $45^\circ$. $\beta$ is close to
+- $0.50$
+- $0.73$
+- $0.37$
+- $0.41$
+= 2
+~ The tangent of the angle with the horizontal is (rain speed)/(car speed).
+> $u = v\tan60^\circ = \sqrt3v$.
+> $u = (1+\beta)v$, so $\beta = \sqrt3-1$.
+! Measuring the angle from the vertical.
+@ p2009062-4|Moving charges and magnetism
+A particle of mass $m$ and charge $q$ moves at speed $v$ in a circle at right angles to a field $\vec B$. Its magnetic moment is
+- $\dfrac{mv^2\vec B}{2B^2}$
+- $-\dfrac{mv^2\vec B}{2\pi B^2}$
+- $-\dfrac{mv^2\vec B}{2B^2}$
+- $-\dfrac{mv^2\vec B}{B^2}$
+= 3
+~ The size is current times area, and the moment opposes the field.
+> $\mu = \dfrac{qv}{2\pi r}\times\pi r^2 = \dfrac{qvr}2$ with $r = \dfrac{mv}{qB}$.
+> So $\mu = \dfrac{mv^2}{2B}$, directed along $-\vec B$.
+! Missing the minus sign.
+@ p2009062-5|Ray optics
+A double convex lens with both radii $R$ has power $P$. A plano-convex lens of the same material has power $1.5P$. The radius of its curved face is
+- $\dfrac R3$
+- $\dfrac{3R}2$
+- $\dfrac R2$
+- $2R$
+= 1
+~ Use the lens maker's formula for both.
+> $P = \dfrac{2(\mu-1)}R$ and $1.5P = \dfrac{\mu-1}{R'}$.
+> $\dfrac1{R'} = \dfrac3R$.
+! Forgetting that the flat face adds nothing.
+@ p2009062-6|Current electricity
+To check Ohm's law for a resistor, the meters are joined with
+- the ammeter in series and the voltmeter in parallel
+- both in series
+- both in parallel
+- the ammeter in parallel and the voltmeter in series
+= 1
+~ The ammeter must carry the same current and the voltmeter must have the same potential difference.
+> A series ammeter has low resistance and a parallel voltmeter has high resistance, so they hardly disturb the circuit.
+! Putting an ammeter across a resistor, which shorts it.
+@ p2009062-7|Moving charges and magnetism
+A square loop of side $2a$ with current $I$ lies in the $xz$-plane with its centre at the origin. A long wire with current $I$ is parallel to the $z$-axis through $(0,b,0)$, $b\gg a$. The torque on the loop about the $z$-axis is about
+- $\dfrac{2\mu_0I^2a^2}{\pi b}$
+- $\dfrac{2\mu_0I^2a^2b}{\pi(a^2+b^2)^2}$
+- $\dfrac{\mu_0I^2a^2}{2\pi b}$
+- $\dfrac{\mu_0I^2a^2}{\pi b}$
+= 1
+~ As the wire is far away, its field at the loop is nearly uniform.
+> Magnetic moment: $I(2a)^2 = 4a^2I$ along $y$. Field at the origin: $\dfrac{\mu_0I}{2\pi b}$ along $x$.
+> They are at right angles, so $\tau = 4a^2I\times\dfrac{\mu_0I}{2\pi b}$.
+! Using $a^2$ as the area of the loop.
+@ p2009062-8|Kinetic theory
+A dilute gas is kept in a closed rigid vessel. The mean time between collisions of a molecule changes with temperature $T$ as
+- $\sqrt T$
+- $\dfrac1T$
+- $T$
+- $\dfrac1{\sqrt T}$
+= 4
+~ Mean time $=$ mean free path divided by mean speed.
+> At fixed volume the number density, and so the mean free path, stays the same.
+> The speed grows as $\sqrt T$.
+! Using the result at constant pressure, where the mean free path grows with $T$.
+@ p2009062-9|Oscillations
+A mass hung on a vertical spring is let go from the unstretched position. Its displacement downward is $y = y_0\sin^2\omega t$. Then $\omega$ equals
+- $\sqrt{\dfrac g{y_0}}$
+- $\dfrac12\sqrt{\dfrac g{y_0}}$
+- $\sqrt{\dfrac{2g}{y_0}}$
+- $\sqrt{\dfrac g{2y_0}}$
+= 4
+~ $y = \dfrac{y_0}2(1-\cos2\omega t)$.
+> The amplitude $\dfrac{y_0}2$ equals the stretch at rest, $\dfrac{mg}k$.
+> $(2\omega)^2 = \dfrac km = \dfrac{2g}{y_0}$.
+! Taking $\omega$ as the angular frequency of the motion, which is $2\omega$.
+@ p2009062-10|Rotational motion
+A thin rod $AB$ of length $L$ and mass $M$ has linear density $\lambda_0\left(1+\dfrac xL\right)$, with $x$ measured from $A$. Its moment of inertia about an axis through $A$ perpendicular to it is
+- $\dfrac25ML^2$
+- $\dfrac5{12}ML^2$
+- $\dfrac7{18}ML^2$
+- $\dfrac37ML^2$
+= 3
+~ Integrate for both $M$ and $I$.
+> $M = \dfrac32\lambda_0L$.
+> $I = \lambda_0L^3\left(\dfrac13+\dfrac14\right) = \dfrac7{12}\lambda_0L^3 = \dfrac7{18}ML^2$.
+! Using $M = \lambda_0L$.
+@ p2009062-11|Mechanical properties of fluids
+A fluid of density $\rho$ flows steadily in a horizontal pipe. Where the pressure is $P$ its speed is $v$. Where the pressure is $\dfrac P2$ its speed is
+- $\sqrt{\dfrac P{2\rho}+v^2}$
+- $\sqrt{\dfrac P\rho+v^2}$
+- $\sqrt{\dfrac{2P}\rho+v^2}$
+- $\sqrt{\dfrac P\rho+v}$
+= 2
+~ Bernoulli's equation at one level.
+> $P+\dfrac12\rho v^2 = \dfrac P2+\dfrac12\rho V^2$.
+> $V^2 = v^2+\dfrac P\rho$.
+! Losing a factor $2$.
+@ p2009062-12|Heat transfer
+Three rods of equal length and cross-section, with conductivities $K_1$, $K_2$, $K_3$, are joined end to end in that order. The free end of the first is at $100\ ^\circ$C and that of the third at $0\ ^\circ$C. The joints are at $70\ ^\circ$C and $20\ ^\circ$C. With no loss from the sides, $K_1:K_2:K_3$ is
+- $10:6:15$
+- $3:5:2$
+- $15:6:10$
+- $6:10:15$
+= 1
+~ In the steady state the same heat flows through each rod.
+> $30K_1 = 50K_2 = 20K_3$.
+> $K_1:K_2:K_3 = \dfrac1{30}:\dfrac1{50}:\dfrac1{20} = 10:6:15$.
+! Taking $K$ proportional to the temperature drop.
+@ p2009062-13|Kinetic theory
+The de Broglie wavelength of a nitrogen molecule moving at the rms speed at $400$ K is about (mass $4.64\times10^{-26}$ kg, $k = 1.38\times10^{-23}$ J/K, $h = 6.63\times10^{-34}$ J s)
+- $0.44$ Å
+- $0.34$ Å
+- $0.20$ Å
+- $0.24$ Å
+= 4
+~ $\lambda = \dfrac h{\sqrt{3mkT}}$.
+> $\sqrt{3\times4.64\times10^{-26}\times1.38\times10^{-23}\times400} = 2.77\times10^{-23}$ kg m/s.
+> $\lambda = 2.4\times10^{-11}$ m.
+! Using $2mkT$ under the root.
+@ p2009062-14|Electrostatics
+Two bodies of mass $m$ carry dipole moments $p$ and $-p$ along the $x$-axis and lie on it a distance $a$ apart. They are released and keep their directions. Their speed when very far apart is
+- $\dfrac pa\sqrt{\dfrac3{2\pi\varepsilon_0ma}}$
+- $\dfrac pa\sqrt{\dfrac1{\pi\varepsilon_0ma}}$
+- $\dfrac pa\sqrt{\dfrac1{2\pi\varepsilon_0ma}}$
+- $\dfrac pa\sqrt{\dfrac2{\pi\varepsilon_0ma}}$
+= 3
+~ The starting potential energy becomes kinetic energy of both.
+> $U = pE = \dfrac{2p^2}{4\pi\varepsilon_0a^3}$.
+> $2\times\dfrac12mv^2 = \dfrac{p^2}{2\pi\varepsilon_0a^3}$.
+! Giving all the energy to one body.
+@ p2009062-15|Gravitation
+Planets of masses $M$ and $16M$ and radii $a$ and $2a$ have centres $10a$ apart. A body is fired from the surface of the larger planet straight towards the smaller. The least speed needed to reach the smaller planet is
+- $2\sqrt{\dfrac{GM}a}$
+- $\dfrac52\sqrt{\dfrac{GM}a}$
+- $\dfrac32\sqrt{\dfrac{5GM}a}$
+- $4\sqrt{\dfrac{GM}a}$
+= 3
+~ It only needs to pass the point where the two pulls balance.
+> $\dfrac{16}{(10a-x)^2} = \dfrac1{x^2}$ gives $x = 2a$ from the smaller planet.
+> $\dfrac{v^2}2 = \dfrac{GM}a\left[\left(8+\dfrac18\right)-\left(2+\dfrac12\right)\right] = \dfrac{45GM}{8a}$.
+> $v = \dfrac32\sqrt{\dfrac{5GM}a}$.
+! Leaving out the pull of the smaller planet.
+@ p2009062-16|Errors and measurement
+Four readings of the diameter of a pencil are $5.50$, $5.55$, $5.45$ and $5.65$ mm. Their mean is $5.5375$ mm and standard deviation $0.07395$ mm. The result should be written as
+- $(5.54\pm0.07)$ mm
+- $(5.5375\pm0.0740)$ mm
+- $(5.5375\pm0.0739)$ mm
+- $(5.538\pm0.074)$ mm
+= 1
+~ The result cannot be finer than the readings.
+> The readings have two decimal places, so the mean and the error are rounded to two places.
+! Keeping all the digits of the calculator.
+@ p2009062-17|Atoms and nuclei
+Masses: proton $1.0072$ u, neutron $1.0087$ u, deuteron $2.0141$ u, electron $0.000548$ u. Which process, with the particles starting at rest, is allowed by conservation of energy and momentum?
+- $e^++e^-\to\gamma$ (one photon)
+- $p\to n+e^++\nu$ for a free proton
+- $n+p\to d+\gamma$
+- $d\to n+p$
+= 3
+~ The products must not be heavier, and momentum must balance.
+> $n+p$ has mass $2.0159$ u, more than $2.0141$ u, and the deuteron can recoil against the photon.
+> One photon alone cannot have zero momentum, and the other two need extra energy.
+! Checking energy and forgetting momentum for the single photon.
+@ p2009062-18|Wave optics
+In Young's experiment with light of wavelength $\lambda$, the intensity where the path difference is $\lambda$ is $K$. Where it is $\dfrac\lambda6$, the intensity is $\dfrac{nK}{12}$. Find $n$.
+= 9
+~ $I = I_{max}\cos^2\dfrac\phi2$.
+> Path difference $\lambda$ gives the maximum, $K$.
+> $\dfrac\lambda6$ gives $\phi = 60^\circ$ and $I = K\cos^230^\circ = \dfrac34K$.
+! Using $\cos^2\phi$.
+@ p2009062-19|Rotational motion
+A uniform solid hemisphere has radius $8$ cm. Find the distance in cm of its centre of mass from the centre of its flat face.
+= 3
+~ For a solid hemisphere the distance is $\dfrac{3R}8$.
+> $\dfrac{3\times8}8 = 3$ cm.
+! Using $\dfrac R2$, which is for a hollow hemisphere.
+@ p2009062-20|Alternating current
+A series $LR$ circuit takes $400$ W from a $250$ V, $50$ Hz source at a power factor of $0.8$. A capacitor of $\dfrac n{3\pi}\ \mu$F in series makes the power factor $1$. Find $n$.
+= 400
+~ The capacitor must have $X_C = X_L$.
+> $I = \dfrac{400}{250\times0.8} = 2$ A, so $Z = 125\ \Omega$ and $X_L = 125\times0.6 = 75\ \Omega$.
+> $C = \dfrac1{100\pi\times75}$ F $= \dfrac{400}{3\pi}\ \mu$F.
+! Using $R = 100\ \Omega$ in place of $X_L$.
+@ c2009062-1|Electrochemistry
+For the cell $\mathrm{Cu|Cu^{2+}}(C_1)\,||\,\mathrm{Cu^{2+}}(C_2)\mathrm{|Cu}$, $\Delta G$ is negative when
+- $C_2 = \sqrt2\,C_1$
+- $C_2 = \dfrac{C_1}{\sqrt2}$
+- $C_1 = 2C_2$
+- $C_2 = C_1$
+= 1
+~ The emf is $\dfrac{0.059}2\log\dfrac{C_2}{C_1}$.
+> $\Delta G<0$ needs a positive emf, so $C_2>C_1$.
+! Turning the ratio upside down.
+@ c2009062-2|p-Block elements
+An inorganic sulphite X gives Y with dilute $\mathrm{H_2SO_4}$. Y with NaOH gives X. X with Y and water gives Z. Y and Z are
+- $\mathrm{SO_2}$ and $\mathrm{NaHSO_3}$
+- S and $\mathrm{Na_2SO_3}$
+- $\mathrm{SO_2}$ and $\mathrm{Na_2SO_3}$
+- $\mathrm{SO_3}$ and $\mathrm{NaHSO_3}$
+= 1
+~ X is sodium sulphite.
+> $\mathrm{Na_2SO_3+H_2SO_4\rightarrow Na_2SO_4+H_2O+SO_2}$.
+> $\mathrm{Na_2SO_3+SO_2+H_2O\rightarrow2NaHSO_3}$.
+! Naming X as Z.
+@ c2009062-3|Equilibrium
+At $800$ K, $K_c = 64$ for $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$. For $\mathrm{NH_3\rightleftharpoons\frac12N_2+\frac32H_2}$ it is
+- $\dfrac14$
+- $8$
+- $\dfrac18$
+- $\dfrac1{64}$
+= 3
+~ Reversing gives the reciprocal and halving gives the square root.
+> $\sqrt{\dfrac1{64}} = \dfrac18$.
+! Doing only one of the two steps.
+@ c2009062-4|Coordination compounds
+For a $d^4$ ion in an octahedral field the right configuration is
+- $t_{2g}^2e_g^2$ when $\Delta_0<P$
+- $t_{2g}^4e_g^0$ when $\Delta_0<P$
+- $t_{2g}^3e_g^1$ when $\Delta_0>P$
+- $t_{2g}^3e_g^1$ when $\Delta_0<P$
+= 4
+~ Compare the splitting with the pairing energy $P$.
+> If $\Delta_0<P$, the fourth electron goes to $e_g$ and does not pair.
+> If $\Delta_0>P$, it pairs: $t_{2g}^4$.
+! Mixing up the weak and strong field cases.
+@ c2009062-5|Biomolecules
+Which statement about lactose is wrong?
+- It has an $\alpha$-glycosidic link between C1 of galactose and C4 of glucose.
+- It is a reducing sugar and gives Fehling's test.
+- Acid hydrolysis gives D-(+)-glucose and D-(+)-galactose.
+- It is a disaccharide with eight hydroxyl groups.
+= 1
+~ The link in lactose is a $\beta$-link.
+> C1 of $\beta$-D-galactose is joined to C4 of glucose.
+> C1 of the glucose unit is free, so the sugar is reducing.
+! Mixing it up with maltose, which has an $\alpha$-link.
+@ c2009062-6|d- and f-block elements
+Which metal is refined by distillation?
+- Tin
+- Gallium
+- Zinc
+- Nickel
+= 3
+~ The method suits metals of low boiling point.
+> Zinc and mercury boil at low temperatures.
+> Tin is refined by liquation, gallium by zone refining and nickel by the Mond process.
+! Confusing a low melting point with a low boiling point.
+@ c2009062-7|p-Block elements
+Match each compound with a use.
+I: $\mathrm{Ca(OH)_2}$; II: NaCl; III: $\mathrm{CaSO_4\cdot\frac12H_2O}$; IV: $\mathrm{CaCO_3}$.
+A: casts of statues; B: white wash; C: antacid; D: making washing soda.
+- I-B, II-C, III-D, IV-A
+- I-C, II-D, III-B, IV-A
+- I-B, II-D, III-A, IV-C
+- I-D, II-A, III-C, IV-B
+= 3
+~ Identify plaster of Paris first.
+> $\mathrm{CaSO_4\cdot\frac12H_2O}$ sets hard, so it is used for casts.
+> Slaked lime is white wash, brine feeds the Solvay process, and $\mathrm{CaCO_3}$ is a mild antacid.
+! Taking $\mathrm{CaCO_3}$ as white wash itself.
+@ c2009062-8|d- and f-block elements
+Mischmetal is mainly made of
+- lanthanoid and actinoid metals
+- lanthanoid metals
+- actinoid metals
+- actinoid and transition metals
+= 2
+~ It is an alloy used in lighter flints.
+> It has about $95\%$ lanthanoid metals, about $5\%$ iron and traces of S, C, Ca and Al.
+! Adding actinoids, which are radioactive.
+@ c2009062-9|Chemical thermodynamics
+For $\mathrm{4M(s)}+n\mathrm{O_2(g)\rightarrow2M_2O}_n\mathrm{(s)}$, $\Delta G$ is plotted against $T$. The temperature below which the oxide is stable is where
+- $\Delta G$ goes from negative to positive
+- the slope goes from positive to zero
+- the slope goes from positive to negative
+- the slope goes from negative to positive
+= 1
+~ The oxide is stable while its formation is spontaneous.
+> Below this temperature $\Delta G<0$. Above it the oxide breaks up by itself.
+! Looking at the slope, which shows the sign of $\Delta S$.
+@ c2009062-10|Mole concept
+The average molar mass of chlorine is $35.5$ g/mol. The ratio of $\mathrm{{}^{35}Cl}$ to $\mathrm{{}^{37}Cl}$ is about
+- $1:1$
+- $3:1$
+- $2:1$
+- $4:1$
+= 2
+~ Let the fraction of $\mathrm{{}^{35}Cl}$ be $x$.
+> $35x+37(1-x) = 35.5$ gives $x = 0.75$.
+! Giving $1:3$.
+@ c2009062-11|p-Block elements
+NO and $\mathrm{N_2O_4}$ at $250$ K give
+- $\mathrm{N_2O}$
+- $\mathrm{NO_2}$
+- $\mathrm{N_2O_5}$
+- $\mathrm{N_2O_3}$
+= 4
+~ The product has nitrogen in the $+3$ state.
+> $\mathrm{2NO+N_2O_4\rightarrow2N_2O_3}$, a blue solid.
+! Choosing $\mathrm{NO_2}$, which is in balance with $\mathrm{N_2O_4}$ itself.
+@ c2009062-12|Solutions
+$10$ g each of non-volatile solutes A, B and C (molar masses $100$, $200$ and $10000$ g/mol) are dissolved separately in $180$ g of water. The relative lowering of vapour pressure follows
+- A $>$ C $>$ B
+- B $>$ C $>$ A
+- C $>$ B $>$ A
+- A $>$ B $>$ C
+= 4
+~ It depends on the number of moles of solute.
+> Moles: $0.1$, $0.05$ and $0.001$.
+! Thinking that heavier molecules lower the pressure more.
+@ c2009062-13|Electrochemistry
+Dihydrogen of very high purity (above $99.95\%$) is made by
+- electrolysis of acidified water with platinum electrodes
+- zinc with dilute HCl
+- electrolysis of brine
+- electrolysis of warm aqueous $\mathrm{Ba(OH)_2}$ between nickel electrodes
+= 4
+~ This is the standard method for very pure hydrogen.
+> Warm barium hydroxide solution between nickel electrodes gives hydrogen above $99.95\%$.
+! Choosing zinc and acid, the usual laboratory method.
+@ c2009062-14|States of matter
+Oxide ions form a ccp lattice. Metal $\mathrm{M_1}$ fills $50\%$ of the octahedral voids and $\mathrm{M_2}$ fills $12.5\%$ of the tetrahedral voids. The oxidation states of $\mathrm{M_1}$ and $\mathrm{M_2}$ can be
+- $+2$, $+4$
+- $+3$, $+1$
+- $+4$, $+2$
+- $+1$, $+3$
+= 1
+~ For $4$ oxide ions there are $4$ octahedral and $8$ tetrahedral voids.
+> The formula is $\mathrm{(M_1)_2M_2O_4}$.
+> $2a+b = 8$ fits $a = 2$, $b = 4$ only.
+! Taking the number of tetrahedral voids as $4$.
+@ c2009062-15|Solutions
+For a Freundlich isotherm, the plot of $\log\dfrac xm$ against $\log p$ (with $p$ in atm) is a line of slope $2$ and intercept $0.4771$. At $p = 0.04$ atm, the mass adsorbed per gram is $x\times10^{-4}$ g. Find $x$. ($\log3 = 0.4771$)
+= 48
+~ $\log\dfrac xm = \log k+\dfrac1n\log p$.
+> $k = 3$ and $\dfrac1n = 2$.
+> $3\times(0.04)^2 = 48\times10^{-4}$ g.
+! Using the slope as $n$.
+@ c2009062-16|Periodic properties
+What is the atomic number of unnilunium?
+= 101
+~ un $= 1$, nil $= 0$.
+> un-nil-un gives $1$, $0$, $1$.
+! Reading "nil" as nothing at all and writing $11$.
+@ c2009062-17|Chemical kinetics
+The rate of a reaction falls $3.555$ times when the temperature goes from $40\ ^\circ$C to $30\ ^\circ$C. Find the activation energy in kJ/mol, to the nearest integer. ($R = 8.314\ \mathrm{J\,mol^{-1}K^{-1}}$, $\ln3.555 = 1.268$)
+= 100
+~ $\ln\dfrac{k_2}{k_1} = \dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $\dfrac1{303}-\dfrac1{313} = 1.054\times10^{-4}$.
+> $E_a = \dfrac{1.268\times8.314}{1.054\times10^{-4}} = 1.0\times10^5$ J/mol.
+! Using temperatures in $^\circ$C.
+@ c2009062-18|Equilibrium
+$K_{sp}$ of $\mathrm{AB_2}$ is $3.20\times10^{-11}$. Its solubility in pure water is $x\times10^{-4}$ M. Find $x$.
+= 2
+~ $K_{sp} = s(2s)^2 = 4s^3$.
+> $s^3 = 8\times10^{-12}$, so $s = 2\times10^{-4}$ M.
+! Writing $K_{sp} = s^3$.
+@ m2009062-1|Conic sections
+The normal at one end of a latus rectum of an ellipse passes through an end of the minor axis. Its eccentricity $e$ satisfies
+- $e^4+2e^2-1 = 0$
+- $e^2+2e-1 = 0$
+- $e^4+e^2-1 = 0$
+- $e^2+e-1 = 0$
+= 3
+~ Use the normal at $\left(ae,\dfrac{b^2}a\right)$.
+> It is $\dfrac xe\cdot a-ay = a^2e^2$, that is $\dfrac xe-y = ae^2$.
+> Through $(0,-b)$: $b = ae^2$, so $1-e^2 = e^4$.
+! Using $(0,b)$, which the normal at the upper end does not meet.
+@ m2009062-2|Application of derivatives
+$f(x) = (1-\cos^2x)(\lambda+\sin x)$ on $\left(-\dfrac\pi2,\dfrac\pi2\right)$ has exactly one maximum and one minimum when $\lambda$ lies in
+- $\left(-\dfrac32,\dfrac32\right)-\{0\}$
+- $\left(-\dfrac12,\dfrac12\right)-\{0\}$
+- $\left(-\dfrac32,\dfrac32\right)$
+- $\left(-\dfrac12,\dfrac12\right)$
+= 1
+~ $f'(x) = \sin x\cos x\,(2\lambda+3\sin x)$.
+> The zeros are at $\sin x = 0$ and $\sin x = -\dfrac{2\lambda}3$.
+> The second must lie in $(-1,1)$ and differ from $0$.
+! Keeping $\lambda = 0$, where the two zeros join.
+@ m2009062-3|Probability
+$P(A) = 0.6$, $P(B) = 0.4$, $P(C) = 0.5$, $P(A\cup B) = 0.8$, $P(A\cap C) = 0.3$, $P(A\cap B\cap C) = 0.2$. If $0.85\le P(A\cup B\cup C)\le0.95$, then $\beta = P(B\cap C)$ lies in
+- $[0.36,0.40]$
+- $[0.25,0.35]$
+- $[0.35,0.36]$
+- $[0.20,0.25]$
+= 2
+~ Use the rule for three events.
+> $P(A\cap B) = 0.2$.
+> $P(A\cup B\cup C) = 1.5-0.2-0.3-\beta+0.2 = 1.2-\beta$.
+> So $0.25\le\beta\le0.35$.
+! Leaving out the last term.
+@ m2009062-4|Sequences and series
+In an AP, $a_{40} = -159$ and $a_{100} = -399$. Another AP $b_1,b_2,\ldots$ has common difference $2$ more, and $b_{100} = a_{70}$. Then $b_1$ equals
+- $-127$
+- $81$
+- $127$
+- $-81$
+= 4
+~ Find the first AP.
+> $60d = -240$, so $d = -4$ and $a_{70} = -159-120 = -279$.
+> The second has difference $-2$: $b_1 = -279+198 = -81$.
+! Taking the new difference as $-6$.
+@ m2009062-5|Definite integration
+$\displaystyle\int_1^2e^xx^x(2+\ln x)\,dx$ equals
+- $e(4e-1)$
+- $e(4e+1)$
+- $4e^2-1$
+- $e(2e-1)$
+= 1
+~ Differentiate $e^xx^x$.
+> $\dfrac d{dx}(e^xx^x) = e^xx^x(1+1+\ln x)$.
+> $[e^xx^x]_1^2 = 4e^2-e$.
+! Differentiating $x^x$ as $x\cdot x^{x-1}$.
+@ m2009062-6|Application of derivatives
+The tangent to $y = x\ln x$ at $x = c$ is parallel to the line joining $(1,0)$ and $(e,e)$. Then $c$ equals
+- $e^{1/(1-e)}$
+- $\dfrac{e-1}e$
+- $\dfrac1{e-1}$
+- $e^{1/(e-1)}$
+= 4
+~ Set the derivative equal to the slope of the chord.
+> $1+\ln c = \dfrac e{e-1}$.
+> $\ln c = \dfrac1{e-1}$.
+! Taking the derivative as $\ln x$.
+@ m2009062-7|Differential equations
+If $y = \left(\dfrac2\pi x-1\right)\mathrm{cosec}\,x$ solves $\dfrac{dy}{dx}+p(x)y = \dfrac2\pi\,\mathrm{cosec}\,x$ on $0<x<\dfrac\pi2$, then $p(x)$ is
+- $\mathrm{cosec}\,x$
+- $\cot x$
+- $\tan x$
+- $\sec x$
+= 2
+~ Differentiate $y$ and compare.
+> $\dfrac{dy}{dx} = \dfrac2\pi\mathrm{cosec}\,x-\left(\dfrac2\pi x-1\right)\mathrm{cosec}\,x\cot x$.
+> The last part is $-y\cot x$.
+! Losing the minus sign in the derivative of cosec.
+@ m2009062-8|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $2x(2x+1) = 1$. Then $\beta$ equals
+- $2\alpha(\alpha-1)$
+- $-2\alpha(\alpha+1)$
+- $2\alpha^2$
+- $2\alpha(\alpha+1)$
+= 2
+~ Use the sum of the roots and the equation for $\alpha$.
+> $\beta = -\dfrac12-\alpha$ and $\dfrac12 = 2\alpha^2+\alpha$.
+> $\beta = -2\alpha^2-2\alpha$.
+! Using the sum as $+\frac12$.
+@ m2009062-9|Application of derivatives
+$f$ is twice differentiable on $\mathbb R$ with $f(0) = f(1) = f'(0) = 0$. Then
+- $f''(x) = 0$ at every $x$ in $(0,1)$
+- $f''(x)\ne0$ at every $x$ in $(0,1)$
+- $f''(x) = 0$ at some $x$ in $(0,1)$
+- $f''(0) = 0$
+= 3
+~ Use Rolle's theorem twice.
+> $f(0) = f(1)$ gives $f'(c) = 0$ for some $c$ in $(0,1)$.
+> $f'(0) = f'(c)$ gives $f'' = 0$ between $0$ and $c$.
+! Using the theorem once and stopping.
+@ m2009062-10|Area under curves
+The area enclosed by $y = x^2-1$ and $y = 1-x^2$ is
+- $\dfrac43$
+- $\dfrac72$
+- $\dfrac{16}3$
+- $\dfrac83$
+= 4
+~ The curves meet at $x = \pm1$.
+> $\displaystyle\int_{-1}^1(2-2x^2)\,dx = 4-\dfrac43 = \dfrac83$.
+! Counting only the part above the axis.
+@ m2009062-11|Functions
+$f(x) = \dfrac{a-x}{a+x}$ for $x\ne-a$, and $f(f(x)) = x$ wherever it is defined. Then $f\left(-\dfrac12\right)$ equals
+- $-3$
+- $3$
+- $\dfrac13$
+- $-\dfrac13$
+= 2
+~ A function $\dfrac{px+q}{rx+s}$ is its own inverse when $p = -s$.
+> Here $-1 = -a$, so $a = 1$.
+> $f\left(-\dfrac12\right) = \dfrac{3/2}{1/2} = 3$.
+! Putting $a = -1$.
+@ m2009062-12|Matrices and determinants
+With $\theta = \dfrac\pi5$, $A = \begin{pmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{pmatrix}$ and $B = A+A^4$, $\det B$
+- is $1$
+- lies in $(1,2)$
+- lies in $(2,3)$
+- is $0$
+= 2
+~ $A^4$ is the same matrix with $4\theta$.
+> $\det B = (\cos\theta+\cos4\theta)^2+(\sin\theta+\sin4\theta)^2 = 2+2\cos3\theta$.
+> $\cos108^\circ = -0.309$, so $\det B = 1.38$.
+! Adding the two determinants to get $2$.
+@ m2009062-13|Circles
+A circle passes through $(0,1)$ and touches $y = x^2$ at $(2,4)$. Its centre is
+- $\left(\dfrac3{10},\dfrac{16}5\right)$
+- $\left(\dfrac65,\dfrac{53}{10}\right)$
+- $\left(-\dfrac{16}5,\dfrac{53}{10}\right)$
+- $\left(-\dfrac{53}{10},\dfrac{16}5\right)$
+= 3
+~ The centre is on the normal at $(2,4)$.
+> The tangent has slope $4$, so the centre is $(2+4t,4-t)$.
+> $17t^2 = (2+4t)^2+(3-t)^2$ gives $t = -1.3$.
+! Putting the centre on the tangent.
+@ m2009062-14|Three-dimensional geometry
+A plane meets the axes at $A$, $B$, $C$, and the centroid of triangle $ABC$ is $(1,1,2)$. The line through the centroid perpendicular to the plane is
+- $\dfrac{x-1}2 = \dfrac{y-1}1 = \dfrac{z-2}1$
+- $\dfrac{x-1}2 = \dfrac{y-1}2 = \dfrac{z-2}1$
+- $\dfrac{x-1}1 = \dfrac{y-1}2 = \dfrac{z-2}2$
+- $\dfrac{x-1}1 = \dfrac{y-1}1 = \dfrac{z-2}2$
+= 2
+~ The intercepts are three times the coordinates of the centroid.
+> The plane is $\dfrac x3+\dfrac y3+\dfrac z6 = 1$, or $2x+2y+z = 6$.
+> The line is along $(2,2,1)$.
+! Using the intercepts as the direction.
+@ m2009062-15|Limits and continuity
+The set of points where $f(x) = \max\{x,x^2\}$ is not differentiable is
+- $\{0,1\}$
+- empty
+- $\{1\}$
+- $\{0\}$
+= 1
+~ The graph changes where $x = x^2$.
+> $f = x^2$ for $x<0$, $x$ for $0\le x\le1$ and $x^2$ for $x>1$.
+> The slopes change from $0$ to $1$ at $0$ and from $1$ to $2$ at $1$.
+! Missing the corner at $0$.
+@ m2009062-16|Trigonometry
+The top of a hill is seen at an angle of elevation of $45^\circ$. After walking $1$ km towards it up a slope of $30^\circ$, the angle is $60^\circ$. The height of the hill is
+- $\dfrac{\sqrt3+1}2$ km
+- $\dfrac{\sqrt3-1}2$ km
+- $\sqrt3$ km
+- $\dfrac{\sqrt3}2$ km
+= 1
+~ The first angle makes the horizontal distance equal to the height $h$.
+> After the walk he is $\dfrac12$ km higher and $\dfrac{\sqrt3}2$ km nearer.
+> $h-\dfrac12 = \sqrt3\left(h-\dfrac{\sqrt3}2\right)$ gives $h = \dfrac1{\sqrt3-1}$.
+! Taking the $1$ km as horizontal.
+@ m2009062-17|Binomial theorem
+The constant term of $\left(\sqrt x-\dfrac k{x^2}\right)^{10}$ is $405$. Then $|k|$ equals
+- $1$
+- $9$
+- $2$
+- $3$
+= 4
+~ Make the power of $x$ zero.
+> $\dfrac{10-r}2-2r = 0$ gives $r = 2$.
+> ${}^{10}C_2k^2 = 45k^2 = 405$.
+! Stopping at $k^2 = 9$.
+@ m2009062-18|Complex numbers
+A non-zero $z = x+iy$ with $z^2 = i|z|^2$ lies on
+- the line $y = x$
+- the real axis
+- the imaginary axis
+- the line $y = -x$
+= 1
+~ Compare real and imaginary parts.
+> $x^2-y^2 = 0$ and $2xy = x^2+y^2$.
+> Together these give $(x-y)^2 = 0$.
+! Keeping $y = -x$, which fails the second equation.
+@ m2009062-19|Coordinate geometry
+A line has $x$-intercept $3$ and $y$-intercept $1$. The image of $(-1,-4)$ in it is
+- $\left(\dfrac{11}5,\dfrac{28}5\right)$
+- $\left(\dfrac85,\dfrac{29}5\right)$
+- $\left(\dfrac{29}5,\dfrac{11}5\right)$
+- $\left(\dfrac{29}5,\dfrac85\right)$
+= 1
+~ The line is $x+3y-3 = 0$.
+> At $(-1,-4)$ the left side is $-16$.
+> $\dfrac{x+1}1 = \dfrac{y+4}3 = \dfrac{2\times16}{10} = \dfrac{16}5$.
+! Leaving out the factor $2$, which gives the foot of the perpendicular.
+@ m2009062-20|Logic
+For an integer $n$, the contrapositive of "if $n^3-1$ is even, then $n$ is odd" is
+- if $n$ is even, then $n^3-1$ is even
+- if $n$ is odd, then $n^3-1$ is even
+- if $n^3-1$ is not even, then $n$ is not odd
+- if $n$ is even, then $n^3-1$ is odd
+= 4
+~ The contrapositive of $p\to q$ is $\sim q\to\sim p$.
+> "Not odd" means even, and "not even" means odd.
+! Writing the converse or the inverse.
+@ m2009062-21|Permutations and combinations
+How many words can be made with all the letters of LETTER so that the two vowels are never together?
+= 120
+~ Place the consonants and then the vowels in the gaps.
+> L, T, T, R can be arranged in $\dfrac{4!}{2!} = 12$ ways.
+> Two of the five gaps take the two E's: ${}^5C_2 = 10$ ways.
+> $12\times10 = 120$.
+! Treating the two E's as different.
+@ m2009062-22|Vectors
+Non-zero vectors $\vec x,\vec y$ satisfy $|\vec x+\vec y| = |\vec x|$, and $2\vec x+\lambda\vec y$ is perpendicular to $\vec y$. Find $\lambda$.
+= 1
+~ Square the first relation.
+> $2\vec x\cdot\vec y+|\vec y|^2 = 0$.
+> $2\vec x\cdot\vec y+\lambda|\vec y|^2 = 0$, so $\lambda = 1$.
+! Taking $\vec x\cdot\vec y = 0$.
+@ m2009062-23|Statistics
+The values $0,2,2^2,\ldots,2^n$ have frequencies ${}^nC_0,{}^nC_1,\ldots,{}^nC_n$, and their mean is $\dfrac{728}{2^n}$. Find $n$.
+= 6
+~ The sum of the frequencies is $2^n$.
+> $\displaystyle\sum_{r=1}^n2^r\,{}^nC_r = 3^n-1$.
+> $3^n = 729$, so $n = 6$.
+! Taking the first value as $2^0 = 1$.
+@ m2009062-24|Functions
+$f(x+y) = f(x)f(y)$ for all real $x,y$, $f(1) = 3$ and $\displaystyle\sum_{i=1}^nf(i) = 363$. Find $n$.
+= 5
+~ $f(i) = 3^i$ for natural $i$.
+> $\dfrac{3(3^n-1)}2 = 363$ gives $3^n = 243$.
+! Starting the sum at $i = 0$.
+@ m2009062-25|Matrices and determinants
+Find the sum of the distinct $\lambda$ for which $(\lambda-1)x+(3\lambda+1)y+2\lambda z = 0$, $(\lambda-1)x+(4\lambda-2)y+(\lambda+3)z = 0$, $2x+(3\lambda+1)y+3(\lambda-1)z = 0$ has non-zero solutions.
+= 3
+~ The determinant must be zero.
+> Subtracting the first row from the other two helps to factor it.
+> The determinant is a multiple of $\lambda(\lambda-3)^2$.
+> The distinct values are $0$ and $3$.
+! Counting $3$ twice.
