@@ -1,0 +1,822 @@
+# NEET 2016 · Phase 2
+@ pneet162-1|Units and dimensions
+Which combination of Planck's constant $h$, the speed of light $c$ and the gravitational constant $G$ has the dimension of length?
+- $\dfrac{\sqrt{hG}}{c^{3/2}}$
+- $\dfrac{\sqrt{hG}}{c^{5/2}}$
+- $\sqrt{\dfrac{hc}G}$
+- $\dfrac{\sqrt{Gc}}{h^{3/2}}$
+= 1
+~ Write $h$: $ML^2T^{-1}$, $G$: $M^{-1}L^3T^{-2}$, $c$: $LT^{-1}$.
+> $hG$: $L^5T^{-3}$.
+> $\dfrac{hG}{c^3}$: $L^2$, so its square root is a length.
+! Choosing $c^{5/2}$, which gives a time.
+@ pneet162-2|Motion in a straight line
+Two cars move on a line with $x_P = at+bt^2$ and $x_Q = ft-t^2$. They have the same velocity at $t =$
+- $\dfrac{a-f}{1+b}$
+- $\dfrac{a+f}{2(b-1)}$
+- $\dfrac{a+f}{2(1+b)}$
+- $\dfrac{f-a}{2(1+b)}$
+= 4
+~ Differentiate both positions.
+> $a+2bt = f-2t$.
+> $t = \dfrac{f-a}{2(1+b)}$.
+! Setting the positions equal in place of the velocities.
+@ pneet162-3|Conservation of momentum
+A $10$ g bullet at $400$ m/s goes through a $2$ kg block that hangs at rest from a long string. The block rises by $10$ cm. With $g = 10$ m/s², the bullet comes out at about
+- $80$ m/s
+- $120$ m/s
+- $100$ m/s
+- $160$ m/s
+= 2
+~ The rise gives the speed of the block, and then momentum gives the speed of the bullet.
+> $V = \sqrt{2\times10\times0.1} = 1.41$ m/s.
+> $0.01\times400 = 2\times1.41+0.01v$.
+> $v = 117$ m/s, about $120$ m/s.
+! Using conservation of kinetic energy while the bullet goes through.
+@ pneet162-4|Conservation of momentum
+Two identical balls A and B move on a line with velocities $0.5$ m/s and $-0.3$ m/s and collide elastically. The velocities of B and A afterwards are
+- $-0.5$ and $0.3$ m/s
+- $-0.3$ and $0.5$ m/s
+- $0.5$ and $-0.3$ m/s
+- $0.3$ and $0.5$ m/s
+= 3
+~ Equal masses in an elastic head-on collision swap their velocities.
+> B takes $0.5$ m/s and A takes $-0.3$ m/s.
+! Giving the two values in the order A, B.
+@ pneet162-5|Work, energy and power
+A force $(4\hat i+3\hat j)$ N moves a particle from $(-2\hat i+5\hat j)$ m to $(4\hat j+3\hat k)$ m. The work done is
+- $5$ J
+- $8$ J
+- $11$ J
+- $2$ J
+= 1
+~ $W = \vec F\cdot\Delta\vec r$.
+> $\Delta\vec r = 2\hat i-\hat j+3\hat k$.
+> $W = 8-3 = 5$ J.
+! Getting the sign of the $\hat j$ part wrong, which gives $11$ J.
+@ pneet162-6|Rotational motion
+A solid sphere turns about a diameter at $\omega$. A solid cylinder of the same mass and radius turns about its own axis at $2\omega$. The ratio of their kinetic energies, sphere to cylinder, is
+- $2:3$
+- $1:4$
+- $3:1$
+- $1:5$
+= 4
+~ $K = \dfrac12I\omega^2$.
+> Sphere: $\dfrac25mR^2\omega^2$ in units of $\dfrac12$.
+> Cylinder: $\dfrac12mR^2(2\omega)^2 = 2mR^2\omega^2$ in the same units.
+> Ratio: $\dfrac25:2 = 1:5$.
+! Forgetting to square the factor $2$.
+@ pneet162-7|Gravitation
+A satellite of mass $m$ circles at a height $h$ above the Earth, which has radius $R$ and surface gravity $g_0$. Its total energy is
+- $\dfrac{mg_0R^2}{2(R+h)}$
+- $-\dfrac{mg_0R^2}{2(R+h)}$
+- $\dfrac{2mg_0R^2}{R+h}$
+- $-\dfrac{2mg_0R^2}{R+h}$
+= 2
+~ $E = -\dfrac{GMm}{2r}$ for a circular orbit.
+> $GM = g_0R^2$ and $r = R+h$.
+> $E = -\dfrac{mg_0R^2}{2(R+h)}$.
+! Leaving out the minus sign. A bound satellite has negative energy.
+@ pneet162-8|Mechanical properties of fluids
+A rectangular soap film is stretched from $4$ cm $\times\,2$ cm to $5$ cm $\times\,4$ cm. The work done is $3\times10^{-4}$ J. The surface tension of the liquid is
+- $0.250$ N/m
+- $0.2$ N/m
+- $0.125$ N/m
+- $8.0$ N/m
+= 3
+~ A film has two surfaces.
+> $\Delta A = 2(20-8) = 24$ cm² $= 24\times10^{-4}$ m².
+> $T = \dfrac{3\times10^{-4}}{24\times10^{-4}} = 0.125$ N/m.
+! Counting one surface, which gives $0.250$.
+@ pneet162-9|Heat transfer
+A body cools from $3T$ to $2T$ in $10$ minutes in a room at temperature $T$. By Newton's law of cooling, after $10$ more minutes its temperature is
+- $\dfrac{3T}2$
+- $\dfrac{7T}4$
+- $\dfrac{4T}3$
+- $T$
+= 1
+~ The excess over room temperature falls by the same factor in equal times.
+> Excess: $2T\to T$, a factor $\dfrac12$.
+> Next: $T\to\dfrac T2$, so the temperature is $\dfrac{3T}2$.
+! Halving the temperature itself.
+@ pneet162-10|Thermodynamics
+One mole of an ideal monatomic gas follows $PV^3 =$ constant. Its molar heat capacity in this process is
+- $\dfrac{3R}2$
+- $\dfrac{5R}2$
+- $2R$
+- $R$
+= 4
+~ For $PV^n =$ constant, $C = C_V+\dfrac R{1-n}$.
+> $C = \dfrac{3R}2+\dfrac R{1-3} = \dfrac{3R}2-\dfrac R2 = R$.
+! Adding $\dfrac R2$ in place of subtracting it.
+@ pneet162-11|Thermodynamics
+The inside of an ideal refrigerator is at $t_2$ °C and the room is at $t_1$ °C. The heat given to the room for each joule of electrical energy is
+- $\dfrac{t_1}{t_1-t_2}$
+- $\dfrac{t_1+273}{t_1-t_2}$
+- $\dfrac{t_2+273}{t_1-t_2}$
+- $\dfrac{t_1+t_2}{t_1+273}$
+= 2
+~ For an ideal machine $\dfrac{Q_1}W = \dfrac{T_1}{T_1-T_2}$ with absolute temperatures.
+> $T_1 = t_1+273$, and the difference is $t_1-t_2$.
+! Giving the heat taken from inside, which has $t_2+273$ on top.
+@ pneet162-12|Oscillations
+A mass $m$ on a light spring has a period of $3$ s. With $1$ kg more the period is $5$ s. The value of $m$ in kg is
+- $\dfrac34$
+- $\dfrac43$
+- $\dfrac9{16}$
+- $\dfrac{16}9$
+= 3
+~ $T\propto\sqrt m$.
+> $\dfrac m{m+1} = \dfrac9{25}$.
+> $25m = 9m+9$, so $m = \dfrac9{16}$.
+! Forgetting to square the periods.
+@ pneet162-13|Waves and sound
+The second overtone of an open organ pipe has the same frequency as the first overtone of a closed pipe of length $L$. The length of the open pipe is
+- $2L$
+- $L$
+- $\dfrac L2$
+- $4L$
+= 1
+~ The second overtone of an open pipe is its third harmonic. The first overtone of a closed pipe is also its third harmonic.
+> $\dfrac{3v}{2L'} = \dfrac{3v}{4L}$.
+> $L' = 2L$.
+! Taking the second overtone as the second harmonic.
+@ pneet162-14|Electrostatics
+A dipole at $30^\circ$ to an electric field of $2\times10^5$ N/C feels a torque of $4$ N m. The dipole is $2$ cm long. The charge on it is
+- $8$ mC
+- $4$ mC
+- $6$ mC
+- $2$ mC
+= 4
+~ $\tau = qlE\sin\theta$.
+> $q = \dfrac4{0.02\times2\times10^5\times0.5} = 2\times10^{-3}$ C.
+! Leaving out $\sin30^\circ$.
+@ pneet162-15|Current electricity
+A bulb marked $500$ W, $100$ V is used on a $230$ V supply with a resistance $R$ in series, so that it still takes $500$ W. $R$ is
+- $230\ \Omega$
+- $26\ \Omega$
+- $46\ \Omega$
+- $13\ \Omega$
+= 2
+~ The bulb must have $100$ V across it and its normal current.
+> Current: $\dfrac{500}{100} = 5$ A.
+> $R$ takes $130$ V: $\dfrac{130}5 = 26\ \Omega$.
+! Dividing $230$ V by $5$ A.
+@ pneet162-16|Moving charges and magnetism
+A long wire is bent into a circle of one turn and gives a field $B$ at its centre. The same wire with the same current is bent into a coil of $n$ turns. The field at the centre is now
+- $nB$
+- $2nB$
+- $n^2B$
+- $2n^2B$
+= 3
+~ $B = \dfrac{\mu_0nI}{2r}$.
+> The radius becomes $\dfrac rn$ and there are $n$ turns.
+> The field grows by $n\times n$.
+! Forgetting that the radius gets smaller.
+@ pneet162-17|Magnetism and matter
+A bar magnet hangs in a uniform horizontal magnetic field. Turning it by $60^\circ$ takes work $W$. The torque needed to hold it there is
+- $\sqrt3W$
+- $\dfrac W{\sqrt3}$
+- $\dfrac{\sqrt3W}2$
+- $\dfrac{2W}{\sqrt3}$
+= 1
+~ $W = MB(1-\cos\theta)$ and $\tau = MB\sin\theta$.
+> $W = \dfrac{MB}2$.
+> $\tau = MB\dfrac{\sqrt3}2 = \sqrt3W$.
+! Taking $MB = W$.
+@ pneet162-18|Alternating current
+Which series LCR circuit gives the sharpest tuning?
+- $R = 20\ \Omega$, $L = 1.5$ H, $C = 35\ \mu$F
+- $R = 25\ \Omega$, $L = 2.5$ H, $C = 45\ \mu$F
+- $R = 25\ \Omega$, $L = 1.5$ H, $C = 45\ \mu$F
+- $R = 15\ \Omega$, $L = 3.5$ H, $C = 30\ \mu$F
+= 4
+~ Sharp tuning needs a large quality factor $Q = \dfrac1R\sqrt{\dfrac LC}$.
+> That means small $R$, large $L$ and small $C$.
+> The last set has the best value of all three.
+! Looking at the resonant frequency and not at $Q$.
+@ pneet162-19|Ray optics
+Two equal equiconvex glass lenses ($\mu = \dfrac32$), each of focal length $f$, are in contact. The space between them is filled with water ($\mu = \dfrac43$). The focal length of the combination is
+- $\dfrac f3$
+- $\dfrac{3f}4$
+- $f$
+- $\dfrac{4f}3$
+= 2
+~ The water forms a concave lens between the glass lenses.
+> For the glass lens $f = R$.
+> Water lens: $\dfrac13\left(-\dfrac2R\right) = -\dfrac2{3f}$.
+> Total: $\dfrac2f-\dfrac2{3f} = \dfrac4{3f}$, so the focal length is $\dfrac{3f}4$.
+! Leaving out the water, which gives $\dfrac f2$.
+@ pneet162-20|Ray optics
+An air bubble in a glass slab ($\mu = 1.5$) seems to be $5$ cm deep from one face and $3$ cm deep from the opposite face, seen nearly along the normal. The slab is
+- $8$ cm thick
+- $10$ cm thick
+- $12$ cm thick
+- $16$ cm thick
+= 3
+~ Real depth $=\mu\times$ apparent depth.
+> $1.5\times5+1.5\times3 = 12$ cm.
+! Adding the apparent depths.
+@ pneet162-21|Wave optics
+Light of wavelength $5\times10^{-5}$ cm falls normally on a slit $0.02$ cm wide just in front of a lens of focal length $60$ cm. In the focal plane the first dark band is how far from the centre?
+- $0.15$ cm
+- $0.10$ cm
+- $0.25$ cm
+- $0.20$ cm
+= 1
+~ The first minimum is at $\sin\theta = \dfrac\lambda a$.
+> $y = \dfrac{f\lambda}a = \dfrac{60\times5\times10^{-5}}{0.02} = 0.15$ cm.
+! Giving the whole width of the central band, $0.30$ cm.
+@ pneet162-22|Dual nature of matter
+Photons of $5$ eV eject electrons with energies of up to $2$ eV from a cathode C. With photons of $6$ eV, no electron reaches the anode A if the potential of A relative to C is
+- $+3$ V
+- $+4$ V
+- $-1$ V
+- $-3$ V
+= 4
+~ Find the work function first.
+> $\phi = 5-2 = 3$ eV.
+> With $6$ eV: greatest energy $3$ eV.
+> The anode must be $3$ V below the cathode.
+! Giving a positive potential, which attracts electrons.
+@ pneet162-23|Atoms and nuclei
+The transition $3\to2$ in hydrogen gives light of wavelength $\lambda$. The transition $4\to3$ gives
+- $\dfrac{16}{25}\lambda$
+- $\dfrac{20}7\lambda$
+- $\dfrac9{16}\lambda$
+- $\dfrac{20}{13}\lambda$
+= 2
+~ $\dfrac1\lambda = R\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> $3\to2$: $\dfrac{5R}{36}$. $4\to3$: $\dfrac{7R}{144}$.
+> Ratio of wavelengths: $\dfrac5{36}\cdot\dfrac{144}7 = \dfrac{20}7$.
+! Turning the ratio upside down.
+@ pneet162-24|Atoms and nuclei
+A radioactive substance has a half-life of $30$ minutes. The time between $40\%$ decay and $85\%$ decay is
+- $15$ min
+- $30$ min
+- $60$ min
+- $45$ min
+= 3
+~ Work with what is left.
+> $60\%$ is left at first and $15\%$ later.
+> That is a fall to $\dfrac14$, so two half-lives: $60$ min.
+! Using the decayed amounts in the ratio.
+@ pneet162-25|Semiconductors
+In a common-emitter amplifier the signal across a $2$ k$\Omega$ collector resistor is $4$ V. The current gain is $100$ and the base resistance is $1$ k$\Omega$. The input signal is
+- $20$ mV
+- $10$ mV
+- $30$ mV
+- $15$ mV
+= 1
+~ Go from the collector current to the base current.
+> $I_C = \dfrac4{2000} = 2$ mA, so $I_B = 20\ \mu$A.
+> $V_{in} = 20\times10^{-6}\times1000 = 20$ mV.
+! Dividing $4$ V by the current gain only.
+@ cneet162-1|Electrochemistry
+A $0.5$ mol/dm³ solution of $\mathrm{AgNO_3}$ has a conductivity of $5.76\times10^{-3}$ S/cm at $298$ K. Its molar conductivity in S cm²/mol is
+- $2.88$
+- $11.52$
+- $0.086$
+- $28.8$
+= 2
+~ $\Lambda_m = \dfrac{1000\kappa}C$.
+> $\dfrac{1000\times5.76\times10^{-3}}{0.5} = 11.52$.
+! Multiplying by the concentration.
+@ cneet162-2|Chemical kinetics
+$\mathrm{PH_3}$ breaks up on tungsten at low pressure by a first-order reaction because
+- the rate is proportional to the surface covered
+- the rate falls as more surface is covered
+- the rate does not depend on the surface covered
+- the breaking up is very slow
+= 1
+~ The reaction takes place on the metal surface.
+> At low pressure the covered part $\theta$ is proportional to the pressure.
+> So the rate is proportional to the pressure: first order.
+! Describing the case of high pressure, where the surface is full and the order is zero.
+@ cneet162-3|Surface chemistry
+The coagulation values of three electrolytes for an $\mathrm{As_2S_3}$ sol, in mmol/L, are: I $\mathrm{NaCl}$ $52$, II $\mathrm{BaCl_2}$ $0.69$, III $\mathrm{MgSO_4}$ $0.22$. The order of coagulating power is
+- I > II > III
+- II > I > III
+- III > I > II
+- III > II > I
+= 4
+~ A small coagulation value means that little electrolyte is needed.
+> So the power goes against the value.
+> $0.22<0.69<52$ gives III > II > I.
+! Taking a larger value as a larger power.
+@ cneet162-4|Electrochemistry
+Molten $\mathrm{NaCl}$ is electrolysed with $3$ A. The time needed to make $0.10$ mol of $\mathrm{Cl_2}$ is about
+- $55$ min
+- $220$ min
+- $110$ min
+- $330$ min
+= 3
+~ $2\mathrm{Cl^-\to Cl_2}+2e^-$.
+> Charge: $0.2\times96500 = 19300$ C.
+> Time: $\dfrac{19300}3 = 6433$ s, about $107$ min.
+! Using one electron for each $\mathrm{Cl_2}$.
+@ cneet162-5|Atomic structure
+How many electrons can be in one orbital with $n = 3$ and $l = 1$?
+- $2$
+- $6$
+- $10$
+- $14$
+= 1
+~ By Pauli's principle one orbital holds two electrons with opposite spins.
+> This is true for every orbital.
+> $6$ is the number for the whole $3p$ subshell.
+! Giving the number for the subshell.
+@ cneet162-6|Chemical thermodynamics
+An ideal gas ($n$ mol) goes from pressure $p_i$ to $p_f$ at constant temperature. Its entropy change is
+- $nR\ln\dfrac{p_f}{p_i}$
+- $nR\ln\dfrac{p_i}{p_f}$
+- $nRT\ln\dfrac{p_f}{p_i}$
+- $RT\ln\dfrac{p_i}{p_f}$
+= 2
+~ At constant temperature $\Delta S = nR\ln\dfrac{V_f}{V_i}$.
+> $\dfrac{V_f}{V_i} = \dfrac{p_i}{p_f}$.
+> If the pressure falls, the gas expands and the entropy rises.
+! Keeping the order of volume for the pressure.
+@ cneet162-7|Solutions
+The van't Hoff factor of barium hydroxide, a strong electrolyte, in dilute solution is
+- $0$
+- $1$
+- $2$
+- $3$
+= 4
+~ $\mathrm{Ba(OH)_2\to Ba^{2+}+2OH^-}$.
+> One formula unit gives three ions.
+! Counting $\mathrm{(OH)_2}$ as one ion.
+@ cneet162-8|Solid state
+In the fluorite structure of $\mathrm{CaF_2}$ the coordination numbers of $\mathrm{Ca^{2+}}$ and $\mathrm{F^-}$ are
+- $4$ and $2$
+- $6$ and $6$
+- $8$ and $4$
+- $4$ and $8$
+= 3
+~ The $\mathrm{F^-}$ ions fill all the tetrahedral holes of the $\mathrm{Ca^{2+}}$ lattice.
+> Each $\mathrm{F^-}$ touches $4$ $\mathrm{Ca^{2+}}$.
+> There are twice as many $\mathrm{F^-}$, so each $\mathrm{Ca^{2+}}$ touches $8$ $\mathrm{F^-}$.
+! Swapping the two numbers.
+@ cneet162-9|Electrochemistry
+If $E^\circ_{cell}$ of a reaction is negative, then
+- $\Delta G^\circ>0$ and $K_{eq}<1$
+- $\Delta G^\circ>0$ and $K_{eq}>1$
+- $\Delta G^\circ<0$ and $K_{eq}>1$
+- $\Delta G^\circ<0$ and $K_{eq}<1$
+= 1
+~ $\Delta G^\circ = -nFE^\circ = -RT\ln K_{eq}$.
+> A negative $E^\circ$ makes $\Delta G^\circ$ positive.
+> Then $\ln K_{eq}$ is negative and $K_{eq}<1$.
+! Losing the minus sign in $-nFE^\circ$.
+@ cneet162-10|Solutions
+Which is wrong for an ideal solution?
+- $\Delta H_{mix} = 0$
+- $\Delta G_{mix} = 0$
+- $\Delta U_{mix} = 0$
+- The vapour pressure is the one given by Raoult's law
+= 2
+~ Mixing goes by itself, so $\Delta G_{mix}$ must be negative.
+> $\Delta H_{mix} = 0$ but $\Delta S_{mix}>0$.
+> $\Delta G_{mix} = -T\Delta S_{mix}<0$.
+! Thinking that every change on mixing is zero.
+@ cneet162-11|Equilibrium
+$K_{sp}$ of $\mathrm{AgCl}$ is $1.6\times10^{-10}$. Its solubility in $0.1$ M $\mathrm{NaCl}$ is
+- $1.26\times10^{-5}$ M
+- $1.6\times10^{-11}$ M
+- zero
+- $1.6\times10^{-9}$ M
+= 4
+~ The chloride comes almost all from $\mathrm{NaCl}$.
+> $S = \dfrac{1.6\times10^{-10}}{0.1} = 1.6\times10^{-9}$ M.
+! Giving the solubility in pure water, $1.26\times10^{-5}$ M.
+@ cneet162-12|Mole concept
+Elements X and Y form $\mathrm{XY_2}$ and $\mathrm{X_3Y_2}$. $0.1$ mol of $\mathrm{XY_2}$ weighs $10$ g and $0.05$ mol of $\mathrm{X_3Y_2}$ weighs $9$ g. The atomic masses of X and Y are
+- $40$ and $30$
+- $60$ and $40$
+- $20$ and $30$
+- $30$ and $20$
+= 1
+~ Find the molar masses and solve two equations.
+> $X+2Y = 100$ and $3X+2Y = 180$.
+> $X = 40$ and $Y = 30$.
+! Dividing wrongly and taking the second molar mass as $90$.
+@ cneet162-13|Electrochemistry
+A current of $1$ A flows for $60$ s. The number of electrons that reach the cathode is (charge of an electron $1.6\times10^{-19}$ C)
+- $6\times10^{23}$
+- $6\times10^{20}$
+- $3.75\times10^{20}$
+- $7.48\times10^{23}$
+= 3
+~ Divide the charge by the charge of one electron.
+> $q = 60$ C.
+> $\dfrac{60}{1.6\times10^{-19}} = 3.75\times10^{20}$.
+! Using the faraday in place of the charge of an electron.
+@ cneet162-14|p-block elements
+Boric acid is an acid because its molecule
+- holds an $\mathrm{H^+}$ that can be replaced
+- gives up a proton
+- joins with a proton from water
+- takes $\mathrm{OH^-}$ from water and sets a proton free
+= 4
+~ Boron in $\mathrm{B(OH)_3}$ has only six electrons, so it is a Lewis acid.
+> $\mathrm{B(OH)_3+2H_2O\to[B(OH)_4]^-+H_3O^+}$.
+> The proton comes from the water.
+! Thinking that the three $\mathrm{OH}$ groups lose protons.
+@ cneet162-15|p-block elements
+$\mathrm{AlF_3}$ dissolves in $\mathrm{HF}$ only if $\mathrm{KF}$ is present, because of the formation of
+- $\mathrm{K_3[AlF_3H_3]}$
+- $\mathrm{K_3[AlF_6]}$
+- $\mathrm{AlH_3}$
+- $\mathrm{K[AlF_3H]}$
+= 2
+~ $\mathrm{HF}$ is held by strong hydrogen bonds and gives few $\mathrm{F^-}$ ions.
+> $\mathrm{KF}$ supplies them: $\mathrm{AlF_3+3KF\to K_3[AlF_6]}$.
+! Looking for hydrogen in the complex.
+@ cneet162-16|s-block elements
+Which statement about beryllium is wrong?
+- It is made passive by nitric acid
+- It forms $\mathrm{Be_2C}$
+- Its salts rarely hydrolyse
+- Its hydride is electron-deficient and polymeric
+= 3
+~ $\mathrm{Be^{2+}}$ is very small and has a high charge density.
+> It pulls strongly on water molecules, so its salts hydrolyse easily and their solutions are acidic.
+! Treating it like the other group 2 ions.
+@ cneet162-17|p-block elements
+In which reaction does hot concentrated sulphuric acid not act as an oxidising agent?
+- $\mathrm{CaF_2+H_2SO_4\to CaSO_4+2HF}$
+- $\mathrm{Cu+2H_2SO_4\to CuSO_4+SO_2+2H_2O}$
+- $\mathrm{3S+2H_2SO_4\to3SO_2+2H_2O}$
+- $\mathrm{C+2H_2SO_4\to CO_2+2SO_2+2H_2O}$
+= 1
+~ An oxidising agent is itself reduced, so look at the state of sulphur.
+> In $\mathrm{CaSO_4}$ sulphur is still $+6$.
+> In the others some sulphur goes to $+4$ in $\mathrm{SO_2}$.
+! Assuming that the acid always oxidises when it is hot.
+@ cneet162-18|Coordination compounds
+Which pair of d orbitals has its electron density along the axes?
+- $d_{z^2},\ d_{xz}$
+- $d_{xz},\ d_{yz}$
+- $d_{xy},\ d_{x^2-y^2}$
+- $d_{z^2},\ d_{x^2-y^2}$
+= 4
+~ The $e_g$ orbitals point along the axes and the $t_{2g}$ orbitals between them.
+> $e_g$: $d_{z^2}$ and $d_{x^2-y^2}$.
+> $t_{2g}$: $d_{xy}$, $d_{yz}$ and $d_{xz}$.
+! Thinking that $d_{xy}$ lies along $x$ and $y$.
+@ cneet162-19|Chemical bonding
+The shape of $\mathrm{XeF_4}$ and the hybridisation of xenon in it are
+- octahedral, $sp^3d^2$
+- square planar, $sp^3d^2$
+- trigonal bipyramidal, $sp^3d$
+- planar triangular, $sp^3d^3$
+= 2
+~ Xenon has $4$ bonds and $2$ lone pairs, six pairs in all.
+> Six pairs are octahedral: $sp^3d^2$.
+> The lone pairs are opposite each other, so the atoms form a square plane.
+! Giving the arrangement of the electron pairs as the shape.
+@ cneet162-20|Chemical bonding
+Which statement is wrong?
+- $\mathrm{PH_5}$ and $\mathrm{BiCl_5}$ do not exist
+- $\mathrm{SO_2}$ has $p\pi$–$d\pi$ bonds
+- $\mathrm{SeF_4}$ and $\mathrm{CH_4}$ have the same shape
+- $\mathrm{I_3^+}$ is bent
+= 3
+~ Count the lone pairs on the central atom.
+> $\mathrm{SeF_4}$ has $4$ bonds and $1$ lone pair: a see-saw.
+> $\mathrm{CH_4}$ has $4$ bonds and no lone pair: a tetrahedron.
+! Judging the shape by the formula $\mathrm{AB_4}$.
+@ cneet162-21|d- and f-block elements
+Which statement about the lanthanoids is wrong?
+- All of them are much more reactive than aluminium
+- Europium shows the $+2$ state
+- The basic strength of the hydroxides falls from Pr to Lu as the ions shrink
+- $\mathrm{Ce^{4+}}$ solutions are used as oxidising agents in titrations
+= 1
+~ The early lanthanoids behave like calcium and the later ones like aluminium.
+> So they are not all much more reactive than aluminium.
+> $\mathrm{Eu^{2+}}$ is $4f^7$, which is stable.
+! Doubting the $+2$ state of europium because $+3$ is the usual one.
+@ cneet162-22|Coordination compounds
+The Jahn–Teller effect is not seen in high-spin octahedral complexes of
+- $d^4$
+- $d^7$
+- $d^8$
+- $d^9$
+= 3
+~ The effect needs orbitals of equal energy that are unevenly filled.
+> $d^8$ is $t_{2g}^6e_g^2$: both sets are evenly filled.
+> $d^4$ ($e_g^1$), $d^9$ ($e_g^3$) and high-spin $d^7$ ($t_{2g}^5$) are uneven.
+! Looking only at the $e_g$ set.
+@ cneet162-23|Haloalkanes and haloarenes
+Which halide can be used in a Friedel–Crafts alkylation?
+- Chlorobenzene
+- Bromobenzene
+- Chloroethene
+- Isopropyl chloride
+= 4
+~ The halide must form a carbocation with $\mathrm{AlCl_3}$.
+> Isopropyl chloride gives a stable secondary cation.
+> Aryl and vinyl halides have a strong C–X bond and their cations are very unstable.
+! Treating all chlorides alike.
+@ cneet162-24|Haloalkanes and haloarenes
+$\mathrm{CH_3CH_2CH_2Br+NaCN\to CH_3CH_2CH_2CN+NaBr}$ goes fastest in
+- ethanol
+- N,N-dimethylformamide
+- methanol
+- water
+= 2
+~ This is an $\mathrm{S_N2}$ reaction, so the nucleophile should be free.
+> Water and alcohols surround $\mathrm{CN^-}$ with hydrogen bonds and slow it down.
+> DMF is polar but has no such hydrogen, so $\mathrm{CN^-}$ stays reactive.
+! Choosing water because $\mathrm{NaCN}$ dissolves best in it.
+@ bneet162-1|Biological classification
+Methanogens belong to
+- archaebacteria
+- eubacteria
+- dinoflagellates
+- slime moulds
+= 1
+~ Archaebacteria live in extreme places.
+> Methanogens live without oxygen in marshes and in the gut of ruminants.
+> They make methane, the main gas of biogas.
+! Placing them with the true bacteria.
+@ bneet162-2|Plant kingdom
+Conifers can live in harsh conditions because of their
+- broad leaves
+- stomata on the surface
+- vessels
+- thick cuticle
+= 4
+~ Their leaves are built to lose little water.
+> The needles have a small surface, a thick cuticle and sunken stomata.
+> Most gymnosperms have no vessels.
+! Choosing vessels, which conifers lack.
+@ bneet162-3|Plant kingdom
+Which statement is wrong?
+- Algae add oxygen to the water round them
+- Agar comes from Gelidium and Gracilaria
+- Algin comes from red algae and carrageen from brown algae
+- Laminaria and Sargassum are used as food
+= 3
+~ The two sources are swapped.
+> Algin comes from brown algae.
+> Carrageen comes from red algae.
+! Mixing up the two hydrocolloids.
+@ bneet162-4|Morphology of flowering plants
+The word "polyadelphous" describes the
+- androecium
+- gynoecium
+- corolla
+- calyx
+= 1
+~ "Adelphous" refers to stamens joined by their filaments.
+> Many bundles of stamens are polyadelphous, as in Citrus.
+> One bundle is monadelphous, as in China rose.
+! Linking "poly-" with many carpels.
+@ bneet162-5|Morphology of flowering plants
+Free central placentation is found in
+- Argemone
+- Dianthus
+- Brassica
+- Citrus
+= 2
+~ The ovules sit on a central column and there are no walls between chambers.
+> Dianthus and primrose are the usual examples.
+> Argemone and mustard have parietal and Citrus has axile placentation.
+! Mixing it up with axile placentation.
+@ bneet162-6|Anatomy of flowering plants
+Balloon-shaped tyloses
+- are outgrowths of xylem parenchyma into the vessels
+- begin in the cavity of the vessels
+- help the ascent of sap
+- are a sign of sapwood
+= 1
+~ Tyloses block old vessels.
+> Parenchyma cells push through the pits into the cavity of the vessel.
+> They are found in heartwood, which no longer conducts water.
+! Linking them with the transport of water, which they stop.
+@ bneet162-7|Biomolecules
+Which enzyme is not a protein?
+- Lysozyme
+- Ligase
+- Deoxyribonuclease
+- Ribozyme
+= 4
+~ Ribozymes are RNA molecules that act as enzymes.
+> Nearly all other enzymes are proteins.
+! Choosing deoxyribonuclease, a protein that acts on DNA.
+@ bneet162-8|Respiration in plants
+Which compound is common to the breakdown of fats, carbohydrates and proteins in respiration?
+- Glucose-6-phosphate
+- Fructose 1,6-bisphosphate
+- Acetyl CoA
+- Glycerol
+= 3
+~ All three fuels can enter the Krebs cycle as acetyl CoA.
+> Fatty acids are broken into acetyl CoA directly.
+> Carbohydrates reach it through pyruvate, and many amino acids also do.
+! Choosing a compound of glycolysis, which fatty acids do not pass through.
+@ bneet162-9|Transport in plants
+Which test shows that a plant sap came from the phloem?
+- It is acidic
+- It is alkaline
+- It has a low refractive index
+- It has no sugar
+= 2
+~ Phloem sap is rich in sucrose and slightly alkaline.
+> Xylem sap is mostly water and minerals and is slightly acidic.
+! Thinking that sap with sugar must be acidic.
+@ bneet162-10|Plant growth and development
+Phytochrome is a
+- flavoprotein
+- glycoprotein
+- lipoprotein
+- chromoprotein
+= 4
+~ "Chromo-" means coloured.
+> Phytochrome is a protein joined to a pigment that absorbs red and far-red light.
+> It takes part in the control of flowering by day length.
+! Choosing flavoprotein, the type of blue-light receptors.
+@ bneet162-11|Photosynthesis in higher plants
+Which process makes the biggest difference between $\mathrm{C_3}$ and $\mathrm{C_4}$ plants?
+- Photorespiration
+- Glycolysis
+- The Calvin cycle
+- Respiration
+= 1
+~ In $\mathrm{C_4}$ plants RuBisCO works where there is much $\mathrm{CO_2}$.
+> So it hardly binds oxygen, and photorespiration is almost absent.
+> Both types have the Calvin cycle.
+! Thinking that $\mathrm{C_4}$ plants have no Calvin cycle. It runs in the bundle sheath cells.
+@ bneet162-12|Sexual reproduction in flowering plants
+Match the two columns.
+(a) pistils fused together, (b) formation of gametes, (c) hyphae of higher Ascomycetes, (d) unisexual female flower
+(i) gametogenesis, (ii) pistillate, (iii) syncarpous, (iv) dikaryotic
+- a–iv, b–iii, c–i, d–ii
+- a–ii, b–i, c–iv, d–iii
+- a–iii, b–i, c–iv, d–ii
+- a–i, b–ii, c–iv, d–iii
+= 3
+~ Break the words into parts.
+> "Syn-" means together, and "carpous" refers to carpels.
+> "Dikaryotic" means two nuclei in a cell.
+> A pistillate flower has only pistils.
+! Swapping syncarpous and pistillate.
+@ bneet162-13|Sexual reproduction in flowering plants
+The ovule of an angiosperm is equivalent to a
+- megasporophyll
+- megasporangium
+- megaspore mother cell
+- megaspore
+= 2
+~ A sporangium is the structure in which spores form.
+> The megaspores form inside the ovule.
+> The carpel is the megasporophyll.
+! Giving the carpel's name to the ovule.
+@ bneet162-14|Molecular basis of inheritance
+The equivalent of a structural gene is the
+- muton
+- operon
+- recon
+- cistron
+= 4
+~ A cistron is a stretch of DNA that codes for a polypeptide.
+> A muton is the unit of mutation and a recon the unit of recombination.
+> An operon holds several genes with their control regions.
+! Choosing operon, which is larger than one gene.
+@ bneet162-15|Molecular basis of inheritance
+In bacteria, which rRNA is a part of the ribosome structure and also acts as an enzyme (ribozyme)?
+- 23S rRNA
+- 5.8S rRNA
+- 18S rRNA
+- 5S rRNA
+= 1
+~ The peptide bond is made by RNA of the large subunit.
+> In bacteria the large subunit holds 23S and 5S rRNA, and the 23S is the peptidyl transferase.
+> 18S and 5.8S rRNA belong to eukaryotes.
+! Choosing 18S rRNA, which is in the small subunit of eukaryotic ribosomes.
+@ bneet162-16|Biotechnology: principles and processes
+Which restriction enzyme gives blunt ends?
+- SalI
+- XhoI
+- EcoRV
+- HindIII
+= 3
+~ A blunt cut goes straight through the middle of the site.
+> EcoRV cuts GATATC between T and A on both strands.
+> SalI, XhoI and HindIII leave sticky ends.
+! Mixing it up with EcoRI, which gives sticky ends.
+@ bneet162-17|Ecosystem
+The primary producers round deep-sea hydrothermal vents are
+- green algae
+- chemosynthetic bacteria
+- blue-green algae
+- coral reefs
+= 2
+~ No light reaches the deep sea floor.
+> These bacteria get energy by oxidising substances such as $\mathrm{H_2S}$.
+! Choosing algae, which need light.
+@ bneet162-18|Organisms and populations
+If "+" stands for a benefit and "–" for harm, the interaction (+, –) is
+- mutualism
+- amensalism
+- commensalism
+- parasitism
+= 4
+~ One partner gains and the other loses.
+> The parasite gains and the host is harmed. Predation has the same signs.
+> Mutualism is (+, +), commensalism (+, 0) and amensalism (–, 0).
+! Mixing up parasitism and amensalism.
+@ bneet162-19|Human health and disease
+Which pair of diseases is caused by bacteria?
+- Cholera and tetanus
+- Herpes and influenza
+- Tetanus and mumps
+- Typhoid and smallpox
+= 1
+~ Name the cause of each disease.
+> Cholera: Vibrio cholerae. Tetanus: Clostridium tetani.
+> Herpes, influenza, mumps and smallpox are caused by viruses.
+! Accepting a pair with only one bacterial disease.
+@ bneet162-20|The living world
+Match for the housefly.
+(A) family, (B) order, (C) class, (D) phylum
+(i) Diptera, (ii) Arthropoda, (iii) Muscidae, (iv) Insecta
+- A–iii, B–ii, C–iv, D–i
+- A–iv, B–iii, C–ii, D–i
+- A–iii, B–i, C–iv, D–ii
+- A–iv, B–ii, C–i, D–iii
+= 3
+~ The ending "-idae" marks an animal family.
+> Muscidae: family. Diptera (two wings): order.
+> Insecta: class. Arthropoda: phylum.
+! Swapping order and class.
+@ bneet162-21|Animal kingdom
+In the male cockroach, sperms are stored in the
+- mushroom glands
+- seminal vesicles
+- testes
+- vas deferens
+= 2
+~ Sperms are made in the testes and pass through the vas deferens.
+> They are stored in the seminal vesicles, where they are glued into spermatophores.
+> The mushroom gland is an accessory gland.
+! Choosing the mushroom gland because it is the largest part.
+@ bneet162-22|Respiration in plants
+Oxidative phosphorylation is the formation of ATP
+- by moving a phosphate group from a substrate to ADP
+- by oxidising the phosphate of ATP
+- by adding a phosphate group to ATP
+- with the energy of electrons removed when substrates are oxidised
+= 4
+~ The electrons pass along the chain in the inner mitochondrial membrane.
+> Their energy builds a proton gradient, which drives ATP synthase.
+> Oxygen takes up the electrons at the end.
+! Describing substrate-level phosphorylation.
+@ bneet162-23|Biomolecules
+Which of these is least likely to hold together the three-dimensional fold of most proteins?
+- Ester bonds
+- Hydrogen bonds
+- Electrostatic attraction
+- Hydrophobic interaction
+= 1
+~ The tertiary structure is held by interactions between side chains.
+> These are hydrogen bonds, ionic and hydrophobic interactions and disulphide bonds.
+> Ester bonds are typical of fats and nucleic acids.
+! Forgetting that hydrophobic interaction is a main force in folding.
+@ bneet162-24|Cell cycle and cell division
+Match the stages of meiosis.
+(A) pachytene, (B) metaphase I, (C) diakinesis, (D) zygotene
+(i) homologous chromosomes pair, (ii) chiasmata move to the ends, (iii) crossing over, (iv) chromosomes line up at the equator
+- A–i, B–iv, C–ii, D–iii
+- A–iii, B–iv, C–ii, D–i
+- A–ii, B–iv, C–iii, D–i
+- A–iv, B–iii, C–ii, D–i
+= 2
+~ Put the stages in order: zygotene, pachytene, diplotene, diakinesis, metaphase I.
+> Pairing comes first, then crossing over, then terminalisation, then the line-up.
+! Swapping zygotene and pachytene.
+@ bneet162-25|Chemical coordination and integration
+Which hormones cause the release of pancreatic enzymes and bicarbonate?
+- Angiotensin and epinephrine
+- Gastrin and insulin
+- Cholecystokinin and secretin
+- Insulin and glucagon
+= 3
+~ Both hormones come from the wall of the small intestine.
+> Secretin acts on the exocrine pancreas to release water and bicarbonate.
+> Cholecystokinin causes the release of pancreatic enzymes and bile.
+! Choosing insulin and glucagon, which the pancreas itself makes.
+@ bneet162-26|Neural control and coordination
+Which statement about receptors is right?
+- Nociceptors respond to changes of pressure
+- Meissner's corpuscles detect temperature
+- Receptors never produce graded potentials
+- Photoreceptors of the human eye are depolarised in the dark and hyperpolarised in light
+= 4
+~ In the dark, sodium channels of rods and cones are open.
+> Light closes them, and the membrane potential becomes more negative.
+> Nociceptors detect pain, and Meissner's corpuscles detect touch.
+! Assuming that light depolarises the cell, as a stimulus does in most receptors.
