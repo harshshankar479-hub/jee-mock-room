@@ -1,0 +1,818 @@
+# KCET 2026 · Full paper
+@ pkcet261-1|Electrostatics
+An electron ($e = 1.6\times10^{-19}$ C, $m = 9.11\times10^{-31}$ kg) starts from rest and falls $1.5$ cm in a uniform electric field of $2.0\times10^4$ N/C. The time it takes is about
+- $2.9\times10^9$ s
+- $2.9\times10^{-9}$ s
+- $4\times10^{-6}$ s
+- $4\times10^6$ s
+= 2
+~ The force $eE$ is constant, so use $s = \dfrac12at^2$.
+> $a = \dfrac{eE}m = \dfrac{3.2\times10^{-15}}{9.11\times10^{-31}} = 3.5\times10^{15}$ m/s².
+> $t = \sqrt{\dfrac{2\times0.015}{3.5\times10^{15}}} = 2.9\times10^{-9}$ s.
+! Losing the minus sign of the power.
+@ pkcet261-2|Capacitors
+The field between the plates of a parallel plate capacitor is $E$. The plates have area $A$ and are $d$ apart. The energy stored is
+- $\dfrac12\varepsilon_0E^2$
+- $\varepsilon_0EAd$
+- $\dfrac{E^2Ad}{\varepsilon_0}$
+- $\dfrac12\varepsilon_0E^2Ad$
+= 4
+~ Energy $=$ energy per unit volume $\times$ volume.
+> Energy per unit volume: $\dfrac12\varepsilon_0E^2$. Volume: $Ad$.
+! Giving the energy per unit volume.
+@ pkcet261-3|Electrostatics
+A dipole of moment $\vec P$ is in a uniform electric field $\vec E$. I: the torque is $\vec P\times\vec E$. II: the potential energy is $-\vec P\cdot\vec E$. III: the net force is not zero. The correct statements are
+- I and II only
+- I, II and III
+- II and III only
+- I and III only
+= 1
+~ In a uniform field the two charges feel equal and opposite forces.
+> The net force is zero, so III is wrong.
+> The forces form a couple of torque $\vec P\times\vec E$, and the energy is $-\vec P\cdot\vec E$.
+! Expecting a net force. That needs a field that changes from place to place.
+@ pkcet261-4|Electrostatics
+$200$ J of work is done to move a charge of $5$ C from a point at $-20$ V to a point at $V$. Then $V$ is
+- $10$ V
+- $40$ V
+- $20$ V
+- $60$ V
+= 3
+~ $W = q(V_B-V_A)$.
+> $V_B-V_A = \dfrac{200}5 = 40$ V.
+> $V_B = -20+40 = 20$ V.
+! Giving the difference, $40$ V.
+@ pkcet261-5|Current electricity
+A lamp is marked $60$ W, $120$ V. The number of electrons that pass through its filament each second is about
+- $6.2\times10^{18}$
+- $3.1\times10^{19}$
+- $6.2\times10^{19}$
+- $3.1\times10^{18}$
+= 4
+~ Find the current, then divide by $e$.
+> $I = \dfrac{60}{120} = 0.5$ A.
+> $n = \dfrac{0.5}{1.6\times10^{-19}} = 3.1\times10^{18}$.
+! Turning the current upside down as $2$ A.
+@ pkcet261-6|Current electricity
+Each second $10^{19}$ electrons and $10^{19}$ protons move to the left and $10^{19}$ alpha particles move to the right through a region. The net current is
+- $3.2$ A to the left
+- $3.2$ A to the right
+- $1.6$ A to the left
+- $1.6$ A to the right
+= 2
+~ Positive charge moving right and negative charge moving left both give a current to the right.
+> Electrons: $1.6$ A right. Protons: $1.6$ A left. These cancel.
+> Alpha particles: $2\times1.6 = 3.2$ A right.
+! Counting the electrons as a current to the left.
+@ pkcet261-7|Moving charges and magnetism
+A proton, an electron and an alpha particle enter a uniform magnetic field at right angles with the same velocity. Their radii $R_p$, $R_e$ and $R_\alpha$ satisfy
+- $R_\alpha>R_p>R_e$
+- $R_\alpha = R_p = R_e$
+- $R_\alpha<R_p<R_e$
+- $R_\alpha>R_p = R_e$
+= 1
+~ $R = \dfrac{mv}{qB}$, so compare $\dfrac mq$.
+> Alpha: $\dfrac{4m_p}{2e} = 2\dfrac{m_p}e$. Proton: $\dfrac{m_p}e$.
+> The electron has a far smaller mass, so its radius is the smallest.
+! Comparing charges only.
+@ pkcet261-8|Alternating current
+A $100$ W bulb works on a $220$ V, $50$ Hz supply. The rms current through it is about
+- $0.545$ A
+- $2.20$ A
+- $0.454$ A
+- $0.22$ A
+= 3
+~ A bulb is a resistor, so $P = V_{rms}I_{rms}$.
+> $I = \dfrac{100}{220} = 0.454$ A.
+! Dividing by $\sqrt2$. The value $220$ V is already rms.
+@ pkcet261-9|Alternating current
+A town needs $900$ kW at $220$ V. The power comes from a station $20$ km away at $45000$ V, along a two-wire line of resistance $5\times10^{-4}\ \Omega$ per metre of wire. The power lost in the line as heat is
+- $4$ kW
+- $40$ kW
+- $80$ kW
+- $8$ kW
+= 4
+~ The line current is the power divided by the high voltage.
+> $I = \dfrac{900000}{45000} = 20$ A.
+> Two wires: $40000$ m, so $R = 20\ \Omega$.
+> Loss: $20^2\times20 = 8000$ W.
+! Counting one wire only, which gives $4$ kW.
+@ pkcet261-10|Ray optics
+Light goes from medium A, where its speed is $V$, to medium B. The critical angle is $\theta$. Its speed in B is
+- $V(1-\sin\theta)$
+- $\dfrac V{\sin\theta}$
+- $\dfrac V{\cos\theta}$
+- $V(1-\cos\theta)$
+= 2
+~ $\sin\theta = \dfrac{n_B}{n_A} = \dfrac{v_A}{v_B}$.
+> $v_B = \dfrac V{\sin\theta}$.
+> It is larger than $V$, as it must be in the rarer medium.
+! Writing $V\sin\theta$, which would make B the denser medium.
+@ pkcet261-11|Wave optics
+In Young's double-slit experiment the slits are $\dfrac{5\lambda}2$ apart. The number of bright fringes that can form on a large screen, with the central one, is
+- $5$
+- $4$
+- $7$
+- $1$
+= 1
+~ The path difference $d\sin\theta$ cannot be more than $d$.
+> $n\lambda\le2.5\lambda$, so $n = 0,\pm1,\pm2$.
+> That makes $5$.
+! Forgetting the fringes on the other side.
+@ pkcet261-12|Atoms and nuclei
+In the first orbit of hydrogen the kinetic, potential and total energies of the electron are
+- $-13.6$, $27.2$ and $13.6$ eV
+- $-27.2$, $-13.6$ and $13.6$ eV
+- $13.6$, $-27.2$ and $-13.6$ eV
+- $13.6$, $-6.8$ and $-13.6$ eV
+= 3
+~ $K = -E$ and $U = 2E$ for a Coulomb orbit.
+> $E = -13.6$ eV, so $K = 13.6$ eV and $U = -27.2$ eV.
+! Giving the kinetic energy a minus sign.
+@ pkcet261-13|Semiconductors
+Pure silicon can be turned into n-type and p-type by adding, in this order,
+- arsenic and phosphorus
+- phosphorus and indium
+- indium and aluminium
+- aluminium and boron
+= 2
+~ A group 15 element gives n-type and a group 13 element gives p-type.
+> Phosphorus has $5$ outer electrons, one to spare.
+> Indium has $3$, so it leaves a hole.
+! Reading "n" and "p" in the wrong order.
+@ pkcet261-14|Units and dimensions
+Match each quantity with its dimensions.
+(a) torque, (b) gravitational constant, (c) capacitance, (d) Planck's constant
+(i) $M^{-1}L^{-2}T^4A^2$, (ii) $ML^2T^{-1}$, (iii) $M^{-1}L^3T^{-2}$, (iv) $ML^2T^{-2}$
+- a–iv, b–iii, c–i, d–ii
+- a–iv, b–ii, c–iii, d–i
+- a–iv, b–i, c–iii, d–ii
+- a–ii, b–i, c–iii, d–iv
+= 1
+~ Get each one from a formula.
+> Torque $Fr$: $ML^2T^{-2}$. $G = \dfrac{Fr^2}{m^2}$: $M^{-1}L^3T^{-2}$.
+> $C = \dfrac{Q^2}{2U}$: $M^{-1}L^{-2}T^4A^2$. $h = \dfrac E\nu$: $ML^2T^{-1}$.
+! Giving Planck's constant the dimensions of energy.
+@ pkcet261-15|Motion in a straight line
+A car covers the first half of a distance at $40$ km/h and the second half at $50$ km/h. Its average speed is about
+- $45.00$ km/h
+- $43.14$ km/h
+- $42.04$ km/h
+- $44.44$ km/h
+= 4
+~ For equal distances the average speed is $\dfrac{2v_1v_2}{v_1+v_2}$.
+> $\dfrac{2\times40\times50}{90} = 44.44$ km/h.
+! Taking the plain average, $45$, which is for equal times.
+@ pkcet261-16|Motion in a plane
+Two balls are thrown at the same speed at $30^\circ$ and $45^\circ$ to the ground. The ratio of their greatest heights is
+- $3:1$
+- $1:2$
+- $4:1$
+- $1:3$
+= 2
+~ $H = \dfrac{u^2\sin^2\theta}{2g}$.
+> $\sin^230^\circ:\sin^245^\circ = \dfrac14:\dfrac12 = 1:2$.
+! Forgetting to square the sine.
+@ pkcet261-17|Motion in a straight line
+The velocity of a body is $v = x^2-5x+4$ in m/s, with $x$ in metres. Its acceleration when its velocity is zero is
+- $2$ m/s²
+- $3$ m/s²
+- zero
+- $1$ m/s²
+= 3
+~ When $v$ depends on $x$, $a = v\dfrac{dv}{dx}$.
+> If $v = 0$, then $a = 0$, whatever $\dfrac{dv}{dx}$ is.
+! Giving $\dfrac{dv}{dx} = 2x-5$, which is $\pm3$, as the acceleration.
+@ pkcet261-18|Laws of motion
+An $80$ kg man stands on a scale, marked in kg, in a lift that accelerates upwards at $6$ m/s². With $g = 10$ m/s², the scale reads
+- $128$ kg
+- $120$ kg
+- $48$ kg
+- $80$ kg
+= 1
+~ The scale shows the normal force divided by $g$.
+> $N = 80(10+6) = 1280$ N.
+> Reading: $128$ kg.
+! Subtracting the acceleration. That is for a lift that accelerates downwards.
+@ pkcet261-19|Work, energy and power
+Two bodies have equal momenta and kinetic energies in the ratio $3:1$. Their masses are in the ratio
+- $1:4$
+- $1:2$
+- $1:1$
+- $1:3$
+= 4
+~ $K = \dfrac{p^2}{2m}$, so for equal $p$ the energy goes as $\dfrac1m$.
+> $\dfrac{m_1}{m_2} = \dfrac{K_2}{K_1} = \dfrac13$.
+! Giving $3:1$.
+@ pkcet261-20|Work, energy and power
+A horizontal force of $5$ N acts for $10$ s on a $5$ kg body at rest on a smooth floor. Its kinetic energy rises by
+- $25$ J
+- $250$ J
+- $125$ J
+- zero
+= 2
+~ Find the speed from $F = ma$.
+> $a = 1$ m/s², so $v = 10$ m/s.
+> $K = \dfrac12\times5\times100 = 250$ J.
+! Multiplying force by time, which gives momentum.
+@ pkcet261-21|Rotational motion
+If the radius of the Earth suddenly became half while its mass stayed the same, a day would last
+- $6$ hours
+- $18$ hours
+- $24$ hours
+- $30$ hours
+= 1
+~ Angular momentum stays the same, and $I\propto R^2$.
+> $I$ becomes $\dfrac14$, so $\omega$ becomes $4$ times as large.
+> Day: $\dfrac{24}4 = 6$ hours.
+! Using $I\propto R$, which gives $12$ hours.
+@ pkcet261-22|Gravitation
+A planet has the same density as the Earth and twice its radius. The acceleration due to gravity on it is
+- $\dfrac g4$
+- $4g$
+- $2g$
+- $8g$
+= 3
+~ $g = \dfrac43\pi G\rho R$.
+> For equal density $g\propto R$, so it is $2g$.
+! Using $g\propto\dfrac1{R^2}$ with the mass of the Earth.
+@ pkcet261-23|Mechanical properties of solids
+Two wires of the same material and length carry equal loads. The second has twice the diameter of the first. The ratio of the extension of the first to that of the second is
+- $1:1$
+- $1:2$
+- $2:1$
+- $4:1$
+= 4
+~ $\Delta L = \dfrac{FL}{AY}$, so $\Delta L\propto\dfrac1{d^2}$.
+> $\dfrac{\Delta L_1}{\Delta L_2} = \dfrac{(2d)^2}{d^2} = 4$.
+! Using the diameter in place of its square.
+@ pkcet261-24|Mechanical properties of fluids
+In a capillary tube $30$ cm long, water rises $10$ cm on the ground. In a lift that falls freely the water column would be
+- $10$ cm
+- $30$ cm
+- $20$ cm
+- zero
+= 2
+~ In free fall the effective gravity is zero, so no weight balances the pull of surface tension.
+> The water goes on rising until it fills the whole tube.
+> The length is $30$ cm.
+! Thinking that the water falls out when weight vanishes.
+@ ckcet261-1|Alcohols, phenols and ethers
+The IUPAC name of $\mathrm{CH_3{-}C(CH_3)_2{-}O{-}C_2H_5}$ is
+- tert-butoxyethane
+- 1,1-dimethyl-1-ethoxyethane
+- 2-ethoxy-2-methylpropane
+- ethoxy-tert-butane
+= 3
+~ The longer carbon chain is the parent and the other part is the alkoxy group.
+> The parent chain is propane, with the oxygen on carbon 2.
+> Carbon 2 also has a methyl group: 2-ethoxy-2-methylpropane.
+! Using common names such as tert-butyl for the parent.
+@ ckcet261-2|Aldehydes and ketones
+Which compound does not give the iodoform test?
+- Ethanoic acid
+- Ethanal
+- Propanone
+- Acetophenone
+= 1
+~ The test needs $\mathrm{CH_3CO{-}}$ joined to H or carbon, or $\mathrm{CH_3CH(OH){-}}$.
+> Ethanal, propanone and acetophenone all have it.
+> In ethanoic acid the group is joined to $\mathrm{OH}$. It forms the acetate ion, which does not react.
+! Looking only for $\mathrm{CH_3CO{-}}$ and not for what it is joined to.
+@ ckcet261-3|Amines
+Nitration of aniline in strong acid gives a good deal of m-nitroaniline because
+- the $\mathrm{-NH_2}$ group directs to the meta position
+- m-nitroaniline has a higher molar mass
+- the $\mathrm{-NH_2}$ group leaves the ring
+- most of the aniline is present as the anilinium ion
+= 4
+~ Strong acid adds $\mathrm{H^+}$ to aniline.
+> The $\mathrm{-NH_3^+}$ group draws electrons and directs to the meta position.
+> The free $\mathrm{-NH_2}$ group directs to ortho and para.
+! Saying that $\mathrm{-NH_2}$ itself is meta-directing.
+@ ckcet261-4|Amines
+Benzene is nitrated to A. A with $\mathrm{Fe/HCl}$ gives B, and B with $\mathrm{NaNO_2/HCl}$ at $273$ K gives C. C with ethanol gives benzene, $\mathrm{N_2}$, $\mathrm{HCl}$ and D. D is
+- phenol
+- ethanal
+- ethanoic acid
+- N-ethylaniline
+= 2
+~ Ethanol reduces a diazonium salt to benzene and is itself oxidised.
+> A is nitrobenzene, B is aniline and C is benzenediazonium chloride.
+> $\mathrm{C_6H_5N_2Cl+CH_3CH_2OH\to C_6H_6+N_2+HCl+CH_3CHO}$.
+! Expecting phenol, which forms with warm water.
+@ ckcet261-5|Hydrocarbons
+Statement I: the staggered form of ethane is more stable than the eclipsed form. Statement II: the torsional strain is greater in the staggered form.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Torsional strain is the repulsion between the bonds on neighbouring carbons.
+> In the staggered form these bonds are as far apart as possible, so the strain is least.
+> Less strain means more stable.
+! Linking more strain with more stability.
+@ ckcet261-6|Chemical bonding
+The hybridisation of nitrogen in $\mathrm{NO_2^+}$, $\mathrm{NO_3^-}$ and $\mathrm{NH_4^+}$, in this order, is
+- $sp,\ sp^3,\ sp^2$
+- $sp^2,\ sp,\ sp^3$
+- $sp,\ sp^2,\ sp^3$
+- $sp^2,\ sp^3,\ sp$
+= 3
+~ Count the $\sigma$ bonds and lone pairs on nitrogen.
+> $\mathrm{NO_2^+}$: $2$, linear, $sp$.
+> $\mathrm{NO_3^-}$: $3$, flat, $sp^2$.
+> $\mathrm{NH_4^+}$: $4$, tetrahedral, $sp^3$.
+! Giving $\mathrm{NO_2^+}$ a lone pair, as in $\mathrm{NO_2^-}$.
+@ ckcet261-7|Chemical bonding
+Which order is wrong?
+- $\mathrm{NH_3<H_2O<HF}$ for the strength of a hydrogen bond
+- $\mathrm{HI>HBr>HCl}$ for bond length
+- $\mathrm{HgCl_2>NH_4^+}$ for bond angle
+- $\mathrm{BF_3>NF_3>NH_3}$ for dipole moment
+= 4
+~ $\mathrm{BF_3}$ is flat and symmetrical, so its dipole moment is zero.
+> The right order is $\mathrm{NH_3>NF_3>BF_3}$.
+> In $\mathrm{NH_3}$ the lone pair adds to the bond dipoles, and in $\mathrm{NF_3}$ it works against them.
+! Judging the molecule by its polar bonds alone.
+@ ckcet261-8|Redox reactions
+Statement I: the oxidation number of oxygen is $-1$ in $\mathrm{H_2O_2}$ and $-\dfrac12$ in $\mathrm{RbO_2}$. Statement II: the Stock forms of $\mathrm{HAuCl_4}$ and $\mathrm{MnO_2}$ are $\mathrm{HAu(III)Cl_4}$ and $\mathrm{Mn(II)O_2}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Work out each oxidation number.
+> $\mathrm{RbO_2}$: $+1+2x = 0$, so $x = -\dfrac12$. I is true.
+> $\mathrm{MnO_2}$: Mn is $+4$, so the form is $\mathrm{Mn(IV)O_2}$. II is false.
+! Checking only the gold compound in II.
+@ ckcet261-9|Redox reactions
+In acid, $a\,\mathrm{C_2O_4^{2-}}+b\,\mathrm{MnO_4^-}+c\,\mathrm{H^+}\to x\,\mathrm{Mn^{2+}}+y\,\mathrm{H_2O}+z\,\mathrm{CO_2}$. The smallest whole-number values of $a$ and $x$ are
+- $4$ and $1$
+- $5$ and $2$
+- $3$ and $2$
+- $4$ and $2$
+= 2
+~ Balance the electrons lost and gained.
+> $\mathrm{C_2O_4^{2-}\to2CO_2}+2e^-$ and $\mathrm{MnO_4^-}+5e^-\to\mathrm{Mn^{2+}}$.
+> So $5$ oxalate ions react with $2$ permanganate ions, and $x = 2$.
+! Counting one electron for each oxalate ion.
+@ ckcet261-10|d- and f-block elements
+The highest oxidation state of manganese is $+4$ in its fluoride, $\mathrm{MnF_4}$, but $+7$ in its oxide, $\mathrm{Mn_2O_7}$. This is because
+- fluorine has d orbitals
+- fluorine stabilises low oxidation states
+- oxygen can form double bonds with the metal but fluorine forms only single bonds
+- oxygen is more electronegative than fluorine
+= 3
+~ A high oxidation state needs many bonds to the metal.
+> Oxygen forms multiple bonds, so a few oxygen atoms are enough.
+> Seven fluorine atoms would not fit round one manganese atom.
+! Using electronegativity, which would favour fluorine.
+@ ckcet261-11|d- and f-block elements
+The spin-only magnetic moment of $\mathrm{Cr^{2+}}$ ($Z = 24$) is about
+- $3.87$ BM
+- $5.92$ BM
+- $2.84$ BM
+- $4.90$ BM
+= 4
+~ $\mu = \sqrt{n(n+2)}$.
+> $\mathrm{Cr^{2+}}$ is $3d^4$, so $n = 4$.
+> $\mu = \sqrt{24} = 4.90$ BM.
+! Taking the electrons out of 3d before 4s.
+@ ckcet261-12|Coordination compounds
+Statement I: the M–C $\sigma$ bond in metal carbonyls forms when the carbonyl carbon gives its lone pair to an empty d orbital of the metal. Statement II: the M–C $\pi$ bond forms when a filled d orbital of the metal gives electrons to the empty $\pi^*$ orbital of $\mathrm{CO}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ This two-way giving is called synergic bonding.
+> $\mathrm{CO}$ gives a lone pair from carbon to the metal: $\sigma$ bond.
+> The metal gives electrons back into $\pi^*$: $\pi$ bond.
+> Each makes the other stronger.
+! Sending the back-donation into a bonding orbital of $\mathrm{CO}$.
+@ ckcet261-13|Coordination compounds
+Match each complex with its shape.
+(a) $[\mathrm{Co(NH_3)_6}]^{3+}$, (b) $[\mathrm{NiCl_4}]^{2-}$, (c) $[\mathrm{Ni(CN)_4}]^{2-}$, (d) $[\mathrm{Fe(CO)_5}]$
+(i) trigonal bipyramidal, (ii) octahedral, (iii) tetrahedral, (iv) square planar
+- a–ii, b–i, c–iii, d–iv
+- a–ii, b–iii, c–iv, d–i
+- a–iii, b–ii, c–iv, d–i
+- a–i, b–iii, c–iv, d–ii
+= 2
+~ Use the number of ligands and the strength of the ligand.
+> Six ligands: octahedral. Five ligands: trigonal bipyramidal here.
+> $\mathrm{Cl^-}$ is weak, so nickel(II) is $sp^3$, tetrahedral.
+> $\mathrm{CN^-}$ is strong, so nickel(II) is $dsp^2$, square planar.
+! Giving both nickel complexes the same shape.
+@ ckcet261-14|Biomolecules
+Which statement about amino acids of proteins is wrong?
+- Glycylalanylglutamine has three peptide links
+- Methionine is an essential amino acid
+- Glycine has no enantiomers
+- The zwitterion of valine is amphoteric
+= 1
+~ A chain of $n$ amino acids has $n-1$ peptide links.
+> Glycylalanylglutamine has three amino acids, so two peptide links.
+> Glycine has two H atoms on its $\alpha$-carbon, so it is not chiral.
+! Counting the amino acids as the links.
+@ ckcet261-15|Organic analysis
+A salt warmed with concentrated $\mathrm{H_2SO_4}$ gives a reddish-brown gas. Its solution gives a pale yellow precipitate with $\mathrm{AgNO_3}$. The anion is
+- $\mathrm{Cl^-}$
+- $\mathrm{CO_3^{2-}}$
+- $\mathrm{SO_4^{2-}}$
+- $\mathrm{Br^-}$
+= 4
+~ The gas is bromine and the precipitate is $\mathrm{AgBr}$.
+> Concentrated $\mathrm{H_2SO_4}$ oxidises $\mathrm{HBr}$ to $\mathrm{Br_2}$.
+> $\mathrm{AgCl}$ would be white.
+! Thinking of $\mathrm{NO_2}$. Nitrates give no precipitate with $\mathrm{AgNO_3}$.
+@ ckcet261-16|Chemical thermodynamics
+A gas goes from state A to state B. On path ACB it takes in $60$ J of heat and does $30$ J of work. On path ADB it does $10$ J of work. The heat it takes in on path ADB is
+- $20$ J
+- $80$ J
+- $40$ J
+- $100$ J
+= 3
+~ The change of internal energy is the same on both paths.
+> $\Delta U = 60-30 = 30$ J.
+> Path ADB: $q = 30+10 = 40$ J.
+! Assuming that the heat is the same on both paths.
+@ ckcet261-17|Equilibrium
+At $500$ °C, $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$ has $K_p = 1.44\times10^{-5}$ with pressures in atm. Its $K_c$ with concentrations in mol/L is
+- $\dfrac{1.44\times10^{-5}}{(0.082\times773)^{-2}}$
+- $\dfrac{1.44\times10^{-5}}{(0.082\times500)^{-2}}$
+- $\dfrac{1.44\times10^{-5}}{(8.314\times773)^{-2}}$
+- $\dfrac{1.44\times10^{-5}}{(0.082\times773)^2}$
+= 1
+~ $K_p = K_c(RT)^{\Delta n}$.
+> $\Delta n = 2-4 = -2$ and $T = 773$ K.
+> $R = 0.082$ L atm/(K mol) fits these units.
+> $K_c = \dfrac{K_p}{(RT)^{-2}}$.
+! Leaving the temperature in °C.
+@ ckcet261-18|Equilibrium
+$0.15$ mol of pyridinium chloride is added to $500$ cm³ of $0.2$ M pyridine with no change of volume. $K_b$ of pyridine is $1.5\times10^{-9}$. The pH is about
+- $6$
+- $5$
+- $7$
+- $8$
+= 2
+~ This is a basic buffer: $\mathrm{pOH} = pK_b+\log\dfrac{[\text{salt}]}{[\text{base}]}$.
+> $[\text{salt}] = \dfrac{0.15}{0.5} = 0.3$ M, $[\text{base}] = 0.2$ M.
+> $\mathrm{pOH} = 8.82+\log1.5 = 8.82+0.18 = 9.0$.
+> $\mathrm{pH} = 5$.
+! Using $0.15$ as the concentration of the salt.
+@ ckcet261-19|Solutions
+$0.0106$ mol of acetic acid in $1$ kg of water lowers the freezing point by $0.0205$ K. The value worked out without ionisation is $0.0197$ K. The van't Hoff factor and the degree of dissociation are
+- $0.041$ and $1.041$
+- $1.041$ and $0.1041$
+- $0.041$ and $0.041$
+- $1.041$ and $0.041$
+= 4
+~ $i$ is the observed value divided by the calculated value.
+> $i = \dfrac{0.0205}{0.0197} = 1.041$.
+> Acetic acid gives two ions: $i = 1+\alpha$, so $\alpha = 0.041$.
+! Swapping the two answers.
+@ ckcet261-20|Electrochemistry
+Acidified water is electrolysed until $16$ g of oxygen forms. The volume of hydrogen formed at the cathode at STP ($22.4$ L/mol) is
+- $22.4$ L
+- $11.2$ L
+- $2.24$ L
+- $1.12$ L
+= 1
+~ $\mathrm{2H_2O\to2H_2+O_2}$.
+> $16$ g of $\mathrm{O_2}$ is $0.5$ mol.
+> Hydrogen: $1$ mol, or $22.4$ L.
+! Taking $16$ g as one mole of $\mathrm{O_2}$.
+@ ckcet261-21|Electrochemistry
+$E^\circ(\mathrm{Mn^{2+}/Mn}) = -1.18$ V and $E^\circ(\mathrm{Mn^{3+}/Mn^{2+}}) = +1.51$ V. For $3\mathrm{Mn^{2+}\to Mn+2Mn^{3+}}$, $E^\circ$ and the outcome are
+- $+2.69$ V, it takes place
+- $-0.33$ V, it does not take place
+- $-2.69$ V, it does not take place
+- $-0.33$ V, it takes place
+= 3
+~ $E^\circ = E^\circ(\text{cathode})-E^\circ(\text{anode})$.
+> $\mathrm{Mn^{2+}}$ is reduced to $\mathrm{Mn}$: $-1.18$ V.
+> $\mathrm{Mn^{2+}}$ is oxidised to $\mathrm{Mn^{3+}}$: $+1.51$ V for the anode pair.
+> $-1.18-1.51 = -2.69$ V, a negative value, so it does not take place.
+! Multiplying the potential by the number of ions.
+@ ckcet261-22|Electrochemistry
+A centimolar $\mathrm{KCl}$ solution has a conductivity of $0.021\ \Omega^{-1}$ cm⁻¹, and its resistance in a cell is $60\ \Omega$. The cell constant is
+- $3.28$ cm⁻¹
+- $1.26$ cm⁻¹
+- $3.34$ cm⁻¹
+- $1.34$ cm⁻¹
+= 2
+~ Cell constant $=$ conductivity $\times$ resistance.
+> $0.021\times60 = 1.26$ cm⁻¹.
+! Dividing in place of multiplying.
+@ ckcet261-23|Chemical kinetics
+In the first-order reaction $\mathrm{R\to P}$ the concentration of R falls from $0.1$ M to $0.025$ M in $40$ minutes. The rate when $[\mathrm R] = 0.01$ M is, in M/min,
+- $1.73\times10^{-5}$
+- $3.47\times10^{-5}$
+- $1.73\times10^{-4}$
+- $3.47\times10^{-4}$
+= 4
+~ A fall to a quarter takes two half-lives.
+> Half-life: $20$ min, so $k = \dfrac{0.693}{20} = 0.0347$ per minute.
+> Rate: $0.0347\times0.01 = 3.47\times10^{-4}$.
+! Taking $40$ minutes as one half-life.
+@ ckcet261-24|Organic purification
+Statement I: Kjeldahl's method cannot be used for the nitrogen in pyridine. Statement II: in this method the nitrogen of pyridine turns into ammonium sulphate when heated with concentrated $\mathrm{H_2SO_4}$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The method works only if all the nitrogen becomes ammonium sulphate.
+> The nitrogen of pyridine is in a stable ring and does not do so.
+> The method also fails for nitro and azo compounds.
+! Assuming that hot sulphuric acid breaks every C–N bond.
+@ ckcet261-25|Haloalkanes and haloarenes
+Which alkyl halide gives a racemic mixture when it is hydrolysed by the $\mathrm{S_N1}$ path?
+- tert-Butyl bromide
+- Isopropyl bromide
+- 2-Bromobutane
+- Methyl bromide
+= 3
+~ The carbon that holds the halogen must be chiral.
+> In 2-bromobutane it carries H, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$ and Br.
+> The flat cation is attacked from both sides, so both enantiomers form.
+! Choosing tert-butyl bromide, which reacts fastest but is not chiral.
+@ mkcet261-1|Inverse trigonometric functions
+$\tan^{-1}\dfrac1{1+1\cdot2}+\tan^{-1}\dfrac1{1+2\cdot3}+\dots+\tan^{-1}\dfrac1{1+n(n+1)}$ equals
+- $\tan^{-1}\dfrac{n+1}n$
+- $\tan^{-1}\dfrac n{n+1}$
+- $\tan^{-1}\dfrac{n+2}n$
+- $\tan^{-1}\dfrac n{n+2}$
+= 4
+~ $\tan^{-1}\dfrac{(k+1)-k}{1+k(k+1)} = \tan^{-1}(k+1)-\tan^{-1}k$.
+> The sum telescopes to $\tan^{-1}(n+1)-\tan^{-1}1$.
+> $= \tan^{-1}\dfrac n{1+(n+1)} = \tan^{-1}\dfrac n{n+2}$.
+! Leaving out the $1$ in the denominator.
+@ mkcet261-3|Probability
+The probability that a man is alive in $20$ years is $\dfrac14$ and that his wife is alive is $\dfrac13$. If these are independent, the probability that neither is alive is
+- $\dfrac12$
+- $\dfrac34$
+- $\dfrac5{12}$
+- $\dfrac7{12}$
+= 1
+~ Multiply the two chances of not being alive.
+> $\dfrac34\times\dfrac23 = \dfrac12$.
+! Giving $1-\dfrac14\cdot\dfrac13$, which is the chance that they are not both alive.
+@ mkcet261-4|Differential equations
+For $(1-x^2)\dfrac{dy}{dx}-xy = 1$ with $|x|<1$, an integrating factor is
+- $1-x^2$
+- $\dfrac12\log(1-x^2)$
+- $\sqrt{1-x^2}$
+- $\dfrac x{1-x^2}$
+= 3
+~ Divide by $1-x^2$ to get the form $\dfrac{dy}{dx}+Py = Q$.
+> $P = -\dfrac x{1-x^2}$.
+> $\displaystyle\int P\,dx = \dfrac12\log(1-x^2)$.
+> The factor is $e^{\int P\,dx} = \sqrt{1-x^2}$.
+! Stopping at the integral of $P$.
+@ mkcet261-5|Probability
+Four kinds of families are equally likely: both parents left-handed, both right-handed, only the father left-handed, only the mother left-handed. The chances of a left-handed child are $24\%$, $9\%$, $17\%$ and $22\%$. A child is left-handed. The probability that both parents are left-handed is
+- $\dfrac{17}{80}$
+- $\dfrac{24}{75}$
+- $\dfrac12$
+- $\dfrac13$
+= 4
+~ Use Bayes' theorem. The equal chances $\dfrac14$ cancel.
+> $\dfrac{24}{24+9+17+22} = \dfrac{24}{72} = \dfrac13$.
+! Giving $0.24$, the chance the other way round.
+@ mkcet261-6|Trigonometry
+$\alpha$ and $\beta$ are acute, and $\alpha+\beta$ and $\alpha-\beta$ satisfy $\tan^2\theta-4\tan\theta+1 = 0$. Then $\alpha$ and $\beta$ are
+- $75^\circ$ and $15^\circ$
+- $45^\circ$ and $30^\circ$
+- $30^\circ$ and $60^\circ$
+- $60^\circ$ and $45^\circ$
+= 2
+~ Solve for $\tan\theta$.
+> $\tan\theta = 2\pm\sqrt3$, so $\theta = 75^\circ$ or $15^\circ$.
+> $\alpha+\beta = 75^\circ$ and $\alpha-\beta = 15^\circ$.
+> $\alpha = 45^\circ$, $\beta = 30^\circ$.
+! Giving the sum and the difference as the answer.
+@ mkcet261-7|Permutations and combinations
+$\displaystyle\sum_{r=1}^nr\cdot r!$ equals
+- $(n+1)!-1$
+- $(n+1)!$
+- $n\cdot n!$
+- $n!-1$
+= 1
+~ $r\cdot r! = (r+1)!-r!$.
+> The sum telescopes to $(n+1)!-1!$.
+> Check with $n = 2$: $1+4 = 5 = 3!-1$.
+! Forgetting the $-1$.
+@ mkcet261-8|Permutations and combinations
+Ten points lie on a circle. Statement I: they form $100$ triangles. Statement II: they form $45$ chords.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ No three points of a circle are on a line, so every choice counts.
+> Triangles: ${}^{10}C_3 = 120$.
+> Chords: ${}^{10}C_2 = 45$.
+! Counting chords in both directions, which gives $90$.
+@ mkcet261-9|Permutations and combinations
+In how many ways can the eight symbols of KCET2025 be arranged so that K comes first and 5 comes last?
+- $720$
+- $120$
+- $360$
+- $180$
+= 3
+~ Arrange the six symbols in between, where one is repeated.
+> They are C, E, T, 2, 0, 2.
+> $\dfrac{6!}{2!} = 360$.
+! Forgetting that the digit 2 comes twice.
+@ mkcet261-10|Limits and continuity
+$\displaystyle\lim_{x\to2}\dfrac{x^3+3x^2-9x-2}{x^3-x^2-4x+4}$ is
+- $3$
+- $\dfrac{15}2$
+- $\dfrac{15}{13}$
+- $\dfrac{15}4$
+= 4
+~ Both parts are zero at $x = 2$, so take out $(x-2)$.
+> Top: $(x-2)(x^2+5x+1)$. Bottom: $(x-2)(x^2+x-2)$.
+> At $x = 2$: $\dfrac{15}4$.
+! Saying that there is no limit because of $\dfrac00$.
+@ mkcet261-11|Matrices and determinants
+Statement I: a non-singular matrix $A$ has an inverse. Statement II: if $A$ and $B$ are symmetric matrices of the same order, $AB-BA$ is skew-symmetric.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Use the determinant for I and the transpose for II.
+> $|A|\ne0$ means $A^{-1} = \dfrac{\operatorname{adj}A}{|A|}$ exists.
+> $(AB-BA)^T = BA-AB = -(AB-BA)$.
+! Not changing the order in the transpose of a product.
+@ mkcet261-12|Matrices and determinants
+The triangle with vertices $(3,8)$, $(-4,2)$ and $(5,1)$ has area $\dfrac P4$. Then $P$ is
+- $122$
+- $\dfrac{61}2$
+- $61$
+- $244$
+= 1
+~ Area $= \dfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.
+> $\dfrac12|3+28+30| = \dfrac{61}2$.
+> $P = 4\times\dfrac{61}2 = 122$.
+! Giving the area in place of $P$.
+@ mkcet261-13|Vectors
+$\vec a = 2\hat i+2\hat j-\hat k$ and $\vec b = \alpha\hat i+\beta\hat j+2\hat k$ satisfy $|\vec a+\vec b| = |\vec a-\vec b|$. Then $\alpha+\beta$ is
+- $2$
+- $-1$
+- $0$
+- $1$
+= 4
+~ Equal diagonals mean that the vectors are perpendicular.
+> $\vec a\cdot\vec b = 2\alpha+2\beta-2 = 0$.
+> $\alpha+\beta = 1$.
+! Comparing the vectors themselves and not their lengths.
+@ mkcet261-14|Vectors
+$\vec a = \hat i+\hat j+\hat k$, $\vec b = \hat j-\hat k$, $\vec a\times\vec c = \vec b$ and $\vec a\cdot\vec c = 3$. Then $\vec c$ is
+- $\dfrac53\hat i+\dfrac23\hat j-\dfrac23\hat k$
+- $\dfrac53\hat i+\dfrac23\hat j+\dfrac23\hat k$
+- $\dfrac53\hat i-\dfrac23\hat j+\dfrac23\hat k$
+- $\dfrac53\hat i-\dfrac23\hat j-\dfrac23\hat k$
+= 2
+~ Cross both sides with $\vec a$: $\vec a\times(\vec a\times\vec c) = (\vec a\cdot\vec c)\vec a-|\vec a|^2\vec c$.
+> $3\vec a-3\vec c = \vec a\times\vec b = -2\hat i+\hat j+\hat k$.
+> $\vec c = \vec a-\dfrac13(-2\hat i+\hat j+\hat k) = \dfrac53\hat i+\dfrac23\hat j+\dfrac23\hat k$.
+> Check: $\vec a\cdot\vec c = \dfrac93 = 3$.
+! Using only the dot product, which more than one choice may satisfy.
+@ mkcet261-15|Vectors
+$2\hat i+\lambda\hat j+\hat k$ and $\hat i+2\hat j+3\hat k$ are perpendicular. Then $\lambda$ is
+- $\dfrac52$
+- $\dfrac25$
+- $-\dfrac52$
+- $-\dfrac25$
+= 3
+~ The dot product is zero.
+> $2+2\lambda+3 = 0$.
+> $\lambda = -\dfrac52$.
+! Losing the minus sign.
+@ mkcet261-16|Three-dimensional geometry
+The angle between the line $x = k-1,\ y = 2k+1,\ z = 2k+3$ ($k\in\mathbb R$) and the line $\dfrac{x+1}2 = \dfrac{y-2}1 = \dfrac{z-1}2$ is
+- $\cos^{-1}\dfrac89$
+- $\cos^{-1}\dfrac23$
+- $\cos^{-1}\dfrac5{12}$
+- $\sin^{-1}\dfrac89$
+= 1
+~ Use the direction ratios of the two lines.
+> They are $(1,2,2)$ and $(2,1,2)$, each of length $3$.
+> $\cos\theta = \dfrac{2+2+4}9 = \dfrac89$.
+! Taking the constants $-1,1,3$ as direction ratios.
+@ mkcet261-17|Limits and continuity
+$f(x) = x^2-1$ for $x\ge2$ and $f(x) = x+1$ for $x<2$. The sum of the right-hand and left-hand limits of $f$ at $2$ is
+- $7$
+- $5$
+- $9$
+- $6$
+= 4
+~ Use one formula for each side.
+> Right: $4-1 = 3$. Left: $2+1 = 3$.
+> Sum: $6$.
+! Using the same formula on both sides without checking.
+@ mkcet261-18|Differentiation
+If $f(x) = \sin^{-1}\left(\dfrac{2x}{1+x^2}\right)$, then $f'\left(\dfrac12\right)$ is
+- $\dfrac45$
+- $\dfrac85$
+- $\dfrac25$
+- $0$
+= 2
+~ For $|x|<1$, $f(x) = 2\tan^{-1}x$.
+> $f'(x) = \dfrac2{1+x^2}$.
+> At $\dfrac12$: $\dfrac2{5/4} = \dfrac85$.
+! Leaving out the factor $2$.
+@ mkcet261-19|Application of derivatives
+A drone moves along $3y = x^3-3$. At one of its positions $y$ changes $9$ times as fast as $x$. This position can be
+- $(-3,8)$
+- $(3,-8)$
+- $(3,8)$
+- $(-3,-8)$
+= 3
+~ $\dfrac{dy}{dt} = \dfrac{dy}{dx}\cdot\dfrac{dx}{dt}$, so $\dfrac{dy}{dx} = 9$.
+> $\dfrac{dy}{dx} = x^2 = 9$, so $x = \pm3$.
+> $x = 3$ gives $y = 8$, and $x = -3$ gives $y = -10$.
+> Of the given points only $(3,8)$ is on the path.
+! Not checking that the point is on the curve.
+@ mkcet261-20|Definite integration
+For which $f$ is $\displaystyle\int_{-2}^2f(x)\,dx = 0$?
+- $f(x) = \log\left(\dfrac{2+x}{2-x}\right)$
+- $f(x) = \sin(2+x)$
+- $f(x) = 2x^3+2x+1$
+- $f(x) = x^2\cos x+4$
+= 1
+~ The integral of an odd function over $[-a,a]$ is zero.
+> $\log\dfrac{2-x}{2+x} = -\log\dfrac{2+x}{2-x}$, so this function is odd.
+> $2x^3+2x+1$ has the extra $1$, which gives $4$.
+! Calling $2x^3+2x+1$ odd because its powers are odd.
+@ mkcet261-21|Definite integration
+$\displaystyle\int_{a-6}^{b-6}f(x+6)\,dx$ equals
+- $\displaystyle\int_a^bf(x-6)\,dx$
+- $\displaystyle\int_a^bf(x+6)\,dx$
+- $\displaystyle\int_a^bf(-x)\,dx$
+- $\displaystyle\int_a^bf(x)\,dx$
+= 4
+~ Put $t = x+6$.
+> The limits become $a$ and $b$, and $dx = dt$.
+> So it is $\displaystyle\int_a^bf(t)\,dt$.
+! Changing the limits but leaving $x+6$ inside.
+@ mkcet261-22|Indefinite integration
+For a natural number $n$, $\displaystyle\int\dfrac{\sin^nx}{\cos^{n+2}x}\,dx$ is
+- $\dfrac{\tan^{n-1}x}{n-1}+C$
+- $\dfrac{\tan^{n+1}x}{n+1}+C$
+- $\dfrac{\tan^nx}n+C$
+- $\dfrac{\tan^{n+2}x}{n+2}+C$
+= 2
+~ Write the integrand as $\tan^nx\sec^2x$.
+> Put $t = \tan x$, $dt = \sec^2x\,dx$.
+> $\displaystyle\int t^ndt = \dfrac{t^{n+1}}{n+1}+C$.
+! Differentiating the power in place of integrating it.
+@ mkcet261-23|Area under curves
+The area bounded by $y^2 = x^3$, the $y$-axis and the lines $y = 1$ and $y = 8$ is
+- $\dfrac{155}3$
+- $93$
+- $\dfrac{93}5$
+- $155$
+= 3
+~ Integrate $x = y^{2/3}$ with respect to $y$.
+> $\displaystyle\int_1^8y^{2/3}dy = \dfrac35\left(8^{5/3}-1\right)$.
+> $= \dfrac35\times31 = \dfrac{93}5$.
+! Integrating $x^{3/2}$ between $1$ and $8$.
+@ mkcet261-24|Sets and relations
+$A$ has $2$ elements and there are $1024$ relations from $A$ to $B$. The number of elements of $B$ is
+- $5$
+- $2$
+- $25$
+- $10$
+= 1
+~ The number of relations is $2^{n(A)n(B)}$.
+> $1024 = 2^{10}$, so $2n(B) = 10$.
+> $n(B) = 5$.
+! Giving $10$, the number of ordered pairs.
+@ mkcet261-25|Trigonometry
+For $0\le x\le\dfrac\pi2$, $\sin\left(x+\dfrac\pi6\right)+\cos\left(x+\dfrac\pi6\right)$ is largest at $x =$
+- $\dfrac\pi2$
+- $\dfrac\pi4$
+- $\dfrac\pi6$
+- $\dfrac\pi{12}$
+= 4
+~ $\sin t+\cos t = \sqrt2\sin\left(t+\dfrac\pi4\right)$.
+> It is largest when $t = \dfrac\pi4$.
+> $x = \dfrac\pi4-\dfrac\pi6 = \dfrac\pi{12}$.
+! Giving $t$ in place of $x$.
+@ mkcet261-26|Statistics
+$100$ items have a mean of $50$ and a standard deviation of $4$. The sum of their squares is
+- $250000$
+- $251600$
+- $256100$
+- $265100$
+= 2
+~ $\sigma^2 = \dfrac{\sum x^2}n-\bar x^2$.
+> $\dfrac{\sum x^2}{100} = 16+2500 = 2516$.
+> $\sum x^2 = 251600$.
+! Using $4$ in place of $16$ for the variance.
