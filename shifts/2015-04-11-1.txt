@@ -1,0 +1,827 @@
+# JEE Main 2015 · 11 Apr, Shift 1
+@ m1504111-1|Quadratic equations
+Find all real $a$ for which $(a-1)(x^4+x^2+1)+(a+1)(x^2+x+1)^2 = 0$ has two real and different roots.
+- $\left(0,\dfrac12\right)$
+- $\left(-\dfrac12,0\right)\cup\left(0,\dfrac12\right)$
+- $(-\infty,-2)\cup(2,\infty)$
+- $\left(-\dfrac12,0\right)$
+= 2
+~ $x^4+x^2+1 = (x^2+x+1)(x^2-x+1)$, and $x^2+x+1$ is never zero.
+> $(a-1)(x^2-x+1)+(a+1)(x^2+x+1) = 0$.
+> This is $ax^2+x+a = 0$.
+> It needs $a\ne0$ and $1-4a^2>0$.
+! Forgetting to leave out $a = 0$.
+@ m1504111-2|Complex numbers
+$z$ is a complex number that is not real. Find the least value of $\dfrac{\operatorname{Im}(z^5)}{(\operatorname{Im}z)^5}$.
+- $-2$
+- $-4$
+- $-5$
+- $-1$
+= 2
+~ Put $z = r(\cos\theta+i\sin\theta)$, so the ratio is $\dfrac{\sin5\theta}{\sin^5\theta}$.
+> With $c = \cot\theta$ this is $5c^4-10c^2+1$.
+> It equals $5(c^2-1)^2-4$, so the least value is $-4$.
+! Taking the least value at $c = 0$.
+@ m1504111-3|Permutations and combinations
+$A$ has $7$ elements and $B = \{y_1,y_2,y_3\}$. How many onto functions from $A$ to $B$ send exactly three elements to $y_2$?
+- $12\cdot{}^7C_2$
+- $16\cdot{}^7C_3$
+- $14\cdot{}^7C_3$
+- $14\cdot{}^7C_2$
+= 3
+~ Choose the three elements, then send the other four onto $\{y_1,y_3\}$.
+> The choice can be made in ${}^7C_3$ ways.
+> Four elements onto two: $2^4-2 = 14$.
+! Using $2^4$ and keeping the two constant cases.
+@ m1504111-4|Permutations and combinations
+A regular polygon has $54$ diagonals. How many sides has it?
+- $12$
+- $10$
+- $6$
+- $9$
+= 1
+~ The number of diagonals is $\dfrac{n(n-3)}2$.
+> $n(n-3) = 108 = 12\cdot9$, so $n = 12$.
+! Using ${}^nC_2$ without taking away the sides.
+@ m1504111-5|Sequences and series
+In a GP the third and fourth terms add to $60$ and the product of the first three terms is $1000$. The first term is positive. Find the seventh term.
+- $320$
+- $640$
+- $2430$
+- $7290$
+= 1
+~ The product of the first three terms is the cube of the second.
+> The second term is $10$, so $10r+10r^2 = 60$.
+> $r = 2$ or $-3$. A positive first term needs $r>0$, so $r = 2$ and $a = 5$.
+> The seventh term is $5\cdot2^6 = 320$.
+! Accepting $r = -3$.
+@ m1504111-6|Sequences and series
+$\displaystyle\sum_{n=1}^5\dfrac1{n(n+1)(n+2)(n+3)} = \dfrac k3$. Find $k$.
+- $\dfrac{55}{336}$
+- $\dfrac{17}{105}$
+- $\dfrac{19}{112}$
+- $\dfrac16$
+= 1
+~ Each term is $\dfrac13\left(\dfrac1{n(n+1)(n+2)}-\dfrac1{(n+1)(n+2)(n+3)}\right)$.
+> The sum telescopes to $\dfrac13\left(\dfrac16-\dfrac1{6\cdot7\cdot8}\right)$.
+> $k = \dfrac16-\dfrac1{336} = \dfrac{55}{336}$.
+! Giving $\dfrac16$, which is for the infinite sum.
+@ m1504111-7|Binomial theorem
+Find the term without $x$ in $\left(1-\dfrac1x+3x^5\right)\left(2x^2-\dfrac1x\right)^8$.
+- $-496$
+- $-400$
+- $496$
+- $400$
+= 4
+~ The general term of the power is ${}^8C_r\,2^{8-r}(-1)^rx^{16-3r}$.
+> With $1$: $16-3r = 0$ has no whole solution.
+> With $-\dfrac1x$: $r = 5$ gives $-1\cdot(-448) = 448$.
+> With $3x^5$: $r = 7$ gives $3\cdot(-16) = -48$. The total is $400$.
+! Losing the sign $(-1)^r$.
+@ m1504111-8|Trigonometry
+$\cos\alpha+\cos\beta = \dfrac32$ and $\sin\alpha+\sin\beta = \dfrac12$. $\theta$ is the arithmetic mean of $\alpha$ and $\beta$. Find $\sin2\theta+\cos2\theta$.
+- $\dfrac35$
+- $\dfrac75$
+- $\dfrac45$
+- $\dfrac85$
+= 2
+~ Turn the sums into products and divide.
+> $\tan\dfrac{\alpha+\beta}2 = \tan\theta = \dfrac13$.
+> $\sin2\theta = \dfrac{2/3}{10/9} = \dfrac35$ and $\cos2\theta = \dfrac{8/9}{10/9} = \dfrac45$.
+> The sum is $\dfrac75$.
+! Using $\tan\theta = 3$.
+@ m1504111-9|Coordinate geometry
+A line $L$ through $(3,-2)$ makes $60^\circ$ with the line $\sqrt3x+y = 1$ and also meets the $x$-axis. Find $L$.
+- $y+\sqrt3x+2-3\sqrt3 = 0$
+- $\sqrt3y-x+3+2\sqrt3 = 0$
+- $\sqrt3y+x-3+2\sqrt3 = 0$
+- $y-\sqrt3x+2+3\sqrt3 = 0$
+= 4
+~ The given line is inclined at $120^\circ$ to the $x$-axis.
+> $L$ is inclined at $60^\circ$ or $180^\circ$.
+> At $180^\circ$ it is parallel to the $x$-axis, so the slope is $\sqrt3$.
+> $y+2 = \sqrt3(x-3)$.
+! Taking $L$ itself at $60^\circ$ to the $x$-axis without checking the given line.
+@ m1504111-10|Circles
+A circle passes through $(-1,0)$ and touches the $y$-axis at $(0,2)$. Find the length of the chord it cuts on the $x$-axis.
+- $3$
+- $\dfrac52$
+- $5$
+- $\dfrac32$
+= 1
+~ The centre is $(h,2)$ and the radius is $|h|$.
+> $(h+1)^2+4 = h^2$ gives $h = -\dfrac52$.
+> The chord is $2\sqrt{\dfrac{25}4-4} = 3$.
+! Giving the radius.
+@ m1504111-11|Circles
+An equilateral triangle has incentre $(1,1)$, and one side lies on $3x+4y+3 = 0$. Find its circumcircle.
+- $x^2+y^2-2x-2y-2 = 0$
+- $x^2+y^2-2x-2y+2 = 0$
+- $x^2+y^2-2x-2y-7 = 0$
+- $x^2+y^2-2x-2y-14 = 0$
+= 4
+~ In an equilateral triangle the centres coincide and $R = 2r$.
+> $r = \dfrac{3+4+3}5 = 2$, so $R = 4$.
+> $(x-1)^2+(y-1)^2 = 16$.
+! Giving the incircle.
+@ m1504111-12|Conic sections
+$PQ$ is a chord of $y^2 = -4x$ perpendicular to its axis, with $P$ in the second quadrant. $R$ divides $PQ$ in the ratio $2:1$. Find the locus of $R$.
+- $3y^2 = -2x$
+- $9y^2 = 4x$
+- $9y^2 = -4x$
+- $3y^2 = 2x$
+= 3
+~ Take $P(-t^2,2t)$ and $Q(-t^2,-2t)$.
+> $R = \left(-t^2,\dfrac{2(-2t)+2t}3\right) = \left(-t^2,-\dfrac{2t}3\right)$.
+> $9y^2 = 4t^2 = -4x$.
+! Losing the minus sign in $x = -t^2$.
+@ m1504111-13|Conic sections
+The distance between the foci of an ellipse is half of its latus rectum. Find its eccentricity.
+- $\dfrac12$
+- $\sqrt2-1$
+- $\dfrac{\sqrt2-1}2$
+- $\dfrac{2\sqrt2-1}2$
+= 2
+~ $2ae = \dfrac{b^2}a$ with $b^2 = a^2(1-e^2)$.
+> $2e = 1-e^2$, so $e^2+2e-1 = 0$.
+> $e = \sqrt2-1$.
+! Using $ae$ as the distance between the foci.
+@ m1504111-14|Logic
+$P$: Suman is brilliant. $Q$: Suman is rich. $R$: Suman is honest. Which is equivalent to the negation of "Suman is brilliant and dishonest if and only if Suman is rich"?
+- $\sim Q\leftrightarrow(\sim P\vee R)$
+- $\sim Q\leftrightarrow(P\vee\sim R)$
+- $\sim Q\leftrightarrow(P\wedge\sim R)$
+- $\sim Q\leftrightarrow(\sim P\wedge R)$
+= 3
+~ The negation of $X\leftrightarrow Y$ is $X\leftrightarrow\,\sim Y$.
+> The statement is $(P\wedge\sim R)\leftrightarrow Q$.
+> Its negation is $(P\wedge\sim R)\leftrightarrow\,\sim Q$.
+! Negating both sides, which gives back the first statement.
+@ m1504111-15|Trigonometry
+Ten vertical poles stand at equal distances along a straight line, all on the same side of a point $O$ on that line. The top of each has the same angle of elevation $\alpha$ from $O$. The tallest pole has height $h$, and the foot of the shortest is at distance $a$ from $O$. Find the distance between neighbouring poles.
+- $\dfrac{h\sin\alpha+a\cos\alpha}{9\cos\alpha}$
+- $\dfrac{h\cos\alpha-a\sin\alpha}{9\sin\alpha}$
+- $\dfrac{h\sin\alpha+a\cos\alpha}{9\sin\alpha}$
+- $\dfrac{h\cos\alpha-a\sin\alpha}{9\cos\alpha}$
+= 2
+~ The tallest pole is the farthest, at distance $a+9d$.
+> $a+9d = h\cot\alpha$.
+> $d = \dfrac{h\cos\alpha-a\sin\alpha}{9\sin\alpha}$.
+! Using $10$ gaps for ten poles.
+@ m1504111-16|Matrices and determinants
+$A$ is a $3\times3$ matrix with $|5\operatorname{adj}A| = 5$. Find $|A|$.
+- $\pm\dfrac1{25}$
+- $\pm5$
+- $\pm\dfrac15$
+- $\pm1$
+= 3
+~ $|5\operatorname{adj}A| = 5^3|A|^2$.
+> $125|A|^2 = 5$, so $|A|^2 = \dfrac1{25}$.
+! Taking out a single factor of $5$.
+@ m1504111-17|Matrices and determinants
+$\begin{vmatrix}x^2+x&x+1&x-2\\2x^2+3x-1&3x&3x-3\\x^2+2x+3&2x-1&2x-1\end{vmatrix} = ax-12$ for all $x$. Find $a$.
+- $-24$
+- $24$
+- $-12$
+- $12$
+= 2
+~ It holds for every $x$, so put in an easy value.
+> At $x = 1$: $\begin{vmatrix}2&2&-1\\4&3&0\\6&1&1\end{vmatrix} = 2(3)-2(4)-1(4-18) = 12$.
+> $a-12 = 12$, so $a = 24$.
+! A sign slip in the middle term of the expansion.
+@ m1504111-18|Limits and continuity
+$f(x) = \dfrac{(e^x-1)^2}{\sin\left(\frac xk\right)\log_e\left(1+\frac x4\right)}$ for $x\ne0$ and $f(0) = 12$. $f$ is continuous at $0$. Find $k$.
+- $2$
+- $4$
+- $3$
+- $1$
+= 3
+~ Replace each factor by its leading term.
+> The top is like $x^2$ and the bottom like $\dfrac xk\cdot\dfrac x4$.
+> The limit is $4k = 12$, so $k = 3$.
+! Writing the limit as $\dfrac k4$.
+@ m1504111-19|Application of derivatives
+Find the normal at $x = 0$ to the curve $\sin y = x\sin\left(\dfrac\pi3+y\right)$, at the point where $y = 0$.
+- $2x-\sqrt3y = 0$
+- $2y-\sqrt3x = 0$
+- $2y+\sqrt3x = 0$
+- $2x+\sqrt3y = 0$
+= 4
+~ Differentiate implicitly at $(0,0)$.
+> $\cos y\,y' = \sin\left(\dfrac\pi3+y\right)+x\cos\left(\dfrac\pi3+y\right)y'$, so $y' = \dfrac{\sqrt3}2$.
+> The normal has slope $-\dfrac2{\sqrt3}$.
+! Giving the tangent.
+@ m1504111-20|Application of derivatives
+$k$ and $K$ are the least and greatest values of $f(x) = \dfrac{(1+x)^{0.6}}{1+x^{0.6}}$ on $[0,1]$. Find $(k,K)$.
+- $(2^{-0.4},1)$
+- $(2^{-0.6},1)$
+- $(2^{-0.4},2^{0.6})$
+- $(1,2^{0.6})$
+= 1
+~ Look at the sign of the derivative of $\ln f$.
+> It has the sign of $(1+x^{0.6})-x^{-0.4}(1+x) = 1-x^{-0.4}$, which is not positive on $(0,1]$.
+> $f$ falls from $f(0) = 1$ to $f(1) = \dfrac{2^{0.6}}2 = 2^{-0.4}$.
+! Taking $2^{0.6}$ as $f(1)$ and forgetting the bottom.
+@ m1504111-21|Indefinite integration
+$\displaystyle\int\dfrac{\log_e\left(t+\sqrt{1+t^2}\right)}{\sqrt{1+t^2}}\,dt = \dfrac12(g(t))^2+c$, with $g(0) = 0$ and $g(t)>0$ for $t>0$. Find $g(2)$.
+- $\dfrac1{\sqrt5}\log_e(2+\sqrt5)$
+- $2\log_e(2+\sqrt5)$
+- $\log_e(2+\sqrt5)$
+- $\dfrac12\log_e(2+\sqrt5)$
+= 3
+~ Put $u = \log_e\left(t+\sqrt{1+t^2}\right)$.
+> $\dfrac{du}{dt} = \dfrac1{\sqrt{1+t^2}}$, so the integral is $\dfrac{u^2}2+c$.
+> $g(t) = u$ and $g(2) = \log_e(2+\sqrt5)$.
+! Keeping the factor $\dfrac1{\sqrt{1+t^2}}$ in $g$.
+@ m1504111-22|Definite integration
+For all real $x$, $f(2-x) = f(2+x)$ and $f(4-x) = f(4+x)$, and $\displaystyle\int_0^2f(x)\,dx = 5$. Find $\displaystyle\int_{10}^{50}f(x)\,dx$.
+- $100$
+- $125$
+- $80$
+- $200$
+= 1
+~ Symmetry about $x = 2$ and $x = 4$ makes $f$ repeat every $4$.
+> $\displaystyle\int_0^4f = 2\cdot5 = 10$ by symmetry about $x = 2$.
+> The range $10$ to $50$ has ten periods, so the integral is $100$.
+! Taking the period as $2$.
+@ m1504111-23|Definite integration
+$f$ is continuous on $(-1,1)$ and $\displaystyle\int_0^{\sin x}f(t)\,dt = \dfrac{\sqrt3}2x$ for $-\dfrac\pi2<x<\dfrac\pi2$. Find $f\left(\dfrac{\sqrt3}2\right)$.
+- $\dfrac12$
+- $\dfrac{\sqrt3}2$
+- $\sqrt{\dfrac32}$
+- $\sqrt3$
+= 4
+~ Differentiate both sides with the chain rule.
+> $f(\sin x)\cos x = \dfrac{\sqrt3}2$.
+> At $x = \dfrac\pi3$: $f\left(\dfrac{\sqrt3}2\right) = \dfrac{\sqrt3}2\div\dfrac12 = \sqrt3$.
+! Leaving out the factor $\cos x$.
+@ m1504111-24|Differential equations
+$y\,dx-(x+2y^2)\,dy = 0$ has the solution $x = f(y)$ with $f(-1) = 1$. Find $f(1)$.
+- $2$
+- $3$
+- $4$
+- $1$
+= 2
+~ Treat $x$ as a function of $y$.
+> $\dfrac{dx}{dy}-\dfrac xy = 2y$, so $\dfrac d{dy}\left(\dfrac xy\right) = 2$.
+> $x = 2y^2+Cy$, and $f(-1) = 2-C = 1$ gives $C = 1$.
+> $f(1) = 3$.
+! Trying to separate the variables.
+@ m1504111-25|Three-dimensional geometry
+Which point lies in the plane that contains $(3,2,0)$ and the line $\dfrac{x-1}1 = \dfrac{y-2}5 = \dfrac{z-3}4$?
+- $(0,7,-10)$
+- $(0,7,10)$
+- $(0,3,1)$
+- $(0,-3,1)$
+= 2
+~ The normal is the cross product of the line's direction and a vector from the line to the point.
+> $(2,0,-3)\times(1,5,4) = (15,-11,10)$.
+> The plane is $15x-11y+10z = 23$.
+> $(0,7,10)$: $-77+100 = 23$.
+! A sign slip in the cross product, which leads to $(0,7,-10)$.
+@ m1504111-26|Three-dimensional geometry
+Find the shortest distance between the $z$-axis and the line $x+y+2z-3 = 0 = 2x+3y+4z-4$.
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ Find the plane through the line that is parallel to the $z$-axis.
+> Take the second equation minus twice the first: $y+2 = 0$.
+> The distance of the $z$-axis from $y = -2$ is $2$.
+! Setting $z = 0$ and finding the distance of one point of the line.
+@ m1504111-27|Probability
+A binomial variable $X$ has mean $2$ and variance $1$. Find $P(X\ge1)$.
+- $\dfrac1{16}$
+- $\dfrac9{16}$
+- $\dfrac34$
+- $\dfrac{15}{16}$
+= 4
+~ $np = 2$ and $npq = 1$.
+> $q = \dfrac12$, so $p = \dfrac12$ and $n = 4$.
+> $P(X\ge1) = 1-\left(\dfrac12\right)^4 = \dfrac{15}{16}$.
+! Giving $P(X = 0)$.
+@ p1504111-1|Vectors
+A vector $\vec A$ is turned through a very small angle $\theta$ (in radians) and becomes $\vec B$. Find $|\vec B-\vec A|$.
+- $|\vec A|\theta$
+- $|\vec A|$
+- $|\vec A|\left(1-\dfrac{\theta^2}2\right)$
+- $0$
+= 1
+~ The two vectors have equal lengths and form a thin isosceles triangle.
+> $|\vec B-\vec A| = 2|\vec A|\sin\dfrac\theta2$.
+> For small $\theta$ this is $|\vec A|\theta$.
+! Saying $0$ because the lengths are equal.
+@ p1504111-2|Units and dimensions
+The charge $e$, mass $m_e$, speed of light $c$ and Planck's constant $h$ are taken as the fundamental quantities. In what units is $\mu_0$ expressed?
+- $\dfrac h{m_ee^2}$
+- $\dfrac h{ce^2}$
+- $\dfrac{hc}{m_ee^2}$
+- $\dfrac{m_ec^2}{he^2}$
+= 2
+~ Start from two quantities with the dimensions of energy $\times$ length.
+> $\dfrac{e^2}{\epsilon_0}$ and $hc$ have the same dimensions.
+> $\mu_0 = \dfrac1{\epsilon_0c^2}$, which has the dimensions of $\dfrac{hc}{e^2c^2} = \dfrac h{ce^2}$.
+! Using $\epsilon_0$ in place of $\mu_0$.
+@ p1504111-3|Motion in a straight line
+A stone is thrown straight up at $48$ m/s from the top of a $64$ m tower. Take $g = 32$ m/s$^2$. Find its greatest height above the ground.
+- $100$ m
+- $88$ m
+- $112$ m
+- $128$ m
+= 1
+~ Add the rise to the height of the tower.
+> The rise is $\dfrac{48^2}{2\cdot32} = 36$ m.
+> The height is $64+36 = 100$ m.
+! Taking $g = 10$ m/s$^2$ by habit.
+@ p1504111-4|Work, energy and power
+A particle moves in a circle of radius $r$ under a force $\alpha r^2$ towards the centre, where $\alpha$ is constant. Its potential energy is zero at $r = 0$. Find its total mechanical energy.
+- $\dfrac56\alpha r^3$
+- $\alpha r^3$
+- $\dfrac12\alpha r^3$
+- $\dfrac43\alpha r^3$
+= 1
+~ Find the kinetic energy from the circular motion and the potential energy by integrating.
+> $\dfrac{mv^2}r = \alpha r^2$, so the kinetic energy is $\dfrac12\alpha r^3$.
+> The potential energy is $\displaystyle\int_0^r\alpha r^2\,dr = \dfrac13\alpha r^3$.
+> The total is $\dfrac56\alpha r^3$.
+! Using $E = -K$, which holds only for an inverse square force.
+@ p1504111-5|Conservation of momentum
+A rod $AB$ of length $L$ has linear density $a+\dfrac{bx}L$, where $x$ is measured from $A$. Its centre of mass is $\dfrac7{12}L$ from $A$. Then
+- $2a = b$
+- $a = 2b$
+- $a = b$
+- $3a = 2b$
+= 1
+~ $x_{cm} = \dfrac{\int x\,dm}{\int dm}$.
+> $\dfrac{\frac a2+\frac b3}{a+\frac b2} = \dfrac7{12}$.
+> $6a+4b = 7a+\dfrac72b$, so $b = 2a$.
+! Forgetting to divide by the total mass.
+@ p1504111-6|Conservation of momentum
+Small identical beads, $n$ of them, each of mass $m$ and radius $r$, are at rest on a smooth horizontal rod of length $L$ between two rigid supports. One bead is given a speed $v$. All collisions are elastic. Find the average force on each support after a long time.
+- $\dfrac{mv^2}{L-2nr}$
+- $\dfrac{mv^2}{2(L-nr)}$
+- $\dfrac{mv^2}{L-nr}$
+- $0$
+= 1
+~ Equal masses swap velocities, so the motion passes from bead to bead at speed $v$.
+> The free length is $L-2nr$, so a support is hit once in a time $\dfrac{2(L-2nr)}v$.
+> Each hit gives an impulse $2mv$.
+> The average force is $\dfrac{2mv\cdot v}{2(L-2nr)} = \dfrac{mv^2}{L-2nr}$.
+! Leaving out the length taken up by the beads.
+@ p1504111-7|Rotational motion
+A $2$ kg mass moves at $12$ rad/s in a circle of radius $0.6$ m on a smooth table $0.8$ m high. Find the size of its angular momentum about the point on the ground directly below the centre, in kg m$^2$/s.
+- $14.4$
+- $11.52$
+- $20.16$
+- $8.64$
+= 1
+~ The position vector from that point is at right angles to the velocity.
+> Its length is $\sqrt{0.6^2+0.8^2} = 1$ m.
+> $v = 12\times0.6 = 7.2$ m/s, so $L = 2\times7.2\times1 = 14.4$.
+! Using $0.6$ m, which gives the value about the centre.
+@ p1504111-8|Thermal properties
+A heater with a steady output takes $10$ min to heat some water from $0^\circ$C to $100^\circ$C and another $55$ min to turn it all into steam. Leave out the heat taken by the container. What heat of vaporisation does this give? (Specific heat of water $= 1$ cal/g $^\circ$C)
+- $530$ cal/g
+- $550$ cal/g
+- $540$ cal/g
+- $560$ cal/g
+= 2
+~ The heat given is proportional to the time.
+> In $10$ min each gram takes $100$ cal.
+> In $55$ min each gram takes $550$ cal.
+! Giving the known value $540$ cal/g instead of the one from the data.
+@ p1504111-9|Kinetic theory
+Use the equipartition of energy to estimate the specific heat of aluminium at high temperature, in J/kg K. (Atomic weight $27$)
+- $25$
+- $1850$
+- $410$
+- $925$
+= 4
+~ Each atom in a solid has an average energy of $3kT$.
+> The molar heat capacity is $3R = 24.9$ J/mol K.
+> Per kilogram: $\dfrac{24.9}{0.027} = 925$.
+! Giving the value per mole.
+@ p1504111-10|Oscillations
+A wooden cylinder of density $650$ kg/m$^3$, base area $30$ cm$^2$ and height $54$ cm floats upright in a liquid of density $900$ kg/m$^3$. It is pushed down a little and let go. How long is a simple pendulum with the same period?
+- $52$ cm
+- $26$ cm
+- $39$ cm
+- $65$ cm
+= 3
+~ A floating cylinder oscillates like a pendulum whose length is the depth under the liquid.
+> The depth is $\dfrac{650}{900}\times54 = 39$ cm.
+! Using the full height.
+@ p1504111-11|Waves and sound
+A source of frequency $f_0$ moves at speed $v_s$ towards an observer, who moves towards it at speed $v_0$. The speed of sound is $v$, with $v_s<v$. The graph of the heard frequency against $v_0$ is
+- a straight line of slope $\dfrac{f_0}{v-v_s}$
+- a straight line of slope $\dfrac{f_0}{v+v_s}$
+- a falling straight line of slope $-\dfrac{f_0}{v-v_s}$
+- a curve that levels off at large $v_0$
+= 1
+~ $f = f_0\,\dfrac{v+v_0}{v-v_s}$.
+> This is linear in $v_0$.
+> The slope is $\dfrac{f_0}{v-v_s}$.
+! Using $v+v_s$ for an approaching source.
+@ p1504111-12|Electrostatics
+A uniform field $\vec E = (25\hat i+30\hat j)$ N/C fills a region. The potential at the origin is zero. Find the potential at $(2\text{ m},2\text{ m})$.
+- $-110$ V
+- $-140$ V
+- $-130$ V
+- $-120$ V
+= 1
+~ $V = -\vec E\cdot\vec r$ for a uniform field.
+> $V = -(25\cdot2+30\cdot2) = -110$ V.
+! Using the size of $\vec E$ times the distance.
+@ p1504111-13|Moving charges and magnetism
+A wire carrying current $I$ is tied at two points and forms an arc of a circle of radius $R$ in a uniform field $B$ at right angles to its plane. The arc is held out by the magnetic force and subtends an angle $2\theta_0$ at the centre. Find the tension in the wire.
+- $IBR$
+- $\dfrac{IBR}{\sin\theta_0}$
+- $\dfrac{IBR}{2\sin\theta_0}$
+- $\dfrac{IBR\,\theta_0}{\sin\theta_0}$
+= 1
+~ Look at a small piece of the arc of angle $2\theta$.
+> The inward pull of the tension is $2T\sin\theta\approx2T\theta$.
+> The outward magnetic force is $BI(2R\theta)$.
+> So $T = IBR$, whatever $\theta_0$ is.
+! Expecting the tension to depend on the size of the arc.
+@ p1504111-14|Moving charges and magnetism
+Two long parallel wires carry currents $I_1$ and $I_2$, which can be changed in size and direction. The force $F$ between them is taken as positive for repulsion. Its graph against the product $I_1I_2$ (positive for currents in the same direction) is
+- a straight line through the origin with negative slope
+- a straight line through the origin with positive slope
+- a parabola through the origin
+- a horizontal straight line
+= 1
+~ The force per unit length is $\dfrac{\mu_0I_1I_2}{2\pi d}$ in size.
+> Currents in the same direction attract, so $F<0$ when $I_1I_2>0$.
+> Opposite currents repel, so $F>0$ when $I_1I_2<0$.
+! Thinking that like currents repel, as like charges do.
+@ p1504111-15|Magnetism and matter
+A short bar magnet lies in the magnetic meridian with its north pole pointing north. The neutral points are $30$ cm from it on the east-west line through its middle. The horizontal field is $3.6\times10^{-5}$ T. Find its magnetic moment in A m$^2$.
+- $4.9$
+- $14.6$
+- $19.4$
+- $9.7$
+= 4
+~ On the equatorial line $B = \dfrac{\mu_0}{4\pi}\cdot\dfrac m{r^3}$.
+> $m = \dfrac{3.6\times10^{-5}\times0.027}{10^{-7}} = 9.7$ A m$^2$.
+! Using the axial formula, which gives half of this.
+@ p1504111-16|Alternating current
+Which instrument can measure the AC voltage across a resistance?
+- Moving magnet galvanometer
+- Moving coil galvanometer
+- Hot wire voltmeter
+- Potentiometer
+= 3
+~ The average of an alternating voltage over a cycle is zero.
+> A moving coil meter shows the average, so it reads zero.
+> A hot wire meter depends on heat, which goes as $V^2$, so the direction does not matter.
+! Choosing the moving coil galvanometer.
+@ p1504111-17|Electromagnetic waves
+A plane electromagnetic wave travels along $+z$. Which pair can be the directions of $\vec E$ and $\vec B$ in that order?
+- $\hat i+2\hat j$ and $2\hat i-\hat j$
+- $-2\hat i-3\hat j$ and $3\hat i-2\hat j$
+- $2\hat i+3\hat j$ and $\hat i+2\hat j$
+- $3\hat i+4\hat j$ and $4\hat i-3\hat j$
+= 2
+~ $\vec E\cdot\vec B$ must be zero and $\vec E\times\vec B$ must point along $+z$.
+> Second pair: $-6+6 = 0$ and $\vec E\times\vec B = (4+9)\hat k$.
+> The first and last pairs give a cross product along $-z$. The third pair is not perpendicular.
+! Checking only that the two are at right angles.
+@ p1504111-18|Ray optics
+A thin convex lens of focal length $f$ lies on a plane mirror. An object at distance $a$ in front of it has its image at distance $\dfrac a3$ in front of it. Find $a$.
+- $3f$
+- $\dfrac{3f}2$
+- $f$
+- $2f$
+= 4
+~ Light goes through the lens twice, so the set acts as a concave mirror of focal length $\dfrac f2$.
+> $\dfrac1a+\dfrac3a = \dfrac2f$.
+> $a = 2f$.
+! Counting the lens only once.
+@ p1504111-19|Wave optics
+In Young's experiment with equal slits the fringe width is $\beta$. How far from the central maximum does the intensity first fall to half of the maximum?
+- $\dfrac\beta4$
+- $\dfrac\beta3$
+- $\dfrac\beta6$
+- $\dfrac\beta2$
+= 1
+~ $I = I_0\cos^2\dfrac\phi2$.
+> Half the maximum needs $\phi = \dfrac\pi2$, a path difference of $\dfrac\lambda4$.
+> A path difference of $\lambda$ is one fringe width, so the distance is $\dfrac\beta4$.
+! Using $\phi = \pi$, where the intensity is zero.
+@ p1504111-20|Wave optics
+Unpolarised light of intensity $I_0$ falls on a glass surface at Brewster's angle. Which is right?
+- The transmitted light is partly polarised with intensity $\dfrac{I_0}2$
+- The transmitted light is completely polarised with intensity less than $\dfrac{I_0}2$
+- The reflected light is partly polarised with intensity $\dfrac{I_0}2$
+- The reflected light is completely polarised with intensity less than $\dfrac{I_0}2$
+= 4
+~ At this angle the part polarised in the plane of incidence is not reflected at all.
+> Only some of the other part, which has intensity $\dfrac{I_0}2$, is reflected.
+> The transmitted light is partly polarised and has more than $\dfrac{I_0}2$.
+! Thinking that all of the perpendicular part is reflected.
+@ p1504111-21|Dual nature of matter
+Compared with the ground state, the de Broglie wavelength of the electron in the $n = 4$ level of hydrogen is
+- half as large
+- four times as large
+- one quarter as large
+- twice as large
+= 2
+~ $2\pi r_n = n\lambda$ and $r_n\propto n^2$.
+> So $\lambda\propto n$.
+> For $n = 4$ it is four times as large.
+! Using $\lambda\propto n^2$ or $\dfrac1n$.
+@ p1504111-22|Atoms and nuclei
+How many $\beta$-particles does $1$ g of ${}^{24}\mathrm{Na}$ give out in $7.5$ hours? Its half-life is $15$ hours. Choose the closest value. ($N_A = 6.023\times10^{23}$)
+- $1.75\times10^{22}$
+- $6.2\times10^{21}$
+- $7.5\times10^{21}$
+- $1.25\times10^{22}$
+= 3
+~ Each decay gives one $\beta$-particle, and $7.5$ h is half of a half-life.
+> $N_0 = \dfrac{6.023\times10^{23}}{24} = 2.5\times10^{22}$.
+> Decayed: $N_0\left(1-\dfrac1{\sqrt2}\right) = 7.4\times10^{21}$.
+! Saying that a quarter decays in half of a half-life.
+@ c1504111-1|Mole concept
+In $\mathrm{A+2B+3C\rightleftharpoons AB_2C_3}$, $6.0$ g of $\mathrm A$, $6.0\times10^{23}$ atoms of $\mathrm B$ and $0.036$ mol of $\mathrm C$ give $4.8$ g of $\mathrm{AB_2C_3}$. The atomic masses of $\mathrm A$ and $\mathrm C$ are $60$ and $80$ u. Find that of $\mathrm B$.
+- $40$ u
+- $60$ u
+- $70$ u
+- $50$ u
+= 4
+~ Find the limiting reagent.
+> $\mathrm A$: $0.1$ mol. $\mathrm B$: $1$ mol. $\mathrm C$: $0.036$ mol, which limits.
+> Product: $0.012$ mol, so its molar mass is $\dfrac{4.8}{0.012} = 400$.
+> $60+2M+240 = 400$ gives $M = 50$.
+! Using $\mathrm A$ as the limiting reagent.
+@ c1504111-2|Periodic properties
+An element $\mathrm X$ shows only the oxidation state $+3$ in its compounds. Which formula is wrong?
+- $\mathrm{X_2O_3}$
+- $\mathrm{X_2(SO_4)_3}$
+- $\mathrm{XPO_4}$
+- $\mathrm{X_2Cl_3}$
+= 4
+~ The charges in a formula must add to zero.
+> Chloride is $-1$, so the chloride is $\mathrm{XCl_3}$.
+! Forgetting that phosphate has a charge of $-3$.
+@ c1504111-3|Atomic structure
+A thermal particle has average kinetic energy $\dfrac32kT$. Arrange the wavelengths of visible light, a thermal electron and a thermal neutron at room temperature.
+- Visible light > electron > neutron
+- Neutron > visible light > electron
+- Neutron > electron > visible light
+- Visible light > neutron > electron
+= 1
+~ $\lambda = \dfrac h{\sqrt{3mkT}}$ for the particles.
+> The electron is lighter, so its wavelength (about $6$ nm) is longer than the neutron's (about $0.15$ nm).
+> Visible light has $400$ to $700$ nm.
+! Linking a larger mass with a longer wavelength.
+@ c1504111-4|Chemical bonding
+The bond $\mathrm{A{-}B}$ is $1.617$ Å long and has dipole moment $0.38$ D. Find the fractional charge on each atom. ($e = 4.802\times10^{-10}$ esu)
+- $0.5$
+- $0.05$
+- $0$
+- $1.0$
+= 2
+~ Divide the real dipole moment by that for a full charge.
+> Full charge: $4.802\times10^{-10}\times1.617\times10^{-8} = 7.76\times10^{-18}$ esu cm $= 7.76$ D.
+> $\dfrac{0.38}{7.76} = 0.05$.
+! Missing the factor $10^{-18}$ in the debye.
+@ c1504111-5|States of matter
+When does a gas deviate most from ideal behaviour?
+- At low pressure and high temperature
+- At high pressure and high temperature
+- At low pressure and low temperature
+- At high pressure and low temperature
+= 4
+~ The ideal model leaves out the size of molecules and the forces between them.
+> High pressure brings molecules close together.
+> Low temperature makes their attractions count.
+! Choosing the conditions in which a gas is closest to ideal.
+@ c1504111-6|Equilibrium
+The pressure on an ice-water system is raised at constant temperature. What happens in $\mathrm{H_2O(s)\rightleftharpoons H_2O(l)}$?
+- The entropy of the system decreases
+- The Gibbs energy of the system decreases
+- The equilibrium shifts to the liquid
+- Nothing changes
+= 3
+~ Higher pressure favours the state with the smaller volume.
+> Water is denser than ice, so ice melts.
+> The entropy rises with melting. The Gibbs energy also rises with pressure, as $\left(\dfrac{\partial G}{\partial P}\right)_T = V>0$.
+! Thinking that a solid always takes less space than its liquid.
+@ c1504111-7|Hydrogen
+Which statement about dihydrogen is wrong?
+- It has no taste
+- It has no smell
+- It has no colour
+- It does not burn
+= 4
+~ Dihydrogen is a fuel.
+> It burns in air and gives water.
+! Mixing up "does not burn" with "does not support burning".
+@ c1504111-8|s-block elements
+Which alkaline earth halide is mainly covalent?
+- $\mathrm{BeCl_2}$
+- $\mathrm{MgCl_2}$
+- $\mathrm{SrCl_2}$
+- $\mathrm{CaCl_2}$
+= 1
+~ Use Fajans' rules.
+> $\mathrm{Be^{2+}}$ is very small, so it strongly pulls the electron cloud of chloride.
+> The compound dissolves in organic solvents.
+! Choosing the halide of the largest metal ion.
+@ c1504111-9|Hydrocarbons
+How many structural isomers has $\mathrm{C_6H_{14}}$?
+- $4$
+- $5$
+- $6$
+- $3$
+= 2
+~ Shorten the main chain step by step.
+> Six carbons: hexane. Five: 2-methylpentane and 3-methylpentane.
+> Four: 2,2-dimethylbutane and 2,3-dimethylbutane. The total is $5$.
+! Counting 2-ethylbutane, which is 3-methylpentane.
+@ c1504111-10|Organic analysis
+Match each compound with the test that its Lassaigne extract gives.<br>A. Aniline<br>B. Benzenesulphonic acid<br>C. Thiourea<br>I. Red colour with $\mathrm{FeCl_3}$<br>II. Violet colour with sodium nitroprusside<br>III. Blue colour with hot acidic $\mathrm{FeSO_4}$
+- A-II, B-III, C-I
+- A-III, B-II, C-I
+- A-II, B-I, C-III
+- A-III, B-I, C-II
+= 2
+~ See which of nitrogen and sulphur each compound has.
+> Aniline has nitrogen only: $\mathrm{CN^-}$ gives Prussian blue.
+> Benzenesulphonic acid has sulphur only: $\mathrm{S^{2-}}$ gives violet.
+> Thiourea has both: $\mathrm{SCN^-}$ gives blood red with $\mathrm{FeCl_3}$.
+! Forgetting that nitrogen and sulphur together give thiocyanate.
+@ c1504111-11|Environmental chemistry
+Phosphate fertiliser that gets into lakes causes
+- a deposit of calcium phosphate
+- faster growth of algae
+- a larger fish population
+- more dissolved oxygen
+= 2
+~ This is eutrophication.
+> Phosphate feeds algae.
+> The algae die and rot, which uses up oxygen and harms the fish.
+! Thinking that more plants always mean more dissolved oxygen.
+@ c1504111-12|Solutions
+The molar mass of acetic acid is found in benzene from the lowering of the freezing point. The result is wrong because of
+- complex formation
+- association
+- partial ionisation
+- dissociation
+= 2
+~ Benzene is non-polar, so acetic acid molecules join through hydrogen bonds.
+> Two molecules form a dimer, and the number of particles falls.
+> The molar mass found is nearly twice the true value.
+! Choosing ionisation, which happens in water.
+@ c1504111-13|Electrochemistry
+Standard reduction potentials are $\mathrm{MnO_4^-/Mn^{2+}}$ $1.51$ V, $\mathrm{Cl_2/Cl^-}$ $1.36$ V, $\mathrm{Br_2/Br^-}$ $1.07$ V and $\mathrm{I_2/I^-}$ $0.54$ V. At pH $3$, with all other ions at unit concentration, which ions can permanganate oxidise? ($\dfrac{2.303RT}F = 0.059$ V)
+- $\mathrm{Cl^-}$ and $\mathrm{Br^-}$
+- $\mathrm{Br^-}$ and $\mathrm{I^-}$
+- $\mathrm{I^-}$ only
+- $\mathrm{Cl^-}$ and $\mathrm{I^-}$
+= 2
+~ $\mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}$, so its potential depends on pH.
+> $E = 1.51-\dfrac{0.059\times8}5\times3 = 1.23$ V.
+> This is above $1.07$ and $0.54$ V but below $1.36$ V.
+! Using $1.51$ V, which would include chloride.
+@ c1504111-14|Chemical kinetics
+For $\mathrm{A+2B\to C}$ the rate is $k[\mathrm A][\mathrm B]$. $[\mathrm A]$ is kept the same and $[\mathrm B]$ is doubled. The rate is then
+- doubled
+- halved
+- the same
+- four times as large
+= 1
+~ Use the rate law, not the balanced equation.
+> The order in $\mathrm B$ is $1$, so the rate doubles.
+! Using the coefficient $2$ as the order.
+@ c1504111-15|Chemical kinetics
+$\mathrm{A(g)\rightleftharpoons B(g)}$ has $\Delta H = -40$ kJ/mol, and $\dfrac{E_f}{E_b} = \dfrac23$ for the activation energies. Find $E_f$ and $E_b$ in kJ/mol.
+- $30$ and $70$
+- $70$ and $30$
+- $80$ and $120$
+- $60$ and $100$
+= 3
+~ $\Delta H = E_f-E_b$.
+> With $E_f = 2x$ and $E_b = 3x$: $-x = -40$.
+> $E_f = 80$ and $E_b = 120$.
+! Choosing a pair that differs by $40$ without checking the ratio.
+@ c1504111-16|Surface chemistry
+Which surfactant forms micelles in water at the lowest molar concentration?
+- $\mathrm{CH_3(CH_2)_{11}N^+(CH_3)_3Br^-}$
+- $\mathrm{CH_3(CH_2)_{13}OSO_3^-Na^+}$
+- $\mathrm{CH_3(CH_2)_{15}N^+(CH_3)_3Br^-}$
+- $\mathrm{CH_3(CH_2)_8COO^-Na^+}$
+= 3
+~ A longer water-hating chain makes micelles form more easily.
+> The chains have $12$, $14$, $16$ and $9$ carbon atoms before the head group.
+> The $16$-carbon chain needs the lowest concentration.
+! Comparing the head groups only.
+@ c1504111-17|Metallurgy
+Calamine is an ore of
+- iron
+- copper
+- aluminium
+- zinc
+= 4
+~ Calamine is $\mathrm{ZnCO_3}$.
+> Zinc blende, $\mathrm{ZnS}$, is the other main ore of zinc.
+! Mixing it up with cryolite or malachite.
+@ c1504111-18|p-block elements
+Chlorine water loses its colour on standing. What has formed?
+- $\mathrm{HOCl}$ and $\mathrm{HOClO}$
+- $\mathrm{HCl}$ only
+- $\mathrm{HCl}$ and $\mathrm{HClO_2}$
+- $\mathrm{HCl}$ and $\mathrm{HOCl}$
+= 4
+~ Chlorine disproportionates in water.
+> $\mathrm{Cl_2+H_2O\to HCl+HOCl}$.
+> Chlorine goes from $0$ to $-1$ and $+1$.
+! Giving only the reduced product.
+@ c1504111-19|p-block elements
+Which compound has a $\mathrm{P{-}P}$ bond?
+- $\mathrm{(HPO_3)_3}$
+- $\mathrm{H_4P_2O_6}$
+- $\mathrm{H_4P_2O_7}$
+- $\mathrm{H_4P_2O_5}$
+= 2
+~ A $\mathrm{P{-}P}$ bond makes the oxidation state $+4$.
+> Hypophosphoric acid is $\mathrm{(HO)_2OP{-}PO(OH)_2}$.
+> The other three have $\mathrm{P{-}O{-}P}$ bridges.
+! Choosing $\mathrm{H_4P_2O_7}$ because it also has two phosphorus atoms.
+@ c1504111-20|d- and f-block elements
+Which statement is false?
+- $\mathrm{Na_2Cr_2O_7}$ dissolves better in water than $\mathrm{K_2Cr_2O_7}$
+- $\mathrm{Na_2Cr_2O_7}$ is used as a primary standard in volumetric analysis
+- $\mathrm{CrO_4^{2-}}$ is tetrahedral
+- $\mathrm{Cr_2O_7^{2-}}$ has a $\mathrm{Cr{-}O{-}Cr}$ bond
+= 2
+~ A primary standard must not take up water from the air.
+> $\mathrm{Na_2Cr_2O_7}$ is hygroscopic, so its mass is not reliable.
+> $\mathrm{K_2Cr_2O_7}$ is the primary standard.
+! Treating the sodium and potassium salts as the same.
+@ c1504111-21|Coordination compounds
+In which complex are the electrons filled evenly in both $t_{2g}$ and $e_g$?
+- $[\mathrm{Co(NH_3)_6}]^{2+}$
+- $[\mathrm{Mn(CN)_6}]^{4-}$
+- $[\mathrm{CoF_6}]^{3-}$
+- $[\mathrm{FeF_6}]^{3-}$
+= 4
+~ Look for the same number of electrons in every orbital of each set.
+> $[\mathrm{FeF_6}]^{3-}$ is high spin $d^5$: $t_{2g}^3e_g^2$, one electron in each.
+> The others are $t_{2g}^5e_g^2$, $t_{2g}^5e_g^0$ and $t_{2g}^4e_g^2$.
+! Forgetting that $\mathrm{CN^-}$ is a strong ligand and makes $\mathrm{Mn^{2+}}$ low spin.
+@ c1504111-22|Coordination compounds
+Concentrated $\mathrm{HCl}$ turns a pink solution of $\mathrm{CoCl_2}$ deep blue. Which ion gives the blue colour?
+- $[\mathrm{CoCl_6}]^{4-}$
+- $[\mathrm{CoCl_6}]^{3-}$
+- $[\mathrm{Co(H_2O)_6}]^{2+}$
+- $[\mathrm{CoCl_4}]^{2-}$
+= 4
+~ Chloride replaces water and the shape changes.
+> $[\mathrm{Co(H_2O)_6}]^{2+}+4\mathrm{Cl^-}\rightleftharpoons[\mathrm{CoCl_4}]^{2-}+6\mathrm{H_2O}$.
+> The first is pink and octahedral, and the second is blue and tetrahedral.
+! Keeping six ligands. Six chloride ions are too large to fit.
+@ c1504111-23|Aldehydes and ketones
+Acetaldehyde gives $A$ with dilute $\mathrm{NaOH}$, and $A$ gives $B$ on heating. Name $B$.
+- Butan-1-ol
+- But-2-enal
+- Butane
+- 3-Hydroxybutanal
+= 2
+~ This is the aldol condensation.
+> $A$ is the aldol, $\mathrm{CH_3CH(OH)CH_2CHO}$.
+> Heating removes water and gives $\mathrm{CH_3CH{=}CHCHO}$.
+! Giving $A$ as the answer.
+@ c1504111-24|Chemistry in everyday life
+Which artificial sweetener contains chlorine?
+- Sucralose
+- Alitame
+- Saccharin
+- Aspartame
+= 1
+~ Sucralose is a trichloro derivative of sucrose.
+> Saccharin contains sulphur and nitrogen. Aspartame and alitame are made from amino acids.
+! Linking the name saccharin with sugar.
+@ c1504111-25|Biomolecules
+What builds up in muscles after hard exercise?
+- Glycogen
+- Pyruvic acid
+- Glucose
+- L-Lactic acid
+= 4
+~ When oxygen is short, glucose is broken down without it.
+> Pyruvic acid is then reduced to L-lactic acid.
+! Stopping at pyruvic acid.
+@ c1504111-26|d- and f-block elements
+A pink hydrated salt turns blue on heating. Which cation does it most likely contain?
+- $\mathrm{Co^{2+}}$
+- $\mathrm{Cu^{2+}}$
+- $\mathrm{Zn^{2+}}$
+- $\mathrm{Fe^{2+}}$
+= 1
+~ Losing water of crystallisation changes the colour.
+> Hydrated $\mathrm{CoCl_2}$ is pink, and the salt without water is blue.
+> Hydrated $\mathrm{Cu^{2+}}$ salts are blue and turn white.
+! Choosing $\mathrm{Cu^{2+}}$ because of the blue colour.
