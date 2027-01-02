@@ -1,0 +1,650 @@
+# JEE Main 2020 · 2 Sep, Shift 2
+@ p2009022-1|Units and dimensions
+If momentum $P$, area $A$ and time $T$ are taken as fundamental quantities, energy has the dimensions
+- $[P^{1/2}AT^{-1}]$
+- $[PA^{1/2}T^{-1}]$
+- $[PA^{-1}T^{-1}]$
+- $[P^2AT^{-2}]$
+= 2
+~ Energy has the dimensions of momentum times speed.
+> Speed is a length over a time, and a length is $A^{1/2}$.
+> So $[E] = [P\,A^{1/2}\,T^{-1}]$.
+! Writing length as $A$ and not $A^{1/2}$.
+@ p2009022-2|Rotational motion
+Two discs turn the same way on a common axis. One has $I = 0.1\ \mathrm{kg\,m^2}$ and $\omega = 10$ rad/s, the other $I = 0.2\ \mathrm{kg\,m^2}$ and $\omega = 5$ rad/s. They are pushed together and turn as one. Their kinetic energy is then
+- $\dfrac23$ J
+- $\dfrac53$ J
+- $\dfrac{10}3$ J
+- $\dfrac{20}3$ J
+= 4
+~ Angular momentum is conserved, and $K = \dfrac{L^2}{2I}$.
+> $L = 0.1\times10+0.2\times5 = 2\ \mathrm{kg\,m^2/s}$.
+> $K = \dfrac4{2\times0.3} = \dfrac{20}3$ J.
+! Adding the two starting energies, which gives $7.5$ J. Some energy is lost.
+@ p2009022-3|Dual nature of matter
+A particle moves $5$ times as fast as an electron, and its de Broglie wavelength is $1.878\times10^{-4}$ times that of the electron. Its mass is about
+- $9.1\times10^{-31}$ kg
+- $1.2\times10^{-28}$ kg
+- $9.7\times10^{-28}$ kg
+- $4.8\times10^{-27}$ kg
+= 3
+~ $\lambda = \dfrac h{mv}$, so $m = m_e\cdot\dfrac{v_e}v\cdot\dfrac{\lambda_e}\lambda$.
+> $m = \dfrac{9.1\times10^{-31}}{5\times1.878\times10^{-4}} = 9.7\times10^{-28}$ kg.
+! Multiplying by $5$ in place of dividing.
+@ p2009022-4|Current electricity
+A cell of emf $1.02$ V is balanced by a $51$ cm length of a potentiometer wire $1$ m long. The potential gradient along the wire is
+- $0.01$ V/cm
+- $0.02$ V/cm
+- $0.03$ V/cm
+- $0.04$ V/cm
+= 2
+~ At balance the emf equals the drop over the balancing length.
+> $\dfrac{1.02}{51} = 0.02$ V/cm.
+! Dividing by the whole length of the wire.
+@ p2009022-5|Electrostatics
+A small positively charged body is let go from rest at the edge of a table in a uniform horizontal electric field. Gravity also acts. Its path is
+- a parabola that bends downwards
+- a straight line slanting downwards
+- a vertical straight line
+- an arc of a circle
+= 2
+~ Both forces are constant, so the net force is constant in size and direction.
+> The body starts from rest, so it moves along the net force.
+> The path is a straight line at $\tan^{-1}\dfrac{qE}{mg}$ to the vertical.
+! Recalling the parabola, which needs a starting velocity across the force.
+@ p2009022-6|Electromagnetic waves
+In a plane electromagnetic wave $\vec E$ is along $\hat k$ and $\vec B$ along $2\hat i-2\hat j$. The unit vector along the direction of travel is
+- $\dfrac{\hat i+\hat j}{\sqrt2}$
+- $\dfrac{\hat i-\hat j}{\sqrt2}$
+- $\dfrac{-\hat i+\hat j}{\sqrt2}$
+- $\dfrac{\hat j+\hat k}{\sqrt2}$
+= 1
+~ The wave travels along $\vec E\times\vec B$.
+> $\hat k\times(\hat i-\hat j) = \hat j+\hat i$.
+> The unit vector is $\dfrac{\hat i+\hat j}{\sqrt2}$.
+! Forgetting that $\hat k\times\hat j = -\hat i$.
+@ p2009022-7|Alternating current
+A coil has an impedance of $100\ \Omega$ at $1000$ Hz, where the applied voltage leads the current by $45^\circ$. Its self-inductance is about
+- $6.7\times10^{-7}$ H
+- $5.5\times10^{-5}$ H
+- $1.1\times10^{-2}$ H
+- $1.1\times10^{-1}$ H
+= 3
+~ A phase angle of $45^\circ$ means $X_L = R$, so $X_L = Z\sin45^\circ$.
+> $X_L = 70.7\ \Omega$.
+> $L = \dfrac{70.7}{2\pi\times1000} = 1.1\times10^{-2}$ H.
+! Taking the whole $100\ \Omega$ as $X_L$.
+@ p2009022-8|Wave optics
+In Young's experiment $16$ fringes of light of wavelength $700$ nm fill a certain part of the screen. With $400$ nm light the same part holds
+- $18$
+- $24$
+- $28$
+- $30$
+= 3
+~ The fringe width goes as the wavelength, so $n\lambda$ is fixed.
+> $n = \dfrac{16\times700}{400} = 28$.
+! Turning the ratio over, which gives about $9$.
+@ p2009022-9|Thermodynamics
+In one cycle a heat engine exchanges heats of $1915$ J, $-40$ J, $+125$ J and $-Q$ J. Its efficiency is $50\%$. Then $Q$ is
+- $40$ J
+- $400$ J
+- $640$ J
+- $980$ J
+= 4
+~ Efficiency is the net heat divided by the heat taken in.
+> Heat taken in: $1915+125 = 2040$ J, so the work is $1020$ J.
+> $2040-40-Q = 1020$ gives $Q = 980$ J.
+! Counting the $-40$ J in the heat taken in.
+@ p2009022-10|Atoms and nuclei
+In a hydrogen atom an electron drops from level $n+1$ to level $n$, where $n\gg1$. The frequency of the light is proportional to
+- $\dfrac1n$
+- $\dfrac1{n^3}$
+- $\dfrac1{n^2}$
+- $\dfrac1{n^4}$
+= 2
+~ $\nu\propto\dfrac1{n^2}-\dfrac1{(n+1)^2}$.
+> This is $\dfrac{2n+1}{n^2(n+1)^2}$.
+> For large $n$ it becomes $\dfrac{2n}{n^4} = \dfrac2{n^3}$.
+! Answering $\dfrac1{n^2}$ from the energy of one level.
+@ p2009022-11|Thermal properties
+A metal wire gets $0.02\%$ longer when warmed from $0$ to $10$ degrees Celsius. Its density changes by about
+- $0.008\%$
+- $0.06\%$
+- $0.8\%$
+- $2.3\%$
+= 2
+~ The volume changes by three times as much as the length, and the density by the same percentage the other way.
+> $3\times0.02\% = 0.06\%$, a fall.
+! Using the change in length as the change in density.
+@ p2009022-12|Electrostatics
+A charge $Q$ is shared by two thin concentric conducting shells of radii $r$ and $R$ $(R > r)$ so that their surface charge densities are equal. The potential at the centre is
+- $\dfrac1{4\pi\varepsilon_0}\dfrac{(R+r)}{(R^2+r^2)}Q$
+- $\dfrac1{4\pi\varepsilon_0}\dfrac{(R+r)}{2(R^2+r^2)}Q$
+- $\dfrac1{4\pi\varepsilon_0}\dfrac{(2R+r)}{(R^2+r^2)}Q$
+- $\dfrac1{4\pi\varepsilon_0}\dfrac{(R+2r)}{2(R^2+r^2)}Q$
+= 1
+~ Each shell gives $\dfrac{\sigma\times\text{radius}}{\varepsilon_0}$ at the centre.
+> $\sigma = \dfrac Q{4\pi(r^2+R^2)}$.
+> $V = \dfrac{\sigma(r+R)}{\varepsilon_0} = \dfrac1{4\pi\varepsilon_0}\dfrac{(R+r)Q}{R^2+r^2}$.
+! Giving each shell half the charge.
+@ p2009022-13|Capacitors
+A $10\ \mu$F capacitor charged to $50$ V is cut off from its source and joined in parallel to an uncharged capacitor. The common potential difference is $20$ V. The second capacitance is
+- $10\ \mu$F
+- $15\ \mu$F
+- $20\ \mu$F
+- $30\ \mu$F
+= 2
+~ The total charge stays the same.
+> $10\times50 = (10+C)\times20$.
+> $10+C = 25$, so $C = 15\ \mu$F.
+! Conserving energy. Some energy is lost when the charge is shared.
+@ p2009022-14|Kinetic theory
+An ideal gas in a closed rigid container is slowly heated. Which is right?
+- The mean free path and the mean time between collisions both fall
+- The mean free path is unchanged and the mean time between collisions falls
+- Both are unchanged
+- The mean free path falls and the mean time between collisions is unchanged
+= 2
+~ $\lambda = \dfrac1{\sqrt2\pi d^2n}$ depends on the number density, not on the temperature.
+> The volume is fixed, so $n$ and $\lambda$ stay the same.
+> The molecules move faster, so the time $\dfrac\lambda v$ falls.
+! Using $\lambda\propto\dfrac TP$ and forgetting that $P$ also grows with $T$.
+@ p2009022-15|Mechanical properties of fluids
+A glass capillary of radius $0.15$ mm stands in a liquid of surface tension $0.05$ N/m and density $667\ \mathrm{kg/m^3}$. The tangents to the liquid surface at two opposite points of contact make an angle of $60^\circ$ with each other. With $g = 10\ \mathrm{m/s^2}$, the liquid rises by about
+- $0.049$ m
+- $0.087$ m
+- $0.137$ m
+- $0.172$ m
+= 2
+~ Each tangent makes half of that angle with the wall, so the contact angle is $30^\circ$.
+> $h = \dfrac{2T\cos\theta}{\rho gr}$.
+> $\dfrac{2\times0.05\times0.866}{667\times10\times1.5\times10^{-4}} = 0.087$ m.
+! Using $60^\circ$ as the contact angle.
+@ p2009022-16|Gravitation
+A body weighs the same at a height $h$ above the Earth's surface as at a depth $h$ below it. With $R$ the radius of the Earth and its rotation left out, $h$ is
+- $\dfrac R2$
+- $\dfrac{\sqrt3R-R}2$
+- $\dfrac{\sqrt5R-R}2$
+- $\dfrac{\sqrt5R+R}2$
+= 3
+~ $\dfrac{g}{(1+h/R)^2} = g\left(1-\dfrac hR\right)$.
+> With $x = \dfrac hR$: $(1+x)^2(1-x) = 1$ gives $x(1-x-x^2) = 0$.
+> $x = \dfrac{\sqrt5-1}2$.
+! Using the approximate formula $1-\dfrac{2h}R$, which would give only $h = 0$.
+@ p2009022-17|Moving charges and magnetism
+A proton enters a region of uniform field $0.3$ T at $4\times10^5$ m/s, at $60^\circ$ to the field, and makes $10$ full turns in crossing it. With $m_p = 1.67\times10^{-27}$ kg, the length of the region along the field is about
+- $0.11$ m
+- $0.22$ m
+- $0.44$ m
+- $0.88$ m
+= 3
+~ The proton moves along the field at $v\cos60^\circ$ while it turns with period $\dfrac{2\pi m}{qB}$.
+> $T = \dfrac{2\pi\times1.67\times10^{-27}}{1.6\times10^{-19}\times0.3} = 2.19\times10^{-7}$ s.
+> $l = 10\times2\times10^5\times2.19\times10^{-7} = 0.44$ m.
+! Using $v\sin60^\circ$ for the motion along the field.
+@ p2009022-18|Ray optics
+A ray enters a solid glass sphere of refractive index $\sqrt3$ at an angle of incidence of $60^\circ$. At the far surface it is partly reflected and partly refracted. Find the angle in degrees between these two rays.
+= 90
+~ The two normals and the ray inside form an isosceles triangle, so the ray meets the far surface at the same angle.
+> $\sin r = \dfrac{\sin60^\circ}{\sqrt3} = \dfrac12$, so $r = 30^\circ$.
+> At the far surface the reflected ray makes $30^\circ$ with the normal and the refracted ray $60^\circ$, on the other side.
+> The angle between them is $180^\circ-30^\circ-60^\circ = 90^\circ$.
+! Taking $60^\circ-30^\circ$ as the angle between the rays.
+@ p2009022-19|Conservation of momentum
+A square hole of side $\dfrac a2$ is cut from a uniform disc of radius $a$ and centre $O$. The centre of the hole is at a distance $\dfrac a2$ from $O$. The centre of mass of the rest is at a distance $\dfrac aX$ from $O$. Find $X$ to the nearest integer.
+= 23
+~ Treat the hole as a negative mass.
+> Areas: $\pi a^2$ for the disc and $\dfrac{a^2}4$ for the hole.
+> Distance $= \dfrac{\frac{a^2}4\cdot\frac a2}{\pi a^2-\frac{a^2}4} = \dfrac a{8\pi-2} = \dfrac a{23.1}$.
+! Dividing by the area of the full disc, which gives $25$.
+@ p2009022-20|Conservation of momentum
+A body of mass $m$ hits a body of mass $10m$ at rest elastically and keeps half of its kinetic energy. The bodies leave at angles $\theta_1$ (mass $m$) and $\theta_2$ (mass $10m$) to the first direction of motion. If $\sin\theta_1 = \sqrt n\sin\theta_2$, find $n$.
+= 10
+~ The momenta at right angles to the first direction cancel.
+> $mv_1\sin\theta_1 = 10mv_2\sin\theta_2$.
+> Each body has half the energy: $mv_1^2 = 10mv_2^2$, so $\dfrac{v_1}{v_2} = \sqrt{10}$.
+> $\dfrac{\sin\theta_1}{\sin\theta_2} = \dfrac{10}{\sqrt{10}} = \sqrt{10}$.
+! Taking the speeds as equal because the energies are equal.
+@ p2009022-21|Waves and sound
+A wire of density $9\times10^{-3}\ \mathrm{kg/cm^3}$ is stretched between clamps $1$ m apart with a strain of $4.9\times10^{-4}$. Its Young's modulus is $9\times10^{10}\ \mathrm{N/m^2}$. Find the lowest frequency of transverse vibration in Hz.
+= 35
+~ $v = \sqrt{\dfrac{\text{stress}}{\text{density}}}$, and the lowest frequency is $\dfrac v{2l}$.
+> Stress: $9\times10^{10}\times4.9\times10^{-4} = 4.41\times10^7\ \mathrm{N/m^2}$.
+> Density: $9000\ \mathrm{kg/m^3}$, so $v = \sqrt{4900} = 70$ m/s.
+> $f = \dfrac{70}2 = 35$ Hz.
+! Changing the density wrongly to SI units.
+@ c2009022-1|Metallurgy
+Cast iron is used to make
+- wrought iron and pig iron
+- wrought iron and steel
+- pig iron and scrap iron
+- pig iron and steel
+= 2
+~ Cast iron comes after pig iron and is purified further.
+> Pig iron from the blast furnace is melted with scrap to give cast iron.
+> Removing impurities from cast iron gives wrought iron, and controlling its carbon gives steel.
+! Thinking that pig iron is made from cast iron. It is the other way round.
+@ c2009022-2|Chemical bonding
+The shapes of $[\mathrm{XeF_5}]^-$ and $\mathrm{XeO_3F_2}$ are
+- trigonal bipyramidal and trigonal bipyramidal
+- octahedral and square pyramidal
+- trigonal bipyramidal and pentagonal planar
+- pentagonal planar and trigonal bipyramidal
+= 4
+~ Count the bond pairs and lone pairs on Xe.
+> $[\mathrm{XeF_5}]^-$: $5$ bonds and $2$ lone pairs, which sit above and below a flat pentagon.
+> $\mathrm{XeO_3F_2}$: $5$ $\sigma$ bonds and no lone pair, trigonal bipyramidal.
+! Forgetting the electron from the negative charge.
+@ c2009022-3|Chemical kinetics
+For $2\mathrm{A+B\to C+D}$ the starting rates in $\mathrm{mol\,L^{-1}min^{-1}}$ are: $6.0\times10^{-3}$ at $[\mathrm A] = 0.1, [\mathrm B] = 0.1$; $2.4\times10^{-2}$ at $0.1, 0.2$; $1.2\times10^{-2}$ at $0.2, 0.1$; $7.2\times10^{-2}$ at $X, 0.2$; $2.88\times10^{-1}$ at $0.3, Y$. Then $X$ and $Y$ are
+- $0.3$ and $0.4$
+- $0.4$ and $0.3$
+- $0.4$ and $0.4$
+- $0.3$ and $0.3$
+= 1
+~ Find the order in each reactant first.
+> Doubling $[\mathrm B]$ makes the rate $4$ times as large: order $2$. Doubling $[\mathrm A]$ doubles it: order $1$.
+> $\dfrac{7.2}{2.4} = 3$, so $X = 0.3$.
+> $\dfrac{0.288}{0.072} = 4$ at $[\mathrm A] = 0.3$, so $[\mathrm B]$ doubles and $Y = 0.4$.
+! Reading the orders from the coefficients in the equation.
+@ c2009022-4|States of matter
+The energies of ion–ion, dipole–dipole (molecules fixed in place) and London interactions vary with distance $r$ as
+- $\dfrac1r,\ \dfrac1{r^2},\ \dfrac1{r^3}$
+- $\dfrac1r,\ \dfrac1{r^2},\ \dfrac1{r^6}$
+- $\dfrac1r,\ \dfrac1{r^3},\ \dfrac1{r^6}$
+- $\dfrac1{r^2},\ \dfrac1{r^3},\ \dfrac1{r^6}$
+= 3
+~ The weaker the charge, the faster the energy falls with distance.
+> Ion–ion: $\dfrac1r$, by Coulomb's law.
+> Fixed dipoles: $\dfrac1{r^3}$. London forces: $\dfrac1{r^6}$.
+! Mixing up force and energy for the ions.
+@ c2009022-5|Solutions
+A raw mango shrinks when it is placed in a concentrated salt solution. The process is
+- osmosis
+- reverse osmosis
+- dialysis
+- diffusion of salt only
+= 1
+~ Water passes through a membrane towards the more concentrated solution.
+> The skin and cell walls act as semipermeable membranes.
+> Water leaves the mango for the salt solution, so it shrinks.
+! Choosing reverse osmosis because water leaves the fruit. That needs an outside pressure.
+@ c2009022-6|Equilibrium
+Some toilet cleaner (HCl) is spilt on a hand. The best first aid is to wash with
+- aqueous NaOH
+- aqueous $\mathrm{NH_3}$
+- vinegar
+- aqueous $\mathrm{NaHCO_3}$
+= 4
+~ An acid on the skin should be neutralised with a weak and harmless base.
+> $\mathrm{NaHCO_3}$ is mild and turns HCl into salt, water and carbon dioxide.
+> NaOH burns the skin, and vinegar is itself an acid.
+! Choosing a strong base because it neutralises faster.
+@ c2009022-7|Periodic properties
+Two metals A and B are alike in their chemistry. Neither forms a solid hydrogencarbonate, and both react with nitrogen to give nitrides. They are
+- Na and Ca
+- Cs and Ba
+- Li and Mg
+- Na and Rb
+= 3
+~ This is the diagonal relationship.
+> Lithium is the only alkali metal that reacts directly with $\mathrm{N_2}$, giving $\mathrm{Li_3N}$. Mg gives $\mathrm{Mg_3N_2}$.
+> The hydrogencarbonates of both exist only in solution.
+! Choosing two metals from one group.
+@ c2009022-8|Atomic structure
+How many subshells with $n = 4$ have an orbital with $m = -2$?
+- $2$
+- $4$
+- $8$
+- $16$
+= 1
+~ The value $m = -2$ needs $l\ge2$.
+> For $n = 4$: $l = 0, 1, 2, 3$.
+> Only $4d$ and $4f$ qualify, so there are $2$.
+! Counting the electrons that could have these values, which is $4$.
+@ c2009022-9|Periodic properties
+X, Y and Z are elements of the third period whose oxides are basic, amphoteric and acidic, in that order. Their atomic numbers follow
+- $\mathrm{Y < X < Z}$
+- $\mathrm{Z < Y < X}$
+- $\mathrm{X < Z < Y}$
+- $\mathrm{X < Y < Z}$
+= 4
+~ Across a period oxides change from basic to acidic.
+> For example $\mathrm{Na_2O}$ is basic, $\mathrm{Al_2O_3}$ amphoteric and $\mathrm{SO_3}$ acidic.
+> So the atomic number rises from X to Y to Z.
+! Reading the trend down a group, where oxides become more basic.
+@ c2009022-10|Coordination compounds
+Which complex is not expected to show isomerism?
+- $[\mathrm{Ni(NH_3)_4(H_2O)_2}]^{2+}$
+- $[\mathrm{Ni(en)_3}]^{2+}$
+- $[\mathrm{Pt(NH_3)_2Cl_2}]$
+- $[\mathrm{Ni(NH_3)_2Cl_2}]$
+= 4
+~ A tetrahedral complex has no cis and trans forms, as all positions are next to each other.
+> $[\mathrm{Ni(NH_3)_2Cl_2}]$ is tetrahedral, with weak ligands on $\mathrm{Ni^{2+}}$.
+> The platinum complex is square planar: cis and trans. The octahedral ones have cis and trans, or optical, isomers.
+! Taking the nickel complex as square planar like that of platinum.
+@ c2009022-11|Surface chemistry
+Which statements on adsorption of a gas on a solid are right?
+(a) $\Delta H$ becomes less negative as adsorption goes on.
+(b) On the same solid, $\mathrm{NH_3}$ is adsorbed more than $\mathrm{N_2}$.
+(c) The residual forces on the surface grow on adsorption.
+(d) The amount adsorbed at equilibrium rises with temperature.
+- (a) and (b)
+- (b) and (c)
+- (c) and (d)
+- (a) and (d)
+= 1
+~ Adsorption gives out heat and uses up the free forces of the surface.
+> The best sites fill first, so later molecules give out less heat: (a) is right.
+> $\mathrm{NH_3}$ is liquefied more easily than $\mathrm{N_2}$: (b) is right.
+> The free forces fall, and heating drives the gas off: (c) and (d) are wrong.
+! Thinking that the surface attracts more strongly once gas is on it.
+@ c2009022-12|Chemical bonding
+Counting the lone pair, the arrangement of electron pairs around sulphur in $\mathrm{SF_4}$ is
+- tetrahedral
+- square planar
+- trigonal bipyramidal
+- pyramidal
+= 3
+~ Sulphur has $4$ bond pairs and $1$ lone pair.
+> Five pairs are arranged as a trigonal bipyramid.
+> The lone pair takes an equatorial place, so the atoms form a see-saw shape.
+! Counting only the four bonds.
+@ c2009022-13|Mole concept
+In a saturated open-chain compound X of C, H and O the mass ratios are C : H $= 4 : 1$ and C : O $= 3 : 4$. How many moles of $\mathrm{O_2}$ are needed to burn $2$ mol of X completely?
+= 5
+~ Turn the mass ratios into a ratio of atoms.
+> C : H $= \dfrac4{12} : 1 = 1 : 3$ and C : O $= \dfrac3{12} : \dfrac4{16} = 1 : 1$, so the simplest formula is $\mathrm{CH_3O}$.
+> A saturated open chain fits $\mathrm{C_2H_6O_2}$.
+> $\mathrm{C_2H_6O_2+\dfrac52O_2\to2CO_2+3H_2O}$, so $2$ mol need $5$ mol.
+! Stopping at $\mathrm{CH_3O}$, which cannot be a stable molecule.
+@ c2009022-14|Atomic structure
+The work function of sodium is $4.41\times10^{-19}$ J. Light of wavelength $300$ nm ejects electrons of kinetic energy $y\times10^{-21}$ J. Find $y$. ($h = 6.63\times10^{-34}$ J s, $c = 3\times10^8$ m/s.)
+= 222
+~ $K = \dfrac{hc}\lambda-\phi$.
+> $\dfrac{hc}\lambda = \dfrac{6.63\times10^{-34}\times3\times10^8}{300\times10^{-9}} = 6.63\times10^{-19}$ J.
+> $K = 2.22\times10^{-19}$ J $= 222\times10^{-21}$ J.
+! A slip in the power of ten at the end.
+@ c2009022-15|Redox reactions
+The oxidation states of the transition metals in $\mathrm{K_2Cr_2O_7}$, $\mathrm{KMnO_4}$ and $\mathrm{K_2FeO_4}$ are $x$, $y$ and $z$. Find $x+y+z$.
+= 19
+~ K is $+1$ and O is $-2$ in all three.
+> Cr: $2+2x-14 = 0$, $x = 6$.
+> Mn: $1+y-8 = 0$, $y = 7$. Fe: $2+z-8 = 0$, $z = 6$.
+! Giving the total for both chromium atoms, $12$.
+@ c2009022-16|Chemical thermodynamics
+At constant pressure $1$ mol of liquid ethanol gives out $327$ kcal on burning to $\mathrm{CO_2(g)}$ and $\mathrm{H_2O(l)}$. How much heat in calories does it give out at constant volume at $27$ degrees Celsius? ($R = 2\ \mathrm{cal\,K^{-1}mol^{-1}}$.)
+= 326400
+~ $\Delta H = \Delta U+\Delta n_gRT$.
+> $\mathrm{C_2H_5OH(l)+3O_2(g)\to2CO_2(g)+3H_2O(l)}$, so $\Delta n_g = -1$.
+> $\Delta U = -327000+2\times300 = -326400$ cal.
+! Taking the sign of $\Delta n_g$ as positive, which gives $327600$.
+@ m2009022-1|Functions
+$f(x+y) = f(x)+f(y)$ for real $x, y$ and $f(1) = 2$. If $g(n) = \displaystyle\sum_{k=1}^{n-1}f(k) = 20$, then $n$ is
+- $4$
+- $5$
+- $9$
+- $20$
+= 2
+~ For whole numbers $f(k) = kf(1) = 2k$.
+> $g(n) = 2\cdot\dfrac{(n-1)n}2 = n(n-1)$.
+> $n(n-1) = 20$ gives $n = 5$.
+! Summing up to $n$ in place of $n-1$, which gives $4$.
+@ m2009022-2|Sequences and series
+The first $11$ terms of an A.P. $a_1, a_2, \dots$ $(a_1\ne0)$ have sum $0$. If $a_1+a_3+a_5+\dots+a_{23} = ka_1$, then $k$ is
+- $-\dfrac{121}{10}$
+- $\dfrac{72}5$
+- $-\dfrac{72}5$
+- $\dfrac{121}{10}$
+= 3
+~ The sum of $11$ terms is $11$ times the middle term $a_6$.
+> $a_1+5d = 0$, so $d = -\dfrac{a_1}5$.
+> The odd terms up to $a_{23}$ are $12$ terms with mean $a_{12} = a_1+11d = -\dfrac65a_1$.
+> The sum is $-\dfrac{72}5a_1$.
+! Counting $11$ or $23$ terms in the second sum.
+@ m2009022-3|Probability
+$E_1, E_2, E_3$ are pairwise independent, $P(E_1) > 0$ and $P(E_1\cap E_2\cap E_3) = 0$. Then $P(E_2^C\cap E_3^C\,|\,E_1)$ equals
+- $P(E_3^C)-P(E_2^C)$
+- $P(E_3)-P(E_2^C)$
+- $P(E_2^C)+P(E_3)$
+- $P(E_3^C)-P(E_2)$
+= 4
+~ Take $E_2$ and $E_3$ out of $E_1$, then divide by $P(E_1)$.
+> $P(E_1)-P(E_1E_2)-P(E_1E_3)+0 = P(E_1)[1-P(E_2)-P(E_3)]$.
+> The result is $1-P(E_3)-P(E_2) = P(E_3^C)-P(E_2)$.
+! Using $P(E_2)P(E_3)$ for the triple part, which needs full independence.
+@ m2009022-4|Trigonometry
+$\cos^4\theta+\sin^4\theta+\lambda = 0$ has real solutions for $\theta$. Then $\lambda$ lies in
+- $\left[-1, -\dfrac12\right]$
+- $\left(-\dfrac12, -\dfrac14\right]$
+- $\left[-\dfrac32, -\dfrac54\right]$
+- $\left(-\dfrac54, -1\right)$
+= 1
+~ $\cos^4\theta+\sin^4\theta = 1-\dfrac12\sin^22\theta$.
+> This runs from $\dfrac12$ to $1$.
+> $\lambda$ is its negative, so $-1\le\lambda\le-\dfrac12$.
+! Taking the least value as $0$.
+@ m2009022-5|Conic sections
+An equilateral triangle with one corner at the vertex of $y^2 = 8x$ is inscribed in this parabola. Its area in square units is
+- $64\sqrt3$
+- $128\sqrt3$
+- $192\sqrt3$
+- $256\sqrt3$
+= 3
+~ By symmetry the other corners are at $\pm30^\circ$ to the axis.
+> With side $s$: $\left(\dfrac s2\right)^2 = 8\cdot\dfrac{\sqrt3s}2$, so $s = 16\sqrt3$.
+> Area: $\dfrac{\sqrt3}4\times768 = 192\sqrt3$.
+! Putting the corners at $\pm60^\circ$ to the axis.
+@ m2009022-6|Complex numbers
+The imaginary part of $(3+2\sqrt{-54})^{1/2}-(3-2\sqrt{-54})^{1/2}$ can be
+- $\sqrt6$
+- $-2\sqrt6$
+- $6$
+- $-\sqrt6$
+= 2
+~ Write $3+2\sqrt{-54}$ as a perfect square.
+> $3+6\sqrt6i = (3+\sqrt6i)^2$, because $9-6 = 3$ and $2\cdot3\cdot\sqrt6 = 6\sqrt6$.
+> The roots are $\pm(3+\sqrt6i)$ and $\pm(3-\sqrt6i)$.
+> The differences are $\pm2\sqrt6i$ or $\pm6$, so the imaginary part can be $-2\sqrt6$.
+! Giving $6$, which is a real part.
+@ m2009022-7|Three-dimensional geometry
+A plane through $(3, 1, 1)$ contains lines with direction ratios $(1, -2, 2)$ and $(2, 3, -1)$. It also passes through $(\alpha, -3, 5)$. Then $\alpha$ is
+- $-10$
+- $-5$
+- $5$
+- $10$
+= 3
+~ The normal is the cross product of the two directions.
+> Normal: $(-4, 5, 7)$.
+> $-4(\alpha-3)+5(-4)+7(4) = 0$ gives $\alpha-3 = 2$.
+> $\alpha = 5$.
+! A sign slip in the cross product.
+@ m2009022-8|Matrices and determinants
+Let $P = \begin{bmatrix}1&2&1\\-2&3&-4\\1&9&-1\end{bmatrix}$. The set of columns $X = (x, y, z)^T$ with $PX = O$ and $x^2+y^2+z^2 = 1$
+- is empty
+- has exactly one element
+- has exactly two elements
+- has more than two elements
+= 3
+~ Find out whether $PX = O$ has solutions other than zero.
+> $|P| = 33-12-21 = 0$, and the first two rows are not proportional, so the rank is $2$.
+> The solutions form a line through the origin, which meets the unit sphere at two opposite points.
+! Counting only one of the two points $\pm X$.
+@ m2009022-9|Application of derivatives
+The normal to $y = (1+x)^{2y}+\cos^2(\sin^{-1}x)$ at $x = 0$ is
+- $y+4x = 2$
+- $2y+x = 4$
+- $y = 4x+2$
+- $x+4y = 8$
+= 4
+~ $\cos^2(\sin^{-1}x) = 1-x^2$. Differentiate the other term by taking logarithms.
+> At $x = 0$: $y = 1+1 = 2$.
+> The derivative of $(1+x)^{2y}$ at $x = 0$ is $\dfrac{2y}{1+x} = 4$, and that of $1-x^2$ is $0$.
+> The normal has slope $-\dfrac14$: $y-2 = -\dfrac x4$, or $x+4y = 8$.
+! Giving the tangent, $y = 4x+2$.
+@ m2009022-10|Area under curves
+The line $y = \alpha$ cuts the region $x^2\le y\le2x$ into two parts of equal area. Then
+- $\alpha^3-6\alpha^2+16 = 0$
+- $3\alpha^2-8\alpha^{3/2}+8 = 0$
+- $\alpha^3-6\alpha^{3/2}-16 = 0$
+- $3\alpha^2-8\alpha+8 = 0$
+= 2
+~ Integrate along $y$. At height $y$ the region runs from $x = \dfrac y2$ to $x = \sqrt y$.
+> Whole area: $\displaystyle\int_0^2(2x-x^2)\,dx = \frac43$.
+> $\displaystyle\int_0^\alpha\left(\sqrt y-\frac y2\right)dy = \frac23\alpha^{3/2}-\frac{\alpha^2}4 = \frac23$.
+> Multiply by $12$: $3\alpha^2-8\alpha^{3/2}+8 = 0$.
+! Integrating along $x$ as if the line were vertical.
+@ m2009022-11|Application of derivatives
+On $(-1, \infty)$ let $f(0) = 1$ and $f(x) = \dfrac1x\log_e(1+x)$ for $x\ne0$. Then $f$
+- increases on $(-1, \infty)$
+- decreases on $(-1, \infty)$
+- increases on $(-1, 0)$ and decreases on $(0, \infty)$
+- decreases on $(-1, 0)$ and increases on $(0, \infty)$
+= 2
+~ The sign of $f'$ is that of $h(x) = \dfrac x{1+x}-\log_e(1+x)$.
+> $h'(x) = -\dfrac x{(1+x)^2}$, so $h$ is greatest at $x = 0$, where $h(0) = 0$.
+> So $h(x) < 0$ for every other $x$, and $f$ decreases throughout.
+! Assuming that the sign of $f'$ changes at $x = 0$.
+@ m2009022-12|Logic
+Which statement is a tautology?
+- $(p\to q)\wedge(q\to p)$
+- $(q\to p)\vee\sim(p\to q)$
+- $[(\sim p)\wedge(p\vee q)]\to q$
+- $[(\sim q)\vee(p\wedge q)]\to q$
+= 3
+~ Look for values that make each one false.
+> If $p$ is false and $p\vee q$ is true, then $q$ must be true, so $[(\sim p)\wedge(p\vee q)]\to q$, never fails.
+> With $p$ false and $q$ true $(p\to q)\wedge(q\to p)$ and $(q\to p)\vee\sim(p\to q)$, are false.
+> With $q$ false, $[(\sim q)\vee(p\wedge q)]\to q$ is false.
+! Testing only the case in which both are true.
+@ m2009022-13|Quadratic equations
+A quadratic $f(x)$ has $f(-1)+f(2) = 0$, and one root of $f(x) = 0$ is $3$. The other root lies in
+- $(-3, -1)$
+- $(-1, 0)$
+- $(0, 1)$
+- $(1, 3)$
+= 2
+~ Write $f(x) = a(x-3)(x-r)$.
+> $f(-1) = 4a(1+r)$ and $f(2) = -a(2-r)$.
+> $4+4r-2+r = 0$ gives $r = -\dfrac25$.
+! A sign slip in $f(-1)$.
+@ m2009022-14|Sequences and series
+The sum of the first $9$ terms of $\{x+ka\}+\{x^2+(k+2)a\}+\{x^3+(k+4)a\}+\dots$ $(a\ne0, x\ne1)$ is $\dfrac{x^{10}-x+45a(x-1)}{x-1}$. Then $k$ is
+- $-5$
+- $1$
+- $-3$
+- $3$
+= 3
+~ Split the sum into a G.P. and an A.P.
+> The G.P. gives $\dfrac{x^{10}-x}{x-1}$.
+> The A.P. gives $a\left(9k+2\cdot\dfrac{8\cdot9}2\right) = a(9k+72)$.
+> $9k+72 = 45$, so $k = -3$.
+! Adding $2+4+\dots+18$ in place of $0+2+\dots+16$.
+@ m2009022-15|Coordinate geometry
+For $\theta\in(0, \pi)$, the points $(1, 2)$ and $(\sin\theta, \cos\theta)$ lie on the same side of $x+y = 1$. The set of all such $\theta$ is
+- $\left(0, \dfrac\pi4\right)$
+- $\left(\dfrac\pi4, \dfrac{3\pi}4\right)$
+- $\left(0, \dfrac{3\pi}4\right)$
+- $\left(0, \dfrac\pi2\right)$
+= 4
+~ $x+y-1$ must have the same sign at both points.
+> At $(1, 2)$ it is $2 > 0$, so we need $\sin\theta+\cos\theta > 1$.
+> $\sin\left(\theta+\dfrac\pi4\right) > \dfrac1{\sqrt2}$ gives $0 < \theta < \dfrac\pi2$.
+! Solving $\sin\theta+\cos\theta > 0$.
+@ m2009022-16|Permutations and combinations
+$n > 2$ stations lie on a circle, and every two are joined by a straight track. Tracks between neighbours are blue and all others are red. There are $99$ times as many red tracks as blue ones. Then $n$ is
+- $101$
+- $199$
+- $200$
+- $201$
+= 4
+~ The blue tracks are the sides of a polygon and the red ones its diagonals.
+> Blue: $n$. Red: $\dfrac{n(n-3)}2$.
+> $\dfrac{n-3}2 = 99$ gives $n = 201$.
+! Using $\dfrac{n(n-1)}2$ for the red tracks, which gives $199$.
+@ m2009022-17|Differential equations
+The curve $y = f(x)$ through $(1, 2)$ satisfies $2x^2\,dy = (2xy+y^2)\,dx$. Then $f\left(\dfrac12\right)$ is
+- $\dfrac1{1+\log_e2}$
+- $\dfrac{-1}{1+\log_e2}$
+- $1+\log_e2$
+- $\dfrac1{1-\log_e2}$
+= 1
+~ Put $y = vx$.
+> $x\dfrac{dv}{dx} = \dfrac{v^2}2$, so $-\dfrac2v = \log_ex+C$. At $x = 1$, $v = 2$, so $C = -1$.
+> At $x = \dfrac12$: $\dfrac2v = 1+\log_e2$.
+> $y = \dfrac v2 = \dfrac1{1+\log_e2}$.
+! Giving $v$ in place of $y = vx$.
+@ m2009022-18|Conic sections
+For some $\theta\in\left(0, \dfrac\pi2\right)$ the eccentricity of $x^2-y^2\sec^2\theta = 10$ is $\sqrt5$ times that of $x^2\sec^2\theta+y^2 = 5$. The latus rectum of the ellipse is
+- $2\sqrt6$
+- $\dfrac{2\sqrt5}3$
+- $\dfrac{4\sqrt5}3$
+- $\sqrt{30}$
+= 3
+~ Find both eccentricities in terms of $\theta$.
+> Hyperbola: $e^2 = 1+\cos^2\theta$. Ellipse, with semi-axes $\sqrt5$ and $\sqrt5\cos\theta$: $e^2 = \sin^2\theta$.
+> $1+\cos^2\theta = 5\sin^2\theta$ gives $\cos^2\theta = \dfrac23$.
+> Latus rectum: $\dfrac{2\times5\cos^2\theta}{\sqrt5} = \dfrac{4\sqrt5}3$.
+! Taking the major axis of the ellipse along $x$.
+@ m2009022-19|Limits and continuity
+$\displaystyle\lim_{x\to0}\left[\tan\left(\frac\pi4+x\right)\right]^{1/x}$ equals
+- $1$
+- $2$
+- $e$
+- $e^2$
+= 4
+~ This is a $1^\infty$ form.
+> $\tan\left(\dfrac\pi4+x\right) = \dfrac{1+\tan x}{1-\tan x}$.
+> $\dfrac1x\left(\dfrac{1+\tan x}{1-\tan x}-1\right) = \dfrac{2\tan x}{x(1-\tan x)}\to2$.
+> The limit is $e^2$.
+! Counting only the top, which gives $e$.
+@ m2009022-20|Matrices and determinants
+$a, b, c$ are non-zero reals with $a^3+b^3+c^3 = 2$, and $A = \begin{bmatrix}a&b&c\\b&c&a\\c&a&b\end{bmatrix}$ satisfies $A^TA = I$. A value of $abc$ can be
+- $\dfrac23$
+- $3$
+- $-\dfrac13$
+- $\dfrac13$
+= 4
+~ $A^TA = I$ gives $|A| = \pm1$.
+> $|A| = 3abc-(a^3+b^3+c^3) = 3abc-2$.
+> $3abc-2 = \pm1$ gives $abc = 1$ or $\dfrac13$.
+! Writing the determinant with the wrong sign, which gives $-\dfrac13$.
+@ m2009022-21|Vectors
+$A$ and $B$ have position vectors $\hat i+\hat j+\hat k$ and $2\hat i+\hat j+3\hat k$ from $O$. $P$ divides $AB$ internally in the ratio $\lambda : 1$. If $\overrightarrow{OB}\cdot\overrightarrow{OP}-3|\overrightarrow{OA}\times\overrightarrow{OP}|^2 = 6$, find $\lambda$.
+= 0.8
+~ $\overrightarrow{OP} = \dfrac{\lambda\vec b+\vec a}{\lambda+1}$, and $\vec a\times\vec a = \vec0$.
+> $\vec a\cdot\vec b = 6$, $|\vec b|^2 = 14$ and $|\vec a\times\vec b|^2 = 6$.
+> $\dfrac{14\lambda+6}{\lambda+1}-\dfrac{18\lambda^2}{(\lambda+1)^2} = 6$.
+> $8\lambda(\lambda+1) = 18\lambda^2$, so $\lambda = 0.8$.
+! Dividing $AB$ in the ratio $1 : \lambda$.
+@ m2009022-22|Definite integration
+Find $\displaystyle\int_1^2\big|2x-[3x]\big|\,dx$, where $[t]$ is the greatest integer $\le t$.
+= 1
+~ On $[1, 2]$, $[3x]$ is never less than $2x$, so the modulus opens as $[3x]-2x$.
+> $[3x]$ is $3, 4, 5$ on three pieces of length $\dfrac13$, so its integral is $4$.
+> $\displaystyle\int_1^22x\,dx = 3$.
+> The value is $4-3 = 1$.
+! Opening the modulus as $2x-[3x]$, which gives $-1$.
+@ m2009022-23|Inverse trigonometric functions
+$y = \displaystyle\sum_{k=1}^6k\cos^{-1}\left\{\frac35\cos kx-\frac45\sin kx\right\}$. Find $\dfrac{dy}{dx}$ at $x = 0$.
+= 91
+~ The bracket is $\cos(kx+\alpha)$ with $\cos\alpha = \dfrac35$ and $\sin\alpha = \dfrac45$.
+> Near $x = 0$ each term is $k(kx+\alpha)$.
+> $\dfrac{dy}{dx} = \displaystyle\sum_{k=1}^6k^2 = 91$.
+! Adding $k$ in place of $k^2$, which gives $21$.
+@ m2009022-24|Statistics
+The terms $b_1, b_2, \dots, b_{11}$ of an increasing A.P. have variance $90$. Find the common difference.
+= 3
+~ The variance does not change on a shift, so use $0, \pm d, \dots, \pm5d$.
+> Variance $= \dfrac{2d^2(1+4+9+16+25)}{11} = 10d^2$.
+> $10d^2 = 90$ gives $d = 3$.
+! Dividing by $10$ in place of $11$.
+@ m2009022-25|Binomial theorem
+Three consecutive coefficients in the expansion of $\left(1+\dfrac1x\right)^n$ are in the ratio $2 : 5 : 12$. Find $n$.
+= 118
+~ Use $\dfrac{{}^nC_{r+1}}{{}^nC_r} = \dfrac{n-r}{r+1}$ twice.
+> $\dfrac{n-r}{r+1} = \dfrac52$ gives $2n = 7r+5$.
+> $\dfrac{n-r-1}{r+2} = \dfrac{12}5$ gives $5n = 17r+29$.
+> Solving, $r = 33$ and $n = 118$.
+! Using the same $r$ in both ratios.
