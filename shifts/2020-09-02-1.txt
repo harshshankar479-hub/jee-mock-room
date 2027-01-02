@@ -1,0 +1,546 @@
+# JEE Main 2020 · 2 Sep, Shift 1
+@ m2009021-1|Conic sections
+A line parallel to $2x-y=0$ touches $\dfrac{x^2}4-\dfrac{y^2}2=1$ at $(x_1,y_1)$. Find $x_1^2+5y_1^2$.
+- $6$
+- $10$
+- $8$
+- $5$
+= 1
+~ Find the point of contact from the slope 2.
+> The slope of the tangent is $\dfrac{x_1}{2y_1}=2$, so $x_1=4y_1$.
+> $\dfrac{16y_1^2}4-\dfrac{y_1^2}2=1$ gives $y_1^2=\dfrac27$ and $x_1^2=\dfrac{32}7$.
+> $x_1^2+5y_1^2=\dfrac{42}7=6$.
+! The point must satisfy the hyperbola as well as the slope.
+@ m2009021-2|Inverse trigonometric functions
+The domain of $f(x)=\sin^{-1}\left(\dfrac{|x|+5}{x^2+1}\right)$ is $(-\infty,-a]\cup[a,\infty)$. Find $a$.
+- $\dfrac{\sqrt{17}-1}2$
+- $\dfrac{\sqrt{17}}2$
+- $\dfrac{1+\sqrt{17}}2$
+- $\dfrac{\sqrt{17}}2+1$
+= 3
+~ The fraction is positive, so it only has to be at most 1.
+> $|x|+5\le x^2+1$ gives $|x|^2-|x|-4\ge0$.
+> $|x|\ge\dfrac{1+\sqrt{17}}2$.
+! Solve for $|x|$ first. The other root is negative.
+@ m2009021-3|Limits and continuity
+$f(x)=ae^x+be^{-x}$ for $-1\le x<1$, $cx^2$ for $1\le x\le3$, and $ax^2+2cx$ for $3<x\le4$. $f$ is continuous, and $f'(0)+f'(2)=e$. Find $a$.
+- $\dfrac1{e^2-3e+13}$
+- $\dfrac e{e^2-3e-13}$
+- $\dfrac e{e^2+3e+13}$
+- $\dfrac e{e^2-3e+13}$
+= 4
+~ Use continuity at 1 and 3, then the condition on the derivatives.
+> At 3: $9c=9a+6c$, so $c=3a$.
+> At 1: $ae+\dfrac be=c=3a$, so $b=3ae-ae^2$.
+> $f'(0)+f'(2)=a-b+4c=13a-3ae+ae^2=e$.
+> $a=\dfrac e{e^2-3e+13}$.
+! $f'(2)=2c\times2$, from the middle part.
+@ m2009021-4|Sequences and series
+Three real numbers in G.P. have product 27 and sum $S$. All possible values of $S$ are in
+- $(-\infty,-9]\cup[3,\infty)$
+- $[-3,\infty)$
+- $(-\infty,9]$
+- $(-\infty,-3]\cup[9,\infty)$
+= 4
+~ Take the numbers as $\dfrac ar,a,ar$.
+> $a^3=27$, so $a=3$ and $S=3\left(r+\dfrac1r+1\right)$.
+> $r+\dfrac1r\ge2$ or $\le-2$.
+> So $S\ge9$ or $S\le-3$.
+! The ratio $r$ can be negative.
+@ m2009021-5|Sets and relations
+$R=\{(x,y):x,y\in\mathbb Z,\ x^2+3y^2\le8\}$. The domain of $R^{-1}$ is
+- $\{-1,0,1\}$
+- $\{-2,-1,1,2\}$
+- $\{0,1\}$
+- $\{-2,-1,0,1,2\}$
+= 1
+~ The domain of $R^{-1}$ is the range of $R$, so find the possible $y$.
+> $3y^2\le8$ gives $y^2\le2$.
+> $y=-1,0,1$, and $x=0$ works for each.
+! $\{-2,\dots,2\}$ is the domain of $R$, not of $R^{-1}$.
+@ m2009021-6|Application of derivatives
+$P$ is the point of $y=x^2+7x+2$ nearest to the line $y=3x-3$. The normal at $P$ is
+- $x+3y-62=0$
+- $x-3y-11=0$
+- $x-3y+22=0$
+- $x+3y+26=0$
+= 4
+~ At the nearest point the tangent is parallel to the line.
+> $2x+7=3$ gives $x=-2$ and $y=-8$.
+> The normal has slope $-\dfrac13$: $y+8=-\dfrac13(x+2)$.
+> $x+3y+26=0$.
+! The normal is at right angles to the line, not parallel.
+@ m2009021-7|Matrices and determinants
+$A$ is a $2\times2$ matrix with entries from $\{0,1\}$ and $|A|\ne0$. (P) If $A\ne I_2$, then $|A|=-1$. (Q) If $|A|=1$, then $\mathrm{tr}(A)=2$.
+- Both are false
+- P is true, Q is false
+- Both are true
+- P is false, Q is true
+= 4
+~ $|A|=ad-bc$ with entries 0 or 1.
+> $|A|=1$ needs $ad=1$ and $bc=0$, so $a=d=1$ and the trace is 2: Q is true.
+> $\begin{bmatrix}1&1\\0&1\end{bmatrix}$ is not $I_2$ but has determinant 1: P is false.
+! One example is enough to show that P is false.
+@ m2009021-8|Probability
+Box I has cards numbered 1 to 30 and Box II has cards 31 to 50. A box is chosen at random and one card is drawn. Its number is not prime. Find the probability that it came from Box I.
+- $\dfrac4{17}$
+- $\dfrac8{17}$
+- $\dfrac25$
+- $\dfrac23$
+= 2
+~ Use Bayes' theorem.
+> Box I has 10 primes, so 20 of 30 are not prime: $\dfrac23$.
+> Box II has 5 primes (31, 37, 41, 43, 47), so 15 of 20 are not prime: $\dfrac34$.
+> $\dfrac{2/3}{2/3+3/4}=\dfrac8{17}$.
+! 1 is not a prime number.
+@ m2009021-9|Application of derivatives
+A cubic polynomial $p(x)$ has a local maximum 8 at $x=1$ and a local minimum 4 at $x=2$. Find $p(0)$.
+- $12$
+- $-12$
+- $-24$
+- $6$
+= 2
+~ $p'(x)=k(x-1)(x-2)$.
+> $p(x)=k\left(\dfrac{x^3}3-\dfrac{3x^2}2+2x\right)+C$.
+> $p(1)-p(2)=\dfrac k6=4$, so $k=24$.
+> $p(1)=20+C=8$, so $p(0)=C=-12$.
+! $p(0)$ is the constant of integration. Do not forget it.
+@ m2009021-10|Logic
+The contrapositive of "If I reach the station in time, then I will catch the train" is
+- If I catch the train, then I reached the station in time
+- If I do not reach the station in time, then I will catch the train
+- If I do not reach the station in time, then I will not catch the train
+- If I do not catch the train, then I did not reach the station in time
+= 4
+~ Change $p\Rightarrow q$ to $\sim q\Rightarrow\sim p$.
+> Not catching the train comes first, then not reaching in time.
+! Negating both parts without changing the order gives the inverse.
+@ m2009021-11|Quadratic equations
+$\alpha,\beta$ are the roots of $5x^2+6x-2=0$ and $S_n=\alpha^n+\beta^n$. Then
+- $5S_6+6S_5+2S_4=0$
+- $6S_6+5S_5=2S_4$
+- $6S_6+5S_5+2S_4=0$
+- $5S_6+6S_5=2S_4$
+= 4
+~ Multiply the equation by $x^4$ for each root and add.
+> $5\alpha^6+6\alpha^5-2\alpha^4=0$, and the same for $\beta$.
+> Adding gives $5S_6+6S_5=2S_4$.
+! Keep the sign of the constant term.
+@ m2009021-12|Application of derivatives
+The tangent to $y=x+\sin y$ at $(a,b)$ is parallel to the line through $\left(0,\dfrac32\right)$ and $\left(\dfrac12,2\right)$. Then
+- $b=\dfrac\pi2+a$
+- $|a+b|=1$
+- $|b-a|=1$
+- $b=a$
+= 3
+~ The slope of the line is 1.
+> $y'=1+\cos y\cdot y'$. With $y'=1$, $\cos b=0$.
+> So $\sin b=\pm1$.
+> From the curve $b-a=\sin b=\pm1$.
+! $\cos b=0$ allows both signs of $\sin b$.
+@ m2009021-13|Area under curves
+Find the area inside $\dfrac{x^2}4+\dfrac{y^2}9=1$ and outside $\dfrac{|x|}2+\dfrac{|y|}3=1$.
+- $3(\pi-2)$
+- $6(\pi-2)$
+- $6(4-\pi)$
+- $3(4-\pi)$
+= 2
+~ Take the area of the rhombus from that of the ellipse.
+> Ellipse: $\pi\times2\times3=6\pi$.
+> Rhombus with diagonals 4 and 6: $\dfrac12\times4\times6=12$.
+> $6\pi-12=6(\pi-2)$.
+! The rhombus is fully inside the ellipse, and its corners touch it.
+@ m2009021-14|Sequences and series
+For $|x|<1$, $|y|<1$ and $x\ne y$, the sum of $(x+y)+(x^2+xy+y^2)+(x^3+x^2y+xy^2+y^3)+\dots$ is
+- $\dfrac{x+y+xy}{(1-x)(1-y)}$
+- $\dfrac{x+y-xy}{(1-x)(1-y)}$
+- $\dfrac{x+y+xy}{(1+x)(1+y)}$
+- $\dfrac{x+y-xy}{(1+x)(1+y)}$
+= 2
+~ Each bracket is $\dfrac{x^n-y^n}{x-y}$ for $n=2,3,\dots$
+> The sum is $\dfrac1{x-y}\left(\dfrac{x^2}{1-x}-\dfrac{y^2}{1-y}\right)$.
+> The top becomes $\dfrac{(x-y)(x+y-xy)}{(1-x)(1-y)}$.
+> Cancel $x-y$.
+! Check with $y=0$: the sum must be $\dfrac x{1-x}$.
+@ m2009021-15|Matrices and determinants
+For how many $\lambda$ has the system $2x-y+2z=2$, $x-2y+\lambda z=-4$, $x+\lambda y+z=4$ no solution?
+- none
+- exactly one
+- more than two
+- exactly two
+= 4
+~ Put the determinant equal to 0, then test each value.
+> The determinant is $-2\lambda^2+\lambda+1=0$, so $\lambda=1$ or $-\dfrac12$.
+> $\lambda=1$: adding the last two gives $2x-y+2z=0$, which clashes with 2.
+> $\lambda=-\dfrac12$: twice the third is $2x-y+2z=8$, which clashes with 2.
+> Both give no solution.
+! Determinant 0 can also mean infinitely many solutions, so test.
+@ m2009021-16|Statistics
+$X=\{1,2,\dots,17\}$ and $Y=\{ax+b:x\in X\}$ with $a>0$. $Y$ has mean 17 and variance 216. Find $a+b$.
+- $-27$
+- $7$
+- $-7$
+- $9$
+= 3
+~ The mean becomes $a\bar x+b$ and the variance $a^2\sigma^2$.
+> $X$ has mean 9 and variance $\dfrac{17^2-1}{12}=24$.
+> $a^2=\dfrac{216}{24}=9$, so $a=3$.
+> $27+b=17$, so $b=-10$ and $a+b=-7$.
+! $b$ does not change the variance.
+@ m2009021-17|Three-dimensional geometry
+A plane passes through $(1,2,1)$ and $(2,1,2)$ and is parallel to the line $2x=3y,\ z=1$. It also passes through
+- $(0,-6,2)$
+- $(0,6,-2)$
+- $(-2,0,1)$
+- $(2,0,-1)$
+= 3
+~ The line has direction $(3,2,0)$.
+> Normal: $(1,-1,1)\times(3,2,0)=(-2,3,5)$.
+> The plane is $-2x+3y+5z=9$.
+> $(-2,0,1)$ gives $4+5=9$.
+! $2x=3y$ gives $\dfrac x3=\dfrac y2$, so the direction is $(3,2,0)$, not $(2,3,0)$.
+@ m2009021-18|Circles
+For how many integers $k$ does $3x+4y=k$ cut $x^2+y^2-2x-4y+4=0$ at two different points?
+= 9
+~ The distance from the centre must be less than the radius.
+> The centre is $(1,2)$ and the radius is 1.
+> $\dfrac{|11-k|}5<1$ gives $6<k<16$.
+> $k=7,8,\dots,15$: 9 values.
+! $k=6$ and $k=16$ give tangents.
+@ m2009021-19|Vectors
+$\vec a,\vec b,\vec c$ are unit vectors with $|\vec a-\vec b|^2+|\vec a-\vec c|^2=8$. Find $|\vec a+2\vec b|^2+|\vec a+2\vec c|^2$.
+= 2
+~ Open the squares.
+> $4-2(\vec a\cdot\vec b+\vec a\cdot\vec c)=8$, so $\vec a\cdot\vec b+\vec a\cdot\vec c=-2$.
+> The required sum is $(1+4)+(1+4)+4(-2)=2$.
+! $|2\vec b|^2=4$, not 2.
+@ m2009021-20|Permutations and combinations
+All arrangements of the letters of MOTHER are listed in dictionary order. At what position is MOTHER?
+= 309
+~ Count the words that come before it, letter by letter. The order is E, H, M, O, R, T.
+> First letter E or H: $2\times5!=240$.
+> M, then E or H: $2\times4!=48$.
+> MO, then E, H or R: $3\times3!=18$.
+> MOT, then E: $2!=2$.
+> MOTH, then E: this is the next word. Position $=240+48+18+2+1=309$.
+! Add 1 for the word itself.
+@ m2009021-21|Limits and continuity
+$\displaystyle\lim_{x\to1}\dfrac{x+x^2+\dots+x^n-n}{x-1}=820$ for a natural number $n$. Find $n$.
+= 40
+~ The limit is the derivative of $x+x^2+\dots+x^n$ at $x=1$.
+> It is $1+2+\dots+n=\dfrac{n(n+1)}2$.
+> $n(n+1)=1640=40\times41$, so $n=40$.
+! Share the $-n$ as $-1$ in each term.
+@ m2009021-22|Definite integration
+Find $\displaystyle\int_0^2\big||x-1|-x\big|\,dx$. Give a decimal.
+= 1.5
+~ Open the inner modulus on each side of 1.
+> For $0\le x\le1$ it is $|1-2x|$, and the integral is $\dfrac12$.
+> For $1\le x\le2$ it is $|-1|=1$, and the integral is 1.
+> Total $1.5$.
+! $|1-2x|$ changes sign at $x=\dfrac12$.
+@ p2009021-1|Gravitation
+The density of a galaxy at a distance $r$ from its centre is $\dfrac kr$. A star moves in a circle of radius $R$ about the centre. Its period $T$ follows
+- $T^2\propto R$
+- $T^2\propto R^3$
+- $T^2\propto\dfrac1{R^3}$
+- $T\propto R$
+= 1
+~ Find the mass inside radius $R$.
+> $M=\displaystyle\int_0^R\dfrac kr4\pi r^2dr\propto R^2$.
+> $\dfrac{v^2}R=\dfrac{GM}{R^2}$ is constant, so $v^2\propto R$.
+> $T=\dfrac{2\pi R}v\propto\sqrt R$.
+! $T^2\propto R^3$ needs all the mass at the centre.
+@ p2009021-2|Units and dimensions
+If force $F$, area $A$ and volume $V$ were the basic quantities, Young's modulus would have the dimensions
+- $FA^2V^{-3}$
+- $FA^2V^{-2}$
+- $FA^{-1}V^0$
+- $FA^2V^{-1}$
+= 3
+~ Strain has no dimensions, so Young's modulus is like stress.
+> Stress is force divided by area: $FA^{-1}$.
+> So the power of $V$ is 0.
+! The length ratio in strain cancels.
+@ p2009021-3|Magnetism and matter
+Which material is best for the named use? (P) Permanent magnet, (T) transformer core
+- P: small retentivity, large coercivity
+- P: large retentivity, large coercivity
+- T: large retentivity, large coercivity
+- T: large retentivity, small coercivity
+= 2
+~ A permanent magnet must be strong and hard to demagnetise.
+> Strong: large retentivity. Hard to demagnetise: large coercivity.
+> A transformer core needs a thin hysteresis loop, with small retentivity and coercivity.
+! A large loop wastes energy in every AC cycle.
+@ p2009021-4|Wave optics
+Two slits 1 mm apart are lit with light of wavelength 632.8 nm. A bright fringe is 1.27 mm from the central fringe on a screen 100 cm away. The path difference there is
+- $2.05\ \mu$m
+- $2.87$ nm
+- $2$ nm
+- $1.27\ \mu$m
+= 4
+~ Path difference $=\dfrac{yd}D$.
+> $\dfrac{1.27\times10^{-3}\times10^{-3}}1=1.27\times10^{-6}$ m.
+> This is about $2\lambda$, as it should be for a bright fringe.
+! Keep $d$ and $y$ in metres.
+@ p2009021-5|Kinetic theory
+A mixture has 3 moles of oxygen (rigid molecules) and 5 moles of argon at temperature $T$. Its total internal energy in units of $RT$ is
+- $11$
+- $13$
+- $15$
+- $20$
+= 3
+~ $U=\dfrac f2nRT$ for each gas.
+> Oxygen: $\dfrac52\times3=7.5$.
+> Argon: $\dfrac32\times5=7.5$.
+> Total 15.
+! Argon is monoatomic, with 3 degrees of freedom.
+@ p2009021-6|Electromagnetic waves
+A plane wave of frequency $2.0\times10^{10}$ Hz in vacuum has an average energy density of $1.02\times10^{-8}\ \mathrm{J\,m^{-3}}$. The amplitude of its magnetic field is close to
+- 160 nT
+- 150 nT
+- 180 nT
+- 190 nT
+= 1
+~ The total average energy density is $\dfrac{B_0^2}{2\mu_0}$.
+> $B_0=\sqrt{2\times4\pi\times10^{-7}\times1.02\times10^{-8}}$.
+> $=1.6\times10^{-7}$ T $=160$ nT.
+! The frequency is not needed.
+@ p2009021-7|Current electricity
+$\rho_C,\rho_T,\rho_M$ and $\rho_A$ are the resistivities of copper, tungsten, mercury and aluminium at room temperature. Which order is right?
+- $\rho_C>\rho_A>\rho_T$
+- $\rho_A>\rho_M>\rho_C$
+- $\rho_A>\rho_T>\rho_C$
+- $\rho_M>\rho_A>\rho_C$
+= 4
+~ Recall the sizes in $10^{-8}\ \Omega$ m.
+> Mercury about 98, tungsten about 5.6, aluminium about 2.7, copper about 1.7.
+> So $\rho_M>\rho_T>\rho_A>\rho_C$.
+! Mercury is a metal but a poor conductor compared with the others.
+@ p2009021-8|Moving charges and magnetism
+Protons of speed $4\times10^5$ m/s enter a 0.3 T field at $60^\circ$ to it. The pitch of their path is close to ($m=1.67\times10^{-27}$ kg, $q=1.6\times10^{-19}$ C)
+- 4 cm
+- 2 cm
+- 12 cm
+- 5.5 cm
+= 1
+~ Pitch = speed along the field × period.
+> $v\cos60^\circ=2\times10^5$ m/s.
+> $T=\dfrac{2\pi m}{qB}=2.19\times10^{-7}$ s.
+> Pitch $=0.044$ m, close to 4 cm.
+! Use $\cos60^\circ$ for the pitch and $\sin60^\circ$ for the radius.
+@ p2009021-9|Waves and sound
+Two strings X and Z of the same material, length and thickness have fundamental frequencies of 450 Hz and 300 Hz. Find $\dfrac{T_X}{T_Z}$.
+- $2.25$
+- $1.25$
+- $0.44$
+- $1.5$
+= 1
+~ $f\propto\sqrt T$ for equal length and linear density.
+> $\dfrac{T_X}{T_Z}=\left(\dfrac{450}{300}\right)^2=2.25$.
+! Square the ratio of frequencies.
+@ p2009021-10|Atoms and nuclei
+A reactor uses 2 kg of ${}^{235}\mathrm U$ in 30 days, with 200 MeV set free per fission. Its power is close to
+- 60 MW
+- 54 MW
+- 125 MW
+- 35 MW
+= 1
+~ Count the nuclei, then divide the energy by the time.
+> $N=\dfrac{2000}{235}\times6.023\times10^{23}=5.13\times10^{24}$.
+> Energy $=5.13\times10^{24}\times3.2\times10^{-11}=1.64\times10^{14}$ J.
+> $\dfrac{1.64\times10^{14}}{2.59\times10^6}\approx63$ MW, closest to 60 MW.
+! 30 days is $2.59\times10^6$ s.
+@ p2009021-11|Electrostatics
+A particle with mass $m$ and charge $q>0$ enters a region at the origin with velocity $V_0\hat i$. The field is $-E\hat j$ for $0\le x\le d$ and zero beyond. For $x>d$ its path is
+- $y=\dfrac{qEd}{mV_0^2}\left(x-d\right)$
+- $y=\dfrac{qEd}{mV_0^2}\left(\dfrac d2-x\right)$
+- $y=-\dfrac{qEx^2}{2mV_0^2}$
+- $y=\dfrac{qEd}{mV_0^2}\,x$
+= 2
+~ The path is a parabola inside the field and a straight line outside.
+> At $x=d$: $y=-\dfrac{qEd^2}{2mV_0^2}$ and the slope is $-\dfrac{qEd}{mV_0^2}$.
+> The line is $y=-\dfrac{qEd^2}{2mV_0^2}-\dfrac{qEd}{mV_0^2}(x-d)=\dfrac{qEd}{mV_0^2}\left(\dfrac d2-x\right)$.
+! Traced back, the line meets the axis at $x=\dfrac d2$, not at the origin.
+@ p2009021-12|Motion in a straight line
+Trains A (36 km/h) and B (72 km/h) run in opposite directions on parallel tracks. A person in A walks at 1.8 km/h against the motion of A. His speed seen from B, in m/s, is close to
+- $29.5$
+- $30.5$
+- $31.5$
+- $28.5$
+= 1
+~ Change to m/s and subtract velocities.
+> A: $+10$, B: $-20$, person relative to A: $-0.5$.
+> Person relative to the ground: $+9.5$.
+> Relative to B: $9.5+20=29.5$ m/s.
+! The walk reduces his speed over the ground.
+@ p2009021-13|Conservation of momentum
+A mass $m$ moving with velocity $u\hat i$ has an elastic collision with a mass $3m$ at rest. Afterwards $m$ moves with velocity $v\hat j$. Then $v$ equals
+- $\dfrac u6$
+- $\dfrac{2u}3$
+- $\dfrac u{\sqrt3}$
+- $\dfrac u{\sqrt2}$
+= 4
+~ Use momentum in both directions and kinetic energy.
+> The mass $3m$ gets momentum $(mu,-mv)$, so $9V^2=u^2+v^2$.
+> Energy: $u^2=v^2+3V^2=v^2+\dfrac{u^2+v^2}3$.
+> $2u^2=4v^2$, so $v=\dfrac u{\sqrt2}$.
+! Momentum is a vector. Both components must be used.
+@ p2009021-14|Laws of motion
+A block slides from rest at the top B of an incline of angle $\theta$ and comes to rest just at the bottom A. The upper part BC is smooth, the lower part CA is rough, and $BC=2\,AC$. The coefficient of friction is $\mu=k\tan\theta$. Find $k$.
+= 3
+~ The total work is zero, because the block starts and ends at rest.
+> Let $AC=s$, so the full length is $3s$.
+> $mg\sin\theta\cdot3s=\mu mg\cos\theta\cdot s$.
+> $\mu=3\tan\theta$.
+! Gravity acts along the full length, but friction only on $AC$.
+@ p2009021-15|Thermodynamics
+5 moles of air (diatomic, rigid) at $20^\circ$C and 1 atm are compressed adiabatically to $\dfrac1{10}$ of the volume. Find the change in internal energy in kJ, to the nearest integer. ($R=8.314$, $10^{0.4}=2.51$)
+= 46
+~ $TV^{\gamma-1}$ is constant with $\gamma=1.4$.
+> $T_2=293\times10^{0.4}=736$ K.
+> $\Delta U=5\times\dfrac52\times8.314\times443\approx4.6\times10^4$ J.
+> This is 46 kJ.
+! Use kelvin for the first temperature.
+@ p2009021-16|Dual nature of matter
+The stopping potential is $V$ for light of wavelength $\lambda$ and $\dfrac V4$ for $3\lambda$. The threshold wavelength is $n\lambda$. Find $n$.
+= 9
+~ Let $E=\dfrac{hc}\lambda$.
+> $eV=E-\phi$ and $\dfrac{eV}4=\dfrac E3-\phi$.
+> $E-\phi=\dfrac{4E}3-4\phi$, so $\phi=\dfrac E9$.
+> The threshold wavelength is $9\lambda$.
+! Multiply the work function by 4 as well.
+@ p2009021-17|Electromagnetic induction
+A circular coil of radius 10 cm is in a field of $3.0\times10^{-5}$ T at right angles to its plane. It turns steadily about a diameter, half a turn in 0.2 s. Find the greatest emf in $\mu$V, to the nearest integer.
+= 15
+~ The greatest emf is $BA\omega$.
+> $\omega=\dfrac\pi{0.2}=15.7$ rad/s.
+> $3\times10^{-5}\times\pi(0.1)^2\times15.7=1.48\times10^{-5}$ V.
+> This is about 15 $\mu$V.
+! $\dfrac{2BA}t$ gives the average emf, not the greatest.
+@ c2009021-1|Coordination compounds
+The aqua complex of a $d^6$ ion $\mathrm{M^{2+}}$ has a spin-only moment of 4.90 BM. Which geometry and crystal field stabilisation energy fit?
+- tetrahedral, $-1.6\Delta_t+1P$
+- tetrahedral, $-0.6\Delta_t$
+- octahedral, $-1.6\Delta_o$
+- octahedral, $-2.4\Delta_o+2P$
+= 2
+~ 4.90 BM means 4 unpaired electrons, so it is high spin.
+> High-spin octahedral $d^6$ would have $-0.4\Delta_o$, which is not listed.
+> Tetrahedral $e^3t_2^3$: $3(-0.6)+3(0.4)=-0.6\Delta_t$, with 4 unpaired electrons.
+! In a tetrahedral field the $e$ orbitals are lower.
+@ c2009021-2|Equilibrium
+Assertion A: $\mathrm{Cu^{2+}}$ and $\mathrm{S^{2-}}$ ions react at once to give CuS. Reason R: The equilibrium constant of $\mathrm{Cu^{2+}+S^{2-}\rightleftharpoons CuS}$ is high, because the solubility product is low.
+- Both are false
+- Both are true, but R does not explain A
+- A is false, R is true
+- Both are true, and R explains A
+= 2
+~ A large $K$ shows how far a reaction goes, not how fast.
+> Oppositely charged ions in water combine at once, so A is true.
+> $K=\dfrac1{K_{sp}}$ is very large, so R is true.
+> Speed is not decided by $K$.
+! Do not explain a rate with an equilibrium constant.
+@ c2009021-3|Solutions
+Glucose is added to water in a closed container at a fixed temperature, after the water has come to equilibrium with its vapour. The rate at which water molecules leave the liquid
+- decreases
+- increases
+- does not change
+- becomes zero
+= 1
+~ The solute takes some of the places at the surface.
+> Fewer water molecules are at the surface, so fewer can leave in each second.
+> This is why the vapour pressure falls.
+! Glucose does not evaporate, so it adds nothing to the vapour.
+@ c2009021-4|Equilibrium
+Which pair is not needed to titrate dilute HCl with aqueous NaOH?
+- Pipette and distilled water
+- Bunsen burner and measuring cylinder
+- Burette and porcelain tile
+- Clamp and phenolphthalein
+= 2
+~ The titration is done at room temperature with exact volumes.
+> A pipette and a burette measure the volumes, and a white tile helps to see the colour change.
+> No heating is needed, and a measuring cylinder is not accurate enough.
+! Heating is used in the permanganate–oxalate titration, not here.
+@ c2009021-5|p-block elements
+Solid A gives a gas B, a part of air, when heated. B and $\mathrm{H_2}$ with a catalyst give a basic gas C. A cannot be
+- $\mathrm{NH_4NO_2}$
+- $\mathrm{NaN_3}$
+- $\mathrm{Pb(NO_3)_2}$
+- $\mathrm{(NH_4)_2Cr_2O_7}$
+= 3
+~ C is ammonia, so B is nitrogen.
+> $\mathrm{NH_4NO_2}$, $\mathrm{NaN_3}$ and $\mathrm{(NH_4)_2Cr_2O_7}$ give $\mathrm{N_2}$ on heating.
+> $\mathrm{Pb(NO_3)_2}$ gives $\mathrm{PbO}$, $\mathrm{NO_2}$ and $\mathrm{O_2}$.
+! Oxygen is also a part of air, but it does not form a basic gas with $\mathrm{H_2}$.
+@ c2009021-6|p-block elements
+Which statement about ozone is not true?
+- In the stratosphere it protects us from ultraviolet light
+- CFCs in the atmosphere reduce it
+- Chlorine atoms from CFCs react with it to give chlorine dioxide radicals
+- It is toxic, and it changes NO to $\mathrm{NO_2}$
+= 3
+~ Write the first step of ozone loss.
+> $\mathrm{Cl^\bullet+O_3\rightarrow ClO^\bullet+O_2}$.
+> The radical is chlorine monoxide, $\mathrm{ClO^\bullet}$, not chlorine dioxide.
+! One chlorine atom is formed again and destroys many ozone molecules.
+@ c2009021-7|Periodic properties
+Which metal is used in photoelectric cells?
+- Na
+- Cs
+- Rb
+- Li
+= 2
+~ A low ionisation enthalpy lets light remove electrons easily.
+> Ionisation enthalpy falls down group 1.
+> Cs has the lowest value of the four.
+! Visible light is enough for caesium, but not for lithium.
+@ c2009021-8|Coordination compounds
+Consider octahedral Mn(II) and tetrahedral Ni(II) complexes. (I) Both can be high spin. (II) Ni(II) can very rarely be low spin. (III) Mn(II) can be low spin with strong-field ligands. (IV) Aqueous Mn(II) ions are yellow. Which are correct?
+- I, II and III only
+- I, III and IV only
+- I and II only
+- II, III and IV only
+= 1
+~ $\Delta_t$ is small, so tetrahedral complexes are almost always high spin.
+> Mn(II) is $d^5$: high spin with weak ligands, low spin with $\mathrm{CN^-}$.
+> Ni(II) tetrahedral is almost always high spin.
+> Aqueous Mn(II) is very pale pink, so IV is false.
+! Pale colours in $d^5$ come from spin-forbidden transitions.
+@ c2009021-9|Periodic properties
+Which property changes across a period in the opposite direction to the other three? (Take sizes only)
+- Atomic radius
+- Ionisation enthalpy
+- Electronegativity
+- Electron gain enthalpy
+= 1
+~ The nuclear pull grows from left to right.
+> Ionisation enthalpy, electronegativity and the size of electron gain enthalpy generally rise.
+> The atomic radius falls.
+! Electron gain enthalpy is negative, so compare its size.
+@ c2009021-10|Chemical thermodynamics
+90 g of water evaporates completely at $100^\circ$C. $\Delta_{vap}H=41$ kJ/mol, $R=8.314\ \mathrm{J\,K^{-1}mol^{-1}}$ and the vapour is ideal. Find $\Delta U$ in kJ, to one decimal place.
+= 189.5
+~ $\Delta U=\Delta H-\Delta n_gRT$.
+> 90 g is 5 mol, so $\Delta H=205$ kJ and $\Delta n_g=5$.
+> $5\times8.314\times373=15.5$ kJ.
+> $\Delta U=205-15.5=189.5$ kJ.
+! Use the values for 5 moles, not for 1.
+@ c2009021-11|Electrochemistry
+For $\mathrm{Cu(s)+Sn^{2+}\rightarrow Cu^{2+}+Sn(s)}$ with 1 M ions at 298 K, $E^\circ(\mathrm{Sn^{2+}/Sn})=-0.16$ V and $E^\circ(\mathrm{Cu^{2+}/Cu})=0.34$ V. Find $\Delta G^\circ$ in J/mol. ($F=96500$ C/mol)
+= 96500
+~ $\Delta G^\circ=-nFE^\circ$ with $E^\circ=E_{cathode}-E_{anode}$.
+> Tin is reduced and copper is oxidised: $E^\circ=-0.16-0.34=-0.50$ V.
+> $\Delta G^\circ=-2\times96500\times(-0.50)=+96500$ J/mol.
+! The positive sign shows that the reaction does not go by itself.
+@ c2009021-12|Redox reactions
+Find the sum of the oxidation states of iron in $\mathrm{Na_4[Fe(CN)_5(NOS)]}$, $\mathrm{Na_4[FeO_4]}$ and $\mathrm{[Fe_2(CO)_9]}$.
+= 6
+~ Use the charges of the ligands.
+> First: $\mathrm{NOS^-}$ and five $\mathrm{CN^-}$ with charge $-4$: $x-6=-4$, $x=+2$.
+> Second: $x-8=-4$, $x=+4$.
+> Third: CO is neutral, so $x=0$.
+> The sum is 6.
+! Here NOS carries a charge of $-1$.
