@@ -1,0 +1,535 @@
+# JEE Main 2021 · 31 Aug, Shift 1
+@ m2108311-1|Quadratic equations
+How many real roots does $e^{4x}+2e^{3x}-e^x-6=0$ have?
+- $0$
+- $2$
+- $4$
+- $1$
+= 4
+~ Put $t=e^x$, which is always positive, and count the positive roots.
+> The equation is $g(t)=t^4+2t^3-t-6=0$ with $t>0$.
+> The signs are $+,+,-,-$: one change, so there is exactly one positive root.
+> Check: $g(1)=-4$ and $g(2)=24$, so it lies between 1 and 2. It gives one value of $x$.
+! Negative values of $t$ give no real $x$.
+@ m2108311-2|Trigonometry
+$\mathrm{cosec}\,18^\circ$ is a root of
+- $x^2+2x-4=0$
+- $x^2-2x+4=0$
+- $4x^2+2x-1=0$
+- $x^2-2x-4=0$
+= 4
+~ Use $\sin18^\circ=\dfrac{\sqrt5-1}4$.
+> $\mathrm{cosec}\,18^\circ=\dfrac4{\sqrt5-1}=\sqrt5+1$.
+> So $x-1=\sqrt5$, and $(x-1)^2=5$.
+> This is $x^2-2x-4=0$.
+! $4x^2+2x-1=0$ has the root $\sin18^\circ$, not its reciprocal.
+@ m2108311-3|Conic sections
+A parabola has its vertex and focus on the positive $x$-axis, at distances $R$ and $S$ from the origin, where $S>R$. Find the length of its latus rectum.
+- $2(S-R)$
+- $4(S-R)$
+- $2(S+R)$
+- $4(S+R)$
+= 2
+~ The latus rectum is four times the distance from the vertex to the focus.
+> Vertex $(R,0)$ and focus $(S,0)$ give $a=S-R$.
+> The length is $4a=4(S-R)$.
+! $S$ is the distance of the focus from the origin, not from the vertex.
+@ m2108311-4|Coordinate geometry
+$p$ and $q$ are the distances of the origin from the lines $x\,\mathrm{cosec}\,\theta-y\sec\theta=k\cot2\theta$ and $x\sin\theta+y\cos\theta=k\sin2\theta$. Then $k^2$ equals
+- $p^2+4q^2$
+- $4p^2+q^2$
+- $p^2+2q^2$
+- $2p^2+q^2$
+= 2
+~ Write each distance with the angle $2\theta$.
+> $\sqrt{\mathrm{cosec}^2\theta+\sec^2\theta}=\dfrac1{|\sin\theta\cos\theta|}=\dfrac2{|\sin2\theta|}$.
+> So $p=\dfrac{|k\cos2\theta|}2$.
+> The second line has unit normal, so $q=|k\sin2\theta|$.
+> $4p^2+q^2=k^2$.
+! Do not forget the factor $\dfrac12$ in $\sin\theta\cos\theta=\dfrac12\sin2\theta$.
+@ m2108311-5|Conic sections
+For every $\theta$, the line $12x\cos\theta+5y\sin\theta=60$ touches the curve
+- $x^2+y^2=169$
+- $25x^2+12y^2=3600$
+- $144x^2+25y^2=3600$
+- $x^2+y^2=60$
+= 3
+~ Compare with the tangent of an ellipse, $\dfrac xa\cos\theta+\dfrac yb\sin\theta=1$.
+> Divide by 60: $\dfrac x5\cos\theta+\dfrac y{12}\sin\theta=1$.
+> So $a=5$ and $b=12$: $\dfrac{x^2}{25}+\dfrac{y^2}{144}=1$.
+> This is $144x^2+25y^2=3600$.
+! The curve is not a circle, because the two coefficients are different.
+@ m2108311-6|Trigonometry
+A mark divides a vertical pole in the ratio $3:7$, with the shorter part at the bottom. From a point on the ground 18 m from the foot of the pole, the two parts subtend equal angles. Find the height of the pole in metres.
+- $12\sqrt{10}$
+- $8\sqrt{10}$
+- $12\sqrt{15}$
+- $6\sqrt{10}$
+= 1
+~ If each part subtends $\alpha$, the whole pole subtends $2\alpha$.
+> Let the parts be $3h$ and $7h$: $\tan\alpha=\dfrac h6$ and $\tan2\alpha=\dfrac{5h}9$.
+> $\dfrac{5h}9=\dfrac{h/3}{1-h^2/36}$, so $1-\dfrac{h^2}{36}=\dfrac35$ and $h^2=14.4$.
+> $h=\dfrac{6\sqrt{10}}5$, and the height is $10h=12\sqrt{10}$.
+! The height is $10h$, not $h$.
+@ m2108311-7|Limits and continuity
+At how many points is $f(x)=|x^2-2x-3|\,e^{(3x-2)^2}$ not differentiable?
+- One
+- Three
+- Two
+- Four
+= 3
+~ The exponential is smooth and never zero. Only the simple zeros inside the modulus matter.
+> $x^2-2x-3=(x-3)(x+1)$.
+> It changes sign at $x=3$ and $x=-1$ with a non-zero slope, so the modulus has a corner at each.
+> There are two points.
+! The point $x=\dfrac23$ is not special, because the square in the exponent is smooth.
+@ m2108311-8|Sequences and series
+Three numbers are in an increasing G.P. with common ratio $r$. When the middle number is doubled, they form an A.P. with common difference $d$. The fourth term of the G.P. is $3r^2$. Find $r^2-d$.
+- $7-\sqrt3$
+- $7-7\sqrt3$
+- $7+3\sqrt3$
+- $7+\sqrt3$
+= 4
+~ Take the numbers as $\dfrac ar,a,ar$.
+> A.P. after doubling: $4a=\dfrac ar+ar$, so $r+\dfrac1r=4$ and $r=2+\sqrt3$ (increasing).
+> Fourth term $ar^2=3r^2$, so $a=3$.
+> $d=2a-\dfrac ar=6-3(2-\sqrt3)=3\sqrt3$.
+> $r^2-d=7+4\sqrt3-3\sqrt3=7+\sqrt3$.
+! Here the fourth term is $ar^2$, because the first is $\dfrac ar$.
+@ m2108311-9|Three-dimensional geometry
+A plane contains the line in which $3x-2y+4z-7=0$ and $x+5y-2z+9=0$ meet, and it passes through $(1,4,-3)$. Written as $\alpha x+\beta y+\gamma z+3=0$, find $\alpha+\beta+\gamma$.
+- $15$
+- $23$
+- $-23$
+- $-15$
+= 3
+~ Use the family $P_1+\lambda P_2=0$.
+> At $(1,4,-3)$: $P_1=-24$ and $P_2=36$, so $\lambda=\dfrac23$.
+> $3P_1+2P_2=0$ gives $11x+4y+8z-3=0$.
+> To get $+3$, change signs: $-11x-4y-8z+3=0$.
+> The sum is $-23$.
+! Match the constant term $+3$ before you add the coefficients.
+@ m2108311-10|Circles
+The line $3x+4y=\lambda$ lies between the circles $(x-1)^2+(y-1)^2=1$ and $(x-9)^2+(y-1)^2=4$, and is not a chord of either. Find the sum of all integer values of $\lambda$.
+= 165
+~ The centres are on opposite sides, and each distance is at least the radius.
+> At the centres $3x+4y$ is 7 and 31, so $7<\lambda<31$.
+> $\dfrac{\lambda-7}5\ge1$ gives $\lambda\ge12$.
+> $\dfrac{31-\lambda}5\ge2$ gives $\lambda\le21$.
+> $12+13+\dots+21=165$.
+! A tangent line is not a chord, so 12 and 21 count.
+@ m2108311-11|Statistics
+Find the mean of the first 10 terms of $7\times8,\ 10\times10,\ 13\times12,\ 16\times14,\dots$
+= 398
+~ Write the $r$th term: $(3r+4)(2r+6)$.
+> It is $6r^2+26r+24$.
+> Sum for 10 terms: $6(385)+26(55)+240=3980$.
+> Mean $=398$.
+! Divide the sum by 10.
+@ m2108311-12|Probability
+An instrument has two independent units that work with probabilities $0.9$ and $0.8$. It works only when both units work. The instrument has failed. If $p$ is the probability that only the first unit failed, find $98p$.
+= 28
+~ Conditional probability: divide by the chance that the instrument fails.
+> P(fails) $=1-0.9\times0.8=0.28$.
+> P(only the first fails) $=0.1\times0.8=0.08$.
+> $p=\dfrac{0.08}{0.28}=\dfrac27$, so $98p=28$.
+! The instrument fails when at least one unit fails.
+@ m2108311-13|Application of derivatives
+$f(x)=x^2+ax+1$. $R$ is the least $a$ for which $f$ is increasing on $[1,2]$, and $S$ is the greatest $a$ for which $f$ is decreasing on $[1,2]$. Find $|R-S|$.
+= 2
+~ Look at the sign of $f'(x)=2x+a$ on the whole interval.
+> Increasing: $a\ge-2x$ for all $x$ in $[1,2]$, so $a\ge-2$ and $R=-2$.
+> Decreasing: $a\le-2x$ for all $x$, so $a\le-4$ and $S=-4$.
+> $|R-S|=2$.
+! Check the end of the interval where the condition is hardest to meet.
+@ m2108311-14|Permutations and combinations
+Six-letter words are formed with all the letters of VOWELS. In how many of them are the four consonants not all together in one block?
+= 576
+~ Subtract the words in which the consonants form one block.
+> All words: $6!=720$.
+> The block of V, W, L, S with O and E: $3!\times4!=144$.
+> $720-144=576$.
+! The letters inside the block can also be arranged, in $4!$ ways.
+@ p2108311-1|Electrostatics
+Charges of $20\ \mu\mathrm C$ and $-5\ \mu\mathrm C$ are 5 cm apart. Where will a third charge feel no net force?
+- At the midpoint between them
+- 5 cm from the $20\ \mu\mathrm C$ charge, on the side away from the other charge
+- 5 cm from the $-5\ \mu\mathrm C$ charge, on the side away from the other charge
+- 1.25 cm from the $-5\ \mu\mathrm C$ charge, between the charges
+= 3
+~ For unlike charges, the null point is outside, near the smaller charge.
+> At distance $x$ beyond the $-5\ \mu\mathrm C$ charge: $\dfrac{20}{(5+x)^2}=\dfrac5{x^2}$.
+> $5+x=2x$, so $x=5$ cm.
+! Between unlike charges the two forces are in the same direction and cannot cancel.
+@ p2108311-2|Conservation of momentum
+A body of mass $M$ moving at $V_0$ has an elastic collision with a body of mass $m$ at rest. After it, both move at equal angles to the first direction, on opposite sides. Find the largest possible value of $M/m$.
+- $4$
+- $2$
+- $1$
+- $3$
+= 4
+~ Use momentum along and across the first direction, and kinetic energy.
+> Across: $Mv_1=mv_2$. Along: $MV_0=2Mv_1\cos\theta$, so $V_0=2v_1\cos\theta$.
+> Energy: $MV_0^2=Mv_1^2+mv_2^2=Mv_1^2\left(1+\dfrac Mm\right)$.
+> So $4\cos^2\theta=1+\dfrac Mm\le4$, and $\dfrac Mm\le3$.
+! $\cos\theta$ cannot be more than 1. This sets the limit.
+@ p2108311-3|Units and dimensions
+Match the quantity with its dimensions. (a) Torque, (b) Impulse, (c) Tension, (d) Surface tension. (i) $MLT^{-1}$, (ii) $MT^{-2}$, (iii) $ML^2T^{-2}$, (iv) $MLT^{-2}$.
+- a-iii, b-i, c-iv, d-ii
+- a-i, b-iii, c-iv, d-ii
+- a-iii, b-iv, c-i, d-ii
+- a-ii, b-i, c-iv, d-iii
+= 1
+~ Write each quantity through force.
+> Torque is force × distance: $ML^2T^{-2}$.
+> Impulse is force × time: $MLT^{-1}$.
+> Tension is a force: $MLT^{-2}$.
+> Surface tension is force ÷ length: $MT^{-2}$.
+! Tension is a force, but surface tension is a force per unit length.
+@ p2108311-4|Moving charges and magnetism
+A flat spiral coil has $N$ closely wound turns, inner radius $a$ and outer radius $b$, and carries a current $I$. The field at its centre is
+- $\dfrac{\mu_0NI}{a+b}$
+- $\dfrac{\mu_0NI}{2(b-a)}\ln\dfrac ba$
+- $\dfrac{\mu_0NI}{2b}$
+- $\dfrac{\mu_0NI}{b-a}\ln\dfrac ba$
+= 2
+~ Add the fields of thin rings of radius $x$.
+> A ring of width $dx$ has $\dfrac N{b-a}dx$ turns.
+> Its field is $\dfrac{\mu_0I}{2x}\cdot\dfrac N{b-a}dx$.
+> Integrate from $a$ to $b$: $\dfrac{\mu_0NI}{2(b-a)}\ln\dfrac ba$.
+! You cannot use the average radius, because the field varies as $1/x$.
+@ p2108311-5|Electromagnetic induction
+A small square loop of side $a$ lies in the plane of a large square loop of side $b$ ($b\gg a$), with the same centre. Each has one turn. Their mutual inductance is
+- $\dfrac{2\sqrt2\,\mu_0a^2}{\pi b}$
+- $\dfrac{\sqrt2\,\mu_0a^2}{\pi b}$
+- $\dfrac{2\sqrt2\,\mu_0b^2}{\pi a}$
+- $\dfrac{\mu_0a^2}{2b}$
+= 1
+~ Send the current through the large loop. Its field is almost uniform over the small one.
+> One side of the large loop gives $\dfrac{\mu_0I}{4\pi(b/2)}(2\sin45^\circ)=\dfrac{\mu_0I}{\sqrt2\,\pi b}$.
+> Four sides give $B=\dfrac{2\sqrt2\,\mu_0I}{\pi b}$.
+> $M=\dfrac{Ba^2}I=\dfrac{2\sqrt2\,\mu_0a^2}{\pi b}$.
+! Use the area of the small loop, where the field is known.
+@ p2108311-6|Thermodynamics
+A reversible engine has efficiency $\dfrac14$. When its sink is made 58 K colder, the efficiency doubles. Find the first temperature of the sink.
+- $180.4$ K
+- $382$ K
+- $280$ K
+- $174$ K
+= 4
+~ Use $\eta=1-\dfrac{T_2}{T_1}$ twice.
+> First: $T_2=\dfrac34T_1$.
+> Then: $T_2-58=\dfrac12T_1$.
+> So $\dfrac14T_1=58$, $T_1=232$ K and $T_2=174$ K.
+! 232 K is the temperature of the source.
+@ p2108311-7|Mechanical properties of solids
+A uniform rod of weight 10 N, length 20 cm and cross-section $100\ \mathrm{cm^2}$ hangs from a fixed support. Its Young's modulus is $2\times10^{11}\ \mathrm{N\,m^{-2}}$. Find the extension caused by its own weight.
+- $5\times10^{-10}$ m
+- $4\times10^{-8}$ m
+- $2\times10^{-9}$ m
+- $5\times10^{-8}$ m
+= 1
+~ The tension falls evenly from $W$ to 0 along the rod, so the average is $\dfrac W2$.
+> $\Delta L=\dfrac{WL}{2AY}=\dfrac{10\times0.2}{2\times10^{-2}\times2\times10^{11}}$.
+> $=5\times10^{-10}$ m.
+! Without the factor 2 you get the extension for a load $W$ at the end.
+@ p2108311-8|Kinetic theory
+For one mole of an ideal gas, $\dfrac{dp}{dv}=-ap$, and $p=p_0$ when $v=0$. Find the highest temperature the gas can reach.
+- $0^\circ$C
+- $\dfrac{p_0}{aeR}$
+- Infinity
+- $\dfrac{ap_0}{eR}$
+= 2
+~ Find $p(v)$, then make $T=\dfrac{pv}R$ as large as possible.
+> $p=p_0e^{-av}$, so $T=\dfrac{p_0}Rve^{-av}$.
+> $\dfrac{dT}{dv}=0$ at $v=\dfrac1a$.
+> $T_{max}=\dfrac{p_0}{aeR}$.
+! The pressure is greatest at $v=0$, but the temperature is zero there.
+@ p2108311-9|Ray optics
+An object stands at a distance $f$ in front of a concave lens of focal length of size $f$. The magnification and the distance of the image from the lens are
+- very large, infinity
+- $1,\ f$
+- $\dfrac12,\ \dfrac f2$
+- $\dfrac14,\ \dfrac f4$
+= 3
+~ Use the lens formula with a negative focal length.
+> $\dfrac1v=-\dfrac1f+\dfrac1{(-f)}=-\dfrac2f$, so $v=-\dfrac f2$.
+> $m=\dfrac vu=\dfrac{-f/2}{-f}=\dfrac12$.
+! The image goes to infinity only for a convex lens.
+@ p2108311-10|Motion in a plane
+A helicopter flies level at speed $v$ and height $h$. It drops a packet that lands exactly at a man on the ground. How far is the helicopter from the man at the moment of the drop?
+- $\sqrt{2ghv^2+h^2}$
+- $\sqrt{\dfrac{2hv^2}g+h^2}$
+- $\sqrt{\dfrac{2gh}{v^2}+h^2}$
+- $v\sqrt{\dfrac{2h}g}$
+= 2
+~ Find the horizontal distance, then use Pythagoras.
+> Time to fall: $t=\sqrt{\dfrac{2h}g}$.
+> Horizontal distance: $vt=\sqrt{\dfrac{2hv^2}g}$.
+> Distance from the man: $\sqrt{\dfrac{2hv^2}g+h^2}$.
+! $vt$ is only the horizontal part.
+@ p2108311-11|Current electricity
+A galvanometer has a shunt of $5\ \Omega$, and 2% of the total current goes through the galvanometer. Find its resistance.
+- $245\ \Omega$
+- $344\ \Omega$
+- $300\ \Omega$
+- $226\ \Omega$
+= 1
+~ The galvanometer and the shunt have the same voltage.
+> $0.02I\,G=0.98I\times5$.
+> $G=49\times5=245\ \Omega$.
+! The shunt takes 98% of the current, not 100%.
+@ p2108311-12|Rotational motion
+A particle moves on a circle with constant speed. Its angular momentum about the centre
+- stays the same in size and direction
+- stays the same in size but changes direction
+- changes in size but keeps its direction
+- is zero
+= 1
+~ $\vec L=\vec r\times\vec p$ is at right angles to the plane of the circle.
+> Its size $mvr$ is constant.
+> Its direction is always along the same axis. The force points to the centre, so there is no torque.
+! The velocity changes direction, but the angular momentum does not.
+@ p2108311-13|Gravitation
+The centres of the Earth (mass $M_1$) and the Moon (mass $M_2$) are $r$ apart. Find the least speed with which a body must be thrown from the midpoint between them to escape from both.
+- $\sqrt{\dfrac{G(M_1+M_2)}r}$
+- $\sqrt{\dfrac{2G(M_1+M_2)}r}$
+- $\sqrt{\dfrac{8G(M_1+M_2)}r}$
+- $\sqrt{\dfrac{4G(M_1+M_2)}r}$
+= 4
+~ The total energy must be at least zero.
+> At the midpoint $U=-\dfrac{Gm(M_1+M_2)}{r/2}=-\dfrac{2Gm(M_1+M_2)}r$.
+> $\dfrac12mv^2=\dfrac{2Gm(M_1+M_2)}r$.
+> $v=\sqrt{\dfrac{4G(M_1+M_2)}r}$.
+! The distance to each centre is $r/2$, not $r$.
+@ p2108311-14|Dual nature of matter
+A proton and an electron have the same de Broglie wavelength. Compare their kinetic energies $K$ and momenta $P$.
+- $K_p>K_e,\ P_p=P_e$
+- $K_p<K_e,\ P_p=P_e$
+- $K_p>K_e,\ P_p<P_e$
+- $K_p=K_e,\ P_p=P_e$
+= 2
+~ $\lambda=\dfrac hP$, so equal wavelengths mean equal momenta.
+> $K=\dfrac{P^2}{2m}$.
+> The proton is heavier, so its kinetic energy is smaller.
+! With equal momenta, the lighter particle has more kinetic energy.
+@ p2108311-15|Alternating current
+In a series LCR circuit $X_L=X_C=R$. Its impedance is
+- $R$
+- $\sqrt2R$
+- zero
+- $2R$
+= 1
+~ The two reactances cancel (resonance).
+> $Z=\sqrt{R^2+(X_L-X_C)^2}=R$.
+! The reactances subtract. They do not add.
+@ p2108311-16|Mechanical properties of fluids
+A rubber ball is taken to a depth $h$ in the sea and its volume falls by 0.5%. Its bulk modulus is $9.8\times10^8\ \mathrm{N\,m^{-2}}$, the density of sea water is $10^3\ \mathrm{kg\,m^{-3}}$ and $g=9.8\ \mathrm{m\,s^{-2}}$. Find $h$ in metres.
+= 500
+~ The extra pressure $\rho gh$ equals bulk modulus × fractional change in volume.
+> $\rho gh=9.8\times10^8\times0.005=4.9\times10^6$ Pa.
+> $h=\dfrac{4.9\times10^6}{9800}=500$ m.
+! 0.5% is $0.005$.
+@ p2108311-17|Electromagnetic waves
+The heights of a transmitting and a receiving antenna add up to 160 m. The radius of the Earth is 6400 km. Find the greatest line-of-sight distance between them in km.
+= 64
+~ The range is $\sqrt{2Rh_T}+\sqrt{2Rh_R}$. For a fixed sum of heights it is greatest when they are equal.
+> $h_T=h_R=80$ m.
+> $\sqrt{2\times6.4\times10^6\times80}=3.2\times10^4$ m $=32$ km.
+> Total $=64$ km.
+! One antenna of 160 m gives only about 45 km.
+@ p2108311-18|Current electricity
+Each side of a square wire frame has resistance $3\ \Omega$. The wire is bent into a circle. Find the resistance between two ends of a diameter, in ohm.
+= 3
+~ The diameter cuts the wire into two equal parts in parallel.
+> The whole wire is $12\ \Omega$, so each half is $6\ \Omega$.
+> $6\parallel6=3\ \Omega$.
+! Use the resistance of the full wire, not of one side.
+@ p2108311-19|Waves and sound
+A wire fixed at both ends has $9.0\times10^{-4}$ kg/m and a tension of 900 N. It resonates at 500 Hz, and the next higher resonance is at 550 Hz. Find its length in metres.
+= 10
+~ Neighbouring resonances differ by the fundamental, $\dfrac v{2L}$.
+> $v=\sqrt{\dfrac{900}{9\times10^{-4}}}=1000$ m/s.
+> $\dfrac{1000}{2L}=50$, so $L=10$ m.
+! 500 Hz is not the fundamental. It is the tenth harmonic.
+@ p2108311-20|Conservation of momentum
+A block moving at 40 m/s breaks into two equal parts. One part goes on at 60 m/s in the same direction. The fractional change in the kinetic energy is $x:4$. Find $x$.
+= 1
+~ Find the speed of the other part from momentum.
+> $40m=\dfrac m2(60)+\dfrac m2v$, so $v=20$ m/s.
+> Before: $800m$. After: $\dfrac m4(3600+400)=1000m$.
+> Change ÷ first value $=\dfrac{200}{800}=\dfrac14$, so $x=1$.
+! Divide by the kinetic energy before the break.
+@ p2108311-21|Laws of motion
+A car on a $30^\circ$ incline speeds up along the slope, upwards, at $10\ \mathrm{m\,s^{-2}}$. A bob hangs from its roof by a string. With $g=10\ \mathrm{m\,s^{-2}}$, find the steady angle of the string with the vertical, in degrees.
+= 30
+~ In the car's frame, add the pseudo force to the weight.
+> The pseudo acceleration is 10 down the slope: $10\cos30^\circ$ horizontally and $10\sin30^\circ=5$ downwards.
+> $\tan\theta=\dfrac{10\cos30^\circ}{10+5}=\dfrac1{\sqrt3}$.
+> $\theta=30^\circ$.
+! Part of the pseudo force is vertical, so $\tan\theta$ is not simply $a/g$.
+@ p2108311-22|Electromagnetic waves
+A plane electromagnetic wave has an electric field of amplitude 50 N/C. The energy in a volume $V$ of it is $5.5\times10^{-12}$ J. Take $\varepsilon_0=8.8\times10^{-12}\ \mathrm{C^2N^{-1}m^{-2}}$ and find $V$ in $\mathrm{cm^3}$.
+= 500
+~ The average energy density, electric and magnetic together, is $\dfrac12\varepsilon_0E_0^2$.
+> $\dfrac12\times8.8\times10^{-12}\times2500=1.1\times10^{-8}\ \mathrm{J\,m^{-3}}$.
+> $V=\dfrac{5.5\times10^{-12}}{1.1\times10^{-8}}=5\times10^{-4}\ \mathrm{m^3}=500\ \mathrm{cm^3}$.
+! $1\ \mathrm{m^3}=10^6\ \mathrm{cm^3}$.
+@ p2108311-23|Oscillations
+A 1 kg mass on a spring of force constant 100 N/m is pulled a little and let go. It oscillates with period $T$. Its kinetic and potential energies are first equal at time $T/x$ after release. Find $x$.
+= 8
+~ The energies are equal when the displacement is $\dfrac A{\sqrt2}$.
+> From release, $x(t)=A\cos\omega t$.
+> $\cos\omega t=\dfrac1{\sqrt2}$ gives $\dfrac{2\pi t}T=\dfrac\pi4$.
+> $t=\dfrac T8$.
+! At half the amplitude the potential energy is only a quarter of the total.
+@ c2108311-1|d- and f-block elements
+The dichromate ion has
+- a linear, symmetrical $\mathrm{Cr-O-Cr}$ bridge
+- a bent, unsymmetrical $\mathrm{Cr-O-Cr}$ bridge
+- a bent, symmetrical $\mathrm{Cr-O-Cr}$ bridge
+- a linear, unsymmetrical $\mathrm{Cr-O-Cr}$ bridge
+= 3
+~ Two $\mathrm{CrO_4}$ tetrahedra share one oxygen corner.
+> The shared oxygen has lone pairs, so the bridge is bent, at about $126^\circ$.
+> The two $\mathrm{Cr-O}$ bonds of the bridge are equal, so it is symmetrical.
+! The bridge bonds are longer than the end $\mathrm{Cr-O}$ bonds, but equal to each other.
+@ c2108311-2|d- and f-block elements
+Which lanthanoid shows a $+2$ oxidation state in which the ion is diamagnetic? (Ce = 58, Nd = 60, Yb = 70, La = 57)
+- Ce
+- Nd
+- Yb
+- La
+= 3
+~ A diamagnetic ion has no unpaired electrons.
+> Yb is $[\mathrm{Xe}]4f^{14}6s^2$.
+> $\mathrm{Yb^{2+}}$ is $[\mathrm{Xe}]4f^{14}$, with all electrons paired.
+! Electrons leave the $6s$ subshell first, not the $4f$.
+@ c2108311-3|p-block elements
+Assertion A: Aluminium is obtained from bauxite by electrolysis of molten $\mathrm{Al_2O_3}$ mixed with cryolite. Reason R: Aluminium is in the $+3$ state in cryolite.
+- A is true, R is false
+- A is false, R is true
+- Both are true, but R does not explain A
+- Both are true, and R explains A
+= 3
+~ Check each statement, then ask why cryolite is used.
+> A is the Hall–Héroult process, so it is true.
+> Cryolite is $\mathrm{Na_3AlF_6}$: $3+x-6=0$, so $x=+3$ and R is true.
+> Cryolite is used because it lowers the melting point and improves the conductivity. The oxidation state is not the reason.
+! Two true statements are not always cause and effect.
+@ c2108311-4|Coordination compounds
+What is the denticity of the ligand biuret?
+- $4$
+- $6$
+- $3$
+- $2$
+= 4
+~ Denticity is the number of donor atoms that bind to one metal ion.
+> Biuret is $\mathrm{H_2N-CO-NH-CO-NH_2}$.
+> In the violet copper complex each biuret unit binds through two nitrogen atoms.
+> It is bidentate.
+! Not every atom with a lone pair binds to the metal.
+@ c2108311-5|Hydrocarbons
+Assertion A: Propene and bromine water give 1-bromopropan-2-ol. Reason R: Water attacks the bromonium ion at the more substituted carbon, as in Markovnikov addition.
+- A is true, R is false
+- A is false, R is true
+- Both are true, and R explains A
+- Both are true, but R does not explain A
+= 3
+~ In water, the bromonium ion is opened by water, not by $\mathrm{Br^-}$.
+> The more substituted carbon carries more positive charge, so water attacks C-2.
+> OH ends up on C-2 and Br on C-1: 1-bromopropan-2-ol.
+! Water is the solvent and is in large excess, so the dibromide is not the main product.
+@ c2108311-6|p-block elements
+Statement I: Making syn-gas from coal is called coal gasification. Statement II: Syn-gas is a mixture of $\mathrm{CO}$, $\mathrm{CO_2}$ and $\mathrm{H_2}$ in the ratio $1:1:1$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Syn-gas is $\mathrm{CO+H_2}$.
+> $\mathrm{C+H_2O\rightarrow CO+H_2}$ on hot coke is coal gasification, so I is true.
+> Carbon dioxide is not one of the two components, so II is false.
+! $\mathrm{CO_2}$ forms only later, in the water-gas shift reaction.
+@ c2108311-7|Organic purification
+Assertion A: Propan-1-ol and propanone can be separated by simple distillation. Reason R: Liquids whose boiling points differ by more than $20^\circ$C can be separated by simple distillation.
+- A is true, R is false
+- Both are true, but R does not explain A
+- Both are true, and R explains A
+- A is false, R is true
+= 3
+~ Compare the boiling points.
+> Propanone boils at about $56^\circ$C and propan-1-ol at about $97^\circ$C.
+> The gap is about $41^\circ$C, so simple distillation works, for the reason given in R.
+! Fractional distillation is needed only when the boiling points are close.
+@ c2108311-8|Solutions
+Which $0.10$ M aqueous solution has the largest depression of freezing point?
+- Glucose
+- Glycine
+- Hydrazine
+- $\mathrm{KHSO_4}$
+= 4
+~ At equal concentration, the largest van 't Hoff factor wins.
+> Glucose and glycine do not split into more particles, and hydrazine is a weak base that ionises only a little.
+> $\mathrm{KHSO_4}$ gives $\mathrm{K^+}$ and $\mathrm{HSO_4^-}$, and some $\mathrm{HSO_4^-}$ splits further.
+! Count the particles in solution, not the formula units.
+@ c2108311-9|Mole concept
+$6.3$ g of oxalic acid, $\mathrm{H_2C_2O_4\cdot2H_2O}$, is dissolved to make 250 mL of solution. The molarity is $x\times10^{-2}$ M. Find $x$.
+= 20
+~ Include the water of crystallisation in the molar mass.
+> Molar mass $=90+36=126\ \mathrm{g\,mol^{-1}}$.
+> Moles $=\dfrac{6.3}{126}=0.05$.
+> Molarity $=\dfrac{0.05}{0.25}=0.20=20\times10^{-2}$ M.
+! With 90 in place of 126 you get 28.
+@ c2108311-10|p-block elements
+How many halogens form a halic(V) acid, $\mathrm{HXO_3}$?
+= 3
+~ Fluorine cannot have a positive oxidation state.
+> Chlorine, bromine and iodine form $\mathrm{HClO_3}$, $\mathrm{HBrO_3}$ and $\mathrm{HIO_3}$.
+> The number is 3.
+! The only oxoacid of fluorine is $\mathrm{HOF}$.
+@ c2108311-11|Amines
+How many of these change nitrobenzene to aniline? $\mathrm{Sn-HCl}$, $\mathrm{Sn-NH_4OH}$, $\mathrm{Fe-HCl}$, $\mathrm{Zn-HCl}$, $\mathrm{H_2-Pd}$, $\mathrm{H_2}$-Raney Ni
+= 5
+~ Full reduction needs a metal with acid, or hydrogen with a catalyst.
+> $\mathrm{Sn-HCl}$, $\mathrm{Fe-HCl}$ and $\mathrm{Zn-HCl}$ work.
+> $\mathrm{H_2-Pd}$ and $\mathrm{H_2}$-Raney Ni work.
+> $\mathrm{Sn-NH_4OH}$ is not acidic and does not give aniline.
+! In neutral or basic conditions the reduction stops at other products.
+@ c2108311-12|Atomic structure
+In the ground state of germanium ($Z=32$), how many completely filled orbitals have $m_l=0$?
+= 7
+~ Every filled subshell has exactly one orbital with $m_l=0$.
+> Ge is $1s^22s^22p^63s^23p^63d^{10}4s^24p^2$.
+> The filled subshells are $1s,2s,2p,3s,3p,3d,4s$, which give 7.
+> In $4p^2$ the two electrons are in different orbitals, so no orbital is full.
+! The $4p$ subshell adds none, by Hund's rule.
+@ c2108311-13|Coordination compounds
+In $\mathrm{CuSO_4\cdot5H_2O}$, how many water molecules are held by hydrogen bonds and not bound to copper?
+= 1
+~ Four water molecules are ligands.
+> The salt is $[\mathrm{Cu(H_2O)_4}]\mathrm{SO_4\cdot H_2O}$.
+> The fifth water molecule is hydrogen-bonded between the coordinated water and the sulphate.
+! Five water molecules in the formula does not mean five ligands.
+@ c2108311-14|Chemical kinetics
+For a first-order reaction, find the time for 75% completion divided by the time for 50% completion.
+= 2
+~ 75% completion takes two half-lives.
+> After one half-life 50% is left, and after two 25% is left.
+> The ratio is 2.
+! The half-life of a first-order reaction does not change as the reaction goes on.
+@ c2108311-15|Electrochemistry
+A cell reaction transfers 2 electrons and has $E^\circ=4.315$ V at $25^\circ$C and $\Delta H^\circ=-825.2\ \mathrm{kJ\,mol^{-1}}$. Take $F=96487\ \mathrm{C\,mol^{-1}}$ and $T=298$ K. Find $\Delta S^\circ$ in $\mathrm{J\,K^{-1}}$, to the nearest integer.
+= 25
+~ Find $\Delta G^\circ=-nFE^\circ$, then use $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$.
+> $\Delta G^\circ=-2\times96487\times4.315=-832.68$ kJ.
+> $T\Delta S^\circ=-825.2+832.68=7.48$ kJ.
+> $\Delta S^\circ=\dfrac{7483}{298}\approx25\ \mathrm{J\,K^{-1}}$.
+! Change kJ to J before you divide.
+@ c2108311-16|Equilibrium
+A sparingly soluble salt $\mathrm{A_3B_2}$ has molar mass $M$ g/mol and solubility $x$ g/L. Then $K_{sp}=a\left(\dfrac xM\right)^5$. Find $a$.
+= 108
+~ Let the solubility in mol/L be $s=\dfrac xM$.
+> The ions are $3s$ and $2s$.
+> $K_{sp}=(3s)^3(2s)^2=27\times4\,s^5=108s^5$.
+! Raise the coefficient as well as $s$ to the power.
