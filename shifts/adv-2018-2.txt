@@ -1,0 +1,510 @@
+# JEE Advanced 2018 · Paper 2
+@ padv182-1|Work, energy and power
+A particle of mass $m$ is at rest at the origin. A force along the $x$-axis makes its kinetic energy grow as $\dfrac{dK}{dt} = \gamma t$, with $\gamma$ a positive constant. Which statements are true?
+* 4 -2 adv
+- The force is constant
+- The speed is proportional to time
+- The distance from the origin grows in proportion to time
+- The force is conservative
+=m 1,2,4
+~ Integrate to get the kinetic energy, then the speed.
+> $K = \dfrac{\gamma t^2}2$, so $v = t\sqrt{\dfrac\gamma m}$.
+> The acceleration, and so the force, is constant.
+> The distance goes as $t^2$.
+> A constant force has a potential energy $-Fx$, so it is conservative.
+! Thinking that a force that raises the kinetic energy cannot be conservative.
+@ padv182-2|Mechanical properties of fluids
+A thin square plate floats on a viscous liquid of depth $h$ in a wide tank and is pulled along the surface at a steady speed $u$. Which statements are true?
+* 4 -2 adv
+- The drag on the plate is inversely proportional to $h$
+- The drag does not depend on the area of the plate
+- The shear stress on the floor of the tank grows with $u$
+- The shear stress on the plate is proportional to the viscosity
+=m 1,3,4
+~ The velocity falls evenly from $u$ at the plate to zero at the floor.
+> Shear stress: $\eta\dfrac uh$, the same at the plate and the floor.
+> Drag: $\eta\dfrac uhA$.
+! Leaving out the area of the plate.
+@ padv182-3|Electrostatics
+An infinitely long thin wire with charge $\lambda$ per unit length runs parallel to the $z$-axis and goes through a thin insulating spherical shell of radius $R$. The part inside the shell subtends $120^\circ$ at the centre. Which statements are true?
+* 4 -2 adv
+- The electric flux through the shell is $\dfrac{\sqrt3R\lambda}{\varepsilon_0}$
+- The $z$-component of the field is zero at all points of the shell
+- The electric flux through the shell is $\dfrac{\sqrt2R\lambda}{\varepsilon_0}$
+- The field is normal to the shell at all points
+=m 1,2
+~ Use Gauss's law with the length of wire inside the shell.
+> Chord: $2R\sin60^\circ = \sqrt3R$, so the charge inside is $\sqrt3R\lambda$.
+> The field of a long wire points straight away from it, so it has no $z$-part.
+> The wire does not pass through every normal of the sphere, so the field is not normal to it.
+! Using the radius in place of the chord for the length of wire inside.
+@ padv182-4|Atoms and nuclei
+${}^{232}_{90}\mathrm{Th}$ decays in steps to ${}^{212}_{82}\mathrm{Pb}$ with $N_\alpha$ alpha and $N_\beta$ $\beta^-$ particles. Which are true?
+* 4 -2 adv
+- $N_\alpha = 5$
+- $N_\alpha = 6$
+- $N_\beta = 2$
+- $N_\beta = 4$
+=m 1,3
+~ Only alpha decay changes the mass number.
+> $\dfrac{232-212}4 = 5$.
+> Atomic number: $90-10+N_\beta = 82$, so $N_\beta = 2$.
+! Forgetting that $\beta^-$ decay raises the atomic number.
+@ padv182-5|Waves and sound
+In a resonance tube with a $500$ Hz fork two successive resonances are at air columns of $50.7$ cm and $83.9$ cm. Which statements are true?
+* 4 -2 adv
+- The speed of sound is $332$ m/s
+- The wavelength is $33.2$ cm
+- The next resonance is at $117.1$ cm
+- The resonance at $50.7$ cm is the fundamental
+=m 1,3
+~ Successive resonances are half a wavelength apart.
+> $\dfrac\lambda2 = 33.2$ cm, so $\lambda = 66.4$ cm.
+> $v = 500\times0.664 = 332$ m/s.
+> Next: $83.9+33.2 = 117.1$ cm.
+> The fundamental would be near $\dfrac\lambda4 = 16.6$ cm.
+! Taking the gap as a full wavelength.
+@ padv182-6|Motion in a straight line
+A $0.4$ kg block at rest gets an impulse of $1.0$ N s at $t = 0$. It then moves with $v = v_0e^{-t/\tau}$, $\tau = 4$ s. Take $e^{-1} = 0.37$. Find its displacement in metres at $t = \tau$.
+* 3 0
+= 6.3
+~ Integrate the velocity.
+> $v_0 = \dfrac{1.0}{0.4} = 2.5$ m/s.
+> $x = v_0\tau(1-e^{-1}) = 10\times0.63 = 6.3$ m.
+! Multiplying the speed at $t = \tau$ by the time.
+@ padv182-7|Motion in a plane
+A ball is thrown at $45^\circ$ and rises to $120$ m. When it first hits the ground it loses half its kinetic energy, and it leaves at $30^\circ$ to the horizontal. Find the greatest height in metres after the bounce.
+* 3 0
+= 30
+~ $H = \dfrac{u^2\sin^2\theta}{2g}$.
+> First: $\dfrac{u^2}{4g} = 120$.
+> After: speed squared $\dfrac{u^2}2$ and $\sin^230^\circ = \dfrac14$, so $H' = \dfrac{u^2}{16g} = 30$ m.
+! Halving the speed in place of the kinetic energy.
+@ padv182-8|Electrostatics
+A particle of mass $10^{-3}$ kg and charge $1.0$ C is at rest at $t = 0$, when a field $E_0\sin\omega t$ along $x$ begins to act, with $E_0 = 1.0$ N/C and $\omega = 10^3$ rad/s. Find the greatest speed it reaches, in m/s.
+* 3 0
+= 2
+~ Integrate the acceleration from rest.
+> $v = \dfrac{qE_0}{m\omega}(1-\cos\omega t)$.
+> The greatest value is $\dfrac{2qE_0}{m\omega} = 2$ m/s.
+! Giving $\dfrac{qE_0}{m\omega}$, which leaves out the starting condition.
+@ padv182-9|Moving charges and magnetism
+A galvanometer coil has $50$ turns, each of area $2\times10^{-4}$ m², in a field of $0.02$ T. The torsional constant of its wire is $10^{-4}$ N m/rad, its full deflection is $0.2$ rad and its resistance is $50\ \Omega$. Find, in ohm to two decimal places, the shunt that turns it into an ammeter of range $0$–$1.0$ A.
+* 3 0
+= 5.56
+~ At full deflection $NI_gAB = k\theta$.
+> $I_g = \dfrac{10^{-4}\times0.2}{50\times2\times10^{-4}\times0.02} = 0.1$ A.
+> $S = \dfrac{0.1\times50}{0.9} = 5.56\ \Omega$.
+! Dividing by $1.0$ A in place of $0.9$ A.
+@ padv182-10|Mechanical properties of solids
+A steel wire of diameter $0.5$ mm ($Y = 2\times10^{11}$ N/m²) is $1.0$ m long under its load. A vernier of $10$ divisions, equal to $9$ main scale divisions of $1.0$ mm, is fixed to its end, and its zero matches the zero of the main scale. The load is raised by $1.2$ kg. With $g = 10$ m/s² and $\pi = 3.2$, which vernier division now matches a main scale division?
+* 3 0
+= 3
+~ Find the extra stretch and divide by the least count.
+> Area: $\dfrac{3.2\times(0.5\times10^{-3})^2}4 = 2\times10^{-7}$ m².
+> $\Delta L = \dfrac{12\times1}{2\times10^{-7}\times2\times10^{11}} = 0.3$ mm.
+> Least count: $0.1$ mm, so it is division $3$.
+! Using the diameter as the radius.
+@ padv182-11|Thermodynamics
+One mole of a monatomic ideal gas at $100$ K expands adiabatically to eight times its volume. With $R = 8.0$ J/(K mol), find the fall of its internal energy in joule.
+* 3 0
+= 900
+~ $TV^{\gamma-1}$ is constant with $\gamma-1 = \dfrac23$.
+> $T_2 = \dfrac{100}{8^{2/3}} = 25$ K.
+> $\dfrac32\times8\times75 = 900$ J.
+! Using $8^{5/3}$ for the temperature.
+@ padv182-12|Dual nature of matter
+$200$ W of light falls on a perfectly absorbing cathode of work function $6.25$ eV. Its frequency is just above the threshold, and every photon ejects an electron. The electrons are accelerated by $500$ V, hit the anode at right angles and are absorbed. The force on the anode is $n\times10^{-4}$ N. Find $n$. ($m_e = 9\times10^{-31}$ kg, $1$ eV $= 1.6\times10^{-19}$ J)
+* 3 0
+= 24
+~ Force $=$ number of electrons per second $\times$ momentum of each.
+> Number: $\dfrac{200}{6.25\times1.6\times10^{-19}} = 2\times10^{20}$ per second.
+> Momentum: $\sqrt{2m_eeV} = \sqrt{2\times9\times10^{-31}\times8\times10^{-17}} = 1.2\times10^{-23}$ kg m/s.
+> Force: $2.4\times10^{-3}$ N $= 24\times10^{-4}$ N.
+! Doubling the momentum, which is for electrons that bounce back.
+@ padv182-13|Atoms and nuclei
+In a hydrogen-like ion the photon of $n = 2\to1$ has $74.8$ eV more energy than the photon of $n = 3\to2$. The ionisation energy of hydrogen is $13.6$ eV. Find the atomic number.
+* 3 0
+= 3
+~ Each photon energy is $13.6Z^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Difference: $13.6Z^2\left(\dfrac34-\dfrac5{36}\right) = 8.31Z^2$.
+> $Z^2 = 9$.
+! Using $Z$ in place of $Z^2$.
+@ padv182-14|Electrostatics
+The field $E$ is measured at $(0,0,d)$ for different charges. Match how $E$ depends on $d$ with the charges.
+(P) independent of $d$, (Q) $\propto\dfrac1d$, (R) $\propto\dfrac1{d^2}$, (S) $\propto\dfrac1{d^3}$
+(1) a point charge at the origin; (2) a small dipole with charges at $(0,0,\pm l)$, $2l\ll d$; (3) an infinite line charge along the $x$-axis; (4) two infinite wires parallel to the $y$-axis through $(0,0,\pm l)$ with charges $\pm\lambda$ per unit length, $2l\ll d$; (5) an infinite charged plane $z = 0$
+* 3 -1
+- P–5; Q–3, 4; R–1; S–2
+- P–5; Q–3; R–1, 4; S–2
+- P–5; Q–3; R–1, 2; S–4
+- P–4; Q–2, 3; R–1; S–5
+= 2
+~ A pair of opposite charges has a field that falls off one power faster than that of one.
+> Plane: constant. Line: $\dfrac1d$. Point: $\dfrac1{d^2}$.
+> Dipole of points: $\dfrac1{d^3}$. Pair of lines: $\dfrac1{d-l}-\dfrac1{d+l}\approx\dfrac{2l}{d^2}$.
+! Giving the pair of wires the field of one wire.
+@ padv182-15|Gravitation
+Two satellites circle one planet. Their masses are in the ratio $m_1:m_2 = 2$ and their orbit radii in the ratio $R_1:R_2 = \dfrac14$. Match the ratios of (P) speeds, (Q) angular momenta, (R) kinetic energies, (S) periods with (1) $\dfrac18$, (2) $1$, (3) $2$, (4) $8$.
+* 3 -1
+- P–4, Q–2, R–1, S–3
+- P–3, Q–2, R–4, S–1
+- P–2, Q–3, R–1, S–4
+- P–2, Q–3, R–4, S–1
+= 2
+~ $v\propto R^{-1/2}$ and $T\propto R^{3/2}$.
+> Speeds: $2$. Angular momenta: $2\times2\times\dfrac14 = 1$.
+> Kinetic energies: $2\times4 = 8$. Periods: $\left(\dfrac14\right)^{3/2} = \dfrac18$.
+! Leaving the masses out of the kinetic energy.
+@ padv182-16|Oscillations
+A particle moves under a force that is zero or conservative. $\alpha,\beta,\omega$ are positive and $\alpha\ne\beta$. Match each path with the quantities that stay constant.
+(P) $\vec r = \alpha t\hat i+\beta t\hat j$; (Q) $\vec r = \alpha\cos\omega t\,\hat i+\beta\sin\omega t\,\hat j$; (R) $\vec r = \alpha(\cos\omega t\,\hat i+\sin\omega t\,\hat j)$; (S) $\vec r = \alpha t\hat i+\dfrac\beta2t^2\hat j$
+(1) momentum; (2) angular momentum about the origin; (3) kinetic energy; (4) potential energy; (5) total energy
+* 3 -1
+- P–1, 2, 3, 4, 5; Q–2, 5; R–2, 3, 4, 5; S–5
+- P–1, 2, 3, 4, 5; Q–3, 5; R–2, 3, 4, 5; S–2, 5
+- P–2, 3, 4; Q–5; R–1, 2, 4; S–2, 5
+- P–1, 2, 3, 5; Q–2, 5; R–2, 3, 4, 5; S–2, 5
+= 1
+~ Find the force from the acceleration in each case.
+> P: constant velocity, no force: all are constant.
+> Q: $\vec a = -\omega^2\vec r$, a central force on an ellipse: angular momentum and total energy.
+> R: a circle at steady speed: all but the momentum.
+> S: a constant force that is not central: only the total energy.
+! Giving S a constant angular momentum. The force has a torque about the origin.
+@ cadv182-1|Coordination compounds
+Which statements about $[\mathrm{Co(en)(NH_3)_3(H_2O)}]^{3+}$ are right ($\mathrm{en} = \mathrm{H_2NCH_2CH_2NH_2}$)?
+* 4 -2 adv
+- It has two geometrical isomers
+- It would have three geometrical isomers if $\mathrm{en}$ were replaced by two cyanide ligands
+- It is paramagnetic
+- It absorbs light of longer wavelength than $[\mathrm{Co(en)(NH_3)_4}]^{3+}$
+=m 1,2,4
+~ Count the arrangements, and compare the strength of the ligands.
+> The $\mathrm{H_2O}$ can be opposite an $\mathrm{NH_3}$ or opposite one end of $\mathrm{en}$: two forms.
+> The type $\mathrm{MA_3B_2C}$ has three forms.
+> $\mathrm{Co^{3+}}$ is low-spin $d^6$ here, so it is diamagnetic.
+> Water splits the d orbitals less than $\mathrm{NH_3}$, so the light absorbed has less energy.
+! Linking a smaller splitting with a shorter wavelength.
+@ cadv182-2|Organic analysis
+Which statements help to tell apart the nitrates of $\mathrm{Mn^{2+}}$ and $\mathrm{Cu^{2+}}$, taken one at a time, and are right?
+* 4 -2 adv
+- $\mathrm{Mn^{2+}}$ gives the typical green flame
+- Only $\mathrm{Cu^{2+}}$ gives a precipitate with $\mathrm{H_2S}$ in acid
+- Only $\mathrm{Mn^{2+}}$ gives a precipitate with $\mathrm{H_2S}$ in a faintly basic solution
+- The reduction potential of $\mathrm{Cu^{2+}/Cu}$ is higher than that of $\mathrm{Mn^{2+}/Mn}$
+=m 2,4
+~ Compare the solubility products of the sulphides.
+> $\mathrm{CuS}$ is so insoluble that it forms even in acid.
+> $\mathrm{MnS}$ needs the larger $[\mathrm{S^{2-}}]$ of a basic solution, where $\mathrm{CuS}$ forms too.
+> The green flame is that of copper.
+> $+0.34$ V is higher than $-1.18$ V.
+! Thinking that $\mathrm{CuS}$ does not form in a basic solution.
+@ cadv182-3|Equilibrium
+For $\mathrm{A\rightleftharpoons P}$ the equilibrium mixture holds more P than A at both $T_1$ and $T_2$, with $T_2>T_1$, and $\dfrac{\ln K(T_1)}{\ln K(T_2)}>\dfrac{T_2}{T_1}$. $\Delta H^\circ$ and $\Delta S^\circ$ do not change with temperature. Which are right?
+* 4 -2 adv
+- $\Delta H^\circ<0$ and $\Delta S^\circ<0$
+- $\Delta G^\circ<0$ and $\Delta H^\circ>0$
+- $\Delta G^\circ<0$ and $\Delta S^\circ<0$
+- $\Delta G^\circ<0$ and $\Delta S^\circ>0$
+=m 1,3
+~ $-RT\ln K = \Delta G^\circ = \Delta H^\circ-T\Delta S^\circ$.
+> More P than A means $K>1$, so $\Delta G^\circ<0$.
+> The given relation is $T_1\ln K(T_1)>T_2\ln K(T_2)$, so $\Delta G^\circ$ rises with temperature and $\Delta S^\circ<0$.
+> Then $\Delta H^\circ = \Delta G^\circ+T\Delta S^\circ<0$.
+! Stopping at "$K$ falls with temperature", which gives only the sign of $\Delta H^\circ$.
+@ cadv182-4|Metallurgy
+Galena ($\mathrm{PbS}$) is partly roasted in air. The air is then shut off and heating goes on, so that the ore reduces itself. Find the mass of lead in kg made for each kg of $\mathrm{O_2}$ used, to two decimal places. (O $= 16$, S $= 32$, Pb $= 207$)
+* 3 0
+= 6.47
+~ Add the two steps so that $\mathrm{PbO}$ cancels.
+> $2\mathrm{PbS+3O_2\to2PbO+2SO_2}$ and $2\mathrm{PbO+PbS\to3Pb+SO_2}$.
+> Sum: $3\mathrm{PbS+3O_2\to3Pb+3SO_2}$.
+> One mole of $\mathrm{O_2}$ gives one mole of lead: $\dfrac{207}{32} = 6.47$.
+! Using only the first step.
+@ cadv182-5|Redox reactions
+All the $\mathrm{MnCl_2}$ in a solution is turned into $\mathrm{KMnO_4}$ with $\mathrm{K_2S_2O_8}$. After the excess oxidant is destroyed, $225$ mg of oxalic acid just removes the colour of the permanganate. Find the mass of $\mathrm{MnCl_2}$ in mg. (Mn $= 55$, Cl $= 35.5$, $\mathrm{H_2C_2O_4} = 90$)
+* 3 0
+= 126
+~ $5$ mol of oxalic acid reacts with $2$ mol of permanganate.
+> Oxalic acid: $\dfrac{225}{90} = 2.5$ mmol.
+> Permanganate: $2.5\times\dfrac25 = 1$ mmol, and so is $\mathrm{MnCl_2}$.
+> Mass: $126$ mg.
+! Using a ratio of $5:1$.
+@ cadv182-6|Equilibrium
+Copper is heated at $1250$ K in nitrogen with $1$ mol% of water vapour at a total pressure of $1$ bar. Hydrogen is added to stop $2\mathrm{Cu}(s)+\mathrm{H_2O}(g)\to\mathrm{Cu_2O}(s)+\mathrm{H_2}(g)$. At $1250$ K, $\Delta G^\circ$ is $-78000$ J/mol for $2\mathrm{Cu}+\frac12\mathrm{O_2}\to\mathrm{Cu_2O}$ and $-178000$ J/mol for $\mathrm{H_2}+\frac12\mathrm{O_2}\to\mathrm{H_2O}$. With $R = 8$ J/(K mol) and $\ln10 = 2.3$, find $\ln p_{\mathrm{H_2}}$ for the least pressure of hydrogen, in bar, that is needed.
+* 3 0
+= -14.6
+~ At the least pressure the reaction is at equilibrium.
+> $\Delta G^\circ = -78000+178000 = 100000$ J.
+> $\ln\dfrac{p_{\mathrm{H_2}}}{p_{\mathrm{H_2O}}} = -\dfrac{100000}{8\times1250} = -10$.
+> $\ln p_{\mathrm{H_2O}} = \ln0.01 = -4.6$.
+> $\ln p_{\mathrm{H_2}} = -14.6$.
+! Taking the pressure of water vapour as $1$ bar.
+@ cadv182-7|Chemical kinetics
+For $\mathrm A(g)+\mathrm B(g)\rightleftharpoons\mathrm{AB}(g)$ the activation energy of the backward reaction is $2RT$ more than that of the forward one, and the pre-exponential factor of the forward reaction is $4$ times that of the backward one. With $\ln2 = 0.7$ and $RT = 2500$ J/mol at $300$ K, find the size of $\Delta G^\circ$ in J/mol.
+* 3 0
+= 8500
+~ $K = \dfrac{k_f}{k_b}$, and use the Arrhenius equation for both.
+> $K = 4e^{2RT/RT} = 4e^2$.
+> $\ln K = 2(0.7)+2 = 3.4$.
+> $|\Delta G^\circ| = 2500\times3.4 = 8500$ J/mol.
+! Leaving out the ratio of the pre-exponential factors.
+@ cadv182-8|Electrochemistry
+In the cell $\mathrm A(s)\,|\,\mathrm A^{n+}(2\text{ M})\,||\,\mathrm B^{2n+}(1\text{ M})\,|\,\mathrm B(s)$ at $300$ K the emf is zero, and $\Delta H^\circ$ is twice $\Delta G^\circ$. With $\ln2 = 0.7$ and $R = 8.3$ J/(K mol), find $\Delta S^\circ$ in J/(K mol) per mole of B formed.
+* 3 0
+= -11.62
+~ Zero emf means that $\Delta G^\circ = -RT\ln Q$.
+> $2\mathrm A+\mathrm B^{2n+}\to2\mathrm A^{n+}+\mathrm B$, so $Q = \dfrac{2^2}1 = 4$.
+> $\Delta S^\circ = \dfrac{\Delta H^\circ-\Delta G^\circ}T = \dfrac{\Delta G^\circ}T = -R\ln4$.
+> $= -8.3\times1.4 = -11.62$.
+! Taking $Q = 2$ and forgetting the coefficient of $\mathrm A^{n+}$.
+@ cadv182-9|Coordination compounds
+Match each hybridisation with the complexes.
+(P) $dsp^2$, (Q) $sp^3$, (R) $sp^3d^2$, (S) $d^2sp^3$
+(1) $[\mathrm{FeF_6}]^{4-}$, (2) $[\mathrm{Ti(H_2O)_3Cl_3}]$, (3) $[\mathrm{Cr(NH_3)_6}]^{3+}$, (4) $[\mathrm{FeCl_4}]^{2-}$, (5) $[\mathrm{Ni(CO)_4}]$, (6) $[\mathrm{Ni(CN)_4}]^{2-}$
+* 3 -1
+- P–5; Q–4, 6; R–2, 3; S–1
+- P–5, 6; Q–4; R–3; S–1, 2
+- P–6; Q–4, 5; R–1; S–2, 3
+- P–4, 6; Q–5, 6; R–1, 2; S–3
+= 3
+~ See whether two inner d orbitals are free.
+> $\mathrm{Ti^{3+}}$ is $d^1$ and $\mathrm{Cr^{3+}}$ is $d^3$: two 3d orbitals are empty, so $d^2sp^3$.
+> $[\mathrm{FeF_6}]^{4-}$ is high-spin $d^6$: $sp^3d^2$.
+> $[\mathrm{FeCl_4}]^{2-}$ and $\mathrm{Ni(CO)_4}$ are tetrahedral. $[\mathrm{Ni(CN)_4}]^{2-}$ is square planar.
+! Giving $\mathrm{Ni(CO)_4}$ the hybridisation of $[\mathrm{Ni(CN)_4}]^{2-}$.
+@ cadv182-10|Equilibrium
+Each solution is diluted with water. Match it with the change of $[\mathrm{H^+}]$.
+(P) $10$ mL of $0.1$ M $\mathrm{NaOH}$ + $20$ mL of $0.1$ M acetic acid, to $60$ mL; (Q) $20$ mL of $0.1$ M $\mathrm{NaOH}$ + $20$ mL of $0.1$ M acetic acid, to $80$ mL; (R) $20$ mL of $0.1$ M $\mathrm{HCl}$ + $20$ mL of $0.1$ M ammonia, to $80$ mL; (S) $10$ mL of saturated $\mathrm{Ni(OH)_2}$ with solid left over, to $20$ mL with solid still left
+(1) no change, (2) becomes half, (3) becomes double, (4) becomes $\dfrac1{\sqrt2}$ times, (5) becomes $\sqrt2$ times
+* 3 -1
+- P–4, Q–2, R–3, S–1
+- P–4, Q–3, R–2, S–3
+- P–1, Q–4, R–5, S–3
+- P–1, Q–5, R–4, S–1
+= 4
+~ Decide what kind of solution each one is.
+> P: a buffer, so no change.
+> Q: a salt of a weak acid: $[\mathrm{OH^-}]\propto\sqrt C$. $C$ is halved, so $[\mathrm{H^+}]$ grows $\sqrt2$ times.
+> R: a salt of a weak base: $[\mathrm{H^+}]\propto\sqrt C$, so $\dfrac1{\sqrt2}$ times.
+> S: still saturated, so no change.
+! Letting $[\mathrm{H^+}]$ fall on dilution in the basic solution Q.
+@ madv182-1|Inverse trigonometric functions
+For each positive integer $n$, $f_n(x) = \displaystyle\sum_{j=1}^n\tan^{-1}\left(\dfrac1{1+(x+j)(x+j-1)}\right)$ for $x\ge0$. Which are true?
+* 4 -2 adv
+- $\displaystyle\sum_{j=1}^5\tan^2(f_j(0)) = 55$
+- $\displaystyle\sum_{j=1}^{10}(1+f_j'(0))\sec^2(f_j(0)) = 10$
+- For fixed $n$, $\displaystyle\lim_{x\to\infty}\tan(f_n(x)) = \dfrac1n$
+- For fixed $n$, $\displaystyle\lim_{x\to\infty}\sec^2(f_n(x)) = 1$
+=m 1,2,4
+~ Each term is $\tan^{-1}(x+j)-\tan^{-1}(x+j-1)$, so the sum telescopes.
+> $f_n(x) = \tan^{-1}(x+n)-\tan^{-1}x$.
+> $f_j(0) = \tan^{-1}j$: the first sum is $1+4+9+16+25 = 55$.
+> $1+f_j'(0) = \dfrac1{1+j^2}$ and $\sec^2(f_j(0)) = 1+j^2$: each term is $1$.
+> As $x\to\infty$, $f_n\to0$, so $\tan\to0$ and $\sec^2\to1$.
+! Losing the term $-\tan^{-1}x$ when differentiating.
+@ madv182-2|Circles
+$T$ is the line through $P(-2,7)$ and $Q(2,-5)$. Circles $S_1$ and $S_2$ touch $T$ at $P$ and at $Q$ and touch each other at $M$. $E_1$ is the locus of $M$. $E_2$ is the set of midpoints of the chords that join two points of $E_1$ and pass through $R(1,1)$. Which are true?
+* 4 -2 adv
+- $(-2,7)$ lies in $E_1$
+- $\left(\dfrac45,\dfrac75\right)$ does not lie in $E_2$
+- $\left(\dfrac12,1\right)$ lies in $E_2$
+- $\left(0,\dfrac32\right)$ does not lie in $E_1$
+=m 2,4
+~ The common tangent at $M$ shows that angle $PMQ$ is $90^\circ$.
+> $E_1$ is the circle on diameter $PQ$ without $P$ and $Q$. Its centre is $C(0,1)$.
+> The midpoint of a chord through $R$ sees $CR$ at $90^\circ$: $x(x-1)+(y-1)^2 = 0$.
+> $\left(\dfrac45,\dfrac75\right)$ fits this, but its chord lies on the line $PR$, and $P$ is not in $E_1$.
+> $\left(\dfrac12,1\right)$ does not fit, and $\left(0,\dfrac32\right)$ is inside the circle $E_1$.
+! Forgetting that $P$ and $Q$ are left out.
+@ madv182-3|Matrices and determinants
+$S$ is the set of all $(b_1,b_2,b_3)$ for which $-x+2y+5z = b_1$, $2x-4y+3z = b_2$, $x-2y+2z = b_3$ has a real solution. Which systems have at least one solution for every $(b_1,b_2,b_3)$ in $S$?
+* 4 -2 adv
+- $x+2y+3z = b_1,\ 4y+5z = b_2,\ x+2y+6z = b_3$
+- $x+y+3z = b_1,\ 5x+2y+6z = b_2,\ -2x-y-3z = b_3$
+- $-x+2y-5z = b_1,\ 2x-4y+10z = b_2,\ x-2y+5z = b_3$
+- $x+2y+5z = b_1,\ 2x+3z = b_2,\ x+4y-5z = b_3$
+=m 1,4
+~ A system with non-zero determinant always has a solution. Otherwise compare the conditions on the $b$'s.
+> For the given system the rows satisfy $r_1+7r_2-13r_3 = 0$, so $S$ is $b_1+7b_2-13b_3 = 0$.
+> First system: determinant $12$. Fourth: $54$. Both always have a solution.
+> Second: determinant $0$, and it needs $b_1+b_2+3b_3 = 0$, which is a different plane.
+> Third: all rows are proportional, so it needs two conditions.
+! Accepting the second system because its determinant is zero, like that of the given one.
+@ madv182-4|Conic sections
+Two lines each touch both $x^2+y^2 = \dfrac12$ and $y^2 = 4x$, and they meet at $Q$. An ellipse with centre $O(0,0)$ has semi-major axis $OQ$ and a minor axis of length $\sqrt2$. Which are true?
+* 4 -2 adv
+- Its eccentricity is $\dfrac1{\sqrt2}$ and its latus rectum is $1$
+- Its eccentricity is $\dfrac12$ and its latus rectum is $\dfrac12$
+- The area inside it between $x = \dfrac1{\sqrt2}$ and $x = 1$ is $\dfrac{\pi-2}{4\sqrt2}$
+- The area inside it between $x = \dfrac1{\sqrt2}$ and $x = 1$ is $\dfrac{\pi-2}{16}$
+=m 1,3
+~ Take the tangent $y = mx+\dfrac1m$ of the parabola.
+> Distance from $O$: $\dfrac{1/m^2}{1+m^2} = \dfrac12$ gives $m^2 = 1$.
+> The lines $y = \pm(x+1)$ meet at $Q(-1,0)$, so $a = 1$ and $b = \dfrac1{\sqrt2}$.
+> $e^2 = 1-\dfrac12$ and the latus rectum is $\dfrac{2b^2}a = 1$.
+> Area: $2b\displaystyle\int_{1/\sqrt2}^1\sqrt{1-x^2}\,dx = \sqrt2\left(\dfrac\pi8-\dfrac14\right) = \dfrac{\pi-2}{4\sqrt2}$.
+! Counting only the upper half of the area.
+@ madv182-5|Complex numbers
+$s,t,r$ are non-zero complex numbers and $L$ is the set of solutions $z$ of $sz+t\bar z+r = 0$. Which are true?
+* 4 -2 adv
+- If $L$ has exactly one element, then $|s|\ne|t|$
+- If $|s| = |t|$, then $L$ has infinitely many elements
+- $L$ and the circle $|z-1+i| = 5$ have at most two common elements
+- If $L$ has more than one element, then it has infinitely many
+=m 1,3,4
+~ The equation is two real linear equations in $x$ and $y$.
+> Taking the conjugate and removing $\bar z$: $(|s|^2-|t|^2)z = \bar rt-r\bar s$.
+> If $|s|\ne|t|$ there is one solution. If $|s| = |t|$ there is none or a whole line.
+> So $L$ is empty, a point or a line, and a line cuts a circle in at most two points.
+! Forgetting that the two equations can clash, which leaves $L$ empty.
+@ madv182-6|Differential equations
+$f$ is twice differentiable on $(0,\pi)$ with $\displaystyle\lim_{t\to x}\dfrac{f(x)\sin t-f(t)\sin x}{t-x} = \sin^2x$ for all $x$, and $f\left(\dfrac\pi6\right) = -\dfrac\pi{12}$. Which are true?
+* 4 -2 adv
+- $f\left(\dfrac\pi4\right) = \dfrac\pi{4\sqrt2}$
+- $f(x)<\dfrac{x^4}6-x^2$ for all $x$ in $(0,\pi)$
+- $f'(\alpha) = 0$ for some $\alpha$ in $(0,\pi)$
+- $f''\left(\dfrac\pi2\right)+f\left(\dfrac\pi2\right) = 0$
+=m 2,3,4
+~ The limit is $f(x)\cos x-f'(x)\sin x$.
+> Dividing by $-\sin^2x$: $\left(\dfrac f{\sin x}\right)' = -1$, so $f = (c-x)\sin x$, and $c = 0$.
+> $f(x) = -x\sin x$, so $f\left(\dfrac\pi4\right)$ is negative.
+> $\sin x>x-\dfrac{x^3}6$ gives the second statement.
+> $f(0^+) = f(\pi^-) = 0$, so $f'$ is zero somewhere between.
+> $f'' = -2\cos x+x\sin x$, and at $\dfrac\pi2$ the sum is $\dfrac\pi2-\dfrac\pi2 = 0$.
+! Losing the minus sign in $\left(\dfrac f{\sin x}\right)'$.
+@ madv182-7|Definite integration
+Find $\displaystyle\int_0^{1/2}\dfrac{1+\sqrt3}{\left[(x+1)^2(1-x)^6\right]^{1/4}}\,dx$.
+* 3 0
+= 2
+~ Put $u = \dfrac{1+x}{1-x}$, so $du = \dfrac{2\,dx}{(1-x)^2}$.
+> The bracket to the power $\dfrac14$ is $(1+x)^{1/2}(1-x)^{3/2} = (1-x)^2\sqrt u$.
+> $\dfrac{1+\sqrt3}2\displaystyle\int_1^3u^{-1/2}du = (1+\sqrt3)(\sqrt3-1)$.
+> $= 2$.
+! Forgetting to change the limits to $1$ and $3$.
+@ madv182-8|Matrices and determinants
+$P$ is a $3\times3$ matrix whose entries are all from $\{-1,0,1\}$. Find the greatest possible value of its determinant.
+* 3 0
+= 4
+~ The determinant has six products, each at most $1$ in size.
+> The value $6$ would need all six signed products to be $1$, and this is not possible, because the product of the three positive ones equals the product of the other three.
+> The same argument rules out $5$, as all entries would have to be non-zero.
+> $4$ is reached by $\begin{vmatrix}1&1&1\\-1&1&1\\-1&-1&1\end{vmatrix} = 4$.
+! Giving $6$ without checking that the signs can fit together.
+@ madv182-9|Permutations and combinations
+$X$ has $5$ elements and $Y$ has $7$. $\alpha$ is the number of one-one functions from $X$ to $Y$ and $\beta$ is the number of onto functions from $Y$ to $X$. Find $\dfrac{\beta-\alpha}{5!}$.
+* 3 0
+= 119
+~ Divide each count by $5!$.
+> $\dfrac\alpha{5!} = {}^7C_5 = 21$.
+> $\dfrac\beta{5!}$ is the number of ways to split $7$ elements into $5$ groups.
+> Sizes $3,1,1,1,1$: $35$. Sizes $2,2,1,1,1$: $\dfrac{{}^7C_2\cdot{}^5C_2}2 = 105$.
+> $140-21 = 119$.
+! Forgetting to divide by $2$ for the two pairs.
+@ madv182-10|Differential equations
+$f:\mathbb R\to\mathbb R$ is differentiable with $f(0) = 0$, and $y = f(x)$ satisfies $\dfrac{dy}{dx} = (2+y)(5y-2)$. Find $\displaystyle\lim_{x\to-\infty}f(x)$.
+* 3 0
+= 0.4
+~ The solution stays between the constant solutions $y = -2$ and $y = \dfrac25$.
+> At $y = 0$ the slope is $-4$, and it is negative all the way between them.
+> So $y$ falls as $x$ grows, towards $-2$.
+> Going back, $x\to-\infty$, it rises towards $\dfrac25$.
+! Giving the limit for $x\to+\infty$.
+@ madv182-11|Differential equations
+$f:\mathbb R\to\mathbb R$ is differentiable with $f(0) = 1$ and $f(x+y) = f(x)f'(y)+f'(x)f(y)$ for all real $x,y$. Find $\log_e(f(4))$.
+* 3 0
+= 2
+~ Put in zero for one or both variables.
+> $x = y = 0$: $1 = 2f'(0)$, so $f'(0) = \dfrac12$.
+> $y = 0$: $f(x) = \dfrac12f(x)+f'(x)$, so $f' = \dfrac12f$.
+> $f(x) = e^{x/2}$ and $\log_ef(4) = 2$.
+! Taking $f'(0) = 1$.
+@ madv182-12|Three-dimensional geometry
+$P$ is in the first octant. Its image in the plane $x+y = 3$ lies on the $z$-axis. The distance of $P$ from the $x$-axis is $5$. $R$ is the image of $P$ in the $xy$-plane. Find $PR$.
+* 3 0
+= 8
+~ Start from the image on the $z$-axis and reflect it back.
+> The image of $(0,0,c)$ in $x+y = 3$ is $(3,3,c)$, so $P = (3,3,c)$.
+> $\sqrt{9+c^2} = 5$ gives $c = 4$.
+> $PR = 2c = 8$.
+! Using the distance from the $z$-axis.
+@ madv182-13|Vectors
+A cube of side $1$ has edges $OP, OQ, OR$ along the axes from the origin $O$. $S$ is its centre and $T$ is the corner opposite $O$. With $\vec p = \vec{SP}$, $\vec q = \vec{SQ}$, $\vec r = \vec{SR}$ and $\vec t = \vec{ST}$, find $|(\vec p\times\vec q)\times(\vec r\times\vec t)|$.
+* 3 0
+= 0.5
+~ Write the vectors from $S\left(\dfrac12,\dfrac12,\dfrac12\right)$.
+> $\vec p = \dfrac12(1,-1,-1)$, $\vec q = \dfrac12(-1,1,-1)$, $\vec r = \dfrac12(-1,-1,1)$, $\vec t = \dfrac12(1,1,1)$.
+> $\vec p\times\vec q = \dfrac12(1,1,0)$ and $\vec r\times\vec t = \dfrac12(-1,1,0)$.
+> Their cross product is $\left(0,0,\dfrac12\right)$.
+! Measuring the vectors from $O$ in place of $S$.
+@ madv182-14|Binomial theorem
+$X = ({}^{10}C_1)^2+2({}^{10}C_2)^2+3({}^{10}C_3)^2+\dots+10({}^{10}C_{10})^2$. Find $\dfrac X{1430}$.
+* 3 0
+= 646
+~ Use $r\,{}^{10}C_r = 10\,{}^9C_{r-1}$.
+> $X = 10\displaystyle\sum_{r=1}^{10}{}^9C_{r-1}\,{}^{10}C_{10-r} = 10\,{}^{19}C_9$.
+> ${}^{19}C_9 = 92378$.
+> $\dfrac{923780}{1430} = 646$.
+! Using $\sum({}^{10}C_r)^2 = {}^{20}C_{10}$ without the factor $r$.
+@ madv182-15|Functions
+$E_1 = \left\{x\in\mathbb R:x\ne1,\ \dfrac x{x-1}>0\right\}$ and $E_2 = \left\{x\in E_1:\sin^{-1}\left(\log_e\dfrac x{x-1}\right)\text{ is real}\right\}$. $f(x) = \log_e\dfrac x{x-1}$ on $E_1$ and $g(x) = \sin^{-1}\left(\log_e\dfrac x{x-1}\right)$ on $E_2$. Match:
+(P) the range of $f$ is; (Q) the range of $g$ contains; (R) the domain of $f$ contains; (S) the domain of $g$ is
+(1) $\left(-\infty,\dfrac1{1-e}\right]\cup\left[\dfrac e{e-1},\infty\right)$; (2) $(0,1)$; (3) $\left[-\dfrac12,\dfrac12\right]$; (4) $(-\infty,0)\cup(0,\infty)$; (5) $\left(-\infty,\dfrac e{e-1}\right]$
+* 3 -1
+- P–4, Q–2, R–1, S–1
+- P–3, Q–3, R–5, S–5
+- P–4, Q–2, R–1, S–5
+- P–4, Q–3, R–5, S–5
+= 1
+~ $\dfrac x{x-1} = 1+\dfrac1{x-1}$ takes every positive value except $1$.
+> So $f$ takes every real value except $0$.
+> $g$ needs $\dfrac1e\le\dfrac x{x-1}\le e$, which gives set (1). This set is inside $E_1 = (-\infty,0)\cup(1,\infty)$.
+> The range of $g$ is $\left[-\dfrac\pi2,0\right)\cup\left(0,\dfrac\pi2\right]$. It contains $(0,1)$ but not $0$, so not set (3).
+! Forgetting that $f$ is never $0$.
+@ madv182-16|Permutations and combinations
+Committees are formed from $6$ boys $M_1,\dots,M_6$ and $5$ girls $G_1,\dots,G_5$. Match the numbers of ways:
+(P) $5$ members with exactly $3$ boys; (Q) at least $2$ members, with equal numbers of boys and girls; (R) $5$ members with at least $2$ girls; (S) $4$ members with at least $2$ girls, and not both $M_1$ and $G_1$
+(1) $136$, (2) $189$, (3) $192$, (4) $200$, (5) $381$, (6) $461$
+* 3 -1
+- P–4, Q–6, R–2, S–1
+- P–1, Q–4, R–2, S–3
+- P–4, Q–6, R–5, S–2
+- P–4, Q–2, R–3, S–1
+= 3
+~ Count each case directly or by taking away.
+> P: ${}^6C_3\,{}^5C_2 = 200$.
+> Q: $\displaystyle\sum_{k=1}^5{}^6C_k\,{}^5C_k = {}^{11}C_5-1 = 461$.
+> R: ${}^{11}C_5-{}^6C_5-{}^5C_1\,{}^6C_4 = 462-6-75 = 381$.
+> S: $150+60+5 = 215$ in all, less ${}^9C_2-{}^5C_2 = 26$ with both $M_1$ and $G_1$: $189$.
+! Forgetting in S that one more girl is needed besides $G_1$.
+@ madv182-17|Conic sections
+For the hyperbola $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$, $a>b>0$, the conjugate axis $LM$ subtends $60^\circ$ at the vertex $N$, and triangle $LMN$ has area $4\sqrt3$. Match:
+(P) length of the conjugate axis, (Q) eccentricity, (R) distance between the foci, (S) length of the latus rectum
+(1) $8$, (2) $\dfrac4{\sqrt3}$, (3) $\dfrac2{\sqrt3}$, (4) $4$
+* 3 -1
+- P–4, Q–2, R–1, S–3
+- P–4, Q–3, R–1, S–2
+- P–4, Q–1, R–3, S–2
+- P–3, Q–4, R–2, S–1
+= 2
+~ The triangle has base $2b$ and height $a$.
+> $\tan30^\circ = \dfrac ba$ and $ab = 4\sqrt3$ give $b = 2$ and $a = 2\sqrt3$.
+> Conjugate axis: $4$. $e = \sqrt{1+\dfrac13} = \dfrac2{\sqrt3}$.
+> Foci: $2ae = 8$. Latus rectum: $\dfrac{2b^2}a = \dfrac4{\sqrt3}$.
+! Using $60^\circ$ for the half angle.
+@ madv182-18|Limits and continuity
+Let $f_1(x) = \sin\sqrt{1-e^{-x^2}}$; $f_2(x) = \dfrac{|\sin x|}{\tan^{-1}x}$ for $x\ne0$, $f_2(0) = 1$; $f_3(x) = [\sin(\log_e(x+2))]$ on $(-1,e^{\pi/2}-2)$, where $[\,\cdot\,]$ is the greatest integer function; $f_4(x) = x^2\sin\dfrac1x$ for $x\ne0$, $f_4(0) = 0$. Match (P) $f_1$, (Q) $f_2$, (R) $f_3$, (S) $f_4$ with the behaviour at $x = 0$:
+(1) not continuous; (2) continuous but not differentiable; (3) differentiable, but the derivative is not continuous; (4) differentiable with a continuous derivative
+* 3 -1
+- P–2, Q–3, R–1, S–4
+- P–4, Q–1, R–2, S–3
+- P–4, Q–2, R–1, S–3
+- P–2, Q–1, R–4, S–3
+= 4
+~ Look at each function close to $0$.
+> $f_1\approx|x|$: it has a corner.
+> $f_2\to1$ from the right and $-1$ from the left.
+> On its domain $0<\log_e(x+2)<\dfrac\pi2$, so the sine is between $0$ and $1$ and $f_3 = 0$.
+> $f_4'(0) = 0$, but $f_4'(x) = 2x\sin\dfrac1x-\cos\dfrac1x$ has no limit.
+! Reading $\sqrt{x^2}$ as $x$ in $f_1$.
