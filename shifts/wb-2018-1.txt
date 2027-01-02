@@ -1,0 +1,823 @@
+# WBJEE 2018 · Full paper
+@ mwb181-1|Binomial theorem
+${}^nC_r+2\,{}^nC_{r+1}+{}^nC_{r+2}$ equals:
+- $2\,{}^nC_{r+2}$
+- ${}^{n+1}C_{r+1}$
+- ${}^{n+2}C_{r+2}$
+- ${}^{n+1}C_r$
+= 3
+~ Use ${}^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$ twice.
+> Split the middle term: ${}^{n+1}C_{r+1}+{}^{n+1}C_{r+2}={}^{n+2}C_{r+2}$.
+! The lower number in the result is the larger of the two added.
+@ mwb181-3|Matrices and determinants
+For $r=1,2,\dots,9$ let $\alpha_r=\cos\dfrac{2r\pi}9+i\sin\dfrac{2r\pi}9$. Then $\begin{vmatrix}\alpha_1&\alpha_2&\alpha_3\\\alpha_4&\alpha_5&\alpha_6\\\alpha_7&\alpha_8&\alpha_9\end{vmatrix}$ is:
+- $1$
+- $-1$
+- $0$
+- $2$
+= 3
+~ $\alpha_r=\alpha_1^r$.
+> The second row is $\alpha_1^3$ times the first row.
+> Two proportional rows make the determinant zero.
+! There is no need to expand.
+@ mwb181-4|Matrices and determinants
+For non-zero $a,b,c$, the system $x+4ay+az=0$, $x+3by+bz=0$, $x+2cy+cz=0$ has a non-trivial solution. Then $a,b,c$ are in:
+- A.P.
+- G.P.
+- H.P.
+- none of these, but $a+b+c=0$
+= 3
+~ The determinant of the coefficients must be zero.
+> It works out to $ab+bc-2ac=0$.
+> So $b=\dfrac{2ac}{a+c}$.
+! Divide by $abc$ to see $\dfrac1a+\dfrac1c=\dfrac2b$.
+@ mwb181-5|Sets and relations
+On the real numbers, $x\,\rho\,y$ means that $x-y$ is zero or irrational. Then $\rho$ is:
+- an equivalence relation
+- reflexive only
+- reflexive and symmetric but not transitive
+- symmetric and transitive but not reflexive
+= 3
+~ Test the three properties.
+> $x-x=0$, and the sign of $x-y$ does not change whether it is irrational.
+> $1\,\rho\,\sqrt2$ and $\sqrt2\,\rho\,2$, but $1-2=-1$ is rational and not zero.
+! One example is enough to show that a relation is not transitive.
+@ mwb181-6|Functions
+$f(x)=e^x$ and $g(x)=x^2$, both from $\mathbb R$ to $\mathbb R$. Then:
+- $g\circ f$ is bijective and $f$ is not injective
+- $g\circ f$ and $g$ are injective
+- $g\circ f$ is injective but $g$ is not bijective
+- $g\circ f$ and $g$ are surjective
+= 3
+~ $(g\circ f)(x)=e^{2x}$.
+> It is strictly increasing, so it is injective.
+> $g(1)=g(-1)$, so $g$ is not injective.
+! $e^{2x}$ takes only positive values, so it is not surjective onto $\mathbb R$.
+@ mwb181-8|Trigonometry
+The solutions of $\sin6\theta+\sin4\theta+\sin2\theta=0$ are ($n$ an integer):
+- $\dfrac{n\pi}4$ or $n\pi\pm\dfrac\pi3$
+- $\dfrac{n\pi}4$ or $n\pi\pm\dfrac\pi6$
+- $\dfrac{n\pi}4$ or $2n\pi\pm\dfrac\pi3$
+- $\dfrac{n\pi}4$ or $2n\pi\pm\dfrac\pi6$
+= 1
+~ Add the first and last terms.
+> $2\sin4\theta\cos2\theta+\sin4\theta=0$.
+> $\sin4\theta=0$ gives $\dfrac{n\pi}4$. $\cos2\theta=-\dfrac12$ gives $2\theta=2n\pi\pm\dfrac{2\pi}3$.
+! Halve the $2n\pi$ as well.
+@ mwb181-10|Circles
+The tangents from $P$ to $x^2+y^2+4x-6y+9\sin^2\alpha+13\cos^2\alpha=0$ contain an angle $2\alpha$. The locus of $P$ is:
+- $x^2+y^2+4x+6y+9=0$
+- $x^2+y^2-4x+6y+9=0$
+- $x^2+y^2-4x-6y+9=0$
+- $x^2+y^2+4x-6y+9=0$
+= 4
+~ The centre is $(-2,3)$ and the radius is $2\sin\alpha$.
+> $r^2=13-9\sin^2\alpha-13\cos^2\alpha=4\sin^2\alpha$.
+> $\sin\alpha=\dfrac r{PC}$ gives $PC=2$.
+> $(x+2)^2+(y-3)^2=4$.
+! Half the angle between the tangents is $\alpha$.
+@ mwb181-11|Coordinate geometry
+$Q$ is the image of $P(1,5)$ in $y=x$, and $R$ is the image of $Q$ in $y=-x$. The circumcentre of triangle $PQR$ is:
+- $(5,1)$
+- $(-5,1)$
+- $(1,-5)$
+- $(0,0)$
+= 4
+~ Reflection in a line through the origin keeps the distance from the origin.
+> $Q=(5,1)$ and $R=(-1,-5)$. All three are at distance $\sqrt{26}$ from the origin.
+! There is no need for perpendicular bisectors.
+@ mwb181-12|Coordinate geometry
+A triangle has corners $A(-1,-7)$, $B(5,1)$ and $C(1,4)$. The bisector of angle $ABC$ is:
+- $x=7y+2$
+- $7y=x+2$
+- $y=7x+2$
+- $7x=y+2$
+= 2
+~ Add the unit vectors along $BA$ and $BC$.
+> $BA=(-6,-8)$, length $10$. $BC=(-4,3)$, length $5$.
+> The sum is along $(-0.6-0.8,\,-0.8+0.6)=(-1.4,-0.2)$, of slope $\dfrac17$.
+> $y-1=\dfrac17(x-5)$.
+! Use unit vectors, since the sides are not equal.
+@ mwb181-13|Circles
+A diameter of $x^2+y^2+4x+6y-12=0$ is a chord of a circle with centre $(2,-3)$. The radius of that circle is:
+- $\sqrt{41}$
+- $3\sqrt5$
+- $5\sqrt2$
+- $2\sqrt5$
+= 1
+~ The first circle has centre $(-2,-3)$ and radius $5$.
+> The distance between centres is $4$, at right angles to the chord.
+> $R=\sqrt{4^2+5^2}=\sqrt{41}$.
+! The half-chord is the radius, $5$.
+@ mwb181-14|Circles
+$A(0,3)$ is on the circle $x^2+4x+(y-3)^2=0$. A chord $AB$ is extended to $M$ with $AM=2AB$. The locus of $M$ is:
+- $x^2+y^2-8x-6y+9=0$
+- $x^2+y^2+8x+6y+9=0$
+- $x^2+y^2+8x-6y+9=0$
+- $x^2+y^2-8x+6y+9=0$
+= 3
+~ $B$ is the midpoint of $AM$.
+> $B=\left(\dfrac x2,\dfrac{y+3}2\right)$ lies on the circle.
+> $\dfrac{x^2}4+2x+\dfrac{(y-3)^2}4=0$.
+! Put the coordinates of $B$, not of $M$, in the circle.
+@ mwb181-16|Conic sections
+$P$ is a point of $\dfrac{x^2}9+\dfrac{y^2}4=1$. The vertical line through $P$ meets $x^2+y^2=9$ at $Q$, on the same side of the x-axis. $R$ divides $PQ$ with $PR:RQ=1:2$. The locus of $R$ is:
+- $\dfrac{x^2}9+\dfrac{9y^2}{49}=1$
+- $\dfrac{x^2}{49}+\dfrac{y^2}9=1$
+- $\dfrac{x^2}9+\dfrac{y^2}{49}=1$
+- $\dfrac{9x^2}{49}+\dfrac{y^2}9=1$
+= 1
+~ $P=(3\cos\theta,2\sin\theta)$ and $Q=(3\cos\theta,3\sin\theta)$.
+> $y_R=\dfrac{2(2\sin\theta)+3\sin\theta}3=\dfrac73\sin\theta$.
+> $x=3\cos\theta$.
+! $R$ is nearer to $P$, so $P$ has the larger weight.
+@ mwb181-17|Three-dimensional geometry
+A line through $Q(1,-2,3)$ parallel to $x=\dfrac y4=\dfrac z5$ meets the plane $2x+3y-4z+22=0$ at $P$. $PQ$ is:
+- $\sqrt{42}$
+- $\sqrt{32}$
+- $4$
+- $5$
+= 1
+~ Points on the line are $(1+k,-2+4k,3+5k)$.
+> In the plane: $6-6k=0$, so $k=1$.
+> $PQ=\sqrt{1+16+25}=\sqrt{42}$.
+! The length is $|k|$ times the length of the direction.
+@ mwb181-18|Three-dimensional geometry
+The foot of the perpendicular from $(1,8,4)$ to the line through $(0,-11,4)$ and $(2,-3,1)$ is:
+- $(4,5,2)$
+- $(-4,5,2)$
+- $(4,-5,2)$
+- $(4,5,-2)$
+= 4
+~ Points on the line are $(2t,-11+8t,4-3t)$.
+> Right angle: $2(2t-1)+8(8t-19)-3(-3t)=0$, so $77t=154$ and $t=2$.
+> The foot is $(4,5,-2)$.
+! Subtract the given point before taking the dot product.
+@ mwb181-21|Application of derivatives
+$f$ is differentiable on $[a,b]$ with $f(a)=f(b)=0$, and $k$ is real. For $J(x)=f'(x)+kf(x)$:
+- $J(x)>0$ on $[a,b]$
+- $J(x)<0$ on $[a,b]$
+- $J(x)=0$ has at least one root in $(a,b)$
+- $J(x)=0$ has no root in $(a,b)$
+= 3
+~ Apply Rolle's theorem to $e^{kx}f(x)$.
+> It is zero at $a$ and $b$, and its derivative is $e^{kx}(f'+kf)$.
+> So $f'+kf=0$ somewhere between.
+! Rolle's theorem for $f$ itself gives only $f'=0$.
+@ mwb181-22|Limits and continuity
+For $f(x)=3x^{10}-7x^8+5x^6-21x^3+3x^2-7$, $\displaystyle\lim_{h\to0}\dfrac{f(1-h)-f(1)}{h^3+3h}$ is:
+- $0$
+- $\dfrac{50}3$
+- $\dfrac{53}3$
+- $\dfrac{22}3$
+= 3
+~ The limit is $-\dfrac{f'(1)}3$.
+> $f'(1)=30-56+30-63+6=-53$.
+> $h^3+3h=h(h^2+3)$, and $\dfrac{f(1-h)-f(1)}h\to-f'(1)=53$.
+! The step is $-h$, which changes the sign.
+@ mwb181-23|Application of derivatives
+$f$ has a continuous second derivative on $\mathbb R$, and $f(0)=f(1)=f'(0)=0$. Then:
+- $f''(0)=0$
+- $f''(c)=0$ for some real $c$
+- $f''(x)\ne0$ for every $x$
+- $f''(x)>0$ for every $x\ge0$
+= 2
+~ Use Rolle's theorem twice.
+> $f(0)=f(1)$ gives $f'(d)=0$ with $0<d<1$.
+> $f'(0)=f'(d)=0$ gives $f''(c)=0$ with $0<c<d$.
+! The point $c$ need not be $0$.
+@ mwb181-24|Indefinite integration
+$\displaystyle\int e^{\sin x}\,\dfrac{x\cos^3x-\sin x}{\cos^2x}\,dx=e^{\sin x}f(x)+C$. Then $f(x)$ is:
+- $\sec x-x$
+- $x-\sec x$
+- $\tan x-x$
+- $x-\tan x$
+= 2
+~ Differentiate $e^{\sin x}f(x)$ and compare.
+> $f\cos x+f'=x\cos x-\dfrac{\sin x}{\cos^2x}$.
+> $f=x-\sec x$ gives $x\cos x-1+1-\sec x\tan x$, which matches.
+! The $-1$ and $+1$ cancel.
+@ mwb181-25|Definite integration
+$\displaystyle\int_{1/2014}^{2014}\dfrac{\tan^{-1}x}x\,dx$ equals:
+- $\dfrac\pi4\log2014$
+- $\dfrac\pi2\log2014$
+- $\pi\log2014$
+- $\dfrac12\log2014$
+= 2
+~ Replace $x$ by $\dfrac1x$.
+> The integral becomes $\displaystyle\int\dfrac{\cot^{-1}x}x\,dx$ over the same range.
+> Adding: $2I=\dfrac\pi2\displaystyle\int\dfrac{dx}x=\dfrac\pi2\cdot2\log2014$.
+! $\int\dfrac{dx}x$ here is $2\log2014$.
+@ mwb181-26|Differential equations
+$(1+x^2)\dfrac{dy}{dx}+2xy-4x^2=0$ and $y(0)=-1$. Then $y(1)$ is:
+- $\dfrac12$
+- $\dfrac13$
+- $\dfrac16$
+- $-1$
+= 3
+~ The left part is the derivative of $(1+x^2)y$.
+> $(1+x^2)y=\dfrac{4x^3}3+C$, with $C=-1$.
+> $2y(1)=\dfrac13$.
+! Put in the starting value before using $x=1$.
+@ mwb181-28|Conic sections
+The number of common tangents of $y=x^2$ and $y=-x^2+4x-4$ is:
+- $1$
+- $2$
+- $3$
+- $4$
+= 2
+~ A tangent to $y=x^2$ is $y=2tx-t^2$.
+> It touches $y=-(x-2)^2$ when $x^2+(2t-4)x+4-t^2=0$ has equal roots.
+> $(t-2)^2=4-t^2$ gives $t=0$ or $t=2$.
+! The tangents are $y=0$ and $y=4x-4$.
+@ mwb181-29|Sequences and series
+$n$ arithmetic means are put between $a$ and $2b$, and $n$ between $2a$ and $b$. The $m$th means are equal. Then $a:b$ is:
+- $(n-m+1):m$
+- $(n-m+1):n$
+- $n:(n-m+1)$
+- $m:(n-m+1)$
+= 4
+~ The $m$th mean is the first number plus $m$ common differences.
+> $a+\dfrac{m(2b-a)}{n+1}=2a+\dfrac{m(b-2a)}{n+1}$.
+> $(n+1)a=m(a+b)$, so $a(n+1-m)=mb$.
+! There are $n+1$ gaps between the two ends.
+@ mwb181-30|Logarithms
+If $x+\log_{10}(1+2^x)=x\log_{10}5+\log_{10}6$, then $x$ is:
+- $\dfrac12$
+- $\dfrac13$
+- $1$
+- $2$
+= 3
+~ Write $x=x\log_{10}10$.
+> $x\log2+\log(1+2^x)=\log6$, so $2^x(1+2^x)=6$.
+> $2^x=2$, since it cannot be negative.
+! $x-x\log5=x\log2$.
+@ mwb181-32|Quadratic equations
+$b_1,b_2,c_1,c_2$ are real with $b_1b_2=2(c_1+c_2)$. Then at least one of $x^2+b_1x+c_1=0$ and $x^2+b_2x+c_2=0$ has:
+- real roots
+- purely imaginary roots
+- roots $a+ib$ with $ab\ne0$
+- rational roots
+= 1
+~ Add the two discriminants.
+> $b_1^2+b_2^2-4(c_1+c_2)=b_1^2+b_2^2-2b_1b_2=(b_1-b_2)^2\ge0$.
+> So they cannot both be negative.
+! A sum that is not negative says nothing about both being positive.
+@ mwb181-33|Permutations and combinations
+Of $2n$ objects, $n$ are identical and the other $n$ are all different. The number of ways to choose $n$ objects is:
+- $2^n$
+- $2^n-1$
+- $2^{n-1}$
+- $2^{n-1}+1$
+= 1
+~ Choose any set of the different objects, and fill up with identical ones.
+> The number of subsets of $n$ different objects is $2^n$.
+! Identical objects can be filled in only one way.
+@ mwb181-34|Circles
+The circle $x^2+y^2-2x-4y-20=0$ has centre $A$. The tangents at $B(1,7)$ and $D(4,-2)$ meet at $C$. The area of $ABCD$ is:
+- $150$
+- $50$
+- $75$
+- $70$
+= 3
+~ The figure is made of two equal right-angled triangles.
+> $A=(1,2)$, $r=5$. The tangents are $y=7$ and $3x-4y=20$, so $C=(16,7)$.
+> Area $=r\times BC=5\times15=75$.
+! Each triangle has area $\dfrac12\cdot5\cdot15$, and there are two.
+@ mwb181-35|Limits and continuity
+$f(x)=-2\sin x$ for $x\le-\dfrac\pi2$, $A\sin x+B$ for $-\dfrac\pi2<x<\dfrac\pi2$, and $\cos x$ for $x\ge\dfrac\pi2$. $f$ is continuous everywhere for:
+- no $A,B$
+- $A=-1,\ B=1$
+- $A=1,\ B=-1$
+- all $A,B$
+= 2
+~ Match the values at $\pm\dfrac\pi2$.
+> At $-\dfrac\pi2$: $2=-A+B$. At $\dfrac\pi2$: $A+B=0$.
+> $B=1$, $A=-1$.
+! $\sin\left(-\dfrac\pi2\right)=-1$, so the first piece gives $+2$.
+@ mwb181-36|Application of derivatives
+The normals to $y=x^2-x+1$ at the points with $x=0,-1,\dfrac52$ are:
+- all parallel
+- at right angles in pairs
+- concurrent
+- not parallel and not concurrent
+= 3
+~ Find the three normals.
+> $y=x+1$; $y-3=\dfrac13(x+1)$; $y-\dfrac{19}4=-\dfrac14\left(x-\dfrac52\right)$.
+> The first two meet at $\left(\dfrac72,\dfrac92\right)$, and the third passes through it.
+! The slope of a normal is $-\dfrac1{y'}$.
+@ mwb181-37|Conic sections
+$P(4,-4)$ and $Q(9,6)$ are on $y^2=4x$. $R$ is on the arc $PQ$ so that the area of triangle $PQR$ is greatest. Then $R$ is:
+- $(1,-2)$
+- $(4,4)$
+- $\left(\dfrac14,1\right)$
+- $\left(1,\dfrac14\right)$
+= 3
+~ The tangent at $R$ must be parallel to $PQ$.
+> Slope of $PQ$ is $2$, and the slope at $(t^2,2t)$ is $\dfrac1t$, so $t=\dfrac12$.
+! The farthest point from a chord is where the tangent is parallel to it.
+@ mwb181-39|Complex numbers
+$z_1\ne z_2$, $|z_1|=|z_2|$, $\mathrm{Re}\,z_1>0$ and $\mathrm{Im}\,z_2<0$. If $z_1+z_2\ne0$, then $\dfrac{z_1+z_2}{z_1-z_2}$ is:
+- equal to $1$
+- real and positive
+- real and negative
+- purely imaginary
+= 4
+~ The sum and the difference are the diagonals of a rhombus.
+> The diagonals of a rhombus meet at right angles.
+> So the ratio has argument $\pm\dfrac\pi2$.
+! Equal moduli is the only condition that matters here.
+@ mwb181-40|Permutations and combinations
+From $20$ consecutive natural numbers, four are chosen that are not all consecutive. The number of ways is:
+- $284\times17$
+- $285\times17$
+- $284\times16$
+- $285\times16$
+= 1
+~ Take away the runs of four from all choices.
+> ${}^{20}C_4=4845=285\times17$, and there are $17$ runs.
+> $284\times17$.
+! A run of four can start at $17$ places.
+@ mwb181-41|Matrices and determinants
+The constant term of $\begin{vmatrix}(1+x)^a&(2+x)^b&1\\1&(1+x)^a&(2+x)^b\\(2+x)^b&1&(1+x)^a\end{vmatrix}$ is:
+- $2-3\cdot2^b+2^{3b}$
+- $2+3\cdot2^b+2^{3b}$
+- $2+3\cdot2^b-2^{3b}$
+- $2-3\cdot2^b-2^{3b}$
+= 1
+~ Put $x=0$.
+> With $k=2^b$: $\begin{vmatrix}1&k&1\\1&1&k\\k&1&1\end{vmatrix}=(1-k)-k(1-k^2)+(1-k)=2-3k+k^3$.
+! The constant term is just the value at $x=0$.
+@ mwb181-42|Matrices and determinants
+$A$ is a $3\times3$ matrix with $a_{ij}=0$ for $i=j$, $1$ for $i>j$ and $-1$ for $i<j$. Then $A$ is:
+- skew-symmetric
+- symmetric
+- not invertible
+- non-singular
+=m 1,3
+~ $a_{ji}=-a_{ij}$.
+> So $A$ is skew-symmetric, and a skew-symmetric matrix of odd order has determinant $0$.
+! For even order the determinant need not be zero.
+@ mwb181-43|Coordinate geometry
+The line through $P(h,k)$ parallel to the x-axis forms with $y=x$ and $x+y=2$ a triangle of area $h^2$. The locus of $P$ is:
+- $x=y-1$
+- $x=-(y-1)$
+- $x=1+y$
+- $x=-(1+y)$
+=m 1,2
+~ The corners are $(1,1)$, $(k,k)$ and $(2-k,k)$.
+> Area $=\dfrac12\cdot|2-2k|\cdot|k-1|=(k-1)^2$.
+> $h^2=(k-1)^2$ gives $h=\pm(k-1)$.
+! Both signs belong to the locus.
+@ mwb181-44|Application of derivatives
+For $f(x)=\cos\dfrac\pi x$, $x>0$, and $k$ a positive integer, $f$:
+- increases on $\left(\dfrac1{2k+1},\dfrac1{2k}\right)$
+- decreases on $\left(\dfrac1{2k+1},\dfrac1{2k}\right)$
+- decreases on $\left(\dfrac1{2k+2},\dfrac1{2k+1}\right)$
+- increases on $\left(\dfrac1{2k+2},\dfrac1{2k+1}\right)$
+=m 1,3
+~ $f'(x)=\dfrac\pi{x^2}\sin\dfrac\pi x$.
+> On the first interval $2k\pi<\dfrac\pi x<(2k+1)\pi$, where the sine is positive.
+> On the other one $(2k+1)\pi<\dfrac\pi x<(2k+2)\pi$, where it is negative.
+! As $x$ grows, $\dfrac\pi x$ falls.
+@ mwb181-45|Application of derivatives
+A particle moves along $12y=x^3$. Its ordinate changes faster than its abscissa when:
+- $-2<x<2$
+- $x=\pm2$
+- $x<-2$
+- $x>2$
+=m 3,4
+~ $12\dot y=3x^2\dot x$.
+> $\left|\dfrac{\dot y}{\dot x}\right|=\dfrac{x^2}4>1$, so $|x|>2$.
+! Keep the negative values of $x$.
+@ mwb181-46|Quadratic equations
+The roots of $x^2-cx+d=0$ are the fourth powers of the roots of $x^2+ax+b=0$, where $a\ne0$ and $a^2>4b$. The roots of $x^2-4bx+2b^2-c=0$ are:
+- both real
+- both negative
+- both positive
+- one positive and one negative
+=m 1,4
+~ Look at the product of the roots.
+> $c=\alpha^4+\beta^4=(a^2-2b)^2-2b^2$.
+> The product is $2b^2-c=4b^2-(a^2-2b)^2=a^2(4b-a^2)<0$.
+> A negative product means real roots of opposite signs.
+! If the product is negative, the discriminant is always positive.
+@ pwb181-1|Units and dimensions
+A drop of radius $r$, density $\rho$ and surface tension $S$ vibrates. With $k$ a pure number, its period can be:
+- $k\sqrt{\dfrac{\rho r}S}$
+- $k\sqrt{\dfrac{\rho r^2}S}$
+- $k\sqrt{\dfrac{\rho r^3}S}$
+- $k\sqrt{\dfrac{\rho r^3}{S^2}}$
+= 3
+~ $[S]=\mathrm{MT^{-2}}$ and $[\rho]=\mathrm{ML^{-3}}$.
+> $\dfrac{\rho r^3}S$ has dimension $\mathrm{T^2}$.
+! Check that both M and L cancel.
+@ pwb181-2|Mechanical properties of solids
+A rod is stretched with a stress equal to $1\%$ of its Young's modulus. Its Poisson's ratio is $0.3$. Its volume grows by about:
+- $3\%$
+- $1\%$
+- $0.7\%$
+- $0.4\%$
+= 4
+~ $\dfrac{\Delta V}V\approx\varepsilon(1-2\sigma)$.
+> The strain is $1\%$, so the change is $1\%\times0.4=0.4\%$.
+! Two sides shrink, which gives $2\sigma$.
+@ pwb181-3|Mechanical properties of fluids
+A raindrop $1.8\times10^{-3}$ m in diameter falls through air of viscosity $1.8\times10^{-5}$ N s/m². By Stokes' law, without buoyancy, its terminal speed would be: ($g=9.8$ m/s²)
+- $49$ m/s
+- $98$ m/s
+- $392$ m/s
+- $980$ m/s
+= 2
+~ $v=\dfrac{2r^2\rho g}{9\eta}$.
+> $\dfrac{2\times(0.9\times10^{-3})^2\times1000\times9.8}{9\times1.8\times10^{-5}}=98$ m/s.
+! Use the radius. Real drops fall much more slowly, because Stokes' law fails at such speeds.
+@ pwb181-4|Thermal properties
+Ice at $-10^\circ$C is put in $50$ g of water at $15^\circ$C in a calorimeter of water equivalent $10$ g. In the end half of the ice has melted. The ice had a mass of: (specific heat of ice $0.5$ cal/g °C, latent heat $80$ cal/g)
+- $10$ g
+- $18$ g
+- $20$ g
+- $30$ g
+= 3
+~ Ice is left, so the final temperature is $0^\circ$C.
+> Heat given: $60\times15=900$ cal.
+> Heat taken: $m(0.5)(10)+\dfrac m2(80)=45m$, so $m=20$ g.
+! All of the ice is warmed, but only half is melted.
+@ pwb181-5|Thermodynamics
+One mole of a monatomic ideal gas follows a straight line on the V–T graph from $(V_0,T_0)$ to $(2V_0,3T_0)$. Its molar heat capacity at $(V_0,T_0)$ is:
+- $R$
+- $\dfrac32R$
+- $2R$
+- $0$
+= 3
+~ $C=C_V+P\dfrac{dV}{dT}$.
+> $\dfrac{dV}{dT}=\dfrac{V_0}{2T_0}$ and $P=\dfrac{RT_0}{V_0}$.
+> $C=\dfrac32R+\dfrac R2=2R$.
+! The line does not pass through the origin, so the pressure is not constant.
+@ pwb181-6|Thermodynamics
+An ideal gas at $P_i,V_i$ expands reversibly at constant temperature to $V_0$ and is then compressed reversibly and adiabatically back to $V_i$. Its final pressure $P_f$ satisfies:
+- $P_f=P_i$
+- $P_f>P_i$
+- $P_f<P_i$
+- $\dfrac{P_f}{P_i}=\dfrac{V_0}{V_i}$
+= 2
+~ Adiabatic compression heats the gas.
+> At the same volume $V_i$ the gas is now hotter, so its pressure is higher.
+> In fact $\dfrac{P_f}{P_i}=\left(\dfrac{V_0}{V_i}\right)^{\gamma-1}$.
+! An adiabatic curve is steeper than an isothermal one.
+@ pwb181-7|Electrostatics
+Charge $+Q$ is at the centre of a cube of side $a$. Another $+Q$ is outside, at distance $\dfrac a2$ beyond the centre of the face ABCD, on the line from the centre of the cube. The total flux out of the other five faces is:
+- $\dfrac Q{\varepsilon_0}$
+- $\dfrac{5Q}{6\varepsilon_0}$
+- $\dfrac{10Q}{6\varepsilon_0}$
+- zero
+= 1
+~ Treat each charge alone.
+> The centre charge sends $\dfrac{5Q}{6\varepsilon_0}$ through the five faces.
+> The outside charge sends $\dfrac Q{6\varepsilon_0}$ in through ABCD, and this all leaves through the other five.
+> The total is $\dfrac Q{\varepsilon_0}$.
+! The net flux of an outside charge is zero over the whole cube, not over five faces.
+@ pwb181-8|Electrostatics
+Four charges $+Q$ are put on four corners of a regular hexagon of side $a$. The greatest possible field at the centre is:
+- $\dfrac Q{4\pi\varepsilon_0a^2}$
+- $\dfrac{\sqrt2Q}{4\pi\varepsilon_0a^2}$
+- $\dfrac{\sqrt3Q}{4\pi\varepsilon_0a^2}$
+- $\dfrac{2Q}{4\pi\varepsilon_0a^2}$
+= 3
+~ Opposite charges cancel, so the field is that of the two empty corners, reversed.
+> The largest case without cancelling has the empty corners next to each other, at $60^\circ$.
+> $2\cos30^\circ=\sqrt3$.
+! Six equal charges would give zero.
+@ pwb181-10|Moving charges and magnetism
+A circular loop of radius $r$ is joined to a source without internal resistance, and its field at the centre is $B$. A loop of radius $2r$ made of the same wire is joined to the same source. The field at its centre is:
+- $\dfrac B2$
+- $\dfrac B4$
+- $2B$
+- $B$
+= 2
+~ $B=\dfrac{\mu_0I}{2r}$.
+> The resistance doubles, so the current is halved. The radius doubles too.
+> $\dfrac12\times\dfrac12=\dfrac14$.
+! The current changes along with the radius.
+@ pwb181-11|Alternating current
+A series LCR circuit carries the same current at $200$ Hz and at $800$ Hz. It resonates at:
+- $600$ Hz
+- $300$ Hz
+- $500$ Hz
+- $400$ Hz
+= 4
+~ Equal currents mean equal sizes of $X_L-X_C$.
+> This gives $\omega_1\omega_2=\dfrac1{LC}=\omega_0^2$.
+> $f_0=\sqrt{200\times800}=400$ Hz.
+! Use the geometric mean, not the average.
+@ pwb181-12|Capacitors
+A bulb, an uncharged capacitor, a battery and a switch are in series. After the switch is closed, the light of the bulb:
+- grows without limit
+- grows and then stays steady
+- rises sharply and then fades slowly
+- rises slowly and then fades
+= 3
+~ The current is greatest at the start, $\dfrac ER$.
+> As the capacitor charges, the current falls towards zero.
+! Once charged, a capacitor blocks a steady current.
+@ pwb181-13|Current electricity
+Resistors of $100$, $200$, $300$ and $400$ Ω form the sides of a square in any order. The greatest resistance possible across a diagonal is:
+- $210$ Ω
+- $240$ Ω
+- $300$ Ω
+- $250$ Ω
+= 4
+~ Two pairs in series are joined in parallel, and the sums add to $1000$ Ω.
+> $\dfrac{S_1S_2}{1000}$ is greatest when $S_1=S_2=500$ Ω.
+> That is possible: $100+400$ and $200+300$.
+! For a fixed sum, the product is greatest when the parts are equal.
+@ pwb181-14|Ray optics
+Light from a point source at $(0,1)$ is reflected by a plane mirror on the x-axis and passes through $(3,3)$. The path length is:
+- $5$
+- $\sqrt{13}$
+- $2\sqrt{13}$
+- $1+2\sqrt3$
+= 1
+~ Use the image of the source, $(0,-1)$.
+> The distance from $(0,-1)$ to $(3,3)$ is $\sqrt{9+16}=5$.
+! $\sqrt{13}$ is the direct distance without reflection.
+@ pwb181-15|Ray optics
+Two identical equiconvex glass lenses of focal length $f$ touch each other, and the gap between them is filled with water. The focal length $F$ of the combination is:
+- $F>f$
+- $\dfrac f2<F<f$
+- $F<\dfrac f2$
+- $F=f$
+= 2
+~ The water forms a concave lens.
+> Without it, $F=\dfrac f2$. The water lowers the power a little.
+> For one lens $P=\dfrac{2(\mu_g-1)}R$, and the water has $-\dfrac{2(\mu_w-1)}R$, which is smaller in size. So the total is more than $P$.
+! The water weakens the pair but cannot cancel a whole lens.
+@ pwb181-17|Atoms and nuclei
+A radioactive substance has a half-life of $3$ days. The fraction of the original nuclei that decays during the third day is about: ($2^{-2/3}=0.63$)
+- $0.63$
+- $0.5$
+- $0.37$
+- $0.13$
+= 4
+~ Subtract what is left after $3$ days from what is left after $2$ days.
+> $2^{-2/3}-2^{-1}=0.63-0.50=0.13$.
+! $0.5$ is the fraction that decays in all three days.
+@ pwb181-18|Dual nature of matter
+An electron accelerated from rest through $10000$ V has de Broglie wavelength $\lambda$. For a wavelength $2\lambda$ the voltage should be:
+- $20000$ V
+- $40000$ V
+- $5000$ V
+- $2500$ V
+= 4
+~ $\lambda\propto\dfrac1{\sqrt V}$.
+> Twice the wavelength needs one quarter of the voltage.
+! Half the voltage gives only $\sqrt2\lambda$.
+@ pwb181-19|Laws of motion
+Block $m_1$ lies on block $m_2$, which is on a table. A horizontal force that grows with time acts on the upper block, but the lower block never moves. The friction coefficients are $\mu_1$ between the blocks and $\mu_2$ with the table. The greatest possible $\dfrac{\mu_1}{\mu_2}$ is:
+- $\dfrac{m_2}{m_1}$
+- $\dfrac{m_1+m_2}{m_1}$
+- $\dfrac{m_1}{m_2}$
+- $\dfrac{m_1+m_2}{m_2}$
+= 2
+~ The upper block can push the lower one with at most $\mu_1m_1g$.
+> The table can hold it with at most $\mu_2(m_1+m_2)g$.
+> $\mu_1m_1\le\mu_2(m_1+m_2)$.
+! The table carries the weight of both blocks.
+@ pwb181-20|Moving charges and magnetism
+A light charged particle circles a heavy fixed charge of opposite sign at radius $r$. The magnetic field it makes at the centre varies as:
+- $\dfrac1r$
+- $\dfrac1{r^2}$
+- $r^{-3/2}$
+- $r^{-5/2}$
+= 4
+~ $B=\dfrac{\mu_0qv}{4\pi r^2}$.
+> $\dfrac{mv^2}r=\dfrac{k}{r^2}$ gives $v\propto r^{-1/2}$.
+> $B\propto r^{-5/2}$.
+! The speed also depends on $r$.
+@ pwb181-21|Electromagnetic induction
+A small rectangular loop moves away at constant speed from a long straight wire with a steady current, in the plane of the wire and at right angles to it. At time $t$ its distance is $vt$, much larger than its width. The emf varies as:
+- $\dfrac1{t^2}$
+- $\dfrac1t$
+- $\log t$
+- $\dfrac1{t^3}$
+= 1
+~ The flux is nearly $\dfrac{\mu_0I}{2\pi x}\times$ area.
+> $\phi\propto\dfrac1t$, so its rate of change is $\propto\dfrac1{t^2}$.
+! The emf depends on the change of flux, not on the flux.
+@ pwb181-22|Electrostatics
+$+Q$ is at A and $+4Q$ at B, a distance $d$ to the right of A. Between A and B, the potential on the line AB is least at a distance from A of:
+- $\dfrac d3$
+- $\dfrac{2d}3$
+- $\dfrac d5$
+- $\dfrac d2$
+= 1
+~ The potential is least where the field is zero.
+> $\dfrac1{x^2}=\dfrac4{(d-x)^2}$, so $d-x=2x$.
+! The point is nearer to the smaller charge.
+@ pwb181-23|Waves and sound
+The loudness of a sound heard by a listener rises and falls regularly. This can be because:
+- the strength of the source changes regularly
+- the source moves towards the listener
+- the listener moves away from the source
+- the source gives out two nearly equal frequencies
+=m 1,4
+~ Regular change needs a regular cause.
+> Two close frequencies give beats.
+> Motion in one direction only makes the sound steadily louder or softer and changes its pitch.
+! The Doppler effect changes the frequency. It does not make beats by itself.
+@ cwb181-3|Mole concept
+An electron has mass $9.108\times10^{-31}$ kg. The number of moles of electrons in $1$ kg is:
+- $6.023\times10^{23}$
+- $\dfrac1{9.108}\times10^{31}$
+- $\dfrac{6.023}{9.108}\times10^{54}$
+- $\dfrac1{9.108\times6.023}\times10^8$
+= 4
+~ Divide by the mass of one electron, then by $N_A$.
+> $\dfrac1{9.108\times10^{-31}\times6.023\times10^{23}}=\dfrac{10^8}{9.108\times6.023}$.
+! $\dfrac{10^{31}}{9.108}$ is the number of electrons, not of moles.
+@ cwb181-4|States of matter
+Equal masses of ethane and hydrogen are mixed in an empty vessel at $25^\circ$C. Hydrogen provides what fraction of the total pressure?
+- $1:2$
+- $1:1$
+- $1:16$
+- $15:16$
+= 4
+~ The share of pressure is the mole fraction.
+> For $30$ g each: ethane $1$ mol, hydrogen $15$ mol.
+! Equal masses are not equal moles.
+@ cwb181-5|Chemical thermodynamics
+A strong acid and a strong base give out $13.7$ kcal per mole of water formed. When $0.6$ mol HCl is added to $0.25$ mol NaOH, the heat given out is:
+- $3.425$ kcal
+- $8.22$ kcal
+- $11.645$ kcal
+- $13.7$ kcal
+= 1
+~ The smaller amount decides.
+> $0.25\times13.7=3.425$ kcal.
+! The extra acid gives no more heat.
+@ cwb181-6|Electrochemistry
+$E^\circ$ for $\mathrm{Zn\to Zn^{2+}+2e^-}$ is $+0.76$ V, and for $\mathrm{Fe\to Fe^{2+}+2e^-}$ it is $+0.41$ V. For $\mathrm{Fe^{2+}+Zn\to Zn^{2+}+Fe}$, $E^\circ$ is:
+- $-0.35$ V
+- $+0.35$ V
+- $+1.17$ V
+- $-1.17$ V
+= 2
+~ These are oxidation potentials. Iron is reduced, so its sign is changed.
+> $0.76-0.41=+0.35$ V.
+! Both values given are for oxidation, so do not add them.
+@ cwb181-7|Equilibrium
+$\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$ has constant $K_1$, $\mathrm{N_2+O_2\rightleftharpoons2NO}$ has $K_2$, and $\mathrm{H_2+\frac12O_2\rightleftharpoons H_2O}$ has $K_3$. For $\mathrm{2NH_3+\frac52O_2\rightleftharpoons2NO+3H_2O}$ the constant is:
+- $\dfrac{K_1K_2}{K_3}$
+- $\dfrac{K_2K_3^3}{K_1}$
+- $\dfrac{K_2K_3^2}{K_1}$
+- $K_1K_2K_3$
+= 2
+~ Build the equation from the three.
+> Reverse the first, add the second, and add three times the third.
+> The constants become $\dfrac1{K_1}$, $K_2$ and $K_3^3$, and they multiply.
+! Three times an equation means the cube of its constant.
+@ cwb181-8|Periodic properties
+Which set has a basic, an amphoteric and an acidic oxide, in that order?
+- $\mathrm{SO_2,\ P_2O_5,\ CO}$
+- $\mathrm{BaO,\ Al_2O_3,\ SO_2}$
+- $\mathrm{CaO,\ SiO_2,\ Al_2O_3}$
+- $\mathrm{CO_2,\ Al_2O_3,\ CO}$
+= 2
+~ Metals give basic oxides, and non-metals mostly acidic ones.
+> $\mathrm{Al_2O_3}$ reacts with both acids and bases.
+! CO is a neutral oxide.
+@ cwb181-9|d- and f-block elements
+Which outer configuration can show the highest oxidation state?
+- $(n-1)d^8ns^2$
+- $(n-1)d^5ns^2$
+- $(n-1)d^3ns^2$
+- $(n-1)d^5ns^1$
+= 2
+~ The highest state uses the $ns$ and the unpaired $(n-1)d$ electrons.
+> $d^5s^2$ gives $+7$, as in $\mathrm{MnO_4^-}$.
+> The others give up to $+5$ and $+6$, and $d^8s^2$ gives less.
+! More d electrons after $d^5$ do not raise the state, because they pair up.
+@ cwb181-10|s-block elements
+The carbonate that breaks up most easily on heating is:
+- $\mathrm{MgCO_3}$
+- $\mathrm{CaCO_3}$
+- $\mathrm{SrCO_3}$
+- $\mathrm{BeCO_3}$
+= 4
+~ A small cation pulls strongly on the large carbonate ion.
+> $\mathrm{Be^{2+}}$ is the smallest in the group.
+! Stability rises down the group.
+@ cwb181-12|p-block elements
+$\mathrm{SiCl_4}$ is hydrolysed much more easily than $\mathrm{CCl_4}$ mainly because:
+- the Si–Cl bond is weaker than the C–Cl bond
+- $\mathrm{SiCl_4}$ forms hydrogen bonds
+- $\mathrm{SiCl_4}$ is covalent
+- Si can have a coordination number above four
+= 4
+~ Silicon has empty 3d orbitals.
+> A water molecule can give a lone pair to Si before a Cl leaves. Carbon has no room for it.
+! Both chlorides are covalent, so that cannot be the reason.
+@ cwb181-13|Aldehydes and ketones
+The order of ease of hydrolysis of (I) $\mathrm{CH_3COCl}$, (II) $\mathrm{(CH_3CO)_2O}$, (III) $\mathrm{CH_3COOC_2H_5}$ and (IV) $\mathrm{CH_3CONH_2}$ is:
+- I > II > III > IV
+- IV > III > II > I
+- I > II > IV > III
+- II > I > IV > III
+= 1
+~ A better leaving group makes hydrolysis easier.
+> $\mathrm{Cl^->CH_3COO^->C_2H_5O^->NH_2^-}$.
+! Nitrogen gives its lone pair to the C=O group most easily, which makes amides stable.
+@ cwb181-14|Hydrocarbons
+$\mathrm{CH_3C\equiv CMgBr}$ is made from:
+- $\mathrm{CH_3C\equiv CBr}$ and $\mathrm{MgBr_2}$
+- $\mathrm{CH_3C\equiv CH}$ and $\mathrm{MgBr_2}$
+- $\mathrm{CH_3C\equiv CH}$ with KBr and Mg
+- $\mathrm{CH_3C\equiv CH}$ and $\mathrm{CH_3MgBr}$
+= 4
+~ The hydrogen on a triply bonded carbon is acidic.
+> The Grignard reagent takes it: $\mathrm{CH_3C\equiv CH+CH_3MgBr\to CH_3C\equiv CMgBr+CH_4}$.
+! $\mathrm{MgBr_2}$ is a salt and not a base.
+@ cwb181-15|Aldehydes and ketones
+The order of reactivity of (I) HCHO, (II) $\mathrm{(CH_3)_2CO}$, (III) $\mathrm{CH_3CHO}$ and (IV) $\mathrm{[(CH_3)_3C]_2CO}$ with ethylmagnesium iodide is:
+- I > III > II > IV
+- IV > III > II > I
+- I > II > IV > III
+- III > II > I > IV
+= 1
+~ Fewer and smaller groups on C=O make the attack easier.
+> No alkyl group, then one methyl, two methyls, and two bulky groups.
+! Alkyl groups also push electrons and make the carbon less positive.
+@ cwb181-19|Thermodynamics
+In a reversible adiabatic change of an ideal gas, $p\propto T^3$. The ratio $\gamma=\dfrac{C_p}{C_V}$ is:
+- $\dfrac32$
+- $\dfrac72$
+- $\dfrac53$
+- $\dfrac97$
+= 1
+~ In such a change $p\propto T^{\gamma/(\gamma-1)}$.
+> $\dfrac\gamma{\gamma-1}=3$ gives $\gamma=\dfrac32$.
+! Start from $pV^\gamma=$ constant and replace $V$.
+@ cwb181-20|Organic analysis
+A salt with ion X gives with dilute $\mathrm{H_2SO_4}$ a colourless, choking gas Y, which turns acidified $\mathrm{K_2Cr_2O_7}$ green. X and Y are:
+- $\mathrm{SO_3^{2-}}$ and $\mathrm{SO_2}$
+- $\mathrm{Cl^-}$ and HCl
+- $\mathrm{S^{2-}}$ and $\mathrm{H_2S}$
+- $\mathrm{CO_3^{2-}}$ and $\mathrm{CO_2}$
+= 1
+~ The gas reduces orange dichromate to green $\mathrm{Cr^{3+}}$.
+> $\mathrm{SO_2}$ smells of burning sulphur and is a reducing agent.
+! $\mathrm{H_2S}$ also reduces dichromate, but it smells of rotten eggs.
+@ cwb181-21|Hydrocarbons
+P adds $\mathrm{Br_2}$ to give $\mathrm{C_2H_4Br_2}$, which $\mathrm{NaNH_2}$ changes to Q. Q with dilute $\mathrm{H_2SO_4}$ and $\mathrm{HgSO_4}$ gives R, and R with Zn–Hg and HCl gives S. P, Q, R, S are:
+- ethene, ethyne, ethanal, ethane
+- ethane, ethyne, ethanal, ethene
+- ethene, ethyne, ethanal, ethanol
+- ethyne, ethane, ethene, ethanal
+= 1
+~ Follow each step.
+> Loss of two HBr gives ethyne, and adding water gives ethanal.
+> Clemmensen reduction changes CHO to $\mathrm{CH_3}$.
+! Zn–Hg with HCl gives the alkane, not the alcohol.
+@ cwb181-22|Mole concept
+A metal has specific heat $0.16$ cal/g °C, and its chloride has $65\%$ chlorine by mass. The chloride is:
+- MCl
+- $\mathrm{MCl_2}$
+- $\mathrm{MCl_3}$
+- $\mathrm{MCl_4}$
+= 2
+~ Dulong and Petit: atomic mass × specific heat ≈ $6.4$.
+> Atomic mass $\approx40$.
+> Equivalent mass $=\dfrac{35}{65}\times35.5=19.1$, so the valency is $\dfrac{40}{19.1}\approx2$.
+! The law is only approximate, so round the valency to a whole number.
+@ cwb181-23|Chemical thermodynamics
+Which are extensive variables?
+- Enthalpy
+- Pressure
+- Internal energy
+- Volume
+=m 1,3,4
+~ Extensive quantities depend on the amount of matter.
+> Joining two equal samples doubles enthalpy, internal energy and volume, but not pressure.
+! Enthalpy per mole would be intensive.
+@ cwb181-24|p-block elements
+In the white phosphorus molecule $\mathrm{P_4}$ there are:
+- six P–P single bonds
+- four P–P single bonds
+- four lone pairs
+- P–P–P angles of $60^\circ$
+=m 1,3,4
+~ The four atoms are at the corners of a tetrahedron.
+> A tetrahedron has six edges and triangular faces with angles of $60^\circ$.
+> Each P makes three bonds and keeps one lone pair.
+! The small angle causes strain, which makes white phosphorus very reactive.
+@ cwb181-25|Chemical bonding
+For the peroxide ion $\mathrm{O_2^{2-}}$, which are true?
+- It has five filled antibonding orbitals
+- It is diamagnetic
+- Its bond order is one
+- It has the same number of electrons as neon
+=m 2,3
+~ It has $18$ electrons, like $\mathrm{F_2}$.
+> Filled antibonding orbitals: $\sigma^*_{1s}$, $\sigma^*_{2s}$ and two $\pi^*_{2p}$, which is four.
+> Bond order $=\dfrac{10-8}2=1$, and all electrons are paired.
+! Neon has only $10$ electrons.
