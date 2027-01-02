@@ -1,0 +1,596 @@
+# JEE Main 2021 · 24 Feb, Shift 1
+@ m2102241-1|Indefinite integration
+If $\displaystyle\int\dfrac{\cos x-\sin x}{\sqrt{8-\sin2x}}\,dx=a\sin^{-1}\left(\dfrac{\sin x+\cos x}{b}\right)+c$, find $(a,b)$.
+- $(3,1)$
+- $(1,3)$
+- $(-1,3)$
+- $(1,-3)$
+= 2
+~ Put $u=\sin x+\cos x$, so that $\sin2x=u^2-1$.
+> $du=(\cos x-\sin x)\,dx$.
+> $8-\sin2x=9-u^2$, so the integral is $\displaystyle\int\dfrac{du}{\sqrt{9-u^2}}=\sin^{-1}\dfrac u3+c$.
+> So $a=1$ and $b=3$.
+! Writing $\sin2x=1-u^2$, which belongs to $u=\sin x-\cos x$.
+@ m2102241-2|Limits and continuity
+Let $f(x)=[x-1]\cos\left(\dfrac{2x-1}{2}\right)\pi$, where $[\cdot]$ is the greatest integer function. Then $f$ is
+- continuous at every real $x$
+- discontinuous at every integer
+- discontinuous only at $x=1$
+- continuous only at $x=1$
+= 1
+~ $[x-1]$ jumps only at integers, so check whether the cosine is zero there.
+> At $x=n$: $\cos\left(n\pi-\dfrac\pi2\right)=0$.
+> Near an integer $[x-1]$ stays bounded and the cosine tends to $0$, so both one-sided limits are $0=f(n)$.
+> Elsewhere both factors are continuous. So $f$ is continuous everywhere.
+! Assuming that a greatest integer factor always causes a break.
+@ m2102241-3|Differential equations
+A population follows $\dfrac{dP}{dt}=0.5P-450$ with $P(0)=850$. When does it become zero?
+- $\ln18$
+- $\dfrac12\ln18$
+- $2\ln18$
+- $\ln9$
+= 3
+~ Separate the variables after writing the right side as $\dfrac12(P-900)$.
+> $900-P=Ce^{t/2}$, and $P(0)=850$ gives $C=50$.
+> $P=0$ when $e^{t/2}=\dfrac{900}{50}=18$.
+> $t=2\ln18$.
+! Forgetting the factor $2$ that comes from the rate $0.5$.
+@ m2102241-4|Functions
+$f:\mathbb R\to\mathbb R$ is $f(x)=2x-1$, and $g:\mathbb R-\{1\}\to\mathbb R$ is $g(x)=\dfrac{x-\frac12}{x-1}$. The function $f(g(x))$ is
+- both one-one and onto
+- onto but not one-one
+- neither one-one nor onto
+- one-one but not onto
+= 4
+~ Simplify the composite function, then look for a missing value.
+> $f(g(x))=\dfrac{2x-1}{x-1}-1=\dfrac{x}{x-1}=1+\dfrac{1}{x-1}$.
+> Different $x$ give different values, so it is one-one.
+> It never equals $1$, so it is not onto $\mathbb R$.
+! Saying it is onto without checking the codomain, which is all of $\mathbb R$.
+@ m2102241-5|Application of derivatives
+On which interval is $f(x)=\dfrac{4x^3-3x^2}{6}-2\sin x+(2x-1)\cos x$ increasing?
+- $\left[\dfrac12,\infty\right)$
+- $\left(-\infty,\dfrac12\right]$
+- $\left[-\dfrac12,\infty\right)$
+- $\left(-\infty,-\dfrac12\right]$
+= 1
+~ Differentiate and factorise.
+> $f'(x)=2x^2-x-2\cos x+2\cos x-(2x-1)\sin x=(2x-1)(x-\sin x)$.
+> For $x\ge0$, $x-\sin x\ge0$, and for $x<0$ it is negative.
+> So $f'\ge0$ for $x\ge\dfrac12$, and also for $x\le0$. Of the given intervals only $\left[\dfrac12,\infty\right)$ fits.
+! Taking $x-\sin x$ as positive for all $x$.
+@ m2102241-6|Limits and continuity
+Evaluate $\displaystyle\lim_{x\to0^+}\dfrac{\displaystyle\int_0^{x^2}\sin\sqrt t\,dt}{x^3}$.
+- $0$
+- $\dfrac32$
+- $\dfrac{1}{15}$
+- $\dfrac23$
+= 4
+~ The form is $\dfrac00$; differentiate the top using the upper limit $x^2$.
+> The derivative of the top is $\sin x\cdot2x$ for $x>0$.
+> The limit is $\dfrac{2x\sin x}{3x^2}\to\dfrac23$.
+! Forgetting the factor $2x$ from the upper limit.
+@ m2102241-7|Permutations and combinations
+A committee is chosen from $6$ Indians and $8$ foreigners. It must have at least $2$ Indians, and twice as many foreigners as Indians. In how many ways can it be chosen?
+- $1050$
+- $575$
+- $560$
+- $1625$
+= 4
+~ List the allowed numbers of Indians and foreigners.
+> $2$ and $4$: ${}^6C_2\times{}^8C_4=15\times70=1050$.
+> $3$ and $6$: ${}^6C_3\times{}^8C_6=20\times28=560$.
+> $4$ and $8$: ${}^6C_4\times{}^8C_8=15$.
+> Total $=1625$.
+! Leaving out the last case, or stopping after the first.
+@ m2102241-8|Coordinate geometry
+A man walks on a straight line. The arithmetic mean of the reciprocals of its intercepts on the axes is $\dfrac14$. Stones are at $A(1,1)$, $B(2,2)$ and $C(4,4)$. Which stones are on his path?
+- $A$ only
+- $B$ only
+- $C$ only
+- All three
+= 2
+~ The condition on the intercepts fixes one point that the line must pass through.
+> Let the line be $\dfrac xa+\dfrac yb=1$. The condition is $\dfrac1a+\dfrac1b=\dfrac12$.
+> This says $\dfrac2a+\dfrac2b=1$, so $(2,2)$ is on the line.
+> For $(1,1)$ the sum would have to be $1$, and for $(4,4)$ it would have to be $\dfrac14$.
+! Taking the sum of the reciprocals as $\dfrac14$. That is their mean.
+@ m2102241-9|Quadratic equations
+Real numbers $p,q$ satisfy $p+q=2$ and $p^4+q^4=272$. They are the roots of
+- $x^2-2x+2=0$
+- $x^2-2x+8=0$
+- $x^2-2x-8=0$
+- $x^2-2x-16=0$
+= 3
+~ Write $p^4+q^4$ in terms of $p+q$ and $k=pq$.
+> $p^2+q^2=4-2k$, so $(4-2k)^2-2k^2=272$.
+> $k^2-8k-128=0$ gives $k=16$ or $k=-8$.
+> Real $p,q$ need $4-4k\ge0$, so $k=-8$. The equation is $x^2-2x-8=0$, with roots $4$ and $-2$.
+! Keeping $k=16$, for which the roots are not real.
+@ m2102241-10|Area under curves
+Find the area of the part of the circle $x^2+y^2=36$ that is outside the parabola $y^2=9x$.
+- $24\pi+3\sqrt3$
+- $12\pi+3\sqrt3$
+- $24\pi-3\sqrt3$
+- $12\pi-3\sqrt3$
+= 3
+~ Find the area inside both curves and take it from the circle.
+> They meet where $x^2+9x-36=0$, so $x=3$.
+> Common area $=2\left[\displaystyle\int_0^33\sqrt x\,dx+\int_3^6\sqrt{36-x^2}\,dx\right]=2\left[6\sqrt3+6\pi-\dfrac{9\sqrt3}{2}\right]=12\pi+3\sqrt3$.
+> Required area $=36\pi-12\pi-3\sqrt3=24\pi-3\sqrt3$.
+! Giving the common area itself.
+@ m2102241-11|Trigonometry
+For $0<x<\dfrac\pi2$, $e^{(\cos^2x+\cos^4x+\cos^6x+\cdots)\ln2}$ satisfies $t^2-9t+8=0$. Find $\dfrac{2\sin x}{\sin x+\sqrt3\cos x}$.
+- $\dfrac12$
+- $2\sqrt3$
+- $\dfrac32$
+- $\sqrt3$
+= 1
+~ Add up the infinite geometric series in the power.
+> The series is $\dfrac{\cos^2x}{1-\cos^2x}=\cot^2x$, so $t=2^{\cot^2x}$.
+> $t=1$ or $8$. As $\cot^2x>0$, $t=8$ and $\cot^2x=3$.
+> So $x=\dfrac\pi6$, and the value is $\dfrac{1}{\frac12+\frac32}=\dfrac12$.
+! Keeping $t=1$, which needs $x=\dfrac\pi2$.
+@ m2102241-12|Conic sections
+The midpoint of the segment from the focus of $y^2=4ax$ to a moving point of the parabola traces another parabola. What is the directrix of that parabola?
+- $x=a$
+- $x=0$
+- $x=-\dfrac a2$
+- $x=\dfrac a2$
+= 2
+~ Write the midpoint in terms of the parameter $t$ and remove $t$.
+> Midpoint: $h=\dfrac{a+at^2}{2}$, $k=\dfrac{2at}{2}=at$.
+> $k^2=a^2t^2=a(2h-a)=2a\left(h-\dfrac a2\right)$.
+> The vertex is $\left(\dfrac a2,0\right)$ and the vertex-to-directrix distance is $\dfrac a2$, so the directrix is $x=0$.
+! Giving the directrix as if the vertex were at the origin.
+@ m2102241-13|Matrices and determinants
+When is the system $3x-2y-kz=10$, $2x-4y-2z=6$, $x+2y-z=5m$ inconsistent?
+- $k=3,\ m=\dfrac45$
+- $k\ne3,\ m\in\mathbb R$
+- $k\ne3,\ m\ne\dfrac45$
+- $k=3,\ m\ne\dfrac45$
+= 4
+~ The determinant must be zero, and the equations must then disagree.
+> The determinant is $3(4+4)+2(-2+2)-k(4+4)=24-8k$, which is zero for $k=3$.
+> With $k=3$, the first equation minus the second is $x+2y-z=4$.
+> The third says $x+2y-z=5m$. They disagree when $5m\ne4$.
+! Stopping at $k=3$. With $m=\dfrac45$ there are infinitely many solutions.
+@ m2102241-14|Matrices and determinants
+Let $P=\begin{bmatrix}3&-1&-2\\2&0&\alpha\\3&-5&0\end{bmatrix}$ with $\alpha$ real, and let $Q=[q_{ij}]$ satisfy $PQ=kI_3$ for some non-zero real $k$. If $q_{23}=-\dfrac k8$ and $|Q|=\dfrac{k^2}{2}$, find $\alpha^2+k^2$.
+= 17
+~ $Q=kP^{-1}$, so use both the determinant and one cofactor.
+> $|P||Q|=k^3$ gives $|P|=2k$. Also $|P|=12\alpha+20$, so $k=6\alpha+10$.
+> $q_{23}=\dfrac{k\,C_{32}}{|P|}=\dfrac{C_{32}}{2}$, where $C_{32}=-(3\alpha+4)$.
+> $-\dfrac{3\alpha+4}{2}=-\dfrac k8$ gives $k=12\alpha+16$.
+> So $\alpha=-1$, $k=4$ and $\alpha^2+k^2=17$.
+! Using $C_{23}$ instead of $C_{32}$. The adjoint is the transpose of the cofactor matrix.
+@ m2102241-15|Application of derivatives
+Find the least $\alpha$ for which $\dfrac{4}{\sin x}+\dfrac{1}{1-\sin x}=\alpha$ has a solution in $\left(0,\dfrac\pi2\right)$.
+= 9
+~ The least $\alpha$ is the minimum value of the left side.
+> Let $s=\sin x$, $0<s<1$. The derivative is $-\dfrac{4}{s^2}+\dfrac{1}{(1-s)^2}=0$.
+> $2(1-s)=s$ gives $s=\dfrac23$.
+> The value is $6+3=9$.
+! Taking the other root, $s=2$, or adding the two separate minimum values.
+@ m2102241-16|Complex numbers
+Let $p$ and $q$ be the least and greatest real $\alpha$ for which $z+\alpha|z-1|+2i=0$ has a solution in complex $z$. Find $4(p^2+q^2)$.
+= 10
+~ Compare real and imaginary parts, then find the range of $\alpha^2$.
+> The imaginary part gives $y=-2$. The real part gives $x=-\alpha\sqrt{(x-1)^2+4}$.
+> $\alpha^2=\dfrac{x^2}{x^2-2x+5}$. Its derivative is zero at $x=0$ and $x=5$, and the greatest value is $\dfrac{25}{20}=\dfrac54$.
+> So $p=-\dfrac{\sqrt5}{2}$ and $q=\dfrac{\sqrt5}{2}$.
+> $4\left(\dfrac54+\dfrac54\right)=10$.
+! Using the value of $\alpha^2$ as $x\to\infty$, which is only $1$.
+@ m2102241-17|Inverse trigonometric functions
+Evaluate $\displaystyle\lim_{n\to\infty}\tan\left\{\sum_{r=1}^n\tan^{-1}\dfrac{1}{1+r+r^2}\right\}$.
+= 1
+~ Each term is a difference of two inverse tangents.
+> $\dfrac{1}{1+r(r+1)}=\dfrac{(r+1)-r}{1+r(r+1)}$, so the term is $\tan^{-1}(r+1)-\tan^{-1}r$.
+> The sum is $\tan^{-1}(n+1)-\tan^{-1}1\to\dfrac\pi2-\dfrac\pi4=\dfrac\pi4$.
+> $\tan\dfrac\pi4=1$.
+! Starting the telescoped sum from $\tan^{-1}0$.
+@ m2102241-18|Sets and relations
+$A$ is the set of three-digit numbers, $B=\{9k+2:k\in\mathbb N\}$ and $C=\{9k+l:k\in\mathbb N\}$ with $0<l<9$, $l\ne2$. The sum of all elements of $A\cap(B\cup C)$ is $274\times400$. Find $l$.
+= 5
+~ The two sets do not overlap, so add the two arithmetic series.
+> Three-digit numbers $9k+2$: $101,110,\dots,992$, which is $100$ terms with sum $50(1093)=54650$.
+> Three-digit numbers $9k+l$: $99+l,\dots,990+l$, also $100$ terms, with sum $50(1089+2l)$.
+> $274\times400=109600$, so $50(1089+2l)=54950$.
+> $1089+2l=1099$ and $l=5$.
+! Miscounting the terms. Each list has $100$ numbers.
+@ m2102241-19|Circles
+A diameter of the circle $x^2+y^2-2x-6y+6=0$ is a chord of another circle whose centre is $(2,1)$. Find the radius of the second circle.
+= 3
+~ The line from a circle's centre to the midpoint of a chord is at right angles to the chord.
+> The first circle has centre $(1,3)$ and radius $\sqrt{1+9-6}=2$.
+> The centre of the first circle is the midpoint of the chord. Its distance from $(2,1)$ is $\sqrt5$.
+> Radius $=\sqrt{5+4}=3$.
+! Using the full diameter $4$ in place of the half-chord $2$.
+@ m2102241-20|Definite integration
+For $a>2$, $\displaystyle\int_{-a}^{a}(|x|+|x-2|)\,dx=22$. Find $\displaystyle\int_a^{-a}(x+[x])\,dx$, where $[x]$ is the greatest integer function.
+= 3
+~ Find $a$ from areas, and mind the reversed limits in the second integral.
+> $\displaystyle\int_{-a}^a|x|\,dx=a^2$ and $\displaystyle\int_{-a}^a|x-2|\,dx=\dfrac{(a+2)^2+(a-2)^2}{2}=a^2+4$.
+> $2a^2+4=22$ gives $a=3$.
+> $\displaystyle\int_{-3}^3x\,dx=0$ and $\displaystyle\int_{-3}^3[x]\,dx=-3-2-1+0+1+2=-3$.
+> Reversing the limits gives $3$.
+! Missing that the limits run from $a$ down to $-a$, which gives $-3$.
+@ m2102241-21|Matrices and determinants
+How many $3\times3$ matrices $M$ with entries from $\{0,1,2\}$ have the sum of the diagonal elements of $M^TM$ equal to $7$?
+= 540
+~ The trace of $M^TM$ is the sum of the squares of all nine entries.
+> The squares can be $0$, $1$ or $4$, and they must add up to $7$.
+> Seven ones and two zeros: ${}^9C_7=36$.
+> One $2$, three ones and five zeros: $9\times{}^8C_3=504$.
+> Total $=540$.
+! Counting only the case with seven ones.
+@ m2102241-22|Probability
+$B_1,B_2,B_3$ are independent events. The probability that only $B_1$ occurs is $\alpha$, only $B_2$ is $\beta$, only $B_3$ is $\gamma$, and that none occurs is $p$. They satisfy $(\alpha-2\beta)p=\alpha\beta$ and $(\beta-3\gamma)p=2\beta\gamma$, and all the probabilities are in $(0,1)$. Find $\dfrac{P(B_1)}{P(B_3)}$.
+= 6
+~ Divide each "only" probability by $p$.
+> Let the probabilities be $x,y,z$. Then $\dfrac\alpha p=\dfrac{x}{1-x}$, so $\dfrac p\alpha=\dfrac1x-1$, and in the same way for the others.
+> Dividing the first condition by $\alpha\beta$: $\dfrac p\beta-\dfrac{2p}{\alpha}=1$, so $\dfrac1y-1-\dfrac2x+2=1$ and $x=2y$.
+> Dividing the second by $\beta\gamma$: $\dfrac p\gamma-\dfrac{3p}{\beta}=2$, so $\dfrac1z-1-\dfrac3y+3=2$ and $y=3z$.
+> $\dfrac xz=6$.
+! Taking $\alpha$ as $P(B_1)$ itself.
+@ p2102241-1|Electrostatics
+A cube of side $a$ has one corner at the origin and edges along the positive axes. A charge $-Q$ is at the origin and $+Q$ is at each of the other corners. Find the electric field at the centre of the cube.
+- $\dfrac{-2Q}{3\sqrt3\,\pi\varepsilon_0a^2}(\hat x+\hat y+\hat z)$
+- $\dfrac{2Q}{3\sqrt3\,\pi\varepsilon_0a^2}(\hat x+\hat y+\hat z)$
+- $\dfrac{Q}{3\sqrt3\,\pi\varepsilon_0a^2}(\hat x+\hat y+\hat z)$
+- $\dfrac{-Q}{3\sqrt3\,\pi\varepsilon_0a^2}(\hat x+\hat y+\hat z)$
+= 1
+~ Treat $-Q$ as $+Q$ and $-2Q$. Eight equal charges give no field at the centre.
+> Only $-2Q$ at the origin matters. Its distance from the centre is $\dfrac{\sqrt3\,a}{2}$.
+> $E=\dfrac{1}{4\pi\varepsilon_0}\cdot\dfrac{2Q}{3a^2/4}=\dfrac{2Q}{3\pi\varepsilon_0a^2}$, pointing towards the origin.
+> The unit vector from the origin to the centre is $\dfrac{\hat x+\hat y+\hat z}{\sqrt3}$, so $\vec E=-\dfrac{2Q}{3\sqrt3\,\pi\varepsilon_0a^2}(\hat x+\hat y+\hat z)$.
+! Using only $-Q$ instead of $-2Q$ for the leftover charge.
+@ p2102241-2|Oscillations
+A mass $M$ on a horizontal spring oscillates on a smooth table with amplitude $A$. As it passes the equilibrium position, a mass $m$ is gently put on it and sticks. What is the new amplitude?
+- $A\sqrt{\dfrac{M+m}{M}}$
+- $A\sqrt{\dfrac{M-m}{M}}$
+- $A\sqrt{\dfrac{M}{M+m}}$
+- $A\sqrt{\dfrac{M}{M-m}}$
+= 3
+~ Horizontal momentum is conserved when $m$ is added, and the speed is greatest at that point.
+> Before: $v=A\sqrt{\dfrac kM}$. After: $v'=\dfrac{Mv}{M+m}$.
+> The new amplitude is $A'=v'\sqrt{\dfrac{M+m}{k}}$.
+> $A'=\dfrac{M}{M+m}\cdot A\sqrt{\dfrac{M+m}{M}}=A\sqrt{\dfrac{M}{M+m}}$.
+! Conserving energy. Some is lost as $m$ is brought up to speed.
+@ p2102241-3|Current electricity
+The current through a wire is $i=\alpha_0t+\beta t^2$ with $\alpha_0=20$ A/s and $\beta=8\ \mathrm{A\,s^{-2}}$. How much charge crosses a section of the wire in the first $15$ s?
+- $2250$ C
+- $11250$ C
+- $2100$ C
+- $260$ C
+= 2
+~ Charge is the integral of current over time.
+> $q=\displaystyle\int_0^{15}(20t+8t^2)\,dt=10(15)^2+\dfrac83(15)^3$.
+> $q=2250+9000=11250$ C.
+! Multiplying the final current by the time.
+@ p2102241-4|Thermodynamics
+Match each process with its feature. (a) isothermal, (b) isochoric, (c) adiabatic, (d) isobaric. (i) pressure is constant, (ii) temperature is constant, (iii) volume is constant, (iv) heat content is constant.
+- a-i, b-iii, c-ii, d-iv
+- a-ii, b-iv, c-iii, d-i
+- a-iii, b-ii, c-i, d-iv
+- a-ii, b-iii, c-iv, d-i
+= 4
+~ The names tell which quantity stays fixed.
+> Isothermal: constant temperature. Isochoric: constant volume. Isobaric: constant pressure.
+> Adiabatic: no heat goes in or out.
+! Thinking that adiabatic means constant temperature.
+@ p2102241-5|Thermodynamics
+$n$ moles of an ideal gas at temperature $T$ and volume $V_1$ expand isothermally to $2V_1$, are then compressed at constant pressure back to $V_1$, and are then brought to the starting pressure at constant volume. Find the net work done by the gas in the cycle.
+- $nRT\left(\ln2-\dfrac12\right)$
+- $nRT\ln2$
+- $nRT\left(\ln2+\dfrac12\right)$
+- $0$
+= 1
+~ Add the work done in each step.
+> Isothermal step: $nRT\ln\dfrac{2V_1}{V_1}=nRT\ln2$.
+> Constant pressure step: $P_2(V_1-2V_1)=-P_2V_1$. Since $P_2(2V_1)=nRT$, this is $-\dfrac{nRT}{2}$.
+> Constant volume step: $0$.
+> Net work $=nRT\left(\ln2-\dfrac12\right)$.
+! Giving the compression a positive sign.
+@ p2102241-6|Thermal properties
+A cubical metal box of side $a$ is heated evenly by a small $\Delta T$. The coefficient of linear expansion is $\alpha$. By how much does the volume of the box increase?
+- $\dfrac43\pi a^3\alpha\,\Delta T$
+- $4a^3\alpha\,\Delta T$
+- $3a^3\alpha\,\Delta T$
+- $4\pi a^3\alpha\,\Delta T$
+= 3
+~ The coefficient of volume expansion is $3\alpha$.
+> $V=a^3$, so $\Delta V=3a^2\,\Delta a=3a^2(a\alpha\,\Delta T)$.
+> $\Delta V=3a^3\alpha\,\Delta T$.
+! Thinking that only the metal expands. The space inside grows in the same ratio.
+@ p2102241-7|Ray optics
+For a spherical convex mirror of radius of curvature $r$, the focal length $f$ is (with distances measured along the incoming light taken as positive)
+- $f=r$
+- $f=+\dfrac r2$
+- $f=-\dfrac r2$
+- $f=-r$
+= 2
+~ The focus of a spherical mirror is halfway between the pole and the centre of curvature.
+> For a convex mirror both the centre and the focus are behind the mirror, on the positive side.
+> So $f=+\dfrac r2$.
+! Using the sign for a concave mirror.
+@ p2102241-8|Wave optics
+In Young's experiment one slit is three times as wide as the other, and the amplitude of the light from a slit is proportional to its width. Find the ratio of the greatest to the least intensity in the pattern.
+- $2:1$
+- $3:1$
+- $1:4$
+- $4:1$
+= 4
+~ Here the amplitudes, not the intensities, are in the ratio $3:1$.
+> $\dfrac{I_{max}}{I_{min}}=\left(\dfrac{3+1}{3-1}\right)^2=4$.
+! Taking the intensities as $3:1$, which is the usual rule but not the one given here.
+@ p2102241-9|Gravitation
+Four particles of mass $1$ kg each move round a circle of radius $1$ m, equally spaced, under their mutual gravitational attraction. What is the speed of each?
+- $\dfrac12\sqrt{G(1+2\sqrt2)}$
+- $\sqrt{G(1+2\sqrt2)}$
+- $\sqrt{\dfrac G2(1+2\sqrt2)}$
+- $\sqrt{\dfrac G2(2\sqrt2-1)}$
+= 1
+~ The net gravitational pull towards the centre supplies the centripetal force.
+> Two neighbours are at distance $\sqrt2$ m: each pulls with $\dfrac G2$, and together they give $\dfrac{\sqrt2\,G}{2}$ towards the centre.
+> The opposite particle is at $2$ m and pulls with $\dfrac G4$.
+> $v^2=G\left(\dfrac{\sqrt2}{2}+\dfrac14\right)=\dfrac G4(2\sqrt2+1)$.
+> $v=\dfrac12\sqrt{G(1+2\sqrt2)}$.
+! Adding the pulls of the neighbours as numbers. They are at right angles.
+@ p2102241-10|Gravitation
+Two satellites have circular orbits round the same planet with periods $1$ hour and $8$ hours. Find the ratio of their angular speeds, first to second.
+- $1:8$
+- $1:4$
+- $2:1$
+- $8:1$
+= 4
+~ $\omega=\dfrac{2\pi}{T}$.
+> $\dfrac{\omega_1}{\omega_2}=\dfrac{T_2}{T_1}=\dfrac81$.
+! Bringing in Kepler's third law. It gives the ratio of the radii, which is not asked.
+@ p2102241-11|Mechanical properties of solids
+$Y$, $K$ and $\eta$ are the Young's modulus, bulk modulus and modulus of rigidity of a material. Which relation is correct?
+- $K=\dfrac{Y\eta}{9\eta-3Y}$
+- $Y=\dfrac{9K\eta}{2\eta+3K}$
+- $\eta=\dfrac{3YK}{9K+Y}$
+- $\dfrac1Y=\dfrac1K+\dfrac1\eta$
+= 1
+~ Remove Poisson's ratio from $Y=3K(1-2\sigma)$ and $Y=2\eta(1+\sigma)$.
+> $\dfrac{Y}{3K}=1-2\sigma$ and $\dfrac Y\eta=2+2\sigma$. Adding, $\dfrac{Y}{3K}+\dfrac Y\eta=3$.
+> $\dfrac{1}{3K}=\dfrac3Y-\dfrac1\eta=\dfrac{3\eta-Y}{Y\eta}$.
+> $K=\dfrac{Y\eta}{9\eta-3Y}$.
+! Misremembering the combined form $\dfrac9Y=\dfrac1K+\dfrac3\eta$.
+@ p2102241-12|Units and dimensions
+The work done by a gas molecule is $W=\alpha\beta^2e^{-\frac{x^2}{\alpha kT}}$, where $x$ is displacement, $k$ is the Boltzmann constant and $T$ is temperature. Find the dimensions of $\beta$.
+- $[\mathrm{M^0LT^0}]$
+- $[\mathrm{M^2LT^2}]$
+- $[\mathrm{MLT^{-2}}]$
+- $[\mathrm{MLT^{-1}}]$
+= 3
+~ The power of $e$ has no dimensions, and $\alpha\beta^2$ has the dimensions of work.
+> $[\alpha]=\dfrac{[x^2]}{[kT]}=\dfrac{\mathrm{L^2}}{\mathrm{ML^2T^{-2}}}=[\mathrm{M^{-1}T^2}]$.
+> $[\beta^2]=\dfrac{\mathrm{ML^2T^{-2}}}{\mathrm{M^{-1}T^2}}=[\mathrm{M^2L^2T^{-4}}]$.
+> $[\beta]=[\mathrm{MLT^{-2}}]$.
+! Forgetting to take the square root at the end.
+@ p2102241-13|Gravitation
+Two stars of masses $m$ and $2m$, a distance $d$ apart, go round their common centre of mass in free space. What is the period?
+- $2\pi\sqrt{\dfrac{3Gm}{d^3}}$
+- $\dfrac{1}{2\pi}\sqrt{\dfrac{d^3}{3Gm}}$
+- $2\pi\sqrt{\dfrac{d^3}{3Gm}}$
+- $2\pi\sqrt{\dfrac{d^3}{2Gm}}$
+= 3
+~ Gravity between the stars supplies the centripetal force of each.
+> The star of mass $m$ is at $\dfrac{2d}{3}$ from the centre of mass.
+> $\dfrac{G(m)(2m)}{d^2}=m\omega^2\cdot\dfrac{2d}{3}$, so $\omega^2=\dfrac{3Gm}{d^3}$.
+> $T=2\pi\sqrt{\dfrac{d^3}{3Gm}}$.
+! Using $d$ as the radius of the orbit.
+@ p2102241-14|Capacitors
+Two equal capacitors are joined first in series and then in parallel. Find the ratio of the equivalent capacitances, series to parallel.
+- $1:4$
+- $4:1$
+- $1:2$
+- $2:1$
+= 1
+~ Capacitors add directly in parallel and as reciprocals in series.
+> Series: $\dfrac C2$. Parallel: $2C$.
+> The ratio is $\dfrac{C/2}{2C}=\dfrac14$.
+! Using the rules for resistors, which gives $4:1$.
+@ p2102241-15|Rotational motion
+These bodies have the same mass and radius. $I_1$: thin ring about a diameter. $I_2$: disc about the axis through its centre at right angles to it. $I_3$: solid cylinder about its own axis. $I_4$: solid sphere about a diameter. Which is correct?
+- $I_1=I_2=I_3<I_4$
+- $I_1+I_3<I_2+I_4$
+- $I_1+I_2=I_3+\dfrac52I_4$
+- $I_1=I_2=I_3>I_4$
+= 4
+~ Write all four in terms of $MR^2$.
+> Ring about a diameter: $\dfrac12MR^2$. Disc: $\dfrac12MR^2$. Solid cylinder: $\dfrac12MR^2$.
+> Solid sphere: $\dfrac25MR^2$.
+> So $I_1=I_2=I_3>I_4$.
+! Using $MR^2$ for the ring. That is about its own axis, not a diameter.
+@ p2102241-16|Wave optics
+Unpolarised light passes through a polariser and then an analyser whose axis is parallel to it. The output is $100$ lumens. The analyser is turned by $30^\circ$ about the direction of the light. Find the new output in lumens.
+= 75
+~ Malus' law: $I=I_0\cos^2\theta$.
+> $I_0=100$ with the axes parallel.
+> $I=100\cos^230^\circ=100\times\dfrac34=75$.
+! Halving the light again. The polariser's effect is already in the $100$ lumens.
+@ p2102241-17|Conservation of momentum
+A ball moving at $9$ m/s hits an identical ball at rest. After the collision each ball moves at $30^\circ$ to the original direction, on opposite sides. Find the ratio of the speed of one ball to that of the other.
+= 1
+~ The momentum at right angles to the original direction stays zero.
+> $mv_1\sin30^\circ=mv_2\sin30^\circ$, so $v_1=v_2$.
+> The ratio is $1$.
+! Bringing in the $9$ m/s. It fixes the speeds ($3\sqrt3$ m/s each), not their ratio.
+@ p2102241-18|Electromagnetic waves
+An electromagnetic wave of frequency $5$ GHz travels in a medium whose relative permittivity and relative permeability are both $2$. Its speed is $x\times10^7$ m/s. Find $x$. Take $c=3\times10^8$ m/s.
+= 15
+~ $v=\dfrac{c}{\sqrt{\varepsilon_r\mu_r}}$.
+> $v=\dfrac{3\times10^8}{\sqrt4}=1.5\times10^8$ m/s $=15\times10^7$ m/s.
+! Trying to use the frequency. It does not affect the speed here.
+@ p2102241-19|Mechanical properties of fluids
+A hydraulic press lifts $100$ kg when a mass $m$ is on the smaller piston. The diameter of the larger piston is made $4$ times as large and that of the smaller piston is made $4$ times smaller. With the same $m$, how many kilograms can it lift?
+= 25600
+~ The pressure is the same in both arms, so the load lifted is $m$ times the ratio of areas.
+> The load varies as $\left(\dfrac{D}{d}\right)^2$.
+> $\dfrac Dd$ becomes $16$ times as large, so the load becomes $256$ times as large.
+> $256\times100=25600$ kg.
+! Scaling with the diameter instead of its square, which gives $1600$.
+@ p2102241-20|Laws of motion
+A rough surface has the vertical cross-section $y=\dfrac{x^2}{4}$, in metres, with $y$ upward. The coefficient of friction is $0.5$. Find the greatest height, in cm, at which a block at rest does not slip.
+= 25
+~ The block just stays when the slope equals the coefficient of friction.
+> $\dfrac{dy}{dx}=\dfrac x2=0.5$, so $x=1$ m.
+> $y=\dfrac14$ m $=25$ cm.
+! Using $\dfrac yx$ for the slope instead of the derivative.
+@ p2102241-21|Alternating current
+A radio needs $12$ V, which comes from a transformer run on the $220$ V mains. The secondary has $24$ turns. Treat the transformer as ideal. How many turns does the primary have?
+= 440
+~ The voltages are in the ratio of the turns.
+> $\dfrac{N_p}{N_s}=\dfrac{220}{12}$.
+> $N_p=24\times\dfrac{220}{12}=440$.
+! Inverting the ratio. A step-down transformer has more turns in the primary.
+@ p2102241-22|Laws of motion
+A $0.5$ kg block is held against a rough vertical wall by a horizontal force. The coefficient of static friction is $0.2$ and $g=10\ \mathrm{m/s^2}$. Find the least force, in newtons, that stops it from falling.
+= 25
+~ Friction holds the weight, and the normal force equals the applied force.
+> $\mu F\ge mg$.
+> $F=\dfrac{0.5\times10}{0.2}=25$ N.
+! Setting the applied force equal to the weight.
+@ p2102241-23|Dual nature of matter
+Statement I: two photons with equal linear momenta have equal wavelengths. Statement II: if the wavelength of a photon decreases, its momentum and its energy both decrease.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ For a photon $p=\dfrac h\lambda$ and $E=\dfrac{hc}{\lambda}$.
+> Equal $p$ means equal $\lambda$, so statement I is true.
+> A smaller $\lambda$ gives a larger $p$ and a larger $E$, so statement II is false.
+! Missing that both momentum and energy vary inversely with wavelength.
+@ c2102241-1|d- and f-block elements
+For which of these $3d$ metals is the electrode potential $E^\circ(\mathrm{M^{2+}/M})$ positive?
+- $\mathrm{Fe}$
+- $\mathrm{Co}$
+- $\mathrm{Cu}$
+- $\mathrm{Zn}$
+= 3
+~ A positive value means the metal does not set hydrogen free from dilute acids.
+> $E^\circ(\mathrm{Cu^{2+}/Cu})=+0.34$ V.
+> Copper needs much energy to form $\mathrm{Cu^{2+}}$, and its hydration energy does not make up for it.
+> Iron, cobalt and zinc all have negative values.
+! Choosing zinc, which has one of the more negative values.
+@ c2102241-2|Chemical bonding
+Which of these pairs have the same shape? (A) $\mathrm{SO_4^{2-}}$ and $\mathrm{CrO_4^{2-}}$, (B) $\mathrm{SiCl_4}$ and $\mathrm{TiCl_4}$, (C) $\mathrm{NH_3}$ and $\mathrm{NO_3^-}$, (D) $\mathrm{BCl_3}$ and $\mathrm{BrCl_3}$.
+- A and B only
+- A and C only
+- B and C only
+- C and D only
+= 1
+~ Find the shape of each species from its electron pairs.
+> A: both are tetrahedral. B: both are tetrahedral.
+> C: $\mathrm{NH_3}$ is pyramidal and $\mathrm{NO_3^-}$ is trigonal planar.
+> D: $\mathrm{BCl_3}$ is trigonal planar and $\mathrm{BrCl_3}$ is T-shaped.
+! Matching formulas of the same type without counting lone pairs.
+@ c2102241-3|Periodic properties
+Arrange $\mathrm{Mg}$, $\mathrm{Al}$, $\mathrm{Si}$, $\mathrm{P}$ and $\mathrm{S}$ in increasing order of first ionisation enthalpy.
+- Mg < Al < Si < S < P
+- Al < Mg < Si < S < P
+- Mg < Al < Si < P < S
+- Al < Mg < S < Si < P
+= 2
+~ It rises across the period, with two exceptions.
+> $\mathrm{Mg}$ has a filled $3s^2$ subshell, so its value is above that of $\mathrm{Al}$.
+> $\mathrm{P}$ has a half-filled $3p^3$ subshell, so its value is above that of $\mathrm{S}$.
+> The order is Al < Mg < Si < S < P.
+! Following the general trend and missing one of the two exceptions.
+@ c2102241-4|Biomolecules
+Which interaction keeps the $\alpha$-helix of a protein stable?
+- Ionic bonding
+- Van der Waals forces
+- Hydrogen bonding
+- Covalent bonding
+= 3
+~ The $\alpha$-helix is a secondary structure.
+> The $\mathrm{N{-}H}$ of each amino acid forms a hydrogen bond with the $\mathrm{C{=}O}$ of an amino acid in the next turn.
+> These bonds hold the coil in shape.
+! Choosing covalent bonding, which joins the amino acids in the chain.
+@ c2102241-5|Alcohols, phenols and ethers
+A compound is heated with phthalic anhydride and concentrated $\mathrm{H_2SO_4}$, and the product is treated with $\mathrm{NaOH}$. A pink colour appears. What is the compound?
+- Aniline
+- Benzoic acid
+- Toluene
+- Phenol
+= 4
+~ This is the phthalein dye test.
+> Two molecules of phenol join with one of phthalic anhydride to give phenolphthalein.
+> Phenolphthalein is pink in $\mathrm{NaOH}$.
+! Mixing it up with the azo dye test for aromatic amines.
+@ c2102241-6|d- and f-block elements
+In the borax bead test for copper: Statement I: colourless cupric metaborate is reduced to cuprous metaborate in a luminous flame. Statement II: cuprous metaborate is obtained by heating boric anhydride and copper sulphate in a non-luminous flame.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ The non-luminous flame is oxidising and the luminous flame is reducing.
+> In the non-luminous flame $\mathrm{CuSO_4+B_2O_3\to Cu(BO_2)_2+SO_3}$. This is cupric metaborate, so statement II is false.
+> Cupric metaborate is blue, not colourless, so statement I is false. The luminous flame turns it into colourless cuprous metaborate.
+! Missing the word "colourless", which makes statement I wrong.
+@ c2102241-7|p-block elements
+How many of these compounds are amphoteric: $\mathrm{BeO}$, $\mathrm{BaO}$, $\mathrm{Be(OH)_2}$, $\mathrm{Sr(OH)_2}$?
+= 2
+~ Beryllium behaves like aluminium; the other metals of group 2 do not.
+> $\mathrm{BeO}$ and $\mathrm{Be(OH)_2}$ react with both acids and bases.
+> $\mathrm{BaO}$ and $\mathrm{Sr(OH)_2}$ are basic.
+! Treating all the oxides and hydroxides of group 2 as basic.
+@ c2102241-8|Coordination compounds
+The stepwise stability constants of $\mathrm{[Cu(NH_3)_4]^{2+}}$ are $10^4$, $1.58\times10^3$, $5\times10^2$ and $10^2$. Its overall dissociation constant is $x\times10^{-12}$. Find $x$ to the nearest integer.
+= 1
+~ The overall stability constant is the product of the steps, and dissociation is its reciprocal.
+> $\beta_4=10^4\times1.58\times10^3\times5\times10^2\times10^2=7.9\times10^{11}$.
+> $K_d=\dfrac{1}{7.9\times10^{11}}=1.27\times10^{-12}$.
+> So $x=1$.
+! Adding the constants instead of multiplying them.
+@ c2102241-9|Atomic structure
+A proton and a $\mathrm{Li^{3+}}$ ion are accelerated from rest through the same potential. Take the mass of $\mathrm{Li^{3+}}$ as $8.3$ times that of the proton. The ratio $\dfrac{\lambda_{Li}}{\lambda_p}$ is $x\times10^{-1}$. Find $x$ to the nearest integer.
+= 2
+~ $\lambda=\dfrac{h}{\sqrt{2mqV}}$.
+> $\dfrac{\lambda_{Li}}{\lambda_p}=\sqrt{\dfrac{m_pq_p}{m_{Li}q_{Li}}}=\sqrt{\dfrac{1}{8.3\times3}}$.
+> This is $0.20=2\times10^{-1}$.
+! Forgetting the charge $+3e$, which gives $0.35$.
+@ c2102241-10|Equilibrium
+At $1990$ K and $1$ atm total pressure, a sample holds equal numbers of $\mathrm{Cl_2}$ molecules and $\mathrm{Cl}$ atoms. For $\mathrm{Cl_2(g)\rightleftharpoons2Cl(g)}$, $K_p=x\times10^{-1}$. Find $x$.
+= 5
+~ Equal numbers mean equal partial pressures.
+> $p(\mathrm{Cl_2})=p(\mathrm{Cl})=0.5$ atm.
+> $K_p=\dfrac{(0.5)^2}{0.5}=0.5=5\times10^{-1}$.
+! Forgetting to square the partial pressure of the atoms.
+@ c2102241-11|Solutions
+$9.45$ g of $\mathrm{ClCH_2COOH}$ in $500$ mL of water lowers the freezing point by $0.5\ ^\circ$C. The dissociation constant of the acid is $x\times10^{-3}$. Find $x$ to the nearest integer. Take $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$, the density of water as $1$ g/mL, and molarity equal to molality.
+= 36
+~ The freezing point gives $i$, $i$ gives the degree of dissociation, and that gives $K_a$.
+> Moles $=\dfrac{9.45}{94.5}=0.1$, so the molality is $0.2$.
+> $i=\dfrac{0.5}{1.86\times0.2}=1.344$, so $\alpha=0.344$.
+> $K_a=\dfrac{C\alpha^2}{1-\alpha}=\dfrac{0.2\times0.1184}{0.656}=0.0361=36\times10^{-3}$.
+! Using $K_a=C\alpha^2$. Here $\alpha$ is too large to ignore.
+@ c2102241-12|Mole concept
+$4.5$ g of a compound of molar mass $90$ g/mol is made into $250$ mL of aqueous solution. Its molarity is $x\times10^{-1}$ M. Find $x$.
+= 2
+~ Molarity is moles divided by litres.
+> Moles $=\dfrac{4.5}{90}=0.05$.
+> Molarity $=\dfrac{0.05}{0.250}=0.2$ M, so $x=2$.
+! Dividing by $250$ without changing to litres.
+@ c2102241-13|Chemical thermodynamics
+For $\mathrm{A(g)\to B(g)}$ the equilibrium constant is $100$ at $300$ K and $1$ atm. $\Delta G^\circ$ in J/mol is $-xR$. Find $x$. Take $\ln10=2.3$.
+= 1380
+~ $\Delta G^\circ=-RT\ln K$.
+> $\ln100=2\times2.3=4.6$.
+> $\Delta G^\circ=-R\times300\times4.6=-1380R$.
+! Using $\log K=2$ in place of $\ln K=4.6$.
+@ c2102241-14|Chemical kinetics
+Gaseous cyclobutene changes to butadiene by a first-order reaction with $k=3.3\times10^{-4}\ \mathrm{s^{-1}}$ at $153\ ^\circ$C. How many minutes does it take for $40\%$ of it to change? Round to the nearest integer.
+= 26
+~ $t=\dfrac1k\ln\dfrac{[A]_0}{[A]}$, with $60\%$ left.
+> $\ln\dfrac{100}{60}=0.511$.
+> $t=\dfrac{0.511}{3.3\times10^{-4}}=1548$ s.
+> In minutes this is $25.8\approx26$.
+! Using $40\%$ as the amount left.
