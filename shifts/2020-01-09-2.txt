@@ -1,0 +1,626 @@
+# JEE Main 2020 · 9 Jan, Shift 2
+@ p2001092-1|Dual nature of matter
+An electron (mass $m$, charge of size $e$) starts from rest in a constant electric field $E$. Ignoring relativity, the rate of change of its de Broglie wavelength at time $t$ is:
+- $-\dfrac h{eEt}$
+- $-\dfrac h{eE\sqrt t}$
+- $-\dfrac h{eEt^2}$
+- $\dfrac{eEt}h$
+= 3
+~ Write the wavelength as a function of time and differentiate.
+> The momentum is $p=eEt$.
+> $\lambda=\dfrac h{eEt}$, so $\dfrac{d\lambda}{dt}=-\dfrac h{eEt^2}$.
+! The question asks for the rate of change, not for $\lambda$ itself.
+@ p2001092-2|Ray optics
+A point source of light is at some depth in a wide tank of water of refractive index $\dfrac43$. Ignore absorption and reflection at the bottom. The percentage of its light that comes out of the surface is about:
+- $17\%$
+- $34\%$
+- $50\%$
+- $21\%$
+= 1
+~ Only light inside a cone of half-angle equal to the critical angle comes out.
+> $\sin C=\dfrac34$, so $\cos C=\dfrac{\sqrt7}4=0.661$.
+> The fraction of the sphere covered by the cone is $\dfrac{1-\cos C}2=0.169\approx17\%$.
+! The light spreads over a full sphere, so divide by $4\pi$, not by $2\pi$.
+@ p2001092-3|Moving charges and magnetism
+A long solenoid of radius $R$ has $n$ turns per unit length and carries a current $I$. An electron (charge $e$, mass $m$) is fired from a point on its axis along a radius with speed $v$. The largest $v$ for which it does not hit the wall is:
+- $\dfrac{e\mu_0nIR}{4m}$
+- $\dfrac{e\mu_0nIR}m$
+- $\dfrac{e\mu_0nIR}{2m}$
+- $\dfrac{2e\mu_0nIR}m$
+= 3
+~ The path is a circle through the axis. In the limiting case it just touches the wall.
+> The diameter of the circle then equals $R$, so its radius is $\dfrac R2$.
+> $\dfrac{mv}{eB}=\dfrac R2$ with $B=\mu_0nI$.
+> $v=\dfrac{e\mu_0nIR}{2m}$.
+! The radius of the path is $\dfrac R2$, not $R$.
+@ p2001092-4|Mechanical properties of solids
+Two steel wires of equal length are stretched by equal loads. Their elastic energies per unit volume are in the ratio $1:4$. Their diameters are in the ratio:
+- $1:2$
+- $2:1$
+- $1:\sqrt2$
+- $\sqrt2:1$
+= 4
+~ Energy per unit volume is $\dfrac{\sigma^2}{2Y}$, and $\sigma\propto\dfrac1{d^2}$.
+> So $u\propto\dfrac1{d^4}$.
+> $\dfrac{d_1}{d_2}=\left(\dfrac{u_2}{u_1}\right)^{1/4}=4^{1/4}=\sqrt2$.
+! The energy goes as $d^{-4}$, and the wire with less energy is the thicker one.
+@ p2001092-5|Electromagnetic waves
+A plane wave travels along $\dfrac{\hat i+\hat j}{\sqrt2}$. Its electric field is $\vec E=E_0\hat k\cos\phi$ with $\phi=\omega t-k\dfrac{\hat i+\hat j}{\sqrt2}\cdot\vec r$ and $E_0>0$. With $B_0>0$, its magnetic field is:
+- $B_0\dfrac{\hat i-\hat j}{\sqrt2}\cos\phi$
+- $B_0\dfrac{\hat j-\hat i}{\sqrt2}\cos\phi$
+- $B_0\dfrac{\hat i+\hat j}{\sqrt2}\cos\phi$
+- $B_0\hat k\cos\phi$
+= 1
+~ The direction of $\vec B$ is that of $\hat n\times\vec E$, where $\hat n$ is the direction of travel.
+> $\dfrac{\hat i+\hat j}{\sqrt2}\times\hat k=\dfrac{-\hat j+\hat i}{\sqrt2}$.
+> So $\vec B=B_0\dfrac{\hat i-\hat j}{\sqrt2}\cos\phi$.
+! Check with $\vec E\times\vec B$: it must point along the direction of travel.
+@ p2001092-6|Kinetic theory
+Argon has atomic radius $0.07$ nm and atomic mass $40$. Xenon has atomic radius $0.1$ nm and atomic mass $140$. Both gases have the same number density and temperature. The ratio of the mean free time of argon to that of xenon is closest to:
+- $4.67$
+- $2.3$
+- $1.83$
+- $1.09$
+= 4
+~ Mean free time is mean free path divided by speed, so $\tau\propto\dfrac{\sqrt M}{r^2}$.
+> $\dfrac{\tau_{Ar}}{\tau_{Xe}}=\sqrt{\dfrac{40}{140}}\times\left(\dfrac{0.1}{0.07}\right)^2$.
+> $=0.535\times2.04=1.09$.
+! The speed varies as $\dfrac1{\sqrt M}$, so the heavier gas gets a longer time from this factor.
+@ p2001092-7|Waves and sound
+A wire fixed at both ends has mass per unit length $6.0\times10^{-3}$ kg/m and is under a tension of $540$ N. Two of its resonant frequencies, one next to the other, are $420$ Hz and $490$ Hz. Its length in metres is about:
+- $8.1$
+- $2.1$
+- $1.1$
+- $5.1$
+= 2
+~ Resonant frequencies next to each other differ by the fundamental, $\dfrac v{2L}$.
+> $v=\sqrt{\dfrac{540}{6\times10^{-3}}}=300$ m/s.
+> $\dfrac{300}{2L}=70$, so $L=2.14$ m.
+! Do not take $420$ Hz as the fundamental.
+@ p2001092-8|Gravitation
+Planet A has mass $M$ and radius $R$. Planet B has half the mass and half the radius of A. Their escape velocities are in the ratio $\dfrac{v_A}{v_B}=\dfrac n4$. The value of $n$ is:
+- $3$
+- $1$
+- $2$
+- $4$
+= 4
+~ $v=\sqrt{\dfrac{2GM}R}$ depends only on $\dfrac MR$.
+> $\dfrac MR$ is the same for both planets.
+> The ratio is $1=\dfrac44$, so $n=4$.
+! The ratio is $1$, but $n$ is $4$.
+@ p2001092-9|Mechanical properties of fluids
+A small droplet of density $d$ floats exactly half under the surface of a liquid of density $\rho$ and surface tension $T$. Take the surface tension as an upward force round the circle of contact. The radius of the droplet is:
+- $\sqrt{\dfrac{2T}{3(d+\rho)g}}$
+- $\sqrt{\dfrac T{(d+\rho)g}}$
+- $\sqrt{\dfrac T{(d-\rho)g}}$
+- $\sqrt{\dfrac{3T}{(2d-\rho)g}}$
+= 4
+~ Weight is balanced by the buoyant force on half the volume and the surface tension force.
+> $\dfrac43\pi r^3dg=\dfrac23\pi r^3\rho g+2\pi rT$.
+> $\dfrac{r^2g}3(2d-\rho)=T$.
+> $r=\sqrt{\dfrac{3T}{(2d-\rho)g}}$.
+! The line of contact is a circle of length $2\pi r$, and only half the volume is under the liquid.
+@ p2001092-10|Oscillations
+A small circular loop of mass $m$ and radius $a$ carries a current $I$. It rests in a uniform field $B$ normal to its plane, in stable equilibrium. It is turned slightly about a diameter and released. Its period is:
+- $\sqrt{\dfrac{2m}{IB}}$
+- $\sqrt{\dfrac{\pi m}{IB}}$
+- $\sqrt{\dfrac{\pi m}{2IB}}$
+- $\sqrt{\dfrac{2\pi m}{IB}}$
+= 4
+~ The restoring torque is $MB\theta$, with $M=I\pi a^2$.
+> The moment of inertia of the ring about a diameter is $\dfrac12ma^2$.
+> $T=2\pi\sqrt{\dfrac{ma^2/2}{I\pi a^2B}}=2\pi\sqrt{\dfrac m{2\pi IB}}$.
+> $T=\sqrt{\dfrac{2\pi m}{IB}}$.
+! Use the moment of inertia about a diameter, not about the axis of the ring.
+@ p2001092-11|Conservation of momentum
+A particle of mass $m$ is thrown from the ground at speed $u$ at $\dfrac\pi3$ to the horizontal. At its highest point it meets an identical particle moving at $u\hat i$ in the same horizontal direction, and they stick together. The horizontal distance covered by the joined mass before it reaches the ground is:
+- $\dfrac{3\sqrt3}8\dfrac{u^2}g$
+- $2\sqrt2\dfrac{u^2}g$
+- $\dfrac{3\sqrt2}4\dfrac{u^2}g$
+- $\dfrac58\dfrac{u^2}g$
+= 1
+~ Conserve horizontal momentum at the top, then treat the rest as a horizontal throw.
+> At the top the first particle has speed $\dfrac u2$, so $v=\dfrac{u/2+u}2=\dfrac{3u}4$.
+> Time to fall equals the time to rise: $\dfrac{u\sin60^\circ}g=\dfrac{\sqrt3u}{2g}$.
+> Distance $=\dfrac{3u}4\cdot\dfrac{\sqrt3u}{2g}=\dfrac{3\sqrt3u^2}{8g}$.
+! The first particle is not at rest at the top. It keeps its horizontal speed.
+@ p2001092-12|Alternating current
+In an AC circuit the voltage is $V=20\sin(\omega t)$ volt and the current is $I=2\sin\left(\omega t+\dfrac\pi3\right)$ ampere. The average power is:
+- $10$ W
+- $20$ W
+- $5$ W
+- $15.5$ W
+= 1
+~ $P=\dfrac12V_0I_0\cos\phi$.
+> $P=\dfrac12\times20\times2\times\cos60^\circ=10$ W.
+! The values given are peak values, so the factor $\dfrac12$ is needed.
+@ p2001092-13|Rotational motion
+A rod of length $L$ has linear density $\rho(x)=a+b\left(\dfrac xL\right)^2$ for $0\le x\le L$. Its centre of mass is at $x$ equal to:
+- $\dfrac32\left(\dfrac{2a+b}{3a+b}\right)L$
+- $\dfrac32\left(\dfrac{a+b}{2a+b}\right)L$
+- $\dfrac34\left(\dfrac{2a+b}{3a+b}\right)L$
+- $\dfrac43\left(\dfrac{a+b}{2a+3b}\right)L$
+= 3
+~ $x_{cm}=\dfrac{\int x\rho\,dx}{\int\rho\,dx}$.
+> $\displaystyle\int_0^L\rho\,dx=L\left(a+\dfrac b3\right)=\dfrac L3(3a+b)$.
+> $\displaystyle\int_0^Lx\rho\,dx=L^2\left(\dfrac a2+\dfrac b4\right)=\dfrac{L^2}4(2a+b)$.
+> $x_{cm}=\dfrac34\left(\dfrac{2a+b}{3a+b}\right)L$.
+! Check with $b=0$: the answer must be $\dfrac L2$.
+@ p2001092-14|Motion in a plane
+A particle leaves the origin at $t=0$ with velocity $3.0\hat i$ m/s and has a constant acceleration $(6\hat i+4\hat j)$ m/s². Its $x$-coordinate in metres when $y=32$ m is:
+- $40$
+- $32$
+- $50$
+- $60$
+= 4
+~ Use the $y$ motion to get the time, then the $x$ motion.
+> $32=\dfrac12(4)t^2$, so $t=4$ s.
+> $x=3(4)+\dfrac12(6)(16)=60$ m.
+! There is no starting velocity along $y$.
+@ p2001092-15|Circular motion
+A mass $m$ on a spring of constant $k$ and natural length $l$ is at rest on a smooth horizontal disc. The other end of the spring is fixed at the centre of the disc. The mass now turns with the disc at angular speed $\omega$, with $k\gg m\omega^2$. The relative change in the length of the spring is:
+- $\dfrac{m\omega^2}{3k}$
+- $\dfrac{m\omega^2}k$
+- $\dfrac{2m\omega^2}k$
+- $\sqrt{\dfrac23}\dfrac{m\omega^2}k$
+= 2
+~ The spring force gives the centripetal force at radius $l+x$.
+> $kx=m\omega^2(l+x)$.
+> $\dfrac xl=\dfrac{m\omega^2}{k-m\omega^2}\approx\dfrac{m\omega^2}k$.
+! The radius of the circle is the stretched length. Drop the small term only at the end.
+@ p2001092-16|Atoms and nuclei
+It takes $9$ Rydberg of energy to ionise a hydrogen-like ion from its ground state. The wavelength in nm emitted when its electron goes from the second excited state to the ground state is:
+- $35.8$
+- $11.4$
+- $8.6$
+- $24.2$
+= 2
+~ The ionisation energy is $Z^2$ Rydberg, so $Z=3$.
+> The second excited state is $n=3$.
+> $\Delta E=9\left(1-\dfrac19\right)=8$ Rydberg $=108.8$ eV.
+> $\lambda=\dfrac{1240}{108.8}=11.4$ nm.
+! The second excited state is $n=3$, not $n=2$.
+@ p2001092-17|Wave optics
+In a double-slit experiment, $15$ fringes fill a part of the screen with light of $500$ nm. With light of wavelength $\lambda$, $10$ fringes fill the same part. Find $\lambda$ in nm.
+= 750
+~ Fringe width varies as the wavelength, and the total width is the same.
+> $15\times500=10\lambda$.
+> $\lambda=750$ nm.
+! Fewer fringes mean wider fringes, so the wavelength is longer.
+@ p2001092-18|Thermodynamics
+One mole of an ideal diatomic gas ($\gamma=1.4$) at $300$ K is compressed slowly and adiabatically from $V_1$ to $V_2=\dfrac{V_1}{16}$. It then expands at constant pressure to $2V_2$. Find its final temperature in K, to the nearest whole number.
+= 1819
+~ Use $TV^{\gamma-1}$ constant for the first step and $T\propto V$ for the second.
+> After compression: $T_2=300\times16^{0.4}=300\times3.0314=909.4$ K.
+> At constant pressure the volume doubles, so $T_3=2T_2=1818.9\approx1819$ K.
+! Round only at the end. Rounding $16^{0.4}$ to $3$ gives $1800$.
+@ p2001092-19|Current electricity
+In a metre bridge, a wire of resistance $R$ is in the left gap and a standard resistance $S$ is in the right gap. The balance point is $25$ cm from the left end. The wire $R$ is replaced by one of the same material with half the length and half the diameter. Find the new balance length in cm from the left end.
+= 40
+~ Find $\dfrac RS$ from the first balance, then how $R$ changes.
+> $\dfrac RS=\dfrac{25}{75}=\dfrac13$.
+> $R\propto\dfrac l{d^2}$, so the new resistance is $\dfrac{1/2}{1/4}R=2R$.
+> $\dfrac{l'}{100-l'}=\dfrac23$, so $l'=40$ cm.
+! Half the diameter gives a quarter of the area.
+@ c2001092-1|p-block elements
+Two samples of $5$ g of zinc are treated separately with excess dilute HCl and with excess aqueous NaOH. The volumes of H$_2$ given off are in the ratio:
+- $2:1$
+- $1:2$
+- $1:1$
+- $1:4$
+= 3
+~ In both reactions one Zn atom loses two electrons and gives one H$_2$.
+> $\mathrm{Zn+2HCl\to ZnCl_2+H_2}$.
+> $\mathrm{Zn+2NaOH+2H_2O\to Na_2[Zn(OH)_4]+H_2}$.
+> Equal moles of Zn give equal volumes of H$_2$.
+! Zinc is amphoteric, so it does give H$_2$ with a strong base.
+@ c2001092-2|Equilibrium
+The $K_{sp}$ of Cr(OH)$_3$ at $298$ K is $6\times10^{-31}$. Ignoring the OH$^-$ from water, $[\mathrm{OH^-}]$ in its saturated solution is:
+- $(18\times10^{-31})^{1/4}$
+- $(18\times10^{-31})^{1/2}$
+- $(2.22\times10^{-31})^{1/4}$
+- $(4.86\times10^{-29})^{1/4}$
+= 1
+~ Write $K_{sp}$ in terms of $[\mathrm{OH^-}]$ alone.
+> $[\mathrm{Cr^{3+}}]=\dfrac{[\mathrm{OH^-}]}3$.
+> $K_{sp}=\dfrac{[\mathrm{OH^-}]^4}3=6\times10^{-31}$.
+> $[\mathrm{OH^-}]=(18\times10^{-31})^{1/4}$.
+! $(2.22\times10^{-32})^{1/4}$ would be the solubility. $[\mathrm{OH^-}]$ is three times that.
+@ c2001092-3|p-block elements
+Which of these statements are right?
+(a) Lithium has the highest hydration enthalpy among the alkali metals. (b) LiCl does not dissolve in pyridine. (c) Lithium does not form an ethynide with ethyne. (d) Lithium and magnesium react slowly with water.
+- (a), (b) and (d)
+- (b) and (c)
+- (a), (c) and (d)
+- (a) and (d)
+= 3
+~ The very small Li$^+$ ion makes lithium unlike the rest of its group and like magnesium.
+> (a) The smallest ion is hydrated most strongly. Right.
+> (b) LiCl is partly covalent and dissolves in pyridine. Wrong.
+> (c) and (d) are both known features of lithium. Right.
+! LiCl dissolves in several organic solvents, unlike NaCl.
+@ c2001092-4|Periodic properties
+The first and second ionisation enthalpies of a metal are $496$ and $4560$ kJ/mol. The moles of HCl and of H$_2$SO$_4$ needed to neutralise $1$ mol of its hydroxide are:
+- $1$ and $2$
+- $1$ and $0.5$
+- $1$ and $1$
+- $2$ and $0.5$
+= 2
+~ A large jump after the first value shows that the metal has one valence electron.
+> The hydroxide is MOH, with one OH$^-$ per formula unit.
+> HCl gives one H$^+$, so $1$ mol. H$_2$SO$_4$ gives two, so $0.5$ mol.
+! H$_2$SO$_4$ is dibasic, so less of it is needed.
+@ c2001092-5|Coordination compounds
+Arrange by spin-only magnetic moment: (I) $[\mathrm{Cr(H_2O)_6}]\mathrm{Br_2}$, (II) $\mathrm{Na_4[Fe(CN)_6]}$, (III) $\mathrm{Na_3[Fe(C_2O_4)_3]}$ with $\Delta_0>P$, (IV) $\mathrm{(Et_4N)_2[CoCl_4]}$.
+- III > I > II > IV
+- III > I > IV > II
+- I > IV > III > II
+- II = I > IV > III
+= 3
+~ Count the unpaired electrons in each.
+> I: Cr$^{2+}$, $d^4$ high spin: $4$. II: Fe$^{2+}$, $d^6$ low spin: $0$.
+> III: Fe$^{3+}$, $d^5$ low spin as $\Delta_0>P$: $1$.
+> IV: Co$^{2+}$, $d^7$ tetrahedral: $3$.
+! The condition $\Delta_0>P$ makes III low spin, so it has $1$ unpaired electron and not $5$.
+@ c2001092-6|p-block elements
+$\mathrm{B_3N_3H_3Cl_3}$ (A) reacts with LiBH$_4$ in THF to give "inorganic benzene" (B). A reacts with C to give $\mathrm{B_3N_3H_3(CH_3)_3}$. B and C are:
+- Boron nitride and MeBr
+- Diborane and MeMgBr
+- Borazine and MeBr
+- Borazine and MeMgBr
+= 4
+~ Inorganic benzene is the common name of borazine, B$_3$N$_3$H$_6$.
+> LiBH$_4$ supplies H$^-$ to replace the Cl on boron.
+> To put CH$_3$ on boron we need a source of CH$_3^-$, which is the Grignard reagent MeMgBr.
+! In MeBr the carbon is electron-poor, so it cannot replace Cl on electron-poor boron.
+@ c2001092-7|Coordination compounds
+For which isomer(s) of $[\mathrm{Co(NH_3)_4Cl_2}]^+$ is there a Cl–Co–Cl angle of $90^\circ$?
+- Cis only
+- Trans only
+- Meridional and trans
+- Cis and trans
+= 1
+~ In an octahedron, neighbouring positions are at $90^\circ$ and opposite ones at $180^\circ$.
+> In the cis isomer the two Cl are neighbours: $90^\circ$.
+> In the trans isomer they are opposite: $180^\circ$.
+! The names facial and meridional are for MA$_3$B$_3$ complexes, not for this one.
+@ c2001092-8|Electrochemistry
+Which has the lowest ionic conductance at $298$ K?
+- Distilled water
+- Sea water
+- Saline water for injection
+- Well water
+= 1
+~ Conductance depends on the number of ions in the water.
+> Distilled water has almost no dissolved salts.
+> The other three all hold dissolved ions.
+! Distilled water still conducts a little, due to H$^+$ and OH$^-$.
+@ c2001092-9|Chemical bonding
+The number of $sp^2$ hybrid orbitals in one molecule of benzene is:
+- $18$
+- $24$
+- $6$
+- $12$
+= 1
+~ Each carbon atom is $sp^2$ hybridised.
+> Each has $3$ hybrid orbitals.
+> $6\times3=18$.
+! Do not count the $6$ unhybridised $p$ orbitals or the $1s$ orbitals of H.
+@ c2001092-10|Haloalkanes and haloarenes
+Which has the shortest C–Cl bond?
+- $\mathrm{Cl-CH=CH_2}$
+- $\mathrm{Cl-CH=CH-CH_3}$
+- $\mathrm{Cl-CH=CH-OCH_3}$
+- $\mathrm{Cl-CH=CH-NO_2}$
+= 4
+~ The more the Cl lone pair is shared with the C=C, the more double-bond character the C–Cl bond has.
+> NO$_2$ pulls electrons through the C=C and so draws in the lone pair of Cl.
+> CH$_3$ and OCH$_3$ push electrons in and reduce this effect.
+! The electron-withdrawing group strengthens the C–Cl bond here. It does not weaken it.
+@ c2001092-11|Solutions
+Biochemical oxygen demand (BOD) is the amount of oxygen needed:
+- For the photochemical breakdown of waste in $1$ m³ of water
+- By anaerobic bacteria to break down inorganic waste
+- By bacteria to break down the organic waste in a given volume of water
+- To sustain life in a water body
+= 3
+~ BOD measures how much organic matter bacteria can break down using oxygen.
+> Aerobic bacteria use dissolved oxygen for this.
+> A higher BOD means more polluted water.
+! Anaerobic bacteria do not use oxygen at all.
+@ c2001092-12|Biomolecules
+Which polymer is made from monomers that are chiral?
+- Buna-N
+- Neoprene
+- Nylon 6,6
+- PHBV
+= 4
+~ Look for a carbon with four different groups in the monomer.
+> PHBV is made from 3-hydroxybutanoic acid and 3-hydroxypentanoic acid.
+> In both, C3 carries H, OH, CH$_2$COOH and an alkyl group, so it is chiral.
+! The monomers of the other three have no carbon with four different groups.
+@ c2001092-13|Biomolecules
+Three substances give these tests. A: Molisch positive, Barfoed negative, Biuret negative. B: Molisch positive, Barfoed positive, Biuret negative. C: Molisch negative, Barfoed negative, Biuret positive. A, B and C are:
+- Lactose, glucose, albumin
+- Lactose, glucose, alanine
+- Lactose, fructose, alanine
+- Glucose, sucrose, albumin
+= 1
+~ Molisch shows carbohydrates, Barfoed shows monosaccharides, and Biuret shows peptide bonds.
+> A is a carbohydrate but not a monosaccharide: lactose.
+> B is a monosaccharide: glucose.
+> C has peptide bonds: albumin.
+! Alanine is a single amino acid with no peptide bond, so it fails the Biuret test.
+@ c2001092-14|d- and f-block elements
+Find the total number of bonds between chromium and oxygen atoms in one chromate ion and one dichromate ion together. Count a double bond as one bond.
+= 12
+~ Count the Cr–O links in each structure.
+> $\mathrm{CrO_4^{2-}}$ has $4$.
+> $\mathrm{Cr_2O_7^{2-}}$ has $6$ to end oxygens and $2$ to the bridging oxygen, which is $8$.
+> Total $=12$.
+! The bridging oxygen is linked to both Cr atoms, so it counts twice.
+@ c2001092-15|Chemical kinetics
+Milk turns sour when its bacteria double in number. This takes $60$ min at $300$ K and $40$ min at $400$ K. Find the activation energy in kJ/mol to the nearest whole number. Take $R=8.3$ J/(mol K) and $\ln\dfrac32=0.4$.
+= 4
+~ The rate constant varies inversely as the time taken. Then use the Arrhenius equation.
+> $\dfrac{k_{400}}{k_{300}}=\dfrac{60}{40}=\dfrac32$.
+> $\ln\dfrac32=\dfrac{E_a}R\left(\dfrac1{300}-\dfrac1{400}\right)=\dfrac{E_a}{8.3\times1200}$.
+> $E_a=0.4\times8.3\times1200=3984$ J/mol $\approx4$ kJ/mol.
+! A shorter time means a larger rate constant.
+@ c2001092-16|Solutions
+One litre of sea water of density $1.03$ g/cm³ contains $10.3$ mg of dissolved O$_2$. Find the concentration of O$_2$ in ppm.
+= 10
+~ ppm is the mass of solute per $10^6$ parts by mass of solution.
+> Mass of $1$ L $=1030$ g.
+> $\dfrac{10.3\times10^{-3}}{1030}\times10^6=10$ ppm.
+! Use the mass of the sea water, not its volume.
+@ m2001092-1|Sets and relations
+Let $A=\{x\in\mathbb R:|x|<2\}$ and $B=\{x\in\mathbb R:|x-2|\ge3\}$. Which is right?
+- $A-B=[-1,2]$
+- $B-A=\mathbb R-(-2,5)$
+- $A\cup B=\mathbb R-(2,5)$
+- $A\cap B=(-2,-1)$
+= 2
+~ Write both sets as intervals and watch the end points.
+> $A=(-2,2)$ and $B=(-\infty,-1]\cup[5,\infty)$.
+> $B-A=(-\infty,-2]\cup[5,\infty)=\mathbb R-(-2,5)$.
+> Also $A-B=(-1,2)$, $A\cup B=\mathbb R-[2,5)$ and $A\cap B=(-2,-1]$, so the others fail.
+! Three options fail only at an end point, so check each bracket.
+@ m2001092-2|Differentiation
+If $x=2\sin\theta-\sin2\theta$ and $y=2\cos\theta-\cos2\theta$, then $\dfrac{d^2y}{dx^2}$ at $\theta=\pi$ is:
+- $-\dfrac38$
+- $\dfrac38$
+- $\dfrac34$
+- $-\dfrac34$
+= 2
+~ Simplify $\dfrac{dy}{dx}$ first, then divide its $\theta$ derivative by $\dfrac{dx}{d\theta}$.
+> $\dfrac{dy}{dx}=\dfrac{\sin2\theta-\sin\theta}{\cos\theta-\cos2\theta}=\cot\dfrac{3\theta}2$.
+> $\dfrac{d^2y}{dx^2}=\dfrac{-\frac32\csc^2\frac{3\theta}2}{2\cos\theta-2\cos2\theta}$.
+> At $\theta=\pi$: $\dfrac{-3/2}{-4}=\dfrac38$.
+! Do not forget to divide by $\dfrac{dx}{d\theta}$ in the second step.
+@ m2001092-3|Differentiation
+$f$ and $g$ are differentiable on $\mathbb R$ and $f(g(x))=x$ for all $x$. For some $a$ and $b$, $g'(a)=5$ and $g(a)=b$. Then $f'(b)$ is:
+- $\dfrac25$
+- $5$
+- $1$
+- $\dfrac15$
+= 4
+~ Differentiate $f(g(x))=x$ with the chain rule.
+> $f'(g(x))\,g'(x)=1$.
+> At $x=a$: $f'(b)\times5=1$, so $f'(b)=\dfrac15$.
+! The derivative of an inverse is the reciprocal, taken at the matching point.
+@ m2001092-4|Binomial theorem
+In the expansion of $\left(\dfrac x{\cos\theta}+\dfrac1{x\sin\theta}\right)^{16}$, let $l_1$ be the least value of the term independent of $x$ for $\dfrac\pi8\le\theta\le\dfrac\pi4$, and $l_2$ the least value for $\dfrac\pi{16}\le\theta\le\dfrac\pi8$. Then $l_2:l_1$ is:
+- $16:1$
+- $8:1$
+- $1:8$
+- $1:16$
+= 1
+~ The term free of $x$ is the middle term. Write it with $\sin2\theta$.
+> Term $={}^{16}C_8\dfrac1{(\sin\theta\cos\theta)^8}={}^{16}C_8\dfrac{2^8}{\sin^82\theta}$.
+> It is least when $\sin2\theta$ is greatest: $\theta=\dfrac\pi4$ for $l_1$ and $\theta=\dfrac\pi8$ for $l_2$.
+> $\dfrac{l_2}{l_1}=\left(\dfrac1{1/\sqrt2}\right)^8=16$.
+! $(\sqrt2)^8=16$, not $2^8$.
+@ m2001092-5|Quadratic equations
+Let $a,b\in\mathbb R$ with $a\ne0$. The equation $ax^2-2bx+5=0$ has a repeated root $\alpha$, and $\alpha$ and $\beta$ are the roots of $x^2-2bx-10=0$. Then $\alpha^2+\beta^2$ is:
+- $24$
+- $25$
+- $26$
+- $28$
+= 2
+~ Use the repeated root to link $a$ and $b$.
+> Repeated root: $b^2=5a$ and $\alpha=\dfrac ba$.
+> In the second equation: $\dfrac{b^2}{a^2}-\dfrac{2b^2}a-10=0$, so $\dfrac5a=20$ and $a=\dfrac14$.
+> $b^2=\dfrac54$, so $\alpha^2+\beta^2=4b^2+20=25$.
+! $\alpha\beta=-10$, so $-2\alpha\beta$ is $+20$.
+@ m2001092-6|Application of derivatives
+Let $f$ be continuous on $[0,5]$ with $f(1)=3$. Let $g(t)=\displaystyle\int_1^tf(u)\,du$ and $F(x)=\displaystyle\int_1^xt^2g(t)\,dt$. At $x=1$, $F$ has:
+- A point of inflection
+- A local maximum
+- A local minimum
+- No critical point
+= 3
+~ Find $F'(1)$ and $F''(1)$.
+> $F'(x)=x^2g(x)$ and $g(1)=0$, so $F'(1)=0$.
+> $F''(x)=2xg(x)+x^2f(x)$, so $F''(1)=f(1)=3>0$.
+> So $x=1$ is a local minimum.
+! $g(1)=0$ because both limits of its integral are $1$.
+@ m2001092-7|Limits and continuity
+Let $[\cdot]$ be the greatest integer function and $A=\displaystyle\lim_{x\to0}x\left[\dfrac4x\right]$. The function $f(x)=[x^2]\sin\pi x$ is discontinuous at $x$ equal to:
+- $\sqrt{A+1}$
+- $\sqrt A$
+- $\sqrt{A+5}$
+- $\sqrt{A+21}$
+= 1
+~ $[x^2]$ jumps where $x^2$ is an integer, but $\sin\pi x=0$ at whole numbers repairs the jump.
+> $x\left[\dfrac4x\right]=4-x\left\{\dfrac4x\right\}\to4$, so $A=4$.
+> The choices are $\sqrt5$, $2$, $3$ and $5$.
+> Only $\sqrt5$ has an integer square with $\sin\pi x\ne0$.
+! At $x=2,3,5$ the jump is multiplied by $0$, so $f$ is continuous there.
+@ m2001092-8|Matrices and determinants
+Let $a-2b+c=1$ and $f(x)=\begin{vmatrix}x+a&x+2&x+1\\x+b&x+3&x+2\\x+c&x+4&x+3\end{vmatrix}$. Then:
+- $f(-50)=501$
+- $f(-50)=-1$
+- $f(50)=1$
+- $f(-50)=-501$
+= 3
+~ Use $R_1\to R_1-2R_2+R_3$.
+> The first row becomes $(a-2b+c,0,0)=(1,0,0)$.
+> $f(x)=(x+3)^2-(x+2)(x+4)=1$ for every $x$.
+> So $f(50)=1$.
+! $f$ is constant, so $f(-50)$ is $1$ too.
+@ m2001092-9|Matrices and determinants
+The system $7x+6y-2z=0$, $3x+4y+2z=0$, $x-2y-6z=0$ has:
+- Infinitely many solutions, with $y=2z$
+- Infinitely many solutions, with $x=2z$
+- No solution
+- Only the trivial solution
+= 2
+~ Add the first two equations to remove $z$.
+> $10x+10y=0$, so $y=-x$.
+> The first equation gives $x=2z$.
+> The third: $2z+4z-6z=0$, which holds for every $z$.
+! A homogeneous system always has at least the zero solution.
+@ m2001092-10|Logic
+If $p\to(p\land\neg q)$ is false, then the truth values of $p$ and $q$ are:
+- F and T
+- T and F
+- F and F
+- T and T
+= 4
+~ An implication is false only when its first part is true and its second part is false.
+> So $p$ is T, and $p\land\neg q$ is F.
+> With $p$ true, $\neg q$ must be F, so $q$ is T.
+! If $p$ were false, the implication would be true.
+@ m2001092-11|Conic sections
+An ellipse in standard form has its minor axis, of length $\dfrac4{\sqrt3}$, along the $y$-axis. It touches the line $x+6y=8$. Its eccentricity is:
+- $\dfrac12\sqrt{\dfrac53}$
+- $\dfrac12\sqrt{\dfrac{11}3}$
+- $\sqrt{\dfrac56}$
+- $\dfrac13\sqrt{\dfrac{11}3}$
+= 2
+~ Use the tangency condition $c^2=a^2m^2+b^2$.
+> $b=\dfrac2{\sqrt3}$, $m=-\dfrac16$ and $c=\dfrac43$.
+> $\dfrac{16}9=\dfrac{a^2}{36}+\dfrac43$, so $a^2=16$.
+> $e^2=1-\dfrac{4/3}{16}=\dfrac{11}{12}$, so $e=\dfrac12\sqrt{\dfrac{11}3}$.
+! The length given is $2b$, not $b$.
+@ m2001092-12|Complex numbers
+If $|\mathrm{Re}(z)|+|\mathrm{Im}(z)|=4$, then $|z|$ cannot be:
+- $\sqrt7$
+- $\sqrt{\dfrac{17}2}$
+- $\sqrt{10}$
+- $\sqrt8$
+= 1
+~ The points form a square with corners at distance $4$ from the origin.
+> The nearest points are the midpoints of its sides, at distance $\dfrac4{\sqrt2}=\sqrt8$.
+> So $\sqrt8\le|z|\le4$, and $\sqrt7$ is too small.
+! $\sqrt8$ itself is reached, at points such as $2+2i$.
+@ m2001092-13|Sequences and series
+For $0<\theta<\dfrac\pi4$, let $x=\displaystyle\sum_{n=0}^\infty(-1)^n\tan^{2n}\theta$ and $y=\displaystyle\sum_{n=0}^\infty\cos^{2n}\theta$. Then:
+- $y(1+x)=1$
+- $x(1-y)=1$
+- $y(1-x)=1$
+- $x(1+y)=1$
+= 3
+~ Both are infinite G.P.s.
+> $x=\dfrac1{1+\tan^2\theta}=\cos^2\theta$.
+> $y=\dfrac1{1-\cos^2\theta}=\dfrac1{\sin^2\theta}$.
+> $y(1-x)=\dfrac{\sin^2\theta}{\sin^2\theta}=1$.
+! The ratio in $x$ is $-\tan^2\theta$, so the denominator has a plus sign.
+@ m2001092-14|Differential equations
+If $\dfrac{dy}{dx}=\dfrac{xy}{x^2+y^2}$ and $y(1)=1$, then the positive $x$ for which $y=e$ is:
+- $\sqrt3e$
+- $\dfrac{\sqrt3}2e$
+- $\sqrt2e$
+- $\dfrac e{\sqrt2}$
+= 1
+~ It is simpler to treat $x$ as a function of $y$.
+> $\dfrac{dx}{dy}=\dfrac xy+\dfrac yx$. With $x=vy$: $v\,dv=\dfrac{dy}y$.
+> $\dfrac{x^2}{2y^2}=\log_ey+\dfrac12$, from $y(1)=1$.
+> At $y=e$: $x^2=3e^2$, so $x=\sqrt3e$.
+! Find the constant before putting in $y=e$.
+@ m2001092-15|Conic sections
+A focal chord $AB$ of $y^2=8x$ has one end at $A\left(\dfrac12,-2\right)$. The tangent at $B$ is:
+- $x+2y+8=0$
+- $2x-y-24=0$
+- $x-2y+8=0$
+- $2x+y-24=0$
+= 3
+~ For the ends of a focal chord, $t_1t_2=-1$.
+> Points are $(2t^2,4t)$. At $A$, $t_1=-\dfrac12$, so $t_2=2$ and $B=(8,8)$.
+> Tangent: $8y=4(x+8)$, or $x-2y+8=0$.
+! The tangent is asked at $B$, not at $A$.
+@ m2001092-16|Sequences and series
+$a_n$ is the $n$th term of a G.P. of positive terms with $\displaystyle\sum_{n=1}^{100}a_{2n+1}=200$ and $\displaystyle\sum_{n=1}^{100}a_{2n}=100$. Then $\displaystyle\sum_{n=1}^{200}a_n$ is:
+- $300$
+- $175$
+- $225$
+- $150$
+= 4
+~ The first sum is $r$ times the second.
+> $r=\dfrac{200}{100}=2$.
+> The odd terms $a_1+a_3+\dots+a_{199}$ are $\dfrac1r$ times the even ones: $50$.
+> Total $=100+50=150$.
+! The first sum runs from $a_3$ to $a_{201}$, so adding the two sums gives $a_2$ to $a_{201}$.
+@ m2001092-17|Probability
+A random variable $X$ takes the values $1,2,3,4,5$ with probabilities $K^2,2K,K,2K,5K^2$. Then $P(X>2)$ is:
+- $\dfrac7{12}$
+- $\dfrac{23}{36}$
+- $\dfrac1{36}$
+- $\dfrac16$
+= 2
+~ The probabilities add to $1$.
+> $6K^2+5K-1=0$ gives $K=\dfrac16$, since $K>0$.
+> $P(X>2)=K+2K+5K^2=\dfrac12+\dfrac5{36}=\dfrac{23}{36}$.
+! $X>2$ leaves out $X=2$.
+@ m2001092-18|Indefinite integration
+If $\displaystyle\int\dfrac{d\theta}{\cos^2\theta(\tan2\theta+\sec2\theta)}=\lambda\tan\theta+2\log_e|f(\theta)|+C$, then $(\lambda,f(\theta))$ is:
+- $(-1,1-\tan\theta)$
+- $(-1,1+\tan\theta)$
+- $(1,1+\tan\theta)$
+- $(1,1-\tan\theta)$
+= 2
+~ Put $t=\tan\theta$.
+> $\tan2\theta+\sec2\theta=\dfrac{2t+1+t^2}{1-t^2}=\dfrac{1+t}{1-t}$.
+> The integral is $\displaystyle\int\dfrac{1-t}{1+t}dt=\int\left(-1+\dfrac2{1+t}\right)dt$.
+> $=-t+2\log_e|1+t|+C$.
+! $\sec^2\theta\,d\theta=dt$ takes care of the $\cos^2\theta$ in the denominator.
+@ m2001092-19|Vectors
+Let $|\vec a|=\sqrt3$, $|\vec b|=5$, $\vec b\cdot\vec c=10$, and let the angle between $\vec b$ and $\vec c$ be $\dfrac\pi3$. If $\vec a\perp(\vec b\times\vec c)$, find $|\vec a\times(\vec b\times\vec c)|$.
+= 30
+~ For perpendicular vectors, the size of the cross product is the product of the sizes.
+> $5|\vec c|\cdot\dfrac12=10$, so $|\vec c|=4$.
+> $|\vec b\times\vec c|=5\times4\times\dfrac{\sqrt3}2=10\sqrt3$.
+> The answer is $\sqrt3\times10\sqrt3=30$.
+! There is no need to expand the vector triple product.
+@ m2001092-20|Binomial theorem
+Let $C_r={}^{25}C_r$ and $C_0+5C_1+9C_2+\dots+101C_{25}=2^{25}k$. Find $k$.
+= 51
+~ The coefficient of $C_r$ is $4r+1$.
+> $\displaystyle\sum r\,C_r=25\cdot2^{24}$ and $\displaystyle\sum C_r=2^{25}$.
+> Sum $=100\cdot2^{24}+2^{25}=2^{25}(50+1)$.
+> $k=51$.
+! $\sum r\,C_r$ is $n2^{n-1}$, with the power one less.
+@ m2001092-21|Circles
+The circles $x^2-6x+y^2+8=0$ and $x^2-8y+y^2+16-k=0$ with $k>0$ touch each other. Find the largest value of $k$.
+= 36
+~ The circles may touch from outside or from inside.
+> Centres $(3,0)$ and $(0,4)$, radii $1$ and $\sqrt k$, distance $5$.
+> Outside: $\sqrt k+1=5$, so $k=16$. Inside: $\sqrt k-1=5$, so $k=36$.
+! The largest $k$ comes from the small circle touching from inside.
+@ m2001092-22|Sequences and series
+How many terms are common to the A.P.s $3,7,11,\dots,407$ and $2,9,16,\dots,709$?
+= 14
+~ The common terms form an A.P. with difference equal to the LCM of $4$ and $7$.
+> The first common term is $23$, and the difference is $28$.
+> $23+28(n-1)\le407$ gives $n-1\le13.7$.
+> So $n=14$.
+! The common terms cannot go beyond $407$, the smaller last term.
+@ m2001092-23|Three-dimensional geometry
+For some real $\lambda$, one plane contains both lines $\dfrac{x+1}2=\dfrac{y-3}4=\dfrac{z+1}3$ and $\dfrac{x+3}2=\dfrac{y+2}6=\dfrac{z-1}\lambda$. Its distance from the parallel plane $23x-10y-2z+48=0$ is $\dfrac k{\sqrt{633}}$. Find $k$.
+= 3
+~ The planes are parallel, so only one point of the first plane is needed.
+> $(-1,3,-1)$ gives $23x-10y-2z=-23-30+2=-51$. The point $(-3,-2,1)$ gives $-51$ too.
+> The distance is $\dfrac{|-51+48|}{\sqrt{529+100+4}}=\dfrac3{\sqrt{633}}$.
+> $k=3$.
+! There is no need to find $\lambda$.
