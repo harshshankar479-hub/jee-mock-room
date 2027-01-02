@@ -1,0 +1,885 @@
+# WBJEE 2026 · Full paper
+@ mwb261-1|Matrices and determinants
+Let $D=\begin{vmatrix}l&m&n\\p&q&r\\1&1&1\end{vmatrix}$. It is known that $(l-m)^2+(p-q)^2=9$, $(m-n)^2+(q-r)^2=16$ and $(n-l)^2+(r-p)^2=25$. The value of $D^2$ is:
+- $144$
+- $169$
+- $121$
+- $100$
+= 1
+~ $|D|$ is twice the area of the triangle with corners $(l,p)$, $(m,q)$, $(n,r)$.
+> The three conditions say its sides are $3$, $4$ and $5$.
+> This is a right triangle of area $6$, so $|D|=12$ and $D^2=144$.
+! $D$ is twice the area, not the area.
+@ mwb261-2|Functions
+$f(x)=2x^3-3x^2+6$ is defined on $[a,\infty)$. The smallest real $a$ for which $f$ has an inverse, and the matching set $B$ of values of $f$, are:
+- $a=1$, $B=[5,\infty)$
+- $a=0$, $B=[6,\infty)$
+- $a=2$, $B=[10,\infty)$
+- $a=-1$, $B=[5,\infty)$
+= 1
+~ $f$ must be one-one on the whole interval.
+> $f'(x)=6x(x-1)$, which is negative on $(0,1)$ and positive for $x>1$.
+> So $f$ rises steadily from $x=1$, where $f(1)=5$.
+! On $[0,\infty)$ the function first falls and then rises, so it is not one-one.
+@ mwb261-3|Quadratic equations
+For some real $x>0$, $\displaystyle\int_0^x(t^2-8t+13)\,dt=x\sin\dfrac ax$. The least positive $a$ for which this is possible is:
+- $3\pi$
+- $4\pi$
+- $\pi$
+- $2\pi$
+= 1
+~ After dividing by $x$, the left side is never less than $1$ and the sine is never more than $1$.
+> $\dfrac{x^2}3-4x+13=\dfrac{(x-6)^2}3+1\ge1$.
+> Equality needs $x=6$ and $\sin\dfrac a6=1$.
+> The least positive choice is $\dfrac a6=\dfrac\pi2$, so $a=3\pi$.
+! Do not forget to divide by $x$ before completing the square.
+@ mwb261-4|Vectors
+$\vec a=\hat i+\hat j+\hat k$, $\vec b=\hat i-\hat j+\hat k$, $\vec c=\hat i+2\hat j-\hat k$. The value of $\begin{vmatrix}\vec a\cdot\vec a&\vec a\cdot\vec b&\vec a\cdot\vec c\\\vec b\cdot\vec a&\vec b\cdot\vec b&\vec b\cdot\vec c\\\vec c\cdot\vec a&\vec c\cdot\vec b&\vec c\cdot\vec c\end{vmatrix}$ is:
+- $16$
+- $64$
+- $0$
+- $14$
+= 1
+~ This determinant equals $[\vec a\,\vec b\,\vec c]^2$.
+> $[\vec a\,\vec b\,\vec c]=1(1-2)-1(-1-1)+1(2+1)=4$.
+> The square is $16$.
+! Square the scalar triple product at the end.
+@ mwb261-6|Sequences and series
+In an increasing G.P. of $n$ terms, $a_1+a_n=66$, $a_2a_{n-1}=128$ and the sum of all the terms is $126$. Then $n$ is:
+- $6$
+- $8$
+- $11$
+- $64$
+= 1
+~ $a_2a_{n-1}=a_1a_n$.
+> $a_1$ and $a_n$ have sum $66$ and product $128$, so they are $2$ and $64$.
+> $\dfrac{64r-2}{r-1}=126$ gives $r=2$.
+> $2\cdot2^{n-1}=64$, so $n=6$.
+! $64$ is the last term, not the number of terms.
+@ mwb261-7|Matrices and determinants
+Call the least positive $m$ with $A^m=I$ the order of $A$. Matrices satisfy $A^5=I$ and $ABA^{-1}=B^2$, with $B\ne I$. The order of $B$ lies between:
+- $28$ and $32$
+- $20$ and $24$
+- $36$ and $40$
+- $4$ and $8$
+= 1
+~ Conjugating by $A$ squares $B$ each time.
+> $A^5BA^{-5}=B^{2^5}=B^{32}$.
+> But $A^5=I$, so $B=B^{32}$ and $B^{31}=I$.
+> $31$ is prime, so the order is $31$.
+! The powers double each time: $2,4,8,16,32$. They do not add up to $10$.
+@ mwb261-9|Functions
+$f$ is defined only on $(0,1)$. The domain of $f(e^x)+f(\ln|x|)$ is:
+- $(-e,-1)$
+- $(1,e)$
+- $(-e,-1)\cup(1,e)$
+- $\left(-1,-\dfrac1e\right)$
+= 1
+~ Both inputs must lie in $(0,1)$.
+> $0<e^x<1$ gives $x<0$.
+> $0<\ln|x|<1$ gives $1<|x|<e$.
+> Together: $-e<x<-1$.
+! The first term rules out the positive half.
+@ mwb261-11|Circles
+The mirror image of the circle $x^2+y^2-10x=0$ in the line $y=x+3$ is $x^2+y^2+gx+fy+c=0$. Then $g+f+c$ is:
+- $38$
+- $28$
+- $-28$
+- $-38$
+= 1
+~ Reflect the centre and keep the radius.
+> $(5,0)$ goes to $(0-3,\,5+3)=(-3,8)$. The radius is $5$.
+> $(x+3)^2+(y-8)^2=25$ gives $g=6$, $f=-16$, $c=48$.
+! Here the coefficients are $g$ and $f$, not $2g$ and $2f$.
+@ mwb261-13|Indefinite integration
+$\displaystyle\int\dfrac{(1-x^2)\,dx}{\sqrt x\,\sqrt{(1+x^2)^3}}=\dfrac{\alpha x^\beta}{(1+x^2)^\gamma}+C$. Then $\alpha:\beta:\gamma$ is:
+- $4:1:1$
+- $2:2:1$
+- $1:4:1$
+- $1:2:1$
+= 1
+~ Differentiate a trial answer $\dfrac{2\sqrt x}{\sqrt{1+x^2}}$.
+> Its derivative is $\dfrac1{\sqrt x\sqrt{1+x^2}}-\dfrac{2x\sqrt x}{(1+x^2)^{3/2}}=\dfrac{1-x^2}{\sqrt x(1+x^2)^{3/2}}$.
+> So $\alpha=2$, $\beta=\gamma=\dfrac12$, and the ratio is $4:1:1$.
+! Multiply all three numbers by the same factor when you clear fractions.
+@ mwb261-15|Permutations and combinations
+Ten bags hold $21,22,\dots,30$ different articles. One bag is chosen and $10$ articles are taken from it. The total number of ways is:
+- ${}^{31}C_{20}-{}^{21}C_{10}$
+- ${}^{31}C_{20}+{}^{21}C_{10}$
+- ${}^{30}C_{20}-{}^{20}C_{10}$
+- ${}^{30}C_{20}+{}^{20}C_{10}$
+= 1
+~ Add ${}^{k}C_{10}$ from $k=21$ to $30$ with the hockey-stick identity.
+> $\displaystyle\sum_{k=10}^{30}{}^kC_{10}={}^{31}C_{11}$ and $\displaystyle\sum_{k=10}^{20}{}^kC_{10}={}^{21}C_{11}$.
+> The difference is ${}^{31}C_{11}-{}^{21}C_{11}={}^{31}C_{20}-{}^{21}C_{10}$.
+! The sum starts at $21$, so the earlier part must be removed.
+@ mwb261-16|Complex numbers
+Let $w=\displaystyle\sum_{r=1}^{10}\left(\sin\dfrac{2r\pi}{11}-i\cos\dfrac{2r\pi}{11}\right)$. The value of $\displaystyle\sum_{K=1}^{32}(3K+2)w^K$ is:
+- $48(1-i)$
+- $48(1+i)$
+- $-48(1-i)$
+- $-\dfrac{48}{11}(1-i)$
+= 1
+~ $\sin\theta-i\cos\theta=-ie^{i\theta}$, and the eleventh roots of unity other than $1$ add up to $-1$.
+> $w=-i(-1)=i$.
+> $\sum i^K=0$ over $32$ terms.
+> Each block of four in $\sum Ki^K$ gives $2-2i$. Eight blocks give $16(1-i)$, and $3\times16=48$.
+! The constant $2$ adds nothing, because the powers of $i$ cancel in fours.
+@ mwb261-18|Sequences and series
+In an A.P. with terms $t_n$, $t_p=\dfrac1q$ and $t_q=\dfrac1p$ $(p\ne q)$. One root of $(p+2q-3r)x^2+(q+2r-3p)x+(r+2p-3q)=0$ is:
+- $t_{pq}$
+- $t_p$
+- $t_q$
+- $t_{p+q}$
+= 1
+~ The three coefficients add up to $0$, so $x=1$ is a root.
+> $d=\dfrac{\frac1q-\frac1p}{p-q}=\dfrac1{pq}$ and the first term is also $\dfrac1{pq}$.
+> $t_{pq}=pq\cdot\dfrac1{pq}=1$.
+! $t_{p+q}=\dfrac{p+q}{pq}$, which is not $1$ in general.
+@ mwb261-20|Sets and relations
+$A$ is the set of multiples of $3$ from $1$ to $700$, and $B$ is the set of multiples of $7$ from $1$ to $300$. How many pairs $(a,b)$ with $a\in A$, $b\in B$ have $a\ne b$ and $a+b$ even?
+- $4879$
+- $4789$
+- $4893$
+- $6789$
+= 1
+~ $a$ and $b$ must be both odd or both even. Then remove the pairs with $a=b$.
+> $A$ has $117$ odd and $116$ even members. $B$ has $21$ odd and $21$ even members.
+> $117\times21+116\times21=4893$.
+> Common members are the $14$ multiples of $21$ up to $300$. $4893-14=4879$.
+! Equal pairs have an even sum too, so they were counted and must be taken out.
+@ mwb261-22|Definite integration
+$\displaystyle\int_0^1\left(\sum_{r=1}^{2013}\dfrac x{x^2+r^2}\right)\left(\prod_{r=1}^{2013}(x^2+r^2)\right)dx=\dfrac12\left[\prod_{r=1}^{2013}(1+r^2)-K^2\right]$ with $K>0$. Then $K$ is:
+- $2013!$
+- $(2013!)^2$
+- $2013^{2013}$
+- $\dfrac{2013\cdot2014\cdot4027}6$
+= 1
+~ The integrand is half the derivative of the product.
+> With $P(x)=\prod(x^2+r^2)$, $P'(x)=P(x)\sum\dfrac{2x}{x^2+r^2}$.
+> The integral is $\dfrac12[P(1)-P(0)]$ and $P(0)=(2013!)^2$.
+! $P(0)$ is already $K^2$, so $K$ has no square.
+@ mwb261-23|Probability
+Three different numbers are picked at random from $1,2,\dots,13$. The chance that they can form an A.P. is:
+- $\dfrac{18}{143}$
+- $\dfrac{21}{157}$
+- $\dfrac{29}{180}$
+- $\dfrac{24}{163}$
+= 1
+~ The smallest and largest must have the same parity. The middle one is then fixed.
+> ${}^7C_2+{}^6C_2=21+15=36$.
+> $\dfrac{36}{{}^{13}C_3}=\dfrac{36}{286}=\dfrac{18}{143}$.
+! There are $7$ odd numbers but only $6$ even ones.
+@ mwb261-24|Probability
+A mapping from an $n$-element set to itself is chosen at random. The chance that it is one-one is $\dfrac3{32}$. Then $n$ is:
+- $4$
+- $3$
+- $8$
+- $14$
+= 1
+~ There are $n!$ one-one maps among $n^n$.
+> For $n=4$: $\dfrac{24}{256}=\dfrac3{32}$.
+> The ratio falls as $n$ grows, so no other $n$ works.
+! For $n=3$ the chance is $\dfrac6{27}=\dfrac29$.
+@ mwb261-25|Permutations and combinations
+How many three-digit numbers have a middle digit larger than both other digits?
+- $240$
+- $284$
+- $270$
+- $204$
+= 1
+~ Fix the middle digit $y$ and count the other two.
+> The first digit has $y-1$ choices (not $0$) and the last has $y$ choices.
+> $\displaystyle\sum_{y=2}^{9}y(y-1)=285-45=240$.
+! The first digit cannot be $0$, but the last can.
+@ mwb261-30|Functions
+$f(x)=\left[\dfrac x{15}\right]\left[-\dfrac{15}x\right]$ for $0<x<90$, where $[\,\cdot\,]$ is the greatest integer function. The number of values in its range is:
+- $6$
+- $5$
+- $7$
+- $8$
+= 1
+~ For $x\ge15$ the second factor is always $-1$.
+> For $0<x<15$ the first factor is $0$, so $f=0$.
+> For $15\le x<90$ the first factor takes the values $1$ to $5$, so $f$ takes $-1$ to $-5$.
+! Remember the value $0$ from the first stretch.
+@ mwb261-31|Conic sections
+The midpoints of the normal chords of $y^2=4x$ lie on $x-\lambda=\dfrac\mu{y^2}+\dfrac{y^2}\nu$, where $\lambda,\mu,\nu$ are natural numbers. Then $\lambda+\mu+\nu$ is:
+- $8$
+- $10$
+- $16$
+- $17$
+= 1
+~ Compare the chord with midpoint $(h,k)$ with the normal $y=mx-2m-m^3$.
+> The chord is $ky-2x=k^2-2h$, so $m=\dfrac2k$.
+> $\dfrac{k^2-2h}k=-\dfrac4k-\dfrac8{k^3}$ gives $h=2+\dfrac{k^2}2+\dfrac4{k^2}$.
+> $\lambda=2$, $\mu=4$, $\nu=2$.
+! A chord of $y^2=4x$ with midpoint $(h,k)$ has slope $\dfrac2k$.
+@ mwb261-35|Conic sections
+A tangent to $\dfrac{x^2}4+\dfrac{y^2}9=1$ is cut by the circle $x^2+y^2=25$. The least length of the chord formed is:
+- $8$
+- $6$
+- $9$
+- $11$
+= 1
+~ The chord is shortest when the tangent is farthest from the centre.
+> The distance from the centre to a tangent satisfies $p^2=4\cos^2\alpha+9\sin^2\alpha\le9$.
+> Chord $=2\sqrt{25-9}=8$.
+! Use the larger semi-axis, $3$, for the least chord.
+@ mwb261-37|Vectors
+$OACB$ is a rectangle with $\overrightarrow{OA}=\vec a$, $\overrightarrow{OB}=\vec b$, and $16|\vec a\times\vec b|=3(|\vec a|+|\vec b|)^2$. If $\theta$ is the acute angle between the diagonals, $\tan\dfrac\theta2$ is:
+- $\dfrac13$
+- $\dfrac1{\sqrt3}$
+- $\sqrt3$
+- $1$
+= 1
+~ In a rectangle $|\vec a\times\vec b|=|\vec a||\vec b|$.
+> $16ab=3(a+b)^2$ gives $3a^2-10ab+3b^2=0$, so the sides are in the ratio $3:1$.
+> Each diagonal makes an angle $\dfrac\theta2$ with the longer side, and its tangent is $\dfrac13$.
+! The ratio $3$ would give the obtuse angle.
+@ mwb261-38|Indefinite integration
+For $0<x<1$, $\displaystyle\int\dfrac{\sqrt[3]{x+\sqrt{2-x^2}}\;\sqrt[6]{1-x\sqrt{2-x^2}}}{\sqrt[3]{1-x^2}}\,dx$ equals:
+- $2^{1/6}x+C$
+- $2^{1/3}x+C$
+- $2^{1/12}x+C$
+- $2^{3/4}x+C$
+= 1
+~ Write $1-x\sqrt{2-x^2}$ as half of a perfect square.
+> $(\sqrt{2-x^2}-x)^2=2-2x\sqrt{2-x^2}$.
+> The sixth root is $\dfrac{(\sqrt{2-x^2}-x)^{1/3}}{2^{1/6}}$.
+> The numerator is $\dfrac{(2-2x^2)^{1/3}}{2^{1/6}}$, so the integrand is $2^{1/3-1/6}=2^{1/6}$.
+! The half inside the sixth root gives the factor $2^{-1/6}$.
+@ mwb261-40|Binomial theorem
+The term free of $x$ in $\left(\dfrac{x+1}{x^{2/3}-x^{1/3}+1}-\dfrac{x-1}{x-x^{1/2}}\right)^{15}$ is:
+- $5005$
+- $3003$
+- $1365$
+- $105$
+= 1
+~ Each fraction simplifies by factorising.
+> The bracket is $(x^{1/3}+1)-(1+x^{-1/2})=x^{1/3}-x^{-1/2}$.
+> $\dfrac{15-r}3=\dfrac r2$ gives $r=6$.
+> The term is $+{}^{15}C_6=5005$.
+! The sign is positive because $r$ is even.
+@ mwb261-41|Conic sections
+$f$ is positive and strictly decreasing. The ellipse $\dfrac{x^2}{f(K^2+2K+5)}+\dfrac{y^2}{f(K+11)}=1$ has its major axis along the $x$-axis when:
+- $K\in(-3,2)$
+- $K\in(-7,-5)$
+- $K=2$
+- $K=-5$
+= 1
+~ The denominator under $x^2$ must be the larger one.
+> $f(K^2+2K+5)>f(K+11)$ means $K^2+2K+5<K+11$.
+> $(K+3)(K-2)<0$.
+! A decreasing function turns the inequality round.
+@ mwb261-43|Inverse trigonometric functions
+If $\displaystyle\sum_{r=1}^\infty\tan^{-1}\dfrac1{2r^2}=a$, then $\tan a$ is:
+- $1$
+- $0$
+- $\sqrt3$
+- $\dfrac\pi4$
+= 1
+~ Write each term as a difference.
+> $\tan^{-1}\dfrac2{4r^2}=\tan^{-1}(2r+1)-\tan^{-1}(2r-1)$.
+> The sum is $\dfrac\pi2-\dfrac\pi4=\dfrac\pi4$.
+! $\dfrac\pi4$ is $a$ itself. The question asks for $\tan a$.
+@ mwb261-44|Three-dimensional geometry
+A square $ABCD$ with diagonal $2a$ is folded along $AC$ until the planes $ABC$ and $ADC$ are perpendicular. The shortest distance between $AB$ and $CD$ is:
+- $\dfrac{2a}{\sqrt3}$
+- $\dfrac a{\sqrt3}$
+- $\dfrac a{2\sqrt3}$
+- $\dfrac{\sqrt3a}2$
+= 1
+~ Put the centre at the origin with $AC$, $OB$ and $OD$ along the axes.
+> $A(-a,0,0)$, $C(a,0,0)$, $B(0,a,0)$, $D(0,0,a)$.
+> Directions $(1,1,0)$ and $(-1,0,1)$ have cross product $(1,-1,1)$.
+> Distance $=\dfrac{|(2a,0,0)\cdot(1,-1,1)|}{\sqrt3}=\dfrac{2a}{\sqrt3}$.
+! The half-diagonal is $a$, so $AC=2a$.
+@ mwb261-48|Matrices and determinants
+$f(x)=\dfrac{1+x}{1-x}$ and $A$ is a square matrix with $A^3=O$. Then $f(A)$ is:
+- $I+2A+2A^2$
+- $I+2A+A^2$
+- $I-2A+A^2$
+- $I+A+A^2$
+= 1
+~ $(I-A)^{-1}=I+A+A^2$ when $A^3=O$.
+> $(I+A)(I+A+A^2)=I+2A+2A^2+A^3$.
+> The last term is $O$.
+! Both $A\cdot A$ and $I\cdot A^2$ add to the $A^2$ term.
+@ mwb261-50|Probability
+An integer $a$ is picked at random from $-5$ to $30$. The chance that $y=x^2+2(a+4)x-5a+64$ stays above the $x$-axis is:
+- $\dfrac29$
+- $\dfrac7{36}$
+- $\dfrac16$
+- $\dfrac35$
+= 1
+~ The discriminant must be negative.
+> $(a+4)^2+5a-64<0$ gives $(a+16)(a-3)<0$.
+> So $a=-5,-4,\dots,2$: $8$ values out of $36$.
+! $a=3$ makes the curve touch the axis, so it is not counted.
+@ mwb261-51|Functions
+The number $1$ lies strictly between the roots of $y^2-my+1=0$, and $[\,\cdot\,]$ is the greatest integer function. For every real $x$, $\left[\left(\dfrac{4|x|}{x^2+16}\right)^m\right]$ is:
+- $0$
+- $1$
+- $4$
+- $5$
+= 1
+~ Find the size of $m$ and the largest value of the fraction.
+> $1-m+1<0$ gives $m>2$.
+> By AM-GM $x^2+16\ge8|x|$, so the fraction lies in $\left[0,\dfrac12\right]$.
+> Its $m$th power is below $1$, and the integer part is $0$.
+! The fraction never goes past $\dfrac12$.
+@ mwb261-60|Sequences and series
+An infinite decreasing G.P. of positive terms starts with $a_1=1$. The expression $6a_5-16a_4-3a_3+12a_2$ is greatest when the common ratio is:
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac13$
+- $\dfrac34$
+= 1
+~ Write the expression in $r$ and differentiate.
+> $E=6r^4-16r^3-3r^2+12r$.
+> $E'=24r^3-48r^2-6r+12=6(r-2)(4r^2-1)$.
+> In $(0,1)$ the sign changes from plus to minus at $r=\dfrac12$.
+! $r=2$ is not allowed in a decreasing G.P.
+@ mwb261-69|Conic sections
+For the curve $x=1-3t^2$, $y=t-3t^3$, the tangent at $P(-2,2)$ meets the curve again at $Q$. Which statements are right?
+- The curve is symmetric about the $x$-axis
+- The curve is symmetric about the $y$-axis
+- If the tangent at $t$ has inclination $\phi$, then $3t$ can be written as $\tan\phi+\sec\phi$ with a suitable choice of $\phi$
+- The tangents at $P$ and $Q$ are perpendicular
+=m 1,3,4
+~ Changing $t$ to $-t$ keeps $x$ and changes the sign of $y$.
+> $\tan\phi=\dfrac{9t^2-1}{6t}$ and $\sec\phi=\dfrac{9t^2+1}{6t}$ add up to $3t$.
+> At $P$, $t=-1$ and the slope is $-\dfrac43$. The tangent gives $(t+1)^2(3t-2)=0$.
+> At $Q$, $t=\dfrac23$ and the slope is $\dfrac34$. The product of slopes is $-1$.
+! $t=1$ gives $(-2,-2)$, not $P$.
+@ mwb261-70|Conic sections
+The parabola $y=4-x^2$ cuts the $x$-axis at $A$ and $B$, with $B$ on the right. It is moved without turning so that its vertex slides along $y=x+4$, until it cuts the $x$-axis at $B$ and another point $C$. The $x$-coordinate of $C$ is:
+- $8$
+- $12$
+- $6$
+- $\dfrac73$
+=m 1
+~ The moved curve is $y=(h+4)-(x-h)^2$.
+> It passes through $B(2,0)$: $(2-h)^2=h+4$, so $h=5$ (the value $h=0$ is the start).
+> $(x-5)^2=9$ gives $x=2$ and $x=8$.
+! $5$ is the vertex. $C$ is $3$ units further.
+@ mwb261-71|Functions
+A differentiable $f$ satisfies $(x-y)f(x+y)-(x+y)f(x-y)=2(x^2y-y^3)$ for all real $x,y$, and $f(1)=2$. Which are right?
+- $f$ is a polynomial
+- $f(3)=13$
+- $f(3)=12$
+- $f(0)=0$
+=m 1,3,4
+~ Put $u=x+y$ and $v=x-y$.
+> The right side is $2y(x^2-y^2)=(u-v)uv$.
+> Dividing by $uv$, $\dfrac{f(u)}u-u=\dfrac{f(v)}v-v$ is a constant $k$.
+> $f(x)=x^2+kx$ and $f(1)=2$ gives $k=1$.
+! $2y=u-v$, which cancels the factor $2$.
+@ mwb261-72|Probability
+Independent events $A_1,\dots,A_{1006}$ have $P(A_i)=\dfrac1{2i}$. The chance that none of them happens is $\dfrac{\alpha!}{2^\alpha(\beta!)^2}$. Which are right? ($k$ is an integer.)
+- $\beta$ is of the form $4k+2$
+- $\alpha=2\beta$
+- $\beta$ is of the form $4k+1$
+- $\beta$ is prime
+=m 1,2
+~ Multiply $\dfrac{2i-1}{2i}$ for $i=1$ to $1006$.
+> $\dfrac{1\cdot3\cdots2011}{2\cdot4\cdots2012}=\dfrac{2012!}{(2^{1006}\,1006!)^2}$.
+> $\alpha=2012$, $\beta=1006=4\times251+2$.
+! Multiply top and bottom by the even numbers to get a full factorial.
+@ mwb261-73|Vectors
+$\vec r=\sin x(\vec a\times\vec b)+\cos y(\vec b\times\vec c)+2(\vec c\times\vec a)$, where $\vec a,\vec b,\vec c$ are not coplanar. If $\vec r$ is perpendicular to $\vec a+\vec b+\vec c$, then $x^2+y^2$ can be:
+- $\dfrac{5\pi^2}4$
+- $\dfrac{35\pi^2}4$
+- $\dfrac{37\pi^2}4$
+- $\dfrac{\pi^2}4$
+=m 1,3
+~ The dot product is $[\vec a\,\vec b\,\vec c](\sin x+\cos y+2)$.
+> It is zero only if $\sin x=-1$ and $\cos y=-1$.
+> $x=-\dfrac\pi2,\dfrac{3\pi}2,\dots$ and $y=\pm\pi,\pm3\pi,\dots$
+> $\dfrac{\pi^2}4+\pi^2=\dfrac{5\pi^2}4$ and $\dfrac{\pi^2}4+9\pi^2=\dfrac{37\pi^2}4$.
+! $y=0$ gives $\cos y=1$, so $\dfrac{\pi^2}4$ is not possible.
+@ mwb261-74|Definite integration
+$f(x)=x(1331x^2-3630x+3300)$ and $a=\cos^2(\tan^{-1}(\sin(\cot^{-1}3)))$. Which are right?
+- $f(a+1)=2331$
+- $f'(a)=11$
+- $\displaystyle\lim_{x\to a}f(x)=1000$
+- $\displaystyle\int_0^a(f(x)-1000)\,dx=\dfrac{2500}{11}$
+=m 1,3
+~ $f(x)=(11x-10)^3+1000$.
+> $\sin(\cot^{-1}3)=\dfrac1{\sqrt{10}}$, so $a=\dfrac1{1+\frac1{10}}=\dfrac{10}{11}$.
+> $f(a+1)=11^3+1000=2331$, $f(a)=1000$ and $f'(a)=0$.
+> The integral is $\left[\dfrac{(11x-10)^4}{44}\right]_0^a=-\dfrac{2500}{11}$.
+! The integral is negative because $11x-10<0$ on $(0,a)$.
+@ mwb261-75|Definite integration
+$f$ is positive and continuous, and $0<a<1$. If $\displaystyle\lim_{n\to\infty}\sum_{r=1}^na^{r-1}\int_{(r-1)a}^{ra}\dfrac{f(x)\,dx}{f(x)+f(2ra-a-x)}=\dfrac35$, then $a$ is:
+- $\dfrac6{11}$
+- $\dfrac5{11}$
+- $\dfrac7{11}$
+- $\dfrac1{11}$
+=m 1
+~ The ends of each integral add up to $2ra-a$, so each integral is half its length.
+> Each integral is $\dfrac a2$.
+> $\dfrac a2\cdot\dfrac1{1-a}=\dfrac35$ gives $5a=6-6a$.
+! The powers of $a$ start from $a^0$.
+@ pwb261-3|Moving charges and magnetism
+On the axis of a circular current coil of radius $R$, the field is $\dfrac1{27}$ of the field at the centre at a distance:
+- $2\sqrt2R$
+- $3\sqrt2R$
+- $3R$
+- $2\sqrt3R$
+= 1
+~ $\dfrac{B}{B_0}=\left(1+\dfrac{x^2}{R^2}\right)^{-3/2}$.
+> $\left(1+\dfrac{x^2}{R^2}\right)^{3/2}=27$ gives $1+\dfrac{x^2}{R^2}=9$.
+> $x=\sqrt8R$.
+! $27^{2/3}=9$, and then $1$ has to be subtracted.
+@ pwb261-4|Atoms and nuclei
+${}^{242}_{92}\mathrm X$ gives out two $\alpha$ particles, one electron and two positrons, and becomes ${}^{234}_{P}\mathrm Y$. Then $P$ is:
+- $87$
+- $85$
+- $92$
+- $96$
+= 1
+~ Keep the total charge the same.
+> $92=P+2(2)+(-1)+2(+1)$.
+> $P=87$.
+! Losing an electron raises $Z$ by $1$. Losing a positron lowers it by $1$.
+@ pwb261-5|Wave optics
+Light of wavelength $6000$ Å passes an opening $6$ mm wide. Ray optics is a good approximation up to a distance of about:
+- $60$ m
+- $50$ m
+- $40$ m
+- $10$ m
+= 1
+~ The limit is the Fresnel distance $\dfrac{a^2}\lambda$.
+> $\dfrac{(6\times10^{-3})^2}{6\times10^{-7}}=60$ m.
+! Square the width, not the wavelength.
+@ pwb261-6|Motion in a straight line
+A particle is thrown straight up with speed $u$ from the top of a tower of height $H$. It reaches the ground in $n$ times the time it takes to reach its highest point. Then:
+- $2gH=nu^2(n-2)$
+- $2gH=n^2u^2$
+- $gH=(n-2)^2u^2$
+- $2gH=u^2(n-2)^2$
+= 1
+~ The time to the highest point is $\dfrac ug$.
+> $-H=u\cdot\dfrac{nu}g-\dfrac g2\cdot\dfrac{n^2u^2}{g^2}$.
+> $2gH=n^2u^2-2nu^2$.
+! The displacement is $-H$ when up is positive.
+@ pwb261-7|Ray optics
+A plano-convex lens of index $\mu_1$ fits exactly into a plano-concave lens of index $\mu_2$. Their plane faces are parallel and the common curved face has radius $R$. The focal length of the pair is:
+- $\dfrac R{\mu_1-\mu_2}$
+- $\dfrac{2R}{\mu_1-\mu_2}$
+- $\dfrac R{2(\mu_1-\mu_2)}$
+- $\dfrac R{\mu_1+\mu_2}$
+= 1
+~ Add the powers of two thin lenses in contact.
+> $\dfrac1f=\dfrac{\mu_1-1}R-\dfrac{\mu_2-1}R$.
+> $\dfrac1f=\dfrac{\mu_1-\mu_2}R$.
+! Each lens has only one curved face, so there is no factor $2$.
+@ pwb261-8|Ray optics
+A person's near point is $50$ cm away. The power of the glasses needed to read a page at $25$ cm is:
+- $2$ D
+- $1$ D
+- $3$ D
+- $5$ D
+= 1
+~ The lens must form the image of the page at the near point.
+> $u=-0.25$ m and $v=-0.5$ m.
+> $P=\dfrac1v-\dfrac1u=-2+4=2$ D.
+! The image is on the same side as the page, so $v$ is negative.
+@ pwb261-10|Mechanical properties of fluids
+Two soap bubbles of radii $r_1$ and $r_2$ join in vacuum at constant temperature. The radius of the new bubble is:
+- $\sqrt{r_1^2+r_2^2}$
+- $r_1+r_2$
+- $\dfrac{r_1+r_2}2$
+- $\dfrac{r_1r_2}{r_1+r_2}$
+= 1
+~ The amount of gas is conserved, and the pressure inside is $\dfrac{4T}r$.
+> $PV\propto\dfrac1r\cdot r^3=r^2$.
+> $r^2=r_1^2+r_2^2$.
+! In vacuum there is no outside pressure to add.
+@ pwb261-12|Moving charges and magnetism
+A ring of radius $r$ carries charge $\lambda$ per unit length and spins about its axis at angular speed $\omega$. The field at its centre is:
+- $\dfrac{\mu_0\lambda\omega}2$
+- $\dfrac{\mu_0\lambda\omega}{2\pi}$
+- $\dfrac{\mu_0\lambda\omega r}2$
+- $\dfrac{\mu_0\lambda}{2\omega}$
+= 1
+~ The moving charge is a current $I=\lambda v=\lambda\omega r$.
+> $B=\dfrac{\mu_0I}{2r}=\dfrac{\mu_0\lambda\omega}2$.
+! The radius cancels.
+@ pwb261-15|Waves and sound
+For the wave $y=y_0\sin2\pi\left(ft-\dfrac x\lambda\right)$, the greatest particle speed is four times the wave speed. Then $\lambda$ is:
+- $\dfrac{\pi y_0}2$
+- $\dfrac{\pi y_0}4$
+- $\pi y_0$
+- $2\pi y_0$
+= 1
+~ Greatest particle speed is $\omega y_0$ and wave speed is $f\lambda$.
+> $2\pi fy_0=4f\lambda$.
+> $\lambda=\dfrac{\pi y_0}2$.
+! The particle speed and the wave speed are different things.
+@ pwb261-17|Mechanical properties of fluids
+A body of density $\rho$ starts from rest at the surface of a lake of depth $d$ and water density $\rho'<\rho$. Without viscous drag, it reaches the bottom in time:
+- $\sqrt{\dfrac{2d\rho}{g(\rho-\rho')}}$
+- $\sqrt{\dfrac{2d\rho'}{g(\rho-\rho')}}$
+- $\sqrt{\dfrac{2d(\rho-\rho')}{g\rho}}$
+- $\sqrt{\dfrac{2d}g}$
+= 1
+~ The upthrust lowers the acceleration.
+> $a=g\left(1-\dfrac{\rho'}\rho\right)=\dfrac{g(\rho-\rho')}\rho$.
+> $d=\dfrac12at^2$.
+! The upthrust uses the density of water, but the mass uses that of the body.
+@ pwb261-25|Magnetism and matter
+A thin straight magnet of moment $M$ is bent into an arc that subtends $60^\circ$ at its centre. Its new moment is:
+- $\dfrac{3M}\pi$
+- $\dfrac{4M}\pi$
+- $\dfrac M\pi$
+- $\dfrac{2M}\pi$
+= 1
+~ The moment is pole strength times the straight distance between the poles.
+> Arc length $l=\dfrac{\pi R}3$, so $R=\dfrac{3l}\pi$.
+> The chord is $2R\sin30^\circ=R=\dfrac{3l}\pi$.
+! Use the chord, not the arc.
+@ pwb261-26|Ray optics
+Light enters a glass slab of thickness $t$ and index $\mu$ at an angle of incidence $i$ from air. The time it spends in the slab is:
+- $\dfrac{\mu^2t}{c\sqrt{\mu^2-\sin^2i}}$
+- $\dfrac{\mu t}{c\sqrt{\mu^2-\sin^2i}}$
+- $\dfrac t{c\sqrt{\mu^2-\sin^2i}}$
+- $\dfrac{\mu^2t}{c\sqrt{1-\mu^2\sin^2i}}$
+= 1
+~ The path is $\dfrac t{\cos r}$ and the speed is $\dfrac c\mu$.
+> $\cos r=\dfrac{\sqrt{\mu^2-\sin^2i}}\mu$.
+> Time $=\dfrac{\mu t}{c\cos r}$.
+! One $\mu$ comes from the speed and one from $\cos r$.
+@ pwb261-27|Errors and measurement
+An object has density $(20\pm4)$ g/cm³ and volume $(10\pm1)$ cm³. The largest error in its calculated mass is:
+- $60$ g
+- $45$ g
+- $30$ g
+- $20$ g
+= 1
+~ For a product, the fractional errors add.
+> $\dfrac4{20}+\dfrac1{10}=0.3$.
+> Mass $=200$ g, so the error is $0.3\times200=60$ g.
+! $4+1$ has no meaning here: the two errors have different units.
+@ pwb261-29|Alternating current
+A resistor $R$ takes power $P$ from an AC source. An inductor is added in series and the impedance becomes $Z$. The power taken is now:
+- $P\left(\dfrac RZ\right)^2$
+- $P\dfrac RZ$
+- $P\left(\dfrac RZ\right)^3$
+- $P\sqrt{\dfrac RZ}$
+= 1
+~ Only the resistor uses power: $I_{\rm rms}^2R$.
+> Before, $P=\dfrac{V^2}R$.
+> After, $\dfrac{V^2}{Z^2}R=P\dfrac{R^2}{Z^2}$.
+! The current and the power factor both fall by $\dfrac RZ$.
+@ pwb261-30|Dual nature of matter
+Light of wavelength $\lambda$ frees electrons from a metal with greatest speed $v$. With wavelength $\dfrac{3\lambda}4$, the greatest speed is:
+- more than $v\sqrt{\dfrac43}$
+- less than $v\sqrt{\dfrac43}$
+- equal to $v\sqrt{\dfrac43}$
+- equal to $v\sqrt{\dfrac34}$
+= 1
+~ The photon energy grows by $\dfrac43$, but the work function stays the same.
+> $K'=\dfrac43E-\phi=\dfrac43(E-\phi)+\dfrac\phi3$.
+> So $K'>\dfrac43K$.
+! The kinetic energy is not proportional to the photon energy.
+@ pwb261-31|Ray optics
+Light in air meets a horizontal liquid surface at $45^\circ$ to the normal and bends by $15^\circ$ as it enters. With $c=3\times10^8$ m/s, its speed in the liquid is about:
+- $2.1\times10^8$ m/s
+- $1.5\times10^8$ m/s
+- $2.5\times10^8$ m/s
+- $0.47\times10^8$ m/s
+= 1
+~ Speed in a medium is in proportion to the sine of the angle.
+> The refraction angle is $45^\circ-15^\circ=30^\circ$.
+> $v=c\,\dfrac{\sin30^\circ}{\sin45^\circ}=\dfrac c{\sqrt2}$.
+! $15^\circ$ is the turn, not the angle of refraction.
+@ pwb261-33|Kinetic theory
+$2$ moles of a gas with $\dfrac{C_p}{C_v}=\dfrac53$ are mixed with $3$ moles of a gas with $\dfrac{C_p}{C_v}=\dfrac43$. For the mixture, $\dfrac{C_p}{C_v}$ is about:
+- $1.42$
+- $1.47$
+- $1.50$
+- $1.60$
+= 1
+~ Average the molar $C_v$, not $\gamma$.
+> $C_v$ values are $\dfrac{3R}2$ and $3R$.
+> The mean is $\dfrac{3R+9R}5=2.4R$, so $\gamma=1+\dfrac1{2.4}=1.42$.
+! The direct average of $\gamma$ is $1.47$, which is wrong.
+@ pwb261-34|Atomic structure
+In the Bohr hydrogen atom the first orbit has radius $r$. The de Broglie wavelength of an electron in the fourth orbit is:
+- $8\pi r$
+- $2\pi r$
+- $4\pi r$
+- $16\pi r$
+= 1
+~ The $n$th orbit holds $n$ whole waves: $2\pi r_n=n\lambda$.
+> $r_4=16r$.
+> $\lambda=\dfrac{2\pi\times16r}4=8\pi r$.
+! The radius grows as $n^2$.
+@ pwb261-36|Electromagnetic waves
+There is a displacement current between the plates of a capacitor when the voltage across it is:
+- zero at all times
+- rising with time
+- falling with time
+- constant and not zero
+=m 2,3
+~ Displacement current is $\varepsilon_0\dfrac{d\Phi_E}{dt}$.
+> It needs a changing electric field, and so a changing voltage.
+> Both a rise and a fall are changes.
+! A large steady voltage gives no displacement current.
+@ pwb261-37|Semiconductors
+For the XOR operation $A\oplus B=A\bar B+\bar AB$, which are right?
+- $1\oplus A=\bar A$
+- $A\oplus A=0$
+- $0\oplus A=0$
+- $A\oplus\bar A=1$
+=m 1,2,4
+~ XOR gives $1$ only when its inputs differ.
+> $1\oplus A=1\cdot\bar A+0\cdot A=\bar A$.
+> Equal inputs give $0$ and opposite inputs give $1$.
+> $0\oplus A=A$.
+! XOR with $0$ leaves the input as it is.
+@ pwb261-77|Thermodynamics
+One mole of an ideal gas at $400$ K goes from volume $V_1$ to $4V_1$. In process $A$ it stays at $400$ K. In process $B$ the change is reversible and adiabatic. Which are right?
+- The work done by the gas is more in $A$ than in $B$
+- The final temperature in $B$ is below $400$ K
+- $\Delta U=0$ in $A$ but not in $B$
+- The heat taken in is positive in $A$ and zero in $B$
+=m 1,2,3,4
+~ The adiabatic curve is steeper than the isothermal one from the same starting point.
+> The pressure in $B$ is always lower, so its work is smaller.
+> In $B$ the work comes from internal energy, so the gas cools.
+> In $A$, $Q=W>0$ and $\Delta U=0$. In $B$, $Q=0$.
+! An ideal gas at constant temperature has no change in $U$, even though it takes in heat.
+@ cwb261-42|Chemical bonding
+Among $\mathrm{N_2O}$, $\mathrm{ClF_2^-}$, $\mathrm{SO_2}$ and $\mathrm{I_3^+}$, the linear ones are:
+- $\mathrm{N_2O}$ and $\mathrm{ClF_2^-}$
+- $\mathrm{ClF_2^-}$ and $\mathrm{I_3^+}$
+- $\mathrm{I_3^+}$ and $\mathrm{SO_2}$
+- $\mathrm{N_2O}$ and $\mathrm{SO_2}$
+= 1
+~ Count the lone pairs on the central atom.
+> $\mathrm{N_2O}$ has none. $\mathrm{ClF_2^-}$ has three, all in the equatorial plane. Both are linear.
+> $\mathrm{SO_2}$ has one and $\mathrm{I_3^+}$ has two, so both are bent.
+! $\mathrm{I_3^-}$ is linear, but $\mathrm{I_3^+}$ is bent.
+@ cwb261-44|Redox reactions
+A salt solution gives a brown mixture with $\mathrm{CuSO_4}$. It turns white when sodium thiosulphate is added. The salt is:
+- $\mathrm{KI}$
+- $\mathrm{KBr}$
+- $\mathrm{K_2CrO_3}$
+- $\mathrm{K_3PO_4}$
+= 1
+~ $\mathrm{Cu^{2+}}$ oxidises iodide to iodine.
+> $\mathrm{2Cu^{2+}+4I^-\to Cu_2I_2+I_2}$. The iodine makes it look brown.
+> Thiosulphate removes the iodine and white $\mathrm{Cu_2I_2}$ is left.
+! The white solid is there from the start, hidden by the iodine.
+@ cwb261-48|Solutions
+In a dilute aqueous solution, $\mathrm{Na_2SO_4}$ has degree of dissociation $\alpha$. Its van't Hoff factor is:
+- $1+2\alpha$
+- $1-2\alpha$
+- $1+\alpha$
+- $1-\alpha$
+= 1
+~ $i=1+(n-1)\alpha$, where $n$ is the number of ions.
+> $\mathrm{Na_2SO_4}$ gives $n=3$.
+> $i=1+2\alpha$.
+! The sulphate ion stays in one piece.
+@ cwb261-49|p-block elements
+The structure of pyrosulphuric acid is:
+- $\mathrm{HO{-}SO_2{-}O{-}SO_2{-}OH}$
+- $\mathrm{HO{-}SO_2{-}O{-}O{-}SO_2{-}OH}$
+- $\mathrm{HO{-}O{-}SO_2{-}OH}$
+- $\mathrm{HO{-}SO_2{-}SO_2{-}OH}$
+= 1
+~ "Pyro" means two acid units joined by the loss of one water molecule.
+> $\mathrm{2H_2SO_4-H_2O=H_2S_2O_7}$.
+> The sulphur atoms share one oxygen: $\mathrm{S{-}O{-}S}$.
+! An $\mathrm{O{-}O}$ link is found in the peroxo acids.
+@ cwb261-50|Chemical bonding
+The peroxide ion, $\mathrm{O_2^{2-}}$, is:
+- diamagnetic
+- paramagnetic
+- ferromagnetic
+- antiferromagnetic
+= 1
+~ It has two more electrons than $\mathrm{O_2}$.
+> They fill the two half-filled $\pi^*$ orbitals.
+> No electron is unpaired.
+! $\mathrm{O_2}$ and $\mathrm{O_2^-}$ are paramagnetic, but $\mathrm{O_2^{2-}}$ is not.
+@ cwb261-51|Haloalkanes and haloarenes
+Counting stereoisomers, the number of isomers of $\mathrm{C_3H_5Br}$ is:
+- $5$
+- $4$
+- $3$
+- $2$
+= 1
+~ One degree of unsaturation means a double bond or a ring.
+> Open chain: cis and trans 1-bromopropene, 2-bromopropene and 3-bromopropene.
+> Ring: bromocyclopropane. The total is $5$.
+! Only 1-bromopropene shows cis-trans isomerism.
+@ cwb261-52|Coordination compounds
+Which ion gives a chocolate-brown precipitate with $\mathrm{K_4[Fe(CN)_6]}$?
+- $\mathrm{Cu^{2+}}$
+- $\mathrm{Fe^{3+}}$
+- $\mathrm{Zn^{2+}}$
+- $\mathrm{Ca^{2+}}$
+= 1
+~ The brown solid is $\mathrm{Cu_2[Fe(CN)_6]}$.
+> $\mathrm{Fe^{3+}}$ gives Prussian blue.
+> $\mathrm{Zn^{2+}}$ gives a white or bluish-white solid.
+! Prussian blue is the test for $\mathrm{Fe^{3+}}$, not for copper.
+@ cwb261-53|Solid state
+In a cubic crystal, atoms $A$ are at the corners and atoms $B$ are at the body centre. The formula is:
+- $AB$
+- $A_2B$
+- $AB_2$
+- $AB_3$
+= 1
+~ A corner atom is shared by eight cells.
+> $A$: $8\times\dfrac18=1$. $B$: $1$.
+! The body-centre atom belongs fully to one cell.
+@ cwb261-55|Equilibrium
+$100$ mL of $0.01$ M $\mathrm{CH_3COOH}$ is mixed with $200$ mL of $0.02$ M $\mathrm{CH_3COONa}$. Then $700$ mL of water is added. With $\mathrm pK_a=4.74$ and $\log2=0.301$, the pH before and after adding the water is:
+- $5.34$ and $5.34$
+- $5.04$ and $5.04$
+- $5.34$ and $5.86$
+- $5.04$ and $4.52$
+= 1
+~ In a buffer the pH depends on the ratio of salt to acid.
+> Acid $1$ mmol, salt $4$ mmol.
+> $\mathrm{pH}=4.74+\log4=5.34$.
+> Dilution does not change the ratio.
+! Use millimoles, since both are in the same volume.
+@ cwb261-56|Coordination compounds
+Four solutions are $0.001$ M each: (i) $\mathrm{[Pt(NH_3)_6]Cl_4}$, (ii) $\mathrm{[Cr(NH_3)_6]Cl_3}$, (iii) $\mathrm{[Co(NH_3)_4Cl_2]Cl}$, (iv) $\mathrm{K_2[PtCl_6]}$. Their conductivity rises in the order:
+- (iii) < (iv) < (ii) < (i)
+- (i) < (ii) < (iii) < (iv)
+- (i) < (ii) < (iv) < (iii)
+- (i) < (iv) < (iii) < (ii)
+= 1
+~ More ions, with more charge, conduct better.
+> The numbers of ions are (i) $5$, (ii) $4$, (iii) $2$, (iv) $3$.
+! Chlorine inside the bracket does not form free ions.
+@ cwb261-57|p-block elements
+Borazole is made by heating the product of the reaction between:
+- diborane and ammonia
+- diborane and ammonium nitrate
+- boron and nitrogen
+- boron and ammonia
+= 1
+~ Borazole is $\mathrm{B_3N_3H_6}$.
+> $\mathrm{B_2H_6}$ and $\mathrm{NH_3}$ first give $\mathrm{B_2H_6\cdot2NH_3}$.
+> Heating gives $\mathrm{3B_2H_6+6NH_3\to2B_3N_3H_6+12H_2}$.
+! Strong heating with excess ammonia gives boron nitride instead.
+@ cwb261-60|States of matter
+The equation $\left(P+\dfrac a{4V^2}\right)\left(V-\dfrac b2\right)=\dfrac{RT}2$ holds for:
+- half a mole of a real gas
+- one mole of an ideal gas
+- two moles of a real gas
+- half a mole of an ideal gas
+= 1
+~ Compare with $\left(P+\dfrac{an^2}{V^2}\right)(V-nb)=nRT$.
+> $nRT=\dfrac{RT}2$ gives $n=\dfrac12$.
+> Then $n^2=\dfrac14$ and $nb=\dfrac b2$ also match.
+! An ideal gas would have no $a$ or $b$.
+@ cwb261-66|Chemical kinetics
+In a first-order reaction the concentration falls from $400$ to $50$ mol L$^{-1}$ in $7.5\times10^3$ s. The rate constant is about:
+- $2.77\times10^{-4}\ \mathrm{s^{-1}}$
+- $2.5\times10^{-3}\ \mathrm{s^{-1}}$
+- $1\times10^{-2}\ \mathrm{s^{-1}}$
+- $1\times10^{-5}\ \mathrm{s^{-1}}$
+= 1
+~ The fall to one eighth takes three half-lives.
+> $t_{1/2}=2500$ s.
+> $k=\dfrac{0.693}{2500}=2.77\times10^{-4}\ \mathrm{s^{-1}}$.
+! $400\to50$ is a factor of $8=2^3$.
+@ cwb261-69|Coordination compounds
+The spin-only magnetic moment of low-spin $\mathrm{[Ru(EDTA)]^-}$ is about:
+- $1.73$ BM
+- $2.83$ BM
+- $3.87$ BM
+- $0$ BM
+= 1
+~ EDTA carries a charge of $4-$, so ruthenium is $+3$.
+> $\mathrm{Ru^{3+}}$ is $4d^5$. Low spin gives $t_{2g}^5$ with one unpaired electron.
+> $\mu=\sqrt{1\times3}=1.73$ BM.
+! Ruthenium is in group $8$, like iron.
+@ cwb261-70|Solutions
+Glucose is added to $1$ L of water until $\dfrac{\Delta T_f}{K_f}=\dfrac1{1000}$ (in mol kg$^{-1}$). The mass of glucose added is:
+- $0.18$ g
+- $1.8$ g
+- $18$ g
+- $180$ g
+= 1
+~ $\dfrac{\Delta T_f}{K_f}$ is the molality.
+> $10^{-3}$ mol in $1$ kg of water.
+> $180\times10^{-3}=0.18$ g.
+! Glucose does not break into ions, so $i=1$.
+@ cwb261-71|Redox reactions
+$5.0$ cm³ of an $\mathrm{H_2O_2}$ solution frees $1.27$ g of iodine from acidified $\mathrm{KI}$. The strength of the solution, in g per $100$ cm³, is about (I $=127$):
+- $3.4$
+- $1.9$
+- $5.8$
+- $11.2$
+= 1
+~ One mole of $\mathrm{H_2O_2}$ frees one mole of $\mathrm{I_2}$.
+> $\dfrac{1.27}{254}=0.005$ mol of each.
+> $0.005\times34=0.17$ g in $5$ cm³, which is $3.4$ g in $100$ cm³.
+! Use $254$ for $\mathrm{I_2}$, not $127$.
+@ cwb261-72|Chemical kinetics
+In a first-order reaction, $t_{1/8}$ and $t_{1/10}$ are the times to fall to $\dfrac18$ and $\dfrac1{10}$ of the starting concentration. With $\log_{10}2=0.3$, $\dfrac{t_{1/8}}{t_{1/10}}$ is:
+- $0.9$
+- $0.6$
+- $0.5$
+- $0.3$
+= 1
+~ $t=\dfrac{2.303}k\log\dfrac{[A]_0}{[A]}$.
+> The ratio is $\dfrac{\log8}{\log10}=3\times0.3$.
+! "To $\dfrac18$" means $\dfrac18$ is left, not used up.
+@ cwb261-73|Coordination compounds
+For the metal in $\mathrm{[Co(NH_3)_5SO_4]Br}$, the coordination number, oxidation number, number of $d$ electrons and number of unpaired $d$ electrons are:
+- $6,\ 3,\ 6,\ 0$
+- $7,\ 2,\ 6,\ 2$
+- $6,\ 2,\ 6,\ 0$
+- $6,\ 2,\ 7,\ 0$
+= 1
+~ Here sulphate is bound through one oxygen.
+> Five $\mathrm{NH_3}$ and one $\mathrm{SO_4^{2-}}$ give $6$.
+> $x-2=+1$, so Co is $+3$, which is $d^6$. It is low spin with no unpaired electron.
+! The charge on the complex ion is $+1$, as there is one bromide outside.
+@ cwb261-74|Hydrocarbons
+In $\mathrm{RO{-}CH_2{-}C{\equiv}CH}\xrightarrow{X}\ \xrightarrow{Y}\mathrm{RO{-}CH_2{-}C{\equiv}C{-}CH_2CH_2{-}Br}$, the reagents $X$ and $Y$ are:
+- $\mathrm{NaNH_2}$ and $\mathrm{ICH_2CH_2Br}$
+- $\mathrm{NaNH_2}$ and $\mathrm{BrCH_2CH_2Cl}$
+- $\mathrm{NaNH_2}$ and $\mathrm{FCH_2CH_2Br}$
+- $\mathrm{NaNH_2}$ and $\mathrm{CH_2{=}CHBr}$
+= 1
+~ The alkynide ion replaces the better leaving group.
+> Iodide leaves more easily than bromide, so $\mathrm{Br}$ stays in the product.
+> With $\mathrm{BrCH_2CH_2Cl}$ the product would keep $\mathrm{Cl}$.
+! Vinyl bromide does not undergo this substitution.
+@ cwb261-78|Polymers
+Which statements are right?
+- Starch is made of $\alpha$-D-glucose units
+- Nylon 6 is an addition polymer made from an alkene
+- Natural rubber is made of isoprene units
+- Bakelite is made from phenol and acetaldehyde
+=m 1,3
+~ Recall the monomer of each one.
+> Nylon 6 comes from caprolactam, which is not an alkene.
+> Bakelite needs phenol and formaldehyde.
+! Cellulose, not starch, is made of $\beta$-D-glucose units.
+@ cwb261-79|Coordination compounds
+Which are tetrahedral?
+- $\mathrm{[Ni(CN)_4]^{2-}}$
+- $\mathrm{[Ni(CO)_4]}$
+- $\mathrm{[NiCl_4]^{2-}}$
+- $\mathrm{CrO_4^{2-}}$
+=m 2,3,4
+~ Check the metal's electrons and the strength of the ligand.
+> $\mathrm{[Ni(CO)_4]}$ is $d^{10}$ and $\mathrm{[NiCl_4]^{2-}}$ is $d^8$ with a weak ligand. Both are $sp^3$.
+> In $\mathrm{CrO_4^{2-}}$ chromium has four oxygen atoms around it.
+> $\mathrm{[Ni(CN)_4]^{2-}}$ is $dsp^2$ and square planar.
+! $\mathrm{CN^-}$ is a strong ligand, so it pairs up the $d^8$ electrons.
