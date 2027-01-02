@@ -1,0 +1,409 @@
+# JEE Main 2021 · 22 Jul, Shift 2
+@ m2107222-1|Sequences and series
+In an AP, the sum of the first $10$ terms is $530$ and the sum of the first $5$ terms is $140$. Find $S_{20}-S_6$.
+- $1862$
+- $1842$
+- $1852$
+- $1872$
+= 1
+~ Two sums give two equations in $a$ and $d$.
+> $10a+45d=530$ and $5a+10d=140$.
+> From the second, $a=28-2d$. Then $280+25d=530$, so $d=10$ and $a=8$.
+> $S_{20}=160+1900=2060$ and $S_6=48+150=198$.
+> The difference is $1862$.
+! Reading $S_5=140$ as the fifth term.
+@ m2107222-2|Probability
+Four dice are thrown and the results are put as the entries of a $2\times2$ matrix. Find the probability that the entries are all different and the matrix is non-singular.
+- $\dfrac{45}{162}$
+- $\dfrac{43}{162}$
+- $\dfrac{23}{81}$
+- $\dfrac{22}{81}$
+= 2
+~ Count the matrices with different entries and take away those with $ad=bc$.
+> Different entries: $6\times5\times4\times3=360$.
+> $ad=bc$ with four different numbers: $1\cdot6=2\cdot3$ or $2\cdot6=3\cdot4$.
+> Each gives $2\times2\times2=8$ matrices, so $16$ are singular.
+> Probability $=\dfrac{360-16}{6^4}=\dfrac{344}{1296}=\dfrac{43}{162}$.
+! Counting each equal product once. The pairs and the numbers in each pair can also be swapped.
+@ m2107222-3|Matrices and determinants
+In a real $3\times3$ matrix $A$ the entries of every row add up to $1$. What is the sum of all the entries of $A^3$?
+- $1$
+- $9$
+- $3$
+- $2$
+= 3
+~ Row sums are found by multiplying by the column $u=(1,1,1)^T$.
+> The condition says $Au=u$.
+> So $A^3u=u$, and every row of $A^3$ also adds up to $1$.
+> Three rows give a total of $3$.
+! Cubing the total of the entries of $A$, which gives $27$.
+@ m2107222-4|Circles
+The circle $36x^2+36y^2-108x+120y+C=0$ neither meets nor touches the coordinate axes. The point where $x-2y=4$ and $2x-y=5$ cross lies inside it. Which is true?
+- $100<C<156$
+- $81<C<156$
+- $100<C<165$
+- $\dfrac{25}{9}<C<\dfrac{13}{3}$
+= 1
+~ The radius must be less than the distance from the centre to each axis, yet reach past the given point.
+> The centre is $\left(\dfrac32,-\dfrac53\right)$ and $r^2=\dfrac94+\dfrac{25}{9}-\dfrac{C}{36}=\dfrac{181-C}{36}$.
+> The nearer axis is at distance $\dfrac32$, so $\dfrac{181-C}{36}<\dfrac{81}{36}$ and $C>100$.
+> The lines cross at $(2,-1)$. Its distance squared from the centre is $\dfrac14+\dfrac49=\dfrac{25}{36}$.
+> It is inside, so $\dfrac{25}{36}<\dfrac{181-C}{36}$ and $C<156$.
+! Using the farther axis, at distance $\dfrac53$, which gives $C>81$.
+@ m2107222-5|Permutations and combinations
+Let $A=\{0,1,2,\dots,7\}$. How many bijections $f:A\to A$ satisfy $f(1)+f(2)=3f(3)$?
+= 1440
+~ Fix $f(3)$ and count the ordered pairs $(f(1),f(2))$ of different values, both different from $f(3)$.
+> $f(3)=1$, sum $3$: $\{0,3\}$, which gives $2$ ordered pairs.
+> $f(3)=2$, sum $6$: $\{0,6\},\{1,5\}$, which gives $4$.
+> $f(3)=3$, sum $9$: $\{2,7\},\{4,5\}$, which gives $4$.
+> $f(3)=4$, sum $12$: $\{5,7\}$, which gives $2$. Larger or zero $f(3)$ gives none.
+> There are $12$ choices, and the other five values go anywhere: $12\times5!=1440$.
+! Keeping pairs that use $f(3)$ again, such as $\{2,4\}$ when $f(3)=2$.
+@ m2107222-6|Permutations and combinations
+The digits $0,2,4,6,8$ are used without repetition. How many whole numbers greater than $10000$ can be made?
+= 96
+~ All five digits must be used, and the first cannot be $0$.
+> The first digit has $4$ choices.
+> The other four digits can be arranged in $4!=24$ ways.
+> Total $=4\times24=96$.
+! Counting all $5!=120$ arrangements, some of which start with $0$.
+@ m2107222-7|Number theory
+Find the sum of all $n$ from $1$ to $100$ for which the HCF of $n$ and $2040$ is $1$.
+= 1251
+~ $2040=2^3\cdot3\cdot5\cdot17$, so $n$ must not be divisible by $2$, $3$, $5$ or $17$.
+> Numbers up to $100$ with no factor $2$ or $3$ are $1,5,7,11,\dots,97$. There are $33$ of them, and they add up to $1633$.
+> Of these, the multiples of $5$ are $5,25,35,55,65,85,95$, which add up to $365$.
+> The multiples of $17$ among them that are not multiples of $5$: only $17$.
+> Sum $=1633-365-17=1251$.
+! Taking away $85$ twice. It is a multiple of both $5$ and $17$.
+@ m2107222-8|Area under curves
+Find the area in the upper half plane bounded by $x^2+2y-1=0$, $y^2+4x-4=0$ and $y^2-4x-4=0$.
+= 2
+~ The two sideways parabolas form the outer edge, and the downward parabola is the lower edge.
+> The outer edge is $y=2\sqrt{1-x}$ for $x\ge0$ and $y=2\sqrt{1+x}$ for $x\le0$. The lower edge is $y=\dfrac{1-x^2}{2}$.
+> Outer area $=2\displaystyle\int_0^12\sqrt{1-x}\,dx=\dfrac83$.
+> Area under the lower edge $=\displaystyle\int_{-1}^{1}\dfrac{1-x^2}{2}\,dx=\dfrac23$.
+> The area is $\dfrac83-\dfrac23=2$.
+! Forgetting to take away the part under the downward parabola.
+@ p2107222-1|Work, energy and power
+A porter lowers an $80$ kg suitcase through $80$ cm at constant velocity. What work does he do on it? Take $g=9.8\ \mathrm{m/s^2}$.
+- $+627.2$ J
+- $-62720$ J
+- $784$ J
+- $-627.2$ J
+= 4
+~ His force is upward while the suitcase moves down, so his work is negative.
+> At constant velocity his force is $mg=80\times9.8=784$ N.
+> $W=-784\times0.80=-627.2$ J.
+! Giving the work done by gravity, which is $+627.2$ J.
+@ p2107222-2|Rotational motion
+A ring, a solid cylinder and a solid sphere of equal diameter roll without slipping from rest down the same incline. Which has the greatest speed at the bottom?
+- The ring
+- The solid cylinder
+- The solid sphere
+- All have the same speed
+= 3
+~ The smaller the share of energy that goes into rotation, the faster the centre moves.
+> $v=\sqrt{\dfrac{2gh}{1+I/(mr^2)}}$.
+> $\dfrac{I}{mr^2}$ is $1$ for the ring, $\dfrac12$ for the cylinder and $\dfrac25$ for the sphere.
+> The sphere has the smallest value, so it is the fastest.
+! Thinking that equal heights mean equal speeds. That holds only for sliding without friction.
+@ p2107222-3|Electromagnetic waves
+Sunlight has intensity $0.092\ \mathrm{W/m^2}$ at a point in free space. What is the peak magnetic field there? Take $c=3\times10^8$ m/s and $\mu_0=4\pi\times10^{-7}$ SI units.
+- $2.77\times10^{-8}$ T
+- $1.96\times10^{-8}$ T
+- $8.31$ T
+- $5.88$ T
+= 1
+~ The average intensity is $I=\dfrac{cB_0^2}{2\mu_0}$.
+> $B_0=\sqrt{\dfrac{2\mu_0I}{c}}=\sqrt{\dfrac{2\times4\pi\times10^{-7}\times0.092}{3\times10^8}}$.
+> $B_0=\sqrt{7.71\times10^{-16}}\approx2.77\times10^{-8}$ T.
+! Leaving out the factor $2$, which gives the rms value $1.96\times10^{-8}$ T.
+@ p2107222-4|Gravitation
+A body is thrown straight up from the Earth's surface with the escape velocity. Find the time it takes to reach height $h$. ($R$ is the Earth's radius.)
+- $\sqrt{\dfrac{2R}{g}}\left[\left(1+\dfrac hR\right)^{3/2}-1\right]$
+- $\dfrac13\sqrt{\dfrac{2R}{g}}\left[\left(1+\dfrac hR\right)^{3/2}-1\right]$
+- $\dfrac13\sqrt{\dfrac{R}{2g}}\left[\left(1+\dfrac hR\right)^{3/2}-1\right]$
+- $\sqrt{\dfrac{2h}{g}}$
+= 2
+~ With the escape velocity the total energy is zero, so the speed at distance $r$ is $\sqrt{\dfrac{2GM}{r}}$.
+> $\dfrac{dr}{dt}=\sqrt{\dfrac{2gR^2}{r}}$, so $\sqrt r\,dr=R\sqrt{2g}\,dt$.
+> Integrating from $R$ to $R+h$: $\dfrac23\left[(R+h)^{3/2}-R^{3/2}\right]=R\sqrt{2g}\,t$.
+> $t=\dfrac13\sqrt{\dfrac{2R}{g}}\left[\left(1+\dfrac hR\right)^{3/2}-1\right]$.
+! Using constant $g$. It falls with height.
+@ p2107222-5|Electrostatics
+A long line charge of density $3.0\times10^{-6}$ C/m lies along the $z$-axis. A dipole on the $x$-axis has its two charges $10$ mm and $12$ mm from the origin. The net force on the dipole has magnitude $4$ N. What is the size of each of its charges?
+- $4.44\ \mu$C
+- $0.44$ nC
+- $8.88\ \mu$C
+- $815$ nC
+= 1
+~ The line's field is $\dfrac{2k\lambda}{r}$, and the two charges feel opposite forces of different size.
+> $F=2k\lambda q\left(\dfrac{1}{0.010}-\dfrac{1}{0.012}\right)$.
+> $2k\lambda=2\times9\times10^9\times3\times10^{-6}=5.4\times10^4$, and the bracket is $16.67$.
+> $q=\dfrac{4}{5.4\times10^4\times16.67}=4.44\times10^{-6}$ C.
+! Using $\dfrac{1}{r^2}$. The field of a line charge falls as $\dfrac1r$.
+@ p2107222-6|Atoms and nuclei
+A nucleus of mass number $184$, at rest, emits an alpha particle. The $Q$-value is $5.5$ MeV. What is the kinetic energy of the alpha particle?
+- $5.5$ MeV
+- $5.0$ MeV
+- $5.38$ MeV
+- $0.12$ MeV
+= 3
+~ The two fragments have equal momentum, so the energy is shared in the inverse ratio of their masses.
+> The daughter has mass number $180$.
+> $K_\alpha=\dfrac{180}{184}\times5.5=5.38$ MeV.
+! Giving all the energy to the alpha particle. The daughter recoils with $0.12$ MeV.
+@ p2107222-7|Conservation of momentum
+A $4$ kg gun fires a $4$ g bullet at $50$ m/s. Find the impulse on the gun and its recoil speed.
+- $0.4$ kg m/s, $0.1$ m/s
+- $0.2$ kg m/s, $0.05$ m/s
+- $0.2$ kg m/s, $0.1$ m/s
+- $0.4$ kg m/s, $0.05$ m/s
+= 2
+~ The gun and the bullet get equal and opposite impulses.
+> Impulse $=0.004\times50=0.2$ kg m/s.
+> Recoil speed $=\dfrac{0.2}{4}=0.05$ m/s.
+! Mixing units by leaving the bullet's mass in grams.
+@ p2107222-8|Ray optics
+Light goes from a denser to a rarer medium at angle of incidence $i$. The reflected and refracted rays are at $90^\circ$ to each other. The angle of reflection is $r$. What is the critical angle for this pair of media?
+- $\sin^{-1}(\cot r)$
+- $\tan^{-1}(\sin r)$
+- $\cos^{-1}(\tan r)$
+- $\sin^{-1}(\tan r)$
+= 4
+~ If the two rays are perpendicular, the refraction angle is $90^\circ-r$.
+> Snell's law: $n_1\sin i=n_2\sin(90^\circ-r)=n_2\cos r$, with $i=r$.
+> So $\dfrac{n_2}{n_1}=\tan r$.
+> $\sin C=\dfrac{n_2}{n_1}=\tan r$, so $C=\sin^{-1}(\tan r)$.
+! Inverting the ratio of the indices, which would make $\sin C$ greater than $1$.
+@ p2107222-9|Dual nature of matter
+An electron (mass $m_e$) and a proton (mass $m_p$) are accelerated from rest through the same potential difference. Find the ratio of their de Broglie wavelengths, electron to proton.
+- $\dfrac{m_p}{m_e}$
+- $\sqrt{\dfrac{m_p}{m_e}}$
+- $\sqrt{\dfrac{m_e}{m_p}}$
+- $1$
+= 2
+~ $\lambda=\dfrac{h}{\sqrt{2mqV}}$.
+> $q$ and $V$ are the same for both, so $\lambda\propto\dfrac{1}{\sqrt m}$.
+> $\dfrac{\lambda_e}{\lambda_p}=\sqrt{\dfrac{m_p}{m_e}}$.
+! Inverting the ratio. The lighter particle has the longer wavelength.
+@ p2107222-10|Kinetic theory
+What is the average energy of a molecule of a monoatomic gas in thermal equilibrium at temperature $T$?
+- $\dfrac12k_BT$
+- $k_BT$
+- $\dfrac23k_BT$
+- $\dfrac32k_BT$
+= 4
+~ Each degree of freedom has average energy $\dfrac12k_BT$.
+> A monoatomic molecule has three translational degrees of freedom.
+> The average energy is $3\times\dfrac12k_BT=\dfrac32k_BT$.
+! Giving the energy of one degree of freedom only.
+@ p2107222-11|Oscillations
+A mass on a spring moves as $x(t)=A\sin\omega t+B\cos\omega t$, with $x(0)$ and $v(0)$ at $t=0$. Written as $x(t)=C\cos(\omega t-\phi)$, what are $C$ and $\phi$?
+- $C=\sqrt{\dfrac{2v(0)^2}{\omega^2}+x(0)^2},\ \phi=\tan^{-1}\dfrac{v(0)}{x(0)\omega}$
+- $C=\sqrt{\dfrac{v(0)^2}{\omega^2}+x(0)^2},\ \phi=\tan^{-1}\dfrac{x(0)\omega}{v(0)}$
+- $C=\sqrt{\dfrac{v(0)^2}{\omega^2}+x(0)^2},\ \phi=\tan^{-1}\dfrac{v(0)}{x(0)\omega}$
+- $C=\sqrt{\dfrac{v(0)^2}{\omega^2}+x(0)^2},\ \phi=\tan^{-1}\dfrac{x(0)\omega}{2v(0)}$
+= 3
+~ Find $A$ and $B$ from the starting values, then compare the two forms.
+> $x(0)=B$ and $v(0)=A\omega$.
+> $C\cos(\omega t-\phi)=C\cos\phi\cos\omega t+C\sin\phi\sin\omega t$, so $B=C\cos\phi$ and $A=C\sin\phi$.
+> $C=\sqrt{A^2+B^2}=\sqrt{\dfrac{v(0)^2}{\omega^2}+x(0)^2}$ and $\tan\phi=\dfrac AB=\dfrac{v(0)}{x(0)\omega}$.
+! Taking $\tan\phi=\dfrac BA$, which belongs to the sine form.
+@ p2107222-12|Semiconductors
+The reverse current of a p-n junction starts to rise when it is lit with light of wavelength $621$ nm or shorter. What is its band gap, nearly? Take $hc=1242$ eV nm.
+- $4$ eV
+- $1$ eV
+- $0.5$ eV
+- $2$ eV
+= 4
+~ The longest wavelength that creates electron-hole pairs has photon energy equal to the band gap.
+> $E_g=\dfrac{hc}{\lambda}=\dfrac{1242}{621}=2$ eV.
+! Dividing the other way round, which gives $0.5$.
+@ p2107222-13|Errors and measurement
+Three students find $g$ with a simple pendulum. The least counts are $0.1$ cm for length and $0.1$ s for time. Their lengths, number of oscillations and total times are: student 1, $64.0$ cm, $8$, $128.0$ s; student 2, $64.0$ cm, $4$, $64.0$ s; student 3, $20.0$ cm, $4$, $36.0$ s. Which student has the smallest percentage error in $g$? Give the student number.
+= 1
+~ $\dfrac{\Delta g}{g}=\dfrac{\Delta l}{l}+\dfrac{2\Delta t}{t}$, where $t$ is the total time measured.
+> Student 1: $\dfrac{0.1}{64}+\dfrac{0.2}{128}=0.31\%$.
+> Student 2: $\dfrac{0.1}{64}+\dfrac{0.2}{64}=0.47\%$.
+> Student 3: $\dfrac{0.1}{20}+\dfrac{0.2}{36}=1.06\%$.
+> The smallest is for student $1$.
+! Using the time for one oscillation with the error of $0.1$ s. The error belongs to the total time.
+@ p2107222-14|Semiconductors
+A $5$ V Zener diode in series with a resistor is connected across a $50$ V supply. The Zener current must not go above $90$ mA, and there is no other load. Find the smallest safe series resistance in ohms.
+= 500
+~ The resistor drops the rest of the voltage while carrying the Zener current.
+> Voltage across the resistor $=50-5=45$ V.
+> $R=\dfrac{45}{0.090}=500\ \Omega$.
+! Dividing the whole $50$ V by the current.
+@ p2107222-15|Electrostatics
+In a region $\vec D=\left(e^{-x}\sin y\,\hat i-e^{-x}\cos y\,\hat j+2z\,\hat k\right)\ \mathrm{C/m^2}$. Find the charge, in nC, in a tiny volume $2\times10^{-9}\ \mathrm{m^3}$ at the origin.
+= 4
+~ Gauss's law in point form says that charge density is $\nabla\cdot\vec D$.
+> $\dfrac{\partial}{\partial x}(e^{-x}\sin y)=-e^{-x}\sin y$.
+> $\dfrac{\partial}{\partial y}(-e^{-x}\cos y)=e^{-x}\sin y$, and $\dfrac{\partial}{\partial z}(2z)=2$.
+> So $\rho=2\ \mathrm{C/m^3}$ and $q=2\times2\times10^{-9}=4$ nC.
+! Putting $x=y=z=0$ before differentiating.
+@ p2107222-16|Rotational motion
+A uniform wire is bent into a semicircle of radius $R$. How far is its centre of mass from the centre of the semicircle?
+- $\dfrac{R}{2}$
+- $\dfrac{2R}{\pi}$
+- $\dfrac{4R}{3\pi}$
+- $\dfrac{3R}{8}$
+= 2
+~ Add up $y\,dm$ along the wire, with $y=R\sin\theta$.
+> $dm=\dfrac M\pi\,d\theta$.
+> $y_{cm}=\dfrac1M\displaystyle\int_0^{\pi}R\sin\theta\cdot\dfrac M\pi\,d\theta=\dfrac{2R}{\pi}$.
+! Using $\dfrac{4R}{3\pi}$, which is for a half disc, not a wire.
+@ p2107222-17|Current electricity
+A cell has $1.25$ V across its terminals when it feeds a $5\ \Omega$ resistor, and $1$ V when it feeds a $2\ \Omega$ resistor. Find its emf.
+- $1.5$ V
+- $1.25$ V
+- $1.75$ V
+- $2.25$ V
+= 1
+~ $E=V+Ir$ in both cases, with the same $E$ and $r$.
+> Currents: $\dfrac{1.25}{5}=0.25$ A and $\dfrac12=0.5$ A.
+> $1.25+0.25r=1+0.5r$, so $r=1\ \Omega$.
+> $E=1.25+0.25=1.5$ V.
+! Taking the larger terminal voltage as the emf.
+@ p2107222-18|Mechanical properties of solids
+A railway track of cross-section $0.01\ \mathrm{m^2}$ is held so that it cannot expand while its temperature changes by $10\ ^\circ$C. Its coefficient of linear expansion is $10^{-5}$ per $^\circ$C and its Young's modulus is $10^{11}\ \mathrm{N/m^2}$. Find the energy stored per metre, in J/m.
+= 5
+~ The blocked expansion is a strain, and energy per unit volume is $\dfrac12Y(\text{strain})^2$.
+> Strain $=\alpha\,\Delta T=10^{-4}$.
+> Energy per unit volume $=\dfrac12\times10^{11}\times10^{-8}=500\ \mathrm{J/m^3}$.
+> Per metre: $500\times0.01=5$ J/m.
+! Leaving out the factor $\dfrac12$.
+@ p2107222-19|Rotational motion
+A wheel rolls without slipping, and its centre moves at $v_0$. What is the speed of a rim particle that is at the same height as the centre?
+- $v_0$
+- $2v_0$
+- $\sqrt2\,v_0$
+- $0$
+= 3
+~ The velocity of a rim particle is the velocity of the centre plus the velocity due to rotation.
+> Both parts have size $v_0$, as $\omega R=v_0$.
+> At the centre's level the rotational part is vertical, at right angles to the forward part.
+> Speed $=\sqrt{v_0^2+v_0^2}=\sqrt2\,v_0$.
+! Adding the two parts as numbers. That is right only at the top.
+@ c2107222-1|Organic purification
+Which method suits an organic liquid with a high boiling point that decomposes just below its boiling point?
+- Simple distillation
+- Distillation under reduced pressure
+- Sublimation
+- Crystallisation
+= 2
+~ A liquid boils when its vapour pressure equals the pressure above it.
+> Lowering the pressure lowers the boiling point.
+> The liquid then distils at a temperature where it does not decompose. Glycerol is purified this way.
+! Choosing simple distillation, which needs the temperature at which the liquid breaks down.
+@ c2107222-2|Alcohols, phenols and ethers
+Which compound gives a tertiary alcohol when it is treated with excess $\mathrm{CH_3MgBr}$ and then hydrolysed?
+- Benzaldehyde
+- Acetaldehyde
+- Ethyl benzoate
+- Formaldehyde
+= 3
+~ An ester reacts with two moles of the Grignard reagent.
+> $\mathrm{C_6H_5COOC_2H_5}$ with one $\mathrm{CH_3MgBr}$ gives acetophenone.
+> The ketone takes up a second one, and hydrolysis gives $\mathrm{C_6H_5C(OH)(CH_3)_2}$, a tertiary alcohol.
+> Formaldehyde gives a primary alcohol and other aldehydes give secondary alcohols.
+! Stopping at the ketone. It reacts further with excess reagent.
+@ c2107222-3|p-block elements
+Which hydride of group 15 is the strongest reducing agent?
+- $\mathrm{BiH_3}$
+- $\mathrm{NH_3}$
+- $\mathrm{PH_3}$
+- $\mathrm{SbH_3}$
+= 1
+~ The weaker the bond to hydrogen, the more easily the hydride gives up hydrogen.
+> Down the group the atoms grow, so the E–H bond gets longer and weaker.
+> $\mathrm{BiH_3}$ has the weakest bond and is the strongest reducing agent.
+! Mixing up reducing power with basic strength. $\mathrm{NH_3}$ is the strongest base.
+@ c2107222-4|Biomolecules
+Thiamine and pyridoxine are also known as
+- Vitamin B2 and vitamin E
+- Vitamin E and vitamin B2
+- Vitamin B6 and vitamin B2
+- Vitamin B1 and vitamin B6
+= 4
+~ These are two of the water-soluble B vitamins.
+> Thiamine is vitamin B1; its lack causes beriberi.
+> Pyridoxine is vitamin B6; its lack causes convulsions.
+> Riboflavin is vitamin B2.
+! Mixing up thiamine (B1) with riboflavin (B2).
+@ c2107222-5|Alcohols, phenols and ethers
+Compound A ($\mathrm{C_6H_6O}$) gives a dark green colour with ferric chloride. A with $\mathrm{CHCl_3}$ and $\mathrm{KOH}$, then acid, gives B. B also forms when C is oxidised with PCC. Identify A, B and C.
+- Phenol, benzaldehyde, benzyl alcohol
+- Phenol, salicylic acid, salicylaldehyde
+- Phenol, salicylaldehyde, salicyl alcohol
+- Cresol, salicylaldehyde, salicylic acid
+= 3
+~ The colour test shows a phenol, and chloroform with base is the Reimer–Tiemann reaction.
+> A is phenol, $\mathrm{C_6H_5OH}$.
+> The Reimer–Tiemann reaction puts a $\mathrm{CHO}$ group ortho to $\mathrm{OH}$, so B is salicylaldehyde.
+> PCC oxidises a primary alcohol to an aldehyde, so C is salicyl alcohol (2-hydroxybenzyl alcohol).
+! Taking B as salicylic acid, which comes from $\mathrm{CCl_4}$ and $\mathrm{KOH}$ or the Kolbe reaction.
+@ c2107222-6|Coordination compounds
+How many unpaired electrons are there in all in one formula unit of $\mathrm{[Co(NH_3)_6]Cl_2}$ and one of $\mathrm{[Co(NH_3)_6]Cl_3}$? The cobalt(II) complex is high spin and the cobalt(III) complex is low spin.
+= 3
+~ Find the d configuration of each cobalt ion and fill the orbitals.
+> Cobalt(II) is $d^7$. High spin gives $t_{2g}^5e_g^2$, with $3$ unpaired electrons.
+> Cobalt(III) is $d^6$. Low spin gives $t_{2g}^6$, with none.
+> Total $=3$.
+! Treating both as low spin, which gives $1$.
+@ c2107222-7|Mole concept
+Methylation of $10$ g of benzene gave $9.2$ g of toluene. Find the percentage yield of toluene to the nearest integer.
+= 78
+~ Compare the actual mass with the mass expected from a $1:1$ mole ratio.
+> Benzene is $78$ g/mol and toluene is $92$ g/mol.
+> Expected mass $=\dfrac{10}{78}\times92=11.79$ g.
+> Yield $=\dfrac{9.2}{11.79}\times100=78\%$.
+! Dividing $9.2$ by $10$, which compares masses of different compounds.
+@ c2107222-8|Hydrocarbons
+How many acyclic isomers, counting geometrical isomers separately, have the formula $\mathrm{C_5H_{10}}$ of pentene?
+= 6
+~ List the carbon chains, move the double bond, then look for cis and trans forms.
+> Straight chain: pent-1-ene, cis-pent-2-ene and trans-pent-2-ene.
+> Branched chain: 2-methylbut-1-ene, 3-methylbut-1-ene and 2-methylbut-2-ene.
+> Total $=6$.
+! Counting pent-2-ene only once.
+@ c2107222-9|Equilibrium
+$K_p$ for $\mathrm{N_2O_4(g)\rightleftharpoons2NO_2(g)}$ is $47.9$ (in bar units) at $288$ K. Find $K_c$ to the nearest integer. Take $R=0.083\ \mathrm{L\,bar\,K^{-1}mol^{-1}}$.
+= 2
+~ $K_p=K_c(RT)^{\Delta n}$ with $\Delta n=2-1=1$.
+> $RT=0.083\times288=23.9$.
+> $K_c=\dfrac{47.9}{23.9}=2.0$.
+! Multiplying by $RT$ instead of dividing.
+@ c2107222-10|Chemical thermodynamics
+Burning graphite gives out $2.48\times10^2$ kJ per mole of carbon. How much heat, in kJ, comes from $1$ g of graphite? Round to the nearest integer.
+= 21
+~ Divide the heat per mole by the molar mass.
+> $\dfrac{248}{12}=20.7$ kJ per gram.
+> This rounds to $21$ kJ.
+! Rounding down to $20$.
+@ c2107222-11|Atomic structure
+How many electrons are in p orbitals in a vanadium atom ($Z=23$)?
+= 12
+~ Write the configuration and count the p electrons.
+> $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,3d^3\,4s^2$.
+> $2p^6+3p^6$ gives $12$.
+! Counting only the outer p subshell.
+@ c2107222-12|Chemical kinetics
+In the first-order decomposition of $\mathrm{N_2O_5}$ at $318$ K, its concentration falls from $2.40\times10^{-2}$ to $1.60\times10^{-2}$ mol/L in $1$ hour. The rate constant is $x\times10^{-3}\ \mathrm{min^{-1}}$. Find $x$ to the nearest integer. Take $\log3=0.477$ and $\log5=0.699$.
+= 7
+~ $k=\dfrac{2.303}{t}\log\dfrac{[A]_0}{[A]}$.
+> The ratio is $1.5$, and $\log1.5=\log3-\log2=0.477-0.301=0.176$.
+> $k=\dfrac{2.303\times0.176}{60}=6.76\times10^{-3}\ \mathrm{min^{-1}}$.
+> This rounds to $7$.
+! Using $t=1$ hour while the answer is in $\mathrm{min^{-1}}$.
+@ c2107222-13|Solutions
+A blood sample has $0.72$ g of glucose ($\mathrm{C_6H_{12}O_6}$) per litre. Its molarity is $x\times10^{-3}$ M. Find $x$. Take C $12$, H $1$, O $16$.
+= 4
+~ Molarity is the mass per litre divided by the molar mass.
+> The molar mass is $72+12+96=180$ g/mol.
+> $\dfrac{0.72}{180}=4\times10^{-3}$ M.
+! A slip in the molar mass. Glucose is $180$ g/mol.
