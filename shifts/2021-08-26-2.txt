@@ -1,0 +1,668 @@
+# JEE Main 2021 · 26 Aug, Shift 2
+@ p2108262-1|Oscillations
+The length of a pendulum clock's pendulum goes up by $0.1\%$. The error in a day is
+- $43.2$ s
+- $8.64$ s
+- $86.4$ s
+- $4.32$ s
+= 1
+~ $T\propto\sqrt l$, so the relative change in $T$ is half that in $l$.
+> The period grows by $0.05\%$.
+> $86400\times0.0005 = 43.2$ s.
+! Using $0.1\%$ for the period.
+@ p2108262-2|Units and dimensions
+Match the quantities with their dimensions.
+A: magnetic induction; B: magnetic flux; C: magnetic permeability; D: magnetisation.
+I: $ML^2T^{-2}A^{-1}$; II: $M^0L^{-1}A$; III: $MT^{-2}A^{-1}$; IV: $MLT^{-2}A^{-2}$.
+- A-III, B-II, C-IV, D-I
+- A-III, B-I, C-IV, D-II
+- A-II, B-IV, C-I, D-III
+- A-II, B-I, C-IV, D-III
+= 2
+~ Start from $F = BIl$.
+> $[B] = MT^{-2}A^{-1}$, and flux is $B$ times area, $ML^2T^{-2}A^{-1}$.
+> Magnetisation is magnetic moment per volume, $L^{-1}A$, and $\mu = B/H$ gives $MLT^{-2}A^{-2}$.
+! Mixing up induction and flux.
+@ p2108262-3|Circular motion
+A particle on a string of length $L$ moves as a conical pendulum in a horizontal circle of radius $r = \dfrac L{\sqrt2}$. Its speed is
+- $\sqrt{rg}$
+- $\sqrt{2rg}$
+- $\sqrt{\dfrac{rg}2}$
+- $2\sqrt{rg}$
+= 1
+~ The tension balances the weight and supplies the centripetal force, so $\tan\theta = \dfrac{v^2}{rg}$.
+> $\sin\theta = \dfrac rL = \dfrac1{\sqrt2}$, so $\theta = 45^\circ$.
+> $v^2 = rg$.
+! Measuring $\theta$ from the horizontal when the two angles differ.
+@ p2108262-4|Motion in a plane
+A bomb is released from an aeroplane in steady level flight. Ignoring air resistance, a person in the plane sees it move along
+- a straight line vertically down
+- a parabola opposite to the motion of the plane
+- a parabola in the direction of the plane's motion
+- a hyperbola
+= 1
+~ The bomb keeps the horizontal velocity of the plane.
+> The relative horizontal velocity is zero, so only the fall is seen.
+! Giving the path seen from the ground.
+@ p2108262-5|Thermal properties
+Equal masses of liquids $x$, $y$, $z$ are at $10$, $20$ and $30\ ^\circ$C. Mixing $x$ with $y$ gives $16\ ^\circ$C, and $y$ with $z$ gives $26\ ^\circ$C. Mixing $x$ with $z$ gives
+- $28.32\ ^\circ$C
+- $25.62\ ^\circ$C
+- $23.84\ ^\circ$C
+- $20.28\ ^\circ$C
+= 3
+~ Heat lost equals heat gained gives the ratios of specific heats.
+> $6s_x = 4s_y$ and $6s_y = 4s_z$, so $s_x:s_y:s_z = 4:6:9$.
+> $T = \dfrac{4\times10+9\times30}{13} = 23.84\ ^\circ$C.
+! Taking the average of the two temperatures.
+@ p2108262-6|Thermodynamics
+An ideal refrigerator uses $35$ W and works between $-10\ ^\circ$C and $25\ ^\circ$C. The heat it takes from the cold space each second is
+- $350$ J
+- $298$ J
+- $263$ J
+- $35$ J
+= 3
+~ For an ideal refrigerator, $\dfrac{Q_2}W = \dfrac{T_2}{T_1-T_2}$.
+> $\dfrac{263}{298-263} = \dfrac{263}{35}$.
+> $Q_2 = 35\times\dfrac{263}{35} = 263$ J per second.
+! Giving the heat put into the room, $298$ J.
+@ p2108262-7|Kinetic theory
+A vessel of volume $4.0\times10^{-3}\ \mathrm{m^3}$ holds $1$ mol of $\mathrm{H_2}$ and $2$ mol of $\mathrm{CO_2}$ at $400$ K. With $R = 8.3\ \mathrm{J\,mol^{-1}K^{-1}}$, the pressure is
+- $24.9\times10^3$ Pa
+- $249\times10^1$ Pa
+- $24.9\times10^5$ Pa
+- $24.9$ Pa
+= 3
+~ The pressure depends on the total moles.
+> $P = \dfrac{3\times8.3\times400}{4\times10^{-3}} = 2.49\times10^6$ Pa.
+! Losing the factor $10^{-3}$ of the volume.
+@ p2108262-8|Electrostatics
+Two thin rings of radius $a$ share an axis, have charges $+Q$ and $-Q$, and are a distance $s$ apart. The potential difference between their centres is
+- $\dfrac Q{2\pi\varepsilon_0}\left[\dfrac1a-\dfrac1{\sqrt{s^2+a^2}}\right]$
+- $\dfrac Q{4\pi\varepsilon_0}\left[\dfrac1a-\dfrac1{\sqrt{s^2+a^2}}\right]$
+- $\dfrac Q{4\pi\varepsilon_0}\left[\dfrac1a+\dfrac1{\sqrt{s^2+a^2}}\right]$
+- $\dfrac Q{2\pi\varepsilon_0}\left[\dfrac1a+\dfrac1{\sqrt{s^2+a^2}}\right]$
+= 1
+~ Add the potentials of both rings at each centre.
+> At the centre of the $+Q$ ring: $V = \dfrac Q{4\pi\varepsilon_0}\left[\dfrac1a-\dfrac1{\sqrt{s^2+a^2}}\right]$.
+> At the other centre it is $-V$, so the difference is $2V$.
+! Giving the potential at one centre only.
+@ p2108262-9|Current electricity
+A bulb marked $500$ W, $100$ V is to work at its rated power from a $200$ V supply. The resistance to join in series is
+- $30\ \Omega$
+- $5\ \Omega$
+- $20\ \Omega$
+- $10\ \Omega$
+= 3
+~ The bulb must still get $100$ V and its rated current.
+> $I = \dfrac{500}{100} = 5$ A.
+> The resistor drops the other $100$ V: $R = \dfrac{100}5 = 20\ \Omega$.
+! Dividing $200$ V by the current.
+@ p2108262-10|Current electricity
+Resistors of $2$, $4$, $6$ and $8\ \Omega$ give $\dfrac{46}3\ \Omega$ when
+- $2$ and $6$ are in parallel, with $4$ and $8$ in series
+- $4$ and $6$ are in parallel, with $2$ and $8$ in series
+- $2$ and $4$ are in parallel, with $6$ and $8$ in series
+- $6$ and $8$ are in parallel, with $2$ and $4$ in series
+= 3
+~ The value is near $14+\dfrac43$.
+> $\dfrac{2\times4}{2+4} = \dfrac43$.
+> $\dfrac43+6+8 = \dfrac{46}3$.
+! Adding reciprocals wrongly for the parallel pair.
+@ p2108262-11|Electromagnetic waves
+In a light beam $E = 800\sin\omega\left(t-\dfrac xc\right)$ V/m. An electron moves at right angles to the beam at $3\times10^7$ m/s. The greatest magnetic force on it is
+- $1.28\times10^{-21}$ N
+- $12.8\times10^{-18}$ N
+- $1.28\times10^{-18}$ N
+- $12.8\times10^{-17}$ N
+= 2
+~ $B_0 = \dfrac{E_0}c$ and the greatest force is $evB_0$.
+> $B_0 = \dfrac{800}{3\times10^8} = 2.67\times10^{-6}$ T.
+> $F = 1.6\times10^{-19}\times3\times10^7\times2.67\times10^{-6} = 12.8\times10^{-18}$ N.
+! Giving the electric force $eE_0$.
+@ p2108262-12|Dual nature of matter
+A particle of kinetic energy $E$ has de Broglie wavelength $\lambda$. The extra energy needed to bring the wavelength down to $75\%$ of $\lambda$ is
+- $E$
+- $\dfrac79E$
+- $\dfrac{16}9E$
+- $\dfrac19E$
+= 2
+~ $\lambda\propto\dfrac1{\sqrt E}$.
+> The new energy is $\left(\dfrac43\right)^2E = \dfrac{16}9E$.
+> The extra is $\dfrac79E$.
+! Giving the new energy itself.
+@ p2108262-13|Electromagnetic waves
+A transmitting antenna is $50$ m high and the receiving antenna is $80$ m high. With an Earth radius of $6400$ km, the line-of-sight range is
+- $80.2$ km
+- $144.1$ km
+- $57.28$ km
+- $45.5$ km
+= 3
+~ The range is $\sqrt{2Rh_1}+\sqrt{2Rh_2}$.
+> $\sqrt{2\times6.4\times10^6\times50} = 25.3$ km and $\sqrt{2\times6.4\times10^6\times80} = 32$ km.
+> The sum is about $57.3$ km.
+! Adding the heights before taking the root.
+@ p2108262-14|Errors and measurement
+The energy of a simple pendulum is found from $E = \dfrac12mgl\theta_0^2$, with $l$ worked out from $T = 2\pi\sqrt{l/g}$. The mass and amplitude are exact, $g$ is known to $4\%$ and $T$ to $3\%$. Find the greatest percentage error in $E$.
+= 14
+~ Write $E$ in terms of the measured quantities $g$ and $T$.
+> $l = \dfrac{gT^2}{4\pi^2}$, so $E\propto g^2T^2$.
+> $2\times4+2\times3 = 14\%$.
+! Taking $E\propto g$ and missing that $l$ also depends on $g$.
+@ p2108262-15|Oscillations
+Two motions are $x_1 = 5\sin\left(2\pi t+\dfrac\pi4\right)$ and $x_2 = 5\sqrt2(\sin2\pi t+\cos2\pi t)$. How many times the amplitude of the first is that of the second?
+= 2
+~ $\sin\theta+\cos\theta = \sqrt2\sin\left(\theta+\dfrac\pi4\right)$.
+> The second amplitude is $5\sqrt2\times\sqrt2 = 10$.
+> $\dfrac{10}5 = 2$.
+! Reading the second amplitude as $5\sqrt2$.
+@ p2108262-16|Waves and sound
+Waves $y_1 = A_1\sin k(x-vt)$ and $y_2 = A_2\sin k(x-vt+x_0)$ overlap, with $A_1 = 12$ mm, $A_2 = 5$ mm, $x_0 = 3.5$ cm and $k = 6.28\ \mathrm{cm^{-1}}$. Find the resulting amplitude in mm.
+= 7
+~ The phase difference is $kx_0$.
+> $6.28\times3.5 = 7\pi$, an odd multiple of $\pi$, so the waves oppose.
+> $12-5 = 7$ mm.
+! Adding the amplitudes.
+@ p2108262-17|Moving charges and magnetism
+A coil shaped as an equilateral triangle of side $10$ cm hangs with its plane parallel to a uniform field of $20$ mT and carries $0.2$ A. The torque on it is $\sqrt x\times10^{-5}$ N m. Find $x$.
+= 3
+~ Torque $= IAB$ when the plane is parallel to the field.
+> $A = \dfrac{\sqrt3}4\times0.01\ \mathrm{m^2}$.
+> $0.2\times0.02\times\dfrac{\sqrt3}4\times0.01 = \sqrt3\times10^{-5}$.
+! Giving zero torque by measuring the angle from the plane.
+@ p2108262-18|Electromagnetic induction
+A circular coil of radius $8.0$ cm and $20$ turns spins at $50$ rad/s about a vertical diameter in a horizontal field of $3.0\times10^{-2}$ T. The greatest emf is $x\times10^{-2}$ V. Find $x$ to the nearest integer.
+= 60
+~ The peak emf is $NBA\omega$.
+> $20\times0.03\times\pi(0.08)^2\times50 = 0.603$ V.
+! Using the diameter in the area.
+@ p2108262-19|Ray optics
+An object is $12$ cm in front of a convex lens. A convex mirror of focal length $15$ cm is placed $8$ cm behind the lens, and the final image falls on the object. The mirror is taken away. How far in cm from the object is the real image then formed?
+= 50
+~ For the light to come back along its path, it must strike the mirror along its radii.
+> The lens alone would form the image at the centre of curvature, $30$ cm behind the mirror.
+> Distance from the object $= 12+8+30 = 50$ cm.
+! Using the focal length $15$ cm in place of the radius.
+@ p2108262-20|Wave optics
+Unpolarised light of intensity $I$ passes through two polaroids and comes out with intensity $\dfrac I2$. Through how many degrees must one polaroid be turned to make it $\dfrac{3I}8$?
+= 30
+~ The first polaroid passes $\dfrac I2$; Malus' law governs the second.
+> At first the axes are parallel.
+> $\dfrac I2\cos^2\theta = \dfrac{3I}8$ gives $\cos\theta = \dfrac{\sqrt3}2$.
+! Using $I\cos^2\theta = \dfrac{3I}8$.
+@ p2108262-21|Dual nature of matter
+Light of wavelength $500$ nm falls on a metal of threshold frequency $4.3\times10^{14}$ Hz. The greatest speed of the electrons is $x\times10^5$ m/s. Find $x$ to the nearest integer. ($h = 6.63\times10^{-34}$ J s, $m_e = 9.0\times10^{-31}$ kg)
+= 5
+~ $\dfrac12mv^2 = h(\nu-\nu_0)$.
+> $\nu = 6.0\times10^{14}$ Hz, so the energy is $6.63\times10^{-34}\times1.7\times10^{14} = 1.13\times10^{-19}$ J.
+> $v = \sqrt{\dfrac{2.25\times10^{-19}}{9\times10^{-31}}} = 5\times10^5$ m/s.
+! Using $h\nu$ without taking away the work function.
+@ c2108262-1|Chemical bonding
+The interaction energy of London forces between two molecules varies as $r^x$, where $r$ is their distance apart. $x$ is
+- $3$
+- $-3$
+- $6$
+- $-6$
+= 4
+~ These forces act between momentary dipoles and fade very fast.
+> The energy is proportional to $\dfrac1{r^6}$.
+! Using $-3$, which is for fixed dipoles in a solid.
+@ c2108262-2|Chemical bonding
+The bond order and magnetic nature of $\mathrm{O_2^-}$ are
+- $1$, paramagnetic
+- $1.5$, paramagnetic
+- $2$, diamagnetic
+- $1.5$, diamagnetic
+= 2
+~ The added electron goes into a $\pi^*$ orbital.
+> Bond order $= \dfrac{10-7}2 = 1.5$.
+> Three electrons in two $\pi^*$ orbitals leave one unpaired.
+! Giving the values for $\mathrm{O_2}$.
+@ c2108262-3|Solutions
+Which sol has negatively charged particles?
+- KI added to $\mathrm{AgNO_3}$ solution
+- $\mathrm{AgNO_3}$ added to KI solution
+- $\mathrm{FeCl_3}$ added to hot water
+- $\mathrm{Al_2O_3\cdot xH_2O}$ in water
+= 2
+~ A precipitate adsorbs the common ion that is in excess.
+> With KI in excess, AgI takes up $\mathrm{I^-}$ and becomes negative.
+> With $\mathrm{AgNO_3}$ in excess it takes up $\mathrm{Ag^+}$; the two oxide sols are positive.
+! Looking at the salt added and not the one in excess.
+@ c2108262-4|p-Block elements
+Which set has only chalcogens?
+- Se, Tb, Pu
+- S, Te, Pm
+- Se, Te, Po
+- O, Ti, Po
+= 3
+~ Chalcogens are the elements of group 16.
+> The group is O, S, Se, Te and Po.
+! Confusing Te with Tb or Ti.
+@ c2108262-5|d- and f-block elements
+Statement I: Sphalerite is a sulphide ore of zinc and copper glance is a sulphide ore of copper.
+Statement II: Two sulphide ores can be separated in froth flotation by changing the ratio of oil to water or by using depressants.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Both facts are about sulphide ores.
+> Sphalerite is $\mathrm{ZnS}$ and copper glance is $\mathrm{Cu_2S}$.
+> For example, NaCN keeps ZnS out of the froth while PbS comes up.
+! Mixing up copper glance with an oxide ore.
+@ c2108262-6|Chemical kinetics
+Assertion: Heavy water is used to study reaction mechanisms.
+Reason: The O–H bond breaks more slowly than the O–D bond.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ The O–D bond is the stronger one.
+> Exchange with deuterium lets chemists follow hydrogen atoms, so the assertion is true.
+> The O–D bond breaks more slowly, so the reason is reversed.
+! Reading the reason too quickly.
+@ c2108262-7|p-Block elements
+$\mathrm{PCl_5}$ is fully hydrolysed. The number of hydrogen atoms that cannot ionise in one molecule of the final acid is
+- $0$
+- $1$
+- $2$
+- $3$
+= 1
+~ The final acid is orthophosphoric acid.
+> $\mathrm{PCl_5+4H_2O\rightarrow H_3PO_4+5HCl}$.
+> All three hydrogens of $\mathrm{H_3PO_4}$ are in O–H bonds and can ionise.
+! Thinking of $\mathrm{H_3PO_3}$, which comes from $\mathrm{PCl_3}$.
+@ c2108262-8|Coordination compounds
+Which complex shows no geometrical isomerism?
+- $\mathrm{[CoCl_2(en)_2]^+}$
+- $\mathrm{[Co(CN)_5(NC)]^{3-}}$
+- $\mathrm{[Co(NH_3)_4Cl_2]^+}$
+- $\mathrm{[Co(NH_3)_3(NO_2)_3]}$
+= 2
+~ A complex of the type $\mathrm{MA_5B}$ has only one arrangement.
+> Five ligands are bound through carbon and one through nitrogen, so it is $\mathrm{MA_5B}$.
+> The others show cis–trans or fac–mer forms.
+! Mixing up linkage isomerism with geometrical isomerism.
+@ c2108262-9|Redox reactions
+Assertion: Photochemical smog makes rubber crack.
+Reason: Ozone, nitric oxide, acrolein, formaldehyde and PAN are present in photochemical smog, and it is oxidising in nature.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 1
+~ Rubber has carbon–carbon double bonds.
+> Ozone and other oxidants in the smog attack these bonds and the rubber cracks.
+! Mixing it up with classical smog, which is reducing.
+@ c2108262-10|Hydrocarbons
+The number of stereoisomers of 1,2-dimethylcyclopropane is
+- one
+- two
+- three
+- four
+= 3
+~ Look at the cis and trans forms separately.
+> The cis form has a plane of symmetry, so it is one meso compound.
+> The trans form is a pair of mirror images. The total is $3$.
+! Counting $2^2 = 4$ and missing the meso form.
+@ c2108262-11|Biomolecules
+Assertion: Sucrose is a disaccharide and a non-reducing sugar.
+Reason: Sucrose has a glycosidic link between C1 of $\beta$-glucose and C2 of $\alpha$-fructose.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ Check which forms of the two sugars are joined.
+> The link is between C1 of $\alpha$-D-glucose and C2 of $\beta$-D-fructose, so the reason is false.
+> Both reducing groups are tied up, so the assertion is true.
+! Missing the swapped $\alpha$ and $\beta$.
+@ c2108262-12|Mole concept
+$100$ mL of $\mathrm{Na_3PO_4}$ solution contains $3.45$ g of sodium. Its molarity is $x\times10^{-2}$ mol/L. Find $x$. (Na $= 23$)
+= 50
+~ Each formula unit gives three sodium ions.
+> Na $= \dfrac{3.45}{23} = 0.15$ mol, so the salt is $0.05$ mol.
+> Molarity $= \dfrac{0.05}{0.1} = 0.5$ M.
+! Not dividing by three.
+@ c2108262-13|Chemical thermodynamics
+At $373$ K and $1$ bar the enthalpy of vaporisation of water is $41$ kJ/mol. Treating the vapour as ideal and ignoring the volume of the liquid, find the change in internal energy in kJ/mol, to the nearest integer. ($R = 8.3\ \mathrm{J\,mol^{-1}K^{-1}}$)
+= 38
+~ $\Delta U = \Delta H-\Delta n_gRT$.
+> $\Delta n_g = 1$ and $RT = 3.1$ kJ/mol.
+> $41-3.1 = 37.9$ kJ/mol.
+! Adding $RT$.
+@ c2108262-14|Solutions
+$83$ g of ethylene glycol is dissolved in $625$ g of water. Find the freezing point in K to the nearest integer. ($K_f = 1.86\ \mathrm{K\,kg\,mol^{-1}}$; water freezes at $273$ K)
+= 269
+~ $\Delta T_f = K_fm$ with molar mass $62$ g/mol.
+> Molality $= \dfrac{83/62}{0.625} = 2.14$.
+> $\Delta T_f = 3.98$ K, so $T = 269$ K.
+! Giving the fall in temperature as the answer.
+@ c2108262-15|Equilibrium
+For $\mathrm{A+B\rightleftharpoons C+D}$, $K_c = 100$ at $298$ K. All four start at $1$ M. The equilibrium concentration of D is $x\times10^{-2}$ M. Find $x$ to the nearest integer.
+= 182
+~ $Q = 1<K_c$, so the reaction goes forward by $y$.
+> $\left(\dfrac{1+y}{1-y}\right)^2 = 100$ gives $y = \dfrac9{11} = 0.818$.
+> $[\mathrm D] = 1.818$ M.
+! Giving $y$ and not $1+y$.
+@ c2108262-16|Electrochemistry
+For $\mathrm{Zn+Cu^{2+}(0.02\,M)\rightarrow Zn^{2+}(0.04\,M)+Cu}$, $E^\circ(\mathrm{Cu^{2+}/Cu}) = 0.34$ V and $E^\circ(\mathrm{Zn^{2+}/Zn}) = -0.76$ V. The cell emf is $x\times10^{-2}$ V. Find $x$ to the nearest integer. ($2.303RT/F = 0.059$ V)
+= 109
+~ Use the Nernst equation with $n = 2$.
+> $E = 1.10-\dfrac{0.059}2\log\dfrac{0.04}{0.02}$.
+> $E = 1.10-0.0089 = 1.091$ V.
+! Turning the ratio in the logarithm upside down.
+@ c2108262-17|Coordination compounds
+The overall stability constant of $\mathrm{[Cu(NH_3)_4]^{2+}}$ is $2.1\times10^{13}$. Its overall dissociation constant is $y\times10^{-14}$. Find $y$ to the nearest integer.
+= 5
+~ The dissociation constant is the reciprocal of the stability constant.
+> $\dfrac1{2.1\times10^{13}} = 4.76\times10^{-14}$.
+! Writing the power of ten as $-13$.
+@ c2108262-18|Organic purification
+$0.471$ g of an organic compound gives $1.44$ g of $\mathrm{BaSO_4}$. Find the percentage of sulphur to the nearest integer. (Ba $= 137$, S $= 32$, O $= 16$)
+= 42
+~ The share of sulphur in $\mathrm{BaSO_4}$ is $\dfrac{32}{233}$.
+> Sulphur $= 1.44\times\dfrac{32}{233} = 0.1978$ g.
+> $\dfrac{0.1978}{0.471}\times100 = 42\%$.
+! Using a wrong molar mass for $\mathrm{BaSO_4}$.
+@ c2108262-19|Haloalkanes and haloarenes
+An organic chloro compound gives aldehydes on ozonolysis followed by hydrolysis. $1.53$ g of it gives $448$ mL of vapour at STP. Find the number of carbon atoms in a molecule. (H $= 1$, C $= 12$, Cl $= 35.5$)
+= 3
+~ Find the molar mass, then a formula with one double bond.
+> $\dfrac{448}{22400} = 0.02$ mol, so $M = 76.5$.
+> $76.5-35.5 = 41$, which is $\mathrm{C_3H_5}$. The compound is $\mathrm{C_3H_5Cl}$.
+! Forgetting to take away the chlorine.
+@ m2108262-1|Inverse trigonometric functions
+The domain of $\mathrm{cosec}^{-1}\left(\dfrac{1+x}x\right)$ is
+- $\left[-\dfrac12,\infty\right)-\{0\}$
+- $\left(-\dfrac12,\infty\right)-\{0\}$
+- $\left[-\dfrac12,0\right)\cup[1,\infty)$
+- $\left(-1,-\dfrac12\right]\cup(0,\infty)$
+= 1
+~ The argument must have size at least $1$.
+> $|1+x|\ge|x|$ gives $1+2x\ge0$, so $x\ge-\dfrac12$.
+> Also $x\ne0$.
+! Leaving out the end point $-\frac12$, where the argument is $-1$.
+@ m2108262-2|Complex numbers
+If $(\sqrt3+i)^{100} = 2^{99}(p+iq)$, then $p$ and $q$ are the roots of
+- $x^2+(\sqrt3-1)x-\sqrt3 = 0$
+- $x^2-(\sqrt3-1)x-\sqrt3 = 0$
+- $x^2-(\sqrt3+1)x+\sqrt3 = 0$
+- $x^2+(\sqrt3+1)x+\sqrt3 = 0$
+= 2
+~ $\sqrt3+i = 2(\cos30^\circ+i\sin30^\circ)$.
+> The power has angle $3000^\circ$, the same as $120^\circ$.
+> $2^{100}\left(-\dfrac12+\dfrac{\sqrt3}2i\right) = 2^{99}(-1+\sqrt3i)$.
+> Sum $\sqrt3-1$, product $-\sqrt3$.
+! Getting the sign of the sum wrong.
+@ m2108262-3|Probability
+Two dice show $\lambda$ and $\mu$. For $x+y+z = 5$, $x+2y+3z = \mu$, $x+3y+\lambda z = 1$, let $p$ be the probability of a unique solution and $q$ that of no solution. Then
+- $p = \dfrac16$, $q = \dfrac1{36}$
+- $p = \dfrac56$, $q = \dfrac1{36}$
+- $p = \dfrac16$, $q = \dfrac5{36}$
+- $p = \dfrac56$, $q = \dfrac5{36}$
+= 4
+~ The determinant is $\lambda-5$.
+> A unique solution needs $\lambda\ne5$, so $p = \dfrac56$.
+> For $\lambda = 5$, the third left side is twice the second minus the first, so the system fits only if $2\mu-5 = 1$, $\mu = 3$.
+> $q = \dfrac16\times\dfrac56$.
+! Taking $q = \frac16$ and forgetting the case $\mu = 3$.
+@ m2108262-4|Matrices and determinants
+If $A = \begin{pmatrix}1&0&0\\0&1&1\\1&0&0\end{pmatrix}$, then $A^{2025}-A^{2020}$ equals
+- $A^6$
+- $A^5-A$
+- $A^6-A$
+- $A^5$
+= 3
+~ Find a pattern for the powers.
+> $A^n = \begin{pmatrix}1&0&0\\n-1&1&1\\1&0&0\end{pmatrix}$.
+> The difference has only the entry $5$ in row $2$, column $1$, the same as $A^6-A$.
+! Subtracting the powers as if they were numbers.
+@ m2108262-5|Limits and continuity
+$\displaystyle\lim_{x\to2}\sum_{n=1}^9\dfrac x{n(n+1)x^2+2(2n+1)x+4}$ equals
+- $\dfrac7{36}$
+- $\dfrac15$
+- $\dfrac9{44}$
+- $\dfrac5{24}$
+= 3
+~ The bottom is $(nx+2)((n+1)x+2)$.
+> At $x = 2$ each term is $\dfrac12\left(\dfrac1{n+1}-\dfrac1{n+2}\right)$.
+> The sum is $\dfrac12\left(\dfrac12-\dfrac1{11}\right) = \dfrac9{44}$.
+! Stopping the sum one term early.
+@ m2108262-6|Application of derivatives
+The local maximum value of $f(x) = \left(\dfrac2x\right)^{x^2}$, $x>0$, is
+- $(2\sqrt e)^{1/e}$
+- $e^{2/e}$
+- $\left(\sqrt[4]e\right)^{4/\sqrt e}$
+- $1$
+= 2
+~ Work with $\ln f = x^2\ln\dfrac2x$.
+> The derivative $2x\ln\dfrac2x-x = 0$ gives $x = \dfrac2{\sqrt e}$.
+> $\ln f = \dfrac4e\times\dfrac12 = \dfrac2e$.
+! Giving the value of $x$.
+@ m2108262-7|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\dfrac{1+\sin^2x}{1+\pi^{\sin x}}\,dx$ equals
+- $\dfrac{3\pi}2$
+- $\dfrac{3\pi}4$
+- $\dfrac\pi2$
+- $\dfrac{5\pi}4$
+= 2
+~ Adding the values at $x$ and $-x$ removes the bottom.
+> The integral is $\displaystyle\int_0^{\pi/2}(1+\sin^2x)\,dx = \dfrac\pi2+\dfrac\pi4$.
+! Integrating over the full range after folding.
+@ m2108262-8|Differential equations
+If $2x^2dy+(e^y-2x)dx = 0$ for $x>0$ and $y(e) = 1$, then $y(1)$ equals
+- $2$
+- $\ln(2e)$
+- $\ln2$
+- $0$
+= 3
+~ Put $u = e^{-y}$ to make it linear.
+> $\dfrac{du}{dx}+\dfrac ux = \dfrac1{2x^2}$, so $xu = \dfrac12\ln x+C$.
+> At $x = e$: $1 = \dfrac12+C$, so $C = \dfrac12$.
+> At $x = 1$: $e^{-y} = \dfrac12$, $y = \ln2$.
+! Losing the sign when differentiating $e^{-y}$.
+@ m2108262-9|Three-dimensional geometry
+A box-shaped hall has a $10$ m by $10$ m floor. Two of its body diagonals, drawn from two neighbouring corners of the floor, meet at an angle $\cos^{-1}\dfrac15$. Its height is
+- $5\sqrt2$ m
+- $5\sqrt3$ m
+- $5$ m
+- $2\sqrt{10}$ m
+= 1
+~ Write the diagonals as vectors.
+> They are $(10,10,h)$ and $(-10,10,h)$.
+> $\dfrac{h^2}{200+h^2} = \dfrac15$ gives $h^2 = 50$.
+! Using the diagonals of the floor.
+@ m2108262-10|Circles
+A circle $C$ touches $x = 2y$ at $(2,1)$ and cuts $x^2+y^2+2y-5 = 0$ at $P$ and $Q$, where $PQ$ is a diameter of the second circle. The diameter of $C$ is
+- $15$
+- $4\sqrt{15}$
+- $\sqrt{285}$
+- $7\sqrt5$
+= 4
+~ Use the family $(x-2)^2+(y-1)^2+\lambda(x-2y) = 0$.
+> The common chord must pass through $(0,-1)$, the centre of the second circle.
+> There the two expressions are $8+2\lambda$ and $-6$, so $\lambda = -7$.
+> $C$: $x^2+y^2-11x+12y+5 = 0$, with diameter $\sqrt{121+144-20} = 7\sqrt5$.
+! Making $PQ$ a diameter of $C$.
+@ m2108262-11|Conic sections
+$P(-2\sqrt6,\sqrt3)$ lies on $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$, whose eccentricity is $\dfrac{\sqrt5}2$. The tangent and the normal at $P$ meet the conjugate axis at $Q$ and $R$. Then $QR$ equals
+- $4\sqrt3$
+- $3\sqrt6$
+- $6$
+- $6\sqrt3$
+= 4
+~ Find $a^2$ and $b^2$, then put $x = 0$ in both lines.
+> $b^2 = \dfrac{a^2}4$ and $\dfrac{24}{a^2}-\dfrac{12}{a^2} = 1$ give $a^2 = 12$, $b^2 = 3$.
+> Tangent: $y = -\sqrt3$. Normal $\dfrac{a^2x}{x_1}+\dfrac{b^2y}{y_1} = 15$: $y = 5\sqrt3$.
+> $QR = 6\sqrt3$.
+! Using the transverse axis.
+@ m2108262-12|Conic sections
+Chords of $x^2-y^2 = 4$ touch the parabola $y^2 = 8x$. The locus of their midpoints is
+- $x^3(x-2) = y^2$
+- $x^2(x-2) = y^3$
+- $y^2(x-2) = x^3$
+- $y^3(x-2) = x^2$
+= 3
+~ The chord with midpoint $(h,k)$ is $hx-ky = h^2-k^2$.
+> Its slope is $\dfrac hk$ and its intercept is $-\dfrac{h^2-k^2}k$.
+> Touching $y^2 = 8x$ needs intercept $= \dfrac2m = \dfrac{2k}h$.
+> So $2k^2 = -h^3+hk^2$, or $k^2(h-2) = h^3$.
+! Using $c = am$ for the parabola.
+@ m2108262-13|Definite integration
+If $\displaystyle\int_0^5\dfrac{x+[x]}{e^{x-[x]}}\,dx = \alpha e^{-1}+\beta$ with $5\alpha+6\beta = 0$ and $[x]$ the greatest integer function, then $(\alpha+\beta)^2$ equals
+- $25$
+- $36$
+- $100$
+- $16$
+= 1
+~ On $[n,n+1)$ put $x = n+t$.
+> Each part is $\displaystyle\int_0^1(2n+t)e^{-t}dt = 2n(1-e^{-1})+1-2e^{-1}$.
+> Adding for $n = 0$ to $4$: $20(1-e^{-1})+5-10e^{-1} = 25-30e^{-1}$.
+> $(-30+25)^2 = 25$.
+! Forgetting that $x+[x] = 2n+t$.
+@ m2108262-14|Logic
+S1: $(p\to q)\vee(\sim q\to p)$ is a tautology. S2: $(p\wedge\sim q)\wedge(\sim p\vee q)$ is a fallacy.
+- Only S1 is true
+- Only S2 is true
+- Both are false
+- Both are true
+= 4
+~ Change implications into "or".
+> S1: $\sim p\vee q\vee q\vee p$, which is always true.
+> S2: $\sim p\vee q$ is the negation of $p\wedge\sim q$, so their "and" is always false.
+! Writing $\sim q\to p$ as $\sim q\vee p$.
+@ m2108262-15|Limits and continuity
+With $f(x) = x-[x]$ and $g(x) = 1-x+[x]$, let $h(x) = \min\{f(x),g(x)\}$ on $[-2,2]$. Then $h$ is
+- discontinuous at exactly four points of $[-2,2]$
+- discontinuous at exactly three points of $[-2,2]$
+- continuous on $[-2,2]$ but not differentiable at more than four points of $(-2,2)$
+- continuous on $[-2,2]$ and not differentiable at exactly three points of $(-2,2)$
+= 3
+~ $h$ is the distance from $x$ to the nearest integer.
+> It is a zigzag with no breaks.
+> It has corners at every multiple of $\dfrac12$: seven of them in $(-2,2)$.
+! Counting corners at the integers only.
+@ m2108262-16|Inverse trigonometric functions
+If $p = \displaystyle\sum_{r=1}^{50}\tan^{-1}\dfrac1{2r^2}$, then $\tan p$ equals
+- $\dfrac{50}{51}$
+- $\dfrac{51}{50}$
+- $\dfrac{101}{102}$
+- $100$
+= 1
+~ Write $\dfrac1{2r^2} = \dfrac{(2r+1)-(2r-1)}{1+(2r+1)(2r-1)}$.
+> The sum collapses to $\tan^{-1}101-\tan^{-1}1$.
+> $\tan p = \dfrac{100}{102} = \dfrac{50}{51}$.
+! Leaving out the term $\tan^{-1}1$.
+@ m2108262-17|Probability
+A fair die is thrown until a six comes up, in $X$ throws. $P(X\ge5\mid X>2)$ equals
+- $\dfrac{11}{36}$
+- $\dfrac{25}{36}$
+- $\dfrac56$
+- $\dfrac{125}{216}$
+= 2
+~ Earlier failures do not affect later throws.
+> Given no six in two throws, the next two throws must also fail.
+> $\left(\dfrac56\right)^2 = \dfrac{25}{36}$.
+! Counting three more failures.
+@ m2108262-18|Three-dimensional geometry
+A plane passes through $(1,2,3)$ and the line common to $x+y+4z = 16$ and $-x+y+z = 6$. Which point is not on it?
+- $(-8,8,6)$
+- $(6,-6,2)$
+- $(4,2,2)$
+- $(3,3,2)$
+= 3
+~ Use the family $S_1+\lambda S_2 = 0$.
+> At $(1,2,3)$: $S_1 = -1$ and $S_2 = -2$, so $\lambda = -\dfrac12$.
+> The plane is $3x+y+7z = 26$.
+> $(4,2,2)$ gives $28$; the others give $26$.
+! An arithmetic slip in the constant.
+@ m2108262-19|Trigonometry
+$2\sin\dfrac\pi8\sin\dfrac{2\pi}8\sin\dfrac{3\pi}8\sin\dfrac{5\pi}8\sin\dfrac{6\pi}8\sin\dfrac{7\pi}8$ equals
+- $\dfrac18$
+- $\dfrac1{8\sqrt2}$
+- $\dfrac14$
+- $\dfrac1{4\sqrt2}$
+= 1
+~ The last three factors repeat the first three.
+> The product is $2\left(\sin\dfrac\pi8\cos\dfrac\pi8\sin\dfrac\pi4\right)^2$.
+> $= 2\left(\dfrac12\sin^2\dfrac\pi4\right)^2 = 2\times\dfrac1{16}$.
+! Missing the square.
+@ m2108262-20|Quadratic equations
+For real $\lambda\ne0$, $\alpha,\beta$ are the roots of $x^2-x+2\lambda = 0$ and $\alpha,\gamma$ are the roots of $3x^2-10x+27\lambda = 0$. Find $\dfrac{\beta\gamma}\lambda$.
+= 18
+~ Remove $\alpha^2$ from the two equations.
+> $7\alpha = 21\lambda$, so $\alpha = 3\lambda$.
+> $9\lambda^2-3\lambda+2\lambda = 0$ gives $\lambda = \dfrac19$ and $\alpha = \dfrac13$.
+> $\beta = \dfrac23$, $\gamma = 3$, so the value is $2\times9 = 18$.
+! Keeping $\lambda = 0$.
+@ m2108262-21|Matrices and determinants
+For a real $3\times3$ matrix $A$, $\det\big(2\,\mathrm{adj}(2\,\mathrm{adj}(\mathrm{adj}(2A)))\big) = 2^{41}$. Find $\det(A^2)$.
+= 4
+~ Take determinants from the inside, with $d = \det A$.
+> $\det(2A) = 2^3d$; two adjoints raise it to the fourth power: $2^{12}d^4$.
+> The factor $2$ gives $2^{15}d^4$; the adjoint gives $2^{30}d^8$; the last $2$ gives $2^{33}d^8$.
+> $d^8 = 2^8$, so $d^2 = 4$.
+! Forgetting the cube on each factor $2$.
+@ m2108262-22|Binomial theorem
+Let $A_k = \displaystyle\sum_{i=0}^9{}^9C_i\,{}^{12}C_{12-k+i}+\sum_{i=0}^8{}^8C_i\,{}^{13}C_{13-k+i}$. If $A_4-A_3 = 190p$, find $p$.
+= 49
+~ ${}^{12}C_{12-k+i} = {}^{12}C_{k-i}$, so each sum is ${}^{21}C_k$.
+> $A_k = 2\,{}^{21}C_k$.
+> $2(5985-1330) = 9310 = 190\times49$.
+! Not changing the lower index first.
+@ m2108262-23|Number theory
+Find the sum of all $3$-digit numbers up to $500$ that are multiples of $11$ and do not contain the digit $1$.
+= 7744
+~ Take the multiples of $11$ from $200$ to $500$ and remove those with a $1$.
+> From $209$ to $495$ there are $27$ multiples with sum $27\times352 = 9504$.
+> Those with a $1$ are $231$, $319$, $341$, $418$ and $451$, with sum $1760$.
+> $9504-1760 = 7744$.
+! Missing a number such as $451$.
+@ m2108262-24|Area under curves
+$f(x) = 2x^3-3x^2-12x$ has a local maximum at $x = a$ and a local minimum at $x = b$. If $A$ is the area between the curve, the $x$-axis, $x = a$ and $x = b$, find $4A$.
+= 114
+~ The curve crosses the axis between the two points.
+> $f'(x) = 6(x-2)(x+1)$, so $a = -1$ and $b = 2$, with a zero at $x = 0$.
+> Areas: $\dfrac92$ on $[-1,0]$ and $24$ on $[0,2]$.
+> $4\times28.5 = 114$.
+! Integrating across $0$ without changing the sign.
+@ m2108262-25|Statistics
+The numbers $3,7,x,y$ with $x>y$ have mean $5$ and variance $10$. Find the mean of $3+2x$, $7+2y$, $x+y$ and $x-y$.
+= 12
+~ Find $x$ and $y$ first.
+> $x+y = 10$ and $x^2+y^2 = 4(10+25)-58 = 82$, so $x = 9$, $y = 1$.
+> $\dfrac{21+9+10+8}4 = 12$.
+! Swapping $x$ and $y$.
+@ m2108262-26|Vectors
+The projection of $\hat i+2\hat j+\hat k$ on the sum of $2\hat i+4\hat j-5\hat k$ and $-\lambda\hat i+2\hat j+3\hat k$ is $1$. Find $\lambda$.
+= 5
+~ The projection is the dot product divided by the length of the sum.
+> The sum is $(2-\lambda,6,-2)$ and the dot product is $12-\lambda$.
+> $(12-\lambda)^2 = (2-\lambda)^2+40$ gives $\lambda = 5$.
+! Dividing by the length of the wrong vector.
+@ m2108262-27|Complex numbers
+Find the least positive integer $n$ for which $\dfrac{(2i)^n}{(1-i)^{n-2}}$ is a positive integer.
+= 6
+~ Use $(1-i)^2 = -2i$.
+> The expression is $(-1)^n(1-i)^{n+2}$, which is real only if $n+2$ is a multiple of $4$.
+> $n = 2$ gives $-4$; $n = 6$ gives $16$.
+! Accepting $n = 2$, where the value is negative.
+@ m2108262-28|Three-dimensional geometry
+$Q$ is the foot of the perpendicular from $P(7,-2,13)$ to the plane containing $\dfrac{x+1}6 = \dfrac{y-1}7 = \dfrac{z-3}8$ and $\dfrac{x-1}3 = \dfrac{y-2}5 = \dfrac{z-3}7$. Find $PQ^2$.
+= 96
+~ The normal is the cross product of the two directions.
+> $(6,7,8)\times(3,5,7) = (9,-18,9)$, along $(1,-2,1)$.
+> The plane is $x-2y+z = 0$.
+> $PQ = \dfrac{7+4+13}{\sqrt6}$, so $PQ^2 = \dfrac{576}6 = 96$.
+! Giving $PQ$.
+@ m2108262-29|Sequences and series
+$a_1,\ldots,a_{10}$ is an AP with common difference $-3$ and $b_1,\ldots,b_{10}$ is a GP with ratio $2$. If $c_k = a_k+b_k$, $c_2 = 12$ and $c_3 = 13$, find $c_1+\cdots+c_{10}$.
+= 2021
+~ Two equations give the first terms.
+> $a_1+2b_1 = 15$ and $a_1+4b_1 = 19$, so $b_1 = 2$ and $a_1 = 11$.
+> AP sum: $110-135 = -25$. GP sum: $2(2^{10}-1) = 2046$.
+> Total $2021$.
+! Using $2^9$ in the sum of the GP.
