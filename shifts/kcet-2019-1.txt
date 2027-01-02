@@ -1,0 +1,835 @@
+# KCET 2019 · Full paper
+@ mkcet191-1|Differentiation
+If $x^{1/2}y^{1/3}=(x+y)^{5/6}$, then $\dfrac{dy}{dx}$ is:
+- $\dfrac yx$
+- $\dfrac xy$
+- $x+y$
+- $x-y$
+= 1
+~ Both sides have the same total degree, $\dfrac12+\dfrac13=\dfrac56$.
+> Then $\dfrac yx$ is a constant on the curve, say $y=cx$.
+> $\dfrac{dy}{dx}=c=\dfrac yx$.
+! Taking logs and differentiating gives the same result with more work.
+@ mkcet191-8|Probability
+$P(A)=0.2$, $P(B)=0.6$ and $P(A\mid B)=0.5$. Then $P(A'\mid B)$ is:
+- $\dfrac12$
+- $\dfrac3{10}$
+- $\dfrac23$
+- $\dfrac13$
+= 1
+~ Given $B$, either $A$ or $A'$ happens.
+> $P(A'\mid B)=1-P(A\mid B)=0.5$.
+! $P(A)$ and $P(B)$ are not needed.
+@ mkcet191-10|Probability
+A man tells the truth $2$ times out of $3$. He picks a number from $1$ to $7$ at random and says that it is even. The chance that it really is even is:
+- $\dfrac35$
+- $\dfrac25$
+- $\dfrac15$
+- $\dfrac1{10}$
+= 1
+~ Use Bayes' theorem with the chances of an even and an odd number.
+> Even and truth: $\dfrac37\cdot\dfrac23=\dfrac6{21}$. Odd and lie: $\dfrac47\cdot\dfrac13=\dfrac4{21}$.
+> $\dfrac6{6+4}=\dfrac35$.
+! There are only three even numbers from $1$ to $7$.
+@ mkcet191-13|Trigonometry
+The general solution of $\cos x=|\sin x|$ is ($n$ an integer):
+- $2n\pi\pm\dfrac\pi4$
+- $n\pi\pm\dfrac\pi4$
+- $n\pi+(-1)^n\dfrac\pi4$
+- $(2n+1)\pi\pm\dfrac\pi4$
+= 1
+~ The right side is not negative, so $\cos x\ge0$.
+> $|\tan x|=1$ with $\cos x>0$.
+> In one turn: $\dfrac\pi4$ and $-\dfrac\pi4$.
+! $n\pi\pm\dfrac\pi4$ includes points where the cosine is negative.
+@ mkcet191-14|Trigonometry
+$\sqrt3\,\mathrm{cosec}\,20^\circ-\sec20^\circ$ is:
+- $4$
+- $3$
+- $2$
+- $1$
+= 1
+~ Combine into one fraction.
+> $\dfrac{\sqrt3\cos20^\circ-\sin20^\circ}{\sin20^\circ\cos20^\circ}=\dfrac{2\sin40^\circ}{\frac12\sin40^\circ}$.
+! $\sqrt3\cos\theta-\sin\theta=2\sin(60^\circ-\theta)$.
+@ mkcet191-16|Three-dimensional geometry
+The foot of the perpendicular from $(1,3,4)$ to the plane $2x-y+z+3=0$ is:
+- $(-1,4,3)$
+- $(0,-4,-7)$
+- $(1,2,-3)$
+- $(-3,5,2)$
+= 1
+~ Move from the point along the normal $(2,-1,1)$.
+> $(1+2t,3-t,4+t)$ in the plane: $6+6t=0$, so $t=-1$.
+! $t=-2$ would give the mirror image, $(-3,5,2)$.
+@ mkcet191-17|Three-dimensional geometry
+The acute angle between the line $\dfrac{x-5}2=\dfrac{y+1}{-1}=\dfrac{z+4}1$ and the plane $3x-4y-z+5=0$ is:
+- $\cos^{-1}\left(\dfrac5{2\sqrt{13}}\right)$
+- $\sin^{-1}\left(\dfrac5{2\sqrt{13}}\right)$
+- $\cos^{-1}\left(\dfrac9{2\sqrt{39}}\right)$
+- $\sin^{-1}\left(\dfrac9{\sqrt{364}}\right)$
+= 1
+~ The dot product with the normal gives the sine of the angle.
+> $\sin\theta=\dfrac{6+4-1}{\sqrt6\sqrt{26}}=\dfrac9{2\sqrt{39}}$.
+> $\cos^2\theta=1-\dfrac{81}{156}=\dfrac{25}{52}$.
+! The angle with the normal is $90^\circ$ minus the angle with the plane.
+@ mkcet191-18|Three-dimensional geometry
+The distance of $(1,2,1)$ from the line $\dfrac{x-1}2=\dfrac{y-2}1=\dfrac{z-3}2$ is:
+- $\dfrac{2\sqrt5}3$
+- $\dfrac{2\sqrt3}5$
+- $\dfrac53$
+- $\dfrac{20}3$
+= 1
+~ Take the vector from $(1,2,3)$ on the line to the point.
+> It is $(0,0,-2)$, and its part along $(2,1,2)$ has size $\dfrac43$.
+> $\sqrt{4-\dfrac{16}9}=\dfrac{\sqrt{20}}3$.
+! Take the square root at the end.
+@ mkcet191-19|Three-dimensional geometry
+The $xy$-plane divides the line joining $(2,3,-5)$ and $(-1,-2,-3)$ in the ratio:
+- $5:3$ externally
+- $5:3$ internally
+- $2:1$ internally
+- $3:2$ externally
+= 1
+~ On the $xy$-plane $z=0$.
+> $\dfrac{-3m-5n}{m+n}=0$ gives $m:n=-5:3$.
+> The minus sign means external division.
+! Both points are on the same side of the plane, so the division cannot be internal.
+@ mkcet191-24|Vectors
+A unit vector perpendicular to both $\hat i+2\hat j+\hat k$ and $-2\hat i+\hat j+3\hat k$ is:
+- $\dfrac{-\hat i+\hat j-\hat k}{\sqrt3}$
+- $\dfrac{\hat i+\hat j+\hat k}{\sqrt3}$
+- $\dfrac{\hat i+\hat j-\hat k}{\sqrt3}$
+- $\dfrac{-\hat i-\hat j-\hat k}{\sqrt3}$
+= 1
+~ Take the cross product.
+> It is $5\hat i-5\hat j+5\hat k$.
+> The unit vectors are $\pm\dfrac{\hat i-\hat j+\hat k}{\sqrt3}$.
+! Both directions are right, so look for either sign.
+@ mkcet191-25|Vectors
+The scalar triple product $[\vec a+2\vec b-\vec c,\ \vec a-\vec b,\ \vec a-\vec b-\vec c]$ is:
+- $3[\vec a\,\vec b\,\vec c]$
+- $2[\vec a\,\vec b\,\vec c]$
+- $[\vec a\,\vec b\,\vec c]$
+- $0$
+= 1
+~ It is the determinant of the coefficients times $[\vec a\,\vec b\,\vec c]$.
+> $\begin{vmatrix}1&2&-1\\1&-1&0\\1&-1&-1\end{vmatrix}=1(1)-2(-1)-1(0)=3$.
+! Write the coefficient of $\vec c$ in the second vector as $0$.
+@ mkcet191-27|Indefinite integration
+$\displaystyle\int\dfrac{dx}{\sqrt x(1+x)}$ equals:
+- $2\tan^{-1}\sqrt x+C$
+- $\dfrac12\tan^{-1}\sqrt x+C$
+- $\tan^{-1}x+C$
+- $2\ln(\sqrt x+1)+C$
+= 1
+~ Put $t=\sqrt x$.
+> $\dfrac{dx}{\sqrt x}=2\,dt$.
+> $\displaystyle\int\dfrac{2\,dt}{1+t^2}$.
+! The bottom has $x=t^2$, not $\sqrt x$.
+@ mkcet191-28|Indefinite integration
+$\displaystyle\int\dfrac{2x-1}{(x-1)(x+2)(x-3)}dx=A\ln|x-1|+B\ln|x+2|+C\ln|x-3|+K$. Then $(A,B,C)$ is:
+- $\left(-\dfrac16,-\dfrac13,\dfrac12\right)$
+- $\left(\dfrac16,\dfrac13,\dfrac15\right)$
+- $\left(\dfrac16,-\dfrac13,\dfrac13\right)$
+- $\left(-\dfrac16,\dfrac13,\dfrac12\right)$
+= 1
+~ Cover up each factor in turn.
+> $x=1$: $\dfrac1{3(-2)}$. $x=-2$: $\dfrac{-5}{(-3)(-5)}$. $x=3$: $\dfrac5{2\cdot5}$.
+! Check: $A+B+C=0$, as there is no $x^2$ term on top.
+@ mkcet191-29|Definite integration
+$[\,\cdot\,]$ is the greatest integer function. $\displaystyle\int_0^2[x^2]\,dx$ is:
+- $5-\sqrt2-\sqrt3$
+- $5+\sqrt2-\sqrt3$
+- $5-\sqrt2+\sqrt3$
+- $3-\sqrt2$
+= 1
+~ Break the interval where $x^2$ is a whole number: $1,\sqrt2,\sqrt3$.
+> $(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)$.
+! The value is $0$ on $[0,1)$.
+@ mkcet191-30|Definite integration
+$\displaystyle\int_0^1\sqrt{\dfrac{1+x}{1-x}}\,dx$ is:
+- $\dfrac\pi2+1$
+- $\dfrac\pi2-1$
+- $\dfrac\pi2$
+- $\dfrac12$
+= 1
+~ Multiply top and bottom by $\sqrt{1+x}$.
+> $\displaystyle\int_0^1\dfrac{1+x}{\sqrt{1-x^2}}dx=\left[\sin^{-1}x-\sqrt{1-x^2}\right]_0^1$.
+> $\dfrac\pi2-(-1)$.
+! At the lower limit $-\sqrt{1-x^2}=-1$.
+@ mkcet191-32|Permutations and combinations
+How many four-digit numbers with different digits can be made from $1$ to $7$ with exactly two odd and two even digits?
+- $432$
+- $436$
+- $450$
+- $216$
+= 1
+~ Choose the digits and then arrange them.
+> Odd: ${}^4C_2=6$. Even: ${}^3C_2=3$.
+> $6\times3\times4!=432$.
+! There are $4$ odd digits and only $3$ even ones.
+@ mkcet191-34|Sequences and series
+The third term of a G.P. is $9$. The product of its first five terms is:
+- $3^{10}$
+- $3^5$
+- $3^9$
+- $3^{12}$
+= 1
+~ Write the terms around the middle one.
+> $\dfrac a{r^2}\cdot\dfrac ar\cdot a\cdot ar\cdot ar^2=a^5$.
+> $9^5=3^{10}$.
+! $9$ is $3^2$.
+@ mkcet191-37|Area under curves
+The area above the $x$-axis between $y^2=x$ and $x^2+y^2=2x$ is:
+- $\dfrac\pi4-\dfrac23$
+- $\dfrac\pi2-\dfrac23$
+- $\dfrac\pi4-\dfrac32$
+- $\dfrac\pi2-\dfrac43$
+= 1
+~ The curves meet at $(0,0)$ and $(1,1)$.
+> Under the circle from $0$ to $1$: a quarter circle of radius $1$, area $\dfrac\pi4$.
+> Under the parabola: $\displaystyle\int_0^1\sqrt x\,dx=\dfrac23$.
+! The centre of the circle is $(1,0)$.
+@ mkcet191-38|Area under curves
+The area bounded by the $y$-axis, $y=\cos x$ and $y=\sin x$ for $0\le x\le\dfrac\pi2$ is:
+- $\sqrt2-1$
+- $\sqrt2$
+- $\sqrt2+1$
+- $2\sqrt2-2$
+= 1
+~ The region ends where the curves meet, at $\dfrac\pi4$.
+> $\displaystyle\int_0^{\pi/4}(\cos x-\sin x)\,dx=\sqrt2-1$.
+! The part beyond $\dfrac\pi4$ does not touch the $y$-axis.
+@ mkcet191-39|Differential equations
+The integrating factor of $(2x+3y^2)\,dy=y\,dx$, $y>0$, is:
+- $\dfrac1{y^2}$
+- $e^{1/y}$
+- $\dfrac1x$
+- $y^2$
+= 1
+~ Treat $x$ as a function of $y$.
+> $\dfrac{dx}{dy}-\dfrac2yx=3y$.
+> $e^{-2\ln y}=y^{-2}$.
+! It is not linear in $y$, but it is linear in $x$.
+@ mkcet191-40|Differential equations
+A curve through $(1,1)$ has slope $xy$ at each point. Its equation is:
+- $2\ln y=x^2-1$
+- $2\ln y=x^2+1$
+- $2\ln x=y^2-1$
+- $2\ln x=y^2+1$
+= 1
+~ Separate the variables.
+> $\dfrac{dy}y=x\,dx$ gives $\ln y=\dfrac{x^2}2+C$.
+> At $(1,1)$, $C=-\dfrac12$.
+! $\ln1=0$.
+@ mkcet191-44|Statistics
+$100$ items have mean $50$ and standard deviation $4$. The sum of their squares is:
+- $251600$
+- $256100$
+- $266000$
+- $250000$
+= 1
+~ $\sigma^2=\dfrac{\sum x^2}n-\bar x^2$.
+> $\sum x^2=100(16+2500)$.
+! Square the standard deviation first.
+@ mkcet191-45|Probability
+Two letters are picked at random from the word EQUATIONS. The chance that one is a vowel and the other a consonant is:
+- $\dfrac59$
+- $\dfrac49$
+- $\dfrac89$
+- $\dfrac39$
+= 1
+~ There are $5$ vowels and $4$ consonants.
+> $\dfrac{5\times4}{{}^9C_2}=\dfrac{20}{36}$.
+! All nine letters are different.
+@ mkcet191-46|Matrices and determinants
+The constant term in the expansion of $\begin{vmatrix}3x+1&2x-1&x+2\\5x-1&3x+2&x+1\\7x-2&3x+1&4x-1\end{vmatrix}$ is:
+- $6$
+- $2$
+- $0$
+- $-10$
+= 1
+~ Put $x=0$.
+> $\begin{vmatrix}1&-1&2\\-1&2&1\\-2&1&-1\end{vmatrix}=1(-3)+1(3)+2(3)=6$.
+! There is no need to expand in $x$.
+@ mkcet191-47|Differentiation
+$f(x)=x-[x]-\cos x$, where $[\,\cdot\,]$ is the greatest integer function. Then $f'\left(\dfrac\pi2\right)$ is:
+- $2$
+- $1$
+- $0$
+- does not exist
+= 1
+~ Near $\dfrac\pi2\approx1.57$ the value of $[x]$ stays at $1$.
+> $f'(x)=1+\sin x$.
+> At $\dfrac\pi2$ it is $2$.
+! $[x]$ gives trouble only at integers.
+@ mkcet191-55|Matrices and determinants
+A determinant of order $3$ has value $16$. The determinant made of its cofactors has value:
+- $256$
+- $48$
+- $96$
+- $16$
+= 1
+~ $|\mathrm{adj}\,A|=|A|^{n-1}$.
+> $16^2=256$.
+! The power is $n-1=2$, not $3$.
+@ mkcet191-57|Functions
+$A=\{1,2,3,4,5\}$ and $B=\{x\in\mathbb Z:x^2-5x+6=0\}$. The number of onto functions from $A$ to $B$ is:
+- $30$
+- $32$
+- $23$
+- $2$
+= 1
+~ $B=\{2,3\}$.
+> All functions: $2^5=32$.
+> Two of them send everything to one element.
+! Take away both constant functions.
+@ pkcet191-2|Semiconductors
+The conductivity of a semiconductor rises with temperature because:
+- the number of carriers rises much more than the relaxation time falls
+- only the relaxation time rises
+- both the number of carriers and the relaxation time rise
+- the number of carriers stays the same and their speed rises
+= 1
+~ $\sigma=\dfrac{ne^2\tau}m$.
+> More collisions make $\tau$ smaller.
+> But $n$ grows very fast, as more bonds break.
+! In a metal $n$ is fixed, so the conductivity falls.
+@ pkcet191-5|Communication systems
+An antenna sends out waves of frequency $5$ MHz. Its length for proper working should be about:
+- $15$ m
+- $300$ m
+- $3$ km
+- $15$ km
+= 1
+~ The length should be at least $\dfrac\lambda4$.
+> $\lambda=\dfrac{3\times10^8}{5\times10^6}=60$ m.
+! Divide by $4$ at the end.
+@ pkcet191-7|Moving charges and magnetism
+A toroid has $500$ turns per metre and carries $2$ A. The magnetic energy density inside is:
+- $0.628$ J/m³
+- $0.314$ J/m³
+- $3.14$ J/m³
+- $6.28$ J/m³
+= 1
+~ $B=\mu_0nI$ and $u=\dfrac{B^2}{2\mu_0}=\dfrac12\mu_0n^2I^2$.
+> $\dfrac12\times4\pi\times10^{-7}\times(1000)^2=0.628$ J/m³.
+! Do not leave out the factor $\dfrac12$.
+@ pkcet191-11|Electrostatics
+Two plates $2$ cm apart are at $-10$ V and $+30$ V. The electric field between them is:
+- $2000$ V/m
+- $1000$ V/m
+- $500$ V/m
+- $3000$ V/m
+= 1
+~ $E=\dfrac{\Delta V}d$.
+> $\dfrac{40}{0.02}=2000$ V/m.
+! The difference is $30-(-10)=40$ V.
+@ pkcet191-13|Capacitors
+A capacitor $C$ with charge $Q$ is joined in parallel with an uncharged capacitor $2C$. The final charges on them are:
+- $\dfrac Q3,\ \dfrac{2Q}3$
+- $\dfrac Q2,\ \dfrac Q2$
+- $\dfrac Q4,\ \dfrac{3Q}4$
+- $\dfrac Q5,\ \dfrac{4Q}5$
+= 1
+~ In parallel the voltage is the same, so charge goes as capacitance.
+> The ratio is $1:2$ and the total is $Q$.
+! Charge is conserved, but energy is not.
+@ pkcet191-15|Current electricity
+Three copper wires have masses in the ratio $1:3:5$ and lengths in the ratio $5:3:1$. Their resistances are in the ratio:
+- $125:15:1$
+- $1:15:125$
+- $5:3:1$
+- $1:3:5$
+= 1
+~ $R=\dfrac{\rho\ell}A$ and $A\propto\dfrac m\ell$, so $R\propto\dfrac{\ell^2}m$.
+> $\dfrac{25}1:\dfrac93:\dfrac15=125:15:1$.
+! The area is not given, so get it from the mass.
+@ pkcet191-16|Units and dimensions
+$P$, $Q$ and $R$ have different dimensions. Which can never have a meaning?
+- $\dfrac{P-Q}R$
+- $PQ-R$
+- $\dfrac{PQ}R$
+- $\dfrac{PR-Q^2}R$
+= 1
+~ Only quantities with the same dimensions can be subtracted.
+> $P$ and $Q$ have different dimensions, so $P-Q$ has no meaning.
+> $PQ$ could have the dimensions of $R$, and $PR$ could have those of $Q^2$.
+! Any quantities can be multiplied or divided.
+@ pkcet191-18|Motion in a plane
+A projectile thrown from the origin follows $y=x-\dfrac{2x^2}5$ (SI units). With $g=10$ m/s², its starting speed is:
+- $5$ m/s
+- $\dfrac52$ m/s
+- $\dfrac25$ m/s
+- $25$ m/s
+= 1
+~ Compare with $y=x\tan\theta-\dfrac{gx^2}{2u^2\cos^2\theta}$.
+> $\tan\theta=1$, so $\cos^2\theta=\dfrac12$.
+> $\dfrac{10}{u^2}=\dfrac25$ gives $u=5$.
+! Use the value of $\cos^2\theta$ before solving for $u$.
+@ pkcet191-19|Laws of motion
+A force $(-3\hat i+4\hat j)$ N acts on a $5$ kg body whose starting velocity is $(6\hat i-2\hat j)$ m/s. Its velocity is along the $y$-axis at:
+- $10$ s
+- $5$ s
+- $2$ s
+- $15$ s
+= 1
+~ The $x$-component must become zero.
+> $a_x=-\dfrac35$ m/s².
+> $6-0.6t=0$.
+! Only the $x$-component matters.
+@ pkcet191-22|Atomic structure
+In hydrogen, the number of turns per second of the electron in the $n$th orbit is proportional to:
+- $\dfrac1{n^3}$
+- $\dfrac1{n^2}$
+- $n$
+- $n^2$
+= 1
+~ $f=\dfrac v{2\pi r}$.
+> $v\propto\dfrac1n$ and $r\propto n^2$.
+! This is the frequency of the motion, not of the light.
+@ pkcet191-23|Atomic structure
+A hydrogen atom in the ground state absorbs $10.2$ eV. The angular momentum of its electron rises by:
+- $1.05\times10^{-34}$ J s
+- $2.11\times10^{-34}$ J s
+- $3.16\times10^{-34}$ J s
+- $4.22\times10^{-34}$ J s
+= 1
+~ Find the new level.
+> $-13.6+10.2=-3.4$ eV, so $n=2$.
+> The rise is $\dfrac h{2\pi}=1.05\times10^{-34}$ J s.
+! The angular momentum is $\dfrac{nh}{2\pi}$. The change is for one step.
+@ pkcet191-24|Atoms and nuclei
+${}^{232}_{90}\mathrm{Th}$ changes to ${}^{208}_{82}\mathrm{Pb}$. The numbers of $\alpha$ and $\beta$ particles given out are:
+- $6$ and $4$
+- $4$ and $6$
+- $6$ and $0$
+- $3$ and $3$
+= 1
+~ Only $\alpha$ decay changes the mass number.
+> $\dfrac{232-208}4=6$.
+> $90-12+\beta=82$ gives $\beta=4$.
+! Each $\beta$ decay raises $Z$ by $1$.
+@ pkcet191-26|Conservation of momentum
+Two particles at rest attract each other. When their speeds are $v$ and $2v$, the speed of their centre of mass is:
+- zero
+- $v$
+- $2v$
+- $1.5v$
+= 1
+~ The forces between them are internal.
+> With no outside force, the centre of mass stays at rest.
+! The speeds differ only because the masses differ.
+@ pkcet191-28|Gravitation
+A satellite close to the Earth has kinetic energy $K$. The least extra kinetic energy it needs to escape is:
+- $K$
+- $2K$
+- $\dfrac K2$
+- $\sqrt2K$
+= 1
+~ In a circular orbit the total energy is $-K$.
+> To escape the total energy must reach $0$.
+! The speed grows by a factor of $\sqrt2$, and the energy by a factor of $2$.
+@ pkcet191-29|Mechanical properties of solids
+A wire keeps its volume when it is stretched. Its Poisson's ratio is:
+- $0.50$
+- $0.25$
+- $-0.25$
+- $-0.50$
+= 1
+~ $V=\pi r^2\ell$ stays the same.
+> $\dfrac{2\Delta r}r+\dfrac{\Delta\ell}\ell=0$.
+> $\sigma=-\dfrac{\Delta r/r}{\Delta\ell/\ell}=\dfrac12$.
+! Poisson's ratio already has a minus sign in it.
+@ pkcet191-32|Wave optics
+In Young's experiment the intensity is $K$ where the path difference is $\lambda$. Where it is $\dfrac\lambda3$ the intensity is:
+- $\dfrac K4$
+- $\dfrac K2$
+- $K$
+- $4K$
+= 1
+~ $I=I_{\max}\cos^2\dfrac\phi2$.
+> A path difference of $\lambda$ gives a maximum, so $I_{\max}=K$.
+> $\dfrac\lambda3$ means $\phi=120^\circ$, and $\cos^260^\circ=\dfrac14$.
+! Halve the phase before taking the cosine.
+@ pkcet191-33|Waves and sound
+A star's line at $6000$ Å is shifted by $0.1$ Å towards the red. The star moves away at:
+- $5$ km/s
+- $10$ km/s
+- $20$ km/s
+- $25$ km/s
+= 1
+~ $\dfrac{\Delta\lambda}\lambda=\dfrac vc$.
+> $v=3\times10^8\times\dfrac{0.1}{6000}=5000$ m/s.
+! A shift to the red means it is moving away.
+@ pkcet191-34|Dual nature of matter
+An electron moves with velocity $v_0\hat i$ into a uniform magnetic field $B_0\hat j$. Its de Broglie wavelength:
+- stays the same
+- rises with time
+- falls with time
+- rises and falls in turn
+= 1
+~ A magnetic force does no work.
+> The speed stays the same, and so does $\lambda=\dfrac h{mv}$.
+! The direction of the momentum changes, but its size does not.
+@ pkcet191-40|Electrostatics
+When the distance between two charges grows, their potential energy:
+- may rise or fall
+- always falls
+- always rises
+- stays the same
+= 1
+~ $U=\dfrac{kq_1q_2}r$.
+> For like charges it falls towards zero.
+> For unlike charges it rises towards zero.
+! The sign of the product of the charges decides.
+@ pkcet191-42|Moving charges and magnetism
+The number of turns in the coil of a moving-coil galvanometer is made three times as large. Then:
+- the current sensitivity becomes $3$ times and the voltage sensitivity stays the same
+- both become $3$ times
+- the voltage sensitivity becomes $3$ times and the current sensitivity stays the same
+- both stay the same
+= 1
+~ Current sensitivity is $\dfrac{NAB}k$. Voltage sensitivity is this divided by $R$.
+> The resistance of the coil also becomes three times as large.
+! More turns mean a longer wire.
+@ pkcet191-43|Moving charges and magnetism
+A current loop with magnetic moment $M$ is in a uniform field $B$. The work done to turn it by $30^\circ$ about the axis perpendicular to its plane is:
+- zero
+- $\dfrac{MB}2$
+- $\dfrac{\sqrt3MB}2$
+- $MB$
+= 1
+~ The magnetic moment lies along this same axis.
+> Its direction does not change, so the energy $-\vec M\cdot\vec B$ does not change.
+! Work is done only when $\vec M$ turns relative to $\vec B$.
+@ pkcet191-45|Magnetism and matter
+A bar magnet has a coercivity of $3\times10^3$ A/m. To demagnetise it, it is put in a solenoid with $1000$ turns per metre. The least current needed is:
+- $3$ A
+- $6$ A
+- $30$ mA
+- $60$ mA
+= 1
+~ The solenoid must give $H$ equal to the coercivity.
+> $H=nI$, so $I=\dfrac{3000}{1000}=3$ A.
+! $\mu_0$ does not appear, as $H$ is used and not $B$.
+@ pkcet191-47|Electromagnetic waves
+A wave moving along $+x$ has $E_y=E_0\sin(kx-\omega t)$. Its magnetic field is:
+- $B_z=\dfrac{E_0}c\sin(kx-\omega t)$
+- $B_z=E_0c\sin(kx-\omega t)$
+- $B_y=\dfrac{E_0}c\sin(kx-\omega t)$
+- $B_y=E_0c\sin(kx-\omega t)$
+= 1
+~ $\vec E\times\vec B$ points along the motion, and $B_0=\dfrac{E_0}c$.
+> $\hat j\times\hat k=\hat i$, so $\vec B$ is along $z$.
+! The fields are perpendicular to each other and in phase.
+@ pkcet191-50|Ray optics
+A prism has a least deviation of $38^\circ$. The deviation is $44^\circ$ when the angle of incidence is $42^\circ$ or $62^\circ$. The angle of incidence at least deviation is:
+- $49^\circ$
+- $40^\circ$
+- $30^\circ$
+- $60^\circ$
+= 1
+~ The two angles are the incidence and emergence angles of the same path.
+> $A=42^\circ+62^\circ-44^\circ=60^\circ$.
+> $i=\dfrac{A+\delta_m}2=\dfrac{98^\circ}2$.
+! The answer is not the average of $42^\circ$ and $62^\circ$.
+@ pkcet191-54|Current electricity
+A cell balances at $240$ cm on a potentiometer. With $2\,\Omega$ across it, it balances at $120$ cm. Its internal resistance is:
+- $2\,\Omega$
+- $1\,\Omega$
+- $0.5\,\Omega$
+- $4\,\Omega$
+= 1
+~ $r=R\left(\dfrac{\ell_1}{\ell_2}-1\right)$.
+> $2(2-1)=2\,\Omega$.
+! When the length halves, the two resistances are equal.
+@ pkcet191-58|Thermodynamics
+One mole of oxygen at $27\,{}^\circ$C is heated at constant pressure until its volume doubles. The heat needed is:
+- $1050R$
+- $750R$
+- $450R$
+- $900R$
+= 1
+~ At constant pressure the temperature doubles too.
+> $\Delta T=300$ K and $C_p=\dfrac72R$.
+> $Q=\dfrac72R\times300$.
+! Use $C_p$, not $C_v$.
+@ pkcet191-59|Oscillations
+A block rests on a piston that moves up and down in simple harmonic motion at $0.5$ Hz. Taking $g=\pi^2$ m/s², the greatest amplitude for which the block stays on the piston is:
+- $1$ m
+- $0.5$ m
+- $1.5$ m
+- $0.1$ m
+= 1
+~ At the top the downward acceleration must not be more than $g$.
+> $\omega=2\pi\times0.5=\pi$ rad/s.
+> $\omega^2A=g$ gives $A=1$ m.
+! The mass of the block does not matter.
+@ ckcet191-1|Chemical bonding
+Which molecule has a net dipole moment?
+- $\mathrm{SO_2}$
+- $\mathrm{CO_2}$
+- $\mathrm{BF_3}$
+- $\mathrm{BeCl_2}$
+= 1
+~ Look for a shape that is not symmetric.
+> $\mathrm{SO_2}$ is bent because of a lone pair on sulphur.
+> In the other three the bond dipoles cancel.
+! Polar bonds alone do not make a polar molecule.
+@ ckcet191-2|Chemical bonding
+The numbers of pi and sigma bonds in naphthalene are:
+- $5$ and $19$
+- $6$ and $19$
+- $5$ and $20$
+- $5$ and $11$
+= 1
+~ Naphthalene is $\mathrm{C_{10}H_8}$.
+> It has $11$ C–C and $8$ C–H sigma bonds.
+> Ten $p$ electrons make $5$ pi bonds.
+! Two fused rings share one C–C bond, so there are $11$, not $12$.
+@ ckcet191-4|Electrochemistry
+The moles of electrons needed to reduce $0.2$ mol of $\mathrm{Cr_2O_7^{2-}}$ to $\mathrm{Cr^{3+}}$ are:
+- $1.2$
+- $0.6$
+- $6$
+- $12$
+= 1
+~ Each chromium atom goes from $+6$ to $+3$.
+> One ion takes $6$ electrons, so $0.2\times6=1.2$.
+! There are two chromium atoms in each ion.
+@ ckcet191-6|Alcohols, phenols and ethers
+The p$K_a$ values of phenol, p-nitrophenol, ethanol and picric acid are, in order:
+- $10,\ 7.1,\ 16,\ 0.78$
+- $7.1,\ 10,\ 16,\ 0.78$
+- $16,\ 7.1,\ 10,\ 0.78$
+- $10,\ 0.78,\ 16,\ 7.1$
+= 1
+~ A lower p$K_a$ means a stronger acid.
+> Three nitro groups make picric acid the strongest.
+> Ethanol is the weakest, as its anion is not stabilised.
+! Nitro groups at ortho and para places raise the acidity.
+@ ckcet191-11|Metallurgy
+Which are main reactions in the blast furnace for iron?
+(i) $\mathrm{Fe_2O_3+3CO\to2Fe+3CO_2}$ (ii) $\mathrm{FeO+SiO_2\to FeSiO_3}$ (iii) $\mathrm{Fe_2O_3+3C\to2Fe+3CO}$ (iv) $\mathrm{CaO+SiO_2\to CaSiO_3}$
+- (i) and (iv)
+- (i) and (ii)
+- (ii) and (iii)
+- (iii) and (iv)
+= 1
+~ Carbon monoxide does most of the reduction, and lime removes silica.
+> (ii) belongs to the smelting of copper.
+! Solid haematite meets the gas much more easily than solid coke.
+@ ckcet191-12|Chemical bonding
+In which pair does the central atom have two lone pairs in both?
+- $\mathrm{I_3^+}$ and $\mathrm{H_2O}$
+- $\mathrm{H_2O}$ and $\mathrm{NF_3}$
+- $\mathrm{SO_4^{2-}}$ and $\mathrm{H_2S}$
+- $\mathrm{XeF_4}$ and $\mathrm{NH_3}$
+= 1
+~ Count the electrons left after bonding.
+> In $\mathrm{I_3^+}$ the middle iodine has $7-1=6$ electrons. Two are used in bonds, so there are two lone pairs.
+> $\mathrm{NF_3}$ and $\mathrm{NH_3}$ have one and sulphate has none.
+! $\mathrm{I_3^-}$ has three lone pairs on the middle atom.
+@ ckcet191-14|p-block elements
+$0.1$ mol of $\mathrm{XeF_6}$ is treated with $1.8$ g of water. The product is:
+- $\mathrm{XeOF_4}$
+- $\mathrm{XeO_2F_2}$
+- $\mathrm{XeO_3}$
+- $\mathrm{Xe}$ and $\mathrm{XeO_3}$
+= 1
+~ Compare the moles.
+> $1.8$ g of water is $0.1$ mol, so the ratio is $1:1$.
+> $\mathrm{XeF_6+H_2O\to XeOF_4+2HF}$.
+! Two moles of water would give $\mathrm{XeO_2F_2}$, and three would give $\mathrm{XeO_3}$.
+@ ckcet191-15|p-block elements
+When gold dissolves in aqua regia, the oxidation state of nitrogen changes from:
+- $+5$ to $+2$
+- $+4$ to $+2$
+- $+6$ to $+4$
+- $+3$ to $+1$
+= 1
+~ $\mathrm{Au+4H^++NO_3^-+4Cl^-\to AuCl_4^-+NO+2H_2O}$.
+> Nitrogen is $+5$ in nitrate and $+2$ in $\mathrm{NO}$.
+! Chloride ions help by forming a complex with gold.
+@ ckcet191-22|d- and f-block elements
+Which statement about cerium ($Z=58$) is wrong?
+- $\mathrm{Ce^{4+}}$ is a reducing agent
+- Ce in the $+3$ state is more stable than in the $+4$ state
+- Ce shows the $+3$ and $+4$ states
+- The atom of Ce is larger than that of Lu
+= 1
+~ $\mathrm{Ce^{4+}}$ tends to go back to $+3$.
+> So it takes up an electron and is an oxidising agent.
+! Its $4f^0$ structure makes it exist, but $+3$ is still preferred in water.
+@ ckcet191-25|Coordination compounds
+The strongest ligand is:
+- $\mathrm{CO}$
+- $\mathrm{CN^-}$
+- en
+- $\mathrm{NH_3}$
+= 1
+~ See the end of the spectrochemical series.
+> $\mathrm{NH_3<en<CN^-<CO}$.
+! $\mathrm{CO}$ takes electrons back from the metal, which widens the gap.
+@ ckcet191-27|Solid state
+An element forms bcc crystals with a cell edge of $200$ pm and a density of $10$ g cm⁻³. The number of atoms in $2.4$ g of it is:
+- $6\times10^{22}$
+- $6\times10^{23}$
+- $6\times10^{20}$
+- $6\times10^{19}$
+= 1
+~ Find the number of cells from the volume.
+> Volume $=0.24$ cm³, and one cell is $8\times10^{-24}$ cm³.
+> $3\times10^{22}$ cells with $2$ atoms each.
+! $200$ pm is $2\times10^{-8}$ cm.
+@ ckcet191-28|Solid state
+$1$ mol of $\mathrm{NaCl}$ is doped with $10^{-5}$ mol of $\mathrm{SrCl_2}$. The number of cation vacancies is:
+- $6.022\times10^{18}$
+- $6.022\times10^{15}$
+- $6.022\times10^{23}$
+- $12.044\times10^{20}$
+= 1
+~ Each $\mathrm{Sr^{2+}}$ takes the place of two $\mathrm{Na^+}$ ions.
+> It fills one site and leaves the other empty.
+> $10^{-5}\times6.022\times10^{23}$.
+! There is one vacancy for each strontium ion, not two.
+@ ckcet191-29|Solutions
+A solute A forms tetramers in water to the extent of $80\%$. $2.5$ g of it in $100$ g of water lowers the freezing point by $0.3\,{}^\circ$C. With $K_f=1.86$ K kg mol⁻¹, its molar mass is:
+- $62$ g/mol
+- $155$ g/mol
+- $221$ g/mol
+- $354$ g/mol
+= 1
+~ For $\mathrm{4A\to A_4}$, $i=1-\alpha+\dfrac\alpha4$.
+> $i=0.2+0.2=0.4$.
+> $0.3=0.4\times1.86\times\dfrac{25}M$ gives $M=62$.
+! Joining of molecules makes $i$ smaller than $1$.
+@ ckcet191-30|Solutions
+A mixture of acetone and chloroform, and one of acetone and $\mathrm{CS_2}$, show deviations from Raoult's law that are:
+- negative and positive
+- positive and negative
+- both positive
+- both negative
+= 1
+~ Compare the new attractions with the old ones.
+> Acetone and chloroform form hydrogen bonds, so fewer molecules escape.
+> Acetone and $\mathrm{CS_2}$ attract each other weakly, so more escape.
+! Stronger attraction means a lower vapour pressure, which is a negative deviation.
+@ ckcet191-31|Mole concept
+A solution with $11.70$ g of $\mathrm{NaCl}$ is mixed with one with $3.4$ g of $\mathrm{AgNO_3}$. The mass of $\mathrm{AgCl}$ formed is (Ag $108$, Cl $35.5$, Na $23$):
+- $2.87$ g
+- $5.74$ g
+- $1.17$ g
+- $6.8$ g
+= 1
+~ Find the reactant that runs out.
+> $\mathrm{NaCl}$: $0.2$ mol. $\mathrm{AgNO_3}$: $\dfrac{3.4}{170}=0.02$ mol.
+> $0.02\times143.5=2.87$ g.
+! Silver nitrate is the limiting one.
+@ ckcet191-33|Periodic properties
+The first ionisation enthalpies of C, N, Si and P are in the order:
+- Si < P < C < N
+- C < N < Si < P
+- P < Si < N < C
+- P < Si < C < N
+= 1
+~ The values rise along a period and fall down a group.
+> In kJ/mol: Si $786$, P $1012$, C $1086$, N $1402$.
+! N and P have half-filled $p$ shells, which raises their values.
+@ ckcet191-34|Equilibrium
+$\mathrm{AgCl}$ dissolves least in:
+- $0.1$ M $\mathrm{AlCl_3}$
+- $0.1$ M $\mathrm{BaCl_2}$
+- $0.1$ M $\mathrm{NaCl}$
+- pure water
+= 1
+~ More chloride in the solution means less $\mathrm{AgCl}$ dissolves.
+> The chloride concentrations are $0.3$, $0.2$, $0.1$ and $0$ M.
+! This is the common ion effect.
+@ ckcet191-38|Amines
+Nitrating aniline with a mixture of concentrated $\mathrm{HNO_3}$ and $\mathrm{H_2SO_4}$ gives nearly equal amounts of the para and meta products. This is because:
+- some of the aniline is protonated, and $\mathrm{{-}NH_3^+}$ directs to the meta position
+- $\mathrm{{-}NH_2}$ itself directs to the meta position
+- p-nitroaniline changes into m-nitroaniline
+- the nitro group moves round the ring
+= 1
+~ The mixture is strongly acidic.
+> The anilinium ion has a positive charge next to the ring and directs to meta.
+> Free aniline gives the para product.
+! $\mathrm{{-}NH_2}$ is an ortho–para director.
+@ ckcet191-41|Solutions
+The relative lowering of vapour pressure of a solution of glucose in $1$ kg of water is $0.002$. Its molality is about:
+- $0.111$
+- $0.222$
+- $0.021$
+- $0.004$
+= 1
+~ For a dilute solution it equals $\dfrac{n_2}{n_1}$.
+> $n_1=\dfrac{1000}{18}=55.5$.
+> $n_2=0.002\times55.5=0.111$.
+! The water is $1$ kg, so $n_2$ is the molality.
+@ ckcet191-42|Electrochemistry
+$1$ L of $\mathrm{MgCl_2}$ solution is fully electrolysed by $1$ A in $16$ min $5$ s. Its starting concentration was ($1$ F $=96500$ C):
+- $5\times10^{-3}$ M
+- $5\times10^{-2}$ M
+- $1.0\times10^{-2}$ M
+- $0.5\times10^{-3}$ M
+= 1
+~ Find the moles of electrons.
+> $Q=965$ C, which is $0.01$ F.
+> $\mathrm{2Cl^-}$ or $\mathrm{Mg^{2+}}$ needs $2$ F per mole of salt, so $0.005$ mol.
+! Divide by $2$.
+@ ckcet191-44|Electrochemistry
+$E^\circ(\mathrm{Mn^{7+}/Mn^{2+}})=1.5$ V and $E^\circ(\mathrm{Mn^{4+}/Mn^{2+}})=1.2$ V. Then $E^\circ(\mathrm{Mn^{7+}/Mn^{4+}})$ is:
+- $1.7$ V
+- $0.3$ V
+- $2.1$ V
+- $0.1$ V
+= 1
+~ Add $\Delta G^\circ=-nFE^\circ$, not the potentials.
+> $5\times1.5=3E+2\times1.2$.
+> $E=\dfrac{5.1}3=1.7$ V.
+! Potentials do not add, because $n$ is different in each step.
+@ ckcet191-48|Chemical bonding
+Resonance is not seen in:
+- $\mathrm{CH_2{=}CH{-}CH_2{-}NH_2}$
+- $\mathrm{CH_2{=}CH{-}CH{=}CH_2}$
+- $\mathrm{CH_2{=}CH{-}C{\equiv}N}$
+- $\mathrm{CH_2{=}CH{-}Cl}$
+= 1
+~ The pi bond must be next to another pi bond or to a lone pair.
+> In $\mathrm{CH_2{=}CH{-}CH_2{-}NH_2}$ an $sp^3$ carbon separates the lone pair from the double bond.
+! In vinyl chloride the lone pair on Cl is next to the double bond.
+@ ckcet191-51|Coordination compounds
+A solution with $1$ mol of $\mathrm{PdCl_2\cdot4NH_3}$ gives $2$ mol of $\mathrm{AgCl}$ with excess $\mathrm{AgNO_3}$. Its conductivity is that of a:
+- $1:2$ electrolyte
+- $1:1$ electrolyte
+- $1:3$ electrolyte
+- $1:4$ electrolyte
+= 1
+~ Both chlorides are outside the coordination sphere.
+> The complex is $\mathrm{[Pd(NH_3)_4]Cl_2}$.
+> It gives one cation and two anions.
+! Only free chloride gives $\mathrm{AgCl}$.
+@ ckcet191-57|Chemical kinetics
+Equal volumes of $2$ M $\mathrm{CH_3COOH}$ and $3$ M $\mathrm{C_2H_5OH}$ are mixed to form an ester. If each solution is first diluted with an equal volume of water, the starting rate (first order in each reactant) becomes:
+- $0.25$ times
+- $0.5$ times
+- $2$ times
+- $4$ times
+= 1
+~ Each concentration is halved.
+> $\dfrac12\times\dfrac12=\dfrac14$.
+! Both reactants are diluted, so the factor appears twice.
+@ ckcet191-59|Surface chemistry
+The critical micelle concentration of a soap is $1.5\times10^{-4}$ mol/L. Micelles can form when its concentration is:
+- $2.0\times10^{-3}$ mol/L
+- $1.1\times10^{-4}$ mol/L
+- $7.5\times10^{-5}$ mol/L
+- $4.6\times10^{-5}$ mol/L
+= 1
+~ Micelles form only above the critical value.
+> Only $2.0\times10^{-3}$ is larger than $1.5\times10^{-4}$.
+! Compare the powers of ten first.
