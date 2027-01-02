@@ -1,0 +1,489 @@
+# JEE Advanced 2014 · Paper 1
+@ padv141-1|Current electricity
+A kettle has a heater wire of length $L$ and diameter $d$ and heats $0.5$ kg of water by $40$ K in $4$ minutes. It is replaced by two wires of the same material, each of length $L$ and diameter $2d$. On the same supply, the time for the same rise is:
+* 3 0
+- $4$ minutes if they are in parallel
+- $2$ minutes if they are in series
+- $1$ minute if they are in series
+- $0.5$ minute if they are in parallel
+=m 2,4
+~ The heat needed is $\dfrac{V^2t}R$, so the time is proportional to the resistance.
+> Each new wire has four times the cross-section, so its resistance is $\dfrac R4$.
+> Series: $\dfrac R2$, so $2$ minutes. Parallel: $\dfrac R8$, so $0.5$ minute.
+! The area goes as the square of the diameter.
+@ padv141-2|Waves and sound
+One end of a $3$ m string is fixed at $x=0$, and the other end is free to move along y. Waves travel on it at $100$ m/s. Which standing waves are possible?
+* 3 0
+- $y=A\sin\dfrac{\pi x}6\cos\dfrac{50\pi t}3$
+- $y=A\sin\dfrac{\pi x}3\cos\dfrac{100\pi t}3$
+- $y=A\sin\dfrac{5\pi x}6\cos\dfrac{250\pi t}3$
+- $y=A\sin\dfrac{5\pi x}2\cos250\pi t$
+=m 1,3,4
+~ There is a node at $x=0$ and an antinode at $x=3$ m.
+> So $3k$ must be an odd multiple of $\dfrac\pi2$.
+> $k=\dfrac\pi6,\dfrac{5\pi}6,\dfrac{5\pi}2$ give $\dfrac\pi2,\dfrac{5\pi}2,\dfrac{15\pi}2$, which are allowed. $k=\dfrac\pi3$ gives $\pi$, a node.
+> In each case $\dfrac\omega k=100$ m/s.
+! Check both the end condition and the speed.
+@ padv141-3|Laws of motion
+A uniform ladder of mass $m$ leans against a wall at angle $\theta$ to the floor and is just about to slip. $\mu_1$ and $N_1$ are the friction coefficient and normal force at the wall, $\mu_2$ and $N_2$ those at the floor. Which are right?
+* 3 0
+- For $\mu_1=0$, $\mu_2\ne0$: $N_2\tan\theta=\dfrac{mg}2$
+- For $\mu_1\ne0$, $\mu_2=0$: $N_1\tan\theta=\dfrac{mg}2$
+- For $\mu_1\ne0$, $\mu_2\ne0$: $N_2=\dfrac{mg}{1+\mu_1\mu_2}$
+- For $\mu_1=0$, $\mu_2\ne0$: $N_1\tan\theta=\dfrac{mg}2$
+=m 3,4
+~ Balance the forces and the torques about the foot.
+> $N_1=\mu_2N_2$ and $N_2+\mu_1N_1=mg$ give $N_2=\dfrac{mg}{1+\mu_1\mu_2}$.
+> With $\mu_1=0$: $N_1L\sin\theta=mg\dfrac L2\cos\theta$, so $N_1\tan\theta=\dfrac{mg}2$, while $N_2=mg$.
+> With $\mu_2=0$ nothing balances $N_1$, so the ladder cannot rest there.
+! Without friction at the floor the ladder always slips.
+@ padv141-4|Wave optics
+In Young's experiment light of $\lambda_1=400$ nm and then $\lambda_2=600$ nm is used. The fringe widths are $\beta_1,\beta_2$, and $m_1,m_2$ fringes lie within the same distance on one side of the centre. Which are true?
+* 3 0
+- $\beta_2>\beta_1$
+- $m_1>m_2$
+- The 3rd maximum of $\lambda_2$ falls on the 5th minimum of $\lambda_1$
+- The angular separation of fringes is larger for $\lambda_1$
+=m 1,2,3
+~ $\beta=\dfrac{\lambda D}d$.
+> The longer wavelength has wider and fewer fringes.
+> $3\times600=1800$ nm and $\left(5-\dfrac12\right)\times400=1800$ nm.
+> The angular separation is $\dfrac\lambda d$, which is larger for $\lambda_2$.
+! The 5th minimum is at $4.5\lambda$, not $5.5\lambda$.
+@ padv141-5|Electrostatics
+$E_1$, $E_2$ and $E_3$ are the fields at distance $r$ from a point charge $Q$, an infinite line of charge density $\lambda$ and an infinite plane of charge density $\sigma$. All three are equal at $r=r_0$. Which are true?
+* 3 0
+- $Q=4\pi\sigma r_0^2$
+- $r_0=\dfrac\lambda{2\pi\sigma}$
+- $E_1\left(\dfrac{r_0}2\right)=2E_2\left(\dfrac{r_0}2\right)$
+- $E_2\left(\dfrac{r_0}2\right)=4E_3\left(\dfrac{r_0}2\right)$
+=m 3
+~ The fields vary as $\dfrac1{r^2}$, $\dfrac1r$ and a constant.
+> At half the distance they become $4E$, $2E$ and $E$.
+> $\dfrac Q{4\pi\varepsilon_0r_0^2}=\dfrac\sigma{2\varepsilon_0}$ gives $Q=2\pi\sigma r_0^2$, and $\dfrac\lambda{2\pi\varepsilon_0r_0}=\dfrac\sigma{2\varepsilon_0}$ gives $r_0=\dfrac\lambda{\pi\sigma}$.
+! The field of a sheet is $\dfrac\sigma{2\varepsilon_0}$, not $\dfrac\sigma{\varepsilon_0}$.
+@ padv141-6|Capacitors
+A dielectric of constant $K$ fills one third of the plate area of a parallel plate capacitor, across the whole gap. $C$ is the total capacitance and $C_1$ that of the part with dielectric. $E_1,Q_1$ belong to this part and $E_2,Q_2$ to the rest. Which are true?
+* 3 0
+- $\dfrac{E_1}{E_2}=1$
+- $\dfrac{E_1}{E_2}=\dfrac1K$
+- $\dfrac{Q_1}{Q_2}=\dfrac3K$
+- $\dfrac C{C_1}=\dfrac{2+K}K$
+=m 1,4
+~ The two parts are in parallel, so they have the same voltage and gap.
+> So $E_1=E_2$.
+> $C_1=\dfrac{K\varepsilon_0A}{3d}$ and $C_2=\dfrac{2\varepsilon_0A}{3d}$.
+> $\dfrac{Q_1}{Q_2}=\dfrac K2$ and $\dfrac C{C_1}=\dfrac{K+2}K$.
+! The field is smaller in the dielectric only when the charge is the same, not the voltage.
+@ padv141-7|Ray optics
+The convex end of a solid glass cylinder ($n_2=1.5$) has radius of curvature $R$ and is coated with a thin film of uniform thickness ($n_1=1.4$). Rays parallel to the axis going from air to glass meet at distance $f_1$ from the film, and those going from glass to air at distance $f_2$. Then:
+* 3 0
+- $|f_1|=3R$
+- $|f_1|=2.8R$
+- $|f_2|=2R$
+- $|f_2|=1.4R$
+=m 1,3
+~ Add the effect of the two surfaces, which have the same radius.
+> Air to glass: $\dfrac{1.5}{f_1}=\dfrac{1.4-1}R+\dfrac{1.5-1.4}R=\dfrac{0.5}R$, so $f_1=3R$.
+> Glass to air: $\dfrac1{|f_2|}=\dfrac{0.5}R$, so $|f_2|=2R$.
+! The index of the thin film cancels out.
+@ padv141-8|Moving charges and magnetism
+Two long parallel wires in a plane are $x_0$ apart. A point charge moves in the plane between them with speed $u$, parallel to the wires, at distance $x_1$ from one of them. Its path has radius of curvature $R_1$ there when the wires carry equal currents in the same direction and $R_2$ when the directions are opposite. If $\dfrac{x_0}{x_1}=3$, find $\dfrac{R_1}{R_2}$.
+* 3 0
+= 3
+~ $R=\dfrac{mu}{qB}$, so $\dfrac{R_1}{R_2}=\dfrac{B_2}{B_1}$.
+> The distances are $\dfrac{x_0}3$ and $\dfrac{2x_0}3$, so the two fields are in the ratio $3:1.5$.
+> Same direction: they subtract, $1.5$. Opposite: they add, $4.5$.
+! Between the wires, currents in the same direction give opposite fields.
+@ padv141-9|Units and dimensions
+The distance $d$ at which a signal is seen in fog depends on the density $\rho$ of the fog, the intensity $S$ (power per area) of the light and its frequency $f$. By dimensions $d\propto S^{1/n}$. Find $n$.
+* 3 0
+= 3
+~ Put $d\propto\rho^aS^bf^c$.
+> $[\rho]=\mathrm{ML^{-3}}$, $[S]=\mathrm{MT^{-3}}$, $[f]=\mathrm{T^{-1}}$.
+> Length: $-3a=1$, so $a=-\dfrac13$. Mass: $a+b=0$, so $b=\dfrac13$.
+! Intensity has no length in its dimensions.
+@ padv141-10|Thermodynamics
+A system goes from $i$ ($U_i=100$ J) to $f$ by paths $iaf$ and $ibf$. The work done is $W_{af}=200$ J, $W_{ib}=50$ J and $W_{bf}=100$ J, and no work is done on $ia$. The heat supplied on $iaf$ is $500$ J, and $U_b=200$ J. Find $\dfrac{Q_{bf}}{Q_{ib}}$.
+* 3 0
+= 2
+~ Use $Q=\Delta U+W$ on each part.
+> $iaf$: $U_f-U_i=500-200=300$, so $U_f=400$ J.
+> $Q_{ib}=(200-100)+50=150$ J.
+> $Q_{bf}=(400-200)+100=300$ J.
+! Find $U_f$ from the first path before using the second.
+@ padv141-11|Current electricity
+A galvanometer shows full deflection for $0.006$ A. With $4990$ Ω in series it is a voltmeter of range $0$–$30$ V. With a shunt of $\dfrac{2n}{249}$ Ω it is an ammeter of range $0$–$1.5$ A. Find $n$.
+* 3 0
+= 5
+~ Find the resistance of the galvanometer first.
+> $\dfrac{30}{0.006}=5000$ Ω, so $G=10$ Ω.
+> $S=\dfrac{0.006\times10}{1.5-0.006}=\dfrac{60}{1494}=\dfrac{10}{249}$ Ω.
+! The shunt carries $1.494$ A, not $1.5$ A.
+@ padv141-12|Rotational motion
+A horizontal disc of radius $0.5$ m and mass $0.45$ kg can turn freely about its axis. Two light toy guns are fixed on a diameter, each $0.25$ m from the centre on opposite sides. They fire $0.05$ kg balls at the same moment, horizontally, at right angles to the diameter and in opposite directions. Each ball moves at $9$ m/s relative to the ground. Find the angular speed of the disc in rad/s.
+* 3 0
+= 4
+~ The total angular momentum stays zero.
+> Balls: $2\times0.05\times9\times0.25=0.225$ kg m²/s.
+> Disc: $I=\dfrac12\times0.45\times0.25=0.05625$ kg m².
+> $\omega=\dfrac{0.225}{0.05625}=4$ rad/s.
+! The speed is given relative to the ground, so it can be used directly.
+@ padv141-13|Rotational motion
+A uniform disc of mass $1.5$ kg and radius $0.5$ m rests on a smooth horizontal table. Three forces of $0.5$ N act on its rim at the corners of an equilateral triangle, each along a side of the triangle, all turning it the same way. Find its angular speed in rad/s after $1$ s.
+* 3 0
+= 2
+~ The forces add to zero, so the disc only turns.
+> Each side is at distance $R\cos60^\circ=0.25$ m from the centre.
+> Torque $=3\times0.5\times0.25=0.375$ N m, and $I=\dfrac12\times1.5\times0.25=0.1875$ kg m².
+> $\alpha=2$ rad/s².
+! The forces are not along the tangent, so the arm is not $R$.
+@ padv141-14|Work, energy and power
+A $1$ kg block moves without friction on a curved rail from $P$ up to $Q$. $Q$ is $4$ m higher than $P$ and $3$ m away horizontally. It starts from rest and is pulled by an $18$ N force that is always parallel to the straight line $PQ$. With $g=10$ m/s², its kinetic energy at $Q$ is $(n\times10)$ J. Find $n$.
+* 3 0
+= 5
+~ The work of a constant force depends only on the displacement.
+> $PQ=5$ m, so the pull does $18\times5=90$ J.
+> Gravity does $-1\times10\times4=-40$ J.
+> $K=50$ J.
+! The shape of the rail does not matter.
+@ padv141-15|Motion in a plane
+Airplanes A and B fly in the same vertical plane at constant velocities, at $30^\circ$ and $60^\circ$ above the horizontal (both rising to the same side). The speed of A is $100\sqrt3$ m/s. At $t=0$ the pilot of A sees B at a distance of $500$ m, moving towards him at a constant velocity at right angles to A's own line of motion. At $t=t_0$, A just escapes a collision. Find $t_0$ in seconds.
+* 3 0
+= 5
+~ The velocity of B relative to A has no part along A's path.
+> $v_B\cos30^\circ=v_A$, so $v_B=200$ m/s.
+> Relative speed $=v_B\sin30^\circ=100$ m/s.
+> $t_0=\dfrac{500}{100}=5$ s.
+! The angle between the two paths is $30^\circ$.
+@ cadv141-1|Redox reactions
+For $\mathrm{I^-+ClO_3^-+H_2SO_4\to Cl^-+HSO_4^-+I_2}$, which are true about the balanced equation?
+* 3 0
+- The coefficient of $\mathrm{HSO_4^-}$ is $6$
+- Iodide is oxidised
+- Sulphur is reduced
+- $\mathrm{H_2O}$ is one of the products
+=m 1,2,4
+~ Cl goes from $+5$ to $-1$, and takes $6$ electrons from $6\mathrm{I^-}$.
+> $\mathrm{6I^-+ClO_3^-+6H_2SO_4\to Cl^-+6HSO_4^-+3I_2+3H_2O}$.
+> Sulphur stays at $+6$.
+! The acid only gives $\mathrm{H^+}$ here.
+@ cadv141-2|p-block elements
+Which pairs of reagents give a paramagnetic species?
+* 3 0
+- Na and excess $\mathrm{NH_3}$
+- K and excess $\mathrm{O_2}$
+- Cu and dilute $\mathrm{HNO_3}$
+- $\mathrm{O_2}$ and 2-ethylanthraquinol
+=m 1,2,3
+~ Look for unpaired electrons in the products.
+> Na in liquid ammonia gives ammoniated electrons.
+> K gives $\mathrm{KO_2}$, with the superoxide ion $\mathrm{O_2^-}$.
+> Cu with dilute acid gives NO, which has an odd number of electrons.
+> 2-Ethylanthraquinol gives $\mathrm{H_2O_2}$, which is diamagnetic.
+! Dilute acid gives NO, and it is not $\mathrm{N_2O}$.
+@ cadv141-3|Metallurgy
+Which substances give metallic copper when heated with $\mathrm{Cu_2S}$?
+* 3 0
+- $\mathrm{CuFeS_2}$
+- $\mathrm{CuO}$
+- $\mathrm{Cu_2O}$
+- $\mathrm{CuSO_4}$
+=m 2,3,4
+~ The sulphur of $\mathrm{Cu_2S}$ must be oxidised to $\mathrm{SO_2}$.
+> $\mathrm{Cu_2S+2Cu_2O\to6Cu+SO_2}$ and $\mathrm{Cu_2S+2CuO\to4Cu+SO_2}$.
+> $\mathrm{Cu_2S+CuSO_4\to3Cu+2SO_2}$.
+> $\mathrm{CuFeS_2}$ has no oxygen to give.
+! This is the self-reduction used in making blister copper.
+@ cadv141-4|Chemical bonding
+In which of these does hydrogen bonding play the main part?
+* 3 0
+- Ice floats on water
+- Primary amines are more basic than tertiary amines in water
+- Formic acid is more acidic than acetic acid
+- Acetic acid forms dimers in benzene
+=m 1,2,4
+~ Look for a bond between H on N or O and another N or O.
+> Ice has an open cage held by hydrogen bonds.
+> The ammonium ion of a primary amine is better held by water.
+> Formic acid is stronger because acetic acid has a methyl group that pushes electrons. That is an electronic effect.
+! The third fact is true, but it has another cause.
+@ cadv141-5|Alcohols, phenols and ethers
+Which pairs of names stand for the same alcohol $\mathrm{C_4H_{10}O}$ and are both correct?
+* 3 0
+- tert-Butanol and 2-methylpropan-2-ol
+- tert-Butanol and 1,1-dimethylethan-1-ol
+- n-Butanol and butan-1-ol
+- Isobutyl alcohol and 2-methylpropan-1-ol
+=m 1,3,4
+~ A IUPAC name uses the longest chain.
+> In tert-butanol the longest chain has three carbon atoms, so it is a propanol.
+! 1,1-Dimethylethanol describes the same molecule but breaks the longest-chain rule.
+@ cadv141-6|Chemical thermodynamics
+An ideal gas in an insulated vessel at $P_1,V_1,T_1$ expands against zero outside pressure and reaches $P_2,V_2,T_2$. Which are true?
+* 3 0
+- $q=0$
+- $T_2=T_1$
+- $P_2V_2=P_1V_1$
+- $P_2V_2^\gamma=P_1V_1^\gamma$
+=m 1,2,3
+~ This is a free expansion.
+> No heat enters, and $w=-P_{ext}\Delta V=0$, so $\Delta U=0$.
+> For an ideal gas the temperature is then unchanged, and $PV$ too.
+! $PV^\gamma$ is constant only when the adiabatic change is reversible.
+@ cadv141-7|p-block elements
+Which are true of orthoboric acid?
+* 3 0
+- It is a weak acid because it gives up its own proton
+- It becomes a stronger acid when ethylene glycol is added
+- It has a three-dimensional structure because of hydrogen bonds
+- It is a weak electrolyte in water
+=m 2,4
+~ $\mathrm{B(OH)_3+2H_2O\rightleftharpoons[B(OH)_4]^-+H_3O^+}$.
+> It takes $\mathrm{OH^-}$ from water, so it is a Lewis acid.
+> The glycol binds the borate ion in rings and pulls the reaction forward.
+> In the solid it forms flat layers joined by hydrogen bonds.
+! The sheets are two-dimensional, which makes the solid slippery.
+@ cadv141-8|Atomic structure
+In an atom, how many electrons at most can have $n=4$, $|m_l|=1$ and $m_s=-\dfrac12$?
+* 3 0
+= 6
+~ $m_l=\pm1$ needs $l\ge1$.
+> $l=1,2,3$ each have two orbitals with $|m_l|=1$: six orbitals.
+> Each holds one electron with $m_s=-\dfrac12$.
+! The $4s$ orbital has only $m_l=0$.
+@ cadv141-9|Mole concept
+$N_A=6.023\times10^{23}$ mol⁻¹ and $k=1.380\times10^{-23}$ J/K. How many significant digits should $R=N_Ak$ have?
+* 3 0
+= 4
+~ A product keeps the smaller number of significant figures.
+> Both values have four.
+! The final zero in $1.380$ is significant.
+@ cadv141-10|Solutions
+$\mathrm{H_2X}$ (80 g/mol) is dissolved in a solvent of density $0.4$ g/mL. The volume does not change on dissolving, and the solution is $3.2$ M. Find its molality.
+* 3 0
+= 8
+~ Take one litre of solution, which came from one litre of solvent.
+> Solvent: $1000\times0.4=400$ g.
+> $\dfrac{3.2}{0.4}=8$ mol/kg.
+! The molar mass of the solute is not needed.
+@ cadv141-11|Solutions
+$\mathrm{MX_2}$ splits into $\mathrm{M^{2+}}$ and $\mathrm{X^-}$ in water with degree of dissociation $0.5$. Find the ratio of the observed fall in freezing point to the fall without dissociation.
+* 3 0
+= 2
+~ $i=1+(n-1)\alpha$.
+> $n=3$, so $i=1+2\times0.5=2$.
+! Three ions form from each unit.
+@ cadv141-12|Redox reactions
+Acidified $\mathrm{K_2Cr_2O_7}$, alkaline $\mathrm{KMnO_4}$, $\mathrm{CuSO_4}$, $\mathrm{H_2O_2}$, $\mathrm{Cl_2}$, $\mathrm{O_3}$, $\mathrm{FeCl_3}$, $\mathrm{HNO_3}$, $\mathrm{Na_2S_2O_3}$. How many of these can oxidise aqueous iodide to iodine?
+* 3 0
+= 7
+~ Look for the two that do not give iodine.
+> Alkaline $\mathrm{KMnO_4}$ takes iodide all the way to iodate, $\mathrm{IO_3^-}$.
+> $\mathrm{Na_2S_2O_3}$ is a reducing agent.
+> The other seven give $\mathrm{I_2}$.
+! In acid $\mathrm{KMnO_4}$ would give iodine.
+@ cadv141-13|Aldehydes and ketones
+Consider all ketones of molar mass $100$ g/mol, stereoisomers included. Each is reduced separately with $\mathrm{NaBH_4}$. How many give a racemic product?
+* 3 0
+= 5
+~ They are $\mathrm{C_6H_{12}O}$.
+> Hexan-2-one, hexan-3-one, 4-methylpentan-2-one, 2-methylpentan-3-one and 3,3-dimethylbutan-2-one have no chiral centre and give a new one. Each product is racemic.
+> (R)- and (S)-3-methylpentan-2-one are already chiral. Each gives two diastereomers in unequal amounts.
+! A starting chiral centre leads to diastereomers, not a racemic mixture.
+@ cadv141-14|Chemical bonding
+How many of these are square planar? $\mathrm{XeF_4}$, $\mathrm{SF_4}$, $\mathrm{SiF_4}$, $\mathrm{BF_4^-}$, $\mathrm{BrF_4^-}$, $\mathrm{[Cu(NH_3)_4]^{2+}}$, $\mathrm{[FeCl_4]^{2-}}$, $\mathrm{[CoCl_4]^{2-}}$, $\mathrm{[PtCl_4]^{2-}}$
+* 3 0
+= 4
+~ Check lone pairs for the main-group species and the metal ion for the complexes.
+> $\mathrm{XeF_4}$ and $\mathrm{BrF_4^-}$ have two lone pairs. $\mathrm{[Cu(NH_3)_4]^{2+}}$ and $\mathrm{[PtCl_4]^{2-}}$ are $dsp^2$.
+> $\mathrm{SF_4}$ is see-saw, and the rest are tetrahedral.
+! $\mathrm{Pt^{2+}}$ is square planar even with weak ligands.
+@ madv141-1|Limits and continuity
+$f:[a,b]\to[1,\infty)$ is continuous. $g(x)=0$ for $x<a$, $g(x)=\displaystyle\int_a^xf(t)\,dt$ for $a\le x\le b$, and $g(x)=\displaystyle\int_a^bf(t)\,dt$ for $x>b$. Which are true?
+* 3 0
+- $g$ is continuous but not differentiable at $a$
+- $g$ is differentiable on $\mathbb R$
+- $g$ is continuous but not differentiable at $b$
+- $g$ is differentiable at exactly one of $a$ and $b$
+=m 1,3
+~ Compare the slopes on the two sides.
+> At $a$: left slope $0$, right slope $f(a)\ge1$.
+> At $b$: left slope $f(b)\ge1$, right slope $0$.
+> The values match at both points.
+! $f\ge1$ is what makes the slopes differ.
+@ madv141-2|Limits and continuity
+$f,g:[0,1]\to\mathbb R$ are continuous and have the same greatest value on $[0,1]$. Which hold for some $c$ in $[0,1]$, whatever $f$ and $g$ are?
+* 3 0
+- $(f(c))^2+3f(c)=(g(c))^2+3g(c)$
+- $(f(c))^2+f(c)=(g(c))^2+3g(c)$
+- $(f(c))^2+3f(c)=(g(c))^2+g(c)$
+- $(f(c))^2=(g(c))^2$
+=m 1,4
+~ Show that $f(c)=g(c)$ for some $c$.
+> Where $f$ is greatest, $f-g\ge0$, and where $g$ is greatest, $f-g\le0$. So $f-g$ is zero somewhere between.
+> Then the first and last hold at once.
+> For $f=g=1$ the other two fail: $2\ne4$ and $4\ne2$.
+! Test doubtful statements with constant functions.
+@ madv141-3|Matrices and determinants
+$M$ is a $2\times2$ symmetric matrix with integer entries. $M$ is invertible if:
+* 3 0
+- the first column of $M$ is the transpose of the second row
+- the second row of $M$ is the transpose of the first column
+- $M$ is diagonal with non-zero entries on the diagonal
+- the product of the diagonal entries is not the square of an integer
+=m 3,4
+~ For $M=\begin{pmatrix}a&b\\b&c\end{pmatrix}$, $|M|=ac-b^2$.
+> The first two say $a=b$ and $b=c$, so $|M|=0$.
+> A diagonal matrix has $|M|=ac\ne0$.
+> If $ac$ is not a perfect square, it cannot equal $b^2$.
+! $b$ is an integer, which the last part needs.
+@ madv141-4|Three-dimensional geometry
+From $P(\lambda,\lambda,\lambda)$ perpendiculars $PQ$ and $PR$ are drawn to the lines $y=x,\ z=1$ and $y=-x,\ z=-1$. If $\angle QPR$ is a right angle, $\lambda$ can be:
+* 3 0
+- $\sqrt2$
+- $1$
+- $-1$
+- $-\sqrt2$
+=m 3
+~ Find the feet of the perpendiculars.
+> $Q=(\lambda,\lambda,1)$ and $R=(0,0,-1)$.
+> $\vec{PQ}\cdot\vec{PR}=(1-\lambda)(-1-\lambda)=0$, so $\lambda=\pm1$.
+> For $\lambda=1$, $P$ and $Q$ are the same point and there is no angle.
+! Check that both sides of the angle have a length.
+@ madv141-5|Matrices and determinants
+$M$ and $N$ are $3\times3$ real matrices with $MN=NM$, $M\ne N^2$ and $M^2=N^4$. Then:
+* 3 0
+- $|M^2+MN^2|=0$
+- there is a non-zero $3\times3$ matrix $U$ with $(M^2+MN^2)U=O$
+- $|M^2+MN^2|\ge1$
+- if $(M^2+MN^2)U=O$ for a $3\times3$ matrix $U$, then $U=O$
+=m 1,2
+~ $M^2-N^4=(M-N^2)(M+N^2)=O$, because they commute.
+> $M-N^2\ne O$, so $M+N^2$ cannot be invertible.
+> $M^2+MN^2=M(M+N^2)$ then has determinant $0$.
+> A singular matrix sends some non-zero $U$ to $O$.
+! A zero product of matrices does not mean that one of them is zero.
+@ madv141-6|Definite integration
+$f(x)=\displaystyle\int_{1/x}^xe^{-\left(t+\frac1t\right)}\dfrac{dt}t$ for $x>0$. Which are true?
+* 3 0
+- $f$ is increasing on $[1,\infty)$
+- $f$ is decreasing on $(0,1)$
+- $f(x)+f\left(\dfrac1x\right)=0$ for all $x>0$
+- $f(2^x)$ is an odd function of $x$ on $\mathbb R$
+=m 1,3,4
+~ Differentiate with respect to both limits.
+> $f'(x)=\dfrac2xe^{-\left(x+\frac1x\right)}>0$ for all $x>0$.
+> Changing $x$ to $\dfrac1x$ swaps the limits, so the sign changes.
+> $f(2^{-x})=-f(2^x)$.
+! $f$ increases on $(0,1)$ as well.
+@ madv141-7|Functions
+$f:\left(-\dfrac\pi2,\dfrac\pi2\right)\to\mathbb R$, $f(x)=\left(\log(\sec x+\tan x)\right)^3$. Then $f$ is:
+* 3 0
+- odd
+- one-one
+- onto
+- even
+=m 1,2,3
+~ Study $g(x)=\log(\sec x+\tan x)$ first.
+> $(\sec x+\tan x)(\sec x-\tan x)=1$, so $g(-x)=-g(x)$.
+> $g'(x)=\sec x>0$, and $g$ goes from $-\infty$ to $\infty$.
+> Cubing keeps all three properties.
+! A strictly increasing function that covers all real values is one-one and onto.
+@ madv141-8|Circles
+A circle $S$ passes through $(0,1)$ and cuts both $(x-1)^2+y^2=16$ and $x^2+y^2=1$ at right angles. Then:
+* 3 0
+- its radius is $8$
+- its radius is $7$
+- its centre is $(-7,1)$
+- its centre is $(-8,1)$
+=m 2,3
+~ Circles cut at right angles when $d^2=r_1^2+r_2^2$.
+> With centre $(h,k)$: $h^2+k^2=r^2+1$ and $(h-1)^2+k^2=r^2+16$, so $-2h+1=15$ and $h=-7$.
+> Through $(0,1)$: $h^2+(k-1)^2=r^2$, which gives $k=1$ and $r=7$.
+! Subtract the two conditions first. It gives $h$ at once.
+@ madv141-9|Application of derivatives
+For real $a$, let $f(x)=x^5-5x+a$. Then:
+* 3 0
+- $f$ has three real roots if $a>4$
+- $f$ has only one real root if $a>4$
+- $f$ has three real roots if $a<-4$
+- $f$ has three real roots if $-4<a<4$
+=m 2,4
+~ Find the turning values.
+> $f'(x)=5(x^4-1)$ is zero at $x=\pm1$. $f(-1)=a+4$ is a maximum and $f(1)=a-4$ a minimum.
+> Three real roots need $a+4>0>a-4$.
+! For $|a|>4$ the x-axis meets the curve only once.
+@ madv141-10|Differentiation
+Find the slope of the tangent to $(y-x^5)^2=x(1+x^2)^2$ at $(1,3)$.
+* 3 0
+= 8
+~ Differentiate both sides.
+> $2(y-x^5)(y'-5x^4)=(1+x^2)^2+4x^2(1+x^2)$.
+> At $(1,3)$: $4(y'-5)=4+8$, so $y'=8$.
+! Use the product rule on the right side.
+@ madv141-11|Inverse trigonometric functions
+$f:[0,4\pi]\to[0,\pi]$ is $f(x)=\cos^{-1}(\cos x)$. Find the number of points where $f(x)=\dfrac{10-x}{10}$.
+* 3 0
+= 3
+~ $f$ is a zigzag between $0$ and $\pi$, and the line falls from $1$ to zero at $x=10$.
+> The line meets the zigzag once each in $(0,\pi)$, $(\pi,2\pi)$ and $(2\pi,3\pi)$.
+> After $x=10$, which is just beyond $3\pi$, the line is below zero. Between $3\pi$ and $10$ the zigzag is far above it.
+! $f$ is never negative.
+@ madv141-12|Application of derivatives
+$f(x)=|x|+1$ and $g(x)=x^2+1$. $h(x)=\max\{f(x),g(x)\}$ for $x\le0$ and $\min\{f(x),g(x)\}$ for $x>0$. Find the number of points where $h$ is not differentiable.
+* 3 0
+= 3
+~ The two graphs meet at $x=-1,0,1$.
+> $h=x^2+1$ for $x<-1$, $1-x$ on $[-1,0]$, $x^2+1$ on $(0,1]$ and $x+1$ for $x>1$.
+> Slopes: $-2$ and $-1$ at $-1$; $-1$ and $0$ at $0$; $2$ and $1$ at $1$.
+! Check the slopes on both sides at each meeting point.
+@ madv141-13|Coordinate geometry
+$d_1(P)$ and $d_2(P)$ are the distances of $P$ from the lines $x-y=0$ and $x+y=0$. Find the area of the region of points $P$ in the first quadrant with $2\le d_1(P)+d_2(P)\le4$.
+* 3 0
+= 6
+~ In the first quadrant $|x-y|+(x+y)=2\max(x,y)$.
+> So the condition is $\sqrt2\le\max(x,y)\le2\sqrt2$.
+> This is a square of side $2\sqrt2$ without a square of side $\sqrt2$: $8-2=6$.
+! The distances carry a factor $\dfrac1{\sqrt2}$.
+@ madv141-14|Permutations and combinations
+$n_1<n_2<n_3<n_4<n_5$ are positive integers with sum $20$. Find the number of such sets of five.
+* 3 0
+= 7
+~ The smallest choice $1,2,3,4,5$ has sum $15$, so $5$ more must be added.
+> The additions must not decrease from the first to the last number, so they are the ways to write $5$ as a sum in any number of parts up to five.
+> The partitions of $5$ number $7$.
+! Order does not matter, because the numbers are already in order.
+@ madv141-15|Definite integration
+Find $\displaystyle\int_0^14x^3\left\{\dfrac{d^2}{dx^2}(1-x^2)^5\right\}dx$.
+* 3 0
+= 2
+~ Integrate by parts twice.
+> The first step leaves $-12\displaystyle\int_0^1x^2\dfrac d{dx}(1-x^2)^5dx$, since the end values are zero.
+> The second leaves $24\displaystyle\int_0^1x(1-x^2)^5dx=24\cdot\dfrac1{12}=2$.
+! Check that the boundary terms vanish at both ends.
+@ madv141-16|Vectors
+$\vec a,\vec b,\vec c$ are non-coplanar unit vectors, each pair at an angle of $\dfrac\pi3$. If $\vec a\times\vec b+\vec b\times\vec c=p\vec a+q\vec b+r\vec c$, find $\dfrac{p^2+2q^2+r^2}{q^2}$.
+* 3 0
+= 4
+~ Take the dot product with $\vec a$, $\vec b$ and $\vec c$.
+> With $V=[\vec a\,\vec b\,\vec c]$: $p+\dfrac q2+\dfrac r2=V$, $\dfrac p2+q+\dfrac r2=0$, $\dfrac p2+\dfrac q2+r=V$.
+> The first and third give $p=r$, and the second then gives $q=-p$.
+> The value is $\dfrac{1+2+1}1=4$.
+! $V$ need not be found.
+@ madv141-17|Sequences and series
+$a,b,c$ are positive integers in G.P., $\dfrac ba$ is an integer, and the arithmetic mean of $a,b,c$ is $b+2$. Find $\dfrac{a^2+a-14}{a+1}$.
+* 3 0
+= 4
+~ Let $b=ar$ and $c=ar^2$.
+> $a+ar+ar^2=3ar+6$ gives $a(r-1)^2=6$.
+> $r$ is an integer, so $(r-1)^2=1$ and $a=6$.
+> $\dfrac{36+6-14}7=4$.
+! $6$ has no square factor except $1$.
+@ madv141-18|Permutations and combinations
+$n\ge2$ points on a circle are all joined in pairs. Segments between neighbours are blue and the others are red. The numbers of red and blue segments are equal. Find $n$.
+* 3 0
+= 5
+~ There are $n$ blue segments and the rest are diagonals.
+> ${}^nC_2-n=n$, so $\dfrac{n-1}2=2$.
+! Count the diagonals as all pairs less the neighbours.
