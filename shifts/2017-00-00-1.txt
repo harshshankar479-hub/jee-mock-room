@@ -1,0 +1,759 @@
+# JEE Main 2017 · Offline paper
+@ p1700001-1|Mechanical properties of solids
+Every length of a man is made $9$ times larger while his density stays the same. The stress in his legs changes by a factor of:
+- $9$
+- $\dfrac19$
+- $81$
+- $\dfrac1{81}$
+= 1
+~ Stress is weight over area. Weight grows as the cube of length and area as the square.
+> Weight: $9^3$ times. Area: $9^2$ times.
+> Stress: $\dfrac{9^3}{9^2}=9$ times.
+! The mass does not stay the same. Only the density does.
+@ p1700001-2|Laws of motion
+A body of mass $10^{-2}$ kg moves through a medium with a resisting force $F=-kv^2$. Its first speed is $v_0=10$ m/s. After $10$ s its kinetic energy is $\dfrac18mv_0^2$. The value of $k$ is:
+- $10^{-3}$ kg/m
+- $10^{-3}$ kg/s
+- $10^{-4}$ kg/m
+- $10^{-1}$ kg/(m s)
+= 3
+~ The kinetic energy is a quarter of the first value, so the speed is half.
+> $m\dfrac{dv}{dt}=-kv^2$ gives $\dfrac1v-\dfrac1{v_0}=\dfrac{kt}m$.
+> $\dfrac15-\dfrac1{10}=\dfrac{10k}{10^{-2}}$, so $k=10^{-4}$ kg/m.
+! The first energy is $\dfrac12mv_0^2$, so $\dfrac18mv_0^2$ is a quarter of it.
+@ p1700001-3|Work, energy and power
+A force $F=6t$ (SI units) acts on a body of mass $1$ kg at rest. The work done by the force in the first second is:
+- $4.5$ J
+- $22$ J
+- $9$ J
+- $18$ J
+= 1
+~ Find the speed at $t=1$ s and use the work-energy theorem.
+> $v=\displaystyle\int_0^16t\,dt=3$ m/s.
+> $W=\dfrac12(1)(3)^2=4.5$ J.
+! The force is not constant, so the speed is not $Ft$.
+@ p1700001-4|Rotational motion
+$I$ is the moment of inertia of a uniform solid cylinder about the perpendicular bisector of its axis. Its mass and density are fixed, but its length $l$ and radius $R$ can change. $I$ is least when $\dfrac lR$ is:
+- $\sqrt{\dfrac32}$
+- $\dfrac{\sqrt3}2$
+- $1$
+- $\dfrac3{\sqrt2}$
+= 1
+~ Write $I$ in terms of $l$ only, as the volume $V=\pi R^2l$ is fixed.
+> $I=M\left(\dfrac{R^2}4+\dfrac{l^2}{12}\right)=M\left(\dfrac V{4\pi l}+\dfrac{l^2}{12}\right)$.
+> $\dfrac{dI}{dl}=0$ gives $\dfrac V{4\pi l^2}=\dfrac l6$, or $\dfrac{R^2}{4l}=\dfrac l6$.
+> $\dfrac{l^2}{R^2}=\dfrac32$.
+! $R$ and $l$ are linked, so do not hold $R$ constant.
+@ p1700001-5|Thermal properties
+A copper ball of mass $100$ g at temperature $T$ is dropped into a copper calorimeter of mass $100$ g that holds $170$ g of water at $30$ °C. The final temperature is $75$ °C. The specific heats of copper and water are $0.1$ and $1$ cal/(g °C). Then $T$ is:
+- $800$ °C
+- $885$ °C
+- $1250$ °C
+- $825$ °C
+= 2
+~ Heat lost by the ball equals heat gained by the water and the calorimeter.
+> $100(0.1)(T-75)=(170+10)(45)$.
+> $10(T-75)=8100$, so $T=885$ °C.
+! The calorimeter also takes in heat.
+@ p1700001-6|Thermal properties
+A cube at $0$ °C is pressed equally from all sides by a pressure $P$. Its bulk modulus is $K$ and its coefficient of linear expansion is $\alpha$. To bring it back to its first size, its temperature must be raised by:
+- $\dfrac P{3\alpha K}$
+- $\dfrac P{\alpha K}$
+- $\dfrac{3\alpha}{PK}$
+- $3PK\alpha$
+= 1
+~ The volume strain from the pressure must equal the thermal volume strain.
+> Compression: $\dfrac{\Delta V}V=\dfrac PK$.
+> Expansion: $\dfrac{\Delta V}V=3\alpha\Delta T$.
+> $\Delta T=\dfrac P{3\alpha K}$.
+! The coefficient of volume expansion is $3\alpha$.
+@ p1700001-7|Kinetic theory
+The specific heats per unit mass satisfy $C_p-C_v=a$ for hydrogen gas and $C_p-C_v=b$ for nitrogen gas. Then:
+- $a=\dfrac b{14}$
+- $a=b$
+- $a=14b$
+- $a=28b$
+= 3
+~ Per unit mass, $C_p-C_v=\dfrac RM$.
+> $a=\dfrac R2$ and $b=\dfrac R{28}$.
+> $\dfrac ab=14$.
+! The difference is the same for all gases only per mole.
+@ p1700001-8|Kinetic theory
+An open room of volume $30$ m³ is warmed by sunlight from $17$ °C to $27$ °C. The air pressure stays at $1\times10^5$ Pa. The change $n_f-n_i$ in the number of molecules in the room is:
+- $-1.61\times10^{23}$
+- $1.38\times10^{23}$
+- $2.5\times10^{25}$
+- $-2.5\times10^{25}$
+= 4
+~ $n=\dfrac{PV}{kT}$ with $P$ and $V$ fixed.
+> $n_f-n_i=\dfrac{PV}k\left(\dfrac1{300}-\dfrac1{290}\right)$.
+> $=\dfrac{3\times10^6}{1.38\times10^{-23}}\times(-1.15\times10^{-4})=-2.5\times10^{25}$.
+! Warm air leaves the room, so the change is negative.
+@ p1700001-9|Electromagnetic waves
+An observer moves at half the speed of light towards a microwave source at rest that emits at $10$ GHz. The frequency the observer measures is:
+- $10.1$ GHz
+- $12.1$ GHz
+- $17.3$ GHz
+- $15.3$ GHz
+= 3
+~ Use the relativistic Doppler formula for approach.
+> $f=f_0\sqrt{\dfrac{1+\beta}{1-\beta}}$ with $\beta=\dfrac12$.
+> $f=10\sqrt3=17.3$ GHz.
+! The ordinary formula gives $15$ GHz, which is not valid at this speed.
+@ p1700001-10|Electrostatics
+A dipole has a fixed moment $\vec p$ in the $xy$ plane at angle $\theta$ to the $x$-axis. A field $E\hat i$ gives a torque on it. A field $\sqrt3E\hat j$ gives an equal and opposite torque. Then $\theta$ is:
+- $30^\circ$
+- $45^\circ$
+- $60^\circ$
+- $90^\circ$
+= 3
+~ $\vec\tau=\vec p\times\vec E$. Equate the sizes of the two torques.
+> First: size $pE\sin\theta$. Second: size $\sqrt3pE\cos\theta$.
+> $\tan\theta=\sqrt3$, so $\theta=60^\circ$.
+! The angle between $\vec p$ and the second field is $90^\circ-\theta$.
+@ p1700001-11|Capacitors
+A capacitance of $2\ \mu$F is needed across $1.0$ kV. Many $1\ \mu$F capacitors are at hand, and each can stand up to $300$ V. The least number needed is:
+- $2$
+- $16$
+- $24$
+- $32$
+= 4
+~ First choose how many go in series to share the voltage, then how many rows are needed.
+> $\dfrac{1000}{300}=3.3$, so each row has $4$ in series, of capacitance $\dfrac14\ \mu$F.
+> Rows: $\dfrac2{1/4}=8$.
+> Total $=8\times4=32$.
+! Three in series would each take $333$ V, which is too much.
+@ p1700001-12|Magnetism and matter
+A magnetic needle of moment $6.7\times10^{-2}$ A m² and moment of inertia $7.5\times10^{-6}$ kg m² swings in a field of $0.01$ T with small amplitude. The time for $10$ full oscillations is:
+- $6.65$ s
+- $8.89$ s
+- $6.98$ s
+- $8.76$ s
+= 1
+~ $T=2\pi\sqrt{\dfrac I{MB}}$.
+> $\dfrac I{MB}=\dfrac{7.5\times10^{-6}}{6.7\times10^{-4}}=0.0112$.
+> $T=2\pi\times0.1058=0.665$ s, so ten take $6.65$ s.
+! Multiply by $10$ at the end.
+@ p1700001-13|Current electricity
+A galvanometer coil of resistance $15\ \Omega$ gives full deflection at $5$ mA. To make a voltmeter of range $0$ to $10$ V, the series resistance needed is:
+- $1.985\times10^3\ \Omega$
+- $2.045\times10^3\ \Omega$
+- $2.535\times10^3\ \Omega$
+- $4.005\times10^3\ \Omega$
+= 1
+~ The total resistance must pass $5$ mA at $10$ V.
+> Total $=\dfrac{10}{5\times10^{-3}}=2000\ \Omega$.
+> $R=2000-15=1985\ \Omega$.
+! Take away the coil's resistance. Do not add it.
+@ p1700001-14|Ray optics
+A diverging lens with focal length of size $25$ cm is $15$ cm in front of a converging lens of focal length $20$ cm. A parallel beam falls on the diverging lens. The final image is:
+- Real, $40$ cm from the converging lens
+- Virtual, $40$ cm from the converging lens
+- Real, $40$ cm from the diverging lens
+- Real, $6$ cm from the converging lens
+= 1
+~ The image made by the first lens is the object for the second.
+> The diverging lens makes a virtual image $25$ cm in front of itself.
+> That is $25+15=40$ cm in front of the converging lens, which is $2f$.
+> So the image is real and $40$ cm beyond the converging lens.
+! Add the gap between the lenses to $25$ cm. Do not take it away.
+@ p1700001-15|Wave optics
+In a double-slit experiment the slits are $0.5$ mm apart and the screen is $150$ cm away. Light of $650$ nm and $520$ nm is used together. The least distance from the central maximum at which bright fringes of both coincide is:
+- $1.56$ mm
+- $7.8$ mm
+- $9.75$ mm
+- $15.6$ mm
+= 2
+~ Bright fringes coincide when $n_1\lambda_1=n_2\lambda_2$.
+> $650n_1=520n_2$, so $\dfrac{n_1}{n_2}=\dfrac45$.
+> $y=\dfrac{4\times650\times10^{-9}\times1.5}{0.5\times10^{-3}}=7.8$ mm.
+! The longer wavelength goes with the smaller order.
+@ p1700001-16|Dual nature of matter
+Particle A of mass $m$ and speed $v$ hits particle B of mass $\dfrac m2$ at rest, head-on and elastically. After the collision the ratio of their de Broglie wavelengths $\dfrac{\lambda_A}{\lambda_B}$ is:
+- $\dfrac13$
+- $2$
+- $\dfrac23$
+- $\dfrac12$
+= 2
+~ $\lambda=\dfrac hp$, so the ratio is $\dfrac{p_B}{p_A}$.
+> $v_A=\dfrac{m-m/2}{3m/2}v=\dfrac v3$ and $v_B=\dfrac{2m}{3m/2}v=\dfrac{4v}3$.
+> $p_A=\dfrac{mv}3$ and $p_B=\dfrac{2mv}3$.
+> The ratio is $2$.
+! Use momenta, not speeds.
+@ p1700001-17|Atoms and nuclei
+A radioactive nucleus A of half-life $T$ decays into a stable nucleus B. There is no B at $t=0$. The time at which the ratio of B to A is $0.3$ is:
+- $\dfrac T2\cdot\dfrac{\log2}{\log1.3}$
+- $T\cdot\dfrac{\log1.3}{\log2}$
+- $T\log1.3$
+- $\dfrac T{\log1.3}$
+= 2
+~ The total number stays $N_A+N_B=1.3N_A$.
+> $\dfrac{N_0}{N_A}=1.3=2^{t/T}$.
+> $t=T\dfrac{\log1.3}{\log2}$.
+! $0.3$ is the ratio to the A that is left, not the fraction that has decayed.
+@ p1700001-18|Semiconductors
+In a common-emitter amplifier with an n-p-n transistor, the phase difference between the input and output voltages is:
+- $45^\circ$
+- $90^\circ$
+- $135^\circ$
+- $180^\circ$
+= 4
+~ The output is $V_{CE}=V_{CC}-I_CR_C$.
+> A rise in input voltage raises $I_C$.
+> That lowers $V_{CE}$, so the output is inverted.
+! Only the common-emitter circuit inverts the signal.
+@ p1700001-19|Electromagnetic waves
+A carrier of angular frequency $\omega_c$ is amplitude modulated by a signal of angular frequency $\omega_m\ll\omega_c$. Which frequency is not in the modulated wave?
+- $\omega_m$
+- $\omega_c$
+- $\omega_m+\omega_c$
+- $\omega_c-\omega_m$
+= 1
+~ The modulated wave has the carrier and two side bands.
+> $(A_c+A_m\sin\omega_mt)\sin\omega_ct$ expands into terms at $\omega_c$, $\omega_c+\omega_m$ and $\omega_c-\omega_m$.
+> There is no term at $\omega_m$ alone.
+! The signal is carried in the side bands, not at its own frequency.
+@ p1700001-20|Current electricity
+Which statement is false?
+- A Wheatstone bridge is most sensitive when all four resistances are of the same order
+- In a balanced Wheatstone bridge, interchanging the cell and the galvanometer disturbs the null point
+- A rheostat can be used as a potential divider
+- Kirchhoff's second law stands for conservation of energy
+= 2
+~ Look at the balance condition $\dfrac PQ=\dfrac RS$.
+> After the exchange the condition becomes $\dfrac PR=\dfrac QS$, which is the same equation.
+> So the null point is not disturbed.
+! The sensitivity may change after the exchange, but the balance does not.
+@ c1700001-1|Chemical thermodynamics
+At $298$ K: C(graphite) + O$_2$ → CO$_2$, $\Delta H=-393.5$; H$_2$ + $\tfrac12$O$_2$ → H$_2$O(l), $\Delta H=-285.8$; CO$_2$ + 2H$_2$O(l) → CH$_4$ + 2O$_2$, $\Delta H=+890.3$, all in kJ/mol. For C(graphite) + 2H$_2$ → CH$_4$, $\Delta H$ in kJ/mol is:
+- $-74.8$
+- $-144.0$
+- $+74.8$
+- $+144.0$
+= 1
+~ Add the first, twice the second, and the third.
+> CO$_2$, H$_2$O and O$_2$ all cancel.
+> $-393.5+2(-285.8)+890.3=-74.8$ kJ/mol.
+! Double the enthalpy for water.
+@ c1700001-2|Mole concept
+$1$ g of a carbonate M$_2$CO$_3$ treated with excess HCl gives $0.01186$ mol of CO$_2$. The molar mass of M$_2$CO$_3$ in g/mol is:
+- $118.6$
+- $11.86$
+- $1186$
+- $84.3$
+= 4
+~ One mole of the carbonate gives one mole of CO$_2$.
+> Moles of M$_2$CO$_3$ $=0.01186$.
+> Molar mass $=\dfrac1{0.01186}=84.3$ g/mol.
+! Divide the mass by the moles, not the other way round.
+@ c1700001-3|Chemical thermodynamics
+$\Delta U$ is equal to:
+- Adiabatic work
+- Isothermal work
+- Isochoric work
+- Isobaric work
+= 1
+~ The first law is $\Delta U=q+w$.
+> In an adiabatic process $q=0$, so $\Delta U=w$.
+! At constant volume $\Delta U$ equals the heat, as the work is zero.
+@ c1700001-4|Solutions
+The Tyndall effect is seen when: (a) the particles are much smaller than the wavelength of light; (b) the particles are not much smaller than the wavelength of light; (c) the refractive indices of the dispersed phase and the medium are almost equal; (d) these refractive indices differ greatly.
+- (a) and (c)
+- (b) and (c)
+- (a) and (d)
+- (b) and (d)
+= 4
+~ The particles must be able to scatter light well.
+> Particles that are far too small scatter very little, so (b) is needed.
+> Scattering also needs a large difference in refractive index, so (d) is needed.
+! Lyophilic sols show it weakly because the two refractive indices are close.
+@ c1700001-5|States of matter
+A metal has an fcc structure with cell edge $a$. The closest distance between two of its atoms is:
+- $\sqrt2a$
+- $\dfrac a{\sqrt2}$
+- $2a$
+- $2\sqrt2a$
+= 2
+~ In fcc the atoms touch along the face diagonal.
+> The face diagonal is $\sqrt2a=4r$.
+> The distance between touching atoms is $2r=\dfrac a{\sqrt2}$.
+! The closest distance is $2r$, not $r$.
+@ c1700001-6|Solutions
+When $0.2$ g of acetic acid ($60$ g/mol) is added to $20$ g of benzene, the freezing point falls by $0.45$ °C. The acid forms dimers, and $K_f=5.12$ K kg/mol. The percentage association is:
+- $74.6\%$
+- $94.6\%$
+- $64.6\%$
+- $80.4\%$
+= 2
+~ Find $i$ from the depression. For dimers $i=1-\dfrac\alpha2$.
+> Molality $=\dfrac{0.2/60}{0.020}=0.1667$ mol/kg.
+> $i=\dfrac{0.45}{5.12\times0.1667}=0.527$.
+> $\alpha=2(1-0.527)=0.946$.
+! For dimers the change in $i$ is $\dfrac\alpha2$, not $\alpha$.
+@ c1700001-7|Atomic structure
+The radius of the second Bohr orbit of the hydrogen atom is:
+- $0.529$ Å
+- $2.12$ Å
+- $1.65$ Å
+- $4.76$ Å
+= 2
+~ $r_n=0.529\,n^2$ Å for hydrogen.
+> $r_2=0.529\times4=2.12$ Å.
+! The radius grows as $n^2$, not as $n$.
+@ c1700001-8|Chemical kinetics
+Two reactions R$_1$ and R$_2$ have the same pre-exponential factor. The activation energy of R$_1$ is $10$ kJ/mol more than that of R$_2$. With $R=8.314$ J/(mol K), $\ln\dfrac{k_2}{k_1}$ at $300$ K is close to:
+- $6$
+- $4$
+- $8$
+- $12$
+= 2
+~ Divide the two Arrhenius equations.
+> $\ln\dfrac{k_2}{k_1}=\dfrac{E_1-E_2}{RT}$.
+> $=\dfrac{10000}{8.314\times300}=4.0$.
+! Change kJ to J.
+@ c1700001-9|Equilibrium
+The $pK_a$ of a weak acid HA is $3.2$ and the $pK_b$ of a weak base BOH is $3.4$. The pH of a solution of their salt AB is:
+- $7.0$
+- $1.0$
+- $7.2$
+- $6.9$
+= 4
+~ For a salt of a weak acid and a weak base, pH $=7+\dfrac12(pK_a-pK_b)$.
+> pH $=7+\dfrac12(3.2-3.4)$.
+> $=6.9$.
+! The acid is a little stronger than the base, so the pH must be below $7$.
+@ c1700001-10|p-block elements
+Lithium and magnesium are alike in many ways due to their diagonal relationship. Which statement is wrong?
+- Both form nitrides
+- The nitrates of both give NO$_2$ and O$_2$ on heating
+- Both form basic carbonates
+- Both form soluble hydrogencarbonates
+= 3
+~ Check each statement for lithium.
+> Li forms Li$_3$N, and LiNO$_3$ gives Li$_2$O, NO$_2$ and O$_2$.
+> Magnesium forms a basic carbonate, but lithium forms only the normal one, Li$_2$CO$_3$.
+! Their hydrogencarbonates exist only in solution and cannot be got as solids.
+@ c1700001-11|Chemical bonding
+Which species is not paramagnetic?
+- O$_2$
+- B$_2$
+- NO
+- CO
+= 4
+~ Look for unpaired electrons in the molecular orbitals.
+> O$_2$ and B$_2$ each have two unpaired electrons. NO has $15$ electrons, so one is unpaired.
+> CO has $14$ electrons, all paired.
+! O$_2$ and B$_2$ have an even number of electrons but are still paramagnetic.
+@ c1700001-12|Redox reactions
+Which of these is a redox reaction?
+- $\mathrm{XeF_6+H_2O\to XeOF_4+2HF}$
+- $\mathrm{XeF_6+2H_2O\to XeO_2F_2+4HF}$
+- $\mathrm{XeF_4+O_2F_2\to XeF_6+O_2}$
+- $\mathrm{XeF_2+PF_5\to[XeF]^+[PF_6]^-}$
+= 3
+~ Compare the oxidation number of Xe on both sides.
+> In the reaction with O$_2$F$_2$, Xe goes from $+4$ to $+6$ and O goes from $+1$ to $0$.
+> In the others, Xe stays at $+6$, $+6$ and $+2$.
+! Reactions with water are not redox unless an oxidation number changes.
+@ c1700001-13|Solutions
+A water sample has F$^-$ $=10$ ppm, SO$_4^{2-}$ $=100$ ppm and NO$_3^-$ $=50$ ppm. Which of these makes it unfit for drinking?
+- Only F$^-$
+- Only SO$_4^{2-}$
+- Only NO$_3^-$
+- Both SO$_4^{2-}$ and NO$_3^-$
+= 1
+~ Compare each value with its safe limit.
+> Fluoride above $2$ ppm stains teeth and above $10$ ppm harms bones. $1$ ppm is enough for teeth.
+> Sulphate is safe below $500$ ppm, and the limit for nitrate is $50$ ppm.
+! The ion with the smallest amount can still be the harmful one.
+@ c1700001-14|Periodic properties
+Which group holds only isoelectronic species?
+- O$^{2-}$, F$^-$, Na, Mg$^{2+}$
+- O$^-$, F$^-$, Na$^+$, Mg$^{2+}$
+- O$^{2-}$, F$^-$, Na$^+$, Mg$^{2+}$
+- O$^-$, F$^-$, Na, Mg$^+$
+= 3
+~ Count the electrons of each.
+> O$^{2-}$, F$^-$, Na$^+$ and Mg$^{2+}$ all have $10$.
+> Na has $11$, O$^-$ has $9$ and Mg$^+$ has $11$.
+! Look closely at the charges. One wrong ion spoils the group.
+@ c1700001-15|p-block elements
+Chlorine reacts with cold, dilute aqueous NaOH to give:
+- Cl$^-$ and ClO$^-$
+- Cl$^-$ and ClO$_2^-$
+- ClO$^-$ and ClO$_3^-$
+- ClO$_2^-$ and ClO$_3^-$
+= 1
+~ Chlorine is both oxidised and reduced.
+> $\mathrm{Cl_2+2NaOH\to NaCl+NaClO+H_2O}$.
+! Chlorate forms with hot, concentrated alkali.
+@ c1700001-16|d- and f-block elements
+In (a) $\mathrm{ZnO+Na_2O\to Na_2ZnO_2}$ and (b) $\mathrm{ZnO+CO_2\to ZnCO_3}$, ZnO acts as:
+- An acid in both
+- An acid in (a) and a base in (b)
+- A base in (a) and an acid in (b)
+- A base in both
+= 2
+~ Look at what ZnO reacts with.
+> Na$_2$O is a basic oxide, so ZnO acts as an acid in (a).
+> CO$_2$ is an acidic oxide, so ZnO acts as a base in (b).
+! ZnO is amphoteric, so it can do both.
+@ c1700001-17|Organic analysis
+The sodium salt of an organic acid, X, gives effervescence with concentrated H$_2$SO$_4$. With acidified CaCl$_2$ it gives a white precipitate, which decolourises acidic KMnO$_4$. X is:
+- CH$_3$COONa
+- Na$_2$C$_2$O$_4$
+- C$_6$H$_5$COONa
+- HCOONa
+= 2
+~ The white precipitate is calcium oxalate.
+> $\mathrm{Na_2C_2O_4}$ with concentrated H$_2$SO$_4$ gives CO and CO$_2$ gases.
+> CaC$_2$O$_4$ reduces MnO$_4^-$ to colourless Mn$^{2+}$.
+! Formate also gives CO with the acid, but calcium formate does not precipitate.
+@ c1700001-18|Mole concept
+A $75$ kg person is $61.4\%$ oxygen, $22.9\%$ carbon, $10.0\%$ hydrogen and $2.6\%$ nitrogen by mass. If all the $^1$H atoms were replaced by $^2$H, the weight would rise by:
+- $7.5$ kg
+- $10$ kg
+- $15$ kg
+- $37.5$ kg
+= 1
+~ Each $^2$H atom has twice the mass of a $^1$H atom.
+> Mass of hydrogen $=7.5$ kg.
+> It becomes $15$ kg, so the gain is $7.5$ kg.
+! $15$ kg is the new mass of hydrogen, not the gain.
+@ c1700001-19|Coordination compounds
+$100$ mL of a $0.1$ M solution of CoCl$_3\cdot$6H$_2$O treated with excess AgNO$_3$ precipitates $1.2\times10^{22}$ ions. The complex is:
+- $[\mathrm{Co(H_2O)_6}]\mathrm{Cl_3}$
+- $[\mathrm{Co(H_2O)_5Cl}]\mathrm{Cl_2\cdot H_2O}$
+- $[\mathrm{Co(H_2O)_4Cl_2}]\mathrm{Cl\cdot2H_2O}$
+- $[\mathrm{Co(H_2O)_3Cl_3}]\cdot\mathrm{3H_2O}$
+= 2
+~ Only the Cl$^-$ outside the bracket is precipitated.
+> Moles of complex $=0.01$. Moles of Cl$^-$ $=\dfrac{1.2\times10^{22}}{6\times10^{23}}=0.02$.
+> So each formula unit has $2$ free Cl$^-$.
+! Chlorine bound to cobalt does not react with AgNO$_3$.
+@ c1700001-20|Biomolecules
+The making of which polymer has a hydrolysis step?
+- Nylon 6,6
+- Terylene
+- Nylon 6
+- Bakelite
+= 3
+~ One of these is made from a cyclic amide.
+> Nylon 6 is made by heating caprolactam with water.
+> The water first opens the ring by hydrolysis to give aminocaproic acid, which then polymerises.
+! The others lose water when they form. That is condensation, not hydrolysis.
+@ c1700001-21|Hydrocarbons
+3-Methylpent-2-ene reacts with HBr in the presence of a peroxide to give an addition product. The number of stereoisomers possible for this product is:
+- $2$
+- $4$
+- $6$
+- $0$
+= 2
+~ With peroxide, Br goes to the less substituted carbon of the double bond.
+> The product is 2-bromo-3-methylpentane, $\mathrm{CH_3CHBrCH(CH_3)CH_2CH_3}$.
+> C2 and C3 are both chiral and the molecule is not symmetrical, so there are $2^2=4$.
+! Without peroxide the product is 3-bromo-3-methylpentane, which has no chiral carbon.
+@ m1700001-1|Functions
+The function $f:\mathbb R\to\left[-\dfrac12,\dfrac12\right]$ given by $f(x)=\dfrac x{1+x^2}$ is:
+- Injective but not surjective
+- Surjective but not injective
+- Neither injective nor surjective
+- Invertible
+= 2
+~ Test whether two inputs give the same value, and find the range.
+> $f(x)=f\left(\dfrac1x\right)$, for example $f(2)=f\left(\dfrac12\right)$, so $f$ is not injective.
+> $yx^2-x+y=0$ has real $x$ when $1-4y^2\ge0$, so the range is $\left[-\dfrac12,\dfrac12\right]$.
+! The codomain given equals the range, so $f$ is surjective.
+@ m1700001-2|Matrices and determinants
+$S$ is the set of distinct values of $b$ for which the system $x+y+z=1$, $x+ay+z=1$, $ax+by+z=0$ has no solution for some $a$. Then $S$ is:
+- An infinite set
+- A finite set with two or more elements
+- A singleton
+- An empty set
+= 3
+~ Subtract the first two equations: $(a-1)y=0$.
+> If $a\ne1$, then $y=0$ and the other two give a unique solution.
+> If $a=1$, the system is $x+y+z=1$ and $x+by+z=0$, so $(b-1)y=-1$.
+> There is no solution only when $b=1$, so $S=\{1\}$.
+! With $a=1$ and $b\ne1$ there are infinitely many solutions.
+@ m1700001-3|Permutations and combinations
+A man X has $7$ friends, $4$ women and $3$ men. His wife Y has $7$ friends, $3$ women and $4$ men. They have no friends in common. In how many ways can they invite $3$ women and $3$ men so that $3$ friends of each are in the party?
+- $468$
+- $469$
+- $484$
+- $485$
+= 4
+~ Split by the number of women among X's three friends.
+> $3$ women from X: ${}^4C_3\cdot{}^4C_3=16$. $2$ women: ${}^4C_2\,{}^3C_1\cdot{}^3C_1\,{}^4C_2=324$.
+> $1$ woman: ${}^4C_1\,{}^3C_2\cdot{}^3C_2\,{}^4C_1=144$. None: $1$.
+> Total $=16+324+144+1=485$.
+! Do not leave out the case where X invites three men and Y three women.
+@ m1700001-4|Binomial theorem
+The value of $\displaystyle\sum_{k=1}^{10}\left({}^{21}C_k-{}^{10}C_k\right)$ is:
+- $2^{21}-2^{10}$
+- $2^{20}-2^9$
+- $2^{20}-2^{10}$
+- $2^{21}-2^{11}$
+= 3
+~ The first half of the coefficients of an odd power add to half of the total.
+> $\displaystyle\sum_{k=0}^{10}{}^{21}C_k=2^{20}$, so from $k=1$ it is $2^{20}-1$.
+> $\displaystyle\sum_{k=1}^{10}{}^{10}C_k=2^{10}-1$.
+> The difference is $2^{20}-2^{10}$.
+! The $k=0$ terms cancel, as both are $1$.
+@ m1700001-5|Sequences and series
+Positive real numbers $a,b,c$ satisfy $9(25a^2+b^2)+25(c^2-3ac)=15b(3a+c)$. Then:
+- $b,c,a$ are in A.P.
+- $a,b,c$ are in A.P.
+- $a,b,c$ are in G.P.
+- $b,c,a$ are in G.P.
+= 1
+~ Write it with $15a$, $3b$ and $5c$.
+> $(15a)^2+(3b)^2+(5c)^2=(15a)(3b)+(3b)(5c)+(5c)(15a)$.
+> This needs $15a=3b=5c$, so $a:b:c=1:5:3$.
+> $b,c,a$ are $5,3,1$, which are in A.P.
+! Check the order: $a,b,c$ itself is $1,5,3$, which is not an A.P.
+@ m1700001-6|Functions
+Let $f(x)=ax^2+bx+c$ with $a+b+c=3$ and $f(x+y)=f(x)+f(y)+xy$ for all real $x,y$. Then $\displaystyle\sum_{n=1}^{10}f(n)$ is:
+- $165$
+- $190$
+- $255$
+- $330$
+= 4
+~ Compare the two sides to get $a$, $b$ and $c$.
+> The $xy$ term gives $2a=1$, and $x=y=0$ gives $c=0$. So $a=\dfrac12$ and $b=\dfrac52$.
+> Sum $=\dfrac12(385)+\dfrac52(55)=192.5+137.5=330$.
+! $f(1)=3$ comes from $a+b+c=3$.
+@ m1700001-7|Limits and continuity
+$\displaystyle\lim_{x\to\pi/2}\dfrac{\cot x-\cos x}{(\pi-2x)^3}$ equals:
+- $\dfrac1{16}$
+- $\dfrac18$
+- $\dfrac14$
+- $\dfrac1{24}$
+= 1
+~ Put $x=\dfrac\pi2-h$.
+> The expression is $\dfrac{\tan h-\sin h}{8h^3}$.
+> $\tan h-\sin h\approx\dfrac{h^3}2$.
+> The limit is $\dfrac1{16}$.
+! $(\pi-2x)^3=(2h)^3=8h^3$.
+@ m1700001-8|Differentiation
+For $x\in\left(0,\dfrac14\right)$, the derivative of $\tan^{-1}\left(\dfrac{6x\sqrt x}{1-9x^3}\right)$ is $\sqrt x\,g(x)$. Then $g(x)$ is:
+- $\dfrac{3x\sqrt x}{1-9x^3}$
+- $\dfrac{3x}{1-9x^3}$
+- $\dfrac3{1+9x^3}$
+- $\dfrac9{1+9x^3}$
+= 4
+~ The bracket is $\dfrac{2t}{1-t^2}$ with $t=3x^{3/2}$.
+> The function is $2\tan^{-1}\left(3x^{3/2}\right)$.
+> Its derivative is $\dfrac2{1+9x^3}\cdot\dfrac92\sqrt x=\dfrac{9\sqrt x}{1+9x^3}$.
+! Take out $\sqrt x$ before reading off $g(x)$.
+@ m1700001-9|Application of derivatives
+The normal to the curve $y(x-2)(x-3)=x+6$ at the point where it meets the $y$-axis passes through:
+- $\left(\dfrac12,\dfrac12\right)$
+- $\left(\dfrac12,-\dfrac13\right)$
+- $\left(\dfrac12,\dfrac13\right)$
+- $\left(-\dfrac12,-\dfrac12\right)$
+= 1
+~ Find the point and the slope at $x=0$.
+> At $x=0$: $6y=6$, so $y=1$.
+> Differentiating: $y'(x^2-5x+6)+y(2x-5)=1$, so at $(0,1)$ $6y'-5=1$ and $y'=1$.
+> The normal is $y=1-x$, which passes through $\left(\dfrac12,\dfrac12\right)$.
+! The normal has slope $-1$, not $1$.
+@ m1700001-10|Application of derivatives
+$20$ m of wire is used to fence a flower bed in the shape of a sector of a circle. The greatest possible area in m² is:
+- $10$
+- $25$
+- $30$
+- $12.5$
+= 2
+~ The fence is two radii and an arc: $2r+l=20$.
+> Area $=\dfrac12rl=\dfrac12r(20-2r)=10r-r^2$.
+> This is greatest at $r=5$, where it is $25$.
+! The wire goes along the two straight sides as well as the arc.
+@ m1700001-11|Indefinite integration
+Let $I_n=\displaystyle\int\tan^nx\,dx$ for $n>1$. If $I_4+I_6=a\tan^5x+bx^5+C$, then $(a,b)$ is:
+- $\left(\dfrac15,0\right)$
+- $\left(\dfrac15,-1\right)$
+- $\left(-\dfrac15,0\right)$
+- $\left(-\dfrac15,1\right)$
+= 1
+~ Add the two integrals before integrating.
+> $I_4+I_6=\displaystyle\int\tan^4x(1+\tan^2x)\,dx=\int\tan^4x\sec^2x\,dx$.
+> $=\dfrac{\tan^5x}5+C$.
+! There is no $x^5$ term, so $b=0$.
+@ m1700001-12|Definite integration
+$\displaystyle\int_{\pi/4}^{3\pi/4}\dfrac{dx}{1+\cos x}$ equals:
+- $2$
+- $4$
+- $-1$
+- $-2$
+= 1
+~ Multiply above and below by $1-\cos x$.
+> $\displaystyle\int\left(\csc^2x-\csc x\cot x\right)dx=-\cot x+\csc x$.
+> At $\dfrac{3\pi}4$: $1+\sqrt2$. At $\dfrac\pi4$: $-1+\sqrt2$.
+> The difference is $2$.
+! The integrand is positive, so a negative answer cannot be right.
+@ m1700001-13|Area under curves
+The area of the region $\{(x,y):x\ge0,\ x+y\le3,\ x^2\le4y,\ y\le1+\sqrt x\}$ is:
+- $\dfrac32$
+- $\dfrac73$
+- $\dfrac52$
+- $\dfrac{59}{12}$
+= 3
+~ The top edge changes where $1+\sqrt x=3-x$, which is at $x=1$.
+> The parabola $x^2=4y$ meets $x+y=3$ at $x=2$.
+> $\displaystyle\int_0^1(1+\sqrt x)dx+\int_1^2(3-x)dx-\int_0^2\dfrac{x^2}4dx$.
+> $=\dfrac53+\dfrac32-\dfrac23=\dfrac52$.
+! Split the upper curve at $x=1$.
+@ m1700001-14|Differential equations
+If $(2+\sin x)\dfrac{dy}{dx}+(y+1)\cos x=0$ and $y(0)=1$, then $y\left(\dfrac\pi2\right)$ is:
+- $-\dfrac23$
+- $-\dfrac13$
+- $\dfrac43$
+- $\dfrac13$
+= 4
+~ The left side is the derivative of a product.
+> $\dfrac d{dx}\left[(2+\sin x)(y+1)\right]=0$, so $(2+\sin x)(y+1)=C$.
+> At $x=0$: $C=4$.
+> At $x=\dfrac\pi2$: $3(y+1)=4$, so $y=\dfrac13$.
+! $\dfrac43$ is $y+1$, not $y$.
+@ m1700001-15|Coordinate geometry
+For an integer $k$, the triangle with corners $(k,-3k)$, $(5,k)$ and $(-k,2)$ has area $28$. Its orthocentre is:
+- $\left(1,\dfrac34\right)$
+- $\left(1,-\dfrac34\right)$
+- $\left(2,\dfrac12\right)$
+- $\left(2,-\dfrac12\right)$
+= 3
+~ Find $k$ from the area, then meet two altitudes.
+> The area condition gives $5k^2+13k\mp56+10=0$, and its only integer root is $k=2$.
+> The corners are $(2,-6)$, $(5,2)$, $(-2,2)$. One side is $y=2$, so one altitude is $x=2$.
+> The altitude from $(5,2)$ has slope $\dfrac12$: at $x=2$, $y=2-\dfrac32=\dfrac12$.
+! The side from $(2,-6)$ to $(-2,2)$ has slope $-2$, so the altitude has slope $+\dfrac12$.
+@ m1700001-16|Conic sections
+An ellipse has its centre at the origin, eccentricity $\dfrac12$ and a directrix $x=-4$. The normal to it at $\left(1,\dfrac32\right)$ is:
+- $4x-2y=1$
+- $4x+2y=7$
+- $x+2y=4$
+- $2y-x=2$
+= 1
+~ The directrix gives $\dfrac ae=4$.
+> $a=2$ and $b^2=4\left(1-\dfrac14\right)=3$.
+> The slope of the normal is $\dfrac{a^2y}{b^2x}=\dfrac{4(3/2)}3=2$.
+> $y-\dfrac32=2(x-1)$, or $4x-2y=1$.
+! $x+2y=4$ is the tangent at that point.
+@ m1700001-17|Conic sections
+A hyperbola passes through $P(\sqrt2,\sqrt3)$ and has foci at $(\pm2,0)$. The tangent at $P$ also passes through:
+- $(2\sqrt2,3\sqrt3)$
+- $(\sqrt3,\sqrt2)$
+- $(-\sqrt2,-\sqrt3)$
+- $(3\sqrt2,2\sqrt3)$
+= 1
+~ Use $a^2+b^2=4$ and the point $P$.
+> $\dfrac2{a^2}-\dfrac3{4-a^2}=1$ gives $a^2=1$ and $b^2=3$.
+> The tangent is $\sqrt2x-\dfrac y{\sqrt3}=1$.
+> $(2\sqrt2,3\sqrt3)$: $4-3=1$, which fits.
+! $a^2=8$ also solves the equation, but $a$ must be less than $2$.
+@ m1700001-18|Three-dimensional geometry
+A plane passes through $(1,-1,-1)$, and its normal is perpendicular to both lines $\dfrac{x-1}1=\dfrac{y+2}{-2}=\dfrac{z-4}3$ and $\dfrac{x-2}2=\dfrac{y+1}{-1}=\dfrac{z+7}{-1}$. The distance of $(1,3,-7)$ from it is:
+- $\dfrac{10}{\sqrt{83}}$
+- $\dfrac5{\sqrt{83}}$
+- $\dfrac{10}{\sqrt{74}}$
+- $\dfrac{20}{\sqrt{74}}$
+= 1
+~ The normal is the cross product of the two directions.
+> $(1,-2,3)\times(2,-1,-1)=(5,7,3)$.
+> The plane is $5x+7y+3z+5=0$.
+> Distance $=\dfrac{|5+21-21+5|}{\sqrt{83}}=\dfrac{10}{\sqrt{83}}$.
+! The middle part of the cross product changes sign, so it is $+7$.
+@ m1700001-19|Three-dimensional geometry
+$Q$ is the image of $P(1,-2,3)$ in the plane $2x+3y-4z+22=0$, measured parallel to the line $\dfrac x1=\dfrac y4=\dfrac z5$. Then $PQ$ is:
+- $2\sqrt{42}$
+- $\sqrt{42}$
+- $6\sqrt5$
+- $3\sqrt5$
+= 1
+~ Find where the line through $P$ with the given direction meets the plane. That point is the midpoint of $PQ$.
+> The point is $(1+t,-2+4t,3+5t)$. In the plane: $6-6t=0$, so $t=1$.
+> The distance from $P$ is $\sqrt{1+16+25}=\sqrt{42}$.
+> $PQ=2\sqrt{42}$.
+! $\sqrt{42}$ reaches only the plane. The image is twice as far.
+@ m1700001-20|Vectors
+Let $\vec a=2\hat i+\hat j-2\hat k$ and $\vec b=\hat i+\hat j$. A vector $\vec c$ satisfies $|\vec c-\vec a|=3$ and $|(\vec a\times\vec b)\times\vec c|=3$, and the angle between $\vec c$ and $\vec a\times\vec b$ is $30^\circ$. Then $\vec a\cdot\vec c$ is:
+- $2$
+- $5$
+- $\dfrac18$
+- $\dfrac{25}8$
+= 1
+~ Find $|\vec c|$ from the cross product, then square the first condition.
+> $\vec a\times\vec b=2\hat i-2\hat j+\hat k$, of size $3$.
+> $3|\vec c|\sin30^\circ=3$, so $|\vec c|=2$.
+> $9=4+9-2\vec a\cdot\vec c$, so $\vec a\cdot\vec c=2$.
+! $|\vec a|=3$, so $|\vec a|^2=9$.
+@ m1700001-21|Probability
+A box has $15$ green and $10$ yellow balls. Ten balls are drawn one by one with replacement. The variance of the number of green balls drawn is:
+- $6$
+- $4$
+- $\dfrac6{25}$
+- $\dfrac{12}5$
+= 4
+~ With replacement this is a binomial distribution.
+> $n=10$, $p=\dfrac35$, $q=\dfrac25$.
+> Variance $=npq=\dfrac{12}5$.
+! $6$ is the mean.
+@ m1700001-22|Probability
+For events $A,B,C$, the chance that exactly one of $A$ and $B$ occurs, exactly one of $B$ and $C$, and exactly one of $C$ and $A$, is $\dfrac14$ each. The chance that all three occur is $\dfrac1{16}$. The chance that at least one occurs is:
+- $\dfrac7{16}$
+- $\dfrac7{64}$
+- $\dfrac3{16}$
+- $\dfrac7{32}$
+= 1
+~ $P(\text{exactly one of }A,B)=P(A)+P(B)-2P(A\cap B)$.
+> Adding all three: $2\left[\sum P(A)-\sum P(A\cap B)\right]=\dfrac34$.
+> So the bracket is $\dfrac38$.
+> $P(A\cup B\cup C)=\dfrac38+\dfrac1{16}=\dfrac7{16}$.
+! Halve the sum, as each event is in two of the three conditions.
+@ m1700001-23|Probability
+Two different numbers are picked from $\{0,1,2,\dots,10\}$. The chance that their sum and their absolute difference are both multiples of $4$ is:
+- $\dfrac{12}{55}$
+- $\dfrac{14}{45}$
+- $\dfrac7{55}$
+- $\dfrac6{55}$
+= 4
+~ If $x+y$ and $x-y$ are multiples of $4$, so is $2x$. So both numbers are even.
+> The difference is a multiple of $4$, so both come from $\{0,4,8\}$ or both from $\{2,6,10\}$.
+> That gives $3+3=6$ pairs out of ${}^{11}C_2=55$.
+! The set has $11$ numbers, as it includes $0$.
+@ m1700001-24|Trigonometry
+If $5(\tan^2x-\cos^2x)=2\cos2x+9$, then $\cos4x$ is:
+- $\dfrac13$
+- $\dfrac29$
+- $-\dfrac79$
+- $-\dfrac35$
+= 3
+~ Put $c=\cos^2x$.
+> $5\left(\dfrac1c-1-c\right)=4c+7$ gives $9c^2+12c-5=0$, so $c=\dfrac13$.
+> $\cos2x=2c-1=-\dfrac13$.
+> $\cos4x=\dfrac29-1=-\dfrac79$.
+! $\dfrac13$ is $\cos^2x$, not $\cos4x$.
+@ m1700001-25|Trigonometry
+A vertical tower $AB$ has its foot $A$ on the ground. $C$ is the midpoint of $AB$, and $P$ is a point on the ground with $AP=2AB$. If angle $BPC=\beta$, then $\tan\beta$ is:
+- $\dfrac14$
+- $\dfrac29$
+- $\dfrac49$
+- $\dfrac67$
+= 2
+~ $\beta$ is the difference of the angles of elevation of $B$ and $C$.
+> $\tan APB=\dfrac12$ and $\tan APC=\dfrac14$.
+> $\tan\beta=\dfrac{1/2-1/4}{1+1/8}=\dfrac29$.
+! Do not simply subtract the two tangents.
+@ m1700001-26|Logic
+The statement $(p\to q)\to[(\neg p\to q)\to q]$ is:
+- Equivalent to $\neg p\to q$
+- Equivalent to $p\to\neg q$
+- A fallacy
+- A tautology
+= 4
+~ Simplify the second part.
+> $(\neg p\to q)\to q$ is $\neg(p\lor q)\lor q$, which is $\neg p\lor q$.
+> That is $p\to q$, so the statement is $(p\to q)\to(p\to q)$.
+> It is always true.
+! $\neg p\to q$ is the same as $p\lor q$.
