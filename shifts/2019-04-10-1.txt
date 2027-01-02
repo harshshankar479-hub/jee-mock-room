@@ -1,0 +1,649 @@
+# JEE Main 2019 · 10 Apr, Shift 1
+@ p1904101-2|Waves and sound
+A source at rest gives out $500$ Hz. Two listeners on the same line hear $480$ Hz and $530$ Hz. With the speed of sound $300$ m/s, their speeds in m/s are:
+- $12$ and $18$
+- $8$ and $18$
+- $18$ and $8$
+- $18$ and $12$
+= 1
+~ For a moving listener, $f'=f\left(1\pm\dfrac{u}{v}\right)$.
+> $480$ Hz: moving away at $300\times\dfrac{20}{500}=12$ m/s.
+> $530$ Hz: moving towards at $300\times\dfrac{30}{500}=18$ m/s.
+! Keep the order of the two listeners.
+@ p1904101-3|Gravitation
+The value of $g$ at a height $h$ is half its value at the Earth's surface. With $R=6.4\times10^6$ m, $h$ is about:
+- $2.6\times10^6$ m
+- $6.4\times10^6$ m
+- $12.8\times10^6$ m
+- $19.2\times10^6$ m
+= 1
+~ $g'=\dfrac{gR^2}{(R+h)^2}$.
+> $\dfrac{R+h}R=\sqrt2$.
+> $h=0.414R=2.6\times10^6$ m.
+! The formula $g\left(1-\dfrac{2h}R\right)$ is only for small $h$.
+@ p1904101-4|Oscillations
+A damped oscillation is $x=e^{-0.1t}\cos(10\pi t+\phi)$ with $t$ in seconds. Its amplitude falls to half the starting value in about:
+- $7$ s
+- $4$ s
+- $27$ s
+- $1$ s
+= 1
+~ The amplitude is the factor $e^{-0.1t}$.
+> $e^{-0.1t}=\dfrac12$ gives $t=10\ln2=6.9$ s.
+! The cosine part has nothing to do with the amplitude.
+@ p1904101-5|Atoms and nuclei
+Two radioactive materials have decay constants $10\lambda$ and $\lambda$, and start with the same number of nuclei. The ratio of the first to the second is $\dfrac1e$ after a time:
+- $\dfrac1{9\lambda}$
+- $\dfrac1{10\lambda}$
+- $\dfrac1{11\lambda}$
+- $\dfrac{11}{10\lambda}$
+= 1
+~ Divide the two decay laws.
+> $\dfrac{N_1}{N_2}=e^{-10\lambda t+\lambda t}=e^{-9\lambda t}$.
+> $9\lambda t=1$.
+! Subtract the decay constants in a ratio.
+@ p1904101-6|Current electricity
+A wire of radius $5$ mm and resistivity $1.1\times10^{-8}\,\Omega$ m carries $5$ A. The drift speed of its electrons is $1.1\times10^{-3}$ m/s. Their mobility, in m² V⁻¹ s⁻¹, is about:
+- $1.57$
+- $1.25$
+- $1.20$
+- $2.00$
+= 1
+~ Mobility is $\dfrac{v_d}E$, with $E=\rho J$.
+> $J=\dfrac5{\pi(5\times10^{-3})^2}=6.37\times10^4$ A/m².
+> $E=1.1\times10^{-8}\times6.37\times10^4=7.0\times10^{-4}$ V/m.
+> $\mu=\dfrac{1.1\times10^{-3}}{7.0\times10^{-4}}=1.57$.
+! The field comes from $\rho J$, so no voltage is needed.
+@ p1904101-9|Rotational motion
+A disc of moment of inertia $I_1$ turns at $\omega_1$. Another disc, of moment of inertia $\dfrac{I_1}2$ and turning the same way at $\dfrac{\omega_1}2$, is placed on it on the same axis. They end up turning together. The change in kinetic energy, $E_f-E_i$, is:
+- $-\dfrac{I_1\omega_1^2}{24}$
+- $-\dfrac{I_1\omega_1^2}{12}$
+- $\dfrac{I_1\omega_1^2}{24}$
+- $\dfrac{I_1\omega_1^2}{12}$
+= 1
+~ Angular momentum is conserved, but energy is lost to friction.
+> $\omega=\dfrac{I_1\omega_1+\frac14I_1\omega_1}{\frac32I_1}=\dfrac56\omega_1$.
+> $E_i=\dfrac9{16}I_1\omega_1^2$ and $E_f=\dfrac{25}{48}I_1\omega_1^2$.
+> The difference is $-\dfrac2{48}I_1\omega_1^2$.
+! The final energy must be smaller, so the sign is negative.
+@ p1904101-12|Semiconductors
+A common-emitter transistor has input resistance $100\,\Omega$, output resistance $10$ k$\Omega$ and power gain $60$ dB. Its current gain is:
+- $100$
+- $50$
+- $150$
+- $200$
+= 1
+~ $60$ dB is a power ratio of $10^6$.
+> Power gain $=\beta^2\dfrac{R_{out}}{R_{in}}=100\beta^2$.
+> $\beta^2=10^4$.
+! Decibels for power use $10\log$, not $20\log$.
+@ p1904101-14|Thermodynamics
+$n$ moles of an ideal gas have total heat capacity $C_v$ at constant volume. The gas is heated at constant pressure. The ratio of the work it does to the heat it takes in is:
+- $\dfrac{nR}{C_v+nR}$
+- $\dfrac{nR}{C_v-nR}$
+- $\dfrac{4nR}{C_v+nR}$
+- $\dfrac{4nR}{C_v-nR}$
+= 1
+~ $W=nR\Delta T$ and $Q=\Delta U+W$.
+> $\Delta U=C_v\Delta T$, as $C_v$ is for the whole gas.
+> $\dfrac WQ=\dfrac{nR}{C_v+nR}$.
+! Do not multiply $C_v$ by $n$ again.
+@ p1904101-15|Rotational motion
+The mass per unit area of a disc of mass $M$ and radius $R$ is $kr^2$, where $r$ is the distance from its centre. Its moment of inertia about the axis through its centre and perpendicular to it is:
+- $\dfrac{2MR^2}3$
+- $\dfrac{MR^2}2$
+- $\dfrac{MR^2}3$
+- $\dfrac{MR^2}6$
+= 1
+~ Use rings of area $2\pi r\,dr$.
+> $M=\displaystyle\int_0^Rkr^2\cdot2\pi r\,dr=\dfrac{\pi kR^4}2$.
+> $I=\displaystyle\int_0^Rkr^4\cdot2\pi r\,dr=\dfrac{\pi kR^6}3=\dfrac23MR^2$.
+! More mass near the rim makes this larger than $\dfrac{MR^2}2$.
+@ p1904101-17|Dual nature of matter
+Light of $260$ nm falls on a metal whose threshold wavelength is $380$ nm. With $hc=1237$ eV nm, the greatest kinetic energy of the electrons is about:
+- $1.5$ eV
+- $4.5$ eV
+- $3.0$ eV
+- $6.4$ eV
+= 1
+~ $K=hc\left(\dfrac1\lambda-\dfrac1{\lambda_0}\right)$.
+> $\dfrac{1237}{260}-\dfrac{1237}{380}=4.76-3.26=1.5$ eV.
+! Subtract the energies, not the wavelengths.
+@ p1904101-18|Electromagnetic waves
+A standing wave has $\vec E=E_0\cos(kz)\cos(\omega t)\,\hat i$. Its magnetic field is:
+- $\dfrac{E_0}c\sin(kz)\sin(\omega t)\,\hat j$
+- $\dfrac{E_0}c\sin(kz)\cos(\omega t)\,\hat j$
+- $\dfrac{E_0}c\cos(kz)\sin(\omega t)\,\hat j$
+- $\dfrac{E_0}c\cos(kz)\cos(\omega t)\,\hat j$
+= 1
+~ Split it into two waves moving in opposite directions.
+> $\vec E=\dfrac{E_0}2[\cos(kz-\omega t)+\cos(kz+\omega t)]\hat i$.
+> $\vec B=\dfrac{E_0}{2c}[\cos(kz-\omega t)-\cos(kz+\omega t)]\hat j$.
+> This is $\dfrac{E_0}c\sin kz\sin\omega t\,\hat j$.
+! For the wave moving along $-z$, $\vec B$ points along $-\hat j$.
+@ p1904101-19|Motion in a straight line
+A ball of mass $m$ is thrown straight up at speed $v_0$. Air drag is $m\gamma v^2$. The time it takes to reach its highest point is:
+- $\dfrac1{\sqrt{\gamma g}}\tan^{-1}\left(\sqrt{\dfrac\gamma g}\,v_0\right)$
+- $\dfrac1{\sqrt{\gamma g}}\sin^{-1}\left(\sqrt{\dfrac\gamma g}\,v_0\right)$
+- $\dfrac1{\sqrt{\gamma g}}\ln\left(1+\sqrt{\dfrac\gamma g}\,v_0\right)$
+- $\dfrac1{\sqrt{2\gamma g}}\tan^{-1}\left(\sqrt{\dfrac{2\gamma}g}\,v_0\right)$
+= 1
+~ Both gravity and drag slow the ball on the way up.
+> $\dfrac{dv}{dt}=-(g+\gamma v^2)$.
+> $t=\displaystyle\int_0^{v_0}\dfrac{dv}{g+\gamma v^2}=\dfrac1{\sqrt{\gamma g}}\tan^{-1}\left(\sqrt{\dfrac\gamma g}\,v_0\right)$.
+! For small $\gamma$ this becomes $\dfrac{v_0}g$, which is a quick check.
+@ p1904101-20|Alternating current
+An ideal step-down transformer has $300$ turns in its primary and $150$ in its secondary. It gives $2.2$ kW at $10$ A. The input voltage and current are:
+- $440$ V and $5$ A
+- $440$ V and $20$ A
+- $220$ V and $10$ A
+- $220$ V and $20$ A
+= 1
+~ Power in equals power out.
+> Output voltage $=\dfrac{2200}{10}=220$ V.
+> Input voltage $=220\times\dfrac{300}{150}=440$ V.
+> Input current $=\dfrac{2200}{440}=5$ A.
+! Voltage goes with the turns. Current goes the other way.
+@ p1904101-21|Mechanical properties of fluids
+Mercury falls in a tube of radius $R_1$ by as much as water rises in a tube of radius $R_2$. The ratio of surface tensions (mercury to water) is $7.5$ and of densities is $13.6$. The contact angles are $135^\circ$ and $0^\circ$. Then $\dfrac{R_1}{R_2}$ is about:
+- $0.4$
+- $0.2$
+- $0.7$
+- $0.8$
+= 1
+~ $h=\dfrac{2T\cos\theta}{\rho gr}$, compared in size.
+> $\dfrac{R_1}{R_2}=\dfrac{T_1|\cos\theta_1|}{\rho_1}\cdot\dfrac{\rho_2}{T_2\cos\theta_2}$.
+> $=\dfrac{7.5\times0.707}{13.6}=0.39$.
+! Do not leave out $\cos135^\circ$.
+@ p1904101-24|Rotational motion
+A particle of mass $m$ moves with $x=x_0+a\cos\omega_1t$ and $y=y_0+b\sin\omega_2t$. The torque on it about the origin at $t=0$ is:
+- $my_0a\omega_1^2\,\hat k$
+- $-mx_0b\omega_2^2\,\hat k$
+- $m(x_0b\omega_2^2-y_0a\omega_1^2)\hat k$
+- $\vec0$
+= 1
+~ $\vec\tau=(xF_y-yF_x)\hat k$.
+> At $t=0$, $F_x=-ma\omega_1^2$ and $F_y=-mb\omega_2^2\sin0=0$.
+> $y=y_0$, so $\vec\tau=my_0a\omega_1^2\,\hat k$.
+! The position at $t=0$ is $(x_0+a,\,y_0)$, but $x$ does not matter as $F_y=0$.
+@ p1904101-26|Kinetic theory
+A closed rigid cylinder of $67.2$ L holds helium at STP. The heat needed to raise its temperature by $20\,{}^\circ$C is ($R=8.31$ J mol⁻¹ K⁻¹):
+- $748$ J
+- $700$ J
+- $350$ J
+- $374$ J
+= 1
+~ The volume is fixed, so use $C_v=\dfrac32R$.
+> $n=\dfrac{67.2}{22.4}=3$.
+> $3\times1.5\times8.31\times20=748$ J.
+! Helium has single atoms, so there are only three degrees of freedom.
+@ p1904101-28|Electromagnetic waves
+The waves used in mobile phones, sonar, radar and optical fibres, in this order, are:
+- microwaves, ultrasound, radio waves, infrared
+- infrared, ultrasound, radio waves, microwaves
+- ultrasound, infrared, microwaves, radio waves
+- radio waves, infrared, ultrasound, microwaves
+= 1
+~ Start with the sure ones.
+> Sonar uses sound under water, so it is ultrasound.
+> Optical fibres guide infrared light.
+! Sonar does not use electromagnetic waves at all.
+@ m1904101-1|Permutations and combinations
+How many six-digit numbers divisible by $11$ can be made with $0,1,2,5,7,9$, each used once?
+- $60$
+- $55$
+- $62$
+- $120$
+= 1
+~ The sums of alternate digits must differ by a multiple of $11$.
+> All the digits add to $24$, so each alternate sum is $12$.
+> The groups are $\{0,5,7\}$ and $\{1,2,9\}$.
+> If the first digit comes from $\{1,2,9\}$: $3!\times3!=36$. If from $\{0,5,7\}$: $(3!-2!)\times3!=24$.
+! A number cannot start with $0$.
+@ m1904101-3|Matrices and determinants
+$\Delta_1=\begin{vmatrix}x&\sin\theta&\cos\theta\\-\sin\theta&-x&1\\\cos\theta&1&x\end{vmatrix}$ and $\Delta_2$ is the same with $\theta$ replaced by $2\theta$, $x\ne0$. Then:
+- $\Delta_1+\Delta_2=-2x^3$
+- $\Delta_1-\Delta_2=-2x^3$
+- $\Delta_1+\Delta_2=-2(x^3+x-1)$
+- $\Delta_1-\Delta_2=x(\cos2\theta-\cos4\theta)$
+= 1
+~ Expand along the first row. The angle should drop out.
+> $x(-x^2-1)-\sin\theta(-x\sin\theta-\cos\theta)+\cos\theta(-\sin\theta+x\cos\theta)$.
+> $=-x^3-x+x(\sin^2\theta+\cos^2\theta)=-x^3$.
+> $\Delta_2=-x^3$ as well.
+! Watch the sign of the middle entry, $-x$.
+@ m1904101-4|Sequences and series
+$a_1,a_2,a_3,\dots$ are in A.P. and $a_1+a_4+a_7+\cdots+a_{16}=114$. Then $a_1+a_6+a_{11}+a_{16}$ is:
+- $76$
+- $38$
+- $98$
+- $64$
+= 1
+~ Terms at equal distances from the two ends have the same sum.
+> There are six terms, in three pairs: $3(a_1+a_{16})=114$.
+> $a_1+a_{16}=38$ and $a_6+a_{11}=38$.
+! Count the terms: $1,4,7,10,13,16$.
+@ m1904101-5|Binomial theorem
+In $(1+ax+bx^2)(1-3x)^{15}$ the coefficients of $x^2$ and $x^3$ are both zero. Then $(a,b)$ is:
+- $(28,315)$
+- $(28,325)$
+- $(18,315)$
+- $(18,325)$
+= 1
+~ The first terms of $(1-3x)^{15}$ are $1-45x+945x^2-12285x^3$.
+> $x^2$: $945-45a+b=0$.
+> $x^3$: $-12285+945a-45b=0$.
+> Solving gives $a=28$, $b=315$.
+! Put $b=45a-945$ into the second equation.
+@ m1904101-6|Complex numbers
+$a>0$ and $z=\dfrac{(1+i)^2}{a-i}$ has modulus $\sqrt{\dfrac25}$. Then $\bar z$ is:
+- $-\dfrac15-\dfrac35i$
+- $-\dfrac15+\dfrac35i$
+- $-\dfrac35-\dfrac15i$
+- $\dfrac15-\dfrac35i$
+= 1
+~ $(1+i)^2=2i$.
+> $\dfrac2{\sqrt{a^2+1}}=\sqrt{\dfrac25}$ gives $a^2=9$, so $a=3$.
+> $z=\dfrac{2i(3+i)}{10}=\dfrac{-1+3i}5$.
+> Change the sign of the imaginary part.
+! The question asks for the conjugate, not $z$.
+@ m1904101-7|Limits and continuity
+$\displaystyle\lim_{x\to1}\dfrac{x^4-1}{x-1}=\lim_{x\to k}\dfrac{x^3-k^3}{x^2-k^2}$. Then $k$ is:
+- $\dfrac83$
+- $\dfrac43$
+- $\dfrac32$
+- $\dfrac38$
+= 1
+~ Use $\dfrac{x^n-a^n}{x-a}\to na^{n-1}$.
+> The left side is $4$.
+> The right side is $\dfrac{3k^2}{2k}=\dfrac{3k}2$.
+! Divide the two limits; do not subtract the powers first.
+@ m1904101-8|Definite integration
+$\displaystyle\lim_{n\to\infty}\dfrac{(n+1)^{1/3}+(n+2)^{1/3}+\cdots+(2n)^{1/3}}{n^{4/3}}$ equals:
+- $\dfrac34\left(2^{4/3}-1\right)$
+- $\dfrac43\left(2^{4/3}-1\right)$
+- $\dfrac34\left(2^{4/3}\right)$
+- $\dfrac43\left(2^{3/4}-1\right)$
+= 1
+~ Turn the sum into an integral.
+> It is $\dfrac1n\sum\left(1+\dfrac rn\right)^{1/3}$.
+> $\displaystyle\int_0^1(1+x)^{1/3}dx=\dfrac34\left(2^{4/3}-1\right)$.
+! Take $n^{1/3}$ out of each term. This leaves $\dfrac1n$.
+@ m1904101-9|Differential equations
+$\dfrac{dy}{dx}=(\tan x-y)\sec^2x$ on $\left(-\dfrac\pi2,\dfrac\pi2\right)$ and $y(0)=0$. Then $y\left(-\dfrac\pi4\right)$ is:
+- $e-2$
+- $\dfrac1e-2$
+- $2+\dfrac1e$
+- $\dfrac12-e$
+= 1
+~ Put $t=\tan x$ to get $\dfrac{dy}{dt}+y=t$.
+> $y=t-1+Ce^{-t}$ and $y(0)=0$ gives $C=1$.
+> At $t=-1$: $-2+e$.
+! $e^{-t}$ becomes $e$ when $t=-1$.
+@ m1904101-10|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2+x\sin\theta-2\sin\theta=0$ with $0<\theta<\dfrac\pi2$. Then $\dfrac{\alpha^{12}+\beta^{12}}{(\alpha^{-12}+\beta^{-12})(\alpha-\beta)^{24}}$ is:
+- $\dfrac{2^{12}}{(\sin\theta+8)^{12}}$
+- $\dfrac{2^{12}}{(\sin\theta-8)^6}$
+- $\dfrac{2^6}{(\sin\theta+8)^{12}}$
+- $\dfrac{2^{12}}{(\sin\theta-4)^{12}}$
+= 1
+~ $\alpha^{-12}+\beta^{-12}=\dfrac{\alpha^{12}+\beta^{12}}{(\alpha\beta)^{12}}$.
+> The expression is $\left(\dfrac{\alpha\beta}{(\alpha-\beta)^2}\right)^{12}$.
+> $\alpha\beta=-2\sin\theta$ and $(\alpha-\beta)^2=\sin^2\theta+8\sin\theta$.
+> The ratio is $\dfrac{-2}{\sin\theta+8}$, raised to the power $12$.
+! The even power removes the minus sign.
+@ m1904101-11|Three-dimensional geometry
+The perpendicular from $P(\beta,0,\beta)$, $\beta\ne0$, to the line $\dfrac x1=\dfrac{y-1}0=\dfrac{z+1}{-1}$ has length $\sqrt{\dfrac32}$. Then $\beta$ is:
+- $-1$
+- $1$
+- $2$
+- $-2$
+= 1
+~ Take $A(0,1,-1)$ on the line and remove the part of $\overrightarrow{AP}$ along it.
+> $\overrightarrow{AP}=(\beta,-1,\beta+1)$ and its part along $\dfrac{(1,0,-1)}{\sqrt2}$ is $-\dfrac1{\sqrt2}$.
+> $\beta^2+1+(\beta+1)^2-\dfrac12=\dfrac32$.
+> $2\beta(\beta+1)=0$.
+! $\beta=0$ is ruled out by the question.
+@ m1904101-12|Circles
+A circle touches $y=x$ at $(1,1)$ and passes through $(1,-3)$. Its radius is:
+- $2\sqrt2$
+- $3\sqrt2$
+- $2$
+- $3$
+= 1
+~ The centre lies on the line through $(1,1)$ perpendicular to $y=x$.
+> Centre $(a,2-a)$ and $r^2=2(a-1)^2$.
+> $(a-1)^2+(5-a)^2=2(a-1)^2$ gives $a=3$.
+> $r=2\sqrt2$.
+! The perpendicular line is $x+y=2$.
+@ m1904101-13|Area under curves
+The region $|x-y|\le2$, $|x+y|\le2$ is:
+- a square of side $2\sqrt2$
+- a square of area $16$
+- a rhombus of side $2$
+- a rhombus of area $8\sqrt2$
+= 1
+~ It is bounded by two pairs of parallel lines at right angles.
+> The corners are $(\pm2,0)$ and $(0,\pm2)$.
+> The side is $2\sqrt2$ and the area is $8$.
+! $4$ is the diagonal, not the side.
+@ m1904101-14|Limits and continuity
+$f(x)=\dfrac{\sin(p+1)x+\sin x}x$ for $x<0$, $f(0)=q$ and $f(x)=\dfrac{\sqrt{x+x^2}-\sqrt x}{x^{3/2}}$ for $x>0$. If $f$ is continuous at $0$, $(p,q)$ is:
+- $\left(-\dfrac32,\dfrac12\right)$
+- $\left(-\dfrac12,\dfrac32\right)$
+- $\left(-\dfrac32,-\dfrac12\right)$
+- $\left(\dfrac52,\dfrac12\right)$
+= 1
+~ Match the left limit, the value and the right limit.
+> Left: $p+1+1=p+2$.
+> Right: $\dfrac{\sqrt{1+x}-1}x\to\dfrac12$.
+> $q=\dfrac12$ and $p=-\dfrac32$.
+! Take $\sqrt x$ out of both terms on the right side.
+@ m1904101-15|Probability
+Two families have two children each. Every child is equally likely to be a boy or a girl. Given that at least two of the children are girls, the chance that all are girls is:
+- $\dfrac1{11}$
+- $\dfrac1{17}$
+- $\dfrac1{10}$
+- $\dfrac1{12}$
+= 1
+~ Count among the $16$ equally likely cases.
+> At least two girls: ${}^4C_2+{}^4C_3+{}^4C_4=11$.
+> All girls: $1$.
+! The families do not matter, only the four children.
+@ m1904101-16|Trigonometry
+$ABC$ is a triangular park with $AB=AC=100$ m. A vertical tower stands at the midpoint of $BC$. Its top has elevation $\cot^{-1}(3\sqrt2)$ from $A$ and $\mathrm{cosec}^{-1}(2\sqrt2)$ from $B$. The height of the tower, in metres, is:
+- $20$
+- $25$
+- $10\sqrt5$
+- $\dfrac{100}{3\sqrt3}$
+= 1
+~ If $M$ is the midpoint, then $AM\perp BC$.
+> $AM=3\sqrt2\,h$. From $B$, $\cot^2=8-1=7$, so $BM=\sqrt7\,h$.
+> $18h^2+7h^2=100^2$, so $h=20$.
+! Change the cosecant to a cotangent first.
+@ m1904101-17|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(x^2-2x+10)^2}=A\left(\tan^{-1}\dfrac{x-1}3+\dfrac{f(x)}{x^2-2x+10}\right)+C$. Then:
+- $A=\dfrac1{54}$, $f(x)=3(x-1)$
+- $A=\dfrac1{81}$, $f(x)=3(x-1)$
+- $A=\dfrac1{27}$, $f(x)=9(x-1)$
+- $A=\dfrac1{54}$, $f(x)=9(x-1)^2$
+= 1
+~ The bottom is $((x-1)^2+9)^2$, so put $x-1=3\tan\theta$.
+> The integral is $\dfrac1{27}\displaystyle\int\cos^2\theta\,d\theta=\dfrac1{54}(\theta+\sin\theta\cos\theta)$.
+> $\sin\theta\cos\theta=\dfrac{3(x-1)}{(x-1)^2+9}$.
+! $\dfrac{3\sec^2\theta}{81\sec^4\theta}$ gives the factor $\dfrac1{27}$.
+@ m1904101-18|Conic sections
+The tangent to $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ at $\left(3,-\dfrac92\right)$ is $x-2y=12$. The length of the latus rectum is:
+- $9$
+- $12\sqrt2$
+- $5$
+- $8\sqrt3$
+= 1
+~ Compare with the tangent $\dfrac{3x}{a^2}-\dfrac{9y}{2b^2}=1$.
+> $\dfrac3{a^2}=\dfrac1{12}$ gives $a^2=36$. $\dfrac9{2b^2}=\dfrac16$ gives $b^2=27$.
+> $\dfrac{2b^2}a=\dfrac{54}6=9$.
+! Divide the tangent by $12$ before comparing.
+@ m1904101-20|Application of derivatives
+$f(x)=e^x-x$ and $g(x)=x^2-x$. The set of all $x$ where $f(g(x))$ is increasing is:
+- $\left[0,\dfrac12\right]\cup[1,\infty)$
+- $[0,\infty)$
+- $\left[-1,-\dfrac12\right]\cup\left[\dfrac12,\infty\right)$
+- $\left[-\dfrac12,0\right]\cup[1,\infty)$
+= 1
+~ The derivative is $(e^{g(x)}-1)(2x-1)$.
+> $e^{g}-1$ has the sign of $g=x(x-1)$.
+> The product $x(x-1)(2x-1)\ge0$ on $\left[0,\dfrac12\right]$ and $[1,\infty)$.
+! Both factors can be negative, which also gives a plus sign.
+@ m1904101-21|Conic sections
+A hyperbola with centre at the origin and axes along the coordinate axes has the directrix $5x=4\sqrt5$ and passes through $(4,-2\sqrt3)$. Its eccentricity $e$ satisfies:
+- $4e^4-24e^2+35=0$
+- $4e^4+8e^2-35=0$
+- $4e^4-12e^2-27=0$
+- $4e^4-24e^2+27=0$
+= 1
+~ The directrix gives $\dfrac ae=\dfrac4{\sqrt5}$.
+> $a^2=\dfrac{16e^2}5$ and $b^2=a^2(e^2-1)$.
+> $\dfrac{16}{a^2}-\dfrac{12}{b^2}=1$ becomes $\dfrac5{e^2}-\dfrac{15}{4e^2(e^2-1)}=1$.
+> $20(e^2-1)-15=4e^2(e^2-1)$.
+! Collect the terms with care: $4e^4-4e^2-20e^2+35=0$.
+@ m1904101-22|Sequences and series
+The sum of the first $10$ terms of $\dfrac{3\times1^3}{1^2}+\dfrac{5\times(1^3+2^3)}{1^2+2^2}+\dfrac{7\times(1^3+2^3+3^3)}{1^2+2^2+3^2}+\cdots$ is:
+- $660$
+- $600$
+- $620$
+- $680$
+= 1
+~ The $r$th term simplifies.
+> $(2r+1)\cdot\dfrac{r^2(r+1)^2}4\cdot\dfrac6{r(r+1)(2r+1)}=\dfrac32r(r+1)$.
+> $\sum r(r+1)=\dfrac{10\cdot11\cdot12}3=440$.
+> $\dfrac32\times440=660$.
+! The factor $2r+1$ cancels with the sum of squares.
+@ m1904101-24|Logic
+Which statement is always true?
+- $(p\vee q)\vee(p\vee\sim q)$
+- $(p\vee q)\wedge(p\vee\sim q)$
+- $(p\wedge q)\vee(p\wedge\sim q)$
+- $(p\vee q)\wedge(\sim p\vee\sim q)$
+= 1
+~ Look for $q\vee\sim q$ joined by "or".
+> $(p\vee q)\vee(p\vee\sim q)=p\vee(q\vee\sim q)$, which is always true.
+> The next two both reduce to $p$.
+! An "and" between them gives $p$, not a tautology.
+@ m1904101-25|Definite integration
+$[\,\cdot\,]$ is the greatest integer function. $\displaystyle\int_0^{2\pi}[\sin2x(1+\cos3x)]\,dx$ is:
+- $-\pi$
+- $\pi$
+- $-2\pi$
+- $2\pi$
+= 1
+~ Replace $x$ by $2\pi-x$ and add.
+> The expression inside changes sign.
+> $[u]+[-u]=-1$ except when $u$ is an integer, which happens only at separate points.
+> $2I=-2\pi$.
+! $[-u]$ is not $-[u]$.
+@ m1904101-26|Matrices and determinants
+$x+y+z=5$, $x+2y+2z=6$, $x+3y+\lambda z=\mu$ have infinitely many solutions. Then $\lambda+\mu$ is:
+- $10$
+- $7$
+- $9$
+- $12$
+= 1
+~ The third equation must be a combination of the first two.
+> Twice the second minus the first is $x+3y+3z=7$.
+> $\lambda=3$ and $\mu=7$.
+! The coefficients of $x$ and $y$ fix the combination.
+@ m1904101-27|Three-dimensional geometry
+$A(3,0,-1)$, $B(2,10,6)$ and $C(1,2,1)$ form a triangle. $M$ is the midpoint of $AC$ and $G$ divides $BM$ in the ratio $2:1$. With $O$ the origin, $\cos\angle GOA$ is:
+- $\dfrac1{\sqrt{15}}$
+- $\dfrac1{\sqrt{30}}$
+- $\dfrac1{2\sqrt{15}}$
+- $\dfrac1{6\sqrt{10}}$
+= 1
+~ $G$ is the centroid.
+> $G=(2,4,2)$.
+> $\cos=\dfrac{6+0-2}{\sqrt{24}\sqrt{10}}=\dfrac4{4\sqrt{15}}$.
+! Use the origin as the corner of the angle.
+@ m1904101-28|Three-dimensional geometry
+$Q$ is the mirror image of $P(0,-1,-3)$ in the plane $3x-y+4z=2$, and $R$ is $(3,-1,-2)$. The area of triangle $PQR$ is:
+- $\dfrac{\sqrt{91}}2$
+- $2\sqrt{13}$
+- $\dfrac{\sqrt{91}}4$
+- $\dfrac{\sqrt{65}}2$
+= 1
+~ Move from $P$ along the normal by twice the distance to the plane.
+> At $P$: $0+1-12-2=-13$ and the normal has squared length $26$.
+> $Q=P+\dfrac{2\times13}{26}(3,-1,4)=(3,-2,1)$.
+> $(3,-1,4)\times(3,0,1)=(-1,9,3)$ and the area is $\dfrac{\sqrt{91}}2$.
+! Halve the length of the cross product.
+@ m1904101-29|Trigonometry
+All pairs $(x,y)$ with $2^{\sqrt{\sin^2x-2\sin x+5}}\cdot\dfrac1{4^{\sin^2y}}\le1$ also satisfy:
+- $\sin x=|\sin y|$
+- $2\sin x=\sin y$
+- $\sin x=2\sin y$
+- $2|\sin x|=3\sin y$
+= 1
+~ Compare the powers of $2$: $\sqrt{(\sin x-1)^2+4}\le2\sin^2y$.
+> The left side is at least $2$ and the right side is at most $2$.
+> So $\sin x=1$ and $\sin^2y=1$.
+! $\sin y$ can be $-1$, so the modulus is needed.
+@ m1904101-30|Differentiation
+$f:\mathbb R\to\mathbb R$ is differentiable at $c$ and $f(c)=0$. If $g(x)=|f(x)|$, then at $x=c$, $g$ is:
+- differentiable if $f'(c)=0$
+- differentiable if $f'(c)\ne0$
+- not differentiable
+- not differentiable if $f'(c)=0$
+= 1
+~ The one-sided slopes of $|f|$ at a zero are $\pm|f'(c)|$.
+> They agree only when $f'(c)=0$.
+> Example: $x$ gives a corner at $0$, but $x^3$ does not.
+! A zero of $f$ does not always give a corner.
+@ c1904101-32|Aldehydes and ketones
+Benzaldehyde and formaldehyde are heated together in concentrated $\mathrm{NaOH}$, and the mixture is then acidified. The main products are:
+- benzyl alcohol and formic acid
+- benzoic acid and methanol
+- benzyl alcohol and methanol
+- benzoic acid and formic acid
+= 1
+~ This is a crossed Cannizzaro reaction.
+> Formaldehyde is attacked by $\mathrm{OH^-}$ more easily, so it gives up hydride and is oxidised.
+> Benzaldehyde is reduced to benzyl alcohol.
+! Formaldehyde is always the one oxidised in this pair.
+@ c1904101-33|Biomolecules
+Amylopectin is made of:
+- $\alpha$-D-glucose with C1–C4 and C1–C6 links
+- $\alpha$-D-glucose with C1–C4 and C2–C6 links
+- $\beta$-D-glucose with C1–C4 and C1–C6 links
+- $\beta$-D-glucose with C1–C4 and C2–C6 links
+= 1
+~ It is the branched part of starch.
+> The chains use C1–C4 links.
+> Each branch starts with a C1–C6 link.
+! Cellulose is the one made of $\beta$-D-glucose.
+@ c1904101-34|Organic purification
+Column chromatography separates substances because of differences in their:
+- adsorption on the solid
+- melting points
+- boiling points
+- densities
+= 1
+~ The mixture moves with a solvent over a solid such as alumina or silica gel.
+> A substance held strongly moves slowly.
+> A weakly held one comes out first.
+! Partition between two liquids is the basis of paper chromatography.
+@ c1904101-36|Amines
+Ethylamine is made from N-ethylphthalimide. The reagent used for this step is:
+- $\mathrm{NH_2NH_2}$
+- $\mathrm{NaBH_4}$
+- $\mathrm{CaH_2}$
+- $\mathrm{H_2O}$
+= 1
+~ Hydrazine frees the amine in Gabriel's synthesis.
+> It attacks both carbonyl groups and forms a stable cyclic hydrazide.
+> Ethylamine is left.
+! Water alone is far too weak. Acid or alkali would be needed.
+@ c1904101-39|Polymers
+Which is a condensation polymer?
+- Nylon 6,6
+- Teflon
+- Neoprene
+- Buna-S
+= 1
+~ A condensation polymer forms with the loss of small molecules.
+> Hexamethylenediamine and adipic acid lose water to form nylon 6,6.
+> The others form by addition to double bonds.
+! Buna-S has two monomers but is still an addition polymer.
+@ c1904101-41|Periodic properties
+Which set has ions with the same number of electrons?
+- $\mathrm{N^{3-},\ O^{2-},\ F^-,\ Na^+}$
+- $\mathrm{Li^+,\ Na^+,\ O^{2-},\ F^-}$
+- $\mathrm{N^{3-},\ Li^+,\ Mg^{2+},\ O^{2-}}$
+- $\mathrm{F^-,\ Cl^-,\ Na^+,\ K^+}$
+= 1
+~ Count electrons: atomic number minus charge.
+> $7+3$, $8+2$, $9+1$ and $11-1$ are all $10$.
+> $\mathrm{Li^+}$ has only $2$.
+! $\mathrm{Cl^-}$ and $\mathrm{K^+}$ have $18$.
+@ c1904101-43|Hydrogen
+Water gas, when used to make methanol and other compounds, is also called:
+- syngas
+- laughing gas
+- producer gas
+- marsh gas
+= 1
+~ Water gas is a mixture of $\mathrm{CO}$ and $\mathrm{H_2}$.
+> It is used for synthesis, and this gives the name synthesis gas.
+! Producer gas is a mixture of $\mathrm{CO}$ and $\mathrm{N_2}$.
+@ c1904101-44|s-block elements
+The alloy used to build aircraft is:
+- $\mathrm{Mg{-}Al}$
+- $\mathrm{Mg{-}Zn}$
+- $\mathrm{Mg{-}Sn}$
+- $\mathrm{Mg{-}Mn}$
+= 1
+~ Aircraft need a metal that is both light and strong.
+> Magnesium and aluminium are both light, and the alloy is strong.
+! Pure magnesium is too weak and burns easily.
+@ c1904101-45|p-block elements
+Which oxoacid of sulphur has no bond between two sulphur atoms?
+- $\mathrm{H_2S_2O_7}$
+- $\mathrm{H_2S_2O_3}$
+- $\mathrm{H_2S_2O_4}$
+- $\mathrm{H_2S_4O_6}$
+= 1
+~ In $\mathrm{H_2S_2O_7}$ an oxygen atom joins the two sulphur atoms.
+> It has an $\mathrm{S{-}O{-}S}$ link.
+> The thio, dithionous and tetrathionic acids all have $\mathrm{S{-}S}$ bonds.
+! Two sulphur atoms in a formula do not mean an S–S bond.
+@ c1904101-46|p-block elements
+The tendency to form chains of like atoms (catenation) in group 14 follows:
+- $\mathrm{C>Si>Ge\approx Sn}$
+- $\mathrm{C>Sn>Si\approx Ge}$
+- $\mathrm{Si>Sn>C>Ge}$
+- $\mathrm{Ge>Sn>Si>C}$
+= 1
+~ It depends on the strength of the bond between like atoms.
+> The bond gets weaker as the atoms get larger.
+> C–C is $348$, Si–Si $297$, Ge–Ge $260$ and Sn–Sn $240$ kJ/mol.
+! Lead hardly shows catenation at all.
+@ c1904101-47|d- and f-block elements
+The spin-only magnetic moments of $\mathrm{Sc^{3+}}$, $\mathrm{Ti^{2+}}$, $\mathrm{Ti^{3+}}$ and $\mathrm{V^{2+}}$ rise in the order:
+- $\mathrm{Sc^{3+}<Ti^{3+}<Ti^{2+}<V^{2+}}$
+- $\mathrm{Sc^{3+}<Ti^{2+}<Ti^{3+}<V^{2+}}$
+- $\mathrm{Ti^{3+}<Ti^{2+}<Sc^{3+}<V^{2+}}$
+- $\mathrm{V^{2+}<Ti^{2+}<Ti^{3+}<Sc^{3+}}$
+= 1
+~ More unpaired electrons mean a larger moment.
+> They are $d^0$, $d^2$, $d^1$ and $d^3$ in the order given.
+! Remove the $4s$ electrons first when forming ions.
+@ c1904101-54|Chemical bonding
+When $\mathrm{O_2}$ becomes $\mathrm{O_2^-}$, the new electron goes into:
+- a $\pi^*2p$ orbital
+- a $\pi2p$ orbital
+- the $\sigma^*2p$ orbital
+- the $\sigma2p$ orbital
+= 1
+~ $\mathrm{O_2}$ has two half-filled $\pi^*2p$ orbitals.
+> The next electron pairs up in one of them.
+> The bond order falls from $2$ to $1.5$.
+! The $\pi2p$ and $\sigma2p$ orbitals are already full.
+@ c1904101-55|Chemical thermodynamics
+A process is spontaneous at every temperature if:
+- $\Delta H<0$ and $\Delta S>0$
+- $\Delta H>0$ and $\Delta S<0$
+- $\Delta H<0$ and $\Delta S<0$
+- $\Delta H>0$ and $\Delta S>0$
+= 1
+~ $\Delta G=\Delta H-T\Delta S$ must be negative for all $T$.
+> With $\Delta H<0$ and $\Delta S>0$ both terms are negative.
+! If both have the same sign, it depends on the temperature.
+@ c1904101-60|Surface chemistry
+The amount of a gas physically adsorbed on a solid grows with:
+- higher pressure and lower temperature
+- higher pressure and higher temperature
+- lower pressure and lower temperature
+- lower pressure and higher temperature
+= 1
+~ Adsorption gives out heat and lowers the amount of free gas.
+> By Le Chatelier's principle, cooling favours it.
+> More pressure also pushes it forward.
+! Chemical adsorption may first rise with temperature, as it needs activation energy.
