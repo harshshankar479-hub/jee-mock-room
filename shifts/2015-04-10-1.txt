@@ -1,0 +1,774 @@
+# JEE Main 2015 · 10 Apr, Shift 1
+@ p1504101-1|Current electricity
+A $10$ V battery of internal resistance $1\ \Omega$ and a $15$ V battery of internal resistance $0.6\ \Omega$ are joined in parallel, like poles together, across a good voltmeter. It reads about
+- $11.9$ V
+- $12.5$ V
+- $13.1$ V
+- $24.5$ V
+= 3
+~ For cells in parallel $E = \dfrac{E_1/r_1+E_2/r_2}{1/r_1+1/r_2}$.
+> $\dfrac{10/1+15/0.6}{1+1/0.6} = \dfrac{35}{2.67} = 13.1$ V.
+! Averaging the two emfs, which gives $12.5$ V.
+@ p1504101-2|Rotational motion
+A thin uniform square sheet has side $a$ and mass $m$. Its moment of inertia $I$ about a diagonal satisfies
+- $I > \dfrac{ma^2}{12}$
+- $I = \dfrac{ma^2}{12}$
+- $\dfrac{ma^2}{24} < I < \dfrac{ma^2}{12}$
+- $I = \dfrac{ma^2}{24}$
+= 2
+~ Use the perpendicular axis theorem with the two diagonals.
+> About the axis through the centre at right angles to the sheet: $\dfrac{ma^2}6$.
+> The two diagonals are alike, so $2I = \dfrac{ma^2}6$.
+! Halving once more, as if $\dfrac{ma^2}{12}$ were the value for the perpendicular axis.
+@ p1504101-3|Mechanical properties of fluids
+A tap of diameter $\dfrac2{\sqrt\pi}$ cm fills a $15$ litre bucket in $5$ minutes. With density $10^3\ \mathrm{kg/m^3}$ and viscosity $10^{-3}$ Pa s, the Reynolds number of the flow is close to
+- $550$
+- $1100$
+- $5500$
+- $11000$
+= 3
+~ $Re = \dfrac{\rho vd}\eta$, with the speed from the rate of flow.
+> Area: $\dfrac\pi4d^2 = 1\ \mathrm{cm^2}$. Flow: $\dfrac{15\times10^{-3}}{300} = 5\times10^{-5}\ \mathrm{m^3/s}$, so $v = 0.5$ m/s.
+> $Re = \dfrac{10^3\times0.5\times1.13\times10^{-2}}{10^{-3}} = 5600$, closest to $5500$.
+! Using the radius in place of the diameter.
+@ p1504101-4|Wave optics
+A parallel beam of electrons moving along $x$ passes through a slit of width $d$. Beyond the slit an electron can have a momentum $p_y$ along the width of the slit. For most of the electrons
+- $|p_y|d > h$
+- $|p_y|d\gg h$
+- $|p_y|d < h$
+- $|p_y|d = 10h$
+= 3
+~ Most electrons land inside the central maximum of the diffraction pattern.
+> The first minimum is at $\sin\theta = \dfrac\lambda d = \dfrac h{pd}$.
+> Inside it $|p_y| = p\sin\theta < \dfrac hd$.
+! Reading the uncertainty relation as a lower limit for each electron.
+@ p1504101-5|Oscillations
+An oscillator of natural angular frequency $2$ rad/s is at rest at its equilibrium position. From $t = 0$ an external force $\sin t$ newton acts on it. Its position is proportional to
+- $\cos t-\dfrac12\sin2t$
+- $\sin t-\dfrac12\sin2t$
+- $\sin t+\dfrac12\sin2t$
+- $\sin t+\dfrac12\cos2t$
+= 2
+~ The motion has a part with the frequency of the force and a part with the natural frequency.
+> $x = A\sin t+B\sin2t$ gives $x(0) = 0$.
+> $\dot x(0) = A+2B = 0$, so $B = -\dfrac A2$.
+! Checking only the position at $t = 0$ and not the speed.
+@ p1504101-6|Moving charges and magnetism
+A proton of mass $m$ and charge $q$, speeded up from rest through $V$ volts, crosses a region of width $d$ with a uniform field $B$ at right angles to its path. It is turned through an angle $\theta$ with $\sin\theta$ equal to
+- $Bd\sqrt{\dfrac q{2mV}}$
+- $Bd\sqrt{\dfrac{2mV}q}$
+- $\dfrac{qV}{Bd}\sqrt{\dfrac m2}$
+- $\dfrac B{2d}\sqrt{\dfrac{qV}m}$
+= 1
+~ On a circle of radius $R$, $\sin\theta = \dfrac dR$.
+> $qV = \dfrac{p^2}{2m}$, so $p = \sqrt{2mqV}$ and $R = \dfrac p{qB}$.
+> $\sin\theta = \dfrac{qBd}{\sqrt{2mqV}} = Bd\sqrt{\dfrac q{2mV}}$.
+! Writing $\tan\theta = \dfrac dR$.
+@ p1504101-7|Waves and sound
+A bat flies at $10$ m/s straight towards a wall and gives out sound of $8000$ Hz. With the speed of sound $320$ m/s, it hears the echo at about
+- $8000$ Hz
+- $8258$ Hz
+- $8424$ Hz
+- $8516$ Hz
+= 4
+~ The bat is a moving source and then a moving listener.
+> $f' = 8000\times\dfrac{320+10}{320-10}$.
+> $= 8516$ Hz.
+! Using only one of the two shifts, which gives $8258$ Hz.
+@ p1504101-8|Units and dimensions
+A unit of capacitance $u$ is to be made from the charge $e$ of the electron, the Bohr radius $a_0$, Planck's constant $h$ and the speed of light $c$. It can be
+- $\dfrac{e^2h}{a_0c}$
+- $\dfrac{hc}{e^2a_0}$
+- $\dfrac{e^2c}{ha_0}$
+- $\dfrac{e^2a_0}{hc}$
+= 4
+~ Capacitance is charge squared over energy.
+> $\dfrac{hc}{a_0}$ is an energy, like $\dfrac{hc}\lambda$.
+> So $u = \dfrac{e^2}{hc/a_0} = \dfrac{e^2a_0}{hc}$.
+! Writing energy over charge squared, which is the inverse.
+@ p1504101-9|Errors and measurement
+In a vernier calliper a main scale division is $0.1$ cm and $10$ vernier divisions equal $9$ main scale divisions. Its zero error is $-0.03$ cm. For a cylinder the main scale reads $0.5$ cm three times, with the vernier divisions $8$, $4$ and $6$ in line. The corrected mean diameter is
+- $0.52$ cm
+- $0.53$ cm
+- $0.56$ cm
+- $0.59$ cm
+= 4
+~ The least count is $0.01$ cm. Subtract the zero error with its sign.
+> Readings: $0.58, 0.54, 0.56$ cm, with mean $0.56$ cm.
+> Corrected: $0.56-(-0.03) = 0.59$ cm.
+! Taking away $0.03$ cm, which gives $0.53$ cm.
+@ p1504101-10|Semiconductors
+In an unbiased n–p junction electrons move by diffusion from the n side to the p side because
+- holes in the p region attract them
+- the electron concentration is higher in the n region than in the p region
+- electrons cross the junction because of a potential difference
+- only electrons can move across, and holes cannot
+= 2
+~ Diffusion is caused by a difference in concentration.
+> The n side has many more free electrons than the p side.
+> The potential difference that builds up at the junction works against this flow.
+! Thinking that the built-in field drives the diffusion.
+@ p1504101-11|Work, energy and power
+A $0.1$ kg block is pushed against a spring and let go on a smooth floor. When half of the compression is left it hits an equal block at rest and stops, and the second block moves off at $3$ m/s. The energy stored in the spring at the start was
+- $0.3$ J
+- $0.6$ J
+- $0.8$ J
+- $1.5$ J
+= 2
+~ The kinetic energy at that point is the spring energy given up so far.
+> With half the compression left, the spring still holds $\dfrac14$ of its energy, so $\dfrac34E$ has been given up.
+> $\dfrac34E = \dfrac12\times0.1\times9 = 0.45$ J.
+> $E = 0.6$ J.
+! Taking half of the energy as given up, which gives $0.9$ J.
+@ p1504101-12|Kinetic theory
+The average force that one molecule of an ideal gas at temperature $T$ exerts on the walls of a fixed container varies as $T^q$. A good estimate of $q$ is
+- $\dfrac14$
+- $\dfrac12$
+- $1$
+- $2$
+= 3
+~ Force is the momentum given per hit times the number of hits per second.
+> Momentum per hit $\propto v$, and hits per second $\propto v$.
+> Force $\propto v^2\propto T$.
+! Counting only the momentum, which gives $\dfrac12$.
+@ p1504101-13|Gravitation
+A very long uniform cylindrical galaxy has a star outside it, moving in a circle of radius $r$ about its axis, in a plane at right angles to the axis and near its middle. The period varies as
+- $T\propto r$
+- $T\propto\sqrt r$
+- $T\propto r^2$
+- $T^2\propto r^3$
+= 1
+~ The field of a long line of mass falls as $\dfrac1r$.
+> $\dfrac{v^2}r\propto\dfrac1r$, so $v$ does not depend on $r$.
+> $T = \dfrac{2\pi r}v\propto r$.
+! Using Kepler's third law, which is for a point mass.
+@ p1504101-14|Dual nature of matter
+The de Broglie wavelength of an electron speeded up from rest through $50$ V is about
+- $0.5$ Å
+- $1.2$ Å
+- $1.7$ Å
+- $2.4$ Å
+= 3
+~ $\lambda = \dfrac{12.27}{\sqrt V}$ Å.
+> $\dfrac{12.27}{7.07} = 1.7$ Å.
+! Forgetting the square root.
+@ p1504101-15|Electromagnetic induction
+The current in a coil falls from $5$ A to $2$ A in $0.1$ s, and the average emf is $50$ V. Its self-inductance is
+- $0.67$ H
+- $1.67$ H
+- $3$ H
+- $6$ H
+= 2
+~ $|e| = L\dfrac{\Delta I}{\Delta t}$.
+> $L = \dfrac{50\times0.1}3 = 1.67$ H.
+! Using $5$ A in place of the change, $3$ A.
+@ p1504101-16|Atoms and nuclei
+A particle of mass $m$ and charge $q$ moves in a plane at right angles to a uniform field $B$. If Bohr's rule for angular momentum holds, its energy in the $n$th level is
+- $n\left(\dfrac{hqB}{\pi m}\right)$
+- $n\left(\dfrac{hqB}{2\pi m}\right)$
+- $n\left(\dfrac{hqB}{4\pi m}\right)$
+- $n\left(\dfrac{hqB}{8\pi m}\right)$
+= 3
+~ Combine $mvr = \dfrac{nh}{2\pi}$ with $r = \dfrac{mv}{qB}$.
+> $\dfrac{m^2v^2}{qB} = \dfrac{nh}{2\pi}$.
+> $\dfrac12mv^2 = \dfrac{nhqB}{4\pi m}$.
+! Dropping the $\dfrac12$ in the kinetic energy.
+@ p1504101-17|Magnetism and matter
+A solenoid $25$ cm long with a radius of $2$ cm has $500$ turns and carries $15$ A. The magnetisation (magnetic moment per unit volume) of a bar magnet of the same size and moment is
+- $3\ \mathrm{A\,m^{-1}}$
+- $300\ \mathrm{A\,m^{-1}}$
+- $3000\ \mathrm{A\,m^{-1}}$
+- $30000\ \mathrm{A\,m^{-1}}$
+= 4
+~ The moment is $NIA$ and the volume is $Al$.
+> $M = \dfrac{NI}l = \dfrac{500\times15}{0.25} = 30000\ \mathrm{A\,m^{-1}}$.
+! Leaving the length in centimetres.
+@ p1504101-18|Ray optics
+Someone holds a mirror $10$ cm from their face and sees an enlarged image of it at $25$ cm from their face, the nearest distance of clear vision. The radius of curvature of the mirror is
+- $24$ cm
+- $30$ cm
+- $60$ cm
+- $120$ cm
+= 3
+~ The image is behind the mirror, at $25-10 = 15$ cm from it.
+> $\dfrac1f = \dfrac1{15}+\dfrac1{-10} = -\dfrac1{30}$.
+> The mirror is concave with $f = 30$ cm, so the radius is $60$ cm.
+! Using $25$ cm as the distance from the mirror.
+@ p1504101-19|Rotational motion
+A uniform solid cylinder of mass $m$ is pulled by a horizontal force $F$ at its centre and rolls without slipping with acceleration $a$. Then $F$ is
+- $\dfrac53ma$
+- $\dfrac32ma$
+- $ma$
+- $2ma$
+= 2
+~ Take torques about the line of contact.
+> $FR = \left(\dfrac12mR^2+mR^2\right)\dfrac aR$.
+> $F = \dfrac32ma$.
+! Using $F = ma$ and leaving out friction.
+@ p1504101-20|Electromagnetic waves
+An electromagnetic wave of frequency $2\times10^{14}$ Hz travels in vacuum along $+x$. Its electric field is along $y$ with an amplitude of $27$ V/m. Its magnetic field has the amplitude and direction
+- $9\times10^{-8}$ T, along $z$
+- $9\times10^{-8}$ T, along $x$
+- $3\times10^{-8}$ T, along $z$
+- $9\times10^{-8}$ T, along $y$
+= 1
+~ $B_0 = \dfrac{E_0}c$, and $\vec E$, $\vec B$ and the direction of travel are at right angles.
+> $\dfrac{27}{3\times10^8} = 9\times10^{-8}$ T.
+> $\hat j\times\hat k = \hat i$, so $\vec B$ is along $z$.
+! Putting $\vec B$ along the direction of travel.
+@ p1504101-21|Electrostatics
+A flat disc of outer radius $2a$ with a central hole of radius $a$ has a surface charge density $\sigma$. At a height $h\ll a$ on its axis the field is $Ch$. Then $C$ is
+- $\dfrac\sigma{a\varepsilon_0}$
+- $\dfrac\sigma{2a\varepsilon_0}$
+- $\dfrac\sigma{4a\varepsilon_0}$
+- $\dfrac\sigma{8a\varepsilon_0}$
+= 3
+~ Take the field of the full disc less that of the missing disc.
+> $E = \dfrac\sigma{2\varepsilon_0}\left(\dfrac h{\sqrt{a^2+h^2}}-\dfrac h{\sqrt{4a^2+h^2}}\right)$.
+> For small $h$: $\dfrac{\sigma h}{2\varepsilon_0}\left(\dfrac1a-\dfrac1{2a}\right) = \dfrac{\sigma h}{4a\varepsilon_0}$.
+! Using the field of an infinite sheet, which does not vanish at $h = 0$.
+@ c1504101-1|Environmental chemistry
+Photochemical smog holds aldehydes, ketones, peroxyacetyl nitrate and an excess of
+- $\mathrm{CH_4}$
+- $\mathrm{CO_2}$
+- CO
+- $\mathrm{O_3}$
+= 4
+~ Sunlight acting on nitrogen oxides and hydrocarbons starts the smog.
+> $\mathrm{NO_2}$ gives NO and O, and O joins $\mathrm{O_2}$ to make ozone.
+> Ozone then reacts with hydrocarbons and gives the other compounds.
+! Mixing it up with classical smog, which is rich in $\mathrm{SO_2}$.
+@ c1504101-2|Chemical kinetics
+$\mathrm{2N_2O_5(g)\to4NO_2(g)+O_2(g)}$ is first order. Pure $\mathrm{N_2O_5}$ starts at $50$ mm Hg, and after $30$ minutes the total pressure is $87.5$ mm Hg. After $60$ minutes it is
+- $106.25$ mm Hg
+- $116.25$ mm Hg
+- $125$ mm Hg
+- $150$ mm Hg
+= 1
+~ If $x$ mm Hg of $\mathrm{N_2O_5}$ has gone, the total is $50+1.5x$.
+> At $30$ min: $x = 25$, so half has gone and the half-life is $30$ min.
+> At $60$ min: $x = 37.5$, and the total is $50+56.25 = 106.25$.
+! Doubling the rise in pressure, which gives $125$.
+@ c1504101-3|Coordination compounds
+For (a) $[\mathrm{Ni(H_2O)_5(NH_3)}]^{2+}$, (b) $[\mathrm{Ni(H_2O)_4(NH_3)_2}]^{2+}$ and (c) $[\mathrm{Ni(H_2O)_3(NH_3)_3}]^{2+}$, which is right?
+- (a) and (b) show geometrical isomerism only
+- (b) and (c) show geometrical isomerism only
+- (b) and (c) show both geometrical and optical isomerism
+- (a) and (c) show optical isomerism
+= 2
+~ Look for different arrangements, and then for planes of symmetry.
+> (a) has only one arrangement. (b) has cis and trans forms, and (c) has facial and meridional forms.
+> All of them have a plane of symmetry, so none is optically active.
+! Expecting optical isomers from every octahedral complex.
+@ c1504101-4|Periodic properties
+In the sixth period $(n = 6)$ the electrons fill the subshells in the order
+- $ns\to np\to(n-1)d\to(n-2)f$
+- $ns\to(n-2)f\to(n-1)d\to np$
+- $ns\to(n-1)d\to(n-2)f\to np$
+- $ns\to(n-2)f\to np\to(n-1)d$
+= 2
+~ Use the $(n+l)$ rule.
+> $6s$: $6$. $4f$: $7$. $5d$: $7$. $6p$: $7$.
+> For equal sums the lower $n$ fills first: $6s, 4f, 5d, 6p$.
+! Filling by shell number only.
+@ c1504101-5|Chemical bonding
+By the VSEPR theory the shape of $\mathrm{XeOF_4}$ is
+- trigonal bipyramidal
+- octahedral
+- pentagonal planar
+- square pyramidal
+= 4
+~ Xe has five $\sigma$ bonds and one lone pair.
+> Six pairs are arranged as an octahedron.
+> With one place taken by the lone pair the atoms form a square pyramid.
+! Giving the arrangement of pairs, octahedral, as the shape.
+@ c1504101-6|s-block elements
+The thermal stability of the group 2 hydroxides follows the order
+- $\mathrm{Ba(OH)_2 < Sr(OH)_2 < Ca(OH)_2 < Mg(OH)_2}$
+- $\mathrm{Ba(OH)_2 < Ca(OH)_2 < Sr(OH)_2 < Mg(OH)_2}$
+- $\mathrm{Mg(OH)_2 < Ca(OH)_2 < Sr(OH)_2 < Ba(OH)_2}$
+- $\mathrm{Mg(OH)_2 < Sr(OH)_2 < Ca(OH)_2 < Ba(OH)_2}$
+= 3
+~ A small cation pulls strongly on the oxygen and helps to form the oxide.
+> $\mathrm{Mg^{2+}}$ is the smallest of these, so its hydroxide breaks up most easily.
+> Stability grows down the group.
+! Using the trend in lattice energy, which runs the other way.
+@ c1504101-7|States of matter
+Which is not an assumption of the kinetic theory of gases?
+- A gas has many identical particles in steady motion
+- The volume of the particles is negligible
+- At high pressure the particles are difficult to compress
+- Collisions between particles are perfectly elastic
+= 3
+~ The theory describes an ideal gas and says nothing about compressing the particles.
+> Resistance to compression at high pressure is a feature of real gases, and comes from the size of the molecules.
+! Choosing negligible volume because it fails for real gases. It is still an assumption.
+@ c1504101-8|Aldehydes and ketones
+An aliphatic carboxylic acid is treated with $\mathrm{Br_2}$ and a little phosphorus and gives an $\alpha$-bromo acid. This is the
+- Etard reaction
+- Wolff–Kishner reaction
+- Rosenmund reaction
+- Hell–Volhard–Zelinsky reaction
+= 4
+~ The halogen replaces an H on the carbon next to COOH.
+> Phosphorus forms $\mathrm{PBr_3}$, which turns the acid into an acyl bromide.
+> Its enol form takes up bromine at the $\alpha$ carbon.
+! Mixing it up with the Rosenmund reduction, which makes aldehydes.
+@ c1504101-9|Metallurgy
+In the isolation of most metals the ore is first changed into the metal
+- oxide
+- chloride
+- carbonate
+- sulphide
+= 1
+~ An oxide is easier to reduce than a sulphide or carbonate.
+> Sulphides are roasted and carbonates calcined to give oxides.
+> The oxide is then reduced, for example by carbon.
+! Choosing sulphide because many ores are sulphides.
+@ c1504101-10|Periodic properties
+An element with the valence configuration $5s^25p^4$ is in
+- group 16, period 6
+- group 16, period 5
+- group 17, period 5
+- group 17, period 6
+= 2
+~ The period is the largest $n$, and for $p$-block elements the group is $10$ plus the number of valence electrons.
+> $n = 5$: period 5.
+> $10+2+4 = 16$. The element is tellurium.
+! Taking the group number as $6$ and adding $11$.
+@ c1504101-11|Equilibrium
+At $300$ K and $1$ atm $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ has a degree of dissociation of $0.2$. With $1$ mol of $\mathrm{N_2O_4}$ at the start, the density of the mixture is
+- $1.56$ g/L
+- $3.11$ g/L
+- $4.56$ g/L
+- $6.22$ g/L
+= 2
+~ The mass stays at $92$ g while the number of moles grows.
+> Moles: $1+0.2 = 1.2$.
+> $V = \dfrac{1.2\times0.0821\times300}1 = 29.6$ L.
+> $\dfrac{92}{29.6} = 3.11$ g/L.
+! Using $1$ mol, which gives $3.7$ g/L.
+@ c1504101-12|Polymers
+Polystyrene, glyptal, PVC and Bakelite are used, in that order, for
+- raincoats, paints, toys, electrical switches
+- toys, paints and lacquers, raincoats, electrical switches
+- raincoats, electrical switches, toys, paints
+- toys, electrical switches, raincoats, paints
+= 2
+~ Match each polymer with its best-known use.
+> Polystyrene is moulded into toys. Glyptal is used in paints and lacquers.
+> PVC makes raincoats and pipes. Bakelite is a hard insulator for switches.
+! Swapping polystyrene and PVC.
+@ c1504101-13|Haloalkanes and haloarenes
+Which compound cannot be optically active?
+- 2-chloropentane
+- 2-chlorobutane
+- 2-chloropropanal
+- 2-chloro-2-methylbutane
+= 4
+~ Look for a carbon with four different groups.
+> In 2-chloro-2-methylbutane, C2 carries two $\mathrm{CH_3}$ groups.
+> In the other three, C2 carries four different groups.
+! Thinking that a carbon without hydrogen must be chiral.
+@ c1504101-14|Biomolecules
+Complete hydrolysis of starch gives
+- glucose only
+- glucose and fructose in equal amounts
+- glucose and galactose in equal amounts
+- galactose and fructose in equal amounts
+= 1
+~ Starch is a polymer of $\alpha$-D-glucose.
+> Both amylose and amylopectin are made of glucose units only.
+! Mixing it up with sucrose or lactose.
+@ c1504101-15|Chemical thermodynamics
+The heats of atomisation of methane and ethane are $360$ and $620$ kJ/mol. The longest wavelength of light that can break a C–C bond is about ($h = 6.62\times10^{-34}$ J s, $N_A = 6.02\times10^{23}$)
+- $1.49\times10^3$ nm
+- $2.48\times10^3$ nm
+- $2.48\times10^4$ nm
+- $2.49\times10^4$ nm
+= 1
+~ Find the C–H bond energy from methane, and then the C–C bond energy from ethane.
+> C–H: $\dfrac{360}4 = 90$ kJ/mol. C–C: $620-6\times90 = 80$ kJ/mol.
+> $\lambda = \dfrac{hcN_A}{80000} = 1.49\times10^{-6}$ m.
+! Using the energy per mole for one photon.
+@ c1504101-16|Surface chemistry
+Which statement on the adsorption of a gas on a solid is wrong?
+- The enthalpy change is negative
+- The entropy change is negative
+- The residual forces on the surface grow
+- The fall in surface energy appears as heat
+= 3
+~ The gas molecules use up the free forces of the surface.
+> As sites are filled the residual forces fall, not grow.
+> Heat is given out and the gas loses freedom, so $\Delta H$ and $\Delta S$ are both negative.
+! Thinking that a covered surface attracts more.
+@ c1504101-17|Hydrogen
+The permanent hardness of water cannot be removed by
+- adding washing soda
+- boiling
+- ion exchange
+- Calgon's method
+= 2
+~ Permanent hardness comes from the chlorides and sulphates of Ca and Mg.
+> Boiling breaks up only hydrogencarbonates, which cause temporary hardness.
+! Treating both kinds of hardness alike.
+@ c1504101-18|Solutions
+At $293$ K a solution holds $1.5$ mol of benzene and $3.5$ mol of toluene. The pure vapour pressures are $74.7$ torr and $22.3$ torr. The total vapour pressure and the mole fraction of benzene in the vapour are
+- $30.5$ torr and $0.389$
+- $35.0$ torr and $0.480$
+- $35.8$ torr and $0.280$
+- $38.0$ torr and $0.589$
+= 4
+~ Use Raoult's law.
+> $x_{benzene} = 0.3$: $22.4$ torr. $x_{toluene} = 0.7$: $15.6$ torr.
+> Total: $38.0$ torr, and $\dfrac{22.4}{38.0} = 0.589$.
+! Swapping the two mole fractions.
+@ c1504101-19|Aromatic compounds
+2-Acetoxybenzoic acid is used as
+- an antacid
+- an insecticide
+- an antihistamine
+- an analgesic
+= 4
+~ This is aspirin, made from salicylic acid and acetic anhydride.
+> It relieves pain and brings down fever.
+! Choosing antacid. Aspirin is an acid and can irritate the stomach.
+@ c1504101-20|Equilibrium
+Which cation is not precipitated by $\mathrm{H_2S}$ in the presence of dilute HCl?
+- $\mathrm{Co^{2+}}$
+- $\mathrm{Cu^{2+}}$
+- $\mathrm{Pb^{2+}}$
+- $\mathrm{As^{3+}}$
+= 1
+~ In acid the sulphide ion concentration is very low, so only very insoluble sulphides come down.
+> $\mathrm{Cu^{2+}}$, $\mathrm{Pb^{2+}}$ and $\mathrm{As^{3+}}$ belong to group II.
+> CoS has a larger $K_{sp}$ and comes down only in basic medium, in group IV.
+! Forgetting the effect of HCl on the sulphide ion.
+@ c1504101-21|p-block elements
+Which element forms the smallest number of oxyacids?
+- nitrogen
+- chlorine
+- sulphur
+- fluorine
+= 4
+~ Fluorine is the most electronegative element and has no $d$ orbitals.
+> It forms only HOF.
+> Chlorine alone forms four: HOCl, $\mathrm{HClO_2}$, $\mathrm{HClO_3}$ and $\mathrm{HClO_4}$.
+! Treating all halogens alike.
+@ c1504101-22|Coordination compounds
+Which cannot act as a ligand?
+- $\mathrm{CN^-}$
+- CO
+- $\mathrm{Br^-}$
+- $\mathrm{CH_4}$
+= 4
+~ A ligand must have a lone pair, or $\pi$ electrons, to give.
+> All the valence electrons of carbon in $\mathrm{CH_4}$ are in $\sigma$ bonds.
+! Choosing CO because it is neutral.
+@ c1504101-23|Mole concept
+$61$ g of hydrated barium chloride gives $52$ g of the dry salt. (Ba $= 137$, Cl $= 35.5$.) The formula of the hydrate is
+- $\mathrm{BaCl_2\cdot H_2O}$
+- $\mathrm{BaCl_2\cdot2H_2O}$
+- $\mathrm{BaCl_2\cdot3H_2O}$
+- $\mathrm{BaCl_2\cdot4H_2O}$
+= 2
+~ Compare the moles of water with the moles of salt.
+> Salt: $\dfrac{52}{208} = 0.25$ mol. Water: $\dfrac9{18} = 0.5$ mol.
+> Ratio $1 : 2$.
+! Dividing the masses, not the moles.
+@ c1504101-24|Electrochemistry
+A variable external voltage $E_{ext}$ opposes the cell $\mathrm{Zn|Zn^{2+}(1\,M)||Cu^{2+}(1\,M)|Cu}$ of emf $1.1$ V. Call zinc the anode and copper the cathode, as in the working cell. Electrons flow in the outer circuit
+- from anode to cathode for $E_{ext} < 1.1$ V, and from cathode to anode for $E_{ext} > 1.1$ V
+- from cathode to anode for $E_{ext} < 1.1$ V, and from anode to cathode for $E_{ext} > 1.1$ V
+- from anode to cathode in both cases
+- from cathode to anode in both cases
+= 1
+~ The larger voltage decides the direction.
+> Below $1.1$ V the cell wins, and electrons go from zinc to copper.
+> Above $1.1$ V the outside source drives the reaction backwards, and electrons go from copper to zinc.
+! Giving the direction of the current in place of that of the electrons.
+@ c1504101-25|Organic purification
+The ammonia from $1.4$ g of an organic compound in Kjeldahl's method is taken up in $60$ mL of $\dfrac M{10}$ $\mathrm{H_2SO_4}$. The acid left over needs $20$ mL of $\dfrac M{10}$ NaOH. The percentage of nitrogen is
+- $3$
+- $5$
+- $10$
+- $24$
+= 3
+~ Work in millimoles of $\mathrm{H^+}$.
+> Acid: $60\times0.1\times2 = 12$. Left over: $20\times0.1 = 2$. Used by ammonia: $10$.
+> Nitrogen: $0.010\times14 = 0.14$ g, which is $10\%$ of $1.4$ g.
+! Treating $\mathrm{H_2SO_4}$ as giving one $\mathrm{H^+}$.
+@ c1504101-26|d- and f-block elements
+A salt turns blood red with $\mathrm{SCN^-}$ and blue with $\mathrm{K_4[Fe(CN)_6]}$, and gives a positive chromyl chloride test. It is
+- $\mathrm{FeCl_3}$
+- $\mathrm{Fe(NO_3)_3}$
+- $\mathrm{CuCl_2}$
+- $\mathrm{Cu(NO_3)_2}$
+= 1
+~ The first two tests find the cation and the third the anion.
+> Blood red with thiocyanate and Prussian blue with ferrocyanide: $\mathrm{Fe^{3+}}$.
+> The chromyl chloride test shows $\mathrm{Cl^-}$.
+! Choosing a copper salt. Copper gives a brown precipitate with $\mathrm{K_4[Fe(CN)_6]}$.
+@ m1504101-1|Area under curves
+The area of the region between $y+2x^2 = 0$ and $y+3x^2 = 1$ is
+- $\dfrac13$
+- $\dfrac34$
+- $\dfrac35$
+- $\dfrac43$
+= 4
+~ Find where the two parabolas meet and integrate the gap.
+> $-2x^2 = 1-3x^2$ gives $x = \pm1$.
+> $\displaystyle\int_{-1}^1(1-3x^2+2x^2)\,dx = 2-\frac23 = \frac43$.
+! Integrating from $0$ to $1$ only.
+@ m1504101-2|Sets and relations
+In a town $25\%$ of the families own a phone, $15\%$ own a car and $65\%$ own neither. $2000$ families own both. Consider: (a) $5\%$ own both; (b) $35\%$ own a phone or a car; (c) $40000$ families live in the town. Which are right?
+- (a) and (b) only
+- (a) and (c) only
+- (b) and (c) only
+- (a), (b) and (c)
+= 4
+~ Use the rule for the union of two sets.
+> Phone or car: $100-65 = 35\%$.
+> Both: $25+15-35 = 5\%$.
+> $5\%$ is $2000$ families, so there are $40000$.
+! Adding $25\%$ and $15\%$ for the union.
+@ m1504101-3|Application of derivatives
+Rolle's theorem holds for $f(x) = 2x^3+bx^2+cx$ on $[-1, 1]$ at the point $x = \dfrac12$. Then $2b+c$ is
+- $-3$
+- $-1$
+- $1$
+- $2$
+= 2
+~ We need $f(1) = f(-1)$ and $f'\left(\dfrac12\right) = 0$.
+> $2+b+c = -2+b-c$ gives $c = -2$.
+> $6\cdot\dfrac14+b+c = 0$ gives $b = \dfrac12$.
+> $2b+c = -1$.
+! Using only the condition on the derivative.
+@ m1504101-4|Circles
+The tangent to $y = x^2+6$ at $(2, 10)$ touches $x^2+y^2+8x-2y = k$ at
+- $\left(-\dfrac4{17}, \dfrac1{17}\right)$
+- $\left(-\dfrac7{17}, \dfrac6{17}\right)$
+- $\left(-\dfrac6{17}, \dfrac{10}{17}\right)$
+- $\left(-\dfrac8{17}, \dfrac2{17}\right)$
+= 4
+~ The point of contact is the foot of the perpendicular from the centre to the tangent.
+> The tangent is $y = 4x+2$, and the centre is $(-4, 1)$.
+> The perpendicular is $y-1 = -\dfrac14(x+4)$, or $x+4y = 0$.
+> Solving with $y = 4x+2$: $x = -\dfrac8{17}$ and $y = \dfrac2{17}$.
+! Trying to find $k$ first, which is not needed.
+@ m1504101-5|Probability
+$X$ has $10$ elements. Two subsets $A$ and $B$ are picked at random, with replacement, from all the subsets of $X$. The probability that they have equal numbers of elements is
+- $\dfrac{2^{10}-1}{2^{20}}$
+- $\dfrac{{}^{20}C_{10}}{2^{10}}$
+- $\dfrac{2^{10}-1}{2^{10}}$
+- $\dfrac{{}^{20}C_{10}}{2^{20}}$
+= 4
+~ Add up the cases in which both have $r$ elements.
+> Number of good pairs: $\displaystyle\sum_{r=0}^{10}\left({}^{10}C_r\right)^2 = {}^{20}C_{10}$.
+> All pairs: $2^{10}\times2^{10} = 2^{20}$.
+! Counting equal sets and not equal sizes.
+@ m1504101-6|Application of derivatives
+The distance from the origin to the normal to the curve $x = 2\cos t+2t\sin t$, $y = 2\sin t-2t\cos t$ at $t = \dfrac\pi4$ is
+- $\sqrt2$
+- $2$
+- $2\sqrt2$
+- $4$
+= 2
+~ Find the slope from the derivatives with respect to $t$.
+> $\dfrac{dx}{dt} = 2t\cos t$ and $\dfrac{dy}{dt} = 2t\sin t$, so the tangent has slope $\tan t$.
+> The normal is $x\cos t+y\sin t = 2$.
+> Its distance from the origin is $2$ for every $t$.
+! Finding the distance to the tangent.
+@ m1504101-7|Logic
+The contrapositive of "If it is raining, then I will not come" is
+- If I come, then it is raining
+- If I come, then it is not raining
+- If I do not come, then it is raining
+- If I do not come, then it is not raining
+= 2
+~ The contrapositive of $p\to q$ is $\sim q\to\sim p$.
+> $\sim q$: I come. $\sim p$: it is not raining.
+! Giving the converse or the inverse.
+@ m1504101-8|Vectors
+$\vec a$ and $\vec b$ are unit vectors with $|\vec a+\vec b| = \sqrt3$. If $\vec c = \vec a+2\vec b+3(\vec a\times\vec b)$, then $2|\vec c|$ is
+- $\sqrt{37}$
+- $\sqrt{43}$
+- $\sqrt{51}$
+- $\sqrt{55}$
+= 4
+~ $\vec a\times\vec b$ is at right angles to $\vec a+2\vec b$.
+> $3 = 2+2\vec a\cdot\vec b$ gives $\vec a\cdot\vec b = \dfrac12$ and $|\vec a\times\vec b|^2 = \dfrac34$.
+> $|\vec c|^2 = (1+4+2)+9\cdot\dfrac34 = \dfrac{55}4$.
+> $2|\vec c| = \sqrt{55}$.
+! Forgetting to square the $3$.
+@ m1504101-9|Conic sections
+An ellipse passes through the foci of $9x^2-4y^2 = 36$, its axes lie along those of the hyperbola, and the product of the two eccentricities is $\dfrac12$. Which point is not on the ellipse?
+- $(\sqrt{13}, 0)$
+- $\left(\dfrac{\sqrt{13}}2, 3\right)$
+- $\left(\dfrac{\sqrt{13}}2, \dfrac{\sqrt3}2\right)$
+- $\left(\sqrt{\dfrac{13}2}, \sqrt6\right)$
+= 3
+~ Find the equation of the ellipse first.
+> Hyperbola: $a^2 = 4$, $b^2 = 9$, $e = \dfrac{\sqrt{13}}2$, with foci $(\pm\sqrt{13}, 0)$.
+> Ellipse: $e = \dfrac1{\sqrt{13}}$ and $a^2 = 13$, so $b^2 = 12$.
+> $\dfrac{x^2}{13}+\dfrac{y^2}{12}$ at $\left(\dfrac{\sqrt{13}}2, \dfrac{\sqrt3}2\right)$ is $\dfrac14+\dfrac1{16}$, not $1$.
+! Using the vertices of the hyperbola in place of its foci.
+@ m1504101-10|Application of derivatives
+Tangents from $P(0, h)$, $h > 4$, to $x^2+y^2 = 16$ meet the $x$-axis at $A$ and $B$. The area of triangle $APB$ is least when $h$ is
+- $4\sqrt2$
+- $4\sqrt3$
+- $3\sqrt3$
+- $3\sqrt2$
+= 1
+~ A tangent $\dfrac xp+\dfrac yh = 1$ is at a distance $4$ from the origin.
+> $\dfrac1{p^2}+\dfrac1{h^2} = \dfrac1{16}$, and the area is $ph$.
+> $\dfrac1{p^2}\cdot\dfrac1{h^2}$ is greatest, for a fixed sum, when the two are equal.
+> $\dfrac2{h^2} = \dfrac1{16}$ gives $h = 4\sqrt2$.
+! Taking the least $h$ as the best.
+@ m1504101-11|Complex numbers
+The largest $r$ for which $\{z: |z-4-i|\le r\}$ lies inside $\{z: |z-1|\le|z+i|\}$ is
+- $2\sqrt2$
+- $\dfrac32\sqrt2$
+- $\sqrt{17}$
+- $\dfrac52\sqrt2$
+= 4
+~ The second set is a half plane.
+> $|z-1|^2\le|z+i|^2$ gives $x+y\ge0$.
+> The distance from $(4, 1)$ to $x+y = 0$ is $\dfrac5{\sqrt2} = \dfrac52\sqrt2$.
+! Using the distance from $(4, 1)$ to the origin, $\sqrt{17}$.
+@ m1504101-12|Coordinate geometry
+The points $\left(\dfrac83, 0\right)$, $(1, 3)$ and $(82, 30)$
+- form an acute-angled triangle
+- form a right-angled triangle
+- form an obtuse-angled triangle
+- lie on one line
+= 3
+~ Check the sign of the dot product at each corner.
+> At $\left(\dfrac83, 0\right)$ the sides are $\left(-\dfrac53, 3\right)$ and $\left(\dfrac{238}3, 30\right)$.
+> Their dot product is $-132.2+90 < 0$, so this angle is obtuse.
+! Judging from a rough sketch, where the points look as if they are on one line.
+@ m1504101-13|Sequences and series
+$\displaystyle\sum_{r=16}^{30}(r+2)(r-3)$ equals
+- $7770$
+- $7775$
+- $7780$
+- $7785$
+= 3
+~ Expand and use the sums of $r^2$ and $r$.
+> $(r+2)(r-3) = r^2-r-6$, over $15$ terms.
+> $\sum r^2 = 9455-1240 = 8215$ and $\sum r = 465-120 = 345$.
+> $8215-345-90 = 7780$.
+! Counting $14$ terms from $16$ to $30$.
+@ m1504101-14|Three-dimensional geometry
+$(1, 1, \lambda)$ and $(-3, 0, 1)$ are equally far from $3x+4y-12z+13 = 0$. Then $\lambda$ satisfies
+- $3x^2-10x+7 = 0$
+- $3x^2+10x+7 = 0$
+- $3x^2-10x+21 = 0$
+- $3x^2+10x-13 = 0$
+= 1
+~ Equal distances mean equal values of $|3x+4y-12z+13|$.
+> $|20-12\lambda| = |-9-12+13| = 8$.
+> $\lambda = 1$ or $\dfrac73$.
+> These are the roots of $3x^2-10x+7 = 0$.
+! Dropping the modulus and finding one value only.
+@ m1504101-15|Trigonometry
+In triangle $ABC$, $\dfrac ba = 2+\sqrt3$ and $\angle C = 60^\circ$. Then $(\angle A, \angle B)$ is
+- $(45^\circ, 75^\circ)$
+- $(75^\circ, 45^\circ)$
+- $(105^\circ, 15^\circ)$
+- $(15^\circ, 105^\circ)$
+= 4
+~ By the sine rule $\dfrac ba = \dfrac{\sin B}{\sin A}$, and $A+B = 120^\circ$.
+> $\dfrac{\sin105^\circ}{\sin15^\circ} = \cot15^\circ = 2+\sqrt3$.
+> So $B = 105^\circ$ and $A = 15^\circ$.
+! Giving the larger angle to the smaller side.
+@ m1504101-16|Statistics
+In an A.P. the first term is $10$, the sum of the first three terms is $39$ and the sum of the last four terms is $178$. The median of the A.P. is
+- $26.5$
+- $28$
+- $29.5$
+- $31$
+= 3
+~ The median of an A.P. is the mean of its first and last terms.
+> $30+3d = 39$ gives $d = 3$.
+> $4l-6d = 178$ gives $l = 49$.
+> $\dfrac{10+49}2 = 29.5$.
+! Writing the last four terms as $4l-4d$.
+@ m1504101-17|Coordinate geometry
+The part of a line $L$ between the axes is bisected at $P(1, 2)$. $L_1$ is perpendicular to $L$ and passes through $(-2, 1)$. The two lines meet at
+- $\left(\dfrac45, \dfrac{12}5\right)$
+- $\left(\dfrac35, \dfrac{23}{10}\right)$
+- $\left(\dfrac3{10}, \dfrac{17}5\right)$
+- $\left(\dfrac{11}{20}, \dfrac{29}{10}\right)$
+= 1
+~ The ends of the part are $(2, 0)$ and $(0, 4)$.
+> $L$: $2x+y = 4$. $L_1$: $y-1 = \dfrac12(x+2)$.
+> $2x+\dfrac x2+2 = 4$ gives $x = \dfrac45$ and $y = \dfrac{12}5$.
+! Taking $1$ and $2$ as the intercepts.
+@ m1504101-18|Definite integration
+For $x > 0$ let $f(x) = \displaystyle\int_1^x\frac{\log t}{1+t}\,dt$. Then $f(x)+f\left(\dfrac1x\right)$ is
+- $\log x$
+- $\dfrac14\log x^2$
+- $\dfrac14(\log x)^2$
+- $\dfrac12(\log x)^2$
+= 4
+~ Put $t = \dfrac1u$ in the second integral.
+> $f\left(\dfrac1x\right) = \displaystyle\int_1^x\frac{\log u}{u(1+u)}\,du$.
+> Adding, $\displaystyle\int_1^x\frac{\log t}t\,dt = \frac12(\log x)^2$.
+! Forgetting the $\dfrac12$ on integrating $\dfrac{\log t}t$.
+@ m1504101-19|Circles
+$y+3x = 0$ is a chord of $x^2+y^2-30x = 0$. The circle with this chord as diameter is
+- $x^2+y^2+3x+9y = 0$
+- $x^2+y^2-3x-9y = 0$
+- $x^2+y^2-3x+9y = 0$
+- $x^2+y^2+3x-9y = 0$
+= 3
+~ Find the ends of the chord.
+> $y = -3x$ gives $10x^2 = 30x$, so the ends are $(0, 0)$ and $(3, -9)$.
+> The circle is $x(x-3)+y(y+9) = 0$.
+! A sign slip in $y = -9$.
+@ m1504101-20|Statistics
+The mean daily wage of $100$ workers is Rs $60$. The $70$ workers of the day shift have a mean of Rs $54$. The mean for the night shift, in Rs, is
+- $66$
+- $69$
+- $74$
+- $75$
+= 3
+~ Use the totals.
+> $6000-70\times54 = 2220$.
+> $\dfrac{2220}{30} = 74$.
+! Taking the plain average of the two means as $60$, which gives $66$.
+@ m1504101-21|Quadratic equations
+$2+3i$ is a root of $2x^3-9x^2+kx-13 = 0$ with $k$ real. The real root of this equation
+- is $1$
+- is $-\dfrac12$
+- is $\dfrac12$
+- does not exist
+= 3
+~ Complex roots of a real equation come in pairs, so $2-3i$ is also a root.
+> Sum of roots: $4+r = \dfrac92$, so $r = \dfrac12$.
+> Check with the product: $13r = \dfrac{13}2$.
+! Taking the sum of the roots as $9$.
+@ m1504101-22|Inverse trigonometric functions
+If $f(x) = 2\tan^{-1}x+\sin^{-1}\left(\dfrac{2x}{1+x^2}\right)$ for $x > 1$, then $f(5)$ is
+- $\dfrac\pi2$
+- $\pi$
+- $4\tan^{-1}5$
+- $\tan^{-1}\dfrac{65}{156}$
+= 2
+~ For $x > 1$ the inverse sine is not $2\tan^{-1}x$.
+> $2\tan^{-1}x > \dfrac\pi2$, so $\sin^{-1}\left(\dfrac{2x}{1+x^2}\right) = \pi-2\tan^{-1}x$.
+> The sum is $\pi$ for every $x > 1$.
+! Using the formula for $|x|\le1$, which gives $4\tan^{-1}5$.
+@ m1504101-23|Binomial theorem
+Three successive coefficients of $(1+x)^n$ are in the ratio $1 : 7 : 42$. The first of them belongs to the
+- 6th term
+- 7th term
+- 8th term
+- 9th term
+= 2
+~ Let them be ${}^nC_r, {}^nC_{r+1}, {}^nC_{r+2}$ and use the ratios.
+> $\dfrac{n-r}{r+1} = 7$ and $\dfrac{n-r-1}{r+2} = 6$.
+> $n = 8r+7 = 7r+13$ gives $r = 6$ and $n = 55$.
+> ${}^nC_6$ belongs to the 7th term.
+! Giving $r$ as the number of the term.
