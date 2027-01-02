@@ -1,0 +1,658 @@
+# JEE Main 2014 · 12 Apr, Shift 1
+@ p1404121-2|Motion in a straight line
+A person walks up a stopped escalator in $60$ s. Standing still on the moving escalator, the same person goes up in $40$ s. Walking up the moving escalator takes:
+- $24$ s
+- $37$ s
+- $27$ s
+- $45$ s
+= 1
+~ The two speeds add for the same length.
+> $\dfrac1t=\dfrac1{60}+\dfrac1{40}=\dfrac1{24}$.
+! Add the speeds, not the times.
+@ p1404121-3|Conservation of momentum
+A $4$ g bullet moving horizontally at $300$ m/s sticks in a $0.8$ kg wooden block at rest on a table. The friction coefficient is $0.3$ and $g=9.8$ m/s². The block slides about:
+- $0.379$ m
+- $0.19$ m
+- $0.569$ m
+- $0.758$ m
+= 1
+~ Use momentum for the hit, then friction for the slide.
+> $v=\dfrac{0.004\times300}{0.804}=1.49$ m/s.
+> $s=\dfrac{v^2}{2\mu g}=\dfrac{2.23}{5.88}\approx0.379$ m.
+! Kinetic energy is lost in the hit, so do not use the bullet's energy.
+@ p1404121-4|Work, energy and power
+A uniform spring of mass $m$ is fixed at one end. Its free end is pulled with uniform speed $v$. The kinetic energy of the spring is:
+- $\dfrac16mv^2$
+- $\dfrac12mv^2$
+- $mv^2$
+- $\dfrac13mv^2$
+= 1
+~ The speed of each part is proportional to its distance from the fixed end.
+> A piece at fraction $s$ of the length has speed $sv$ and mass $m\,ds$.
+> $K=\displaystyle\int_0^1\tfrac12m(sv)^2ds=\tfrac16mv^2$.
+! Not all of the spring moves at $v$.
+@ p1404121-7|Gravitation
+Two planets of masses $m_1$ and $m_2$ start from rest very far apart and move towards each other under gravity. When they are $d$ apart, their speeds $v_1$ and $v_2$ are:
+- $v_1=m_2\sqrt{\dfrac{2G}{d(m_1+m_2)}},\ v_2=m_1\sqrt{\dfrac{2G}{d(m_1+m_2)}}$
+- $v_1=m_1\sqrt{\dfrac{2G}{d(m_1+m_2)}},\ v_2=m_2\sqrt{\dfrac{2G}{d(m_1+m_2)}}$
+- $v_1=v_2$
+- $v_1=m_2\sqrt{\dfrac{2G}{m_1}},\ v_2=m_2\sqrt{\dfrac{2G}{m_2}}$
+= 1
+~ Momentum and energy are both conserved.
+> $m_1v_1=m_2v_2$.
+> $\tfrac12m_1v_1^2+\tfrac12m_2v_2^2=\dfrac{Gm_1m_2}d$.
+> Solving gives $v_1=m_2\sqrt{\dfrac{2G}{d(m_1+m_2)}}$.
+! The lighter planet moves faster, so $v_1$ carries $m_2$.
+@ p1404121-8|Mechanical properties of solids
+Steel breaks under a shear stress of $3.5\times10^8$ N/m². The force needed to punch a hole of diameter $1$ cm in a steel sheet $0.3$ cm thick is about:
+- $3.3\times10^4$ N
+- $1.4\times10^4$ N
+- $2.7\times10^4$ N
+- $1.1\times10^4$ N
+= 1
+~ The sheet is cut along the curved side of the hole, so the area is $\pi dt$.
+> Area $=\pi\times0.01\times0.003=9.42\times10^{-5}$ m².
+> $F=3.5\times10^8\times9.42\times10^{-5}\approx3.3\times10^4$ N.
+! Do not use the circular face $\pi r^2$.
+@ p1404121-9|Mechanical properties of fluids
+A cylindrical vessel of cross-section $A$ holds water to height $h$. There is a hole of radius $a$ in its bottom. The time in which it empties is:
+- $\dfrac{\sqrt2A}{\pi a^2}\sqrt{\dfrac hg}$
+- $\dfrac{2A}{\pi a^2}\sqrt{\dfrac hg}$
+- $\dfrac{2\sqrt2A}{\pi a^2}\sqrt{\dfrac hg}$
+- $\dfrac{A}{\sqrt2\pi a^2}\sqrt{\dfrac hg}$
+= 1
+~ The outflow speed $\sqrt{2gy}$ falls with the level $y$.
+> $-A\dfrac{dy}{dt}=\pi a^2\sqrt{2gy}$.
+> $t=\dfrac A{\pi a^2\sqrt{2g}}\displaystyle\int_0^h\dfrac{dy}{\sqrt y}=\dfrac A{\pi a^2}\sqrt{\dfrac{2h}g}$.
+! Using the first speed for the whole time gives half the right answer.
+@ p1404121-10|Mechanical properties of fluids
+Two soap bubbles join to form one at constant temperature. $V$ is the change in the volume of the enclosed air, $S$ the change in total surface area, $T$ the surface tension and $P$ the atmospheric pressure. Then:
+- $3PV+4ST=0$
+- $4PV+3ST=0$
+- $2PV+3ST=0$
+- $3PV+2ST=0$
+= 1
+~ The amount of air is unchanged, so the sum of pressure $\times$ volume is unchanged.
+> A bubble has pressure $P+\dfrac{4T}r$, so its product is $P\cdot\tfrac43\pi r^3+\tfrac{4T}3\cdot4\pi r^2$.
+> The total change is $PV+\dfrac{4T}3S=0$.
+> So $3PV+4ST=0$.
+! A soap bubble has two surfaces, hence $\dfrac{4T}r$.
+@ p1404121-11|Thermal properties
+Hot water cools from $60^\circ$C to $50^\circ$C in the first $10$ minutes and to $42^\circ$C in the next $10$ minutes. The surroundings are at:
+- $10^\circ$C
+- $25^\circ$C
+- $15^\circ$C
+- $20^\circ$C
+= 1
+~ In equal times the excess temperature falls by the same factor.
+> $\dfrac{50-T}{60-T}=\dfrac{42-T}{50-T}$.
+> $2500-100T=2520-102T$, so $T=10$.
+! The falls of $10^\circ$ and $8^\circ$ must be compared with the excess over the surroundings.
+@ p1404121-12|Thermodynamics
+A Carnot engine takes $1000$ J per cycle from a source at $127^\circ$C and gives out $600$ J to the sink. Its efficiency and sink temperature are:
+- $40\%$ and $-33^\circ$C
+- $60\%$ and $-33^\circ$C
+- $40\%$ and $33^\circ$C
+- $60\%$ and $240^\circ$C
+= 1
+~ For a Carnot engine $\dfrac{Q_2}{Q_1}=\dfrac{T_2}{T_1}$.
+> $\eta=1-\dfrac{600}{1000}=0.4$.
+> $T_2=0.6\times400=240$ K $=-33^\circ$C.
+! Work in kelvin: $127^\circ$C is $400$ K.
+@ p1404121-13|Kinetic theory
+At room temperature a diatomic gas has an rms speed of $1930$ m/s. The gas is:
+- $\mathrm{H_2}$
+- $\mathrm{Cl_2}$
+- $\mathrm{O_2}$
+- $\mathrm{F_2}$
+= 1
+~ $M=\dfrac{3RT}{v_{rms}^2}$.
+> $M=\dfrac{3\times8.31\times300}{1930^2}\approx2\times10^{-3}$ kg/mol.
+! The formula gives kg/mol, so $0.002$ means $2$ g/mol.
+@ p1404121-14|Oscillations
+The force on a particle moving along a line depends on its displacement $x$. With $a,b,c$ positive, which force gives simple harmonic motion?
+- $-bx$
+- $a+bx-cx^2$
+- $bx^2$
+- $a-bx+cx^2$
+= 1
+~ In SHM the force is proportional to $x$ and points back to the centre.
+> Only $-bx$ is linear in $x$ with a negative sign and no other term.
+! A term in $x^2$ spoils the motion.
+@ p1404121-15|Waves and sound
+A source A giving $1800$ Hz falls towards the ground at its terminal speed. An observer on the ground right below hears $2150$ Hz. Sound travels at $343$ m/s. The frequency that A receives after reflection from the ground is about:
+- $2500$ Hz
+- $2150$ Hz
+- $1800$ Hz
+- $2400$ Hz
+= 1
+~ The ground sends back $2150$ Hz, and A moves towards it.
+> $2150=1800\cdot\dfrac{343}{343-v}$ gives $v\approx55.8$ m/s.
+> $f=2150\cdot\dfrac{343+55.8}{343}\approx2500$ Hz.
+! The Doppler shift occurs twice.
+@ p1404121-16|Electrostatics
+A sphere has charge density $\rho(r)=\rho_0\left(1-\dfrac rR\right)$ for $r<R$ and zero outside. The field at a point inside, at distance $r$ from the centre, is:
+- $\dfrac{\rho_0}{\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)$
+- $\dfrac{\rho_0}{4\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)$
+- $\dfrac{\rho_0}{3\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)$
+- $\dfrac{\rho_0}{12\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)$
+= 1
+~ Use Gauss's law with the charge inside radius $r$.
+> $q=4\pi\rho_0\left(\dfrac{r^3}3-\dfrac{r^4}{4R}\right)$.
+> $E=\dfrac q{4\pi\varepsilon_0r^2}=\dfrac{\rho_0}{\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)$.
+! The density changes with $r$, so integrate instead of multiplying by the volume.
+@ p1404121-17|Capacitors
+The gap $d$ of a parallel plate capacitor is filled with a dielectric whose constant is $K(x)=K_0+\lambda x$ at distance $x$ from one plate. If $C_0$ is the capacitance with vacuum, the new capacitance is:
+- $\dfrac{\lambda d\,C_0}{\ln\left(1+\frac{\lambda d}{K_0}\right)}$
+- $\dfrac{\lambda\,C_0}{d\ln\left(1+K_0\lambda d\right)}$
+- $\dfrac{\lambda d\,C_0}{\ln\left(1+K_0\lambda d\right)}$
+- $\dfrac{\lambda\,C_0}{d\ln\left(1+\frac{K_0}{\lambda d}\right)}$
+= 1
+~ Thin layers are in series, so add $\dfrac1C$.
+> $\dfrac1C=\displaystyle\int_0^d\dfrac{dx}{\varepsilon_0A(K_0+\lambda x)}=\dfrac1{\varepsilon_0A\lambda}\ln\left(1+\dfrac{\lambda d}{K_0}\right)$.
+> Use $C_0=\dfrac{\varepsilon_0A}d$.
+! As $\lambda\to0$ the answer must become $K_0C_0$, which is a quick check.
+@ p1404121-19|Current electricity
+A standard cell of $1.1$ V balances on $440$ cm of a potentiometer wire. The voltage across a resistance balances on $220$ cm, while a voltmeter across it reads $0.5$ V. The error in the voltmeter reading is:
+- $-0.05$ V
+- $-0.15$ V
+- $0.15$ V
+- $0.5$ V
+= 1
+~ The potentiometer gives the true voltage.
+> True value $=1.1\times\dfrac{220}{440}=0.55$ V.
+> Error $=0.5-0.55=-0.05$ V.
+! Error is reading minus true value, so keep the sign.
+@ p1404121-20|Moving charges and magnetism
+A charge $q$ of mass $m$ moves along $+x$ with speed $v$. At the origin a uniform field $B$ is switched on for a time $\Delta t$, so that the charge turns back and crosses the $y$-axis at distance $d$. Then:
+- $B=\dfrac{2mv}{qd},\ \Delta t=\dfrac{\pi d}{2v}$
+- $B=\dfrac{mv}{qd},\ \Delta t=\dfrac{\pi d}v$
+- $B=\dfrac{mv}{2qd},\ \Delta t=\dfrac{\pi d}{2v}$
+- $B=\dfrac{2mv}{qd},\ \Delta t=\dfrac{\pi d}v$
+= 1
+~ The charge goes round half a circle of diameter $d$.
+> $r=\dfrac d2=\dfrac{mv}{qB}$, so $B=\dfrac{2mv}{qd}$.
+> $\Delta t=\dfrac{\pi r}v=\dfrac{\pi d}{2v}$.
+! $d$ is the diameter, not the radius.
+@ p1404121-22|Alternating current
+A voltage $V=100\sin(500t)$ volt is applied to a pure inductance of $0.02$ H. The current in ampere is:
+- $-10\cos(500t)$
+- $10\cos(500t)$
+- $10\sin(500t)$
+- $-10\sin(500t)$
+= 1
+~ In a pure inductor the current lags the voltage by $90^\circ$.
+> Peak current $=\dfrac{100}{500\times0.02}=10$ A.
+> $10\sin\left(500t-\tfrac\pi2\right)=-10\cos(500t)$.
+! $+\cos$ would mean that the current leads.
+@ p1404121-23|Electromagnetic waves
+A green lamp uses $100$ W and turns $3\%$ of it into light that spreads evenly in all directions. The amplitude of the electric field $5$ m away is about:
+- $2.68$ V/m
+- $1.34$ V/m
+- $4.02$ V/m
+- $5.36$ V/m
+= 1
+~ Intensity $=\dfrac P{4\pi r^2}=\tfrac12\varepsilon_0cE_0^2$.
+> $I=\dfrac3{4\pi\times25}=9.55\times10^{-3}$ W/m².
+> $E_0=\sqrt{\dfrac{2I}{\varepsilon_0c}}\approx2.68$ V/m.
+! Use $3$ W, not $100$ W.
+@ p1404121-26|Wave optics
+In single-slit diffraction, the first minimum for red light ($6600$ Å) falls at the same place as the first side maximum of another wavelength. That wavelength is:
+- $4400$ Å
+- $3300$ Å
+- $5500$ Å
+- $6600$ Å
+= 1
+~ The first side maximum is near $a\sin\theta=\tfrac32\lambda'$.
+> $6600=\tfrac32\lambda'$.
+> $\lambda'=4400$ Å.
+! The first side maximum is not at $a\sin\theta=\lambda'$, which is a minimum.
+@ p1404121-27|Dual nature of matter
+A beam has wavelengths $4972$ Å and $6216$ Å, with its total intensity $3.6\times10^{-3}$ W/m² shared equally. It falls normally on $1$ cm² of a metal of work function $2.3$ eV. Each photon able to eject an electron does so. The electrons freed in $2$ s number about:
+- $9\times10^{11}$
+- $6\times10^{11}$
+- $11\times10^{11}$
+- $15\times10^{11}$
+= 1
+~ Only photons of energy above $2.3$ eV count.
+> $4972$ Å is $2.49$ eV (works) and $6216$ Å is $1.99$ eV (does not).
+> Energy in $2$ s $=1.8\times10^{-3}\times10^{-4}\times2=3.6\times10^{-7}$ J.
+> Number $=\dfrac{3.6\times10^{-7}}{2.49\times1.6\times10^{-19}}\approx9\times10^{11}$.
+! Use only half of the intensity.
+@ p1404121-28|Semiconductors
+An LED that gives visible light is made from a semiconductor whose band gap lies in the range:
+- $1.7$ eV to $3.0$ eV
+- $0.1$ eV to $0.4$ eV
+- $0.5$ eV to $0.8$ eV
+- $0.9$ eV to $1.6$ eV
+= 1
+~ The photon energy is about the band gap.
+> Visible light, $400$ nm to $700$ nm, has photons of about $3.1$ eV to $1.8$ eV.
+! Silicon ($1.1$ eV) would give infrared.
+@ p1404121-29|Atoms and nuclei
+Carbon from an old bone gives $12$ disintegrations per minute per gram, while that of a living animal gives $16$. The half-life of $\mathrm{{}^{14}C}$ is $5760$ years. The animal died about:
+- $2391$ years ago
+- $1672$ years ago
+- $3291$ years ago
+- $4453$ years ago
+= 1
+~ $t=\dfrac{T_{1/2}}{\ln2}\ln\dfrac{A_0}A$.
+> $\dfrac{5760}{0.693}\ln\dfrac43\approx2391$ years.
+! The activity has not halved, so the time must be below $5760$ years.
+@ p1404121-30|Communication systems
+Sky wave propagation is used for frequencies in the range:
+- $5$ MHz to $25$ MHz
+- $1$ MHz to $2$ MHz
+- $35$ MHz to $40$ MHz
+- $45$ MHz to $50$ MHz
+= 1
+~ The ionosphere sends back waves of a few MHz up to about $30$ MHz.
+> Lower frequencies travel as ground waves.
+> Higher ones pass through the ionosphere.
+! Above about $30$ MHz, line-of-sight (space wave) links are used.
+@ c1404121-31|Mole concept
+$100$ mL of $20.8\%$ (w/v) $\mathrm{BaCl_2}$ is mixed with $50$ mL of $9.8\%$ (w/v) $\mathrm{H_2SO_4}$. (Ba $=137$, Cl $=35.5$, S $=32$, O $=16$, H $=1$.) The mass of $\mathrm{BaSO_4}$ formed is:
+- $11.65$ g
+- $23.3$ g
+- $30.6$ g
+- $33.2$ g
+= 1
+~ Find the limiting reagent.
+> $\mathrm{BaCl_2}$: $\dfrac{20.8}{208}=0.1$ mol. $\mathrm{H_2SO_4}$: $\dfrac{4.9}{98}=0.05$ mol.
+> $0.05$ mol of $\mathrm{BaSO_4}$ has mass $0.05\times233=11.65$ g.
+! $50$ mL of the acid holds $4.9$ g, not $9.8$ g.
+@ c1404121-33|Atomic structure
+A particle of mass $6.63$ g moves at $100$ m/s. With $h=6.63\times10^{-34}$ J s, its de Broglie wavelength is:
+- $10^{-33}$ m
+- $10^{-35}$ m
+- $10^{-31}$ m
+- $10^{-25}$ m
+= 1
+~ $\lambda=\dfrac h{mv}$ with the mass in kg.
+> $\lambda=\dfrac{6.63\times10^{-34}}{6.63\times10^{-3}\times100}=10^{-33}$ m.
+! Using grams gives $10^{-36}$ m.
+@ c1404121-34|Atomic structure
+Excited hydrogen gives ultraviolet light of frequency $2.47\times10^{15}$ Hz. With $h=6.63\times10^{-34}$ J s, the energy of one photon is about:
+- $1.640\times10^{-18}$ J
+- $8.041\times10^{-40}$ J
+- $2.680\times10^{-19}$ J
+- $6.111\times10^{-17}$ J
+= 1
+~ $E=h\nu$.
+> $6.63\times10^{-34}\times2.47\times10^{15}\approx1.64\times10^{-18}$ J.
+! Multiply by the frequency, do not divide.
+@ c1404121-35|Periodic properties
+Elements of one group behave alike chemically mainly because of their similar:
+- number of valence electrons
+- atomic numbers
+- atomic masses
+- number of principal energy levels
+= 1
+~ Reactions involve the outermost electrons.
+> The same number of valence electrons leads to similar bonds and valencies.
+! Atomic number and the number of shells both change down a group.
+@ c1404121-36|Periodic properties
+The correct increasing order of ionic radius is:
+- $\mathrm{O^{2-}<N^{3-}<S^{2-}<P^{3-}}$
+- $\mathrm{O^{2-}<P^{3-}<N^{3-}<S^{2-}}$
+- $\mathrm{N^{3-}<O^{2-}<P^{3-}<S^{2-}}$
+- $\mathrm{N^{3-}<S^{2-}<O^{2-}<P^{3-}}$
+= 1
+~ More shells make an ion larger. For the same electrons, lower nuclear charge makes it larger.
+> Period 2 ions ($10$ electrons): $\mathrm{O^{2-}<N^{3-}}$.
+> Period 3 ions ($18$ electrons): $\mathrm{S^{2-}<P^{3-}}$, both larger.
+! Among ions with the same electrons, the one with fewer protons is larger.
+@ c1404121-37|Chemical bonding
+Which molecule has exactly two $\sigma$ and two $\pi$ bonds?
+- $\mathrm{HCN}$
+- $\mathrm{N_2}$
+- $\mathrm{C_2H_4}$
+- $\mathrm{F_2}$
+= 1
+~ A triple bond has one $\sigma$ and two $\pi$ bonds.
+> In $\mathrm{H-C\equiv N}$ there is the H–C $\sigma$ bond and the triple bond.
+> $\mathrm{N_2}$ has only one $\sigma$ bond.
+! Count the single bond to hydrogen too.
+@ c1404121-39|Chemical thermodynamics
+The standard enthalpy of formation of $\mathrm{CH_4}$ is $-74.9$ kJ/mol. To find the average C–H bond energy from it, one also needs:
+- the dissociation energy of $\mathrm{H_2}$ and the sublimation enthalpy of graphite
+- only the dissociation energy of $\mathrm{H_2}$
+- the first four ionisation energies of carbon
+- the first four ionisation energies of carbon and the electron gain enthalpy of hydrogen
+= 1
+~ Bond energy is measured from gaseous atoms.
+> $\mathrm{C(graphite)\to C(g)}$ needs the sublimation enthalpy.
+> $\mathrm{2H_2\to4H(g)}$ needs the dissociation energy of $\mathrm{H_2}$.
+! No ions form, so ionisation energies play no part.
+@ c1404121-40|Equilibrium
+An inert gas is added at constant volume to a gaseous mixture at equilibrium. Then:
+- the equilibrium is not disturbed
+- more product forms
+- less product forms
+- more reactant forms
+= 1
+~ At constant volume the concentrations of the reacting gases do not change.
+> $Q$ stays equal to $K$, so there is no shift.
+! At constant pressure the volume would grow, and then a shift is possible.
+@ c1404121-48|Electrochemistry
+The number of electrons needed to deposit $6.35$ g of copper from aqueous $\mathrm{CuSO_4}$ (Cu $=63.5$) is:
+- $\dfrac{N_A}5$
+- $\dfrac{N_A}{20}$
+- $\dfrac{N_A}{10}$
+- $\dfrac{N_A}2$
+= 1
+~ $\mathrm{Cu^{2+}+2e^-\to Cu}$.
+> $6.35$ g is $0.1$ mol, which needs $0.2$ mol of electrons.
+> $0.2N_A=\dfrac{N_A}5$.
+! Each copper ion takes two electrons.
+@ c1404121-49|Chemical kinetics
+A rate constant is $1.3\times10^{-4}$ M⁻¹ s⁻¹ at $100^\circ$C and $1.3\times10^{-3}$ M⁻¹ s⁻¹ at $150^\circ$C. With $R=8.314$ J/K mol, the activation energy in kJ/mol is about:
+- $60$
+- $16$
+- $99$
+- $132$
+= 1
+~ $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\cdot\dfrac{T_2-T_1}{T_1T_2}$.
+> $E_a=\dfrac{2.303\times8.314\times373\times423}{50}\approx60\times10^3$ J/mol.
+! Use $373$ K and $423$ K.
+@ c1404121-50|p-block elements
+Which compound of xenon cannot be made by hydrolysis of a xenon fluoride?
+- $\mathrm{XeO_4}$
+- $\mathrm{XeO_2F_2}$
+- $\mathrm{XeOF_4}$
+- $\mathrm{XeO_3}$
+= 1
+~ Hydrolysis of $\mathrm{XeF_6}$ keeps xenon at $+6$.
+> Step by step it gives $\mathrm{XeOF_4}$, $\mathrm{XeO_2F_2}$ and $\mathrm{XeO_3}$.
+> In $\mathrm{XeO_4}$ xenon is $+8$.
+! Check the oxidation state, because simple hydrolysis does not change it.
+@ c1404121-51|d- and f-block elements
+Which element shows the largest number of oxidation states?
+- Mn $(Z=25)$
+- Ti $(Z=22)$
+- V $(Z=23)$
+- Cr $(Z=24)$
+= 1
+~ It has the most unpaired $3d$ electrons along with two $4s$ electrons.
+> Mn is $3d^54s^2$ and shows states from $+2$ to $+7$.
+! Cr reaches only $+6$.
+@ c1404121-52|d- and f-block elements
+Copper turns green when left in moist air for a long time, because it gets a layer of:
+- basic copper carbonate
+- cupric oxide
+- cupric hydroxide
+- basic copper sulphate
+= 1
+~ Copper reacts slowly with oxygen, water and carbon dioxide of the air.
+> $\mathrm{2Cu+H_2O+CO_2+O_2\to CuCO_3\cdot Cu(OH)_2}$, which is green.
+! Cupric oxide is black.
+@ c1404121-53|Coordination compounds
+Which ligand causes the largest crystal field splitting $\Delta_o$?
+- $\mathrm{CO}$
+- $\mathrm{CN^-}$
+- $\mathrm{NH_3}$
+- $\mathrm{F^-}$
+= 1
+~ Use the spectrochemical series.
+> $\mathrm{F^-<NH_3<CN^-<CO}$.
+! Cyanide is strong, but CO is at the very end of the series.
+@ c1404121-54|Coordination compounds
+Which complex ion is most likely to absorb visible light? (Sc $=21$, Ti $=22$, V $=23$, Zn $=30$)
+- $\mathrm{[V(NH_3)_6]^{3+}}$
+- $\mathrm{[Sc(H_2O)_6]^{3+}}$
+- $\mathrm{[Ti(NH_3)_6]^{4+}}$
+- $\mathrm{[Zn(NH_3)_6]^{2+}}$
+= 1
+~ A $d$–$d$ jump needs a partly filled $d$ shell.
+> $\mathrm{V^{3+}}$ is $d^2$.
+> $\mathrm{Sc^{3+}}$ and $\mathrm{Ti^{4+}}$ are $d^0$, and $\mathrm{Zn^{2+}}$ is $d^{10}$.
+! Both $d^0$ and $d^{10}$ ions are usually colourless.
+@ c1404121-56|Hydrocarbons
+The main product of photochemical bromination of 2-methylbutane is:
+- 2-bromo-2-methylbutane
+- 1-bromo-2-methylbutane
+- 1-bromo-3-methylbutane
+- 2-bromo-3-methylbutane
+= 1
+~ Bromine is very selective and takes the hydrogen that leaves the most stable radical.
+> Carbon $2$ gives a tertiary radical, so bromine ends up there.
+! There are more primary hydrogens, but with bromine that matters little.
+@ c1404121-58|Alcohols, phenols and ethers
+Phthalic acid is heated with resorcinol in concentrated $\mathrm{H_2SO_4}$. The product is:
+- fluorescein
+- phenolphthalein
+- alizarin
+- coumarin
+= 1
+~ Two resorcinol units join one phthalic unit with loss of water.
+> The product glows green in alkali, which is a test for the phthalic unit.
+! Phenol in place of resorcinol would give phenolphthalein.
+@ c1404121-60|Biomolecules
+Which sugar does not show mutarotation?
+- sucrose
+- maltose
+- lactose
+- glucose
+= 1
+~ Mutarotation needs a free hemiacetal group, so that the ring can open.
+> In sucrose both anomeric carbons are locked in the glycosidic bond.
+! Reducing sugars show mutarotation, and sucrose is not one.
+@ m1404121-61|Quadratic equations
+The sum of the real roots of $x^2+|2x-3|-4=0$ is:
+- $\sqrt2$
+- $2$
+- $-2$
+- $-\sqrt2$
+= 1
+~ Solve separately for $x\ge\tfrac32$ and $x<\tfrac32$.
+> $x\ge\tfrac32$: $x^2+2x-7=0$ gives $x=-1+2\sqrt2$.
+> $x<\tfrac32$: $x^2-2x-1=0$ gives $x=1-\sqrt2$.
+> Sum $=\sqrt2$.
+! Reject the roots that fall outside their own range.
+@ m1404121-63|Permutations and combinations
+Eight-digit numbers are made with the digits $1,1,2,2,2,3,4,4$. In how many of them do the odd digits stay out of the odd places?
+- $120$
+- $160$
+- $60$
+- $48$
+= 1
+~ The odd digits $1,1,3$ must go in the four even places.
+> Choose and fill: ${}^4C_3\times\dfrac{3!}{2!}=12$.
+> The other five places take $2,2,2,4,4$: $\dfrac{5!}{3!\,2!}=10$.
+> $12\times10=120$.
+! Divide by the repeats in both parts.
+@ m1404121-67|Binomial theorem
+In the expansion of $\left(2+\dfrac x3\right)^{55}$ in rising powers of $x$, two consecutive terms have equal coefficients. They are the:
+- $8$th and $9$th
+- $7$th and $8$th
+- $28$th and $29$th
+- $27$th and $28$th
+= 1
+~ Set the ratio of consecutive coefficients to $1$.
+> $\dfrac{{}^{55}C_{r+1}}{{}^{55}C_r}\cdot\dfrac1{3\cdot2}=\dfrac{55-r}{6(r+1)}=1$.
+> $r=7$, so the terms are $T_8$ and $T_9$.
+! $T_{r+1}$ holds $x^r$.
+@ m1404121-69|Coordinate geometry
+The three distinct lines $x+2ay+a=0$, $x+3by+b=0$ and $x+4ay+a=0$ meet at one point. The point $(a,b)$ lies on a:
+- straight line
+- circle
+- hyperbola
+- parabola
+= 1
+~ Find where the two lines with $a$ meet.
+> Subtracting them gives $2ay=0$, so $y=0$ and $x=-a$.
+> The line with $b$ then gives $-a+b=0$, or $b=a$.
+! $a\ne0$, since otherwise two of the lines are the same.
+@ m1404121-70|Circles
+The number of common tangents of $x^2+y^2=16$ and $x^2+y^2-2y=0$ is:
+- $0$
+- $1$
+- $2$
+- $4$
+= 1
+~ Compare the distance between centres with the radii.
+> Centres $(0,0)$ and $(0,1)$, with radii $4$ and $1$.
+> The distance $1$ is less than $4-1=3$, so one circle is inside the other.
+! They do not touch, so there is not even one common tangent.
+@ m1404121-71|Conic sections
+Two tangents from $(-2,-1)$ to $y^2=4x$ make an angle $\alpha$ with each other. Then $|\tan\alpha|$ is:
+- $3$
+- $\dfrac13$
+- $\dfrac1{\sqrt3}$
+- $\sqrt3$
+= 1
+~ A tangent of slope $m$ is $y=mx+\dfrac1m$.
+> Through $(-2,-1)$: $2m^2-m-1=0$, so $m=1$ or $-\tfrac12$.
+> $|\tan\alpha|=\left|\dfrac{1+\frac12}{1-\frac12}\right|=3$.
+! The product of the slopes is $-\tfrac12$, so the denominator is $\tfrac12$.
+@ m1404121-72|Conic sections
+The least area of the triangle formed by the axes and a tangent to $\dfrac{x^2}{16}+\dfrac{y^2}{81}=1$ is:
+- $36$
+- $12$
+- $18$
+- $26$
+= 1
+~ The tangent at $(a\cos\theta,b\sin\theta)$ cuts the axes at $\dfrac a{\cos\theta}$ and $\dfrac b{\sin\theta}$.
+> Area $=\dfrac{ab}{|\sin2\theta|}\ge ab$.
+> $ab=4\times9=36$.
+! $a=4$ and $b=9$, not $16$ and $81$.
+@ m1404121-73|Logic
+Which statement is equivalent to $p\Rightarrow(q\vee r)$?
+- $(p\Rightarrow q)\vee(p\Rightarrow r)$
+- $(p\vee q)\Rightarrow r$
+- $(p\Rightarrow\sim q)\wedge(p\Rightarrow r)$
+- $(p\Rightarrow q)\wedge(p\Rightarrow\sim r)$
+= 1
+~ Write $p\Rightarrow q$ as $\sim p\vee q$.
+> $\sim p\vee q\vee r=(\sim p\vee q)\vee(\sim p\vee r)$.
+! With $\wedge$ in place of $\vee$, the meaning changes.
+@ m1404121-75|Sets and relations
+Let $A=\{x\in\mathbb Z:|x|<3\}$ and $R=\{(x,y):y=|x|,\ x\ne-1\}$ on $A$. The number of subsets of $R$ is:
+- $16$
+- $32$
+- $8$
+- $64$
+= 1
+~ Count the pairs in $R$, then use $2^n$.
+> $A=\{-2,-1,0,1,2\}$, and $x$ can be $-2,0,1,2$.
+> $R$ has $4$ pairs, so there are $2^4=16$ subsets.
+! Leave out $x=-1$.
+@ m1404121-76|Matrices and determinants
+Let $A=\begin{bmatrix}1&2&x\\3&-1&2\end{bmatrix}$ and $B=\begin{bmatrix}y\\x\\1\end{bmatrix}$. If $AB=\begin{bmatrix}6\\8\end{bmatrix}$, then:
+- $y=2x$
+- $y=-2x$
+- $y=x$
+- $y=-x$
+= 1
+~ Multiply row by column and compare.
+> $y+3x=6$ and $3y-x+2=8$.
+> So $x=\tfrac65$ and $y=\tfrac{12}5$, which gives $y=2x$.
+! The first row has both $2x$ and $x\cdot1$.
+@ m1404121-78|Matrices and determinants
+Let $f(\theta)=\begin{vmatrix}1&\cos\theta&1\\-\sin\theta&1&-\cos\theta\\-1&\sin\theta&1\end{vmatrix}$. Its greatest and least values are, in that order:
+- $2+\sqrt2$ and $2-\sqrt2$
+- $3$ and $-1$
+- $4$ and $2-\sqrt2$
+- $2+\sqrt2$ and $-1$
+= 1
+~ Expand, then write it with the angle $2\theta$.
+> $f=1+2\sin\theta\cos\theta+2\cos^2\theta=2+\sin2\theta+\cos2\theta$.
+> $\sin2\theta+\cos2\theta$ lies between $-\sqrt2$ and $\sqrt2$.
+! The greatest value of the sum is $\sqrt2$, not $2$.
+@ m1404121-80|Differentiation
+For $x>\dfrac12$ let $f(x)=x^2-x+5$, and let $g$ be its inverse. Then $g'(7)$ is:
+- $\dfrac13$
+- $-\dfrac13$
+- $\dfrac1{13}$
+- $-\dfrac1{13}$
+= 1
+~ $g'(f(x))=\dfrac1{f'(x)}$.
+> $x^2-x+5=7$ gives $x=2$ in the domain.
+> $f'(2)=3$, so $g'(7)=\tfrac13$.
+! $\tfrac1{13}$ comes from putting $x=7$ in $f'$.
+@ m1404121-82|Functions
+For all real $x$, $f'(x)>0$ and $g'(x)<0$. Which of these holds for every $x$?
+- $f(g(x))>f(g(x+1))$
+- $f(g(x))>f(g(x-1))$
+- $g(f(x))>g(f(x-1))$
+- $g(f(x))<g(f(x+1))$
+= 1
+~ $f$ increases and $g$ decreases, so both composites decrease.
+> $g(x)>g(x+1)$, and applying $f$ keeps the order.
+! Applying $g$ reverses an inequality.
+@ m1404121-83|Indefinite integration
+$\displaystyle\int\dfrac{\sin^2x\cos^2x}{(\sin^3x+\cos^3x)^2}\,dx$ equals:
+- $-\dfrac1{3(1+\tan^3x)}+c$
+- $\dfrac1{1+\cot^3x}+c$
+- $\dfrac{\sin^3x}{1+\cos^3x}+c$
+- $-\dfrac{\cos^3x}{3(1+\sin^3x)}+c$
+= 1
+~ Divide the top and bottom by $\cos^6x$.
+> The integrand becomes $\dfrac{\tan^2x\sec^2x}{(1+\tan^3x)^2}$.
+> With $u=1+\tan^3x$ it is $\dfrac{du}{3u^2}$.
+! $\displaystyle\int u^{-2}du$ is negative: $-\dfrac1u$.
+@ m1404121-85|Definite integration
+$f$ is continuous and $\displaystyle\int_{-\pi}^t(f(x)+x)\,dx=\pi^2-t^2$ for all $t\ge-\pi$. Then $f\left(-\dfrac\pi3\right)$ is:
+- $\pi$
+- $\dfrac\pi2$
+- $\dfrac\pi3$
+- $\dfrac\pi6$
+= 1
+~ Differentiate both sides with respect to $t$.
+> $f(t)+t=-2t$, so $f(t)=-3t$.
+> $f\left(-\tfrac\pi3\right)=\pi$.
+! Move the $t$ on the left across as well.
+@ m1404121-86|Differential equations
+The general solution of $\sin2x\left(\dfrac{dy}{dx}-\sqrt{\tan x}\right)-y=0$ is:
+- $y\sqrt{\cot x}=x+c$
+- $y\sqrt{\tan x}=x+c$
+- $y\sqrt{\cot x}=\tan x+c$
+- $y\sqrt{\tan x}=\cot x+c$
+= 1
+~ It is linear: $\dfrac{dy}{dx}-\dfrac y{\sin2x}=\sqrt{\tan x}$.
+> The integrating factor is $e^{-\frac12\ln\tan x}=\sqrt{\cot x}$.
+> $\dfrac d{dx}\left(y\sqrt{\cot x}\right)=1$.
+! $\displaystyle\int\mathrm{cosec}\,2x\,dx=\tfrac12\ln\tan x$. Keep the $\tfrac12$.
+@ m1404121-87|Vectors
+For unit vectors $\hat x,\hat y,\hat z$ in space, the least value of $|\hat x+\hat y|^2+|\hat y+\hat z|^2+|\hat z+\hat x|^2$ is:
+- $3$
+- $\dfrac32$
+- $3\sqrt3$
+- $6$
+= 1
+~ Use $|\hat x+\hat y+\hat z|^2\ge0$.
+> This gives $2(\hat x\cdot\hat y+\hat y\cdot\hat z+\hat z\cdot\hat x)\ge-3$.
+> The sum is $6+2(\dots)\ge3$.
+! Equality holds when the three are $120^\circ$ apart in one plane.
+@ m1404121-88|Three-dimensional geometry
+The line of intersection of the planes $x=ay+b$ and $z=cy+d$ can be written as:
+- $\dfrac{x-b-a}a=\dfrac{y-1}1=\dfrac{z-d-c}c$
+- $\dfrac{x-b}a=\dfrac{y-1}1=\dfrac{z-d}c$
+- $\dfrac{x-a}b=\dfrac{y-0}1=\dfrac{z-c}d$
+- $\dfrac{x-b-a}b=\dfrac{y-1}0=\dfrac{z-d-c}d$
+= 1
+~ The direction is $(a,1,c)$, and any point of the line may be used.
+> At $y=1$ the point is $(a+b,1,c+d)$.
+! $(b,1,d)$ is not on the line, because $(b,0,d)$ is.
+@ m1404121-89|Three-dimensional geometry
+The planes $4x-2y-4z+1=0$ and $4x-2y-4z+d=0$ are $7$ units apart. Then $d$ is:
+- $-41$ or $43$
+- $41$ or $-43$
+- $42$ or $-44$
+- $-42$ or $44$
+= 1
+~ Distance $=\dfrac{|d-1|}{\sqrt{16+4+16}}$.
+> $|d-1|=42$.
+> $d=43$ or $-41$.
+! Subtract the constants: it is $d-1$, not $d$.
+@ m1404121-90|Probability
+A number $x$ is picked at random from $1$ to $100$. The probability that $\dfrac{(x-10)(x-50)}{x-30}\ge0$ is:
+- $0.71$
+- $0.70$
+- $0.51$
+- $0.20$
+= 1
+~ Use the sign scheme with the points $10,30,50$.
+> It holds for $10\le x<30$ ($20$ numbers) and $x\ge50$ ($51$ numbers).
+> $\dfrac{71}{100}=0.71$.
+! $x=30$ is not allowed, but $x=10$ and $x=50$ are.
