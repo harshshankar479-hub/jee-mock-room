@@ -1,0 +1,628 @@
+# JEE Main 2020 · 7 Jan, Shift 2
+@ p2001072-1|Gravitation
+A box reads $196$ N on a spring balance at the North Pole, where $g = 10\ \mathrm{m/s^2}$. Taking the Earth as a sphere of radius $6400$ km, its reading at the equator is about
+- $194.32$ N
+- $194.66$ N
+- $195.32$ N
+- $195.66$ N
+= 3
+~ At the equator the reading falls by $m\omega^2R$.
+> $m = 19.6$ kg and $\omega = \dfrac{2\pi}{86400} = 7.27\times10^{-5}$ rad/s.
+> $m\omega^2R = 19.6\times0.0338 = 0.66$ N, so the reading is about $195.3$ N.
+! Forgetting to multiply by the mass.
+@ p2001072-2|Kinetic theory
+An ideal gas with ratio of specific heats $\gamma$ expands adiabatically to twice its volume. The mean time between collisions becomes larger by the factor
+- $\dfrac12$
+- $2^{(\gamma+1)/2}$
+- $2^\gamma$
+- $2$
+= 2
+~ Mean time $\propto\dfrac V{\sqrt T}$.
+> In an adiabatic change $T\propto V^{1-\gamma}$.
+> So the time goes as $V\cdot V^{(\gamma-1)/2} = V^{(\gamma+1)/2}$.
+! Leaving out the fall in temperature, which gives $2$.
+@ p2001072-3|Laws of motion
+A $10$ kg mass hangs from a ceiling by a light rope $4$ m long. A horizontal force $F$ at the midpoint of the rope holds its upper half at $45^\circ$ to the vertical. With $g = 10\ \mathrm{m/s^2}$, $F$ is
+- $100$ N
+- $90$ N
+- $75$ N
+- $70$ N
+= 1
+~ Balance the forces at the midpoint.
+> Vertical: $T\cos45^\circ = 100$ N. Horizontal: $T\sin45^\circ = F$.
+> $F = 100$ N.
+! Giving the tension, $100\sqrt2$ N.
+@ p2001072-4|Rotational motion
+A disc of radius $a$ has mass per unit area $\sigma = A+Br$. Its moment of inertia about the axis through its centre and perpendicular to its plane is
+- $2\pi a^4\left(\dfrac A4+\dfrac{aB}5\right)$
+- $2\pi a^4\left(\dfrac{aA}4+\dfrac B5\right)$
+- $\pi a^4\left(\dfrac A4+\dfrac{aB}5\right)$
+- $2\pi a^4\left(\dfrac A4+\dfrac B5\right)$
+= 1
+~ Add up thin rings: $dI = \sigma\,2\pi r\,dr\,r^2$.
+> $I = 2\pi\displaystyle\int_0^a(Ar^3+Br^4)\,dr$.
+> $= 2\pi\left(\dfrac{Aa^4}4+\dfrac{Ba^5}5\right)$.
+! Using $r$ and not $r^2$ in $dI$.
+@ p2001072-5|Thermodynamics
+Two Carnot engines work in series between $T_1$ and $T_2$; the first gives heat to a body at $T$, which feeds the second. If both do the same work, $T$ is
+- $\dfrac{2T_1T_2}{T_1+T_2}$
+- $\dfrac{T_1+T_2}2$
+- $0$
+- $\sqrt{T_1T_2}$
+= 2
+~ In a Carnot engine heat is proportional to temperature.
+> $W_1\propto T_1-T$ and $W_2\propto T-T_2$, with the same constant.
+> So $T_1-T = T-T_2$.
+! Choosing $\sqrt{T_1T_2}$, which is for equal efficiencies.
+@ p2001072-6|Atoms and nuclei
+The activity of a sample falls from $700\ \mathrm{s^{-1}}$ to $500\ \mathrm{s^{-1}}$ in $30$ min. Its half-life is about
+- $66$ min
+- $62$ min
+- $52$ min
+- $72$ min
+= 2
+~ $t_{1/2} = \dfrac{t\ln2}{\ln(A_0/A)}$.
+> $\dfrac{30\times0.693}{\ln1.4} = \dfrac{20.8}{0.336} = 62$ min.
+! Assuming a steady fall with time.
+@ p2001072-7|Wave optics
+In Young's experiment the slits are $0.15$ mm apart, the wavelength is $589$ nm and the screen is $1.5$ m away. The bright fringes are spaced by
+- $5.9$ mm
+- $3.9$ mm
+- $6.9$ mm
+- $4.9$ mm
+= 1
+~ $\beta = \dfrac{\lambda D}d$.
+> $\dfrac{589\times10^{-9}\times1.5}{0.15\times10^{-3}} = 5.9\times10^{-3}$ m.
+! Slipping in the powers of ten.
+@ p2001072-8|Mechanical properties of fluids
+An ideal fluid flows through a horizontal pipe whose diameter varies between $4.8$ cm and $6.4$ cm. The ratio of the least to the greatest speed is
+- $\sqrt{\dfrac32}$
+- $\dfrac9{16}$
+- $\dfrac34$
+- $\dfrac{\sqrt3}4$
+= 2
+~ $Av$ is constant, so $v\propto\dfrac1{d^2}$.
+> $\left(\dfrac{4.8}{6.4}\right)^2 = \dfrac9{16}$.
+! Using the ratio of the diameters.
+@ p2001072-9|Moving charges and magnetism
+A particle of mass $m$ and charge $q$ starts with velocity $v_0\hat j$ in fields $E_0\hat i$ and $B_0\hat i$. Its speed doubles after a time
+- $\dfrac{\sqrt3mv_0}{qE_0}$
+- $\dfrac{\sqrt2mv_0}{qE_0}$
+- $\dfrac{3mv_0}{qE_0}$
+- $\dfrac{2mv_0}{qE_0}$
+= 1
+~ The magnetic force only turns the velocity in the $yz$-plane.
+> The part across $\hat i$ stays $v_0$, and $v_x = \dfrac{qE_0t}m$.
+> $v_x^2+v_0^2 = 4v_0^2$ gives $v_x = \sqrt3v_0$.
+! Setting $v_x = 2v_0$.
+@ p2001072-10|Waves and sound
+Two equal tuning forks of $1400$ Hz move at the same speed, one towards a listener at rest and one away. He hears $2$ beats per second. Sound travels at $350$ m/s. Each fork moves at about
+- $\dfrac14$ m/s
+- $1$ m/s
+- $\dfrac12$ m/s
+- $\dfrac18$ m/s
+= 1
+~ For $v\ll c$ the beat frequency is $\dfrac{2f_0v}c$.
+> $2 = \dfrac{2\times1400\,v}{350}$.
+> $v = 0.25$ m/s.
+! Using the shift of one fork only.
+@ p2001072-11|Dual nature of matter
+An electron of mass $m$ and a photon have the same energy $E$ of a few eV. The ratio of the de Broglie wavelength of the electron to the wavelength of the photon is
+- $\sqrt{\dfrac E{2m}}$
+- $\dfrac1c\sqrt{\dfrac{2E}m}$
+- $c\sqrt{2mE}$
+- $\dfrac1c\sqrt{\dfrac E{2m}}$
+= 4
+~ $\lambda_e = \dfrac h{\sqrt{2mE}}$ and $\lambda_p = \dfrac{hc}E$.
+> $\dfrac{\lambda_e}{\lambda_p} = \dfrac E{c\sqrt{2mE}} = \dfrac1c\sqrt{\dfrac E{2m}}$.
+! Turning the ratio upside down.
+@ p2001072-12|Electromagnetic induction
+A flat loop turns in a uniform field with a period of $10$ s about an axis in its own plane. At $t = 0$ its plane is at right angles to the field. The size of the induced emf is first greatest and then first least at
+- $2.5$ s and $5$ s
+- $5$ s and $7.5$ s
+- $2.5$ s and $7.5$ s
+- $5$ s and $10$ s
+= 1
+~ Flux goes as $\cos\omega t$, so the emf goes as $\sin\omega t$.
+> It is greatest at $\omega t = \dfrac\pi2$, $t = 2.5$ s.
+> It is zero at $\omega t = \pi$, $t = 5$ s.
+! Linking the greatest flux with the greatest emf.
+@ p2001072-13|Electromagnetic waves
+A plane wave has $\vec E = E_0\dfrac{\hat i+\hat j}{\sqrt2}\cos(kz+\omega t)$. At $t = 0$ a positive charge at $\left(0,0,\dfrac\pi k\right)$ has velocity $v_0\hat k$. The force of the wave on it is
+- zero
+- opposite to $\dfrac{\hat i+\hat j}{\sqrt2}$
+- along $\dfrac{\hat i+\hat j}{\sqrt2}$
+- along $\hat k$
+= 2
+~ Find $\vec E$ there, then the direction of $\vec v\times\vec B$.
+> $\cos\pi = -1$, so $\vec E$ is opposite to $\dfrac{\hat i+\hat j}{\sqrt2}$.
+> The wave goes along $-\hat k$, so $\vec v\times\vec B = \dfrac{v_0}c\vec E$, which is along $\vec E$ too.
+! Thinking that the two forces cancel.
+@ p2001072-14|Ray optics
+A thin glass lens ($\mu = 1.5$) has focal length $16$ cm in air. It is put in a liquid of index $1.42$. The ratio of its new focal length to the old one is closest to
+- $9$
+- $17$
+- $1$
+- $5$
+= 1
+~ $\dfrac1f\propto\dfrac{\mu_g}{\mu_m}-1$.
+> In air: $0.5$. In the liquid: $\dfrac{1.5}{1.42}-1 = 0.0563$.
+> $\dfrac{0.5}{0.0563} = 8.9$.
+! Using $\mu_g-\mu_m$ without dividing by $\mu_m$.
+@ p2001072-15|Work, energy and power
+A lift of mass $920$ kg carries $10$ people of average mass $68$ kg up at a steady $3$ m/s. Friction is $6000$ N and $g = 10\ \mathrm{m/s^2}$. The least power of its motor is
+- $66000$ W
+- $63360$ W
+- $48000$ W
+- $56300$ W
+= 1
+~ At steady speed the pull equals weight plus friction.
+> $1600\times10+6000 = 22000$ N.
+> $P = 22000\times3 = 66000$ W.
+! Leaving out friction.
+@ p2001072-16|Units and dimensions
+The dimensions of $\dfrac{B^2}{2\mu_0}$ are
+- $ML^{-1}T^{-2}$
+- $ML^2T^{-2}$
+- $MLT^{-2}$
+- $ML^2T^{-1}$
+= 1
+~ It is the energy per unit volume of a magnetic field.
+> $\dfrac{ML^2T^{-2}}{L^3} = ML^{-1}T^{-2}$.
+! Giving the dimensions of energy.
+@ p2001072-17|Capacitors
+A $60$ pF capacitor is charged by a $20$ V supply, taken off it and joined in parallel to an uncharged $60$ pF capacitor. Find the energy lost in nJ.
+= 6
+~ The charge is shared equally, so the voltage halves.
+> At first: $\dfrac12\times60\times10^{-12}\times400 = 12$ nJ.
+> After: $\dfrac12\times120\times10^{-12}\times100 = 6$ nJ.
+> The loss is $6$ nJ.
+! Assuming that energy is conserved.
+@ p2001072-18|Thermal properties
+$M$ g of steam at $100\ ^\circ$C is mixed with $200$ g of ice at $0\ ^\circ$C in an insulated vessel, giving water at $40\ ^\circ$C. Find $M$. (Latent heats $540$ and $80$ cal/g, specific heat of water $1\ \mathrm{cal\,g^{-1}\,{}^\circ C^{-1}}$)
+= 40
+~ Heat lost by steam equals heat gained by ice.
+> $M(540+60) = 200(80+40)$.
+> $M = 40$.
+! Forgetting that the condensed steam cools as well.
+@ p2001072-19|Vectors
+The resultant of $\vec P$ and $\vec Q$ has the same size as $\vec P$. Find the angle in degrees between $2\vec P+\vec Q$ and $\vec Q$.
+= 90
+~ Square the given relation.
+> $|\vec P+\vec Q|^2 = P^2$ gives $2\vec P\cdot\vec Q+Q^2 = 0$.
+> So $(2\vec P+\vec Q)\cdot\vec Q = 0$.
+! Assuming that $\vec P$ and $\vec Q$ are equal in size.
+@ p2001072-20|Current electricity
+A cell is balanced by $560$ cm of a potentiometer wire. With $10\ \Omega$ joined across the cell the balancing length falls by $60$ cm. Its internal resistance is $\dfrac N{10}\ \Omega$. Find $N$.
+= 12
+~ $r = R\left(\dfrac{l_1}{l_2}-1\right)$.
+> $r = 10\left(\dfrac{560}{500}-1\right) = 1.2\ \Omega$.
+! Taking $60$ cm as the new length.
+@ c2001072-1|Biomolecules
+Which statement about gluconic acid is right?
+- It forms a cyclic hemiacetal.
+- It is a dicarboxylic acid.
+- It is made by oxidising glucose with $\mathrm{HNO_3}$.
+- It is a partial oxidation product of glucose.
+= 4
+~ Only the aldehyde group of glucose is oxidised.
+> Bromine water turns CHO into COOH and gives gluconic acid.
+> Nitric acid oxidises both ends and gives saccharic acid, which is dicarboxylic.
+! Mixing up gluconic and saccharic acids.
+@ c2001072-2|Coordination compounds
+A and B are unidentate ligands. For $\mathrm{[MA_2B_2]}$, the numbers of optical isomers when the metal is $sp^3$ and when it is $dsp^2$ are
+- $0$ and $1$
+- $0$ and $0$
+- $2$ and $2$
+- $0$ and $2$
+= 2
+~ Look for a plane of symmetry.
+> The tetrahedral complex has two like pairs, so it has such a plane.
+> A square planar complex always has the plane of the molecule.
+! Counting the cis and trans forms, which are geometrical isomers.
+@ c2001072-3|Chemical bonding
+The bond order and magnetic nature of $\mathrm{CN^-}$ are
+- $3$, paramagnetic
+- $2.5$, diamagnetic
+- $3$, diamagnetic
+- $2.5$, paramagnetic
+= 3
+~ $\mathrm{CN^-}$ has $14$ electrons, like $\mathrm{N_2}$.
+> Bond order $= \dfrac{10-4}2 = 3$, and all electrons are paired.
+! Forgetting the electron from the negative charge.
+@ c2001072-4|Electrochemistry
+$\Lambda^0$ is the molar conductivity at infinite dilution. Which equation is wrong?
+- $\Lambda^0_{\mathrm{NaBr}}-\Lambda^0_{\mathrm{NaI}} = \Lambda^0_{\mathrm{KBr}}-\Lambda^0_{\mathrm{NaBr}}$
+- $\Lambda^0_{\mathrm{NaBr}}-\Lambda^0_{\mathrm{NaCl}} = \Lambda^0_{\mathrm{KBr}}-\Lambda^0_{\mathrm{KCl}}$
+- $\Lambda^0_{\mathrm{KCl}}-\Lambda^0_{\mathrm{NaCl}} = \Lambda^0_{\mathrm{KBr}}-\Lambda^0_{\mathrm{NaBr}}$
+- $\Lambda^0_{\mathrm{H_2O}} = \Lambda^0_{\mathrm{HCl}}+\Lambda^0_{\mathrm{NaOH}}-\Lambda^0_{\mathrm{NaCl}}$
+= 1
+~ Each ion adds its own share.
+> The first left side is $\mathrm{Br^-}$ minus $\mathrm{I^-}$, but the right side is $\mathrm{K^+}$ minus $\mathrm{Na^+}$.
+> In the others the same ions are left on both sides.
+! Not cancelling the common ion.
+@ c2001072-5|p-Block elements
+Hot concentrated NaOH with $\mathrm{Cl_2}$ gives A, and dry slaked lime with $\mathrm{Cl_2}$ gives B. Apart from chlorides, A and B are
+- $\mathrm{NaClO_3}$ and $\mathrm{Ca(ClO_3)_2}$
+- NaOCl and $\mathrm{Ca(ClO_3)_2}$
+- NaOCl and $\mathrm{Ca(OCl)_2}$
+- $\mathrm{NaClO_3}$ and $\mathrm{Ca(OCl)_2}$
+= 4
+~ Hot concentrated alkali takes chlorine up to $+5$.
+> $\mathrm{6NaOH+3Cl_2\rightarrow5NaCl+NaClO_3+3H_2O}$.
+> Dry slaked lime gives bleaching powder, with $\mathrm{Ca(OCl)_2}$.
+! Using the cold dilute reaction for A.
+@ c2001072-6|Solutions
+Two open beakers, one with a solvent and the other with a solution of a non-volatile solute in it, are kept in a closed box. With time
+- neither volume changes
+- the solution grows and the solvent shrinks
+- the solution shrinks and the solvent grows
+- the solution stays the same and the solvent shrinks
+= 2
+~ The solution has the lower vapour pressure.
+> Vapour from the pure solvent is above the equilibrium pressure of the solution, so it condenses there.
+! Thinking that a closed box stops any change.
+@ c2001072-7|d- and f-block elements
+A metal melts easily, while its impurities melt at high temperatures. The best way to refine it is
+- vapour phase refining
+- distillation
+- liquation
+- zone refining
+= 3
+~ The molten metal can flow away from the solid impurities.
+> On a sloping hearth the metal, such as tin, melts and runs down.
+! Choosing distillation, which needs a low boiling point.
+@ c2001072-8|Redox reactions
+I: $\mathrm{H_2O_2}$ gives dioxygen when it decomposes.
+II: $\mathrm{KClO_3}$, $\mathrm{Pb(NO_3)_2}$ and $\mathrm{NaNO_3}$ give dioxygen on heating.
+III: 2-Ethylanthraquinone is useful in the industrial making of $\mathrm{H_2O_2}$.
+IV: $\mathrm{H_2O_2}$ is used to make sodium perborate.
+The right statements are
+- I, II, III and IV
+- I, II and III only
+- I, III and IV only
+- I and III only
+= 1
+~ All four are standard facts.
+> $\mathrm{2H_2O_2\rightarrow2H_2O+O_2}$, and heated chlorates and nitrates give oxygen.
+> The anthraquinone process makes $\mathrm{H_2O_2}$, which is used for perborates in detergents.
+! Doubting the nitrates: $\mathrm{NaNO_3}$ gives $\mathrm{NaNO_2}$ and $\mathrm{O_2}$.
+@ c2001072-9|Redox reactions
+Which is a redox reaction?
+- Ozone forming from oxygen in sunlight
+- $\mathrm{H_2SO_4}$ with NaOH
+- $\mathrm{N_2}$ with $\mathrm{O_2}$ at $2000$ K
+- $\mathrm{[Co(H_2O)_6]Cl_3}$ with $\mathrm{AgNO_3}$
+= 3
+~ An oxidation number must change.
+> $\mathrm{N_2+O_2\rightarrow2NO}$: nitrogen goes from $0$ to $+2$ and oxygen from $0$ to $-2$.
+> Oxygen is $0$ in both $\mathrm{O_2}$ and $\mathrm{O_3}$.
+! Treating the formation of ozone as oxidation.
+@ c2001072-10|Chemical kinetics
+For $\mathrm{2H_2+2NO\rightleftharpoons N_2+2H_2O}$ (gases), the forward rate is $k_f[\mathrm{NO}]^2[\mathrm{H_2}]$. The rate of the reverse reaction is
+- $k_b[\mathrm{N_2}][\mathrm{H_2O}]^2$
+- $k_b[\mathrm{N_2}][\mathrm{H_2O}]$
+- $\dfrac{k_b[\mathrm{N_2}][\mathrm{H_2O}]^2}{[\mathrm{H_2}]}$
+- $\dfrac{k_b[\mathrm{N_2}][\mathrm{H_2O}]^2}{[\mathrm{NO}]}$
+= 3
+~ At equilibrium the two rates are equal and must give $K_c$.
+> $K_c = \dfrac{[\mathrm{N_2}][\mathrm{H_2O}]^2}{[\mathrm{H_2}]^2[\mathrm{NO}]^2}$.
+> Dividing $k_f[\mathrm{NO}]^2[\mathrm{H_2}]$ by this form leaves $\dfrac{[\mathrm{N_2}][\mathrm{H_2O}]^2}{[\mathrm{H_2}]}$.
+! Writing the rate from the balanced equation.
+@ c2001072-11|Periodic properties
+In the pairs F and Cl, S and Se, Li and Na, the elements that give out more energy on gaining an electron are
+- Cl, Se and Na
+- Cl, S and Li
+- F, S and Li
+- F, Se and Na
+= 2
+~ The value falls down a group, except at fluorine.
+> Fluorine is so small that electron repulsion lowers its value below that of chlorine.
+> S is above Se and Li is above Na.
+! Choosing fluorine because it is the most electronegative.
+@ c2001072-12|Coordination compounds
+Statements about Co(III):
+A: With strong field ligands its octahedral complexes have high magnetic moments.
+B: When $\Delta_0<P$ the configuration is $t_{2g}^4e_g^2$.
+C: $\mathrm{[Co(en)_3]^{3+}}$ absorbs at a shorter wavelength than $\mathrm{[CoF_6]^{3-}}$.
+D: If $\Delta_0$ is $18000\ \mathrm{cm^{-1}}$, $\Delta_t$ with the same ligand is $16000\ \mathrm{cm^{-1}}$.
+The wrong ones are
+- B and C only
+- A and B only
+- A and D only
+- C and D only
+= 3
+~ Co(III) is $d^6$.
+> Strong field ligands give $t_{2g}^6$, with no unpaired electrons, so A is wrong.
+> $\Delta_t = \dfrac49\Delta_0 = 8000\ \mathrm{cm^{-1}}$, so D is wrong.
+! Linking a strong field with a large moment.
+@ c2001072-13|Organic analysis
+All the ammonia from $0.6$ g of urea and NaOH is just neutralised by
+- $200$ mL of $0.2$ N HCl
+- $200$ mL of $0.4$ N HCl
+- $100$ mL of $0.1$ N HCl
+- $100$ mL of $0.2$ N HCl
+= 4
+~ One mole of urea gives two moles of $\mathrm{NH_3}$.
+> $\dfrac{0.6}{60} = 0.01$ mol of urea gives $0.02$ mol of $\mathrm{NH_3}$.
+> $0.1\times0.2 = 0.02$ mol of HCl.
+! Counting one ammonia for each urea.
+@ c2001072-14|Biomolecules
+Aspartame is the methyl ester of the dipeptide of aspartic acid and phenylalanine. Find the number of $sp^2$ carbon atoms in a molecule.
+= 9
+~ Count the ring carbons and the carbonyl carbons.
+> The benzene ring has $6$.
+> The side-chain COOH, the peptide CO and the ester CO add $3$.
+! Missing the free COOH of aspartic acid.
+@ c2001072-15|Equilibrium
+$3$ g of acetic acid is added to $250$ mL of $0.1$ M HCl and the volume is made up to $500$ mL. To $20$ mL of this, $0.5$ mL of $5$ M NaOH is added. Find the pH to two decimal places. ($pK_a = 4.74$, $\log3 = 0.4771$)
+= 5.22
+~ NaOH reacts first with HCl and then with acetic acid.
+> In $20$ mL there are $2$ mmol of acetic acid and $1$ mmol of HCl. NaOH is $2.5$ mmol.
+> This leaves $1.5$ mmol of acetate and $0.5$ mmol of acid.
+> pH $= 4.74+\log3 = 5.22$.
+! Forgetting the HCl.
+@ c2001072-16|Solutions
+The flocculation value of HCl for an $\mathrm{As_2S_3}$ sol is $30$ mmol/L. Find the mass in g of $\mathrm{H_2SO_4}$ needed to flocculate $250$ mL of the sol, to two decimal places.
+= 0.37
+~ The sol is negative, so the $\mathrm{H^+}$ ions do the work.
+> $\mathrm{H^+}$ needed: $30\times0.25 = 7.5$ mmol, which is $3.75$ mmol of $\mathrm{H_2SO_4}$.
+> Mass $= 3.75\times10^{-3}\times98 = 0.3675$ g.
+! Using equal moles of HCl and $\mathrm{H_2SO_4}$.
+@ c2001072-17|d- and f-block elements
+NaCl with $\mathrm{K_2Cr_2O_7}$ and concentrated $\mathrm{H_2SO_4}$ gives A. A with NaOH gives the chromium compound B. B with dilute $\mathrm{H_2SO_4}$ and $\mathrm{H_2O_2}$ gives the blue compound C. Find the total number of atoms in one formula unit each of A, B and C.
+= 18
+~ This is the chromyl chloride test.
+> A is $\mathrm{CrO_2Cl_2}$ ($5$ atoms), B is $\mathrm{Na_2CrO_4}$ ($7$ atoms).
+> C is $\mathrm{CrO_5}$ ($6$ atoms).
+! Taking C as $\mathrm{CrO_3}$.
+@ m2001072-1|Conic sections
+The line $3x+4y = 12\sqrt2$ touches $\dfrac{x^2}{a^2}+\dfrac{y^2}9 = 1$. The distance between the foci is
+- $2\sqrt5$
+- $2\sqrt7$
+- $2\sqrt2$
+- $4$
+= 2
+~ The line touches when $c^2 = a^2m^2+b^2$.
+> $18 = \dfrac9{16}a^2+9$ gives $a^2 = 16$.
+> Distance $= 2\sqrt{16-9} = 2\sqrt7$.
+! Giving half the distance.
+@ m2001072-2|Logic
+For non-empty sets, the contrapositive of "if $A\subseteq B$ and $B\subseteq D$, then $A\subseteq C$" is
+- if $A\subseteq C$, then $B\subset A$ or $D\subset B$
+- if $A\not\subseteq C$, then $A\subseteq B$ and $B\subseteq D$
+- if $A\not\subseteq C$, then $A\not\subseteq B$ and $B\subseteq D$
+- if $A\not\subseteq C$, then $A\not\subseteq B$ or $B\not\subseteq D$
+= 4
+~ The contrapositive of $p\to q$ is $\sim q\to\sim p$.
+> The negation of "and" becomes "or" of the negations.
+! Keeping "and" in the negation.
+@ m2001072-3|Binomial theorem
+The coefficient of $x^7$ in $(1+x)^{10}+x(1+x)^9+x^2(1+x)^8+\cdots+x^{10}$ is
+- $420$
+- $330$
+- $210$
+- $120$
+= 2
+~ It is a geometric series with ratio $\dfrac x{1+x}$.
+> The sum is $(1+x)^{11}-x^{11}$.
+> ${}^{11}C_7 = 330$.
+! Using ${}^{10}C_7$.
+@ m2001072-4|Probability
+On any day each of five machines is out of order with probability $\dfrac14$, independently. If the probability that at most two are out of order is $\left(\dfrac34\right)^3k$, then $k$ is
+- $\dfrac{17}2$
+- $4$
+- $\dfrac{17}4$
+- $\dfrac{17}8$
+= 4
+~ Add the chances of $0$, $1$ and $2$ failures.
+> Taking out $\left(\dfrac34\right)^3$: $\dfrac9{16}+5\cdot\dfrac14\cdot\dfrac34+10\cdot\dfrac1{16}$.
+> $= \dfrac{9+15+10}{16} = \dfrac{17}8$.
+! Leaving out the case of two failures.
+@ m2001072-5|Coordinate geometry
+Perpendiculars are drawn from points on $x = 2y$ to $x = y$. The locus of their midpoints is
+- $2x-3y = 0$
+- $3x-2y = 0$
+- $5x-7y = 0$
+- $7x-5y = 0$
+= 3
+~ Take the point $(2t,t)$.
+> Its foot on $x = y$ is $\left(\dfrac{3t}2,\dfrac{3t}2\right)$.
+> The midpoint is $\left(\dfrac{7t}4,\dfrac{5t}4\right)$.
+! Giving the locus of the feet.
+@ m2001072-6|Definite integration
+If $4\alpha\displaystyle\int_{-1}^2e^{-\alpha|x|}\,dx = 5$, then $\alpha$ equals
+- $\ln2$
+- $\ln\sqrt2$
+- $\ln\dfrac43$
+- $\ln\dfrac32$
+= 1
+~ Split the integral at $0$.
+> $4(2-e^{-\alpha}-e^{-2\alpha}) = 5$.
+> With $u = e^{-\alpha}$: $u^2+u-\dfrac34 = 0$, so $u = \dfrac12$.
+! Ignoring the modulus on $[-1,0]$.
+@ m2001072-7|Sequences and series
+The sum of the first $40$ terms of $3+4+8+9+13+14+18+19+\cdots$ is $102m$. Then $m$ is
+- $10$
+- $25$
+- $5$
+- $20$
+= 4
+~ Group the terms in pairs.
+> The pairs are $7,17,27,\ldots$, an AP of $20$ terms.
+> $\dfrac{20}2(14+19\times10) = 2040 = 102\times20$.
+! Taking $40$ pairs.
+@ m2001072-8|Complex numbers
+If $\dfrac{3+i\sin t}{4-i\cos t}$, $t\in[0,2\pi]$, is real, an argument of $\sin t+i\cos t$ can be
+- $\pi-\tan^{-1}\dfrac43$
+- $-\tan^{-1}\dfrac34$
+- $\pi-\tan^{-1}\dfrac34$
+- $\tan^{-1}\dfrac43$
+= 1
+~ The imaginary part of $(3+i\sin t)(4+i\cos t)$ must be zero.
+> $3\cos t+4\sin t = 0$, so $\dfrac{\cos t}{\sin t} = -\dfrac43$.
+> So $\sin t+i\cos t$ lies in the second or the fourth quadrant.
+> In the second quadrant the argument is $\pi-\tan^{-1}\dfrac43$.
+! Using $\tan t$ as the tangent of the argument.
+@ m2001072-9|Matrices and determinants
+$A = [a_{ij}]$ and $B = [b_{ij}]$ are real $3\times3$ matrices with $b_{ij} = 3^{i+j-2}a_{ji}$ and $\det B = 81$. Then $\det A$ is
+- $\dfrac19$
+- $\dfrac1{81}$
+- $\dfrac13$
+- $3$
+= 1
+~ Take powers of $3$ out of each row and column.
+> Rows give $3^{0+1+2}$ and columns give $3^{0+1+2}$, so $\det B = 3^6\det A^T$.
+> $\det A = \dfrac{3^4}{3^6}$.
+! Taking factors from the rows only.
+@ m2001072-10|Application of derivatives
+$f$ is a polynomial of degree $5$ with critical points at $x = \pm1$, and $\displaystyle\lim_{x\to0}\left(2+\dfrac{f(x)}{x^3}\right) = 4$. Which is not true?
+- $f(1)-4f(-1) = 4$
+- $x = 1$ gives a maximum and $x = -1$ a minimum
+- $f$ is an odd function
+- $x = 1$ gives a minimum and $x = -1$ a maximum
+= 4
+~ The limit means that $f(x) = ax^5+bx^4+2x^3$.
+> $f'(\pm1) = 0$ gives $b = 0$ and $a = -\dfrac65$.
+> $f''(1) = -24+12<0$, so $x = 1$ is a maximum.
+! Keeping lower powers of $x$, for which the limit would not exist.
+@ m2001072-11|Binomial theorem
+The number of ordered pairs $(r,k)$ with $k$ an integer and $6\cdot{}^{35}C_r = (k^2-3)\cdot{}^{36}C_{r+1}$ is
+- $4$
+- $6$
+- $2$
+- $3$
+= 1
+~ ${}^{36}C_{r+1} = \dfrac{36}{r+1}\,{}^{35}C_r$.
+> $k^2-3 = \dfrac{r+1}6$, so $r+1$ is a multiple of $6$ up to $36$.
+> $k^2$ can be $4,5,6,7,8,9$; only $4$ and $9$ are squares.
+> The pairs are $(5,\pm2)$ and $(35,\pm3)$.
+! Leaving out negative $k$.
+@ m2001072-12|Sequences and series
+In a GP $a_1<0$, $a_1+a_2 = 4$ and $a_3+a_4 = 16$. If $\displaystyle\sum_{i=1}^9a_i = 4\lambda$, then $\lambda$ is
+- $171$
+- $\dfrac{511}3$
+- $-171$
+- $-513$
+= 3
+~ Divide the two relations.
+> $r^2 = 4$, and $a_1<0$ needs $r = -2$, $a_1 = -4$.
+> $S_9 = \dfrac{-4(1+512)}3 = -684$.
+! Using $r = 2$, which makes $a_1$ positive.
+@ m2001072-13|Vectors
+Unit vectors satisfy $\vec a+\vec b+\vec c = \vec0$. If $\lambda = \vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a$ and $\vec d = \vec a\times\vec b+\vec b\times\vec c+\vec c\times\vec a$, then $(\lambda,\vec d)$ is
+- $\left(\dfrac32,3\vec a\times\vec c\right)$
+- $\left(-\dfrac32,3\vec c\times\vec b\right)$
+- $\left(-\dfrac32,3\vec a\times\vec b\right)$
+- $\left(\dfrac32,3\vec b\times\vec c\right)$
+= 3
+~ Square the sum, then take cross products with it.
+> $3+2\lambda = 0$.
+> $\vec a\times\vec b = \vec b\times\vec c = \vec c\times\vec a$, so $\vec d = 3\vec a\times\vec b$.
+! Changing the order in a cross product.
+@ m2001072-14|Differential equations
+The solution of $(y^2-x)\dfrac{dy}{dx} = 1$ with $y(0) = 1$ meets the $x$-axis at $x$ equal to
+- $2+e$
+- $2$
+- $2-e$
+- $-e$
+= 3
+~ Treat $x$ as a function of $y$.
+> $\dfrac{dx}{dy}+x = y^2$ gives $x = y^2-2y+2+Ce^{-y}$.
+> At $y = 1$, $x = 0$: $C = -e$.
+> At $y = 0$: $x = 2-e$.
+! Integrating $y^2e^y$ wrongly.
+@ m2001072-15|Definite integration
+$\theta_1$ and $\theta_2$ are the least and greatest solutions of $2\cot^2\theta-\dfrac5{\sin\theta}+4 = 0$ in $(0,2\pi)-\{\pi\}$. Then $\displaystyle\int_{\theta_1}^{\theta_2}\cos^23\theta\,d\theta$ equals
+- $\dfrac{2\pi}3$
+- $\dfrac\pi3$
+- $\dfrac\pi3+\dfrac16$
+- $\dfrac\pi9$
+= 2
+~ Write the equation in $s = \sin\theta$.
+> $2s^2-5s+2 = 0$ gives $s = \dfrac12$, so $\theta_1 = \dfrac\pi6$ and $\theta_2 = \dfrac{5\pi}6$.
+> The integral is $\left[\dfrac\theta2+\dfrac{\sin6\theta}{12}\right] = \dfrac\pi3$.
+! Keeping $\sin\theta = 2$.
+@ m2001072-16|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2-x-1 = 0$ and $p_k = \alpha^k+\beta^k$. Which is not true?
+- $p_1+p_2+p_3+p_4+p_5 = 26$
+- $p_5 = 11$
+- $p_5 = p_2\cdot p_3$
+- $p_3 = p_5-p_4$
+= 3
+~ $p_{k+2} = p_{k+1}+p_k$.
+> $p_1,\ldots,p_5 = 1,3,4,7,11$, with sum $26$.
+> $p_2p_3 = 12\ne11$.
+! Starting with $p_2 = 1$; it is $1^2-2(-1) = 3$.
+@ m2001072-17|Area under curves
+The area of the region $4x^2\le y\le8x+12$ is
+- $\dfrac{125}3$
+- $\dfrac{128}3$
+- $\dfrac{124}3$
+- $\dfrac{127}3$
+= 2
+~ The curves meet at $x = -1$ and $x = 3$.
+> $\displaystyle\int_{-1}^3(8x+12-4x^2)\,dx = 32+48-\dfrac{112}3 = \dfrac{128}3$.
+! A sign slip at the lower limit.
+@ m2001072-18|Application of derivatives
+For $f(x) = x^3-4x^2+8x+11$ on $[0,1]$, the value of $c$ in Lagrange's mean value theorem is
+- $\dfrac{4-\sqrt7}3$
+- $\dfrac23$
+- $\dfrac{\sqrt7-2}3$
+- $\dfrac{4-\sqrt5}3$
+= 1
+~ $f'(c) = f(1)-f(0)$.
+> $3c^2-8c+8 = 5$.
+> $c = \dfrac{4\pm\sqrt7}3$, and only the smaller one is in $(0,1)$.
+! Keeping the larger root.
+@ m2001072-19|Differentiation
+$y\sqrt{1-x^2} = k-x\sqrt{1-y^2}$ with $k$ constant and $y\left(\dfrac12\right) = -\dfrac14$. Then $\dfrac{dy}{dx}$ at $x = \dfrac12$ is
+- $-\dfrac{\sqrt5}2$
+- $\dfrac{\sqrt5}2$
+- $-\dfrac{\sqrt5}4$
+- $\dfrac2{\sqrt5}$
+= 1
+~ With $x = \sin A$ and $y = \sin B$ the relation is $\sin(A+B) = k$.
+> So $A+B$ is constant and $\dfrac{dy}{dx} = -\dfrac{\cos B}{\cos A} = -\sqrt{\dfrac{1-y^2}{1-x^2}}$.
+> $-\sqrt{\dfrac{15/16}{3/4}} = -\dfrac{\sqrt5}2$.
+! Losing the minus sign.
+@ m2001072-20|Circles
+Tangents from the origin touch $x^2+y^2-8x-4y+16 = 0$ at $A$ and $B$. Then $AB^2$ equals
+- $\dfrac{32}5$
+- $\dfrac{64}5$
+- $\dfrac{52}5$
+- $\dfrac{56}5$
+= 2
+~ The chord of contact has length $\dfrac{2Lr}{\sqrt{L^2+r^2}}$.
+> Tangent length $L = 4$ and radius $r = 2$.
+> $AB = \dfrac{16}{\sqrt{20}}$, so $AB^2 = \dfrac{64}5$.
+! Giving the square of half the chord.
+@ m2001072-21|Matrices and determinants
+The system $x+y+z = 6$, $x+2y+3z = 10$, $3x+2y+\lambda z = \mu$ has more than two solutions. Find $\mu-\lambda^2$.
+= 13
+~ More than two solutions means infinitely many.
+> The third left side is $4$ times the first minus the second.
+> $\lambda = 4-3 = 1$ and $\mu = 24-10 = 14$.
+! Finding $\lambda$ and stopping.
+@ m2001072-22|Three-dimensional geometry
+The foot of the perpendicular from $(1,0,3)$ to a line through $(\alpha,7,1)$ is $\left(\dfrac53,\dfrac73,\dfrac{17}3\right)$. Find $\alpha$.
+= 4
+~ The perpendicular and the line are at right angles.
+> Perpendicular: $\left(\dfrac23,\dfrac73,\dfrac83\right)$. Line: $\left(\alpha-\dfrac53,\dfrac{14}3,-\dfrac{14}3\right)$.
+> $2\left(\alpha-\dfrac53\right)+\dfrac{98}3-\dfrac{112}3 = 0$, so $\alpha = 4$.
+! Using the position vectors in the dot product.
+@ m2001072-23|Statistics
+The numbers $3,7,9,12,13,20,x,y$ have mean $10$ and variance $25$. Find $xy$.
+= 54
+~ Find the sum and the sum of squares of $x$ and $y$.
+> $x+y = 80-64 = 16$.
+> $x^2+y^2 = 8(100+25)-852 = 148$.
+> $xy = \dfrac{256-148}2 = 54$.
+! Using $25$ as the standard deviation.
+@ m2001072-24|Sets and relations
+$X = \{1,2,\ldots,50\}$, $A$ is the set of multiples of $2$ in $X$ and $B$ that of multiples of $7$. Find the number of elements in the smallest subset of $X$ that contains both $A$ and $B$.
+= 29
+~ The smallest such set is $A\cup B$.
+> $n(A) = 25$, $n(B) = 7$ and $n(A\cap B) = 3$.
+> $25+7-3 = 29$.
+! Not taking away the multiples of $14$.
