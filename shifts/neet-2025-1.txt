@@ -1,0 +1,823 @@
+# NEET 2025 · Full paper
+@ pneet251-2|Electrostatics
+A dipole of moment $5\times10^{-6}$ C m lies along a uniform field of $4\times10^5$ N/C. It is turned through $60^\circ$. Its potential energy changes by:
+- $1.0$ J
+- $0.5$ J
+- $2.0$ J
+- $1.5$ J
+= 1
+~ $U=-pE\cos\theta$.
+> $\Delta U=pE(1-\cos60^\circ)$.
+> $5\times10^{-6}\times4\times10^5\times0.5=1$ J.
+! At $0^\circ$ the energy is $-pE$, not zero.
+@ pneet251-3|Conservation of momentum
+A $0.5$ kg ball falls from $40$ m and bounces back to $10$ m. With $g=9.8$ m/s², the impulse given to it by the ground is:
+- $21$ N s
+- $7$ N s
+- $14$ N s
+- $84$ N s
+= 1
+~ The velocity changes direction, so the two speeds add.
+> Down: $\sqrt{2\times9.8\times40}=28$ m/s. Up: $\sqrt{2\times9.8\times10}=14$ m/s.
+> $0.5(28+14)=21$ N s.
+! Subtracting the speeds gives the wrong value $7$.
+@ pneet251-4|Wave optics
+Two polaroids are crossed. A third one is placed between them with its axis at $22.5^\circ$ to that of one of them. The light after the first polaroid has intensity $I_0$. The intensity that finally comes out is:
+- $\dfrac{I_0}8$
+- $\dfrac{I_0}4$
+- $\dfrac{I_0}{16}$
+- $\dfrac{I_0}2$
+= 1
+~ Apply Malus' law twice.
+> $I=I_0\cos^2\theta\sin^2\theta=\dfrac{I_0}4\sin^22\theta$.
+> With $\theta=22.5^\circ$: $\dfrac{I_0}4\times\dfrac12=\dfrac{I_0}8$.
+! The second angle is $90^\circ-22.5^\circ$.
+@ pneet251-7|Heat transfer
+Three rods of equal size are joined end to end. The outer two have conductivity $2K$ and the middle one $K$. The free ends are at $3T$ and $T$, and no heat is lost from the sides. In steady state the junctions are at $T_1$ (near $3T$) and $T_2$. $T_1/T_2$ is:
+- $\dfrac53$
+- $\dfrac32$
+- $\dfrac43$
+- $\dfrac54$
+= 1
+~ The same heat flows through each rod, so temperature drop is proportional to $\dfrac1K$.
+> The drops are as $\tfrac12:1:\tfrac12$ and add to $2T$, so they are $0.5T,T,0.5T$.
+> $T_1=2.5T$ and $T_2=1.5T$.
+! The poorer conductor has the larger drop.
+@ pneet251-10|Atoms and nuclei
+A particle moves round the origin under an attractive force of constant size $F$. With Bohr's quantum condition, the radius $r$ and speed $v$ of the $n$th orbit vary as:
+- $r\propto n^{2/3},\ v\propto n^{1/3}$
+- $r\propto n^{1/3},\ v\propto n^{2/3}$
+- $r\propto n^{1/3},\ v\propto n^{1/3}$
+- $r\propto n^2,\ v\propto\dfrac1n$
+= 1
+~ Use $\dfrac{mv^2}r=F$ and $mvr=\dfrac{nh}{2\pi}$.
+> $v^2\propto r$ and $vr\propto n$.
+> $r^{3/2}\propto n$, so $r\propto n^{2/3}$ and $v\propto n^{1/3}$.
+! $r\propto n^2$ is only for an inverse-square force.
+@ pneet251-11|Motion in a straight line
+A particle moves along a line so that $t=x^2+x$, with $x$ its position at time $t$. Its acceleration is:
+- $-\dfrac2{(2x+1)^3}$
+- $\dfrac2{(2x+1)^3}$
+- $-\dfrac2{(x+2)^3}$
+- $-\dfrac1{(2x+1)^2}$
+= 1
+~ Find $v=\dfrac{dx}{dt}$, then use $a=v\dfrac{dv}{dx}$.
+> $v=\dfrac1{2x+1}$.
+> $\dfrac{dv}{dx}=-\dfrac2{(2x+1)^2}$, so $a=-\dfrac2{(2x+1)^3}$.
+! $\dfrac{dv}{dx}$ alone is not the acceleration.
+@ pneet251-13|Ray optics
+A compound microscope has an objective of focal length $2$ cm, an eyepiece of focal length $4$ cm and a tube length of $40$ cm. The near point is at $25$ cm. Its magnification is about:
+- $125$
+- $100$
+- $150$
+- $250$
+= 1
+~ $m\approx\dfrac L{f_o}\cdot\dfrac D{f_e}$ with the final image at infinity.
+> $\dfrac{40}2\times\dfrac{25}4=125$.
+! Multiply the two magnifications, do not add them.
+@ pneet251-14|Laws of motion
+Two inclines of equal length are at $45^\circ$. One is smooth and the other rough. A body takes twice as long to slide down the rough one. The coefficient of kinetic friction is:
+- $0.75$
+- $0.25$
+- $0.50$
+- $0.60$
+= 1
+~ For equal distances, acceleration is proportional to $\dfrac1{t^2}$.
+> The rough incline has one quarter of the acceleration.
+> $g(\sin45^\circ-\mu\cos45^\circ)=\tfrac14g\sin45^\circ$, so $\mu=\tfrac34$.
+! Twice the time means a quarter of the acceleration, not half.
+@ pneet251-16|Rotational motion
+A uniform rod of mass $20$ kg and length $5$ m leans on a smooth wall at $60^\circ$ to the wall. Its lower end is on a rough floor. With $g=10$ m/s², the friction from the floor is:
+- $100\sqrt3$ N
+- $100$ N
+- $200$ N
+- $200\sqrt3$ N
+= 1
+~ Take moments about the lower end.
+> Wall force $N$: $N\,l\cos60^\circ=mg\dfrac l2\sin60^\circ$.
+> $N=\dfrac{mg}2\tan60^\circ=100\sqrt3$ N.
+> Friction balances $N$.
+! The $60^\circ$ is with the wall, not with the floor.
+@ pneet251-17|Electrostatics
+Two identical conducting spheres A and B with equal charges repel with force $F$. A third identical uncharged sphere touches A, then B, and is taken away. The new force is:
+- $\dfrac{3F}8$
+- $\dfrac F2$
+- $\dfrac F4$
+- $\dfrac{3F}4$
+= 1
+~ Identical spheres share charge equally on touching.
+> After A: each has $\dfrac q2$.
+> After B: $\dfrac12\left(q+\dfrac q2\right)=\dfrac{3q}4$.
+> Force: $\dfrac12\times\dfrac34F=\dfrac{3F}8$.
+! The third sphere already has charge when it touches B.
+@ pneet251-18|Motion in a straight line
+Buses leave X and Y every $T$ minutes in both directions at the same speed. A girl rides at $60$ km/h from X to Y. A bus passes her every $30$ min in her direction and every $10$ min from the front. $T$ and the speed of the buses are:
+- $15$ min and $120$ km/h
+- $10$ min and $90$ km/h
+- $25$ min and $100$ km/h
+- $9$ min and $40$ km/h
+= 1
+~ The gap between two buses is $vT$.
+> $vT=30(v-60)=10(v+60)$.
+> $v=120$ km/h.
+> $T=\dfrac{30\times60}{120}=15$ min.
+! Use relative speed: subtract for the same direction, add for the opposite one.
+@ pneet251-19|Kinetic theory
+An insulated box has two parts with a partition: $2$ L of gas ($5$ mol) at $1$ atm and $3$ L of gas ($4$ mol) at $2$ atm. The partition is removed. The final pressure is:
+- $1.6$ atm
+- $1.5$ atm
+- $1.4$ atm
+- $1.8$ atm
+= 1
+~ No heat or work enters, so the internal energy, which is proportional to $PV$, is conserved.
+> $P(2+3)=1\times2+2\times3$.
+> $P=\dfrac85=1.6$ atm.
+! The simple average $1.5$ ignores the volumes.
+@ pneet251-21|Alternating current
+A $220$ V, $50$ Hz source is joined in series with $R=20\ \Omega$, a capacitive reactance of $25\ \Omega$ and an inductive reactance of $45\ \Omega$. The current and its phase angle are about:
+- $7.8$ A and $45^\circ$
+- $7.8$ A and $30^\circ$
+- $15.6$ A and $45^\circ$
+- $15.6$ A and $30^\circ$
+= 1
+~ $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+> $Z=\sqrt{400+400}=28.3\ \Omega$, so $I=\dfrac{220}{28.3}\approx7.8$ A.
+> $\tan\phi=\dfrac{20}{20}=1$.
+! Subtract the reactances before squaring.
+@ pneet251-23|Waves and sound
+A pipe open at both ends has a fundamental frequency $f$. Half of its length is dipped upright in water. The fundamental frequency of its air column is now:
+- $f$
+- $2f$
+- $\dfrac f2$
+- $\dfrac{3f}4$
+= 1
+~ The water closes one end.
+> Open pipe: $f=\dfrac v{2L}$.
+> Closed pipe of length $\dfrac L2$: $\dfrac v{4(L/2)}=\dfrac v{2L}=f$.
+! Halving the length and closing one end cancel each other.
+@ pneet251-24|Oscillations
+Two equal masses P and Q hang from springs of constants $k_1$ and $k_2$. They oscillate with the same greatest speed. The ratio of amplitudes $\dfrac{A_Q}{A_P}$ is:
+- $\sqrt{\dfrac{k_1}{k_2}}$
+- $\sqrt{\dfrac{k_2}{k_1}}$
+- $\dfrac{k_1}{k_2}$
+- $\dfrac{k_2}{k_1}$
+= 1
+~ $v_{\max}=A\omega=A\sqrt{\dfrac km}$.
+> $A_Q\sqrt{k_2}=A_P\sqrt{k_1}$.
+! The stiffer spring has the smaller amplitude.
+@ pneet251-26|Kinetic theory
+A $30$ L cylinder holds $18.20$ mol of oxygen. After some gas is used, the gauge pressure is $11$ atm at $27^\circ$C. ($R=\dfrac{100}{12}$ J/mol K, $1$ atm $=1.01\times10^5$ Pa, molar mass $32$ g.) The mass used is about:
+- $0.116$ kg
+- $0.144$ kg
+- $0.156$ kg
+- $0.125$ kg
+= 1
+~ Gauge pressure leaves out the atmosphere, so the true pressure is $12$ atm.
+> $n=\dfrac{12\times1.01\times10^5\times0.03}{(100/12)\times300}=14.54$ mol.
+> Used: $18.20-14.54=3.66$ mol, or about $0.117$ kg.
+! With $11$ atm the answer would come out too large.
+@ pneet251-27|Ray optics
+Four identical thin convex lenses, each of power $p$ and magnification $m$, are placed in contact. The power and magnification of the set are:
+- $4p$ and $m^4$
+- $p^4$ and $4m$
+- $4p$ and $4m$
+- $p^4$ and $m^4$
+= 1
+~ Powers add and magnifications multiply.
+> $p+p+p+p=4p$.
+> $m\times m\times m\times m=m^4$.
+! Each lens magnifies the image made by the one before it.
+@ pneet251-28|Thermodynamics
+Gases A and B at the same pressure are in cylinders with pistons of radii $r_A$ and $r_B$. Equal heat is given to both at constant pressure. The pistons move $16$ cm and $9$ cm, and the changes in internal energy are equal. $\dfrac{r_A}{r_B}$ is:
+- $\dfrac34$
+- $\dfrac43$
+- $\dfrac{\sqrt3}2$
+- $\dfrac2{\sqrt3}$
+= 1
+~ Equal heat and equal $\Delta U$ mean equal work.
+> $P\pi r_A^2(16)=P\pi r_B^2(9)$.
+> $\dfrac{r_A}{r_B}=\dfrac34$.
+! The volume goes as the square of the radius.
+@ pneet251-32|Rotational motion
+The Sun turns once in $27$ days. If it grew to twice its radius, staying uniform and with no outside influence, it would turn once in about:
+- $108$ days
+- $54$ days
+- $27$ days
+- $13.5$ days
+= 1
+~ Angular momentum is conserved.
+> $I=\tfrac25MR^2$ becomes $4$ times as large.
+> The period is proportional to $I$, so it is $4\times27=108$ days.
+! The moment of inertia goes as the square of the radius.
+@ pneet251-33|Gravitation
+The radius of the orbit of Mars is about $4$ times that of Mercury. A Martian year is $687$ Earth days. A year on Mercury is about:
+- $86$ Earth days
+- $172$ Earth days
+- $43$ Earth days
+- $344$ Earth days
+= 1
+~ $T^2\propto r^3$.
+> $\dfrac{T_{Mars}}{T_{Merc}}=4^{3/2}=8$.
+> $\dfrac{687}8\approx86$.
+! The ratio of periods is not the ratio of radii.
+@ pneet251-35|Dual nature of matter
+A photon and an electron of mass $m$ have the same energy $E$ (non-relativistic electron). The ratio $\dfrac{\lambda_{photon}}{\lambda_{electron}}$ is:
+- $c\sqrt{\dfrac{2m}E}$
+- $\dfrac1c\sqrt{\dfrac E{2m}}$
+- $\sqrt{\dfrac E{2m}}$
+- $c\sqrt{2mE}$
+= 1
+~ The photon has $\lambda=\dfrac{hc}E$ and the electron $\lambda=\dfrac h{\sqrt{2mE}}$.
+> The ratio is $\dfrac{c\sqrt{2mE}}E=c\sqrt{\dfrac{2m}E}$.
+! The ratio must have no unit, which is a quick check.
+@ pneet251-37|Moving charges and magnetism
+An electron moving at $\dfrac c{100}$ enters a field of $9\times10^{-4}$ T at right angles. The electric field that keeps its path straight is ($c=3\times10^8$ m/s):
+- $2.7\times10^3$ V/m
+- $2.7\times10^5$ V/m
+- $3\times10^6$ V/m
+- $2.7\times10^{-3}$ V/m
+= 1
+~ The electric force must cancel the magnetic force.
+> $E=vB=3\times10^6\times9\times10^{-4}=2700$ V/m.
+! The mass and charge of the electron are not needed.
+@ pneet251-38|Electromagnetic waves
+A plane wave has $E_z=60\cos(5x+1.5\times10^9t)$ V/m. Its magnetic field in tesla is:
+- $B_y=2\times10^{-7}\cos(5x+1.5\times10^9t)$
+- $B_z=2\times10^{-7}\cos(5x+1.5\times10^9t)$
+- $B_y=60\cos(5x+1.5\times10^9t)$
+- $B_x=2\times10^{-7}\cos(5x+1.5\times10^9t)$
+= 1
+~ $B_0=\dfrac{E_0}c$, and $\vec B$ is at right angles to both $\vec E$ and the direction of travel.
+> $\dfrac{60}{3\times10^8}=2\times10^{-7}$ T.
+> The wave moves along $-x$ and $\vec E$ is along $z$, so $\vec B$ is along $y$.
+! $\vec B$ cannot be along the direction of travel.
+@ pneet251-42|Capacitors
+A parallel plate capacitor has plate separation $d$. Slabs of dielectric constant $K_1$ (thickness $\dfrac{3d}8$) and $K_2$ (thickness $\dfrac d2$) are put between the plates, and the rest is air. The capacitance becomes twice its value without slabs. If $K_1=1.25K_2$, then $K_1$ is about:
+- $2.67$
+- $1.60$
+- $2.00$
+- $1.33$
+= 1
+~ The slabs and the air gap are in series, so add $\dfrac{\text{thickness}}K$.
+> $\dfrac{3}{8K_1}+\dfrac1{2K_2}+\dfrac18=\dfrac12$.
+> $\dfrac1{K_2}=\dfrac{1.25}{K_1}$, so $\dfrac{0.375+0.625}{K_1}=\dfrac38$.
+> $K_1=\dfrac83$.
+! Leaving out the air gap of $\dfrac d8$ gives $2.00$.
+@ pneet251-43|Errors and measurement
+In a vernier callipers, $10$ vernier divisions equal $9$ main scale divisions, and a main scale division is $0.1$ cm. With the jaws closed, the vernier zero is at $+0.1$ cm. For a ball, the main scale reads $5$ cm and the $8$th vernier line coincides. The diameter is:
+- $4.98$ cm
+- $5.08$ cm
+- $5.18$ cm
+- $5.00$ cm
+= 1
+~ True reading $=$ observed reading $-$ zero error.
+> Least count $=0.1-0.09=0.01$ cm.
+> Observed: $5+0.08=5.08$ cm.
+> $5.08-0.1=4.98$ cm.
+! A positive zero error is subtracted.
+@ pneet251-44|Moving charges and magnetism
+Two circular copper loops with radii in the ratio $1:2$ each carry $2$ A. Their magnetic moments are in the ratio:
+- $1:4$
+- $1:2$
+- $1:8$
+- $4:1$
+= 1
+~ $M=I\pi r^2$.
+> The currents are equal, so the ratio is $1^2:2^2$.
+! The moment goes as the area, not the radius.
+@ cneet251-4|Chemical kinetics
+A reaction has $k=0.03$ s⁻¹. With $\log2=0.301$, the time for the concentration to fall from $7.2$ to $0.9$ mol/L is about:
+- $69.3$ s
+- $23.1$ s
+- $46.2$ s
+- $210$ s
+= 1
+~ The unit s⁻¹ shows a first-order reaction.
+> $\dfrac{7.2}{0.9}=8=2^3$, which is three half-lives.
+> $3\times\dfrac{0.693}{0.03}=69.3$ s.
+! $23.1$ s is one half-life only.
+@ cneet251-5|Chemical bonding
+Statement I: A diatomic molecule with bond order zero is quite stable.
+Statement II: As bond order increases, bond length increases.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ A higher bond order means a stronger and shorter bond.
+> Bond order zero means no net bonding, so the molecule does not exist.
+> Bond length falls as bond order rises.
+! Bond energy, not length, rises with bond order.
+@ cneet251-9|Redox reactions
+The oxidation states of K in $\mathrm{KO_2}$, O in $\mathrm{H_2O_2}$ and S in $\mathrm{H_2SO_4}$ are, in that order:
+- $+1,\ -1,\ +6$
+- $+4,\ -4,\ +6$
+- $+1,\ -2,\ +4$
+- $+2,\ -2,\ +6$
+= 1
+~ Alkali metals are always $+1$ in compounds.
+> In $\mathrm{H_2O_2}$: $2(+1)+2x=0$, so $x=-1$.
+> In $\mathrm{H_2SO_4}$: $2+x-8=0$, so $x=+6$.
+! In $\mathrm{KO_2}$ it is oxygen that has the unusual state $-\tfrac12$.
+@ cneet251-10|d- and f-block elements
+Match: A Haber process, B Wacker oxidation, C Wilkinson catalyst, D Ziegler catalyst with I Fe, II $\mathrm{PdCl_2}$, III $\mathrm{[(PPh_3)_3RhCl]}$, IV $\mathrm{TiCl_4}$ with $\mathrm{Al(CH_3)_3}$.
+- A-I, B-II, C-III, D-IV
+- A-I, B-II, C-IV, D-III
+- A-II, B-I, C-III, D-IV
+- A-I, B-IV, C-III, D-II
+= 1
+~ Start with Haber (iron) and Ziegler (titanium with aluminium).
+> Wacker oxidation turns ethene into ethanal with $\mathrm{PdCl_2}$.
+> Wilkinson's catalyst is a rhodium complex used in hydrogenation.
+! Do not swap the Wilkinson and Wacker catalysts.
+@ cneet251-11|p-block elements
+Statement I: Like nitrogen, which forms ammonia, arsenic forms arsine.
+Statement II: Antimony cannot form antimony pentoxide.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ All group 15 elements form hydrides of the type $\mathrm{EH_3}$.
+> $\mathrm{AsH_3}$ is arsine, so I is true.
+> $\mathrm{Sb_2O_5}$ is known, so II is false.
+! The $+5$ state gets weaker down the group, but antimony still has it.
+@ cneet251-12|d- and f-block elements
+Statement I: Ferromagnetism is an extreme form of paramagnetism.
+Statement II: $\mathrm{Cr^{2+}}$ $(Z=24)$ and $\mathrm{Nd^{3+}}$ $(Z=60)$ have the same number of unpaired electrons.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Write the configurations of the two ions.
+> $\mathrm{Cr^{2+}}$ is $3d^4$: four unpaired.
+> $\mathrm{Nd^{3+}}$ is $4f^3$: three unpaired.
+! Remove the $s$ electrons first.
+@ cneet251-14|p-block elements
+Match: A $\mathrm{XeO_3}$, B $\mathrm{XeF_2}$, C $\mathrm{XeOF_4}$, D $\mathrm{XeF_6}$ with I $sp^3d$, linear; II $sp^3$, pyramidal; III $sp^3d^3$, distorted octahedral; IV $sp^3d^2$, square pyramidal.
+- A-II, B-I, C-IV, D-III
+- A-II, B-I, C-III, D-IV
+- A-IV, B-II, C-III, D-I
+- A-I, B-II, C-IV, D-III
+= 1
+~ Count bonded atoms and lone pairs on xenon.
+> $\mathrm{XeO_3}$: $3+1$. $\mathrm{XeF_2}$: $2+3$. $\mathrm{XeOF_4}$: $5+1$. $\mathrm{XeF_6}$: $6+1$.
+! The lone pair spoils the regular octahedron in $\mathrm{XeF_6}$.
+@ cneet251-17|Chemical thermodynamics
+In kcal/mol, $\Delta_fH$ of $\mathrm{SO_4^{2-}(aq)}$ is $-216$ and of $\mathrm{BaSO_4(s)}$ is $-349$. The enthalpy of crystallisation of $\mathrm{BaSO_4}$ is $-4.5$. $\Delta_fH$ of $\mathrm{Ba^{2+}(aq)}$ is:
+- $-128.5$
+- $-133.0$
+- $-137.5$
+- $+128.5$
+= 1
+~ Crystallisation is $\mathrm{Ba^{2+}(aq)+SO_4^{2-}(aq)\to BaSO_4(s)}$.
+> $-4.5=-349-(x-216)$.
+> $x=-349+216+4.5=-128.5$.
+! Products minus reactants, with both ions as reactants.
+@ cneet251-20|Biomolecules
+Sugar X occurs in honey, is a keto sugar, has $\alpha$ and $\beta$ anomers and is laevorotatory. X is:
+- D-fructose
+- D-glucose
+- maltose
+- sucrose
+= 1
+~ The ketose among these is fructose.
+> It is laevorotatory although it belongs to the D series.
+! Glucose is also in honey, but it is an aldose and dextrorotatory.
+@ cneet251-22|Equilibrium
+For $\mathrm{A(g)\rightleftharpoons2B(g)}$ at $1000$ K the backward rate constant is $2500$ times the forward one. With $R=0.0831$ L atm/mol K, $K_p$ is about:
+- $0.033$
+- $0.021$
+- $83.1$
+- $2.077\times10^5$
+= 1
+~ $K_c=\dfrac{k_f}{k_b}$ and $K_p=K_c(RT)^{\Delta n}$.
+> $K_c=\dfrac1{2500}=4\times10^{-4}$.
+> $\Delta n=1$: $K_p=4\times10^{-4}\times83.1=0.033$.
+! Use forward over backward, not the other way.
+@ cneet251-23|Atomic structure
+For hydrogen, the ratio of the wavelength absorbed in $n=2\to3$ to that in $n=4\to6$ is:
+- $\dfrac14$
+- $\dfrac1{36}$
+- $\dfrac1{16}$
+- $\dfrac19$
+= 1
+~ $\dfrac1\lambda\propto\dfrac1{n_1^2}-\dfrac1{n_2^2}$.
+> $2\to3$: $\dfrac5{36}$. $4\to6$: $\dfrac5{144}$.
+> $\dfrac{\lambda_1}{\lambda_2}=\dfrac{36}{144}=\dfrac14$.
+! A larger energy gap means a shorter wavelength.
+@ cneet251-24|Electrochemistry
+A $0.050$ M monobasic weak acid has a molar conductivity of $90$ S cm² mol⁻¹. The limiting values for its ions are $349.6$ and $50.4$. Its degree of dissociation is:
+- $0.225$
+- $0.215$
+- $0.115$
+- $0.125$
+= 1
+~ $\alpha=\dfrac{\Lambda_m}{\Lambda_m^\circ}$.
+> $\Lambda_m^\circ=349.6+50.4=400$.
+> $\alpha=\dfrac{90}{400}=0.225$.
+! The concentration is not needed.
+@ cneet251-25|Solutions
+$5$ mol of liquid X and $10$ mol of liquid Y form a solution of vapour pressure $70$ torr. Pure X has $63$ torr and pure Y has $78$ torr. The solution:
+- shows a negative deviation from Raoult's law
+- shows a positive deviation from Raoult's law
+- is ideal
+- has a volume greater than the sum of the two volumes
+= 1
+~ Compare with the ideal value.
+> $\dfrac13\times63+\dfrac23\times78=73$ torr.
+> The real value, $70$ torr, is lower.
+! A larger volume goes with a positive deviation.
+@ cneet251-27|Coordination compounds
+Which are paramagnetic? (A) $\mathrm{[NiCl_4]^{2-}}$ (B) $\mathrm{Ni(CO)_4}$ (C) $\mathrm{[Ni(CN)_4]^{2-}}$ (D) $\mathrm{[Ni(H_2O)_6]^{2+}}$ (E) $\mathrm{Ni(PPh_3)_4}$
+- A and D only
+- B and E only
+- A, C and D only
+- A, D and E only
+= 1
+~ Find the oxidation state of Ni and the strength of the ligand.
+> B and E have $\mathrm{Ni(0)}$, $d^{10}$: no unpaired electron.
+> C is square planar $d^8$ with strong $\mathrm{CN^-}$: all paired.
+> A and D are $d^8$ with weak ligands: two unpaired.
+! Octahedral $d^8$ always has two unpaired electrons.
+@ cneet251-29|Atomic structure
+With $2.18\times10^{-18}$ J and $52.9$ pm as the energy size and radius for hydrogen, the first orbits of $\mathrm{He^+}$ and $\mathrm{Li^{2+}}$ have:
+- $-8.72\times10^{-18}$ J, $26.4$ pm and $-19.62\times10^{-18}$ J, $17.6$ pm
+- $-19.62\times10^{-18}$ J, $17.6$ pm and $-8.72\times10^{-18}$ J, $26.4$ pm
+- $-8.72\times10^{-18}$ J, $17.6$ pm and $-19.62\times10^{-18}$ J, $26.4$ pm
+- $-4.36\times10^{-18}$ J, $26.4$ pm and $-6.54\times10^{-18}$ J, $17.6$ pm
+= 1
+~ $E\propto Z^2$ and $r\propto\dfrac1Z$.
+> $\mathrm{He^+}$: $4\times2.18=8.72$ and $\dfrac{52.9}2=26.4$.
+> $\mathrm{Li^{2+}}$: $9\times2.18=19.62$ and $\dfrac{52.9}3=17.6$.
+! Square $Z$ for the energy, not for the radius.
+@ cneet251-31|Mole concept
+Dalton's atomic theory could not explain:
+- the law of gaseous volumes
+- the law of conservation of mass
+- the law of constant proportions
+- the law of multiple proportions
+= 1
+~ The theory spoke of atoms but not of molecules of elements.
+> Gay-Lussac's law of volumes needed Avogadro's idea of molecules.
+! The other three laws follow from Dalton's postulates.
+@ cneet251-33|Biomolecules
+Match: A Vitamin $\mathrm{B_{12}}$, B Vitamin D, C Vitamin $\mathrm{B_2}$, D Vitamin $\mathrm{B_6}$ with the deficiency: I cheilosis, II convulsions, III rickets, IV pernicious anaemia.
+- A-IV, B-III, C-I, D-II
+- A-II, B-III, C-I, D-IV
+- A-IV, B-III, C-II, D-I
+- A-I, B-III, C-II, D-IV
+= 1
+~ The surest pairs are vitamin D with rickets and $\mathrm{B_{12}}$ with pernicious anaemia.
+> Riboflavin ($\mathrm{B_2}$) deficiency causes cheilosis.
+> Pyridoxine ($\mathrm{B_6}$) deficiency causes convulsions.
+! $\mathrm{B_2}$ and $\mathrm{B_6}$ are easy to swap.
+@ cneet251-38|Organic purification
+Match: A $\mathrm{CHCl_3+C_6H_5NH_2}$, B crude oil, C glycerol from spent lye, D aniline and water with I distillation under reduced pressure, II steam distillation, III fractional distillation, IV simple distillation.
+- A-IV, B-III, C-I, D-II
+- A-IV, B-III, C-II, D-I
+- A-III, B-IV, C-I, D-II
+- A-II, B-III, C-I, D-IV
+= 1
+~ Choose by boiling points and by how the liquids mix.
+> Chloroform and aniline boil far apart: simple distillation.
+> Glycerol decomposes at its boiling point: reduced pressure.
+> Aniline is steam volatile and does not mix with water.
+! Crude oil has many fractions with close boiling points.
+@ cneet251-43|Equilibrium
+For $\mathrm{N_2(g)+O_2(g)\rightleftharpoons2NO(g)}$, $\Delta H=+180.7$ kJ/mol. More NO is obtained by: (A) higher temperature (B) lower temperature (C) more $\mathrm{N_2}$ (D) more $\mathrm{O_2}$.
+- A, C and D
+- B, C and D
+- A and D only
+- B and C only
+= 1
+~ Use Le Chatelier's principle.
+> The reaction takes in heat, so a higher temperature helps.
+> More of either reactant pushes it forward.
+! Pressure would have no effect, because the moles of gas are equal on both sides.
+@ bneet251-2|Biomolecules
+The protein part of an enzyme is called:
+- apoenzyme
+- prosthetic group
+- cofactor
+- coenzyme
+= 1
+~ A complete enzyme (holoenzyme) is a protein part with a non-protein part.
+> The protein part alone is the apoenzyme.
+> The cofactor is the non-protein part.
+! Coenzymes and prosthetic groups are kinds of cofactor.
+@ bneet251-3|Ecosystem
+Statement I: The primary source of energy in an ecosystem is solar energy.
+Statement II: The rate of production of organic matter during photosynthesis is called net primary productivity.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Net productivity is what is left after respiration.
+> The total rate of production in photosynthesis is gross primary productivity.
+> NPP $=$ GPP $-$ respiration.
+! Gross and net productivity are easy to mix up.
+@ bneet251-4|Sexual reproduction in flowering plants
+Statement I: A mature unfertilised embryo sac of a typical angiosperm is $8$-nucleate and $7$-celled.
+Statement II: The egg apparatus contains the two polar nuclei.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The egg apparatus is one egg cell with two synergids.
+> The two polar nuclei lie in the large central cell.
+> That is why eight nuclei make only seven cells.
+! The polar nuclei lie below the egg apparatus, not in it.
+@ bneet251-7|Chemical coordination and integration
+Match: A Progesterone, B Relaxin, C Melanocyte stimulating hormone, D Catecholamines with I Pars intermedia, II Ovary, III Adrenal medulla, IV Corpus luteum.
+- A-IV, B-II, C-I, D-III
+- A-II, B-IV, C-I, D-III
+- A-IV, B-II, C-III, D-I
+- A-III, B-II, C-IV, D-I
+= 1
+~ Start with catecholamines, which come from the adrenal medulla.
+> MSH comes from the pars intermedia of the pituitary.
+> The corpus luteum makes much progesterone, and the ovary releases relaxin late in pregnancy.
+! Adrenaline and noradrenaline come from the medulla, not the cortex.
+@ bneet251-11|Biotechnology and its applications
+Eli Lilly made human insulin with the help of genetically modified:
+- bacteria (E. coli)
+- yeast
+- virus
+- fungus
+= 1
+~ In $1983$ the company prepared DNA sequences for chains A and B.
+> They were put in plasmids of E. coli.
+> The chains were made separately and joined by disulphide bonds.
+! The two chains were not made as one protein.
+@ bneet251-14|Molecular basis of inheritance
+Match: A Hershey and Chase, B Euchromatin, C Griffith, D Heterochromatin with I Streptococcus pneumoniae, II densely packed, dark-stained, III loosely packed, light-stained, IV proof of DNA as genetic material.
+- A-IV, B-III, C-I, D-II
+- A-IV, B-II, C-I, D-III
+- A-I, B-III, C-IV, D-II
+- A-III, B-IV, C-II, D-I
+= 1
+~ Euchromatin is the active, loose form.
+> Hershey and Chase used bacteriophages labelled with $\mathrm{{}^{32}P}$ and $\mathrm{{}^{35}S}$.
+> Griffith found transformation in Streptococcus pneumoniae.
+! Griffith did not show that the transforming substance was DNA.
+@ bneet251-16|Animal kingdom
+In the frog, the renal portal system links the:
+- kidney and the lower part of the body
+- liver and the intestine
+- liver and the kidney
+- kidney and the intestine
+= 1
+~ A portal system starts and ends in capillaries.
+> Blood from the hind part of the body goes through the kidneys on its way to the heart.
+! The link between liver and intestine is the hepatic portal system.
+@ bneet251-18|Biotechnology: principles and processes
+After $n$ cycles of PCR, the number of copies made from one DNA molecule is:
+- $2^n$
+- $n^2$
+- $2n$
+- $2n+1$
+= 1
+~ Each cycle doubles the number of copies.
+> $1\to2\to4\to8\to\dots$
+> About $30$ cycles give nearly a billion copies.
+! Doubling each time gives a power of $2$, not a multiple of it.
+@ bneet251-26|Chemical coordination and integration
+Which hormone is released by the pituitary but made in the hypothalamus?
+- antidiuretic hormone
+- luteinising hormone
+- follicle stimulating hormone
+- prolactin
+= 1
+~ The posterior pituitary only stores and releases hormones.
+> ADH (vasopressin) and oxytocin are made in the hypothalamus and travel down axons.
+! The other three are made by the anterior pituitary.
+@ bneet251-29|Human reproduction
+Match the parts of a sperm: A Head, B Middle piece, C Acrosome, D Tail with I enzymes, II motility, III energy, IV genetic material.
+- A-IV, B-III, C-I, D-II
+- A-IV, B-III, C-II, D-I
+- A-III, B-IV, C-II, D-I
+- A-III, B-II, C-I, D-IV
+= 1
+~ Link each part with what it holds.
+> The head has the haploid nucleus, and the middle piece has many mitochondria.
+> The acrosome has enzymes that help in entering the ovum.
+! The acrosome is a cap on the head, not the head itself.
+@ bneet251-31|Microbes in human welfare
+Which of these cannot fix nitrogen?
+- Volvox
+- Azotobacter
+- Anabaena
+- Nostoc
+= 1
+~ Only prokaryotes can fix nitrogen.
+> Azotobacter is a free-living bacterium. Anabaena and Nostoc are cyanobacteria.
+> Volvox is a green alga, which is a eukaryote.
+! Being green and aquatic does not make an organism a nitrogen fixer.
+@ bneet251-33|Organisms and populations
+Who is known as the Father of Ecology in India?
+- Ramdeo Misra
+- M. S. Swaminathan
+- S. R. Kashyap
+- Birbal Sahni
+= 1
+~ He set up teaching and research in ecology at Banaras Hindu University.
+> His work led to the National Committee for Environmental Planning and Coordination.
+! Swaminathan is known for the Green Revolution, and Kashyap for bryophytes.
+@ bneet251-36|Chemical coordination and integration
+Match: A Heart, B Kidney, C Gastro-intestinal tract, D Adrenal cortex with I erythropoietin, II aldosterone, III atrial natriuretic factor, IV secretin.
+- A-III, B-I, C-IV, D-II
+- A-I, B-III, C-IV, D-II
+- A-III, B-I, C-II, D-IV
+- A-II, B-I, C-III, D-IV
+= 1
+~ "Atrial" points to the heart.
+> The kidney makes erythropoietin, which starts red blood cell formation.
+> Secretin acts on the pancreas, and aldosterone is a mineralocorticoid.
+! Aldosterone acts on the kidney, but the adrenal cortex makes it.
+@ bneet251-40|Plant kingdom
+Match: A Pteridophyte, B Bryophyte, C Angiosperm, D Gymnosperm with I Salvia, II Ginkgo, III Polytrichum, IV Salvinia.
+- A-IV, B-III, C-I, D-II
+- A-I, B-III, C-IV, D-II
+- A-III, B-IV, C-I, D-II
+- A-IV, B-III, C-II, D-I
+= 1
+~ Salvinia is a water fern and Salvia is a flowering plant.
+> Polytrichum is a moss. Ginkgo is a gymnosperm.
+! Two of the names differ by only a few letters.
+@ bneet251-47|Human health and disease
+After they mature in the primary lymphoid organs, lymphocytes move to the secondary ones. These are: (A) thymus (B) bone marrow (C) spleen (D) lymph nodes (E) Peyer's patches.
+- C, D and E only
+- A, B and C only
+- B, C and D only
+- A, D and E only
+= 1
+~ Lymphocytes form and mature in the bone marrow and thymus.
+> These two are the primary lymphoid organs.
+> In the secondary organs they meet antigens and multiply.
+! The thymus is primary, although it lies near lymph nodes.
+@ bneet251-48|Biodiversity and conservation
+Match: A The Evil Quartet, B Ex situ conservation, C Lantana camara, D Dodo with I cryopreservation, II alien species invasion, III causes of biodiversity loss, IV extinction.
+- A-III, B-I, C-II, D-IV
+- A-III, B-II, C-I, D-IV
+- A-I, B-III, C-II, D-IV
+- A-III, B-I, C-IV, D-II
+= 1
+~ The Evil Quartet is the set of four main causes of biodiversity loss.
+> Frozen gametes are kept away from the natural home, which is ex situ.
+> Lantana is an invasive weed, and the dodo died out in Mauritius.
+! Ex situ means outside the natural habitat.
+@ bneet251-49|Sexual reproduction in flowering plants
+How many meiotic and mitotic divisions take a megaspore mother cell to a mature female gametophyte in most angiosperms?
+- $1$ meiosis and $3$ mitoses
+- $1$ meiosis and $2$ mitoses
+- $2$ meioses and $3$ mitoses
+- no meiosis and $2$ mitoses
+= 1
+~ One meiosis gives four megaspores, and one of them works.
+> Its nucleus divides three times: $1\to2\to4\to8$.
+! Count the nuclear divisions, not the number of cells.
+@ bneet251-53|Cell: the unit of life
+Which statements about ribosomes are correct? (A) Eukaryotes have 80S and prokaryotes 70S ribosomes. (B) Each ribosome has two subunits. (C) 80S has 60S and 40S, and 70S has 50S and 30S. (D) 80S has 60S and 20S, and 70S has 50S and 20S.
+- A, B and C only
+- A, B and D only
+- B and D only
+- A and D only
+= 1
+~ S values do not simply add up.
+> $60$S and $40$S together make $80$S. $50$S and $30$S make $70$S.
+! Sedimentation depends on shape as well as mass, so do not expect $60+20$.
+@ bneet251-56|Plant kingdom
+Arrange the stages in a pteridophyte's life cycle, starting from the sporophyte: (A) prothallus (B) meiosis in spore mother cells (C) fertilisation (D) formation of archegonia and antheridia (E) antherozoids reach the archegonia in water.
+- B, A, D, E, C
+- B, A, E, D, C
+- D, E, C, A, B
+- E, D, C, B, A
+= 1
+~ Spores grow into the gametophyte, which then makes gametes.
+> Meiosis gives spores, and a spore gives the prothallus.
+> The prothallus bears the sex organs. Antherozoids swim, and then fertilisation takes place.
+! Water is needed before fertilisation, not after it.
+@ bneet251-57|Biotechnology: principles and processes
+In blue-white selection with a chromogenic substrate:
+Statement I: Blue colonies have the DNA insert and are recombinant.
+Statement II: Colonies without blue colour have the insert and are recombinant.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The insert breaks the gene for $\beta$-galactosidase.
+> Without the enzyme no blue colour forms (insertional inactivation).
+> So recombinant colonies are colourless.
+! Blue shows that the gene is still intact.
+@ bneet251-63|Ecosystem
+Statement I: Energy in an ecosystem flows one way, from the sun to producers and then to consumers.
+Statement II: Ecosystems are exempt from the second law of thermodynamics.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Energy is lost as heat at every step.
+> So ecosystems need a constant supply of energy to work against disorder.
+> This is just what the second law says.
+! Nutrients are recycled. Energy is not.
+@ bneet251-67|Photosynthesis in higher plants
+Match the pigments with their colour in a chromatogram: A Chlorophyll $a$, B Chlorophyll $b$, C Xanthophylls, D Carotenoids with I yellow-green, II yellow, III blue-green, IV yellow to yellow-orange.
+- A-III, B-I, C-II, D-IV
+- A-I, B-III, C-II, D-IV
+- A-III, B-II, C-I, D-IV
+- A-I, B-IV, C-III, D-II
+= 1
+~ Chlorophyll $a$ is bright or blue-green.
+> Chlorophyll $b$ is yellow-green and xanthophylls are yellow.
+! Chlorophylls $a$ and $b$ are easy to swap.
+@ bneet251-68|Molecular basis of inheritance
+Who suggested that a code of three nucleotides stands for one amino acid?
+- George Gamow
+- Francis Crick
+- Har Gobind Khorana
+- Marshall Nirenberg
+= 1
+~ Four bases must code for $20$ amino acids.
+> $4^2=16$ is too few, but $4^3=64$ is enough.
+> Gamow, a physicist, put forward this argument.
+! Khorana and Nirenberg later worked out the codons.
+@ bneet251-71|Cell: the unit of life
+Which infolding of the membrane helps a prokaryotic cell in wall formation, DNA replication and respiration?
+- mesosome
+- chromatophore
+- cristae
+- endoplasmic reticulum
+= 1
+~ It is an extension of the plasma membrane into the cell.
+> It may take the form of vesicles, tubules or lamellae.
+! Cristae belong to mitochondria, which prokaryotes do not have.
+@ bneet251-79|Evolution
+Sweet potato (a root) and potato (a stem) are an example of:
+- analogous organs and convergent evolution
+- homologous organs and divergent evolution
+- analogous organs and divergent evolution
+- homologous organs and convergent evolution
+= 1
+~ They have the same function but different origins.
+> Different structures that come to do the same work are analogous.
+> This is the result of convergent evolution.
+! Homologous organs have the same origin but different functions.
+@ bneet251-80|Plant growth and development
+Which hormone promotes the movement of nutrients and delays ageing of leaves?
+- cytokinin
+- abscisic acid
+- ethylene
+- gibberellin
+= 1
+~ Cytokinins are made where cells divide quickly.
+> They help in forming new leaves and chloroplasts, and they keep leaves green longer.
+! Ethylene and abscisic acid speed up ageing of leaves.
+@ bneet251-82|Biomolecules
+An enzyme speeds up $\mathrm{S-G+S'\to S+S'-G}$, where G is a group other than hydrogen. It is a:
+- transferase
+- hydrolase
+- lyase
+- ligase
+= 1
+~ The reaction moves a group from one substrate to another.
+> Transfer of hydrogen or electrons would need an oxidoreductase.
+! Ligases join two molecules. They do not swap a group.
+@ bneet251-83|Biotechnology: principles and processes
+Statement I: DNA fragments taken from a gel after electrophoresis can be used to build recombinant DNA.
+Statement II: Smaller fragments move farther towards the anode, and larger ones stay near the wells.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ DNA is negatively charged and moves to the anode through the pores of the gel.
+> Small fragments pass more easily, so they go farther.
+> The cut-out bands are purified (elution) and joined to vectors.
+! The distance depends on size, since all fragments have a similar charge per length.
+@ bneet251-85|Principles of inheritance and variation
+R (round) and Y (yellow) assort independently, with r wrinkled and y green. RRYY is crossed with rryy. The phenotypic ratio in $\mathrm{F_2}$ is:
+- $9:3:3:1$
+- $3:1$
+- $1:2:1$
+- $9:7$
+= 1
+~ It is an ordinary dihybrid cross.
+> $(3\text{ round}:1\text{ wrinkled})\times(3\text{ yellow}:1\text{ green})=9:3:3:1$.
+! $9:7$ needs gene interaction, which is not the case here.
+@ bneet251-89|Breathing and exchange of gases
+Match: A Emphysema, B Angina pectoris, C Glomerulonephritis, D Tetany with I rapid muscle spasms from low $\mathrm{Ca^{2+}}$, II damaged alveolar walls, III acute chest pain from lack of oxygen in heart muscle, IV inflamed glomeruli.
+- A-II, B-III, C-IV, D-I
+- A-III, B-II, C-IV, D-I
+- A-II, B-III, C-I, D-IV
+- A-IV, B-III, C-II, D-I
+= 1
+~ The names give the organs: glomerulo- for the kidney, and pectoris for the chest.
+> Emphysema is mainly caused by smoking and reduces the surface for gas exchange.
+> Tetany is a muscle disorder.
+! Angina is not a heart attack, but a warning of poor blood supply.
