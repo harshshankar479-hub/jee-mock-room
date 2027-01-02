@@ -1,0 +1,346 @@
+# JEE Main 2021 · 27 Aug, Shift 1
+@ m2108271-1|Coordinate geometry
+$A$ is the fixed point $(0,6)$ and $B(2t,0)$ moves along the $x$-axis. $M$ is the midpoint of $AB$, and the perpendicular bisector of $AB$ cuts the $y$-axis at $C$. What is the locus of the midpoint $P$ of $MC$?
+- $2x^2+3y-9=0$
+- $3x^2+2y-6=0$
+- $2x^2-3y+9=0$
+- $3x^2-2y-6=0$
+= 1
+~ Write $M$ and $C$ in terms of $t$, then remove $t$ from the midpoint.
+> $M=(t,3)$ and the slope of $AB$ is $-\dfrac3t$, so the bisector has slope $\dfrac t3$.
+> The bisector is $y-3=\dfrac t3(x-t)$. At $x=0$, $C=\left(0,\,3-\dfrac{t^2}{3}\right)$.
+> $P=\left(\dfrac t2,\,3-\dfrac{t^2}{6}\right)$, so $t=2x$ and $y=3-\dfrac{2x^2}{3}$.
+> The locus is $2x^2+3y-9=0$.
+! Stopping at the locus of $C$ or $M$. The question asks for the midpoint of $MC$.
+@ m2108271-2|Differential equations
+The curve $y=f(x)$ passes through $(2,2)$ and satisfies $f(x)+x f'(x)=x^2$ for $x>0$. Which equation does it satisfy?
+- $x^3=3xy+4$
+- $x^3+3xy=20$
+- $x^3=3xy-4$
+- $x^2=2xy-4$
+= 3
+~ The left side is the derivative of $xy$.
+> $\dfrac{d}{dx}(xy)=x^2$, so $xy=\dfrac{x^3}{3}+C$.
+> At $(2,2)$: $4=\dfrac83+C$, so $C=\dfrac43$.
+> $3xy=x^3+4$, that is $x^3=3xy-4$.
+! A sign slip with the constant. Check the answer with the point $(2,2)$: $8=12-4$.
+@ m2108271-3|Conic sections
+Real numbers $x$ and $y$ satisfy $x^2+9y^2-4x+3=0$. In which intervals do $x$ and $y$ lie?
+- $x\in[1,3]$ and $y\in[1,3]$
+- $x\in[1,3]$ and $y\in\left[-\dfrac13,\dfrac13\right]$
+- $x\in\left[-\dfrac13,\dfrac13\right]$ and $y\in[1,3]$
+- $x\in[-1,1]$ and $y\in\left[-\dfrac13,\dfrac13\right]$
+= 2
+~ Complete the square. Each squared part can be at most the constant on the right.
+> $(x-2)^2+9y^2=1$.
+> $(x-2)^2\le1$ gives $1\le x\le3$.
+> $9y^2\le1$ gives $-\dfrac13\le y\le\dfrac13$.
+! Forgetting the shift of the centre to $(2,0)$.
+@ m2108271-4|Application of derivatives
+A wire $20$ m long is cut into two pieces. One is bent into a square and the other into a regular hexagon. What side of the hexagon, in metres, makes the total area least?
+- $\dfrac{5}{2+\sqrt3}$
+- $\dfrac{10}{2+3\sqrt3}$
+- $\dfrac{5}{3+\sqrt3}$
+- $\dfrac{10}{3+2\sqrt3}$
+= 4
+~ Write the total area in terms of the hexagon side and set its derivative to zero.
+> Let the sides be $a$ (square) and $b$ (hexagon): $4a+6b=20$, so $a=5-\dfrac{3b}{2}$.
+> Area $=\left(5-\dfrac{3b}{2}\right)^2+\dfrac{3\sqrt3}{2}b^2$.
+> The derivative is $-3\left(5-\dfrac{3b}{2}\right)+3\sqrt3\,b=0$, so $b\left(\dfrac32+\sqrt3\right)=5$.
+> $b=\dfrac{10}{3+2\sqrt3}$. The area is a quadratic in $b$ that opens upward, so this is the minimum.
+! Using $\dfrac{\sqrt3}{4}b^2$ for the hexagon. It is made of six such triangles.
+@ m2108271-5|Application of derivatives
+How many distinct real roots does $3x^4+4x^3-12x^2+4=0$ have?
+= 4
+~ Find the turning points and count the sign changes between them.
+> $f'(x)=12x^3+12x^2-24x=12x(x+2)(x-1)$, so the turning points are $x=-2,0,1$.
+> $f(-2)=-28$, $f(0)=4$ and $f(1)=-1$, and $f\to\infty$ at both ends.
+> The signs run $+,-,+,-,+$, so there are $4$ real roots.
+! Counting turning points instead of sign changes.
+@ m2108271-6|Statistics
+For an odd natural number $n$, the variance of $1,2,3,\dots,n$ is $14$. Find $n$.
+= 13
+~ The variance of the first $n$ natural numbers is $\dfrac{n^2-1}{12}$.
+> $\dfrac{n^2-1}{12}=14$ gives $n^2=169$.
+> $n=13$.
+! Using $\dfrac{n^2-1}{6}$, or the formula for the mean.
+@ m2108271-7|Permutations and combinations
+A palindrome reads the same in both directions, for example $285582$. How many six-digit palindromes are divisible by $55$?
+= 100
+~ A number is divisible by $55$ when it is divisible by both $5$ and $11$.
+> Write the number as $abccba$. Its alternating digit sum is $a-b+c-c+b-a=0$, so it is always divisible by $11$.
+> For $5$, the last digit $a$ is $0$ or $5$. It is also the first digit, so $a=5$.
+> $b$ and $c$ are free: $10\times10=100$.
+! Allowing $a=0$, which would not give a six-digit number.
+@ p2108271-1|Electrostatics
+A thin disc of radius $R$ in the $xy$-plane, centred at the origin, has uniform surface charge density $\sigma$. What is the electric field on the $z$-axis at distance $Z$ from the origin?
+- $\dfrac{\sigma}{2\varepsilon_0}\left(1+\dfrac{Z}{\sqrt{Z^2+R^2}}\right)$
+- $\dfrac{\sigma}{2\varepsilon_0}\left(1-\dfrac{Z}{\sqrt{Z^2+R^2}}\right)$
+- $\dfrac{2\varepsilon_0}{\sigma}\left(\dfrac{1}{\sqrt{Z^2+R^2}}+Z\right)$
+- $\dfrac{\sigma}{2\varepsilon_0}\left(\dfrac{1}{Z^2+R^2}+\dfrac{1}{Z^2}\right)$
+= 2
+~ Add up the axial fields of thin rings that make up the disc.
+> A ring of radius $r$ has charge $\sigma\,2\pi r\,dr$ and gives $dE=\dfrac{\sigma Zr\,dr}{2\varepsilon_0(Z^2+r^2)^{3/2}}$.
+> Integrating from $0$ to $R$: $E=\dfrac{\sigma Z}{2\varepsilon_0}\left[\dfrac1Z-\dfrac{1}{\sqrt{Z^2+R^2}}\right]$.
+> $E=\dfrac{\sigma}{2\varepsilon_0}\left(1-\dfrac{Z}{\sqrt{Z^2+R^2}}\right)$.
+! Not testing the limits. As $Z\to0$ it must become $\dfrac{\sigma}{2\varepsilon_0}$, and far away it must vanish.
+@ p2108271-2|Electromagnetic waves
+$E$ is electric field strength and $H$ is magnetising field strength. What is the unit of $\dfrac EH$?
+- mho
+- joule
+- ohm
+- newton
+= 3
+~ Write the units of both and simplify.
+> $E$ is in V/m and $H$ is in A/m.
+> $\dfrac EH$ is in $\dfrac{\mathrm V}{\mathrm A}$, which is the ohm.
+! Confusing $H$ with $B$. The ratio $\dfrac EB$ has the unit of speed.
+@ p2108271-3|Mechanical properties of fluids
+A balloon can carry a total load of $185$ kg at normal pressure and $27\ ^\circ$C. What total load can it carry where the barometer reads $45$ cm of Hg and the temperature is $-7\ ^\circ$C? Its volume stays the same.
+- $219.07$ kg
+- $123.54$ kg
+- $181.46$ kg
+- $102.24$ kg
+= 2
+~ The load equals the mass of displaced air, so it varies as the density of air, $\dfrac PT$.
+> $\dfrac{m_2}{m_1}=\dfrac{P_2}{P_1}\cdot\dfrac{T_1}{T_2}=\dfrac{45}{76}\times\dfrac{300}{266}=0.6678$.
+> $m_2=185\times0.6678=123.54$ kg.
+! Turning the temperature ratio upside down, or leaving the temperatures in celsius.
+@ p2108271-4|Ray optics
+An object lies beyond the centre of curvature $C$ of a concave mirror, on its axis. Measured from $C$, the object is at distance $d_1$ and its image is at distance $d_2$. Find the radius of curvature.
+- $\dfrac{2d_1d_2}{d_1-d_2}$
+- $\dfrac{2d_1d_2}{d_1+d_2}$
+- $\dfrac{d_1d_2}{d_1-d_2}$
+- $\dfrac{d_1d_2}{d_1+d_2}$
+= 1
+~ Change to distances from the mirror, then use the mirror formula.
+> The object is at $R+d_1$. The image lies between focus and centre, at $R-d_2$.
+> $\dfrac{1}{R+d_1}+\dfrac{1}{R-d_2}=\dfrac2R$.
+> $R(2R+d_1-d_2)=2(R+d_1)(R-d_2)$, which simplifies to $R(d_1-d_2)=2d_1d_2$.
+> $R=\dfrac{2d_1d_2}{d_1-d_2}$.
+! Adding $d_2$ to $R$. The image of such an object is on the mirror's side of $C$.
+@ p2108271-5|Rotational motion
+A uniform square plate has mass $M$ and side $l$. Find its moment of inertia about an axis through one corner, perpendicular to the plate.
+- $\dfrac{Ml^2}{6}$
+- $Ml^2$
+- $\dfrac{Ml^2}{12}$
+- $\dfrac23Ml^2$
+= 4
+~ Start from the centre and use the parallel axis theorem.
+> $I_{cm}=\dfrac{M(l^2+l^2)}{12}=\dfrac{Ml^2}{6}$.
+> The corner is at distance $\dfrac{l}{\sqrt2}$ from the centre, so add $\dfrac{Ml^2}{2}$.
+> $I=\dfrac{Ml^2}{6}+\dfrac{Ml^2}{2}=\dfrac23Ml^2$.
+! Using $\dfrac l2$ as the distance. That reaches the middle of a side, not a corner.
+@ p2108271-6|Thermal properties
+An ideal gas expands so that $PT^3$ stays constant. What is its coefficient of volume expansion at temperature $T$?
+- $\dfrac1T$
+- $\dfrac2T$
+- $\dfrac3T$
+- $\dfrac4T$
+= 4
+~ The coefficient is $\gamma=\dfrac1V\dfrac{dV}{dT}$ along the given process.
+> $P=\dfrac{nRT}{V}$, so $PT^3=$ constant means $\dfrac{T^4}{V}=$ constant.
+> $V\propto T^4$, so $\dfrac{dV}{V}=4\,\dfrac{dT}{T}$.
+> $\gamma=\dfrac4T$.
+! Giving $\dfrac1T$, which is true only at constant pressure.
+@ p2108271-7|Dual nature of matter
+In a photoelectric experiment the intensity of the light is increased and its frequency is kept the same. What happens? (The frequency is above the threshold.)
+- The maximum kinetic energy rises and the photocurrent stays the same
+- The photocurrent rises and the maximum kinetic energy stays the same
+- Both rise
+- Neither changes
+= 2
+~ Intensity fixes the number of photons; frequency fixes the energy of each one.
+> More photons each second release more electrons each second, so the saturation current rises.
+> $K_{max}=h\nu-\phi$ has no intensity in it, so it does not change.
+! Thinking that brighter light gives faster electrons.
+@ p2108271-8|Moving charges and magnetism
+Two ions have masses $4$ amu and $16$ amu and charges $+2e$ and $+3e$. They enter a uniform magnetic field at right angles to it with the same kinetic energy. Which statement is correct?
+- The lighter ion is deflected more
+- The lighter ion is deflected less
+- Both are deflected equally
+- Neither ion is deflected
+= 1
+~ The path radius is $r=\dfrac{\sqrt{2mK}}{qB}$; a smaller radius means more deflection.
+> With the same $K$ and $B$, $r\propto\dfrac{\sqrt m}{q}$.
+> Lighter ion: $\dfrac{\sqrt4}{2}=1$. Heavier ion: $\dfrac{\sqrt{16}}{3}=\dfrac43$.
+> The lighter ion has the smaller radius, so it bends more.
+! Looking only at the charge. The larger charge belongs to the much heavier ion.
+@ p2108271-9|Mechanical properties of fluids
+In an oil drop experiment, an uncharged drop of radius $2.0\times10^{-5}$ m and density $1.2\times10^3\ \mathrm{kg/m^3}$ falls at terminal speed in air of viscosity $1.8\times10^{-5}\ \mathrm{N\,s/m^2}$. Neglect buoyancy and take $g=9.8\ \mathrm{m/s^2}$. What is the viscous force on it?
+- $1.8\times10^{-10}$ N
+- $5.8\times10^{-10}$ N
+- $3.9\times10^{-10}$ N
+- $3.8\times10^{-11}$ N
+= 3
+~ At terminal speed the viscous force equals the weight.
+> Volume $=\dfrac43\pi(2\times10^{-5})^3=3.35\times10^{-14}\ \mathrm{m^3}$.
+> $F=3.35\times10^{-14}\times1.2\times10^3\times9.8=3.9\times10^{-10}$ N.
+! Working out the terminal speed first. It is not needed, and neither is the viscosity.
+@ p2108271-10|Electromagnetic waves
+In a medium an electromagnetic wave has $E=50\sin(500x-10\times10^{10}t)$ V/m, in SI units. Find its speed in terms of $c=3\times10^8$ m/s.
+- $\dfrac c2$
+- $\dfrac23c$
+- $\dfrac32c$
+- $c$
+= 2
+~ For a wave $\sin(kx-\omega t)$ the speed is $\dfrac{\omega}{k}$.
+> $v=\dfrac{10\times10^{10}}{500}=2\times10^8$ m/s.
+> $\dfrac vc=\dfrac23$.
+! Writing $\dfrac k\omega$, or picking $\dfrac32c$, which is faster than light in vacuum.
+@ p2108271-11|Current electricity
+Five identical cells, each of emf $5$ V and internal resistance $1\ \Omega$, are joined to a resistor $R$ first all in series and then all in parallel. The current through $R$ is the same both times. Find $R$ in ohms.
+= 1
+~ Write the current for each grouping and set them equal.
+> Series: $I=\dfrac{25}{R+5}$. Parallel: $I=\dfrac{5}{R+\frac15}$.
+> $25\left(R+\dfrac15\right)=5(R+5)$, so $25R+5=5R+25$.
+> $R=1\ \Omega$.
+! Adding the emfs in the parallel case. There the emf is still $5$ V.
+@ p2108271-12|Moving charges and magnetism
+A wire of length $24a$ and resistance $R$ is wound into a coil in the shape of an equilateral triangle of side $a$, and then rewound into a square of side $a$. Each time it is joined to the same source $V_0$. Find the ratio of the magnetic moments, triangle to square.
+- $1:3$
+- $1:\sqrt3$
+- $\sqrt3:4$
+- $1:2$
+= 2
+~ The magnetic moment is $NIA$, and the number of turns depends on the shape.
+> The triangle has $\dfrac{24a}{3a}=8$ turns and the square has $\dfrac{24a}{4a}=6$.
+> The resistance is the same, so the current is the same.
+> Ratio $=\dfrac{8\times\frac{\sqrt3}{4}a^2}{6\times a^2}=\dfrac{2\sqrt3}{6}=\dfrac{1}{\sqrt3}$.
+! Forgetting the number of turns, which gives $\sqrt3:4$.
+@ p2108271-13|Current electricity
+$n$ equal resistors of $10\ \Omega$ in series are joined to a battery of emf $20$ V and internal resistance $10\ \Omega$, and the current is $I$. With the same resistors in parallel across the same battery, the current is $20I$. Find $n$.
+= 20
+~ Write both currents and take the ratio.
+> Series: $I=\dfrac{20}{10n+10}$. Parallel: $I'=\dfrac{20}{\frac{10}{n}+10}$.
+> $\dfrac{I'}{I}=\dfrac{10(n+1)}{\frac{10(n+1)}{n}}=n$.
+> So $n=20$.
+! Leaving out the internal resistance, which would make the ratio $n^2$.
+@ p2108271-14|Heat transfer
+Rod $CD$ has thermal resistance $10.0\ \mathrm{K/W}$. Its end $C$ is joined to the midpoint of an identical rod $AB$. Ends $A$, $B$ and $D$ are kept at $200\ ^\circ$C, $100\ ^\circ$C and $125\ ^\circ$C. Find the heat current in $CD$ in watts.
+= 2
+~ At the junction the heat flowing in equals the heat flowing out.
+> Each half of $AB$ has resistance $5\ \mathrm{K/W}$. Let the junction be at $T$.
+> $\dfrac{200-T}{5}+\dfrac{100-T}{5}=\dfrac{T-125}{10}$.
+> $600-4T=T-125$, so $T=145\ ^\circ$C.
+> Heat current in $CD=\dfrac{145-125}{10}=2$ W.
+! Taking the junction at $150\ ^\circ$C. Joining $CD$ draws heat away and lowers it.
+@ p2108271-15|Work, energy and power
+Persons $A$ and $B$ move a body through the same distance, pulling at $45^\circ$ and $60^\circ$ to the displacement. They do equal work. Find $F_A:F_B$.
+- $\sqrt2:1$
+- $1:2$
+- $1:\sqrt2$
+- $\sqrt3:\sqrt2$
+= 3
+~ Work is $Fd\cos\theta$, and it is equal for both.
+> $F_A\cos45^\circ=F_B\cos60^\circ$.
+> $\dfrac{F_A}{F_B}=\dfrac{1/2}{1/\sqrt2}=\dfrac{1}{\sqrt2}$.
+! Inverting the ratio. The person pulling at the larger angle needs the larger force.
+@ c2108271-1|d- and f-block elements
+What is the nature of the oxides $\mathrm{V_2O_3}$ and $\mathrm{CrO}$?
+- Both are acidic
+- $\mathrm{V_2O_3}$ is amphoteric and $\mathrm{CrO}$ is basic
+- $\mathrm{V_2O_3}$ is basic and $\mathrm{CrO}$ is amphoteric
+- Both are basic
+= 4
+~ Oxides of a transition metal in a low oxidation state are basic.
+> Vanadium is $+3$ in $\mathrm{V_2O_3}$, which is basic. $\mathrm{V_2O_5}$ is the amphoteric oxide.
+> Chromium is $+2$ in $\mathrm{CrO}$, which is basic. $\mathrm{Cr_2O_3}$ is amphoteric and $\mathrm{CrO_3}$ is acidic.
+! Mixing up $\mathrm{CrO}$ with $\mathrm{Cr_2O_3}$.
+@ c2108271-2|Alcohols, phenols and ethers
+Assertion: ethyl phenyl ether can be made by Williamson synthesis. Reason: bromobenzene reacts with sodium ethoxide to give ethyl phenyl ether. Choose the correct statement.
+- Both are true and the reason explains the assertion
+- Both are true but the reason does not explain the assertion
+- The assertion is true, the reason is false
+- The assertion is false, the reason is true
+= 3
+~ Williamson synthesis is an $\mathrm{S_N2}$ reaction, so the halide must be an alkyl halide.
+> Sodium phenoxide and bromoethane give ethyl phenyl ether, so the assertion is true.
+> In bromobenzene the C–Br bond has partial double bond character, and the ring blocks attack from behind. It does not react with sodium ethoxide under these conditions.
+> So the reason is false.
+! Thinking that either half of an ether can come from the halide.
+@ c2108271-3|p-block elements
+What oxidation states does sulphur show in the polythionic acids $\mathrm{H_2S_xO_6}$ with $x=3$ to $5$?
+- $+5$ only
+- $0$ and $+5$ only
+- $+3$ and $+5$ only
+- $0$ and $+6$ only
+= 2
+~ The structure is a chain of sulphur atoms with an $\mathrm{SO_3H}$ group at each end.
+> Each end sulphur is joined to three oxygen atoms and one sulphur, which gives $+5$.
+> The middle sulphur atoms are joined only to sulphur, so they are $0$.
+> Check for $\mathrm{H_2S_3O_6}$: $2(+5)+0+2(+1)+6(-2)=0$.
+! Giving only the average value, such as $\dfrac{10}{3}$.
+@ c2108271-4|Organic analysis
+In a Carius estimation, $0.2$ g of an organic compound gives $0.188$ g of $\mathrm{AgBr}$. Find the percentage of bromine to the nearest integer. Take Ag $108$, Br $80$.
+= 40
+~ All the bromine in the compound ends up in $\mathrm{AgBr}$.
+> Moles of $\mathrm{AgBr}=\dfrac{0.188}{188}=0.001$.
+> Mass of bromine $=0.08$ g.
+> Percentage $=\dfrac{0.08}{0.2}\times100=40$.
+! Using the molar mass of $\mathrm{Br_2}$. Each $\mathrm{AgBr}$ has one bromine atom.
+@ c2108271-5|Chemical kinetics
+In a breath analyser, $\mathrm{2K_2Cr_2O_7+8H_2SO_4+3C_2H_6O\to2Cr_2(SO_4)_3+3C_2H_4O_2+2K_2SO_4+11H_2O}$. $\mathrm{Cr_2(SO_4)_3}$ appears at $2.67$ mol/min. At what rate does $\mathrm{C_2H_6O}$ disappear, in mol/min, to the nearest integer?
+= 4
+~ The rates are in the ratio of the coefficients.
+> $\dfrac13\,r(\mathrm{C_2H_6O})=\dfrac12\,r(\mathrm{Cr_2(SO_4)_3})$.
+> $r(\mathrm{C_2H_6O})=\dfrac32\times2.67=4.0$ mol/min.
+! Multiplying by $\dfrac23$. Three moles of ethanol are used for every two moles of the product.
+@ c2108271-6|Solutions
+$1$ kg of a $0.75$ molal solution of sucrose is cooled to $-4\ ^\circ$C. How many grams of ice separate out, to the nearest integer? Take $K_f=1.86\ \mathrm{K\,kg\,mol^{-1}}$ and the molar mass of sucrose as $342$ g/mol.
+= 518
+~ Ice leaves until the remaining solution freezes at $-4\ ^\circ$C.
+> $0.75$ mol of sucrose is $256.5$ g, so $1256.5$ g of solution holds $1000$ g of water.
+> $1000$ g of solution holds $\dfrac{1000}{1256.5}\times1000=795.9$ g of water and $0.597$ mol of sucrose.
+> At $-4\ ^\circ$C: $4=\dfrac{1.86\times0.597}{w}$, so $w=0.2776$ kg of liquid water.
+> Ice $=795.9-277.6\approx518$ g.
+! Taking $1$ kg of solution as $1$ kg of water.
+@ c2108271-7|Coordination compounds
+$\mathrm{MCl_3\cdot2L}$ is an octahedral complex of a metal M. One mole of it gives one mole of $\mathrm{AgCl}$ with excess $\mathrm{AgNO_3}$. What is the denticity of the ligand L?
+= 2
+~ Only chloride outside the coordination sphere is precipitated.
+> One $\mathrm{Cl^-}$ is outside, so two are bonded to the metal.
+> The coordination number is $6$, so the two L ligands fill $6-2=4$ positions.
+> Each L fills $2$, so it is bidentate.
+! Counting all three chlorides as ligands.
+@ c2108271-8|Organic analysis
+In Dumas' method, the amount of $\mathrm{CuO}$ needed to oxidise $57.5$ g of N,N-dimethylaminopentane completely is $x\times10^{-2}$ mol. Find $x$.
+= 1125
+~ Each $\mathrm{CuO}$ gives one oxygen atom. Carbon needs two and each hydrogen needs half.
+> The compound is $\mathrm{C_7H_{17}N}$, of molar mass $115$ g/mol, so $57.5$ g is $0.5$ mol.
+> $\mathrm{CuO}$ per mole $=2(7)+\dfrac{17}{2}=22.5$. Nitrogen leaves as $\mathrm{N_2}$ and needs none.
+> Total $=0.5\times22.5=11.25$ mol $=1125\times10^{-2}$ mol.
+! Leaving out the two methyl groups on nitrogen when writing the formula.
+@ c2108271-9|d- and f-block elements
+How many f electrons in all does a neptunium atom ($Z=93$) have in its ground state?
+= 18
+~ Count the filled $4f$ shell as well as the $5f$ electrons.
+> $\mathrm{Np}$: $[\mathrm{Rn}]\,5f^4\,6d^1\,7s^2$.
+> The radon core contains $4f^{14}$.
+> Total $=14+4=18$.
+! Counting only the $5f$ electrons, or writing $5f^5$ and missing the $6d$ electron.
+@ c2108271-10|Chemical thermodynamics
+$200$ mL of $0.2$ M $\mathrm{HCl}$ is mixed with $300$ mL of $0.1$ M $\mathrm{NaOH}$. The heat of neutralisation is $57.1$ kJ/mol. The temperature rises by $x\times10^{-2}\ ^\circ$C. Find $x$ to the nearest integer. Use specific heat $4.18\ \mathrm{J\,g^{-1}K^{-1}}$ and density $1.00\ \mathrm{g/cm^3}$.
+= 82
+~ The limiting reagent fixes the heat, and the whole $500$ mL warms up.
+> $\mathrm{HCl}$: $40$ mmol. $\mathrm{NaOH}$: $30$ mmol, so $30$ mmol reacts.
+> Heat $=0.030\times57100=1713$ J.
+> $\Delta T=\dfrac{1713}{500\times4.18}=0.82\ ^\circ$C $=82\times10^{-2}\ ^\circ$C.
+! Using the moles of $\mathrm{HCl}$, which is in excess.
+@ c2108271-11|Equilibrium
+How many moles of $\mathrm{NH_3}$ must be added to $2$ L of $0.80$ M $\mathrm{AgNO_3}$ to bring $[\mathrm{Ag^+}]$ down to $5.0\times10^{-8}$ M? $K_f$ of $[\mathrm{Ag(NH_3)_2}]^+$ is $1.0\times10^8$. The volume does not change.
+= 4
+~ Almost all the silver becomes the complex, and some free ammonia is needed to hold $[\mathrm{Ag^+}]$ down.
+> $[\mathrm{Ag(NH_3)_2^+}]\approx0.80$ M.
+> $[\mathrm{NH_3}]^2=\dfrac{0.80}{1.0\times10^8\times5.0\times10^{-8}}=0.16$, so free $[\mathrm{NH_3}]=0.40$ M.
+> Ammonia needed $=0.40+2(0.80)=2.0$ M.
+> In $2$ L that is $4$ mol.
+! Leaving out the ammonia held in the complex.
+@ c2108271-12|Redox reactions
+$10$ mL of acidified $\mathrm{KMnO_4}$ is decolourised by an equal volume of $0.1$ M $\mathrm{FeSO_4}$. The strength of the $\mathrm{KMnO_4}$ solution is $x\times10^{-2}$ g/L. Find $x$. Take K $39$, Mn $55$, O $16$.
+= 316
+~ In acid one $\mathrm{MnO_4^-}$ oxidises five $\mathrm{Fe^{2+}}$.
+> $5\times M\times10=1\times0.1\times10$, so $M=0.02$.
+> The molar mass of $\mathrm{KMnO_4}$ is $158$ g/mol.
+> Strength $=0.02\times158=3.16$ g/L $=316\times10^{-2}$ g/L.
+! Taking a $1:1$ mole ratio.
