@@ -1,0 +1,450 @@
+# JEE Main 2021 · 25 Jul, Shift 2
+@ m2107252-1|Coordinate geometry
+Find the equation of the pair of lines that bisect the angles between the lines $x^2-4xy-5y^2=0$.
+- $x^2+3xy-y^2=0$
+- $x^2-3xy-y^2=0$
+- $x^2+3xy+y^2=0$
+- $3x^2+xy-3y^2=0$
+= 1
+~ For $ax^2+2hxy+by^2=0$ the bisectors are $\dfrac{x^2-y^2}{a-b}=\dfrac{xy}h$.
+> $a=1$, $b=-5$ and $h=-2$.
+> $\dfrac{x^2-y^2}6=\dfrac{xy}{-2}$, so $x^2-y^2=-3xy$.
+> $x^2+3xy-y^2=0$.
+! $2h=-4$, so $h=-2$, not $-4$.
+@ m2107252-2|Definite integration
+Find $\displaystyle\int_{-1}^1\log\left(x+\sqrt{x^2+1}\right)dx$.
+= 0
+~ Check if the function is odd.
+> $f(-x)=\log\left(\sqrt{x^2+1}-x\right)=\log\dfrac1{\sqrt{x^2+1}+x}=-f(x)$.
+> The integral of an odd function over $[-1,1]$ is 0.
+! Do not decide from the look of the function. Multiply by the conjugate first.
+@ m2107252-3|Matrices and determinants
+$P=\begin{bmatrix}1&0\\\frac12&1\end{bmatrix}$. Find $P^{50}$.
+- $\begin{bmatrix}1&0\\25&1\end{bmatrix}$
+- $\begin{bmatrix}1&0\\50&1\end{bmatrix}$
+- $\begin{bmatrix}1&25\\0&1\end{bmatrix}$
+- $\begin{bmatrix}1&0\\\left(\frac12\right)^{50}&1\end{bmatrix}$
+= 1
+~ Find the pattern from $P^2$.
+> $P^2=\begin{bmatrix}1&0\\1&1\end{bmatrix}$. Each new factor adds $\dfrac12$ to the lower-left entry.
+> $P^n=\begin{bmatrix}1&0\\\frac n2&1\end{bmatrix}$.
+> For $n=50$ the entry is 25.
+! The entries of a power are not the powers of the entries.
+@ m2107252-4|Vectors
+$|\vec a|=2$, $|\vec b|=5$ and $|\vec a\times\vec b|=8$. Find $|\vec a\cdot\vec b|$.
+= 6
+~ Use $|\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2=|\vec a|^2|\vec b|^2$.
+> $64+(\vec a\cdot\vec b)^2=100$.
+> $|\vec a\cdot\vec b|=6$.
+! Square the lengths before you subtract.
+@ m2107252-5|Trigonometry
+The value of $\cot\dfrac\pi{24}$ is
+- $\sqrt2+\sqrt3+2-\sqrt6$
+- $\sqrt2+\sqrt3+2+\sqrt6$
+- $\sqrt2-\sqrt3-2+\sqrt6$
+- $3\sqrt2-\sqrt3-\sqrt6$
+= 2
+~ Use $\cot\dfrac\theta2=\dfrac{1+\cos\theta}{\sin\theta}$ with $\theta=15^\circ$.
+> $\cos15^\circ=\dfrac{\sqrt6+\sqrt2}4$ and $\sin15^\circ=\dfrac{\sqrt6-\sqrt2}4$.
+> $\cot7.5^\circ=\dfrac{4+\sqrt6+\sqrt2}{\sqrt6-\sqrt2}$. Multiply above and below by $\sqrt6+\sqrt2$.
+> $=\dfrac{4\sqrt6+4\sqrt2+8+4\sqrt3}4=\sqrt6+\sqrt2+2+\sqrt3$.
+! The value is about 7.6, which quickly rules out wrong signs.
+@ m2107252-6|Vectors
+For positive $a,b,c$, the vectors $a\hat i+a\hat j+c\hat k$, $\hat i+\hat k$ and $c\hat i+c\hat j+b\hat k$ are in one plane. Then $c$ is
+- $\dfrac{a+b}2$
+- $\dfrac1a+\dfrac1b$
+- $\dfrac{2ab}{a+b}$
+- $\sqrt{ab}$
+= 4
+~ Coplanar vectors have scalar triple product 0.
+> $\begin{vmatrix}a&a&c\\1&0&1\\c&c&b\end{vmatrix}=-ac-a(b-c)+c^2=c^2-ab$.
+> $c^2=ab$, so $c=\sqrt{ab}$, the geometric mean.
+! Take care with the sign of the middle term of the expansion.
+@ m2107252-7|Binomial theorem
+How many terms of $\left(3^{1/4}+2^{1/3}\right)^{12}$ are irrational?
+= 11
+~ Count the rational terms first.
+> The general term is ${}^{12}C_r\,3^{(12-r)/4}\,2^{r/3}$.
+> It is rational when $r$ is a multiple of 4 and of 3, so $r=0$ and $r=12$.
+> There are 13 terms, so $13-2=11$ are irrational.
+! The expansion has $n+1$ terms.
+@ p2107252-1|Motion in a straight line
+A balloon rises at a steady 10 m/s. At a height of 75 m a stone is dropped from it. How high is the balloon, in metres, when the stone hits the ground? ($g=10\ \mathrm{m\,s^{-2}}$)
+= 125
+~ The stone starts with the velocity of the balloon, 10 m/s upwards.
+> $-75=10t-5t^2$, so $t^2-2t-15=0$ and $t=5$ s.
+> The balloon rises $10\times5=50$ m in this time.
+> Its height is $75+50=125$ m.
+! The stone does not start from rest when seen from the ground.
+@ p2107252-2|Units and dimensions
+The force on a body is $F=A\cos(Bx)+C\sin(Dt)$, where $x$ is distance and $t$ is time. The dimensions of $\dfrac{AD}B$ are
+- $ML^2T^{-3}$
+- $MLT^{-3}$
+- $M^0LT^{-1}$
+- $ML^2T^{-2}$
+= 1
+~ The angles $Bx$ and $Dt$ have no dimensions.
+> $A$ is a force: $MLT^{-2}$.
+> $B=L^{-1}$ and $D=T^{-1}$.
+> $\dfrac{AD}B=MLT^{-2}\cdot T^{-1}\cdot L=ML^2T^{-3}$.
+! Dividing by $B$ multiplies by a length.
+@ p2107252-3|Motion in a straight line
+A particle starts from rest with acceleration $a=\alpha t+\beta t^2$. How far does it move between $t=1$ s and $t=2$ s?
+- $\dfrac73\alpha+\dfrac54\beta$
+- $\dfrac76\alpha+\dfrac54\beta$
+- $7\alpha+5\beta$
+- $\dfrac32\alpha+\dfrac73\beta$
+= 2
+~ Integrate twice.
+> $v=\dfrac{\alpha t^2}2+\dfrac{\beta t^3}3$.
+> Distance $=\left[\dfrac{\alpha t^3}6+\dfrac{\beta t^4}{12}\right]_1^2=\dfrac{7\alpha}6+\dfrac{15\beta}{12}$.
+> $=\dfrac76\alpha+\dfrac54\beta$.
+! $\dfrac32\alpha+\dfrac73\beta$ is the gain in velocity, not the distance.
+@ p2107252-4|Dual nature of matter
+A photon and an electron of speed $v$ have the same de Broglie wavelength. The speed of light is $C$ and $v$ is much less than $C$. Find the ratio of the kinetic energy of the electron to the energy of the photon.
+- $\dfrac Cv$
+- $\dfrac{2C}v$
+- $\dfrac v{2C}$
+- $\dfrac vC$
+= 3
+~ Equal wavelengths mean equal momenta $p$.
+> Electron: $K=\dfrac12mv^2=\dfrac{pv}2$.
+> Photon: $E=pC$.
+> Ratio $=\dfrac v{2C}$.
+! Do not use $E=pC$ for the slow electron.
+@ p2107252-5|Mechanical properties of fluids
+Two soap bubbles of radii $R_1$ and $R_2$ in vacuum join at constant temperature to form one bubble. Its radius is
+- $\dfrac{R_1+R_2}2$
+- $\dfrac{R_1R_2}{R_1+R_2}$
+- $R_1+R_2$
+- $\sqrt{R_1^2+R_2^2}$
+= 4
+~ At constant temperature the total $pV$ of the gas stays the same.
+> In vacuum the pressure inside is $\dfrac{4T}R$, and $V\propto R^3$, so $pV\propto R^2$.
+> $R^2=R_1^2+R_2^2$.
+! The volumes do not add, because the pressures are different.
+@ p2107252-6|Electrostatics
+Two dipoles $\vec p_1$ and $\vec p_2$ are at right angles to each other, and a uniform electric field lies between them. $\vec p_1$ makes $37^\circ$ with the field. Both feel torques of equal size. Find $p_1:p_2$. ($\sin37^\circ=0.6$)
+- $4:3$
+- $3:4$
+- $3:5$
+- $4:5$
+= 1
+~ The torque is $pE\sin\theta$.
+> The second dipole makes $90^\circ-37^\circ=53^\circ$ with the field.
+> $p_1\sin37^\circ=p_2\sin53^\circ$, so $\dfrac{p_1}{p_2}=\dfrac{0.8}{0.6}=\dfrac43$.
+! The dipole nearer to the field direction must be the larger one.
+@ p2107252-7|Rotational motion
+A disc of mass $M$ and radius 2 m turns about its axis at 200 rpm. What constant torque stops it in 10 s (SI units)?
+- $\dfrac{4\pi M}3$
+- $\dfrac{2\pi M}3$
+- $\dfrac{\pi M}3$
+- $\dfrac{8\pi M}3$
+= 1
+~ $\tau=I\alpha$ with $I=\dfrac12MR^2$.
+> $I=\dfrac12M(4)=2M$.
+> $\omega=200\times\dfrac{2\pi}{60}=\dfrac{20\pi}3$ rad/s, so $\alpha=\dfrac{2\pi}3\ \mathrm{rad\,s^{-2}}$.
+> $\tau=\dfrac{4\pi M}3$.
+! Change rpm to rad/s first.
+@ p2107252-8|Current electricity
+A wire of resistance $16\ \Omega$ is bent into a square. A 9 V cell with internal resistance $1\ \Omega$ is joined across one side. Find the potential difference across that side.
+- 8 V
+- 5.5 V
+- 6.75 V
+- 3.5 V
+= 3
+~ One side ($4\ \Omega$) is in parallel with the other three ($12\ \Omega$).
+> $R=\dfrac{4\times12}{16}=3\ \Omega$.
+> $I=\dfrac9{3+1}=2.25$ A.
+> $V=2.25\times3=6.75$ V.
+! Subtract the drop across the internal resistance.
+@ p2107252-9|Ray optics
+For a prism of angle $A$ and least deviation $\delta_m$, the refractive index is
+- $\dfrac{\sin\frac{A-\delta_m}2}{\sin\frac A2}$
+- $\dfrac{\sin\frac{A+\delta_m}2}{\sin\frac A2}$
+- $\dfrac{\sin\frac A2}{\sin\frac{A+\delta_m}2}$
+- $\dfrac{\sin(A+\delta_m)}{\sin A}$
+= 2
+~ At least deviation the ray goes through symmetrically.
+> The angle of refraction at each face is $r=\dfrac A2$.
+> $\delta_m=2i-A$, so $i=\dfrac{A+\delta_m}2$.
+> $\mu=\dfrac{\sin i}{\sin r}$.
+! Halve the angles before taking the sines.
+@ p2107252-10|Atoms and nuclei
+After 30 years, $\dfrac18$ of a radioactive sample is still active. Its half-life is
+- 20 years
+- 10 years
+- 40 years
+- 5 years
+= 2
+~ $\dfrac18=\left(\dfrac12\right)^3$.
+> Three half-lives pass in 30 years.
+> One half-life is 10 years.
+! $\dfrac18$ is the part that is left, not the part that has decayed.
+@ p2107252-11|Moving charges and magnetism
+Two particles with charges of equal size enter a magnetic field at right angles to it. Their speeds are in the ratio $3:2$ and their masses in the ratio $1:2$. The ratio of the radii of their paths is
+- $4:3$
+- $3:4$
+- $1:3$
+- $3:1$
+= 2
+~ $r=\dfrac{mv}{qB}$.
+> With equal $q$ and $B$, $r\propto mv$.
+> $\dfrac{r_1}{r_2}=\dfrac12\times\dfrac32=\dfrac34$.
+! Both mass and speed are in the top of the formula.
+@ p2107252-12|Dual nature of matter
+Light of wavelength $\lambda$ gives photoelectrons of maximum kinetic energy 4.8 eV, and light of wavelength $2\lambda$ gives 1.6 eV. Find the threshold wavelength. ($hc=1240$ eV nm)
+- 7750 nm
+- 775 nm
+- 77.5 nm
+- It cannot be found
+= 2
+~ Write Einstein's equation twice and subtract.
+> $\dfrac{hc}\lambda-\phi=4.8$ and $\dfrac{hc}{2\lambda}-\phi=1.6$.
+> Subtract: $\dfrac{hc}{2\lambda}=3.2$ eV, so $\phi=1.6$ eV.
+> $\lambda_0=\dfrac{1240}{1.6}=775$ nm.
+! The kinetic energy does not become half when the wavelength doubles.
+@ p2107252-13|Thermodynamics
+A heat engine has efficiency $\dfrac16$. When the sink is made $62^\circ$C colder, the efficiency doubles. Find the temperature of the source in kelvin, treating the engine as ideal.
+= 372
+~ Use $\eta=1-\dfrac{T_2}{T_1}$.
+> $T_2=\dfrac56T_1$ and $T_2-62=\dfrac23T_1$.
+> Subtract: $62=\dfrac16T_1$, so $T_1=372$ K.
+! A difference of $62^\circ$C is a difference of 62 K. Do not add 273.
+@ p2107252-14|Moving charges and magnetism
+Two particles of the same mass have charges $2Q$ and $Q$ and speeds $V$ and $2V$. They move at right angles to a uniform magnetic field. The ratio of their radii is
+- $1:2$
+- $2:1$
+- $1:4$
+- $4:1$
+= 3
+~ $r=\dfrac{mv}{qB}$, so $r\propto\dfrac vq$.
+> $r_1\propto\dfrac V{2Q}$ and $r_2\propto\dfrac{2V}Q$.
+> $\dfrac{r_1}{r_2}=\dfrac14$.
+! The larger charge bends more, so its radius is smaller.
+@ p2107252-15|Work, energy and power
+A force $\vec F=(5y+4)\hat j$ N moves a particle from $y=0$ to $y=2$ m. The work done is
+- 16 J
+- 18 J
+- 20 J
+- 22 J
+= 2
+~ The force changes with position, so integrate.
+> $W=\displaystyle\int_0^2(5y+4)\,dy=\left[\dfrac{5y^2}2+4y\right]_0^2$.
+> $=10+8=18$ J.
+! Using the final force for the whole path gives 28 J.
+@ p2107252-16|Alternating current
+A $10\ \Omega$ resistor is connected to a 220 V, 50 Hz supply. How long does the current take to fall from its peak to its rms value?
+- 2.5 ms
+- 5 ms
+- 10 ms
+- 1 ms
+= 1
+~ The rms value is $\dfrac1{\sqrt2}$ of the peak, a phase of $45^\circ$ after the peak.
+> $45^\circ$ is $\dfrac18$ of a cycle.
+> $T=20$ ms, so the time is $\dfrac{20}8=2.5$ ms.
+! 5 ms takes the current from the peak to zero.
+@ c2107252-1|d- and f-block elements
+Which metal forms an interstitial hydride easily?
+- Mn
+- Cr
+- Fe
+- Co
+= 2
+~ The metals of groups 7, 8 and 9 do not form hydrides (the hydride gap).
+> Mn, Fe and Co are in groups 7, 8 and 9.
+> Cr is in group 6, and it forms $\mathrm{CrH}$.
+! Being a transition metal is not enough. Remember the hydride gap.
+@ c2107252-2|Coordination compounds
+Which complex is the most stable?
+- $[\mathrm{Co(en)_3}]\mathrm{Cl_2}$
+- $[\mathrm{Co(en)_2(NH_3)_2}]\mathrm{Cl_2}$
+- $[\mathrm{Co(en)(NH_3)_4}]\mathrm{Cl_2}$
+- $[\mathrm{Co(NH_3)_6}]\mathrm{Cl_2}$
+= 1
+~ More chelate rings make a complex more stable.
+> The metal and its oxidation state are the same in all four.
+> $[\mathrm{Co(en)_3}]^{2+}$ has three chelate rings, more than any other.
+! Count the rings. Ammonia is monodentate and forms none.
+@ c2107252-3|Organic analysis
+Benzonitrile reacts with one equivalent of $\mathrm{CH_3MgBr}$, and the product is hydrolysed to P. Which test is positive for P?
+- Schiff's test
+- Ninhydrin test
+- Tollens' test
+- Iodoform test
+= 4
+~ A nitrile and a Grignard reagent give a ketone after hydrolysis.
+> $\mathrm{C_6H_5CN}\rightarrow\mathrm{C_6H_5COCH_3}$, which is acetophenone.
+> It has a $\mathrm{CH_3CO}$ group, so it gives the iodoform test.
+! P is a ketone, so it does not give the Tollens' and Schiff's tests of aldehydes.
+@ c2107252-4|p-block elements
+Statement I: Visible light breaks CFCs in the atmosphere and sets free chlorine, which attacks the ozone layer. Statement II: Ozone reacts with nitric oxide to give nitrogen and oxygen.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ Check the type of light and the products.
+> CFCs are broken by ultraviolet light in the stratosphere, not by visible light, so I is false.
+> $\mathrm{NO+O_3\rightarrow NO_2+O_2}$, so II is false.
+! The product of NO is $\mathrm{NO_2}$, not $\mathrm{N_2}$.
+@ c2107252-5|Periodic properties
+The ionic radii of $\mathrm{F^-}$ and $\mathrm{O^{2-}}$ are 1.33 Å and 1.40 Å, and the covalent radius of N is 0.74 Å. The ionic radius of $\mathrm{N^{3-}}$ is
+- smaller than $\mathrm{O^{2-}}$ and $\mathrm{F^-}$ but larger than N
+- smaller than $\mathrm{F^-}$ and N
+- larger than $\mathrm{F^-}$ and N but smaller than $\mathrm{O^{2-}}$
+- larger than $\mathrm{O^{2-}}$ and $\mathrm{F^-}$
+= 4
+~ The three ions have 10 electrons each.
+> The nuclear charges are 7, 8 and 9 for N, O and F.
+> The smallest nuclear charge pulls least, so $\mathrm{N^{3-}}$ is the largest, about 1.71 Å.
+! For ions with equal electrons, a larger $Z$ means a smaller size.
+@ c2107252-6|Chemical bonding
+Which species has one $\pi$ bond and the largest number of canonical forms?
+- $\mathrm{O_2}$
+- $\mathrm{SO_2}$
+- $\mathrm{SO_3}$
+- $\mathrm{CO_3^{2-}}$
+= 4
+~ Count the $\pi$ bonds, then the places a double bond can take.
+> $\mathrm{SO_2}$ has 2 and $\mathrm{SO_3}$ has 3 $\pi$ bonds in their usual structures.
+> $\mathrm{O_2}$ has one $\pi$ bond but only one structure.
+> $\mathrm{CO_3^{2-}}$ has one $\pi$ bond, which can be at any of three oxygen atoms: 3 forms.
+! Both conditions must hold together.
+@ c2107252-7|Aldehydes and ketones
+Maleic anhydride can be made by
+- treating cis-but-2-enedioic acid with an alcohol and acid
+- heating cis-but-2-enedioic acid
+- heating trans-but-2-enedioic acid gently
+- treating trans-but-2-enedioic acid with an alcohol and acid
+= 2
+~ An inner anhydride needs the two $\mathrm{COOH}$ groups on the same side.
+> In the cis acid (maleic acid) the groups are close. Heat removes water and closes the five-membered ring.
+> In the trans acid they are too far apart.
+! An alcohol with acid gives an ester, not an anhydride.
+@ c2107252-8|Periodic properties
+Match the element with the fact. (a) Li, (b) Na, (c) K, (d) Cs. (i) Its iodide dissolves poorly in water, (ii) most abundant ion in cell fluid, (iii) its hydrogencarbonate is used in fire extinguishers, (iv) its carbonate breaks down easily on heating.
+- a-i, b-ii, c-iii, d-iv
+- a-i, b-iii, c-ii, d-iv
+- a-iv, b-ii, c-iii, d-i
+- a-iv, b-iii, c-ii, d-i
+= 4
+~ Start with the two easiest: $\mathrm{NaHCO_3}$ and $\mathrm{K^+}$.
+> $\mathrm{Li_2CO_3}$ is the only alkali carbonate here that breaks down easily, because $\mathrm{Li^+}$ is small.
+> $\mathrm{NaHCO_3}$ is used in fire extinguishers, and $\mathrm{K^+}$ is the main ion inside cells.
+> CsI dissolves poorly, because both ions are large and have low hydration energy.
+! $\mathrm{Na^+}$ is the main ion outside the cells, not inside.
+@ c2107252-9|Redox reactions
+In which change does the oxidation state of an atom change by 5?
+- $\mathrm{C_2O_4^{2-}\rightarrow CO_2}$
+- $\mathrm{CrO_4^{2-}\rightarrow Cr^{3+}}$
+- $\mathrm{Cr_2O_7^{2-}\rightarrow Cr^{3+}}$
+- $\mathrm{MnO_4^-\rightarrow Mn^{2+}}$
+= 4
+~ Find the oxidation state per atom on both sides.
+> C goes from $+3$ to $+4$: a change of 1.
+> Cr goes from $+6$ to $+3$ in both chromium cases: a change of 3.
+> Mn goes from $+7$ to $+2$: a change of 5.
+! Dichromate takes 6 electrons per ion, but the change is 3 per atom.
+@ c2107252-10|d- and f-block elements
+The spin-only magnetic moments of $\mathrm{Ti^{3+}}$, $\mathrm{V^{2+}}$ and $\mathrm{Sc^{3+}}$, in BM and in this order, are
+- $3.87,\ 1.73,\ 0$
+- $0,\ 3.87,\ 1.73$
+- $1.73,\ 0,\ 3.87$
+- $1.73,\ 3.87,\ 0$
+= 4
+~ Count the unpaired $d$ electrons and use $\sqrt{n(n+2)}$.
+> $\mathrm{Ti^{3+}}$ is $3d^1$: $\sqrt3=1.73$.
+> $\mathrm{V^{2+}}$ is $3d^3$: $\sqrt{15}=3.87$.
+> $\mathrm{Sc^{3+}}$ is $3d^0$: 0.
+! Remove the $4s$ electrons before the $3d$ electrons.
+@ c2107252-11|Chemical bonding
+Which is the correct order of bond order?
+- $\mathrm{O_2^+>O_2>O_2^->O_2^{2-}}$
+- $\mathrm{O_2^{2-}>O_2^->O_2>O_2^+}$
+- $\mathrm{O_2>O_2^+>O_2^->O_2^{2-}}$
+- $\mathrm{O_2^+>O_2^->O_2>O_2^{2-}}$
+= 1
+~ The last electrons are in antibonding $\pi^*$ orbitals.
+> $\mathrm{O_2}$ has bond order 2.
+> Removing one electron gives $2.5$ for $\mathrm{O_2^+}$.
+> Adding one gives $1.5$ and adding two gives 1.
+! Here losing an electron makes the bond stronger.
+@ c2107252-12|Hydrocarbons
+Which is the strongest acid?
+- Toluene
+- Butane
+- Cyclopropene
+- Cyclopenta-1,3-diene
+= 4
+~ Compare the anions formed when $\mathrm{H^+}$ leaves.
+> The anion of cyclopentadiene has 6 $\pi$ electrons in a flat ring, so it is aromatic.
+> The anion of cyclopropene has 4 $\pi$ electrons and is antiaromatic.
+> The benzyl anion is only stabilised by resonance, and the butyl anion not at all.
+! The stability of the anion decides, not the number of hydrogen atoms.
+@ c2107252-13|Equilibrium
+$0.005$ M $\mathrm{Ba(OH)_2}$ is completely ionised at 298 K. $[\mathrm{H_3O^+}]$ is $x\times10^{-12}$ M. Find $x$.
+= 1
+~ Each $\mathrm{Ba(OH)_2}$ gives two $\mathrm{OH^-}$.
+> $[\mathrm{OH^-}]=0.01$ M.
+> $[\mathrm{H_3O^+}]=\dfrac{10^{-14}}{10^{-2}}=10^{-12}$ M.
+! With only one $\mathrm{OH^-}$ you get $2\times10^{-12}$.
+@ c2107252-14|Chemical thermodynamics
+A system does 200 J of work and takes in 150 J of heat. Find the size of the change in its internal energy in joule.
+= 50
+~ $\Delta U=q+w$, where $w$ is the work done on the system.
+> $q=+150$ J and $w=-200$ J.
+> $\Delta U=-50$ J, and its size is 50 J.
+! Work done by the system takes energy out of it.
+@ c2107252-15|Organic purification
+In Kjeldahl's method, $0.8$ g of a compound with 42% nitrogen is used. What volume of 1 M $\mathrm{H_2SO_4}$, in mL, neutralises the ammonia set free?
+= 12
+~ Two moles of $\mathrm{NH_3}$ need one mole of $\mathrm{H_2SO_4}$.
+> Nitrogen: $0.8\times0.42=0.336$ g $=0.024$ mol.
+> $\mathrm{H_2SO_4}$ needed: $0.012$ mol.
+> Volume of 1 M acid $=12$ mL.
+! The acid is dibasic, so halve the moles of ammonia.
+@ c2107252-16|Solutions
+$3.00$ g of a substance in 100 g of $\mathrm{CCl_4}$ raises the boiling point by $0.60$ K. $K_b=5.0\ \mathrm{K\,kg\,mol^{-1}}$. Find its molar mass in $\mathrm{g\,mol^{-1}}$.
+= 250
+~ $\Delta T_b=K_bm$.
+> $m=\dfrac{0.60}{5.0}=0.12$ mol/kg.
+> In 0.1 kg of solvent there is $0.012$ mol.
+> Molar mass $=\dfrac{3.00}{0.012}=250$.
+! Use the mass of the solvent in kg.
+@ c2107252-17|Atomic structure
+An electron moves at $5\times10^6$ m/s, known within 0.02%. The least uncertainty in its position is $x\times10^{-9}$ m. Find $x$ to the nearest integer. ($m=9.1\times10^{-31}$ kg, $h=6.63\times10^{-34}$ J s, $\pi=3.14$)
+= 58
+~ $\Delta x=\dfrac h{4\pi m\Delta v}$.
+> $\Delta v=5\times10^6\times2\times10^{-4}=1000$ m/s.
+> $\Delta x=\dfrac{6.63\times10^{-34}}{4\times3.14\times9.1\times10^{-31}\times10^3}=5.8\times10^{-8}$ m.
+> $=58\times10^{-9}$ m.
+! 0.02% is $2\times10^{-4}$, not $0.02$.
+@ c2107252-18|d- and f-block elements
+How many $4f$ electrons does $\mathrm{Ho^{3+}}$ have? (Ho: $Z=67$)
+= 10
+~ The ion loses two $6s$ electrons and one $4f$ electron.
+> Ho is $[\mathrm{Xe}]4f^{11}6s^2$.
+> $\mathrm{Ho^{3+}}$ is $[\mathrm{Xe}]4f^{10}$.
+! Do not take all three electrons from $4f$.
+@ c2107252-19|Chemical kinetics
+In $\mathrm{A\rightarrow B}$, the concentration of B rises by $0.2$ M in 30 minutes. The average rate is $x\times10^{-1}\ \mathrm{mol\,L^{-1}h^{-1}}$. Find $x$.
+= 4
+~ Rate is change in concentration divided by time.
+> 30 minutes is $0.5$ h.
+> Rate $=\dfrac{0.2}{0.5}=0.4=4\times10^{-1}$.
+! Change the minutes to hours.
+@ c2107252-20|States of matter
+A closed gas cylinder is at 300 kPa and $27^\circ$C. It can stand a pressure of $1.2\times10^6$ Pa. At what temperature in $^\circ$C will it burst, if its volume does not change?
+= 927
+~ At constant volume, $p\propto T$ in kelvin.
+> The pressure becomes $\dfrac{1200}{300}=4$ times.
+> $T=4\times300=1200$ K $=927^\circ$C.
+! Multiplying $27^\circ$C by 4 is wrong. Use kelvin.
+@ c2107252-21|Mole concept
+How many significant figures are there in $0.00340$?
+= 3
+~ Zeros before the first non-zero digit do not count.
+> 3 and 4 count.
+> The last zero is after the decimal point, so it counts too.
+! The zero at the end shows the precision of the measurement.
