@@ -1,0 +1,764 @@
+# JEE Main 2021 · 26 Feb, Shift 2
+@ p2102262-1|Waves and sound
+A tuning fork A gives $5$ beats per second with a $340$ Hz fork. When A is filed a little, this falls to $2$ beats per second. The first frequency of A was
+- $335$ Hz
+- $338$ Hz
+- $342$ Hz
+- $345$ Hz
+= 1
+~ Filing a fork makes it lighter and raises its frequency.
+> A was at $335$ Hz or $345$ Hz.
+> After filing the frequency is higher and closer to $340$ Hz, so it started below: $335$ Hz.
+! Thinking that filing lowers the frequency. It is loading with wax that does so.
+@ p2102262-2|Motion in a plane
+A projectile follows $y = \alpha x-\beta x^2$, with $\alpha$ and $\beta$ positive constants. Its angle of projection and greatest height are
+- $\tan^{-1}\alpha,\ \dfrac{4\alpha^2}\beta$
+- $\tan^{-1}\beta,\ \dfrac{\alpha^2}{2\beta}$
+- $\tan^{-1}\alpha,\ \dfrac{\alpha^2}{4\beta}$
+- $\tan^{-1}\dfrac\beta\alpha,\ \dfrac{\alpha^2}\beta$
+= 3
+~ The slope at the start gives the angle, and zero slope gives the top.
+> $\dfrac{dy}{dx} = \alpha-2\beta x$, which is $\alpha$ at $x = 0$.
+> At the top $x = \dfrac\alpha{2\beta}$, and $y = \dfrac{\alpha^2}{2\beta}-\dfrac{\alpha^2}{4\beta} = \dfrac{\alpha^2}{4\beta}$.
+! Using the full range $\dfrac\alpha\beta$ as the position of the top.
+@ p2102262-3|Rotational motion
+A cord is wound on a wheel of radius $r$ and moment of inertia $I$, whose axle is horizontal. A mass $m$ hanging from the cord falls from rest through $h$. The square of the angular speed of the wheel is then
+- $\dfrac{2gh}{I+mr^2}$
+- $2gh$
+- $\dfrac{2mgh}{I+2mr^2}$
+- $\dfrac{2mgh}{I+mr^2}$
+= 4
+~ The lost potential energy is shared by the mass and the wheel.
+> $mgh = \dfrac12m(r\omega)^2+\dfrac12I\omega^2$.
+> $\omega^2 = \dfrac{2mgh}{I+mr^2}$.
+! Leaving out the kinetic energy of the falling mass.
+@ p2102262-4|Alternating current
+$R = 120\ \Omega$, $L = 100$ mH and $C = 100\ \mu$F are in series with a source $30\sin(100t)$ V. The peak current and the resonant frequency are about
+- $0.2$ A and $50$ Hz
+- $0.2$ A and $100$ Hz
+- $2$ A and $50$ Hz
+- $2$ A and $100$ Hz
+= 1
+~ Here $\omega = 100$ rad/s. Find $Z$, then $f_0 = \dfrac1{2\pi\sqrt{LC}}$.
+> $X_L = 10\ \Omega$ and $X_C = 100\ \Omega$, so $Z = \sqrt{120^2+90^2} = 150\ \Omega$.
+> $I_0 = \dfrac{30}{150} = 0.2$ A.
+> $f_0 = \dfrac1{2\pi\sqrt{10^{-5}}} = 50$ Hz.
+! Giving the resonant $\omega$, about $316$ rad/s, as the frequency.
+@ p2102262-5|Ray optics
+$\hat a$, $\hat b$ and $\hat c$ are unit vectors along the incident ray, the reflected ray and the outward normal of a plane mirror. Then
+- $\hat b = 2\hat a+\hat c$
+- $\hat b = \hat a-2(\hat a\cdot\hat c)\hat c$
+- $\hat b = \hat a-\hat c$
+- $\hat b = \hat a+2\hat c$
+= 2
+~ Reflection reverses only the part of the ray along the normal.
+> The part of $\hat a$ along $\hat c$ is $(\hat a\cdot\hat c)\hat c$.
+> Taking it away twice reverses it: $\hat b = \hat a-2(\hat a\cdot\hat c)\hat c$.
+! Taking it away only once, which leaves a ray along the mirror.
+@ p2102262-6|Atoms and nuclei
+An alpha-active sample has activity $A$ at time $t_1$ and $\dfrac A5$ at a later time $t_2$. The mean life of its nuclei is
+- $\dfrac{\ln5}{t_2-t_1}$
+- $\dfrac{t_1-t_2}{\ln5}$
+- $\dfrac{\ln(t_2+t_1)}2$
+- $\dfrac{t_2-t_1}{\ln5}$
+= 4
+~ Activity falls as $e^{-\lambda t}$, and the mean life is $\dfrac1\lambda$.
+> $\dfrac15 = e^{-\lambda(t_2-t_1)}$, so $\lambda = \dfrac{\ln5}{t_2-t_1}$.
+> $\tau = \dfrac{t_2-t_1}{\ln5}$.
+! Giving $\lambda$ in place of its inverse.
+@ p2102262-7|Motion in a straight line
+A scooter speeds up from rest at a steady rate $a_1$ for a time $t_1$, then slows down at a steady rate $a_2$ and stops after a further time $t_2$. Then $\dfrac{t_1}{t_2}$ is
+- $\dfrac{a_2}{a_1}$
+- $\dfrac{a_1}{a_2}$
+- $\dfrac{a_1+a_2}{a_1}$
+- $\dfrac{a_1+a_2}{a_2}$
+= 1
+~ The top speed is the same for both parts.
+> $v = a_1t_1 = a_2t_2$.
+> $\dfrac{t_1}{t_2} = \dfrac{a_2}{a_1}$.
+! Turning the ratio upside down.
+@ p2102262-8|Electrostatics
+A $1$ kg body with charge $5$ mC slides from rest at a height of $1$ m down a $30^\circ$ incline. A horizontal field of $200$ N/C pushes it against the slope. With $\mu = 0.2$ and $g = 9.8\ \mathrm{m/s^2}$, it reaches the bottom in about
+- $0.46$ s
+- $0.92$ s
+- $1.3$ s
+- $2.3$ s
+= 3
+~ Resolve the weight and the electric force along the incline and at right angles to it.
+> $qE = 1$ N. Along the slope: $4.9-0.87 = 4.03$ N.
+> Normal force: $9.8\cos30^\circ+1\times\sin30^\circ = 8.99$ N, so friction is $1.80$ N.
+> $a = 2.24\ \mathrm{m/s^2}$ and the path is $2$ m: $t = \sqrt{\dfrac4{2.24}} = 1.3$ s.
+! Leaving the electric force out of the normal force.
+@ p2102262-9|Units and dimensions
+If $C$ is capacitance and $V$ is potential difference, the dimensions of $\dfrac CV$ are
+- $[M^{-2}L^{-4}I^3T^7]$
+- $[M^{-2}L^{-3}I^2T^6]$
+- $[M^{-1}L^{-3}I^{-2}T^{-7}]$
+- $[M^{-3}L^{-4}I^3T^7]$
+= 1
+~ $C = \dfrac QV$, so $\dfrac CV = \dfrac Q{V^2}$.
+> $[V] = [ML^2T^{-3}I^{-1}]$ and $[Q] = [IT]$.
+> $\dfrac{[IT]}{[M^2L^4T^{-6}I^{-2}]} = [M^{-2}L^{-4}I^3T^7]$.
+! Forgetting to square the dimensions of $V$.
+@ p2102262-10|Atoms and nuclei
+A hydrogen atom at rest emits a photon as its electron goes from $n = 5$ to $n = 1$. The atom recoils at about
+- $3.25$ m/s
+- $4.17$ m/s
+- $4.34$ m/s
+- $219$ m/s
+= 2
+~ The atom gets the same momentum as the photon, $\dfrac Ec$.
+> $E = 13.6\left(1-\dfrac1{25}\right) = 13.06$ eV $= 2.09\times10^{-18}$ J.
+> $v = \dfrac E{Mc} = \dfrac{2.09\times10^{-18}}{1.67\times10^{-27}\times3\times10^8} = 4.17$ m/s.
+! Using the full $13.6$ eV, which gives $4.34$ m/s.
+@ p2102262-11|Laws of motion
+Two blocks A and B, each of mass $M$, are joined by a light spring on a smooth floor. A force $F$ pulls B, and at some moment A has an acceleration $a$ in the direction of $F$. The acceleration of B is then
+- $\dfrac{F+Ma}M$
+- $\dfrac{Ma-F}M$
+- $\dfrac{F-Ma}M$
+- $\dfrac{MF}{F+Ma}$
+= 3
+~ The spring alone moves A, and it pulls B back with the same force.
+> The spring force is $Ma$.
+> For B: $F-Ma = Ma_B$, so $a_B = \dfrac{F-Ma}M$.
+! Giving both blocks the same acceleration, as if they were joined by a rod.
+@ p2102262-12|Current electricity
+A wire of resistance $1\ \Omega$ and length $1$ m is stretched until it is $25\%$ longer. Its resistance rises by about
+- $12.5\%$
+- $25\%$
+- $56\%$
+- $76\%$
+= 3
+~ The volume is fixed, so $R\propto l^2$.
+> $R' = 1.25^2R = 1.5625R$.
+> The rise is $56\%$.
+! Leaving out the thinning of the wire, which gives $25\%$.
+@ p2102262-13|Oscillations
+Statement I: A seconds pendulum has a period of $1$ s.
+Statement II: A seconds pendulum takes exactly $1$ s to move from one extreme position to the other.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The name refers to one swing, which is half a period.
+> A seconds pendulum has a period of $2$ s.
+> From one extreme to the other takes half of that, $1$ s.
+! Reading the name as a period of one second.
+@ p2102262-14|Electromagnetic induction
+An aeroplane with a wing span of $10$ m flies level at $180$ km/h where the Earth's total field is $2.5\times10^{-4}\ \mathrm{Wb/m^2}$ and the dip is $60^\circ$. The emf between its wing tips is about
+- $54.1$ mV
+- $62.5$ mV
+- $88.4$ mV
+- $108.3$ mV
+= 4
+~ Level flight cuts only the vertical part of the field, $B\sin\delta$.
+> $B_V = 2.5\times10^{-4}\times0.866 = 2.165\times10^{-4}$ T and $v = 50$ m/s.
+> $B_Vlv = 2.165\times10^{-4}\times10\times50 = 0.108$ V.
+! Using $\cos60^\circ$, which gives the horizontal part and $62.5$ mV.
+@ p2102262-15|Mechanical properties of solids
+A wire is $l_1$ long when the tension is $T_1$ and $l_2$ long when it is $T_2$. With no tension its length is
+- $\dfrac{l_1+l_2}2$
+- $\dfrac{T_2l_1+T_1l_2}{T_1+T_2}$
+- $\dfrac{T_2l_1-T_1l_2}{T_2-T_1}$
+- $\dfrac{T_1l_1-T_2l_2}{T_2-T_1}$
+= 3
+~ Hooke's law: $T = k(l-l_0)$.
+> $\dfrac{T_1}{T_2} = \dfrac{l_1-l_0}{l_2-l_0}$.
+> Solving, $l_0 = \dfrac{T_2l_1-T_1l_2}{T_2-T_1}$.
+! Averaging the two lengths.
+@ p2102262-16|Kinetic theory
+The internal energy of a fixed amount of an ideal gas is $U = 3PV+4$. The gas is
+- monoatomic only
+- diatomic only
+- either monoatomic or diatomic
+- polyatomic only
+= 4
+~ Compare with $U = \dfrac f2PV$ plus a constant.
+> $\dfrac f2 = 3$, so $f = 6$.
+> Monoatomic gases have $f = 3$ and rigid diatomic gases $f = 5$, so the gas is polyatomic.
+! Reading $3$ as the number of degrees of freedom.
+@ p2102262-17|Electrostatics
+Statement I: With an electric dipole at the centre of a hollow sphere, the flux through the sphere is zero but the field on it is not zero.
+Statement II: For a solid metal sphere of radius $R$ with charge $Q$, the field is zero on a spherical surface of radius $r < R$, but the flux through that surface is not zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ By Gauss's law the flux depends only on the net charge inside.
+> A dipole has no net charge, so its flux is zero, though its field is not.
+> In the metal sphere all the charge is on the outside. A surface with $r < R$ encloses none, so both field and flux are zero.
+! Thinking that the charge $Q$ is spread through the metal.
+@ p2102262-18|Communication systems
+In an AM band $90$ kHz wide the highest modulating frequency is $5$ kHz. How many stations can broadcast at the same time without overlapping?
+= 9
+~ Each AM signal needs twice the highest modulating frequency.
+> Width of one station: $2\times5 = 10$ kHz.
+> $\dfrac{90}{10} = 9$.
+! Using $5$ kHz for each station, which gives $18$.
+@ p2102262-19|Thermodynamics
+$1$ mol of a rigid diatomic gas does work $\dfrac Q5$ when heat $Q$ is given to it. Its molar heat capacity in this process is $\dfrac{xR}8$. Find $x$.
+= 25
+~ The first law gives the share of the heat that raises the temperature.
+> $\Delta U = Q-\dfrac Q5 = \dfrac{4Q}5 = \dfrac52R\,\Delta T$.
+> $C = \dfrac Q{\Delta T} = \dfrac54\cdot\dfrac52R = \dfrac{25}8R$.
+! Using $C_p = \dfrac72R$, though the pressure is not said to be constant.
+@ p2102262-20|Oscillations
+A particle in simple harmonic motion has amplitude $a$. When its speed is half of the greatest speed, its displacement is $\dfrac{\sqrt x\,a}2$. Find $x$.
+= 3
+~ $v = \omega\sqrt{a^2-y^2}$.
+> $\dfrac{a\omega}2 = \omega\sqrt{a^2-y^2}$ gives $y^2 = \dfrac34a^2$.
+> $y = \dfrac{\sqrt3a}2$, so $x = 3$.
+! Taking the displacement as half the amplitude when the speed is half.
+@ p2102262-21|Dual nature of matter
+Photons of energy $2\phi$ and then $10\phi$ fall on a metal of work function $\phi$. The greatest speeds of the photoelectrons are in the ratio $x : 3$. Find $x$.
+= 1
+~ $\dfrac12mv^2 = E-\phi$.
+> The kinetic energies are $\phi$ and $9\phi$.
+> $v_1 : v_2 = \sqrt1 : \sqrt9 = 1 : 3$.
+! Taking the ratio of the photon energies, $2 : 10$.
+@ p2102262-22|Ray optics
+A point source is $60$ cm in front of the centre of a plane mirror $50$ cm wide on a wall. A man walks along a line parallel to the mirror and $1.2$ m from it. Over what distance in cm can he see the image of the source?
+= 150
+~ Draw lines from the image, $60$ cm behind the mirror, through its two edges.
+> The image is $60$ cm from the mirror and $180$ cm from the man's path.
+> By similar triangles the distance is $50\times\dfrac{180}{60} = 150$ cm.
+! Using $120$ in place of $180$ cm, which gives $100$ cm.
+@ p2102262-23|Semiconductors
+A $90$ V supply feeds a $30$ V Zener diode through a series resistance of $4\ \mathrm{k\Omega}$. A $5\ \mathrm{k\Omega}$ load is in parallel with the diode. Find the current through the diode in mA.
+= 9
+~ The diode holds the load at $30$ V. The series current splits between the two.
+> Series current: $\dfrac{90-30}{4} = 15$ mA.
+> Load current: $\dfrac{30}5 = 6$ mA. Diode: $15-6 = 9$ mA.
+! Giving the whole series current, $15$ mA.
+@ p2102262-24|Gravitation
+The Earth has radius $6400$ km and centre $O$. Point $C$ is $3200$ km above the surface. Point $A$ is inside the Earth on the radius $OB$, where $B$ is on the surface. If $g$ is the same at $A$ and $C$ and $OA : AB = x : 5$, find $x$. Take the Earth as uniform.
+= 4
+~ Outside $g\propto\dfrac1{r^2}$, and inside $g\propto r$.
+> At $C$: $g_C = g\left(\dfrac{6400}{9600}\right)^2 = \dfrac49g$.
+> At $A$: $g\dfrac{OA}R = \dfrac49g$, so $OA = \dfrac49R$ and $AB = \dfrac59R$.
+> The ratio is $4 : 5$.
+! Using $g\left(1-\dfrac{2h}R\right)$, which holds only for small heights.
+@ p2102262-25|Electrostatics
+$27$ equal spherical drops of mercury, each at $10$ V, merge into one drop. How many times the electrostatic energy of one small drop is that of the big drop?
+= 243
+~ The energy of a charged drop is $\dfrac{kq^2}{2r}$.
+> Charge becomes $27q$, and the volume gives a radius of $3r$.
+> Ratio: $\dfrac{27^2}3 = 243$.
+! Giving $27$, the total energy of the separate drops.
+@ p2102262-26|Thermodynamics
+$1$ mol of a monatomic ideal gas expands so that $V = KT^{2/3}$. The work done for a rise of $90$ K is $xR$. Find $x$.
+= 60
+~ $W = \displaystyle\int P\,dV$ with $P = \dfrac{RT}V$.
+> $\dfrac{dV}V = \dfrac23\dfrac{dT}T$, so $P\,dV = \dfrac23R\,dT$.
+> $W = \dfrac23R\times90 = 60R$.
+! Using $W = R\,\Delta T$, which is for constant pressure.
+@ p2102262-27|Oscillations
+A simple pendulum of period $T$ starts from its mean position. The time for it to cover $\dfrac58$ of the path of one full oscillation is $\dfrac{\alpha T}{12}$. Find $\alpha$.
+= 7
+~ One oscillation covers four amplitudes, so $\dfrac58$ of it is $2.5$ amplitudes.
+> The first $2$ amplitudes bring it back to the mean position in $\dfrac T2$.
+> The next half amplitude takes $\dfrac T{12}$, as $\sin\omega t = \dfrac12$.
+> Total: $\dfrac{7T}{12}$.
+! Taking $\dfrac58T$, as if the speed were steady.
+@ c2102262-1|Organic analysis
+The 2,4-DNP test is used to identify
+- an ether
+- an amine
+- an aldehyde
+- a halogen
+= 3
+~ 2,4-Dinitrophenylhydrazine reacts with the carbonyl group.
+> Aldehydes and ketones give a yellow, orange or red precipitate of the hydrazone.
+! Mixing it up with the tests for amines.
+@ c2102262-2|Surface chemistry
+$\mathrm{FeCl_3}$ solution is added to an excess of hot water. The colloid that forms is
+- positively charged
+- negatively charged
+- neutral
+- positive or negative by chance
+= 1
+~ A colloidal particle takes up the ions it has in common with the solution.
+> Hydrolysis gives a sol of hydrated ferric oxide.
+> It adsorbs $\mathrm{Fe^{3+}}$, so it is positive.
+! Recalling the negative sol, which forms when $\mathrm{FeCl_3}$ is added to NaOH.
+@ c2102262-3|Chemical bonding
+In buta-1,2-diene, $\mathrm{CH_2{=}C{=}CH-CH_3}$, the hybridisation of carbons 1 to 4 is
+- $sp^2, sp^2, sp^2, sp^3$
+- $sp^2, sp, sp^2, sp^3$
+- $sp^2, sp^3, sp^2, sp^3$
+- $sp^3, sp, sp^3, sp^3$
+= 2
+~ Count the $\sigma$ bonds on each carbon.
+> C1 and C3 have $3$: $sp^2$. C4 has $4$: $sp^3$.
+> C2 has two double bonds and only $2$ $\sigma$ bonds: $sp$.
+! Giving $sp^2$ to every carbon with a double bond.
+@ c2102262-4|Biomolecules
+On hydrolysis sucrose, lactose and maltose give these units, in that order:
+- glucose and fructose; galactose and glucose; two glucose
+- two glucose; galactose and glucose; glucose and fructose
+- galactose and glucose; two glucose; glucose and fructose
+- two glucose; glucose and fructose; galactose and glucose
+= 1
+~ Each of these sugars is made of two simple sugars.
+> Sucrose: $\alpha$-D-glucose and $\beta$-D-fructose.
+> Lactose: $\beta$-D-galactose and $\beta$-D-glucose. Maltose: two $\alpha$-D-glucose units.
+! Swapping lactose and maltose.
+@ c2102262-5|Periodic properties
+In which pair are both oxides acidic?
+- $\mathrm{N_2O, BaO}$
+- $\mathrm{CaO, SiO_2}$
+- $\mathrm{B_2O_3, CaO}$
+- $\mathrm{B_2O_3, SiO_2}$
+= 4
+~ Oxides of non-metals are mostly acidic, and oxides of reactive metals are basic.
+> BaO and CaO are basic, and $\mathrm{N_2O}$ is neutral.
+> $\mathrm{B_2O_3}$ and $\mathrm{SiO_2}$ both react with bases.
+! Forgetting that $\mathrm{N_2O}$ is neutral.
+@ c2102262-6|Organic analysis
+Ceric ammonium nitrate, and $\mathrm{CHCl_3}$ with alcoholic KOH, are used to detect, in that order,
+- an amine and an alcohol
+- an alcohol and a phenol
+- an alcohol and an amine
+- an amine and a phenol
+= 3
+~ The first gives a red colour with OH groups, and the second is the carbylamine test.
+> Alcohols turn ceric ammonium nitrate from yellow to red.
+> Primary amines give a foul-smelling isocyanide with $\mathrm{CHCl_3}$ and alcoholic KOH.
+! Taking $\mathrm{CHCl_3}$ and KOH as the Reimer–Tiemann reaction of phenols, which uses aqueous alkali.
+@ c2102262-7|Periodic properties
+The electron gain enthalpies of the group 16 elements become less negative in the order
+- $\mathrm{O > S > Se > Te}$
+- $\mathrm{S > O > Se > Te}$
+- $\mathrm{Te > Se > S > O}$
+- $\mathrm{S > Se > Te > O}$
+= 4
+~ The size of the atom decides, except that oxygen is too small.
+> From S to Te the added electron is further out, so less energy is given out.
+> In oxygen the crowded $2p$ shell repels the added electron so much that its value is the least negative of all.
+! Placing oxygen between S and Se.
+@ c2102262-8|Metallurgy
+Siderite, calamine, malachite and cryolite are, in that order, ores or minerals of
+- Cu, Ca, Zn, Fe
+- Fe, Zn, Cu, Al
+- Fe, Cu, Zn, Al
+- Cu, Zn, Fe, Al
+= 2
+~ Recall the formulas.
+> Siderite is $\mathrm{FeCO_3}$ and calamine is $\mathrm{ZnCO_3}$.
+> Malachite is $\mathrm{CuCO_3\cdot Cu(OH)_2}$ and cryolite is $\mathrm{Na_3AlF_6}$.
+! Mixing up calamine with calcite, which is $\mathrm{CaCO_3}$.
+@ c2102262-9|General chemistry
+The processes for sodium carbonate, pure titanium, chlorine and sodium hydroxide are, in that order,
+- Solvay, van Arkel, Deacon, Castner–Kellner
+- van Arkel, Castner–Kellner, Deacon, Solvay
+- Solvay, Deacon, Castner–Kellner, van Arkel
+- Deacon, van Arkel, Solvay, Castner–Kellner
+= 1
+~ Match each process with its main product.
+> Solvay: $\mathrm{Na_2CO_3}$. Van Arkel: pure Ti or Zr through the iodide.
+> Deacon: $\mathrm{Cl_2}$ from HCl and oxygen. Castner–Kellner: NaOH from brine.
+! Swapping the Deacon and Castner–Kellner processes.
+@ c2102262-10|Chemical bonding
+The bond orders of $\mathrm{Ne_2}$, $\mathrm{N_2}$, $\mathrm{F_2}$ and $\mathrm{O_2}$ are, in that order,
+- $1, 2, 0, 3$
+- $2, 1, 3, 0$
+- $3, 0, 2, 1$
+- $0, 3, 1, 2$
+= 4
+~ Bond order $= \dfrac{N_b-N_a}2$.
+> $\mathrm{N_2}$ has $3$. Each pair of electrons added after it goes into antibonding orbitals.
+> So $\mathrm{O_2}$ has $2$, $\mathrm{F_2}$ has $1$ and $\mathrm{Ne_2}$ has $0$.
+! Counting the electrons added after $\mathrm{N_2}$ as bonding.
+@ c2102262-11|Hydrogen
+Which form of hydrogen gives out low-energy $\beta^-$ particles?
+- protium
+- deuterium
+- tritium
+- the proton
+= 3
+~ Only the isotope with too many neutrons is radioactive.
+> Tritium, ${}^3_1\mathrm H$, changes into ${}^3_2\mathrm{He}$ with a half-life of about $12$ years.
+! Choosing deuterium, which is stable.
+@ c2102262-12|Amines
+The order of basic strength in water of phenylmethanamine (A), N,N-dimethylaniline (B), N-methylaniline (C) and aniline (D) is
+- $\mathrm{D > C > B > A}$
+- $\mathrm{A > B > C > D}$
+- $\mathrm{D > B > C > A}$
+- $\mathrm{A > C > B > D}$
+= 2
+~ A lone pair spread into the ring is less ready to take a proton.
+> In A the nitrogen is not joined to the ring, so A is the strongest base.
+> In B, C and D the lone pair is spread, and each methyl group adds some electron density: B, then C, then D.
+! Treating phenylmethanamine as an aromatic amine like aniline.
+@ c2102262-13|Biomolecules
+Seliwanoff's test and the xanthoproteic test detect, in that order,
+- proteins and ketoses
+- aldoses and ketoses
+- ketoses and aldoses
+- ketoses and proteins
+= 4
+~ One is a test for a kind of sugar and the other for aromatic amino acids.
+> Ketoses turn Seliwanoff's reagent red quickly.
+> Concentrated nitric acid turns proteins with aromatic rings yellow.
+! Thinking that both are tests for sugars.
+@ c2102262-14|Mole concept
+$50$ mL of a solution is to have $70.0$ mg of $\mathrm{Na^+}$ per mL. How many grams of $\mathrm{NaNO_3}$ are needed? Give the nearest integer. (Na $= 23$, N $= 14$, O $= 16$.)
+= 13
+~ Find the mass of sodium ions, then scale up to the salt.
+> $\mathrm{Na^+}$: $50\times70 = 3500$ mg $= 3.5$ g.
+> $\mathrm{NaNO_3}$: $3.5\times\dfrac{85}{23} = 12.9$ g.
+! Giving the mass of sodium only.
+@ c2102262-15|Coordination compounds
+How many stereoisomers does $[\mathrm{Co(ox)_2(Br)(NH_3)}]^{2-}$ have? (ox is oxalate.)
+= 3
+~ Take the cis and trans forms, and look for mirror images of each.
+> Trans: it has a plane of symmetry, so there is $1$ form.
+> Cis: it has no plane of symmetry, so there are $2$ optical isomers.
+! Counting only cis and trans.
+@ c2102262-16|Chemical thermodynamics
+The enthalpies of formation of $\mathrm{SF_6(g)}$, S(g) and F(g) are $-1100$, $275$ and $80$ kJ/mol. Find the average S–F bond energy in $\mathrm{SF_6}$ in kJ/mol, to the nearest integer.
+= 309
+~ Break $\mathrm{SF_6}$ into gaseous atoms and divide by the six bonds.
+> $\Delta H = 275+6\times80+1100 = 1855$ kJ.
+> $\dfrac{1855}6 = 309.2$.
+! Using $80$ for only one fluorine atom.
+@ c2102262-17|Electrochemistry
+For $\mathrm{Zn|Zn^{2+}(0.1\,M)||Ag^+(0.01\,M)|Ag}$ at $298$ K the emf is $y\times10^{-2}$ V. Find $y$ to the nearest integer. ($E^\circ$: $\mathrm{Zn^{2+}/Zn} = -0.76$ V, $\mathrm{Ag^+/Ag} = +0.80$ V, $\dfrac{2.303RT}F = 0.059$ V.)
+= 147
+~ Use the Nernst equation with $n = 2$ and $Q = \dfrac{[\mathrm{Zn^{2+}}]}{[\mathrm{Ag^+}]^2}$.
+> $Q = \dfrac{0.1}{10^{-4}} = 10^3$.
+> $E = 1.56-\dfrac{0.059}2\times3 = 1.47$ V.
+! Forgetting to square the silver ion concentration.
+@ c2102262-18|Atomic structure
+A $10$ g ball moves at $90$ m/s, with an uncertainty of $5\%$ in its speed. The least uncertainty in its position is $y\times10^{-33}$ m. Find $y$ to the nearest integer. ($h = 6.63\times10^{-34}$ J s.)
+= 1
+~ $\Delta x = \dfrac h{4\pi m\,\Delta v}$.
+> $\Delta v = 0.05\times90 = 4.5$ m/s.
+> $\Delta x = \dfrac{6.63\times10^{-34}}{4\pi\times0.01\times4.5} = 1.17\times10^{-33}$ m.
+! Using the speed itself in place of its uncertainty.
+@ c2102262-19|d- and f-block elements
+In a faintly alkaline solution $\mathrm{MnO_4^-}$ oxidises thiosulphate to a sulphur compound A. What is the oxidation state of sulphur in A?
+= 6
+~ In neutral or faintly alkaline medium permanganate takes thiosulphate all the way to sulphate.
+> $8\mathrm{MnO_4^-}+3\mathrm{S_2O_3^{2-}}+\mathrm{H_2O}\to8\mathrm{MnO_2}+6\mathrm{SO_4^{2-}}+2\mathrm{OH^-}$.
+> Sulphur is $+6$ in $\mathrm{SO_4^{2-}}$.
+! Giving $2.5$, for tetrathionate, which forms with iodine.
+@ c2102262-20|Solutions
+$12.2$ g of benzoic acid $(M = 122)$ in $100$ g of solvent lowers the freezing point by $0.93$ K. $K_f = 1.86\ \mathrm{K\,kg\,mol^{-1}}$, and the acid is completely associated as $(\mathrm{PhCOOH})_n$. Find $n$.
+= 2
+~ For complete association $i = \dfrac1n$.
+> Molality: $\dfrac{0.1}{0.1} = 1$ mol/kg.
+> $0.93 = i\times1.86\times1$ gives $i = \dfrac12$, so $n = 2$.
+! Giving $i$ in place of $n$.
+@ c2102262-21|Chemical kinetics
+A reaction has an activation energy of $80.9$ kJ/mol. The fraction of molecules with enough energy to react at $700$ K is $e^{-x}$. Find $x$ to the nearest integer. ($R = 8.31\ \mathrm{J\,K^{-1}mol^{-1}}$.)
+= 14
+~ The fraction is $e^{-E_a/RT}$.
+> $x = \dfrac{80900}{8.31\times700} = 13.9$.
+! Leaving the energy in kJ while $R$ is in J.
+@ c2102262-22|Equilibrium
+For an ammonium phosphate solution take the $pK_a$ of phosphoric acid as $5.23$ and the $pK_b$ of $\mathrm{NH_4OH}$ as $4.75$. Find its pH to the nearest integer, treating it as a salt of a weak acid and a weak base.
+= 7
+~ For such a salt $\mathrm{pH} = 7+\dfrac12(pK_a-pK_b)$.
+> $7+\dfrac12(5.23-4.75) = 7.24$.
+! Adding the two values in place of subtracting.
+@ c2102262-23|Solid state
+How many octahedral voids are there for each atom in a close-packed lattice?
+= 1
+~ In close packing of $N$ atoms there are $N$ octahedral and $2N$ tetrahedral voids.
+> In the fcc cell: $4$ atoms, and $1+12\times\dfrac14 = 4$ octahedral voids.
+> So there is $1$ for each atom.
+! Giving $2$, the number of tetrahedral voids.
+@ m2102262-1|Three-dimensional geometry
+$(\alpha, \beta, \gamma)$ is the foot of the perpendicular from $(3, 2, 1)$ to the line in which $x+2y+z = 6$ and $y+2z = 4$ meet. Then $21(\alpha+\beta+\gamma)$ is
+- $68$
+- $136$
+- $142$
+- $102$
+= 4
+~ Write the points of the line with $z$ as the parameter.
+> $y = 4-2z$ and $x = 3z-2$, so the direction is $(3, -2, 1)$.
+> Perpendicular: $3(3z-5)-2(2-2z)+(z-1) = 0$ gives $z = \dfrac{10}7$.
+> The sum is $2z+2 = \dfrac{34}7$, and $21\times\dfrac{34}7 = 102$.
+! A wrong sign in the direction of the line.
+@ m2102262-2|Sequences and series
+$\displaystyle\sum_{n=1}^\infty\frac{n^2+6n+10}{(2n+1)!}$ equals
+- $\dfrac{41}8e+\dfrac{19}8e^{-1}-10$
+- $-\dfrac{41}8e+\dfrac{19}8e^{-1}-10$
+- $\dfrac{41}8e-\dfrac{19}8e^{-1}-10$
+- $\dfrac{41}8e+\dfrac{19}8e^{-1}+10$
+= 3
+~ Put $r = 2n+1$ and break the top into factors that cancel with $r!$.
+> $n^2+6n+10 = \dfrac{r^2+10r+29}4 = \dfrac{r(r-1)+11r+29}4$.
+> Over odd $r\ge3$: $\sum\dfrac1{(r-2)!} = \dfrac{e-e^{-1}}2$, $\sum\dfrac1{(r-1)!} = \dfrac{e+e^{-1}}2-1$ and $\sum\dfrac1{r!} = \dfrac{e-e^{-1}}2-1$.
+> Total: $\dfrac14\left[\dfrac{41}2e-\dfrac{19}2e^{-1}-40\right]$.
+! Forgetting to take away the terms with $r = 1$.
+@ m2102262-3|Limits and continuity
+If $f'(a) = 2$ and $f(a) = 4$, then $\displaystyle\lim_{x\to a}\frac{xf(a)-af(x)}{x-a}$ is
+- $2a+4$
+- $4-2a$
+- $2a-4$
+- $a+4$
+= 2
+~ Add and subtract $af(a)$ on top.
+> The fraction becomes $f(a)-a\,\dfrac{f(x)-f(a)}{x-a}$.
+> The limit is $f(a)-af'(a) = 4-2a$.
+! A sign slip in the second part.
+@ m2102262-4|Circles
+$A(1, 4)$ and $B(1, -5)$ are fixed, and $P$ on $(x-1)^2+(y-1)^2 = 1$ makes $PA^2+PB^2$ greatest. Then $P, A, B$ lie on
+- a straight line
+- an ellipse
+- a parabola
+- a hyperbola
+= 1
+~ $PA^2+PB^2$ is greatest when $P$ is furthest from the midpoint of $AB$.
+> The midpoint is $\left(1, -\dfrac12\right)$ and the centre is $(1, 1)$. Both are on $x = 1$.
+> So $P = (1, 2)$, which is on $x = 1$ with $A$ and $B$.
+! Looking for a curve through the points when they are on one line.
+@ m2102262-5|Circles
+The midpoint of the segment from $(3, 2)$ to a point that moves on $x^2+y^2 = 1$ traces a circle of radius
+- $1$
+- $\dfrac13$
+- $\dfrac12$
+- $\dfrac14$
+= 3
+~ Halving the distances from a fixed point halves the radius.
+> Midpoint $(h, k)$: the moving point is $(2h-3, 2k-2)$.
+> $(2h-3)^2+(2k-2)^2 = 1$ gives $\left(h-\dfrac32\right)^2+(k-1)^2 = \dfrac14$.
+! Giving $r^2 = \dfrac14$ as the radius.
+@ m2102262-6|Differential equations
+At $(x, y)$ on a curve the slope of the tangent is $\dfrac{xy^2+y}x$. The curve meets $x+2y = 4$ at $x = -2$. If $(3, y)$ is on the curve, $y$ is
+- $-\dfrac{18}{11}$
+- $-\dfrac43$
+- $\dfrac{18}{35}$
+- $-\dfrac{18}{19}$
+= 4
+~ This is a Bernoulli equation. Divide by $y^2$.
+> $\dfrac{x\,dy-y\,dx}{y^2} = x\,dx$, so $-\dfrac xy = \dfrac{x^2}2+C$.
+> At $(-2, 3)$: $\dfrac23 = 2+C$, so $C = -\dfrac43$.
+> At $x = 3$: $-\dfrac3y = \dfrac92-\dfrac43 = \dfrac{19}6$, so $y = -\dfrac{18}{19}$.
+! Losing the sign in $d\left(\dfrac xy\right)$.
+@ m2102262-7|Area under curves
+In the first quadrant $A_1$ is the area bounded by $y = \sin x$, $y = \cos x$ and the $y$-axis, and $A_2$ is that bounded by $y = \sin x$, $y = \cos x$, the $x$-axis and $x = \dfrac\pi2$. Then
+- $A_1 = A_2$ and $A_1+A_2 = \sqrt2$
+- $A_1 : A_2 = 1 : 2$ and $A_1+A_2 = 1$
+- $A_1 : A_2 = 1 : \sqrt2$ and $A_1+A_2 = 1$
+- $2A_1 = A_2$ and $A_1+A_2 = 1+\sqrt2$
+= 3
+~ The two regions together are the area under $\cos x$ from $0$ to $\dfrac\pi2$.
+> $A_1+A_2 = \displaystyle\int_0^{\pi/2}\cos x\,dx = 1$.
+> $A_1 = \displaystyle\int_0^{\pi/4}(\cos x-\sin x)\,dx = \sqrt2-1$.
+> $A_2 = 2-\sqrt2 = \sqrt2(\sqrt2-1) = \sqrt2A_1$.
+! Taking $A_2$ as the region between the curves to the right of $\dfrac\pi4$.
+@ m2102262-8|Inverse trigonometric functions
+$0 < a, b < 1$ and $\tan^{-1}a+\tan^{-1}b = \dfrac\pi4$. Then $(a+b)-\dfrac{a^2+b^2}2+\dfrac{a^3+b^3}3-\dfrac{a^4+b^4}4+\dots$ is
+- $\log_e2$
+- $\log_e\dfrac e2$
+- $e$
+- $e^2-1$
+= 1
+~ The series is $\log_e(1+a)+\log_e(1+b)$.
+> $\dfrac{a+b}{1-ab} = 1$ gives $a+b+ab = 1$.
+> $(1+a)(1+b) = 2$, so the sum is $\log_e2$.
+! Reading the signs as those of $-\log_e(1-a)$.
+@ m2102262-9|Logic
+$F_1 = (A\wedge\sim B)\vee[\sim C\wedge(A\vee B)]\vee\sim A$ and $F_2 = (A\vee B)\vee(B\to\sim A)$. Then
+- $F_1$ is a tautology and $F_2$ is not
+- both are tautologies
+- neither is a tautology
+- $F_2$ is a tautology and $F_1$ is not
+= 4
+~ Look for values that make each statement false.
+> $F_1$ is false when $A, B, C$ are all true.
+> $F_2$ is $A\vee B\vee\sim B\vee\sim A$, which is always true.
+! Testing $F_1$ only with $C$ false.
+@ m2102262-10|Matrices and determinants
+The system $x+2y-3z = a$, $2x+6y-11z = b$, $x-2y+7z = c$ has
+- a unique solution for all $a, b, c$
+- no solution for any $a, b, c$
+- a unique solution when $5a = 2b+c$
+- infinitely many solutions when $5a = 2b+c$
+= 4
+~ Look for a combination of the rows that gives zero.
+> Twice the second plus the third: $5x+10y-15z = 2b+c$, which is $5$ times the first.
+> So the determinant is zero. If $5a = 2b+c$ one equation is not needed, and two planes meet in a line.
+! Expecting a unique solution whenever the condition holds.
+@ m2102262-11|Probability
+A seven-digit number is formed at random from the digits $3, 3, 4, 4, 4, 5, 5$. The probability that it is divisible by $2$ is
+- $\dfrac17$
+- $\dfrac37$
+- $\dfrac47$
+- $\dfrac67$
+= 2
+~ The number is even when its last digit is $4$.
+> Each of the seven digits is equally likely to be last.
+> Three of them are $4$, so the probability is $\dfrac37$.
+! Using $\dfrac13$, as if the three different digits were equally likely.
+@ m2102262-12|Vectors
+$x\hat i-\hat j+\hat k$ and $\hat i+y\hat j+z\hat k$ are collinear. A possible unit vector along $x\hat i+y\hat j+z\hat k$ is
+- $\dfrac1{\sqrt2}(-\hat j+\hat k)$
+- $\dfrac1{\sqrt2}(\hat i-\hat j)$
+- $\dfrac1{\sqrt3}(\hat i-\hat j+\hat k)$
+- $\dfrac1{\sqrt3}(\hat i+\hat j-\hat k)$
+= 3
+~ Collinear vectors have proportional components.
+> $x = \dfrac{-1}y = \dfrac1z = t$, so $x = t$, $y = -\dfrac1t$ and $z = \dfrac1t$.
+> So $y = -z$, and $x$ and $y$ have opposite signs. With $t = 1$ the vector is $\hat i-\hat j+\hat k$.
+! Setting the dot product to zero, which is for perpendicular vectors.
+@ m2102262-13|Definite integration
+For $x > 0$ let $f(x) = \displaystyle\int_1^x\frac{\log_et}{1+t}\,dt$. Then $f(e)+f\left(\dfrac1e\right)$ is
+- $1$
+- $\dfrac12$
+- $0$
+- $-1$
+= 2
+~ Put $t = \dfrac1u$ in $f\left(\dfrac1x\right)$ and add.
+> $f\left(\dfrac1x\right) = \displaystyle\int_1^x\frac{\log_eu}{u(1+u)}\,du$.
+> The sum is $\displaystyle\int_1^x\frac{\log_et}t\,dt = \frac{(\log_ex)^2}2$, which is $\dfrac12$ at $x = e$.
+! Losing one of the two minus signs in the substitution.
+@ m2102262-14|Functions
+$A = \{1, 2, \dots, 10\}$, and $f(k) = k+1$ for odd $k$, $f(k) = k$ for even $k$. The number of functions $g: A\to A$ with $g\circ f = f$ is
+- $5^5$
+- $5!$
+- ${}^{10}C_5$
+- $10^5$
+= 4
+~ $f$ takes only even values, so the condition fixes $g$ only on the even numbers.
+> $g(f(k)) = f(k)$ means $g(2) = 2, \dots, g(10) = 10$.
+> Each of the $5$ odd numbers can go to any of $10$ values: $10^5$.
+! Thinking that $g$ must be the identity everywhere.
+@ m2102262-15|Number theory
+$n = 2^x3^y5^z$ with $y+z = 5$, $\dfrac1y+\dfrac1z = \dfrac56$ and $y > z$. The number of odd divisors of $n$, with $1$ included, is
+- $6$
+- $11$
+- $12$
+- $6x$
+= 3
+~ An odd divisor uses only the powers of $3$ and $5$.
+> $\dfrac{y+z}{yz} = \dfrac56$ gives $yz = 6$, so $y = 3$ and $z = 2$.
+> $(3+1)(2+1) = 12$.
+! Leaving out the divisor $1$.
+@ m2102262-16|Functions
+$f(x) = \sin^{-1}x$ and $g(x) = \dfrac{x^2-x-2}{2x^2-x-6}$, with $g(2) = \displaystyle\lim_{x\to2}g(x)$. The domain of $f\circ g$ is
+- $(-\infty, -2]\cup\left[-\dfrac43, \infty\right)$
+- $(-\infty, -1]\cup[2, \infty)$
+- $(-\infty, -2]\cup[-1, \infty)$
+- $(-\infty, -2]\cup\left[-\dfrac32, \infty\right)$
+= 1
+~ We need $|g(x)|\le1$, and $g(x)$ simplifies to $\dfrac{x+1}{2x+3}$.
+> $(x+1)^2\le(2x+3)^2$ gives $3x^2+10x+8\ge0$.
+> $(3x+4)(x+2)\ge0$, so $x\le-2$ or $x\ge-\dfrac43$.
+! Multiplying across by $2x+3$ without checking its sign.
+@ m2102262-17|Three-dimensional geometry
+The mirror image of $(1, 3, 5)$ in the plane $4x-5y+2z = 8$ is $(\alpha, \beta, \gamma)$. Then $5(\alpha+\beta+\gamma)$ is
+- $39$
+- $41$
+- $43$
+- $47$
+= 4
+~ $\dfrac{\alpha-1}4 = \dfrac{\beta-3}{-5} = \dfrac{\gamma-5}2 = -\dfrac{2(ax_1+by_1+cz_1+d)}{a^2+b^2+c^2}$.
+> The plane gives $4-15+10-8 = -9$, and the common ratio is $\dfrac{18}{45} = \dfrac25$.
+> The image is $\left(\dfrac{13}5, 1, \dfrac{29}5\right)$ and $5\times\dfrac{47}5 = 47$.
+! Leaving out the factor $2$, which gives the foot of the perpendicular.
+@ m2102262-18|Differential equations
+A differentiable $f$ satisfies $f(x) = \displaystyle\int_0^xe^tf(t)\,dt+e^x$ for all real $x$. Then $f(x)$ is
+- $2e^{e^x}-1$
+- $2e^{(e^x-1)}-1$
+- $e^{e^x}-1$
+- $e^{(e^x-1)}$
+= 2
+~ Differentiate, and read the starting value from the equation.
+> $f' = e^x(f+1)$ and $f(0) = 1$.
+> $\log_e(f+1) = e^x+C$ with $C = \log_e2-1$.
+> $f(x) = 2e^{(e^x-1)}-1$.
+! Taking $f(0) = 0$ and forgetting the term $e^x$.
+@ m2102262-19|Application of derivatives
+The triangle of greatest area that can be drawn in a circle of radius $r$ is
+- a right triangle with two sides $2r$ and $r$
+- an equilateral triangle of height $\dfrac{2r}3$
+- an isosceles triangle of base $2r$
+- an equilateral triangle of side $\sqrt3r$
+= 4
+~ The triangle of greatest area in a circle is equilateral.
+> By the sine rule the side is $2r\sin60^\circ = \sqrt3r$.
+> Its height is $\dfrac{3r}2$, not $\dfrac{2r}3$.
+! Choosing the triangle on a diameter. Its area is at most $r^2$, less than $\dfrac{3\sqrt3}4r^2$.
+@ m2102262-20|Number theory
+How many four-digit numbers have $3$ as their greatest common divisor with $18$?
+= 1000
+~ The number must be odd and a multiple of $3$ but not of $9$.
+> Odd multiples of $3$ from $1000$ to $9999$: $1500$.
+> Odd multiples of $9$: $500$. So $1500-500 = 1000$.
+! Forgetting to leave out the even numbers.
+@ m2102262-21|Quadratic equations
+$\alpha$ and $\beta$ satisfy $\alpha+\beta = 1$ and $\alpha\beta = -1$, and $p_n = \alpha^n+\beta^n$. For some $n$, $p_{n-1} = 11$ and $p_{n+1} = 29$. Find $p_n^2$.
+= 324
+~ $\alpha$ and $\beta$ are roots of $x^2 = x+1$, so $p_{n+1} = p_n+p_{n-1}$.
+> $p_n = 29-11 = 18$.
+> $p_n^2 = 324$.
+! Averaging $11$ and $29$.
+@ m2102262-22|Statistics
+$18$ observations have standard deviation $1$ and satisfy $\sum(X_i-\alpha) = 36$ and $\sum(X_i-\beta)^2 = 90$, with $\alpha\ne\beta$ real. Find $|\alpha-\beta|$.
+= 4
+~ Use $\sum(X_i-\beta)^2 = n\sigma^2+n(\bar X-\beta)^2$.
+> $\bar X = \alpha+2$.
+> $90 = 18+18(\alpha+2-\beta)^2$, so $\alpha+2-\beta = \pm2$.
+> $\alpha\ne\beta$ leaves $\alpha-\beta = -4$.
+! Keeping the value $0$, which the question rules out.
+@ m2102262-23|Definite integration
+$I_{m,n} = \displaystyle\int_0^1x^{m-1}(1-x)^{n-1}\,dx$ for $m, n\ge1$, and $\displaystyle\int_0^1\frac{x^{m-1}+x^{n-1}}{(1+x)^{m+n}}\,dx = \lambda I_{m,n}$. Find $\lambda$.
+= 1
+~ Put $x = \dfrac1{1+t}$ in $I_{m,n}$.
+> $I_{m,n} = \displaystyle\int_0^\infty\frac{t^{n-1}}{(1+t)^{m+n}}\,dt$. Split it at $t = 1$.
+> In the part from $1$ to $\infty$ put $t = \dfrac1u$: it becomes $\displaystyle\int_0^1\frac{u^{m-1}}{(1+u)^{m+n}}\,du$.
+> The two parts add up to the given integral, so $\lambda = 1$.
+! Giving $\lambda = 2$ by counting each part as the whole.
+@ m2102262-24|Conic sections
+A line is tangent to both $4x^2+9y^2 = 36$ and $4x^2+4y^2 = 31$. Find the square of its slope.
+= 3
+~ Use the condition of tangency for each with $y = mx+c$.
+> Ellipse: $c^2 = 9m^2+4$. Circle: $c^2 = \dfrac{31}4(1+m^2)$.
+> $\dfrac54m^2 = \dfrac{15}4$, so $m^2 = 3$.
+! Taking the radius squared as $31$.
+@ m2102262-25|Matrices and determinants
+$A = \begin{bmatrix}1&0&0\\0&2&0\\3&0&-1\end{bmatrix}$ and $A^{20}+\alpha A^{19}+\beta A = \begin{bmatrix}1&0&0\\0&4&0\\0&0&1\end{bmatrix}$ with $\alpha, \beta$ real. Find $\beta-\alpha$.
+= 4
+~ Find the pattern of even and odd powers of $A$.
+> $A^{20} = \mathrm{diag}(1, 2^{20}, 1)$, and $A^{19}$ is $A$ with $2$ replaced by $2^{19}$.
+> The entry $3$ gives $\alpha+\beta = 0$.
+> The middle entry: $2^{20}+2^{19}\alpha+2\beta = 4$, so $\beta(2^{19}-2) = 2^{20}-4$ and $\beta = 2$, $\alpha = -2$.
+! Thinking that the entry $3$ stays in the even powers.
+@ m2102262-26|Sequences and series
+The arithmetic and geometric means of the $p$th and $q$th terms of $-16, 8, -4, 2, \dots$ are the roots of $4x^2-9x+5 = 0$. Find $p+q$.
+= 10
+~ The arithmetic mean is the larger root.
+> The roots are $1$ and $\dfrac54$, so the geometric mean is $1$ and the product of the terms is $1$.
+> $256\left(-\dfrac12\right)^{p+q-2} = 1$, so $p+q-2 = 8$.
+> Check: the 4th and 6th terms are $2$ and $\dfrac12$, with mean $\dfrac54$.
+! Taking the geometric mean as $\dfrac54$.
+@ m2102262-27|Circles
+All the normals to a curve pass through a fixed point $(a, b)$. The curve passes through $(3, -3)$ and $(4, -2\sqrt2)$, and $a-2\sqrt2b = 3$. Find $a^2+b^2+ab$.
+= 9
+~ A curve whose normals all meet at one point is a circle with that point as centre.
+> Equal distances: $(3-a)^2+(3+b)^2 = (4-a)^2+(2\sqrt2+b)^2$ gives $a+(3-2\sqrt2)b = 3$.
+> Subtract the given relation: $3b = 0$, so $b = 0$ and $a = 3$.
+> $a^2+b^2+ab = 9$.
+! Setting up a general differential equation and missing that the curve is a circle.
+@ m2102262-28|Complex numbers
+$z$ satisfies $|z+5|\le4$ and $z(1+i)+\bar z(1-i)\ge-10$. The greatest value of $|z+1|^2$ is $\alpha+\beta\sqrt2$ with $\alpha, \beta$ integers. Find $\alpha+\beta$.
+= 48
+~ With $z = x+iy$ the region is the part of a disc on one side of $x-y = -5$, a line through its centre $(-5, 0)$.
+> The point furthest from $-1$ is on the circle: $z = -5+4e^{i\theta}$ with $|z+1|^2 = 32-32\cos\theta$.
+> The line allows $\cos\theta\ge\sin\theta$, so the least $\cos\theta$ is $-\dfrac1{\sqrt2}$.
+> The greatest value is $32+16\sqrt2$, so $\alpha+\beta = 48$.
+! Using $z = -9$, which is on the wrong side of the line.
+@ m2102262-29|Application of derivatives
+All real roots of $2x^5+5x^4+10x^3+10x^2+10x+10 = 0$ lie in $(a, a+1)$ for an integer $a$. Find $|a|$.
+= 2
+~ Show that the function always rises, then find where its sign changes.
+> $f'(x) = 10(x^4+2x^3+3x^2+2x+1) = 10(x^2+x+1)^2 > 0$, so there is one real root.
+> $f(-1) = 3$ and $f(-2) = -34$.
+> The root is in $(-2, -1)$, so $a = -2$.
+! Giving $|a| = 1$ from the right end of the interval.
