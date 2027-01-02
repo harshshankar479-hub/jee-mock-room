@@ -1,0 +1,658 @@
+# JEE Main 2019 · 8 Apr, Shift 2
+@ p1904082-1|Alternating current
+A source of emf $e = e_0\sin(100t)$, $t$ in seconds, drives a series circuit, and the current differs in phase from the emf by $\dfrac\pi4$. The circuit can be
+- $R = 1\ \mathrm{k\Omega}$ with $C = 10\ \mu$F
+- $R = 1\ \mathrm{k\Omega}$ with $C = 1\ \mu$F
+- $R = 1\ \mathrm{k\Omega}$ with $L = 10$ mH
+- $R = 1\ \mathrm{k\Omega}$ with $L = 1$ mH
+= 1
+~ A phase difference of $\dfrac\pi4$ needs the reactance to equal $R$.
+> With $\omega = 100$ rad/s and $C = 10\ \mu$F: $X_C = \dfrac1{100\times10^{-5}} = 1000\ \Omega$.
+> This equals $R$, so $\tan\phi = 1$.
+> The others have $X_C = 10^4\ \Omega$, $X_L = 1\ \Omega$ and $X_L = 0.1\ \Omega$.
+! Taking $100$ as the frequency in hertz and multiplying by $2\pi$.
+@ p1904082-2|Current electricity
+A cell of internal resistance $r$ drives a current through an outside resistance $R$. The power delivered to $R$ is greatest when
+- $R = 2r$
+- $R = r$
+- $R = 0.001r$
+- $R = 1000r$
+= 2
+~ $P = \dfrac{E^2R}{(R+r)^2}$.
+> $\dfrac{dP}{dR} = 0$ gives $(R+r) = 2R$.
+> So $R = r$.
+! Choosing the smallest $R$ because it gives the largest current. Most of the power is then lost inside the cell.
+@ p1904082-3|Oscillations
+Two particles, each of mass $m$, with charges $+q$ and $-q$, are fixed a distance $d$ apart as a dipole. It is turned slightly from its stable position in a uniform field $E$ and let go. Its angular frequency is
+- $\sqrt{\dfrac{qE}{md}}$
+- $\sqrt{\dfrac{qE}{2md}}$
+- $2\sqrt{\dfrac{qE}{md}}$
+- $\sqrt{\dfrac{2qE}{md}}$
+= 4
+~ The restoring torque is $pE\theta$, so $\omega = \sqrt{\dfrac{pE}I}$.
+> $p = qd$ and $I = 2m\left(\dfrac d2\right)^2 = \dfrac{md^2}2$.
+> $\omega = \sqrt{\dfrac{2qE}{md}}$.
+! Taking $I = md^2$, as if the dipole turned about one end.
+@ p1904082-4|Wave optics
+A telescope has an objective of diameter $200$ cm and receives light of wavelength $500$ nm from a star. Its limit of resolution is
+- $152.5\times10^{-9}$ rad
+- $305\times10^{-9}$ rad
+- $457.5\times10^{-9}$ rad
+- $610\times10^{-9}$ rad
+= 2
+~ $\theta = \dfrac{1.22\lambda}D$.
+> $\theta = \dfrac{1.22\times500\times10^{-9}}2 = 305\times10^{-9}$ rad.
+! Using the radius of the objective in place of its diameter.
+@ p1904082-5|Electromagnetic waves
+In an electromagnetic wave $\vec B = 1.6\times10^{-6}\cos(2\times10^7z+6\times10^{15}t)(2\hat i+\hat j)\ \mathrm{Wb/m^2}$. The electric field in V/m is
+- $4.8\times10^2\cos(2\times10^7z+6\times10^{15}t)(-\hat i+2\hat j)$
+- $4.8\times10^2\cos(2\times10^7z+6\times10^{15}t)(\hat i-2\hat j)$
+- $4.8\times10^2\cos(2\times10^7z-6\times10^{15}t)(2\hat i+\hat j)$
+- $4.8\times10^2\cos(2\times10^7z-6\times10^{15}t)(-2\hat j+\hat i)$
+= 1
+~ $\vec E = c\,\vec B\times\hat n$, where $\hat n$ is the direction of travel.
+> The $+$ sign between $z$ and $t$ means $\hat n = -\hat k$.
+> $(2\hat i+\hat j)\times(-\hat k) = -\hat i+2\hat j$.
+> $cB_0 = 3\times10^8\times1.6\times10^{-6} = 4.8\times10^2$.
+! Taking the wave as travelling along $+z$, which turns the sign of $\vec E$.
+@ p1904082-6|Mechanical properties of solids
+Wires A and B have Young's moduli in the ratio $7 : 4$. A is $2$ m long with radius $R$, and B is $1.5$ m long with radius $2$ mm. They stretch equally under the same load. $R$ is about
+- $1.3$ mm
+- $1.5$ mm
+- $1.7$ mm
+- $1.9$ mm
+= 3
+~ $\Delta l = \dfrac{Fl}{\pi r^2Y}$ is the same for both.
+> $\dfrac2{7R^2} = \dfrac{1.5}{4\times2^2}$.
+> $R^2 = \dfrac{32}{10.5} = 3.05$, so $R = 1.75$ mm.
+! Using $r$ and not $r^2$ for the area.
+@ p1904082-7|Gravitation
+A launcher on the Earth gives a rocket the least energy $E$ for it never to return. The Earth and the Moon have equal densities, and the volume of the Earth is $64$ times that of the Moon. The least energy for the same rocket from the Moon is
+- $\dfrac E{64}$
+- $\dfrac E{32}$
+- $\dfrac E4$
+- $\dfrac E{16}$
+= 4
+~ The escape energy is $\dfrac{GMm}R$.
+> Equal densities make the ratio of masses $64$, and the ratio of radii is $64^{1/3} = 4$.
+> $\dfrac{E}{E_{moon}} = \dfrac{64}4 = 16$.
+! Using only the ratio of the masses.
+@ p1904082-8|Rotational motion
+A solid sphere and a solid cylinder of equal radii roll without slipping towards an incline with the same speed, and climb it to heights $h_{sph}$ and $h_{cyl}$. Then $\dfrac{h_{sph}}{h_{cyl}}$ is
+- $1$
+- $\dfrac2{\sqrt5}$
+- $\dfrac45$
+- $\dfrac{14}{15}$
+= 4
+~ All the kinetic energy, $\dfrac12mv^2\left(1+\dfrac{I}{mr^2}\right)$, becomes $mgh$.
+> Sphere: $1+\dfrac25 = \dfrac75$. Cylinder: $1+\dfrac12 = \dfrac32$.
+> Ratio: $\dfrac{7/5}{3/2} = \dfrac{14}{15}$.
+! Leaving out the energy of rotation, which gives $1$.
+@ p1904082-9|Electrostatics
+A positive point charge is let go from rest at a distance $r_0$ from a long uniform line of positive charge. Its speed at a distance $r$ varies as
+- $\sqrt{\ln\dfrac r{r_0}}$
+- $\ln\dfrac r{r_0}$
+- $\dfrac r{r_0}$
+- $e^{r/r_0}$
+= 1
+~ The loss in potential energy equals the kinetic energy.
+> For a line charge $V(r_0)-V(r) = \dfrac\lambda{2\pi\varepsilon_0}\ln\dfrac r{r_0}$.
+> $\dfrac12mv^2 = q\,\Delta V$, so $v\propto\sqrt{\ln\dfrac r{r_0}}$.
+! Forgetting the square root.
+@ p1904082-10|Electrostatics
+The field in a region is $\vec E = (Ax+B)\hat i$ in N/C, with $x$ in metres, $A = 20$ and $B = 10$ in SI units. If $V_1$ is the potential at $x = 1$ and $V_2$ that at $x = -5$, $V_1-V_2$ is
+- $-48$ V
+- $-520$ V
+- $180$ V
+- $320$ V
+= 3
+~ $V_1-V_2 = -\displaystyle\int_{-5}^1E\,dx$.
+> $\displaystyle\int_{-5}^1(20x+10)\,dx = \Big[10x^2+10x\Big]_{-5}^1 = 20-200 = -180$.
+> $V_1-V_2 = 180$ V.
+! Losing the minus sign in $E = -\dfrac{dV}{dx}$.
+@ p1904082-11|Capacitors
+The plates of a $1\ \mu$F parallel-plate capacitor are given charges of $+2\ \mu$C and $+4\ \mu$C. The potential difference between them is
+- $1$ V
+- $2$ V
+- $3$ V
+- $5$ V
+= 1
+~ The charge that counts is the one on the inner faces, half the difference of the two charges.
+> Inner faces: $\pm\dfrac{4-2}2 = \pm1\ \mu$C.
+> $V = \dfrac{1\ \mu\mathrm C}{1\ \mu\mathrm F} = 1$ V.
+! Dividing the full difference, $2\ \mu$C, by $C$.
+@ p1904082-12|Errors and measurement
+A simple pendulum is used to find $g$. The time for $20$ oscillations is $30$ s on a watch of least count $1$ s, and the length is $55.0$ cm on a scale of least count $1$ mm. The percentage error in $g$ is about
+- $0.2\%$
+- $3.5\%$
+- $6.8\%$
+- $0.7\%$
+= 3
+~ $g = \dfrac{4\pi^2l}{T^2}$, so $\dfrac{\Delta g}g = \dfrac{\Delta l}l+\dfrac{2\Delta T}T$.
+> $\dfrac{\Delta l}l = \dfrac{0.1}{55} = 0.18\%$.
+> $\dfrac{2\Delta T}T = \dfrac2{30} = 6.67\%$. Total: $6.8\%$.
+! Leaving out the factor $2$ for $T^2$, which gives $3.5\%$.
+@ p1904082-13|Kinetic theory
+At about what temperature does the rms speed of hydrogen molecules equal the escape speed from the Earth? ($k_B = 1.38\times10^{-23}$ J/K, $N_A = 6.02\times10^{23}$ per mol, $R_E = 6.4\times10^6$ m, $g = 10\ \mathrm{m/s^2}$.)
+- $650$ K
+- $3\times10^5$ K
+- $800$ K
+- $10^4$ K
+= 4
+~ Put $\dfrac{3k_BT}m = 2gR_E$.
+> $m = \dfrac{2\times10^{-3}}{6.02\times10^{23}} = 3.32\times10^{-27}$ kg.
+> $T = \dfrac{3.32\times10^{-27}\times1.28\times10^8}{3\times1.38\times10^{-23}} = 1.03\times10^4$ K.
+! Using the mass of one hydrogen atom in place of the molecule.
+@ p1904082-14|Ray optics
+A convex lens of focal length $20$ cm and a concave mirror share an axis and stand $80$ cm apart, with the mirror to the right of the lens. An object $30$ cm to the left of the lens gives an image whose place does not change when the mirror is taken away. The greatest object distance at which this mirror alone gives a virtual image is
+- $25$ cm
+- $20$ cm
+- $10$ cm
+- $30$ cm
+= 3
+~ The mirror must send the light back to the same point, so the image of the lens is at its centre of curvature.
+> Lens: $\dfrac1v = \dfrac1{20}-\dfrac1{30} = \dfrac1{60}$, so $v = 60$ cm. That is $20$ cm in front of the mirror.
+> Radius of curvature $20$ cm, so the focal length is $10$ cm.
+> A concave mirror gives a virtual image only for objects nearer than $10$ cm.
+! Giving the radius, $20$ cm, in place of the focal length.
+@ p1904082-15|Rotational motion
+A rectangular box $0.3$ m long is held level with one end on the edge of a platform $5$ m high. When let go it slips off the edge in $0.01$ s, staying almost level in that time. The angle in radians through which it has turned on reaching the ground is about
+- $0.5$
+- $0.3$
+- $0.02$
+- $0.28$
+= 1
+~ Gravity has a torque about the edge only while they touch. After that the box turns at a steady rate.
+> $\alpha = \dfrac{mg\,l/2}{ml^2/3} = \dfrac{3g}{2l} = 50\ \mathrm{rad/s^2}$, so $\omega = 50\times0.01 = 0.5$ rad/s.
+> Time to fall: $\sqrt{\dfrac{2\times5}{10}} = 1$ s.
+> Angle: $0.5\times1 = 0.5$ rad.
+! Letting the angular acceleration go on during the fall.
+@ p1904082-16|Units and dimensions
+If surface tension $S$, moment of inertia $I$ and Planck's constant $h$ are taken as fundamental, the dimensions of linear momentum are
+- $S^{3/2}I^{1/2}h^0$
+- $S^{1/2}I^{1/2}h^0$
+- $S^{1/2}I^{1/2}h^{-1}$
+- $S^{1/2}I^{3/2}h^{-1}$
+= 2
+~ $S = [MT^{-2}]$, $I = [ML^2]$, $h = [ML^2T^{-1}]$ and $p = [MLT^{-1}]$.
+> With $p = S^aI^bh^c$: $a+b+c = 1$, $2b+2c = 1$ and $2a+c = 1$.
+> So $a = \dfrac12$, $c = 0$ and $b = \dfrac12$.
+! Writing surface tension as a force and not as force per length.
+@ p1904082-17|Dual nature of matter
+A nucleus A of de Broglie wavelength $\lambda_A$ splits into two nuclei B and C of equal mass. B goes on in the direction of A, and C goes the opposite way at half the speed of B. Their wavelengths $\lambda_B$ and $\lambda_C$ are
+- $\lambda_A,\ 2\lambda_A$
+- $2\lambda_A,\ \lambda_A$
+- $\dfrac{\lambda_A}2,\ \lambda_A$
+- $\lambda_A,\ \dfrac{\lambda_A}2$
+= 3
+~ Conserve momentum, then use $\lambda = \dfrac hp$.
+> $p_B-p_C = p_A$ with $p_C = \dfrac{p_B}2$, so $p_B = 2p_A$ and $p_C = p_A$.
+> $\lambda_B = \dfrac{\lambda_A}2$ and $\lambda_C = \lambda_A$.
+! Adding the two momenta although B and C move in opposite directions.
+@ p1904082-18|Conservation of momentum
+A body of mass $m_1$ moving at $v_1\hat i$ collides head-on with a body of mass $m_2$ moving at $v_2\hat i$. Afterwards they move at $v_3\hat i$ and $v_4\hat i$. If $m_2 = 0.5m_1$ and $v_3 = 0.5v_1$, then $v_1$ is
+- $v_4+v_2$
+- $v_4-v_2$
+- $v_4-\dfrac{v_2}2$
+- $v_4-\dfrac{v_2}4$
+= 2
+~ Momentum is conserved in any collision.
+> $m_1v_1+0.5m_1v_2 = 0.5m_1v_1+0.5m_1v_4$.
+> $0.5v_1 = 0.5(v_4-v_2)$, so $v_1 = v_4-v_2$.
+! Assuming that the collision is elastic, which is not given.
+@ p1904082-19|Vectors
+$|\vec A_1| = 3$, $|\vec A_2| = 5$ and $|\vec A_1+\vec A_2| = 5$. The value of $(2\vec A_1+3\vec A_2)\cdot(3\vec A_1-2\vec A_2)$ is
+- $-112.5$
+- $-106.5$
+- $-99.5$
+- $-118.5$
+= 4
+~ Find $\vec A_1\cdot\vec A_2$ from the magnitude of the sum.
+> $25 = 9+25+2\vec A_1\cdot\vec A_2$, so $\vec A_1\cdot\vec A_2 = -4.5$.
+> The product is $6\times9+5(-4.5)-6\times25 = 54-22.5-150 = -118.5$.
+! A sign slip in the cross terms, $-4+9 = +5$.
+@ c1904082-1|Electrochemistry
+Given $E^\circ(\mathrm{Ag^+/Ag}) = x$ V, $E^\circ(\mathrm{Fe^{2+}/Fe}) = y$ V and $E^\circ(\mathrm{Fe^{3+}/Fe}) = z$ V, the standard potential of the cell $\mathrm{Fe^{2+}(aq)+Ag^+(aq)\to Fe^{3+}(aq)+Ag(s)}$ is
+- $x+2y-3z$
+- $x-y$
+- $x-z$
+- $x+y-z$
+= 1
+~ Find $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}})$ by adding $nE^\circ$ values.
+> $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}}) = 3z-2y$, for one electron.
+> $E^\circ_{cell} = x-(3z-2y) = x+2y-3z$.
+! Subtracting $y$ from $z$ without the numbers of electrons.
+@ c1904082-2|Equilibrium
+$\mathrm{S(s)+O_2(g)\rightleftharpoons SO_2(g)}$ has $K_1 = 10^{52}$, and $\mathrm{2S(s)+3O_2(g)\rightleftharpoons2SO_3(g)}$ has $K_2 = 10^{129}$. The constant for $\mathrm{2SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$ is
+- $10^{154}$
+- $10^{181}$
+- $10^{25}$
+- $10^{77}$
+= 3
+~ Combine the reactions. Doubling one squares its constant, and subtracting divides.
+> The wanted reaction is the second minus twice the first.
+> $K = \dfrac{10^{129}}{(10^{52})^2} = 10^{25}$.
+! Forgetting to square $K_1$, which gives $10^{77}$.
+@ c1904082-3|Chemical bonding
+In which ion is the central atom $sp^3d^2$ hybridised?
+- $[\mathrm{IF_6}]^-$
+- $[\mathrm{ICl_4}]^-$
+- $[\mathrm{ICl_2}]^-$
+- $[\mathrm{BrF_2}]^-$
+= 2
+~ Count the bond pairs and lone pairs. Six pairs mean $sp^3d^2$.
+> $\mathrm{ICl_4^-}$: $7+4+1 = 12$ electrons, so $6$ pairs, $4$ bonding and $2$ lone.
+> $\mathrm{ICl_2^-}$ and $\mathrm{BrF_2^-}$ have $5$ pairs, and $\mathrm{IF_6^-}$ has $7$.
+! Choosing $\mathrm{IF_6^-}$ because it has six bonds. It also has a lone pair.
+@ c1904082-4|Mole concept
+The percentage of carbon by mole in methane is
+- $75\%$
+- $20\%$
+- $25\%$
+- $80\%$
+= 2
+~ Count atoms, not masses.
+> $\mathrm{CH_4}$ has $1$ carbon atom out of $5$ atoms.
+> $\dfrac15\times100 = 20\%$.
+! Giving $75\%$, which is the percentage by mass.
+@ c1904082-5|Periodic properties
+The IUPAC symbol of the element with atomic number $119$ is
+- unh
+- uue
+- uun
+- une
+= 2
+~ Each digit has its own root: $1$ is un and $9$ is enn.
+> $119$: un, un, enn with the ending ium, which is ununennium.
+> The symbol uses the first letters: uue.
+! Writing n for $9$. That letter stands for nil, which is $0$.
+@ c1904082-6|Coordination compounds
+Which compound is used to stop the growth of tumours?
+- $\textit{trans}\text{-}[\mathrm{PtCl_2(NH_3)_2}]$
+- $\textit{cis}\text{-}[\mathrm{PdCl_2(NH_3)_2}]$
+- $\textit{cis}\text{-}[\mathrm{PtCl_2(NH_3)_2}]$
+- $\textit{trans}\text{-}[\mathrm{PdCl_2(NH_3)_2}]$
+= 3
+~ The drug cisplatin is the cis isomer of a platinum(II) complex.
+> Its two chlorides leave from the same side, and platinum binds to two nearby bases of DNA.
+> The trans isomer cannot do this in the same way.
+! Choosing the trans isomer.
+@ c1904082-7|Chemical bonding
+Which alkaline earth metal halide (X = Cl, Br, I) is covalent?
+- $\mathrm{SrX_2}$
+- $\mathrm{BeX_2}$
+- $\mathrm{MgX_2}$
+- $\mathrm{CaX_2}$
+= 2
+~ By Fajans' rules, a small cation with a high charge pulls electrons towards itself.
+> $\mathrm{Be^{2+}}$ is by far the smallest of these ions.
+> It distorts the halide ions strongly, so the bond is covalent.
+! Thinking that all metal halides are ionic.
+@ c1904082-8|d- and f-block elements
+Which statement about interstitial compounds is wrong?
+- They are very hard
+- They have metallic conductivity
+- They have high melting points
+- They are chemically reactive
+= 4
+~ Small atoms such as H, C and N sit in the gaps of the metal lattice and make it stronger.
+> The compounds are hard, melt above the pure metal and still conduct.
+> They are chemically inert, not reactive.
+! Thinking that the conductivity is lost. The metallic bonding stays.
+@ c1904082-9|Coordination compounds
+In $[\mathrm{Fe(H_2O)_6}]_2[\mathrm{Fe(CN)_6}]$ the spin-only magnetic moments, in BM, of the anion and the cation are
+- $0$ and $4.9$
+- $2.84$ and $5.92$
+- $0$ and $5.92$
+- $4.9$ and $0$
+= 1
+~ Find the charge on iron in each ion, then use the strength of the ligand.
+> The anion is $[\mathrm{Fe(CN)_6}]^{4-}$ and each cation is $[\mathrm{Fe(H_2O)_6}]^{2+}$, so iron is $+2$, $d^6$, in both.
+> $\mathrm{CN^-}$ is strong: no unpaired electrons, $0$ BM.
+> Water is weak: $4$ unpaired electrons, $\sqrt{24} = 4.9$ BM.
+! Giving the two values in the reverse order. The question puts the anion first.
+@ c1904082-10|Chemical bonding
+Among $\mathrm{C_2^{2-}}$, $\mathrm{N_2^{2-}}$, $\mathrm{O_2^{2-}}$ and $\mathrm{O_2}$, the one that is diamagnetic and has the shortest bond is
+- $\mathrm{C_2^{2-}}$
+- $\mathrm{N_2^{2-}}$
+- $\mathrm{O_2}$
+- $\mathrm{O_2^{2-}}$
+= 1
+~ Use molecular orbital filling to get the bond order and the unpaired electrons.
+> $\mathrm{C_2^{2-}}$ has $14$ electrons: bond order $3$, all paired.
+> $\mathrm{N_2^{2-}}$ and $\mathrm{O_2}$ have $16$: bond order $2$, two unpaired.
+> $\mathrm{O_2^{2-}}$ has $18$: all paired, but bond order $1$.
+! Choosing $\mathrm{O_2^{2-}}$ on magnetism alone.
+@ c1904082-11|Chemical thermodynamics
+$5$ mol of an ideal gas at $100$ K is compressed reversibly until its temperature is $200$ K. With $C_V = 28\ \mathrm{J\,K^{-1}mol^{-1}}$ and $R = 8.0\ \mathrm{J\,K^{-1}mol^{-1}}$, $\Delta U$ and $\Delta(pV)$ are
+- $14$ kJ and $18$ kJ
+- $14$ kJ and $4$ kJ
+- $2.8$ kJ and $0.8$ kJ
+- $14$ kJ and $0.8$ kJ
+= 2
+~ Both depend only on the change in temperature for an ideal gas.
+> $\Delta U = nC_V\Delta T = 5\times28\times100 = 14$ kJ.
+> $\Delta(pV) = nR\Delta T = 5\times8\times100 = 4$ kJ.
+! Giving $\Delta H = 18$ kJ in place of $\Delta(pV)$.
+@ c1904082-12|Hydrocarbons
+Which alkene adds HCl mainly against Markovnikov's rule, with no peroxide present?
+- $\mathrm{CH_3O-CH{=}CH_2}$
+- $\mathrm{Cl-CH{=}CH_2}$
+- $\mathrm{H_2N-CH{=}CH_2}$
+- $\mathrm{F_3C-CH{=}CH_2}$
+= 4
+~ $\mathrm{H^+}$ adds so as to form the more stable carbocation.
+> $\mathrm{CF_3}$ pulls electrons strongly, so a positive charge next to it is very unstable.
+> The charge forms on the end carbon, and the product is $\mathrm{CF_3CH_2CH_2Cl}$.
+> O, N and Cl have lone pairs that hold the positive charge next to them.
+! Choosing vinyl chloride. Chlorine pulls electrons, but its lone pair still directs the normal way.
+@ c1904082-13|Chemical kinetics
+For $\mathrm{A\xrightarrow{k_1}B\xrightarrow{k_2}C}$, the net rate of formation of B is set to zero. Then $[\mathrm B]$ is
+- $k_1k_2[\mathrm A]$
+- $\dfrac{k_1}{k_2}[\mathrm A]$
+- $(k_1+k_2)[\mathrm A]$
+- $(k_1-k_2)[\mathrm A]$
+= 2
+~ This is the steady state approximation.
+> $\dfrac{d[\mathrm B]}{dt} = k_1[\mathrm A]-k_2[\mathrm B] = 0$.
+> $[\mathrm B] = \dfrac{k_1}{k_2}[\mathrm A]$.
+! Leaving out the step that uses up B.
+@ c1904082-14|Aldehydes and ketones
+Which compound has the largest share of its enol form?
+- $\mathrm{CH_3COCH_2CONH_2}$
+- $\mathrm{CH_3COCH_2COOC_2H_5}$
+- $\mathrm{CH_3COCH_3}$
+- $\mathrm{CH_3COCH_2COCH_3}$
+= 4
+~ An enol is favoured when it is conjugated and closed into a ring by a hydrogen bond.
+> The enol of pentane-2,4-dione has both features.
+> In the ester and the amide the second carbonyl group is already stabilised by its own O or N, so it gains less.
+> Propanone has almost no enol.
+! Choosing the ester. Its enol content is much lower than that of the diketone.
+@ c1904082-15|Chemical bonding
+Which statement about $\mathrm{ICl_5}$ and $\mathrm{ICl_4^-}$ is right?
+- $\mathrm{ICl_5}$ is trigonal bipyramidal and $\mathrm{ICl_4^-}$ is tetrahedral
+- $\mathrm{ICl_5}$ is square pyramidal and $\mathrm{ICl_4^-}$ is tetrahedral
+- $\mathrm{ICl_5}$ is square pyramidal and $\mathrm{ICl_4^-}$ is square planar
+- both have the same shape
+= 3
+~ Both have six electron pairs on iodine, so the lone pairs decide the shape.
+> $\mathrm{ICl_5}$: $5$ bonds and $1$ lone pair, square pyramidal.
+> $\mathrm{ICl_4^-}$: $4$ bonds and $2$ lone pairs on opposite sides, square planar.
+! Forgetting the lone pairs on iodine.
+@ c1904082-16|Biomolecules
+Fructose and glucose can be told apart by
+- Fehling's test
+- Benedict's test
+- Barfoed's test
+- Seliwanoff's test
+= 4
+~ Fructose is a ketose and glucose an aldose.
+> Seliwanoff's reagent turns red quickly with ketoses and only slowly with aldoses.
+> Fructose turns into glucose in alkali, so it also passes Fehling's and Benedict's tests. Barfoed's test is positive for both.
+! Choosing Fehling's test because fructose has no aldehyde group.
+@ c1904082-17|Atomic structure
+Light of wavelength $\lambda$ ejects photoelectrons whose greatest momentum is $p$. The kinetic energy is much larger than the work function. For a greatest momentum of $1.5p$ the wavelength must be
+- $\dfrac12\lambda$
+- $\dfrac34\lambda$
+- $\dfrac23\lambda$
+- $\dfrac49\lambda$
+= 4
+~ With the work function left out, $\dfrac{hc}\lambda = \dfrac{p^2}{2m}$.
+> So $\lambda\propto\dfrac1{p^2}$.
+> $\lambda' = \dfrac\lambda{1.5^2} = \dfrac49\lambda$.
+! Using $\lambda = \dfrac hp$, which is the wavelength of the electron and not of the light.
+@ c1904082-18|Aromatic compounds
+Substitution more than once is a serious drawback in
+- Friedel–Crafts alkylation
+- Friedel–Crafts acylation
+- Reimer–Tiemann reaction
+- acetylation of aniline
+= 1
+~ It happens when the product is more reactive than the starting material.
+> An alkyl group pushes electrons into the ring, so the alkylbenzene reacts again more easily.
+> An acyl group pulls electrons out, so acylation stops after one step.
+! Mixing up alkylation and acylation.
+@ m1904082-1|Probability
+The least number of tosses of a fair coin for which the chance of at least one head is $90\%$ or more is
+- $2$
+- $3$
+- $4$
+- $5$
+= 3
+~ P(at least one head) $= 1-\left(\dfrac12\right)^n$.
+> $1-\dfrac1{2^n}\ge0.9$ needs $2^n\ge10$.
+> $2^3 = 8$ is too small, so $n = 4$.
+! Working with exactly one head.
+@ m1904082-2|Statistics
+A student scores $45, 54, 41, 57$ and $43$ in five tests. With the sixth test the mean becomes $48$. The standard deviation of the six marks is
+- $\dfrac{100}3$
+- $\dfrac{10}3$
+- $\dfrac{100}{\sqrt3}$
+- $\dfrac{10}{\sqrt3}$
+= 4
+~ Find the missing mark first, then the deviations from $48$.
+> $6\times48-240 = 48$.
+> Squares of the deviations: $9+36+49+81+25+0 = 200$.
+> $\sigma = \sqrt{\dfrac{200}6} = \dfrac{10}{\sqrt3}$.
+! Giving the variance, $\dfrac{100}3$.
+@ m1904082-3|Vectors
+$\vec a = 3\hat i+2\hat j+x\hat k$ and $\vec b = \hat i-\hat j+\hat k$ with $x$ real. $|\vec a\times\vec b| = r$ is possible if
+- $0 < r\le\sqrt{\dfrac32}$
+- $r\ge5\sqrt{\dfrac32}$
+- $3\sqrt{\dfrac32} < r < 5\sqrt{\dfrac32}$
+- $\sqrt{\dfrac32} < r\le3\sqrt{\dfrac32}$
+= 2
+~ Write $r^2$ as a quadratic in $x$ and find its least value.
+> $\vec a\times\vec b = (x+2)\hat i+(x-3)\hat j-5\hat k$.
+> $r^2 = 2x^2-2x+38 = 2\left(x-\dfrac12\right)^2+\dfrac{75}2$.
+> So $r\ge\sqrt{\dfrac{75}2} = 5\sqrt{\dfrac32}$.
+! Taking the least value at $x = 0$.
+@ m1904082-4|Matrices and determinants
+The system $x-2y+kz = 1$, $2x+y+z = 2$, $3x-y-kz = 3$ has a solution with $z\ne0$. Then $(x, y)$ lies on the line
+- $3x-4y-4 = 0$
+- $4x-3y-4 = 0$
+- $4x-3y-1 = 0$
+- $3x-4y-1 = 0$
+= 2
+~ Remove $k$ and $z$ together.
+> Add the first and third equations: $4x-3y = 4$.
+> This holds for every solution.
+! Solving for $k$ first, which is longer and not needed.
+@ m1904082-5|Functions
+$f(x) = a^x$ $(a > 0)$ is written as $f_1(x)+f_2(x)$ with $f_1$ even and $f_2$ odd. Then $f_1(x+y)+f_1(x-y)$ equals
+- $2f_1(x+y)f_1(x-y)$
+- $2f_1(x)f_2(y)$
+- $2f_1(x)f_1(y)$
+- $2f_1(x+y)f_2(x-y)$
+= 3
+~ The even part is $f_1(x) = \dfrac{a^x+a^{-x}}2$.
+> The sum is $\dfrac12\left(a^{x+y}+a^{-x-y}+a^{x-y}+a^{-x+y}\right)$.
+> This is $\dfrac12(a^x+a^{-x})(a^y+a^{-y}) = 2f_1(x)f_1(y)$.
+! Losing the factor $2$.
+@ m1904082-6|Binomial theorem
+The fourth term of $\left(\sqrt{x^{\frac1{1+\log_{10}x}}}+x^{1/12}\right)^6$ is $200$, and $x > 1$. Then $x$ is
+- $100$
+- $10^3$
+- $10^4$
+- $10$
+= 4
+~ The fourth term is ${}^6C_3$ times the cube of each part. Then take logarithms.
+> $20\,x^{\frac3{2(1+L)}+\frac14} = 200$, where $L = \log_{10}x$.
+> $L\left(\dfrac3{2(1+L)}+\dfrac14\right) = 1$ gives $L^2+3L-4 = 0$.
+> $L = 1$ or $-4$, and $x > 1$ gives $x = 10$.
+! Using ${}^6C_4 = 15$ for the fourth term.
+@ m1904082-7|Area under curves
+$A(\alpha)$ is the area of $\{(x, y): y^2\le x,\ 0\le x\le\alpha\}$. For $0 < \lambda < 4$, $A(\lambda) : A(4) = 2 : 5$. Then $\lambda$ is
+- $2\left(\dfrac25\right)^{1/3}$
+- $4\left(\dfrac4{25}\right)^{1/3}$
+- $4\left(\dfrac25\right)^{1/3}$
+- $2\left(\dfrac4{25}\right)^{1/3}$
+= 2
+~ $A(\alpha) = 2\displaystyle\int_0^\alpha\sqrt x\,dx\propto\alpha^{3/2}$.
+> $\left(\dfrac\lambda4\right)^{3/2} = \dfrac25$.
+> $\lambda = 4\left(\dfrac25\right)^{2/3} = 4\left(\dfrac4{25}\right)^{1/3}$.
+! Raising to the power $\dfrac13$ and not $\dfrac23$.
+@ m1904082-8|Limits and continuity
+$f$ is differentiable on the reals with $f'(3)+f'(2) = 0$. Then $\displaystyle\lim_{x\to0}\left(\frac{1+f(3+x)-f(3)}{1+f(2-x)-f(2)}\right)^{1/x}$ equals
+- $e^2$
+- $e$
+- $1$
+- $e^{-1}$
+= 3
+~ This is a $1^\infty$ form, so the limit is $e^L$ with $L = \displaystyle\lim_{x\to0}\frac1x\left(\text{fraction}-1\right)$.
+> $L = \displaystyle\lim_{x\to0}\frac{[f(3+x)-f(3)]-[f(2-x)-f(2)]}x$, as the denominator tends to $1$.
+> $= f'(3)+f'(2) = 0$, so the limit is $e^0 = 1$.
+! Taking the derivative of $f(2-x)$ as $+f'(2)$.
+@ m1904082-9|Matrices and determinants
+$2, b, c$ are in A.P. and $A = \begin{bmatrix}1&1&1\\2&b&c\\4&b^2&c^2\end{bmatrix}$. If $\det A\in[2, 16]$, then $c$ lies in
+- $[2, 3)$
+- $(2+2^{3/4}, 4)$
+- $[4, 6]$
+- $[3, 2+2^{3/4}]$
+= 3
+~ The determinant is $(b-2)(c-2)(c-b)$.
+> With common difference $d$: $b = 2+d$ and $c = 2+2d$, so $\det A = 2d^3$.
+> $2\le2d^3\le16$ gives $1\le d\le2$.
+> $c = 2+2d$ lies in $[4, 6]$.
+! Giving the interval for $b$, which is $[3, 4]$.
+@ m1904082-10|Sequences and series
+Distinct $a, b, c$ are in G.P. If $ax^2+2bx+c = 0$ and $dx^2+2ex+f = 0$ have a common root, then
+- $\dfrac da, \dfrac eb, \dfrac fc$ are in A.P.
+- $d, e, f$ are in A.P.
+- $d, e, f$ are in G.P.
+- $\dfrac da, \dfrac eb, \dfrac fc$ are in G.P.
+= 1
+~ With $b^2 = ac$ the first equation has equal roots.
+> The root is $x = -\dfrac ba$. Put it in the second: $\dfrac{db^2}{a^2}-\dfrac{2eb}a+f = 0$.
+> Use $b^2 = ac$ and divide by $c$: $\dfrac da-\dfrac{2e}b+\dfrac fc = 0$.
+! Missing that $b^2 = ac$ makes the discriminant zero.
+@ m1904082-11|Quadratic equations
+The number of integers $m$ for which $(1+m^2)x^2-2(1+3m)x+(1+8m) = 0$ has no real root is
+- $1$
+- $2$
+- $3$
+- infinitely many
+= 4
+~ The discriminant must be negative.
+> $(1+3m)^2-(1+m^2)(1+8m) = -2m(2m-1)^2$.
+> This is negative for every $m > 0$ except $m = \dfrac12$.
+> All positive integers work.
+! Dividing out $m$ without checking its sign.
+@ m1904082-12|Three-dimensional geometry
+$R(4, y, z)$ lies on the segment joining $P(2, -3, 4)$ and $Q(8, 0, 10)$. Its distance from the origin is
+- $\sqrt{53}$
+- $2\sqrt{14}$
+- $2\sqrt{21}$
+- $6$
+= 2
+~ Use the $x$-coordinate to find how far along $PQ$ the point is.
+> $\dfrac{4-2}{8-2} = \dfrac13$.
+> $y = -3+1 = -2$ and $z = 4+2 = 6$.
+> $OR = \sqrt{16+4+36} = 2\sqrt{14}$.
+! Taking $R$ as the midpoint.
+@ m1904082-13|Complex numbers
+If $z = \dfrac{\sqrt3}2+\dfrac i2$, then $(1+iz+z^5+iz^8)^9$ equals
+- $0$
+- $1$
+- $-1$
+- $(-1+2i)^9$
+= 3
+~ $z = e^{i\pi/6}$ and $i = e^{i\pi/2}$.
+> $iz = e^{2\pi i/3} = \omega$, $z^5 = e^{5\pi i/6}$ and $iz^8 = e^{11\pi i/6} = -z^5$.
+> The bracket is $1+\omega = -\omega^2$.
+> $(-\omega^2)^9 = -1$.
+! Losing the minus sign, which an odd power keeps.
+@ m1904082-14|Definite integration
+$f(x) = \displaystyle\int_0^xg(t)\,dt$ with $g$ a non-zero even function, and $f(x+5) = g(x)$ for all $x$. Then $\displaystyle\int_0^xf(t)\,dt$ equals
+- $5\displaystyle\int_{x+5}^5g(t)\,dt$
+- $\displaystyle\int_{x+5}^5g(t)\,dt$
+- $2\displaystyle\int_5^{x+5}g(t)\,dt$
+- $\displaystyle\int_5^{x+5}g(t)\,dt$
+= 2
+~ The integral of an even function from $0$ is odd, so $f(-x) = -f(x)$.
+> $f(-t) = g(-t-5) = g(t+5)$, because $g$ is even. So $f(t) = -g(t+5)$.
+> $\displaystyle\int_0^xf(t)\,dt = -\int_5^{x+5}g(u)\,du = \int_{x+5}^5g(u)\,du$.
+! Missing the minus sign that comes from $f$ being odd.
+@ m1904082-15|Conic sections
+An ellipse centred at the origin has a focus at $(0, 5\sqrt3)$, and its major axis is $10$ units longer than its minor axis. Its latus rectum is
+- $5$
+- $6$
+- $8$
+- $10$
+= 1
+~ The major axis is along $y$. Call the semi-axes $b > a$.
+> $b-a = 5$ and $b^2-a^2 = 75$, so $b+a = 15$.
+> $b = 10$ and $a = 5$.
+> Latus rectum $= \dfrac{2a^2}b = 5$.
+! Writing $\dfrac{2b^2}a$, which is for a major axis along $x$.
+@ m1904082-16|Differentiation
+If $f(1) = 1$ and $f'(1) = 3$, the derivative of $f(f(f(x)))+(f(x))^2$ at $x = 1$ is
+- $9$
+- $12$
+- $15$
+- $33$
+= 4
+~ Use the chain rule three times on the first part.
+> $f'(f(f(1)))\cdot f'(f(1))\cdot f'(1) = 27$, as every inner value is $1$.
+> $2f(1)f'(1) = 6$. Total $33$.
+! Adding the three factors, which gives $9$, and not multiplying them.
+@ m1904082-17|Indefinite integration
+If $\displaystyle\int\frac{dx}{x^3(1+x^6)^{2/3}} = xf(x)(1+x^6)^{1/3}+C$, then $f(x)$ is
+- $-\dfrac1{6x^3}$
+- $-\dfrac1{2x^3}$
+- $-\dfrac1{2x^2}$
+- $\dfrac3{x^2}$
+= 2
+~ Take $x^6$ out of the bracket to see the substitution.
+> The integrand becomes $x^{-7}(1+x^{-6})^{-2/3}$. Put $u = 1+x^{-6}$, $du = -6x^{-7}dx$.
+> The integral is $-\dfrac16\cdot3u^{1/3} = -\dfrac{(1+x^6)^{1/3}}{2x^2}$.
+> Compare: $xf(x) = -\dfrac1{2x^2}$, so $f(x) = -\dfrac1{2x^3}$.
+! Stopping at $-\dfrac1{2x^2}$ and forgetting the factor $x$.
+@ m1904082-18|Coordinate geometry
+The points $(h, k)$, $(1, 2)$ and $(-3, 4)$ lie on a line $L_1$. The line $L_2$ through $(h, k)$ and $(4, 3)$ is perpendicular to $L_1$. Then $\dfrac kh$ is
+- $\dfrac13$
+- $0$
+- $3$
+- $-\dfrac17$
+= 1
+~ $(h, k)$ is where the two lines meet.
+> $L_1$ has slope $-\dfrac12$: $x+2y = 5$.
+> $L_2$ has slope $2$: $y = 2x-5$.
+> They meet at $(3, 1)$, so $\dfrac kh = \dfrac13$.
+! Giving $\dfrac hk = 3$.
+@ m1904082-19|Limits and continuity
+On $[-1, 3]$ let $f(x) = |x|+[x]$ for $-1\le x < 1$, $x+|x|$ for $1\le x < 2$ and $x+[x]$ for $2\le x\le3$, where $[\cdot]$ is the greatest integer function. $f$ is discontinuous at
+- only one point
+- only two points
+- only three points
+- four or more points
+= 3
+~ Check every integer and every join.
+> At $0$: left limit $-1$, value $0$. At $1$: left limit $1$, value $2$. Both are jumps.
+> At $2$: left limit $4$, value $4$, continuous.
+> At $3$: left limit $5$, value $6$, a jump. So there are three points.
+! Forgetting the end point $x = 3$, where $[x]$ jumps.
+@ m1904082-20|Permutations and combinations
+How many four-digit numbers greater than $4321$ can be formed from $0, 1, 2, 3, 4, 5$, with repetition allowed?
+- $288$
+- $306$
+- $310$
+- $360$
+= 3
+~ Split the numbers by the first place where they differ from $4321$.
+> Starting with $5$: $6^3 = 216$. Starting with $44$ or $45$: $2\times36 = 72$.
+> Starting with $433$, $434$ or $435$: $3\times6 = 18$.
+> Starting with $432$ and ending in $2, 3, 4, 5$: $4$. Total $310$.
+! Leaving out the numbers from $4322$ to $4325$.
+@ m1904082-21|Application of derivatives
+The height of the right circular cylinder of greatest volume that fits inside a sphere of radius $3$ is
+- $\sqrt6$
+- $2\sqrt3$
+- $\sqrt3$
+- $\dfrac23\sqrt3$
+= 2
+~ With height $h$, the radius satisfies $r^2 = 9-\dfrac{h^2}4$.
+> $V = \pi\left(9h-\dfrac{h^3}4\right)$.
+> $\dfrac{dV}{dh} = 0$ gives $h^2 = 12$, so $h = 2\sqrt3$.
+! Giving half the height, $\sqrt3$.
