@@ -1,0 +1,444 @@
+# JEE Advanced 2022 · Paper 1
+@ padv221-1|Gravitation
+Stars A and B have equal radii, and the mass of B is twice that of A. A shrinks to half its radius while its density $\rho_A$ stays the same. The mass it loses settles on B as a thick shell of density $\rho_A$. The escape speeds from the two stars are now $v_A$ and $v_B$, with $\dfrac{v_B}{v_A} = \sqrt{\dfrac{10n}{15^{1/3}}}$. Find $n$ to two decimal places.
+* 3 0
+= 2.3
+~ $v^2\propto\dfrac{\text{mass}}{\text{radius}}$. Find the new mass and radius of each star.
+> A: mass $\dfrac M8$, radius $\dfrac R2$.
+> B: mass $2M+\dfrac78M = \dfrac{23}8M$. Radius: $R'^3 = R^3+\dfrac78R^3$, so $R' = \dfrac{15^{1/3}}2R$.
+> $\dfrac{v_B^2}{v_A^2} = \dfrac{\frac{23}8\cdot\frac2{15^{1/3}}}{\frac18\cdot2} = \dfrac{23}{15^{1/3}}$.
+> $10n = 23$.
+! Leaving the radius of B unchanged.
+@ padv221-2|Atoms and nuclei
+In ${}^{16}_7\mathrm N+{}^4_2\mathrm{He}\to{}^1_1\mathrm H+{}^{19}_8\mathrm O$ the nitrogen nucleus is at rest. The masses are $16.006$, $4.003$, $1.008$ and $19.003$ u, and $1$ u $= 930$ MeV/$c^2$. Ignoring Coulomb repulsion, the least kinetic energy of the alpha particle is $n$ MeV. Find $n$ to two decimal places.
+* 3 0
+= 2.33
+~ The reaction takes in energy, and some kinetic energy must remain to conserve momentum.
+> Mass gained: $20.011-20.009 = 0.002$ u, or $1.86$ MeV.
+> Least kinetic energy: $1.86\left(1+\dfrac{4}{16}\right) = 2.325$.
+> To two decimal places: $2.33$.
+! Giving $1.86$, which leaves no energy for the motion of the products.
+@ padv221-3|Rotational motion
+A small stone is stuck to the lowest point of a vertical disc of radius $1$ m that rests on level ground. At $t = 0$ the disc starts to roll without slipping with angular acceleration $\dfrac23$ rad/s². The stone comes off at $t = \sqrt\pi$ s. The greatest height it reaches is $\dfrac12+\dfrac x{10}$ m. With $g = 10$ m/s², find $x$ to two decimal places.
+* 3 0
+= 0.52
+~ Find the height and the vertical speed of the stone when it comes off.
+> Angle turned: $\dfrac12\cdot\dfrac23\cdot\pi = \dfrac\pi3$, so the height is $1-\cos60^\circ = \dfrac12$ m.
+> $\omega = \dfrac{2\sqrt\pi}3$. Vertical speed: $\omega R\sin60^\circ = \sqrt{\dfrac\pi3}$.
+> Extra height: $\dfrac{\pi/3}{20} = 0.0524$ m, so $x = 0.52$.
+! Using the full speed of the stone and not its vertical part.
+@ padv221-4|Alternating current
+An inductor of $0.1$ H and a capacitor of $10^{-3}$ F form a closed circuit of area $1$ m². From $t = 0$ a uniform magnetic field at right angles to the circuit grows steadily at $0.04$ T/s. Find the greatest current in the circuit in mA.
+* 3 0
+= 4
+~ The changing field gives a constant emf in an LC circuit.
+> $\varepsilon = A\dfrac{dB}{dt} = 0.04$ V.
+> The charge oscillates about $C\varepsilon$ with amplitude $C\varepsilon$, so $I_{max} = \omega C\varepsilon = \varepsilon\sqrt{\dfrac CL}$.
+> $0.04\times0.1 = 4$ mA.
+! Using $\dfrac\varepsilon{\omega L}$ with the wrong $\omega$. Here $\omega = 100$ rad/s.
+@ padv221-5|Motion in a plane
+A projectile has range $d$ where the acceleration due to gravity is $g$. In another trial it enters, at its highest point, a region where the acceleration is $g' = \dfrac g{0.81}$. The new range is $nd$. Find $n$ to two decimal places.
+* 3 0
+= 0.95
+~ The horizontal speed does not change, so compare the times.
+> First half: $\dfrac d2$.
+> Time to fall from height $H$: $\sqrt{\dfrac{2H}{g'}} = 0.9\sqrt{\dfrac{2H}g}$, so the second half covers $0.9\cdot\dfrac d2$.
+> $n = \dfrac{1+0.9}2 = 0.95$.
+! Applying the new gravity to the whole flight.
+@ padv221-6|Mechanical properties of fluids
+An ideal gas ($\gamma = 2$) flows steadily up an insulated chimney at $0.8$ kg/s. At the lower end the area is $0.1$ m², the density $0.2$ kg/m³, the pressure $600$ Pa and the temperature $300$ K. At the upper end the area is $0.4$ m² and the temperature $150$ K. With $g = 10$ m/s², which statements are right?
+* 4 -2 adv
+- The pressure at the upper end is $300$ Pa
+- The speeds of the gas at the lower and upper ends are $40$ m/s and $20$ m/s
+- The height of the chimney is $590$ m
+- The density at the upper end is $0.05$ kg/m³
+=m 2
+~ The change is adiabatic: $\rho\propto T^{1/(\gamma-1)}$ and $p\propto\rho^\gamma$.
+> $T$ is halved, so $\rho = 0.1$ kg/m³ and $p = \dfrac{600}4 = 150$ Pa.
+> $v = \dfrac{\dot m}{\rho A}$: $\dfrac{0.8}{0.02} = 40$ and $\dfrac{0.8}{0.04} = 20$ m/s.
+> Energy per kg: $\dfrac\gamma{\gamma-1}\cdot\dfrac p\rho+\dfrac{v^2}2+gh$ is constant: $6000+800 = 3000+200+10h$.
+> $h = 360$ m.
+! Using Bernoulli's equation for a liquid, which leaves out the change of density.
+@ padv221-7|Electrostatics
+Six point charges are $\sqrt3a$ from a point $O$, in one plane, with $60^\circ$ between neighbours. Five of them are $q$ and the sixth is $x$. Which statements are right?
+* 4 -2 adv
+- If $x = q$, the field at $O$ is zero
+- If $x = -q$, the field at $O$ has size $\dfrac q{6\pi\varepsilon_0a^2}$
+- If $x = 2q$, the potential at $O$ is $\dfrac{7q}{4\sqrt3\pi\varepsilon_0a}$
+- If $x = -3q$, the potential at $O$ is $-\dfrac{3q}{4\sqrt3\pi\varepsilon_0a}$
+=m 1,2,3
+~ Write $x$ as $q+(x-q)$. Six equal charges give no field at $O$.
+> $x = -q$: the extra charge $-2q$ gives $\dfrac{2q}{4\pi\varepsilon_0\cdot3a^2} = \dfrac q{6\pi\varepsilon_0a^2}$.
+> Potential: $\dfrac{5q+x}{4\pi\varepsilon_0\sqrt3a}$.
+> $x = 2q$ gives $7q$, and $x = -3q$ gives $+2q$.
+! Taking the potential to come from $x$ alone.
+@ padv221-8|Motion in a plane
+Match each pair of bodies with the size of their relative velocity, in m/s, at $t = \dfrac\pi3$ s.
+(I) A and B go the same way round a circle of radius $1$ m at $1$ rad/s, a quarter of a circle apart. (II) A is thrown at $t = 0$ and B at $t = 0.1$ s, each at $\dfrac{5\pi}{\sqrt2}$ m/s and $45^\circ$ above the ground, towards each other in one vertical plane ($g = 10$ m/s²). (III) A and B move on one line with $x_A = \sin t$ and $x_B = \sin\left(t+\dfrac\pi2\right)$. (IV) A goes round a horizontal circle of radius $1$ m at $1$ rad/s while B moves straight up at $3$ m/s.
+(P) $\dfrac{\sqrt3+1}2$, (Q) $\dfrac{\sqrt3-1}{\sqrt2}$, (R) $\sqrt{10}$, (S) $\sqrt2$, (T) $\sqrt{25\pi^2+1}$
+* 3 -1
+- I–R, II–T, III–P, IV–S
+- I–S, II–P, III–Q, IV–R
+- I–S, II–T, III–P, IV–R
+- I–T, II–P, III–R, IV–S
+= 3
+~ Subtract the velocity vectors in each case.
+> I: two velocities of $1$ m/s at right angles: $\sqrt2$.
+> II: the horizontal parts add to $5\pi$ and the vertical parts differ by $g\times0.1 = 1$: $\sqrt{25\pi^2+1}$.
+> III: $\cos t+\sin t = \dfrac{1+\sqrt3}2$.
+> IV: $1$ and $3$ at right angles: $\sqrt{10}$.
+! Losing the minus sign of $\dfrac d{dt}\cos t$ in III.
+@ padv221-9|Thermodynamics
+Match each process with the size of the change of internal energy.
+(I) $10^{-3}$ kg of water turns to steam at $100$ °C and $10^5$ Pa. Its volume goes from $10^{-6}$ to $10^{-3}$ m³, and $L = 2250$ kJ/kg. (II) $0.2$ mol of a rigid diatomic gas at $500$ K expands from $V$ to $3V$ at constant pressure, $R = 8$ J/(K mol). (III) $1$ mol of a monatomic gas at $2$ kPa and $\dfrac13$ m³ is compressed adiabatically to $\dfrac18$ of its volume. (IV) A diatomic gas with $C_V = \dfrac72R$ takes in $9$ kJ of heat at constant pressure.
+(P) $2$ kJ, (Q) $7$ kJ, (R) $4$ kJ, (S) $5$ kJ, (T) $3$ kJ
+* 3 -1
+- I–T, II–R, III–S, IV–Q
+- I–S, II–P, III–T, IV–P
+- I–P, II–R, III–T, IV–Q
+- I–Q, II–R, III–S, IV–T
+= 3
+~ Use $\Delta U = Q-W$ or $nC_V\Delta T$.
+> I: $2250-100 = 2150$ J, about $2$ kJ.
+> II: $\Delta T = 1000$ K: $0.2\times\dfrac52\times8\times1000 = 4$ kJ.
+> III: $T$ grows by the factor $8^{2/3} = 4$: $\dfrac32\times3\times\dfrac{2000}3 = 3$ kJ.
+> IV: $\dfrac{C_V}{C_p} = \dfrac79$, so $7$ kJ.
+! Taking all the heat as internal energy in a process at constant pressure.
+@ cadv221-1|Chemical thermodynamics
+$2$ mol of $\mathrm{Hg}(g)$ is burnt in excess $\mathrm{O_2}$ in a bomb calorimeter of heat capacity $20.00$ kJ/K, and the temperature goes from $298.0$ to $312.8$ K. The enthalpy of formation of $\mathrm{Hg}(g)$ is $61.32$ kJ/mol and $R = 8.3$ J/(K mol). The standard molar enthalpy of formation of $\mathrm{HgO}(s)$ at $298$ K is $X$ kJ/mol. Find $|X|$ to two decimal places.
+* 3 0
+= 90.39
+~ The bomb gives $\Delta U$. Change it to $\Delta H$, then use Hess's law.
+> For $\mathrm{Hg}(g)+\frac12\mathrm{O_2}\to\mathrm{HgO}(s)$: $\Delta U = -\dfrac{20\times14.8}2 = -148$ kJ.
+> $\Delta n_g = -\dfrac32$: $\Delta H = -148-1.5\times0.0083\times298 = -151.71$ kJ.
+> $X = -151.71+61.32 = -90.39$.
+! Counting only the oxygen in $\Delta n_g$. The mercury is a gas too.
+@ cadv221-2|Electrochemistry
+$E^\circ(\mathrm{MnO_4^-/MnO_2}) = 1.68$ V, $E^\circ(\mathrm{MnO_2/Mn^{2+}}) = 1.21$ V and $E^\circ(\mathrm{Mn^{2+}/Mn}) = -1.03$ V. Find $E^\circ(\mathrm{MnO_4^-/Mn})$ in volt to two decimal places.
+* 3 0
+= 0.77
+~ Free energies add up, so add $nE^\circ$.
+> Electrons: $3$, $2$ and $2$, in all $7$.
+> $7E^\circ = 3(1.68)+2(1.21)+2(-1.03) = 5.40$.
+> $E^\circ = 0.77$ V.
+! Adding the potentials themselves.
+@ cadv221-3|Equilibrium
+$0.01$ mol each of $\mathrm{H_2CO_3}$, $\mathrm{NaHCO_3}$, $\mathrm{Na_2CO_3}$ and $\mathrm{NaOH}$ are put into water to make $100$ mL of solution. With $pK_{a1} = 6.37$, $pK_{a2} = 10.32$ and $\log2 = 0.30$, find the pH to two decimal places.
+* 3 0
+= 10.02
+~ $\mathrm{NaOH}$ first neutralises the strongest acid present, $\mathrm{H_2CO_3}$.
+> $\mathrm{H_2CO_3+OH^-\to HCO_3^-+H_2O}$ uses up both.
+> Left: $0.02$ mol $\mathrm{HCO_3^-}$ and $0.01$ mol $\mathrm{CO_3^{2-}}$.
+> $\mathrm{pH} = 10.32+\log\dfrac12 = 10.02$.
+! Letting $\mathrm{NaOH}$ react with $\mathrm{HCO_3^-}$ first.
+@ cadv221-4|d- and f-block elements
+$3.74$ g of $\mathrm{Cu(NO_3)_2}$ is treated with excess $\mathrm{KI}$ in water, which gives a brown solution and a precipitate. $\mathrm{H_2S}$ passed through the filtered brown solution gives a precipitate X. Find the mass of X in gram to two decimal places. (H $= 1$, N $= 14$, O $= 16$, S $= 32$, K $= 39$, Cu $= 63$, I $= 127$)
+* 3 0
+= 0.32
+~ $\mathrm{Cu^{2+}}$ oxidises iodide, and the iodine then oxidises $\mathrm{H_2S}$.
+> $2\mathrm{Cu^{2+}+4I^-\to Cu_2I_2+I_2}$. $3.74$ g is $0.02$ mol, so $\mathrm{I_2}$: $0.01$ mol.
+> $\mathrm{I_2+H_2S\to2HI+S}$: $0.01$ mol of sulphur.
+> Mass: $0.32$ g.
+! Taking X as $\mathrm{CuS}$. The copper has left as $\mathrm{Cu_2I_2}$.
+@ cadv221-5|p-block elements
+$1.24$ g of white phosphorus is boiled with $\mathrm{NaOH}$ solution in an inert atmosphere and gives a gas Q. The mass of $\mathrm{CuSO_4}$ that uses up all of Q is nearest to (H $= 1$, O $= 16$, Na $= 23$, P $= 31$, S $= 32$, Cu $= 63$)
+* 3 0
+- $1.19$ g
+- $1.59$ g
+- $2.39$ g
+- $4.77$ g
+= 3
+~ Q is phosphine.
+> $\mathrm{P_4+3NaOH+3H_2O\to PH_3+3NaH_2PO_2}$: $0.01$ mol of $\mathrm{P_4}$ gives $0.01$ mol of $\mathrm{PH_3}$.
+> $3\mathrm{CuSO_4+2PH_3\to Cu_3P_2+3H_2SO_4}$: $0.015$ mol of $\mathrm{CuSO_4}$.
+> Mass: $0.015\times159 = 2.39$ g.
+! Assuming that all four phosphorus atoms become $\mathrm{PH_3}$.
+@ cadv221-6|Chemical bonding
+Molecular orbitals form from the 2p orbitals of two equal atoms, with the $z$-axis along the bond. Which statements are right?
+* 4 -2 adv
+- The $\sigma$ orbital has two nodal planes in all
+- The $\sigma^*$ orbital has one node in the $xz$-plane through the axis
+- The $\pi$ orbital has one node in the plane that is perpendicular to the axis and passes through the centre
+- The $\pi^*$ orbital has one node in the $xy$-plane through the centre
+=m 1,4
+~ Draw the signs of the lobes before and after combining.
+> $\sigma$: each $2p_z$ keeps its own nodal plane at its nucleus, so there are two.
+> $\sigma^*$: its extra node is perpendicular to the axis.
+> $\pi$: its nodal plane contains the axis.
+> $\pi^*$: it has one more node, halfway between the nuclei.
+! Mixing up nodes that hold the axis with nodes that cut it.
+@ cadv221-7|Surface chemistry
+Which statements about adsorption are right?
+* 4 -2 adv
+- Chemisorption gives a single molecular layer
+- The enthalpy change of physisorption is $100$ to $140$ kJ/mol in size
+- Chemisorption takes in heat
+- Low temperature favours physisorption
+=m 1,4
+~ Physisorption uses weak forces and chemisorption uses chemical bonds.
+> Bonds can form only with the surface, so only one layer forms.
+> Physisorption gives out only $20$ to $40$ kJ/mol.
+> Both kinds give out heat, and heating removes weakly held molecules.
+! Thinking that chemisorption takes in heat because it is faster at higher temperature. That is due to its activation energy.
+@ cadv221-8|Metallurgy
+Which steps belong to the extraction of aluminium from bauxite?
+* 4 -2 adv
+- Reaction of $\mathrm{Al_2O_3}$ with coke above $2500$ °C
+- Passing $\mathrm{CO_2}$ into the aluminate solution to precipitate hydrated alumina
+- Dissolving $\mathrm{Al_2O_3}$ in hot aqueous $\mathrm{NaOH}$
+- Electrolysis of $\mathrm{Al_2O_3}$ mixed with $\mathrm{Na_3AlF_6}$
+=m 2,3,4
+~ The Bayer process purifies the ore and the Hall–Héroult process reduces it.
+> $\mathrm{NaOH}$ dissolves alumina and leaves iron oxide behind.
+> $\mathrm{CO_2}$ brings back $\mathrm{Al_2O_3\cdot xH_2O}$, which is heated to alumina.
+> Molten cryolite with alumina is electrolysed.
+! Thinking that carbon can be used to reduce alumina in practice.
+@ cadv221-9|p-block elements
+Galena is treated with dilute $\mathrm{HNO_3}$ and gives a gas. The gas is
+* 4 -2 adv
+- paramagnetic
+- bent
+- an acidic oxide
+- colourless
+=m 1,4
+~ $3\mathrm{PbS+8HNO_3\to3Pb(NO_3)_2+2NO+4H_2O+3S}$.
+> $\mathrm{NO}$ has $15$ electrons, so it is paramagnetic.
+> It has two atoms, so it is linear.
+> It is a neutral, colourless oxide.
+! Taking the gas as $\mathrm{NO_2}$, which is brown, bent and acidic.
+@ cadv221-10|s-block elements
+Match each substance with a reaction that makes it as a product.
+(I) $\mathrm{H_2O_2}$, (II) $\mathrm{Mg(OH)_2}$, (III) $\mathrm{BaCl_2}$, (IV) $\mathrm{CaCO_3}$
+(P) $\mathrm{Mg(HCO_3)_2+Ca(OH)_2}$, (Q) $\mathrm{BaO_2+H_2SO_4}$, (R) $\mathrm{Ca(OH)_2+MgCl_2}$, (S) $\mathrm{BaO_2+HCl}$, (T) $\mathrm{Ca(HCO_3)_2+Ca(OH)_2}$
+* 3 -1
+- I–Q, II–P, III–S, IV–R
+- I–Q, II–R, III–S, IV–P
+- I–T, II–P, III–Q, IV–R
+- I–T, II–R, III–Q, IV–P
+= 2
+~ Write the products of each reaction.
+> Q: $\mathrm{BaSO_4}$ and $\mathrm{H_2O_2}$. S: $\mathrm{BaCl_2}$ and $\mathrm{H_2O_2}$.
+> R: $\mathrm{Mg(OH)_2}$ and $\mathrm{CaCl_2}$.
+> P: $\mathrm{CaCO_3}$ and $\mathrm{Mg(OH)_2}$. T: $\mathrm{CaCO_3}$ only.
+! Expecting $\mathrm{CaCO_3}$ from $\mathrm{MgCl_2}$, which holds no carbonate.
+@ cadv221-11|Coordination compounds
+Match each complex with its properties (Cr $24$, Fe $26$, Ru $44$).
+(I) $[\mathrm{Cr(CN)_6}]^{4-}$, (II) $[\mathrm{RuCl_6}]^{2-}$, (III) $[\mathrm{Cr(H_2O)_6}]^{2+}$, (IV) $[\mathrm{Fe(H_2O)_6}]^{2+}$
+(P) four electrons in $t_{2g}$, (Q) $\mu = 4.9$ BM, (R) low spin, (S) metal in the $+4$ state, (T) $d^4$
+* 3 -1
+- I–R, S; II–P, T; III–P, Q; IV–Q, T
+- I–P, R; II–R, S; III–R, T; IV–P, T
+- I–Q, T; II–S, T; III–P, T; IV–Q, R
+- I–R, T; II–P, S; III–Q, T; IV–P, Q
+= 4
+~ Find the d electrons and whether the complex is high or low spin.
+> I: $\mathrm{Cr^{2+}}$, $d^4$, low spin with $\mathrm{CN^-}$.
+> II: $\mathrm{Ru^{4+}}$, $d^4$, low spin, $t_{2g}^4$.
+> III: $\mathrm{Cr^{2+}}$, $d^4$, high spin: $t_{2g}^3e_g^1$, $4.9$ BM.
+> IV: $\mathrm{Fe^{2+}}$, $d^6$, high spin: $t_{2g}^4e_g^2$, $4.9$ BM.
+! Giving the high-spin $d^4$ ion four electrons in $t_{2g}$.
+@ cadv221-12|Organic analysis
+Match each compound with what is seen.
+(I) aniline, (II) o-cresol, (III) cysteine, (IV) caprolactam
+(P) the sodium fusion extract with $\mathrm{FeSO_4}$ and then acid gives Prussian blue; (Q) the fusion extract gives a violet to blood-red colour with sodium nitroprusside; (R) it bubbles with $\mathrm{NaHCO_3}$; (S) it gives a white precipitate with bromine water; (T) it gives a violet colour with neutral $\mathrm{FeCl_3}$
+* 3 -1
+- I–P, S; II–T; III–Q, R; IV–P
+- I–P, Q; II–S; III–Q, R; IV–P
+- I–Q, S; II–P, T; III–P; IV–S
+- I–P; II–R, S; III–R; IV–Q, S
+= 1
+~ Look at the elements and groups in each compound.
+> Aniline has nitrogen and a very reactive ring.
+> o-Cresol is a phenol without nitrogen or sulphur.
+> Cysteine has sulphur and a $\mathrm{-COOH}$ group.
+> Caprolactam has nitrogen but no sulphur.
+! Giving a phenol the bicarbonate test. Cresols are too weak as acids.
+@ madv221-1|Inverse trigonometric functions
+Find the value of $\dfrac32\cos^{-1}\sqrt{\dfrac2{2+\pi^2}}+\dfrac14\sin^{-1}\dfrac{2\sqrt2\pi}{2+\pi^2}+\tan^{-1}\dfrac{\sqrt2}\pi$ to two decimal places.
+* 3 0
+= 2.36
+~ Put $\theta = \tan^{-1}\dfrac\pi{\sqrt2}$, which is more than $\dfrac\pi4$.
+> The first inverse is $\theta$ and the last is $\dfrac\pi2-\theta$.
+> $\sin2\theta = \dfrac{2\sqrt2\pi}{2+\pi^2}$ with $2\theta>\dfrac\pi2$, so the second inverse is $\pi-2\theta$.
+> Sum: $\dfrac32\theta+\dfrac\pi4-\dfrac\theta2+\dfrac\pi2-\theta = \dfrac{3\pi}4 = 2.36$.
+! Taking the second inverse as $2\theta$.
+@ madv221-2|Limits and continuity
+$\alpha>0$, $f(x) = \sin\dfrac{\pi x}{12}$ for real $x$ and $g(x) = \dfrac{2\log_e(\sqrt x-\sqrt\alpha)}{\log_e(e^{\sqrt x}-e^{\sqrt\alpha})}$ for $x>\alpha$. Find $\displaystyle\lim_{x\to\alpha^+}f(g(x))$.
+* 3 0
+= 0.5
+~ Put $h = \sqrt x-\sqrt\alpha\to0^+$.
+> $\log_e(e^{\sqrt x}-e^{\sqrt\alpha}) = \sqrt\alpha+\log_e(e^h-1)\approx\sqrt\alpha+\log_eh$.
+> $g\to2$, since $\log_eh\to-\infty$ and the constant does not matter.
+> $f(2) = \sin\dfrac\pi6 = 0.5$.
+! Letting the constant $\sqrt\alpha$ stay in the limit.
+@ madv221-3|Probability
+Of $900$ people, $190$ have fever, $220$ have cough, $220$ have breathing trouble, $330$ have fever or cough, $350$ have cough or breathing trouble, $340$ have fever or breathing trouble, and $30$ have all three. A person is chosen at random. Find the probability that he has at most one of these.
+* 3 0
+= 0.8
+~ Find the numbers with two or more and subtract.
+> Pairs: $190+220-330 = 80$, $220+220-350 = 90$, $190+220-340 = 70$.
+> At least two: $80+90+70-2\times30 = 180$.
+> $\dfrac{900-180}{900} = 0.8$.
+! Counting the $30$ three times, which gives $240$ in place of $180$.
+@ madv221-4|Complex numbers
+$z$ is a complex number with non-zero imaginary part, and $\dfrac{2+3z+4z^2}{2-3z+4z^2}$ is real. Find $|z|^2$.
+* 3 0
+= 0.5
+~ Write the fraction as $1+\dfrac{6z}{2-3z+4z^2}$.
+> So $\dfrac{2-3z+4z^2}z = \dfrac2z+4z-3$ must be real.
+> Imaginary part: $4y-\dfrac{2y}{|z|^2} = 0$ with $y\ne0$.
+> $|z|^2 = \dfrac12$.
+! Putting $z = x+iy$ in the whole fraction, which is long.
+@ madv221-5|Complex numbers
+How many different roots does $\bar z-z^2 = i(\bar z+z^2)$ have, with $i = \sqrt{-1}$?
+* 3 0
+= 4
+~ Collect the terms: $(1-i)\bar z = (1+i)z^2$.
+> $\bar z = iz^2$.
+> Sizes: $|z| = |z|^2$, so $z = 0$ or $|z| = 1$.
+> If $|z| = 1$, multiply by $z$: $1 = iz^3$, which has $3$ roots.
+> In all: $4$.
+! Forgetting $z = 0$.
+@ madv221-6|Sequences and series
+$l_1,l_2,\dots,l_{100}$ are in AP with common difference $d_1$ and $w_1,\dots,w_{100}$ are in AP with common difference $d_2$, where $d_1d_2 = 10$. $A_i = l_iw_i$ and $A_{51}-A_{50} = 1000$. Find $A_{100}-A_{90}$.
+* 3 0
+= 18900
+~ $A_i$ is quadratic in $i$, so its differences are in AP with common difference $2d_1d_2 = 20$.
+> $A_{i+1}-A_i = 1000+20(i-50)$.
+> Add for $i = 90,\dots,99$: $10000+20(40+41+\dots+49)$.
+> $= 10000+20\times445 = 18900$.
+! Taking the differences as constant.
+@ madv221-7|Permutations and combinations
+How many $4$-digit whole numbers from $2022$ to $4482$, both included, can be written with the digits $0,2,3,4,6,7$? Digits may repeat.
+* 3 0
+= 569
+~ Split by the first digits.
+> $2022$ to $2999$: the numbers that start with $2$ are $6^3 = 216$. Below $2022$ are $2000,2002,2003,2004,2006,2007$ and $2020$, which is $7$. So $209$.
+> Starting with $3$: $216$.
+> Starting with $4$: second digit $0,2,3$ gives $108$. With $44$: third digit $0,2,3,4,6,7$, all below $4482$, gives $36$. So $144$.
+> Total: $209+216+144 = 569$.
+! Leaving out some of the seven numbers below $2022$.
+@ madv221-8|Circles
+Triangle $ABC$ has $AB = 1$, $AC = 3$ and a right angle at $A$. A circle of radius $r$ touches the sides $AB$ and $AC$ and touches the circumcircle of the triangle from inside. Find $r$ to two decimal places.
+* 3 0
+= 0.84
+~ Put $A$ at the origin. The small circle has centre $(r,r)$.
+> The circumcircle has centre $\left(\dfrac12,\dfrac32\right)$ and radius $\dfrac{\sqrt{10}}2$.
+> $\left(r-\dfrac12\right)^2+\left(r-\dfrac32\right)^2 = \left(\dfrac{\sqrt{10}}2-r\right)^2$.
+> $r^2 = (4-\sqrt{10})r$, so $r = 4-\sqrt{10} = 0.84$.
+! Finding the radius of the incircle, which touches the hypotenuse.
+@ madv221-9|Definite integration
+$\displaystyle\int_1^e\dfrac{(\log_ex)^{1/2}}{x\left(a-(\log_ex)^{3/2}\right)^2}dx = 1$, where $a<0$ or $a>1$. Which statements are true?
+* 4 -2 adv
+- No $a$ satisfies it
+- An integer $a$ satisfies it
+- An irrational $a$ satisfies it
+- More than one $a$ satisfies it
+=m 3,4
+~ Put $u = (\log_ex)^{3/2}$, so $du = \dfrac32\cdot\dfrac{(\log_ex)^{1/2}}x\,dx$.
+> The integral is $\dfrac23\displaystyle\int_0^1\dfrac{du}{(a-u)^2} = \dfrac23\left(\dfrac1{a-1}-\dfrac1a\right) = \dfrac2{3a(a-1)}$.
+> $3a^2-3a-2 = 0$, so $a = \dfrac{3\pm\sqrt{33}}6$.
+> These are about $1.46$ and $-0.46$. Both are allowed and irrational.
+! Rejecting the negative root.
+@ madv221-10|Sequences and series
+$a_1,a_2,\dots$ is an AP with $a_1 = 7$ and common difference $8$. $T_1 = 3$ and $T_{n+1}-T_n = a_n$. Which are true?
+* 4 -2 adv
+- $T_{20} = 1604$
+- $\displaystyle\sum_{k=1}^{20}T_k = 10510$
+- $T_{30} = 3454$
+- $\displaystyle\sum_{k=1}^{30}T_k = 35610$
+=m 2,3
+~ Add the differences to get a formula for $T_n$.
+> $T_n = 3+\dfrac{n-1}2[14+8(n-2)] = 4n^2-5n+4$.
+> $T_{20} = 1504$ and $T_{30} = 3454$.
+> $\displaystyle\sum_1^{20} = 4(2870)-5(210)+80 = 10510$.
+> $\displaystyle\sum_1^{30} = 4(9455)-5(465)+120 = 35615$.
+! Adding $n$ terms of the AP in place of $n-1$.
+@ madv221-11|Three-dimensional geometry
+$P_1$: $10x+15y+12z-60 = 0$ and $P_2$: $-2x+5y+4z-20 = 0$. Which lines can hold an edge of a tetrahedron that has two faces on $P_1$ and $P_2$?
+* 4 -2 adv
+- $\dfrac{x-1}0 = \dfrac{y-1}0 = \dfrac{z-1}5$
+- $\dfrac{x-6}{-5} = \dfrac y2 = \dfrac z3$
+- $\dfrac x{-2} = \dfrac{y-4}5 = \dfrac z4$
+- $\dfrac x1 = \dfrac{y-4}{-2} = \dfrac z3$
+=m 1,2,4
+~ An edge either lies in one of the planes or meets the two planes at different points.
+> First: it meets them at two different heights $z$. Allowed.
+> Second: it meets $P_1$ at $(6,0,0)$ and $P_2$ at $(1,2,3)$. Allowed.
+> Third: it meets both at the same point $(0,4,0)$ and lies in neither. Not allowed.
+> Fourth: every point of it lies in $P_2$. Allowed.
+! Looking only for the line common to both planes.
+@ madv221-12|Three-dimensional geometry
+$S$ is the reflection of $Q = 10\hat i+15\hat j+20\hat k$ in the plane $\vec r = -(t+p)\hat i+t\hat j+(1+p)\hat k$, with $t$ and $p$ real. If $S = \alpha\hat i+\beta\hat j+\gamma\hat k$, which are true?
+* 4 -2 adv
+- $3(\alpha+\beta) = -101$
+- $3(\beta+\gamma) = -71$
+- $3(\gamma+\alpha) = -86$
+- $3(\alpha+\beta+\gamma) = -121$
+=m 1,2,3
+~ Add the coordinates to remove $t$ and $p$.
+> The plane is $x+y+z = 1$.
+> $Q$ has the sum $45$, so each coordinate falls by $\dfrac{2(45-1)}3 = \dfrac{88}3$.
+> $S = \left(-\dfrac{58}3,-\dfrac{43}3,-\dfrac{28}3\right)$.
+> $3(\alpha+\beta+\gamma) = -129$, and the other three are right.
+! Finding the foot of the perpendicular and not the reflection.
+@ madv221-13|Conic sections
+$S$ is the focus of $y^2 = 4x$. Tangents from $P = (-2,1)$ touch the parabola at $P_1$ and $P_2$. $Q_1$ and $Q_2$ are the feet of the perpendiculars from $P$ to the lines $SP_1$ and $SP_2$. Which are true?
+* 4 -2 adv
+- $SQ_1 = 2$
+- $Q_1Q_2 = \dfrac{3\sqrt{10}}5$
+- $PQ_1 = 3$
+- $SQ_2 = 1$
+=m 2,3,4
+~ The points of contact have parameters with $t_1t_2 = -2$ and $t_1+t_2 = 1$.
+> $t = 2,-1$: $P_1 = (4,4)$ and $P_2 = (1,-2)$. $S = (1,0)$.
+> $SP_1$ has direction $\left(\dfrac35,\dfrac45\right)$. The part of $\vec{SP} = (-3,1)$ along it is $-1$, so $SQ_1 = 1$.
+> $PQ_1 = \sqrt{10-1} = 3$.
+> $Q_1 = \left(\dfrac25,-\dfrac45\right)$ and $Q_2 = (1,1)$, so $SQ_2 = 1$ and $Q_1Q_2 = \sqrt{3.6}$.
+! Taking only positive lengths along $SP_1$. The foot can lie beyond $S$.
+@ madv221-14|Trigonometry
+Match each set with its number of elements.
+(I) $x\in\left[-\dfrac{2\pi}3,\dfrac{2\pi}3\right]$, $\cos x+\sin x = 1$; (II) $x\in\left[-\dfrac{5\pi}{18},\dfrac{5\pi}{18}\right]$, $\sqrt3\tan3x = 1$; (III) $x\in\left[-\dfrac{6\pi}5,\dfrac{6\pi}5\right]$, $2\cos2x = \sqrt3$; (IV) $x\in\left[-\dfrac{7\pi}4,\dfrac{7\pi}4\right]$, $\sin x-\cos x = 1$
+(P) two, (Q) three, (R) four, (S) five, (T) six
+* 3 -1
+- I–P, II–S, III–P, IV–S
+- I–P, II–P, III–T, IV–R
+- I–Q, II–P, III–T, IV–S
+- I–Q, II–S, III–P, IV–R
+= 2
+~ Write the general solution and count the values in each interval.
+> I: $0,\dfrac\pi2$. Two.
+> II: $\dfrac\pi{18}+\dfrac{k\pi}3$: $-\dfrac{5\pi}{18},\dfrac\pi{18}$. Two.
+> III: $\pm\dfrac\pi{12}+k\pi$: $\pm\dfrac\pi{12},\pm\dfrac{11\pi}{12},\pm\dfrac{13\pi}{12}$. Six.
+> IV: $\dfrac\pi2,\pi,-\dfrac{3\pi}2,-\pi$. Four.
+! Missing the end point $-\dfrac{5\pi}{18}$ in II.
+@ madv221-15|Matrices and determinants
+$p, q, r$ are the 10th, 100th and 1000th terms of an HP of non-zero terms. Consider $x+y+z = 1$, $10x+100y+1000z = 0$, $qrx+pry+pqz = 0$. Match each condition with what the system has.
+(I) $\dfrac qr = 10$; (II) $\dfrac pr\ne100$; (III) $\dfrac pq\ne10$; (IV) $\dfrac pq = 10$
+(P) $x = 0,\ y = \dfrac{10}9,\ z = -\dfrac19$ as a solution; (Q) $x = \dfrac{10}9,\ y = -\dfrac19,\ z = 0$ as a solution; (R) infinitely many solutions; (S) no solution; (T) at least one solution
+* 3 -1
+- I–T, II–R, III–S, IV–T
+- I–Q, II–R, III–P, IV–R
+- I–Q, II–S, III–S, IV–R
+- I–T, II–S, III–P, IV–T
+= 3
+~ Divide the third equation by $pqr$: $\dfrac xp+\dfrac yq+\dfrac zr = 0$.
+> Let $\dfrac1p = A+9D$, $\dfrac1q = A+99D$, $\dfrac1r = A+999D$.
+> The sum is $A(x+y+z)+D(9x+99y+999z) = A-D$, using the first two equations.
+> So a solution needs $A = D$, and then there are infinitely many. In that case $\dfrac pq = \dfrac qr = 10$ and $\dfrac pr = 100$.
+> If any of these ratios is different, there is no solution.
+! Expecting a single solution. The third equation is never independent of the first two.
+@ madv221-16|Conic sections
+$H(\alpha,0)$, $0<\alpha<2$, is a point on the axis of $\dfrac{x^2}4+\dfrac{y^2}3 = 1$. The line through $H$ parallel to the $y$-axis meets the ellipse at $E$ and its auxiliary circle at $F$, both in the first quadrant. The tangent to the ellipse at $E$ meets the $x$-axis at $G$. The line $OF$ makes an angle $\phi$ with the $x$-axis. Match $\phi$ with the area of triangle $FGH$.
+(I) $\dfrac\pi4$, (II) $\dfrac\pi3$, (III) $\dfrac\pi6$, (IV) $\dfrac\pi{12}$
+(P) $\dfrac{(\sqrt3-1)^4}8$, (Q) $1$, (R) $\dfrac34$, (S) $\dfrac1{2\sqrt3}$, (T) $\dfrac{3\sqrt3}2$
+* 3 -1
+- I–R, II–S, III–Q, IV–P
+- I–R, II–T, III–S, IV–P
+- I–Q, II–S, III–Q, IV–P
+- I–Q, II–T, III–S, IV–P
+= 4
+~ $H = (2\cos\phi,0)$, $F = (2\cos\phi,2\sin\phi)$ and $G = \left(\dfrac2{\cos\phi},0\right)$.
+> Area: $\dfrac12\left(\dfrac2{\cos\phi}-2\cos\phi\right)2\sin\phi = 2\tan\phi\sin^2\phi$.
+> $45^\circ$: $1$. $60^\circ$: $\dfrac{3\sqrt3}2$. $30^\circ$: $\dfrac1{2\sqrt3}$.
+! Using the height of $E$ in place of that of $F$.
