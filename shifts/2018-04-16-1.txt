@@ -1,0 +1,518 @@
+# JEE Main 2018 · 16 Apr, Shift 1
+@ m1804161-1|Sets and relations
+On the natural numbers, $R_1=\{(x,y):2x+y=10\}$ and $R_2=\{(x,y):x+2y=10\}$. Which is true?
+- Both relations are transitive
+- The range of $R_2$ is $\{1,2,3,4\}$
+- The range of $R_1$ is $\{2,4,8\}$
+- Both relations are symmetric
+= 2
+~ List the pairs of each relation.
+> $R_1$: $(1,8),(2,6),(3,4),(4,2)$, with range $\{2,4,6,8\}$.
+> $R_2$: $(8,1),(6,2),(4,3),(2,4)$, with range $\{1,2,3,4\}$.
+> $R_1$ has $(3,4)$ and $(4,2)$ but not $(3,2)$, so it is not transitive. Neither is symmetric.
+! 0 is not taken as a natural number here.
+@ m1804161-2|Binomial theorem
+Find the coefficient of $x^2$ in $(2-x^2)\left[(1+2x+3x^2)^6+(1-4x^2)^6\right]$.
+- $107$
+- $108$
+- $155$
+- $106$
+= 4
+~ Find the constant term and the $x^2$ term of the bracket.
+> In $(1+2x+3x^2)^6$: $6\times3+{}^6C_2\times2^2=18+60=78$.
+> In $(1-4x^2)^6$: $-24$.
+> The bracket is $2+\dots+54x^2+\dots$
+> Coefficient: $2\times54-1\times2=106$.
+! The $2x$ term also gives $x^2$ when it is taken from two factors.
+@ m1804161-3|Area under curves
+The region bounded by $y=x^2$, $y=\dfrac1x$, $y=0$ and $x=t$ ($t>1$) has area 1. Find $t$.
+- $e^{2/3}$
+- $e^{3/2}$
+- $\dfrac32$
+- $\dfrac43$
+= 1
+~ The upper curve changes at $x=1$, where the two curves meet.
+> $\displaystyle\int_0^1x^2dx+\int_1^t\dfrac{dx}x=\dfrac13+\ln t$.
+> $\dfrac13+\ln t=1$, so $t=e^{2/3}$.
+! Use the lower of the two curves on each part.
+@ m1804161-4|Conic sections
+An ellipse has a latus rectum of length 4, and the distance from a focus to the nearest vertex is $\dfrac32$. Find its eccentricity.
+- $\dfrac23$
+- $\dfrac12$
+- $\dfrac19$
+- $\dfrac13$
+= 4
+~ Write both lengths with $a$ and $e$.
+> $\dfrac{2b^2}a=2a(1-e^2)=4$, so $a(1-e^2)=2$.
+> $a(1-e)=\dfrac32$.
+> Divide: $1+e=\dfrac43$, so $e=\dfrac13$.
+! The nearest vertex on the major axis is at distance $a-ae$.
+@ m1804161-5|Permutations and combinations
+How many multiples of 3 between 2000 and 5000 can be made with the digits 0, 1, 2, 3, 4 without repetition?
+- $36$
+- $30$
+- $24$
+- $48$
+= 2
+~ The sum of the four digits must be a multiple of 3.
+> All five digits add to 10, so leave out 1 or 4.
+> $\{0,2,3,4\}$: first digit 2, 3 or 4: $3\times3!=18$.
+> $\{0,1,2,3\}$: first digit 2 or 3: $2\times3!=12$.
+> Total 30.
+! The first digit cannot be 0 or 1.
+@ m1804161-6|Probability
+Families A and B have the same number of children. Three tickets are given to these children at random, with no child getting more than one. The probability that all three go to family B is $\dfrac1{12}$. How many children are there in each family?
+- $6$
+- $5$
+- $3$
+- $4$
+= 2
+~ $\dfrac{{}^nC_3}{{}^{2n}C_3}=\dfrac1{12}$.
+> $\dfrac{n(n-1)(n-2)}{2n(2n-1)(2n-2)}=\dfrac{n-2}{4(2n-1)}=\dfrac1{12}$.
+> $3n-6=2n-1$, so $n=5$.
+! There are $2n$ children in all.
+@ m1804161-7|Sequences and series
+$\dfrac1{x_1},\dfrac1{x_2},\dots$ are in A.P. with $x_1=4$ and $x_{21}=20$. If $n$ is the least integer with $x_n>50$, find $\displaystyle\sum_{i=1}^n\dfrac1{x_i}$.
+- $3$
+- $\dfrac18$
+- $\dfrac{13}4$
+- $\dfrac{13}8$
+= 3
+~ Find the common difference of the A.P. of reciprocals.
+> $20d=\dfrac1{20}-\dfrac14=-\dfrac15$, so $d=-\dfrac1{100}$.
+> $\dfrac1{x_n}=\dfrac{26-n}{100}<\dfrac1{50}$ gives $n>24$, so $n=25$.
+> Sum $=\dfrac{25}2\left(\dfrac14+\dfrac1{100}\right)=\dfrac{13}4$.
+! At $n=24$, $x_n=50$ exactly, which is not more than 50.
+@ m1804161-8|Three-dimensional geometry
+A plane passes through $(-2,-2,2)$ and contains the line joining $(1,-1,2)$ and $(1,1,1)$. Find the sum of its intercepts on the axes.
+- $4$
+- $12$
+- $-8$
+- $-4$
+= 4
+~ Find the normal from two directions in the plane.
+> Directions: $(0,2,-1)$ and $(-3,-1,0)$. Normal: $(-1,3,6)$.
+> The plane is $-x+3y+6z=8$.
+> Intercepts: $-8,\dfrac83,\dfrac43$. The sum is $-4$.
+! The $x$-intercept is negative. Keep its sign.
+@ m1804161-9|Matrices and determinants
+$A=\begin{bmatrix}1&0&0\\1&1&0\\1&1&1\end{bmatrix}$. Find the sum of the entries in the first column of $A^{20}$.
+- $210$
+- $211$
+- $251$
+- $231$
+= 4
+~ Write the first column for small powers and find the pattern.
+> The first column of $A^n$ is $1,\ n,\ \dfrac{n(n+1)}2$.
+> For $n=20$: $1+20+210=231$.
+! Check the pattern with $A^2$: the first column is $1,2,3$.
+@ m1804161-10|Trigonometry
+$5\cos A+3=0$ with $90^\circ<A<180^\circ$. The roots of $9x^2+27x+20=0$ are
+- $\sec A,\ \cot A$
+- $\sec A,\ \tan A$
+- $\tan A,\ \cos A$
+- $\sin A,\ \sec A$
+= 2
+~ Solve the equation and compare.
+> $9x^2+27x+20=(3x+4)(3x+5)$, so $x=-\dfrac43,-\dfrac53$.
+> $\cos A=-\dfrac35$ gives $\sec A=-\dfrac53$.
+> In the second quadrant $\sin A=\dfrac45$, so $\tan A=-\dfrac43$.
+! $\cot A=-\dfrac34$ is the reciprocal of the value needed.
+@ m1804161-11|Conic sections
+$P$ is the point of $x^2=4y$ nearest to the centre of $x^2+y^2+6x+8=0$. The tangent to the parabola at $P$ is
+- $x+y+1=0$
+- $x+4y-2=0$
+- $x+2y=0$
+- $x-y+3=0$
+= 1
+~ The centre is $(-3,0)$. Take $P=(2t,t^2)$.
+> Make $(2t+3)^2+t^4$ least: $4(2t+3)+4t^3=0$, so $t^3+2t+3=0$.
+> The only real root is $t=-1$, so $P=(-2,1)$.
+> Tangent: $-2x=2(y+1)$, which is $x+y+1=0$.
+! The line from the centre to $P$ is the normal, not the tangent.
+@ m1804161-12|Matrices and determinants
+For how many real $k$ has the system $(k+2)x+10y=k$, $kx+(k+3)y=k-1$ no solution?
+- $1$
+- $2$
+- $3$
+- $4$
+= 1
+~ The determinant must be 0, and the equations must clash.
+> $(k+2)(k+3)-10k=k^2-5k+6=0$, so $k=2$ or $3$.
+> $k=2$: $4x+10y=2$ and $2x+5y=1$ are the same line.
+> $k=3$: $5x+10y=3$ and $3x+6y=2$ are parallel, with no common point.
+> Only $k=3$ works.
+! Two roots do not mean two answers. Test each.
+@ m1804161-13|Application of derivatives
+$M$ and $m$ are the greatest and least values of $2x^3-9x^2+12x+5$ on $[0,3]$. Find $M-m$.
+- $9$
+- $4$
+- $1$
+- $5$
+= 1
+~ Compare the critical points with the ends.
+> $f'(x)=6(x-1)(x-2)$.
+> $f(0)=5$, $f(1)=10$, $f(2)=9$ and $f(3)=14$.
+> $M-m=14-5=9$.
+! The local maximum 10 is not the greatest value on the interval.
+@ p1804161-1|Errors and measurement
+The mass $M$ of a planet is found from $T^2=\dfrac{4\pi^2r^3}{GM}$ for a satellite. The relative error in $T$ is $10^{-2}$ and the error in $r$ is negligible. The relative error in $M$ is
+- $2\times10^{-2}$
+- $6\times10^{-2}$
+- $3\times10^{-2}$
+- $10^{-2}$
+= 1
+~ $M\propto T^{-2}$ when $r$ is exact.
+> $\dfrac{\Delta M}M=2\dfrac{\Delta T}T=2\times10^{-2}$.
+! The power of $T$ multiplies the relative error, and its sign does not matter.
+@ p1804161-2|Kinetic theory
+Two moles of helium are mixed with $n$ moles of hydrogen (rigid molecules). For the mixture $\dfrac{C_p}{C_v}=\dfrac32$. Find $n$.
+- $1$
+- $3$
+- $2$
+- $\dfrac32$
+= 3
+~ $\gamma=\dfrac32$ means $C_v=\dfrac R{\gamma-1}=2R$.
+> $\dfrac{2\times\frac32+n\times\frac52}{2+n}=2$.
+> $3+2.5n=4+2n$, so $n=2$.
+! Average $C_v$, not $\gamma$.
+@ p1804161-3|Waves and sound
+A resonance tube has an end correction of 1 cm. Its shortest resonating length is 10 cm. The next resonating length is
+- 32 cm
+- 40 cm
+- 28 cm
+- 36 cm
+= 1
+~ Add the end correction to each length.
+> $10+1=\dfrac\lambda4$, so $\dfrac{3\lambda}4=33$ cm.
+> $l_2=33-1=32$ cm.
+! Three times 10 cm is wrong, because of the end correction.
+@ p1804161-4|Waves and sound
+Strings A and B sound together and give 5 beats per second. When the tension of B is raised slightly, the beat frequency becomes smaller. A has a frequency of 425 Hz. Find the first frequency of B.
+- 428 Hz
+- 430 Hz
+- 422 Hz
+- 420 Hz
+= 4
+~ More tension means a higher frequency for B.
+> B is either 420 Hz or 430 Hz.
+> The beats become fewer as B rises, so B was below A.
+> B was 420 Hz.
+! If B were 430 Hz, the beat frequency would grow.
+@ p1804161-5|Alternating current
+A transformer with 90% efficiency has a primary voltage of 2300 V and a primary current of 5 A. The secondary voltage is 230 V. The secondary current is
+- 45 A
+- 50 A
+- 20 A
+- 25 A
+= 1
+~ Output power is 90% of input power.
+> Input: $2300\times5=11500$ W. Output: $10350$ W.
+> $I_s=\dfrac{10350}{230}=45$ A.
+! 50 A would need 100% efficiency.
+@ p1804161-6|Work, energy and power
+A body of mass $m$ starts from rest and its speed is $v=a\sqrt s$, where $s$ is the distance moved. The total work done on it in the first $t$ seconds is
+- $8ma^4t^2$
+- $\dfrac14ma^4t^2$
+- $4ma^4t^2$
+- $\dfrac18ma^4t^2$
+= 4
+~ $v^2=a^2s$ means a constant acceleration.
+> Compare with $v^2=2fs$: $f=\dfrac{a^2}2$.
+> $v=\dfrac{a^2t}2$.
+> Work $=\dfrac12mv^2=\dfrac18ma^4t^2$.
+! Here $a$ is a constant of the problem, not the acceleration.
+@ p1804161-7|Gravitation
+If the Earth began to spin faster, the weight of a body would
+- decrease at all places
+- increase at all places
+- decrease at all places except the poles
+- not change at any place
+= 3
+~ $g'=g-\omega^2R\cos^2\lambda$, where $\lambda$ is the latitude.
+> A larger $\omega$ lowers $g'$ wherever $\cos\lambda\ne0$.
+> At the poles $\lambda=90^\circ$, so there is no change.
+! The poles lie on the axis of rotation.
+@ p1804161-8|Atoms and nuclei
+A nucleus and an atom, each in its first excited state, emit photons of wavelengths $\lambda_N$ and $\lambda_A$ when they return to the ground state. $\dfrac{\lambda_N}{\lambda_A}$ is closest to
+- $10^{-1}$
+- $10^{-6}$
+- $10$
+- $10^{-10}$
+= 2
+~ $\lambda=\dfrac{hc}E$, so compare the energies.
+> Atomic levels differ by some eV, and nuclear levels by some MeV.
+> $\dfrac{\lambda_N}{\lambda_A}=\dfrac{E_A}{E_N}\approx10^{-6}$.
+! The larger energy has the shorter wavelength.
+@ p1804161-9|Current electricity
+A heating element has a resistance of $100\ \Omega$ at room temperature. On a 220 V supply it takes a steady 2 A when it is $500^\circ$C hotter than the room. Its temperature coefficient of resistance, per $^\circ$C, is
+- $5\times10^{-4}$
+- $2\times10^{-4}$
+- $1\times10^{-4}$
+- $0.5\times10^{-4}$
+= 2
+~ $R=R_0(1+\alpha\Delta T)$.
+> Hot resistance $=\dfrac{220}2=110\ \Omega$.
+> $110=100(1+500\alpha)$, so $\alpha=2\times10^{-4}$.
+! Use the hot current to find the hot resistance.
+@ p1804161-10|Ray optics
+A ray meets one face of a $30^\circ$ prism at an angle of incidence of $60^\circ$. The ray that comes out makes $30^\circ$ with the first ray. The angle between the ray that comes out and the second face is
+- $0^\circ$
+- $90^\circ$
+- $30^\circ$
+- $45^\circ$
+= 2
+~ $\delta=i+e-A$.
+> $30^\circ=60^\circ+e-30^\circ$, so $e=0$.
+> The ray leaves along the normal, so it makes $90^\circ$ with the face.
+! $e$ is measured from the normal, not from the face.
+@ p1804161-11|Current electricity
+A galvanometer of resistance $25\ \Omega$ gives full deflection for 1 mA. The shunt needed to make an ammeter that reads up to 2 A is about
+- $1.25\times10^{-2}\ \Omega$
+- $2.5\times10^{-3}\ \Omega$
+- $2.5\times10^{-2}\ \Omega$
+- $1.25\times10^{-3}\ \Omega$
+= 1
+~ The voltage is the same across the coil and the shunt.
+> $S=\dfrac{I_gG}{I-I_g}=\dfrac{10^{-3}\times25}{1.999}$.
+> $\approx1.25\times10^{-2}\ \Omega$.
+! The shunt is joined in parallel, so it must be very small.
+@ p1804161-12|Oscillations
+A particle in SHM has displacements $a$, $b$ and $c$ from its mean position at times $t_0$, $2t_0$ and $3t_0$. Its frequency is
+- $\dfrac1{2\pi t_0}\cos^{-1}\left(\dfrac{a+c}{2b}\right)$
+- $\dfrac1{2\pi t_0}\cos^{-1}\left(\dfrac{a+2b}{3c}\right)$
+- $\dfrac1{2\pi t_0}\cos^{-1}\left(\dfrac{a+b}{2c}\right)$
+- $\dfrac1{2\pi t_0}\cos^{-1}\left(\dfrac{2a+3c}b\right)$
+= 1
+~ Add the first and third displacements.
+> With $x=A\sin(\omega t)$: $a+c=2A\sin(2\omega t_0)\cos(\omega t_0)=2b\cos\omega t_0$.
+> $\omega=\dfrac1{t_0}\cos^{-1}\left(\dfrac{a+c}{2b}\right)$.
+> $f=\dfrac\omega{2\pi}$.
+! Choose the two times that are equally far from the middle one.
+@ p1804161-13|Electrostatics
+Two equal conducting spheres A and B carry equal charges and repel with a force $F$. A third equal, uncharged sphere C touches A, then B, and is taken away. The force between A and B is now
+- $\dfrac{3F}4$
+- $\dfrac F2$
+- $\dfrac{3F}8$
+- $F$
+= 3
+~ Equal spheres share charge equally when they touch.
+> After touching A: A and C have $\dfrac q2$ each.
+> After touching B: $\dfrac{q+q/2}2=\dfrac{3q}4$ on B.
+> Force: $\dfrac12\times\dfrac34F=\dfrac{3F}8$.
+! C already has charge when it touches B.
+@ p1804161-14|Mechanical properties of fluids
+A soap bubble of radius 4 cm is inside another of radius 6 cm, without contact. The pressure inside the inner bubble is $P_2$ and the outside pressure is $P_0$. A single bubble of the same liquid with pressure difference $P_2-P_0$ would have a radius of
+- 2.4 cm
+- 12 cm
+- 4.8 cm
+- 6 cm
+= 1
+~ The pressure differences add up.
+> $P_2-P_0=\dfrac{4T}4+\dfrac{4T}6$ (radii in cm).
+> $\dfrac1r=\dfrac14+\dfrac16=\dfrac5{12}$, so $r=2.4$ cm.
+! A larger pressure difference needs a smaller radius.
+@ c1804161-1|Mole concept
+Which is used as a primary standard to find the exact strength of a NaOH solution?
+- Sodium tetraborate
+- Ferrous ammonium sulphate
+- Oxalic acid
+- Dilute HCl
+= 3
+~ A primary standard is pure, stable and can be weighed exactly.
+> To titrate a base it must also be an acid.
+> Crystalline oxalic acid fits both conditions.
+! HCl changes strength because the gas escapes, so it cannot be a primary standard.
+@ c1804161-2|d- and f-block elements
+The oxide $\mathrm{XO_2}$ is fused with an alkali hydroxide and $\mathrm{KNO_3}$ and gives a dark green product. In acid it disproportionates to a dark purple solution. X is
+- Mn
+- Cr
+- V
+- Ti
+= 1
+~ The colours are those of manganate and permanganate.
+> $\mathrm{MnO_2}$ gives $\mathrm{MnO_4^{2-}}$, which is dark green.
+> $\mathrm{3MnO_4^{2-}+4H^+\rightarrow2MnO_4^-+MnO_2+2H_2O}$, and $\mathrm{MnO_4^-}$ is purple.
+! Chromium gives yellow and orange ions.
+@ c1804161-3|Biomolecules
+Which statement is wrong?
+- Cellulose and amylose have 1,4-glycosidic links
+- Lactose has one galactose unit and one glucose unit
+- Maltose and lactose have 1,4-glycosidic links
+- Sucrose and amylose have 1,2-glycosidic links
+= 4
+~ Recall the link in each carbohydrate.
+> Sucrose joins C1 of glucose to C2 of fructose, which is a 1,2 link.
+> Amylose has only $\alpha$-1,4 links, so the last statement is wrong.
+! Cellulose has $\beta$-1,4 links and amylose has $\alpha$-1,4 links.
+@ c1804161-4|d- and f-block elements
+In the extraction of copper, which substance oxidises the remaining $\mathrm{Cu_2S}$ to give the metal?
+- $\mathrm{SO_2}$
+- $\mathrm{Fe_2O_3}$
+- $\mathrm{Cu_2O}$
+- $\mathrm{CO}$
+= 3
+~ This is self-reduction.
+> Part of the sulphide is first roasted to $\mathrm{Cu_2O}$.
+> $\mathrm{2Cu_2O+Cu_2S\rightarrow6Cu+SO_2}$.
+! No carbon or CO is needed in this step.
+@ c1804161-5|p-block elements
+Which of $\mathrm{N_2O_3}$, $\mathrm{N_2O_4}$ and $\mathrm{N_2O_5}$ have a nitrogen–nitrogen bond?
+- $\mathrm{N_2O_3}$ and $\mathrm{N_2O_4}$
+- $\mathrm{N_2O_4}$ and $\mathrm{N_2O_5}$
+- $\mathrm{N_2O_3}$ and $\mathrm{N_2O_5}$
+- Only $\mathrm{N_2O_5}$
+= 1
+~ Draw the structures.
+> $\mathrm{N_2O_3}$ is $\mathrm{ON-NO_2}$ and $\mathrm{N_2O_4}$ is $\mathrm{O_2N-NO_2}$.
+> $\mathrm{N_2O_5}$ is $\mathrm{O_2N-O-NO_2}$, with an oxygen bridge.
+! $\mathrm{N_2O}$ also has an N–N bond.
+@ c1804161-6|Chemical bonding
+In which change do both the shape and the hybridisation of the central atom change?
+- $\mathrm{H_2O\rightarrow H_3O^+}$
+- $\mathrm{BF_3\rightarrow BF_4^-}$
+- $\mathrm{CH_4\rightarrow C_2H_6}$
+- $\mathrm{NH_3\rightarrow NH_4^+}$
+= 2
+~ Count the electron pairs around the central atom.
+> $\mathrm{BF_3}$: 3 pairs, $sp^2$, trigonal planar.
+> $\mathrm{BF_4^-}$: 4 pairs, $sp^3$, tetrahedral.
+> In the other three the atom stays $sp^3$.
+! Using a lone pair changes the shape but not the hybridisation.
+@ c1804161-7|Coordination compounds
+Wilkinson's catalyst is $[\mathrm{RhCl(PPh_3)_3}]$. The hybridisation and shape at the metal are
+- $sp^3d$, trigonal bipyramidal
+- $d^2sp^3$, octahedral
+- $dsp^2$, square planar
+- $sp^3$, tetrahedral
+= 3
+~ Find the $d$ count and the number of ligands.
+> Rh is in the $+1$ state, so it is $4d^8$.
+> Four ligands with a $4d^8$ ion give a square planar shape, $dsp^2$.
+! For $4d$ and $5d$ metals with $d^8$, four ligands almost always mean square planar.
+@ c1804161-8|Coordination compounds
+Which complex shows geometrical isomerism?
+- $\mathrm{K_3}[\mathrm{Cr(ox)_3}]$
+- $[\mathrm{Cr(H_2O)_5Cl}]\mathrm{Cl_2}$
+- $[\mathrm{Co(en)_2(H_2O)Cl}]\mathrm{Cl}$
+- $\mathrm{K}[\mathrm{PtCl_3(NH_3)}]$
+= 3
+~ Look for two places that can be next to or opposite each other.
+> $[\mathrm{M(AA)_2bc}]$ has cis and trans forms: water and chloride at $90^\circ$ or $180^\circ$.
+> $[\mathrm{M(AA)_3}]$, $[\mathrm{MA_5B}]$ and square planar $[\mathrm{MA_3B}]$ each have one geometrical form.
+! $[\mathrm{Cr(ox)_3}]^{3-}$ shows optical isomerism, not geometrical.
+@ c1804161-9|Electrochemistry
+Nitrobenzene in acid is reduced to $p$-aminophenol ($\mathrm{C_6H_7NO}$, 109 g/mol) in a 4-electron change. What mass forms when $9.65$ A flows for 1 hour?
+- 109.0 g
+- 98.1 g
+- 9.81 g
+- 10.9 g
+= 3
+~ Find the moles of electrons.
+> $\dfrac{9.65\times3600}{96500}=0.36$ mol.
+> Product: $\dfrac{0.36}4=0.09$ mol.
+> Mass $=0.09\times109=9.81$ g.
+! Divide by 4. Reduction to aniline would need 6 electrons.
+@ c1804161-10|Chemical thermodynamics
+For which change is $\Delta S$ negative?
+- C(diamond) $\rightarrow$ C(graphite)
+- $\mathrm{N_2}$(g, 1 atm) $\rightarrow$ $\mathrm{N_2}$(g, 5 atm)
+- $\mathrm{N_2}$(g, 273 K) $\rightarrow$ $\mathrm{N_2}$(g, 300 K)
+- $\mathrm{H_2(g)\rightarrow2H(g)}$
+= 2
+~ Less freedom for the particles means less entropy.
+> Higher pressure at the same temperature gives a smaller volume, so the entropy falls.
+> Heating and breaking molecules into atoms raise it, and graphite has more entropy than diamond.
+! For an ideal gas, $\Delta S=-nR\ln\dfrac{P_2}{P_1}$ at constant temperature.
+@ c1804161-11|Mole concept
+A compound has $3.55\%$ chlorine by mass, with one chlorine atom in each molecule. How many chlorine atoms are there in 1 g of it? ($N_A=6.023\times10^{23}$)
+- $6.023\times10^9$
+- $6.023\times10^{23}$
+- $6.023\times10^{21}$
+- $6.023\times10^{20}$
+= 4
+~ Find the mass and then the moles of chlorine.
+> 1 g has $0.0355$ g of chlorine.
+> $\dfrac{0.0355}{35.5}=10^{-3}$ mol.
+> This is $6.023\times10^{20}$ atoms.
+! $3.55\%$ is $0.0355$, not $0.355$.
+@ c1804161-12|d- and f-block elements
+Which statement is wrong?
+- $\mathrm{Cu^{2+}}$ gives a chocolate-brown precipitate with potassium ferrocyanide
+- $\mathrm{Cu^{2+}}$ and $\mathrm{Ni^{2+}}$ both give black precipitates with $\mathrm{H_2S}$ in the presence of HCl
+- $\mathrm{Fe^{3+}}$ gives a blood-red colour with KSCN
+- A $\mathrm{Cu^{2+}}$ salt gives a red borax bead in the reducing flame
+= 2
+~ HCl keeps the sulphide ion concentration very low.
+> CuS has a very small $K_{sp}$ and still forms.
+> NiS needs more $\mathrm{S^{2-}}$ and forms only in ammoniacal solution.
+! $\mathrm{Ni^{2+}}$ is in group IV of the analysis, and $\mathrm{Cu^{2+}}$ is in group II.
+@ c1804161-13|Chemical bonding
+For which molecule is the geometry given wrongly?
+- $\mathrm{NF_3}$: trigonal planar
+- $\mathrm{BF_3}$: trigonal planar
+- $\mathrm{AsF_5}$: trigonal bipyramidal
+- $\mathrm{H_2O}$: bent
+= 1
+~ Count the lone pairs on the central atom.
+> N in $\mathrm{NF_3}$ has one lone pair, so the molecule is pyramidal.
+> The other three are right.
+! $\mathrm{NF_3}$ and $\mathrm{BF_3}$ have like formulas but different shapes.
+@ c1804161-14|States of matter
+At the same temperature and pressure, the ratio of the density of $\mathrm{NH_3}$ to that of HCl is (Cl = 35.5)
+- $1.46$
+- $1.64$
+- $0.46$
+- $0.64$
+= 3
+~ $d=\dfrac{PM}{RT}$, so density is proportional to molar mass.
+> $\dfrac{17}{36.5}=0.466$.
+> The closest value is $0.46$.
+! Keep the order: ammonia on top.
+@ c1804161-15|Equilibrium
+For the exothermic gas equilibrium $\mathrm{2NO_2\rightleftharpoons N_2O_4}$, the decomposition of $\mathrm{N_2O_4}$ is increased by
+- adding an inert gas at constant pressure
+- lowering the temperature
+- raising the pressure
+- adding an inert gas at constant volume
+= 1
+~ Decomposition makes more moles of gas and takes in heat.
+> Inert gas at constant pressure makes the volume larger, which favours more moles.
+> Lower temperature and higher pressure favour $\mathrm{N_2O_4}$.
+! At constant volume an inert gas changes nothing, because the partial pressures stay the same.
+@ c1804161-16|p-block elements
+A group 13 element X forms $\mathrm{XCl_3}$ with chlorine. $\mathrm{XCl_3}$ is electron deficient, reacts easily with $\mathrm{NH_3}$, and does not form a dimer. X is
+- B
+- Al
+- In
+- Ga
+= 1
+~ Look for the chloride that stays as single molecules.
+> $\mathrm{BCl_3}$ does not dimerise, because boron is small and gets electrons back from chlorine.
+> It forms $\mathrm{Cl_3B\leftarrow NH_3}$.
+> The chlorides of Al, Ga and In form $\mathrm{X_2Cl_6}$.
+! $\mathrm{AlCl_3}$ is also a Lewis acid, but it dimerises.
+@ c1804161-17|Chemical kinetics
+A reaction is 50% complete in 100 s and 75% complete in 200 s. Its order is
+- $2$
+- $3$
+- $0$
+- $1$
+= 4
+~ Compare the first and second half-lives.
+> The first half takes 100 s.
+> From 50% to 25% left also takes 100 s.
+> A constant half-life means first order.
+! For zero order the second half-life would be 50 s, and for second order 200 s.
+@ c1804161-18|Alcohols, phenols and ethers
+Which compound loses water most easily in acid to give an alkene?
+- 4-Hydroxypentan-2-one
+- 3-Hydroxypentan-2-one
+- Pentan-1-ol
+- 2-Hydroxycyclopentanone
+= 1
+~ A $\beta$-hydroxy ketone gives a conjugated alkene.
+> In 4-hydroxypentan-2-one the OH is $\beta$ to the carbonyl, and the $\alpha$ hydrogen is acidic.
+> The product pent-3-en-2-one has $\mathrm{C=C}$ next to $\mathrm{C=O}$.
+> In the two $\alpha$-hydroxy ketones a positive charge next to the carbonyl is unstable.
+! Count from the carbonyl: C-3 is $\alpha$ and C-4 is $\beta$.
