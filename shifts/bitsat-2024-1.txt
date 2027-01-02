@@ -1,0 +1,855 @@
+# BITSAT 2024 · Full paper
+@ pbitsat241-1|Electrostatics
+Two charges are a distance $d$ apart in a medium of dielectric constant $K$. In air, the same charges feel the same force at a distance:
+- $d\sqrt K$
+- $dK$
+- $\dfrac d{\sqrt K}$
+- $\dfrac dK$
+= 1
+~ The medium divides the force by $K$.
+> $\dfrac1{Kd^2}=\dfrac1{d'^2}$.
+> $d'=d\sqrt K$.
+! Air gives a stronger force, so the charges must be farther apart.
+@ pbitsat241-2|Oscillations
+A particle does simple harmonic motion between $-A$ and $A$. It takes $2$ s to go from $x=0$ to $x=\dfrac A2$. The time from $x=\dfrac A2$ to $x=A$ is:
+- $4$ s
+- $2$ s
+- $3$ s
+- $1.5$ s
+= 1
+~ Use $x=A\sin\omega t$.
+> $\sin\omega t=\dfrac12$ at $t=\dfrac T{12}=2$ s, so $T=24$ s.
+> From $0$ to $A$ takes $\dfrac T4=6$ s, so the rest takes $4$ s.
+! The particle slows down near the end, so the two times differ.
+@ pbitsat241-3|Current electricity
+A wire of resistance $160\,\Omega$ is melted and made into a wire of one quarter of its length. The new resistance is:
+- $10\,\Omega$
+- $40\,\Omega$
+- $16\,\Omega$
+- $640\,\Omega$
+= 1
+~ The volume stays the same, so $R\propto\ell^2$.
+> The length falls to $\dfrac14$ and the area grows $4$ times.
+> $160\times\dfrac1{16}=10\,\Omega$.
+! Both the length and the area change.
+@ pbitsat241-4|Units and dimensions
+The dimensional formula of latent heat is:
+- $\mathrm{[M^0L^2T^{-2}]}$
+- $\mathrm{[ML^2T^{-2}]}$
+- $\mathrm{[M^0LT^{-2}]}$
+- $\mathrm{[MLT^{-2}]}$
+= 1
+~ Latent heat is energy per unit mass.
+> $\dfrac{\mathrm{ML^2T^{-2}}}{\mathrm M}$.
+! It is not energy itself, so the mass cancels.
+@ pbitsat241-5|Electrostatics
+The potential at $P$ due to a point charge of $5\times10^{-9}$ C is $50$ V. The distance of $P$ from the charge is $\left(\dfrac1{4\pi\varepsilon_0}=9\times10^9\right)$:
+- $90$ cm
+- $9$ cm
+- $3$ cm
+- $0.9$ cm
+= 1
+~ $V=\dfrac{kq}r$.
+> $r=\dfrac{9\times10^9\times5\times10^{-9}}{50}=0.9$ m.
+! The answer comes out in metres.
+@ pbitsat241-6|Thermodynamics
+A gas goes from state $A$ to $B$ by two paths. On path $ACB$ it takes in $60$ J of heat and does $30$ J of work. On path $ADB$ it does $10$ J of work. The heat taken in on $ADB$ is:
+- $40$ J
+- $20$ J
+- $80$ J
+- $100$ J
+= 1
+~ The change in internal energy is the same for both paths.
+> $\Delta U=60-30=30$ J.
+> $Q=30+10=40$ J.
+! Heat and work depend on the path. Internal energy does not.
+@ pbitsat241-7|Moving charges and magnetism
+A long straight wire of radius $a$ carries a current spread evenly over its cross-section. The ratio of the magnetic fields at distances $\dfrac a2$ and $2a$ from its axis is:
+- $1:1$
+- $1:4$
+- $4:1$
+- $3:4$
+= 1
+~ Inside $B\propto r$, and outside $B\propto\dfrac1r$.
+> With $B_0$ at the surface, $B\left(\dfrac a2\right)=\dfrac{B_0}2$ and $B(2a)=\dfrac{B_0}2$.
+! Inside, only part of the current counts.
+@ pbitsat241-8|Motion in a straight line
+A particle has $x=t^3-6t^2+20t+15$ m. Its velocity when its acceleration is zero is:
+- $8$ m/s
+- $10$ m/s
+- $6$ m/s
+- $4$ m/s
+= 1
+~ Differentiate twice.
+> $a=6t-12=0$ at $t=2$ s.
+> $v=3t^2-12t+20=12-24+20=8$ m/s.
+! Put $t=2$ into the velocity, not into $x$.
+@ pbitsat241-9|Electromagnetic induction
+Two coaxial solenoids have the same length. The inner one has radius $r_1$ and $n_1$ turns per unit length. The outer one has radius $r_2$ and $n_2$. The ratio of their mutual inductance to the self-inductance of the inner one is:
+- $\dfrac{n_2}{n_1}$
+- $\dfrac{n_1}{n_2}$
+- $\dfrac{n_2r_1}{n_1r_2}$
+- $\dfrac{n_2^2r_2^2}{n_1^2r_1^2}$
+= 1
+~ The field of the outer one links the inner one only over the area $\pi r_1^2$.
+> $M=\mu_0n_1n_2\pi r_1^2\ell$ and $L=\mu_0n_1^2\pi r_1^2\ell$.
+! The area in $M$ is that of the inner solenoid.
+@ pbitsat241-10|Electromagnetic waves
+An electromagnetic wave travels at $1.5\times10^8$ m/s in a medium of relative permeability $2.0$. Its relative permittivity is:
+- $2$
+- $4$
+- $1$
+- $5$
+= 1
+~ $v=\dfrac c{\sqrt{\mu_r\varepsilon_r}}$.
+> $\mu_r\varepsilon_r=2^2=4$.
+> $\varepsilon_r=2$.
+! Square the ratio of speeds.
+@ pbitsat241-11|Motion in a plane
+A projectile has a range of $50$ m when thrown at $15^\circ$. At the same speed and $45^\circ$ its range is:
+- $100$ m
+- $50\sqrt2$ m
+- $100\sqrt2$ m
+- $150$ m
+= 1
+~ $R\propto\sin2\theta$.
+> $\sin30^\circ=\dfrac12$ and $\sin90^\circ=1$, so the range doubles.
+! Use $2\theta$, not $\theta$.
+@ pbitsat241-14|Laws of motion
+Masses $m_1<m_2$ hang from a light string over a smooth pulley. The acceleration is $\dfrac g{\sqrt2}$. Then $\dfrac{m_1}{m_2}$ is:
+- $\dfrac{\sqrt2-1}{\sqrt2+1}$
+- $\dfrac{1+\sqrt5}{\sqrt5-1}$
+- $\dfrac{1+\sqrt5}{\sqrt2-1}$
+- $\dfrac{\sqrt3+1}{\sqrt2-1}$
+= 1
+~ $a=\dfrac{m_2-m_1}{m_2+m_1}g$.
+> $\dfrac{1-x}{1+x}=\dfrac1{\sqrt2}$ with $x=\dfrac{m_1}{m_2}$.
+> $x=\dfrac{\sqrt2-1}{\sqrt2+1}$.
+! The ratio must be less than $1$.
+@ pbitsat241-15|Atomic structure
+In hydrogen, the ratio of the shortest wavelength of the Balmer series to that of the Lyman series is:
+- $4:1$
+- $1:4$
+- $2:1$
+- $1:2$
+= 1
+~ The shortest wavelength comes from $n=\infty$.
+> $\dfrac1\lambda=\dfrac R{n_1^2}$, so $\lambda=\dfrac{n_1^2}R$.
+> The ratio is $4:1$.
+! The lower level is $2$ for Balmer and $1$ for Lyman.
+@ pbitsat241-17|Ray optics
+A refracting telescope in normal adjustment has its lenses $30$ cm apart and a magnifying power of $2$. The focal length of the objective is:
+- $20$ cm
+- $10$ cm
+- $15$ cm
+- $30$ cm
+= 1
+~ In normal adjustment the separation is $f_o+f_e$ and the power is $\dfrac{f_o}{f_e}$.
+> $f_o=2f_e$ and $3f_e=30$.
+> $f_o=20$ cm.
+! The objective has the longer focal length.
+@ pbitsat241-18|Atoms and nuclei
+The masses of ${}^{12}\mathrm C$, ${}^{13}\mathrm C$ and a neutron are $12.000000$, $13.003354$ and $1.008665$ u. The energy needed to remove a neutron from ${}^{13}\mathrm C$ is about:
+- $4.95$ MeV
+- $6.25$ MeV
+- $49.5$ MeV
+- $62.5$ MeV
+= 1
+~ Find the gain in mass and use $1$ u $=931.5$ MeV.
+> $12.000000+1.008665-13.003354=0.005311$ u.
+> $0.005311\times931.5=4.95$ MeV.
+! The separate parts are heavier than the nucleus.
+@ pbitsat241-19|Rotational motion
+A projectile of mass $m$ is thrown with speed $u$ at $30^\circ$ to the horizontal. Its angular momentum about the point of projection when it is at its greatest height is:
+- $\dfrac{\sqrt3}{16}\dfrac{mu^3}g$
+- $\dfrac{\sqrt3}2\dfrac{mu^2}g$
+- $\dfrac{\sqrt3}8\dfrac{mu^3}g$
+- zero
+= 1
+~ At the top the velocity is horizontal, so $L=m(u\cos\theta)H$.
+> $H=\dfrac{u^2\sin^230^\circ}{2g}=\dfrac{u^2}{8g}$.
+> $L=m\cdot\dfrac{\sqrt3}2u\cdot\dfrac{u^2}{8g}$.
+! The speed at the top is $u\cos\theta$, not zero.
+@ pbitsat241-21|Gravitation
+If the distance between the Earth and the Sun became three times as large, the length of the year, in present years, would be:
+- $3\sqrt3$
+- $3$
+- $9$
+- $\sqrt3$
+= 1
+~ Kepler's third law: $T^2\propto R^3$.
+> $T=3^{3/2}=3\sqrt3$.
+! Take the power $\dfrac32$, not $\dfrac23$.
+@ pbitsat241-25|Experimental skills
+In vernier callipers, one main scale division is $m$ units. The $n$th main scale division lines up with the $(n+1)$th vernier division. The least count is:
+- $\dfrac m{n+1}$
+- $\dfrac n{n+1}$
+- $\dfrac1{n+1}$
+- $\dfrac m{n(n+1)}$
+= 1
+~ Least count is one main division minus one vernier division.
+> $(n+1)$ vernier divisions $=nm$ units.
+> $m-\dfrac{nm}{n+1}=\dfrac m{n+1}$.
+! The size of the main scale division must be in the answer.
+@ pbitsat241-26|Mechanical properties of fluids
+The pressures inside two soap bubbles are $1.01$ atm and $1.02$ atm, and outside it is $1$ atm. The ratio of their volumes is:
+- $8:1$
+- $4:1$
+- $2:1$
+- $0.8:1$
+= 1
+~ The extra pressure is $\dfrac{4T}r$.
+> The extra pressures are $0.01$ and $0.02$ atm, so the radii are in the ratio $2:1$.
+> The volumes are in the ratio $2^3:1$.
+! Use the extra pressure, not the full pressure.
+@ pbitsat241-27|Wave optics
+Microwaves of wavelength $2.0$ cm fall straight on a slit $4.0$ cm wide. The angular width of the central maximum is:
+- $60^\circ$
+- $30^\circ$
+- $45^\circ$
+- $15^\circ$
+= 1
+~ The first minimum is at $\sin\theta=\dfrac\lambda a$.
+> $\sin\theta=\dfrac12$, so $\theta=30^\circ$ on each side.
+> The full width is $60^\circ$.
+! The angle is large, so do not use $\theta\approx\dfrac\lambda a$.
+@ pbitsat241-28|Thermal properties
+A solid metal cube has a total surface area of $24$ m². It is heated by $10\,{}^\circ$C. With $\alpha=5.0\times10^{-4}\,{}^\circ\mathrm C^{-1}$, its volume grows by:
+- $1.2\times10^5$ cm³
+- $2.4\times10^6$ cm³
+- $6.0\times10^4$ cm³
+- $4.8\times10^5$ cm³
+= 1
+~ The volume coefficient is $3\alpha$.
+> $6a^2=24$ gives $a=2$ m and $V=8$ m³.
+> $\Delta V=8\times15\times10^{-4}\times10=0.12$ m³ $=1.2\times10^5$ cm³.
+! $1$ m³ is $10^6$ cm³.
+@ pbitsat241-29|Rotational motion
+Masses of $1$ kg and $3$ kg are at $\hat i+2\hat j+\hat k$ and $-3\hat i-2\hat j+\hat k$. The position vector of their centre of mass has the same magnitude as:
+- $\hat i-2\hat j+\hat k$
+- $-3\hat i-2\hat j+\hat k$
+- $-2\hat i+2\hat k$
+- $-2\hat i-\hat j+2\hat k$
+= 1
+~ Find the weighted mean.
+> $\dfrac{(1-9)\hat i+(2-6)\hat j+(1+3)\hat k}4=-2\hat i-\hat j+\hat k$.
+> Its magnitude is $\sqrt6$, the same as that of $\hat i-2\hat j+\hat k$.
+! Compare magnitudes, not directions.
+@ pbitsat241-30|Waves and sound
+The speed of sound in oxygen ($M=32$ g/mol, $\gamma=1.4$) at $0\,{}^\circ$C, with $R=8.3$ J K⁻¹ mol⁻¹, is about:
+- $315$ m/s
+- $333$ m/s
+- $341$ m/s
+- $325$ m/s
+= 1
+~ $v=\sqrt{\dfrac{\gamma RT}M}$.
+> $\sqrt{\dfrac{1.4\times8.3\times273}{0.032}}=315$ m/s.
+! Put the molar mass in kilograms.
+@ cbitsat241-32|Chemical kinetics
+For $\mathrm{A\to B}$ the rate doubles when the concentration of A is made four times as large. The order is:
+- $0.5$
+- $1$
+- $1.5$
+- $2$
+= 1
+~ Rate $\propto[\mathrm A]^n$.
+> $4^n=2$ gives $n=\dfrac12$.
+! The order need not be a whole number.
+@ cbitsat241-33|Chemical bonding
+The melting points of $\mathrm{LiF}$, $\mathrm{LiCl}$ and $\mathrm{LiI}$ are in the order:
+- $\mathrm{LiF>LiCl>LiI}$
+- $\mathrm{LiCl>LiF>LiI}$
+- $\mathrm{LiI>LiCl>LiF}$
+- $\mathrm{LiF>LiI>LiCl}$
+= 1
+~ A smaller anion gives a larger lattice energy.
+> The size grows from $\mathrm{F^-}$ to $\mathrm{I^-}$.
+> $\mathrm{LiI}$ also has the most covalent character.
+! Compare the anions, since the cation is the same.
+@ cbitsat241-34|Chemical thermodynamics
+Which relation is not correct (constant pressure, $W$ is the work done on the system)?
+- $\Delta H=\Delta U-P\Delta V$
+- $\Delta U=q+W$
+- $\Delta S_{sys}+\Delta S_{surr}\ge0$
+- $\Delta G=\Delta H-T\Delta S$
+= 1
+~ $H=U+PV$.
+> At constant pressure $\Delta H=\Delta U+P\Delta V$.
+! The sign of $P\Delta V$ is plus.
+@ cbitsat241-35|Hydrogen
+Which statements are correct?
+I. $\mathrm{LiH}$, $\mathrm{BeH_2}$ and $\mathrm{MgH_2}$ have a good deal of covalent character.
+II. Saline hydrides are volatile.
+III. Electron-precise hydrides act as Lewis bases.
+IV. The hydride of chromium is $\mathrm{CrH}$.
+- I and IV only
+- I and III only
+- II and IV only
+- III and IV only
+= 1
+~ Recall each type of hydride.
+> Saline hydrides are ionic solids and are not volatile.
+> Electron-precise hydrides such as $\mathrm{CH_4}$ have no lone pair to give.
+> Chromium is the only metal of group 6 that forms a hydride, $\mathrm{CrH}$.
+! Electron-rich hydrides such as $\mathrm{NH_3}$ are the Lewis bases.
+@ cbitsat241-36|Metallurgy
+In the smelting of copper ore, the slag is:
+- $\mathrm{FeSiO_3}$
+- $\mathrm{CuFeS_2}$
+- $\mathrm{Cu_2O+FeS}$
+- $\mathrm{Cu_2S+FeO}$
+= 1
+~ Silica is added to remove iron oxide.
+> $\mathrm{FeO+SiO_2\to FeSiO_3}$.
+! $\mathrm{Cu_2S}$ with some $\mathrm{FeS}$ is the matte, not the slag.
+@ cbitsat241-38|Redox reactions
+$\mathrm{H_2O_2}$ is mixed with each of: (i) $\mathrm{Fe^{2+}}$, (ii) acidified $\mathrm{MnO_4^-}$, (iii) $\mathrm{I_2}$ in alkali, (iv) $\mathrm{Mn^{2+}}$. It acts as an oxidising agent in:
+- (i) and (iv)
+- (ii) and (iii)
+- (i) and (iii)
+- (ii) and (iv)
+= 1
+~ An oxidising agent raises the oxidation state of the other substance.
+> $\mathrm{Fe^{2+}\to Fe^{3+}}$ and $\mathrm{Mn^{2+}\to Mn^{4+}}$.
+> $\mathrm{MnO_4^-}$ and $\mathrm{I_2}$ are reduced, so there $\mathrm{H_2O_2}$ is the reducing agent.
+! $\mathrm{H_2O_2}$ can act both ways, as its oxygen is $-1$.
+@ cbitsat241-40|Coordination compounds
+The order of field strength of the ligands is:
+- $\mathrm{S^{2-}<C_2O_4^{2-}<NH_3<en<CO}$
+- $\mathrm{CO<en<NH_3<C_2O_4^{2-}<S^{2-}}$
+- $\mathrm{NH_3<en<CO<S^{2-}<C_2O_4^{2-}}$
+- $\mathrm{S^{2-}<NH_3<en<CO<C_2O_4^{2-}}$
+= 1
+~ This is part of the spectrochemical series.
+> Donor atoms: $\mathrm{S<O<N<C}$, in general.
+> A chelating ligand, en, is a little stronger than $\mathrm{NH_3}$.
+! The charge on a ligand does not decide its strength: $\mathrm{CO}$ is neutral but the strongest.
+@ cbitsat241-41|Alcohols, phenols and ethers
+In Victor Meyer's test, primary, secondary and tertiary alcohols give in turn:
+- red, blue, colourless
+- red, colourless, blue
+- colourless, red, blue
+- blue, red, colourless
+= 1
+~ The alcohol is turned into a nitroalkane, treated with $\mathrm{HNO_2}$ and made alkaline.
+> Primary: a nitrolic acid, which is red in alkali.
+> Secondary: a pseudonitrol, which is blue. Tertiary: no reaction.
+! A tertiary nitroalkane has no $\alpha$ hydrogen.
+@ cbitsat241-42|Biomolecules
+Which water-soluble vitamin is not easily lost in urine?
+- $\mathrm{B_{12}}$
+- $\mathrm{B_1}$
+- $\mathrm{B_2}$
+- $\mathrm{B_6}$
+= 1
+~ The liver stores vitamin $\mathrm{B_{12}}$.
+> The other B vitamins and vitamin C must be supplied regularly in food.
+! Vitamins A, D, E and K dissolve in fat.
+@ cbitsat241-43|Chemical kinetics
+The rate constant of a reaction doubles when the temperature rises from $300$ K to $600$ K. The activation energy is about ($R=8.3$ J K⁻¹ mol⁻¹):
+- $3.45$ kJ/mol
+- $6.90$ kJ/mol
+- $9.68$ kJ/mol
+- $19.6$ kJ/mol
+= 1
+~ $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $0.693=\dfrac{E_a}{8.3}\cdot\dfrac1{600}$.
+> $E_a=0.693\times8.3\times600=3450$ J/mol.
+! $\dfrac1{300}-\dfrac1{600}=\dfrac1{600}$.
+@ cbitsat241-44|Chemical bonding
+In which molecule does the central atom have the most repulsions between lone pairs?
+- $\mathrm{XeF_2}$
+- $\mathrm{ClF_3}$
+- $\mathrm{SF_4}$
+- $\mathrm{IF_5}$
+= 1
+~ Count the lone pairs on the central atom.
+> $\mathrm{XeF_2}$ has $3$, $\mathrm{ClF_3}$ has $2$, and $\mathrm{SF_4}$ and $\mathrm{IF_5}$ have $1$ each.
+> Three lone pairs give three repulsions between pairs.
+! One lone pair gives no lone pair–lone pair repulsion.
+@ cbitsat241-45|Coordination compounds
+Which statement is correct?
+- Ferrocene has two cyclopentadienyl anion rings bound to iron(II)
+- Ferrocene has two cyclohexadiene rings bound to iron
+- The perxenate ion is $\mathrm{[XeO_2F_2]^{2-}}$
+- The perxenate ion is tetrahedral
+= 1
+~ Ferrocene is $\mathrm{[Fe(\eta^5{-}C_5H_5)_2]}$.
+> Iron sits between two flat five-membered rings.
+> Perxenate is $\mathrm{XeO_6^{4-}}$, which is octahedral.
+! Each ring has five carbon atoms, not six.
+@ cbitsat241-47|Equilibrium
+For $\mathrm{A(s)+B^{2+}\rightleftharpoons A^{2+}+B(s)}$, $K_c=10^{12}$ at $25\,{}^\circ$C. $\Delta G^\circ$ is about:
+- $-68.5$ kJ/mol
+- $-96.8$ kJ/mol
+- $-100$ kJ/mol
+- $-150$ kJ/mol
+= 1
+~ $\Delta G^\circ=-2.303RT\log K$.
+> $-2.303\times8.314\times298\times12=-68470$ J/mol.
+! Use $298$ K, not $25$.
+@ cbitsat241-49|p-block elements
+The strongest reducing agent is:
+- $\mathrm{BiH_3}$
+- $\mathrm{SbH_3}$
+- $\mathrm{PH_3}$
+- $\mathrm{NH_3}$
+= 1
+~ The weaker the bond to hydrogen, the better the reducing agent.
+> Down group 15 the atom gets larger and the bond gets weaker.
+! $\mathrm{NH_3}$ is the strongest base but the weakest reducing agent here.
+@ cbitsat241-50|Coordination compounds
+Which complex is both diamagnetic and tetrahedral?
+- $\mathrm{[Ni(CO)_4]}$
+- $\mathrm{[NiCl_4]^{2-}}$
+- $\mathrm{[Ni(CN)_4]^{2-}}$
+- $\mathrm{[Co(C_2O_4)_3]^{3-}}$
+= 1
+~ In $\mathrm{[Ni(CO)_4]}$ nickel is in the zero state, $3d^{10}$.
+> It is $sp^3$ with no unpaired electron.
+> $\mathrm{[NiCl_4]^{2-}}$ is tetrahedral but paramagnetic. $\mathrm{[Ni(CN)_4]^{2-}}$ is square planar.
+! Both conditions must hold.
+@ cbitsat241-52|Electrochemistry
+The same charge passes through solutions of $\mathrm{ZnSO_4}$, $\mathrm{FeCl_3}$, $\mathrm{AgNO_3}$ and $\mathrm{NiCl_2}$. The largest mass of metal is deposited from:
+- $\mathrm{AgNO_3}$
+- $\mathrm{ZnSO_4}$
+- $\mathrm{FeCl_3}$
+- $\mathrm{NiCl_2}$
+= 1
+~ By Faraday's second law, mass is in proportion to equivalent mass.
+> Ag: $108$. Zn: $\dfrac{65.4}2=32.7$. Ni: $\dfrac{58.7}2=29.4$. Fe: $\dfrac{56}3=18.7$.
+! Divide the atomic mass by the charge on the ion.
+@ cbitsat241-54|Polymers
+Which is not a semi-synthetic polymer?
+- cis-Polyisoprene
+- Cellulose nitrate
+- Cellulose acetate
+- Vulcanised rubber
+= 1
+~ A semi-synthetic polymer is a natural one that has been changed chemically.
+> cis-Polyisoprene is natural rubber itself.
+! Vulcanising adds sulphur, so that product is semi-synthetic.
+@ cbitsat241-56|Hydrocarbons
+Ozonolysis of an alkene gives propanone and methanal. The alkene is:
+- 2-methylpropene
+- propene
+- 2-methylbut-1-ene
+- 2-methylbut-2-ene
+= 1
+~ Join the two carbonyl carbons by a double bond.
+> $\mathrm{(CH_3)_2C{=}O+O{=}CH_2}$ comes from $\mathrm{(CH_3)_2C{=}CH_2}$.
+! 2-Methylbut-2-ene gives ethanal instead of methanal.
+@ cbitsat241-57|Redox reactions
+Which is a redox reaction but not a disproportionation?
+- $\mathrm{P_4+8SOCl_2\to4PCl_3+2S_2Cl_2+4SO_2}$
+- $\mathrm{4H_3PO_3\to3H_3PO_4+PH_3}$
+- $\mathrm{2H_2O_2\to2H_2O+O_2}$
+- $\mathrm{P_4+3NaOH+3H_2O\to3NaH_2PO_2+PH_3}$
+= 1
+~ In a disproportionation one element goes both up and down from a single state.
+> Phosphorus goes only up, from $0$ to $+3$, and some sulphur goes down from $+4$ to $+1$.
+> In the other reactions phosphorus or oxygen goes both ways.
+! Here different elements are oxidised and reduced.
+@ cbitsat241-58|Equilibrium
+Le Chatelier's principle for a change in pressure or concentration has no use for:
+- $\mathrm{Fe(s)+S(s)\rightleftharpoons FeS(s)}$
+- $\mathrm{N_2O_4(g)\rightleftharpoons2NO_2(g)}$
+- $\mathrm{N_2(g)+3H_2(g)\rightleftharpoons2NH_3(g)}$
+- $\mathrm{H_2(g)+I_2(g)\rightleftharpoons2HI(g)}$
+= 1
+~ The concentration of a pure solid does not change.
+> In this reaction every substance is a solid.
+! For $\mathrm{H_2+I_2}$ pressure has no effect, but concentration does.
+@ cbitsat241-59|States of matter
+A $1$ L flask holds $4$ g of $\mathrm{CH_4}$ and $4.4$ g of $\mathrm{CO_2}$ at $27\,{}^\circ$C. The pressure is about ($R=0.082$ L atm K⁻¹ mol⁻¹):
+- $8.6$ atm
+- $6.1$ atm
+- $4.2$ atm
+- $2.2$ atm
+= 1
+~ Add the moles of the two gases.
+> $0.25+0.10=0.35$ mol.
+> $P=\dfrac{0.35\times0.082\times300}1=8.6$ atm.
+! Use the temperature in kelvin.
+@ cbitsat241-60|Atomic structure
+The energy of the second orbit of hydrogen is $-5.45\times10^{-19}$ J. The energy of the first orbit of $\mathrm{Li^{2+}}$ is:
+- $-1.962\times10^{-17}$ J
+- $-1.962\times10^{-18}$ J
+- $-3.924\times10^{-17}$ J
+- $-3.924\times10^{-18}$ J
+= 1
+~ $E\propto\dfrac{Z^2}{n^2}$.
+> Hydrogen, $n=1$: $4\times(-5.45\times10^{-19})=-2.18\times10^{-18}$ J.
+> $\mathrm{Li^{2+}}$: $9$ times this.
+! Go to the first orbit of hydrogen before using $Z^2$.
+@ ebitsat241-62|Analogy
+Yoga is to exercise as:
+- pineapple is to fruit
+- mango is to vegetable
+- tree is to field
+- leaf is to root
+= 1
+~ The first is a kind of the second.
+> Yoga is a kind of exercise, and a pineapple is a kind of fruit.
+! A mango is a fruit, not a vegetable.
+@ ebitsat241-63|Vocabulary
+Choose the phrasal verb that fits: "The convention was ___ because of the pandemic."
+- called off
+- brought up
+- broken into
+- put out
+= 1
+~ "Call off" means to cancel something that was planned.
+> "Bring up" means to mention a topic or to raise a child.
+! "Put off" means to delay, and "put out" means to stop a fire.
+@ ebitsat241-65|Vocabulary
+Choose the correct spelling.
+- Elusive
+- Elusief
+- Elusivie
+- Ellusive
+= 1
+~ The word comes from "elude" and means hard to catch or find.
+> It has one "l" and ends in "-sive".
+! Do not confuse it with "illusive", which has two.
+@ ebitsat241-67|Grammar
+Change to the active voice: "He was congratulated by his teacher on his brilliant success in the recent examination."
+- His teacher congratulated him on his brilliant success in the recent examination.
+- His teacher congratulates him on his brilliant success in the recent examination.
+- His teacher had congratulated him for his success in the examination.
+- His teacher was congratulated by him on his brilliant success.
+= 1
+~ The doer becomes the subject, and the tense stays the same.
+> "Was congratulated" is simple past, so the verb is "congratulated".
+> The rest of the sentence does not change.
+! Keep the preposition "on" after "congratulate".
+@ lbitsat241-73|Letter and number series
+Find the missing number: $27,\ 29,\ 33,\ ?,\ 57$.
+- $41$
+- $40$
+- $35$
+- $45$
+= 1
+~ Look at the differences.
+> They double each time: $2,4,8,16$.
+> $33+8=41$ and $41+16=57$.
+! Check the answer with the last number too.
+@ lbitsat241-74|Arithmetic reasoning
+A man lives with his wife, four married sons and the sons' wives. Each son has three sons and one daughter. The number of males in the family is:
+- $17$
+- $16$
+- $12$
+- $8$
+= 1
+~ Count each generation.
+> The man: $1$. His sons: $4$. Grandsons: $4\times3=12$.
+! Do not leave out the man himself.
+@ lbitsat241-75|Statements and conclusions
+Some pots are buckets. Some buckets are bags. Some bags are purses. Conclusions: I. Some purses are buckets. II. Some bags are pots.
+- Neither follows
+- Both follow
+- Only I follows
+- Only II follows
+= 1
+~ Two "some" statements never give a sure conclusion together.
+> The bags that are purses may be different from the bags that are buckets.
+> The same holds for pots and bags.
+! A conclusion must be true in every possible case.
+@ lbitsat241-76|Statements and conclusions
+All biscuits are chocolates. Some chocolates are breads. All breads are pastries. Conclusions: I. Some biscuits are pastries. II. Some pastries are chocolates.
+- Only II follows
+- Only I follows
+- Both follow
+- Neither follows
+= 1
+~ Follow the breads, which link the two groups.
+> Some chocolates are breads and all breads are pastries, so some chocolates are pastries.
+> The chocolates that are breads need not be biscuits, so I is not certain.
+! "Some A are B" can be turned round to "some B are A".
+@ lbitsat241-77|Arithmetic reasoning
+Rohit walks $25$ m south, turns left and walks $20$ m, turns left and walks $25$ m, then turns right and walks $15$ m. From his start he is now:
+- $35$ m east
+- $35$ m north
+- $40$ m east
+- $5$ m west
+= 1
+~ Keep track of the direction after each turn.
+> South, then east, then north, then east.
+> South and north cancel. East: $20+15=35$ m.
+! Facing south, a left turn points east.
+@ lbitsat241-78|Seating arrangement
+A, B, C, D, E and F sit at the corners of a regular hexagon. A is not next to B or C. D is not next to C or E. B and C are next to each other. F is between D and C. One neighbour of A is D. The other is:
+- E
+- B
+- C
+- F
+= 1
+~ Start with D, F, C in a row.
+> B is next to C, so the order is D, F, C, B.
+> A cannot be next to B, so E comes next and then A.
+> Round the hexagon: D, F, C, B, E, A. A is between E and D.
+! Check that D and E are not next to each other. A is between them.
+@ lbitsat241-79|Seating arrangement
+A, B, C, D, E and F sit at the corners of a regular hexagon. A is not next to B or C. D is not next to C or E. B and C are next to each other. F is between D and C. Who sits opposite E?
+- F
+- D
+- C
+- B
+= 1
+~ Find the full order first.
+> It is D, F, C, B, E, A round the hexagon.
+> Three places from E is F.
+! Opposite corners of a hexagon are three steps apart.
+@ lbitsat241-81|Arithmetic reasoning
+If "$+$" means $\div$, "$-$" means $\times$, "$\div$" means $+$ and "$\times$" means $-$, the value of $63\times24+8\div4+2-3$ is:
+- $66$
+- $54$
+- $186$
+- $48$
+= 1
+~ Replace every sign first, and then work it out.
+> $63-24\div8+4\div2\times3$.
+> $63-3+6=66$.
+! Do division and multiplication before adding, from left to right.
+@ lbitsat241-85|Letter and number series
+The letters of PRINCE are put in alphabetical order. How many letters stay where they were?
+- Two
+- None
+- One
+- Three
+= 1
+~ Write one word under the other.
+> PRINCE becomes CEINPR.
+> I is third and N is fourth in both.
+! Compare places, not just letters.
+@ lbitsat241-86|Letter and number series
+NATION is written as $467234$ and EARN as $1654$. ATTENTION is written as:
+- $677147234$
+- $677143274$
+- $766147234$
+- $677417234$
+= 1
+~ Each letter has its own digit.
+> N is $4$, A is $6$, T is $7$, I is $2$, O is $3$ and E is $1$.
+> A T T E N T I O N is $6\,7\,7\,1\,4\,7\,2\,3\,4$.
+! NATION starts and ends with the same digit, which confirms N.
+@ lbitsat241-90|Arithmetic reasoning
+Black is called white, white is called red, red is called yellow, yellow is called blue, blue is called green, green is called purple and purple is called orange. The colour of a clear sky is called:
+- green
+- blue
+- purple
+- yellow
+= 1
+~ The sky is blue. Find what blue is called.
+> Blue is called green.
+! It is yellow that is called "blue".
+@ mbitsat241-92|Sequences and series
+The sum to infinity of $1+\dfrac56+\dfrac{12}{6^2}+\dfrac{22}{6^3}+\dfrac{35}{6^4}+\dfrac{51}{6^5}+\cdots$ is:
+- $\dfrac{288}{125}$
+- $\dfrac{425}{216}$
+- $\dfrac{429}{216}$
+- $\dfrac{280}{125}$
+= 1
+~ The differences $4,7,10,13,\dots$ of the top numbers are in A.P.
+> $S\left(1-\dfrac16\right)=1+\dfrac46+\dfrac7{6^2}+\dfrac{10}{6^3}+\cdots=T$.
+> $T\cdot\dfrac56=1+\dfrac36+\dfrac3{6^2}+\cdots=1+\dfrac35=\dfrac85$.
+> $S=\dfrac85\cdot\dfrac{36}{25}=\dfrac{288}{125}$.
+! Multiply by $\dfrac16$ and subtract twice.
+@ mbitsat241-97|Complex numbers
+$|z_1|=|z_2|=\cdots=|z_n|=1$. Then $|z_1+z_2+\cdots+z_n|$ equals:
+- $\left|\dfrac1{z_1}+\dfrac1{z_2}+\cdots+\dfrac1{z_n}\right|$
+- $|z_1z_2\cdots z_n|$
+- $|z_1|+|z_2|+\cdots+|z_n|$
+- $n$
+= 1
+~ If $|z|=1$, then $\dfrac1z=\bar z$.
+> The sum of the reciprocals is the conjugate of the sum.
+> A number and its conjugate have the same modulus.
+! The sum has modulus $n$ only if all the numbers are equal.
+@ mbitsat241-98|Coordinate geometry
+The lines $2x+3y-1=0$, $x+2y-1=0$ and $ax+by-1=0$ form a triangle with its orthocentre at the origin. Then $(a,b)$ is:
+- $(-8,8)$
+- $(6,4)$
+- $(-3,3)$
+- $(0,7)$
+= 1
+~ The line from a corner to the orthocentre is perpendicular to the opposite side.
+> The first two lines meet at $(-1,1)$, so $(a,b)$ is parallel to $(-1,1)$: $b=-a$.
+> The corner on the first and third lines is on the line $(t,2t)$, perpendicular to $x+2y=1$. $2t+6t=1$ gives $t=\dfrac18$.
+> $\dfrac a8+\dfrac{2b}8=1$ with $b=-a$ gives $a=-8$.
+! $b=-a$ alone also fits $(-3,3)$, so use a second altitude.
+@ mbitsat241-99|Circles
+$p$ and $q$ are the longest and shortest distances from $(-7,2)$ to the circle $x^2+y^2-10x-14y-51=0$. The geometric mean of $p$ and $q$ is:
+- $2\sqrt{11}$
+- $5\sqrt5$
+- $13$
+- $11$
+= 1
+~ $pq$ equals the power of the point.
+> $49+4+70-28-51=44$.
+> $\sqrt{44}=2\sqrt{11}$.
+! The distances are $13+5\sqrt5$ and $13-5\sqrt5$, and $169-125=44$ agrees.
+@ mbitsat241-100|Conic sections
+The focus of $(y-k)^2=4(x-h)$ always lies strictly between the lines $x+y=1$ and $x+y=3$. Then:
+- $0<h+k<2$
+- $0<h+k<1$
+- $1<h+k<2$
+- $1<h+k<3$
+= 1
+~ The focus is $(h+1,k)$.
+> $1<h+1+k<3$.
+> Subtract $1$.
+! $(h,k)$ is the vertex, not the focus.
+@ mbitsat241-102|Quadratic equations
+The rational roots of $2x^4+x^3-11x^2+x+2=0$ are:
+- $\dfrac12$ and $2$
+- $\dfrac12$ and $3$
+- $-\dfrac12$ and $2$
+- $\dfrac14$ and $2$
+= 1
+~ The coefficients read the same both ways, so roots come in pairs $r$ and $\dfrac1r$.
+> Divide by $x^2$ and put $t=x+\dfrac1x$: $2t^2+t-15=0$, so $t=\dfrac52$ or $-3$.
+> $t=\dfrac52$ gives $x=2,\dfrac12$. $t=-3$ gives irrational roots.
+! $x^2+\dfrac1{x^2}=t^2-2$.
+@ mbitsat241-103|Permutations and combinations
+${}^{22}P_{r+1}:{}^{20}P_{r+2}=11:52$. Then $r$ is:
+- $7$
+- $5$
+- $3$
+- $9$
+= 1
+~ Write both with factorials and cancel.
+> $\dfrac{22\cdot21}{(21-r)(20-r)(19-r)}=\dfrac{11}{52}$.
+> $(21-r)(20-r)(19-r)=2184=14\cdot13\cdot12$.
+> $21-r=14$.
+! The product has three consecutive numbers, so split $2184$ that way.
+@ mbitsat241-104|Permutations and combinations
+$4$ of $12$ candidates are to be elected. A voter may vote for any number of them from $1$ to $4$. The number of ways to vote is:
+- $793$
+- $298$
+- $781$
+- $1585$
+= 1
+~ Add the choices for $1$, $2$, $3$ and $4$ votes.
+> $12+66+220+495=793$.
+! At least one vote is needed, so do not add ${}^{12}C_0$.
+@ mbitsat241-105|Binomial theorem
+The coefficient of the highest power of $x$ in $\left(x+\sqrt{x^2-1}\right)^8+\left(x-\sqrt{x^2-1}\right)^8$ is:
+- $256$
+- $128$
+- $64$
+- $512$
+= 1
+~ The terms with odd powers of the root cancel.
+> The sum is $2\displaystyle\sum_{k=0}^4{}^8C_{2k}x^{8-2k}(x^2-1)^k$.
+> The coefficient of $x^8$ is $2(1+28+70+28+1)=256$.
+! For large $x$ the first bracket is close to $2x$, which gives $2^8$ at once.
+@ mbitsat241-106|Statistics
+For $2,3,5,8,12$ the variance is $\sigma^2$ and the mean deviation from the median is $M$. Then $\sigma^2-M$ is:
+- $10.2$
+- $5.8$
+- $10.6$
+- $8.2$
+= 1
+~ The mean is $6$ and the median is $5$.
+> $\sigma^2=\dfrac{16+9+1+4+36}5=13.2$.
+> $M=\dfrac{3+2+0+3+7}5=3$.
+! The variance uses the mean, but $M$ uses the median.
+@ mbitsat241-108|Matrices and determinants
+$A$ and $B$ are symmetric matrices of the same order, $X=AB+BA$ and $Y=AB-BA$. Then $(XY)^T$ is:
+- $-YX$
+- $XY$
+- $YX$
+- $-XY$
+= 1
+~ $X$ is symmetric and $Y$ is skew-symmetric.
+> $(AB)^T=BA$, so $X^T=X$ and $Y^T=-Y$.
+> $(XY)^T=Y^TX^T=-YX$.
+! The order turns round when you take a transpose.
+@ mbitsat241-113|Functions
+$f(x)=5x-3$ and $g(x)=x^2+3$. Then $g(f^{-1}(3))$ is:
+- $\dfrac{111}{25}$
+- $\dfrac{25}{111}$
+- $\dfrac9{25}$
+- $\dfrac{25}3$
+= 1
+~ $f^{-1}(3)$ is the $x$ with $5x-3=3$.
+> $x=\dfrac65$.
+> $g\left(\dfrac65\right)=\dfrac{36}{25}+3=\dfrac{111}{25}$.
+! Work from the inside out.
+@ mbitsat241-115|Matrices and determinants
+The system $x-y+2z=4$, $3x+y+4z=6$, $x+y+z=1$ has:
+- infinitely many solutions
+- one solution
+- no solution
+- exactly two solutions
+= 1
+~ See if one equation comes from the others.
+> The first plus twice the third is $3x+y+4z=6$.
+> This is the second equation, so only two are independent.
+! A zero determinant alone does not tell you which of the two cases holds.
+@ mbitsat241-117|Application of derivatives
+The greatest volume of a cylinder inscribed in a sphere of radius $12$ is:
+- $768\sqrt3\,\pi$
+- $384\sqrt3\,\pi$
+- $\dfrac{768\pi}{\sqrt3}$
+- $\dfrac{1152\pi}{\sqrt3}$
+= 1
+~ With height $h$, $r^2=144-\dfrac{h^2}4$.
+> $V=\pi\left(144h-\dfrac{h^3}4\right)$ and $V'=0$ gives $h=8\sqrt3$.
+> $r^2=144-48=96$ and $V=96\times8\sqrt3\,\pi$.
+! The greatest volume is not at $h=r$.
+@ mbitsat241-119|Area under curves
+The area between $x=y^2-2$ and $x=y$ is:
+- $\dfrac92$
+- $\dfrac94$
+- $9$
+- $\dfrac97$
+= 1
+~ Integrate along $y$.
+> $y^2-y-2=0$ gives $y=-1,2$.
+> $\displaystyle\int_{-1}^2(y-y^2+2)\,dy=\dfrac92$.
+! The area between a parabola and a chord is $\dfrac{(y_2-y_1)^3}6$, which gives the same value.
+@ mbitsat241-124|Probability
+A new part fails at first use with chance $0.10$. If it does not, it lasts a year with chance $0.99$. The chance that a new part lasts a year is:
+- $0.891$
+- $0.9$
+- $0.01$
+- $0.119$
+= 1
+~ It must pass the first use and then last.
+> $0.90\times0.99=0.891$.
+! Multiply by the chance of not failing at first.
+@ mbitsat241-125|Vectors
+For $\vec a=2\hat i+\hat j+2\hat k$, the value of $|\hat i\times(\vec a\times\hat i)|^2+|\hat j\times(\vec a\times\hat j)|^2+|\hat k\times(\vec a\times\hat k)|^2$ is:
+- $18$
+- $17$
+- $19$
+- $20$
+= 1
+~ $\hat i\times(\vec a\times\hat i)=\vec a-(\vec a\cdot\hat i)\hat i$.
+> This is $\vec a$ without its $\hat i$ part.
+> The sum is $3|\vec a|^2-|\vec a|^2=2\times9=18$.
+! Each part of $\vec a$ is left out once and kept twice.
+@ mbitsat241-129|Application of derivatives
+On the curve $x=12(t+\sin t\cos t)$, $y=12(1+\sin t)^2$, $0<t<\dfrac\pi2$, the tangent at $(x_0,y_0)$ makes an angle $\dfrac\pi3$ with the $x$-axis. Then $y_0$ is:
+- $27$
+- $48$
+- $3(7+4\sqrt3)$
+- $6(3+2\sqrt2)$
+= 1
+~ Find the slope in $t$.
+> $\dfrac{dx}{dt}=24\cos^2t$ and $\dfrac{dy}{dt}=24(1+\sin t)\cos t$.
+> $\dfrac{1+\sin t}{\cos t}=\sqrt3$ gives $t=\dfrac\pi6$.
+> $y_0=12\left(\dfrac32\right)^2=27$.
+! $1+\cos2t=2\cos^2t$.
+@ mbitsat241-130|Logic
+A: Rishi is a judge. B: Rishi is honest. C: Rishi is not arrogant. The negation of "If Rishi is a judge and he is not arrogant, then he is honest" is:
+- $\sim B\wedge(A\wedge C)$
+- $B\to(A\wedge C)$
+- $B\to(A\vee C)$
+- $B\to(\sim A\vee\sim C)$
+= 1
+~ The negation of $p\to q$ is $p\wedge\sim q$.
+> Here $p$ is $A\wedge C$ and $q$ is $B$.
+! The negation of an "if" statement is never another "if" statement.
