@@ -1,0 +1,806 @@
+# WBJEE 2017 · Full paper
+@ mwb171-1|Coordinate geometry
+When the origin is shifted to $(p,q)$, $2x^2+3xy+4y^2+x+18y+25=0$ becomes $2x^2+3xy+4y^2=1$. Then $(p,q)$ is:
+- $(2,-3)$
+- $(-2,3)$
+- $(3,-4)$
+- $(-4,3)$
+= 1
+~ The linear terms must vanish at the new origin.
+> $4p+3q+1=0$ and $3p+8q+18=0$.
+> Solving gives $p=2$, $q=-3$.
+! Differentiate with respect to $x$ and then $y$ to get the two equations.
+@ mwb171-2|Coordinate geometry
+$A(2,-3)$ and $B(-2,1)$ are two corners of triangle $ABC$. Its centroid moves on $2x+3y=1$. The locus of $C$ is:
+- $2x+3y=9$
+- $2x-3y=9$
+- $3x+2y=5$
+- $3x-2y=3$
+= 1
+~ If $C=(h,k)$, the centroid is $\left(\dfrac h3,\dfrac{k-2}3\right)$.
+> $\dfrac{2h}3+k-2=1$.
+> $2h+3k=9$.
+! Divide the sum of coordinates by $3$.
+@ mwb171-4|Coordinate geometry
+$d_1$ and $d_2$ are the distances of any point of $7x-9y+10=0$ from $3x+4y=5$ and $12x+5y=7$. Then:
+- $d_1=d_2$
+- $d_1>d_2$
+- $d_1<d_2$
+- $d_1=2d_2$
+= 1
+~ Check whether the line is a bisector of the angle between the other two.
+> $\dfrac{3x+4y-5}5=\dfrac{12x+5y-7}{13}$ gives $21x-27y+30=0$.
+> This is the given line.
+! Every point of an angle bisector is equally far from both lines.
+@ mwb171-5|Circles
+The common chord of $x^2+y^2-4x-4y=0$ and $2x^2+2y^2=32$ subtends at the origin an angle of:
+- $\dfrac\pi2$
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+- $\dfrac\pi6$
+= 1
+~ Subtract to get the chord.
+> $x^2+y^2=16$ and $4x+4y=16$, so the chord is $x+y=4$.
+> It meets the circle at $(4,0)$ and $(0,4)$.
+! The origin is the centre of the second circle.
+@ mwb171-6|Circles
+The locus of the mid-points of chords of $x^2+y^2+2x-2y-2=0$ that subtend $90^\circ$ at its centre is:
+- $x^2+y^2+2x-2y=0$
+- $x^2+y^2-2x-2y=0$
+- $x^2+y^2-2x+2y=0$
+- $x^2+y^2+2x-2y-1=0$
+= 1
+~ Such a chord is at distance $\dfrac r{\sqrt2}$ from the centre.
+> Centre $(-1,1)$ and $r=2$, so the distance is $\sqrt2$.
+> $(x+1)^2+(y-1)^2=2$.
+! The locus is a circle with the same centre.
+@ mwb171-7|Conic sections
+$S$ is a focus of $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ and $C$ its centre. $P$ is the foot of the perpendicular from $S$ to $bx-ay=0$. The area of the rectangle with sides $SP$ and $CP$ is:
+- $ab$
+- $2ab$
+- $\dfrac{a^2+b^2}2$
+- $\dfrac ab$
+= 1
+~ The line is an asymptote.
+> $SP=\dfrac{b\cdot ae}{\sqrt{a^2+b^2}}=b$, since $ae=\sqrt{a^2+b^2}$.
+> $CP=\sqrt{a^2e^2-b^2}=a$.
+! $CS=ae$ is the hypotenuse.
+@ mwb171-8|Conic sections
+$B$ is an end of the minor axis of an ellipse with foci $S$ and $S'$. If angle $SBS'$ is a right angle, the eccentricity is:
+- $\dfrac1{\sqrt2}$
+- $\dfrac12$
+- $\dfrac23$
+- $\dfrac13$
+= 1
+~ Triangle $SBS'$ is isosceles with its right angle at $B$.
+> Half of it gives $b=ae$.
+> $a^2(1-e^2)=a^2e^2$, so $e^2=\dfrac12$.
+! $SB=a$.
+@ mwb171-10|Conic sections
+The line joining the foci of $x^2-y^2+1=0$ is a diameter of a circle. The circle is:
+- $x^2+y^2=2$
+- $x^2+y^2=4$
+- $x^2+y^2=\sqrt2$
+- $x^2+y^2=2\sqrt2$
+= 1
+~ The hyperbola is $y^2-x^2=1$, with $a=b=1$.
+> Foci $(0,\pm\sqrt2)$.
+> Radius $\sqrt2$.
+! Square the radius in the equation.
+@ mwb171-11|Three-dimensional geometry
+The plane through $(1,2,-3)$ and $(2,-2,1)$ parallel to the $x$-axis is:
+- $y+z+1=0$
+- $y+z-1=0$
+- $y-z+1=0$
+- $y-z-1=0$
+= 1
+~ A plane parallel to the $x$-axis has no $x$ term: $by+cz+d=0$.
+> $2b-3c+d=0$ and $-2b+c+d=0$ give $b=c=d$.
+! Check both points: $2-3+1=0$ and $-2+1+1=0$.
+@ mwb171-15|Differentiation
+$F(x)=e^x$, $G(x)=e^{-x}$ and $H(x)=G(F(x))$. Then $\dfrac{dH}{dx}$ at $x=0$ is:
+- $-\dfrac1e$
+- $1$
+- $-1$
+- $-e$
+= 1
+~ $H(x)=e^{-e^x}$.
+> $H'(x)=-e^xe^{-e^x}$.
+> At $0$: $-1\cdot e^{-1}$.
+! Composition is not the product $e^xe^{-x}$.
+@ mwb171-18|Application of derivatives
+The chord of $y=x^2+2ax+b$ joining the points with $x=\alpha$ and $x=\beta$ is parallel to the tangent at $x=$
+- $\dfrac{\alpha+\beta}2$
+- $\dfrac{a+b}2$
+- $\dfrac{2a+b}3$
+- $\dfrac{2\alpha+\beta}3$
+= 1
+~ Compare the slopes.
+> Chord: $\alpha+\beta+2a$. Tangent: $2x+2a$.
+! For every parabola of this form the point is half way between.
+@ mwb171-19|Application of derivatives
+The equation $x^{13}+x^{11}+x^9+x^7+x^5+x^3+x+19=0$ has:
+- exactly one real root
+- $13$ real roots
+- one positive and two negative real roots
+- two positive real roots and one negative
+= 1
+~ The derivative has only even powers and a $+1$, so it is positive.
+> The function always increases, so it crosses zero once.
+! An odd degree gives at least one real root.
+@ mwb171-25|Definite integration
+For a natural number $n>1$, $I_1=\displaystyle\int_0^n[x]\,dx$ and $I_2=\displaystyle\int_0^n\{x\}\,dx$, with $[x]$ and $\{x\}$ the integer and fractional parts. $\dfrac{I_1}{I_2}$ is:
+- $n-1$
+- $n$
+- $\dfrac1n$
+- $\dfrac1{n-1}$
+= 1
+~ Add over unit intervals.
+> $I_1=0+1+\dots+(n-1)=\dfrac{n(n-1)}2$.
+> $I_2=n\cdot\dfrac12$.
+! Each unit interval gives $\dfrac12$ for the fractional part.
+@ mwb171-29|Differential equations
+The solution of $(x+y)^2\dfrac{dy}{dx}=a^2$, with constants $a$ and $c$, is:
+- $\dfrac{x+y}a=\tan\dfrac{y-c}a$
+- $xy=a\tan cx$
+- $\dfrac xa=\tan\dfrac yc$
+- $xy=\tan(x+c)$
+= 1
+~ Put $v=x+y$.
+> $\dfrac{dv}{dx}=1+\dfrac{a^2}{v^2}$, so $\dfrac{v^2}{v^2+a^2}dv=dx$.
+> $v-a\tan^{-1}\dfrac va=x+c_1$, which gives $y-c=a\tan^{-1}\dfrac{x+y}a$.
+! $v-x=y$ removes $x$ from the result.
+@ mwb171-30|Differential equations
+The integrating factor of $x^2(x^2-1)\dfrac{dy}{dx}+x(x^2+1)y=x^2-1$ is:
+- $x-\dfrac1x$
+- $x+\dfrac1x$
+- $e^x$
+- $\dfrac1{x^2}$
+= 1
+~ Divide by $x^2(x^2-1)$ to get $P=\dfrac{x^2+1}{x(x^2-1)}$.
+> $P=\dfrac{2x}{x^2-1}-\dfrac1x$.
+> $e^{\int P\,dx}=\dfrac{x^2-1}x$.
+! Bring the equation to standard form first.
+@ mwb171-31|Sequences and series
+In a geometric progression of positive terms, each term equals the sum of the next two. The common ratio is:
+- $\dfrac{\sqrt5-1}2$
+- $\dfrac{\sqrt5+1}2$
+- $\dfrac{\sqrt5}2$
+- $\sqrt5$
+= 1
+~ $a=ar+ar^2$.
+> $r^2+r-1=0$, and the positive root is $\dfrac{\sqrt5-1}2$.
+! The terms get smaller, so the ratio must be below $1$.
+@ mwb171-34|Complex numbers
+The points $z$ for which $\dfrac{z+i}{z-i}$ is purely imaginary lie on:
+- a circle
+- a straight line
+- an ellipse
+- a hyperbola
+= 1
+~ Set the real part to zero.
+> $(z+i)\overline{(z-i)}$ has real part $x^2+y^2-1$.
+> So $x^2+y^2=1$, with $z\ne\pm i$.
+! The joins to $\pm i$ meet at a right angle, which also gives a circle.
+@ mwb171-35|Quadratic equations
+$p$ and $q$ are odd integers. The roots of $2px^2+(2p+q)x+q=0$ are:
+- rational
+- irrational
+- not real
+- equal
+= 1
+~ The discriminant is a perfect square.
+> $(2p+q)^2-8pq=(2p-q)^2$.
+> It is not zero, because $2p$ is even and $q$ is odd.
+! The roots are $-1$ and $-\dfrac q{2p}$.
+@ mwb171-36|Permutations and combinations
+The number of words with $3$ consonants and $2$ vowels that can be made from $7$ consonants and $4$ vowels is:
+- $25200$
+- $210$
+- $2520$
+- $302400$
+= 1
+~ Choose the letters, then arrange them.
+> ${}^7C_3\times{}^4C_2=35\times6=210$.
+> $210\times5!=25200$.
+! $210$ counts only the choices.
+@ mwb171-38|Number theory
+For a fixed natural number $q$, the greatest integer that divides $(p+1)(p+2)\cdots(p+q)$ for every natural $p$ is:
+- $q!$
+- $p!$
+- $p$
+- $q$
+= 1
+~ A product of $q$ consecutive integers is ${}^{p+q}C_q\cdot q!$.
+> So $q!$ always divides it.
+> No larger number does, because the binomial coefficients ${}^{p+q}C_q$ have no common factor.
+! The answer cannot depend on $p$.
+@ mwb171-39|Binomial theorem
+Let $(1+x+x^2)^9=a_0+a_1x+\dots+a_{18}x^{18}$. Then $a_0+a_2+\dots+a_{18}$ is:
+- even
+- equal to $a_1+a_3+\dots+a_{17}$
+- divisible by $9$
+- divisible by $3$ but not by $9$
+= 1
+~ Add the values at $x=1$ and $x=-1$.
+> $\dfrac{3^9+1}2=\dfrac{19684}2=9842$.
+! The odd-place sum is $\dfrac{3^9-1}2$, which is one less.
+@ mwb171-42|Matrices and determinants
+$A=\begin{bmatrix}x+2&3x\\3&x+2\end{bmatrix}$ and $B=\begin{bmatrix}x&0\\5&x+2\end{bmatrix}$. The solutions of $\det(AB)=0$ are:
+- $1,4,0,-2$
+- $1,-1,0,2$
+- $1,-1,4,3$
+- $-1,4,0,3$
+= 1
+~ $\det(AB)=\det A\det B$.
+> $(x+2)^2-9x=(x-1)(x-4)$.
+> $\det B=x(x+2)$.
+! There is no need to multiply the matrices.
+@ mwb171-43|Matrices and determinants
+For real $\theta$ and $A=\begin{bmatrix}1&\cos\theta&0\\-\cos\theta&1&\cos\theta\\-1&-\cos\theta&1\end{bmatrix}$, $\det A$ lies in:
+- $[1,2]$
+- $[0,1]$
+- $(0,1)$
+- $(1,2)$
+= 1
+~ Expand along the first row.
+> $1(1+\cos^2\theta)-\cos\theta(-\cos\theta+\cos\theta)=1+\cos^2\theta$.
+! Both ends are reached, so the interval is closed.
+@ mwb171-47|Statistics
+The mean of $x_1,\dots,x_n$ is $\bar x$. If $x_q$ is replaced by $x_q'$, the new mean is:
+- $\dfrac{n\bar x-x_q+x_q'}n$
+- $\bar x-x_q+x_q'$
+- $\dfrac{(n-1)\bar x+x_q'}n$
+- $\dfrac{(n-1)\bar x-x_q'}n$
+= 1
+~ The old total is $n\bar x$.
+> Take away $x_q$, add $x_q'$ and divide by $n$.
+! Only the total changes, not the number of values.
+@ mwb171-49|Trigonometry
+$\sin x(\sin x+\cos x)=k$ has real solutions when:
+- $\dfrac{1-\sqrt2}2\le k\le\dfrac{1+\sqrt2}2$
+- $0\le k\le\dfrac{1+\sqrt2}2$
+- $2-\sqrt3\le k\le2+\sqrt3$
+- $0\le k\le2-\sqrt3$
+= 1
+~ Use the angle $2x$.
+> $k=\dfrac{1-\cos2x+\sin2x}2$.
+> $\sin2x-\cos2x$ lies between $-\sqrt2$ and $\sqrt2$.
+! $k$ can be a little below zero.
+@ mwb171-50|Inverse trigonometric functions
+A value of $x$ with $\tan^{-1}\dfrac{x-1}{x-2}+\tan^{-1}\dfrac{x+1}{x+2}=\dfrac\pi4$ is:
+- $\dfrac1{\sqrt2}$
+- $\sqrt2$
+- $\dfrac12$
+- $2$
+= 1
+~ Take the tangent of both sides.
+> $\dfrac{(x-1)(x+2)+(x+1)(x-2)}{(x^2-4)-(x^2-1)}=\dfrac{2x^2-4}{-3}=1$.
+> $x^2=\dfrac12$.
+! $-\dfrac1{\sqrt2}$ also works.
+@ mwb171-52|Circles
+A diameter of $x^2+y^2-4x-6y+9=0$ is a chord of a circle with centre $(1,1)$. The radius of that circle is:
+- $3$
+- $2$
+- $\sqrt2$
+- $1$
+= 1
+~ The first circle has centre $(2,3)$ and radius $2$.
+> The distance between the centres is $\sqrt5$.
+> $R=\sqrt{5+4}=3$.
+! The line joining the centres is at right angles to the chord.
+@ mwb171-57|Area under curves
+The area bounded by $x=-2y^2$ and $x=1-3y^2$ is:
+- $\dfrac43$
+- $\dfrac23$
+- $\dfrac37$
+- $\dfrac67$
+= 1
+~ They meet where $y^2=1$.
+> $\displaystyle\int_{-1}^1(1-3y^2+2y^2)\,dy=\int_{-1}^1(1-y^2)\,dy=\dfrac43$.
+! Integrate along $y$, and over both halves.
+@ mwb171-58|Conic sections
+Tangents are drawn to $\dfrac{x^2}9+\dfrac{y^2}5=1$ at the four ends of its latera recta. The area of the quadrilateral they form is:
+- $27$
+- $\dfrac{13}2$
+- $\dfrac{15}4$
+- $45$
+= 1
+~ By symmetry it is four equal right triangles.
+> $c=2$, and one end is $\left(2,\dfrac53\right)$, with tangent $\dfrac{2x}9+\dfrac y3=1$.
+> It cuts the axes at $\dfrac92$ and $3$.
+> $4\times\dfrac12\times\dfrac92\times3=27$.
+! Multiply one triangle by $4$.
+@ mwb171-61|Vectors
+The sum of two unit vectors is a unit vector. The magnitude of their difference is:
+- $\sqrt3$
+- $\sqrt2$
+- $2$
+- $\sqrt5$
+= 1
+~ $|\vec a+\vec b|^2+|\vec a-\vec b|^2=2(|\vec a|^2+|\vec b|^2)$.
+> $1+d^2=4$.
+! The angle between them is $120^\circ$, not $60^\circ$.
+@ mwb171-62|Complex numbers
+$\alpha,\beta$ are the roots of $x^2+x+1=0$ and $n$ is a positive integer. Then $\alpha^n+\beta^n$ is:
+- $2\cos\dfrac{2n\pi}3$
+- $2\sin\dfrac{2n\pi}3$
+- $2\cos\dfrac{n\pi}3$
+- $2\sin\dfrac{n\pi}3$
+= 1
+~ The roots are $e^{\pm2\pi i/3}$.
+> The sum of the $n$th powers is $2\cos\dfrac{2n\pi}3$.
+! Check $n=1$: $2\cos120^\circ=-1$, the sum of the roots.
+@ mwb171-69|Application of derivatives
+The line $ax+by+c=0$, $ab\ne0$, touches the curve $xy=1-2x$. Which cases are possible?
+- $a>0,\ b<0$
+- $a>0,\ b>0$
+- $a<0,\ b>0$
+- $a<0,\ b<0$
+=m 2,4
+~ The curve is $y=\dfrac1x-2$.
+> Its slope $-\dfrac1{x^2}$ is always negative.
+> $-\dfrac ab<0$, so $a$ and $b$ have the same sign.
+! The value of $c$ can always be chosen to fit.
+@ mwb171-71|Complex numbers
+Which complex numbers $z$ satisfy $|z-i|=|z+1|=1$?
+- $0$
+- $1+i$
+- $-1+i$
+- $1-i$
+=m 1,3
+~ $z$ is at distance $1$ from both $i$ and $-1$.
+> $0$: distances $1$ and $1$. $-1+i$: $|-1|=1$ and $|i|=1$.
+! Two circles can meet in two points, so look for both.
+@ mwb171-73|Quadratic equations
+$a,b\in\{1,2,3\}$ and $ax^2+bx+1=0$ has real roots. Which statements are correct?
+- $a>b$
+- $a\le b$
+- There are $3$ possible ordered pairs $(a,b)$
+- $a<b$
+=m 2,3,4
+~ The condition is $b^2\ge4a$.
+> $b=2$: $a=1$. $b=3$: $a=1,2$.
+> The pairs are $(1,2),(1,3),(2,3)$.
+! $a\le b$ is also true whenever $a<b$.
+@ cwb171-2|Units and dimensions
+Which has the dimensions $ML^0T^{-2}$?
+- surface tension
+- coefficient of viscosity
+- vapour pressure
+- kinetic energy
+= 1
+~ Surface tension is force per unit length.
+> $\dfrac{MLT^{-2}}L=MT^{-2}$.
+! Viscosity has $ML^{-1}T^{-1}$ and pressure $ML^{-1}T^{-2}$.
+@ cwb171-3|Atomic structure
+The increasing order of energy of (i) $n=4,l=1$ (ii) $n=4,l=0$ (iii) $n=3,l=2$ (iv) $n=3,l=1$ is:
+- (iv) < (ii) < (iii) < (i)
+- (ii) < (iv) < (i) < (iii)
+- (i) < (iii) < (ii) < (iv)
+- (iii) < (i) < (iv) < (ii)
+= 1
+~ Use the $(n+l)$ rule.
+> $3p$: $4$. $4s$: $4$. $3d$: $5$. $4p$: $5$.
+> For equal sums, the lower $n$ has the lower energy.
+! $4s$ lies below $3d$.
+@ cwb171-4|Atomic structure
+The quantum numbers $(n,l,m_l,m_s)$ of the $19$th electron of chromium $(Z=24)$ are:
+- $(4,0,0,+\tfrac12)$
+- $(4,1,-1,+\tfrac12)$
+- $(3,2,0,-\tfrac12)$
+- $(3,2,-2,+\tfrac12)$
+= 1
+~ The first $18$ electrons fill up to $3p^6$.
+> The $19$th enters $4s$, where $n=4$ and $l=0$.
+! Chromium is $3d^54s^1$, so its $4s$ does hold one electron.
+@ cwb171-5|Mole concept
+$0.126$ g of an acid neutralises $20$ mL of $0.1$ N NaOH. The equivalent weight of the acid is:
+- $63$
+- $40$
+- $45$
+- $53$
+= 1
+~ Equivalents of acid equal equivalents of base.
+> $0.020\times0.1=0.002$.
+> $\dfrac{0.126}{0.002}=63$.
+! This fits hydrated oxalic acid.
+@ cwb171-6|Mole concept
+A flask holds $\mathrm{CH_4}$ and $\mathrm{SO_2}$ in the weight ratio $1:2$. The ratio of the numbers of molecules, $\mathrm{SO_2:CH_4}$, is:
+- $1:2$
+- $2:1$
+- $1:4$
+- $4:1$
+= 1
+~ Divide each weight by the molar mass.
+> $\mathrm{SO_2}$: $\dfrac2{64}=\dfrac1{32}$. $\mathrm{CH_4}$: $\dfrac1{16}$.
+! The heavier gas by weight has fewer molecules here.
+@ cwb171-7|Atoms and nuclei
+$\mathrm{C_6H_5{}^{18}F}$ decays by positron emission. The product is:
+- $\mathrm{C_6H_5{}^{18}O}$
+- $\mathrm{C_6H_5{}^{19}Ar}$
+- $\mathrm{C_6H_5{}^{16}O}$
+- $\mathrm{C_6H_5{}^{18}Ne}$
+= 1
+~ In positron emission a proton becomes a neutron.
+> The atomic number falls from $9$ to $8$, and the mass number stays $18$.
+! $\beta^-$ emission would raise the atomic number.
+@ cwb171-10|Chemical bonding
+The shape of $\mathrm{XeF_5^-}$ is:
+- planar (pentagonal)
+- square pyramidal
+- trigonal bipyramidal
+- pentagonal bipyramidal
+= 1
+~ Xenon has five bond pairs and two lone pairs.
+> Seven pairs form a pentagonal bipyramid, and the two lone pairs take the axial places.
+! The electron pairs form a bipyramid, but the atoms lie in one plane.
+@ cwb171-11|Chemical bonding
+In their ground states:
+- $\mathrm{B_2}$ is paramagnetic and $\mathrm{C_2}$ diamagnetic
+- $\mathrm{B_2}$ is diamagnetic and $\mathrm{C_2}$ paramagnetic
+- both are diamagnetic
+- both are paramagnetic
+= 1
+~ In these molecules the $\pi2p$ orbitals lie below $\sigma2p$.
+> $\mathrm{B_2}$ has one electron in each of two $\pi$ orbitals.
+> $\mathrm{C_2}$ has both $\pi$ orbitals full.
+! With the order used for $\mathrm{O_2}$, $\mathrm{B_2}$ would wrongly seem diamagnetic.
+@ cwb171-12|Coordination compounds
+The numbers of unpaired electrons in $\mathrm{[NiCl_4]^{2-}}$, $\mathrm{Ni(CO)_4}$ and $\mathrm{[Cu(NH_3)_4]^{2+}}$ are:
+- $2,0,1$
+- $2,2,1$
+- $0,2,1$
+- $2,2,0$
+= 1
+~ Find the $d$ count of each metal.
+> $\mathrm{Ni^{2+}}$, tetrahedral $d^8$: $2$. $\mathrm{Ni(0)}$, $d^{10}$: $0$. $\mathrm{Cu^{2+}}$, $d^9$: $1$.
+! In $\mathrm{Ni(CO)_4}$ the $4s$ electrons move into $3d$.
+@ cwb171-14|p-block elements
+$\mathrm{PbCl_2}$ hardly dissolves in cold water, but it dissolves better in concentrated HCl because:
+- soluble ions such as $\mathrm{[PbCl_3]^-}$ form
+- Pb(II) is oxidised to Pb(IV)
+- $\mathrm{[Pb(H_2O)_6]^{2+}}$ forms
+- polymers of lead form
+= 1
+~ Excess chloride forms complex ions with lead.
+> $\mathrm{PbCl_2+Cl^-\to[PbCl_3]^-}$.
+! A little HCl first lowers the solubility by the common ion effect.
+@ cwb171-15|p-block elements
+The strongest acid in water is:
+- $\mathrm{HClO_3}$
+- $\mathrm{HClO_2}$
+- $\mathrm{HOCl}$
+- $\mathrm{HOBr}$
+= 1
+~ More oxygen atoms on chlorine spread the negative charge of the anion.
+> The oxidation state of Cl is $+5$, $+3$ and $+1$.
+! The order is the reverse of their oxidising power.
+@ cwb171-16|d- and f-block elements
+The order of basic character of the lanthanoid ions is:
+- $\mathrm{La^{3+}>Ce^{3+}>Eu^{3+}>Lu^{3+}}$
+- $\mathrm{La^{3+}>Lu^{3+}>Ce^{3+}>Eu^{3+}}$
+- $\mathrm{Ce^{3+}>Lu^{3+}>La^{3+}>Eu^{3+}}$
+- $\mathrm{Lu^{3+}>Ce^{3+}>Eu^{3+}>La^{3+}}$
+= 1
+~ Lanthanoid contraction makes the ions smaller along the series.
+> A smaller ion holds $\mathrm{OH^-}$ more tightly, so its hydroxide is less basic.
+! Lutetium is the smallest, so it is the least basic.
+@ cwb171-19|Hydrocarbons
+But-1-yne can be changed to but-2-yne by heating with:
+- ethanolic KOH
+- HCl
+- ammoniacal $\mathrm{AgNO_3}$
+- ammoniacal cuprous chloride
+= 1
+~ A strong base moves the triple bond through an allene.
+> The inner alkyne is more stable, so it forms mostly.
+! Ammoniacal silver or copper salts give a precipitate with the terminal alkyne.
+@ cwb171-20|Aromatic compounds
+The order of acid strength of benzoic acid (X), peroxybenzoic acid (Y) and p-nitrobenzoic acid (Z) is:
+- Z > X > Y
+- Y > Z > X
+- Z > Y > X
+- Y > X > Z
+= 1
+~ Compare the anions.
+> The nitro group pulls electrons and makes Z stronger than X.
+> The peroxybenzoate ion has no resonance of its charge with $\mathrm{C=O}$, so Y is the weakest.
+! An extra oxygen does not make the peroxy acid stronger.
+@ cwb171-21|Amines
+$2$ mol of aniline react fully with $1$ mol of acetic anhydride. The mass of acetanilide formed is:
+- $135$ g
+- $270$ g
+- $67.5$ g
+- $177$ g
+= 1
+~ One anhydride gives one acetyl group to an amine.
+> $\mathrm{C_6H_5NH_2+(CH_3CO)_2O\to C_6H_5NHCOCH_3+CH_3COOH}$.
+> The anhydride is limiting: $1$ mol, or $135$ g.
+! The other product is acetic acid, which only forms a salt with the remaining aniline.
+@ cwb171-26|Mole concept
+You have $500$ mL each of $2$ N HCl and $5$ N HCl. The greatest volume of $3$ M HCl that can be made by mixing only these is:
+- $750$ mL
+- $250$ mL
+- $500$ mL
+- $1000$ mL
+= 1
+~ If $x$ mL of $2$ N and $y$ mL of $5$ N are mixed, $2x+5y=3(x+y)$.
+> $x=2y$.
+> All $500$ mL of the $2$ N acid needs $250$ mL of the $5$ N acid.
+! For HCl, normality and molarity are equal.
+@ cwb171-28|Solutions
+Which two fully ionised solutions are isotonic at the same temperature?
+- $0.03$ M NaCl and $0.02$ M $\mathrm{MgCl_2}$
+- $0.01$ M urea and $0.01$ M NaCl
+- $0.02$ M NaCl and $0.01$ M $\mathrm{Na_2SO_4}$
+- $0.01$ M sucrose and $0.02$ M glucose
+= 1
+~ Compare the total concentration of particles.
+> $2\times0.03=0.06$ and $3\times0.02=0.06$.
+! Urea, sucrose and glucose do not ionise.
+@ cwb171-30|Equilibrium
+At $1200$ K, $\mathrm{2H_2O\rightleftharpoons2H_2+O_2}$ has $K_1=6.4\times10^{-8}$ and $\mathrm{2CO_2\rightleftharpoons2CO+O_2}$ has $K_2=1.6\times10^{-6}$. For $\mathrm{H_2+CO_2\rightleftharpoons CO+H_2O}$, $K$ is:
+- $5.0$
+- $0.05$
+- $20$
+- $0.2$
+= 1
+~ Take the second reaction minus the first, and halve.
+> $K=\sqrt{\dfrac{K_2}{K_1}}=\sqrt{25}=5$.
+! Halving an equation means taking the square root.
+@ cwb171-35|Mole concept
+$x$ mL of $y$ N HCl is neutralised by $y$ mL of $x$ N NaOH, and $(x+y)$ mL of water is added. The normality of the salt solution is:
+- $\dfrac{xy}{2(x+y)}$
+- $\dfrac{2(x+y)}{xy}$
+- $\dfrac{2xy}{x+y}$
+- $\dfrac{x+y}{xy}$
+= 1
+~ Milliequivalents of salt: $xy$.
+> Total volume: $x+y+(x+y)=2(x+y)$ mL.
+! Add the water to the volume of both solutions.
+@ cwb171-38|Amines
+Which can reduce benzenediazonium chloride to phenylhydrazine?
+- $\mathrm{SnCl_2}$ and HCl
+- $\mathrm{Na_2SO_3}$
+- $\mathrm{CH_3CH_2OH}$
+- $\mathrm{H_3PO_2}$
+=m 1,2
+~ The N–N bond must stay.
+> Stannous chloride and sodium sulphite reduce $\mathrm{-N_2^+}$ to $\mathrm{-NHNH_2}$.
+> Ethanol and $\mathrm{H_3PO_2}$ replace the group by hydrogen and give benzene.
+! Reducing agents do not all act in the same way here.
+@ cwb171-40|Atomic structure
+Which statements fit the Bohr model of hydrogen?
+- The angular momentum is a whole multiple of $\dfrac h{2\pi}$
+- The first Bohr radius is $0.529$ Å
+- The energy of the $n$th level is proportional to $\dfrac1{n^2}$
+- The gap between neighbouring levels grows with $n$
+=m 1,2,3
+~ $E_n=-\dfrac{13.6}{n^2}$ eV and $r_n=0.529n^2$ Å.
+> The gaps are $10.2$, $1.89$, $0.66$ eV and so on, so they shrink.
+! The orbits get farther apart, but the energies get closer.
+@ pwb171-1|Oscillations
+In simple harmonic motion a particle has speed $13$ m/s at $3$ m from the centre and $12$ m/s at $5$ m. Its frequency is:
+- $\dfrac5{8\pi}$ Hz
+- $\dfrac{5\pi}8$ Hz
+- $\dfrac{8\pi}5$ Hz
+- $\dfrac8{5\pi}$ Hz
+= 1
+~ $v^2=\omega^2(A^2-x^2)$ at both points.
+> $169-144=\omega^2(25-9)$.
+> $\omega=\dfrac54$ rad/s, so $f=\dfrac\omega{2\pi}=\dfrac5{8\pi}$.
+! Subtract the equations to remove $A$.
+@ pwb171-3|Mechanical properties of fluids
+A capillary tube of length $l$ and inner radius $r$, sealed at its upper end, is pushed upright into water. The outside pressure is $p_0$ and the surface tension $\gamma$. When the water levels inside and outside are equal, the submerged length is:
+- $\dfrac l{1+\frac{p_0r}{2\gamma}}$
+- $\dfrac l{1+\frac{p_0r}{4\gamma}}$
+- $l\left(1-\dfrac{p_0r}{4\gamma}\right)$
+- $l\left(1-\dfrac{p_0r}{2\gamma}\right)$
+= 1
+~ With equal levels, the air inside is at $p_0+\dfrac{2\gamma}r$.
+> Boyle's law: $p_0l=\left(p_0+\dfrac{2\gamma}r\right)(l-x)$.
+> $x=\dfrac{l}{1+p_0r/2\gamma}$.
+! A water meniscus has one surface, so use $\dfrac{2\gamma}r$.
+@ pwb171-4|Mechanical properties of solids
+A liquid has bulk modulus $K$. The pressure needed to raise its density by $0.01\%$ is:
+- $\dfrac K{10000}$
+- $\dfrac K{1000}$
+- $1000K$
+- $0.01K$
+= 1
+~ For small changes $\dfrac{\Delta\rho}\rho=\dfrac{\Delta P}K$.
+> $0.01\%=10^{-4}$.
+! Change the percentage to a fraction.
+@ pwb171-6|Thermodynamics
+Two moles of a monatomic ideal gas go from $(P_0,V_0)$ to $(2P_0,2V_0)$ along a straight line on a $P$–$V$ diagram. The heat absorbed is:
+- $6P_0V_0$
+- $3P_0V_0$
+- $\dfrac92P_0V_0$
+- $\dfrac32P_0V_0$
+= 1
+~ $Q=\Delta U+W$.
+> $W$ is the area of a trapezium: $\dfrac{P_0+2P_0}2V_0=\dfrac32P_0V_0$.
+> $\Delta U=\dfrac32(4P_0V_0-P_0V_0)=\dfrac92P_0V_0$.
+! The number of moles cancels when $PV$ is used.
+@ pwb171-7|Thermal properties
+A rectangular sheet has coefficients of linear expansion $\alpha_1$ along its length and $\alpha_2$ along its breadth. Its coefficient of surface expansion is:
+- $\alpha_1+\alpha_2$
+- $\dfrac{\alpha_1+\alpha_2}2$
+- $2(\alpha_1+\alpha_2)$
+- $\dfrac{4\alpha_1\alpha_2}{\alpha_1+\alpha_2}$
+= 1
+~ The area becomes $lb(1+\alpha_1t)(1+\alpha_2t)$.
+> Ignoring $\alpha_1\alpha_2t^2$, this is $lb[1+(\alpha_1+\alpha_2)t]$.
+! With $\alpha_1=\alpha_2=\alpha$ it must give $2\alpha$.
+@ pwb171-9|Capacitors
+Capacitors of $1.0$, $2.0$ and $5.0\ \mu$F are in series across $10$ V. The voltage across the $2.0\ \mu$F one is:
+- $\dfrac{50}{17}$ V
+- $\dfrac{100}{17}$ V
+- $\dfrac{20}{17}$ V
+- $10$ V
+= 1
+~ In series each has the same charge.
+> $\dfrac1C=1+0.5+0.2=1.7$, so $Q=\dfrac{10}{1.7}=\dfrac{100}{17}\ \mu$C.
+> $V=\dfrac Q2$.
+! The smallest capacitor has the largest voltage.
+@ pwb171-10|Electrostatics
+A charge of $0.8$ C is divided into $Q_1$ and $Q_2$, kept $30$ cm apart. The force on $Q_1$ is greatest when:
+- $Q_1=Q_2=0.4$ C
+- $Q_1$ is nearly $0.8$ C
+- $Q_2$ is nearly $0.8$ C
+- $Q_1=0.2$ C and $Q_2=0.6$ C
+= 1
+~ The force is proportional to $Q_1(0.8-Q_1)$.
+> A product with a fixed sum is greatest when the two are equal.
+! The distance does not affect the best division.
+@ pwb171-12|Moving charges and magnetism
+Two galvanometer coils are in equal uniform fields and carry equal currents. One is a square of side $a$, and the other a circle of radius $\dfrac a{\sqrt\pi}$, with equal numbers of turns. The ratio of the torques is:
+- $1:1$
+- $1:\dfrac1{\sqrt\pi}$
+- $\pi:1$
+- $1:\pi$
+= 1
+~ The torque depends on the area, not on the shape.
+> $\pi\cdot\dfrac{a^2}\pi=a^2$.
+! Work out both areas before comparing.
+@ pwb171-13|Moving charges and magnetism
+A proton moves undeflected at $10^6$ m/s along $y$ in crossed fields: a magnetic field along $z$ and an electric field of $2\times10^4$ V/m along $-x$. The electric field is switched off. With $\dfrac em=10^8$ C/kg, the radius of its path is:
+- $0.5$ m
+- $0.2$ m
+- $0.1$ m
+- $0.05$ m
+= 1
+~ Undeflected motion gives $B=\dfrac Ev$.
+> $B=0.02$ T.
+> $r=\dfrac v{(e/m)B}=\dfrac{10^6}{10^8\times0.02}=0.5$ m.
+! First find $B$ from the balance of forces.
+@ pwb171-14|Alternating current
+The frequency of the supply to a series LCR circuit is raised slowly from a low value. The impedance:
+- first decreases and then increases
+- first increases and then decreases
+- always increases
+- always decreases
+= 1
+~ $Z=\sqrt{R^2+\left(\omega L-\dfrac1{\omega C}\right)^2}$.
+> At low frequency the capacitor dominates, and at high frequency the inductor.
+> In between, at resonance, $Z$ has its least value $R$.
+! It is the current that first increases.
+@ pwb171-15|Current electricity
+Six equal resistors $r$ form the edges of a tetrahedron. Current enters at one corner and leaves at another. The equivalent resistance is:
+- $\dfrac r2$
+- $r$
+- $2r$
+- $\dfrac r3$
+= 1
+~ The other two corners are at the same potential by symmetry.
+> No current flows in the edge that joins them.
+> This leaves $r$, $2r$ and $2r$ in parallel: $\dfrac1r+\dfrac1{2r}+\dfrac1{2r}=\dfrac2r$.
+! It is a balanced Wheatstone bridge with one more resistor across it.
+@ pwb171-18|Ray optics
+The ratio of the Sun's diameter to its distance from the Earth is about $0.009$. A concave mirror has a radius of curvature of $0.4$ m. The diameter of the Sun's image in it is about:
+- $1.8\times10^{-3}$ m
+- $3.6\times10^{-3}$ m
+- $4.0\times10^{-6}$ m
+- $4.5\times10^{-6}$ m
+= 1
+~ The image forms at the focus and subtends the same angle at the pole.
+> $f=0.2$ m.
+> $0.2\times0.009=1.8\times10^{-3}$ m.
+! Use the focal length, half the radius of curvature.
+@ pwb171-19|Wave optics
+Coherent beams of intensities $L$ and $\dfrac L4$ are superposed. The greatest and least intensities are:
+- $\dfrac{9L}4$ and $\dfrac L4$
+- $\dfrac{5L}4$ and $0$
+- $\dfrac{5L}2$ and $0$
+- $2L$ and $\dfrac L2$
+= 1
+~ Add and subtract the amplitudes.
+> Amplitudes are as $1:\dfrac12$.
+> $\left(\dfrac32\right)^2=\dfrac94$ and $\left(\dfrac12\right)^2=\dfrac14$.
+! The least value is zero only for equal intensities.
+@ pwb171-20|Ray optics
+A thin convex lens of focal length $0.1$ m lies on a flat plane mirror. A point object is at the focus above the lens. The final image is:
+- $0.1$ m above the lens
+- $0.1$ m below the lens
+- at infinity above the lens
+- at infinity below the lens
+= 1
+~ Follow the light in order.
+> The lens makes the rays parallel, and the mirror sends them straight back.
+> The lens then brings them to its focus above.
+! The light passes through the lens twice.
+@ pwb171-22|Dual nature of matter
+An electron of kinetic energy $1.0$ keV has a de Broglie wavelength of $0.4\times10^{-10}$ m. For a wavelength of $1.0\times10^{-10}$ m its kinetic energy is:
+- $0.16$ keV
+- $0.2$ keV
+- $0.63$ keV
+- $0.8$ keV
+= 1
+~ $\lambda\propto\dfrac1{\sqrt K}$.
+> $K=1.0\times\left(\dfrac{0.4}{1.0}\right)^2$.
+! Square the ratio of wavelengths.
+@ pwb171-23|Dual nature of matter
+Light of frequency $\nu_1$ on a metal of work function $W$ gives a stopping potential $V_1$, and light of frequency $\nu_2$ gives $V_2$. The electron's charge $e$ is:
+- $\dfrac{W(\nu_2-\nu_1)}{\nu_1V_2-\nu_2V_1}$
+- $\dfrac{W(\nu_2+\nu_1)}{\nu_1V_2+\nu_2V_1}$
+- $\dfrac{W(\nu_2+\nu_1)}{\nu_1V_1+\nu_2V_2}$
+- $\dfrac{W(\nu_2-\nu_1)}{\nu_2V_2-\nu_1V_1}$
+= 1
+~ Write $h\nu=W+eV$ twice and remove $h$.
+> $\nu_2(W+eV_1)=\nu_1(W+eV_2)$.
+> $e(\nu_1V_2-\nu_2V_1)=W(\nu_2-\nu_1)$.
+! Multiply across before collecting the terms in $e$.
+@ pwb171-24|Atoms and nuclei
+Radon-222 has a half-life of $3.8$ days. Of $0.064$ kg, the mass left after $19$ days is:
+- $0.002$ kg
+- $0.062$ kg
+- $0.032$ kg
+- $0.024$ kg
+= 1
+~ $19$ days are five half-lives.
+> $\dfrac{0.064}{2^5}=0.002$ kg.
+! $0.062$ kg is the mass that has decayed.
+@ pwb171-29|Vectors
+$a\hat i+\hat j+\hat k$, $\hat i+b\hat j+\hat k$ and $\hat i+\hat j+c\hat k$ are perpendicular to each other. Then $(a,b,c)$ is:
+- $\left(-\dfrac12,-\dfrac12,-\dfrac12\right)$
+- $\left(\dfrac12,\dfrac12,\dfrac12\right)$
+- $(0,0,0)$
+- $(1,-1,1)$
+= 1
+~ Each dot product is zero.
+> $a+b=-1$, $b+c=-1$, $a+c=-1$.
+! All three equations are needed.
+@ pwb171-30|Laws of motion
+A $1$ kg block at rest is acted on by a force $F=kt$ with $k=1$ N/s. The distance it covers in $6$ s is:
+- $36$ m
+- $72$ m
+- $108$ m
+- $18$ m
+= 1
+~ The acceleration changes with time, so integrate twice.
+> $a=t$, $v=\dfrac{t^2}2$, $x=\dfrac{t^3}6$.
+> $\dfrac{216}6=36$ m.
+! $s=\tfrac12at^2$ holds only for constant acceleration.
+@ pwb171-32|Conservation of momentum
+A bullet of mass $4.2\times10^{-2}$ kg at $300$ m/s gets stuck in a block of $9$ times its mass, which is at rest on a smooth surface. With $4.2$ J per calorie, the heat produced is:
+- $405$ cal
+- $45$ cal
+- $450$ cal
+- $1701$ cal
+= 1
+~ Find the kinetic energy lost.
+> The fraction kept is $\dfrac m{m+M}=\dfrac1{10}$.
+> $0.9\times\dfrac12\times0.042\times300^2=1701$ J $=405$ cal.
+! $1701$ is in joules.
+@ pwb171-40|Conservation of momentum
+A steel ball is dropped from $0.4$ m on a steel plate. Each time it rebounds with $e$ times the speed with which it hits. It stops bouncing $10$ s later. With $g=10$ m/s², $e$ is about:
+- $\dfrac{17}{18}$
+- $\dfrac{13}{18}$
+- $\dfrac34$
+- $\sqrt{\dfrac27}$
+= 1
+~ Add the times of all the bounces.
+> $t_0=\sqrt{\dfrac{2h}g}=0.283$ s, and the total is $t_0\dfrac{1+e}{1-e}$.
+> $\dfrac{1+e}{1-e}=35.4$ gives $e=0.945$.
+! Every bounce after the first fall has a way up and a way down.
