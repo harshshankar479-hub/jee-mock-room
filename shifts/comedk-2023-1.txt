@@ -1,0 +1,820 @@
+# COMEDK 2023 · Full paper
+@ mcomedk231-1|Logarithms
+For positive $a,b,c$, none equal to $1$, $a^{\log_bc}-c^{\log_ba}$ is:
+- $0$
+- $1$
+- $a-c$
+- $b$
+= 1
+~ Take $\log_b$ of each term.
+> $\log_b\left(a^{\log_bc}\right)=\log_bc\cdot\log_ba$, and the other term gives the same.
+> So the two terms are equal.
+! The base $b$ may be any positive number except $1$.
+@ mcomedk231-2|Differentiation
+The slope of the tangent to $y=x^2-xy$ at $\left(1,\dfrac12\right)$ is:
+- $\dfrac34$
+- $\dfrac32$
+- $\dfrac12$
+- $\dfrac43$
+= 1
+~ Differentiate both sides, using the product rule for $xy$.
+> $y'=2x-y-xy'$, so $y'(1+x)=2x-y$.
+> $y'=\dfrac{2-\frac12}2=\dfrac34$.
+! Collect the $y'$ terms before putting in the numbers.
+@ mcomedk231-3|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{e^{ax}-e^{bx}}{2x}$ is:
+- $\dfrac{a-b}2$
+- $\dfrac{a+b}2$
+- $a-b$
+- $\dfrac{ab}2$
+= 1
+~ $\dfrac{e^{kx}-1}x\to k$.
+> Subtract and add $1$: the limit is $\dfrac{a-b}2$.
+! Keep the $2$ of the denominator.
+@ mcomedk231-4|Circles
+The circles $(x+1)^2+y^2=4$ and $(x-1)^2+y^2=9$ meet at $(a,\pm b)$ with $b>0$. Then $(a,b)$ is:
+- $\left(-\dfrac54,\dfrac{3\sqrt7}4\right)$
+- $\left(\dfrac54,\dfrac{3\sqrt7}4\right)$
+- $\left(-\dfrac54,\dfrac{\sqrt7}4\right)$
+- $\left(-\dfrac34,\dfrac{3\sqrt7}4\right)$
+= 1
+~ Subtract the two equations.
+> $4x=-5$, so $x=-\dfrac54$.
+> $y^2=4-\dfrac1{16}=\dfrac{63}{16}$.
+! The points lie nearer to the centre of the smaller circle.
+@ mcomedk231-5|Limits and continuity
+$f(x)=2\sin x$ on $\left[-\pi,-\dfrac\pi2\right]$, $a\sin x+b$ on $\left(-\dfrac\pi2,\dfrac\pi2\right)$ and $\cos x$ on $\left[\dfrac\pi2,\pi\right]$. If $f$ is continuous, then:
+- $a=1,\ b=-1$
+- $a=-1,\ b=1$
+- $a=1,\ b=1$
+- $a=-1,\ b=-1$
+= 1
+~ Match the values where the pieces meet.
+> At $-\dfrac\pi2$: $-2=-a+b$. At $\dfrac\pi2$: $a+b=0$.
+! $\sin\left(-\dfrac\pi2\right)=-1$.
+@ mcomedk231-6|Limits and continuity
+$\displaystyle\lim_{x\to\infty}\left(\dfrac{x^2-2x+1}{x^2-4x+2}\right)^{2x}$ is:
+- $e^4$
+- $e^2$
+- $e$
+- $1$
+= 1
+~ The form is $1^\infty$, so the limit is $e^L$ with $L=\lim(\text{base}-1)\times\text{power}$.
+> Base $-1=\dfrac{2x-1}{x^2-4x+2}$.
+> $L=\lim\dfrac{2x(2x-1)}{x^2-4x+2}=4$.
+! $1^\infty$ is not always $1$.
+@ mcomedk231-7|Circles
+For $S:x^2+y^2-2x-4y-4=0$ and $S':x^2+y^2-4x-2y-16=0$, the point $(-2,-1)$ lies:
+- outside $S$ and inside $S'$
+- inside $S$ and outside $S'$
+- inside both
+- outside both
+= 1
+~ Put the point in each expression and look at the sign.
+> $S$: $4+1+4+4-4=9>0$, outside.
+> $S'$: $4+1+8+2-16=-1<0$, inside.
+! Be careful with $-2x$ when $x$ is negative.
+@ mcomedk231-8|Probability
+$n$ is chosen from $1$ to $50$. $A$: $n+\dfrac{50}n>27$. $B$: $n$ is prime. $C$: $n$ is a square. Then:
+- $P(A)>P(B)>P(C)$
+- $P(B)>P(A)>P(C)$
+- $P(A)>P(C)>P(B)$
+- $P(C)>P(B)>P(A)$
+= 1
+~ Count each set.
+> $A$: $(n-2)(n-25)>0$ gives $n=1$ or $n\ge26$: $26$ numbers.
+> $B$: $15$ primes. $C$: $7$ squares.
+! $n=1$ also belongs to $A$.
+@ mcomedk231-9|Application of derivatives
+The greatest value of $10x+16y$ with $x,y\ge0$, $x+y\le12$ and $2x+y\le20$ is:
+- $192$
+- $144$
+- $100$
+- $320$
+= 1
+~ Check the corners.
+> $(0,12)$: $192$. $(8,4)$: $144$. $(10,0)$: $100$.
+! $(0,20)$ breaks $x+y\le12$.
+@ mcomedk231-10|Matrices and determinants
+$A$ is a matrix of order $4$ with $A(\mathrm{adj}A)=10I$. Then $|\mathrm{adj}A|$ is:
+- $10^3$
+- $10^4$
+- $10^2$
+- $10$
+= 1
+~ $A(\mathrm{adj}A)=|A|I$, so $|A|=10$.
+> $|\mathrm{adj}A|=|A|^{n-1}=10^3$.
+! The power is $n-1$.
+@ mcomedk231-11|Vectors
+$2\hat i-3\hat j+4\hat k$, $\hat i+2\hat j-\hat k$ and $m\hat i-\hat j+2\hat k$ are coplanar. Then $m$ is:
+- $\dfrac85$
+- $\dfrac58$
+- $-\dfrac85$
+- $0$
+= 1
+~ The scalar triple product must be zero.
+> $2(4-1)+3(2+m)+4(-1-2m)=8-5m=0$.
+! Take care with the sign of the middle term.
+@ mcomedk231-12|Vectors
+For $\vec a=2\hat i+\hat j-\hat k$, $\vec b=\hat i-\hat j$, $\vec c=5\hat i-\hat j+\hat k$, the unit vector parallel to $\vec a+\vec b-\vec c$ but in the opposite direction is:
+- $\dfrac13(2\hat i-\hat j+2\hat k)$
+- $\dfrac13(-2\hat i+\hat j-2\hat k)$
+- $\dfrac13(2\hat i+\hat j+2\hat k)$
+- $\dfrac13(2\hat i-\hat j-2\hat k)$
+= 1
+~ Find the vector first, then reverse it and divide by its length.
+> $\vec a+\vec b-\vec c=-2\hat i+\hat j-2\hat k$, of length $3$.
+! Change all three signs.
+@ mcomedk231-13|Indefinite integration
+$\displaystyle\int\dfrac{x\,dx}{2(1+x)^{3/2}}$ is:
+- $\dfrac{x+2}{\sqrt{1+x}}+C$
+- $\dfrac{x}{\sqrt{1+x}}+C$
+- $\dfrac{2+x}{2\sqrt{1+x}}+C$
+- $\dfrac{x-2}{\sqrt{1+x}}+C$
+= 1
+~ Write $x=(1+x)-1$.
+> $\dfrac12\left[(1+x)^{-1/2}-(1+x)^{-3/2}\right]$ integrates to $\sqrt{1+x}+\dfrac1{\sqrt{1+x}}$.
+! The integral of $-(1+x)^{-3/2}$ is positive.
+@ mcomedk231-14|Indefinite integration
+$\displaystyle\int\dfrac{4^x}{\sqrt{1-16^x}}\,dx$ is:
+- $\dfrac1{\log_e4}\sin^{-1}(4^x)+C$
+- $\log_e4\,\sin^{-1}(4^x)+C$
+- $\sin^{-1}(4^x)+C$
+- $\dfrac1{\log_e4}\cos^{-1}(4^x)+C$
+= 1
+~ Put $t=4^x$, so $dt=4^x\log_e4\,dx$.
+> $16^x=t^2$, which gives $\dfrac1{\log_e4}\displaystyle\int\dfrac{dt}{\sqrt{1-t^2}}$.
+! Divide by $\log_e4$.
+@ mcomedk231-15|Three-dimensional geometry
+The lines $\dfrac{x-1}2=\dfrac{y+1}3=\dfrac{z-1}4$ and $\dfrac{x-3}1=\dfrac{y-k}2=\dfrac z1$ meet. Then $2k$ is:
+- $9$
+- $\dfrac92$
+- $7$
+- $-9$
+= 1
+~ Match the coordinates of general points.
+> $1+2s=3+t$ and $1+4s=t$ give $s=-\dfrac32$, $t=-5$.
+> $-1+3s=k+2t$ gives $k=\dfrac92$.
+! The question asks for $2k$.
+@ mcomedk231-16|Probability
+$n$ is chosen from $11,12,\dots,30$. The chance that it is divisible by neither $3$ nor $5$ is:
+- $\dfrac{11}{20}$
+- $\dfrac9{20}$
+- $\dfrac12$
+- $\dfrac{13}{20}$
+= 1
+~ Count those divisible by $3$ or $5$.
+> By $3$: $7$. By $5$: $4$. By both ($15,30$): $2$.
+> $7+4-2=9$, so $\dfrac{11}{20}$.
+! Take away the numbers counted twice.
+@ mcomedk231-17|Probability
+Three corners of a regular $9$-sided polygon are chosen at random. The chance that they form an isosceles triangle is:
+- $\dfrac5{14}$
+- $\dfrac37$
+- $\dfrac{11}{28}$
+- $\dfrac13$
+= 1
+~ Choose the top corner, then a pair at equal distances on its two sides.
+> $9\times4=36$, but each of the $3$ equilateral triangles is counted three times.
+> $36-6=30$, and $\dfrac{30}{84}=\dfrac5{14}$.
+! Equilateral triangles are also isosceles, so count each once.
+@ mcomedk231-18|Probability
+$A,B,C$ are mutually exclusive and exhaustive, $P(B)=\dfrac32P(A)$ and $P(C)=\dfrac12P(B)$. Then $P(A\cup C)$ is:
+- $\dfrac7{13}$
+- $\dfrac6{13}$
+- $\dfrac4{13}$
+- $\dfrac{10}{13}$
+= 1
+~ The three chances add up to $1$.
+> $p\left(1+\dfrac32+\dfrac34\right)=1$, so $p=\dfrac4{13}$.
+> $P(A)+P(C)=\dfrac4{13}+\dfrac3{13}$.
+! $P(C)=\dfrac34P(A)$.
+@ mcomedk231-19|Sequences and series
+The sum of $n$ terms of $\dfrac43+\dfrac{10}9+\dfrac{28}{27}+\dots$ is:
+- $n+\dfrac12\left(1-3^{-n}\right)$
+- $n+\dfrac12\left(1+3^{-n}\right)$
+- $n-\dfrac12\left(1-3^{-n}\right)$
+- $n+1-3^{-n}$
+= 1
+~ The $n$th term is $1+\dfrac1{3^n}$.
+> The ones add to $n$, and the G.P. adds to $\dfrac{\frac13(1-3^{-n})}{\frac23}$.
+! Check with $n=1$: $1+\dfrac12\cdot\dfrac23=\dfrac43$.
+@ mcomedk231-20|Sequences and series
+$\dfrac1{2!}+\dfrac2{3!}+\dots+\dfrac{99}{100!}$ equals:
+- $1-\dfrac1{100!}$
+- $1-\dfrac1{99!}$
+- $\dfrac{99}{100!}$
+- $1$
+= 1
+~ $\dfrac n{(n+1)!}=\dfrac1{n!}-\dfrac1{(n+1)!}$.
+> The sum telescopes to $\dfrac1{1!}-\dfrac1{100!}$.
+! Write $n=(n+1)-1$ on top.
+@ mcomedk231-21|Differential equations
+The solution of $\tan y\,\dfrac{dy}{dx}=\sin(x+y)+\sin(x-y)$ is:
+- $\sec y+2\cos x=C$
+- $\sec y-2\cos x=C$
+- $\cos y+2\sin x=C$
+- $\tan y+2\cos x=C$
+= 1
+~ The right side is $2\sin x\cos y$.
+> $\sec y\tan y\,dy=2\sin x\,dx$.
+> $\sec y=-2\cos x+C$.
+! The integral of $\sin x$ is $-\cos x$.
+@ mcomedk231-22|Probability
+In each trial success is twice as likely as failure. The chance of at most two failures in six trials is:
+- $\dfrac{496}{729}$
+- $\dfrac{233}{729}$
+- $\dfrac{256}{729}$
+- $\dfrac{240}{729}$
+= 1
+~ Failure has chance $\dfrac13$.
+> $\dfrac{2^6+6\cdot2^5+15\cdot2^4}{3^6}=\dfrac{64+192+240}{729}$.
+! Add the cases of $0$, $1$ and $2$ failures.
+@ mcomedk231-23|Functions
+$2f(x^2)+3f\left(\dfrac1{x^2}\right)=x^2-1$ for $x\ne0$. Then $f(x^8)$ is:
+- $\dfrac1{5x^8}(3-x^8-2x^{16})$
+- $\dfrac1{5x^8}(3+x^8-2x^{16})$
+- $\dfrac1{5x^8}(2-x^8-3x^{16})$
+- $\dfrac1{5x^8}(3-x^8+2x^{16})$
+= 1
+~ With $t=x^2$, replace $t$ by $\dfrac1t$ to get a second equation.
+> $2f(t)+3f\left(\dfrac1t\right)=t-1$ and $3f(t)+2f\left(\dfrac1t\right)=\dfrac1t-1$.
+> Three times the second minus twice the first: $5f(t)=\dfrac3t-2t-1$.
+> Put $t=x^8$.
+! Check with $t=1$: $f(1)=0$.
+@ mcomedk231-24|Complex numbers
+$\left(\dfrac32+i\dfrac{\sqrt3}2\right)^{50}=3^{25}(x+iy)$ with $x,y$ real. Then $(2x,2y)$ is:
+- $(1,\sqrt3)$
+- $(\sqrt3,1)$
+- $(-1,\sqrt3)$
+- $(1,-\sqrt3)$
+= 1
+~ Write the number in polar form.
+> Modulus $\sqrt3$, argument $\dfrac\pi6$.
+> $\dfrac{50\pi}6=8\pi+\dfrac\pi3$, so $x=\dfrac12$ and $y=\dfrac{\sqrt3}2$.
+! Take away whole turns of $2\pi$.
+@ mcomedk231-25|Permutations and combinations
+Of $10$ points, $4$ lie on one line and no other three do. The number of lines through pairs of the points is:
+- $40$
+- $45$
+- $39$
+- $41$
+= 1
+~ The four points on one line give one line, not six.
+> ${}^{10}C_2-{}^4C_2+1=45-6+1=40$.
+! Add back the one line.
+@ mcomedk231-26|Permutations and combinations
+Numbers between $1000$ and $4000$ are formed from the digits $0,2,3,4$, with repetition allowed. There are:
+- $128$
+- $192$
+- $129$
+- $48$
+= 1
+~ The first digit must be $2$ or $3$.
+> $2\times4\times4\times4=128$.
+! $4000$ itself is not between the two limits.
+@ mcomedk231-27|Coordinate geometry
+The distance of $(3,4)$ from $3x+2y+7=0$, measured along a line parallel to $y-2x+7=0$, is:
+- $\dfrac{24\sqrt5}7$
+- $\dfrac{24}{\sqrt{13}}$
+- $\dfrac{24}{7\sqrt5}$
+- $\dfrac{24\sqrt5}{13}$
+= 1
+~ Move a distance $r$ along the direction $\left(\dfrac1{\sqrt5},\dfrac2{\sqrt5}\right)$.
+> $3\left(3+\dfrac r{\sqrt5}\right)+2\left(4+\dfrac{2r}{\sqrt5}\right)+7=0$.
+> $\dfrac{7r}{\sqrt5}=-24$.
+! $\dfrac{24}{\sqrt{13}}$ is the perpendicular distance.
+@ mcomedk231-28|Binomial theorem
+The coefficient of $x^{29}$ in $(1-3x+3x^2-x^3)^{15}$ is:
+- $-{}^{45}C_{29}$
+- ${}^{45}C_{29}$
+- $-{}^{45}C_{28}$
+- ${}^{15}C_{9}$
+= 1
+~ The bracket is $(1-x)^3$.
+> The whole is $(1-x)^{45}$, and the term in $x^{29}$ has sign $(-1)^{29}$.
+! An odd power of $-x$ is negative.
+@ ccomedk231-1|Biomolecules
+Which sugars give the same osazone with excess phenylhydrazine?
+- Glucose, fructose and mannose
+- Glucose and galactose only
+- Glucose and ribose
+- Fructose and galactose
+= 1
+~ The reaction changes only C-1 and C-2.
+> These three have the same arrangement at C-3, C-4 and C-5.
+! Galactose differs from glucose at C-4.
+@ ccomedk231-2|Amines
+Gabriel phthalimide synthesis is a good way to make:
+- benzylamine
+- aniline
+- N-methylaniline
+- diethylamine
+= 1
+~ It gives pure primary aliphatic amines.
+> The phthalimide ion attacks an alkyl halide, here benzyl chloride.
+> Aryl halides do not react in this way, so aniline cannot be made.
+! Benzylamine has its nitrogen on a side-chain carbon, not on the ring.
+@ ccomedk231-3|Biomolecules
+Which statements are wrong? (1) Glucose has two crystalline forms, α and β. (2) These forms are anomers. (3) They are enantiomers. (4) Cellulose is a straight chain of β-D-glucose units. (5) Amylose and amylopectin are both unbranched chains.
+- 3 and 5
+- 1 and 3
+- 2 and 4
+- 4 and 5
+= 1
+~ α- and β-Glucose differ only at C-1.
+> So they are anomers, not mirror images.
+> Amylopectin is branched by C1–C6 links.
+! Anomers are a special kind of diastereomer.
+@ ccomedk231-4|Hydrocarbons
+Which gives a white precipitate easily with ammoniacal $\mathrm{AgNO_3}$?
+- $\mathrm{CH_3C\equiv CH}$
+- $\mathrm{CH_3C\equiv CCH_3}$
+- $\mathrm{CH_2=CH_2}$
+- $\mathrm{CH_3CH=CH_2}$
+= 1
+~ The test needs hydrogen on a triply bonded carbon.
+> Propyne gives $\mathrm{CH_3C\equiv CAg}$.
+! But-2-yne has a triple bond but no such hydrogen.
+@ ccomedk231-5|Solid state
+Which defect lowers the density of a crystal?
+- Schottky
+- Frenkel
+- Interstitial
+- F-centre only
+= 1
+~ In a Schottky defect equal numbers of cations and anions are missing.
+> The mass falls while the volume stays nearly the same.
+! In a Frenkel defect an ion only moves to another place, so the density does not change.
+@ ccomedk231-6|Equilibrium
+$K_c=2.4\times10^{20}$ for $\mathrm{2NO\rightleftharpoons N_2+O_2}$ and $1.4$ for $\mathrm{NO+\frac12Br_2\rightleftharpoons NOBr}$. For $\mathrm{\frac12N_2+\frac12O_2+\frac12Br_2\rightleftharpoons NOBr}$, $K_c$ is about:
+- $9.0\times10^{-11}$
+- $2.2\times10^{10}$
+- $5.8\times10^{-21}$
+- $1.1\times10^{10}$
+= 1
+~ Reverse the first equation, halve it, and add the second.
+> $K=\dfrac{1.4}{\sqrt{2.4\times10^{20}}}=\dfrac{1.4}{1.55\times10^{10}}=9.0\times10^{-11}$.
+! Halving an equation takes the square root of $K$.
+@ ccomedk231-7|Equilibrium
+A buffer has equal volumes of $0.1$ M $\mathrm{NH_4OH}$ and $0.01$ M $\mathrm{NH_4Cl}$. If $pK_b=5$, its pH is:
+- $10$
+- $4$
+- $9$
+- $8$
+= 1
+~ $pOH=pK_b+\log\dfrac{[\text{salt}]}{[\text{base}]}$.
+> $pOH=5+\log\dfrac{0.01}{0.1}=4$, so pH $=10$.
+! $4$ is the pOH.
+@ ccomedk231-8|Solid state
+In a normal spinel the oxide ions are cubic close-packed. Zn²⁺ fills $\dfrac18$ of the tetrahedral holes, and Fe³⁺ fills $50\%$ of the octahedral holes. The formula is:
+- $\mathrm{ZnFe_2O_4}$
+- $\mathrm{Zn_2FeO_4}$
+- $\mathrm{ZnFeO_2}$
+- $\mathrm{ZnFe_2O_3}$
+= 1
+~ For $4$ oxide ions there are $8$ tetrahedral and $4$ octahedral holes.
+> Zn: $\dfrac88=1$. Fe: $\dfrac42=2$.
+> Charge check: $2+6=8$.
+! There are twice as many tetrahedral holes as atoms.
+@ ccomedk231-9|Chemical bonding
+In which of (I) $\mathrm{SF_4}$, (II) $\mathrm{ICl_3}$, (III) $\mathrm{SO_2}$ does the central atom have at least one lone pair?
+- I, II and III
+- I and II only
+- II and III only
+- I only
+= 1
+~ Take away the electrons used in bonds from the valence electrons.
+> S in $\mathrm{SF_4}$: one pair. I in $\mathrm{ICl_3}$: two pairs. S in $\mathrm{SO_2}$: one pair.
+! The bent shape of $\mathrm{SO_2}$ shows its lone pair.
+@ ccomedk231-10|Electrochemistry
+For $\mathrm{A(s)+B^{2+}\to A^{2+}+B(s)}$, $E^\circ=0.295$ V at $25^\circ$C. The equilibrium constant is about:
+- $10^{10}$
+- $10^5$
+- $10^{20}$
+- $2\times10^{10}$
+= 1
+~ $\log K=\dfrac{nE^\circ}{0.059}$.
+> $\dfrac{2\times0.295}{0.059}=10$.
+! Two electrons are moved, so $n=2$.
+@ ccomedk231-11|Periodic properties
+The order of decreasing energy given out when an electron is added is:
+- $\mathrm{F>O>C>Al>Ca}$
+- $\mathrm{O>F>C>Al>Ca}$
+- $\mathrm{F>C>O>Al>Ca}$
+- $\mathrm{F>O>Al>C>Ca}$
+= 1
+~ The value rises towards the top right of the table.
+> Ca has a full $4s$ level and gains almost nothing.
+> Al is large and holds the new electron weakly.
+! Group 2 atoms have positive or nearly zero values.
+@ ccomedk231-12|Solid state
+A solid has a face-centred cubic cell of edge $361$ pm with identical atoms. The atomic radius is about:
+- $127.6$ pm
+- $180.5$ pm
+- $156.3$ pm
+- $255.3$ pm
+= 1
+~ In fcc the atoms touch along a face diagonal: $\sqrt2a=4r$.
+> $r=\dfrac{361}{2\sqrt2}=127.6$ pm.
+! $255$ pm is the distance between the centres of two neighbours.
+@ ccomedk231-13|p-block elements
+The order of acid strength of the boron trihalides is:
+- $\mathrm{BF_3<BCl_3<BBr_3<BI_3}$
+- $\mathrm{BI_3<BBr_3<BCl_3<BF_3}$
+- $\mathrm{BCl_3<BF_3<BBr_3<BI_3}$
+- $\mathrm{BF_3<BBr_3<BCl_3<BI_3}$
+= 1
+~ The halogen gives some of its lone pair back to boron.
+> Fluorine's $2p$ orbital overlaps best with the empty $2p$ of boron, so $\mathrm{BF_3}$ is the weakest Lewis acid.
+> The overlap gets poorer with Cl, Br and I.
+! Electronegativity alone would give the wrong order.
+@ ccomedk231-14|Coordination compounds
+Which metal forms a volatile compound with CO that is used to purify it?
+- Nickel
+- Copper
+- Zinc
+- Aluminium
+= 1
+~ This is the Mond process.
+> $\mathrm{Ni+4CO\to Ni(CO)_4}$, which breaks up again at a higher temperature.
+! The van Arkel method uses iodine, not CO.
+@ ccomedk231-15|Coordination compounds
+The complex ion $\mathrm{[PtCl_2(en)_2]^{2+}}$ shows:
+- both geometrical and optical isomerism
+- geometrical isomerism only
+- optical isomerism only
+- no stereoisomerism
+= 1
+~ It is an octahedral $\mathrm{[MA_2(en)_2]}$ complex.
+> The two Cl can be cis or trans.
+> The cis form has no plane of symmetry, so it has two mirror-image forms.
+! The trans form is not optically active.
+@ ccomedk231-16|Atomic structure
+The radius of the second orbit of $\mathrm{Be^{3+}}$ equals that of:
+- the first orbit of hydrogen
+- the second orbit of hydrogen
+- the first orbit of $\mathrm{He^+}$
+- the second orbit of $\mathrm{Li^{2+}}$
+= 1
+~ $r=a_0\dfrac{n^2}Z$.
+> $\dfrac{2^2}4=1$, and for hydrogen with $n=1$ it is also $1$.
+! Use $Z=4$ for beryllium.
+@ ccomedk231-17|Chemical kinetics
+A reaction has $E_a=65$ kJ/mol. At $25^\circ$C it is faster than at $0^\circ$C by a factor of about: ($R=8.314$ J/K mol)
+- $11$
+- $2.4$
+- $5$
+- $65$
+= 1
+~ $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}R\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $\dfrac{65000}{8.314}\cdot\dfrac{25}{273\times298}=2.40$.
+> $e^{2.40}=11$.
+! $2.4$ is the natural log of the ratio.
+@ ccomedk231-18|Chemical bonding
+Which ion has the same number of electrons as CO?
+- $\mathrm{CN^-}$
+- $\mathrm{O_2^-}$
+- $\mathrm{N_2^+}$
+- $\mathrm{O_2^+}$
+= 1
+~ CO has $6+8=14$ electrons.
+> $\mathrm{CN^-}$: $6+7+1=14$.
+! $\mathrm{N_2^+}$ has $13$.
+@ ccomedk231-19|Chemical kinetics
+A gas reaction has a half-life of $350$ s at $40$ kPa and $175$ s at $20$ kPa. Its order is:
+- $0$
+- $1$
+- $2$
+- $\dfrac12$
+= 1
+~ $t_{1/2}\propto p^{1-n}$.
+> Half the pressure gives half the half-life, so $1-n=1$.
+! For first order the half-life would not change.
+@ ccomedk231-20|Coordination compounds
+Blue $\mathrm{CuSO_4}$ solution turns deep blue with excess ammonia because of:
+- $\mathrm{[Cu(NH_3)_4]^{2+}}$
+- $\mathrm{Cu(OH)_2}$
+- $\mathrm{[Cu(H_2O)_6]^{2+}}$
+- CuO
+= 1
+~ Ammonia takes the place of water around $\mathrm{Cu^{2+}}$.
+> It is a stronger ligand, so the splitting is larger and the colour changes.
+! $\mathrm{Cu(OH)_2}$ is the pale blue solid seen first, with a little ammonia.
+@ ccomedk231-21|Redox reactions
+In a weakly alkaline solution $\mathrm{MnO_4^-}$ is reduced to:
+- $\mathrm{MnO_2}$
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{MnO}$
+- Mn
+= 1
+~ The product depends on the medium.
+> $\mathrm{MnO_4^-+2H_2O+3e^-\to MnO_2+4OH^-}$.
+! $\mathrm{Mn^{2+}}$ forms in acid.
+@ ccomedk231-22|Coordination compounds
+Which show optical isomerism? (i) $cis$-$\mathrm{[CoCl(en)_2(NH_3)]^{2+}}$, (ii) $cis$-$\mathrm{[CrCl_2(ox)_2]^{3-}}$, (iii) $cis$-$\mathrm{[Co(en)_2Cl_2]Cl}$, (iv) $cis$-$\mathrm{[Co(NH_3)_4Cl_2]^+}$
+- i, ii and iii
+- i and iii only
+- ii and iv only
+- all four
+= 1
+~ Look for a plane of symmetry.
+> Two chelate rings in the cis arrangement leave no such plane, so (i) to (iii) are chiral.
+> (iv) has only single-donor ligands and has a mirror plane.
+! Being cis is not enough by itself.
+@ ccomedk231-23|States of matter
+For gas molecules at a given temperature, average speed : rms speed is:
+- $0.921:1$
+- $1.086:1$
+- $0.816:1$
+- $1.128:1$
+= 1
+~ The ratio is $\sqrt{\dfrac8\pi}:\sqrt3$.
+> $\sqrt{\dfrac8{3\pi}}=0.921$.
+! $0.816$ is the ratio of most probable to rms speed.
+@ pcomedk231-1|Capacitors
+A $2$ μF capacitor charged to $14$ V is joined in parallel to an uncharged $5$ μF one. The final voltage across each is:
+- $4$ V
+- $14$ V
+- $7$ V
+- $5.6$ V
+= 1
+~ The total charge stays the same.
+> $\dfrac{2\times14}{2+5}=4$ V.
+! Charge is conserved, but energy is not.
+@ pcomedk231-2|Motion in a plane
+A ball is thrown at $30^\circ$ to the horizontal with kinetic energy $K$. At the top of its path its kinetic energy is:
+- $\dfrac{3K}4$
+- $\dfrac K4$
+- $\dfrac K2$
+- $0$
+= 1
+~ Only the horizontal part of the velocity is left.
+> $K\cos^230^\circ=\dfrac34K$.
+! It is not zero, because the ball still moves sideways.
+@ pcomedk231-3|Communication systems
+A TV tower is $72$ m high. With $R=6.4\times10^6$ m, the greatest distance of reception on the ground is about:
+- $30.4$ km
+- $21.5$ km
+- $60.7$ km
+- $15.2$ km
+= 1
+~ $d=\sqrt{2Rh}$.
+> $\sqrt{2\times6.4\times10^6\times72}=3.04\times10^4$ m.
+! Do not leave out the $2$.
+@ pcomedk231-4|Semiconductors
+In a common-emitter transistor circuit there is a drop of $0.5$ V across a $1000$ Ω collector resistor. If $\alpha=0.96$, the base current is about:
+- $20.8$ μA
+- $0.5$ mA
+- $12$ mA
+- $2.08$ μA
+= 1
+~ $\beta=\dfrac\alpha{1-\alpha}$.
+> $I_C=\dfrac{0.5}{1000}=0.5$ mA and $\beta=24$.
+> $I_B=\dfrac{0.5}{24}=0.0208$ mA.
+! $0.96$ is the ratio of collector to emitter current.
+@ pcomedk231-5|Rotational motion
+A ring of mass $M$ and radius $R$ turns at $\omega$ about its axis. Four small balls of mass $m$ are gently fixed at the ends of two perpendicular diameters. The new angular speed is:
+- $\dfrac{M\omega}{M+4m}$
+- $\dfrac{(M+4m)\omega}M$
+- $\dfrac{M\omega}{4m}$
+- $\dfrac{(M-4m)\omega}{M+4m}$
+= 1
+~ Angular momentum is conserved.
+> $MR^2\omega=(M+4m)R^2\omega'$.
+! All the mass is at distance $R$, so $R$ cancels.
+@ pcomedk231-6|Mechanical properties of solids
+Two wires of one material have radii in the ratio $2:1$ and lengths in the ratio $1:2$. Under equal forces their extensions are in the ratio:
+- $1:8$
+- $1:4$
+- $8:1$
+- $1:2$
+= 1
+~ $\Delta l=\dfrac{Fl}{\pi r^2Y}$.
+> $\dfrac{1/2}{4}=\dfrac18$.
+! The radius counts as a square.
+@ pcomedk231-7|Conservation of momentum
+A pendulum bob is released from height $h$ and hits an equal bob at rest at the lowest point. They stick together and rise to:
+- $\dfrac h4$
+- $\dfrac h2$
+- $h$
+- $\dfrac h8$
+= 1
+~ Momentum is conserved in the collision, and energy after it.
+> The speed is halved, and height varies as the square of speed.
+! Kinetic energy is lost when they stick.
+@ pcomedk231-8|Mechanical properties of solids
+Two wires of the same material and volume have cross-sections $A$ and $3A$. A force $F$ stretches the first by $\Delta l$. To stretch the second by $\Delta l$ the force needed is:
+- $9F$
+- $3F$
+- $6F$
+- $F$
+= 1
+~ $F=\dfrac{YA\Delta l}l$.
+> The second wire is one third as long and three times as thick, so the force is $3\times3$ times as large.
+! The same volume means different lengths.
+@ pcomedk231-9|Capacitors
+A dielectric of constant $K$ fills half the area of the plates of a capacitor $C$, across the full gap. The capacitance becomes:
+- $\dfrac C2(1+K)$
+- $\dfrac{2KC}{1+K}$
+- $KC$
+- $\dfrac{C}{2}(K-1)$
+= 1
+~ The two halves are in parallel.
+> $\dfrac C2+\dfrac{KC}2$.
+! $\dfrac{2KC}{1+K}$ is for a slab filling half the gap.
+@ pcomedk231-10|Moving charges and magnetism
+Two long parallel wires carry $i$ and $2i$ in opposite directions. A charge $q$ is midway between them, in their plane, and moves at speed $v$ at right angles to the plane. The magnetic force on it is:
+- zero
+- $\dfrac{3\mu_0iqv}{\pi r}$
+- $\dfrac{\mu_0iqv}{\pi r}$
+- $\dfrac{3\mu_0iqv}{2\pi r}$
+= 1
+~ In the plane of the wires the field is at right angles to that plane.
+> So the velocity is along the field, and $\vec v\times\vec B=0$.
+! Check the direction before finding the size of the field.
+@ pcomedk231-11|Alternating current
+$i=\dfrac1{\sqrt2}\sin100\pi t$ A and $e=\dfrac1{\sqrt2}\sin\left(100\pi t+\dfrac\pi3\right)$ V. The average power is:
+- $\dfrac18$ W
+- $\dfrac14$ W
+- $\dfrac12$ W
+- $\dfrac{\sqrt3}4$ W
+= 1
+~ $P=\dfrac12e_0i_0\cos\phi$.
+> $\dfrac12\times\dfrac12\times\dfrac12=\dfrac18$ W.
+! The values given are peaks, not rms.
+@ pcomedk231-12|Waves and sound
+A car sounding its horn moves towards a cliff. The driver hears the reflected sound at twice the frequency of the horn. If sound travels at $v$, the car moves at:
+- $\dfrac v3$
+- $\dfrac v2$
+- $\dfrac v4$
+- $\dfrac{2v}3$
+= 1
+~ The car is both a moving source and a moving listener.
+> $\dfrac{v+u}{v-u}=2$ gives $u=\dfrac v3$.
+! $\dfrac v2$ leaves out the motion of the listener.
+@ pcomedk231-13|Gravitation
+The escape speed from the Earth is $11.1$ km/s. The Moon has $\dfrac1{81}$ of the Earth's mass and $\dfrac14$ of its radius. The escape speed from the Moon is about:
+- $2.47$ km/s
+- $0.55$ km/s
+- $1.23$ km/s
+- $4.93$ km/s
+= 1
+~ $v=\sqrt{\dfrac{2GM}R}$.
+> $11.1\sqrt{\dfrac4{81}}=11.1\times\dfrac29=2.47$ km/s.
+! A smaller radius raises the escape speed.
+@ pcomedk231-14|Atoms and nuclei
+The first Lyman line of hydrogen has the same wavelength as the second Balmer line of a hydrogen-like ion. The atomic number of the ion is:
+- $2$
+- $3$
+- $4$
+- $1$
+= 1
+~ Compare $Z^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> $\dfrac34=Z^2\left(\dfrac14-\dfrac1{16}\right)=\dfrac{3Z^2}{16}$, so $Z=2$.
+! The second Balmer line is $4\to2$.
+@ pcomedk231-15|Gravitation
+At what height above the Earth's surface is $g$ equal to $1\%$ of its surface value? ($R$ is the Earth's radius)
+- $9R$
+- $10R$
+- $99R$
+- $100R$
+= 1
+~ $\dfrac{g_h}g=\left(\dfrac R{R+h}\right)^2$.
+> $\dfrac R{R+h}=\dfrac1{10}$, so $h=9R$.
+! $10R$ is the distance from the centre.
+@ pcomedk231-16|Semiconductors
+An LED made from GaAsP has a band gap of $1.9$ eV. The wavelength of its light is about: ($hc=1240$ eV nm)
+- $653$ nm
+- $326$ nm
+- $1240$ nm
+- $2356$ nm
+= 1
+~ $\lambda=\dfrac{hc}{E_g}$.
+> $\dfrac{1240}{1.9}=653$ nm, which is red.
+! Divide by the gap, do not multiply.
+@ pcomedk231-17|Motion in a straight line
+A body thrown straight up is at height $h$ at time $t_1$ going up and at time $t_2$ coming down. Its starting speed was:
+- $\dfrac{g(t_1+t_2)}2$
+- $g(t_1+t_2)$
+- $\dfrac{g(t_2-t_1)}2$
+- $g\sqrt{t_1t_2}$
+= 1
+~ $t_1$ and $t_2$ are the roots of $\dfrac12gt^2-ut+h=0$.
+> The sum of the roots is $\dfrac{2u}g$.
+! The product of the roots gives $h$, not $u$.
+@ pcomedk231-18|Dual nature of matter
+Light of frequency $\nu$ gives a stopping potential $V_0$, and light of frequency $\dfrac\nu2$ gives $\dfrac{V_0}4$. The threshold frequency is:
+- $\dfrac\nu3$
+- $\dfrac\nu4$
+- $\dfrac{2\nu}3$
+- $\dfrac\nu6$
+= 1
+~ Write the photoelectric equation twice.
+> $h\nu-\phi=eV_0$ and $\dfrac{h\nu}2-\phi=\dfrac{eV_0}4$.
+> $4\left(\dfrac{h\nu}2-\phi\right)=h\nu-\phi$ gives $\phi=\dfrac{h\nu}3$.
+! Halving the frequency does not halve the stopping potential.
+@ pcomedk231-19|Ray optics
+A fish at depth $x$ in water of refractive index $n$ sees a bird straight above at height $y$ over the surface. To the fish the bird seems to be at a distance:
+- $x+ny$
+- $x+\dfrac yn$
+- $nx+y$
+- $\dfrac xn+y$
+= 1
+~ Light from the bird enters the denser medium.
+> Seen from water, heights in air look $n$ times as large.
+> The fish's own depth $x$ is a true distance.
+! $\dfrac xn+y$ is what the bird sees.
+@ pcomedk231-20|Electromagnetic waves
+A plane wave of $20$ MHz travels along x. At one point and moment $E=6$ V/m. The magnetic field there is:
+- $2\times10^{-8}$ T
+- $1.8\times10^9$ T
+- $3\times10^{-8}$ T
+- $2\times10^{-7}$ T
+= 1
+~ $B=\dfrac Ec$.
+> $\dfrac6{3\times10^8}=2\times10^{-8}$ T.
+! The frequency is not needed.
+@ pcomedk231-21|Magnetism and matter
+The apparent angles of dip in two vertical planes at right angles to each other are $\theta_1$ and $\theta_2$. The true dip $\theta$ satisfies:
+- $\cot^2\theta=\cot^2\theta_1+\cot^2\theta_2$
+- $\tan^2\theta=\tan^2\theta_1+\tan^2\theta_2$
+- $\cot^2\theta=\cot^2\theta_1-\cot^2\theta_2$
+- $\cos^2\theta=\cos^2\theta_1+\cos^2\theta_2$
+= 1
+~ In a plane at angle $\alpha$ to the meridian, the horizontal part is $H\cos\alpha$.
+> $\cot\theta_1=\cot\theta\cos\alpha$ and $\cot\theta_2=\cot\theta\sin\alpha$.
+> Square and add.
+! The vertical part is the same in both planes.
+@ pcomedk231-22|Dual nature of matter
+The greatest kinetic energies of photoelectrons are $K_1$ for wavelength $\lambda_1$ and $K_2$ for $\lambda_2$, with $\lambda_1=2\lambda_2$. Then:
+- $K_1<\dfrac{K_2}2$
+- $K_1=\dfrac{K_2}2$
+- $K_1>\dfrac{K_2}2$
+- $K_1=2K_2$
+= 1
+~ The photon energy for $\lambda_1$ is half that for $\lambda_2$.
+> $K_1=\dfrac{K_2+\phi}2-\phi=\dfrac{K_2}2-\dfrac\phi2$.
+! The work function makes the answer less than half.
+@ pcomedk231-23|Laws of motion
+A balloon of mass $m$ comes down with acceleration $a$ ($a<g$). To make it rise with acceleration $a$, the mass to throw out is:
+- $\dfrac{2ma}{g+a}$
+- $\dfrac{2ma}{g-a}$
+- $\dfrac{ma}{g+a}$
+- $\dfrac{ma}{g-a}$
+= 1
+~ The upthrust is the same before and after.
+> $mg-F=ma$ gives $F=m(g-a)$.
+> $F-m'g=m'a$ gives $m'=\dfrac{m(g-a)}{g+a}$, and $m-m'=\dfrac{2ma}{g+a}$.
+! The question asks for the mass removed, not the mass left.
+@ pcomedk231-24|Heat transfer
+Two slabs of equal area, with thicknesses $d_1,d_2$ and conductivities $K_1,K_2$, are in contact. Their free faces are at $\theta_1$ and $\theta_2$. The temperature of the common face is:
+- $\dfrac{K_1d_2\theta_1+K_2d_1\theta_2}{K_1d_2+K_2d_1}$
+- $\dfrac{K_1d_1\theta_1+K_2d_2\theta_2}{K_1d_1+K_2d_2}$
+- $\dfrac{K_1\theta_1+K_2\theta_2}{K_1+K_2}$
+- $\dfrac{\theta_1+\theta_2}2$
+= 1
+~ In a steady state the same heat crosses both slabs.
+> $\dfrac{K_1(\theta_1-\theta)}{d_1}=\dfrac{K_2(\theta-\theta_2)}{d_2}$.
+! Each conductivity goes with the thickness of the other slab after clearing fractions.
+@ pcomedk231-25|Heat transfer
+A cylinder of radius $r$ and conductivity $K_1$ is inside a shell of inner radius $r$, outer radius $2r$ and conductivity $K_2$. For heat flow along the axis the effective conductivity is:
+- $\dfrac{K_1+3K_2}4$
+- $\dfrac{K_1+K_2}2$
+- $\dfrac{3K_1+K_2}4$
+- $\dfrac{K_1K_2}{K_1+K_2}$
+= 1
+~ The two parts are in parallel, so weigh them by area.
+> Areas: $\pi r^2$ and $3\pi r^2$, in all $4\pi r^2$.
+! The shell has three times the area of the core.
+@ pcomedk231-26|Current electricity
+Two cells of equal emf $E$ and internal resistances $r_1>r_2$ are in series with $R$. The potential difference across the first cell is zero. Then $R$ is:
+- $r_1-r_2$
+- $r_1+r_2$
+- $\sqrt{r_1r_2}$
+- $\dfrac{r_1+r_2}2$
+= 1
+~ $E-Ir_1=0$.
+> $I=\dfrac{2E}{R+r_1+r_2}=\dfrac E{r_1}$.
+> $2r_1=R+r_1+r_2$.
+! Use both emfs to find the current.
+@ pcomedk231-27|Waves and sound
+A string vibrates at $200$ Hz. Its length is doubled and its tension changed, and it then vibrates at $300$ Hz in the same mode. The ratio of the new tension to the old is:
+- $9:1$
+- $3:1$
+- $9:4$
+- $1:9$
+= 1
+~ $f=\dfrac1{2l}\sqrt{\dfrac T\mu}$.
+> $\dfrac{300}{200}=\dfrac12\sqrt{\dfrac{T'}T}$, so $\sqrt{\dfrac{T'}T}=3$.
+! Doubling the length halves the frequency.
+@ pcomedk231-28|Alternating current
+A series LCR circuit is on an ac source. If L is removed the current and voltage differ in phase by $\dfrac\pi3$, and if C is removed they again differ by $\dfrac\pi3$. The power factor of the full circuit is:
+- $1$
+- $\dfrac12$
+- $\dfrac{\sqrt3}2$
+- $0$
+= 1
+~ The same phase angle means $X_L=X_C$.
+> The two cancel, so the circuit is at resonance and $Z=R$.
+! $\dfrac12$ is the power factor with one part removed.
