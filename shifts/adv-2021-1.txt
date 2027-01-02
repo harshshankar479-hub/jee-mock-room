@@ -350,7 +350,7 @@ $E$ and $F$ are $3\times3$ matrices, $I-EF$ is invertible and $G=(I-EF)^{-1}$. W
 - $(I-FE)(I-FGE)=I$
 =m 1,2,3
 ~ $G(I-EF)=(I-EF)G=I$ gives $GEF=EFG=G-I$.
-> $(I-FE)FGE=F(I-EF)GE=FE$. Taking determinants gives the first statement.
+> $(I-FE)FGE=F(I-EF)GE=FE$. Taking determinants gives $|FE|=|I-FE|\,|FGE|$.
 > $(I-FE)(I+FGE)=I-FE+FE=I$.
 > With a minus sign the product is $I-2FE$, which is not $I$ in general.
 ! Move $F$ through the bracket: $(I-FE)F=F(I-EF)$.
@@ -364,7 +364,7 @@ For $x>0$ let $S_n(x)=\displaystyle\sum_{k=1}^n\cot^{-1}\left(\dfrac{1+k(k+1)x^2
 =m 1,2
 ~ Each term is $\tan^{-1}(k+1)x-\tan^{-1}kx$.
 > $\tan S_n=\dfrac{nx}{1+(n+1)x^2}$.
-> $n=10$ gives the first statement. As $n\to\infty$, $\cot S_n\to x$.
+> $n=10$ gives the stated formula for $S_{10}$. As $n\to\infty$, $\cot S_n\to x$.
 > $\dfrac{3x}{1+4x^2}=1$ gives $4x^2-3x+1=0$, which has no real root.
 > The greatest value of $\tan S_n$ is $\dfrac n{2\sqrt{n+1}}$, which grows with $n$.
 ! $n=1$ alone obeys the last bound, but large $n$ does not.
