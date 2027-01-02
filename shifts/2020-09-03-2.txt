@@ -1,0 +1,317 @@
+# JEE Main 2020 · 3 Sep, Shift 2
+@ m2009032-1|Application of derivatives
+A polynomial $f$ of degree $4$ has critical points $-1,0,1$. Let $T$ be the set of real $x$ with $f(x)=f(0)$. Find the sum of the squares of the elements of $T$.
+- $2$
+- $6$
+- $4$
+- $8$
+= 3
+~ Build $f'$ from its roots and integrate.
+> $f'(x)=kx(x^2-1)$, so $f(x)=k\left(\dfrac{x^4}{4}-\dfrac{x^2}{2}\right)+f(0)$.
+> $f(x)=f(0)$ gives $x^2(x^2-2)=0$, so $T=\{0,\sqrt2,-\sqrt2\}$.
+> The sum of squares is $0+2+2=4$.
+! Using the critical points themselves as the elements of $T$.
+@ m2009032-2|Coordinate geometry
+Find the orthocentre of the triangle with vertices $A(-1,7)$, $B(-7,1)$ and $C(5,-5)$.
+- $(-3,3)$
+- $(3,-3)$
+- $\left(-\dfrac35,\dfrac35\right)$
+- $\left(\dfrac35,-\dfrac35\right)$
+= 1
+~ All three vertices are equally far from the origin, so the origin is the circumcentre.
+> $1+49=49+1=25+25=50$.
+> With the circumcentre at the origin, the orthocentre is the sum of the vertices.
+> $(-1-7+5,\ 7+1-5)=(-3,3)$.
+! Giving the centroid $(-1,1)$. The orthocentre is three times as far from the circumcentre.
+@ m2009032-3|Application of derivatives
+The surface area of a cube grows at $3.6\ \mathrm{cm^2/s}$ while it stays a cube. How fast does its volume grow, in $\mathrm{cm^3/s}$, when the side is $10$ cm?
+- $18$
+- $10$
+- $20$
+- $9$
+= 4
+~ Find the rate of the side from the surface, then use it for the volume.
+> $S=6a^2$, so $12a\dfrac{da}{dt}=3.6$ and $\dfrac{da}{dt}=0.03$ cm/s.
+> $\dfrac{dV}{dt}=3a^2\dfrac{da}{dt}=300\times0.03=9$.
+! Using the area of one face, $a^2$, for the surface.
+@ m2009032-4|Differential equations
+For $x>1$, $x^3\,dy+xy\,dx=x^2\,dy+2y\,dx$, and $y(2)=e$. Find $y(4)$.
+- $\dfrac12+\sqrt e$
+- $\dfrac32\sqrt e$
+- $\dfrac32+\sqrt e$
+- $\dfrac{\sqrt e}{2}$
+= 2
+~ Separate the variables and use partial fractions.
+> $\dfrac{dy}{y}=\dfrac{2-x}{x^2(x-1)}dx=\left(-\dfrac1x-\dfrac{2}{x^2}+\dfrac{1}{x-1}\right)dx$.
+> $\ln y=\ln\dfrac{x-1}{x}+\dfrac2x+C$.
+> At $x=2$: $1=-\ln2+1+C$, so $C=\ln2$.
+> At $x=4$: $\ln y=\ln\dfrac34+\dfrac12+\ln2$, so $y=\dfrac32\sqrt e$.
+! A wrong sign on the $\dfrac2x$ term after integrating $-\dfrac{2}{x^2}$.
+@ m2009032-5|Probability
+A five-digit number is chosen at random. What is the probability that it is made of exactly two different digits?
+- $\dfrac{121}{10^4}$
+- $\dfrac{150}{10^4}$
+- $\dfrac{135}{10^4}$
+- $\dfrac{134}{10^4}$
+= 3
+~ Count separately the cases with and without the digit $0$.
+> Without $0$: ${}^9C_2(2^5-2)=36\times30=1080$.
+> With $0$ and a digit $d$: the first digit is $d$, and the other four are not all $d$: $9(2^4-1)=135$.
+> Total $1215$ out of $90000$, which is $\dfrac{135}{10^4}$.
+! Letting a number start with $0$.
+@ m2009032-6|Permutations and combinations
+How many three-digit numbers have digits that add up to $10$?
+= 54
+~ Fix the first digit and count the pairs for the other two.
+> If the first digit is $a$, the other two add up to $10-a$.
+> For $a=1$ the sum is $9$, with $10$ pairs. For $a=2$ it is $8$, with $9$ pairs, and so on down to $a=9$ with $2$ pairs.
+> Total $=10+9+8+\dots+2=54$.
+! Counting a pair with a digit $10$, or stopping the sum at $a=8$.
+@ m2009032-7|Matrices and determinants
+$S$ is the set of integer solutions $(x,y,z)$ of $x-2y+5z=0$, $-2x+4y+z=0$, $-7x+14y+9z=0$ with $15\le x^2+y^2+z^2\le150$. How many elements does $S$ have?
+= 8
+~ Solve the system first, then apply the condition on the sum of squares.
+> Twice the first equation plus the second gives $11z=0$, so $z=0$ and $x=2y$.
+> The third is then satisfied too.
+> $15\le5y^2\le150$ gives $3\le y^2\le30$, so $y=\pm2,\pm3,\pm4,\pm5$.
+> That is $8$ solutions.
+! Counting only positive $y$.
+@ m2009032-8|Sequences and series
+$m$ arithmetic means and three geometric means are placed between $3$ and $243$. The fourth arithmetic mean equals the second geometric mean. Find $m$.
+= 39
+~ Find the common ratio first, then the common difference.
+> $3r^4=243$ gives $r=3$, so the second geometric mean is $27$.
+> $3+4d=27$ gives $d=6$.
+> $243=3+(m+1)6$, so $m+1=40$ and $m=39$.
+! Using $m$ gaps instead of $m+1$.
+@ p2009032-1|Oscillations
+A block of mass $m$ on a light spring oscillates on a smooth table with amplitude $A$. As it passes the equilibrium position, half of it breaks off and the rest keeps moving with the same velocity. The new amplitude is $fA$. Find $f$.
+- $1$
+- $\sqrt2$
+- $\dfrac12$
+- $\dfrac{1}{\sqrt2}$
+= 4
+~ At equilibrium all the energy is kinetic, and the speed of the remaining part does not change.
+> Before: $\dfrac12mv^2=\dfrac12kA^2$.
+> After: $\dfrac12\cdot\dfrac m2v^2=\dfrac12kA'^2$.
+> $A'^2=\dfrac{A^2}{2}$, so $f=\dfrac{1}{\sqrt2}$.
+! Taking the amplitude as unchanged. The smaller mass has less kinetic energy at the same speed.
+@ p2009032-2|Dual nature of matter
+An X-ray source of wavelength $1$ nm and a source of visible light of wavelength $500$ nm both give out $200$ W. Find the ratio of the number of photons they emit per second, X-ray to visible.
+- $\dfrac{1}{500}$
+- $500$
+- $250$
+- $\dfrac{1}{250}$
+= 1
+~ The number per second is power divided by photon energy, $n=\dfrac{P\lambda}{hc}$.
+> At equal power $n\propto\lambda$.
+> The ratio is $\dfrac{1}{500}$.
+! Inverting it. X-ray photons carry more energy, so fewer are needed.
+@ p2009032-3|Semiconductors
+A photodiode can detect light of wavelength up to $400$ nm. Find its band gap. Take $h=6.63\times10^{-34}$ J s, $c=3\times10^8$ m/s and $e=1.6\times10^{-19}$ C.
+- $2.0$ eV
+- $1.5$ eV
+- $2.5$ eV
+- $3.1$ eV
+= 4
+~ The longest wavelength detected has photon energy equal to the band gap.
+> $E=\dfrac{6.63\times10^{-34}\times3\times10^8}{400\times10^{-9}}=4.97\times10^{-19}$ J.
+> In electron volts, $\dfrac{4.97}{1.6}=3.1$ eV.
+! Leaving the energy in joules.
+@ p2009032-4|Units and dimensions
+The solar constant is the energy that falls on unit area in unit time. What are its dimensions?
+- $[\mathrm{MLT^{-2}}]$
+- $[\mathrm{ML^0T^{-3}}]$
+- $[\mathrm{M^2L^0T^{-1}}]$
+- $[\mathrm{ML^2T^{-2}}]$
+= 2
+~ Divide the dimensions of energy by those of area and time.
+> $\dfrac{[\mathrm{ML^2T^{-2}}]}{[\mathrm{L^2}][\mathrm T]}=[\mathrm{MT^{-3}}]$.
+! Stopping at energy per area and missing the time.
+@ p2009032-5|Current electricity
+A $400\ \Omega$ and an $800\ \Omega$ resistor are in series across a $6$ V battery of negligible internal resistance. A voltmeter of resistance $10\ \mathrm{k\Omega}$ is joined across the $400\ \Omega$ resistor. What does it read?
+- $2.00$ V
+- $1.95$ V
+- $1.80$ V
+- $2.05$ V
+= 2
+~ The voltmeter is in parallel with the resistor and lowers the resistance there.
+> $\dfrac{400\times10000}{10400}=384.6\ \Omega$.
+> Reading $=6\times\dfrac{384.6}{384.6+800}=1.95$ V.
+! Treating the voltmeter as ideal, which gives $2$ V.
+@ p2009032-6|Conservation of momentum
+A $1.9$ kg block is at rest at the edge of a table $1$ m high. A $0.1$ kg bullet moving horizontally at $20$ m/s hits it and sticks. Find the kinetic energy of the two just before they hit the floor. Take $g=10\ \mathrm{m/s^2}$.
+- $20$ J
+- $19$ J
+- $21$ J
+- $23$ J
+= 3
+~ Use momentum for the collision, then energy for the fall.
+> $0.1\times20=2.0\,V$ gives $V=1$ m/s.
+> Kinetic energy just after the collision $=\dfrac12(2)(1)^2=1$ J.
+> The fall adds $mgh=2\times10\times1=20$ J, so the total is $21$ J.
+! Adding the bullet's full $20$ J of kinetic energy. Most of it is lost in the collision.
+@ p2009032-7|Kinetic theory
+Heating an ideal gas at constant pressure by $50\ ^\circ$C takes $160$ cal. Cooling the same gas at constant volume by $100\ ^\circ$C releases $240$ cal. How many degrees of freedom does each molecule have?
+- $6$
+- $5$
+- $3$
+- $7$
+= 1
+~ Find $\gamma$ from the two heats and use $\gamma=1+\dfrac2f$.
+> $nC_P=\dfrac{160}{50}=3.2$ and $nC_V=\dfrac{240}{100}=2.4$ cal/K.
+> $\gamma=\dfrac{3.2}{2.4}=\dfrac43$.
+> $\dfrac2f=\dfrac13$, so $f=6$.
+! Dividing $160$ by $240$ without using the different temperature changes.
+@ p2009032-8|Electrostatics
+Two concentric hollow metal spheres of radii $R$ and $4R$ carry charges $Q_1$ and $Q_2$, with equal surface charge densities. Find $V(R)-V(4R)$.
+- $\dfrac{3Q_1}{4\pi\varepsilon_0R}$
+- $\dfrac{3Q_1}{16\pi\varepsilon_0R}$
+- $\dfrac{3Q_2}{4\pi\varepsilon_0R}$
+- $\dfrac{Q_2}{4\pi\varepsilon_0R}$
+= 2
+~ The outer charge gives the same potential at both places, so it cancels.
+> $V(R)-V(4R)=\dfrac{Q_1}{4\pi\varepsilon_0}\left(\dfrac1R-\dfrac{1}{4R}\right)$.
+> This is $\dfrac{3Q_1}{16\pi\varepsilon_0R}$.
+! Bringing in $Q_2=16Q_1$. It has no effect on the difference.
+@ p2009032-9|Electromagnetic induction
+A wire of diameter $4$ mm, total length $30$ cm and resistivity $1.23\times10^{-8}\ \Omega$ m is bent into a closed square. It lies at right angles to a uniform magnetic field that changes at $0.032$ T/s. What current is induced, nearly?
+- $0.43$ A
+- $0.53$ A
+- $0.34$ A
+- $0.61$ A
+= 4
+~ Find the emf from the area of the square, and the resistance from the wire.
+> Side $=7.5$ cm, so the area is $5.625\times10^{-3}\ \mathrm{m^2}$ and the emf is $1.8\times10^{-4}$ V.
+> $R=\dfrac{1.23\times10^{-8}\times0.30}{\pi(2\times10^{-3})^2}=2.94\times10^{-4}\ \Omega$.
+> $I=\dfrac{1.8\times10^{-4}}{2.94\times10^{-4}}=0.61$ A.
+! Using the diameter as the radius of the wire.
+@ p2009032-10|Electrostatics
+$\mathrm{H^+}$ and $\mathrm{He^+}$ ions are accelerated from rest through the same potential difference. Find the ratio of their final speeds, H to He. Take their masses as $1$ u and $4$ u.
+- $1:2$
+- $2:1$
+- $4:1$
+- $1:4$
+= 2
+~ Both gain the same kinetic energy $eV$.
+> $v=\sqrt{\dfrac{2eV}{m}}$, so $v\propto\dfrac{1}{\sqrt m}$.
+> The ratio is $\sqrt{\dfrac41}=2$.
+! Giving $\mathrm{He^+}$ a charge of $2e$. It has lost only one electron.
+@ p2009032-11|Wave optics
+Two light waves of vacuum wavelength $\lambda$ start in phase. One goes through a path $L_1$ in a medium of index $n_1$, the other through $L_2$ in a medium of index $n_2$. What is their phase difference afterwards?
+- $\dfrac{2\pi}{\lambda}\left(\dfrac{L_2}{n_1}-\dfrac{L_1}{n_2}\right)$
+- $\dfrac{2\pi}{\lambda}(n_2L_1-n_1L_2)$
+- $\dfrac{2\pi}{\lambda}(n_1L_1-n_2L_2)$
+- $\dfrac{2\pi}{\lambda}\left(\dfrac{L_1}{n_1}-\dfrac{L_2}{n_2}\right)$
+= 3
+~ Phase depends on the optical path, which is the index times the length.
+> In a medium the wavelength is $\dfrac\lambda n$, so the phase gained is $\dfrac{2\pi nL}{\lambda}$.
+> The difference is $\dfrac{2\pi}{\lambda}(n_1L_1-n_2L_2)$.
+! Dividing by the index instead of multiplying.
+@ p2009032-12|Thermal properties
+A calorimeter of water equivalent $20$ g holds $180$ g of water at $25\ ^\circ$C. Steam at $100\ ^\circ$C is passed in until the temperature is $31\ ^\circ$C. Find the mass of steam, in grams, to the nearest integer. Take $L=540$ cal/g and the specific heat of water as $1$ cal/(g $^\circ$C).
+= 2
+~ The steam gives out latent heat and then cools as water.
+> Heat gained $=(180+20)(31-25)=1200$ cal.
+> Heat given by $m$ grams $=540m+69m=609m$.
+> $m=\dfrac{1200}{609}=1.97\approx2$ g.
+! Leaving out the heat given as the condensed water cools from $100\ ^\circ$C.
+@ p2009032-13|Moving charges and magnetism
+A galvanometer coil has $500$ turns of average area $3\times10^{-4}\ \mathrm{m^2}$. With a current of $0.5$ A, a torque of $1.5$ N m is needed to hold the coil parallel to a magnetic field. Find the field in tesla.
+= 20
+~ When the plane of the coil is parallel to the field, the torque has its greatest value $NIAB$.
+> $B=\dfrac{1.5}{500\times0.5\times3\times10^{-4}}=\dfrac{1.5}{0.075}=20$ T.
+! Putting $\sin0^\circ$ in the formula. The angle is measured from the normal to the coil, so it is $90^\circ$.
+@ p2009032-14|Ray optics
+An object is $30$ cm from a concave mirror and its real image is $10$ cm from the mirror. The object moves along the axis at $9$ cm/s. How fast is the image moving at that moment, in cm/s?
+= 1
+~ Differentiate the mirror formula.
+> $\dfrac1v+\dfrac1u=\dfrac1f$ gives $\dfrac{dv}{dt}=-\dfrac{v^2}{u^2}\cdot\dfrac{du}{dt}$.
+> The size is $\left(\dfrac{10}{30}\right)^2\times9=1$ cm/s.
+! Multiplying by the magnification once instead of twice, which gives $3$.
+@ c2009032-1|p-block elements
+What is the strength of "$5.6$ volume" hydrogen peroxide, of density $1$ g/mL, as mass percentage and molarity? Take its molar mass as $34$ g/mol.
+- $0.85$ and $0.5$
+- $1.7$ and $0.25$
+- $0.85$ and $0.25$
+- $1.7$ and $0.5$
+= 4
+~ "$5.6$ volume" means $1$ L of solution gives $5.6$ L of $\mathrm{O_2}$ at STP.
+> $\mathrm{2H_2O_2\to2H_2O+O_2}$, so $0.25$ mol of $\mathrm{O_2}$ comes from $0.5$ mol of $\mathrm{H_2O_2}$: $0.5$ M.
+> $0.5$ mol is $17$ g in $1000$ g of solution, which is $1.7\%$.
+! Using a $1:1$ ratio of $\mathrm{H_2O_2}$ to $\mathrm{O_2}$.
+@ c2009032-2|Periodic properties
+The first five ionisation enthalpies of an element are $800$, $2427$, $3658$, $25024$ and $32824$ kJ/mol. How many valence electrons does it have?
+- $3$
+- $4$
+- $2$
+- $5$
+= 1
+~ A very large jump shows where the inner shell begins.
+> The values rise steadily up to the third, then jump about seven times at the fourth.
+> So three electrons are in the outer shell. The element is boron.
+! Counting the electron after the jump as well.
+@ c2009032-3|Coordination compounds
+Find the d-electron configurations of the metal ions in $\mathrm{[Ru(en)_3]Cl_2}$ and $\mathrm{[Fe(H_2O)_6]Cl_2}$, in order.
+- $t_{2g}^4e_g^2$ and $t_{2g}^6e_g^0$
+- $t_{2g}^6e_g^0$ and $t_{2g}^6e_g^0$
+- $t_{2g}^6e_g^0$ and $t_{2g}^4e_g^2$
+- $t_{2g}^4e_g^2$ and $t_{2g}^4e_g^2$
+= 3
+~ Both ions are $d^6$; the field strength decides the pairing.
+> Ruthenium is a $4d$ metal with a large splitting, and en is a fairly strong ligand. So $\mathrm{Ru^{2+}}$ is low spin: $t_{2g}^6e_g^0$.
+> Water is a weak ligand, so $\mathrm{Fe^{2+}}$ is high spin: $t_{2g}^4e_g^2$.
+! Treating all $d^6$ ions alike.
+@ c2009032-4|Aldehydes and ketones
+Arrange these in increasing order of reactivity towards nucleophilic addition: propanal, benzaldehyde, propanone, butanone.
+- Propanal < propanone < butanone < benzaldehyde
+- Butanone < propanone < benzaldehyde < propanal
+- Benzaldehyde < butanone < propanone < propanal
+- Benzaldehyde < propanal < propanone < butanone
+= 2
+~ Bulky and electron-giving groups on the carbonyl carbon slow the addition.
+> Ketones have two alkyl groups, so they react more slowly than aldehydes. Butanone is more crowded than propanone.
+> In benzaldehyde the ring gives electrons by resonance, so it is less reactive than propanal.
+> The order is butanone < propanone < benzaldehyde < propanal.
+! Placing benzaldehyde below the ketones.
+@ c2009032-5|Coordination compounds
+A complex A of composition $\mathrm{H_{12}O_6Cl_3Cr}$ loses $13.5\%$ of its mass when treated with concentrated $\mathrm{H_2SO_4}$. What is A? Take Cr $52$, Cl $35$.
+- $\mathrm{[Cr(H_2O)_6]Cl_3}$
+- $\mathrm{[Cr(H_2O)_5Cl]Cl_2\cdot H_2O}$
+- $\mathrm{[Cr(H_2O)_3Cl_3]\cdot3H_2O}$
+- $\mathrm{[Cr(H_2O)_4Cl_2]Cl\cdot2H_2O}$
+= 4
+~ The acid removes only water that is outside the coordination sphere.
+> The molar mass is $52+105+12+96=265$ g/mol.
+> The loss is $0.135\times265=35.8$ g, which is $2$ mol of water.
+> So A is $\mathrm{[Cr(H_2O)_4Cl_2]Cl\cdot2H_2O}$.
+! Thinking that the coordinated water is removed as well.
+@ c2009032-6|Electrochemistry
+Acidified dichromate is electrolysed for $8$ min with a current of $2$ A: $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$. The $\mathrm{Cr^{3+}}$ obtained is $0.104$ g. Find the percentage efficiency. Take $F=96000$ C and Cr $52$.
+= 60
+~ Compare the charge actually used with the charge passed.
+> Charge passed $=2\times8\times60=960$ C, which is $0.01$ mol of electrons.
+> $\mathrm{Cr^{3+}}$ formed $=\dfrac{0.104}{52}=0.002$ mol, and each needs $3$ electrons: $0.006$ mol.
+> Efficiency $=\dfrac{0.006}{0.01}\times100=60\%$.
+! Using $6$ electrons for each $\mathrm{Cr^{3+}}$. Six electrons give two of them.
+@ c2009032-7|p-block elements
+What volume, in mL, of $0.1$ N $\mathrm{NaOH}$ neutralises $10$ mL of $0.1$ N phosphinic acid?
+= 10
+~ In terms of normality, $N_1V_1=N_2V_2$ whatever the basicity is.
+> $0.1\times V=0.1\times10$, so $V=10$ mL.
+> Phosphinic acid $\mathrm{H_3PO_2}$ is monobasic, so its normality equals its molarity.
+! Multiplying by three because the formula has three hydrogens.
+@ c2009032-8|Solutions
+$250\ \mathrm{cm^3}$ of a solution with $0.73$ g of protein A has the same osmotic pressure as $1$ L of a solution with $1.65$ g of protein B, at $298$ K. The ratio of the molar masses, A to B, is $x\times10^{-2}$. Find $x$ to the nearest integer.
+= 177
+~ Equal osmotic pressure at the same temperature means equal molar concentration.
+> $\dfrac{0.73}{0.250\,M_A}=\dfrac{1.65}{1\times M_B}$.
+> $\dfrac{M_A}{M_B}=\dfrac{2.92}{1.65}=1.77=177\times10^{-2}$.
+! Comparing the masses without the volumes.
+@ c2009032-9|Mole concept
+There are $6.023\times10^{22}$ molecules in $10$ g of a substance $x$. A solution has $5$ g of $x$ in $2$ L. Its molarity is $y\times10^{-3}$ M. Find $y$.
+= 25
+~ Find the molar mass from the number of molecules.
+> $6.023\times10^{22}$ molecules is $0.1$ mol, so the molar mass is $100$ g/mol.
+> $5$ g is $0.05$ mol, and $\dfrac{0.05}{2}=0.025$ M $=25\times10^{-3}$ M.
+! Forgetting to divide by the volume of $2$ L.
