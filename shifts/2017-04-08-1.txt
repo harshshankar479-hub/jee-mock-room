@@ -1,0 +1,701 @@
+# JEE Main 2017 · 8 Apr, Shift 1
+@ p1704081-1|Units and dimensions
+If time $T$, velocity $C$ and angular momentum $h$ are taken as fundamental in place of mass, length and time, the dimensions of mass are
+- $[T^{-1}C^{-2}h]$
+- $[T^{-1}C^2h]$
+- $[T^{-1}C^{-2}h^{-1}]$
+- $[TC^{-2}h]$
+= 1
+~ Energy links them: $E = mC^2$, and angular momentum over time is also an energy.
+> $[mC^2] = [hT^{-1}]$.
+> $[m] = [T^{-1}C^{-2}h]$.
+! Taking angular momentum as having the dimensions of energy.
+@ p1704081-2|Oscillations
+A $1$ kg block on one spring oscillates at $1$ Hz on a smooth table. Two such springs, side by side, are attached to an $8$ kg block on the same table. The frequency of the $8$ kg block is
+- $\dfrac14$ Hz
+- $\dfrac1{2\sqrt2}$ Hz
+- $\dfrac12$ Hz
+- $2$ Hz
+= 3
+~ $f = \dfrac1{2\pi}\sqrt{\dfrac km}$, and springs in parallel add.
+> New constant: $2k$. New mass: $8m$.
+> $\dfrac{f'}f = \sqrt{\dfrac28} = \dfrac12$.
+! Taking the two springs as in series.
+@ p1704081-3|Work, energy and power
+An object is dropped from a height $h$ and loses half of its kinetic energy each time it hits the ground. The total distance it covers before it comes to rest is
+- $3h$
+- $2h$
+- $\dfrac52h$
+- $\dfrac83h$
+= 1
+~ Each rise is half of the one before, as the height goes with the energy.
+> After the first fall the heights are $\dfrac h2, \dfrac h4, \dots$, each covered twice.
+> $h+2\left(\dfrac h2+\dfrac h4+\dots\right) = h+2h = 3h$.
+! Counting each bounce only once, which gives $2h$.
+@ p1704081-4|Rotational motion
+A uniform plate in the shape of an equilateral triangle has moment of inertia $I_0$ about the axis through its centre at right angles to it. The triangle formed by joining the midpoints of its sides is cut out. For the same axis the rest has moment of inertia
+- $\dfrac34I_0$
+- $\dfrac78I_0$
+- $\dfrac{15}{16}I_0$
+- $\dfrac{31}{32}I_0$
+= 3
+~ For similar plates of one material $I\propto\text{mass}\times\text{side}^2$, which is $\text{side}^4$.
+> The piece cut out has half the side and the same centre, so its moment is $\dfrac{I_0}{16}$.
+> What is left: $\dfrac{15}{16}I_0$.
+! Using the ratio of masses only, which gives $\dfrac34I_0$.
+@ p1704081-5|Heat transfer
+A $0.20$ kg aluminium sphere at $150$ degrees Celsius is dropped into $150$ cc of water at $27$ degrees in a calorimeter of water equivalent $0.025$ kg. The final temperature is $40$ degrees. With $1$ cal $= 4.2$ J, the specific heat of aluminium in J/(kg K) is about
+- $378$
+- $315$
+- $476$
+- $434$
+= 4
+~ Heat lost by the sphere equals the heat gained by the water and calorimeter.
+> Gained: $(150+25)\times13 = 2275$ cal $= 9555$ J.
+> $0.20\times s\times110 = 9555$ gives $s = 434$.
+! Leaving out the calorimeter.
+@ p1704081-6|Thermal properties
+A compressive force $F$ acts on the ends of a long thin steel rod while it is heated by $\Delta T$, and its length does not change. For a rod of length $l$, area $A$, Young's modulus $Y$ and expansion coefficient $\alpha$, $F$ equals
+- $lA^2Y\alpha\Delta T$
+- $AY\alpha\Delta T$
+- $\dfrac{AY}{\alpha\Delta T}$
+- $lAY\alpha\Delta T$
+= 2
+~ The strain from the force cancels the thermal strain.
+> Thermal strain: $\alpha\Delta T$.
+> Stress: $Y\alpha\Delta T$, so $F = AY\alpha\Delta T$.
+! Keeping the length, which cancels.
+@ p1704081-7|Kinetic theory
+The molecules of an ideal gas have $5$ degrees of freedom. The ratio $\dfrac{C_p}{C_v}$ is
+- $\dfrac53$
+- $\dfrac43$
+- $\dfrac65$
+- $\dfrac75$
+= 4
+~ $\gamma = 1+\dfrac2f$.
+> $1+\dfrac25 = \dfrac75$.
+! Using $f = 3$, for a monatomic gas.
+@ p1704081-8|Oscillations
+In a simple harmonic motion the greatest acceleration is $10\ \mathrm{s^{-1}}$ times the greatest speed. At $t = 0$ the displacement is $5$ m and the motion is $x = A\sin\left(\omega t+\dfrac\pi4\right)$. The greatest acceleration in $\mathrm{m/s^2}$ is
+- $500$
+- $500\sqrt2$
+- $750\sqrt2$
+- $250\sqrt2$
+= 2
+~ $\dfrac{A\omega^2}{A\omega} = \omega$.
+> $\omega = 10$ rad/s.
+> $5 = A\sin45^\circ$ gives $A = 5\sqrt2$ m.
+> $A\omega^2 = 500\sqrt2$.
+! Taking $5$ m as the amplitude.
+@ p1704081-9|Waves and sound
+Two wires of equal length and equal radius, with densities $\rho_1$ and $\rho_2 = 4\rho_1$, are joined and stretched between two bridges. The joint is at the midpoint and is a node when the wire vibrates. The numbers of antinodes in the first and the second wire are in the ratio
+- $1 : 1$
+- $1 : 2$
+- $1 : 3$
+- $4 : 1$
+= 2
+~ Both halves have the same tension and the same frequency.
+> $v = \sqrt{\dfrac T{\rho\pi r^2}}$, so the speed in the denser wire is half.
+> Its wavelength is half as long, so it has twice as many loops: $1 : 2$.
+! Using the ratio of densities and not its square root.
+@ p1704081-10|Electrostatics
+In a uniform electric field the potential on a small sphere centred at $P$ varies between $589.0$ V and $589.8$ V. The potential at the point of the sphere whose radius vector makes $60^\circ$ with the field is
+- $589.5$ V
+- $589.2$ V
+- $589.4$ V
+- $589.6$ V
+= 2
+~ The potential falls along the field: $V = V_P-Er\cos\theta$.
+> $V_P = 589.4$ V and $Er = 0.4$ V.
+> $V = 589.4-0.4\times\dfrac12 = 589.2$ V.
+! Adding the term, as if the potential rose along the field.
+@ p1704081-11|Electrostatics
+A metal sphere with a charge of $4\ \mu$C stores $4.5$ J in its electric field. With $\dfrac1{4\pi\varepsilon_0} = 9\times10^9\ \mathrm{N\,m^2/C^2}$, its radius is
+- $20$ mm
+- $32$ mm
+- $28$ mm
+- $16$ mm
+= 4
+~ $U = \dfrac{kQ^2}{2R}$.
+> $R = \dfrac{9\times10^9\times16\times10^{-12}}{2\times4.5} = 0.016$ m.
+! Leaving out the factor $2$, which gives $32$ mm.
+@ p1704081-12|Moving charges and magnetism
+In a region with $\vec B = B_0(\hat i+2\hat j-4\hat k)$ a charge moving with $\vec v = v_0(3\hat i-\hat j+2\hat k)$ feels no net force. The electric field is
+- $-v_0B_0(3\hat i-2\hat j-4\hat k)$
+- $-v_0B_0(\hat i+\hat j+7\hat k)$
+- $v_0B_0(14\hat j+7\hat k)$
+- $-v_0B_0(14\hat j+7\hat k)$
+= 4
+~ $\vec E+\vec v\times\vec B = \vec0$.
+> $(3, -1, 2)\times(1, 2, -4) = (4-4,\ 2+12,\ 6+1) = (0, 14, 7)$.
+> $\vec E = -v_0B_0(14\hat j+7\hat k)$.
+! Forgetting the minus sign.
+@ p1704081-13|Rotational motion
+A string is wound on the rim of a uniform disc of mass $M$ and radius $R$ that can turn freely about its fixed axis. A body of mass $m$ hangs from the string and is let go. Its acceleration is
+- $\dfrac{2mg}{2m+M}$
+- $\dfrac{2Mg}{2m+M}$
+- $\dfrac{2mg}{2M+m}$
+- $\dfrac{2Mg}{2M+m}$
+= 1
+~ The disc acts like an extra mass of $\dfrac I{R^2} = \dfrac M2$.
+> $mg-T = ma$ and $TR = \dfrac12MR^2\cdot\dfrac aR$, so $T = \dfrac{Ma}2$.
+> $a = \dfrac{mg}{m+M/2} = \dfrac{2mg}{2m+M}$.
+! Putting $T = mg$.
+@ p1704081-14|Semiconductors
+A semiconductor has $5\times10^{18}$ electrons and $5\times10^{19}$ holes per $\mathrm{m^3}$. The mobilities are $2.0$ and $0.01\ \mathrm{m^2V^{-1}s^{-1}}$. Its conductivity in $(\mathrm{\Omega\,m})^{-1}$ is about
+- $1.20$
+- $1.68$
+- $0.59$
+- $1.83$
+= 2
+~ $\sigma = e(n_e\mu_e+n_h\mu_h)$.
+> $n_e\mu_e = 10^{19}$ and $n_h\mu_h = 5\times10^{17}$.
+> $1.6\times10^{-19}\times1.05\times10^{19} = 1.68$.
+! Swapping the two mobilities.
+@ p1704081-15|Electromagnetic induction
+A tiny loop of radius $a$ lies at the centre of a much larger loop of radius $b$ in the same plane. The large loop carries $I = I_0\cos\omega t$. The emf induced in the small loop is about
+- $\dfrac{\pi\mu_0I_0}2\cdot\dfrac{b^2}a\,\omega\cos\omega t$
+- $\dfrac{\pi\mu_0I_0}2\cdot\dfrac{a^2}b\,\omega\cos\omega t$
+- $\pi\mu_0I_0\cdot\dfrac{a^2}b\,\omega\sin\omega t$
+- $\dfrac{\pi\mu_0I_0}2\cdot\dfrac{a^2}b\,\omega\sin\omega t$
+= 4
+~ Take the field at the centre of the large loop as uniform over the small one.
+> $\phi = \dfrac{\mu_0I}{2b}\pi a^2$.
+> $-\dfrac{d\phi}{dt} = \dfrac{\pi\mu_0I_0}2\cdot\dfrac{a^2}b\,\omega\sin\omega t$.
+! Leaving the cosine after differentiating.
+@ p1704081-16|Electromagnetic waves
+A plane electromagnetic wave in vacuum has $\vec B = B_0\sin(kx+\omega t)\,\hat j$. With $c$ the speed of light, $\vec E$ is
+- $B_0c\sin(kx+\omega t)\,\hat k$
+- $-B_0c\sin(kx+\omega t)\,\hat k$
+- $\dfrac{B_0}c\sin(kx+\omega t)\,\hat k$
+- $B_0c\sin(kx-\omega t)\,\hat k$
+= 1
+~ $E_0 = cB_0$, and $\vec E\times\vec B$ is along the direction of travel.
+> The phase $kx+\omega t$ means travel along $-x$.
+> $\hat k\times\hat j = -\hat i$, so $\vec E$ is along $+\hat k$.
+! Taking the direction of travel as $+x$.
+@ p1704081-17|Ray optics
+Light goes from a denser to a rarer medium at an angle of incidence $A$, and the reflected and refracted rays are at right angles. If $\theta_C$ is the critical angle, $A$ equals
+- $\tan^{-1}(\sin\theta_C)$
+- $\sin^{-1}(\tan\theta_C)$
+- $\cos^{-1}(\sin\theta_C)$
+- $\tan^{-1}\left(\dfrac1{\sin\theta_C}\right)$
+= 1
+~ The angle of refraction is $90^\circ-A$.
+> Snell's law: $n\sin A = \sin(90^\circ-A) = \cos A$, so $\tan A = \dfrac1n$.
+> $\sin\theta_C = \dfrac1n$, so $A = \tan^{-1}(\sin\theta_C)$.
+! Writing $\tan A = n$, which is for light going into the denser medium.
+@ p1704081-18|Wave optics
+In single slit diffraction on a screen $1$ m away the second and fourth minima are at $3$ cm and $6$ cm from the centre. The width of the central maximum, between the first minima on either side, is
+- $1.5$ cm
+- $3.0$ cm
+- $4.5$ cm
+- $6.0$ cm
+= 2
+~ For small angles the minima are equally spaced at $\dfrac{\lambda D}b$.
+> $\dfrac{6-3}2 = 1.5$ cm, so the first minimum is at $1.5$ cm.
+> The central maximum is $2\times1.5 = 3.0$ cm wide.
+! Giving half of the width.
+@ p1704081-19|Dual nature of matter
+Light of frequency $n$ ejects photoelectrons of greatest speed $v$ from a metal. With frequency $3n$ the greatest speed is
+- equal to $\sqrt3v$
+- more than $\sqrt3v$
+- less than $\sqrt3v$
+- equal to $v$
+= 2
+~ Compare the two energy equations.
+> $\dfrac12mv^2 = hn-\phi$.
+> $\dfrac12mv'^2 = 3hn-\phi = 3\left(\dfrac12mv^2\right)+2\phi$.
+> This is more than $3$ times the first, so $v' > \sqrt3v$.
+! Leaving out the work function, which gives $\sqrt3v$.
+@ p1704081-20|Atoms and nuclei
+In Bohr's theory the average magnetic field at the nucleus due to the electron in the $n$th orbit is proportional to
+- $n^{-5}$
+- $n^{-4}$
+- $n^{-3}$
+- $n^{-2}$
+= 1
+~ The electron is a current loop: $B = \dfrac{\mu_0ev}{4\pi r^2}$.
+> $v\propto n^{-1}$ and $r\propto n^2$.
+> $B\propto\dfrac{n^{-1}}{n^4} = n^{-5}$.
+! Using $B\propto\dfrac vr$, which gives $n^{-3}$.
+@ p1704081-21|Atoms and nuclei
+Two deuterons fuse into a helium nucleus. The binding energies per nucleon are $1.1$ MeV for the deuteron and $7.0$ MeV for helium. The energy given out is
+- $5.9$ MeV
+- $23.6$ MeV
+- $26.9$ MeV
+- $32.4$ MeV
+= 2
+~ The energy given out is the gain in total binding energy.
+> Helium: $4\times7.0 = 28$ MeV. Two deuterons: $4\times1.1 = 4.4$ MeV.
+> $28-4.4 = 23.6$ MeV.
+! Counting only one deuteron or using the values per nucleon.
+@ p1704081-22|Circular motion
+How fast, in rad/s, would the Earth have to turn for a person at the equator to weigh $\dfrac34$ of what they would on a non-rotating Earth? ($R = 6400$ km, $g = 10\ \mathrm{m/s^2}$.)
+- $0.28\times10^{-3}$
+- $0.63\times10^{-3}$
+- $0.83\times10^{-3}$
+- $1.1\times10^{-3}$
+= 2
+~ At the equator the apparent value is $g-\omega^2R$.
+> $\omega^2R = \dfrac g4$.
+> $\omega = \sqrt{\dfrac{10}{4\times6.4\times10^6}} = 6.25\times10^{-4}$ rad/s.
+! Setting $\omega^2R = \dfrac34g$.
+@ c1704081-1|Mole concept
+Excess NaOH added to $100$ mL of $\mathrm{FeCl_3}$ solution gives $2.14$ g of $\mathrm{Fe(OH)_3}$. (Fe $= 56$.) The molarity of the $\mathrm{FeCl_3}$ solution is
+- $0.2$ M
+- $0.3$ M
+- $0.6$ M
+- $1.8$ M
+= 1
+~ Each mole of $\mathrm{FeCl_3}$ gives one mole of $\mathrm{Fe(OH)_3}$.
+> $M(\mathrm{Fe(OH)_3}) = 56+51 = 107$, so $2.14$ g is $0.02$ mol.
+> $\dfrac{0.02}{0.1} = 0.2$ M.
+! Multiplying by $3$ for the three hydroxide ions.
+@ c1704081-2|Chemical thermodynamics
+For $\mathrm{A(g)\to A(l)}$, $\Delta H = -3RT$ per mole, with A(g) ideal. Which is right?
+- $\Delta H = \Delta U$
+- $|\Delta H| > |\Delta U|$
+- $|\Delta H| < |\Delta U|$
+- $\Delta U = 0$
+= 2
+~ $\Delta H = \Delta U+\Delta n_gRT$.
+> $\Delta n_g = -1$, so $\Delta U = -3RT+RT = -2RT$.
+> $3RT > 2RT$ in size.
+! Comparing the signed values. $-3RT$ is less than $-2RT$, but its size is larger.
+@ c1704081-3|Electrochemistry
+Given $E^\circ(\mathrm{Fe^{2+}/Fe}) = -0.47$ V and $E^\circ(\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77$ V, $E^\circ(\mathrm{Fe^{3+}/Fe})$ is
+- $-0.057$ V
+- $+0.057$ V
+- $+0.30$ V
+- $-0.30$ V
+= 1
+~ Add the values of $nE^\circ$.
+> $1\times0.77+2\times(-0.47) = -0.17$.
+> $E^\circ = \dfrac{-0.17}3 = -0.057$ V.
+! Adding the two potentials directly, which gives $+0.30$ V.
+@ c1704081-4|Atomic structure
+The shortest wavelength of the Lyman series of hydrogen is $A$. The longest wavelength of the Paschen series of $\mathrm{He^+}$ is
+- $\dfrac{5A}9$
+- $\dfrac{9A}5$
+- $\dfrac{36A}5$
+- $\dfrac{36A}7$
+= 4
+~ $\dfrac1\lambda = RZ^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Lyman limit of H: $\dfrac1A = R$.
+> Longest Paschen line: $n = 4\to3$, $\dfrac1\lambda = \dfrac4A\left(\dfrac19-\dfrac1{16}\right) = \dfrac7{36A}$.
+! Forgetting $Z^2 = 4$.
+@ c1704081-5|Solutions
+$5$ g of $\mathrm{Na_2SO_4}$ $(M = 142)$ in $x$ g of water lowers the freezing point by $3.82$ K. It is $81.5\%$ ionised, and $K_f = 1.86\ \mathrm{K\,kg\,mol^{-1}}$. Then $x$ is about
+- $25$
+- $45$
+- $65$
+- $85$
+= 2
+~ $\Delta T_f = iK_fm$ with $i = 1+2\alpha$.
+> $i = 1+2(0.815) = 2.63$.
+> $m = \dfrac{3.82}{2.63\times1.86} = 0.781$ mol/kg.
+> $x = \dfrac{5/142}{0.781}\times1000 = 45$ g.
+! Using $i = 1+\alpha$, as for a salt with two ions.
+@ c1704081-6|Equilibrium
+A buffer of pH $6$ is made from a weak acid with $K_a = 10^{-5}$ and its salt. The ratio [salt] : [acid] must be
+- $1 : 10$
+- $10 : 1$
+- $4 : 5$
+- $5 : 4$
+= 2
+~ $\mathrm{pH} = pK_a+\log\dfrac{[\text{salt}]}{[\text{acid}]}$.
+> $6 = 5+\log\dfrac{[\text{salt}]}{[\text{acid}]}$.
+> The ratio is $10$.
+! Turning the ratio upside down.
+@ c1704081-7|Chemical kinetics
+The rate of reaction A doubles when the temperature goes from $300$ K to $310$ K. Reaction B has twice the activation energy of A. From $300$ K, by how much must the temperature rise to double the rate of B?
+- $2.45$ K
+- $4.92$ K
+- $9.84$ K
+- $19.67$ K
+= 2
+~ The same factor means the same $E_a\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$.
+> $\dfrac1{300}-\dfrac1{T_2} = \dfrac12\left(\dfrac1{300}-\dfrac1{310}\right) = 5.38\times10^{-5}$.
+> $T_2 = 304.92$ K, a rise of $4.92$ K.
+! Thinking that a larger activation energy needs a larger rise.
+@ c1704081-8|Chemical thermodynamics
+One mole of water at $5$ degrees Celsius is turned into ice at $-5$ degrees. The enthalpy of fusion at $0$ degrees is $6$ kJ/mol, and $C_p$ is $75.3$ for water and $36.8\ \mathrm{J\,mol^{-1}K^{-1}}$ for ice. $\Delta H$ is
+- $5.44$ kJ/mol
+- $-5.81$ kJ/mol
+- $-6.00$ kJ/mol
+- $-6.56$ kJ/mol
+= 4
+~ Split the change into cooling the water, freezing it and cooling the ice.
+> $-75.3\times5 = -376.5$ J, then $-6000$ J, then $-36.8\times5 = -184$ J.
+> Total: $-6.56$ kJ.
+! Taking the cooling steps as positive.
+@ c1704081-9|Chemical bonding
+Which molecule is paramagnetic?
+- CO
+- $\mathrm{O_3}$
+- $\mathrm{N_2}$
+- NO
+= 4
+~ A molecule with an odd number of electrons must have an unpaired one.
+> NO has $7+8 = 15$ electrons.
+> The other three have even numbers, all paired.
+! Choosing $\mathrm{O_3}$ by comparing it with $\mathrm{O_2}$.
+@ c1704081-10|Redox reactions
+In which pair is the metal in its highest possible oxidation state in both species?
+- $[\mathrm{Fe(CN)_6}]^{3-}$ and $[\mathrm{Cu(CN)_4}]^{2-}$
+- $[\mathrm{NiCl_4}]^{2-}$ and $[\mathrm{CoCl_4}]^{2-}$
+- $\mathrm{CrO_2Cl_2}$ and $\mathrm{MnO_4^-}$
+- $[\mathrm{FeCl_4}]^-$ and $\mathrm{Co_2O_3}$
+= 3
+~ The highest state of Cr and Mn equals their group number.
+> Cr is $+6$ in $\mathrm{CrO_2Cl_2}$, and Mn is $+7$ in $\mathrm{MnO_4^-}$.
+> Iron, nickel and cobalt can go above the states shown in the other pairs.
+! Choosing the species with the largest charge.
+@ c1704081-11|Chemical bonding
+Which species is not $sp^3d^2$ hybridised?
+- $\mathrm{SF_6}$
+- $\mathrm{BrF_5}$
+- $[\mathrm{CrF_6}]^{3-}$
+- $\mathrm{PF_5}$
+= 4
+~ Count the electron pairs or ligands around the central atom. $sp^3d^2$ and $d^2sp^3$ both need six.
+> $\mathrm{PF_5}$ has only five pairs: $sp^3d$.
+> $\mathrm{BrF_5}$ has five bonds and a lone pair, so six pairs.
+! Treating $\mathrm{BrF_5}$ like $\mathrm{PF_5}$ because both have five bonds.
+@ c1704081-12|Periodic properties
+The first three ionisation enthalpies, in kJ/mol, are $899, 1757, 14847$ for A and $737, 1450, 7731$ for B. Which is right?
+- Both are in group 1, and A is above B
+- Both are in group 1, and B is above A
+- Both are in group 2, and A is above B
+- Both are in group 2, and B is above A
+= 3
+~ The big jump shows how many electrons are in the outer shell.
+> The jump comes after the second electron in both, so both are in group 2.
+> Values fall down a group, so A is above B. They are Be and Mg.
+! Counting the jump after the first value.
+@ c1704081-13|Periodic properties
+$E^\circ$ in volts: $\mathrm{Al^{3+}/Al} = -1.66$, $\mathrm{Al^+/Al} = +0.55$, $\mathrm{Tl^{3+}/Tl} = +1.26$, $\mathrm{Tl^+/Tl} = -0.34$. Which is right?
+- $\mathrm{Al^+}$ is more stable than $\mathrm{Al^{3+}}$
+- $\mathrm{Tl^+}$ is more stable than $\mathrm{Al^+}$
+- $\mathrm{Tl^{3+}}$ is more stable than $\mathrm{Al^{3+}}$
+- $\mathrm{Tl^{3+}}$ is more stable than $\mathrm{Tl^+}$
+= 2
+~ The more positive the potential, the more easily the ion is reduced to the metal.
+> $\mathrm{Al^+}$ $(+0.55)$ is reduced more easily than $\mathrm{Tl^+}$ $(-0.34)$.
+> $\mathrm{Tl^{3+}}$ is a strong oxidising agent because of the inert pair effect, while $\mathrm{Al^{3+}}$ is very stable.
+! Reading a positive value as a sign of a stable ion.
+@ c1704081-14|s-block elements
+A metal M burns in nitrogen to give $\mathrm{M_3N}$. This reacts with water and gives a gas B, which turns aqueous $\mathrm{CuSO_4}$ deep blue. M and B are
+- Li and $\mathrm{NH_3}$
+- Ba and $\mathrm{N_2}$
+- Na and $\mathrm{NH_3}$
+- Al and $\mathrm{N_2}$
+= 1
+~ Lithium is the only alkali metal that reacts directly with nitrogen.
+> $\mathrm{6Li+N_2\to2Li_3N}$ and $\mathrm{Li_3N+3H_2O\to3LiOH+NH_3}$.
+> Ammonia forms $[\mathrm{Cu(NH_3)_4}]^{2+}$, which is deep blue.
+! Choosing sodium, which does not burn in nitrogen.
+@ c1704081-15|d- and f-block elements
+A group IV cation gives a precipitate with $\mathrm{H_2S}$ that dissolves in dilute HCl, a white precipitate with a little NaOH, and a bluish white one with $\mathrm{K_4[Fe(CN)_6]}$. It is
+- $\mathrm{Co^{2+}}$
+- $\mathrm{Ni^{2+}}$
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{Zn^{2+}}$
+= 4
+~ White precipitates point to an ion with a full $d$ shell.
+> ZnS is white and dissolves in dilute HCl. $\mathrm{Zn(OH)_2}$ is white.
+> $\mathrm{Zn_2[Fe(CN)_6]}$ is bluish white.
+> CoS and NiS are black and do not dissolve easily in dilute HCl.
+! Choosing $\mathrm{Mn^{2+}}$, whose hydroxide is white at first but turns brown in air.
+@ c1704081-16|Biomolecules
+Which is an essential amino acid?
+- glycine
+- alanine
+- serine
+- valine
+= 4
+~ An essential amino acid cannot be made in the body and must come from food.
+> Valine is one of them, with leucine, isoleucine, lysine and some others.
+> Glycine, alanine and serine are made in the body.
+! Thinking that the simplest amino acids are the essential ones.
+@ c1704081-17|Aromatic compounds
+Which compound does not take part in a Friedel–Crafts reaction with benzene?
+- allyl chloride
+- benzyl chloride
+- vinyl chloride
+- benzoyl chloride
+= 3
+~ The halide must be able to form a carbocation or an acylium ion.
+> In vinyl chloride the C–Cl bond has some double bond character, and the vinyl cation is very unstable.
+> Allyl, benzyl and benzoyl chlorides give cations stabilised by resonance.
+! Mixing up vinyl and allyl chloride.
+@ m1704081-1|Functions
+If $f(x) = 2^{10}x+1$, $g(x) = 3^{10}x-1$ and $(f\circ g)(x) = x$, then $x$ is
+- $\dfrac{3^{10}-1}{3^{10}-2^{-10}}$
+- $\dfrac{2^{10}-1}{2^{10}-3^{-10}}$
+- $\dfrac{1-3^{-10}}{2^{10}-3^{-10}}$
+- $\dfrac{1-2^{-10}}{3^{10}-2^{-10}}$
+= 4
+~ Put $g(x)$ into $f$ and solve the linear equation.
+> $2^{10}(3^{10}x-1)+1 = x$.
+> $x = \dfrac{2^{10}-1}{2^{10}3^{10}-1}$. Divide top and bottom by $2^{10}$.
+! Finding $g(f(x))$ in place of $f(g(x))$.
+@ m1704081-2|Quadratic equations
+$p(x)$ is a quadratic with $p(0) = 1$. It leaves the remainder $4$ on division by $x-1$ and $6$ on division by $x+1$. Then
+- $p(2) = 19$
+- $p(-2) = 11$
+- $p(2) = 15$
+- $p(-2) = 15$
+= 3
+~ By the remainder theorem $p(1) = 4$ and $p(-1) = 6$.
+> $a+b = 3$ and $a-b = 5$, so $a = 4$ and $b = -1$.
+> $p(x) = 4x^2-x+1$: $p(2) = 15$ and $p(-2) = 19$.
+! Swapping $p(2)$ and $p(-2)$.
+@ m1704081-3|Complex numbers
+The equation $2|z+3i|-|z-i| = 0$ represents
+- a circle of radius $\dfrac83$
+- a circle of diameter $\dfrac{10}3$
+- an ellipse with major axis of length $\dfrac{16}3$
+- an ellipse with minor axis of length $\dfrac{16}9$
+= 1
+~ A fixed ratio of distances from two points, other than $1$, gives a circle.
+> $4[x^2+(y+3)^2] = x^2+(y-1)^2$ gives $3x^2+3y^2+26y+35 = 0$.
+> $r^2 = \left(\dfrac{13}3\right)^2-\dfrac{35}3 = \dfrac{64}9$.
+! Thinking of the sum of distances, which gives an ellipse.
+@ m1704081-4|Matrices and determinants
+For how many real $\lambda$ does the system $2x+4y-\lambda z = 0$, $4x+\lambda y+2z = 0$, $\lambda x+2y+2z = 0$ have infinitely many solutions?
+- $0$
+- $1$
+- $2$
+- $3$
+= 2
+~ The determinant of the coefficients must be zero.
+> It equals $\lambda^3+4\lambda-40$.
+> Its derivative $3\lambda^2+4$ is always positive, so it is zero exactly once.
+! Assuming that a cubic has three real roots.
+@ m1704081-5|Matrices and determinants
+$A$ is an invertible $3\times3$ matrix. Which is not always true?
+- $\mathrm{adj}(A) = |A|A^{-1}$
+- $\mathrm{adj}(\mathrm{adj}(A)) = |A|A$
+- $\mathrm{adj}(\mathrm{adj}(A)) = |A|^2(\mathrm{adj}(A))^{-1}$
+- $\mathrm{adj}(\mathrm{adj}(A)) = |A|(\mathrm{adj}(A))^{-1}$
+= 4
+~ Use $\mathrm{adj}(M) = |M|M^{-1}$ with $M = \mathrm{adj}(A)$.
+> $|\mathrm{adj}(A)| = |A|^2$ for a $3\times3$ matrix.
+> So $\mathrm{adj}(\mathrm{adj}(A)) = |A|^2(\mathrm{adj}(A))^{-1} = |A|^2\cdot\dfrac A{|A|} = |A|A$.
+! Taking $|\mathrm{adj}(A)|$ as $|A|$.
+@ m1704081-6|Permutations and combinations
+All the arrangements of the letters of QUEEN are listed as in a dictionary. The position of QUEEN is
+- $44$th
+- $45$th
+- $46$th
+- $47$th
+= 3
+~ Count the words that come before it, letter by letter. The order is E, E, N, Q, U.
+> Starting with E: $4! = 24$. With N: $\dfrac{4!}{2!} = 12$.
+> Starting with QE: $3! = 6$. With QN: $\dfrac{3!}{2!} = 3$.
+> QUEEN is the first word with QU: $24+12+6+3+1 = 46$.
+! Forgetting to divide by $2!$ when both E's are still to be placed.
+@ m1704081-7|Number theory
+The remainder when $27^{999}$ is divided by $7$ is
+- $1$
+- $2$
+- $3$
+- $6$
+= 4
+~ $27 = 28-1$.
+> $27^{999}$ leaves the same remainder as $(-1)^{999} = -1$.
+> $-1+7 = 6$.
+! Giving $1$ by missing that the power is odd.
+@ m1704081-8|Sequences and series
+For $a > b > 0$ the arithmetic mean of $a$ and $b$ is $5$ times their geometric mean. Then $\dfrac{a+b}{a-b}$ is
+- $\dfrac{\sqrt6}2$
+- $\dfrac{3\sqrt2}4$
+- $\dfrac{7\sqrt3}{12}$
+- $\dfrac{5\sqrt6}{12}$
+= 4
+~ $(a-b)^2 = (a+b)^2-4ab$.
+> $a+b = 10\sqrt{ab}$, so $a-b = \sqrt{96ab} = 4\sqrt6\sqrt{ab}$.
+> $\dfrac{10}{4\sqrt6} = \dfrac{5\sqrt6}{12}$.
+! Writing $a+b = 5\sqrt{ab}$.
+@ m1704081-9|Limits and continuity
+$\displaystyle\lim_{x\to3}\frac{\sqrt{3x}-3}{\sqrt{2x-4}-\sqrt2}$ equals
+- $\sqrt3$
+- $\dfrac1{\sqrt2}$
+- $\dfrac{\sqrt3}2$
+- $\dfrac1{2\sqrt2}$
+= 2
+~ Both parts tend to $0$, so multiply by the conjugates.
+> $\dfrac{3(x-3)}{\sqrt{3x}+3}\cdot\dfrac{\sqrt{2x-4}+\sqrt2}{2(x-3)}\to\dfrac36\cdot\dfrac{2\sqrt2}2$.
+> $= \dfrac{\sqrt2}2 = \dfrac1{\sqrt2}$.
+! Losing the factor $3$ or $2$ when factorising.
+@ m1704081-10|Differentiation
+If $y = \left(x+\sqrt{x^2-1}\right)^{15}+\left(x-\sqrt{x^2-1}\right)^{15}$, then $(x^2-1)\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx}$ equals
+- $125y$
+- $224y^2$
+- $225y^2$
+- $225y$
+= 4
+~ Each part, call it $u$, satisfies $\sqrt{x^2-1}\,u' = \pm15u$.
+> So $\sqrt{x^2-1}\,y' = 15(u_1-u_2)$.
+> Differentiate again and multiply by $\sqrt{x^2-1}$: $(x^2-1)y''+xy' = 225y$.
+! Stopping after one derivative, with $15$ in place of $225$.
+@ m1704081-11|Circles
+$P = (0, -2)$ and $Q$ is any point on $x^2+y^2-5x-y+5 = 0$. The greatest value of $PQ^2$ is
+- $\dfrac{25+\sqrt6}2$
+- $14+5\sqrt3$
+- $\dfrac{47+10\sqrt6}2$
+- $8+5\sqrt3$
+= 2
+~ The furthest point is at a distance $PC+r$, where $C$ is the centre.
+> $C = \left(\dfrac52, \dfrac12\right)$, $r^2 = \dfrac32$ and $PC = \dfrac5{\sqrt2}$.
+> $(PC+r)^2 = \dfrac{25}2+\dfrac32+2\cdot\dfrac5{\sqrt2}\cdot\sqrt{\dfrac32} = 14+5\sqrt3$.
+! Using $PC-r$, which gives the least distance.
+@ m1704081-12|Indefinite integration
+For $0 < x < \dfrac\pi2$, $\displaystyle\int\sqrt{1+2\cot x(\mathrm{cosec}\,x+\cot x)}\,dx$ equals
+- $2\log\left|\sin\dfrac x2\right|+C$
+- $4\log\left|\sin\dfrac x2\right|+C$
+- $2\log\left|\cos\dfrac x2\right|+C$
+- $4\log\left|\cos\dfrac x2\right|+C$
+= 1
+~ The expression under the root is a perfect square.
+> $1+\cot^2x+2\cot x\,\mathrm{cosec}\,x+\cot^2x = (\mathrm{cosec}\,x+\cot x)^2$.
+> $\mathrm{cosec}\,x+\cot x = \dfrac{1+\cos x}{\sin x} = \cot\dfrac x2$.
+> Its integral is $2\log\left|\sin\dfrac x2\right|+C$.
+! Forgetting the factor $2$ from $\dfrac x2$.
+@ m1704081-13|Definite integration
+$\displaystyle\int_{\pi/12}^{\pi/4}\frac{8\cos2x}{(\tan x+\cot x)^3}\,dx$ equals
+- $\dfrac{15}{128}$
+- $\dfrac{15}{64}$
+- $\dfrac{13}{32}$
+- $\dfrac{13}{256}$
+= 1
+~ $\tan x+\cot x = \dfrac2{\sin2x}$.
+> The integral becomes $\displaystyle\int\cos2x\sin^32x\,dx = \frac{\sin^42x}8$.
+> From $\dfrac\pi{12}$ to $\dfrac\pi4$: $\dfrac18\left(1-\dfrac1{16}\right) = \dfrac{15}{128}$.
+! Leaving out the $\dfrac12$ from $2x$.
+@ m1704081-14|Area under curves
+The area of the smaller region enclosed by $x^2+y^2 = 4$ and $y^2 = 3x$ is
+- $\dfrac1{2\sqrt3}+\dfrac\pi3$
+- $\dfrac1{\sqrt3}+\dfrac{2\pi}3$
+- $\dfrac1{2\sqrt3}+\dfrac{2\pi}3$
+- $\dfrac1{\sqrt3}+\dfrac{4\pi}3$
+= 4
+~ The curves meet at $x = 1$. Double the area above the $x$-axis.
+> $2\left[\displaystyle\int_0^1\sqrt{3x}\,dx+\int_1^2\sqrt{4-x^2}\,dx\right]$.
+> $= 2\left[\dfrac2{\sqrt3}+\dfrac{2\pi}3-\dfrac{\sqrt3}2\right] = \dfrac1{\sqrt3}+\dfrac{4\pi}3$.
+! Forgetting to double.
+@ m1704081-15|Differential equations
+The curve satisfying $y\,dx-(x+3y^2)\,dy = 0$ that passes through $(1, 1)$ also passes through
+- $\left(\dfrac14, -\dfrac12\right)$
+- $\left(-\dfrac13, \dfrac13\right)$
+- $\left(\dfrac13, -\dfrac13\right)$
+- $\left(\dfrac14, \dfrac12\right)$
+= 2
+~ Divide by $y^2$ to get an exact form.
+> $\dfrac{y\,dx-x\,dy}{y^2} = 3\,dy$, so $\dfrac xy = 3y+C$.
+> $(1, 1)$ gives $C = -2$, so $x = 3y^2-2y$.
+> At $y = \dfrac13$: $x = \dfrac13-\dfrac23 = -\dfrac13$.
+! Treating it as linear in $y$ and not in $x$.
+@ m1704081-16|Conic sections
+For real $t$, the point where $tx-2y-3t = 0$ and $x-2ty+3 = 0$ meet lies on
+- an ellipse of eccentricity $\dfrac2{\sqrt5}$
+- an ellipse with major axis $6$
+- a hyperbola of eccentricity $\sqrt5$
+- a hyperbola with conjugate axis $3$
+= 4
+~ Remove $t$ from the two equations.
+> $t = \dfrac{2y}{x-3}$ and $t = \dfrac{x+3}{2y}$, so $x^2-9 = 4y^2$.
+> $\dfrac{x^2}9-\dfrac{y^2}{9/4} = 1$: $a = 3$ and $b = \dfrac32$.
+> The conjugate axis is $2b = 3$, and $e = \dfrac{\sqrt5}2$.
+! Giving $e = \sqrt5$ by mixing up $\dfrac{b^2}{a^2}$.
+@ m1704081-17|Circles
+In a circle of diameter $4$, two parallel chords on opposite sides of the centre subtend angles $\cos^{-1}\dfrac17$ and $\sec^{-1}7$ at the centre. The distance between them is
+- $\dfrac4{\sqrt7}$
+- $\dfrac8{\sqrt7}$
+- $\dfrac87$
+- $\dfrac{16}7$
+= 2
+~ A chord that subtends $\phi$ is at a distance $r\cos\dfrac\phi2$ from the centre.
+> $\sec^{-1}7 = \cos^{-1}\dfrac17$, so the two angles are equal.
+> $\cos^2\dfrac\phi2 = \dfrac{1+\frac17}2 = \dfrac47$.
+> Distance: $2\times2\times\dfrac2{\sqrt7} = \dfrac8{\sqrt7}$.
+! Using $r\cos\phi$ in place of $r\cos\dfrac\phi2$.
+@ m1704081-18|Conic sections
+An ellipse centred at the origin with its major axis along the $x$-axis has eccentricity $\dfrac35$ and foci $6$ units apart. The area of the quadrilateral whose corners are the vertices of the ellipse is
+- $8$
+- $32$
+- $40$
+- $80$
+= 3
+~ The quadrilateral is a rhombus with diagonals $2a$ and $2b$.
+> $ae = 3$ gives $a = 5$, and $b^2 = 25-9 = 16$.
+> Area: $2ab = 40$.
+! Giving $4ab$, the area of the rectangle around the ellipse.
+@ m1704081-19|Vectors
+The diagonals of a parallelogram are $8\hat i-6\hat j$ and $3\hat i+4\hat j-12\hat k$. Its area is
+- $20$
+- $26$
+- $65$
+- $130$
+= 3
+~ Area $= \dfrac12|\vec d_1\times\vec d_2|$.
+> $\vec d_1\times\vec d_2 = 72\hat i+96\hat j+50\hat k$, of magnitude $130$.
+> Area: $65$.
+! Treating the diagonals as sides, which gives $130$.
+@ m1704081-20|Statistics
+The mean age of $25$ teachers is $40$ years. One aged $60$ retires and a new one joins, and the mean becomes $39$. The age of the new teacher is
+- $25$
+- $30$
+- $35$
+- $40$
+= 3
+~ Compare the totals.
+> Before: $1000$. After: $25\times39 = 975$.
+> $1000-60+x = 975$ gives $x = 35$.
+! Dividing by $24$ for the new mean.
+@ m1704081-21|Probability
+P, Q and R hit a target with probabilities $\dfrac34$, $\dfrac12$ and $\dfrac58$, independently. The probability that it is hit by P or Q but not by R is
+- $\dfrac{21}{64}$
+- $\dfrac9{64}$
+- $\dfrac{15}{64}$
+- $\dfrac{39}{64}$
+= 1
+~ P or Q hits unless both miss.
+> $1-\dfrac14\cdot\dfrac12 = \dfrac78$.
+> $\dfrac78\times\dfrac38 = \dfrac{21}{64}$.
+! Leaving out the case in which both P and Q hit.
+@ m1704081-22|Probability
+A fair coin is tossed eight times. The probability of at least one head and at least one tail is
+- $\dfrac{63}{64}$
+- $\dfrac{127}{128}$
+- $\dfrac{255}{256}$
+- $\dfrac12$
+= 2
+~ Only all heads and all tails fail.
+> $1-\dfrac2{2^8} = \dfrac{127}{128}$.
+! Taking away only one of the two cases.
+@ m1704081-23|Trigonometry
+$S$ is the set of $x\in[0, 2\pi]$ with $\begin{vmatrix}0&\cos x&-\sin x\\\sin x&0&\cos x\\\cos x&\sin x&0\end{vmatrix} = 0$. Then $\displaystyle\sum_{x\in S}\tan\left(\frac\pi3+x\right)$ is
+- $4+2\sqrt3$
+- $-2+\sqrt3$
+- $-2-\sqrt3$
+- $-4-2\sqrt3$
+= 4
+~ Expand the determinant first.
+> It equals $\cos^3x-\sin^3x$, so $\tan x = 1$ and $x = \dfrac\pi4, \dfrac{5\pi}4$.
+> $\tan\left(\dfrac\pi3+\dfrac\pi4\right) = \dfrac{\sqrt3+1}{1-\sqrt3} = -2-\sqrt3$, and it is the same for both.
+> The sum is $-4-2\sqrt3$.
+! Using only one of the two solutions.
+@ m1704081-24|Inverse trigonometric functions
+For $|x| < \dfrac12$, $x\ne0$, $\tan^{-1}\left[\dfrac{\sqrt{1+x^2}+\sqrt{1-x^2}}{\sqrt{1+x^2}-\sqrt{1-x^2}}\right]$ equals
+- $\dfrac\pi4+\cos^{-1}x^2$
+- $\dfrac\pi4+\dfrac12\cos^{-1}x^2$
+- $\dfrac\pi4-\cos^{-1}x^2$
+- $\dfrac\pi4-\dfrac12\cos^{-1}x^2$
+= 2
+~ Put $x^2 = \cos2\theta$.
+> The fraction becomes $\dfrac{\cos\theta+\sin\theta}{\cos\theta-\sin\theta} = \tan\left(\dfrac\pi4+\theta\right)$.
+> $\theta = \dfrac12\cos^{-1}x^2$, so the value is $\dfrac\pi4+\dfrac12\cos^{-1}x^2$.
+! Turning the fraction upside down, which changes the sign.
