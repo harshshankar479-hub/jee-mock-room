@@ -1,0 +1,628 @@
+# JEE Main 2021 · 26 Aug, Shift 1
+@ p2108261-1|Units and dimensions
+$E, L, M$ and $G$ are energy, angular momentum, mass and the gravitational constant. The dimensions of $EL^2M^{-5}G^{-2}$ are
+- $[M^0L^0T^0]$
+- $[M^{-1}L^{-1}T^2]$
+- $[ML^2T^{-2}]$
+- $[M^0LT^0]$
+= 1
+~ Write each in $M$, $L$ and $T$ and add the powers.
+> $[E] = [ML^2T^{-2}]$, $[L^2] = [M^2L^4T^{-2}]$, $[G^{-2}] = [M^2L^{-6}T^4]$.
+> $M$: $1+2-5+2 = 0$. $L$: $2+4-6 = 0$. $T$: $-2-2+4 = 0$.
+! Forgetting that $G$ has $M^{-1}$.
+@ p2108261-2|Current electricity
+The gap of a $2$ pF parallel-plate capacitor is filled with a material of resistivity $200\ \mathrm{\Omega\,m}$ and relative permittivity $50$. At $40$ V the leakage current is about
+- $9.0\ \mu$A
+- $0.9\ \mu$A
+- $9.0$ mA
+- $0.9$ mA
+= 4
+~ For the same shape $RC = \rho K\varepsilon_0$.
+> $RC = 200\times50\times8.85\times10^{-12} = 8.85\times10^{-8}$ s.
+> $R = \dfrac{8.85\times10^{-8}}{2\times10^{-12}} = 4.4\times10^4\ \Omega$.
+> $I = \dfrac{40}{4.4\times10^4} = 0.9$ mA.
+! Trying to find the plate area and gap, which are not needed.
+@ p2108261-3|Semiconductors
+Statement I: Doping silicon with a pentavalent material raises its electron density.
+Statement II: An n-type semiconductor has a net negative charge.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The dopant atoms are neutral when they are added.
+> Each pentavalent atom gives one extra electron for conduction and becomes a fixed positive ion.
+> The total charge stays zero, so the material is neutral.
+! Reading n-type as negatively charged.
+@ p2108261-4|Work, energy and power
+A uniform chain $3$ m long with a mass of $3$ kg lies on a smooth table with $2$ m of it on the table and $1$ m hanging over the edge. It is let go from rest. With $g = 10\ \mathrm{m/s^2}$, find its kinetic energy in joules as the last link leaves the table.
+= 40
+~ The kinetic energy equals the fall in potential energy.
+> At the start $1$ kg hangs with its centre $0.5$ m below the table: $-5$ J.
+> At the end $3$ kg hangs with its centre $1.5$ m below: $-45$ J.
+> The difference is $40$ J.
+! Forgetting the part that already hangs.
+@ p2108261-5|Thermodynamics
+A heater gives $6000$ J per minute to a gas, which does work at the rate of $90$ W. The time taken for its internal energy to rise by $2.5\times10^3$ J is
+- $25$ s
+- $41$ s
+- $250$ s
+- $2400$ s
+= 3
+~ First law, per second: rate of rise $=$ heat rate $-$ work rate.
+> Heat rate: $\dfrac{6000}{60} = 100$ W, so the rise is $10$ W.
+> $\dfrac{2500}{10} = 250$ s.
+! Leaving the heat rate in joules per minute.
+@ p2108261-6|Communication systems
+The amplitude of an AM wave varies as $10(1+0.2\sin12560t)$ volt, with $t$ in seconds. The modulating frequency is about
+- $1$ kHz
+- $2$ kHz
+- $4$ kHz
+- $12.56$ kHz
+= 2
+~ $12560$ is the angular frequency $2\pi f_m$.
+> $f_m = \dfrac{12560}{6.28} = 2000$ Hz.
+! Reading $12560$ as the frequency in Hz.
+@ p2108261-7|Waves and sound
+In a standing wave $y = (1.0\ \mathrm{mm})\cos(1.57x)\sin(78.5t)$, $x$ is in cm and $t$ in s. Find the distance in cm from the origin to the nearest node with $x > 0$.
+= 1
+~ At a node the part with $x$ is zero at all times.
+> $\cos(1.57x) = 0$ first when $1.57x = \dfrac\pi2 = 1.57$.
+> $x = 1$ cm.
+! Looking for $\cos(1.57x) = 1$, which gives an antinode.
+@ p2108261-8|Current electricity
+An iron wire and a copper–nickel wire have the same length and a diameter of $2$ mm. Their resistivities are $12$ and $51\ \mathrm{\mu\Omega\,cm}$. In parallel they have a resistance of $3\ \Omega$. Their length is about
+- $50$ m
+- $97$ m
+- $197$ m
+- $291$ m
+= 2
+~ For equal length and area, the resistivities combine like resistances in parallel.
+> $\rho = \dfrac{12\times51}{63} = 9.71\ \mathrm{\mu\Omega\,cm} = 9.71\times10^{-8}\ \mathrm{\Omega\,m}$.
+> $l = \dfrac{RA}\rho = \dfrac{3\times3.14\times10^{-6}}{9.71\times10^{-8}} = 97$ m.
+! Using the diameter as the radius.
+@ p2108261-9|Mechanical properties of fluids
+The limbs of a U-tube have bores of diameter $5.0$ mm and $8.0$ mm. It holds water of surface tension $7.3\times10^{-2}$ N/m, density $10^3\ \mathrm{kg/m^3}$ and contact angle zero. With $g = 10\ \mathrm{m/s^2}$, the levels differ by
+- $2.19$ mm
+- $3.62$ mm
+- $4.97$ mm
+- $5.34$ mm
+= 1
+~ The pressure just under each surface is lower than that of the air by $\dfrac{2T}r$.
+> $\rho gh = 2T\left(\dfrac1{r_1}-\dfrac1{r_2}\right)$ with $r_1 = 2.5$ mm and $r_2 = 4$ mm.
+> $h = \dfrac{0.146}{10^4}(400-250) = 2.19\times10^{-3}$ m.
+! Using the diameters as radii, which halves the answer.
+@ p2108261-10|Mechanical properties of fluids
+A soap bubble of radius $3$ cm is inside another of radius $6$ cm. A single bubble in air whose excess pressure equals that inside the smaller bubble, measured from the outside air, has a radius of
+- $1$ cm
+- $2$ cm
+- $3$ cm
+- $9$ cm
+= 2
+~ The excess pressures add: $\dfrac{4T}r = \dfrac{4T}{r_1}+\dfrac{4T}{r_2}$.
+> $\dfrac1r = \dfrac13+\dfrac16 = \dfrac12$.
+> $r = 2$ cm.
+! Adding the radii.
+@ p2108261-11|Alternating current
+A series LCR circuit works at $50$ Hz with an inductive reactance of $250\ \Omega$. For the greatest power the capacitance must be about
+- $10.7\ \mu$F
+- $12.7\ \mu$F
+- $14.7\ \mu$F
+- $25.4\ \mu$F
+= 2
+~ The power is greatest at resonance, where $X_C = X_L$.
+> $C = \dfrac1{2\pi\times50\times250} = 1.27\times10^{-5}$ F.
+! Leaving out $2\pi$.
+@ p2108261-12|Atoms and nuclei
+In a hydrogen-like atom the $n = 3\to1$ transition gives light of frequency $2.92\times10^{15}$ Hz. The $n = 2\to1$ transition gives
+- $0.44\times10^{15}$ Hz
+- $2.46\times10^{15}$ Hz
+- $3.46\times10^{15}$ Hz
+- $6.57\times10^{15}$ Hz
+= 2
+~ $\nu\propto1-\dfrac1{n^2}$ for transitions that end at $n = 1$.
+> $\dfrac{\nu_{21}}{\nu_{31}} = \dfrac{3/4}{8/9} = \dfrac{27}{32}$.
+> $\nu_{21} = \dfrac{27}{32}\times2.92\times10^{15} = 2.46\times10^{15}$ Hz.
+! Giving the difference, the frequency of $3\to2$.
+@ p2108261-13|Waves and sound
+A source and a listener move directly away from each other, each at $20$ m/s. The listener hears $1800$ Hz. With the speed of sound $340$ m/s, the true frequency of the source is
+- $1500$ Hz
+- $1800$ Hz
+- $2025$ Hz
+- $2200$ Hz
+= 3
+~ $f' = f\dfrac{v-v_L}{v+v_S}$ when both move away.
+> $1800 = f\times\dfrac{320}{360}$.
+> $f = 2025$ Hz.
+! Turning the fraction over, which gives $1600$ Hz.
+@ p2108261-14|Motion in a straight line
+Two balls are thrown straight up at $35$ m/s from the same place, $3$ s apart. With $g = 10\ \mathrm{m/s^2}$, they meet at a height of
+- $30$ m
+- $50$ m
+- $80$ m
+- $100$ m
+= 2
+~ They meet when their heights are equal.
+> $35t-5t^2 = 35(t-3)-5(t-3)^2$ gives $30t = 150$, so $t = 5$ s.
+> Height: $175-125 = 50$ m.
+! Using the same time for both balls.
+@ p2108261-15|Kinetic theory
+The rms speeds of $\mathrm{H_2}$, $\mathrm{O_2}$ and $\mathrm{CO_2}$ at the same temperature satisfy
+- $v_{H_2} < v_{O_2} < v_{CO_2}$
+- $v_{H_2} > v_{O_2} > v_{CO_2}$
+- $v_{H_2} = v_{O_2} > v_{CO_2}$
+- $v_{H_2} = v_{O_2} = v_{CO_2}$
+= 2
+~ $v_{rms} = \sqrt{\dfrac{3RT}M}$.
+> The molar masses are $2, 32$ and $44$.
+> The lightest gas is the fastest.
+! Bringing in the number of atoms in the molecule. Only the mass matters for this speed.
+@ p2108261-16|Dual nature of matter
+The light on a metal of work function $2.5$ eV changes from $300$ nm to $400$ nm. The stopping potential changes by about ($hc = 1240$ eV nm)
+- $0.60$ V
+- $1.03$ V
+- $1.63$ V
+- $2.03$ V
+= 2
+~ $eV_0 = \dfrac{hc}\lambda-\phi$, so the work function cancels in the difference.
+> $\dfrac{1240}{300} = 4.13$ eV and $\dfrac{1240}{400} = 3.10$ eV.
+> The change is $1.03$ V.
+! Taking away the work function once more.
+@ p2108261-17|Conservation of momentum
+A rocket of mass $1000$ kg is to start straight up with an acceleration of $20\ \mathrm{m/s^2}$. The gas leaves at $500$ m/s relative to it. With $g = 10\ \mathrm{m/s^2}$, fuel must burn at
+- $20$ kg/s
+- $40$ kg/s
+- $60$ kg/s
+- $500$ kg/s
+= 3
+~ The thrust must carry the weight and give the acceleration.
+> $u\dfrac{dm}{dt} = m(g+a) = 1000\times30$.
+> $\dfrac{dm}{dt} = \dfrac{30000}{500} = 60$ kg/s.
+! Leaving out the weight, which gives $40$ kg/s.
+@ p2108261-18|Gravitation
+Which statement is wrong for points inside a uniform spherical shell of mass $m$ and radius $R$?
+- The gravitational field is zero
+- The gravitational potential is zero
+- The gravitational field is the same everywhere
+- The gravitational potential is the same everywhere
+= 2
+~ A zero field means a constant potential, not a zero one.
+> Inside the shell $V = -\dfrac{Gm}R$ everywhere.
+! Taking the potential as zero because the field is zero.
+@ p2108261-19|Current electricity
+Twelve equal wires, each of resistance $R$, form the edges of a cube. The resistance between two opposite corners, across a body diagonal, is
+- $\dfrac{7R}{12}$
+- $\dfrac{3R}4$
+- $\dfrac{5R}6$
+- $R$
+= 3
+~ By symmetry the current splits equally at each corner.
+> A current $I$ splits into three parts of $\dfrac I3$, then six of $\dfrac I6$, then three of $\dfrac I3$.
+> $V = \dfrac{IR}3+\dfrac{IR}6+\dfrac{IR}3 = \dfrac56IR$.
+! Giving $\dfrac7{12}R$, the value along an edge.
+@ p2108261-20|Ray optics
+The side mirror of car B is convex with a focal length of $10$ cm. B has overtaken car A and moves away from it at $40$ m/s. When A is $1.9$ m from the mirror, its image moves, relative to the mirror, at
+- $0.1$ m/s
+- $0.2$ m/s
+- $2$ m/s
+- $4$ m/s
+= 1
+~ The speed of the image along the axis is $m^2$ times that of the object.
+> $m = \dfrac f{f-u} = \dfrac{0.1}{0.1+1.9} = \dfrac1{20}$.
+> $\dfrac{40}{400} = 0.1$ m/s.
+! Using $m$ and not $m^2$, which gives $2$ m/s.
+@ p2108261-21|Alternating current
+A coil stores $64$ J in its magnetic field and gives out $640$ W as heat when a steady current of $8$ A flows through it. Joined to a battery of no internal resistance, its time constant is
+- $0.1$ s
+- $0.125$ s
+- $0.2$ s
+- $0.4$ s
+= 3
+~ $U = \dfrac12LI^2$, $P = I^2R$ and $\tau = \dfrac LR$.
+> $\tau = \dfrac{2U}P = \dfrac{128}{640} = 0.2$ s.
+! Dropping the factor $2$.
+@ p2108261-22|Moving charges and magnetism
+The field at the centre of a circular coil of radius $a$ is $B$. At a small distance $r$ from the centre along the axis $(r\ll a)$ the field is less by the fraction
+- $\dfrac23\dfrac{r^2}{a^2}$
+- $\dfrac32\dfrac{r^2}{a^2}$
+- $\dfrac23\dfrac{a^2}{r^2}$
+- $\dfrac32\dfrac{a^2}{r^2}$
+= 2
+~ On the axis $B(r) = B\left(1+\dfrac{r^2}{a^2}\right)^{-3/2}$.
+> For small $r$ this is $B\left(1-\dfrac32\dfrac{r^2}{a^2}\right)$.
+> The fall is the fraction $\dfrac32\dfrac{r^2}{a^2}$.
+! Turning the power $\dfrac32$ into $\dfrac23$.
+@ c2108261-1|Atomic structure
+How many $4f$ electrons are there in $\mathrm{Gd^{2+}}$ in its ground state? (Atomic number of Gd $= 64$.)
+= 7
+~ Gadolinium keeps its half-filled $4f$ subshell.
+> Gd: $[\mathrm{Xe}]\,4f^75d^16s^2$.
+> $\mathrm{Gd^{2+}}$ loses the two $6s$ electrons: $4f^75d^1$.
+! Writing $4f^8$ by filling the subshells in strict order.
+@ c2108261-2|Chemical bonding
+How many lone pairs are there on A in a T-shaped interhalogen molecule $\mathrm{AB_3}$?
+= 2
+~ A has seven valence electrons and forms three bonds.
+> $7+3 = 10$ electrons make $5$ pairs: $3$ bonding and $2$ lone.
+> The lone pairs take equatorial places, which gives the T shape.
+! Giving $1$, as for $\mathrm{NH_3}$.
+@ c2108261-3|p-block elements
+Hydroxyapatite, the mineral of tooth enamel, has the formula
+- $3\mathrm{Ca_3(PO_4)_2\cdot CaF_2}$
+- $\mathrm{Ca_3(PO_4)_2\cdot CaF_2}$
+- $3\mathrm{Ca_3(PO_4)_2\cdot Ca(OH)_2}$
+- $\mathrm{Ca_3(PO_4)_2\cdot Ca(OH)_2}$
+= 3
+~ It holds three units of calcium phosphate for each unit of calcium hydroxide.
+> The formula is the same as $\mathrm{Ca_{10}(PO_4)_6(OH)_2}$.
+> Fluoride ions replace OH and give the harder fluorapatite, with $\mathrm{CaF_2}$.
+! Choosing the formula with fluoride.
+@ c2108261-4|Polymers
+Novolac heated with more formaldehyde gives
+- melamine
+- Bakelite
+- a polyester
+- nylon 6,6
+= 2
+~ Novolac is a linear polymer of phenol and formaldehyde.
+> More formaldehyde joins the chains by $\mathrm{CH_2}$ links into a network.
+> The hard product is Bakelite.
+! Mixing it up with melamine, which is made from a different starting material.
+@ c2108261-5|Solutions
+A KCl solution has a molality of $3.30$ mol/kg and a density of $1.20$ g/mL. Find its molarity to the nearest integer. (K $= 39.0$, Cl $= 35.5$.)
+= 3
+~ Take $1$ kg of water and find the volume of the solution.
+> Mass: $1000+3.30\times74.5 = 1246$ g. Volume: $\dfrac{1246}{1.20} = 1038$ mL.
+> Molarity: $\dfrac{3.30}{1.038} = 3.18$.
+! Multiplying molality by density, which gives $3.96$.
+@ c2108261-6|General chemistry
+Which method gives water free of all dissolved ions?
+- Clark's method
+- Calgon's method
+- the permutit method
+- synthetic resins
+= 4
+~ All the cations and all the anions must be taken out.
+> A cation exchanger swaps cations for $\mathrm{H^+}$, and an anion exchanger swaps anions for $\mathrm{OH^-}$.
+> Permutit and Calgon deal only with $\mathrm{Ca^{2+}}$ and $\mathrm{Mg^{2+}}$, and leave sodium ions in the water.
+! Choosing permutit, which softens water but does not remove all ions.
+@ c2108261-7|s-block elements
+Carbon dioxide is passed through lime water until it is in excess. The calcium compounds formed, one after the other, are
+- $\mathrm{Ca(HCO_3)_2}$ and CaO
+- CaO and $\mathrm{Ca(HCO_3)_2}$
+- $\mathrm{CaCO_3}$ and $\mathrm{Ca(HCO_3)_2}$
+- $\mathrm{Ca(HCO_3)_2}$ and $\mathrm{CaCO_3}$
+= 3
+~ The solution first turns milky and then clears.
+> $\mathrm{Ca(OH)_2+CO_2\to CaCO_3+H_2O}$, a white solid.
+> $\mathrm{CaCO_3+CO_2+H_2O\to Ca(HCO_3)_2}$, which dissolves.
+! Giving the two in the reverse order, which is what happens on boiling.
+@ c2108261-8|Surface chemistry
+For the adsorption of a gas on a solid
+- $\Delta H < 0$ and $\Delta S < 0$
+- $\Delta H < 0$ and $\Delta S > 0$
+- $\Delta H > 0$ and $\Delta S > 0$
+- $\Delta H = 0$ and $\Delta S > 0$
+= 1
+~ The gas molecules lose their freedom, and attraction gives out energy.
+> Less freedom means $\Delta S < 0$.
+> For $\Delta G = \Delta H-T\Delta S$ to be negative, $\Delta H$ must be negative.
+! Taking $\Delta S$ as positive for every spontaneous process.
+@ c2108261-9|Coordination compounds
+Which ion is violet in aqueous solution?
+- $[\mathrm{Fe(CN)_6}]^{4-}$
+- $[\mathrm{Fe(SCN)_6}]^{3-}$
+- $[\mathrm{Fe(CN)_5NOS}]^{4-}$
+- $[\mathrm{Fe(CN)_6}]^{3-}$
+= 3
+~ This is the colour in the nitroprusside test for sulphur.
+> $\mathrm{S^{2-}+[Fe(CN)_5NO]^{2-}\to[Fe(CN)_5NOS]^{4-}}$, which is violet.
+> The thiocyanate complex is blood red.
+! Mixing up the tests for sulphide and thiocyanate.
+@ c2108261-10|Solutions
+Which aqueous solution freezes at the same temperature as $0.1$ M ethanol?
+- $0.1$ M $\mathrm{Na_2SO_4}$
+- $0.1$ M $\mathrm{Ba_3(PO_4)_2}$
+- $0.1$ M HCl
+- $0.1$ M glucose
+= 4
+~ The lowering depends on the number of particles in solution.
+> Ethanol and glucose do not ionise, so $i = 1$ for both.
+> $i$ is $3$ for $\mathrm{Na_2SO_4}$ and $2$ for HCl, and a salt like $\mathrm{Ba_3(PO_4)_2}$ would give up to $5$.
+! Looking only at the concentrations.
+@ c2108261-11|d- and f-block elements
+Which compound dissolves in water to give a coloured solution?
+- $\mathrm{Cu_2Cl_2}$
+- $\mathrm{CuCl_2}$
+- AgBr
+- $\mathrm{ZnCl_2}$
+= 2
+~ The colour comes from partly filled $d$ orbitals.
+> $\mathrm{Cu^{2+}}$ is $3d^9$ and gives a blue or green solution.
+> $\mathrm{Cu^+}$, $\mathrm{Ag^+}$ and $\mathrm{Zn^{2+}}$ are $d^{10}$, and AgBr and $\mathrm{Cu_2Cl_2}$ hardly dissolve.
+! Choosing AgBr because the solid is pale yellow.
+@ c2108261-12|Atomic structure
+Statement I: In Bohr's model the speed of the electron rises as the nuclear charge falls.
+Statement II: In Bohr's model the speed of the electron falls as the principal quantum number rises.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ In Bohr's model $v\propto\dfrac Zn$.
+> A smaller $Z$ gives a smaller speed, so I is false.
+> A larger $n$ gives a smaller speed, so II is true.
+! Remembering only the part with $n$.
+@ c2108261-13|Equilibrium
+Statement I: Methyl orange is suitable for titrating a strong acid against a weak base.
+Statement II: Phenolphthalein is not suitable for titrating acetic acid against NaOH.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The indicator must change colour near the pH at the end point.
+> Strong acid with weak base: the salt makes the solution acidic, which suits methyl orange (pH about $3$ to $4.5$).
+> Weak acid with strong base: the end point is basic, which suits phenolphthalein (pH about $8$ to $10$).
+! Using one indicator for every titration.
+@ c2108261-14|Electrochemistry
+Statement I: The limiting molar conductivity of KCl, a strong electrolyte, is higher than that of $\mathrm{CH_3COOH}$, a weak one.
+Statement II: The molar conductivity falls as the concentration of an electrolyte falls.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 4
+~ At infinite dilution a weak electrolyte is fully ionised, so only the ions matter.
+> $\mathrm{H^+}$ conducts far better than $\mathrm{K^+}$: about $391$ for acetic acid against $150\ \mathrm{S\,cm^2mol^{-1}}$ for KCl.
+> Molar conductivity rises on dilution.
+! Carrying over the order at ordinary concentrations.
+@ c2108261-15|Hydrocarbons
+2-Methylpropane reacts with bromine in light at about $125$ degrees Celsius. The main product is
+- 1-bromo-2-methylpropane
+- 2-bromo-2-methylpropane
+- 1,2-dibromo-2-methylpropane
+- 2-bromobutane
+= 2
+~ Bromine radicals are very selective: tertiary H goes before secondary and primary H.
+> Removal of the tertiary H gives the stable radical $\mathrm{(CH_3)_3C^\bullet}$.
+> It takes up Br and gives $\mathrm{(CH_3)_3CBr}$.
+! Choosing the primary bromide because there are nine primary H atoms.
+@ c2108261-16|Mole concept
+The number of water molecules in the formula of Mohr's salt divided by that in the formula of potash alum, $\mathrm{K_2SO_4\cdot Al_2(SO_4)_3\cdot24H_2O}$, is $y\times10^{-1}$. Find $y$ to one decimal place.
+= 2.5
+~ Recall the formula of Mohr's salt.
+> $\mathrm{FeSO_4\cdot(NH_4)_2SO_4\cdot6H_2O}$ has $6$.
+> $\dfrac6{24} = 0.25 = 2.5\times10^{-1}$.
+! Using $12$ for potash alum, which goes with the formula $\mathrm{KAl(SO_4)_2\cdot12H_2O}$.
+@ c2108261-17|Equilibrium
+$5.0$ mL of $0.0504$ M $\mathrm{NH_4Cl}$ is mixed with $2.0$ mL of $0.0210$ M $\mathrm{NH_3}$. The hydroxide ion concentration is $y\times10^{-6}$ M. Find $y$. ($K_b = 1.8\times10^{-5}$.)
+= 3
+~ This is a buffer, and the volumes cancel in the ratio.
+> $\mathrm{NH_4^+}$: $0.252$ mmol. $\mathrm{NH_3}$: $0.042$ mmol.
+> $[\mathrm{OH^-}] = 1.8\times10^{-5}\times\dfrac{0.042}{0.252} = 3\times10^{-6}$ M.
+! Turning the ratio upside down.
+@ c2108261-18|Biomolecules
+What is the size of the total negative charge on the tetrapeptide Gly-Glu-Asp-Tyr at pH $12.5$?
+= 4
+~ At this pH every acidic group has lost its proton, and the amino end is neutral.
+> The end COOH, the side chains of Glu and Asp, and the phenol group of Tyr each carry $-1$.
+> The total is $-4$.
+! Forgetting the phenol group of tyrosine, whose $pK_a$ is about $10$.
+@ m2108261-1|Definite integration
+$\displaystyle\lim_{n\to\infty}\sum_{r=0}^{2n-1}\frac n{n^2+4r^2}$ equals
+- $\dfrac14\tan^{-1}4$
+- $\dfrac12\tan^{-1}2$
+- $\dfrac12\tan^{-1}4$
+- $\tan^{-1}4$
+= 3
+~ Turn the sum into an integral with $x = \dfrac rn$.
+> The term is $\dfrac1n\cdot\dfrac1{1+4x^2}$, and $x$ runs from $0$ to $2$.
+> $\displaystyle\int_0^2\frac{dx}{1+4x^2} = \frac12\tan^{-1}4$.
+! Taking $1$ as the upper limit.
+@ m2108261-2|Statistics
+$20$ observations have mean $10$ and standard deviation $2.5$. One of them, $35$, was wrongly read as $25$. The correct mean and variance are
+- $10.5$ and $25$
+- $11$ and $25$
+- $11$ and $26$
+- $10.5$ and $26$
+= 4
+~ Correct the sum and the sum of squares.
+> Sum: $200+10 = 210$, so the mean is $10.5$.
+> Squares: $20(6.25+100)-625+1225 = 2725$.
+> Variance: $136.25-110.25 = 26$.
+! Using $2.5$ as the variance.
+@ m2108261-3|Binomial theorem
+$\displaystyle\sum_{r=0}^{20}r^2\,{}^{20}C_r$ equals
+- $380\times2^{18}$
+- $380\times2^{19}$
+- $420\times2^{18}$
+- $420\times2^{19}$
+= 3
+~ Write $r^2 = r(r-1)+r$.
+> $\sum r(r-1)\,{}^{20}C_r = 20\cdot19\cdot2^{18}$ and $\sum r\,{}^{20}C_r = 20\cdot2^{19}$.
+> Total: $2^{18}(380+40) = 420\times2^{18}$.
+! Keeping only the first part, $380\times2^{18}$.
+@ m2108261-4|Vectors
+$\vec a = \hat i+\hat j+\hat k$ and $\vec b = \hat j-\hat k$. If $\vec a\times\vec c = \vec b$ and $\vec a\cdot\vec c = 3$, then $\vec a\cdot(\vec b\times\vec c)$ is
+- $2$
+- $-2$
+- $6$
+- $-6$
+= 2
+~ Move the vectors round in the triple product. $\vec c$ itself is not needed.
+> $\vec a\cdot(\vec b\times\vec c) = \vec b\cdot(\vec c\times\vec a) = -\vec b\cdot(\vec a\times\vec c)$.
+> This is $-|\vec b|^2 = -2$.
+! Missing the sign change when $\vec c\times\vec a$ is turned round.
+@ m2108261-5|Three-dimensional geometry
+A plane contains the line in which $x+2y+3z+1 = 0$ and $x-y-z-6 = 0$ meet, and is perpendicular to $-2x+y+z+8 = 0$. It passes through
+- $(2, -1, 1)$
+- $(1, 0, 1)$
+- $(-1, 1, 2)$
+- $(0, 1, 1)$
+= 4
+~ Write the plane as a combination of the first two.
+> Normal: $(1+\lambda, 2-\lambda, 3-\lambda)$. Perpendicular to $(-2, 1, 1)$: $3-4\lambda = 0$, $\lambda = \dfrac34$.
+> The plane is $7x+5y+9z = 14$.
+> $(0, 1, 1)$ gives $5+9 = 14$.
+! Adding the constants wrongly: $1-6\lambda = -\dfrac72$.
+@ m2108261-6|Matrices and determinants
+$A = \begin{bmatrix}\frac1{\sqrt5}&\frac2{\sqrt5}\\-\frac2{\sqrt5}&\frac1{\sqrt5}\end{bmatrix}$, $B = \begin{bmatrix}1&0\\i&1\end{bmatrix}$ with $i = \sqrt{-1}$, and $Q = A^TBA$. The inverse of $AQ^{2021}A^T$ is
+- $\begin{bmatrix}1&0\\-2021i&1\end{bmatrix}$
+- $\begin{bmatrix}1&0\\2021i&1\end{bmatrix}$
+- $\begin{bmatrix}1&-2021i\\0&1\end{bmatrix}$
+- $\begin{bmatrix}1&2021i\\0&1\end{bmatrix}$
+= 1
+~ $AA^T = I$, so the powers of $Q$ collapse.
+> $Q^{2021} = A^TB^{2021}A$, and $AQ^{2021}A^T = B^{2021}$.
+> $B^{2021} = \begin{bmatrix}1&0\\2021i&1\end{bmatrix}$.
+> Its inverse has $-2021i$ in place of $2021i$.
+! Giving $B^{2021}$ and not its inverse.
+@ m2108261-7|Sets and relations
+In a hospital $89\%$ of the patients have a heart ailment and $98\%$ have a lung infection. $K\%$ have both. $K$ cannot belong to the set
+- $\{80, 83, 86, 89\}$
+- $\{84, 86, 88, 90\}$
+- $\{79, 81, 83, 85\}$
+- $\{84, 87, 90, 93\}$
+= 3
+~ Find the least and the greatest possible overlap.
+> Least: $89+98-100 = 87$. Greatest: $89$.
+> $\{79, 81, 83, 85\}$ has no number from $87$ to $89$.
+! Using only the upper limit.
+@ m2108261-8|Circles
+A line through $(-30, 0)$ that touches $y^2 = 30x$ cuts the circle $4x^2+4y^2+120x+675 = 0$ in a chord of length
+- $5$
+- $7$
+- $3\sqrt5$
+- $5\sqrt3$
+= 3
+~ Find the tangent, then its distance from the centre of the circle.
+> $y = mx+\dfrac{7.5}m$ through $(-30, 0)$ gives $m^2 = \dfrac14$, and one line is $x-2y+30 = 0$.
+> Centre $(-15, 0)$ and $r^2 = 225-168.75 = 56.25$. Distance: $\dfrac{15}{\sqrt5} = 3\sqrt5$.
+> Half chord: $\sqrt{56.25-45} = \sqrt{11.25}$, so the chord is $2\sqrt{11.25} = 3\sqrt5$.
+! Giving half the chord.
+@ m2108261-9|Sequences and series
+An infinite G.P. $a, ar, ar^2, \dots$ has sum $15$, and the squares of its terms have sum $150$. The sum of $ar^2, ar^4, ar^6, \dots$ is
+- $\dfrac12$
+- $\dfrac52$
+- $\dfrac92$
+- $\dfrac{25}2$
+= 1
+~ Divide the two sums to get a simpler equation.
+> $\dfrac a{1-r} = 15$ and $\dfrac{a^2}{1-r^2} = 150$ give $\dfrac a{1+r} = 10$.
+> $r = \dfrac15$ and $a = 12$.
+> $\dfrac{ar^2}{1-r^2} = \dfrac{12/25}{24/25} = \dfrac12$.
+! Starting the last series from $a$.
+@ m2108261-10|Complex numbers
+$\arg\left(\dfrac{z-1}{z+1}\right) = \dfrac\pi4$ represents an arc of the circle with centre and radius
+- $(0, 0)$ and $\sqrt2$
+- $(0, 1)$ and $2$
+- $(0, -1)$ and $\sqrt2$
+- $(0, 1)$ and $\sqrt2$
+= 4
+~ Put $z = x+iy$. The tangent of the argument is $1$.
+> $\dfrac{z-1}{z+1}$ has real part $x^2+y^2-1$ and imaginary part $2y$, over the same positive number.
+> $2y = x^2+y^2-1$ gives $x^2+(y-1)^2 = 2$.
+! Giving $r^2$ as the radius.
+@ m2108261-11|Conic sections
+$P$ is the point of $\dfrac{x^2}8+\dfrac{y^2}4 = 1$ in the second quadrant where the tangent is perpendicular to $x+2y = 0$. $S, S'$ are the foci, $e$ is the eccentricity and $A$ is the area of the triangle $SPS'$. Then $(5-e^2)A$ is
+- $6$
+- $12$
+- $14$
+- $24$
+= 1
+~ The tangent has slope $2$.
+> $-\dfrac x{2y} = 2$ gives $x = -4y$, so $P = \left(-\dfrac83, \dfrac23\right)$.
+> $e^2 = \dfrac12$ and $SS' = 2ae = 4$, so $A = \dfrac12\cdot4\cdot\dfrac23 = \dfrac43$.
+> $\dfrac92\cdot\dfrac43 = 6$.
+! Using $ae$ as the distance between the foci.
+@ m2108261-12|Matrices and determinants
+For $\theta\in\left(0, \dfrac\pi2\right)$ the system $(1+\cos^2\theta)x+\sin^2\theta\,y+4\sin3\theta\,z = 0$, $\cos^2\theta\,x+(1+\sin^2\theta)y+4\sin3\theta\,z = 0$, $\cos^2\theta\,x+\sin^2\theta\,y+(1+4\sin3\theta)z = 0$ has a non-trivial solution when $\theta$ is
+- $\dfrac\pi{18}$
+- $\dfrac{5\pi}{18}$
+- $\dfrac{7\pi}{18}$
+- $\dfrac{4\pi}9$
+= 3
+~ Subtract rows. The determinant becomes $1$ plus the sum of the repeated entries.
+> $1+\cos^2\theta+\sin^2\theta+4\sin3\theta = 0$.
+> $\sin3\theta = -\dfrac12$ with $0 < 3\theta < \dfrac{3\pi}2$ gives $3\theta = \dfrac{7\pi}6$.
+> $\theta = \dfrac{7\pi}{18}$.
+! Looking for $3\theta$ only up to $\pi$.
+@ m2108261-13|Probability
+$A$ and $B$ are independent with $P(A) = p$ and $P(B) = 2p$. The largest $p$ for which exactly one of them happens with probability $\dfrac59$ is
+- $\dfrac29$
+- $\dfrac13$
+- $\dfrac49$
+- $\dfrac5{12}$
+= 4
+~ P(exactly one) $= P(A)+P(B)-2P(A)P(B)$.
+> $3p-4p^2 = \dfrac59$ gives $36p^2-27p+5 = 0$.
+> $p = \dfrac13$ or $\dfrac5{12}$, and both keep $2p\le1$.
+! Giving the smaller root.
+@ m2108261-14|Coordinate geometry
+In triangle $ABC$, $A = (-3, 1)$ and $\angle ACB = \theta$ with $0 < \theta < \dfrac\pi2$. The median through $B$ is $2x+y-3 = 0$ and the bisector of angle $C$ is $7x-4y-1 = 0$. Then $\tan\theta$ is
+- $\dfrac12$
+- $\dfrac34$
+- $\dfrac43$
+- $2$
+= 3
+~ The midpoint of $AC$ is on the median, and $C$ is on the bisector.
+> These two conditions give $C = (3, 5)$, so $CA$ has slope $\dfrac23$.
+> $\tan\dfrac\theta2 = \left|\dfrac{\frac74-\frac23}{1+\frac74\cdot\frac23}\right| = \dfrac12$.
+> $\tan\theta = \dfrac{2\cdot\frac12}{1-\frac14} = \dfrac43$.
+! Giving $\tan\dfrac\theta2$.
+@ m2108261-15|Permutations and combinations
+How many three-digit even numbers can be formed from $0, 1, 3, 4, 6, 7$ without repeating a digit?
+= 52
+~ Treat the last digit $0$ apart from $4$ and $6$.
+> Ending in $0$: $5\times4 = 20$.
+> Ending in $4$ or $6$: $2\times4\times4 = 32$, as the first digit cannot be $0$.
+> Total: $52$.
+! Letting $0$ stand first.
+@ m2108261-16|Application of derivatives
+A wire $36$ m long is cut into two pieces, which are bent into a square and a circle with the least total area. If the circumference of the circle is $k$ metres, find $\left(\dfrac4\pi+1\right)k$.
+= 36
+~ Write the total area in terms of $k$.
+> Area: $\left(\dfrac{36-k}4\right)^2+\dfrac{k^2}{4\pi}$.
+> The derivative is zero when $\dfrac k{2\pi} = \dfrac{36-k}8$, or $\dfrac{4k}\pi = 36-k$.
+> So $\left(\dfrac4\pi+1\right)k = 36$.
+! Using $k$ as the radius.
+@ m2108261-17|Area under curves
+Find the area of the region $3x^2\le4y\le6x+24$.
+= 27
+~ Find where the parabola and the line meet.
+> $3x^2 = 6x+24$ gives $x = -2$ and $x = 4$.
+> $\dfrac14\displaystyle\int_{-2}^4(6x+24-3x^2)\,dx = \frac14(36+144-72) = 27$.
+! Forgetting to divide by $4$.
+@ m2108261-18|Limits and continuity
+$f(x) = a\sin\dfrac\pi2(x-1)$ for $x\le0$ and $f(x) = \dfrac{\tan2x-\sin2x}{bx^3}$ for $x > 0$. If $f$ is continuous at $0$, find $10-ab$.
+= 14
+~ Compare the value at $0$ with the limit from the right.
+> $f(0) = a\sin\left(-\dfrac\pi2\right) = -a$.
+> $\tan t-\sin t\approx\dfrac{t^3}2$, so with $t = 2x$ the limit is $\dfrac4b$.
+> $-a = \dfrac4b$ gives $ab = -4$, and $10-ab = 14$.
+! Losing the minus sign of $f(0)$.
+@ m2108261-19|Circles
+The sum of the squares of the distances of a moving point from $(0, 0)$, $(1, 0)$, $(0, 1)$ and $(1, 1)$ is $18$. It moves on a circle of diameter $d$. Find $d^2$.
+= 16
+~ Add the four squared distances.
+> $4x^2+4y^2-4x-4y+4 = 18$, so $x^2+y^2-x-y = \dfrac72$.
+> $r^2 = \dfrac14+\dfrac14+\dfrac72 = 4$.
+> $d^2 = 4r^2 = 16$.
+! Giving $r^2$.
+@ m2108261-20|Complex numbers
+If $z = \dfrac{1-i\sqrt3}2$, find $21+\displaystyle\sum_{k=1}^{21}\left(z^k+\frac1{z^k}\right)^3$.
+= 13
+~ $z = e^{-i\pi/3}$, so $z^k+z^{-k} = 2\cos\dfrac{k\pi}3$.
+> For $k = 1$ to $6$ this is $1, -1, -2, -1, 1, 2$, with cubes $1, -1, -8, -1, 1, 8$ and sum $0$.
+> The terms from $1$ to $18$ cancel. The last three give $1-1-8 = -8$.
+> $21-8 = 13$.
+! Taking all $21$ terms as cancelling.
+@ m2108261-21|Differentiation
+$y(x)$ satisfies $\log_e(x+y) = 4xy$. Find $\dfrac{d^2y}{dx^2}$ at $x = 0$.
+= 40
+~ Differentiate twice without solving for $y$.
+> At $x = 0$: $y = 1$.
+> $\dfrac{1+y'}{x+y} = 4(y+xy')$ gives $1+y' = 4$, so $y' = 3$.
+> Once more: $\dfrac{y''}{x+y}-\dfrac{(1+y')^2}{(x+y)^2} = 4(2y'+xy'')$, so $y'' = 24+16 = 40$.
+! Leaving out the term $\dfrac{(1+y')^2}{(x+y)^2}$.
