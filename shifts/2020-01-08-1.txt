@@ -1,0 +1,494 @@
+# JEE Main 2020 · 8 Jan, Shift 1
+@ m2001081-1|Binomial theorem
+$a$, $b$ and $c$ are the greatest values of ${}^{19}C_p$, ${}^{20}C_q$ and ${}^{21}C_r$. Which relation holds?
+- $\dfrac{a}{11}=\dfrac{b}{22}=\dfrac{c}{21}$
+- $\dfrac{a}{10}=\dfrac{b}{11}=\dfrac{c}{21}$
+- $\dfrac{a}{10}=\dfrac{b}{11}=\dfrac{c}{42}$
+- $\dfrac{a}{11}=\dfrac{b}{22}=\dfrac{c}{42}$
+= 4
+~ The greatest coefficient is the middle one.
+> $a={}^{19}C_9$, $b={}^{20}C_{10}$ and $c={}^{21}C_{10}$.
+> $b=\dfrac{20}{10}\,{}^{19}C_9=2a$.
+> $c=\dfrac{21}{11}\,{}^{20}C_{10}=\dfrac{21}{11}b=\dfrac{42}{11}a$.
+> So $a:b:c=11:22:42$.
+! Scaling each term by the wrong factor. Check the ratios with the real values $92378$, $184756$ and $352716$.
+@ m2001081-2|Sequences and series
+For every real $x$, $2^{1+x}+2^{1-x}$, $f(x)$ and $3^x+3^{-x}$ are in AP. Find the least value of $f(x)$.
+- $2$
+- $3$
+- $4$
+- $0$
+= 2
+~ $f$ is the average of the other two, and each of them is least at $x=0$.
+> $f(x)=\dfrac{2(2^x+2^{-x})+(3^x+3^{-x})}{2}$.
+> A positive number plus its reciprocal is at least $2$, with equality here at $x=0$.
+> The least value is $\dfrac{4+2}{2}=3$.
+! Adding the two least values without halving.
+@ m2001081-3|Limits and continuity
+Evaluate $\displaystyle\lim_{x\to0}\left(\dfrac{3x^2+2}{7x^2+2}\right)^{1/x^2}$.
+- $\dfrac1e$
+- $e^2$
+- $\dfrac{1}{e^2}$
+- $e$
+= 3
+~ It has the form $1^\infty$, so the limit is $e^L$ with $L=\lim\dfrac{\text{base}-1}{x^2}$.
+> Base $-1=\dfrac{-4x^2}{7x^2+2}$.
+> $L=\dfrac{-4}{2}=-2$, so the limit is $e^{-2}$.
+! Saying that $1$ to any power is $1$.
+@ m2001081-4|Coordinate geometry
+$A(1,-1)$ and $B(0,2)$ are given. $P$ lies on $3x+y-4\lambda=0$, and the area of triangle $PAB$ is $5$. Which is a possible value of $\lambda$?
+- $3$
+- $4$
+- $1$
+- $-3$
+= 1
+~ The line containing $P$ is parallel to $AB$, so the height of the triangle is fixed.
+> $AB$ is $3x+y-2=0$, and its length is $\sqrt{10}$.
+> The height is $\dfrac{|4\lambda-2|}{\sqrt{10}}$, so the area is $\dfrac{|4\lambda-2|}{2}=5$.
+> $4\lambda-2=\pm10$ gives $\lambda=3$ or $\lambda=-2$.
+! A sign slip in the second case, which gives $-3$.
+@ m2001081-5|Statistics
+Ten observations have mean $20$ and standard deviation $2$. Each is multiplied by $p$ and then reduced by $q$, with $p,q\ne0$. The new mean and the new standard deviation are half of the old ones. Find $q$.
+- $-10$
+- $10$
+- $-20$
+- $-5$
+= 3
+~ The standard deviation is multiplied by $|p|$ and does not depend on $q$.
+> $2|p|=1$, so $p=\pm\dfrac12$.
+> The new mean is $20p-q=10$.
+> $p=\dfrac12$ gives $q=0$, which is not allowed. $p=-\dfrac12$ gives $q=-20$.
+! Forgetting that $p$ can be negative.
+@ m2001081-6|Complex numbers
+$x^2+bx+45=0$, with $b$ real, has conjugate complex roots that satisfy $|z+1|=2\sqrt{10}$. Which is true?
+- $b^2-b=30$
+- $b^2+b=72$
+- $b^2-b=42$
+- $b^2+b=12$
+= 1
+~ For a conjugate pair, the product is $|z|^2$ and the sum is $2\,\mathrm{Re}(z)$.
+> $|z|^2=45$ and $2\,\mathrm{Re}(z)=-b$.
+> $|z+1|^2=|z|^2+2\,\mathrm{Re}(z)+1=46-b=40$, so $b=6$.
+> $b^2-b=30$.
+! Taking $2\,\mathrm{Re}(z)$ as $+b$, which gives $b=-6$.
+@ m2001081-7|Area under curves
+For $a>0$ the curves $y^2=ax$ and $x^2=ay$ meet at $O$ and $P$. The line $x=b$, $0<b<a$, meets the chord $OP$ at $Q$ and the $x$-axis at $R$. It halves the area between the curves, and triangle $OQR$ has area $\dfrac12$. Which equation does $a$ satisfy?
+- $x^6-12x^3+4=0$
+- $x^6-12x^3-4=0$
+- $x^6+6x^3-4=0$
+- $x^6-6x^3+4=0$
+= 1
+~ The chord $OP$ is $y=x$, so the triangle gives $b$ at once.
+> Area of $OQR=\dfrac{b^2}{2}=\dfrac12$, so $b=1$.
+> The whole area between the curves is $\dfrac{a^2}{3}$.
+> $\displaystyle\int_0^1\left(\sqrt{ax}-\dfrac{x^2}{a}\right)dx=\dfrac{2\sqrt a}{3}-\dfrac{1}{3a}=\dfrac{a^2}{6}$.
+> So $4a\sqrt a=a^3+2$. Squaring, $16a^3=a^6+4a^3+4$, that is $a^6-12a^3+4=0$.
+! Taking $b=\dfrac a2$. The line does not pass through the middle of the region.
+@ m2001081-8|Conic sections
+A point divides the segment from $(0,-1)$ to a point on the parabola $x^2=4y$ internally in the ratio $1:2$. Find its locus.
+- $9x^2-3y=2$
+- $4x^2-3y=2$
+- $x^2-3y=2$
+- $9x^2-12y=8$
+= 4
+~ Use the point $(2t,t^2)$ and the section formula.
+> $h=\dfrac{2t}{3}$ and $k=\dfrac{t^2-2}{3}$.
+> $t=\dfrac{3h}{2}$, so $3k=\dfrac{9h^2}{4}-2$.
+> The locus is $9x^2-12y=8$.
+! Using the ratio the wrong way round. The point is nearer to $(0,-1)$.
+@ m2001081-9|Matrices and determinants
+For which $(\mu,\delta)$ is the system $x+2y+3z=1$, $3x+4y+5z=\mu$, $4x+4y+4z=\delta$ inconsistent?
+- $(4,6)$
+- $(3,4)$
+- $(1,0)$
+- $(4,3)$
+= 4
+~ The left side of the third equation is a combination of the first two.
+> The second minus the first is $2x+2y+2z=\mu-1$.
+> Twice this is $4x+4y+4z=2(\mu-1)$, so the system has solutions only when $\delta=2(\mu-1)$.
+> $(4,6)$, $(3,4)$ and $(1,0)$ satisfy this. $(4,3)$ does not, so it makes the system inconsistent.
+! Checking only that the determinant is zero, which is true for all four.
+@ m2001081-10|Probability
+$A$ and $B$ are independent events with $P(A)=\dfrac13$ and $P(B)=\dfrac16$. Which is true?
+- $P(A|B)=\dfrac23$
+- $P(A|B')=\dfrac13$
+- $P(A'|B')=\dfrac13$
+- $P(A|A\cup B)=\dfrac14$
+= 2
+~ For independent events, knowing about $B$ does not change the probability of $A$.
+> $P(A|B)=P(A|B')=\dfrac13$ and $P(A'|B')=\dfrac23$.
+> $P(A\cup B)=\dfrac13+\dfrac16-\dfrac{1}{18}=\dfrac49$.
+> $P(A|A\cup B)=\dfrac{1/3}{4/9}=\dfrac34$.
+> So only $P(A|B')=\dfrac13$ is right.
+! Forgetting that the complement of $B$ is independent of $A$ as well.
+@ m2001081-11|Functions
+Find the inverse of $f(x)=\dfrac{8^{2x}-8^{-2x}}{8^{2x}+8^{-2x}}$.
+- $\dfrac14\log_8\dfrac{1-x}{1+x}$
+- $\dfrac12\log_8\dfrac{1+x}{1-x}$
+- $\dfrac14\log_8\dfrac{1+x}{1-x}$
+- $\log_8\dfrac{1+x}{1-x}$
+= 3
+~ Multiply top and bottom by $8^{2x}$ and solve for $x$.
+> $y=\dfrac{8^{4x}-1}{8^{4x}+1}$, so $8^{4x}=\dfrac{1+y}{1-y}$.
+> $x=\dfrac14\log_8\dfrac{1+y}{1-y}$. Then swap the letters.
+! Writing $8^{2x}\cdot8^{2x}$ as $8^{2x}$, which gives $\dfrac12$.
+@ m2001081-12|Indefinite integration
+$\displaystyle\int\dfrac{\cos x\,dx}{\sin^3x\,(1+\sin^6x)^{2/3}}=f(x)\,(1+\sin^6x)^{1/\lambda}+c$. Find $\lambda f\!\left(\dfrac\pi3\right)$.
+- $-2$
+- $2$
+- $\dfrac98$
+- $-\dfrac98$
+= 1
+~ Put $u=\sin x$ and take $u^6$ out of the bracket.
+> $\displaystyle\int\dfrac{du}{u^7(1+u^{-6})^{2/3}}$. Let $w=1+u^{-6}$, so $dw=-6u^{-7}du$.
+> This is $-\dfrac16\cdot3w^{1/3}=-\dfrac12\cdot\dfrac{(1+u^6)^{1/3}}{u^2}$.
+> So $\lambda=3$ and $f(x)=-\dfrac{1}{2\sin^2x}$.
+> $f\!\left(\dfrac\pi3\right)=-\dfrac23$, and $\lambda f=-2$.
+! Losing the minus sign from $dw$.
+@ m2001081-13|Three-dimensional geometry
+Find the shortest distance between $\dfrac{x-3}{3}=\dfrac{y-8}{-1}=\dfrac{z-3}{1}$ and $\dfrac{x+3}{-3}=\dfrac{y+7}{2}=\dfrac{z-6}{4}$.
+- $2\sqrt{30}$
+- $3\sqrt{30}$
+- $\dfrac72\sqrt{30}$
+- $3$
+= 2
+~ Project the join of the two given points on the common perpendicular.
+> $(3,-1,1)\times(-3,2,4)=(-6,-15,3)$, of length $\sqrt{270}$.
+> The join of the points is $(6,15,-3)$.
+> Distance $=\dfrac{|-36-225-9|}{\sqrt{270}}=\sqrt{270}=3\sqrt{30}$.
+! A sign slip in the cross product. Here it is parallel to the join, which is a good check.
+@ m2001081-14|Application of derivatives
+Let $f(x)=x\cos^{-1}(-\sin|x|)$ on $\left[-\dfrac\pi2,\dfrac\pi2\right]$. Which is true?
+- $f'$ is increasing on $\left(-\dfrac\pi2,0\right)$ and decreasing on $\left(0,\dfrac\pi2\right)$
+- $f$ is not differentiable at $x=0$
+- $f'(0)=-\dfrac\pi2$
+- $f'$ is decreasing on $\left(-\dfrac\pi2,0\right)$ and increasing on $\left(0,\dfrac\pi2\right)$
+= 4
+~ Simplify the inverse cosine first.
+> $\cos^{-1}(-\sin|x|)=\pi-\cos^{-1}(\sin|x|)=\pi-\left(\dfrac\pi2-|x|\right)=\dfrac\pi2+|x|$.
+> $f(x)=\dfrac\pi2x+x|x|$, so $f'(x)=\dfrac\pi2+2|x|$.
+> $f'(0)=\dfrac\pi2$, and $f'$ falls up to $0$ and rises after it.
+! Thinking that $|x|$ makes $f$ fail to have a derivative at $0$. The function $x|x|$ is smooth enough there.
+@ m2001081-15|Matrices and determinants
+How many $3\times3$ matrices $A$ with entries from $\{-1,0,1\}$ have the sum of the diagonal elements of $AA^T$ equal to $3$?
+= 672
+~ The trace of $AA^T$ is the sum of the squares of all nine entries.
+> Each square is $0$ or $1$, so exactly three entries are non-zero.
+> Choose them in ${}^9C_3=84$ ways, and give each a sign in $2^3=8$ ways.
+> Total $=672$.
+! Forgetting the signs, which gives $84$.
+@ m2001081-16|Quadratic equations
+Find the least positive $a$ for which $2x^2+(a-10)x+\dfrac{33}{2}=2a$ has real roots.
+= 8
+~ The discriminant must not be negative.
+> $(a-10)^2-8\left(\dfrac{33}{2}-2a\right)\ge0$.
+> $a^2-4a-32\ge0$, so $(a-8)(a+4)\ge0$.
+> The least positive value is $a=8$.
+! Forgetting to move $2a$ to the left side.
+@ m2001081-17|Permutations and combinations
+An urn has $5$ red, $4$ black and $3$ white marbles, all different. In how many ways can $4$ be drawn with at most three red?
+= 490
+~ Take away the draws with four red marbles from all the draws.
+> All draws: ${}^{12}C_4=495$.
+> Four red: ${}^5C_4=5$.
+> The answer is $490$.
+! Reading "at most three" as "exactly three".
+@ p2001081-1|Mechanical properties of fluids
+A solid sphere of radius $R$ has density $\rho(r)=\rho_0\left(1-\dfrac{r^2}{R^2}\right)$. What is the least density of a liquid in which it will float?
+- $\dfrac{\rho_0}{3}$
+- $\dfrac{\rho_0}{5}$
+- $\dfrac{2\rho_0}{5}$
+- $\dfrac{2\rho_0}{3}$
+= 3
+~ It just floats when the liquid's density equals the average density of the sphere.
+> Mass $=\displaystyle\int_0^R4\pi r^2\rho_0\left(1-\dfrac{r^2}{R^2}\right)dr=4\pi\rho_0R^3\left(\dfrac13-\dfrac15\right)=\dfrac{8\pi\rho_0R^3}{15}$.
+> Dividing by $\dfrac43\pi R^3$ gives $\dfrac{2\rho_0}{5}$.
+! Averaging the density along the radius without the factor $r^2$.
+@ p2001081-2|Dual nature of matter
+Photons of energy $4.0$ eV fall on metal A. The fastest photoelectrons have kinetic energy $T_A$ and de Broglie wavelength $\lambda_A$. Photons of $4.50$ eV fall on metal B and give $T_B=T_A-1.5$ eV, with $\lambda_B=2\lambda_A$. Find the work function of B.
+- $4$ eV
+- $3$ eV
+- $2$ eV
+- $1.5$ eV
+= 1
+~ $\lambda\propto\dfrac{1}{\sqrt T}$, so doubling the wavelength means a quarter of the kinetic energy.
+> $T_A-1.5=\dfrac{T_A}{4}$, so $T_A=2$ eV and $T_B=0.5$ eV.
+> $\phi_B=4.50-0.5=4$ eV.
+! Giving the work function of A, which is $2$ eV.
+@ p2001081-3|Moving charges and magnetism
+A proton of kinetic energy $1$ MeV moves from south to north. A horizontal magnetic field from west to east gives it an acceleration of $10^{12}\ \mathrm{m/s^2}$. Find the field. Take the proton mass as $1.6\times10^{-27}$ kg.
+- $71$ mT
+- $7.1$ mT
+- $0.071$ mT
+- $0.71$ mT
+= 4
+~ Find the speed from the energy, then use $qvB=ma$.
+> $v=\sqrt{\dfrac{2\times1.6\times10^{-13}}{1.6\times10^{-27}}}=1.41\times10^7$ m/s.
+> $B=\dfrac{ma}{qv}=\dfrac{1.6\times10^{-27}\times10^{12}}{1.6\times10^{-19}\times1.41\times10^7}=7.1\times10^{-4}$ T.
+! A slip in changing MeV to joules.
+@ p2001081-4|Rotational motion
+A uniform rod of mass $4m$ and length $l$ can turn freely about its centre on a smooth table. A particle of mass $m$ and speed $v$, moving at $45^\circ$ to the rod, hits one end and sticks. What is the angular speed just after?
+- $\dfrac{3v}{7\sqrt2\,l}$
+- $\dfrac{3\sqrt2\,v}{7l}$
+- $\dfrac{3v}{7l}$
+- $\dfrac{4v}{7l}$
+= 2
+~ Angular momentum about the pivot is conserved.
+> Before: $mv\sin45^\circ\cdot\dfrac l2=\dfrac{mvl}{2\sqrt2}$.
+> $I=\dfrac{4ml^2}{12}+m\dfrac{l^2}{4}=\dfrac{7ml^2}{12}$.
+> $\omega=\dfrac{mvl}{2\sqrt2}\cdot\dfrac{12}{7ml^2}=\dfrac{3\sqrt2\,v}{7l}$.
+! Conserving linear momentum. The pivot pushes on the rod during the collision.
+@ p2001081-5|Units and dimensions
+Express the dimensions of the stopping potential $V_0$ in terms of Planck's constant $h$, the speed of light $c$, the gravitational constant $G$ and the ampere $A$.
+- $h^0c^5G^{-1}A^{-1}$
+- $h^1c^5G^{-1}A^{-1}$
+- $h^{-2/3}c^{-1/3}G^{4/3}A^{-1}$
+- $h^{1/3}c^{2/3}G^{1/3}A^{-1}$
+= 1
+~ Potential times current is power, so find a combination of $h,c,G$ with the dimensions of power.
+> $\dfrac{c^5}{G}$ has dimensions $\dfrac{\mathrm{L^5T^{-5}}}{\mathrm{M^{-1}L^3T^{-2}}}=[\mathrm{ML^2T^{-3}}]$, which is power.
+> So $V_0\sim h^0c^5G^{-1}A^{-1}$.
+! Assuming that $h$ must appear because the photoelectric effect involves it.
+@ p2001081-6|Electrostatics
+For a closed Gaussian surface of area $|\vec A|$, when can the field be written simply as $|\vec E|=\dfrac{q_{enc}}{\varepsilon_0|\vec A|}$?
+- For any Gaussian surface
+- Only when $|\vec E|$ is constant on the surface
+- Only when the surface is an equipotential and $|\vec E|$ is constant on it
+- Only when the surface is an equipotential
+= 3
+~ The flux integral becomes $|\vec E||\vec A|$ only under two conditions.
+> $\vec E$ must be at right angles to the surface at every point. That makes the surface an equipotential.
+> $|\vec E|$ must be the same everywhere on it, so that it comes out of the integral.
+! Checking only one of the two conditions.
+@ p2001081-7|Ray optics
+A telescope in normal adjustment has a tube $60$ cm long and magnifying power $5$. Find the focal length of its eyepiece.
+- $20$ cm
+- $40$ cm
+- $30$ cm
+- $10$ cm
+= 4
+~ $L=f_o+f_e$ and $m=\dfrac{f_o}{f_e}$.
+> $f_o=5f_e$, so $6f_e=60$ cm.
+> $f_e=10$ cm.
+! Dividing $60$ by $5$.
+@ p2001081-8|Circular motion
+A particle of mass $m$ is tied to a light spring of force constant $k$ and natural length $l$. It moves in a circle about the other, fixed end with angular speed $\omega$, far from any gravity. What is the stretch of the spring?
+- $\dfrac{ml\omega^2}{k-m\omega^2}$
+- $\dfrac{ml\omega^2}{k+m\omega^2}$
+- $\dfrac{ml\omega^2}{k-m\omega}$
+- $\dfrac{ml\omega^2}{k}$
+= 1
+~ The spring force supplies the centripetal force, and the radius includes the stretch.
+> $kx=m\omega^2(l+x)$.
+> $x(k-m\omega^2)=ml\omega^2$, so $x=\dfrac{ml\omega^2}{k-m\omega^2}$.
+! Using $l$ alone as the radius.
+@ p2001081-9|Ray optics
+At some wavelength a medium has relative permittivity $3$ and relative permeability $\dfrac43$. What is its critical angle with air?
+- $45^\circ$
+- $30^\circ$
+- $60^\circ$
+- $15^\circ$
+= 2
+~ The refractive index is $n=\sqrt{\varepsilon_r\mu_r}$.
+> $n=\sqrt{3\times\dfrac43}=2$.
+> $\sin C=\dfrac12$, so $C=30^\circ$.
+! Leaving out the permeability and using $n=\sqrt3$.
+@ p2001081-10|Mechanical properties of fluids
+A closed metal cylinder $1$ m long, with negligible thermal expansion, floats upright in water at $0\ ^\circ$C with $20$ cm above the surface. At $4\ ^\circ$C, $21$ cm is above the surface. Find the density of water at $4\ ^\circ$C relative to that at $0\ ^\circ$C, nearly.
+- $1.04$
+- $1.26$
+- $1.03$
+- $1.01$
+= 4
+~ The weight of displaced water is the same both times.
+> $\rho_0A(80)=\rho_4A(79)$.
+> $\dfrac{\rho_4}{\rho_0}=\dfrac{80}{79}=1.013\approx1.01$.
+! Taking the ratio of the lengths above the surface, $\dfrac{21}{20}$.
+@ p2001081-11|Capacitors
+$C_1$ and $C_2$ in parallel have an effective capacitance of $10\ \mu$F. Each alone across a $1$ V source, $C_2$ stores $4$ times the energy of $C_1$. Find their effective capacitance in series.
+- $8.4\ \mu$F
+- $4.2\ \mu$F
+- $1.6\ \mu$F
+- $3.2\ \mu$F
+= 3
+~ At the same voltage the energy is proportional to the capacitance.
+> $C_2=4C_1$ and $C_1+C_2=10$, so $C_1=2$ and $C_2=8$.
+> In series: $\dfrac{2\times8}{10}=1.6\ \mu$F.
+! Taking $C_2=2C_1$ by thinking of the energy as varying with $C^2$.
+@ p2001081-12|Current electricity
+The four arms of a Wheatstone network, taken in cyclic order, are $15\ \Omega$, $12\ \Omega$, $4\ \Omega$ and $10\ \Omega$. What resistance, in ohms, must be joined in parallel with the $10\ \Omega$ to balance it?
+= 10
+~ At balance the products of opposite arms are equal.
+> $15$ is opposite $4$, and $12$ is opposite the changed arm $R'$.
+> $12R'=60$, so $R'=5\ \Omega$.
+> $\dfrac{10R}{10+R}=5$ gives $R=10\ \Omega$.
+! Giving $5\ \Omega$, which is the combined value of the arm.
+@ p2001081-13|Ray optics
+A plano-convex lens in air has a curved surface of radius $30$ cm and refractive index $1.5$. Find its focal length in cm.
+= 60
+~ Use the lens maker's formula with one flat surface.
+> $\dfrac1f=(1.5-1)\left(\dfrac{1}{30}-0\right)=\dfrac{1}{60}$.
+> $f=60$ cm.
+! Using $f=\dfrac R2$, which is for a mirror.
+@ p2001081-14|Conservation of momentum
+Body A of mass $0.1$ kg with velocity $3\hat i$ m/s collides elastically with body B of the same mass and velocity $5\hat j$ m/s. Afterwards A has velocity $4(\hat i+\hat j)$ m/s. The kinetic energy of B after the collision is $\dfrac{x}{10}$ J. Find $x$.
+= 1
+~ The total kinetic energy is conserved in an elastic collision.
+> Before: $\dfrac12(0.1)(9+25)=1.7$ J.
+> A after: $\dfrac12(0.1)(16+16)=1.6$ J.
+> B after: $0.1$ J, so $x=1$.
+! Adding the components $4$ and $4$ to get a speed of $8$.
+@ p2001081-15|Motion in a plane
+Particle 1 moves on the $x$-axis with $x=10+8t-3t^2$, and particle 2 on the $y$-axis with $y=5-8t^3$ (SI units). At $t=1$ s the speed of particle 2 as seen from particle 1 is $\sqrt v$ m/s. Find $v$.
+= 580
+~ Find both velocities, then subtract them as vectors.
+> $v_1=8-6t=2$ m/s along $x$.
+> $v_2=-24t^2=-24$ m/s along $y$.
+> The relative velocity is $(-2,-24)$, so $v=4+576=580$.
+! Subtracting the speeds as numbers.
+@ p2001081-16|Waves and sound
+A pipe $1$ m long, open at both ends, is in a gas whose density is twice that of air at the same pressure. Sound travels at $300$ m/s in air there, and both gases have the same $\gamma$. Find the difference in Hz between the second harmonic and the fundamental, to the nearest integer.
+= 106
+~ For an open pipe this difference equals the fundamental, $\dfrac{v}{2L}$.
+> $v\propto\dfrac{1}{\sqrt\rho}$, so $v=\dfrac{300}{\sqrt2}=212.1$ m/s.
+> $\dfrac{212.1}{2}=106$ Hz.
+! Using $300$ m/s without correcting for the density.
+@ c2001081-1|Coordination compounds
+Which complex can exist as facial and meridional isomers? (en is ethylenediamine.)
+- $\mathrm{[Co(NH_3)_4Cl_2]^+}$
+- $\mathrm{[PtCl_2(NH_3)_2]}$
+- $\mathrm{[Co(en)_2Cl_2]^+}$
+- $\mathrm{[Co(NH_3)_3Cl_3]}$
+= 4
+~ These isomers need an octahedral complex of the type $\mathrm{MA_3B_3}$.
+> In $\mathrm{[Co(NH_3)_3Cl_3]}$ three like ligands can share one face, or lie in a plane through the metal.
+> The others are of the types $\mathrm{MA_4B_2}$, square planar $\mathrm{MA_2B_2}$ and $\mathrm{M(AA)_2B_2}$, which show cis and trans forms.
+! Mixing up facial and meridional with cis and trans.
+@ c2001081-2|Alcohols, phenols and ethers
+Arrange methanol, phenol and p-ethoxyphenol in increasing order of C–OH bond length.
+- Phenol < p-ethoxyphenol < methanol
+- Phenol < methanol < p-ethoxyphenol
+- Methanol < p-ethoxyphenol < phenol
+- Methanol < phenol < p-ethoxyphenol
+= 1
+~ Resonance between oxygen and the ring gives the C–O bond some double bond character and shortens it.
+> Phenol has this resonance in full, so its bond is the shortest.
+> In p-ethoxyphenol the ethoxy group also gives electrons to the ring, which weakens the resonance with $\mathrm{OH}$.
+> Methanol has no such resonance, so its bond is the longest.
+! Thinking that the electron-giving ethoxy group makes the bond shorter.
+@ c2001081-3|Periodic properties
+Which of these elements has the lowest third ionisation enthalpy?
+- $\mathrm{Mg}$
+- $\mathrm{Fe}$
+- $\mathrm{Mn}$
+- $\mathrm{Ca}$
+= 2
+~ Look at the electron that leaves the $\mathrm{M^{2+}}$ ion.
+> $\mathrm{Fe^{2+}}$ is $3d^6$. Losing one electron gives the stable $3d^5$, so it is easier.
+> $\mathrm{Mn^{2+}}$ is already $3d^5$, which makes it harder.
+> $\mathrm{Mg^{2+}}$ and $\mathrm{Ca^{2+}}$ have noble gas configurations, so their values are very high.
+! Choosing manganese by looking at the neutral atom.
+@ c2001081-4|States of matter
+Which intermolecular forces are the main ones in liquid ethyl acetate?
+- Hydrogen bonding and London dispersion
+- Dipole-dipole and hydrogen bonding
+- London dispersion and dipole-dipole
+- London dispersion, dipole-dipole and hydrogen bonding
+= 3
+~ Ethyl acetate is polar, but it has no hydrogen on an oxygen atom.
+> The polar $\mathrm{C{=}O}$ and $\mathrm{C{-}O}$ bonds give dipole-dipole forces.
+> London forces act between all molecules.
+> With no O–H or N–H bond it cannot form hydrogen bonds with itself.
+! Assuming that oxygen in a molecule always means hydrogen bonding.
+@ c2001081-5|Organic purification
+A flask holds isohexane and 3-methylpentane, which boil at $60\ ^\circ$C and $63\ ^\circ$C. Which method separates them best, and which one comes out first?
+- Simple distillation, 3-methylpentane
+- Fractional distillation, 3-methylpentane
+- Simple distillation, isohexane
+- Fractional distillation, isohexane
+= 4
+~ The boiling points are very close, so a fractionating column is needed.
+> Simple distillation needs a large difference in boiling points.
+> The liquid with the lower boiling point distils first. That is isohexane, at $60\ ^\circ$C.
+! Choosing simple distillation because both are ordinary liquids.
+@ c2001081-6|Chemical kinetics
+At body temperature $T$ an enzyme makes a reaction $10^6$ times faster. The frequency factor is unchanged. By how much does the activation energy change?
+- $+6RT$
+- $-6RT$
+- $-6(2.303)RT$
+- $+6(2.303)RT$
+= 3
+~ Compare the Arrhenius equation with and without the enzyme.
+> $\dfrac{k_2}{k_1}=e^{-\Delta E_a/RT}=10^6$.
+> $-\dfrac{\Delta E_a}{RT}=6\times2.303$, so $\Delta E_a=-6(2.303)RT$.
+! Leaving out $2.303$ when going from base $10$ to base $e$.
+@ c2001081-7|Solutions
+The strength of an aqueous $\mathrm{NaOH}$ solution is found most accurately by titrating it with which of these, using a suitable indicator?
+- Aqueous oxalic acid
+- Concentrated $\mathrm{H_2SO_4}$
+- Aqueous $\mathrm{HCl}$ made from the concentrated acid
+- Dilute $\mathrm{HNO_3}$ made from the concentrated acid
+= 1
+~ The other solution must be a primary standard, whose concentration is known exactly from its mass.
+> Oxalic acid dihydrate is a pure, stable solid that can be weighed exactly.
+> The strengths of the other acids are not known exactly, and the concentrated ones take up water or lose vapour.
+! Choosing a strong acid because it gives a sharper end point. Its exact strength is not known.
+@ c2001081-8|Atomic structure
+For the Balmer series of hydrogen, which statements are correct? (I) The lines get closer together as the wavelength decreases. (II) $n_1=2$. (III) The line of longest wavelength has $n_2=3$. (IV) The ionisation energy of hydrogen in its ground state can be found from the wave numbers of these lines directly, without any other information.
+- I, II and III
+- II, III and IV
+- I, III and IV
+- I, II and IV
+= 1
+~ Every Balmer line ends at $n_1=2$.
+> As $n_2$ grows the lines crowd towards the limit at $\dfrac{R_H}{4}$, so I is true.
+> II is the definition of the series. III is true, as $3\to2$ is the smallest energy gap.
+> The series limit gives the energy to remove an electron from $n=2$, not from $n=1$, so IV is false.
+! Taking the Balmer limit as the ionisation energy of the ground state.
+@ c2001081-9|Biomolecules
+Which statement about glucose is not true?
+- It exists in two crystalline forms, $\alpha$ and $\beta$
+- It gives a positive test with Schiff's reagent
+- It reacts with hydroxylamine to give an oxime
+- Its penta-acetate does not react with hydroxylamine
+= 2
+~ Glucose is mainly in the ring form, so some tests for free aldehydes fail.
+> It does not give Schiff's test or an addition product with $\mathrm{NaHSO_3}$.
+> It does form an oxime with $\mathrm{NH_2OH}$, as the ring opens.
+> In the penta-acetate the ring cannot open, so it gives no oxime.
+! Expecting glucose to give every aldehyde test.
+@ c2001081-10|Periodic properties
+What are the first ionisation energies, in kJ/mol, of Na, Mg, Al and Si, in order?
+- $496, 577, 737, 786$
+- $786, 737, 577, 496$
+- $496, 577, 786, 737$
+- $496, 737, 577, 786$
+= 4
+~ The values rise across the period, but Mg is above Al.
+> Mg loses an electron from a filled $3s^2$ subshell, which needs more energy.
+> Al loses a $3p$ electron, which is easier to remove.
+> So Na $496$, Mg $737$, Al $577$, Si $786$.
+! Listing them in simple increasing order.
+@ c2001081-11|Coordination compounds
+What volume, in mL, of $0.125$ M $\mathrm{AgNO_3}$ precipitates all the chloride in $0.3$ g of $\mathrm{[Co(NH_3)_6]Cl_3}$ (molar mass $267.46$ g/mol)? Round to the nearest integer.
+= 27
+~ All three chlorides are outside the coordination sphere.
+> Moles of complex $=\dfrac{0.3}{267.46}=1.122\times10^{-3}$.
+> Moles of $\mathrm{Ag^+}$ needed $=3.365\times10^{-3}$.
+> Volume $=\dfrac{3.365\times10^{-3}}{0.125}=0.0269$ L $\approx27$ mL.
+! Using one chloride per formula unit, which gives $9$ mL.
+@ c2001081-12|Electrochemistry
+For $\mathrm{O_2+4H^++4e^-\to2H_2O}$, $E^\circ=1.23$ V. What is the reduction potential, in volts, at pH $5$, $298$ K and $1$ bar of oxygen? Round to one decimal place.
+= 0.9
+~ Use the Nernst equation. Four protons go with four electrons.
+> $E=1.23-\dfrac{0.059}{4}\log\dfrac{1}{[\mathrm{H^+}]^4}=1.23-0.059\,\mathrm{pH}$.
+> At pH $5$: $E=1.23-0.295=0.935$ V, which rounds to $0.9$ V.
+! Adding the pH term. Lower acidity makes this reduction less favourable.
+@ c2001081-13|Mole concept
+Ferrous sulphate heptahydrate is used to add iron to food. How many grams of it give $10$ ppm of iron in $100$ kg of wheat? Round to the nearest integer. Take Fe $55.85$, S $32$, O $16$, H $1$.
+= 5
+~ $10$ ppm means $10$ g in $10^6$ g.
+> Iron needed $=\dfrac{10}{10^6}\times10^5=1$ g.
+> The molar mass of $\mathrm{FeSO_4\cdot7H_2O}$ is $55.85+96+126=277.85$ g/mol.
+> Mass $=\dfrac{277.85}{55.85}=4.97\approx5$ g.
+! Leaving out the water of crystallisation.
