@@ -1,0 +1,834 @@
+# BITSAT 2021 · Full paper
+@ pbitsat211-1|Gravitation
+A planet has mass $M$ and radius $R$. The least energy needed to take a body of mass $m$ from its surface to a circular orbit at a height $2R$ is
+- $\dfrac{2GMm}{3R}$
+- $\dfrac{5GMm}{6R}$
+- $\dfrac{GMm}{2R}$
+- $\dfrac{GMm}{3R}$
+= 2
+~ The energy needed is the total energy in orbit minus the energy at the surface.
+> The radius of the orbit is $3R$, so $E = -\dfrac{GMm}{6R}$.
+> At the surface at rest: $-\dfrac{GMm}R$.
+> Difference: $\dfrac{5GMm}{6R}$.
+! Using only the change of potential energy, which leaves out the kinetic energy in orbit.
+@ pbitsat211-2|Mechanical properties of fluids
+A mercury drop of radius $1$ cm is broken into $10^6$ equal droplets. The surface tension is $460\times10^{-3}$ N/m. The energy needed is about
+- $0.057$ J
+- $5.7$ J
+- $5.7\times10^{-4}$ J
+- $5.7\times10^{-6}$ J
+= 1
+~ Energy $=$ surface tension $\times$ increase of area.
+> Each droplet has radius $\dfrac R{100}$, so the total area is $100$ times as large.
+> $\Delta A = 99\times4\pi(0.01)^2 = 0.124$ m².
+> Energy: $0.46\times0.124 = 0.057$ J.
+! Taking the area as $10^6$ times as large.
+@ pbitsat211-3|Ray optics
+Two plano-convex lenses ($n = 1.5$) have radii $25$ cm and $20$ cm. They are placed with the curved faces touching, and the gap is filled with a liquid of index $\dfrac43$. The combination acts as a
+- concave lens of focal length $70$ cm
+- concave lens of focal length $66.6$ cm
+- convex lens of focal length $70$ cm
+- convex lens of focal length $66.6$ cm
+= 4
+~ The liquid forms a concave lens between the two convex ones. Add the powers.
+> Glass: $0.5\left(\dfrac1{25}+\dfrac1{20}\right) = 0.045$ cm⁻¹.
+> Liquid: $-\dfrac13\left(\dfrac1{25}+\dfrac1{20}\right) = -0.030$ cm⁻¹.
+> Sum: $0.015$ cm⁻¹, so $f = 66.6$ cm, convex.
+! Leaving out the lens made by the liquid.
+@ pbitsat211-4|Moving charges and magnetism
+A charged particle moves at right angles to a uniform magnetic field. Which is right?
+- Its kinetic energy changes but its momentum does not
+- Both its momentum and its kinetic energy change
+- Its momentum changes but its kinetic energy does not
+- Neither its momentum nor its kinetic energy changes
+= 3
+~ The magnetic force is always at right angles to the velocity.
+> It does no work, so the speed and the kinetic energy stay the same.
+> It turns the velocity, so the momentum, a vector, changes.
+! Treating momentum as a number only.
+@ pbitsat211-5|Atoms and nuclei
+After $2$ hours $\dfrac1{16}$ of a radioactive sample is left. Its half-life is
+- $15$ min
+- $30$ min
+- $45$ min
+- $4$ h
+= 2
+~ $\dfrac1{16} = \left(\dfrac12\right)^4$.
+> Four half-lives take $120$ min.
+> One half-life: $30$ min.
+! Dividing by $16$ in place of $4$.
+@ pbitsat211-6|Electromagnetic induction
+A coil of $300$ mH and $2\ \Omega$ is joined to a $2$ V source. The current reaches half of its steady value in about
+- $0.1$ s
+- $0.05$ s
+- $0.3$ s
+- $0.15$ s
+= 1
+~ $I = I_0(1-e^{-t/\tau})$ with $\tau = \dfrac LR$.
+> $\tau = \dfrac{0.3}2 = 0.15$ s.
+> Half: $t = \tau\ln2 = 0.104$ s.
+! Giving the time constant itself.
+@ pbitsat211-7|Mechanical properties of fluids
+Water rises in a capillary tube of radius $R$, and the mass of water in the tube is $M$. In a tube of radius $2R$ the mass that rises is
+- $M$
+- $\dfrac M2$
+- $4M$
+- $2M$
+= 4
+~ The pull of surface tension, $2\pi RT\cos\theta$, holds up the weight of the water.
+> So the mass is proportional to $R$.
+> It doubles.
+! Using the area and forgetting that the height is halved.
+@ pbitsat211-8|Waves and sound
+A sonometer wire with a $9$ kg load vibrates with $5$ antinodes in step with a tuning fork. With a load $M$ it vibrates with $3$ antinodes for the same fork and the same bridges. $M$ is
+- $5$ kg
+- $12.5$ kg
+- $25$ kg
+- $\dfrac1{25}$ kg
+= 3
+~ $f = \dfrac n{2L}\sqrt{\dfrac T\mu}$ is the same in both cases.
+> $5\sqrt9 = 3\sqrt M$.
+> $\sqrt M = 5$, so $M = 25$ kg.
+! Forgetting the square root.
+@ pbitsat211-9|Dual nature of matter
+Light of $400$ nm and $250$ nm ejects electrons from a metal with greatest speeds $v$ and $2v$. With $h$ in J s, the work function in joule is
+- $2h\times10^{14}$
+- $6h\times10^{14}$
+- $1.5h\times10^{14}$
+- $0.5h\times10^{14}$
+= 2
+~ Write Einstein's equation twice. The second kinetic energy is $4$ times the first.
+> Frequencies: $7.5\times10^{14}$ Hz and $12\times10^{14}$ Hz.
+> $12h-\phi' = 4(7.5h-\phi')$ in units of $10^{14}$.
+> $3\phi' = 18h$, so $\phi = 6h\times10^{14}$ J.
+! Taking the second energy as twice the first.
+@ pbitsat211-10|Atoms and nuclei
+$0.1\%$ of the mass of $1$ kg of uranium-235 is turned into energy. The energy set free is
+- $9\times10^{10}$ J
+- $9\times10^{11}$ J
+- $9\times10^{12}$ J
+- $9\times10^{13}$ J
+= 4
+~ $E = mc^2$ with the mass that is lost.
+> $m = 10^{-3}$ kg.
+> $E = 10^{-3}\times9\times10^{16} = 9\times10^{13}$ J.
+! Reading $0.1\%$ as $0.1$.
+@ pbitsat211-11|Units and dimensions
+In $X = 3YZ^2$, $X$ has the dimensions of capacitance and $Z$ those of magnetic field. The dimensions of $Y$ are
+- $M^{-3}L^{-2}T^{-4}A^{-4}$
+- $ML^{-2}$
+- $M^{-3}L^{-2}T^8A^4$
+- $M^{-3}L^2T^4A^4$
+= 3
+~ $Y = \dfrac X{3Z^2}$.
+> Capacitance: $M^{-1}L^{-2}T^4A^2$. Magnetic field: $MT^{-2}A^{-1}$.
+> $\dfrac{M^{-1}L^{-2}T^4A^2}{M^2T^{-4}A^{-2}} = M^{-3}L^{-2}T^8A^4$.
+! Forgetting to square $Z$.
+@ pbitsat211-12|Moving charges and magnetism
+Two long parallel wires a distance $d$ apart carry currents $I$ in opposite directions. A charge $q$ is at a point midway between them, in their plane, and moves at speed $v$ at right angles to this plane. The magnetic force on it is
+- zero
+- $\dfrac{\mu_0Iqv}{2\pi d}$
+- $\dfrac{\mu_0Iqv}{\pi d}$
+- $\dfrac{2\mu_0Iqv}{\pi d}$
+= 1
+~ Find the direction of the field first.
+> In the plane of the wires both fields are at right angles to the plane.
+> The velocity is along the same line as the field.
+> $\vec v\times\vec B = 0$.
+! Working out the size of the field and using $qvB$ without checking the angle.
+@ pbitsat211-13|Motion in a plane
+Projectiles A and B have speeds in the ratio $1:\sqrt2$ and reach the same greatest height. A is thrown at $45^\circ$ to the horizontal. B is thrown at
+- $0^\circ$
+- $60^\circ$
+- $45^\circ$
+- $30^\circ$
+= 4
+~ Equal heights mean equal vertical speeds.
+> $1\times\sin45^\circ = \sqrt2\sin\theta$.
+> $\sin\theta = \dfrac12$, so $\theta = 30^\circ$.
+! Turning the speed ratio upside down.
+@ pbitsat211-14|Current electricity
+In a metre bridge the unknown $X$ is in the left gap and $10\ \Omega$ in the right gap. The balance point is at $52$ cm from the left end. The end corrections are $1$ cm at the left and $2$ cm at the right. $X$ is
+- $10.2\ \Omega$
+- $10.6\ \Omega$
+- $10.8\ \Omega$
+- $11.1\ \Omega$
+= 2
+~ Add each end correction to its own length.
+> Left: $52+1 = 53$ cm. Right: $48+2 = 50$ cm.
+> $X = 10\times\dfrac{53}{50} = 10.6\ \Omega$.
+! Leaving out the corrections, which gives $10.8\ \Omega$.
+@ pbitsat211-15|Electromagnetic induction
+A coil swinging in a uniform magnetic field is hard to stop. When an aluminium plate is brought near, it stops soon. The reason is that
+- eddy currents form in the plate and oppose the motion
+- the plate gets an electric charge
+- the plate shields the coil from the field
+- aluminium is paramagnetic
+= 1
+~ Changing flux in a metal plate sets up eddy currents.
+> By Lenz's law they oppose the motion that causes them.
+> The energy of the swing turns into heat.
+! Choosing paramagnetism, which is far too weak to do this.
+@ pbitsat211-16|Thermal properties
+A steel wire of radius $1$ mm and length $L$ cools from $40$ °C to $30$ °C. A mass $m$ hung from it brings its length back to $L$. Take $\alpha = 10^{-5}$ per °C, $Y = 10^{11}$ N/m² and $g = 10$ m/s². $m$ is nearest to
+- $1$ kg
+- $2$ kg
+- $3$ kg
+- $5$ kg
+= 3
+~ The stretch due to the load equals the contraction on cooling.
+> $\dfrac{mg}{AY} = \alpha\Delta T = 10^{-4}$.
+> $m = \dfrac{10^{-4}\times\pi\times10^{-6}\times10^{11}}{10} = 3.1$ kg.
+! Taking the radius in mm.
+@ pbitsat211-17|Ray optics
+A glass prism ($n = 1.50$) has angles $30^\circ, 60^\circ, 90^\circ$, and a film of liquid covers its longest face. Light enters normally through the shortest face and meets the longest face at $60^\circ$. It is totally reflected there only if the index of the liquid is not more than about
+- $1.47$
+- $1.30$
+- $1.25$
+- $1.20$
+= 2
+~ For total reflection $n\sin60^\circ\ge n_{liquid}$.
+> $1.5\times0.866 = 1.30$.
+! Using $30^\circ$ as the angle of incidence.
+@ pbitsat211-18|Waves and sound
+A string $50$ cm long is in tune with a $392$ Hz fork. Its length is made $2\%$ shorter at the same tension. The number of beats per second with the fork is
+- $4$
+- $6$
+- $12$
+- $8$
+= 4
+~ The frequency goes as $\dfrac1L$.
+> New frequency: $\dfrac{392}{0.98} = 400$ Hz.
+> Beats: $400-392 = 8$.
+! Taking $2\%$ of $392$ and rounding to another value. The division gives exactly $400$.
+@ pbitsat211-19|Atoms and nuclei
+$\lambda_1,\lambda_2,\lambda_3$ and $\lambda_4$ are the wavelengths for $n = 2\to1$ in $\mathrm H$, $\mathrm D$, $\mathrm{He^+}$ and $\mathrm{Li^{2+}}$. Nearly,
+- $\lambda_1 = \lambda_2 = 4\lambda_3 = 9\lambda_4$
+- $4\lambda_1 = 2\lambda_2 = 2\lambda_3 = \lambda_4$
+- $\lambda_1 = 2\lambda_2 = 2\lambda_3 = 3\lambda_4$
+- $\lambda_1 = \lambda_2 = 2\lambda_3 = 3\lambda_4$
+= 1
+~ $\dfrac1\lambda\propto Z^2$ for the same transition.
+> $Z = 1,1,2,3$.
+> So $\lambda Z^2$ is the same for all.
+! Using $Z$ in place of $Z^2$.
+@ pbitsat211-20|Wave optics
+A telescope with an objective of diameter $10$ cm looks at an object $1$ km away in light of $5000$ Å. The smallest separation it can resolve is about
+- $6$ cm
+- $6\ \mu$m
+- $6$ mm
+- $6$ m
+= 3
+~ $\theta = \dfrac{1.22\lambda}D$.
+> $\theta = \dfrac{1.22\times5\times10^{-7}}{0.1} = 6.1\times10^{-6}$ rad.
+> Separation: $6.1\times10^{-6}\times1000 = 6$ mm.
+! Forgetting to multiply by the distance.
+@ pbitsat211-21|Circular motion
+A body moves in a circle of radius $R$ under a central force with potential energy $V = kr$, $k>0$. Its period is proportional to
+- $R^{-1/2}$
+- $R^{1/2}$
+- $R^{-3/2}$
+- $R^{3/2}$
+= 2
+~ The force is $-\dfrac{dV}{dr} = -k$, the same at all distances.
+> $\dfrac{mv^2}R = k$, so $v\propto\sqrt R$.
+> $T = \dfrac{2\pi R}v\propto\sqrt R$.
+! Using Kepler's law, which is for an inverse-square force.
+@ pbitsat211-22|Vectors
+$\vec A+\vec B = \vec R$ and the three vectors have equal lengths. The angle between $\vec A$ and $\vec B$ is
+- $0$
+- $\dfrac\pi3$
+- $\pi$
+- $\dfrac{2\pi}3$
+= 4
+~ $R^2 = A^2+B^2+2AB\cos\theta$.
+> $1 = 2+2\cos\theta$.
+> $\cos\theta = -\dfrac12$, so $\theta = 120^\circ$.
+! Giving the angle inside the triangle, $60^\circ$.
+@ cbitsat211-1|Polymers
+Which of these can be softened again and again by heating? (i) polystyrene, (ii) melamine, (iii) polyethylene, (iv) neoprene
+- (i) and (iii)
+- (i) and (ii)
+- (ii) and (iii)
+- (iii) and (iv)
+= 1
+~ Thermoplastics soften on heating because their chains are not cross-linked.
+> Polystyrene and polyethylene are thermoplastics.
+> Melamine is a thermosetting polymer and neoprene is a rubber.
+! Counting melamine as a thermoplastic.
+@ cbitsat211-2|Coordination compounds
+Which is an outer-orbital complex?
+- $[\mathrm{Co(NH_3)_6}]^{3+}$
+- $[\mathrm{Mn(CN)_6}]^{4-}$
+- $[\mathrm{Fe(CN)_6}]^{4-}$
+- $[\mathrm{Ni(NH_3)_6}]^{2+}$
+= 4
+~ An octahedral inner-orbital complex needs two empty 3d orbitals.
+> $\mathrm{Ni^{2+}}$ is $3d^8$, so pairing can empty only one 3d orbital.
+> It uses 4d orbitals: $sp^3d^2$.
+! Judging by the ligand alone. $\mathrm{NH_3}$ gives an inner complex with $\mathrm{Co^{3+}}$.
+@ cbitsat211-3|s-block elements
+Dead-burnt plaster is
+- $\mathrm{CaSO_4\cdot2H_2O}$
+- $\mathrm{CaSO_4\cdot\frac12H_2O}$
+- $\mathrm{CaSO_4}$
+- $\mathrm{MgSO_4\cdot7H_2O}$
+= 3
+~ Gypsum loses its water in two steps.
+> At about $393$ K it gives plaster of Paris, $\mathrm{CaSO_4\cdot\frac12H_2O}$.
+> Above that it loses all its water and does not set with water any more.
+! Choosing plaster of Paris.
+@ cbitsat211-4|Electrochemistry
+Which relations between $E^\circ$ and the equilibrium constant $K$ are right at temperature $T$?
+I: $\log K = \dfrac{nFE^\circ}{2.303RT}$, II: $K = e^{nFE^\circ/RT}$, III: $\log K = -\dfrac{nFE^\circ}{2.303RT}$
+- I and II
+- II and III
+- I only
+- III only
+= 1
+~ $\Delta G^\circ = -nFE^\circ = -RT\ln K$.
+> $\ln K = \dfrac{nFE^\circ}{RT}$, which gives II.
+> Dividing by $2.303$ gives I.
+! Keeping a minus sign. The two minus signs cancel.
+@ cbitsat211-5|Redox reactions
+The oxidation number of nitrogen increases in the order
+- $\mathrm{NO<N_2O<NO_2<NO_3^-<NH_4^+}$
+- $\mathrm{NH_4^+<N_2O<NO_2<NO_3^-<NO}$
+- $\mathrm{NH_4^+<NO<N_2O<NO_2<NO_3^-}$
+- $\mathrm{NH_4^+<N_2O<NO<NO_2<NO_3^-}$
+= 4
+~ Work out each oxidation number.
+> $\mathrm{NH_4^+}$ $-3$, $\mathrm{N_2O}$ $+1$, $\mathrm{NO}$ $+2$, $\mathrm{NO_2}$ $+4$, $\mathrm{NO_3^-}$ $+5$.
+! Swapping $\mathrm{N_2O}$ and $\mathrm{NO}$.
+@ cbitsat211-6|Electrochemistry
+$E^\circ$ of $\mathrm{Zn\,|\,Zn^{2+}\,||\,Cu^{2+}\,|\,Cu}$ is $1.10$ V at $25$ °C. The equilibrium constant of the cell reaction is of the order of
+- $10^{-37}$
+- $10^{37}$
+- $10^{17}$
+- $10^{-17}$
+= 2
+~ $\log K = \dfrac{nE^\circ}{0.0591}$.
+> $\dfrac{2\times1.10}{0.0591} = 37.2$.
+> $K\approx10^{37}$.
+! Using $n = 1$.
+@ cbitsat211-7|Chemical thermodynamics
+For $\mathrm{CO}(g)+\dfrac12\mathrm{O_2}(g)\to\mathrm{CO_2}(g)$ at constant temperature and pressure,
+- $\Delta H = \Delta U$
+- $\Delta H>\Delta U$
+- $\Delta H<\Delta U$
+- $\Delta H = 0$
+= 3
+~ $\Delta H = \Delta U+\Delta n_gRT$.
+> $\Delta n_g = 1-\dfrac32 = -\dfrac12$.
+> So $\Delta H$ is less than $\Delta U$.
+! Counting moles of products minus moles of $\mathrm{CO}$ only.
+@ cbitsat211-8|Atomic structure
+The energy of an electron in the second Bohr orbit of hydrogen is
+- $-5.44\times10^{-19}$ J
+- $-5.44\times10^{-19}$ eV
+- $-2.18\times10^{-18}$ J
+- $-1.09\times10^{-18}$ J
+= 1
+~ $E_n = -\dfrac{2.18\times10^{-18}}{n^2}$ J.
+> $n = 2$: $-5.44\times10^{-19}$ J, or $-3.4$ eV.
+! Mixing up joule and electronvolt.
+@ cbitsat211-9|Environmental chemistry
+Which gas does not take part in photochemical smog?
+- $\mathrm{NO}$
+- $\mathrm{O_3}$
+- Hydrocarbons
+- $\mathrm{SO_2}$
+= 4
+~ Photochemical smog is an oxidising smog that forms in sunlight.
+> It needs nitrogen oxides and hydrocarbons, and it makes ozone and PAN.
+> $\mathrm{SO_2}$ belongs to classical smog, which is reducing.
+! Mixing up the two kinds of smog.
+@ cbitsat211-10|s-block elements
+Which is not a part of Portland cement?
+- $\mathrm{Ca_3SiO_5}$
+- $\mathrm{Ca_3(PO_4)_2}$
+- $\mathrm{Ca_2SiO_4}$
+- $\mathrm{Ca_3Al_2O_6}$
+= 2
+~ Portland cement is made of calcium silicates and aluminates.
+> It holds dicalcium silicate, tricalcium silicate and tricalcium aluminate.
+> Calcium phosphate is found in bones and rock phosphate.
+! Forgetting the aluminate.
+@ cbitsat211-11|Coordination compounds
+Which complex has $sp^3d^2$ hybridisation?
+- $[\mathrm{Cr(NO_2)_6}]^{3-}$
+- $[\mathrm{Fe(CN)_6}]^{4-}$
+- $[\mathrm{CoF_6}]^{3-}$
+- $[\mathrm{Ni(CO)_4}]$
+= 3
+~ A weak ligand does not pair the 3d electrons.
+> $\mathrm{Co^{3+}}$ is $3d^6$, and with $\mathrm{F^-}$ it keeps four unpaired electrons.
+> So it uses 4d orbitals: $sp^3d^2$.
+> $\mathrm{Ni(CO)_4}$ is $sp^3$.
+! Assuming that all $\mathrm{Co^{3+}}$ complexes are $d^2sp^3$.
+@ cbitsat211-12|Amines
+The Schotten–Baumann reaction makes
+- amides from amines and acid chlorides in $\mathrm{NaOH}$
+- amines from amides and $\mathrm{LiAlH_4}$
+- amines from amides with $\mathrm{Br_2}$ and $\mathrm{NaOH}$
+- amides from oximes and $\mathrm{H_2SO_4}$
+= 1
+~ The amine is acylated by the acid chloride.
+> The base removes the $\mathrm{HCl}$ that forms.
+> Aniline and benzoyl chloride give benzanilide.
+! Mixing it up with the Hofmann bromamide reaction or the Beckmann rearrangement.
+@ cbitsat211-13|Chemical bonding
+The bond length increases in the order
+- $\mathrm{O_2^{2-}<O_2^-<O_2<O_2^+}$
+- $\mathrm{O_2^+<O_2<O_2^-<O_2^{2-}}$
+- $\mathrm{O_2^+<O_2^-<O_2<O_2^{2-}}$
+- $\mathrm{O_2<O_2^+<O_2^-<O_2^{2-}}$
+= 2
+~ A higher bond order gives a shorter bond.
+> Bond orders: $\mathrm{O_2^+}$ $2.5$, $\mathrm{O_2}$ $2$, $\mathrm{O_2^-}$ $1.5$, $\mathrm{O_2^{2-}}$ $1$.
+! Giving the order of bond strength.
+@ cbitsat211-14|Atomic structure
+The numbers of radial nodes of the $3s$ and $2p$ orbitals are
+- $0$ and $2$
+- $1$ and $2$
+- $2$ and $2$
+- $2$ and $0$
+= 4
+~ Radial nodes: $n-l-1$.
+> $3s$: $3-0-1 = 2$.
+> $2p$: $2-1-1 = 0$.
+! Giving all nodes, $n-1$.
+@ cbitsat211-15|Mole concept
+$25.0$ mL of $\mathrm{H_2SO_4}$ needs $50.0$ mL of $0.025$ M $\mathrm{NaOH}$ for full neutralisation. The molarity of the acid is
+- $0.020$ M
+- $0.100$ M
+- $0.025$ M
+- $0.050$ M
+= 3
+~ One $\mathrm{H_2SO_4}$ needs two $\mathrm{NaOH}$.
+> $\mathrm{NaOH}$: $50\times0.025 = 1.25$ mmol.
+> Acid: $0.625$ mmol in $25$ mL is $0.025$ M.
+! Using a ratio of $1:1$, which gives $0.050$ M.
+@ cbitsat211-16|Mole concept
+A compound has C, H and O in the mass ratio $6:1:24$. It can be
+- $\mathrm{H_2CO_3}$
+- $\mathrm{HCOOH}$
+- $\mathrm{HCHO}$
+- $\mathrm{HCOOCH_3}$
+= 1
+~ Divide each mass by the atomic mass.
+> $\dfrac6{12}:\dfrac11:\dfrac{24}{16} = 0.5:1:1.5 = 1:2:3$.
+> The formula is $\mathrm{CH_2O_3}$, carbonic acid.
+! Reading the mass ratio as a ratio of atoms.
+@ cbitsat211-17|p-block elements
+Which compound does not exist?
+- $\mathrm{PH_3}$
+- $\mathrm{PF_5}$
+- $\mathrm{PCl_5}$
+- $\mathrm{PH_5}$
+= 4
+~ Phosphorus uses its d orbitals only if the other atoms are strongly electronegative.
+> $\mathrm F$ and $\mathrm{Cl}$ shrink the d orbitals so that they can take part.
+> Hydrogen is not electronegative enough.
+! Assuming that hydrogen can always take the place of a halogen.
+@ cbitsat211-18|Chemical thermodynamics
+A reaction has $\Delta H = 35.5$ kJ/mol and $\Delta S = 83.6$ J/(K mol), both fixed. It goes by itself
+- at all temperatures
+- above about $425$ K
+- below about $425$ K
+- above $298$ K
+= 2
+~ It needs $\Delta G = \Delta H-T\Delta S<0$.
+> $T>\dfrac{35500}{83.6} = 425$ K.
+! Leaving $\Delta H$ in kJ.
+@ cbitsat211-19|Equilibrium
+A $0.1$ M solution of a weak acid HA has a conductivity of $3.75\times10^{-4}\ \Omega^{-1}$ cm⁻¹. Its limiting molar conductivity is $250\ \Omega^{-1}$ cm² mol⁻¹. $K_a$ is about
+- $1.0\times10^{-5}$
+- $2.25\times10^{-4}$
+- $2.25\times10^{-5}$
+- $1.5\times10^{-3}$
+= 3
+~ The degree of ionisation is $\alpha = \dfrac{\Lambda_m}{\Lambda_m^\circ}$.
+> $\Lambda_m = \dfrac{1000\times3.75\times10^{-4}}{0.1} = 3.75$.
+> $\alpha = \dfrac{3.75}{250} = 0.015$.
+> $K_a\approx c\alpha^2 = 0.1\times2.25\times10^{-4} = 2.25\times10^{-5}$.
+! Forgetting the concentration in $c\alpha^2$.
+@ cbitsat211-20|Chemical kinetics
+When $[\mathrm B]$ is doubled the rate of a reaction falls to a quarter. The order with respect to B is
+- $-2$
+- $2$
+- $-1$
+- $1$
+= 1
+~ Rate $\propto[\mathrm B]^y$.
+> $2^y = \dfrac14$, so $y = -2$.
+! Losing the minus sign. A negative order means that B slows the reaction.
+@ cbitsat211-21|Amines
+Nitrobenzene is turned into N-phenylhydroxylamine by
+- $\mathrm{Sn/HCl}$
+- $\mathrm{Zn/NH_4Cl}$
+- $\mathrm{H_2O_2}$
+- $\mathrm{LiAlH_4}$
+= 2
+~ The product depends on the medium.
+> In a neutral medium, $\mathrm{Zn}$ with $\mathrm{NH_4Cl}$, the reduction stops at $\mathrm{C_6H_5NHOH}$.
+> In acid it goes on to aniline.
+! Choosing a metal with $\mathrm{HCl}$, which gives aniline.
+@ cbitsat211-22|Metallurgy
+Which metal is extracted by electrolysis of its molten salt?
+- Iron
+- Lead
+- Silver
+- Sodium
+= 4
+~ Very reactive metals cannot be reduced by carbon.
+> Sodium is made by electrolysis of molten $\mathrm{NaCl}$ in the Downs cell.
+> Iron and lead are reduced by carbon, and silver comes from the cyanide process.
+! Thinking of the electrolytic refining of silver, which only purifies it.
+@ ebitsat211-1|Vocabulary
+Choose the word closest in meaning to "loquacious".
+- Slow
+- Content
+- Talkative
+- Unclear
+= 3
+~ The Latin root "loqui" means to speak, as in "eloquent".
+> A loquacious person talks a great deal.
+! Confusing it with "eloquent", which means speaking well.
+@ ebitsat211-2|Vocabulary
+Choose the word opposite in meaning to "meticulous".
+- Careless
+- Forgetful
+- Destructive
+- Flagrant
+= 1
+~ "Meticulous" means very careful about small details.
+> Its opposite is "careless".
+! Choosing "forgetful", which is about memory and not about care.
+@ ebitsat211-3|Grammar
+Fill in the blank: "China is a big country; in area it is bigger than any other country ___ Russia."
+- accept
+- except
+- expect
+- access
+= 2
+~ The sentence leaves one country out.
+> "Except" means "leaving out".
+> "Accept" means to take and "expect" means to look forward to.
+! Mixing up words that sound alike.
+@ ebitsat211-4|Grammar
+Which part has an error? "(a) My father gave me / (b) a pair of binocular / (c) on my birthday."
+- (a)
+- (c)
+- There is no error
+- (b)
+= 4
+~ Some things with two equal parts are always plural.
+> The right form is "a pair of binoculars", like scissors or trousers.
+! Thinking that "a pair" already makes the noun singular.
+@ lbitsat211-1|Blood relations
+M is the son of P. Q is the granddaughter of O, and O is the husband of P. How is M related to O?
+- Son
+- Daughter
+- Grandson
+- Father
+= 1
+~ O and P are husband and wife.
+> P's son is also O's son.
+> The fact about Q is not needed.
+! Being led astray by the extra fact.
+@ lbitsat211-2|Blood relations
+Vinod says, "Vishal is the son of the only brother of my father's wife." How is Vinod related to Vishal?
+- Brother
+- Uncle
+- Cousin
+- Son
+= 3
+~ Work from the end of the sentence.
+> My father's wife is my mother.
+> Her only brother is my uncle, and his son is my cousin.
+! Stopping at "uncle", which is Vishal's father.
+@ lbitsat211-3|Letter and number series
+Find the missing term: AGMSY, CIOUA, EKQWC, ?, IOUAG, KQWCI
+- GNSYE
+- FMSYE
+- GMTYE
+- GMSYE
+= 4
+~ Each letter moves $2$ places from one term to the next.
+> E, K, Q, W, C become G, M, S, Y, E.
+> The next step gives I, O, U, A, G, which fits.
+! Checking the first letter only.
+@ lbitsat211-4|Letter and number series
+Find the first term: ?, PSVYB, EHKNQ, TWZCF, ILORU
+- BEHKN
+- ADGJM
+- SVYBE
+- ZCFIL
+= 2
+~ In each term the letters go up by $3$. The first letters go up by $15$.
+> P, E, T, I: each is $15$ places after the one before.
+> $15$ places before P is A, so the term is ADGJM.
+! Checking the step inside the terms only. Every choice passes that test.
+@ lbitsat211-5|Statements and conclusions
+Statements: a temple is a place of worship. A church is also a place of worship. Conclusion I: Hindus and Christians use the same place of worship. Conclusion II: all churches are temples. Which follows?
+- Neither I nor II
+- Only I
+- Only II
+- Both I and II
+= 1
+~ Two things in one class need not be the same thing.
+> The statements put temples and churches in one larger class.
+> Nothing links them with each other.
+! Turning "both are places of worship" into "both are the same place".
+@ mbitsat211-1|Permutations and combinations
+The digits of $22335588$ are rearranged to form $8$-digit numbers in which the odd digits are in the even places. How many such numbers are there?
+- $16$
+- $60$
+- $36$
+- $180$
+= 3
+~ There are four even places for the four odd digits $3,3,5,5$.
+> Odd digits: $\dfrac{4!}{2!2!} = 6$.
+> Even digits $2,2,8,8$ in the other places: $6$.
+> $6\times6 = 36$.
+! Forgetting to divide for equal digits.
+@ mbitsat211-2|Sequences and series
+$\displaystyle\sum_{k=1}^nk(k+1)(k-1) = pn^4+qn^3+tn^2+sn$ for all $n$. Then $s$ is
+- $-\dfrac12$
+- $-\dfrac14$
+- $\dfrac12$
+- $\dfrac14$
+= 1
+~ The term is $k^3-k$.
+> Sum: $\dfrac{n^2(n+1)^2}4-\dfrac{n(n+1)}2$.
+> Only the second part has a term in $n$: $-\dfrac n2$.
+! Taking the coefficient of $n^2$, which is $-\dfrac14$.
+@ mbitsat211-3|Conic sections
+In an ellipse the semi-latus rectum is one third of the major axis. Its eccentricity is
+- $\dfrac23$
+- $\sqrt{\dfrac23}$
+- $\dfrac1{\sqrt2}$
+- $\dfrac1{\sqrt3}$
+= 4
+~ Semi-latus rectum: $\dfrac{b^2}a$. Major axis: $2a$.
+> $\dfrac{b^2}a = \dfrac{2a}3$, so $\dfrac{b^2}{a^2} = \dfrac23$.
+> $e^2 = 1-\dfrac23 = \dfrac13$.
+! Using $a$ in place of $2a$ for the major axis.
+@ mbitsat211-4|Coordinate geometry
+Of all the lines $a(2x+y-3)+b(3x+2y-5) = 0$, the one farthest from $(4,-3)$ is
+- $4x+y-15 = 0$
+- $3x-4y+1 = 0$
+- $4x+3y-7 = 0$
+- $7x+y-8 = 0$
+= 2
+~ All the lines pass through one point. The farthest is perpendicular to the join of that point and $(4,-3)$.
+> The fixed point is $(1,1)$.
+> The join has direction $(3,-4)$.
+> The line is $3(x-1)-4(y-1) = 0$.
+! Giving $4x+3y-7 = 0$, which passes through $(4,-3)$ and is the nearest.
+@ mbitsat211-5|Probability
+A mapping of $\{1,2,\dots,n\}$ into itself is chosen at random. The probability that it is one-one is $\dfrac3{32}$. Then $n$ is
+- $3$
+- $5$
+- $4$
+- $6$
+= 3
+~ There are $n^n$ mappings, of which $n!$ are one-one.
+> $n = 4$: $\dfrac{24}{256} = \dfrac3{32}$.
+! Taking the number of mappings as $2^n$.
+@ mbitsat211-6|Binomial theorem
+For a natural number $n$, the smallest integer greater than $(3+\sqrt5)^{2n}$ is always divisible by
+- $2^{n+1}$
+- $3^n$
+- $5^n$
+- $7$
+= 1
+~ Add the small conjugate $(3-\sqrt5)^{2n}$, which lies between $0$ and $1$.
+> $(3+\sqrt5)^{2n}+(3-\sqrt5)^{2n}$ is an integer, the one that is asked for.
+> It equals $2^n\left[(7+3\sqrt5)^n+(7-3\sqrt5)^n\right]$, since $(3\pm\sqrt5)^2 = 14\pm6\sqrt5$.
+> The bracket is an even integer, so $2^{n+1}$ is a factor.
+! Forgetting that the bracket gives one more factor of $2$.
+@ mbitsat211-7|Functions
+The domain of $f(x) = \sin^{-1}\left(\log_2\dfrac{x^2}2\right)$ is
+- $(-2,-1)\cup(1,2)$
+- $[1,2]$
+- $[-2,2]$
+- $[-2,-1]\cup[1,2]$
+= 4
+~ The input of $\sin^{-1}$ must lie in $[-1,1]$.
+> $-1\le\log_2\dfrac{x^2}2\le1$ gives $\dfrac12\le\dfrac{x^2}2\le2$.
+> $1\le x^2\le4$.
+! Leaving out the negative values of $x$.
+@ mbitsat211-8|Complex numbers
+$A, B, C$ are the angles of a triangle, and $e^{iA}, e^{iB}, e^{iC}$ are in AP. The triangle is
+- right-angled
+- equilateral
+- isosceles but not equilateral
+- scalene
+= 2
+~ The three numbers lie on the unit circle, and in an AP the middle one is the midpoint of the others.
+> The midpoint of two different points of a circle is inside the circle.
+> So the points must coincide: $A = B = C$.
+! Comparing only the real parts.
+@ mbitsat211-9|Matrices and determinants
+$-ax+y+z = 0$, $x-by+z = 0$, $x+y-cz = 0$ have a non-zero solution, with $a,b,c\ne-1$. Then $\dfrac1{1+a}+\dfrac1{1+b}+\dfrac1{1+c}$ is
+- $1$
+- $0$
+- $2$
+- $3$
+= 1
+~ Let $S = x+y+z$.
+> The first equation gives $S = (1+a)x$, so $x = \dfrac S{1+a}$. The others are similar.
+> Adding: $S = S\left(\dfrac1{1+a}+\dfrac1{1+b}+\dfrac1{1+c}\right)$.
+> $S\ne0$, or else $x = y = z = 0$. So the sum is $1$.
+! Expanding the determinant, which works but is long.
+@ mbitsat211-10|Quadratic equations
+For real $x$, $\dfrac x{x^2-5x+9}$ lies between
+- $\dfrac1{11}$ and $1$
+- $-11$ and $1$
+- $-\dfrac1{11}$ and $1$
+- $-1$ and $\dfrac1{11}$
+= 3
+~ Put it equal to $y$ and ask for real $x$.
+> $yx^2-(5y+1)x+9y = 0$.
+> $(5y+1)^2-36y^2\ge0$, so $(1-y)(1+11y)\ge0$.
+> $-\dfrac1{11}\le y\le1$.
+! Losing a sign when factorising.
+@ mbitsat211-11|Limits and continuity
+For positive $a_1,\dots,a_n$, $\displaystyle\lim_{x\to\infty}\left(\dfrac{a_1^{1/x}+a_2^{1/x}+\dots+a_n^{1/x}}n\right)^{nx}$ is
+- $a_1+a_2+\dots+a_n$
+- $e^{a_1+a_2+\dots+a_n}$
+- $\dfrac{a_1+a_2+\dots+a_n}n$
+- $a_1a_2\cdots a_n$
+= 4
+~ This has the form $1^\infty$. Use $a^{1/x}\approx1+\dfrac{\ln a}x$.
+> The bracket is about $1+\dfrac{\ln(a_1a_2\cdots a_n)}{nx}$.
+> The power $nx$ gives $e^{\ln(a_1a_2\cdots a_n)}$.
+! Dropping the $n$ in the power, which gives the geometric mean.
+@ mbitsat211-12|Inverse trigonometric functions
+$\cot^{-1}7+\cot^{-1}8+\cot^{-1}18$ equals
+- $\cot^{-1}5$
+- $\cot^{-1}3$
+- $\dfrac\pi2$
+- $\pi$
+= 2
+~ $\cot^{-1}x+\cot^{-1}y = \cot^{-1}\dfrac{xy-1}{x+y}$ for these values.
+> First two: $\cot^{-1}\dfrac{55}{15} = \cot^{-1}\dfrac{11}3$.
+> With $18$: $\dfrac{66-1}{\frac{11}3+18} = \dfrac{65}{65/3} = 3$.
+! Using the formula for $\tan^{-1}$ without changing to reciprocals.
+@ mbitsat211-13|Probability
+$X$ takes the values $1$ to $8$ with probabilities $0.15, 0.23, 0.12, 0.10, 0.20, 0.08, 0.07, 0.05$. $E$: $X$ is prime. $F$: $X<4$. $P(E\cup F)$ is
+- $0.50$
+- $0.35$
+- $0.87$
+- $0.77$
+= 4
+~ List the values in either event.
+> Primes: $2,3,5,7$. Less than $4$: $1,2,3$.
+> Together: $1,2,3,5,7$.
+> $0.15+0.23+0.12+0.20+0.07 = 0.77$.
+! Counting $2$ and $3$ twice, which gives $1.12$.
+@ mbitsat211-14|Area under curves
+The area between the $x$-axis and $y = |\cos x-\sin x|$ for $0\le x\le\dfrac\pi2$ is
+- $2\sqrt2-2$
+- $2\sqrt2$
+- $2\sqrt2+2$
+- $0$
+= 1
+~ The expression changes sign at $x = \dfrac\pi4$.
+> $\displaystyle\int_0^{\pi/4}(\cos x-\sin x)dx = \sqrt2-1$.
+> The second half is the same by symmetry.
+> Total: $2\sqrt2-2$.
+! Ignoring the absolute value, which gives $0$.
+@ mbitsat211-15|Application of derivatives
+A cylinder for gas is closed at the top and open at the bottom. Its top plate is $\dfrac54$ times as thick as its side plate. For a fixed volume it uses the least metal when radius : height is
+- $2:3$
+- $1:2$
+- $4:5$
+- $1:3$
+= 3
+~ Volume of metal: $\dfrac54\pi r^2t+2\pi rht$, with $\pi r^2h = V$.
+> Metal $= t\left(\dfrac54\pi r^2+\dfrac{2V}r\right)$.
+> Derivative zero: $\dfrac52\pi r = \dfrac{2V}{r^2} = 2\pi h$.
+> $\dfrac rh = \dfrac45$.
+! Counting two end plates.
+@ mbitsat211-16|Differentiation
+$f(x) = \cos^{-1}\left(\dfrac{1-(\log x)^2}{1+(\log x)^2}\right)$. Then $f'(e)$ is
+- $1$
+- $\dfrac1e$
+- $\dfrac2e$
+- $\dfrac2{e^2}$
+= 2
+~ For $\log x\ge0$, $f(x) = 2\tan^{-1}(\log x)$.
+> $f'(x) = \dfrac2{1+(\log x)^2}\cdot\dfrac1x$.
+> At $x = e$: $\dfrac22\cdot\dfrac1e = \dfrac1e$.
+! Forgetting the factor $\dfrac1x$.
+@ mbitsat211-17|Sequences and series
+The infinite product $2^{1/4}\cdot2^{2/8}\cdot2^{3/16}\cdot2^{4/32}\cdots$ equals
+- $1$
+- $\dfrac32$
+- $\dfrac52$
+- $2$
+= 4
+~ Add the powers: $S = \dfrac14+\dfrac28+\dfrac3{16}+\dots$
+> $\dfrac S2 = \dfrac18+\dfrac2{16}+\dots$
+> Subtract: $\dfrac S2 = \dfrac14+\dfrac18+\dfrac1{16}+\dots = \dfrac12$.
+> $S = 1$, so the product is $2$.
+! Giving the power, $1$.
+@ mbitsat211-18|Matrices and determinants
+$\begin{vmatrix}p&q-y&r-z\\p-x&q&r-z\\p-x&q-y&r\end{vmatrix} = 0$ with $x,y,z\ne0$. Then $\dfrac px+\dfrac qy+\dfrac rz$ is
+- $0$
+- $1$
+- $2$
+- $4pqr$
+= 3
+~ Subtract the first row from the other two.
+> They become $(-x,y,0)$ and $(-x,0,z)$.
+> Expanding: $pyz+(q-y)xz+(r-z)xy = 0$.
+> Divide by $xyz$: $\dfrac px+\dfrac qy-1+\dfrac rz-1 = 0$.
+! Losing one of the two $-1$ terms.
+@ mbitsat211-19|Probability
+An urn holds five balls, and each number of white balls from $0$ to $5$ is equally likely. Two balls are drawn together and both are white. The probability that all five are white is
+- $\dfrac12$
+- $\dfrac1{10}$
+- $\dfrac3{10}$
+- $\dfrac35$
+= 1
+~ Use Bayes' theorem. With $k$ white balls the chance of two whites is ${}^kC_2/10$.
+> The weights for $k = 2,3,4,5$ are $1,3,6,10$.
+> $\dfrac{10}{1+3+6+10} = \dfrac12$.
+! Ignoring the evidence and giving $\dfrac16$ or a similar value.
+@ mbitsat211-20|Three-dimensional geometry
+The plane $x+y-z = \dfrac12$ divides the join of $(2,1,5)$ and $(3,4,3)$ in the ratio
+- $3:5$
+- $5:7$
+- $1:3$
+- $4:5$
+= 2
+~ The ratio is $-\dfrac{f(A)}{f(B)}$ with $f = x+y-z-\dfrac12$.
+> $f(2,1,5) = -\dfrac52$ and $f(3,4,3) = \dfrac72$.
+> Ratio: $5:7$.
+! Leaving out the constant $\dfrac12$.
+@ mbitsat211-21|Coordinate geometry
+One line has intercepts $a$ and $-b$ on the $x$- and $y$-axes, and another has $b$ and $-a$, with $b>a>0$. The acute angle between them is
+- $\tan^{-1}\dfrac{b^2-a^2}{ab}$
+- $\tan^{-1}\dfrac{b^2-a^2}2$
+- $\tan^{-1}\dfrac{2ab}{b^2-a^2}$
+- $\tan^{-1}\dfrac{b^2-a^2}{2ab}$
+= 4
+~ Find the slopes.
+> $\dfrac xa-\dfrac yb = 1$ has slope $\dfrac ba$. The other has slope $\dfrac ab$.
+> $\tan\theta = \dfrac{\frac ba-\frac ab}{1+1} = \dfrac{b^2-a^2}{2ab}$.
+! Forgetting that the product of the slopes is $1$.
+@ mbitsat211-22|Three-dimensional geometry
+$A(k,1,-1)$, $B(2k,0,2)$ and $C(2+2k,k,1)$ are such that $AB$ is perpendicular to $BC$. Then $k$ is
+- $-1$
+- $1$
+- $3$
+- $-3$
+= 3
+~ The dot product of the two directions is zero.
+> $\vec{AB} = (k,-1,3)$ and $\vec{BC} = (2,k,-1)$.
+> $2k-k-3 = 0$, so $k = 3$.
+! Getting a sign wrong in $\vec{BC}$.
