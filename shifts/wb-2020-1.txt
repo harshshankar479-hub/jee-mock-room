@@ -1,0 +1,847 @@
+# WBJEE 2020 · Full paper
+@ mwb201-1|Application of derivatives
+$f''(x)<0$ for all $x$ in $[0,1]$ and $\phi(x) = f(x)+f(1-x)$. Then $\phi$ is
+- decreasing in $\left[0,\dfrac12\right]$ and increasing in $\left[\dfrac12,1\right]$
+- increasing in $\left[0,\dfrac12\right]$ and decreasing in $\left[\dfrac12,1\right]$
+- increasing in $[0,1]$
+- decreasing in $[0,1]$
+= 2
+~ $f''<0$ means that $f'$ is decreasing.
+> $\phi'(x) = f'(x)-f'(1-x)$.
+> For $x<\dfrac12$ we have $x<1-x$, so $f'(x)>f'(1-x)$ and $\phi'>0$.
+> For $x>\dfrac12$ the sign is reversed.
+! Forgetting the minus sign from the chain rule.
+@ mwb201-2|Differential equations
+$\cos^{-1}\dfrac yb = n\log\dfrac xn$, with $b$ and $n$ constant. Then $y$ satisfies
+- $x^2\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx}+n^2y = 0$
+- $x\dfrac{d^2y}{dx^2}-x\dfrac{dy}{dx}+2n^2y = 0$
+- $x^2\dfrac{d^2y}{dx^2}+3x\dfrac{dy}{dx}-n^2y = 0$
+- $x\dfrac{d^2y}{dx^2}+5x\dfrac{dy}{dx}-3y = 0$
+= 1
+~ Write $y = b\cos\left(n\log\dfrac xn\right)$ and differentiate twice.
+> $x\dfrac{dy}{dx} = -nb\sin\left(n\log\dfrac xn\right)$.
+> Differentiate again and multiply by $x$: $x^2\dfrac{d^2y}{dx^2}+x\dfrac{dy}{dx} = -n^2y$.
+! Using the quotient rule too early, which makes the work long.
+@ mwb201-3|Definite integration
+$\displaystyle\int_0^2[x^2]\,dx$, where $[\,\cdot\,]$ is the greatest integer function, is
+- $1$
+- $3-\sqrt2$
+- $\dfrac83$
+- $5-\sqrt2-\sqrt3$
+= 4
+~ $[x^2]$ jumps at $x = 1,\sqrt2,\sqrt3$.
+> $0\cdot1+1(\sqrt2-1)+2(\sqrt3-\sqrt2)+3(2-\sqrt3)$.
+> $= 5-\sqrt2-\sqrt3$.
+! Integrating $x^2$ and ignoring the brackets, which gives $\dfrac83$.
+@ mwb201-4|Application of derivatives
+The tangent to $y^2 = x^3$ at $(m^2,m^3)$ is also the normal to the curve at $(M^2,M^3)$. Then $mM$ is
+- $-\dfrac19$
+- $-\dfrac29$
+- $-\dfrac49$
+- $-\dfrac13$
+= 3
+~ Compare the slopes of the one line.
+> At $(t^2,t^3)$ the tangent has slope $\dfrac{3t^2}{2t} = \dfrac{3t}2$.
+> $\dfrac{3m}2 = -\dfrac2{3M}$.
+> $mM = -\dfrac49$.
+! Setting the two tangent slopes equal.
+@ mwb201-5|Definite integration
+For the part of $x^2+y^2 = a^2$ in the first quadrant, $\displaystyle\int_0^a\sqrt{1+\left(\dfrac{dy}{dx}\right)^2}\,dx$ is
+- $2\pi a$
+- $\dfrac{\pi a}2$
+- $\pi a$
+- $\dfrac{\pi a}4$
+= 2
+~ The integral is the length of the arc.
+> It is a quarter of the circle: $\dfrac{2\pi a}4$.
+> Check: $\displaystyle\int_0^a\dfrac{a\,dx}{\sqrt{a^2-x^2}} = a\cdot\dfrac\pi2$.
+! Taking half of the circle.
+@ mwb201-6|Differential equations
+$f$ is differentiable with $\displaystyle\lim_{x\to\infty}f(x) = 0$, and $\dfrac{dy}{dx}+yf'(x)-f(x)f'(x) = 0$ with $\displaystyle\lim_{x\to\infty}y = 0$. Then
+- $y+1 = e^{f(x)}+f(x)$
+- $y-1 = e^{f(x)}+f(x)$
+- $y-1 = e^{-f(x)}+f(x)$
+- $y+1 = e^{-f(x)}+f(x)$
+= 4
+~ This is linear in $y$ with integrating factor $e^{f(x)}$.
+> $ye^f = \displaystyle\int fe^ff'dx = (f-1)e^f+c$.
+> $y = f-1+ce^{-f}$. As $x\to\infty$: $0 = -1+c$, so $c = 1$.
+> $y+1 = f+e^{-f}$.
+! Leaving out the constant.
+@ mwb201-7|Differential equations
+$x\sin\left(\dfrac yx\right)dy = \left[y\sin\left(\dfrac yx\right)-x\right]dx$ for $x>0$, and $y(1) = \dfrac\pi2$. Then $\cos\left(\dfrac yx\right)$ is
+- $1$
+- $0$
+- $\log x$
+- $e^x$
+= 3
+~ The equation is homogeneous, so put $y = vx$.
+> $x\dfrac{dv}{dx} = -\dfrac1{\sin v}$, so $-\sin v\,dv = \dfrac{dx}x$.
+> $\cos v = \log x+c$.
+> At $x = 1$: $\cos\dfrac\pi2 = 0$, so $c = 0$.
+! Losing the minus sign when separating the variables.
+@ mwb201-8|Application of derivatives
+$f(x) = 2x^3-9ax^2+12a^2x+1$, $a>0$, has a maximum at $p$ and a minimum at $q$ with $p^2 = q$. Then $a$ is
+- $2$
+- $\dfrac12$
+- $\dfrac14$
+- $3$
+= 1
+~ Find the two roots of $f'$.
+> $f'(x) = 6(x-a)(x-2a)$.
+> Maximum at $p = a$ and minimum at $q = 2a$.
+> $a^2 = 2a$ gives $a = 2$.
+! Swapping $p$ and $q$.
+@ mwb201-9|Complex numbers
+How many complex numbers $p$ satisfy $|p| = 1$ and $\operatorname{Im}(p^4) = 0$?
+- $4$
+- $8$
+- $2$
+- infinitely many
+= 2
+~ Write $p = e^{i\theta}$.
+> $\sin4\theta = 0$, so $\theta = \dfrac{k\pi}4$.
+> $k = 0,1,\dots,7$ gives $8$ values.
+! Keeping only $p^4 = 1$ and missing $p^4 = -1$.
+@ mwb201-10|Complex numbers
+The radius of the circle $z\bar z+(2-3i)z+(2+3i)\bar z+4 = 0$ is
+- $2$
+- $4$
+- $6$
+- $3$
+= 4
+~ For $z\bar z+\bar az+a\bar z+b = 0$ the radius is $\sqrt{|a|^2-b}$.
+> $|a|^2 = 4+9 = 13$.
+> Radius: $\sqrt{13-4} = 3$.
+! Forgetting to subtract $b$.
+@ mwb201-11|Permutations and combinations
+$A$ has $n$ elements, one of which is $a_4$. The number of its subsets with $m$ elements is $k$ times the number of those subsets that contain $a_4$. Then $n$ is
+- $(m-1)k$
+- $(m+1)k$
+- $mk$
+- $(m+2)k$
+= 3
+~ Count both kinds of subsets.
+> ${}^nC_m = k\cdot{}^{n-1}C_{m-1}$.
+> ${}^nC_m = \dfrac nm\,{}^{n-1}C_{m-1}$, so $\dfrac nm = k$.
+! Using ${}^{n-1}C_m$, which counts subsets without $a_4$.
+@ mwb201-12|Binomial theorem
+$C_0,C_1,\dots,C_{15}$ are the coefficients in $(1+x)^{15}$. The value of $\dfrac{C_1}{C_0}+2\dfrac{C_2}{C_1}+3\dfrac{C_3}{C_2}+\dots+15\dfrac{C_{15}}{C_{14}}$ is
+- $120$
+- $124$
+- $140$
+- $1240$
+= 1
+~ $\dfrac{C_r}{C_{r-1}} = \dfrac{16-r}r$.
+> Each term is $r\cdot\dfrac{16-r}r = 16-r$.
+> Sum: $15+14+\dots+1 = 120$.
+! Using $\dfrac{15-r}r$ for the ratio.
+@ mwb201-13|Matrices and determinants
+$A = \begin{bmatrix}12&24&5\\x&6&2\\-1&-2&3\end{bmatrix}$ has no inverse when $x$ is
+- $6$
+- $3$
+- $12$
+- $2$
+= 2
+~ The determinant must be zero.
+> The second column is twice the first if $x = 3$.
+> In general $|A| = 246-82x$, so $x = 3$ is the only value.
+! Making an error in the long expansion. Look for proportional columns first.
+@ mwb201-14|Matrices and determinants
+$\begin{vmatrix}a^2&bc&c^2+ac\\a^2+ab&b^2&ca\\ab&b^2+bc&c^2\end{vmatrix} = ka^2b^2c^2$. Then $k$ is
+- $2$
+- $-2$
+- $-4$
+- $4$
+= 4
+~ The relation holds for all values, so put $a = b = c = 1$.
+> $\begin{vmatrix}1&1&2\\2&1&1\\1&2&1\end{vmatrix} = 1(-1)-1(1)+2(3) = 4$.
+! Making a sign error in the middle term.
+@ mwb201-15|Sets and relations
+On the real numbers $a\,\rho\,b$ means that $a-b$ is zero or irrational. Then $\rho$ is
+- an equivalence relation
+- reflexive and transitive but not symmetric
+- reflexive and symmetric but not transitive
+- reflexive only
+= 3
+~ Test the three properties.
+> $a-a = 0$: reflexive. $b-a = -(a-b)$: symmetric.
+> $\sqrt2\,\rho\,0$ and $0\,\rho\,(\sqrt2-1)$ hold, but $\sqrt2-(\sqrt2-1) = 1$ is rational and not zero.
+> So it is not transitive.
+! Assuming that a sum of irrational numbers is irrational.
+@ mwb201-16|Vectors
+A unit vector in the $z$–$x$ plane makes $45^\circ$ with $2\hat i+2\hat j-\hat k$ and $60^\circ$ with $\hat j-\hat k$. It is
+- $\dfrac1{\sqrt2}\hat i-\dfrac1{\sqrt2}\hat k$
+- $\dfrac1{\sqrt2}\hat i+\dfrac1{\sqrt2}\hat j$
+- $\dfrac1{\sqrt2}\hat i-\dfrac1{\sqrt2}\hat j$
+- $\dfrac1{\sqrt2}\hat i+\dfrac1{\sqrt2}\hat k$
+= 1
+~ Take the vector as $x\hat i+z\hat k$.
+> $\dfrac{-z}{\sqrt2} = \dfrac12$ gives $z = -\dfrac1{\sqrt2}$.
+> $\dfrac{2x-z}3 = \dfrac1{\sqrt2}$ gives $x = \dfrac1{\sqrt2}$.
+! Leaving in a $\hat j$ part, which takes it out of the plane.
+@ mwb201-17|Probability
+A, B, C and D throw a fair die in turn, A first, until one of them gets an even number and wins. The probability that A wins is
+- $\dfrac14$
+- $\dfrac12$
+- $\dfrac7{12}$
+- $\dfrac8{15}$
+= 4
+~ A wins on throw $1$, $5$, $9$ and so on.
+> $\dfrac12+\dfrac12\left(\dfrac12\right)^4+\dots = \dfrac{1/2}{1-1/16}$.
+> $= \dfrac8{15}$.
+! Counting only the first throw.
+@ mwb201-18|Probability
+A rifleman hits a target with probability $\dfrac1{10}$ in each shot. The least number of shots that makes the chance of at least one hit more than $50\%$ is
+- $5$
+- $7$
+- $9$
+- $11$
+= 2
+~ The chance of no hit in $n$ shots is $0.9^n$.
+> $0.9^6 = 0.531$ and $0.9^7 = 0.478$.
+> $0.9^n<0.5$ first at $n = 7$.
+! Taking $5$ because $5\times\dfrac1{10} = \dfrac12$.
+@ mwb201-19|Coordinate geometry
+Each of $x^2+2xy+ay^2 = 0$ and $ax^2+2xy+y^2 = 0$, $a\ne1$, is a pair of lines through the origin, and they share exactly one line. The other two lines are
+- $x-y = 0$ and $x-3y = 0$
+- $3x+y = 0$ and $3x-y = 0$
+- $x+3y = 0$ and $3x+y = 0$
+- $3x-2y = 0$ and $x+y = 0$
+= 3
+~ Put $y = mx$ and subtract.
+> $(1-a)(1-m^2) = 0$, so $m = \pm1$. $m = -1$ gives $a = 1$, so $m = 1$ and $a = -3$.
+> $x^2+2xy-3y^2 = (x-y)(x+3y)$.
+> $-3x^2+2xy+y^2 = (y-x)(y+3x)$.
+! Keeping $m = -1$, for which the two pairs are the same.
+@ mwb201-20|Coordinate geometry
+A line through the origin $O$ meets $4x+2y = 9$ at $P$ and $2x+y+6 = 0$ at $Q$. $O$ divides $PQ$ in the ratio
+- $3:4$
+- $1:2$
+- $2:1$
+- $4:3$
+= 1
+~ The ratio $OP:OQ$ is the ratio of the distances of the parallel lines from $O$.
+> Write both with $2x+y$: $2x+y = \dfrac92$ and $2x+y = -6$.
+> $\dfrac92:6 = 3:4$.
+! Comparing $9$ with $6$ without making the left sides equal.
+@ mwb201-21|Conic sections
+A chord of $y^2 = 4ax$, $a>0$, goes through the vertex and makes an acute angle $\alpha$ with the axis. Its length is
+- $4a\csc^2\alpha$
+- $4a\cot\alpha\csc\alpha$
+- $4a\cot\alpha$
+- $4a\tan\alpha\sec\alpha$
+= 2
+~ A point of the chord at distance $r$ from the vertex is $(r\cos\alpha,r\sin\alpha)$.
+> $r^2\sin^2\alpha = 4ar\cos\alpha$.
+> $r = \dfrac{4a\cos\alpha}{\sin^2\alpha}$.
+! Choosing $4a\csc^2\alpha$, the length of a focal chord.
+@ mwb201-22|Conic sections
+$PQ$ is a double ordinate of $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2} = 1$ and $O$ is the centre. If triangle $OPQ$ is equilateral, the eccentricity satisfies
+- $1<e<\dfrac2{\sqrt3}$
+- $e = \dfrac2{\sqrt3}$
+- $e = \sqrt3$
+- $e>\dfrac2{\sqrt3}$
+= 4
+~ The line $OP$ makes $30^\circ$ with the axis and must meet the curve.
+> It meets the hyperbola only if its slope is less than that of the asymptote: $\dfrac1{\sqrt3}<\dfrac ba$.
+> $e^2 = 1+\dfrac{b^2}{a^2}>\dfrac43$.
+! Using $60^\circ$ for the angle with the axis.
+@ mwb201-23|Conic sections
+The latus rectum of a parabola lies on $x+y = 8$ and the tangent at its vertex is $x+y = 12$. The length of the latus rectum is
+- $4\sqrt2$
+- $2\sqrt2$
+- $8\sqrt2$
+- $8$
+= 3
+~ The distance between these two lines is $a$, and the latus rectum is $4a$.
+> $a = \dfrac{12-8}{\sqrt2} = 2\sqrt2$.
+> $4a = 8\sqrt2$.
+! Giving $a$ itself.
+@ mwb201-24|Three-dimensional geometry
+The sine of the angle between $\dfrac{x-2}3 = \dfrac{y-3}4 = \dfrac{z-4}5$ and the plane $2x-2y+z = 5$ is
+- $\dfrac{\sqrt2}{10}$
+- $\dfrac{2\sqrt3}5$
+- $\dfrac4{5\sqrt2}$
+- $\dfrac{\sqrt5}6$
+= 1
+~ $\sin\theta = \dfrac{|\vec d\cdot\vec n|}{|\vec d||\vec n|}$.
+> $\vec d\cdot\vec n = 6-8+5 = 3$.
+> $\dfrac3{5\sqrt2\cdot3} = \dfrac1{5\sqrt2} = \dfrac{\sqrt2}{10}$.
+! Adding $8$ in place of subtracting it.
+@ mwb201-25|Application of derivatives
+$y = 2x^2-3x+2$. When $x$ changes from $2$ to $1.99$, the differential $dy$ is
+- $0.01$
+- $-0.05$
+- $0.18$
+- $0.07$
+= 2
+~ $dy = f'(x)\,dx$.
+> $f'(2) = 4(2)-3 = 5$ and $dx = -0.01$.
+> $dy = -0.05$.
+! Forgetting that $dx$ is negative.
+@ mwb201-26|Quadratic equations
+$P(x) = ax^2+bx+c$ and $Q(x) = -ax^2+dx+c$ have real coefficients and $ac\ne0$. The equation $P(x)Q(x) = 0$ has
+- exactly two real roots
+- four real roots always
+- no real root
+- at least two real roots
+= 4
+~ Look at the two discriminants.
+> They are $b^2-4ac$ and $d^2+4ac$.
+> $4ac$ and $-4ac$ cannot both be negative, so at least one discriminant is positive.
+> So at least two roots are real.
+! Saying exactly two. Both discriminants can be positive.
+@ mwb201-27|Coordinate geometry
+A line meets the axes at $A(7,0)$ and $B(0,-5)$. A line $PQ$ perpendicular to $AB$ meets the axes at $P(a,0)$ and $Q(0,b)$. If $AQ$ and $BP$ meet at $R$, the locus of $R$ is
+- $x^2+y^2+7x+5y = 0$
+- $x^2+y^2-7x+5y = 0$
+- $x^2+y^2+7x-5y = 0$
+- $x^2+y^2-7x-5y = 0$
+= 2
+~ In triangle $ABQ$ the lines $AP$ and $QP$ are altitudes, so $P$ is the orthocentre.
+> So $BP$ is perpendicular to $AQ$, and angle $ARB = 90^\circ$.
+> $R$ is on the circle with diameter $AB$: $x(x-7)+y(y+5) = 0$.
+! Taking $B$ as $(0,5)$.
+@ mwb201-28|Limits and continuity
+$\displaystyle\lim_{x\to1}\left(\dfrac1{\ln x}-\dfrac1{x-1}\right)$
+- does not exist
+- is $1$
+- is $0$
+- is $\dfrac12$
+= 4
+~ Put $x = 1+h$ and expand $\ln(1+h)$.
+> $\dfrac{h-\ln(1+h)}{h\ln(1+h)}\approx\dfrac{h^2/2}{h^2}$.
+> The limit is $\dfrac12$.
+! Cancelling the two infinite terms to get $0$.
+@ mwb201-29|Area under curves
+The area enclosed by $x = -2y^2$ and $x = 1-3y^2$ is
+- $\dfrac43$
+- $\dfrac13$
+- $1$
+- $2$
+= 1
+~ Integrate with respect to $y$ between the crossing points.
+> $-2y^2 = 1-3y^2$ gives $y = \pm1$.
+> $\displaystyle\int_{-1}^1(1-y^2)dy = \dfrac43$.
+! Integrating over half of the region only.
+@ mwb201-30|Motion in a straight line
+A particle is thrown straight up and comes back to the ground after $12$ s. Take $g = 32$ ft/s². Which statements are true?
+- Its speed of projection is $192$ ft/s
+- Its speed of projection is $196$ ft/s
+- Its greatest height is $600$ ft
+- Its greatest height is $576$ ft
+=m 1,4
+~ Time of flight $= \dfrac{2u}g$ and greatest height $= \dfrac{u^2}{2g}$.
+> $u = \dfrac{12\times32}2 = 192$ ft/s.
+> $H = \dfrac{192^2}{64} = 576$ ft.
+! Using $12$ s as the time to the top.
+@ mwb201-31|Logarithms
+For the equation $x^{(\log_3x)^2-\frac92\log_3x+5} = 3\sqrt3$, which statements are true?
+- It has at least one real root
+- It has exactly one real root
+- It has exactly one irrational root
+- It has complex roots that are not real
+=m 1,3
+~ Take $\log_3$ of both sides and put $t = \log_3x$.
+> $t\left(t^2-\dfrac92t+5\right) = \dfrac32$, or $2t^3-9t^2+10t-3 = 0$.
+> $(t-1)(t-3)(2t-1) = 0$.
+> $x = 3, 27$ or $\sqrt3$. All are real and only $\sqrt3$ is irrational.
+! Stopping after the first root.
+@ mwb201-32|Probability
+$A$ and $B$ are independent events. The probability that both happen is $\dfrac1{20}$ and that neither happens is $\dfrac35$. $P(A)$ can be
+- $\dfrac12$
+- $\dfrac1{10}$
+- $\dfrac14$
+- $\dfrac15$
+=m 3,4
+~ Let $P(A) = p$ and $P(B) = q$.
+> $pq = \dfrac1{20}$ and $1-(p+q)+pq = \dfrac35$.
+> $p+q = \dfrac9{20}$.
+> $p$ and $q$ are $\dfrac14$ and $\dfrac15$ in either order.
+! Giving only one of the two values.
+@ mwb201-33|Coordinate geometry
+A line passes through $(4,3)$ and its intercepts on the axes add up to $-1$. Its equation can be
+- $\dfrac x2-\dfrac y3 = 1$
+- $-\dfrac x2+\dfrac y1 = 1$
+- $-\dfrac x3+\dfrac y2 = 1$
+- $\dfrac x1-\dfrac y2 = 1$
+=m 1,2
+~ Let the intercepts be $a$ and $-1-a$.
+> $\dfrac4a-\dfrac3{1+a} = 1$ gives $a^2 = 4$.
+> $a = 2$: intercepts $2$ and $-3$. $a = -2$: intercepts $-2$ and $1$.
+! Checking the sum only and not the point $(4,3)$.
+@ mwb201-34|Differential equations
+A curve in the first quadrant goes through $(1,1)$. Its tangent at $P(x,y)$ meets the $x$-axis at $A$ and the $y$-axis at $B$, with $P$ between them and $AP:BP = 3:1$. Which statements are true?
+- $3x\dfrac{dy}{dx}+y = 0$
+- $3x\dfrac{dy}{dx}-y = 0$
+- The curve goes through $\left(\dfrac18,2\right)$
+- The normal at $(1,1)$ is $x+3y = 4$
+=m 1,3
+~ $A = \left(x-\dfrac y{y'},0\right)$, and $P$ splits $AB$ in the ratio $3:1$.
+> The $x$-coordinate of $A$ must be $4x$, so $-\dfrac y{y'} = 3x$.
+> Solving: $xy^3 = 1$. At $x = \dfrac18$, $y = 2$.
+> The tangent at $(1,1)$ is $x+3y = 4$, so the normal is a different line.
+! Taking the tangent for the normal.
+@ cwb201-1|Chemical bonding
+The bond orders of $\mathrm{He_2}$, $\mathrm{He_2^+}$ and $\mathrm{He_2^{2+}}$ are
+- $1,\ \dfrac12,\ 0$
+- $0,\ \dfrac12,\ 1$
+- $\dfrac12,\ 1,\ 0$
+- $1,\ 0,\ \dfrac12$
+= 2
+~ Fill $\sigma1s$ and then $\sigma^*1s$.
+> $4$ electrons: $\dfrac{2-2}2 = 0$.
+> $3$ electrons: $\dfrac{2-1}2 = \dfrac12$. $2$ electrons: $1$.
+! Forgetting that the lost electrons come from the antibonding orbital.
+@ cwb201-2|p-block elements
+A colourless sodium salt that loses water in air gives, with dilute acid, a colourless gas and a white (pale) solid. The gas turns acidified dichromate green. The salt is
+- $\mathrm{Na_2SO_3}$
+- $\mathrm{Na_2S}$
+- $\mathrm{Na_2S_2O_3}$
+- $\mathrm{Na_2SO_4}$
+= 3
+~ A gas that turns dichromate green is $\mathrm{SO_2}$, and the solid is sulphur.
+> $\mathrm{Na_2S_2O_3+2HCl\to2NaCl+SO_2+S+H_2O}$.
+> A sulphite gives $\mathrm{SO_2}$ but no solid.
+! Ignoring the solid and choosing the sulphite.
+@ cwb201-3|Metallurgy
+Calcium is made by electrolysis of molten $\mathrm{CaCl_2}$. $\mathrm{CaF_2}$ is added
+- to precipitate calcium
+- to lower the voltage needed
+- to increase the current efficiency
+- to keep the electrolyte liquid below the melting point of $\mathrm{CaCl_2}$
+= 4
+~ A second salt lowers the melting point of the mixture.
+> The cell can then work at a lower temperature, which saves heat and limits the loss of calcium.
+! Thinking that the fluoride takes part in the electrode reactions.
+@ cwb201-4|Solid state
+Gold has a face-centred cubic cell of edge $a$. The closest distance between two atoms is
+- $a\sqrt2$
+- $\dfrac a{\sqrt2}$
+- $\dfrac a{2\sqrt2}$
+- $2\sqrt2a$
+= 2
+~ In fcc the atoms touch along the diagonal of a face.
+> The diagonal is $\sqrt2a$ and holds two such distances.
+> Distance: $\dfrac{\sqrt2a}2 = \dfrac a{\sqrt2}$.
+! Giving the radius, $\dfrac a{2\sqrt2}$.
+@ cwb201-5|Equilibrium
+At $25$ °C: $2\mathrm A\rightleftharpoons\mathrm{B+C}$, $K_1 = 1.0$; $2\mathrm B\rightleftharpoons\mathrm{C+D}$, $K_2 = 16$; $2\mathrm{C+D}\rightleftharpoons2\mathrm P$, $K_3 = 25$. The constant for $\mathrm P\rightleftharpoons\mathrm A+\dfrac12\mathrm B$ is
+- $\dfrac1{20}$
+- $20$
+- $\dfrac1{400}$
+- $21$
+= 1
+~ Add the three equations, then reverse and halve the result.
+> Sum: $2\mathrm{A+B}\rightleftharpoons2\mathrm P$ with $K = 1\times16\times25 = 400$.
+> Reverse and halve: $\dfrac1{\sqrt{400}} = \dfrac1{20}$.
+! Halving the constant in place of taking its square root.
+@ cwb201-6|Surface chemistry
+Which ion is the most effective in coagulating a positively charged $\mathrm{Fe(OH)_3}$ sol?
+- $\mathrm{SO_4^{2-}}$
+- $\mathrm{SO_3^{2-}}$
+- $\mathrm{NO_3^-}$
+- $\mathrm{PO_4^{3-}}$
+= 4
+~ Hardy–Schulze rule: the ion of opposite charge with the largest charge works best.
+> The sol is positive, so a negative ion is needed.
+> $\mathrm{PO_4^{3-}}$ has the largest charge.
+! Choosing by the size of the ion.
+@ cwb201-7|Solutions
+The mole fraction of ethanol in its solution in water is $0.08$. Its molality is about
+- $6.32$ mol/kg
+- $3.82$ mol/kg
+- $4.83$ mol/kg
+- $2.84$ mol/kg
+= 3
+~ Take one mole of the mixture.
+> Ethanol: $0.08$ mol. Water: $0.92\times18 = 16.56$ g.
+> Molality: $\dfrac{0.08}{0.01656} = 4.83$.
+! Dividing by one mole of water, $18$ g, in place of $0.92$ mol.
+@ cwb201-8|Mole concept
+$5$ mL of $0.1$ M $\mathrm{Pb(NO_3)_2}$ is mixed with $10$ mL of $0.02$ M $\mathrm{KI}$. The amount of $\mathrm{PbI_2}$ that forms is about
+- $10^{-4}$ mol
+- $2\times10^{-4}$ mol
+- $10^{-3}$ mol
+- $10^{-2}$ mol
+= 1
+~ Find the reactant that runs out.
+> $\mathrm{Pb^{2+}}$: $5\times10^{-4}$ mol. $\mathrm{I^-}$: $2\times10^{-4}$ mol.
+> Two iodide ions are needed for each $\mathrm{PbI_2}$, so $10^{-4}$ mol forms.
+! Forgetting the ratio $1:2$.
+@ cwb201-9|States of matter
+At $273$ K and $76$ cm of mercury a gas has a density of $1.964$ g/L. The gas is
+- $\mathrm{CH_4}$
+- $\mathrm{CO_2}$
+- $\mathrm{CO}$
+- $\mathrm{He}$
+= 2
+~ One mole fills $22.4$ L under these conditions.
+> $M = 1.964\times22.4 = 44$ g/mol, which is $\mathrm{CO_2}$.
+! Using $24$ L, the volume at room temperature.
+@ cwb201-10|States of matter
+Equal masses of ethane and hydrogen are mixed in a closed vessel at $298$ K. The fraction of the total pressure due to hydrogen is
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac1{16}$
+- $\dfrac{15}{16}$
+= 4
+~ Partial pressure follows the number of moles.
+> For $30$ g of each: $1$ mol of ethane and $15$ mol of hydrogen.
+> Fraction: $\dfrac{15}{16}$.
+! Giving the fraction of ethane.
+@ cwb201-11|Chemical thermodynamics
+An ideal gas expands adiabatically into a vacuum. Which statement is right?
+- $\Delta S = 0$
+- $\Delta T$ is negative
+- $\Delta U = 0$
+- $\Delta p = 0$
+= 3
+~ No heat flows and no work is done.
+> $q = 0$ and $w = 0$, so $\Delta U = 0$ and the temperature stays the same.
+> The process is not reversible, so the entropy rises.
+! Using $\Delta S = 0$, which holds only for a reversible adiabatic change.
+@ cwb201-12|Solutions
+For water $K_f = 1.86$ K kg/mol. Ice begins to separate from a solution that is $10\%$ ethylene glycol ($62$ g/mol) by mass at about
+- $-3.3$ °C
+- $-1.86$ °C
+- $-3.0$ °C
+- $-3.72$ °C
+= 1
+~ $100$ g of solution holds $10$ g of glycol and $90$ g of water.
+> Molality: $\dfrac{10/62}{0.090} = 1.79$.
+> $\Delta T_f = 1.86\times1.79 = 3.3$ K.
+! Using $100$ g of water, which gives $3.0$ K.
+@ cwb201-13|Atomic structure
+The radius of the first Bohr orbit is $0.53\times10^{-8}$ cm. The speed of the electron in it is about
+- $1.1\times10^8$ cm/s
+- $2.2\times10^8$ cm/s
+- $4.4\times10^8$ cm/s
+- $2.2\times10^9$ cm/s
+= 2
+~ $mvr = \dfrac h{2\pi}$.
+> $v = \dfrac{6.626\times10^{-27}}{2\pi\times9.11\times10^{-28}\times0.53\times10^{-8}} = 2.2\times10^8$ cm/s.
+> This is less than $1\%$ of the speed of light.
+! Mixing SI and CGS units.
+@ cwb201-14|p-block elements
+$2\mathrm{F_2+2H_2O\to4HF+O_2}$. Which statement is not true?
+- $\mathrm{F_2}$ is a stronger oxidising agent than $\mathrm{O_2}$
+- The $\mathrm{F{-}F}$ bond is weaker than the $\mathrm{O{=}O}$ bond
+- The $\mathrm{H{-}F}$ bond is stronger than the $\mathrm{H{-}O}$ bond
+- Fluorine is less electronegative than oxygen
+= 4
+~ Fluorine is the most electronegative element.
+> It oxidises water to oxygen.
+> The weak $\mathrm{F{-}F}$ bond and the strong $\mathrm{H{-}F}$ bond drive the reaction.
+! Thinking that the $\mathrm{F{-}F}$ bond must be strong because fluorine is small.
+@ cwb201-15|Atomic structure
+The orbital angular momentum of a $4f$ electron is greater than that of a $4s$ electron by how many times $\dfrac h{2\pi}$?
+- $3\sqrt2$
+- $\sqrt3$
+- $2\sqrt3$
+- $2$
+= 3
+~ Orbital angular momentum: $\sqrt{l(l+1)}\,\dfrac h{2\pi}$.
+> $4f$: $l = 3$ gives $\sqrt{12} = 2\sqrt3$.
+> $4s$: $l = 0$ gives $0$.
+! Using $n$ in place of $l$.
+@ cwb201-16|Mole concept
+Which sample holds the largest number of atoms?
+- $1$ g of Ag
+- $1$ g of Fe
+- $1$ g of $\mathrm{Cl_2}$
+- $1$ g of Mg
+= 4
+~ For equal masses the lightest atoms are the most numerous.
+> Atomic masses: Ag $108$, Fe $56$, Cl $35.5$, Mg $24$.
+> $1$ g of Mg holds $\dfrac1{24}$ mol of atoms.
+! Using $71$ for chlorine and forgetting that each molecule has two atoms. It is $\dfrac1{35.5}$ mol either way.
+@ cwb201-17|Chemical kinetics
+For $2\mathrm{A+B\to P}$, doubling only the concentration of B does not change the half-life, and doubling both concentrations makes the rate $4$ times as large. The unit of the rate constant is
+- s⁻¹
+- L mol⁻¹ s⁻¹
+- mol L⁻¹ s⁻¹
+- L² mol⁻² s⁻¹
+= 2
+~ A half-life that does not depend on $[\mathrm B]$ means first order in B.
+> Doubling both gives $2^{x+1} = 4$, so the order in A is $1$.
+> The total order is $2$, so the unit is L mol⁻¹ s⁻¹.
+! Reading the orders from the equation, which gives $3$.
+@ cwb201-18|Hydrocarbons
+How many alkyl bromides, with stereoisomers counted separately, form from $\mathrm{(CH_3)_3C{-}CH{=}CH_2}$ and $\mathrm{HBr}$?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ The first cation can rearrange.
+> $\mathrm{H^+}$ gives a secondary cation. With $\mathrm{Br^-}$ it forms 3-bromo-2,2-dimethylbutane, which is chiral: $2$ isomers.
+> A methyl shift gives a tertiary cation and 2-bromo-2,3-dimethylbutane: $1$.
+> Total: $3$.
+! Missing the rearranged product.
+@ cwb201-19|p-block elements
+Silica, $\mathrm{SiO_2}$, is attacked by which of these?
+- $\mathrm{HF}$
+- concentrated $\mathrm{HCl}$
+- hot $\mathrm{NaOH}$
+- concentrated $\mathrm{HNO_3}$
+=m 1,3
+~ Silica is an acidic oxide with strong $\mathrm{Si{-}O}$ bonds.
+> $\mathrm{SiO_2+4HF\to SiF_4+2H_2O}$.
+> $\mathrm{SiO_2+2NaOH\to Na_2SiO_3+H_2O}$.
+> Other common acids do not attack it.
+! Expecting every strong acid to dissolve it.
+@ cwb201-20|Chemical thermodynamics
+For a polymerisation that goes by itself at a given temperature, which statements are usually right?
+- $\Delta G$ is negative
+- $\Delta H$ is negative
+- $\Delta S$ is positive
+- $\Delta S$ is negative
+=m 1,2,4
+~ Many small molecules join into one large one.
+> The disorder falls, so $\Delta S<0$.
+> A process that goes by itself has $\Delta G<0$.
+> $\Delta G = \Delta H-T\Delta S$, so $\Delta H$ must be negative.
+! Assuming that $\Delta S$ must be positive whenever a process goes by itself.
+@ pwb201-1|Oscillations
+The bob of a pendulum of period $2$ s has speed $v_0$ at its lowest point. Its height above the lowest point $2.25$ s after it passes that point is
+- $\dfrac{v_0^2}{4g}$
+- $\dfrac{v_0^2}{2g}$
+- $\dfrac{v_0^2}g$
+- $\dfrac{v_0^2}{8g}$
+= 1
+~ The speed follows $v = v_0\cos\omega t$ with $\omega = \pi$ rad/s.
+> After $2$ s it is back at the lowest point, so $0.25$ s is left: $\omega t = \dfrac\pi4$.
+> $v^2 = \dfrac{v_0^2}2$.
+> $gh = \dfrac12(v_0^2-v^2) = \dfrac{v_0^2}4$.
+! Taking the speed to fall evenly with time.
+@ pwb201-2|Mechanical properties of solids
+A steel wire and a brass wire of equal length and area hang $15$ cm apart and hold a light horizontal bar. Young's modulus of steel is twice that of brass. A load on the bar stretches both wires equally. Its distance from the steel wire is
+- $7.5$ cm
+- $10$ cm
+- $5$ cm
+- $3$ cm
+= 3
+~ For equal stretch the tension is proportional to Young's modulus.
+> $T_s = 2T_b$.
+> Torque about the load: $2T_bx = T_b(15-x)$.
+> $x = 5$ cm.
+! Placing the load nearer to the weaker wire.
+@ pwb201-3|Kinetic theory
+A closed tube AB, $5$ m long, has a free partition P. On the side of A is a gas of molar mass $32$, and on the other side an equal mass of a gas of molar mass $18$ at the same temperature. At equilibrium P is at a distance from A of
+- $2.5$ m
+- $1.8$ m
+- $3.2$ m
+- $2.1$ m
+= 2
+~ Equal pressure and temperature mean that volume is proportional to the number of moles.
+> Moles: $\dfrac m{32}:\dfrac m{18} = 9:16$.
+> Length on the side of A: $5\times\dfrac9{25} = 1.8$ m.
+! Giving the heavier molecules the larger share.
+@ pwb201-4|Electrostatics
+Four particles, each of mass $m$ and charge $q$, are held at the corners of a square of side $a$ on a smooth table and let go together. Their total kinetic energy when they are very far apart is
+- $\dfrac{q^2}{4\pi\varepsilon_0a}(2\sqrt2+1)$
+- $\dfrac{q^2}{4\pi\varepsilon_0a}(\sqrt2+2)$
+- $\dfrac{q^2}{4\pi\varepsilon_0a}(\sqrt2+1)$
+- $\dfrac{q^2}{4\pi\varepsilon_0a}(\sqrt2+4)$
+= 4
+~ All the potential energy turns into kinetic energy.
+> Four pairs are $a$ apart and two pairs are $\sqrt2a$ apart.
+> $U = \dfrac{q^2}{4\pi\varepsilon_0a}\left(4+\dfrac2{\sqrt2}\right)$.
+! Counting each pair twice.
+@ pwb201-5|Current electricity
+A galvanometer of full-scale current $I_g$ becomes a voltmeter of range $V_0$ with a series resistance $R_1$, and an ammeter of range $I_0$ with a shunt $R_2$. Then $I_g$ is
+- $\dfrac{V_0-I_0R_2}{R_1-R_2}$
+- $\dfrac{V_0+I_0R_2}{R_1+R_2}$
+- $\dfrac{V_0-I_0R_1}{R_1-R_2}$
+- $\dfrac{V_0+I_0R_1}{R_1+R_2}$
+= 1
+~ Write both conditions with the coil resistance $G$ and remove $G$.
+> $V_0 = I_g(G+R_1)$.
+> $(I_0-I_g)R_2 = I_gG$, so $I_0R_2 = I_g(G+R_2)$.
+> Subtract: $V_0-I_0R_2 = I_g(R_1-R_2)$.
+! Taking the shunt current as $I_0$.
+@ pwb201-6|Moving charges and magnetism
+One wire forms a square of side $a$ and a circle of radius $r$ inside it with the same centre. The same current $I$ flows in opposite senses in the two, and $a:r = 8:\pi$. The field at the centre is
+- $\dfrac{\mu_0I}{2\pi a}\sqrt2(\sqrt2-1)$
+- $\dfrac{\mu_0I}{2\pi a}(\sqrt2+1)$
+- $\dfrac{\mu_0I}{\pi a}2\sqrt2(\sqrt2-1)$
+- $\dfrac{\mu_0I}{\pi a}2\sqrt2(\sqrt2+1)$
+= 3
+~ Subtract the field of the square from that of the circle.
+> Circle: $\dfrac{\mu_0I}{2r} = \dfrac{4\mu_0I}{\pi a}$.
+> Square: $4\cdot\dfrac{\mu_0I}{4\pi(a/2)}\cdot\sqrt2 = \dfrac{2\sqrt2\mu_0I}{\pi a}$.
+> Difference: $\dfrac{\mu_0I}{\pi a}(4-2\sqrt2) = \dfrac{\mu_0I}{\pi a}2\sqrt2(\sqrt2-1)$.
+! Adding the two fields.
+@ pwb201-7|Electromagnetic induction
+A wire of length $L$ is bent into a circle. A much shorter wire of length $a$ is bent into a square and placed at the centre of the circle in the same plane. Their mutual inductance is
+- $\dfrac{\mu_0\pi a^2}L$
+- $\dfrac{\mu_0\pi a^2}{4L}$
+- $\dfrac{\mu_0a^2}{4\pi L}$
+- $\dfrac{\mu_0\pi a^2}{16L}$
+= 4
+~ $M = \dfrac{\text{flux through the small loop}}{\text{current in the large loop}}$.
+> $B = \dfrac{\mu_0I}{2R}$ with $R = \dfrac L{2\pi}$, so $B = \dfrac{\mu_0\pi I}L$.
+> Area of the square: $\left(\dfrac a4\right)^2$.
+> $M = \dfrac{\mu_0\pi a^2}{16L}$.
+! Taking $a$ as the side of the square.
+@ pwb201-8|Ray optics
+An object is $60$ cm in front of a convex mirror of focal length $30$ cm. A plane mirror between them covers the lower half of the convex mirror. The images in the two mirrors show no parallax when the plane mirror is how far from the object?
+- $30$ cm
+- $40$ cm
+- $20$ cm
+- $15$ cm
+= 2
+~ No parallax means that both images are at the same place.
+> Convex mirror: $\dfrac1v = \dfrac1{30}+\dfrac1{60}$, so $v = 20$ cm behind it.
+> The image is $80$ cm from the object.
+> A plane mirror is halfway between object and image: $40$ cm.
+! Measuring from the convex mirror.
+@ pwb201-9|Ray optics
+A thin convex lens is just above an empty vessel $80$ cm deep. The image of a coin at the bottom is $20$ cm above the lens. Water ($\mu = \dfrac43$) is poured in to a depth of $64$ cm. The image is now about
+- $21.33$ cm above the lens
+- $24$ cm above the lens
+- $33.67$ cm above the lens
+- $6.67$ cm below the lens
+= 1
+~ Find $f$, then use the apparent depth of the coin.
+> $\dfrac1f = \dfrac1{20}+\dfrac1{80}$, so $f = 16$ cm.
+> New distance of the coin: $16+\dfrac{64}{4/3} = 64$ cm.
+> $\dfrac1v = \dfrac1{16}-\dfrac1{64} = \dfrac3{64}$, so $v = 21.33$ cm.
+! Dividing the whole $80$ cm by $\dfrac43$.
+@ pwb201-10|Wave optics
+In Young's experiment one slit gives $1.5$ times the intensity of the other. The ratio of the greatest to the least intensity is about
+- $2.25$
+- $5$
+- $98$
+- $9.9$
+= 3
+~ Use the ratio of the amplitudes, $\sqrt{1.5} = 1.2247$.
+> $\left(\dfrac{1.2247+1}{1.2247-1}\right)^2 = (9.9)^2 = 98$.
+! Forgetting to square, which gives $9.9$.
+@ pwb201-11|Wave optics
+Light of $600$ nm passes through a slit $0.5$ mm wide to a screen $50$ cm away. The distance between the two first-order minima is
+- $0.6$ mm
+- $1.0$ mm
+- $1.1$ mm
+- $1.2$ mm
+= 4
+~ The first minima are at $\pm\dfrac{\lambda D}a$.
+> $\dfrac{6\times10^{-7}\times0.5}{5\times10^{-4}} = 0.6$ mm on each side.
+> Distance: $1.2$ mm.
+! Giving the distance from the centre to one minimum.
+@ pwb201-12|Atoms and nuclei
+$R$ is the Rydberg constant in cm⁻¹. In which range does hydrogen not emit any wavelength?
+- $\dfrac1R$ to $\dfrac4{3R}$ cm
+- $\dfrac7{5R}$ to $\dfrac{19}{5R}$ cm
+- $\dfrac4R$ to $\dfrac{36}{5R}$ cm
+- $\dfrac9R$ to $\dfrac{144}{7R}$ cm
+= 2
+~ Find the shortest and longest wavelength of each series.
+> Lyman: $\dfrac1R$ to $\dfrac4{3R}$. Balmer: $\dfrac4R$ to $\dfrac{36}{5R}$. Paschen: $\dfrac9R$ to $\dfrac{144}{7R}$.
+> The range from $\dfrac{1.4}R$ to $\dfrac{3.8}R$ lies in the gap between Lyman and Balmer.
+! Assuming that the series follow one another without gaps.
+@ pwb201-13|Atoms and nuclei
+A nucleus X gives out a $\beta^-$ particle and becomes Y. Their atomic masses are $M_x$ and $M_y$, and $m_e$ is the mass of the electron. The greatest energy of the beta particle is
+- $(M_x-M_y)c^2$
+- $(M_x-M_y-m_e)c^2$
+- $(M_x-M_y+m_e)c^2$
+- $(M_x-M_y-2m_e)c^2$
+= 1
+~ Atomic masses already hold the electrons.
+> Nuclear masses: $M_x-Zm_e$ and $M_y-(Z+1)m_e$.
+> $Q = [M_x-Zm_e-M_y+(Z+1)m_e-m_e]c^2 = (M_x-M_y)c^2$.
+! Subtracting the electron once more, which is right only for nuclear masses.
+@ pwb201-14|Semiconductors
+In a common-emitter amplifier the load is $6$ k$\Omega$. An input signal of $15$ mV makes the base current change by $20\ \mu$A and the collector current by $1.8$ mA. The voltage gain is
+- $90$
+- $640$
+- $900$
+- $720$
+= 4
+~ Voltage gain $= \dfrac{\Delta I_CR_L}{\Delta V_{in}}$.
+> Output: $1.8\times10^{-3}\times6000 = 10.8$ V.
+> Gain: $\dfrac{10.8}{0.015} = 720$.
+! Giving the current gain, $90$.
+@ pwb201-15|Laws of motion
+A block of mass $m$ is on a rough horizontal table with coefficient of static friction $\mu$. The smallest force, in any direction, that can start to move it is
+- $\mu mg$
+- $\dfrac{\mu-1}{\mu+1}mg$
+- $\dfrac{\mu mg}{\sqrt{1+\mu^2}}$
+- $\dfrac{\mu mg}{\sqrt{1-\mu^2}}$
+= 3
+~ Pulling slightly upwards lowers the normal force.
+> At angle $\theta$: $F\cos\theta = \mu(mg-F\sin\theta)$.
+> $F = \dfrac{\mu mg}{\cos\theta+\mu\sin\theta}$.
+> The largest value of the denominator is $\sqrt{1+\mu^2}$.
+! Assuming that the force must be horizontal.
+@ pwb201-16|Conservation of momentum
+A ball hits a smooth floor at an angle $\theta$ to the normal. The coefficient of restitution is $e$. It leaves at an angle to the normal of
+- $\tan^{-1}\left(\dfrac{\tan\theta}e\right)$
+- $\sin^{-1}\left(\dfrac{\sin\theta}e\right)$
+- $e\theta$
+- $\tan^{-1}(e\tan\theta)$
+= 1
+~ Only the velocity along the normal changes, by the factor $e$.
+> Along the floor: $v\sin\theta$. Along the normal: $ev\cos\theta$.
+> $\tan\phi = \dfrac{\tan\theta}e$.
+! Applying $e$ to the whole velocity.
+@ pwb201-17|Thermal properties
+A $20$ kg metal block is pulled at a steady $0.5$ m/s over a table for $2.1$ s. The friction coefficient is $0.10$ and the specific heat is $0.1$ cal/(g °C). With $g = 10$ m/s², $1$ cal $= 4.2$ J and all the heat going to the block, its temperature rises by
+- $0.0035$ °C
+- $0.0025$ °C
+- $0.0010$ °C
+- $0.050$ °C
+= 2
+~ The work done against friction turns into heat.
+> Friction: $0.1\times200 = 20$ N. Distance: $1.05$ m. Work: $21$ J $= 5$ cal.
+> $\Delta T = \dfrac5{20000\times0.1} = 0.0025$ °C.
+! Using the mass in kg with a specific heat per gram.
+@ pwb201-18|Thermodynamics
+In each cycle an engine takes $130$ cal from a hot body, gives $30$ cal to a cold body and uses $2$ J against its own friction. It runs at $90$ cycles per minute. With $1$ cal $= 4.2$ J, the greatest power it can give to a load is
+- $816$ W
+- $819$ W
+- $630$ W
+- $627$ W
+= 4
+~ Useful work per cycle $=$ heat in $-$ heat out $-$ friction.
+> $100\times4.2-2 = 418$ J.
+> $1.5$ cycles per second: $418\times1.5 = 627$ W.
+! Leaving out the friction, which gives $630$ W.
+@ pwb201-19|Rotational motion
+A simple pendulum of length $l$ and a uniform bar hinged at one end are both let go from the horizontal at the same moment and swing together all the way. The length of the bar is
+- $l$
+- $2l$
+- $\dfrac{3l}2$
+- $\dfrac{2l}3$
+= 3
+~ The angular accelerations must be equal at every angle.
+> Pendulum: $\alpha = \dfrac{g\cos\theta}l$.
+> Bar of length $b$: $\alpha = \dfrac{mg\frac b2\cos\theta}{\frac13mb^2} = \dfrac{3g\cos\theta}{2b}$.
+> $b = \dfrac{3l}2$.
+! Treating the bar as a pendulum with all its mass at the centre, which gives $2l$.
+@ pwb201-20|Moving charges and magnetism
+A charged particle moves with constant velocity in a region without gravity. Which cases are possible?
+- $E\ne0,\ B\ne0$
+- $E\ne0,\ B = 0$
+- $E = 0,\ B = 0$
+- $E = 0,\ B\ne0$
+=m 1,3,4
+~ The total force $q(\vec E+\vec v\times\vec B)$ must be zero.
+> Both fields can be present if $\vec E = -\vec v\times\vec B$.
+> With $B$ only, the particle can move along the field.
+> With $E$ only, there is always a force.
+! Forgetting motion along the magnetic field.
+@ pwb201-21|Alternating current
+$400\ \Omega$, $250$ mH and $2.5\ \mu$F are in series with an AC source of peak voltage $5$ V and angular frequency $2000$ rad/s. The peak energy stored in the capacitor is
+- $5\ \mu$J
+- $2\ \mu$J
+- $2.5\ \mu$J
+- $3.3\ \mu$J
+= 1
+~ Find the peak current, then the peak voltage on the capacitor.
+> $X_L = 500\ \Omega$ and $X_C = 200\ \Omega$, so $Z = \sqrt{400^2+300^2} = 500\ \Omega$.
+> $I_0 = 10$ mA and $V_C = 0.01\times200 = 2$ V.
+> $\dfrac12\times2.5\times10^{-6}\times4 = 5\ \mu$J.
+! Using the source voltage across the capacitor.
