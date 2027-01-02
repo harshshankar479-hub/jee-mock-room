@@ -1,0 +1,515 @@
+# JEE Main 2020 · 9 Jan, Shift 1
+@ m2001091-1|Coordinate geometry
+$C$ is the centroid of the triangle with vertices $(3,-1)$, $(1,3)$ and $(2,4)$. $P$ is the meeting point of $x+3y-1=0$ and $3x-y+1=0$. The line $CP$ also passes through
+- $(-9,-7)$
+- $(-9,-6)$
+- $(7,6)$
+- $(9,7)$
+= 2
+~ Find both points, then the line.
+> $C=(2,2)$ and $P=\left(-\dfrac15,\dfrac25\right)$.
+> The slope is $\dfrac{8/5}{11/5}=\dfrac8{11}$, so the line is $8x-11y+6=0$.
+> $(-9,-6)$: $-72+66+6=0$.
+! Test the points in the equation. Two of them differ only by 1.
+@ m2001091-2|Application of derivatives
+An iron ball of radius 10 cm has a layer of ice of uniform thickness, which melts at $50\ \mathrm{cm^3/min}$. When the ice is 5 cm thick, how fast does its thickness fall, in cm/min?
+- $\dfrac5{6\pi}$
+- $\dfrac1{54\pi}$
+- $\dfrac1{36\pi}$
+- $\dfrac1{18\pi}$
+= 4
+~ The outer radius is $10+x$.
+> $V=\dfrac{4\pi}3\left[(10+x)^3-10^3\right]$.
+> $\dfrac{dV}{dt}=4\pi(10+x)^2\dfrac{dx}{dt}$.
+> $50=4\pi(225)\dfrac{dx}{dt}$, so the rate is $\dfrac1{18\pi}$.
+! Use the radius 15 cm, not 5 cm.
+@ m2001091-3|Three-dimensional geometry
+The planes $x+4y-2z=1$, $x+7y-5z=\beta$ and $x+5y+\alpha z=5$ meet in one line. Find $\alpha+\beta$.
+- $0$
+- $10$
+- $-10$
+- $2$
+= 2
+~ The equations must depend on one another.
+> Second minus first: $3y-3z=\beta-1$.
+> Third minus first: $y+(\alpha+2)z=4$.
+> These must be proportional: $\alpha+2=-1$ and $\beta-1=12$.
+> $\alpha=-3$ and $\beta=13$, so the sum is 10.
+! Use the constants as well as the coefficients.
+@ m2001091-4|Conic sections
+$e_1$ is the eccentricity of $\dfrac{x^2}{18}+\dfrac{y^2}4=1$ and $e_2$ that of $\dfrac{x^2}9-\dfrac{y^2}4=1$. The point $(e_1,e_2)$ is on $15x^2+3y^2=k$. Find $k$.
+- $14$
+- $15$
+- $17$
+- $16$
+= 4
+~ Find the squares of the eccentricities.
+> $e_1^2=1-\dfrac4{18}=\dfrac79$.
+> $e_2^2=1+\dfrac49=\dfrac{13}9$.
+> $k=\dfrac{105+39}9=16$.
+! The ellipse uses a minus sign and the hyperbola a plus sign.
+@ m2001091-5|Matrices and determinants
+$A=\begin{bmatrix}1&1&2\\1&3&4\\1&-1&3\end{bmatrix}$, $B=\mathrm{adj}\,A$ and $C=3A$. Find $\dfrac{|\mathrm{adj}\,B|}{|C|}$.
+- $16$
+- $2$
+- $8$
+- $72$
+= 3
+~ For order 3, $|\mathrm{adj}\,A|=|A|^2$ and $|3A|=27|A|$.
+> $|A|=13+1-8=6$.
+> $|\mathrm{adj}\,B|=|B|^2=|A|^4=1296$.
+> $|C|=27\times6=162$, and $\dfrac{1296}{162}=8$.
+! $|3A|$ is $3^3|A|$, not $3|A|$.
+@ m2001091-6|Circles
+A circle touches the $y$-axis at $(0,4)$ and passes through $(2,0)$. Which line is not a tangent to it?
+- $4x-3y+17=0$
+- $3x+4y-6=0$
+- $4x+3y-8=0$
+- $3x-4y-24=0$
+= 3
+~ The centre is $(h,4)$ and the radius is $|h|$.
+> $(h-2)^2+16=h^2$ gives $h=5$.
+> The distance of $(5,4)$ from $4x+3y-8=0$ is $\dfrac{24}5$, which is not 5.
+> For each of the other lines it is $\dfrac{25}5=5$.
+! $\dfrac{24}5$ is close to 5, so calculate exactly.
+@ m2001091-7|Complex numbers
+$\left|\dfrac{z-i}{z+2i}\right|=1$ and $|z|=\dfrac52$. Find $|z+3i|$.
+- $\sqrt{10}$
+- $\dfrac72$
+- $\dfrac{15}4$
+- $2\sqrt3$
+= 2
+~ $z$ is at equal distances from $i$ and $-2i$.
+> So $y=-\dfrac12$.
+> $x^2=\dfrac{25}4-\dfrac14=6$.
+> $|z+3i|^2=6+\left(\dfrac52\right)^2=\dfrac{49}4$, so the value is $\dfrac72$.
+! The midpoint of $1$ and $-2$ is $-\dfrac12$.
+@ m2001091-8|Indefinite integration
+$f'(x)=\tan^{-1}(\sec x+\tan x)$ for $-\dfrac\pi2<x<\dfrac\pi2$, and $f(0)=0$. Find $f(1)$.
+- $\dfrac{\pi+1}4$
+- $\dfrac{\pi+2}4$
+- $\dfrac14$
+- $\dfrac{\pi-1}4$
+= 1
+~ $\sec x+\tan x=\tan\left(\dfrac\pi4+\dfrac x2\right)$.
+> $f'(x)=\dfrac\pi4+\dfrac x2$.
+> $f(x)=\dfrac{\pi x}4+\dfrac{x^2}4$.
+> $f(1)=\dfrac{\pi+1}4$.
+! The angle $\dfrac\pi4+\dfrac x2$ is between 0 and $\dfrac\pi2$, so no correction is needed.
+@ m2001091-9|Definite integration
+For $f(x)=a+bx+cx^2$, $\displaystyle\int_0^1f(x)\,dx$ equals
+- $2\left(3f(1)+2f\left(\tfrac12\right)\right)$
+- $\dfrac13\left(f(0)+f\left(\tfrac12\right)\right)$
+- $\dfrac12\left(f(1)+3f\left(\tfrac12\right)\right)$
+- $\dfrac16\left(f(0)+f(1)+4f\left(\tfrac12\right)\right)$
+= 4
+~ Compare the coefficients of $a$, $b$ and $c$.
+> The integral is $a+\dfrac b2+\dfrac c3$.
+> $f(0)+f(1)+4f\left(\tfrac12\right)=6a+3b+2c$.
+> Divide by 6 to get the integral.
+! Check with $f=1$ first. This rejects the other three at once.
+@ m2001091-10|Permutations and combinations
+The number of five-digit numbers with all digits different and 2 in the tens place is $336k$. Find $k$.
+- $8$
+- $7$
+- $4$
+- $6$
+= 1
+~ Fill the first place first, because it cannot be 0.
+> First digit: not 0 or 2, 8 ways.
+> The other three places: $8\times7\times6$ ways.
+> $8\times336=336k$, so $k=8$.
+! After the first place, 0 can be used.
+@ m2001091-11|Statistics
+For 10 values, $\sum(x_i-5)=10$ and $\sum(x_i-5)^2=40$. The mean and variance of $x_i-3$ are
+- $6,\ 3$
+- $3,\ 6$
+- $3,\ 3$
+- $6,\ 6$
+= 3
+~ A shift changes the mean but not the variance.
+> The mean of $x_i-5$ is 1, so the mean of $x_i-3$ is 3.
+> Variance $=\dfrac{40}{10}-1^2=3$.
+! Subtract the square of the mean of the same shifted values.
+@ m2001091-12|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(x+4)^{8/7}(x-3)^{6/7}}$ equals
+- $-\left(\dfrac{x-3}{x+4}\right)^{-1/7}+C$
+- $\dfrac12\left(\dfrac{x-3}{x+4}\right)^{3/7}+C$
+- $\left(\dfrac{x-3}{x+4}\right)^{1/7}+C$
+- $-\dfrac1{13}\left(\dfrac{x-3}{x+4}\right)^{-13/7}+C$
+= 3
+~ The powers add up to 2, so put $u=\dfrac{x-3}{x+4}$.
+> $du=\dfrac7{(x+4)^2}dx$.
+> The integral becomes $\dfrac17\displaystyle\int u^{-6/7}du=u^{1/7}+C$.
+! Differentiate the result to check the factor 7.
+@ m2001091-13|Probability
+A box has 10 cards marked A and 10 marked B. Cards are drawn one by one with replacement. Find the probability that the second A comes before the third B.
+- $\dfrac{15}{16}$
+- $\dfrac9{16}$
+- $\dfrac{13}{16}$
+- $\dfrac{11}{16}$
+= 4
+~ The matter is settled within 4 draws.
+> The second A comes first exactly when there are at least 2 A's in 4 draws.
+> $1-\dfrac{{}^4C_0+{}^4C_1}{16}=\dfrac{11}{16}$.
+! With only 1 A in 4 draws there are already 3 B's.
+@ m2001091-14|Vectors
+$\vec p=(a+1)\hat i+a\hat j+a\hat k$, $\vec q=a\hat i+(a+1)\hat j+a\hat k$ and $\vec r=a\hat i+a\hat j+(a+1)\hat k$ are coplanar, and $3(\vec p\cdot\vec q)^2-\lambda|\vec r\times\vec q|^2=0$. Find $\lambda$.
+= 1
+~ The determinant of the three vectors is $3a+1$.
+> So $a=-\dfrac13$.
+> $\vec p\cdot\vec q=\vec r\cdot\vec q=-\dfrac13$ and $|\vec q|^2=|\vec r|^2=\dfrac23$.
+> $|\vec r\times\vec q|^2=\dfrac49-\dfrac19=\dfrac13$.
+> $3\times\dfrac19=\lambda\times\dfrac13$, so $\lambda=1$.
+! Use $|\vec r\times\vec q|^2=|\vec r|^2|\vec q|^2-(\vec r\cdot\vec q)^2$ to save work.
+@ m2001091-15|Vectors
+For $A(1,-1,3)$, $B(2,-4,11)$, $C(-1,2,3)$ and $D(3,-2,10)$, find the projection of $\overrightarrow{AB}$ on $\overrightarrow{CD}$.
+= 8
+~ Projection $=\dfrac{\overrightarrow{AB}\cdot\overrightarrow{CD}}{|\overrightarrow{CD}|}$.
+> $\overrightarrow{AB}=(1,-3,8)$ and $\overrightarrow{CD}=(4,-4,7)$.
+> The dot product is $4+12+56=72$ and $|\overrightarrow{CD}|=9$.
+> The projection is 8.
+! Divide by the length of the vector you project on.
+@ m2001091-16|Differential equations
+$(1+x)\,dy=\left[(1+x)^2+y-3\right]dx$ for $x\ge0$, and $y(2)=0$. Find $y(3)$.
+= 3
+~ It is linear: $\dfrac{dy}{dx}-\dfrac y{1+x}=(1+x)-\dfrac3{1+x}$.
+> The integrating factor is $\dfrac1{1+x}$.
+> $\dfrac y{1+x}=x+\dfrac3{1+x}+C$.
+> $y(2)=0$ gives $C=-3$.
+> $y(3)=4\left(3+\dfrac34-3\right)=3$.
+! The integral of $-\dfrac3{(1+x)^2}$ is $+\dfrac3{1+x}$.
+@ p2001091-1|Moving charges and magnetism
+A long straight wire of radius $a$ carries a current spread evenly over its cross-section. Find the ratio of the magnetic field at $\dfrac a3$ from the axis to that at $2a$.
+- $\dfrac32$
+- $\dfrac23$
+- $2$
+- $\dfrac12$
+= 2
+~ Inside, $B\propto r$. Outside, $B\propto\dfrac1r$.
+> Inside: $\dfrac{\mu_0Ir}{2\pi a^2}=\dfrac{\mu_0I}{2\pi a}\cdot\dfrac13$.
+> Outside: $\dfrac{\mu_0I}{2\pi a}\cdot\dfrac12$.
+> The ratio is $\dfrac23$.
+! Inside the wire, only part of the current is enclosed.
+@ p2001091-2|Electrostatics
+A small dipole $\vec p=(-\hat i-3\hat j+2\hat k)\times10^{-29}$ C m is at the origin. The field at $\vec r=\hat i+3\hat j+5\hat k$ is along
+- $\hat i-3\hat j-2\hat k$
+- $-\hat i-3\hat j+2\hat k$
+- $\hat i+3\hat j-2\hat k$
+- $-\hat i+3\hat j-2\hat k$
+= 3
+~ First check the angle between $\vec r$ and $\vec p$.
+> $\vec r\cdot\vec p\propto-1-9+10=0$, so the point is on the equatorial plane.
+> There the field is opposite to $\vec p$: along $\hat i+3\hat j-2\hat k$.
+! On the axis the field would be along $\vec p$, but not here.
+@ p2001091-3|Wave optics
+Three waves of the same frequency and intensity $I_0$ have phases $0$, $\dfrac\pi4$ and $-\dfrac\pi4$. The resultant intensity is about
+- $5.8I_0$
+- $I_0$
+- $3I_0$
+- $0.2I_0$
+= 1
+~ Add the amplitudes as vectors.
+> The two side waves give $2A\cos\dfrac\pi4=\sqrt2A$ along the first.
+> The total amplitude is $(1+\sqrt2)A$.
+> Intensity $=(1+\sqrt2)^2I_0\approx5.8I_0$.
+! Intensities add directly only for waves that are not coherent.
+@ p2001091-4|Mechanical properties of fluids
+Water ($1000\ \mathrm{kg\,m^{-3}}$) flows in a level pipe that narrows from $40\ \mathrm{cm^2}$ to $20\ \mathrm{cm^2}$. The pressure difference is $700\ \mathrm{N\,m^{-2}}$. The rate of flow in $\mathrm{cm^3/s}$ is close to
+- $2720$
+- $2420$
+- $1810$
+- $3020$
+= 1
+~ Use Bernoulli's equation with $v_2=2v_1$.
+> $\dfrac12\rho(v_2^2-v_1^2)=700$ gives $3v_1^2=1.4$.
+> $v_1=0.683$ m/s.
+> $Q=40\times10^{-4}\times0.683=2.73\times10^{-3}\ \mathrm{m^3/s}$, about $2720\ \mathrm{cm^3/s}$.
+! The speed is greater in the narrow part, and the pressure is lower.
+@ p2001091-5|Errors and measurement
+The sleeve of a screw gauge moves 3 mm on the main scale in 6 full turns. The circular scale has 50 divisions. Its least count is
+- 0.01 cm
+- 0.001 cm
+- 0.001 mm
+- 0.02 mm
+= 2
+~ Least count = pitch ÷ number of divisions.
+> Pitch $=\dfrac36=0.5$ mm.
+> Least count $=\dfrac{0.5}{50}=0.01$ mm $=0.001$ cm.
+! Look at the unit: 0.01 mm is not 0.01 cm.
+@ p2001091-6|Wave optics
+A telescope has an aperture of 5 m. The Moon is $4\times10^5$ km away and the wavelength is 5500 Å. The smallest separation it can resolve on the Moon is close to
+- 60 m
+- 20 m
+- 600 m
+- 200 m
+= 1
+~ Limit of resolution: $\theta=\dfrac{1.22\lambda}D$.
+> $\theta=\dfrac{1.22\times5.5\times10^{-7}}5=1.34\times10^{-7}$ rad.
+> Separation $=4\times10^8\times1.34\times10^{-7}=54$ m, closest to 60 m.
+! Change km to m.
+@ p2001091-7|Dual nature of matter
+Light of wavelength 6561 Å frees electrons from a metal. In a field of $3\times10^{-4}$ T at right angles, their largest circular path has radius 10 mm. The work function is close to
+- 1.8 eV
+- 0.8 eV
+- 1.1 eV
+- 1.6 eV
+= 3
+~ The radius gives the momentum, and so the kinetic energy.
+> $p=eBr=4.8\times10^{-25}$ kg m/s.
+> $K=\dfrac{p^2}{2m}=1.27\times10^{-19}$ J $=0.79$ eV.
+> Photon energy $=\dfrac{12400}{6561}=1.89$ eV, so $\phi\approx1.1$ eV.
+! 0.8 eV is the kinetic energy, not the work function.
+@ p2001091-8|Dual nature of matter
+A particle of kinetic energy $E$ has de Broglie wavelength $\lambda$. Its energy is raised by $\Delta E$ and the wavelength becomes $\dfrac\lambda2$. Then $\Delta E$ is
+- $3E$
+- $E$
+- $2E$
+- $4E$
+= 1
+~ $\lambda\propto\dfrac1{\sqrt K}$.
+> Half the wavelength needs 4 times the kinetic energy.
+> $\Delta E=4E-E=3E$.
+! $4E$ is the new energy, not the increase.
+@ p2001091-9|Units and dimensions
+The quantity $\sqrt{\dfrac{hc^5}G}$ has the dimensions of
+- area
+- energy
+- volume
+- momentum
+= 2
+~ Put in the dimensions of $h$, $c$ and $G$.
+> $h=ML^2T^{-1}$, $c^5=L^5T^{-5}$ and $G=M^{-1}L^3T^{-2}$.
+> $\dfrac{hc^5}G=M^2L^4T^{-4}$.
+> The square root is $ML^2T^{-2}$, which is energy.
+! $G$ has mass to the power $-1$.
+@ p2001091-10|Ray optics
+A vessel of depth $2h$ is half filled with a liquid of refractive index $2\sqrt2$. The upper half has a liquid of index $\sqrt2$. Seen from above, the apparent depth of the bottom is
+- $\dfrac{3\sqrt2}4h$
+- $\dfrac h{\sqrt2}$
+- $\dfrac h{3\sqrt2}$
+- $\dfrac h{2(\sqrt2+1)}$
+= 1
+~ Apparent depth is the sum of $\dfrac t\mu$ for the layers.
+> $\dfrac h{\sqrt2}+\dfrac h{2\sqrt2}=\dfrac{3h}{2\sqrt2}$.
+> $=\dfrac{3\sqrt2}4h$.
+! Divide each layer by its own index, not by an average.
+@ p2001091-11|Electromagnetic waves
+Two waves in vacuum have $\vec E_1=E_0\hat j\cos(kx-\omega t)$ and $\vec E_2=E_0\hat k\cos(ky-\omega t)$. At $t=0$ a charge $q$ is at the origin with velocity $0.8c\,\hat j$. The force on it is
+- $qE_0(0.4\hat i-3\hat j+0.8\hat k)$
+- $qE_0(0.8\hat i+\hat j+0.2\hat k)$
+- $qE_0(0.8\hat i-\hat j+0.4\hat k)$
+- $qE_0(-0.8\hat i+\hat j+\hat k)$
+= 2
+~ Find both magnetic fields from $\vec B=\dfrac1c\hat n\times\vec E$.
+> $\vec B_1=\dfrac{E_0}c\hat i\times\hat j=\dfrac{E_0}c\hat k$ and $\vec B_2=\dfrac{E_0}c\hat j\times\hat k=\dfrac{E_0}c\hat i$.
+> $\vec v\times\vec B=0.8E_0(\hat j\times\hat k+\hat j\times\hat i)=0.8E_0(\hat i-\hat k)$.
+> Add $E_0(\hat j+\hat k)$: $E_0(0.8\hat i+\hat j+0.2\hat k)$.
+! At high speed the magnetic force is not small.
+@ p2001091-12|Kinetic theory
+Gas A is diatomic with rigid molecules. Gas B is diatomic with one vibrational mode. Find the ratio of their molar heat capacities $C_v$, A to B.
+- $\dfrac79$
+- $\dfrac59$
+- $\dfrac35$
+- $\dfrac57$
+= 4
+~ $C_v=\dfrac f2R$.
+> A: $f=5$. B: $f=5+2=7$.
+> The ratio is $\dfrac57$.
+! One vibrational mode counts as 2 degrees of freedom.
+@ p2001091-13|Electromagnetic induction
+The current in a coil falls from 0.25 A to 0 in 0.025 ms, and the average emf induced is 100 V. Find the self-inductance in mH.
+= 10
+~ $|e|=L\dfrac{\Delta I}{\Delta t}$.
+> $L=\dfrac{100\times2.5\times10^{-5}}{0.25}=0.01$ H.
+> $=10$ mH.
+! The time is in milliseconds.
+@ p2001091-14|Circular motion
+A 10 kg body is tied to a wire 0.3 m long with cross-section $10^{-2}\ \mathrm{cm^2}$ and breaking stress $4.8\times10^7\ \mathrm{N\,m^{-2}}$. It is whirled in a horizontal circle with no gravity. Find the greatest angular speed in rad/s.
+= 4
+~ The tension gives the centripetal force.
+> Greatest tension $=4.8\times10^7\times10^{-6}=48$ N.
+> $48=10\,\omega^2\times0.3$, so $\omega^2=16$.
+> $\omega=4$ rad/s.
+! $10^{-2}\ \mathrm{cm^2}=10^{-6}\ \mathrm{m^2}$.
+@ p2001091-15|Motion in a straight line
+The position of a particle follows $x^2=at^2+2bt+c$ with constant $a,b,c$. Its acceleration varies as $x^{-n}$. Find $n$.
+= 3
+~ Differentiate twice.
+> $x\dot x=at+b$.
+> $\dot x^2+x\ddot x=a$, so $\ddot x=\dfrac{ax^2-(at+b)^2}{x^3}$.
+> The top is $ac-b^2$, a constant. So $\ddot x\propto x^{-3}$.
+! Put $x^2$ back in the top to see that it does not change.
+@ c2001091-1|Atomic structure
+The de Broglie wavelength of an electron in the 4th Bohr orbit of hydrogen ($a_0$ is the first Bohr radius) is
+- $4\pi a_0$
+- $2\pi a_0$
+- $8\pi a_0$
+- $6\pi a_0$
+= 3
+~ The orbit holds $n$ full waves: $2\pi r=n\lambda$.
+> $r_4=16a_0$.
+> $\lambda=\dfrac{2\pi\times16a_0}4=8\pi a_0$.
+! The radius grows as $n^2$.
+@ c2001091-2|Chemical bonding
+Which of $\mathrm{O_2}$, $\mathrm{O_2^-}$ and $\mathrm{O_2^+}$ have a spin-only magnetic moment of 1.73 BM?
+- All three
+- $\mathrm{O_2^-}$ and $\mathrm{O_2^+}$
+- $\mathrm{O_2}$ and $\mathrm{O_2^-}$
+- $\mathrm{O_2}$ and $\mathrm{O_2^+}$
+= 2
+~ 1.73 BM means one unpaired electron.
+> $\mathrm{O_2}$ has 2 unpaired $\pi^*$ electrons: 2.83 BM.
+> $\mathrm{O_2^+}$ has one $\pi^*$ electron, and $\mathrm{O_2^-}$ has three, with one unpaired.
+! Adding one electron to $\mathrm{O_2}$ pairs one of the two.
+@ c2001091-3|Chemical thermodynamics
+The enthalpy of atomisation of $\mathrm{Br_2(l)}$ is $x$ kJ/mol and the bond enthalpy of $\mathrm{Br_2}$ is $y$ kJ/mol. Then
+- $x>y$
+- $x<y$
+- $x=y$
+- no relation exists
+= 1
+~ Bond enthalpy is for the gas. Bromine is a liquid here.
+> $\mathrm{Br_2(l)\rightarrow Br_2(g)\rightarrow2Br(g)}$.
+> $x=\Delta_{vap}H+y$, so $x>y$.
+! They are equal only if the element is a gas at the start.
+@ c2001091-4|Periodic properties
+Which set has an acidic, a basic and an amphoteric oxide, in this order?
+- $\mathrm{MgO,\ Cl_2O,\ Al_2O_3}$
+- $\mathrm{N_2O_3,\ Li_2O,\ Al_2O_3}$
+- $\mathrm{SO_3,\ Al_2O_3,\ Na_2O}$
+- $\mathrm{P_4O_{10},\ Cl_2O,\ CaO}$
+= 2
+~ Oxides of non-metals are acidic, and those of active metals are basic.
+> $\mathrm{N_2O_3}$ is acidic, $\mathrm{Li_2O}$ is basic and $\mathrm{Al_2O_3}$ is amphoteric.
+> In the other sets one or more places do not fit.
+! $\mathrm{Cl_2O}$ is acidic, not basic.
+@ c2001091-5|Coordination compounds
+X is $\mathrm{Cr(H_2O)_6Cl}_n$. Its spin-only moment is 3.83 BM, it reacts with $\mathrm{AgNO_3}$, and it shows geometrical isomerism. X is
+- hexaaquachromium(III) chloride
+- tetraaquadichloridochromium(III) chloride dihydrate
+- hexaaquachromium(IV) chloride
+- tetraaquadichloridochromium(IV) chloride dihydrate
+= 2
+~ Use the three facts one after the other.
+> About 3.87 BM means 3 unpaired electrons: $\mathrm{Cr^{3+}}$, so $n=3$.
+> It gives AgCl, so some chloride is outside the complex ion.
+> Geometrical isomers need the $\mathrm{MA_4B_2}$ type: $[\mathrm{Cr(H_2O)_4Cl_2}]\mathrm{Cl\cdot2H_2O}$.
+! $[\mathrm{Cr(H_2O)_6}]\mathrm{Cl_3}$ has no geometrical isomers.
+@ c2001091-6|d- and f-block elements
+The electron configurations of $\mathrm{Eu^{2+}}$ and $\mathrm{Ce^{3+}}$ are (Xe = 54, Ce = 58, Eu = 63)
+- $[\mathrm{Xe}]4f^7$ and $[\mathrm{Xe}]4f^1$
+- $[\mathrm{Xe}]4f^76s^2$ and $[\mathrm{Xe}]4f^26s^2$
+- $[\mathrm{Xe}]4f^2$ and $[\mathrm{Xe}]4f^7$
+- $[\mathrm{Xe}]4f^4$ and $[\mathrm{Xe}]4f^9$
+= 1
+~ Count the electrons left after the xenon core.
+> $\mathrm{Eu^{2+}}$: $63-2-54=7$, so $4f^7$.
+> $\mathrm{Ce^{3+}}$: $58-3-54=1$, so $4f^1$.
+! The $6s$ electrons are lost first.
+@ c2001091-7|Equilibrium
+300 mL of $0.134$ M $\mathrm{Pb(NO_3)_2}$ is mixed with 100 mL of $0.4$ M NaCl. $K_{sp}$ of $\mathrm{PbCl_2}$ is $1.6\times10^{-5}$. Then
+- $Q>K_{sp}$
+- $Q<K_{sp}$
+- $Q=K_{sp}$
+- the data are not enough
+= 1
+~ Find the concentrations after mixing.
+> $[\mathrm{Pb^{2+}}]=0.134\times\dfrac34\approx0.10$ M and $[\mathrm{Cl^-}]=0.4\times\dfrac14=0.1$ M.
+> $Q=0.10\times(0.1)^2=10^{-3}$.
+> This is more than $K_{sp}$, so $\mathrm{PbCl_2}$ separates.
+! Square the chloride concentration.
+@ c2001091-8|Redox reactions
+Which compound cannot act as both an oxidising and a reducing agent?
+- $\mathrm{H_2SO_3}$
+- $\mathrm{HNO_2}$
+- $\mathrm{H_3PO_4}$
+- $\mathrm{H_2O_2}$
+= 3
+~ An element in its highest oxidation state can only be reduced.
+> In $\mathrm{H_3PO_4}$ phosphorus is $+5$, its highest state.
+> S ($+4$), N ($+3$) and O ($-1$) are in middle states.
+! In $\mathrm{H_3PO_3}$ phosphorus is $+3$, and that acid does reduce.
+@ c2001091-9|Periodic properties
+Boron has a lower first ionisation enthalpy than beryllium. Consider: (i) A $2p$ electron is easier to remove than a $2s$ electron. (ii) The $2p$ electron of B is shielded more by the inner electrons than the $2s$ electrons of Be. (iii) A $2s$ electron penetrates more towards the nucleus than a $2p$ electron. (iv) The atomic radius of B is larger than that of Be. Which are correct?
+- (i), (ii) and (iii)
+- (i), (iii) and (iv)
+- (ii), (iii) and (iv)
+- (i), (ii) and (iv)
+= 1
+~ The outer electron of B is in $2p$, and that of Be is in $2s$.
+> (i), (ii) and (iii) together explain the lower value of B.
+> The radius falls from Be to B, so (iv) is false.
+! Size alone would suggest a higher value for B.
+@ c2001091-10|Coordination compounds
+$[\mathrm{Pd(F)(Cl)(Br)(I)}]^{2-}$ is square planar and has $n$ geometrical isomers. Find the spin-only moment and the crystal field stabilisation energy of $[\mathrm{Fe(CN)_6}]^{n-6}$, ignoring the pairing energy.
+- 1.73 BM and $-2.0\Delta_o$
+- 2.84 BM and $-1.6\Delta_o$
+- 0 BM and $-2.4\Delta_o$
+- 5.92 BM and 0
+= 1
+~ A square planar complex with four different ligands has 3 geometrical isomers.
+> $n=3$, so the ion is $[\mathrm{Fe(CN)_6}]^{3-}$ with $\mathrm{Fe^{3+}}$, $d^5$.
+> With strong $\mathrm{CN^-}$ it is $t_{2g}^5$: one unpaired electron, 1.73 BM.
+> $5\times(-0.4)=-2.0\Delta_o$.
+! Fix one ligand and choose the one opposite to it: 3 ways.
+@ c2001091-11|Chemical kinetics
+A reaction at 700 K without a catalyst has the same rate as at 500 K with a catalyst. The catalyst lowers the activation energy by 30 kJ/mol, and the pre-exponential factor does not change. Find the activation energy without the catalyst.
+- 75 kJ/mol
+- 135 kJ/mol
+- 105 kJ/mol
+- 198 kJ/mol
+= 3
+~ Equal rates mean equal $\dfrac{E_a}T$.
+> $\dfrac{E_a}{700}=\dfrac{E_a-30}{500}$.
+> $5E_a=7E_a-210$, so $E_a=105$ kJ/mol.
+! 75 kJ/mol is the value with the catalyst.
+@ c2001091-12|Chemical bonding
+A solid melts at a low temperature and does not conduct electricity as a solid or as a liquid. It could be
+- mercury
+- silicon carbide
+- zinc sulphide
+- carbon tetrachloride
+= 4
+~ These are the properties of a molecular solid.
+> $\mathrm{CCl_4}$ molecules are held by weak forces, and they have no free charges.
+> Mercury is a metal, SiC is a covalent network and ZnS is ionic with a high melting point.
+! Mercury also melts low, but it conducts.
+@ c2001091-13|Mole concept
+Concentrated nitric acid is 63% by mass and has a density of $1.4$ g/mL. Find its molarity. (Molar mass 63 g/mol)
+= 14
+~ Take 1 litre of the solution.
+> Its mass is 1400 g.
+> $\mathrm{HNO_3}$: $0.63\times1400=882$ g.
+> $\dfrac{882}{63}=14$ mol.
+! 63% means 63 g in 100 g of solution, not in 100 mL.
+@ c2001091-14|Mole concept
+Find the hardness of water that has $10^{-3}$ M $\mathrm{MgSO_4}$, in ppm of $\mathrm{CaCO_3}$.
+= 100
+~ Each mole of $\mathrm{Mg^{2+}}$ counts as one mole of $\mathrm{CaCO_3}$.
+> $10^{-3}$ mol of $\mathrm{CaCO_3}$ is $0.1$ g $=100$ mg per litre.
+> 1 litre of water is about 1 kg, so this is 100 ppm.
+! Use 100 g/mol of $\mathrm{CaCO_3}$, not the molar mass of $\mathrm{MgSO_4}$.
+@ c2001091-15|Solutions
+What mass of NaCl in grams, to one decimal place, lowers the freezing point of 600 g of water by $0.2^\circ$C? ($K_f=2\ \mathrm{K\,kg\,mol^{-1}}$, complete ionisation, molar mass 58.5 g/mol)
+= 1.8
+~ $\Delta T_f=iK_fm$ with $i=2$.
+> $0.2=2\times2\times m$, so $m=0.05$ mol/kg.
+> Moles in $0.6$ kg: $0.03$.
+> Mass $=0.03\times58.5=1.755\approx1.8$ g.
+! Without $i=2$ you get twice the mass.
+@ c2001091-16|Electrochemistry
+The charge that deposits 108 g of silver from $\mathrm{Ag^+}$ is passed through acidified water. Find the volume of $\mathrm{O_2}$ at 273 K and 1 bar in litres, to one decimal place. (Molar volume 22.7 L, Ag = 108)
+= 5.7
+~ Find the moles of electrons first.
+> 108 g of silver is 1 mol, so 1 mol of electrons passes.
+> $\mathrm{2H_2O\rightarrow O_2+4H^++4e^-}$: $\dfrac14$ mol of $\mathrm{O_2}$.
+> $\dfrac{22.7}4=5.7$ L.
+! One mole of $\mathrm{O_2}$ needs 4 electrons, not 2.
+@ c2001091-17|Mole concept
+Histamine has molar mass 111 g/mol and 3 nitrogen atoms in each molecule. Find the mass percentage of nitrogen, to two decimal places.
+= 37.84
+~ Mass percentage = mass of nitrogen in one mole ÷ molar mass.
+> $3\times14=42$ g.
+> $\dfrac{42}{111}\times100=37.84\%$.
+! Count all three nitrogen atoms.
