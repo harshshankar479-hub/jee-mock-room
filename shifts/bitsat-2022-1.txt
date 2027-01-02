@@ -1,0 +1,867 @@
+# BITSAT 2022 · Full paper
+@ pbitsat221-1|Waves and sound
+In a resonance tube the first two resonances are at air columns of $24$ cm and $78$ cm. The third is at
+- $160$ cm
+- $132$ cm
+- $131$ cm
+- $152$ cm
+= 2
+~ Neighbouring resonances are half a wavelength apart.
+> $\dfrac\lambda2 = 78-24 = 54$ cm.
+> Third: $78+54 = 132$ cm.
+! Multiplying the first length by $5$, which ignores the end correction.
+@ pbitsat221-2|Waves and sound
+Submarine A moves at $17$ m/s and submarine B chases it along the same line at $34$ m/s. B sends out a $600$ Hz sonar signal and picks up the echo from A. Sound travels at $1500$ m/s in water. The frequency of the echo is about
+- $613.7$ Hz
+- $606.9$ Hz
+- $620.8$ Hz
+- $586.6$ Hz
+= 1
+~ Use the Doppler formula on the way out and again on the way back.
+> At A: $600\times\dfrac{1500-17}{1500-34} = 607.0$ Hz.
+> Back at B: $607.0\times\dfrac{1500+34}{1500+17} = 613.8$ Hz.
+> The nearest value is $613.7$ Hz.
+! Stopping after the first step.
+@ pbitsat221-3|Waves and sound
+Transverse waves of one frequency travel in steel wires A and B. The diameter of A is twice that of B and its tension is half that of B. The ratio of wave speeds $v_A:v_B$ is
+- $1:2$
+- $1:\sqrt2$
+- $1:2\sqrt2$
+- $3:2\sqrt2$
+= 3
+~ $v = \sqrt{\dfrac T\mu}$ and $\mu\propto d^2$.
+> $\dfrac{v_A}{v_B} = \sqrt{\dfrac12\cdot\dfrac14} = \dfrac1{2\sqrt2}$.
+! Taking $\mu\propto d$.
+@ pbitsat221-4|Gravitation
+With $g$ the acceleration due to gravity at the surface of the Earth and $R$ its radius, the value at a depth $d$ is
+- $g\left(1+\dfrac dR\right)^2$
+- $g\left(1-\dfrac{2d}R\right)$
+- $g\left(1-\dfrac dR\right)^2$
+- $g\left(1-\dfrac dR\right)$
+= 4
+~ Only the sphere below that depth pulls the body.
+> $g' = \dfrac43\pi G\rho(R-d)$.
+> $\dfrac{g'}g = \dfrac{R-d}R$.
+! Using $1-\dfrac{2h}R$, which is for a small height above the surface.
+@ pbitsat221-5|Alternating current
+A direct current of $6$ A and an alternating current $10\sin\omega t$ A flow together in a wire. The effective (rms) value of the total is about
+- $5\sqrt2$ A
+- $9.27$ A
+- $5\sqrt3$ A
+- $8.37$ A
+= 2
+~ The mean squares add, because the average of $\sin\omega t$ is zero.
+> $I^2 = 6^2+\dfrac{10^2}2 = 86$.
+> $I = 9.27$ A.
+! Adding $6$ and $\dfrac{10}{\sqrt2}$.
+@ pbitsat221-6|Semiconductors
+The energy gap of a typical insulator is of the order of
+- zero
+- $0.1$ eV
+- $1$ eV
+- $5$ eV
+= 4
+~ In an insulator heat cannot lift electrons across the gap.
+> Semiconductors have about $1$ eV.
+> Insulators have more than about $3$ eV, for example $5$ eV.
+! Giving $1$ eV, the value for silicon and germanium.
+@ pbitsat221-7|Work, energy and power
+A machine gun fires $300$ bullets a minute. Each has a mass of $10$ g and a speed of $600$ m/s. The power needed is
+- $9$ kW
+- $43.2$ kW
+- $72$ kW
+- $7.2$ kW
+= 1
+~ Power is the kinetic energy given each second.
+> One bullet: $\dfrac12\times0.01\times600^2 = 1800$ J.
+> Five bullets a second: $9000$ W.
+! Using $300$ bullets per second.
+@ pbitsat221-8|Rotational motion
+A thin square plate has a side of $20$ cm and a mass of $1$ kg. Four holes of radius $5$ cm are cut from it, each centred in one quarter of the square. The moment of inertia of what is left, about the axis through the centre of the plate and perpendicular to it, is about
+- $0.0067$ kg m²
+- $0.0049$ kg m²
+- $0.0017$ kg m²
+- $0.37$ kg m²
+= 3
+~ Subtract the four discs from the full plate, using the parallel axis theorem.
+> Plate: $\dfrac{ML^2}6 = 0.00667$.
+> One disc: mass $\dfrac{\pi(5)^2}{400} = 0.196$ kg, centre $5\sqrt2$ cm from the axis.
+> $0.196\left(\dfrac{0.05^2}2+0.005\right) = 0.00123$. Four discs: $0.00491$.
+> Left: $0.0017$ kg m².
+! Leaving out the parallel axis term.
+@ pbitsat221-9|Electromagnetic waves
+An electromagnetic wave travels along the $x$-axis in a vacuum. Where its electric field is $8$ V/m, its magnetic field is
+- $3\times10^{-7}$ T
+- $2.66\times10^{-8}$ T
+- $3.14\times10^{-8}$ T
+- $3.16\times10^{-7}$ T
+= 2
+~ $B = \dfrac Ec$ at every moment.
+> $\dfrac8{3\times10^8} = 2.66\times10^{-8}$ T.
+! Multiplying by $c$.
+@ pbitsat221-10|Thermodynamics
+A monatomic gas of molar mass $m$ is in an insulated container that moves at speed $v$. The container is stopped suddenly. The temperature of the gas rises by
+- $\dfrac{mv^2}{4R}$
+- $\dfrac{mv^2}{2R}$
+- $\dfrac{mv^2}R$
+- $\dfrac{mv^2}{3R}$
+= 4
+~ The energy of the ordered motion becomes internal energy.
+> For one mole: $\dfrac12mv^2 = \dfrac32R\Delta T$.
+> $\Delta T = \dfrac{mv^2}{3R}$.
+! Using $C_p = \dfrac52R$. The volume is fixed.
+@ pbitsat221-11|Motion in a plane
+A ball is thrown from the ground with the velocity $3\hat i+4\hat j$ m/s, $\hat j$ pointing up. With $g = 10$ m/s², its range is
+- $2.4$ m
+- $1.2$ m
+- $3.6$ m
+- $4.5$ m
+= 1
+~ Range $=$ horizontal speed $\times$ time of flight.
+> Time: $\dfrac{2\times4}{10} = 0.8$ s.
+> Range: $3\times0.8 = 2.4$ m.
+! Using only the time to the top.
+@ pbitsat221-12|Semiconductors
+In a common-emitter transistor circuit the drop across a $500\ \Omega$ collector resistor is $0.6$ V. The current gain $\alpha$ is $0.96$. The base current is
+- $25\ \mu$A
+- $20\ \mu$A
+- $50\ \mu$A
+- $35\ \mu$A
+= 3
+~ Find the collector current, then divide by $\beta$.
+> $I_C = \dfrac{0.6}{500} = 1.2$ mA.
+> $\beta = \dfrac\alpha{1-\alpha} = 24$.
+> $I_B = \dfrac{1.2}{24} = 0.05$ mA.
+! Dividing by $\alpha$, which gives the emitter current.
+@ pbitsat221-13|Rotational motion
+In $1$ hour a solid sphere of mass $80$ kg and radius $15$ m turns slowly into a disc of radius $20$ m that spins about its own axis. The average rate of change of its moment of inertia, in kg m²/s, is
+- $\dfrac{30}9$
+- $\dfrac{22}9$
+- $\dfrac{25}9$
+- $\dfrac{10}9$
+= 2
+~ Find both moments of inertia and divide the change by $3600$ s.
+> Sphere: $\dfrac25\times80\times225 = 7200$.
+> Disc: $\dfrac12\times80\times400 = 16000$.
+> $\dfrac{8800}{3600} = \dfrac{22}9$.
+! Using the formula of a disc about a diameter.
+@ pbitsat221-14|Atoms and nuclei
+A radioactive sample has activity $A_1$ at time $t_1$ and $A_2$ at a later time $t_2$. Its decay constant is $\lambda$. Then
+- $A_1 = A_2e^{\lambda(t_1-t_2)}$
+- $A_1 = A_2\dfrac{t_2}{t_1}$
+- $A_1 = A_2$
+- $A_1 = A_2e^{-\lambda(t_1-t_2)}$
+= 4
+~ $A = A_0e^{-\lambda t}$.
+> $\dfrac{A_1}{A_2} = e^{-\lambda(t_1-t_2)}$.
+> Since $t_1<t_2$, this is more than $1$, as it should be.
+! Getting the sign wrong, which makes the activity grow.
+@ pbitsat221-15|Mechanical properties of fluids
+Liquid flows steadily through a horizontal capillary tube under a constant pressure difference. If the radius of the tube grows by $25\%$, the rate of flow rises by about
+- $100\%$
+- $112\%$
+- $144\%$
+- $124\%$
+= 3
+~ Poiseuille's law: the rate goes as $r^4$.
+> $(1.25)^4 = 2.44$.
+> The rise is $144\%$.
+! Multiplying $25\%$ by $4$, which is fair only for small changes.
+@ pbitsat221-16|Wave optics
+In Young's experiment with light of $4000$ Å one slit is covered by glass of index $1.4$ and the other by glass of index $1.7$ of the same thickness. The central fringe moves to where the sixth bright fringe was. The thickness is
+- $8\ \mu$m
+- $2\ \mu$m
+- $11\ \mu$m
+- $16\ \mu$m
+= 1
+~ The extra path between the two sheets is $(\mu_2-\mu_1)t$.
+> $(1.7-1.4)t = 6\lambda$.
+> $t = \dfrac{6\times0.4}{0.3} = 8\ \mu$m.
+! Using $(\mu-1)t$ for one sheet only.
+@ pbitsat221-17|Moving charges and magnetism
+A current enters a uniform circular wire at one point and leaves it at the point diametrically opposite. A charge $q$ moves along the axis of the circle at speed $v$. The magnetic force on it at the centre is
+- $\dfrac{qv\mu_0I}{2\pi r}$
+- zero
+- $\dfrac{qv\mu_0I}{\pi r}$
+- $\dfrac{qv\mu_0I}r$
+= 2
+~ The two halves carry equal currents, and their fields at the centre are opposed.
+> So $B = 0$ at the centre, and the force is zero.
+! Using the field of a full current loop. Even then the force would be zero, as the charge moves along the field.
+@ cbitsat221-1|Biomolecules
+Which amino acid gives a yellow colour with ninhydrin?
+- Tryptophan
+- Alanine
+- Tyrosine
+- Proline
+= 4
+~ Ninhydrin gives a purple colour with amino acids that have a free $\mathrm{-NH_2}$ group.
+> The nitrogen of proline is part of a ring (a secondary amine), so the product is yellow.
+! Choosing an aromatic amino acid. That belongs to the xanthoproteic test.
+@ cbitsat221-2|States of matter
+When the temperature rises, the viscosity
+- of liquids and gases both rises
+- of liquids falls and of gases rises
+- of liquids and gases both falls
+- of liquids rises and of gases falls
+= 2
+~ The cause of viscosity is different in the two states.
+> In a liquid it comes from attraction between molecules, which heat overcomes.
+> In a gas it comes from molecules moving between layers, and this grows with speed.
+! Treating gases like liquids.
+@ cbitsat221-3|s-block elements
+Which carbonate is the most stable to heat?
+- $\mathrm{BaCO_3}$
+- $\mathrm{MgCO_3}$
+- $\mathrm{SrCO_3}$
+- $\mathrm{CaCO_3}$
+= 1
+~ The stability of the carbonates rises down group 2.
+> A small ion such as $\mathrm{Mg^{2+}}$ pulls on the carbonate ion and helps it to break up.
+> $\mathrm{Ba^{2+}}$ is the largest of these ions.
+! Linking a small ion with a stable carbonate.
+@ cbitsat221-4|Biomolecules
+How many molecules of phenylhydrazine react with one molecule of glucose to form its osazone?
+- One
+- Two
+- Three
+- Four
+= 3
+~ Two molecules end up in the osazone and one acts as an oxidising agent.
+> One forms the hydrazone at C-1.
+> One oxidises the $\mathrm{CHOH}$ at C-2 to $\mathrm{C{=}O}$.
+> One more forms a hydrazone there.
+! Counting only the two that stay in the product.
+@ cbitsat221-5|Polymers
+Nylon-6,6 is made from
+- tetrafluoroethylene
+- vinyl cyanide
+- caprolactam
+- adipic acid and hexamethylenediamine
+= 4
+~ The numbers give the carbon atoms of the two monomers.
+> Hexamethylenediamine has $6$ carbons and adipic acid has $6$.
+> They join by losing water.
+! Choosing caprolactam, which gives nylon-6.
+@ cbitsat221-6|Coordination compounds
+The hybridisation of chromium in $[\mathrm{CrF_6}]^{3-}$ is
+- $sp^3d^2$
+- $d^2sp^3$
+- $sp^3d$
+- $d^2sp$
+= 2
+~ $\mathrm{Cr^{3+}}$ is $3d^3$.
+> Its three electrons fill three 3d orbitals singly, so two 3d orbitals are empty.
+> These two, one 4s and three 4p give $d^2sp^3$.
+! Choosing $sp^3d^2$ because fluoride is a weak ligand. With $d^3$ no pairing is needed.
+@ cbitsat221-7|Hydrogen
+Ortho and para hydrogen have
+- the same chemical but different physical properties
+- different physical and chemical properties
+- the same physical but different chemical properties
+- the same physical and chemical properties
+= 1
+~ They differ only in the directions of the nuclear spins.
+> Their electrons are arranged alike, so their chemistry is the same.
+> Physical properties such as thermal conductivity differ.
+! Treating them as isotopes.
+@ cbitsat221-8|p-block elements
+The molecule of $\mathrm{H_2O_2}$ is
+- planar and linear
+- non-planar and linear
+- non-planar and non-linear
+- planar and non-linear
+= 3
+~ $\mathrm{H_2O_2}$ has the shape of a half-open book.
+> Each $\mathrm{O{-}O{-}H}$ angle is bent.
+> The two $\mathrm{O{-}H}$ bonds lie in different planes.
+! Drawing it flat, as on paper.
+@ cbitsat221-9|Environmental chemistry
+Match each substance with its role.
+(A) DDT, (B) $\mathrm{NaClO_3}$, (C) $\mathrm{Cl_2}$, (D) PAN
+(1) photochemical smog, (2) disinfectant, (3) herbicide, (4) pesticide
+- A–1, B–2, C–3, D–4
+- A–2, B–1, C–4, D–3
+- A–3, B–1, C–2, D–4
+- A–4, B–3, C–2, D–1
+= 4
+~ Recall where each one is met.
+> DDT kills insects and $\mathrm{NaClO_3}$ kills weeds.
+> Chlorine makes water safe.
+> Peroxyacetyl nitrate is part of photochemical smog.
+! Swapping herbicide and pesticide.
+@ cbitsat221-10|Coordination compounds
+Which statement about $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Br}$ is wrong?
+- Its ionisation isomer is $[\mathrm{Co(NH_3)_5Br}]\mathrm{SO_4}$
+- It gives a pale yellow precipitate with $\mathrm{AgNO_3}$
+- It gives a white precipitate with $\mathrm{BaCl_2}$
+- Its ionisation isomer gives a white precipitate with $\mathrm{BaCl_2}$
+= 3
+~ Only the ions outside the bracket react.
+> Here $\mathrm{Br^-}$ is free, so $\mathrm{AgBr}$ forms.
+> The sulphate is bound to cobalt, so $\mathrm{BaCl_2}$ does nothing.
+> In the isomer the sulphate is free.
+! Testing for every ion seen in the formula.
+@ cbitsat221-11|Hydrocarbons
+X and $\mathrm{Cl_2}$ at the boiling point give benzotrichloride, and this with $\mathrm{H_3O^+}$ gives Y. X and Y are
+- toluene and benzoic acid
+- toluene and benzaldehyde
+- benzene and benzaldehyde
+- benzene and benzoic acid
+= 1
+~ Benzotrichloride is $\mathrm{C_6H_5CCl_3}$.
+> Chlorine replaces all three H atoms of the $\mathrm{CH_3}$ group of toluene.
+> Hydrolysis gives $\mathrm{C_6H_5C(OH)_3}$, which loses water to form benzoic acid.
+! Choosing benzaldehyde, which comes from benzal chloride, $\mathrm{C_6H_5CHCl_2}$.
+@ cbitsat221-12|Solid state
+Which compound has the antifluorite structure?
+- $\mathrm{CaF_2}$
+- $\mathrm{Na_2O}$
+- $\mathrm{NaCl}$
+- $\mathrm{ZnS}$
+= 2
+~ In the antifluorite structure the positions of cations and anions in $\mathrm{CaF_2}$ are swapped.
+> In $\mathrm{Na_2O}$ the $\mathrm{O^{2-}}$ ions form the ccp lattice.
+> The $\mathrm{Na^+}$ ions fill all the tetrahedral holes.
+! Choosing $\mathrm{CaF_2}$, which is fluorite itself.
+@ cbitsat221-13|Equilibrium
+$100$ mL of $2$ M formic acid ($pK_a = 3.74$) is neutralised by $2$ M $\mathrm{NaOH}$. The pH at the equivalence point is
+- $7$
+- $6$
+- $9.5$
+- $8.87$
+= 4
+~ At this point only sodium formate is present, and its anion is a weak base.
+> The volume doubles, so the salt is $1$ M.
+> $\mathrm{pH} = 7+\dfrac12(pK_a+\log C) = 7+\dfrac12(3.74+0) = 8.87$.
+! Assuming that a neutral point always has pH $7$.
+@ cbitsat221-14|Chemical thermodynamics
+The standard entropies of $\mathrm{X_2}$, $\mathrm{Y_2}$ and $\mathrm{XY_3}$ are $60$, $40$ and $50$ J/(K mol). For $\frac12\mathrm{X_2}+\frac32\mathrm{Y_2}\rightleftharpoons\mathrm{XY_3}$, $\Delta H = -30$ kJ. The reaction is at equilibrium at
+- $1250$ K
+- $500$ K
+- $750$ K
+- $1000$ K
+= 3
+~ At equilibrium $\Delta G = 0$, so $T = \dfrac{\Delta H}{\Delta S}$.
+> $\Delta S = 50-30-60 = -40$ J/K.
+> $T = \dfrac{-30000}{-40} = 750$ K.
+! Leaving out the fractions in the equation.
+@ cbitsat221-15|p-block elements
+The number of $\mathrm{P{-}OH}$ bonds in pyrophosphoric acid, $\mathrm{H_4P_2O_7}$, is
+- $4$
+- $5$
+- $6$
+- $8$
+= 1
+~ Two $\mathrm{H_3PO_4}$ units join by losing a molecule of water.
+> The structure is $\mathrm{(HO)_2P(O){-}O{-}P(O)(OH)_2}$.
+> Each phosphorus holds two $\mathrm{OH}$ groups.
+! Starting from $6$ and forgetting the two lost with the water.
+@ cbitsat221-16|Electrochemistry
+$E^\circ$ values in volts are: $\mathrm{Fe^{3+}/Fe^{2+}}$ $0.77$, $\mathrm{I_2/I^-}$ $0.54$, $\mathrm{Cu^{2+}/Cu}$ $0.34$, $\mathrm{Ag^+/Ag}$ $0.80$. Which pair does not react under standard conditions?
+- $\mathrm{Fe^{3+}}$ and $\mathrm{I^-}$
+- $\mathrm{Ag}$ and $\mathrm{Fe^{3+}}$
+- $\mathrm{Ag^+}$ and $\mathrm{Cu}$
+- $\mathrm{Fe^{3+}}$ and $\mathrm{Cu}$
+= 2
+~ A reaction goes if the oxidising agent has the higher potential.
+> $\mathrm{Ag+Fe^{3+}}$: $0.77-0.80 = -0.03$ V, so it does not go.
+> The others give $+0.23$, $+0.46$ and $+0.43$ V.
+! Reading $\mathrm{Ag}$ as $\mathrm{Ag^+}$.
+@ cbitsat221-17|Equilibrium
+A solution is $0.02$ M in $\mathrm{NH_3}$ ($K_b = 1.8\times10^{-5}$) and $0.01$ M in $\mathrm{KOH}$. Its $[\mathrm{NH_4^+}]$ is
+- $1.8\times10^{-5}$ M
+- $0.9\times10^{-5}$ M
+- $7.2\times10^{-5}$ M
+- $3.6\times10^{-5}$ M
+= 4
+~ The strong base fixes $[\mathrm{OH^-}]$ at $0.01$ M.
+> $K_b = \dfrac{[\mathrm{NH_4^+}][\mathrm{OH^-}]}{[\mathrm{NH_3}]}$.
+> $[\mathrm{NH_4^+}] = \dfrac{1.8\times10^{-5}\times0.02}{0.01} = 3.6\times10^{-5}$ M.
+! Ignoring the $\mathrm{KOH}$.
+@ cbitsat221-18|Equilibrium
+For $\mathrm A\rightleftharpoons\mathrm B$, $\log_eK = 4.0-\dfrac{2000}T$. The standard entropy change is
+- $2000R$
+- $400R$
+- $4R$
+- $5R$
+= 3
+~ $\ln K = -\dfrac{\Delta H^\circ}{RT}+\dfrac{\Delta S^\circ}R$.
+> Compare the constant terms: $\dfrac{\Delta S^\circ}R = 4$.
+> $\Delta S^\circ = 4R$.
+! Taking the coefficient of $\dfrac1T$, which gives $\Delta H^\circ$.
+@ cbitsat221-19|Organic purification
+In the Carius method $0.20$ g of an organic compound gives $0.12$ g of $\mathrm{AgBr}$ (Ag $= 108$, Br $= 80$). The percentage of bromine is about
+- $25\%$
+- $34\%$
+- $44\%$
+- $54\%$
+= 1
+~ $188$ g of $\mathrm{AgBr}$ holds $80$ g of bromine.
+> $0.12\times\dfrac{80}{188} = 0.051$ g.
+> $\dfrac{0.051}{0.20}\times100\approx25\%$.
+! Dividing the mass of $\mathrm{AgBr}$ by the mass of the sample.
+@ ebitsat221-1|Vocabulary
+Choose the word closest in meaning to "forthrightness", as in "forthrightness in speech is not always welcome".
+- Dishonesty
+- Outspokenness
+- Hesitation
+- Politeness
+= 2
+~ "Forthright" means direct and frank.
+> A forthright person says openly what he or she thinks.
+> "Outspokenness" means the same.
+! Linking the word with "right" and choosing politeness.
+@ ebitsat221-2|Vocabulary
+Choose the word closest in meaning to "inexorable", as in "the inexorable demands of the workers".
+- Unreasonable
+- Monetary
+- Violent
+- Relentless
+= 4
+~ "Inexorable" means impossible to stop or change.
+> A demand that never lets up is relentless.
+! Guessing "unreasonable" because both words begin with a negative prefix.
+@ ebitsat221-3|Vocabulary
+Choose the word opposite in meaning to "retrograde", as in "a retrograde step".
+- Progressive
+- Stubborn
+- Punitive
+- Aggressive
+= 1
+~ "Retro" means backwards.
+> A retrograde step makes things worse than before.
+> A progressive step moves forward.
+! Choosing a word that could also describe the step but is not its opposite.
+@ ebitsat221-4|Vocabulary
+Choose the word opposite in meaning to "covert", as in "a covert reason".
+- Unjustifiable
+- Inexplicable
+- Obvious
+- Flimsy
+= 3
+~ "Covert" means hidden.
+> The opposite is something that everybody can see: obvious.
+! Choosing "inexplicable", which is closer in meaning to "covert".
+@ ebitsat221-5|Vocabulary
+One word for "selfless care for the good of others as a principle of action" is
+- cynicism
+- altruism
+- nepotism
+- protocol
+= 2
+~ "Altruism" comes from a Latin word for "other".
+> Cynicism is distrust of the motives of others.
+> Nepotism is favouring one's relatives.
+! Mixing it up with "philanthropy", which is the giving of help or money.
+@ ebitsat221-6|Vocabulary
+One word for the accepted code of diplomatic manners and order of rank is
+- hierarchy
+- formalism
+- statesmanship
+- protocol
+= 4
+~ "Protocol" is the set of rules for official occasions.
+> Hierarchy is a system of ranks only.
+! Choosing "hierarchy", which covers rank but not manners.
+@ lbitsat221-1|Letter and number series
+Find the next term: TULG, WRPC, ZOTY, CLXU, ?
+- FICR
+- FJCQ
+- FIBQ
+- GIAQ
+= 3
+~ Follow each letter on its own.
+> First: T, W, Z, C, F ($+3$). Second: U, R, O, L, I ($-3$).
+> Third: L, P, T, X, B ($+4$). Fourth: G, C, Y, U, Q ($-4$).
+! Stopping at Z and not going round to A.
+@ lbitsat221-2|Arithmetic reasoning
+The average mark of $50$ students was worked out as $64$. Two marks had been entered as $38$ and $42$ in place of $83$ and $24$. The correct average is
+- $64.54$
+- $62.32$
+- $61.24$
+- $61.86$
+= 1
+~ Correct the total, then divide again.
+> Change: $(83-38)+(24-42) = 45-18 = 27$.
+> New total: $3200+27 = 3227$.
+> Average: $\dfrac{3227}{50} = 64.54$.
+! Adding both corrections, though one of them is negative.
+@ lbitsat221-3|Seating arrangement
+Six friends A to F sit round a table facing the centre. A is second to the right of B. E is second to the left of C. B is not next to E. D is not opposite E or C. Who sits just to the left of E?
+- B
+- A
+- C
+- D
+= 2
+~ Number the seats $0$ to $5$ clockwise. For people facing the centre, left is clockwise.
+> Let C be at $0$, so E is at $2$.
+> B is not at $1$ or $3$. B at $4$ would put A at $2$, which is taken. So B is at $5$ and A is at $3$.
+> Seat $3$ is just to the left of E, so it is A.
+! Taking left as anticlockwise, which is for people facing outwards.
+@ lbitsat221-4|Ordering and ranking
+Among five cars, B costs more than C but less than E, and A costs more than D but less than C. The second most costly car is
+- E
+- A
+- C
+- B
+= 4
+~ Join the two chains.
+> $E>B>C$ and $C>A>D$.
+> $E>B>C>A>D$, so B is second.
+! Reading the chain from the cheap end.
+@ lbitsat221-5|Statements and conclusions
+Statement: $60\%$ of the government employees went on strike. Mr Gopal is a government employee. Conclusion I: Mr Gopal went on strike. Conclusion II: Mr Gopal did not go on strike. Which follows?
+- Only I
+- Only II
+- Either I or II
+- Both I and II
+= 3
+~ The statement does not say which employees went on strike.
+> Neither conclusion is certain by itself.
+> But one of the two must be true, as they are opposites.
+! Choosing I because $60\%$ is more than half.
+@ lbitsat221-6|Analogy
+Barometer is to pressure as
+- ammeter is to current
+- thermometer is to volume
+- voltmeter is to heat
+- scale is to seconds
+= 1
+~ An instrument is paired with what it measures.
+> An ammeter measures current.
+> A thermometer measures temperature and a voltmeter measures potential difference.
+! Choosing thermometer without reading the second word.
+@ lbitsat221-7|Analogy
+Cat, lion and jaguar belong together in the same way as
+- shark, dolphin and bat
+- monkey, chimpanzee and gorilla
+- sports, athlete and javelin
+- reptile, snake and toad
+= 2
+~ All three are members of one family of animals.
+> Monkey, chimpanzee and gorilla are all primates.
+> A shark is a fish and a toad is an amphibian, so those groups fail.
+! Choosing any list of three animals.
+@ lbitsat221-8|Analogy
+Needle is to sew as microscope is to
+- lens
+- laboratory
+- science
+- magnify
+= 4
+~ A tool is paired with what it does.
+> A needle is used to sew, and a microscope to magnify.
+! Choosing "lens", which is a part of the tool.
+@ lbitsat221-9|Letter and number series
+$14:289::17:400::21:\ ?$
+- $504$
+- $441$
+- $576$
+- $570$
+= 3
+~ Add $3$ and square.
+> $(14+3)^2 = 289$ and $(17+3)^2 = 400$.
+> $(21+3)^2 = 576$.
+! Squaring $21$ itself.
+@ lbitsat221-10|Letter and number series
+Find the next term: TXB, QWE, NVH, KUK, ?
+- HTN
+- ITM
+- JTM
+- HSN
+= 1
+~ Follow each letter on its own.
+> First: T, Q, N, K, H ($-3$).
+> Second: X, W, V, U, T ($-1$).
+> Third: B, E, H, K, N ($+3$).
+! Moving the second letter by $2$.
+@ mbitsat221-1|Quadratic equations
+$\alpha$ is a root of $4x^2+2x-1 = 0$. The other root is
+- $4\alpha^3+2\alpha$
+- $4\alpha^2-2\alpha$
+- $4\alpha^3+3\alpha$
+- $4\alpha^3-3\alpha$
+= 4
+~ The other root is $-\dfrac12-\alpha$. Use $4\alpha^2 = 1-2\alpha$ to lower the powers.
+> $4\alpha^3 = \alpha-2\alpha^2 = \alpha-\dfrac{1-2\alpha}2 = 2\alpha-\dfrac12$.
+> $4\alpha^3-3\alpha = -\alpha-\dfrac12$, the other root.
+! Taking the sum of the roots as $+\dfrac12$.
+@ mbitsat221-2|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{1-\cos(1-\cos x)}{x^4}$ is
+- $\dfrac16$
+- $\dfrac18$
+- $\dfrac1{10}$
+- $\dfrac1{12}$
+= 2
+~ For small $t$, $1-\cos t\approx\dfrac{t^2}2$.
+> $1-\cos x\approx\dfrac{x^2}2$.
+> $1-\cos\left(\dfrac{x^2}2\right)\approx\dfrac12\cdot\dfrac{x^4}4 = \dfrac{x^4}8$.
+! Forgetting to square the inner $\dfrac12$.
+@ mbitsat221-3|Sequences and series
+$a_1,a_2,\dots,a_{10}$ are in AP and $h_1,h_2,\dots,h_{10}$ are in HP, with $a_1 = h_1 = 2$ and $a_{10} = h_{10} = 3$. Then $a_4h_7$ is
+- $2$
+- $3$
+- $6$
+- $5$
+= 3
+~ Find $a_4$ directly and $h_7$ from its reciprocal.
+> $d = \dfrac19$, so $a_4 = 2+\dfrac39 = \dfrac73$.
+> $\dfrac1{h_7} = \dfrac12+6\cdot\dfrac19\left(\dfrac13-\dfrac12\right) = \dfrac7{18}$.
+> $a_4h_7 = \dfrac73\cdot\dfrac{18}7 = 6$.
+! Treating the HP as another AP.
+@ mbitsat221-4|Binomial theorem
+The number of terms in the simplified expansion of $(1+5\sqrt2x)^9+(1-5\sqrt2x)^9$ is
+- $5$
+- $7$
+- $9$
+- $10$
+= 1
+~ The odd powers of $x$ cancel.
+> The powers left are $0,2,4,6,8$.
+> That makes $5$ terms.
+! Counting all $10$ terms of one expansion.
+@ mbitsat221-5|Permutations and combinations
+How many $7$-digit numbers made only of the digits $1$, $2$ and $3$ have the digit $2$ exactly twice?
+- $105$
+- $210$
+- $336$
+- $672$
+= 4
+~ Choose the places of the two 2s, then fill the rest.
+> Places: ${}^7C_2 = 21$.
+> Each of the other $5$ places is $1$ or $3$: $2^5 = 32$.
+> $21\times32 = 672$.
+! Multiplying by $2\times5$ in place of $2^5$.
+@ mbitsat221-6|Matrices and determinants
+The system $2x-y+2z = 2$, $x-2y+z = -4$, $x+y+\lambda z = 4$ has no solution when $\lambda$ is
+- $-3$
+- $1$
+- $0$
+- $3$
+= 2
+~ The determinant must be zero and the equations must clash.
+> $\begin{vmatrix}2&-1&2\\1&-2&1\\1&1&\lambda\end{vmatrix} = 3-3\lambda = 0$ gives $\lambda = 1$.
+> The first minus the second: $x+y+z = 6$. This clashes with $x+y+z = 4$.
+! Stopping at the determinant without checking for a clash.
+@ mbitsat221-7|Matrices and determinants
+$A = \begin{bmatrix}1&-1&1\\2&1&-3\\1&1&1\end{bmatrix}$ and $10A^{-1} = \begin{bmatrix}4&2&2\\-5&0&\alpha\\1&-2&3\end{bmatrix}$. Then $\alpha$ is
+- $-4$
+- $4$
+- $5$
+- $3$
+= 3
+~ $(10A^{-1})A = 10I$. Use one product that contains $\alpha$.
+> Second row by first column: $-5+0+\alpha = 0$.
+> $\alpha = 5$.
+! Setting this product equal to $10$. It is off the diagonal.
+@ mbitsat221-8|Application of derivatives
+A running track of length $440$ ft goes round a field that is a rectangle with a semicircle on each of two opposite ends. If the area of the rectangle is as large as possible, its sides are
+- $70$ ft and $110$ ft
+- $80$ ft and $120$ ft
+- $35$ ft and $110$ ft
+- $35$ ft and $120$ ft
+= 1
+~ Let the straight sides be $x$ and the diameter of the semicircles be $y$.
+> $2x+\pi y = 440$, and the area is $xy$.
+> The product of $2x$ and $\pi y$ is largest when they are equal: $2x = \pi y = 220$.
+> $x = 110$ and $y = 220\times\dfrac7{22} = 70$.
+! Making the whole field as large as possible, which gives a circle.
+@ mbitsat221-9|Differential equations
+The general solution of $\dfrac{dy}{dx}\tan x = y\sec^2x+\sin x$ is
+- $y = \sec^2x+\tan x+c$
+- $y = \log|\sec x+\tan x|+\csc x+c$
+- $y = \tan^2x+\sin x+c$
+- $y = \tan x\left(\log|\csc x-\cot x|+\cos x+c\right)$
+= 4
+~ Divide by $\tan^2x$ and look for the derivative of a quotient.
+> $\dfrac d{dx}\left(\dfrac y{\tan x}\right) = \dfrac{\sin x}{\tan^2x} = \dfrac{\cos^2x}{\sin x} = \csc x-\sin x$.
+> Integrate: $\dfrac y{\tan x} = \log|\csc x-\cot x|+\cos x+c$.
+! Integrating $-\sin x$ as $-\cos x$.
+@ mbitsat221-10|Area under curves
+The area bounded by $(y-2)^2 = x-1$, its tangent at $(2,3)$ and the $x$-axis is
+- $3$
+- $6$
+- $9$
+- $12$
+= 3
+~ Integrate with respect to $y$ from $0$ to $3$.
+> Tangent at $(2,3)$: $2(y-2)y' = 1$ gives $y' = \dfrac12$, so $x = 2y-4$.
+> Area: $\displaystyle\int_0^3\left[(y-2)^2+1-(2y-4)\right]dy = \int_0^3(y-3)^2dy$.
+> $= 9$.
+! Integrating with respect to $x$ and missing the lower half of the parabola.
+@ mbitsat221-11|Vectors
+$\hat u$ and $\hat v$ are unit vectors, not along one line, with $\left|\dfrac{\hat u+\hat v}2+\hat u\times\hat v\right| = 1$. Then $|\hat u\times\hat v|$ equals
+- $\left|\dfrac{\hat u+\hat v}2\right|$
+- $\left|\dfrac{\hat u-\hat v}2\right|$
+- $|\hat u+\hat v|$
+- $|\hat u-\hat v|$
+= 2
+~ $\hat u\times\hat v$ is perpendicular to $\hat u+\hat v$, so the squares add.
+> With angle $\theta$: $\cos^2\dfrac\theta2+|\hat u\times\hat v|^2 = 1$.
+> $|\hat u\times\hat v| = \sin\dfrac\theta2 = \left|\dfrac{\hat u-\hat v}2\right|$.
+! Adding the lengths in place of their squares.
+@ mbitsat221-12|Probability
+With a biased die an odd number is three times as likely as an even number. It is thrown twice. The probability that the sum is even is
+- $\dfrac58$
+- $\dfrac59$
+- $\dfrac12$
+- $\dfrac38$
+= 1
+~ The sum is even if both are odd or both are even.
+> $P(\text{odd}) = \dfrac34$ and $P(\text{even}) = \dfrac14$.
+> $\dfrac9{16}+\dfrac1{16} = \dfrac58$.
+! Giving $\dfrac12$, which is for a fair die.
+@ mbitsat221-13|Trigonometry
+The sum of all solutions of $\cos\theta\cos\left(\dfrac\pi3+\theta\right)\cos\left(\dfrac\pi3-\theta\right) = \dfrac14$ in $[0,6\pi]$ is
+- $15\pi$
+- $\dfrac{100\pi}3$
+- $20\pi$
+- $30\pi$
+= 4
+~ The product equals $\dfrac14\cos3\theta$.
+> $\cos3\theta = 1$, so $\theta = \dfrac{2k\pi}3$ with $k = 0,1,\dots,9$.
+> Sum: $\dfrac{2\pi}3\times45 = 30\pi$.
+! Stopping at $2\pi$ in place of $6\pi$.
+@ mbitsat221-14|Permutations and combinations
+In how many arrangements of the letters of HAVANA are V and N not next to each other?
+- $40$
+- $80$
+- $60$
+- $100$
+= 2
+~ Subtract the arrangements with V and N together.
+> All: $\dfrac{6!}{3!} = 120$.
+> Together: $2\times\dfrac{5!}{3!} = 40$.
+> $120-40 = 80$.
+! Forgetting that VN and NV are different.
+@ mbitsat221-15|Sequences and series
+$a_1,a_2,a_3,\dots$ are in HP with $a_1 = 5$ and $a_{20} = 25$. The least $n$ for which $a_n<0$ is
+- $22$
+- $23$
+- $25$
+- $24$
+= 3
+~ The reciprocals form an AP.
+> $\dfrac1{25} = \dfrac15+19d$, so $d = -\dfrac4{475}$.
+> $\dfrac15-\dfrac{4(n-1)}{475}<0$ gives $n-1>23.75$.
+> The least $n$ is $25$.
+! Taking $n-1 = 24$ as the answer.
+@ mbitsat221-16|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{(1+x)^{1/x}-e+\dfrac{ex}2}{x^2}$ is
+- $\dfrac{11e}{24}$
+- $-\dfrac{11e}{24}$
+- $\dfrac e{24}$
+- $\dfrac e2$
+= 1
+~ Expand $(1+x)^{1/x} = e^{\frac1x\ln(1+x)}$.
+> $\dfrac1x\ln(1+x) = 1-\dfrac x2+\dfrac{x^2}3-\dots$
+> $(1+x)^{1/x} = e\left(1-\dfrac x2+\dfrac{x^2}3+\dfrac{x^2}8+\dots\right)$.
+> The $x^2$ term is $e\left(\dfrac13+\dfrac18\right) = \dfrac{11e}{24}$.
+! Leaving out the term $\dfrac{x^2}8$ from the square.
+@ mbitsat221-17|Circles
+Chords of contact are drawn to $x^2+y^2 = 9$ from points of the line $4x-5y = 20$. The midpoints of these chords lie on
+- $20(x^2+y^2)+36x-45y = 0$
+- $36(x^2+y^2)-20x+45y = 0$
+- $36(x^2+y^2)+20x-45y = 0$
+- $20(x^2+y^2)-36x+45y = 0$
+= 4
+~ Write the chord with midpoint $(h,k)$ and find the point it comes from.
+> The chord is $hx+ky = h^2+k^2$.
+> It is the chord of contact of $\left(\dfrac{9h}{h^2+k^2},\dfrac{9k}{h^2+k^2}\right)$.
+> This is on the line: $36h-45k = 20(h^2+k^2)$.
+! Putting $(h,k)$ itself on the line.
+@ mbitsat221-18|Statistics
+Five observations have mean $4$ and variance $5.2$. Three of them are $1, 2$ and $6$. The other two are
+- $2$ and $9$
+- $4$ and $7$
+- $3$ and $8$
+- $5$ and $6$
+= 2
+~ Use the sum and the sum of squares.
+> Sum: $20-9 = 11$.
+> Squares: $5(5.2+16)-41 = 106-41 = 65$.
+> $4+7 = 11$ and $16+49 = 65$.
+! Checking the sum only. Every choice passes that test.
+@ mbitsat221-19|Sequences and series
+In a sequence of $21$ terms the first $11$ are in AP with common difference $2$ and the last $11$ are in GP with common ratio $2$. The middle term of the AP equals the middle term of the GP. The middle term of the whole sequence is
+- $\dfrac{10}{31}$
+- $\dfrac{32}{31}$
+- $-\dfrac{10}{31}$
+- $-\dfrac{31}{32}$
+= 3
+~ The $11$th term, $t$, belongs to both parts.
+> The middle AP term is the $6$th: $t-10$.
+> The middle GP term is the $16$th: $32t$.
+> $32t = t-10$, so $t = -\dfrac{10}{31}$.
+! Counting $11$ steps to the middle of the GP in place of $5$.
+@ mbitsat221-20|Functions
+$g(x) = x^2+x-2$ and $\dfrac12g(f(x)) = 2x^2-5x+2$. Then $f(x)$ can be
+- $2x-3$
+- $2x+3$
+- $2x^2+3x+1$
+- $2x^2-3x+1$
+= 1
+~ $f$ must be linear, since $g(f(x))$ has degree $2$.
+> $f^2+f-2 = 4x^2-10x+4$.
+> With $f = 2x-3$: $4x^2-12x+9+2x-3-2 = 4x^2-10x+4$.
+! Forgetting to multiply by $2$ first.
+@ mbitsat221-21|Trigonometry
+A window of a house is $6$ m from the house across the street. From the foot of that first house the window is seen at an elevation of $60^\circ$, and the whole first house makes a right angle at the window. The height of the first house is
+- $6\sqrt3$ m
+- $4\sqrt3$ m
+- $12$ m
+- $8\sqrt3$ m
+= 4
+~ Split the height at the level of the window.
+> Below the level: $6\tan60^\circ = 6\sqrt3$ m.
+> The line to the top is $30^\circ$ above the horizontal: $6\tan30^\circ = 2\sqrt3$ m.
+> Total: $8\sqrt3$ m.
+! Giving only the height of the window.
+@ mbitsat221-22|Application of derivatives
+A spherical balloon holds $4500\pi$ m³ of helium. It leaks at $72\pi$ m³ per minute. The rate at which its radius falls $49$ minutes after the leak begins is
+- $\dfrac97$ m/min
+- $\dfrac29$ m/min
+- $\dfrac79$ m/min
+- $\dfrac92$ m/min
+= 2
+~ Find the radius at that time, then use $\dfrac{dV}{dt} = 4\pi r^2\dfrac{dr}{dt}$.
+> $V = 4500\pi-3528\pi = 972\pi$.
+> $\dfrac43r^3 = 972$ gives $r = 9$ m.
+> $\dfrac{dr}{dt} = \dfrac{72\pi}{4\pi(81)} = \dfrac29$.
+! Using the radius at the start, $15$ m.
+@ mbitsat221-23|Binomial theorem
+The sum of the coefficients in $(x+y)^n$ is $1024$. The greatest coefficient is
+- $356$
+- $210$
+- $252$
+- $120$
+= 3
+~ The sum of the coefficients is $2^n$.
+> $2^n = 1024$ gives $n = 10$.
+> The greatest is the middle one: ${}^{10}C_5 = 252$.
+! Taking ${}^{10}C_4 = 210$.
+@ mbitsat221-24|Area under curves
+The area between $y = \sin x+\cos x$ and $y = |\cos x-\sin x|$ for $0\le x\le\dfrac\pi2$ is
+- $2\sqrt2(\sqrt2-1)$
+- $4(\sqrt2-1)$
+- $2(\sqrt2+1)$
+- $2\sqrt2(\sqrt2+1)$
+= 1
+~ The second curve changes its form at $x = \dfrac\pi4$.
+> $\displaystyle\int_0^{\pi/2}(\sin x+\cos x)dx = 2$.
+> $\displaystyle\int_0^{\pi/2}|\cos x-\sin x|dx = 2(\sqrt2-1)$.
+> Area: $4-2\sqrt2 = 2\sqrt2(\sqrt2-1)$.
+! Dropping the absolute value, which makes the second integral zero.
+@ mbitsat221-25|Trigonometry
+$\alpha,\beta,\gamma$ are different angles in $[0,\pi]$ and are in AP. Then $\dfrac{\sin\alpha-\sin\gamma}{\cos\gamma-\cos\alpha}$ equals
+- $\sin\beta$
+- $\cos\beta$
+- $2\cos\beta$
+- $\cot\beta$
+= 4
+~ Turn the differences into products, with $\alpha+\gamma = 2\beta$.
+> Top: $2\cos\beta\sin\dfrac{\alpha-\gamma}2$.
+> Bottom: $2\sin\beta\sin\dfrac{\alpha-\gamma}2$.
+> Ratio: $\cot\beta$.
+! Getting the sign of $\cos\gamma-\cos\alpha$ wrong.
