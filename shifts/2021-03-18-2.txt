@@ -1,0 +1,734 @@
+# JEE Main 2021 · 18 Mar, Shift 2
+@ p2103182-1|Atoms and nuclei
+Which statement about the change of a proton into a neutron is right?
+- It can never happen, since a proton is lighter than a neutron.
+- It can happen anywhere and is always seen in free protons.
+- It can happen only inside a nucleus.
+- It can never happen, but a neutron can change into a proton.
+= 3
+~ The neutron is heavier, so the change needs energy.
+> A free proton has no source for this energy.
+> Inside a nucleus the binding energy can supply it, as in $\beta^+$ decay.
+! Applying the rule for a free proton to a bound one.
+@ p2103182-2|Conservation of momentum
+A body of mass $m_1$ hits a body of mass $m_2$ at rest elastically and head-on. They then move with equal speeds in opposite directions. $m_2:m_1$ is
+- $2:1$
+- $1:1$
+- $1:2$
+- $3:1$
+= 4
+~ In an elastic collision the speed of separation equals the speed of approach.
+> If each moves at $v$, then $u = 2v$.
+> Momentum: $2m_1v = m_2v-m_1v$, so $m_2 = 3m_1$.
+! Giving both bodies the same sign of velocity.
+@ p2103182-3|Electromagnetic waves
+A plane wave travels along the $y$-axis. Which pairs of field components can it have?
+- $E_x,B_z$ or $E_z,B_x$
+- $E_y,B_x$ or $E_x,B_y$
+- $E_x,B_y$ or $E_y,B_x$
+- $E_y,B_y$ or $E_z,B_z$
+= 1
+~ Both fields are at right angles to the direction of travel and to each other.
+> Neither field can have a $y$ component.
+> That leaves the $x$ and $z$ directions, one for each field.
+! Keeping a field along the direction of travel.
+@ p2103182-4|Thermodynamics
+A cylinder holds an ideal gas in two parts with entropies $S_1$ and $S_2$ ($S_1>S_2$), separated by a partition, and both parts have the same pressure and temperature. When the partition is taken away, the total entropy is
+- $S_1+S_2$
+- $S_1-S_2$
+- $S_1\times S_2$
+- $\dfrac{S_1}{S_2}$
+= 1
+~ Entropy is an extensive quantity.
+> The same gas in the same state is on both sides, so nothing changes on mixing.
+> The entropies add.
+! Multiplying them, as is done with the numbers of microstates.
+@ p2103182-5|Electromagnetic induction
+A solenoid of resistance $R$ and inductance $L$ is joined to a battery. Its magnetic energy reaches $25\%$ of the greatest value after
+- $\dfrac LR\ln2$
+- $\dfrac LR\ln10$
+- an infinite time
+- $\dfrac LR\ln5$
+= 1
+~ Energy goes as $I^2$, so the current is half its greatest value.
+> $1-e^{-Rt/L} = \dfrac12$.
+> $t = \dfrac LR\ln2$.
+! Setting the current to $25\%$.
+@ p2103182-6|Thermodynamics
+In an adiabatic expansion of an ideal gas with ratio of specific heats $\gamma$, the fractional change in pressure is
+- $-\gamma\dfrac{dV}V$
+- $\dfrac{dV}V$
+- $-\dfrac1\gamma\dfrac{dV}V$
+- $-\gamma\dfrac V{dV}$
+= 1
+~ $PV^\gamma$ is constant.
+> Taking logarithms and differentiating: $\dfrac{dP}P+\gamma\dfrac{dV}V = 0$.
+! Using the isothermal result, without $\gamma$.
+@ p2103182-7|Semiconductors
+For a transistor, $\alpha = \dfrac{I_C}{I_E}$ and $\beta = \dfrac{I_C}{I_B}$ are related by
+- $\alpha = \dfrac\beta{1+\beta}$
+- $\alpha = \dfrac\beta{1-\alpha}$
+- $\beta = \dfrac1{1-\alpha}$
+- $\beta = \dfrac\alpha{1+\alpha}$
+= 1
+~ $I_E = I_B+I_C$.
+> $\dfrac1\alpha = \dfrac{I_E}{I_C} = 1+\dfrac1\beta$.
+> $\alpha = \dfrac\beta{1+\beta}$.
+! Writing $I_E = I_C-I_B$.
+@ p2103182-8|Alternating current
+A series circuit has $X_L = 10\ \Omega$, $X_C = 4\ \Omega$ and $R = 6\ \Omega$. Its power factor is
+- $\dfrac1{\sqrt2}$
+- $\dfrac{\sqrt3}2$
+- $\dfrac12$
+- $\dfrac1{2\sqrt2}$
+= 1
+~ Power factor $= \dfrac RZ$.
+> $Z = \sqrt{6^2+(10-4)^2} = 6\sqrt2\ \Omega$.
+> $\dfrac6{6\sqrt2} = \dfrac1{\sqrt2}$.
+! Adding the two reactances.
+@ p2103182-9|Moving charges and magnetism
+A proton and an $\alpha$-particle enter a uniform magnetic field at right angles. The radii of their paths are in the ratio $2:1$. Their kinetic energies are in the ratio
+- $1:8$
+- $1:4$
+- $8:1$
+- $4:1$
+= 4
+~ $K = \dfrac{q^2B^2r^2}{2m}$.
+> $\dfrac{K_p}{K_\alpha} = \left(\dfrac12\right)^2\times2^2\times\dfrac41 = 4$.
+! Forgetting that the $\alpha$-particle has charge $2e$.
+@ p2103182-10|Oscillations
+Which function shows a simple harmonic motion with period $\dfrac\pi\omega$?
+- $\cos\omega t+\cos2\omega t+\cos3\omega t$
+- $3\cos\left(\dfrac\pi4-2\omega t\right)$
+- $\sin^3\omega t$
+- $\sin\omega t+\cos\omega t$
+= 2
+~ The motion must be a single sine or cosine with angular frequency $2\omega$.
+> $3\cos\left(\dfrac\pi4-2\omega t\right)$ has period $\dfrac{2\pi}{2\omega} = \dfrac\pi\omega$.
+> $\sin\omega t+\cos\omega t$ is simple harmonic, but with period $\dfrac{2\pi}\omega$.
+! Accepting any periodic function as simple harmonic.
+@ p2103182-11|Rotational motion
+A uniform wire of mass $M$ and length $L$ is bent into a semicircle. Its moment of inertia about the axis through the centre and perpendicular to its plane is
+- $\dfrac{ML^2}{2\pi^2}$
+- $\dfrac{2ML^2}{5\pi^2}$
+- $\dfrac{ML^2}{4\pi^2}$
+- $\dfrac{ML^2}{\pi^2}$
+= 4
+~ Every part of the wire is at the same distance from the axis.
+> $\pi r = L$, so $r = \dfrac L\pi$.
+> $I = Mr^2 = \dfrac{ML^2}{\pi^2}$.
+! Using $2\pi r = L$.
+@ p2103182-12|Gravitation
+A planet of mass $M$ moves round the Sun on an ellipse with angular momentum of size $L$. The size of its areal velocity is
+- $\dfrac LM$
+- $\dfrac{2L}M$
+- $\dfrac L{2M}$
+- $\dfrac{4L}M$
+= 3
+~ In time $dt$ the line to the planet sweeps the area $\dfrac12|\vec r\times\vec v|\,dt$.
+> $\dfrac{dA}{dt} = \dfrac12|\vec r\times\vec v| = \dfrac L{2M}$.
+! Leaving out the half.
+@ p2103182-13|Kinetic theory
+For oxygen at $300$ K, taken as an ideal gas, the ratio of the rms speed to the average speed is
+- $1$
+- $\sqrt{\dfrac83}$
+- $\sqrt{\dfrac{3\pi}8}$
+- $\sqrt{\dfrac{8\pi}3}$
+= 3
+~ $v_{rms} = \sqrt{\dfrac{3RT}M}$ and $v_{avg} = \sqrt{\dfrac{8RT}{\pi M}}$.
+> The ratio is $\sqrt{\dfrac{3\pi}8}$, for any gas at any temperature.
+! Mixing up the average and the most probable speed.
+@ p2103182-14|Magnetism and matter
+(A) Magnetic monopoles exist but electric monopoles do not.
+(B) The field lines of a finite solenoid are exactly straight and stay inside it.
+(C) The field lines of a toroid stay fully inside it.
+(D) The field lines inside a bar magnet are not parallel.
+(E) $\chi = -1$ for a perfect diamagnet.
+The right statements are
+- B and C only
+- B and D only
+- C and E only
+- A and B only
+= 3
+~ Check each against standard facts.
+> Single electric charges exist and magnetic poles always come in pairs, so A is false.
+> Field lines spread out at the ends of a finite solenoid, so B is false.
+> Near the middle of a bar magnet the lines are almost parallel, so D is not accepted. C and E are right.
+! Treating a finite solenoid as an ideal one.
+@ p2103182-15|Dual nature of matter
+A microscope uses electrons moving at $10^7$ m/s. If protons of the same speed were used, its resolving power would change by a factor of about
+- $\dfrac1{\sqrt{1837}}$
+- $\sqrt{1837}$
+- $1837$
+- $\dfrac1{1837}$
+= 3
+~ Resolving power is proportional to $\dfrac1\lambda$, and $\lambda = \dfrac h{mv}$.
+> At equal speed, $\dfrac1\lambda\propto m$.
+> The proton is $1837$ times heavier.
+! Taking equal energies, which gives the square root.
+@ p2103182-16|Gravitation
+The Earth spins faster and faster until bodies at the equator just float. The length of the day is then about ($g = 10\ \mathrm{m/s^2}$, $R = 6400$ km)
+- $60$ min
+- the same as now
+- $84$ min
+- $1200$ min
+= 3
+~ Gravity just supplies the centripetal force: $\omega^2R = g$.
+> $T = 2\pi\sqrt{\dfrac Rg} = 2\pi\times800 = 5024$ s.
+> This is about $84$ min.
+! Using the present value of $\omega$.
+@ p2103182-17|Current electricity
+Two wires of the same length and thickness, with resistivities $6$ and $3\ \Omega$ cm, are joined in parallel. Find the effective resistivity in $\Omega$ cm.
+= 4
+~ The pair acts as one wire of twice the area.
+> $R = \dfrac{\rho_1\rho_2}{\rho_1+\rho_2}\cdot\dfrac lA = 2\dfrac lA$.
+> $\rho\dfrac l{2A} = 2\dfrac lA$ gives $\rho = 4$.
+! Giving $2$, which ignores the doubled area.
+@ p2103182-18|Work, energy and power
+A $4$ kg ball moving at $10$ m/s on a smooth floor hits a spring of length $8$ m and force constant $100$ N/m. Find the length of the spring in m when it is pressed the most.
+= 6
+~ The kinetic energy goes into the spring.
+> $\dfrac12\times4\times100 = \dfrac12\times100\,x^2$, so $x = 2$ m.
+> Length $= 8-2 = 6$ m.
+! Giving the compression.
+@ p2103182-19|Errors and measurement
+The radius of a sphere is $(7.50\pm0.85)$ cm. Find the percentage error in its volume, to the nearest integer.
+= 34
+~ $V\propto r^3$, so the relative error is three times that of $r$.
+> $3\times\dfrac{0.85}{7.50}\times100 = 34\%$.
+! Leaving out the factor $3$.
+@ p2103182-20|Electrostatics
+Point charges of $1\ \mu$C are placed on the $y$-axis at $y = 1,2,4,8,\ldots$ m without end. The force on a $1$ C charge at the origin is $x\times10^3$ N. Find $x$. ($\dfrac1{4\pi\varepsilon_0} = 9\times10^9$ SI units)
+= 12
+~ The forces all point the same way and form a geometric series.
+> $F = 9\times10^3\left(1+\dfrac14+\dfrac1{16}+\cdots\right)$.
+> $= 9\times10^3\times\dfrac43 = 12\times10^3$ N.
+! Using the ratio $\frac12$.
+@ p2103182-21|Electromagnetic waves
+A TV antenna is $20$ m high. By what percentage does the line-of-sight range grow when the receiving antenna is raised from ground level to a height of $5$ m?
+= 50
+~ The range is $\sqrt{2Rh_T}+\sqrt{2Rh_R}$.
+> The growth is $\sqrt{\dfrac{h_R}{h_T}} = \sqrt{\dfrac5{20}} = \dfrac12$.
+! Comparing the heights, which gives $25\%$.
+@ p2103182-22|Waves and sound
+A galaxy moves away from us at $286$ km/s. The shift of a red line of wavelength $630$ nm is $x\times10^{-10}$ m. Find $x$ to the nearest integer.
+= 6
+~ $\Delta\lambda = \dfrac vc\lambda$.
+> $\dfrac{2.86\times10^5}{3\times10^8}\times630\times10^{-9} = 6.0\times10^{-10}$ m.
+! Leaving the speed in km/s.
+@ c2103182-1|Solutions
+The charges on the particles of CdS sol and $\mathrm{TiO_2}$ sol are, in order,
+- positive, negative
+- negative, negative
+- negative, positive
+- positive, positive
+= 3
+~ Metal sulphide sols are negative; many metal oxide sols are positive.
+> CdS takes up $\mathrm{S^{2-}}$ ions, and $\mathrm{TiO_2}$ sol is positive.
+! Giving all sols of metal compounds the same charge.
+@ c2103182-2|d- and f-block elements
+Which oxide shows a strong magnetic property?
+- $\mathrm{SiO_2}$
+- $\mathrm{Na_2O}$
+- $\mathrm{Mn_3O_4}$
+- $\mathrm{MgO}$
+= 3
+~ Look for unpaired electrons.
+> $\mathrm{Mn_3O_4}$ has $\mathrm{Mn^{2+}}$ and $\mathrm{Mn^{3+}}$, both with unpaired $d$ electrons.
+> The others have only paired electrons.
+! Choosing MgO because Mg is a metal.
+@ c2103182-3|Atomic structure
+Statement I: Bohr's theory explains the stability and line spectrum of $\mathrm{Li^+}$.
+Statement II: Bohr's theory cannot explain the splitting of spectral lines in a magnetic field.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The theory works for one-electron species only.
+> $\mathrm{Li^+}$ has two electrons, so statement I is false.
+> The Zeeman effect is outside the theory, so statement II is true.
+! Confusing $\mathrm{Li^+}$ with $\mathrm{Li^{2+}}$.
+@ c2103182-4|d- and f-block elements
+Match each element with its refining method.
+A: mercury; B: copper; C: silicon; D: nickel.
+I: vapour phase refining; II: distillation; III: electrolytic refining; IV: zone refining.
+- A-II, B-III, C-I, D-IV
+- A-II, B-IV, C-III, D-I
+- A-I, B-IV, C-II, D-III
+- A-II, B-III, C-IV, D-I
+= 4
+~ Use one special property of each element.
+> Mercury boils at a low temperature; copper is purified by electrolysis.
+> Semiconductors need zone refining; nickel forms volatile $\mathrm{Ni(CO)_4}$ in the Mond process.
+! Swapping silicon and nickel.
+@ c2103182-5|Biomolecules
+Match each class with an example.
+A: antifertility drug; B: antibiotic; C: tranquilliser; D: artificial sweetener.
+I: meprobamate; II: alitame; III: norethindrone; IV: salvarsan.
+- A-IV, B-III, C-II, D-I
+- A-II, B-III, C-IV, D-I
+- A-II, B-IV, C-I, D-III
+- A-III, B-IV, C-I, D-II
+= 4
+~ Recall one use of each drug.
+> Norethindrone is used in birth control pills and salvarsan was used against syphilis.
+> Meprobamate calms tension and alitame is a very strong sweetener.
+! Mixing up alitame with a drug.
+@ c2103182-6|Amines
+An amine A reacts with benzenesulphonyl chloride to give B, which dissolves in dilute NaOH. A can be
+- $\mathrm{C_6H_5N(CH_3)_2}$
+- $\mathrm{C_6H_5NHCH_2CH_3}$
+- $\mathrm{C_6H_5CH_2NH_2}$
+- $\mathrm{C_6H_5CH_2NHCH_3}$
+= 3
+~ This is Hinsberg's test.
+> Only a primary amine gives a sulphonamide with a hydrogen left on nitrogen.
+> That hydrogen is acidic, so the product dissolves in alkali.
+! Choosing a secondary amine, whose product does not dissolve.
+@ c2103182-7|Periodic properties
+The first ionisation enthalpy of magnesium is smaller than those of X and Y but larger than that of Z. X, Y and Z can be
+- argon, lithium, sodium
+- chlorine, lithium, sodium
+- neon, sodium, chlorine
+- argon, chlorine, sodium
+= 4
+~ Across period $3$ the ionisation enthalpy mostly rises.
+> Argon and chlorine are well above magnesium, and sodium is below it.
+> Lithium is also below magnesium.
+! Placing lithium above magnesium.
+@ c2103182-8|Amines
+In the reaction of an amide with hypobromite in alkali, the carbonyl carbon is lost as
+- $\mathrm{HCO_3^-}$
+- $\mathrm{CO_3^{2-}}$
+- $\mathrm{CO_2}$
+- $\mathrm{CO}$
+= 2
+~ The medium is strongly alkaline.
+> $\mathrm{RCONH_2+Br_2+4OH^-\rightarrow RNH_2+CO_3^{2-}+2Br^-+2H_2O}$.
+! Choosing $\mathrm{CO_2}$, which alkali turns into carbonate.
+@ c2103182-9|Redox reactions
+The oxidation states of nitrogen are in the order
+- $\mathrm{NO_2>NO_3^->NO>N_2O}$
+- $\mathrm{N_2O>NO_2>NO>NO_3^-}$
+- $\mathrm{NO_3^->NO_2>NO>N_2O}$
+- $\mathrm{NO>NO_2>NO_3^->N_2O}$
+= 3
+~ Take oxygen as $-2$.
+> $\mathrm{NO_3^-}$: $+5$; $\mathrm{NO_2}$: $+4$; NO: $+2$; $\mathrm{N_2O}$: $+1$.
+! Leaving out the charge of the nitrate ion.
+@ c2103182-10|p-Block elements
+Match each metal with a use.
+A: Be; B: Mg; C: Ca; D: Ra.
+I: treatment of cancer; II: extraction of other metals; III: incendiary bombs and signals; IV: windows of X-ray tubes.
+- A-III, B-IV, C-II, D-I
+- A-IV, B-III, C-I, D-II
+- A-IV, B-III, C-II, D-I
+- A-III, B-I, C-IV, D-II
+= 3
+~ These are standard uses of group 2 metals.
+> Beryllium lets X-rays pass and magnesium burns with a bright flame.
+> Calcium reduces some metal oxides and radium is radioactive.
+! Swapping beryllium and magnesium.
+@ c2103182-11|Biomolecules
+Lack of vitamin K causes
+- cheilosis
+- a longer blood clotting time
+- more fragile red blood cells
+- a shorter blood clotting time
+= 2
+~ Vitamin K is needed to make clotting factors.
+> Without it, blood takes longer to clot.
+! Reversing the effect.
+@ c2103182-12|Haloalkanes and haloarenes
+Statement I: $\mathrm{C_2H_5OH}$ and AgCN can both act as nucleophiles.
+Statement II: KCN and AgCN both give nitriles with alkyl halides under all conditions.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Cyanide can attack through carbon or through nitrogen.
+> Ethanol has lone pairs on oxygen, and AgCN has one on nitrogen.
+> KCN is ionic and gives mainly nitriles, while covalent AgCN gives mainly isocyanides.
+! Treating KCN and AgCN alike.
+@ c2103182-13|Hydrocarbons
+Statement I: Thermal power plants produce non-biodegradable wastes.
+Statement II: Biodegradable detergents can lead to eutrophication.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Think of fly ash and of phosphates.
+> Thermal plants give fly ash, which does not break down.
+> Detergents feed bacteria and their phosphates feed algae, which then crowd the water.
+! Assuming that biodegradable means harmless.
+@ c2103182-14|States of matter
+A solid is hard, melts at a high temperature and does not conduct electricity as a solid or when molten. It is most likely
+- metallic
+- covalent (network)
+- ionic
+- molecular
+= 2
+~ Compare how each type conducts.
+> Metals conduct as solids and ionic solids conduct when molten.
+> Molecular solids are soft and melt easily. A network solid fits.
+! Choosing ionic without checking the molten state.
+@ c2103182-15|Coordination compounds
+In $\mathrm{CuSO_4\cdot5H_2O}$, the number of water molecules bonded to copper and the number held only by hydrogen bonds are
+- $6$ and $4$
+- $4$ and $1$
+- $5$ and $1$
+- $6$ and $5$
+= 2
+~ The compound is $\mathrm{[Cu(H_2O)_4]SO_4\cdot H_2O}$.
+> Four water molecules are bonded to $\mathrm{Cu^{2+}}$.
+> The fifth is hydrogen bonded to the sulphate ions.
+! Counting all five on the copper.
+@ c2103182-16|Redox reactions
+Which changes does $\mathrm{H_2O_2}$ bring about in basic medium?
+A: $\mathrm{Mn^{2+}\rightarrow Mn^{4+}}$; B: $\mathrm{I_2\rightarrow I^-}$; C: $\mathrm{PbS\rightarrow PbSO_4}$.
+- A and C only
+- A only
+- B only
+- A and B only
+= 4
+~ It can oxidise or reduce in both media; these are the standard examples.
+> In base it oxidises $\mathrm{Mn^{2+}}$ and reduces $\mathrm{I_2}$: $\mathrm{I_2+H_2O_2+2OH^-\rightarrow2I^-+2H_2O+O_2}$.
+> The change of PbS into $\mathrm{PbSO_4}$ is the example in acidic medium.
+! Thinking that $\mathrm{H_2O_2}$ only oxidises.
+@ c2103182-17|Equilibrium
+The solubility of $\mathrm{CdSO_4}$ in water is $8.0\times10^{-4}$ M. In $0.01$ M $\mathrm{H_2SO_4}$ it is $x\times10^{-6}$ M. Find $x$, taking the acid as fully ionised and the solubility as much less than $0.01$ M.
+= 64
+~ The common sulphate ion lowers the solubility.
+> $K_{sp} = (8\times10^{-4})^2 = 6.4\times10^{-7}$.
+> $s = \dfrac{6.4\times10^{-7}}{0.01} = 64\times10^{-6}$ M.
+! Taking the sulphate concentration as $0.02$ M.
+@ c2103182-18|Electrochemistry
+The molar conductivities at infinite dilution of $\mathrm{BaCl_2}$, $\mathrm{H_2SO_4}$ and HCl are $280$, $860$ and $426\ \mathrm{S\,cm^2\,mol^{-1}}$. Find that of $\mathrm{BaSO_4}$ in the same unit.
+= 288
+~ Kohlrausch's law lets the ions be added and taken away.
+> $\Lambda(\mathrm{BaSO_4}) = \Lambda(\mathrm{BaCl_2})+\Lambda(\mathrm{H_2SO_4})-2\Lambda(\mathrm{HCl})$.
+> $280+860-852 = 288$.
+! Subtracting HCl only once.
+@ c2103182-19|Chemical kinetics
+A first order reaction has a half-life of $1$ min. Find the time in min for $99.9\%$ completion, to the nearest integer. ($\ln2 = 0.69$, $\ln10 = 2.3$)
+= 10
+~ $t = \dfrac1k\ln\dfrac{100}{0.1}$.
+> $t = \dfrac{3\times2.3}{0.69} = 10$ min.
+! Using $99.9$ as the amount left.
+@ c2103182-20|Equilibrium
+For $\mathrm{2A(g)\rightarrow A_2(g)}$ at $400$ K, $\Delta G^\circ = +25.2$ kJ/mol. $K_c = x\times10^{-2}$. Find $x$ to the nearest integer. ($R = 8.3\ \mathrm{J\,K^{-1}mol^{-1}} = 0.083\ \mathrm{L\,bar\,K^{-1}mol^{-1}}$, $\ln10 = 2.3$)
+= 2
+~ Find $K_p$ first and then use $K_p = K_c(RT)^{\Delta n}$ with $\Delta n = -1$.
+> $\log K_p = -\dfrac{25200}{2.3\times8.3\times400} = -3.3$, so $K_p = 5.0\times10^{-4}$.
+> $K_c = K_pRT = 5.0\times10^{-4}\times33.2 = 1.66\times10^{-2}$.
+! Stopping at $K_p$.
+@ c2103182-21|Solutions
+A $2$ molal solution of A, which forms dimers in water, boils at $100.52\ ^\circ$C. Find the percentage association of A. ($K_b = 0.52\ \mathrm{K\,kg\,mol^{-1}}$)
+= 100
+~ Find the van't Hoff factor from the rise in boiling point.
+> $0.52 = i\times0.52\times2$, so $i = 0.5$.
+> $i = 1-\dfrac\alpha2$ gives $\alpha = 1$.
+! Taking $\alpha = i$.
+@ c2103182-22|Chemical bonding
+How many of these have two lone pairs on the central atom: $\mathrm{SF_4}$, $\mathrm{BF_4^-}$, $\mathrm{ClF_3}$, $\mathrm{AsF_3}$, $\mathrm{PCl_5}$, $\mathrm{BrF_5}$, $\mathrm{XeF_4}$, $\mathrm{SF_6}$?
+= 2
+~ Lone pairs $= \dfrac{\text{valence electrons}-\text{bonds}}2$.
+> $\mathrm{ClF_3}$: $\dfrac{7-3}2 = 2$. $\mathrm{XeF_4}$: $\dfrac{8-4}2 = 2$.
+> $\mathrm{SF_4}$, $\mathrm{AsF_3}$ and $\mathrm{BrF_5}$ have one; the rest have none.
+! Counting the lone pairs on fluorine.
+@ c2103182-23|Mole concept
+$10.0$ mL of $\mathrm{Na_2CO_3}$ solution is titrated with $0.2$ M HCl to complete neutralisation. The readings are $4.8$, $4.9$, $5.0$, $5.0$ and $5.0$ mL. Find the concentration of $\mathrm{Na_2CO_3}$ in mM.
+= 50
+~ Use the concordant reading, $5.0$ mL.
+> HCl $= 5.0\times0.2 = 1.0$ mmol, which neutralises $0.5$ mmol of $\mathrm{Na_2CO_3}$.
+> $\dfrac{0.5}{10} = 0.05$ M $= 50$ mM.
+! Averaging all five readings.
+@ c2103182-24|Aldehydes and ketones
+In Tollens' test, how many electrons does one aldehyde group give to $\mathrm{[Ag(NH_3)_2]^+}$ ions?
+= 2
+~ The aldehyde becomes a carboxylate.
+> $\mathrm{RCHO+3OH^-\rightarrow RCOO^-+2H_2O+2e^-}$.
+> These reduce two silver ions.
+! Giving $1$, the number for each silver ion.
+@ c2103182-25|p-Block elements
+A xenon compound A gives $\mathrm{XeO_2F_2}$ on partial hydrolysis. Find the total number of lone pairs in a molecule of A.
+= 19
+~ The compound is $\mathrm{XeF_6}$.
+> $\mathrm{XeF_6+2H_2O\rightarrow XeO_2F_2+4HF}$.
+> Six fluorine atoms have $18$ lone pairs and xenon has $1$.
+! Counting only the lone pair on xenon.
+@ m2103182-1|Matrices and determinants
+For real $\lambda,\mu$, the system $4x+\lambda y+2z = 0$, $2x-y+z = 0$, $\mu x+2y+3z = 0$ has a non-trivial solution. Which is right?
+- $\mu = 6$, $\lambda\in\mathbb R$
+- $\lambda = 2$, $\mu\in\mathbb R$
+- $\lambda = 3$, $\mu\in\mathbb R$
+- $\mu = -6$, $\lambda\in\mathbb R$
+= 1
+~ The determinant must be zero.
+> It works out to $(\lambda+2)(\mu-6)$.
+> So $\mu = 6$ with any $\lambda$ (or $\lambda = -2$ with any $\mu$).
+! A sign slip that gives $\lambda = 2$.
+@ m2103182-2|Trigonometry
+A vertical pole stands inside a triangular park. Its top has an angle of elevation of $\dfrac\pi3$ from each corner. The circumradius of the triangle is $2$. The height of the pole is
+- $\dfrac1{\sqrt3}$
+- $\sqrt3$
+- $2\sqrt3$
+- $\dfrac{2\sqrt3}3$
+= 3
+~ Equal angles mean that the foot is equally far from the corners.
+> The foot is the circumcentre, $2$ units from each corner.
+> $h = 2\tan\dfrac\pi3 = 2\sqrt3$.
+! Dividing by $\tan60^\circ$.
+@ m2103182-3|Statistics
+Half of $2n$ observations equal $a$ and the other half equal $-a$. Adding $b$ to each makes the mean $5$ and the standard deviation $20$. Then $a^2+b^2$ equals
+- $250$
+- $925$
+- $650$
+- $425$
+= 4
+~ Adding a constant shifts the mean but not the deviation.
+> The mean was $0$, so $b = 5$.
+> The standard deviation is $|a| = 20$.
+> $400+25 = 425$.
+! Changing the deviation by $b$ as well.
+@ m2103182-4|Trigonometry
+If $15\sin^4\theta+10\cos^4\theta = 6$, then $27\sec^6\theta+8\,\mathrm{cosec}^6\theta$ equals
+- $250$
+- $500$
+- $400$
+- $350$
+= 1
+~ Write it in $s = \sin^2\theta$.
+> $25s^2-20s+4 = 0$, so $s = \dfrac25$ and $\cos^2\theta = \dfrac35$.
+> $27\left(\dfrac53\right)^3+8\left(\dfrac52\right)^3 = 125+125$.
+! Swapping $\sin^2\theta$ and $\cos^2\theta$.
+@ m2103182-5|Functions
+Let $f(x) = \dfrac{x-2}{x-3}$ for $x\ne3$ and $g(x) = 2x-3$. The sum of all $x$ with $f^{-1}(x)+g^{-1}(x) = \dfrac{13}2$ is
+- $7$
+- $5$
+- $2$
+- $3$
+= 2
+~ Find both inverses.
+> $f^{-1}(x) = \dfrac{3x-2}{x-1}$ and $g^{-1}(x) = \dfrac{x+3}2$.
+> The equation becomes $x^2-5x+6 = 0$, with roots $2$ and $3$.
+! Solving $f(x)+g(x) = \frac{13}2$.
+@ m2103182-6|Sequences and series
+In an AP, the sum of the first $4n$ terms is $1000$ more than the sum of the first $2n$ terms. The sum of the first $6n$ terms is
+- $3000$
+- $7000$
+- $5000$
+- $1000$
+= 1
+~ Write $S_k = pk+qk^2$.
+> $S_{4n}-S_{2n} = 2pn+12qn^2 = 1000$.
+> $S_{6n} = 6pn+36qn^2 = 3\times1000$.
+! Trying to find $a$ and $d$ separately.
+@ m2103182-7|Circles
+A variable circle touches $x^2+y^2 = 9$ internally and $(x-2)^2+y^2 = 1$ externally. The locus of its centre always passes through
+- $\left(\dfrac12,\pm\dfrac{\sqrt5}2\right)$
+- $\left(2,\pm\dfrac32\right)$
+- $(1,\pm2)$
+- $(0,\pm\sqrt3)$
+= 2
+~ The distances from the two centres have a constant sum.
+> With radius $r$ they are $3-r$ and $1+r$, so the sum is $4$.
+> The locus is $\dfrac{(x-1)^2}4+\dfrac{y^2}3 = 1$.
+> At $x = 2$: $y^2 = \dfrac94$.
+! Centring the ellipse at the origin.
+@ m2103182-8|Coordinate geometry
+An equilateral triangle has its centroid at the origin and one side along $x+y = 3$. If $R$ and $r$ are its circumradius and inradius, $R+r$ equals
+- $2\sqrt2$
+- $3\sqrt2$
+- $7\sqrt2$
+- $\dfrac9{\sqrt2}$
+= 4
+~ In an equilateral triangle $R = 2r$.
+> $r$ is the distance from the origin to the side, $\dfrac3{\sqrt2}$.
+> $R+r = 3r = \dfrac9{\sqrt2}$.
+! Taking the distance to the side as $R$.
+@ m2103182-9|Vectors
+In triangle $ABC$, $BC = 8$, $CA = 7$ and $AB = 10$. The projection of $\overrightarrow{AB}$ on $\overrightarrow{AC}$ is
+- $\dfrac{25}4$
+- $\dfrac{85}{14}$
+- $\dfrac{127}{20}$
+- $\dfrac{115}{16}$
+= 2
+~ The projection is $AB\cos A$.
+> $\cos A = \dfrac{100+49-64}{2\times10\times7} = \dfrac{85}{140}$.
+> $10\times\dfrac{85}{140} = \dfrac{85}{14}$.
+! Projecting $AC$ on $AB$.
+@ m2103182-10|Probability
+In $5$ independent trials, the probability of exactly one success is $0.4096$ and of exactly two is $0.2048$. The probability of exactly three is
+- $\dfrac{80}{243}$
+- $\dfrac{32}{625}$
+- $\dfrac{128}{625}$
+- $\dfrac{40}{243}$
+= 2
+~ Divide the two given probabilities.
+> $\dfrac{10p^2q^3}{5pq^4} = \dfrac{2p}q = \dfrac12$, so $p = \dfrac15$.
+> ${}^5C_3\left(\dfrac15\right)^3\left(\dfrac45\right)^2 = \dfrac{32}{625}$.
+! Taking $p = \frac45$.
+@ m2103182-11|Vectors
+Non-zero perpendicular vectors $\vec a,\vec b$ satisfy $|\vec a| = |\vec b|$ and $|\vec a\times\vec b| = |\vec a|$. The angle between $\vec a+\vec b+\vec a\times\vec b$ and $\vec a$ is
+- $\sin^{-1}\dfrac1{\sqrt3}$
+- $\cos^{-1}\dfrac1{\sqrt3}$
+- $\sin^{-1}\dfrac1{\sqrt6}$
+- $\cos^{-1}\dfrac1{\sqrt2}$
+= 2
+~ First find the lengths.
+> $|\vec a||\vec b| = |\vec a|$ gives $|\vec a| = |\vec b| = 1$.
+> The three vectors are mutually perpendicular unit vectors, so the sum has length $\sqrt3$.
+> $\cos\theta = \dfrac1{\sqrt3}$.
+! Not seeing that both are unit vectors.
+@ m2103182-12|Complex numbers
+Let $w = 1-\sqrt3i$, $|zw| = 1$ and $\arg z-\arg w = \dfrac\pi2$. The area of the triangle with vertices $0,z,w$ is
+- $\dfrac12$
+- $4$
+- $2$
+- $\dfrac14$
+= 1
+~ The sides from the origin are at right angles.
+> Area $= \dfrac12|z||w| = \dfrac12$.
+! Finding $z$ in full, which is not needed.
+@ m2103182-13|Area under curves
+The area bounded by the curve $4y^2 = x^2(4-x)(x-2)$ is
+- $\dfrac{3\pi}2$
+- $\dfrac\pi{16}$
+- $\dfrac\pi8$
+- $\dfrac{3\pi}8$
+= 1
+~ The curve has points only for $2\le x\le4$ (and the origin), and it is the same above and below the $x$-axis.
+> Area $= \displaystyle\int_2^4x\sqrt{1-(x-3)^2}\,dx$.
+> With $u = x-3$: $\displaystyle\int_{-1}^1(u+3)\sqrt{1-u^2}\,du = 3\times\dfrac\pi2$.
+! Counting only the upper half.
+@ m2103182-14|Sets and relations
+On the set of real $n\times n$ matrices, $A$ is related to $B$ if $PAP^{-1} = B$ for some non-singular $P$. This relation is
+- reflexive and symmetric but not transitive
+- symmetric and transitive but not reflexive
+- an equivalence relation
+- reflexive and transitive but not symmetric
+= 3
+~ Check the three properties.
+> Reflexive: take $P = I$. Symmetric: use $P^{-1}$.
+> Transitive: if $PAP^{-1} = B$ and $QBQ^{-1} = C$, then $(QP)A(QP)^{-1} = C$.
+! Doubting symmetry because matrices do not commute.
+@ m2103182-15|Logic
+Which statement is a tautology?
+- $((P\Rightarrow Q)\wedge\sim Q)\Rightarrow P$
+- $((P\Rightarrow Q)\wedge\sim Q)\Rightarrow\sim P$
+- $(P\Rightarrow Q)\wedge\sim Q$
+- $((P\Rightarrow Q)\wedge\sim Q)\Rightarrow Q$
+= 2
+~ Simplify the common part.
+> $(\sim P\vee Q)\wedge\sim Q = \sim P\wedge\sim Q$.
+> This always implies $\sim P$.
+! Taking $P\Rightarrow Q$ as the same as $Q\Rightarrow P$.
+@ m2103182-16|Conic sections
+The tangent to $x^2-2y^2 = 4$ at $P(4,\sqrt6)$ meets the $x$-axis at $Q$ and the latus rectum at $R(x_1,y_1)$, $x_1>0$. $F$ is the focus nearer to $P$. The area of triangle $QFR$ is
+- $\sqrt6-1$
+- $4\sqrt6-1$
+- $4\sqrt6$
+- $\dfrac7{\sqrt6}-2$
+= 4
+~ Here $a^2 = 4$, $b^2 = 2$, so $F = (\sqrt6,0)$.
+> The tangent is $2x-\sqrt6y = 2$, so $Q = (1,0)$.
+> At $x = \sqrt6$: $y = \dfrac{2(\sqrt6-1)}{\sqrt6}$.
+> Area $= \dfrac12(\sqrt6-1)\cdot\dfrac{2(\sqrt6-1)}{\sqrt6} = \dfrac{7-2\sqrt6}{\sqrt6}$.
+! Forgetting that $QF = \sqrt6-1$.
+@ m2103182-17|Differential equations
+If $\dfrac{dy}{dx} = (y+1)\left[(y+1)e^{x^2/2}-x\right]$ for $0<x<2.1$ and $y(2) = 0$, then $\dfrac{dy}{dx}$ at $x = 1$ is
+- $\dfrac{e^{5/2}}{(1+e^2)^2}$
+- $\dfrac{5e^{1/2}}{(e^2+1)^2}$
+- $-\dfrac{2e^2}{(1+e^2)^2}$
+- $-\dfrac{e^{3/2}}{(e^2+1)^2}$
+= 4
+~ Put $u = \dfrac1{y+1}$ to make it linear.
+> $\dfrac{du}{dx}-xu = -e^{x^2/2}$, so $ue^{-x^2/2} = C-x$, and $y(2) = 0$ gives $C = 2+e^{-2}$.
+> At $x = 1$: $y+1 = \dfrac{e^{3/2}}{e^2+1}$.
+> $\dfrac{dy}{dx} = \dfrac{e^{7/2}-e^{3/2}(e^2+1)}{(e^2+1)^2} = -\dfrac{e^{3/2}}{(e^2+1)^2}$.
+! Stopping at the value of $y+1$.
+@ m2103182-18|Application of derivatives
+The tangent to $\dfrac{x^2}{27}+y^2 = 1$ at $(3\sqrt3\cos\theta,\sin\theta)$, $0<\theta<\dfrac\pi2$, has the least sum of intercepts on the axes when $\theta$ is
+- $\dfrac\pi8$
+- $\dfrac\pi6$
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+= 2
+~ The intercepts are $3\sqrt3\sec\theta$ and $\mathrm{cosec}\,\theta$.
+> Setting the derivative to zero: $3\sqrt3\sin^3\theta = \cos^3\theta$.
+> $\tan\theta = \dfrac1{\sqrt3}$.
+! Turning the ratio upside down, which gives $\frac\pi3$.
+@ m2103182-19|Three-dimensional geometry
+A plane contains $\dfrac{x-1}3 = \dfrac{y+6}4 = \dfrac{z+5}2$ and is parallel to $\dfrac{x-3}4 = \dfrac{y-2}{-3} = \dfrac{z+5}7$. If $(1,-1,\alpha)$ lies on it, find $|5\alpha|$.
+= 38
+~ The normal is the cross product of the two directions.
+> $(3,4,2)\times(4,-3,7) = (34,-13,-25)$.
+> Through $(1,-6,-5)$: $-13(5)-25(\alpha+5) = 0$.
+> $5\alpha = -38$.
+! Using a point of the second line, which is not on the plane.
+@ m2103182-20|Sequences and series
+If $\displaystyle\sum_{r=1}^{10}r!\,(r^3+6r^2+2r+5) = \alpha(11!)$, find $\alpha$.
+= 160
+~ Write the bracket in terms of $(r+1)(r+2)(r+3)$ and smaller products.
+> $r^3+6r^2+2r+5 = (r+3)(r+2)(r+1)-9(r+1)+8$.
+> The sum is $\sum[(r+3)!-(r+1)!]-8\sum[(r+1)!-r!]$.
+> $= 13!+12!-3!-2!-8(11!-1) = 13!+12!-8(11!)$.
+> Dividing by $11!$: $156+12-8 = 160$.
+! Missing terms at the ends when the sum collapses.
+@ m2103182-21|Binomial theorem
+Find the term without $x$ in $\left(\dfrac{x+1}{x^{2/3}-x^{1/3}+1}-\dfrac{x-1}{x-x^{1/2}}\right)^{10}$, $x>0$, $x\ne1$.
+= 210
+~ Simplify both fractions first.
+> They are $x^{1/3}+1$ and $1+x^{-1/2}$, so the bracket is $x^{1/3}-x^{-1/2}$.
+> $\dfrac{10-r}3 = \dfrac r2$ gives $r = 4$.
+> ${}^{10}C_4 = 210$.
+! Expanding without simplifying.
+@ m2103182-22|Application of derivatives
+$P(x)$ is a cubic with $P(-3) = 0$, a local minimum at $x = 1$ and a local maximum at $x = -1$, and $\displaystyle\int_{-1}^1P(x)\,dx = 18$. Find the sum of its coefficients.
+= 8
+~ The sum of the coefficients is $P(1)$.
+> $P'(x) = k(x^2-1)$, so $P(x) = k\left(\dfrac{x^3}3-x\right)+c$.
+> The integral gives $2c = 18$, $c = 9$; $P(-3) = -6k+9 = 0$ gives $k = \dfrac32$.
+> $P(1) = -1+9 = 8$.
+! Forgetting the constant term in the sum.
+@ m2103182-23|Three-dimensional geometry
+The mirror image of $(1,3,a)$ in the plane $2x-y+z = b$ is $(-3,5,2)$. Find $|a+b|$.
+= 1
+~ The line joining the points is along the normal, and the midpoint is on the plane.
+> $(-4,2,2-a)$ is along $(2,-1,1)$, so $a = 4$.
+> The midpoint $(-1,4,3)$ gives $b = -2-4+3 = -3$.
+> $|4-3| = 1$.
+! Putting one of the points on the plane.
+@ m2103182-24|Complex numbers
+$f$ and $g$ are polynomials, and $P(x) = f(x^3)+xg(x^3)$ is divisible by $x^2+x+1$. Find $P(1)$.
+= 0
+~ Put in the complex cube roots of unity.
+> $f(1)+\omega g(1) = 0$ and $f(1)+\omega^2g(1) = 0$.
+> So $f(1) = g(1) = 0$ and $P(1) = 0$.
+! Using only one of the two roots.
+@ m2103182-25|Matrices and determinants
+If $P = \begin{pmatrix}2&-1\\5&-3\end{pmatrix}$, find the natural number $n$ with $P^n = 5I-8P$.
+= 6
+~ Use the characteristic equation $P^2+P-I = 0$.
+> $P^2 = I-P$, $P^3 = 2P-I$, $P^4 = 2I-3P$.
+> $P^5 = 5P-3I$ and $P^6 = 5I-8P$.
+! A sign slip in the trace, which is $-1$.
+@ m2103182-26|Functions
+$f:\mathbb R\to\mathbb R$ satisfies $f(x+y) = f(x)f(y)$, is never zero and has $f'(0) = 3$. Find $\displaystyle\lim_{h\to0}\dfrac{f(h)-1}h$.
+= 3
+~ Find $f(0)$ first.
+> $f(0) = f(0)^2$ and $f(0)\ne0$, so $f(0) = 1$.
+> The limit is $\dfrac{f(h)-f(0)}h\to f'(0) = 3$.
+! Taking $f(0) = 0$.
+@ m2103182-27|Differential equations
+$y = y(x)$ satisfies $x\,dy-y\,dx = \sqrt{x^2-y^2}\,dx$ for $x\ge1$ with $y(1) = 0$. The area bounded by $x = 1$, $x = e^\pi$, $y = 0$ and this curve is $\alpha e^{2\pi}+\beta$. Find $10(\alpha+\beta)$.
+= 4
+~ Put $y = vx$.
+> $\sin^{-1}\dfrac yx = \ln x$, so $y = x\sin(\ln x)$.
+> With $x = e^t$: $\displaystyle\int_0^\pi e^{2t}\sin t\,dt = \dfrac{e^{2\pi}+1}5$.
+> $10\left(\dfrac15+\dfrac15\right) = 4$.
+! Forgetting the extra factor $e^t$ from $dx$.
