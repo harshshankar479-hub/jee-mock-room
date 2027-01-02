@@ -1,0 +1,693 @@
+# JEE Main 2021 · 25 Feb, Shift 1
+@ m2102251-1|Probability
+The coefficients of $ax^2+bx+c=0$ are found by throwing a die three times. What is the probability that the roots are equal?
+- $\dfrac1{54}$
+- $\dfrac1{72}$
+- $\dfrac1{36}$
+- $\dfrac5{216}$
+= 4
+~ Equal roots need $b^2=4ac$, so $b$ is even.
+> $b=2$: $ac=1$, 1 way.
+> $b=4$: $ac=4$, which is $(1,4),(4,1),(2,2)$: 3 ways.
+> $b=6$: $ac=9$, which is $(3,3)$: 1 way.
+> Probability $=\dfrac5{216}$.
+! $(1,4)$ and $(4,1)$ are different results.
+@ m2102251-2|Three-dimensional geometry
+The direction cosines of two lines satisfy $l+m-n=0$ and $l^2+m^2-n^2=0$. If $\alpha$ is the angle between the lines, find $\sin^4\alpha+\cos^4\alpha$.
+- $\dfrac34$
+- $\dfrac12$
+- $\dfrac58$
+- $\dfrac38$
+= 3
+~ Put $n=l+m$ in the second relation.
+> $l^2+m^2=(l+m)^2$ gives $lm=0$.
+> The directions are $(0,1,1)$ and $(1,0,1)$, so $\cos\alpha=\dfrac12$.
+> $\sin^4\alpha+\cos^4\alpha=\dfrac9{16}+\dfrac1{16}=\dfrac58$.
+! $l=0$ and $m=0$ give two different lines.
+@ m2102251-3|Trigonometry
+A boat moves straight towards a tower. From the top, its angle of depression is $30^\circ$ at $A$, and 20 s later it is $45^\circ$ at $B$. How many more seconds does it take from $B$ to the foot of the tower?
+- $10(\sqrt3-1)$
+- $10\sqrt3$
+- $10$
+- $10(\sqrt3+1)$
+= 4
+~ Write both distances from the foot in terms of the height $h$.
+> At $A$ the distance is $\sqrt3h$ and at $B$ it is $h$.
+> The speed is $\dfrac{(\sqrt3-1)h}{20}$.
+> Time $=\dfrac{20}{\sqrt3-1}=10(\sqrt3+1)$ s.
+! The 20 s is for $AB$, not for the whole way.
+@ m2102251-4|Three-dimensional geometry
+Which line passes through $(0,1,2)$ and is perpendicular to $\dfrac{x-1}2=\dfrac{y+1}3=\dfrac{z-1}{-2}$?
+- $\dfrac x{-3}=\dfrac{y-1}4=\dfrac{z-2}3$
+- $\dfrac x3=\dfrac{y-1}4=\dfrac{z-2}3$
+- $\dfrac x3=\dfrac{y-1}{-4}=\dfrac{z-2}3$
+- $\dfrac x3=\dfrac{y-1}4=\dfrac{z-2}{-3}$
+= 1
+~ The dot product of the directions must be zero.
+> The given direction is $(2,3,-2)$.
+> For $(-3,4,3)$: $-6+12-6=0$.
+> $(3,4,3)$ gives 12, $(3,-4,3)$ gives $-12$ and $(3,4,-3)$ gives 24.
+! All four lines pass through the point, so only the direction decides.
+@ m2102251-5|Logic
+$A\rightarrow(B\rightarrow A)$ is equivalent to
+- $A\rightarrow(A\wedge B)$
+- $A\rightarrow(A\vee B)$
+- $A\rightarrow(A\rightarrow B)$
+- $A\rightarrow(A\leftrightarrow B)$
+= 2
+~ First simplify the statement.
+> $\sim A\vee(\sim B\vee A)$ is always true, because it contains $\sim A\vee A$.
+> $A\rightarrow(A\vee B)$ is also always true.
+> The other three are false when $A$ is true and $B$ is false.
+! Two tautologies are always equivalent.
+@ m2102251-6|Quadratic equations
+For which integer $k$ is $x^2-2(3k-1)x+8k^2-7>0$ for every real $x$?
+- $3$
+- $2$
+- $4$
+- $0$
+= 1
+~ The discriminant must be negative.
+> $(3k-1)^2-(8k^2-7)<0$.
+> $k^2-6k+8<0$, so $2<k<4$.
+> The only integer is $k=3$.
+! At $k=2$ and $k=4$ the expression becomes 0 for some $x$.
+@ m2102251-7|Conic sections
+A tangent of $y^2=6x$ is perpendicular to $2x+y=1$. Which point is not on it?
+- $(0,3)$
+- $(-6,0)$
+- $(4,5)$
+- $(5,4)$
+= 4
+~ Use the tangent $y=mx+\dfrac am$ with $a=\dfrac32$.
+> The given line has slope $-2$, so $m=\dfrac12$.
+> The tangent is $y=\dfrac x2+3$.
+> At $x=5$, $y=5.5$, so $(5,4)$ is not on it. The other points fit.
+! $4a=6$, so $a$ is $1.5$, not 6.
+@ m2102251-8|Functions
+$f,g:\mathbb N\to\mathbb N$ and $f(n+1)=f(n)+f(1)$ for every $n$. Which statement is not true?
+- $f$ is one-one
+- If $f\circ g$ is one-one, then $g$ is one-one
+- If $g$ is onto, then $f\circ g$ is one-one
+- If $f$ is onto, then $f(n)=n$ for every $n$
+= 3
+~ The relation gives $f(n)=nf(1)$.
+> $f$ is one-one because $f(1)\ge1$.
+> If $f$ is onto, the value 1 must occur, so $f(1)=1$ and $f(n)=n$.
+> If $f\circ g$ is one-one, $g$ must be one-one.
+> An onto $g$ can take one value twice, and then $f\circ g$ is not one-one.
+! Onto does not mean one-one on an infinite set.
+@ m2102251-9|Complex numbers
+Two normals of a circle are $(2-i)z=(2+i)\bar z$ and $(2+i)z+(i-2)\bar z-4i=0$. The line $iz+\bar z+1+i=0$ is a tangent. Find the radius.
+- $\dfrac3{\sqrt2}$
+- $3\sqrt2$
+- $\dfrac3{2\sqrt2}$
+- $\dfrac1{2\sqrt2}$
+= 3
+~ Normals meet at the centre. Put $z=x+iy$.
+> The first normal is $x=2y$ and the second is $x+2y=2$, so the centre is $\left(1,\dfrac12\right)$.
+> The tangent is $x-y+1=0$.
+> Radius $=\dfrac{\left|1-\frac12+1\right|}{\sqrt2}=\dfrac3{2\sqrt2}$.
+! Divide by $\sqrt2$, the length of the normal vector of the line.
+@ m2102251-10|Trigonometry
+For $\theta\in[0,2\pi]$, the solution of $\sin2\theta+\tan2\theta>0$ is
+- $\left(0,\frac\pi2\right)\cup\left(\pi,\frac{3\pi}2\right)$
+- $\left(0,\frac\pi4\right)\cup\left(\frac\pi2,\frac{3\pi}4\right)\cup\left(\pi,\frac{5\pi}4\right)\cup\left(\frac{3\pi}2,\frac{7\pi}4\right)$
+- $\left(0,\frac\pi2\right)\cup\left(\frac\pi2,\frac{3\pi}4\right)\cup\left(\pi,\frac{7\pi}6\right)$
+- $\left(0,\frac\pi4\right)\cup\left(\frac\pi2,\frac{3\pi}4\right)\cup\left(\frac{3\pi}2,\frac{11\pi}6\right)$
+= 2
+~ Take out the factor $\tan2\theta$.
+> $\sin2\theta+\tan2\theta=\tan2\theta(1+\cos2\theta)$.
+> $1+\cos2\theta$ is never negative, and it is not zero where $\tan2\theta>0$.
+> $\tan2\theta>0$ when $2\theta$ is in quadrant 1 or 3, and $2\theta$ runs from 0 to $4\pi$: four intervals.
+! $2\theta$ covers two full turns, so list all four intervals.
+@ m2102251-11|Coordinate geometry
+The image of $(3,5)$ in the line $x-y+1=0$ lies on
+- $(x-2)^2+(y-4)^2=4$
+- $(x-4)^2+(y+2)^2=16$
+- $(x-4)^2+(y-4)^2=8$
+- $(x-2)^2+(y-2)^2=12$
+= 1
+~ For $y=x+1$, the image of $(p,q)$ is $(q-1,\,p+1)$.
+> The image of $(3,5)$ is $(4,4)$.
+> $(4-2)^2+(4-4)^2=4$, which fits the first circle.
+> The others give 36, 0 and 8, which do not match.
+! Check that the midpoint $(3.5,4.5)$ is on the line.
+@ m2102251-12|Application of derivatives
+Rolle's theorem holds for $f(x)=x^3-ax^2+bx-4$ on $[1,2]$, with $f'\left(\dfrac43\right)=0$. Then $(a,b)$ is
+- $(-5,8)$
+- $(5,8)$
+- $(5,-8)$
+- $(-5,-8)$
+= 2
+~ Use $f(1)=f(2)$ and $f'\left(\dfrac43\right)=0$.
+> $1-a+b=8-4a+2b$ gives $3a-b=7$.
+> $\dfrac{16}3-\dfrac{8a}3+b=0$ gives $8a-3b=16$.
+> So $a=5$ and $b=8$.
+! Rolle's theorem needs equal end values, not zero end values.
+@ m2102251-13|Conic sections
+$\dfrac{x^2}a+\dfrac{y^2}b=1$ and $\dfrac{x^2}c+\dfrac{y^2}d=1$ cut each other at $90^\circ$. Then
+- $a+b=c+d$
+- $a-b=c-d$
+- $ab=\dfrac{c+d}{a+b}$
+- $a-c=b+d$
+= 2
+~ The product of the slopes at a common point is $-1$.
+> The slopes are $-\dfrac{bx}{ay}$ and $-\dfrac{dx}{cy}$, so $\dfrac{x^2}{ac}=-\dfrac{y^2}{bd}$.
+> Subtract the curves: $x^2\,\dfrac{c-a}{ac}=-y^2\,\dfrac{d-b}{bd}$.
+> Divide: $c-a=d-b$, so $a-b=c-d$.
+! Here $a,b,c,d$ take the place of squares. Do not square them again.
+@ m2102251-14|Permutations and combinations
+How many ordered triples of positive integers satisfy $xyz=24$?
+- $36$
+- $45$
+- $24$
+- $30$
+= 4
+~ Share out the prime factors $2^3\cdot3$.
+> Three 2s among three numbers: ${}^5C_2=10$ ways.
+> One 3: 3 ways.
+> Total $=30$.
+! The three 2s are alike, so it is not $3^3$.
+@ m2102251-15|Differential equations
+A curve passes through the origin, and its slope at $(x,y)$ is $\dfrac{x^2-4x+y+8}{x-2}$. It also passes through
+- $(4,5)$
+- $(5,4)$
+- $(4,4)$
+- $(5,5)$
+= 4
+~ Write $x^2-4x+8=(x-2)^2+4$.
+> With $X=x-2$ and $Y=y+4$: $\dfrac{dY}{dX}=X+\dfrac YX$.
+> So $\dfrac d{dX}\left(\dfrac YX\right)=1$ and $Y=X(X+C)$.
+> The origin is $X=-2$, $Y=4$, so $C=0$ and $y=(x-2)^2-4$.
+> At $x=5$, $y=5$.
+! Put the origin in the new variables before you find $C$.
+@ m2102251-16|Definite integration
+Find $\displaystyle\int_{-1}^1x^2e^{[x^3]}\,dx$, where $[t]$ is the greatest integer not more than $t$.
+- $\dfrac{e+1}3$
+- $\dfrac{e-1}{3e}$
+- $\dfrac{e+1}{3e}$
+- $\dfrac1{3e}$
+= 3
+~ Split at 0, where $[x^3]$ changes.
+> On $(-1,0)$, $[x^3]=-1$: $\dfrac1e\cdot\dfrac13$.
+> On $(0,1)$, $[x^3]=0$: $\dfrac13$.
+> Sum $=\dfrac{1+e}{3e}$.
+! For a negative fraction the greatest integer is $-1$, not 0.
+@ m2102251-17|Probability
+A missile is stopped with probability $\dfrac13$. If it is not stopped, it hits the target with probability $\dfrac34$. Three missiles are fired independently. Find the probability that all three hit.
+- $\dfrac18$
+- $\dfrac1{27}$
+- $\dfrac34$
+- $\dfrac38$
+= 1
+~ Find the chance that one missile hits, then cube it.
+> One missile: $\dfrac23\times\dfrac34=\dfrac12$.
+> Three missiles: $\dfrac18$.
+! Each missile must first not be stopped.
+@ m2102251-18|Sequences and series
+In a series of squares $A_1,A_2,\dots$, the side of each is the diagonal of the next. The side of $A_1$ is 12 cm. Find the least $n$ for which the area of $A_n$ is less than $1\ \mathrm{cm^2}$.
+= 9
+~ The area becomes half at each step.
+> Area of $A_n=\dfrac{144}{2^{n-1}}$.
+> We need $2^{n-1}>144$, so $n-1\ge8$.
+> $n=9$.
+! The side is divided by $\sqrt2$, but the area by 2.
+@ m2102251-19|Area under curves
+The curves $y=\sin x$ and $y=\cos x$ enclose equal regions of area $A$ between neighbouring crossing points. Find $A^4$.
+= 64
+~ Integrate the difference between two neighbouring crossings.
+> They cross at $\dfrac\pi4$ and $\dfrac{5\pi}4$.
+> $A=\displaystyle\int_{\pi/4}^{5\pi/4}(\sin x-\cos x)\,dx=2\sqrt2$.
+> $A^4=(8)^2=64$.
+! $(2\sqrt2)^2=8$, not 4.
+@ m2102251-20|Conic sections
+The lines $\sqrt3kx+ky-4\sqrt3=0$ and $\sqrt3x-y-4\sqrt3k=0$ meet at a point that moves on a conic as $k$ changes. Find its eccentricity.
+= 2
+~ Remove $k$ by multiplying.
+> $k(\sqrt3x+y)=4\sqrt3$ and $\sqrt3x-y=4\sqrt3k$.
+> Multiply and cancel $k$: $3x^2-y^2=48$, which is $\dfrac{x^2}{16}-\dfrac{y^2}{48}=1$.
+> $e=\sqrt{1+\dfrac{48}{16}}=2$.
+! For a hyperbola $e^2=1+\dfrac{b^2}{a^2}$, with a plus sign.
+@ m2102251-21|Application of derivatives
+$f(x)$ is a polynomial of degree 6 with leading coefficient 1. It has extreme values at $x=\pm1$, and $\displaystyle\lim_{x\to0}\dfrac{f(x)}{x^3}=1$. Find $5f(2)$.
+= 144
+~ The limit shows that the lowest term is $x^3$.
+> $f(x)=x^6+ax^5+bx^4+x^3$.
+> $f'(1)=0$: $5a+4b=-9$. $f'(-1)=0$: $5a-4b=3$.
+> So $a=-\dfrac35$ and $b=-\dfrac32$.
+> $f(2)=64-19.2-24+8=28.8$, and $5f(2)=144$.
+! The coefficient of $x^3$ is 1, not 0.
+@ m2102251-22|Limits and continuity
+At how many points is $f(x)=|2x+1|-3|x+2|+|x^2+x-2|$ not differentiable?
+= 2
+~ Check every point where a modulus becomes zero. Corners can cancel.
+> The points are $-\dfrac12$, $-2$ and $1$.
+> Near $x=-2$: $|x^2+x-2|=|x+2||x-1|\approx3|x+2|$, which cancels $-3|x+2|$. So $f$ is differentiable there.
+> At $-\dfrac12$ and $1$ only one term has a corner.
+> The number is 2.
+! Counting 3 points misses the cancelling at $-2$.
+@ m2102251-23|Matrices and determinants
+The system $kx+y+2z=1$, $3x-y-2z=2$, $-2x-2y-4z=3$ has infinitely many solutions. Find $k$.
+= 21
+~ $y$ and $z$ always come as $y+2z=u$, so there are two unknowns.
+> $3x-u=2$ and $-2x-2u=3$ give $x=\dfrac18$ and $u=-\dfrac{13}8$.
+> The first equation must agree: $\dfrac k8-\dfrac{13}8=1$.
+> $k=21$.
+! The determinant is 0 for every $k$, so it cannot give $k$.
+@ m2102251-24|Vectors
+$\vec a=\hat i+2\hat j-\hat k$, $\vec b=\hat i-\hat j$ and $\vec c=\hat i-\hat j-\hat k$. If $\vec r\times\vec a=\vec c\times\vec a$ and $\vec r\cdot\vec b=0$, find $\vec r\cdot\vec a$.
+= 12
+~ $(\vec r-\vec c)\times\vec a=0$ means $\vec r=\vec c+\lambda\vec a$.
+> $\vec c\cdot\vec b=2$ and $\vec a\cdot\vec b=-1$, so $2-\lambda=0$ and $\lambda=2$.
+> $\vec c\cdot\vec a=1-2+1=0$ and $|\vec a|^2=6$.
+> $\vec r\cdot\vec a=0+2\times6=12$.
+! You cannot cancel $\vec a$ in a cross product.
+@ m2102251-25|Permutations and combinations
+Three-digit numbers are formed with different digits from 1, 2, 3, 4, 5. How many are divisible by 3 or 5?
+= 32
+~ Add the two counts and take away the common ones.
+> By 3, the digit sets are $\{1,2,3\},\{1,3,5\},\{2,3,4\},\{3,4,5\}$: $4\times6=24$.
+> By 5, the last digit is 5: $4\times3=12$.
+> By both, the sets $\{1,3,5\}$ and $\{3,4,5\}$ with 5 last: 4.
+> $24+12-4=32$.
+! Numbers divisible by 15 are counted twice.
+@ p2102251-1|Waves and sound
+A resonance tube of diameter 6 cm is used with a 504 Hz tuning fork. The speed of sound is 336 m/s, and the zero of the scale is at the top of the tube. Where is the water level at the first resonance?
+- 13 cm
+- 14.8 cm
+- 16.6 cm
+- 18.4 cm
+= 2
+~ The end correction is $0.3d$.
+> $\lambda=\dfrac{336}{504}=0.667$ m, so $\dfrac\lambda4=16.67$ cm.
+> End correction $=0.3\times6=1.8$ cm.
+> Level $=16.67-1.8\approx14.8$ cm.
+! The end correction is taken away from $\lambda/4$, not added.
+@ p2102251-2|Thermodynamics
+A rigid diatomic gas is heated at constant pressure. Find $dU:dQ:dW$.
+- $3:7:2$
+- $5:7:2$
+- $5:7:3$
+- $3:5:2$
+= 2
+~ Use $C_v=\dfrac52R$ and $C_p=\dfrac72R$.
+> $dU=\dfrac52nR\,dT$, $dQ=\dfrac72nR\,dT$ and $dW=nR\,dT$.
+> The ratio is $5:7:2$.
+! Check with the first law: $dQ=dU+dW$, and $7=5+2$.
+@ p2102251-3|Gravitation
+Satellites A (200 kg) and B (400 kg) go round the Earth at heights of 600 km and 1600 km. Find $T_B-T_A$. (Radius of Earth 6400 km, mass $6\times10^{24}$ kg, $G=6.67\times10^{-11}$ SI units)
+- $4.24\times10^2$ s
+- $3.33\times10^2$ s
+- $1.29\times10^3$ s
+- $4.24\times10^3$ s
+= 3
+~ $T=2\pi\sqrt{\dfrac{r^3}{GM}}$, which does not depend on the mass of the satellite.
+> $r_A=7\times10^6$ m gives $T_A\approx5.82\times10^3$ s.
+> $r_B=8\times10^6$ m gives $T_B\approx7.11\times10^3$ s.
+> The difference is about $1.29\times10^3$ s.
+! Measure $r$ from the centre of the Earth.
+@ p2102251-4|Motion in a straight line
+A train has constant acceleration. Its front passes a post at speed $u$ and its back passes at speed $v$. At what speed does its middle pass the post?
+- $\sqrt{\dfrac{v^2-u^2}2}$
+- $\dfrac{v-u}2$
+- $\sqrt{\dfrac{u^2+v^2}2}$
+- $\dfrac{u+v}2$
+= 3
+~ Use $v^2=u^2+2as$ for the full and the half length.
+> Full length $L$: $v^2-u^2=2aL$.
+> Half length: $v_m^2=u^2+aL=\dfrac{u^2+v^2}2$.
+! $\dfrac{u+v}2$ is the speed at the middle of the time, not of the length.
+@ p2102251-5|Moving charges and magnetism
+A proton, a deuteron and an $\alpha$ particle with equal momenta move at right angles to the same magnetic field. The ratios of the forces on them and of their speeds are
+- $2:1:1$ and $4:2:1$
+- $1:2:4$ and $2:1:1$
+- $1:2:4$ and $1:1:2$
+- $4:2:1$ and $2:1:1$
+= 1
+~ With equal momentum, $v\propto\dfrac1m$. The force is $qvB$.
+> Masses are $1:2:4$, so speeds are $4:2:1$.
+> Charges are $1:1:2$, so forces are $4:2:2=2:1:1$.
+! The deuteron has the charge of one proton.
+@ p2102251-6|Thermal properties
+Assertion A: A metal rod that lies free has no thermal stress when it is heated. Reason R: The length of the rod increases on heating.
+- A is true, R is false
+- Both are true, and R explains A
+- Both are true, but R does not explain A
+- A is false, R is true
+= 3
+~ Stress appears only when the expansion is stopped.
+> The free rod can expand, so there is no stress: A is true.
+> The rod does get longer: R is true.
+> The reason for A is that nothing holds the rod, not that it gets longer.
+! Expansion alone does not produce stress.
+@ p2102251-7|Atoms and nuclei
+X and Y are radioactive, and the half-life of X is half that of Y. They start with $N_1$ and $N_2$ nuclei. After three half-lives of Y the numbers left are equal. Find $N_1:N_2$.
+- $8:1$
+- $1:8$
+- $3:1$
+- $1:3$
+= 1
+~ In the same time X passes through twice as many half-lives.
+> X: 6 half-lives, $\dfrac{N_1}{64}$ left. Y: 3 half-lives, $\dfrac{N_2}8$ left.
+> $\dfrac{N_1}{64}=\dfrac{N_2}8$, so $N_1:N_2=8:1$.
+! X decays faster, so it must start with more nuclei.
+@ p2102251-8|Units and dimensions
+Match. (a) Planck's constant, (b) kinetic energy, (c) electric potential, (d) linear momentum. (i) $MLT^{-1}$, (ii) $ML^2T^{-1}$, (iii) $ML^2T^{-2}$, (iv) $ML^2I^{-1}T^{-3}$.
+- a-ii, b-iii, c-iv, d-i
+- a-i, b-ii, c-iv, d-iii
+- a-iii, b-ii, c-iv, d-i
+- a-iii, b-iv, c-ii, d-i
+= 1
+~ Write a simple formula for each.
+> $h$ = energy × time: $ML^2T^{-1}$.
+> Kinetic energy: $ML^2T^{-2}$.
+> Potential = energy ÷ charge: $ML^2T^{-2}\div IT=ML^2I^{-1}T^{-3}$.
+> Momentum: $MLT^{-1}$.
+! $h$ has the dimensions of angular momentum, not of energy.
+@ p2102251-9|Errors and measurement
+A screw gauge has a pitch of 1 mm and 100 circular divisions. When closed it reads $+8$ divisions. With a wire, 1 linear division is visible and the 72nd circular division is on the line. Find the radius of the wire.
+- 1.64 mm
+- 1.80 mm
+- 0.82 mm
+- 0.90 mm
+= 3
+~ Subtract the positive zero error, then halve.
+> Least count $=0.01$ mm.
+> Reading $=1+0.72=1.72$ mm.
+> Diameter $=1.72-0.08=1.64$ mm, so the radius is 0.82 mm.
+! 1.64 mm is the diameter.
+@ p2102251-10|Oscillations
+A simple pendulum 2 m long has a period of 2 s. Find $g$ at that place.
+- $2\pi^2\ \mathrm{m\,s^{-2}}$
+- $16\ \mathrm{m\,s^{-2}}$
+- $9.8\ \mathrm{m\,s^{-2}}$
+- $\pi^2\ \mathrm{m\,s^{-2}}$
+= 1
+~ $g=\dfrac{4\pi^2l}{T^2}$.
+> $g=\dfrac{4\pi^2\times2}4=2\pi^2\ \mathrm{m\,s^{-2}}$.
+! Do not assume $9.8$. The place need not be on the Earth's surface.
+@ p2102251-11|Dual nature of matter
+An $\alpha$ particle and a proton start from rest and pass through 200 V. Find $\dfrac{\lambda_p}{\lambda_\alpha}$.
+- $8$
+- $2.8$
+- $3.8$
+- $7.8$
+= 2
+~ $\lambda=\dfrac h{\sqrt{2mqV}}$.
+> $\dfrac{\lambda_p}{\lambda_\alpha}=\sqrt{\dfrac{m_\alpha q_\alpha}{m_pq_p}}=\sqrt{4\times2}$.
+> $=2\sqrt2\approx2.8$.
+! Include the charge as well as the mass.
+@ p2102251-12|Gravitation
+Assertion A: Two planets can have equal escape velocities although their masses are different. Reason R: Their masses and radii must satisfy $M_1R_1=M_2R_2$.
+- Both are true, but R does not explain A
+- A is true, R is false
+- Both are true, and R explains A
+- A is false, R is true
+= 2
+~ $v_e=\sqrt{\dfrac{2GM}R}$.
+> Equal escape velocities need $\dfrac{M_1}{R_1}=\dfrac{M_2}{R_2}$.
+> This is possible with different masses, so A is true.
+> The condition is $M_1R_2=M_2R_1$, so R is false.
+! The ratio $M/R$ matters, not the product.
+@ p2102251-13|Wave optics
+Two coherent sources have intensities in the ratio $2x:1$. Find $\dfrac{I_{max}-I_{min}}{I_{max}+I_{min}}$.
+- $\dfrac{2\sqrt{2x}}{x+1}$
+- $\dfrac{\sqrt{2x}}{2x+1}$
+- $\dfrac{2\sqrt{2x}}{2x+1}$
+- $\dfrac{\sqrt{2x}}{x+1}$
+= 3
+~ $I_{max},I_{min}=I_1+I_2\pm2\sqrt{I_1I_2}$.
+> The difference is $4\sqrt{I_1I_2}$ and the sum is $2(I_1+I_2)$.
+> The ratio is $\dfrac{2\sqrt{I_1I_2}}{I_1+I_2}=\dfrac{2\sqrt{2x}}{2x+1}$.
+! Use intensities here. Amplitudes are their square roots.
+@ p2102251-14|Moving charges and magnetism
+On the axis of a circular coil, the magnetic fields at 0.05 m and 0.2 m from the centre are in the ratio $8:1$. Find the radius of the coil.
+- 0.15 m
+- 0.2 m
+- 0.1 m
+- 1.0 m
+= 3
+~ On the axis $B\propto(R^2+x^2)^{-3/2}$.
+> $\left(\dfrac{R^2+0.04}{R^2+0.0025}\right)^{3/2}=8$, so the bracket is 4.
+> $R^2+0.04=4R^2+0.01$, so $R^2=0.01$.
+> $R=0.1$ m.
+! $8^{2/3}=4$.
+@ p2102251-15|Ray optics
+A convex lens gives images of the same size for an object at 20 cm and at 10 cm from it. Find its focal length in cm.
+= 15
+~ One image is real and the other virtual, so the magnifications are $-m$ and $+m$.
+> $m=\dfrac f{f+u}$ with $u=-20$ and $u=-10$.
+> $\dfrac f{f-20}=-\dfrac f{f-10}$.
+> $f-10=20-f$, so $f=15$ cm.
+! Equal sizes with equal signs is impossible for two different distances.
+@ p2102251-16|Electrostatics
+The electric field is $\vec E=\dfrac35E_0\hat i+\dfrac45E_0\hat j$. The flux through $0.2\ \mathrm{m^2}$ parallel to the $y$-$z$ plane and the flux through $0.3\ \mathrm{m^2}$ parallel to the $x$-$z$ plane are in the ratio $a:2$. Find $a$.
+= 1
+~ The area vector is at right angles to the surface.
+> $y$-$z$ plane, along $x$: $\dfrac35E_0\times0.2=0.12E_0$.
+> $x$-$z$ plane, along $y$: $\dfrac45E_0\times0.3=0.24E_0$.
+> The ratio is $1:2$.
+! The flux uses the component normal to the surface, not along it.
+@ p2102251-17|Electrostatics
+512 equal drops, each at 2 V, join to form one big drop. Find its potential in volt.
+= 128
+~ Charge and volume add up.
+> $R=512^{1/3}r=8r$.
+> $V=\dfrac{k(512q)}{8r}=64\times2=128$ V.
+! Potentials do not simply add.
+@ p2102251-18|Oscillations
+The potential energy of two atoms is $U=\dfrac\alpha{r^{10}}-\dfrac\beta{r^5}-3$. Their equilibrium distance is $\left(\dfrac{2\alpha}\beta\right)^{a/b}$, with $a/b$ in lowest terms. Find $a$.
+= 1
+~ At equilibrium the force $-\dfrac{dU}{dr}$ is zero.
+> $-\dfrac{10\alpha}{r^{11}}+\dfrac{5\beta}{r^6}=0$.
+> $r^5=\dfrac{2\alpha}\beta$, so $r=\left(\dfrac{2\alpha}\beta\right)^{1/5}$.
+> $a=1$ and $b=5$.
+! The constant $-3$ does not change the equilibrium distance.
+@ p2102251-19|Circular motion
+A stone on a 1 m string moves in a vertical circle. The greatest and least tensions are in the ratio $5:1$. Find its speed at the top in m/s. ($g=10\ \mathrm{m\,s^{-2}}$)
+= 5
+~ The tension is greatest at the bottom and least at the top.
+> $v_b^2=v_t^2+4gl=v_t^2+40$.
+> $\dfrac{v_t^2+40+10}{v_t^2-10}=5$.
+> $4v_t^2=100$, so $v_t=5$ m/s.
+! At the top the weight helps the tension, so $T=\dfrac{mv^2}l-mg$.
+@ p2102251-20|Thermodynamics
+An ideal gas follows $P=kV^3$ while it is heated from $100^\circ$C to $300^\circ$C. The work done by $n$ moles is $x\,nR$. Find $x$.
+= 50
+~ For $PV^m$ constant, $W=\dfrac{nR\,\Delta T}{1-m}$.
+> Here $PV^{-3}$ is constant, so $m=-3$.
+> $W=\dfrac{nR\times200}{4}=50nR$.
+! $m$ is $-3$, not $+3$.
+@ p2102251-21|Electromagnetic induction
+A voltage $V=3t$ volt is applied from $t=0$ to a 2 H inductor with no resistance. Find the energy stored after 4 s, in joule.
+= 144
+~ Find the current from $L\dfrac{di}{dt}=V$.
+> $i=\displaystyle\int_0^4\dfrac{3t}2dt=12$ A.
+> $U=\dfrac12Li^2=\dfrac12\times2\times144=144$ J.
+! The voltage changes with time, so integrate it.
+@ c2102251-1|d- and f-block elements
+In which pair do the ions have the same outer electron configuration?
+- $\mathrm{V^{2+}}$ and $\mathrm{Cr^+}$
+- $\mathrm{Ni^{2+}}$ and $\mathrm{Cu^+}$
+- $\mathrm{Cr^+}$ and $\mathrm{Mn^{2+}}$
+- $\mathrm{Fe^{2+}}$ and $\mathrm{Co^+}$
+= 3
+~ Take away the $4s$ electrons first.
+> $\mathrm{Cr^+}$ is $3d^5$ and $\mathrm{Mn^{2+}}$ is $3d^5$.
+> $\mathrm{V^{2+}}$ is $3d^3$, $\mathrm{Ni^{2+}}$ is $3d^8$, $\mathrm{Cu^+}$ is $3d^{10}$ and $\mathrm{Fe^{2+}}$ is $3d^6$, so the other pairs do not match.
+! Chromium is $3d^54s^1$, so $\mathrm{Cr^+}$ has no $4s$ electron.
+@ c2102251-2|p-block elements
+Which statement about diborane is correct?
+- Its two $\mathrm{B-H-B}$ bridges have different lengths
+- All its $\mathrm{B-H-B}$ angles are $120^\circ$
+- Its fragment $\mathrm{BH_3}$ is a Lewis base
+- Its terminal $\mathrm{B-H}$ bonds have less $p$-character than its bridge bonds
+= 4
+~ A wider angle means more $s$-character.
+> The terminal $\mathrm{H-B-H}$ angle is about $120^\circ$, and the angle between the bridge bonds at B is about $97^\circ$.
+> So the terminal bonds have more $s$- and less $p$-character.
+> The two bridges are alike, and $\mathrm{BH_3}$ is short of electrons, so it is a Lewis acid.
+! The bridge bonds are three-centre two-electron bonds.
+@ c2102251-3|Redox reactions
+Which reaction shows $\mathrm{H_2O_2}$ as an oxidising agent?
+- $\mathrm{KIO_4+H_2O_2\rightarrow KIO_3+H_2O+O_2}$
+- $\mathrm{Cl_2+H_2O_2\rightarrow2HCl+O_2}$
+- $\mathrm{2I^-+H_2O_2+2H^+\rightarrow I_2+2H_2O}$
+- $\mathrm{I_2+H_2O_2+2OH^-\rightarrow2I^-+2H_2O+O_2}$
+= 3
+~ As an oxidant, its oxygen goes from $-1$ to $-2$ and no $\mathrm{O_2}$ forms.
+> Iodide becomes $\mathrm{I_2}$, so it is oxidised by $\mathrm{H_2O_2}$.
+> In the other three $\mathrm{O_2}$ comes out, so $\mathrm{H_2O_2}$ is the reducing agent.
+! $\mathrm{O_2}$ among the products is the sign of reducing action.
+@ c2102251-4|Chemical bonding
+By molecular orbital theory, which species does not exist?
+- $\mathrm{He_2^-}$
+- $\mathrm{O_2^{2-}}$
+- $\mathrm{He_2^+}$
+- $\mathrm{Be_2}$
+= 4
+~ A bond order of 0 means no stable molecule.
+> $\mathrm{Be_2}$ has 8 electrons: bond order 0.
+> $\mathrm{He_2^+}$ has $0.5$, $\mathrm{He_2^-}$ has $0.5$ and $\mathrm{O_2^{2-}}$ has 1.
+! In $\mathrm{He_2^-}$ the extra electron goes into the bonding $\sigma2s$ orbital.
+@ c2102251-5|d- and f-block elements
+Statement I: $\mathrm{CeO_2}$ can oxidise aldehydes and ketones. Statement II: A solution of $\mathrm{EuSO_4}$ is a strong reducing agent.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The $+3$ state is the most stable for lanthanoids.
+> $\mathrm{Ce^{4+}}$ gains an electron to become $\mathrm{Ce^{3+}}$, so it is an oxidant.
+> $\mathrm{Eu^{2+}}$ loses an electron to become $\mathrm{Eu^{3+}}$, so it is a reductant.
+! $\mathrm{Eu^{2+}}$ has a half-filled $4f^7$ shell, but in water it still changes to $\mathrm{Eu^{3+}}$.
+@ c2102251-6|Chemical thermodynamics
+An Ellingham diagram is a graph of
+- $\Delta G$ against $T$
+- $\Delta G-T\Delta S$ against $T$
+- $\Delta H$ against $T$
+- $\Delta G$ against $P$
+= 1
+~ It shows how easily oxides form at different temperatures.
+> $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$ is plotted against $T$.
+> The slope is $-\Delta S^\circ$.
+! A lower line means a more stable oxide.
+@ c2102251-7|Mole concept
+Burning $1.80$ g of a compound $\mathrm{C}_x\mathrm{H}_y\mathrm{O}_z$ gives $2.64$ g of $\mathrm{CO_2}$ and $1.08$ g of $\mathrm{H_2O}$. Find the percentage of oxygen.
+- $53.33$
+- $63.53$
+- $50.33$
+- $51.63$
+= 1
+~ Find C and H from the products. The rest is oxygen.
+> C: $2.64\times\dfrac{12}{44}=0.72$ g. H: $1.08\times\dfrac2{18}=0.12$ g.
+> O: $1.80-0.84=0.96$ g.
+> $\dfrac{0.96}{1.80}\times100=53.33\%$.
+! Do not count the oxygen of the air used in burning.
+@ c2102251-8|Biomolecules
+In lactose, galactose and glucose are joined between
+- C1 of glucose and C4 of galactose
+- C1 of galactose and C6 of glucose
+- C1 of galactose and C4 of glucose
+- C1 of glucose and C6 of galactose
+= 3
+~ Lactose has a $\beta$-1,4 link.
+> C1 of $\beta$-D-galactose is joined to C4 of $\beta$-D-glucose.
+> C1 of glucose is free, so lactose is a reducing sugar.
+! The anomeric carbon of galactose is used, not that of glucose.
+@ c2102251-9|Aldehydes and ketones
+Which reaction will not give acetaldehyde as the product?
+- $\mathrm{CH_3CN}$ with DIBAL-H, then $\mathrm{H_2O}$
+- $\mathrm{CH_3CH_2OH}$ with $\mathrm{CrO_3-H_2SO_4}$
+- $\mathrm{CH_2=CH_2}$ and $\mathrm{O_2}$ with Pd(II)/Cu(II) in water
+- $\mathrm{CH_3CH_2OH}$ over Cu at 573 K
+= 2
+~ A strong oxidant in acid and water takes the aldehyde on to the acid.
+> $\mathrm{CrO_3-H_2SO_4}$ changes ethanol to acetic acid.
+> DIBAL-H, the Wacker process and hot copper stop at acetaldehyde.
+! Hot copper removes hydrogen and does not add oxygen.
+@ c2102251-10|Aldehydes and ketones
+$\mathrm{CH_3CH_2CN}$ is treated with (1) $\mathrm{H_3O^+}$ and heat, (2) $\mathrm{SOCl_2}$, (3) $\mathrm{H_2}$ with $\mathrm{Pd/BaSO_4}$. The main product is
+- $\mathrm{(CH_3CH_2CO)_2O}$
+- $\mathrm{CH_3CH_2CH_2OH}$
+- $\mathrm{CH_3CH_2CHO}$
+- $\mathrm{CH_3CH_2CH_3}$
+= 3
+~ The last step is the Rosenmund reduction.
+> The nitrile gives propanoic acid.
+> $\mathrm{SOCl_2}$ gives propanoyl chloride.
+> $\mathrm{H_2}$ with $\mathrm{Pd/BaSO_4}$ gives propanal.
+! The poisoned catalyst stops the reduction at the aldehyde.
+@ c2102251-11|Coordination compounds
+The hybridisation and magnetic nature of both $[\mathrm{Mn(CN)_6}]^{4-}$ and $[\mathrm{Fe(CN)_6}]^{3-}$ are
+- $sp^3d^2$, paramagnetic
+- $d^2sp^3$, paramagnetic
+- $sp^3d^2$, diamagnetic
+- $d^2sp^3$, diamagnetic
+= 2
+~ Both ions are $3d^5$, and $\mathrm{CN^-}$ is a strong-field ligand.
+> The five electrons fill $t_{2g}^5$, which leaves one unpaired.
+> Two inner $d$ orbitals are free, so the hybridisation is $d^2sp^3$.
+! Pairing of $d^5$ always leaves one electron alone.
+@ c2102251-12|Equilibrium
+Find the solubility of AgCN in mol/L in a buffer of pH 3. ($K_{sp}=2.2\times10^{-16}$, $K_a(\mathrm{HCN})=6.2\times10^{-10}$, and no cyanide complex forms)
+- $0.625\times10^{-6}$
+- $2.2\times10^{-16}$
+- $1.9\times10^{-5}$
+- $1.6\times10^{-6}$
+= 3
+~ In acid, most of the $\mathrm{CN^-}$ becomes HCN.
+> $s=[\mathrm{CN^-}]\left(1+\dfrac{[\mathrm{H^+}]}{K_a}\right)$ and $[\mathrm{CN^-}]=\dfrac{K_{sp}}s$.
+> $s^2=2.2\times10^{-16}\times1.61\times10^6=3.55\times10^{-10}$.
+> $s=1.9\times10^{-5}$ M.
+! $\sqrt{K_{sp}}$ is the solubility only when $\mathrm{CN^-}$ does not react.
+@ c2102251-13|Chemical thermodynamics
+For $\mathrm{NH_2CN(s)+\frac32O_2(g)\rightarrow N_2(g)+CO_2(g)+H_2O(l)}$, $\Delta U=-742.24$ kJ/mol at 298 K. Find the size of $\Delta H$ in kJ/mol, to the nearest integer. ($R=8.314\ \mathrm{J\,K^{-1}mol^{-1}}$)
+= 741
+~ $\Delta H=\Delta U+\Delta n_gRT$.
+> $\Delta n_g=2-\dfrac32=\dfrac12$.
+> $\Delta n_gRT=0.5\times8.314\times298=1.24$ kJ.
+> $\Delta H=-742.24+1.24=-741.0$ kJ/mol.
+! Liquid water and the solid are not counted in $\Delta n_g$.
+@ c2102251-14|Redox reactions
+In basic solution $\mathrm{CrO_4^{2-}}$ changes $\mathrm{S_2O_3^{2-}}$ to $\mathrm{SO_4^{2-}}$ and itself becomes $[\mathrm{Cr(OH)_4}]^-$. What volume of $0.154$ M $\mathrm{CrO_4^{2-}}$, in mL to the nearest integer, reacts with 40 mL of $0.25$ M $\mathrm{S_2O_3^{2-}}$?
+= 173
+~ Electrons gained equal electrons lost.
+> Cr goes from $+6$ to $+3$: 3 electrons.
+> Each S goes from $+2$ to $+6$: 8 electrons for each $\mathrm{S_2O_3^{2-}}$.
+> $V\times0.154\times3=40\times0.25\times8$, so $V=173$ mL.
+! There are two sulphur atoms in thiosulphate.
+@ c2102251-15|Chemical kinetics
+The graph of $\log_{10}k$ against $\dfrac1T$ has a slope of $-10000$ K. $k=10^{-5}\ \mathrm{s^{-1}}$ at 500 K. At what temperature in K, to the nearest integer, is $k=10^{-4}\ \mathrm{s^{-1}}$?
+= 526
+~ Use the slope between the two points.
+> $\log\dfrac{k_2}{k_1}=10000\left(\dfrac1{500}-\dfrac1T\right)=1$.
+> $\dfrac1T=0.0020-0.0001=0.0019$.
+> $T=526$ K.
+! The slope already includes $2.303R$.
+@ c2102251-16|States of matter
+A tyre is filled with nitrogen at 35 psi and $27^\circ$C. It bursts above 40 psi. Find the bursting temperature in $^\circ$C, to the nearest integer, if the volume is fixed.
+= 70
+~ $\dfrac{P_1}{T_1}=\dfrac{P_2}{T_2}$ in kelvin.
+> $T_2=300\times\dfrac{40}{35}=342.9$ K.
+> $342.9-273=69.9\approx70^\circ$C.
+! Change to kelvin first and back to $^\circ$C at the end.
+@ c2102251-17|Equilibrium
+$0.4$ g of a mixture of NaOH, $\mathrm{Na_2CO_3}$ and an inert solid is titrated with N/10 HCl. Phenolphthalein changes at $17.5$ mL. Methyl orange, added then, changes after $1.5$ mL more. Find the mass percentage of $\mathrm{Na_2CO_3}$, to the nearest integer.
+= 4
+~ The second part is only $\mathrm{HCO_3^-+H^+}$.
+> Moles of $\mathrm{Na_2CO_3}$ $=1.5\times0.1=0.15$ mmol.
+> Mass $=0.15\times106=15.9$ mg.
+> $\dfrac{15.9}{400}\times100\approx4\%$.
+! The first reading covers all the NaOH and only half of the carbonate reaction.
+@ c2102251-18|p-block elements
+How many of $\mathrm{BF_3}$, $\mathrm{SiCl_4}$, $\mathrm{PCl_5}$ and $\mathrm{SF_6}$ do not react with water?
+= 1
+~ Water needs an open place to attack.
+> $\mathrm{SF_6}$ has sulphur covered by six fluorine atoms, so it does not react.
+> $\mathrm{BF_3}$, $\mathrm{SiCl_4}$ and $\mathrm{PCl_5}$ all have a place for water to bind, and they react.
+! $\mathrm{BF_3}$ reacts only partly, but it is not inert.
+@ c2102251-19|Solutions
+A 1 molal solution of $\mathrm{A_2B_3}$ is 60% ionised. Find its boiling point in K at 1 atm, to the nearest integer. ($K_b=0.52\ \mathrm{K\,kg\,mol^{-1}}$, water boils at 373 K)
+= 375
+~ $i=1+(n-1)\alpha$ with $n=5$.
+> $i=1+4\times0.6=3.4$.
+> $\Delta T_b=3.4\times0.52\times1=1.77$ K.
+> Boiling point $=374.8\approx375$ K.
+! $\mathrm{A_2B_3}$ gives 5 ions.
+@ c2102251-20|Aromatic compounds
+Ethyne is passed through a red-hot iron tube at 873 K. The product is treated with CO and HCl with $\mathrm{AlCl_3}$. How many $sp^2$ carbon atoms are in the final product?
+= 7
+~ The steps are trimerisation and the Gattermann–Koch reaction.
+> Three ethyne molecules give benzene.
+> CO and HCl with $\mathrm{AlCl_3}$ give benzaldehyde.
+> Six ring carbons and the CHO carbon are $sp^2$: 7.
+! Count the carbonyl carbon too.
+@ c2102251-21|Chemical thermodynamics
+For sodium $\Delta_iH=+495.8$, for bromine $\Delta_{eg}H=-325.0$, and the lattice enthalpy of NaBr is $-728.4$, all in kJ/mol. For $\mathrm{Na(g)+Br(g)\rightarrow NaBr(s)}$, $\Delta H=-x\times10^{-1}$ kJ/mol. Find $x$.
+= 5576
+~ Add the steps: ionise Na, give the electron to Br, form the lattice.
+> $495.8-325.0-728.4=-557.6$ kJ/mol.
+> $557.6=5576\times10^{-1}$.
+! Starting from gas atoms, you need no sublimation or bond energy.
