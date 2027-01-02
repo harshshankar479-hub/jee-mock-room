@@ -1,0 +1,440 @@
+# JEE Advanced 2024 · Paper 1
+@ madv241-1|Differential equations
+$f$ is continuously differentiable on $(0,\infty)$ with $f(1) = 2$, and $\displaystyle\lim_{t\to x}\dfrac{t^{10}f(x)-x^{10}f(t)}{t^9-x^9} = 1$ for every $x>0$. Then $f(x)$ is
+* 3 -1
+- $\dfrac{31}{11x}-\dfrac9{11}x^{10}$
+- $\dfrac9{11x}+\dfrac{13}{11}x^{10}$
+- $-\dfrac9{11x}+\dfrac{31}{11}x^{10}$
+- $\dfrac{13}{11x}+\dfrac9{11}x^{10}$
+= 2
+~ The limit has the form $\dfrac00$ in $t$, so differentiate the top and bottom with respect to $t$.
+> $\dfrac{10x^9f(x)-x^{10}f'(x)}{9x^8} = 1$.
+> So $x^2f'-10xf = -9$, or $\left(\dfrac f{x^{10}}\right)' = -\dfrac9{x^{12}}$.
+> $f = \dfrac9{11x}+cx^{10}$, and $f(1) = 2$ gives $c = \dfrac{13}{11}$.
+! Differentiating with respect to $x$ in place of $t$.
+@ madv241-2|Probability
+In a true–false quiz a student is always right if he knows the answer, and he guesses otherwise. A guess is right with probability $\dfrac12$. Given that an answer is right, the probability that it was guessed is $\dfrac16$. The probability that he knows the answer of a random question is
+* 3 -1
+- $\dfrac1{12}$
+- $\dfrac17$
+- $\dfrac57$
+- $\dfrac5{12}$
+= 3
+~ Let $p$ be the probability that he knows the answer, and use Bayes' theorem.
+> $\dfrac{\frac12(1-p)}{p+\frac12(1-p)} = \dfrac16$.
+> $6(1-p) = 1+p$.
+> $p = \dfrac57$.
+! Giving $1-p = \dfrac27$ or the chance of a right answer.
+@ madv241-3|Conic sections
+$S(p,q)$ is in the first quadrant, outside the ellipse $\dfrac{x^2}9+\dfrac{y^2}4 = 1$. One tangent from $S$ touches the ellipse at an end of the minor axis, and the other touches it at $T$ in the fourth quadrant. $R$ is the vertex with positive $x$-coordinate and $O$ is the centre. The area of triangle $ORT$ is $\dfrac32$. Then
+* 3 -1
+- $q = 2,\ p = 3\sqrt3$
+- $q = 2,\ p = 4\sqrt3$
+- $q = 1,\ p = 5\sqrt3$
+- $q = 1,\ p = 6\sqrt3$
+= 1
+~ The tangent at $(0,2)$ is $y = 2$, so $q = 2$.
+> $\dfrac12\cdot3\cdot|y_T| = \dfrac32$ gives $y_T = -1$ and $x_T = \dfrac{3\sqrt3}2$.
+> Tangent at $T$: $\dfrac{x\sqrt3}6-\dfrac y4 = 1$.
+> At $y = 2$: $x = \dfrac32\cdot\dfrac6{\sqrt3} = 3\sqrt3$.
+! Using the tangent at $(0,-2)$, which would put $S$ below the $x$-axis.
+@ madv241-4|Quadratic equations
+$S$ is the set of real triples $(a,b,c)$ with $ax^2+2bxy+cy^2>0$ for all $(x,y)\ne(0,0)$. Which statements are true?
+* 4 -2 adv
+- $\left(2,\dfrac72,6\right)\in S$
+- If $\left(3,b,\dfrac1{12}\right)\in S$, then $|2b|<1$
+- For every $(a,b,c)\in S$ the system $ax+by = 1,\ bx+cy = -1$ has a unique solution
+- For every $(a,b,c)\in S$ the system $(a+1)x+by = 0,\ bx+(c+1)y = 0$ has a unique solution
+=m 2,3,4
+~ The form is positive for all such $(x,y)$ exactly when $a>0$, $c>0$ and $ac>b^2$.
+> $2\times6 = 12<\dfrac{49}4$, so the first is false.
+> $3\cdot\dfrac1{12} = \dfrac14>b^2$ gives $|2b|<1$.
+> $ac-b^2\ne0$, so the third system has one solution.
+> $(a+1)(c+1)>ac>b^2$, so the last one has only the zero solution.
+! Using $(2b)^2<ac$ and losing the factor $4$.
+@ madv241-5|Three-dimensional geometry
+$P = (1,2,3)$ and $Q = (4,2,7)$. $S$ is the set of points $X$ with $XP^2-XQ^2 = 50$, and $T$ is the set of points $Y$ with $YQ^2-YP^2 = 50$. Which statements are true?
+* 4 -2 adv
+- There is a triangle of area $1$ with all its vertices in $S$
+- There are two different points $L, M$ in $T$ such that every point of the segment $LM$ is in $T$
+- There are infinitely many rectangles of perimeter $48$ with two vertices in $S$ and the other two in $T$
+- There is a square of perimeter $48$ with two vertices in $S$ and the other two in $T$
+=m 1,2,3,4
+~ Both sets are planes perpendicular to $PQ$. Find the distance between them.
+> $PQ = 5$. If $u$ is the distance along $PQ$ from $P$, $XP^2-XQ^2 = 10u-25$.
+> $S$: $u = 7.5$. $T$: $u = -2.5$. They are $10$ apart.
+> Planes hold triangles of any area and whole segments.
+> Rectangles of sides $10$ and $14$ can be turned about $PQ$ in infinitely many ways.
+> A square of side $12$ can be tilted so that one pair of sides spans the gap of $10$.
+! Allowing only squares that stand at right angles to the planes, which need a side of $10$.
+@ madv241-6|Complex numbers
+$f(x) = x^4+ax^3+bx^2+c$ has real coefficients and $f(1) = -9$. $i\sqrt3$ is a root of $4x^3+3ax^2+2bx = 0$. If $\alpha_1,\dots,\alpha_4$ are all the complex roots of $f(x) = 0$, find $|\alpha_1|^2+|\alpha_2|^2+|\alpha_3|^2+|\alpha_4|^2$.
+* 4 0
+= 20
+~ The roots of a real cubic come in conjugate pairs, so $-i\sqrt3$ is a root too.
+> $4x^2+3ax+2b = 4(x^2+3)$ gives $a = 0$ and $b = 6$.
+> $1+6+c = -9$ gives $c = -16$.
+> $x^4+6x^2-16 = (x^2-2)(x^2+8)$.
+> Sum: $2+2+8+8 = 20$.
+! Adding $\alpha^2$ in place of $|\alpha|^2$, which gives $-12$.
+@ madv241-7|Matrices and determinants
+$A = \begin{bmatrix}0&1&c\\1&a&d\\1&b&e\end{bmatrix}$ with $a,b,c,d,e\in\{0,1\}$. For how many such matrices is $|A| = 1$ or $-1$?
+* 4 0
+= 16
+~ Expand along the first row: $|A| = (d-e)+c(b-a)$.
+> $c = 0$: $d\ne e$ gives $2$ choices, and $a,b$ are free ($4$): $8$.
+> $c = 1$: $(d-e)+(b-a) = \pm1$ needs exactly one of the two differences to be zero.
+> $2\times2+2\times2 = 8$.
+> Total: $16$.
+! Forgetting that $a$ and $b$ are free when $c = 0$.
+@ madv241-8|Permutations and combinations
+Nine students $s_1,\dots,s_9$ are put into teams $X$, $Y$ and $Z$ of sizes $2$, $3$ and $4$. $s_1$ cannot be in $X$ and $s_2$ cannot be in $Y$. In how many ways can this be done?
+* 4 0
+= 665
+~ Count all ways and take away the bad ones.
+> All: $\dfrac{9!}{2!3!4!} = 1260$.
+> $s_1$ in $X$: $\dfrac{8!}{1!3!4!} = 280$. $s_2$ in $Y$: $\dfrac{8!}{2!2!4!} = 420$.
+> Both: $\dfrac{7!}{1!2!4!} = 105$.
+> $1260-280-420+105 = 665$.
+! Forgetting to add back the cases counted twice.
+@ madv241-9|Probability
+A random variable $X$ takes only the values $0,1,2,3,4$. The points $(x,P(X=x))$ for these five values lie on a straight line, and the mean of $X$ is $\dfrac52$. Find $24$ times the variance of $X$.
+* 4 0
+= 42
+~ Put $P(X=x) = mx+k$.
+> Sum: $10m+5k = 1$. Mean: $30m+10k = \dfrac52$.
+> $m = \dfrac1{20}$ and $k = \dfrac1{10}$.
+> $E(X^2) = 100m+30k = 8$, so the variance is $8-\dfrac{25}4 = \dfrac74$.
+> $24\times\dfrac74 = 42$.
+! Using $\sum x^2 = 10$ or $\sum x^3 = 30$. They are $30$ and $100$.
+@ madv241-10|Circles
+The line $y = 2x$ touches a circle with centre $(0,\alpha)$, $\alpha>0$, and radius $r$ at $A_1$. $A_1B_1$ is a diameter, and $\alpha+r = 5+\sqrt5$. Match:
+(P) $\alpha$, (Q) $r$, (R) $A_1$, (S) $B_1$
+(1) $(-2,4)$, (2) $\sqrt5$, (3) $(-2,6)$, (4) $5$, (5) $(2,4)$
+* 3 -1
+- P–4, Q–2, R–1, S–3
+- P–2, Q–4, R–1, S–3
+- P–4, Q–2, R–5, S–3
+- P–2, Q–4, R–3, S–5
+= 3
+~ The radius is the distance of the centre from the line.
+> $r = \dfrac\alpha{\sqrt5}$, so $\alpha = 5$ and $r = \sqrt5$.
+> $A_1$ is the foot of the perpendicular from $(0,5)$: $(2,4)$.
+> $B_1 = 2(0,5)-(2,4) = (-2,6)$.
+! Taking $B_1$ as the reflection of $A_1$ in the $y$-axis.
+@ madv241-11|Three-dimensional geometry
+$L_1$: $\dfrac{x+11}1 = \dfrac{y+21}2 = \dfrac{z+29}3$ and $L_2$: $\dfrac{x+16}3 = \dfrac{y+11}2 = \dfrac{z+4}\gamma$ meet at $R_1$. $O$ is the origin and $\hat n$ is a unit normal to the plane of the two lines. Match:
+(P) $\gamma$, (Q) a possible $\hat n$, (R) $\vec{OR_1}$, (S) a possible value of $\vec{OR_1}\cdot\hat n$
+(1) $-\hat i-\hat j+\hat k$, (2) $\sqrt{\dfrac32}$, (3) $1$, (4) $\dfrac1{\sqrt6}(\hat i-2\hat j+\hat k)$, (5) $\sqrt{\dfrac23}$
+* 3 -1
+- P–3, Q–4, R–1, S–2
+- P–5, Q–4, R–1, S–2
+- P–3, Q–4, R–1, S–5
+- P–3, Q–1, R–4, S–5
+= 3
+~ Equate the general points of the two lines.
+> $-11+t = -16+3s$ and $-21+2t = -11+2s$ give $s = 5$ and $t = 10$.
+> $z$: $-29+30 = -4+5\gamma$, so $\gamma = 1$ and $R_1 = (-1,-1,1)$.
+> Normal: $(1,2,3)\times(3,2,1) = (-4,8,-4)$, along $(1,-2,1)$.
+> $\vec{OR_1}\cdot\hat n = \dfrac{-1+2+1}{\sqrt6} = \sqrt{\dfrac23}$.
+! Forgetting to divide the normal by its length.
+@ padv241-1|Units and dimensions
+$e^\alpha\varepsilon_0^\beta h^\gamma c^\delta$ has no dimensions, where $e$ is the electronic charge, $\varepsilon_0$ the permittivity of free space, $h$ Planck's constant and $c$ the speed of light. For a non-zero integer $n$, $(\alpha,\beta,\gamma,\delta)$ is
+* 3 -1
+- $(n,-n,-2n,-n)$
+- $(2n,-n,-n,-n)$
+- $(n,-n,-n,-2n)$
+- $(2n,-n,-2n,-2n)$
+= 2
+~ Compare two energies: $\dfrac{e^2}{4\pi\varepsilon_0r}$ and $\dfrac{hc}\lambda$.
+> $\dfrac{e^2}{\varepsilon_0}$ and $hc$ both have the dimensions of energy $\times$ length.
+> So $\dfrac{e^2}{\varepsilon_0hc}$ has no dimensions, and neither has any power of it.
+! Taking $e$ to the first power.
+@ padv241-2|Moving charges and magnetism
+An infinitely long wire along the $z$-axis carries a current $I$. The size of $\displaystyle\int\vec B\cdot d\vec l$ along the straight line from $(-\sqrt3a,a,0)$ to $(a,a,0)$ is
+* 3 -1
+- $\dfrac{7\mu_0I}{24}$
+- $\dfrac{7\mu_0I}{12}$
+- $\dfrac{\mu_0I}8$
+- $\dfrac{\mu_0I}6$
+= 1
+~ $\vec B\cdot d\vec l = \dfrac{\mu_0I}{2\pi}d\phi$, where $\phi$ is the angle seen from the wire.
+> The first point is at $150^\circ$ and the second at $45^\circ$.
+> The angle swept is $105^\circ = \dfrac{7\pi}{12}$.
+> $\dfrac{\mu_0I}{2\pi}\cdot\dfrac{7\pi}{12} = \dfrac{7\mu_0I}{24}$.
+! Multiplying $B$ by the length of the path. $B$ changes along it.
+@ padv241-3|Oscillations
+Two beads of mass $m$ and charge $q$ are on a smooth horizontal insulating hoop of radius $R$. One is fixed to the hoop. The other makes small oscillations about its equilibrium position. The square of its angular frequency is
+* 3 -1
+- $\dfrac{q^2}{4\pi\varepsilon_0R^3m}$
+- $\dfrac{q^2}{8\pi\varepsilon_0R^3m}$
+- $\dfrac{q^2}{16\pi\varepsilon_0R^3m}$
+- $\dfrac{q^2}{32\pi\varepsilon_0R^3m}$
+= 4
+~ The free bead rests opposite the fixed one. Turn it by a small angle $\phi$ about the centre of the hoop.
+> Distance between the beads: $2R\cos\dfrac\phi2$.
+> $U = \dfrac{kq^2}{2R\cos(\phi/2)}\approx\dfrac{kq^2}{2R}\left(1+\dfrac{\phi^2}8\right)$.
+> $mR^2\omega^2 = \dfrac{kq^2}{8R}$, so $\omega^2 = \dfrac{kq^2}{8mR^3}$ with $k = \dfrac1{4\pi\varepsilon_0}$.
+! Mixing up the angle at the centre with the angle at the fixed bead, which is half of it.
+@ padv241-4|Oscillations
+A $5$ kg block moves along the $x$-axis under the force $F = (-20x+10)$ N, with $x$ in metres. At $t = 0$ it is at rest at $x = 1$ m. At $t = \dfrac\pi4$ s its position and momentum are
+* 3 -1
+- $-0.5$ m and $5$ kg m/s
+- $0.5$ m and $0$
+- $0.5$ m and $-5$ kg m/s
+- $-1$ m and $5$ kg m/s
+= 3
+~ The force is zero at $x = 0.5$ m, which is the centre of a simple harmonic motion.
+> $\omega = \sqrt{\dfrac{20}5} = 2$ rad/s and the amplitude is $0.5$ m.
+> $\omega t = \dfrac\pi2$, so the block is at the centre, moving towards $-x$.
+> $p = -5\times0.5\times2 = -5$ kg m/s.
+! Taking $x = 0$ as the centre.
+@ padv241-5|Atoms and nuclei
+A particle of mass $m$ moves in a circle under the force $F = -kr$, with potential energy $\dfrac12kr^2$. Its angular momentum is $n\hbar$, as in Bohr's model. Its speed is $v$ and its total energy is $E$. Which are right?
+* 4 -2 adv
+- $r^2 = n\hbar\sqrt{\dfrac1{mk}}$
+- $v^2 = n\hbar\sqrt{\dfrac k{m^3}}$
+- $\dfrac L{mr^2} = \sqrt{\dfrac km}$
+- $E = \dfrac{n\hbar}2\sqrt{\dfrac km}$
+=m 1,2,3
+~ Use $\dfrac{mv^2}r = kr$ with $mvr = n\hbar$.
+> $v = r\sqrt{\dfrac km}$, so $m r^2\sqrt{\dfrac km} = n\hbar$ and $r^2 = \dfrac{n\hbar}{\sqrt{mk}}$.
+> $v^2 = \dfrac kmr^2 = n\hbar\sqrt{\dfrac k{m^3}}$.
+> $\dfrac L{mr^2} = \dfrac vr = \sqrt{\dfrac km}$.
+> $E = \dfrac12mv^2+\dfrac12kr^2 = kr^2 = n\hbar\sqrt{\dfrac km}$, twice the value given.
+! Counting only the kinetic energy in $E$.
+@ padv241-6|Waves and sound
+Strings $PO$ (length $L$, mass per length $\mu$) and $OQ$ (length $2L$, mass per length $4\mu$) are joined at $O$. $P$ and $Q$ are fixed and the tension is $T$ everywhere. Let $f_0 = \dfrac1{2L}\sqrt{\dfrac T\mu}$. Which statements are true?
+* 4 -2 adv
+- With a node at $O$ the lowest frequency is $f_0$
+- With an antinode at $O$ the lowest frequency is $2f_0$
+- At the lowest frequency with a node at $O$ there are $6$ nodes, with the ends
+- No mode has an antinode at $O$
+=m 1,3,4
+~ Find the frequencies allowed in each part and ask when they agree.
+> The wave speed in $OQ$ is half of that in $PO$.
+> Node at $O$: $nf_0$ in $PO$ and $\dfrac{mf_0}4$ in $OQ$. The lowest common value is $f_0$, with $1+4 = 5$ loops and $6$ nodes.
+> Antinode at $O$: $\dfrac{(2a+1)f_0}2$ and $\dfrac{(2b+1)f_0}8$ would need $4(2a+1) = 2b+1$.
+> An even number cannot equal an odd one, so there is no such mode.
+! Counting the node at $O$ twice.
+@ padv241-7|Thermal properties
+The specific heat of a substance is $kT$, where $T$ is the absolute temperature. Heating $1$ kg of it from $-73$ °C to $27$ °C takes $nk$ units of heat. Find $n$.
+* 4 0
+= 25000
+~ Integrate the specific heat over the absolute temperature.
+> $Q = \displaystyle\int_{200}^{300}kT\,dT = \dfrac k2(300^2-200^2)$.
+> $= 25000k$.
+! Using temperatures in °C.
+@ padv241-8|Rotational motion
+A disc of mass $M$ and radius $R$ can turn freely about its fixed vertical axis. A light motor is fixed at its rim and carries a second disc of mass $M$ and radius $\dfrac R2$ on a vertical shaft through its centre. All is at rest at first. The motor then spins the small disc at a steady $\omega$ about its own axis, as seen from the ground. The large disc turns at $\dfrac\omega n$. Find $n$.
+* 4 0
+= 12
+~ The angular momentum about the fixed axis stays zero.
+> Small disc spinning: $\dfrac12M\left(\dfrac R2\right)^2\omega = \dfrac{MR^2\omega}8$.
+> Large disc with the small disc carried at its rim: $\left(\dfrac12MR^2+MR^2\right)\Omega = \dfrac32MR^2\Omega$.
+> $\Omega = \dfrac\omega{12}$.
+! Leaving out the $MR^2$ of the small disc as it is carried round.
+@ padv241-9|Wave optics
+A point source sends out unpolarised light evenly in all directions. At points $A$ and $B$ the ratio of intensities $\dfrac{I_A}{I_B}$ is $2$. Two polaroids with their axes $45^\circ$ apart are placed just before $B$. What is the new ratio?
+* 4 0
+= 8
+~ The first polaroid halves the light and the second follows Malus' law.
+> $I_B' = I_B\times\dfrac12\times\cos^245^\circ = \dfrac{I_B}4$.
+> New ratio: $2\times4 = 8$.
+! Leaving out the half at the first polaroid.
+@ padv241-10|Waves and sound
+A source sounds at $240$ Hz. When the source and the observer move towards each other, each at speed $v$ relative to the ground, the observer hears $288$ Hz. What does he hear, in Hz, when they move apart with the same speeds?
+* 4 0
+= 200
+~ The Doppler factor turns upside down when both motions are reversed.
+> Towards: $240\cdot\dfrac{c+v}{c-v} = 288$, so $\dfrac{c+v}{c-v} = 1.2$.
+> Apart: $240\cdot\dfrac{c-v}{c+v} = \dfrac{240}{1.2} = 200$.
+! Subtracting the same $48$ Hz, which gives $192$ Hz.
+@ padv241-11|Mechanical properties of fluids
+Two equal large tanks stand on top of a building of height $H$. Both are filled to a height $h$ and have equal small holes at the bottom. Tank 1 empties through its hole into the air. Tank 2 has a pipe of the same width as the hole that runs down to the ground. They empty in times $t_1$ and $t_2$. If $H = \dfrac{16}9h$, find $\dfrac{t_1}{t_2}$.
+* 4 0
+= 3
+~ The speed of outflow depends on the height of the water surface above the open end.
+> Tank 1: $t_1\propto\displaystyle\int_0^h\dfrac{dy}{\sqrt y} = 2\sqrt h$.
+> Tank 2: $t_2\propto\displaystyle\int_0^h\dfrac{dy}{\sqrt{y+H}} = 2(\sqrt{h+H}-\sqrt H)$.
+> $= 2\sqrt h\left(\dfrac53-\dfrac43\right) = \dfrac23\sqrt h$.
+> Ratio: $3$.
+! Using a steady speed of outflow while the level falls.
+@ padv241-12|Rotational motion
+A thin uniform rod of length $L$ lies on a smooth horizontal table. A light string of length $L$ joins one end of it to a fixed pivot $O$, in line with the rod. A horizontal blow at right angles to the rod is given at a distance $x = \dfrac Ln$ from its midpoint, and the rod and string then turn about $O$ as one straight line. Find $n$.
+* 4 0
+= 18
+~ The string pulls only along its length, so the blow alone gives the sideways momentum.
+> The midpoint is $\dfrac{3L}2$ from $O$: $J = M\cdot\dfrac{3L}2\omega$.
+> About the midpoint: $Jx = \dfrac{ML^2}{12}\omega$.
+> $x = \dfrac{L^2/12}{3L/2} = \dfrac L{18}$.
+! Using the moment of inertia about $O$ with the torque about the midpoint.
+@ padv241-13|Capacitors
+Four equal thin square metal sheets $S_1,S_2,S_3,S_4$ of side $a$ are parallel, in this order, with equal small gaps $d$. Let $C_0 = \dfrac{\varepsilon_0a^2}d$. Match:
+(P) capacitance between $S_1$ and $S_4$, with $S_2$ and $S_3$ not joined; (Q) between $S_1$ and $S_4$, with $S_2$ joined to $S_3$; (R) between $S_1$ and $S_3$, with $S_2$ joined to $S_4$; (S) between $S_1$ and $S_2$, with $S_3$ joined to $S_1$ and $S_2$ joined to $S_4$
+(1) $3C_0$, (2) $\dfrac{C_0}2$, (3) $\dfrac{C_0}3$, (4) $\dfrac{2C_0}3$, (5) $2C_0$
+* 3 -1
+- P–3, Q–2, R–4, S–5
+- P–2, Q–3, R–2, S–1
+- P–3, Q–2, R–4, S–1
+- P–3, Q–2, R–2, S–5
+= 3
+~ Each gap is a capacitor $C_0$. See how the three gaps are joined.
+> P: three in series, $\dfrac{C_0}3$. Q: the middle one is shorted, two in series, $\dfrac{C_0}2$.
+> R: gaps 2 and 3 are in parallel, and gap 1 is in series with them: $\dfrac{C_0\cdot2C_0}{3C_0} = \dfrac{2C_0}3$.
+> S: all three are in parallel, $3C_0$.
+! Drawing the joined plates as open circuits.
+@ padv241-14|Ray optics
+Light enters a sphere of refractive index $n$ at an angle of incidence $\theta_0$, refracts at an angle $\theta$, is partly reflected at the back and comes out again. Its total deviation is $\alpha$. Match:
+(P) $n = 2$, $\alpha = 180^\circ$: all possible $\theta_0$; (Q) $n = \sqrt3$, $\alpha = 180^\circ$: all possible $\theta_0$; (R) $n = \sqrt3$, $\alpha = 180^\circ$: all possible $\theta$; (S) $n = \sqrt2$, $\theta_0 = 45^\circ$: all possible $\alpha$
+(1) $30^\circ$ and $0^\circ$, (2) $60^\circ$ and $0^\circ$, (3) $45^\circ$ and $0^\circ$, (4) $150^\circ$, (5) $0^\circ$
+* 3 -1
+- P–5, Q–2, R–1, S–4
+- P–5, Q–1, R–2, S–4
+- P–3, Q–2, R–1, S–4
+- P–3, Q–1, R–2, S–5
+= 1
+~ The deviation is $\alpha = 180^\circ+2\theta_0-4\theta$.
+> $\alpha = 180^\circ$ means $\theta_0 = 2\theta$. With $\sin\theta_0 = n\sin\theta$: $\theta = 0$ or $2\cos\theta = n$.
+> $n = 2$: only $0^\circ$. $n = \sqrt3$: $\theta = 30^\circ$ and $\theta_0 = 60^\circ$, or $0^\circ$.
+> $n = \sqrt2$, $\theta_0 = 45^\circ$: $\theta = 30^\circ$ and $\alpha = 180^\circ+90^\circ-120^\circ = 150^\circ$.
+! Forgetting the case of normal incidence.
+@ cadv241-1|Kinetic theory
+A closed vessel holds $10$ g of an ideal gas X at $300$ K and $2$ atm. $80$ g of another ideal gas Y is added at the same temperature, and the pressure becomes $6$ atm. The ratio of the rms speeds of X and Y at $300$ K is
+* 3 -1
+- $2\sqrt2:\sqrt3$
+- $2\sqrt2:1$
+- $2:1$
+- $1:2$
+= 3
+~ Find the ratio of the molar masses from the partial pressures.
+> Y has $4$ atm, so $n_Y = 2n_X$.
+> $\dfrac{M_Y}{M_X} = \dfrac{80/2}{10} = 4$.
+> $\dfrac{v_X}{v_Y} = \sqrt{\dfrac{M_Y}{M_X}} = 2$.
+! Using $6$ atm as the pressure of Y alone.
+@ cadv241-2|p-block elements
+At room temperature nitrous acid in water disproportionates to
+* 3 -1
+- $\mathrm{H_3O^+}$, $\mathrm{NO_3^-}$ and $\mathrm{NO}$
+- $\mathrm{H_3O^+}$, $\mathrm{NO_3^-}$ and $\mathrm{NO_2}$
+- $\mathrm{H_3O^+}$, $\mathrm{NO^-}$ and $\mathrm{NO_2}$
+- $\mathrm{H_3O^+}$, $\mathrm{NO_3^-}$ and $\mathrm{N_2O}$
+= 1
+~ In disproportionation the element goes both up and down from its state, here $+3$.
+> $3\mathrm{HNO_2\to H_3O^++NO_3^-+2NO}$.
+> Nitrogen goes to $+5$ and to $+2$.
+! Choosing $\mathrm{NO_2}$ with $\mathrm{NO_3^-}$: then both would be above $+3$.
+@ cadv241-3|Coordination compounds
+In which choice do both complexes of Set I show geometrical isomerism, while the two of Set II are ionisation isomers of each other?
+* 3 -1
+- Set I: $[\mathrm{Ni(CO)_4}]$, $[\mathrm{PdCl_2(PPh_3)_2}]$; Set II: $[\mathrm{Co(NH_3)_5Cl}]\mathrm{SO_4}$, $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Cl}$
+- Set I: $[\mathrm{Co(en)(NH_3)_2Cl_2}]$, $[\mathrm{PdCl_2(PPh_3)_2}]$; Set II: $[\mathrm{Co(NH_3)_6}][\mathrm{Cr(CN)_6}]$, $[\mathrm{Cr(NH_3)_6}][\mathrm{Co(CN)_6}]$
+- Set I: $[\mathrm{Cr(NH_3)_5Cl}]\mathrm{Cl_2}$, $[\mathrm{Co(en)(NH_3)_2Cl_2}]$; Set II: $[\mathrm{Cr(H_2O)_6}]\mathrm{Cl_3}$, $[\mathrm{Cr(H_2O)_5Cl}]\mathrm{Cl_2\cdot H_2O}$
+- Set I: $[\mathrm{Co(NH_3)_3(NO_2)_3}]$, $[\mathrm{Co(en)_2Cl_2}]$; Set II: $[\mathrm{Co(NH_3)_5Cl}]\mathrm{SO_4}$, $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Cl}$
+= 4
+~ Ionisation isomers swap a ligand with a counter ion.
+> $[\mathrm{Co(NH_3)_3(NO_2)_3}]$ has fac and mer forms, and $[\mathrm{Co(en)_2Cl_2}]$ has cis and trans forms.
+> $[\mathrm{Ni(CO)_4}]$ is tetrahedral and $[\mathrm{Cr(NH_3)_5Cl}]^{2+}$ has only one form.
+> The pairs with $\mathrm{CN}$ are coordination isomers, and those with water are hydrate isomers.
+! Checking only Set II.
+@ cadv241-4|Atomic structure
+Which statements about electrons in atoms are right?
+* 4 -2 adv
+- The uncertainty principle rules out definite paths for electrons
+- The energy of a $2s$ electron is lower than that of an electron infinitely far from the nucleus
+- In Bohr's model the most negative energy belongs to $n = 1$, the most stable orbit
+- In Bohr's model the speed of the electron grows with $n$
+=m 1,2,3
+~ A bound electron has negative energy, and $v_n\propto\dfrac Zn$.
+> An exact path needs exact position and momentum at once, which is not possible.
+> A free electron at rest has zero energy, above every bound level.
+> The speed falls as $n$ grows.
+! Thinking that outer electrons move faster because their energy is higher.
+@ cadv241-5|Aldehydes and ketones
+Cumene is oxidised with $\mathrm{O_2}$ and treated with $\mathrm{H_3O^+}$, which gives phenol and P. P with $3$ mol of $\mathrm{Cl_2}$ gives Q, and Q with $\mathrm{Ca(OH)_2}$ gives R and a calcium salt S. Which statements are right?
+* 4 -2 adv
+- P and R in $\mathrm{KOH}$, then acid, give $\mathrm{(CH_3)_2C(OH)CCl_3}$
+- R with $\mathrm{O_2}$ in light gives phosgene
+- Q with aqueous $\mathrm{NaOH}$ gives $\mathrm{Cl_3CCH_2OH}$ and $\mathrm{Cl_3CCOONa}$
+- S gives P on heating
+=m 1,2,4
+~ P is acetone, so the steps are those of the haloform reaction.
+> Q is $\mathrm{CCl_3COCH_3}$, R is $\mathrm{CHCl_3}$ and S is calcium acetate.
+> Acetone and chloroform with $\mathrm{KOH}$ give chloretone.
+> Chloroform in air and light gives $\mathrm{COCl_2}$.
+> Dry calcium acetate gives acetone on heating.
+> Q with $\mathrm{NaOH}$ gives $\mathrm{CHCl_3}$ and sodium acetate.
+! Applying the Cannizzaro reaction to Q. It is for aldehydes without $\alpha$-hydrogen.
+@ cadv241-6|Chemical bonding
+In which sets do at least three molecules obey the octet rule?
+* 4 -2 adv
+- $\mathrm{CO_2,\ C_2H_4,\ NO,\ HCl}$
+- $\mathrm{NO_2,\ O_3,\ HCl,\ H_2SO_4}$
+- $\mathrm{BCl_3,\ NO,\ NO_2,\ H_2SO_4}$
+- $\mathrm{CO_2,\ BCl_3,\ O_3,\ C_2H_4}$
+=m 1,4
+~ Look for odd electrons, missing electrons and expanded octets.
+> $\mathrm{NO}$ and $\mathrm{NO_2}$ have an odd number of electrons.
+> $\mathrm{BCl_3}$ has six electrons round boron, and $\mathrm{H_2SO_4}$ has more than eight round sulphur.
+> The rest obey the rule: three in the first set and three in the last.
+! Counting $\mathrm{H_2SO_4}$ as obeying the rule.
+@ cadv241-7|Chemical thermodynamics
+$5$ mol of an ideal monatomic gas ($C_{V,m} = 12$ J/(K mol)) goes from X at $335$ K through Y to Z at $415$ K. With $R = 8.3$ J/(K mol), find the total change of enthalpy in joule.
+* 4 0
+= 8120
+~ For an ideal gas the enthalpy depends only on the temperature.
+> $C_{p,m} = 12+8.3 = 20.3$ J/(K mol).
+> $\Delta H = 5\times20.3\times80 = 8120$ J.
+! Using $C_V$, which gives $\Delta U = 4800$ J.
+@ cadv241-8|Chemical kinetics
+$2\mathrm{H_2+2NO\to N_2+2H_2O}$ goes by these steps: $2\mathrm{NO\rightleftharpoons N_2O_2}$ (fast equilibrium); $\mathrm{N_2O_2+H_2\to N_2O+H_2O}$ (slow); $\mathrm{N_2O+H_2\to N_2+H_2O}$ (fast). What is the order of the reaction?
+* 4 0
+= 3
+~ The slow step fixes the rate. Replace the intermediate with the equilibrium.
+> Rate $= k_2[\mathrm{N_2O_2}][\mathrm{H_2}]$ and $[\mathrm{N_2O_2}] = K[\mathrm{NO}]^2$.
+> Rate $= k_2K[\mathrm{NO}]^2[\mathrm{H_2}]$, which is of order $3$.
+! Adding the coefficients of the overall equation, which gives $4$.
+@ cadv241-9|Aldehydes and ketones
+Acetaldehyde is heated with excess formaldehyde and concentrated $\mathrm{NaOH}$ and gives P and Q. P does not reduce Tollens' reagent, and Q after acidification does. P with excess cyclohexanone and a little acid gives R. Find the number of $\mathrm{-CH_2-}$ groups plus the number of oxygen atoms in R.
+* 4 0
+= 18
+~ Three aldol steps and a crossed Cannizzaro reaction give pentaerythritol.
+> P is $\mathrm{C(CH_2OH)_4}$ and Q is sodium formate.
+> Two cyclohexanone molecules each form a cyclic ketal with two $\mathrm{CH_2OH}$ groups.
+> $\mathrm{CH_2}$: $4$ from P and $2\times5$ from the rings, $14$. Oxygen: $4$.
+> Total: $18$.
+! Counting the ketal carbon of each ring as a $\mathrm{CH_2}$ group.
+@ cadv241-10|Coordination compounds
+How many of these have the same total number of electrons as $\mathrm{Ni(CO)_4}$? $\mathrm{V(CO)_6}$, $\mathrm{Cr(CO)_5}$, $\mathrm{Cu(CO)_3}$, $\mathrm{Mn(CO)_5}$, $\mathrm{Fe(CO)_5}$, $[\mathrm{Co(CO)_3}]^{3-}$, $[\mathrm{Cr(CO)_4}]^{4-}$, $\mathrm{Ir(CO)_3}$
+(V $23$, Cr $24$, Mn $25$, Fe $26$, Co $27$, Ni $28$, Cu $29$, Ir $77$)
+* 4 0
+= 1
+~ Each $\mathrm{CO}$ has $14$ electrons.
+> $\mathrm{Ni(CO)_4}$: $28+56 = 84$.
+> $[\mathrm{Cr(CO)_4}]^{4-}$: $24+56+4 = 84$.
+> The others have $107$, $94$, $71$, $95$, $96$, $72$ and $119$.
+! Counting only valence electrons, which brings in $\mathrm{Fe(CO)_5}$.
+@ cadv241-11|Coordination compounds
+How many of these are diamagnetic? $[\mathrm{Mn(NH_3)_6}]^{3+}$, $[\mathrm{MnCl_6}]^{3-}$, $[\mathrm{FeF_6}]^{3-}$, $[\mathrm{CoF_6}]^{3-}$, $[\mathrm{Fe(NH_3)_6}]^{3+}$, $[\mathrm{Co(en)_3}]^{3+}$
+* 4 0
+= 1
+~ In an octahedral field only low-spin $d^6$ among these can have all electrons paired.
+> $\mathrm{Mn^{3+}}$ is $d^4$ and $\mathrm{Fe^{3+}}$ is $d^5$: always some unpaired electrons.
+> $[\mathrm{CoF_6}]^{3-}$ is high-spin $d^6$, with four unpaired.
+> $[\mathrm{Co(en)_3}]^{3+}$ is low-spin $d^6$, with none.
+! Counting both cobalt complexes.
+@ cadv241-12|Chemical bonding
+Match each molecule with the arrangement of electron pairs round xenon and the number of lone pairs.
+(P) $\mathrm{XeF_2}$, (Q) $\mathrm{XeF_4}$, (R) $\mathrm{XeO_3}$, (S) $\mathrm{XeO_3F_2}$
+(1) trigonal bipyramidal, two lone pairs; (2) tetrahedral, one lone pair; (3) octahedral, two lone pairs; (4) trigonal bipyramidal, no lone pair; (5) trigonal bipyramidal, three lone pairs
+* 3 -1
+- P–5, Q–2, R–3, S–1
+- P–5, Q–3, R–2, S–4
+- P–4, Q–3, R–2, S–1
+- P–4, Q–2, R–5, S–3
+= 2
+~ Xenon has $8$ valence electrons. A bond to F uses one and a double bond to O uses two.
+> $\mathrm{XeF_2}$: $2$ bonds and $3$ lone pairs. $\mathrm{XeF_4}$: $4$ bonds and $2$ lone pairs.
+> $\mathrm{XeO_3}$: $3$ oxygens and $1$ lone pair.
+> $\mathrm{XeO_3F_2}$: $5$ groups and no lone pair.
+! Counting a double bond as two directions.
