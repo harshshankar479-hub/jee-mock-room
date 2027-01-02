@@ -1,0 +1,808 @@
+# JEE Main 2013 · Offline paper
+@ p1300001-1|Current electricity
+A $120$ V supply feeds a $60$ W bulb through leads of resistance $6\ \Omega$. A $240$ W heater is then joined in parallel with the bulb. Both are rated at $120$ V. The voltage across the bulb falls by about:
+- $2.9$ V
+- $13.3$ V
+- $10.4$ V
+- zero
+= 3
+~ Find the resistances from the ratings, and then divide the voltage.
+> Bulb: $\dfrac{120^2}{60}=240\ \Omega$. Heater: $60\ \Omega$. In parallel: $48\ \Omega$.
+> Before: $120\times\dfrac{240}{246}=117.1$ V. After: $120\times\dfrac{48}{54}=106.7$ V.
+> Fall $\approx10.4$ V.
+! The bulb does not get the full 120 V even before the heater is joined.
+@ p1300001-2|Mechanical properties of fluids
+A uniform cylinder of length $L$, mass $M$ and cross-section $A$ hangs upright from a light spring of constant $k$. At equilibrium it is half under a liquid of density $\sigma$. The stretch of the spring is:
+- $\dfrac{Mg}k\left(1-\dfrac{\sigma LA}M\right)$
+- $\dfrac{Mg}k\left(1-\dfrac{\sigma LA}{2M}\right)$
+- $\dfrac{Mg}k\left(1+\dfrac{\sigma LA}M\right)$
+- $\dfrac{Mg}k$
+= 2
+~ Spring force plus buoyant force equals the weight.
+> Buoyant force $=\sigma\cdot\dfrac{LA}2\cdot g$.
+> $kx_0=Mg-\dfrac{\sigma LAg}2$.
+! Only half of the cylinder is in the liquid.
+@ p1300001-3|Electrostatics
+Equal charges $q$ are fixed at $x=-a$ and $x=a$. A charge $\dfrac q2$ at the origin is moved a small distance $y\ (y\ll a)$ along the $y$-axis. The net force on it is proportional to:
+- $-y$
+- $\dfrac1y$
+- $-\dfrac1y$
+- $y$
+= 4
+~ The $x$ parts cancel and the $y$ parts add.
+> $F=2\cdot\dfrac{q\cdot\frac q2}{4\pi\varepsilon_0(a^2+y^2)}\cdot\dfrac y{\sqrt{a^2+y^2}}$.
+> For $y\ll a$, $F\approx\dfrac{q^2}{4\pi\varepsilon_0a^3}y$.
+! The charges repel, so the force points away from the origin.
+@ p1300001-4|Wave optics
+Unpolarised light of intensity $I_0$ passes through polaroid A and then polaroid B, whose axis is at $45^\circ$ to that of A. The intensity that comes out is:
+- $\dfrac{I_0}2$
+- $\dfrac{I_0}4$
+- $\dfrac{I_0}8$
+- $I_0$
+= 2
+~ The first polaroid halves unpolarised light. After that, use Malus's law.
+> After A: $\dfrac{I_0}2$.
+> After B: $\dfrac{I_0}2\cos^245^\circ=\dfrac{I_0}4$.
+! Do not forget the half at the first polaroid.
+@ p1300001-5|Electromagnetic induction
+A metal rod of length $l$ is tied to a string of length $2l$. The other end of the string is fixed, and the whole turns at angular speed $\omega$ on a level table in a vertical field $B$. The e.m.f. between the ends of the rod is:
+- $\dfrac{3B\omega l^2}2$
+- $\dfrac{4B\omega l^2}2$
+- $\dfrac{5B\omega l^2}2$
+- $\dfrac{2B\omega l^2}2$
+= 3
+~ Add up $B\omega x\,dx$ along the rod only.
+> The rod goes from $x=2l$ to $x=3l$.
+> $\varepsilon=\displaystyle\int_{2l}^{3l}B\omega x\,dx=\dfrac{B\omega}2(9l^2-4l^2)=\dfrac{5B\omega l^2}2$.
+! The string is not a conductor, so it adds nothing.
+@ p1300001-6|Atoms and nuclei
+In a hydrogen-like atom an electron jumps from level $n$ to $n-1$, with $n\gg1$. The frequency of the radiation is proportional to:
+- $\dfrac1{n^2}$
+- $\dfrac1{n^{3/2}}$
+- $\dfrac1{n^3}$
+- $\dfrac1n$
+= 3
+~ $\nu\propto\dfrac1{(n-1)^2}-\dfrac1{n^2}$.
+> $=\dfrac{2n-1}{n^2(n-1)^2}$.
+> For large $n$ this is about $\dfrac{2n}{n^4}=\dfrac2{n^3}$.
+! The energy goes as $\dfrac1{n^2}$, but the gap between levels goes as $\dfrac1{n^3}$.
+@ p1300001-7|Mechanical properties of fluids
+A liquid drop evaporates at constant temperature using only the fall in its surface energy. With surface tension $T$, density $\rho$ and latent heat $L$, the least radius for which this is possible is:
+- $\dfrac T{2\rho L}$
+- $\dfrac T{\rho L}$
+- $\dfrac{2T}{\rho L}$
+- $\dfrac{\rho L}T$
+= 3
+~ Compare the surface energy set free with the heat needed when the radius falls by $dr$.
+> Energy set free: $T\cdot8\pi r\,dr$.
+> Heat needed: $4\pi r^2dr\,\rho L$.
+> Equal when $r=\dfrac{2T}{\rho L}$.
+! The change of $4\pi r^2$ is $8\pi r\,dr$.
+@ p1300001-8|Units and dimensions
+With A for current, the dimensions of $\varepsilon_0$ are:
+- $[\mathrm{M^{-1}L^{-3}T^4A^2}]$
+- $[\mathrm{M^{-1}L^2T^{-1}A^{-2}}]$
+- $[\mathrm{M^{-1}L^2T^{-1}A}]$
+- $[\mathrm{M^{-1}L^{-3}T^2A}]$
+= 1
+~ Use $\varepsilon_0=\dfrac{q^2}{4\pi Fr^2}$.
+> $\dfrac{\mathrm{A^2T^2}}{\mathrm{MLT^{-2}\cdot L^2}}=\mathrm{M^{-1}L^{-3}T^4A^2}$.
+! Charge is $\mathrm{AT}$, so its square gives $\mathrm{T^2}$ too.
+@ p1300001-9|Waves and sound
+A steel sonometer wire $1.5$ m long is under a tension that stretches it by $1\%$. Its density is $7.7\times10^3$ kg/m³ and Young's modulus is $2.2\times10^{11}$ N/m². Its fundamental frequency is about:
+- $178.2$ Hz
+- $200.5$ Hz
+- $770$ Hz
+- $188.5$ Hz
+= 1
+~ $v=\sqrt{\dfrac{\text{stress}}\rho}$ and $f=\dfrac v{2L}$.
+> Stress $=2.2\times10^{11}\times0.01=2.2\times10^9$ N/m².
+> $v=\sqrt{\dfrac{2.2\times10^9}{7.7\times10^3}}=534.5$ m/s.
+> $f=\dfrac{534.5}3=178.2$ Hz.
+! The thickness of the wire is not needed.
+@ p1300001-10|Current electricity
+I: The higher the range of an ammeter, the greater its resistance. II: To raise the range of an ammeter, an extra shunt is joined across it.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ A shunt is a small resistance in parallel.
+> An extra parallel path lowers the total resistance.
+> So a higher range means a smaller resistance. I is false and II is true.
+! For a voltmeter it is the other way: a higher range needs more resistance.
+@ p1300001-11|Gravitation
+The least energy needed to launch a satellite of mass $m$ from the surface of a planet of mass $M$ and radius $R$ into a circular orbit at height $2R$ is:
+- $\dfrac{2GmM}{3R}$
+- $\dfrac{GmM}{2R}$
+- $\dfrac{GmM}{3R}$
+- $\dfrac{5GmM}{6R}$
+= 4
+~ Subtract the energy on the surface from the energy in orbit.
+> The orbit has radius $3R$, so its energy is $-\dfrac{GmM}{6R}$.
+> On the surface the energy is $-\dfrac{GmM}R$.
+> The difference is $\dfrac{5GmM}{6R}$.
+! The orbit radius is $R+2R$, not $2R$.
+@ p1300001-12|Motion in a plane
+A projectile starts with velocity $(\hat i+2\hat j)$ m/s, with $\hat i$ along the ground and $\hat j$ upward. With $g=10$ m/s², its path is:
+- $y=x-5x^2$
+- $y=2x-5x^2$
+- $4y=2x-5x^2$
+- $4y=2x-25x^2$
+= 2
+~ Remove the time from $x$ and $y$.
+> $x=t$ and $y=2t-5t^2$.
+> $y=2x-5x^2$.
+! Here the horizontal speed is 1, so $t=x$.
+@ p1300001-13|Capacitors
+Capacitors $C_1$ and $C_2$ are charged to $120$ V and $200$ V. When they are joined together, the potential of each can become zero. Then:
+- $3C_1=5C_2$
+- $3C_1+5C_2=0$
+- $9C_1=4C_2$
+- $5C_1=3C_2$
+= 1
+~ The potential becomes zero only if equal and opposite charges meet.
+> $120C_1=200C_2$.
+> $3C_1=5C_2$.
+! Plates of opposite sign are joined together here.
+@ p1300001-14|Rotational motion
+A hoop of radius $r$ spinning at $\omega_0$ is put on a rough level floor with its centre at rest. When it stops slipping, its centre moves at:
+- $\dfrac{r\omega_0}3$
+- $\dfrac{r\omega_0}2$
+- $r\omega_0$
+- $\dfrac{r\omega_0}4$
+= 2
+~ Friction has no torque about a point on the floor, so angular momentum about it is conserved.
+> $mr^2\omega_0=mvr+mr^2\cdot\dfrac vr=2mvr$.
+> $v=\dfrac{r\omega_0}2$.
+! For a hoop $I=mr^2$. A disc gives $\dfrac{r\omega_0}3$.
+@ p1300001-15|Oscillations
+An ideal gas is held in an upright cylinder by a free piston of mass $M$ and area $A$. At equilibrium its volume is $V_0$ and its pressure is $P_0$. The piston is pushed slightly and let go, and no heat is exchanged. Its frequency is:
+- $\dfrac1{2\pi}\dfrac{A\gamma P_0}{V_0M}$
+- $\dfrac1{2\pi}\dfrac{V_0MP_0}{A^2\gamma}$
+- $\dfrac1{2\pi}\sqrt{\dfrac{A^2\gamma P_0}{MV_0}}$
+- $\dfrac1{2\pi}\sqrt{\dfrac{MV_0}{A\gamma P_0}}$
+= 3
+~ For an adiabatic change $dP=-\dfrac{\gamma P_0}{V_0}dV$.
+> With $dV=Ax$, the force is $-\dfrac{\gamma P_0A^2}{V_0}x$.
+> $\omega^2=\dfrac{\gamma P_0A^2}{MV_0}$.
+! The area comes in twice: once for the volume and once for the force.
+@ p1300001-16|Electrostatics
+A charge $Q$ is spread evenly on a rod $AB$ of length $L$. $O$ is on the line of the rod, at distance $L$ from the near end $A$. The potential at $O$ is:
+- $\dfrac{3Q}{4\pi\varepsilon_0L}$
+- $\dfrac Q{4\pi\varepsilon_0L\ln2}$
+- $\dfrac{Q\ln2}{4\pi\varepsilon_0L}$
+- $\dfrac Q{8\pi\varepsilon_0L}$
+= 3
+~ Add the potentials of small pieces at distances from $L$ to $2L$.
+> $V=\displaystyle\int_L^{2L}\dfrac1{4\pi\varepsilon_0}\cdot\dfrac{Q\,dx}{Lx}$.
+> $V=\dfrac{Q\ln2}{4\pi\varepsilon_0L}$.
+! The far end is at $2L$ from $O$.
+@ p1300001-17|Electromagnetic induction
+A loop of radius $0.3$ cm is parallel to a loop of radius $20$ cm, on the same axis, with centres $15$ cm apart. A current of $2.0$ A flows in the small loop. The flux through the big loop is about:
+- $6\times10^{-11}$ Wb
+- $3.3\times10^{-11}$ Wb
+- $6.6\times10^{-9}$ Wb
+- $9.1\times10^{-11}$ Wb
+= 4
+~ The mutual inductance is the same both ways, so put the current in the big loop.
+> Field of the big loop at the small one: $B=\dfrac{\mu_0IR^2}{2(R^2+d^2)^{3/2}}$.
+> $=\dfrac{4\pi\times10^{-7}\times2\times0.04}{2\times(0.25)^3}=3.2\times10^{-6}$ T.
+> $\Phi=B\pi(0.003)^2\approx9.1\times10^{-11}$ Wb.
+! The field of the small loop is not uniform over the big one, so working directly is hard.
+@ p1300001-18|Conservation of momentum
+I: A point mass $m$ moving at speed $v$ hits a mass $M$ at rest. The greatest possible energy loss is $f\left(\dfrac12mv^2\right)$ with $f=\dfrac m{M+m}$. II: The energy loss is greatest when the two stick together.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ The greatest loss is in a perfectly inelastic collision, so II is true.
+> Energy left $=\dfrac{(mv)^2}{2(m+M)}=\dfrac m{m+M}\cdot\dfrac12mv^2$.
+> The part lost is $\dfrac M{m+M}$, so I is false.
+! $\dfrac m{m+M}$ is the part that is left, not the part lost.
+@ p1300001-19|Oscillations
+The amplitude of a damped oscillator falls to $0.9$ of its starting value in $5$ s. After another $10$ s it is $\alpha$ times the starting value. Then $\alpha$ is:
+- $0.81$
+- $0.729$
+- $0.6$
+- $0.7$
+= 2
+~ The amplitude falls by the same factor in equal times.
+> The total time is 15 s, which is three steps of 5 s.
+> $\alpha=0.9^3=0.729$.
+! "Another 10 s" means 15 s in all.
+@ p1300001-20|Ray optics
+A plano-convex lens has diameter $6$ cm and is $3$ mm thick at the centre. Light travels in it at $2\times10^8$ m/s. Its focal length is:
+- $20$ cm
+- $30$ cm
+- $10$ cm
+- $15$ cm
+= 2
+~ Find the radius of curvature from the shape.
+> $R\approx\dfrac{(3)^2}{2\times0.3}=15$ cm.
+> $n=\dfrac{3\times10^8}{2\times10^8}=1.5$.
+> $f=\dfrac R{n-1}=30$ cm.
+! Use half the diameter in the formula.
+@ p1300001-21|Electromagnetic waves
+The peak magnetic field of an electromagnetic wave in vacuum is $20$ nT. Its peak electric field is:
+- $6$ V/m
+- $9$ V/m
+- $12$ V/m
+- $3$ V/m
+= 1
+~ $E_0=cB_0$.
+> $3\times10^8\times20\times10^{-9}=6$ V/m.
+! Nano is $10^{-9}$.
+@ p1300001-22|Magnetism and matter
+Two short magnets, each $1$ cm long, with moments $1.20$ and $1.00$ A m², lie parallel on a table with their N poles towards the south. They share the same magnetic equator and are $20.0$ cm apart. The Earth's horizontal field is $3.6\times10^{-5}$ T. The horizontal field midway between them is about:
+- $2.56\times10^{-4}$ T
+- $3.50\times10^{-4}$ T
+- $5.80\times10^{-4}$ T
+- $3.6\times10^{-5}$ T
+= 1
+~ On its equator a short magnet gives $\dfrac{\mu_0}{4\pi}\dfrac m{r^3}$, opposite to its moment.
+> The moments point south, so both fields point north, like the Earth's.
+> Magnets: $10^{-7}\times\dfrac{1.20+1.00}{(0.1)^3}=2.2\times10^{-4}$ T.
+> Total $=2.2\times10^{-4}+0.36\times10^{-4}=2.56\times10^{-4}$ T.
+! The midpoint is 10 cm from each magnet.
+@ c1300001-1|Alcohols, phenols and ethers
+An alcohol is treated with Lucas reagent to find its type. Which alcohol reacts fastest, and how?
+- Tertiary, by $\mathrm{S_N1}$
+- Secondary, by $\mathrm{S_N2}$
+- Tertiary, by $\mathrm{S_N2}$
+- Secondary, by $\mathrm{S_N1}$
+= 1
+~ Lucas reagent ($\mathrm{ZnCl_2}$ and concentrated HCl) works through a carbocation.
+> A tertiary carbocation is the most stable, so it forms fastest.
+> A reaction through a carbocation is $\mathrm{S_N1}$.
+! Crowding at a tertiary carbon blocks $\mathrm{S_N2}$.
+@ c1300001-2|Periodic properties
+The first ionisation potential of Na is $5.1$ eV. The electron gain enthalpy of $\mathrm{Na^+}$ is:
+- $-5.1$ eV
+- $-10.2$ eV
+- $+2.55$ eV
+- $-2.55$ eV
+= 1
+~ $\mathrm{Na^++e^-\to Na}$ is the reverse of ionisation.
+> Reversing a process changes the sign only: $-5.1$ eV.
+! The size does not change.
+@ c1300001-3|Chemical bonding
+Which is the order of increasing stability?
+- $\mathrm{Li_2<Li_2^-<Li_2^+}$
+- $\mathrm{Li_2^-<Li_2^+<Li_2}$
+- $\mathrm{Li_2<Li_2^+<Li_2^-}$
+- $\mathrm{Li_2^+<Li_2^-<Li_2}$
+= 2
+~ Compare bond orders first, and then count antibonding electrons.
+> Bond orders: $\mathrm{Li_2}$ 1, $\mathrm{Li_2^+}$ and $\mathrm{Li_2^-}$ both $\dfrac12$.
+> $\mathrm{Li_2^-}$ has more antibonding electrons, so it is the least stable.
+! Equal bond orders do not mean equal stability.
+@ c1300001-4|Mole concept
+$750$ mL of $0.5$ M HCl is mixed with $250$ mL of $2$ M HCl. The molarity of the mixture is:
+- $1.00$ M
+- $1.75$ M
+- $0.975$ M
+- $0.875$ M
+= 4
+~ Add the moles and divide by the total volume.
+> $0.375+0.5=0.875$ mol in 1 L.
+! The plain average of the molarities is wrong, because the volumes differ.
+@ c1300001-5|d- and f-block elements
+Which has the highest $E^\circ(\mathrm{M^{3+}/M^{2+}})$?
+- Mn ($Z=25$)
+- Fe ($Z=26$)
+- Co ($Z=27$)
+- Cr ($Z=24$)
+= 3
+~ A high value means that $\mathrm{M^{3+}}$ takes an electron very easily.
+> Values in volts: Cr $-0.41$, Fe $+0.77$, Mn $+1.57$, Co $+1.97$.
+! Mn looks likely because $\mathrm{Mn^{2+}}$ is $d^5$, but Co is higher still.
+@ c1300001-6|Haloalkanes and haloarenes
+$(-)$-1-chloro-1-phenylethane in toluene slowly loses its optical activity when a little $\mathrm{SbCl_5}$ is added. This happens through a:
+- carbene
+- carbocation
+- free radical
+- carbanion
+= 2
+~ $\mathrm{SbCl_5}$ is a strong Lewis acid.
+> It pulls off $\mathrm{Cl^-}$ and leaves the benzylic cation $\mathrm{C_6H_5\overset{+}{C}HCH_3}$.
+> The cation is flat, so $\mathrm{Cl^-}$ returns from either side and gives a racemic mixture.
+! A flat intermediate is what destroys the optical activity.
+@ c1300001-7|Equilibrium
+How many litres of water must be added to $1$ L of HCl solution of pH 1 to make its pH 2?
+- $0.9$ L
+- $2.0$ L
+- $9.0$ L
+- $0.1$ L
+= 3
+~ One unit of pH is a factor of 10 in $[\mathrm{H^+}]$.
+> The volume must become 10 L.
+> Water added $=10-1=9$ L.
+! 10 L is the final volume, not the water added.
+@ c1300001-8|d- and f-block elements
+Which order is not correct for the property given?
+- $\mathrm{Ni^{2+}<Co^{2+}<Fe^{2+}<Mn^{2+}}$: ionic size
+- $\mathrm{Co^{3+}<Fe^{3+}<Cr^{3+}<Sc^{3+}}$: stability in water
+- $\mathrm{Sc<Ti<Cr<Mn}$: number of oxidation states
+- $\mathrm{V^{2+}<Cr^{2+}<Mn^{2+}<Fe^{2+}}$: paramagnetism
+= 4
+~ Count the unpaired electrons.
+> $\mathrm{V^{2+}}$ 3, $\mathrm{Cr^{2+}}$ 4, $\mathrm{Mn^{2+}}$ 5, $\mathrm{Fe^{2+}}$ 4.
+> $\mathrm{Mn^{2+}}$ has the most, so $\mathrm{Fe^{2+}}$ cannot be last.
+! After $d^5$ the electrons start to pair up.
+@ c1300001-9|States of matter
+A metal oxide has the formula $\mathrm{M_{0.98}O}$, with M present as $\mathrm{M^{2+}}$ and $\mathrm{M^{3+}}$. The percentage of the metal present as $\mathrm{M^{3+}}$ is:
+- $4.08\%$
+- $6.05\%$
+- $5.08\%$
+- $7.01\%$
+= 1
+~ The positive charges must add up to 2.
+> If $x$ is $\mathrm{M^{3+}}$: $3x+2(0.98-x)=2$, so $x=0.04$.
+> $\dfrac{0.04}{0.98}\times100=4.08\%$.
+! Divide by $0.98$, not by 1.
+@ c1300001-10|Amines
+A compound of molar mass $180$ reacts with $\mathrm{CH_3COCl}$ to give one of molar mass $390$. All its amino groups are acylated. The number of amino groups is:
+- $5$
+- $4$
+- $6$
+- $2$
+= 1
+~ Each $\mathrm{NH_2}$ becomes $\mathrm{NHCOCH_3}$.
+> One H (1) is replaced by $\mathrm{COCH_3}$ (43), which adds 42.
+> $\dfrac{390-180}{42}=5$.
+! Use 42, not 43, because a hydrogen is lost.
+@ c1300001-11|Electrochemistry
+$E^\circ$ values: $\mathrm{Cr^{3+}/Cr}$ $-0.74$ V, $\mathrm{MnO_4^-/Mn^{2+}}$ $1.51$ V, $\mathrm{Cr_2O_7^{2-}/Cr^{3+}}$ $1.33$ V, $\mathrm{Cl_2/Cl^-}$ $1.36$ V. The strongest oxidising agent here is:
+- $\mathrm{Cr^{3+}}$
+- $\mathrm{Mn^{2+}}$
+- $\mathrm{MnO_4^-}$
+- $\mathrm{Cl^-}$
+= 3
+~ The strongest oxidising agent is the oxidised form with the highest reduction potential.
+> $1.51$ V is the highest, and its oxidised form is $\mathrm{MnO_4^-}$.
+! $\mathrm{Mn^{2+}}$ is the reduced form of the same couple.
+@ c1300001-12|Chemical kinetics
+The rate of a reaction doubles when the temperature goes from $300$ K to $310$ K. Its activation energy is: ($R=8.314$ J K⁻¹ mol⁻¹, $\log2=0.301$)
+- $48.6$ kJ/mol
+- $58.5$ kJ/mol
+- $60.5$ kJ/mol
+- $53.6$ kJ/mol
+= 4
+~ $\log\dfrac{k_2}{k_1}=\dfrac{E_a}{2.303R}\cdot\dfrac{T_2-T_1}{T_1T_2}$.
+> $E_a=\dfrac{2.303\times8.314\times0.301\times300\times310}{10}$.
+> $=53.6\times10^3$ J/mol.
+! Use kelvin temperatures in the product $T_1T_2$.
+@ c1300001-13|Biomolecules
+How many ATP molecules are used by plants to make one molecule of glucose in photosynthesis (the Calvin cycle)?
+- $10$
+- $8$
+- $6$
+- $18$
+= 4
+~ The Calvin cycle uses 3 ATP for each $\mathrm{CO_2}$.
+> Glucose needs 6 $\mathrm{CO_2}$.
+> $6\times3=18$ ATP.
+! It also uses 12 NADPH, which is a separate count.
+@ c1300001-14|Coordination compounds
+Which complex shows no optical isomerism?
+- $[\mathrm{Co(en)_2Cl_2}]^+$
+- $[\mathrm{Co(NH_3)_3Cl_3}]$
+- $[\mathrm{Co(en)(NH_3)_2Cl_2}]^+$
+- $[\mathrm{Co(en)_3}]^{3+}$
+= 2
+~ Look for a plane of symmetry in every geometric form.
+> $[\mathrm{Co(NH_3)_3Cl_3}]$ has fac and mer forms, and both have a mirror plane.
+> The others each have at least one form with no mirror plane.
+! The cis forms of complexes with en are the ones that are usually chiral.
+@ c1300001-15|Chemical thermodynamics
+$0.04$ mol of an ideal gas expands reversibly from $50.0$ mL to $375$ mL at a constant $37.0^\circ$C and absorbs $208$ J of heat. Then:
+- $q=-208$ J, $w=-208$ J
+- $q=-208$ J, $w=+208$ J
+- $q=+208$ J, $w=+208$ J
+- $q=+208$ J, $w=-208$ J
+= 4
+~ At constant temperature $\Delta U=0$ for an ideal gas.
+> Heat absorbed: $q=+208$ J.
+> $w=-q=-208$ J.
+! In chemistry, work done by the gas is negative.
+@ c1300001-16|Organic analysis
+A hydrocarbon gives $0.72$ g of water and $3.08$ g of $\mathrm{CO_2}$ when burnt. Its empirical formula is:
+- $\mathrm{C_3H_4}$
+- $\mathrm{C_6H_5}$
+- $\mathrm{C_7H_8}$
+- $\mathrm{C_2H_4}$
+= 3
+~ All carbon goes to $\mathrm{CO_2}$ and all hydrogen to water.
+> C: $\dfrac{3.08}{44}=0.07$ mol. H: $2\times\dfrac{0.72}{18}=0.08$ mol.
+> The ratio is $7:8$.
+! Each water molecule holds 2 hydrogen atoms.
+@ c1300001-17|Periodic properties
+The order of increasing first ionisation enthalpy is:
+- $\mathrm{S<Se<Ca<Ba<Ar}$
+- $\mathrm{Ba<Ca<Se<S<Ar}$
+- $\mathrm{Ca<Ba<S<Se<Ar}$
+- $\mathrm{Ca<S<Ba<Se<Ar}$
+= 2
+~ Ionisation enthalpy falls down a group and rises across a period.
+> Group 2 metals are lowest, with Ba below Ca.
+> Then Se below S, and the noble gas Ar is highest.
+! The bigger atom in a group always loses its electron more easily.
+@ c1300001-18|States of matter
+For a gas, the ratio of the most probable speed, the average speed and the rms speed is:
+- $1.128:1.225:1$
+- $1:1.128:1.225$
+- $1:1.125:1.128$
+- $1.225:1.128:1$
+= 2
+~ The speeds are $\sqrt{\dfrac{2RT}M}$, $\sqrt{\dfrac{8RT}{\pi M}}$ and $\sqrt{\dfrac{3RT}M}$.
+> Divide by the first: $1:\sqrt{\dfrac4\pi}:\sqrt{\dfrac32}$.
+> $=1:1.128:1.225$.
+! The most probable speed is the smallest of the three.
+@ c1300001-19|Redox reactions
+For $x\mathrm{MnO_4^-}+y\mathrm{C_2O_4^{2-}}+z\mathrm{H^+}\to x\mathrm{Mn^{2+}}+2y\mathrm{CO_2}+\dfrac z2\mathrm{H_2O}$, the values of $x,y,z$ are:
+- $2,5,8$
+- $2,5,16$
+- $5,2,8$
+- $5,2,16$
+= 2
+~ Balance the electrons: Mn gains 5 and each oxalate loses 2.
+> So $x=2$ and $y=5$.
+> Charge: $-2-10+z=+4$, so $z=16$.
+! Check the oxygen: $8+20=20+8$.
+@ c1300001-20|States of matter
+Which is a network covalent crystal in the solid state?
+- Silicon
+- Sulphur
+- Phosphorus
+- Iodine
+= 1
+~ In a network solid, covalent bonds run through the whole crystal.
+> Silicon has a diamond-like structure.
+> Sulphur ($\mathrm{S_8}$), white phosphorus ($\mathrm{P_4}$) and iodine ($\mathrm{I_2}$) are molecular solids.
+! Molecular solids also have covalent bonds, but only inside each molecule.
+@ c1300001-21|Atomic structure
+With $E=-2.178\times10^{-18}\dfrac{Z^2}{n^2}$ J, the wavelength of light needed to lift the electron of hydrogen from $n=1$ to $n=2$ is closest to: ($h=6.62\times10^{-34}$ J s, $c=3.0\times10^8$ m/s)
+- $2.816\times10^{-7}$ m
+- $6.500\times10^{-7}$ m
+- $8.500\times10^{-7}$ m
+- $1.214\times10^{-7}$ m
+= 4
+~ $\Delta E=\dfrac{hc}\lambda$.
+> $\Delta E=2.178\times10^{-18}\times\dfrac34=1.634\times10^{-18}$ J.
+> $\lambda=\dfrac{6.62\times10^{-34}\times3\times10^8}{1.634\times10^{-18}}\approx1.216\times10^{-7}$ m, closest to $1.214\times10^{-7}$ m.
+! This is a Lyman line, so the answer must be in the ultraviolet.
+@ c1300001-22|Amines
+A reacts with $\mathrm{NH_3}$ to give B. Heating B gives C, and C with $\mathrm{Br_2}$ and KOH gives $\mathrm{CH_3CH_2NH_2}$. A is:
+- $\mathrm{CH_3CH_2CH_2COOH}$
+- $\mathrm{(CH_3)_2CHCOOH}$
+- $\mathrm{CH_3CH_2COOH}$
+- $\mathrm{CH_3COOH}$
+= 3
+~ Work back from the amine. The last step removes one carbon from an amide.
+> C is $\mathrm{CH_3CH_2CONH_2}$.
+> B is the ammonium salt $\mathrm{CH_3CH_2COONH_4}$, so A is propanoic acid.
+! The amine has 2 carbons, so the acid has 3.
+@ m1300001-1|Circles
+A circle passes through $(1,-2)$ and touches the $x$-axis at $(3,0)$. It also passes through:
+- $(2,-5)$
+- $(5,-2)$
+- $(-2,5)$
+- $(-5,2)$
+= 2
+~ The centre is straight above or below the point of contact: $(3,k)$ with radius $|k|$.
+> $(1-3)^2+(-2-k)^2=k^2$ gives $8+4k=0$, so $k=-2$.
+> $(x-3)^2+(y+2)^2=4$, and $(5,-2)$ fits.
+! $k$ is negative because the circle is below the axis.
+@ m1300001-2|Trigonometry
+$ABCD$ is a trapezium with $AB\parallel CD$ and $BC\perp CD$. If $\angle ADB=\theta$, $BC=p$ and $CD=q$, then $AB$ equals:
+- $\dfrac{p^2+q^2\cos\theta}{p\cos\theta+q\sin\theta}$
+- $\dfrac{p^2+q^2}{p^2\cos\theta+q^2\sin\theta}$
+- $\dfrac{(p^2+q^2)\sin\theta}{(p\cos\theta+q\sin\theta)^2}$
+- $\dfrac{(p^2+q^2)\sin\theta}{p\cos\theta+q\sin\theta}$
+= 4
+~ Use the sine rule in triangle $ABD$.
+> $BD=\sqrt{p^2+q^2}$. Let $\angle ABD=\angle BDC=\alpha$, with $\tan\alpha=\dfrac pq$.
+> $\dfrac{AB}{\sin\theta}=\dfrac{BD}{\sin(\theta+\alpha)}$.
+> $\sin(\theta+\alpha)=\dfrac{q\sin\theta+p\cos\theta}{\sqrt{p^2+q^2}}$, which gives the result.
+! The angle at $A$ is $180^\circ-(\theta+\alpha)$, with the same sine.
+@ m1300001-3|Coordinate geometry
+A ray along $x+\sqrt3y=\sqrt3$ is reflected at the $x$-axis. The reflected ray is along:
+- $\sqrt3y=x-\sqrt3$
+- $y=\sqrt3x-\sqrt3$
+- $\sqrt3y=x-1$
+- $y=x+\sqrt3$
+= 1
+~ Reflection in the $x$-axis changes $y$ to $-y$.
+> $x-\sqrt3y=\sqrt3$.
+> So $\sqrt3y=x-\sqrt3$.
+! Both rays must pass through the same point $(\sqrt3,0)$.
+@ m1300001-4|Statistics
+A teacher adds $10$ grace marks to every student's score. Which measure does not change?
+- Median
+- Mode
+- Variance
+- Mean
+= 3
+~ Adding the same number to all data shifts them without spreading them.
+> Mean, median and mode all rise by 10.
+> The variance depends only on distances from the mean, so it stays the same.
+! Multiplying the scores would change the variance.
+@ m1300001-5|Inverse trigonometric functions
+$x,y,z$ are in A.P., and $\tan^{-1}x,\tan^{-1}y,\tan^{-1}z$ are also in A.P. Then:
+- $2x=3y=6z$
+- $6x=3y=2z$
+- $6x=4y=3z$
+- $x=y=z$
+= 4
+~ Take tan of $2\tan^{-1}y=\tan^{-1}x+\tan^{-1}z$.
+> $\dfrac{2y}{1-y^2}=\dfrac{x+z}{1-xz}=\dfrac{2y}{1-xz}$.
+> So $y=0$ or $y^2=xz$. With $2y=x+z$, the second gives $x=y=z$.
+> If $y=0$, then $z=-x$, which matches none of the other choices unless all are 0.
+! Numbers in both A.P. and G.P. are all equal.
+@ m1300001-6|Indefinite integration
+$\displaystyle\int f(x)\,dx=\psi(x)$. Then $\displaystyle\int x^5f(x^3)\,dx$ equals:
+- $\dfrac13x^3\psi(x^3)-\displaystyle\int x^2\psi(x^3)\,dx+C$
+- $\dfrac13x^3\psi(x^3)-3\displaystyle\int x^3\psi(x^3)\,dx+C$
+- $\dfrac13x^3\psi(x^3)-\displaystyle\int x^3\psi(x^3)\,dx+C$
+- $\dfrac13\left[x^3\psi(x^3)-\displaystyle\int x^2\psi(x^3)\,dx\right]+C$
+= 1
+~ Put $t=x^3$ and integrate by parts.
+> The integral is $\dfrac13\displaystyle\int tf(t)\,dt=\dfrac13\left[t\psi(t)-\int\psi(t)\,dt\right]$.
+> $dt=3x^2dx$ gives $\dfrac13x^3\psi(x^3)-\displaystyle\int x^2\psi(x^3)\,dx$.
+! The 3 from $dt$ cancels the $\dfrac13$ in the second term.
+@ m1300001-7|Conic sections
+The circle with centre $(0,3)$ that passes through the foci of $\dfrac{x^2}{16}+\dfrac{y^2}9=1$ is:
+- $x^2+y^2-6y+7=0$
+- $x^2+y^2-6y-5=0$
+- $x^2+y^2-6y+5=0$
+- $x^2+y^2-6y-7=0$
+= 4
+~ The foci are $(\pm\sqrt{16-9},0)=(\pm\sqrt7,0)$.
+> $r^2=7+9=16$.
+> $x^2+(y-3)^2=16$ gives $x^2+y^2-6y-7=0$.
+! For an ellipse $c^2=a^2-b^2$.
+@ m1300001-8|Coordinate geometry
+The midpoints of the sides of a triangle are $(0,1)$, $(1,1)$ and $(1,0)$. The $x$-coordinate of its incentre is:
+- $2-\sqrt2$
+- $1+\sqrt2$
+- $1-\sqrt2$
+- $2+\sqrt2$
+= 1
+~ Find the corners from the midpoints.
+> They are $(0,0)$, $(2,0)$ and $(0,2)$: a right triangle.
+> Inradius $=\dfrac{2+2-2\sqrt2}2=2-\sqrt2$, and the incentre is $(r,r)$.
+! The incentre must be inside the triangle, which rules out the larger values.
+@ m1300001-9|Application of derivatives
+Tangents to $y=\displaystyle\int_0^x|t|\,dt$ that are parallel to $y=2x$ cut the $x$-axis at:
+- $\pm2$
+- $\pm3$
+- $\pm4$
+- $\pm1$
+= 4
+~ $\dfrac{dy}{dx}=|x|$, so $|x|=2$.
+> At $x=2$, $y=2$. The tangent $y-2=2(x-2)$ cuts the axis at $x=1$.
+> At $x=-2$, $y=-2$. By symmetry the cut is at $x=-1$.
+! For negative $x$ the integral is negative.
+@ m1300001-10|Sequences and series
+The sum of the first 20 terms of $0.7,\ 0.77,\ 0.777,\dots$ is:
+- $\dfrac79(99-10^{-20})$
+- $\dfrac7{81}(179+10^{-20})$
+- $\dfrac79(99+10^{-20})$
+- $\dfrac7{81}(179-10^{-20})$
+= 2
+~ The $k$th term is $\dfrac79(1-10^{-k})$.
+> Sum $=\dfrac79\left[20-\dfrac19(1-10^{-20})\right]$.
+> $=\dfrac7{81}(180-1+10^{-20})=\dfrac7{81}(179+10^{-20})$.
+! Two minus signs make the last term positive.
+@ m1300001-11|Logic
+I: $(p\wedge\sim q)\wedge(\sim p\wedge q)$ is a fallacy. II: $(p\to q)\leftrightarrow(\sim q\to\sim p)$ is a tautology.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A statement and its contrapositive always have the same truth value.
+> I needs $p$ to be both true and false, so it is always false: a fallacy.
+> II joins a statement to its contrapositive, so it is always true.
+! II is not the reason for I. They are separate facts.
+@ m1300001-12|Area under curves
+The area in the first quadrant bounded by $y=\sqrt x$, $2y-x+3=0$ and the $x$-axis is:
+- $36$
+- $18$
+- $\dfrac{27}4$
+- $9$
+= 4
+~ Integrate along $y$: the line is $x=2y+3$ and the curve is $x=y^2$.
+> They meet where $y^2=2y+3$, so $y=3$.
+> Area $=\displaystyle\int_0^3(2y+3-y^2)dy=9+9-9=9$.
+! Integrating along $x$ needs two parts, because the line starts at $x=3$.
+@ m1300001-13|Trigonometry
+$\dfrac{\tan A}{1-\cot A}+\dfrac{\cot A}{1-\tan A}$ equals:
+- $\sec A\,\mathrm{cosec}A+1$
+- $\tan A+\cot A$
+- $\sec A+\mathrm{cosec}A$
+- $\sin A\cos A+1$
+= 1
+~ Put $t=\tan A$.
+> $\dfrac{t^2}{t-1}-\dfrac1{t(t-1)}=\dfrac{t^3-1}{t(t-1)}=t+1+\dfrac1t$.
+> $\tan A+\cot A=\sec A\,\mathrm{cosec}A$, so the value is $\sec A\,\mathrm{cosec}A+1$.
+! $1-t=-(t-1)$. Keep this sign.
+@ m1300001-14|Application of derivatives
+The real number $k$ for which $2x^3+3x+k=0$ has two distinct real roots in $[0,1]$:
+- lies between $2$ and $3$
+- lies between $-1$ and $0$
+- does not exist
+- lies between $1$ and $2$
+= 3
+~ Look at the derivative.
+> $f'(x)=6x^2+3>0$, so $f$ always increases.
+> An increasing function is zero at most once, so there is no such $k$.
+! Two roots would need $f'=0$ somewhere between them, by Rolle's theorem.
+@ m1300001-15|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{(1-\cos2x)(3+\cos x)}{x\tan4x}$ is:
+- $\dfrac12$
+- $1$
+- $2$
+- $-\dfrac14$
+= 3
+~ $1-\cos2x=2\sin^2x$.
+> $\dfrac{2\sin^2x}{x\tan4x}\to\dfrac{2x^2}{4x^2}=\dfrac12$.
+> $3+\cos x\to4$, so the limit is $2$.
+! $\tan4x\approx4x$, not $x$.
+@ m1300001-16|Permutations and combinations
+$T_n$ is the number of triangles that can be made from the vertices of a regular polygon of $n$ sides. If $T_{n+1}-T_n=10$, then $n$ is:
+- $5$
+- $10$
+- $8$
+- $7$
+= 1
+~ $T_n={}^nC_3$, and ${}^{n+1}C_3-{}^nC_3={}^nC_2$.
+> $\dfrac{n(n-1)}2=10$.
+> $n=5$.
+! No three vertices of the polygon are in a line, so every choice counts.
+@ m1300001-17|Definite integration
+A firm makes $2000$ items. With $x$ more workers, production changes at the rate $\dfrac{dP}{dx}=100-12\sqrt x$. With $25$ more workers the production is:
+- $3000$
+- $3500$
+- $4500$
+- $2500$
+= 2
+~ Integrate the rate from 0 to 25.
+> $\displaystyle\int_0^{25}(100-12\sqrt x)dx=2500-8(125)=1500$.
+> $P=2000+1500=3500$.
+! Add the 2000 items already made.
+@ m1300001-18|Definite integration
+I: $\displaystyle\int_{\pi/6}^{\pi/3}\dfrac{dx}{1+\sqrt{\tan x}}=\dfrac\pi6$. II: $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 2
+~ II is a standard property. Use it on I.
+> $x\to\dfrac\pi2-x$ changes tan to cot. Adding gives $2I=\displaystyle\int_{\pi/6}^{\pi/3}dx=\dfrac\pi6$.
+> $I=\dfrac\pi{12}$, so statement I is false.
+! $\dfrac\pi6$ is $2I$, not $I$.
+@ m1300001-19|Matrices and determinants
+$P=\begin{bmatrix}1&\alpha&3\\1&3&3\\2&4&4\end{bmatrix}$ is the adjoint of a $3\times3$ matrix $A$ with $|A|=4$. Then $\alpha$ is:
+- $11$
+- $5$
+- $0$
+- $4$
+= 1
+~ $|\mathrm{adj}\,A|=|A|^2=16$ for order 3.
+> $|P|=1(12-12)-\alpha(4-6)+3(4-6)=2\alpha-6$.
+> $2\alpha-6=16$, so $\alpha=11$.
+! The power is $n-1=2$.
+@ m1300001-20|Matrices and determinants
+For how many values of $k$ does $(k+1)x+8y=4k$, $kx+(k+3)y=3k-1$ have no solution?
+- $1$
+- $2$
+- $3$
+- infinitely many
+= 1
+~ The determinant must be zero and the equations must disagree.
+> $(k+1)(k+3)-8k=k^2-4k+3=0$, so $k=1$ or $3$.
+> $k=1$: $2x+8y=4$ and $x+4y=2$ are the same line.
+> $k=3$: $4x+8y=12$ and $3x+6y=8$ are parallel lines. So there is one value.
+! Check each root. Only one of them gives no solution.
+@ m1300001-21|Differentiation
+If $y=\sec(\tan^{-1}x)$, then $\dfrac{dy}{dx}$ at $x=1$ is:
+- $\dfrac1{\sqrt2}$
+- $\dfrac12$
+- $1$
+- $\sqrt2$
+= 1
+~ $\sec(\tan^{-1}x)=\sqrt{1+x^2}$.
+> $\dfrac{dy}{dx}=\dfrac x{\sqrt{1+x^2}}$.
+> At $x=1$ it is $\dfrac1{\sqrt2}$.
+! Simplify before you differentiate.
+@ m1300001-22|Three-dimensional geometry
+For how many values of $k$ are $\dfrac{x-2}1=\dfrac{y-3}1=\dfrac{z-4}{-k}$ and $\dfrac{x-1}k=\dfrac{y-4}2=\dfrac{z-5}1$ coplanar?
+- Exactly one
+- Exactly two
+- Exactly three
+- Any value
+= 2
+~ The line joining the two points and the two directions must have zero triple product.
+> $\begin{vmatrix}1&-1&-1\\1&1&-k\\k&2&1\end{vmatrix}=k^2+3k$.
+> It is zero for $k=0$ and $k=-3$.
+! Do not divide by $k$, or you lose $k=0$.
+@ m1300001-23|Sets and relations
+$A$ has 2 elements and $B$ has 4. How many subsets of $A\times B$ have 3 or more elements?
+- $220$
+- $219$
+- $211$
+- $256$
+= 2
+~ $A\times B$ has 8 elements. Take away the small subsets.
+> $2^8-{}^8C_0-{}^8C_1-{}^8C_2=256-1-8-28=219$.
+! Do not forget the empty set.
+@ m1300001-24|Vectors
+$\overrightarrow{AB}=3\hat i+4\hat k$ and $\overrightarrow{AC}=5\hat i-2\hat j+4\hat k$ are two sides of a triangle. The median through $A$ has length:
+- $\sqrt{72}$
+- $\sqrt{33}$
+- $\sqrt{45}$
+- $\sqrt{18}$
+= 2
+~ The median is half the sum of the two side vectors.
+> $\dfrac12(8\hat i-2\hat j+8\hat k)=4\hat i-\hat j+4\hat k$.
+> Length $=\sqrt{16+1+16}=\sqrt{33}$.
+! Do not forget to halve.
+@ m1300001-25|Probability
+A test has 5 questions with 3 choices each, one of them right. A student guesses every answer. The probability of 4 or more right answers is:
+- $\dfrac{13}{3^5}$
+- $\dfrac{11}{3^5}$
+- $\dfrac{10}{3^5}$
+- $\dfrac{17}{3^5}$
+= 2
+~ This is binomial with $p=\dfrac13$.
+> $P(4)={}^5C_4\cdot\dfrac1{3^4}\cdot\dfrac23=\dfrac{10}{3^5}$.
+> $P(5)=\dfrac1{3^5}$. The sum is $\dfrac{11}{3^5}$.
+! "4 or more" includes all 5.
+@ m1300001-26|Complex numbers
+$|z|=1$, $z\ne-1$ and $\arg z=\theta$. Then $\arg\dfrac{1+z}{1+\bar z}$ is:
+- $\dfrac\pi2-\theta$
+- $\theta$
+- $\pi-\theta$
+- $-\theta$
+= 2
+~ $|z|=1$ gives $\bar z=\dfrac1z$.
+> $\dfrac{1+z}{1+\frac1z}=z$.
+> Its argument is $\theta$.
+! This works only because $|z|=1$.
+@ m1300001-27|Quadratic equations
+$x^2+2x+3=0$ and $ax^2+bx+c=0$ (with $a,b,c$ real) have a common root. Then $a:b:c$ is:
+- $3:2:1$
+- $1:3:2$
+- $3:1:2$
+- $1:2:3$
+= 4
+~ The first equation has complex roots, which come in pairs for real coefficients.
+> So both roots are common.
+> The equations are proportional: $a:b:c=1:2:3$.
+! Check the discriminant first: $4-12<0$.
+@ m1300001-28|Three-dimensional geometry
+The distance between the planes $2x+y+2z=8$ and $4x+2y+4z+5=0$ is:
+- $\dfrac52$
+- $\dfrac72$
+- $\dfrac92$
+- $\dfrac32$
+= 2
+~ Make the coefficients equal first.
+> The second plane is $2x+y+2z=-\dfrac52$.
+> Distance $=\dfrac{8+\frac52}3=\dfrac72$.
+! The constants have opposite signs, so they add.
+@ m1300001-29|Binomial theorem
+The term without $x$ in $\left(\dfrac{x+1}{x^{2/3}-x^{1/3}+1}-\dfrac{x-1}{x-x^{1/2}}\right)^{10}$ is:
+- $120$
+- $210$
+- $310$
+- $4$
+= 2
+~ Simplify the two fractions first.
+> $x+1=(x^{1/3}+1)(x^{2/3}-x^{1/3}+1)$, so the first is $x^{1/3}+1$.
+> The second is $\dfrac{(\sqrt x-1)(\sqrt x+1)}{\sqrt x(\sqrt x-1)}=1+x^{-1/2}$.
+> In $(x^{1/3}-x^{-1/2})^{10}$ we need $\dfrac{10-r}3=\dfrac r2$, so $r=4$ and the term is ${}^{10}C_4=210$.
+! The sign is $(-1)^4=+1$.
