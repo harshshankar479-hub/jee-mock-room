@@ -1,0 +1,823 @@
+# JEE Main 2014 · 19 Apr, Shift 1
+@ p1404191-1|Circular motion
+A particle is let go on the smooth outer surface of a fixed sphere, from a point where the radius makes an angle $\theta$ with the vertical. It leaves the surface where the radius makes an angle $\phi$ with the horizontal. Then
+- $\sin\phi = \dfrac12\cos\theta$
+- $\sin\phi = \dfrac23\cos\theta$
+- $\sin\phi = \dfrac34\cos\theta$
+- $\sin\phi = \cos\theta$
+= 2
+~ It leaves when the normal force is zero, so the part of the weight along the radius gives the whole centripetal force.
+> Energy: $v^2 = 2gR(\cos\theta-\sin\phi)$.
+> Leaving point: $\dfrac{mv^2}R = mg\sin\phi$.
+> $2\cos\theta-2\sin\phi = \sin\phi$, so $\sin\phi = \dfrac23\cos\theta$.
+! Taking $\phi$ from the vertical. It is given from the horizontal.
+@ p1404191-2|Rotational motion
+A solid cylinder of mass $M$ rests on a rough rug with its axis horizontal. The rug is pulled with acceleration $a$ at right angles to the axis, and the cylinder rolls on it without slipping. The friction force on the cylinder is
+- $Ma$
+- $Mg$
+- $\dfrac{Ma}2$
+- $\dfrac{Ma}3$
+= 4
+~ The lowest point of the cylinder must have the acceleration of the rug.
+> Centre: $a_c = \dfrac fM$.
+> Spin: $fR = \dfrac12MR^2\alpha$, so $\alpha R = \dfrac{2f}M$.
+> $a_c+\alpha R = a$ gives $\dfrac{3f}M = a$, so $f = \dfrac{Ma}3$.
+! Setting $a_c = a$, as if the cylinder were fixed to the rug.
+@ p1404191-3|Rotational motion
+A ball of mass $160$ g is thrown at $60^\circ$ to the horizontal at $10$ m/s. With $g = 10$ m/s², its angular momentum about the point of projection when it is at its highest point is, in kg m²/s,
+- $3.0$
+- $6.0$
+- $1.73$
+- $3.46$
+= 1
+~ At the top the velocity is horizontal, so $L = mv_xH$.
+> $v_x = 10\cos60^\circ = 5$ m/s.
+> $H = \dfrac{(10\sin60^\circ)^2}{20} = 3.75$ m.
+> $L = 0.16\times5\times3.75 = 3.0$.
+! Using the full speed $10$ m/s at the top.
+@ p1404191-4|Units and dimensions
+Match each time with its order of size.
+(a) turning period of the Earth, (b) period of the Earth round the Sun, (c) period of a light wave, (d) period of a sound wave
+(i) $10^5$ s, (ii) $10^7$ s, (iii) $10^{-15}$ s, (iv) $10^{-3}$ s
+- a–ii, b–i, c–iii, d–iv
+- a–i, b–ii, c–iv, d–iii
+- a–i, b–ii, c–iii, d–iv
+- a–ii, b–i, c–iv, d–iii
+= 3
+~ Work out each time roughly.
+> One day is $86400\approx10^5$ s. One year is about $3\times10^7$ s.
+> Light has a frequency near $10^{15}$ Hz, and sound near $10^3$ Hz.
+! Swapping light and sound. Light has the far shorter period.
+@ p1404191-5|Gravitation
+A region has a gravitational field of $(5\hat i+12\hat j)$ N/kg. A $2$ kg body is taken from the origin to $(7\text{ m},-3\text{ m})$. The change in its potential energy is
+- $1$ J
+- $2$ J
+- $71$ J
+- $13\sqrt{58}$ J
+= 2
+~ $\Delta U = -m\,\vec g\cdot\Delta\vec r$.
+> $\vec g\cdot\Delta\vec r = 35-36 = -1$.
+> $\Delta U = -2(-1) = 2$ J.
+! Multiplying the sizes of the two vectors in place of taking the dot product.
+@ p1404191-6|Mechanical properties of fluids
+Water near the surface of a river $5$ m deep flows at $18$ km/h, and it is at rest at the bottom. The viscosity of water is $10^{-2}$ poise. The shearing stress between its horizontal layers is about
+- $10^{-1}$ N/m²
+- $10^{-2}$ N/m²
+- $10^{-4}$ N/m²
+- $10^{-3}$ N/m²
+= 4
+~ Stress $= \eta\dfrac{dv}{dy}$.
+> $18$ km/h $= 5$ m/s, so the gradient is $\dfrac55 = 1$ s⁻¹.
+> $10^{-2}$ poise $= 10^{-3}$ Pa s.
+> Stress: $10^{-3}$ N/m².
+! Using poise as if it were the SI unit. $1$ poise $= 0.1$ Pa s.
+@ p1404191-7|Mechanical properties of fluids
+Many small drops of a liquid, each of radius $r$, join into one drop of radius $R$. All the energy set free becomes kinetic energy of the big drop. The surface tension is $T$ and the density is $\rho$. The speed of the big drop is
+- $\sqrt{\dfrac{6T}\rho\left(\dfrac1r-\dfrac1R\right)}$
+- $\sqrt{\dfrac{4T}\rho\left(\dfrac1r-\dfrac1R\right)}$
+- $\sqrt{\dfrac{2T}\rho\left(\dfrac1r-\dfrac1R\right)}$
+- $\sqrt{\dfrac T\rho\left(\dfrac1r-\dfrac1R\right)}$
+= 1
+~ The energy set free is $T$ times the loss of surface area.
+> Number of drops: $N = \dfrac{R^3}{r^3}$.
+> Energy: $4\pi T(Nr^2-R^2) = 4\pi TR^3\left(\dfrac1r-\dfrac1R\right)$.
+> Set equal to $\dfrac12\cdot\dfrac43\pi R^3\rho v^2$: $v^2 = \dfrac{6T}\rho\left(\dfrac1r-\dfrac1R\right)$.
+! Using volumes for the energy and forgetting that volume is unchanged.
+@ p1404191-8|Heat transfer
+A black sphere of radius $R$ and mass $M$ hangs in an evacuated box whose walls are kept at $T_0$. It starts at $3T_0$, and its specific heat is $\alpha T^3$, with $\alpha$ constant. The time it takes to cool to $2T_0$ is ($\sigma$ is Stefan's constant)
+- $\dfrac{M\alpha}{4\pi R^2\sigma}\ln\dfrac32$
+- $\dfrac{M\alpha}{4\pi R^2\sigma}\ln\dfrac{16}3$
+- $\dfrac{M\alpha}{16\pi R^2\sigma}\ln\dfrac{16}3$
+- $\dfrac{M\alpha}{16\pi R^2\sigma}\ln\dfrac32$
+= 3
+~ Net power radiated: $4\pi R^2\sigma(T^4-T_0^4)$.
+> $-M\alpha T^3\dfrac{dT}{dt} = 4\pi R^2\sigma(T^4-T_0^4)$.
+> $t = \dfrac{M\alpha}{4\pi R^2\sigma}\cdot\dfrac14\ln\dfrac{81-1}{16-1}$.
+> $\dfrac{80}{15} = \dfrac{16}3$.
+! Losing the factor $\dfrac14$ from integrating $\dfrac{T^3}{T^4-T_0^4}$.
+@ p1404191-9|Kinetic theory
+A gas molecule of mass $M$ at the surface of the Earth has the average kinetic energy it would have at $0$ °C. It goes straight up without hitting other molecules. The height it reaches, small compared with the radius of the Earth, is
+- $\dfrac{273k_B}{2Mg}$
+- $\dfrac{819k_B}{2Mg}$
+- $\dfrac{546k_B}{3Mg}$
+- $0$
+= 2
+~ The average translational energy is $\dfrac32k_BT$, with $T$ in kelvin.
+> $T = 273$ K, so the energy is $\dfrac{819}2k_B$.
+> $Mgh = \dfrac{819}2k_B$.
+! Putting $T = 0$ because the temperature is $0$ °C.
+@ p1404191-10|Oscillations
+A particle in simple harmonic motion has a period of $0.5$ s and an amplitude of $1$ cm. Its average velocity as it goes from the mean position to half the amplitude is
+- $4$ cm/s
+- $6$ cm/s
+- $16$ cm/s
+- $12$ cm/s
+= 4
+~ Find the time from $x = A\sin\omega t$.
+> $\sin\omega t = \dfrac12$ gives $t = \dfrac T{12} = \dfrac1{24}$ s.
+> Average velocity: $0.5\times24 = 12$ cm/s.
+! Taking the time as $T/8$, half of a quarter period.
+@ p1404191-11|Waves and sound
+A $110$ cm sonometer wire is divided by two bridges into three parts of lengths in the ratio $6:3:2$. Its tension is $400$ N and its mass per unit length is $0.01$ kg/m. The lowest frequency at which all three parts can vibrate together is
+- $1000$ Hz
+- $1100$ Hz
+- $100$ Hz
+- $110$ Hz
+= 1
+~ The common frequency must be a whole multiple of each fundamental.
+> $v = \sqrt{\dfrac{400}{0.01}} = 200$ m/s. Lengths: $60, 30, 20$ cm.
+> Fundamentals: $\dfrac{500}3,\ \dfrac{1000}3,\ 500$ Hz.
+> The smallest common multiple is $1000$ Hz.
+! Giving the frequency of the whole wire.
+@ p1404191-12|Electrostatics
+The electric field in a region is $\vec E = 100(\hat i+2\hat j)$ N/C. Its flux through a circle of radius $0.02$ m that is parallel to the $y$–$z$ plane is about
+- $0.02$ N m²/C
+- $0.005$ N m²/C
+- $3.14$ N m²/C
+- $0.125$ N m²/C
+= 4
+~ The area vector of this circle points along $x$.
+> Only $E_x = 100$ N/C counts.
+> Flux: $100\times\pi(0.02)^2 = 0.126$ N m²/C.
+! Using the full size of the field.
+@ p1404191-13|Capacitors
+The space between the plates (area $A$, gap $d$) of a capacitor is filled with a material whose dielectric constant changes evenly from $K_1$ at one plate to $K_2$ at the other. The capacitance is
+- $\dfrac{\varepsilon_0(K_1+K_2)A}{2d}$
+- $\dfrac{\varepsilon_0(K_1+K_2)A}d$
+- $\dfrac{\varepsilon_0(K_2-K_1)A}{d\ln(K_2/K_1)}$
+- $\dfrac{\varepsilon_0A}{d\ln(K_2/K_1)}$
+= 3
+~ Thin layers between the plates are in series.
+> $K = K_1+\dfrac{(K_2-K_1)x}d$.
+> $\dfrac1C = \int_0^d\dfrac{dx}{\varepsilon_0KA} = \dfrac{d\ln(K_2/K_1)}{\varepsilon_0A(K_2-K_1)}$.
+! Using the average of $K_1$ and $K_2$, which would suit layers in parallel.
+@ p1404191-14|Magnetism and matter
+A superconductor, which is a perfect diamagnet, is placed in a uniform magnetic field $B$. The field $B_s$ inside it is
+- $B_s = -B$
+- $B_s = 0$
+- $B_s = B$
+- less than $B$ but not zero
+= 2
+~ A superconductor pushes out all magnetic field. This is the Meissner effect.
+> $\chi = -1$, so $B_s = \mu_0(1+\chi)H = 0$.
+! Giving $-B$. That is the field of the induced currents, not the total.
+@ p1404191-15|Electromagnetic induction
+A square frame of side $10$ cm lies in one plane with a long straight wire that carries $1$ A. The frame moves away from the wire at $10$ m/s. When its nearer side is $10$ cm from the wire, the induced emf is
+- $1\ \mu$V
+- $2\ \mu$V
+- $0.75\ \mu$V
+- $0.5\ \mu$V
+= 1
+~ The two sides parallel to the wire cut fields of different strength, and their emfs are opposed.
+> emf $= \dfrac{\mu_0Ivl}{2\pi}\left(\dfrac1{x}-\dfrac1{x+l}\right)$.
+> $= 2\times10^{-7}\times1\times10\times0.1\times(10-5) = 10^{-6}$ V.
+! Counting only the nearer side, which gives $2\ \mu$V.
+@ p1404191-16|Electromagnetic waves
+Which order puts these radiations from the shortest to the longest wavelength?
+- radio, microwave, infrared, visible, ultraviolet, X-rays, gamma
+- gamma, ultraviolet, X-rays, visible, infrared, microwave, radio
+- gamma, X-rays, visible, ultraviolet, infrared, radio, microwave
+- gamma, X-rays, ultraviolet, visible, infrared, microwave, radio
+= 4
+~ Shorter wavelength means larger photon energy.
+> Gamma rays have the most energy and radio waves the least.
+> Ultraviolet lies just beyond violet and infrared just beyond red.
+! Listing in order of frequency, which is the reverse.
+@ p1404191-17|Wave optics
+Light goes from a denser to a rarer medium. The sine of the critical angle divided by the sine of the polarising (Brewster) angle is $1.28$. The refractive index of the rarer medium relative to the denser one is
+- $0.2$
+- $0.4$
+- $0.8$
+- $0.9$
+= 3
+~ With relative index $\mu$: $\sin C = \mu$ and $\tan i_B = \mu$.
+> $\sin i_B = \dfrac\mu{\sqrt{1+\mu^2}}$, so the ratio is $\sqrt{1+\mu^2}$.
+> $1+\mu^2 = 1.64$, so $\mu = 0.8$.
+! Writing $\sin i_B = \mu$ in Brewster's law.
+@ p1404191-18|Dual nature of matter
+Match each experiment with what it showed.
+(a) Davisson–Germer, (b) Millikan's oil drop, (c) Rutherford, (d) Franck–Hertz
+(i) wave nature of electrons, (ii) charge of an electron, (iii) fixed energy levels, (iv) existence of a nucleus
+- a–iii, b–iv, c–i, d–ii
+- a–i, b–ii, c–iv, d–iii
+- a–iv, b–iii, c–ii, d–i
+- a–i, b–ii, c–iii, d–iv
+= 2
+~ Recall the result of each experiment.
+> Davisson–Germer: diffraction of electrons.
+> Millikan: charge comes in multiples of $e$.
+> Rutherford: a few alpha particles bounce back, so there is a small nucleus.
+> Franck–Hertz: atoms take energy in fixed steps.
+! Swapping Rutherford and Franck–Hertz.
+@ p1404191-19|Atoms and nuclei
+A piece of fresh wood gives $20$ decays per minute and an equal piece from a museum gives $2$ decays per minute. The half-life of carbon-14 is $5730$ years. The museum piece is about
+- $10400$ years old
+- $13100$ years old
+- $19000$ years old
+- $39000$ years old
+= 3
+~ The activity falls as $2^{-t/T}$.
+> $2^{t/T} = \dfrac{20}2 = 10$.
+> $t = 5730\times\dfrac{\log10}{\log2} = \dfrac{5730}{0.301}\approx19000$ years.
+! Multiplying the half-life by $10$ or by $\ln10$.
+@ p1404191-20|Communication systems
+Long-distance radio that is sent back by the ionosphere uses frequencies of about
+- $8$–$25$ MHz
+- $150$–$500$ kHz
+- $1$–$3$ MHz
+- $80$–$150$ MHz
+= 1
+~ The ionosphere reflects waves of up to about $30$ MHz.
+> Waves of a few MHz to $30$ MHz travel far as sky waves.
+> Lower frequencies travel as ground waves, and higher ones pass through the ionosphere.
+! Choosing the FM band, $80$–$150$ MHz, which is not reflected.
+@ c1404191-1|Atomic structure
+The ionisation energy of gaseous sodium is $495.5$ kJ/mol. The lowest frequency of light that ionises a sodium atom is ($h = 6.626\times10^{-34}$ J s, $N_A = 6.022\times10^{23}$)
+- $7.50\times10^4$ s⁻¹
+- $4.76\times10^{14}$ s⁻¹
+- $3.15\times10^{15}$ s⁻¹
+- $1.24\times10^{15}$ s⁻¹
+= 4
+~ One photon must bring the ionisation energy of one atom.
+> Energy per atom: $\dfrac{495500}{6.022\times10^{23}} = 8.23\times10^{-19}$ J.
+> $\nu = \dfrac{8.23\times10^{-19}}{6.626\times10^{-34}} = 1.24\times10^{15}$ s⁻¹.
+! Forgetting to divide by $N_A$.
+@ c1404191-2|Periodic properties
+Which ion is the largest?
+- $\mathrm{F^-}$
+- $\mathrm{O^{2-}}$
+- $\mathrm{Li^+}$
+- $\mathrm{B^{3+}}$
+= 2
+~ More electrons for fewer protons means a larger ion.
+> $\mathrm{Li^+}$ and $\mathrm{B^{3+}}$ have only one shell.
+> $\mathrm{O^{2-}}$ and $\mathrm{F^-}$ both have $10$ electrons, and oxygen has fewer protons.
+! Choosing $\mathrm{F^-}$ because fluorine has the higher atomic number.
+@ c1404191-3|Chemical bonding
+Which molecule is paramagnetic?
+- $\mathrm{NO}$
+- $\mathrm{CO}$
+- $\mathrm{N_2}$
+- $\mathrm{O_3}$
+= 1
+~ A molecule with an odd number of electrons must have an unpaired one.
+> $\mathrm{NO}$ has $7+8 = 15$ electrons.
+> $\mathrm{CO}$ and $\mathrm{N_2}$ have $14$, all paired. Ozone is also diamagnetic.
+! Thinking that ozone is paramagnetic because $\mathrm{O_2}$ is.
+@ c1404191-4|States of matter
+$20$ dm³ of $\mathrm{SO_2}$ passes through a porous wall in $60$ s. The volume of $\mathrm{O_2}$ that passes in $30$ s under the same conditions is about (S $= 32$, O $= 16$)
+- $7.1$ dm³
+- $10.0$ dm³
+- $14.1$ dm³
+- $28.2$ dm³
+= 3
+~ Graham's law: the rate goes as $\dfrac1{\sqrt M}$.
+> Rate of $\mathrm{SO_2}$: $\dfrac{20}{60} = \dfrac13$ dm³/s.
+> Rate of $\mathrm{O_2}$: $\dfrac13\sqrt{\dfrac{64}{32}} = 0.471$ dm³/s.
+> In $30$ s: $14.1$ dm³.
+! Forgetting that the time is halved.
+@ c1404191-5|Equilibrium
+$\mathrm{NH_2COONH_4}(s)\rightleftharpoons2\mathrm{NH_3}(g)+\mathrm{CO_2}(g)$ has $K_p = 2.9\times10^{-5}$ atm³. Starting from the solid alone, the total pressure at equilibrium is about
+- $1.94\times10^{-2}$ atm
+- $5.82\times10^{-2}$ atm
+- $7.66\times10^{-2}$ atm
+- $38.8\times10^{-2}$ atm
+= 2
+~ The gases form in the ratio $2:1$.
+> Let $p(\mathrm{CO_2}) = x$. Then $K_p = (2x)^2x = 4x^3$.
+> $x^3 = 7.25\times10^{-6}$, so $x = 1.94\times10^{-2}$ atm.
+> Total: $3x = 5.82\times10^{-2}$ atm.
+! Stopping at $x$.
+@ c1404191-6|Equilibrium
+Zirconium phosphate, $\mathrm{Zr_3(PO_4)_4}$, gives three $\mathrm{Zr^{4+}}$ and four $\mathrm{PO_4^{3-}}$ ions. Its molar solubility $S$ and solubility product $K_{sp}$ are related by
+- $S = \left(\dfrac{K_{sp}}{144}\right)^{1/7}$
+- $S = \dfrac{K_{sp}}{(6912)^{1/7}}$
+- $S = (6912\,K_{sp})^{1/7}$
+- $S = \left(\dfrac{K_{sp}}{6912}\right)^{1/7}$
+= 4
+~ $K_{sp} = [\mathrm{Zr^{4+}}]^3[\mathrm{PO_4^{3-}}]^4$.
+> $K_{sp} = (3S)^3(4S)^4 = 27\times256\,S^7 = 6912\,S^7$.
+! Leaving the numbers $3$ and $4$ outside the powers, which gives $12$ or $144$.
+@ c1404191-7|Redox reactions
+In acid, $\mathrm{Cr_2O_7^{2-}}$ oxidises $\mathrm{Fe^{2+}}$ to $\mathrm{Fe^{3+}}$ and $\mathrm{C_2O_4^{2-}}$ to $\mathrm{CO_2}$, and becomes $\mathrm{Cr^{3+}}$. The number of electrons taken up by one dichromate ion is
+- $6$
+- $5$
+- $4$
+- $3$
+= 1
+~ Follow the oxidation state of chromium.
+> Chromium goes from $+6$ to $+3$, a gain of $3$ electrons.
+> There are two chromium atoms, so $6$.
+! Counting only one chromium atom.
+@ c1404191-8|Redox reactions
+For $\mathrm{H_2SO_3+Sn^{4+}+H_2O\to Sn^{2+}+HSO_4^-+3H^+}$, which statement is right?
+- $\mathrm{Sn^{4+}}$ is the oxidising agent and is oxidised
+- $\mathrm{H_2SO_3}$ is the reducing agent and is reduced
+- $\mathrm{H_2SO_3}$ is the reducing agent and is oxidised
+- $\mathrm{Sn^{4+}}$ is the reducing agent and is oxidised
+= 3
+~ A reducing agent gives electrons, so it is itself oxidised.
+> Sulphur goes from $+4$ to $+6$: $\mathrm{H_2SO_3}$ is oxidised.
+> Tin goes from $+4$ to $+2$: $\mathrm{Sn^{4+}}$ is reduced and is the oxidising agent.
+! Thinking that the reducing agent is the one that is reduced.
+@ c1404191-9|Chemical bonding
+Among $\mathrm{LiCl}$, $\mathrm{RbCl}$, $\mathrm{BeCl_2}$ and $\mathrm{MgCl_2}$, the compounds with the greatest and the least ionic character are
+- $\mathrm{LiCl}$ and $\mathrm{RbCl}$
+- $\mathrm{RbCl}$ and $\mathrm{BeCl_2}$
+- $\mathrm{RbCl}$ and $\mathrm{MgCl_2}$
+- $\mathrm{MgCl_2}$ and $\mathrm{BeCl_2}$
+= 2
+~ Fajans' rule: a small ion of high charge makes the bond more covalent.
+> $\mathrm{Rb^+}$ is the largest ion with a single charge, so $\mathrm{RbCl}$ is the most ionic.
+> $\mathrm{Be^{2+}}$ is the smallest with a double charge, so $\mathrm{BeCl_2}$ is the least ionic.
+! Ranking by charge alone.
+@ c1404191-10|p-block elements
+Which of these has a three-dimensional silicate structure?
+- Feldspars only
+- Zeolites only
+- Ultramarines only
+- Feldspars, zeolites and ultramarines
+= 4
+~ In three-dimensional silicates all four oxygens of each $\mathrm{SiO_4}$ unit are shared.
+> Feldspars, zeolites and ultramarines are all such frameworks, with some Si replaced by Al.
+! Remembering only zeolites.
+@ c1404191-11|Chemical bonding
+Which statement is not true?
+- $\mathrm{NO^+}$ has the same number of electrons as $\mathrm{O_2}$
+- $\mathrm{LiAlH_4}$ is a useful reducing agent in organic synthesis
+- $\mathrm{Tl^+}$ is more stable than $\mathrm{Tl^{3+}}$ in water
+- Boron forms covalent compounds
+= 1
+~ Count the electrons.
+> $\mathrm{NO^+}$: $7+8-1 = 14$. $\mathrm{O_2}$: $16$.
+> $\mathrm{NO^+}$ matches $\mathrm{N_2}$ and $\mathrm{CO}$.
+> $\mathrm{Tl^+}$ is stable because of the inert pair effect.
+! Forgetting to take away an electron for the positive charge.
+@ c1404191-12|Solid state
+In a cubic close-packed structure, the number of octahedral holes per atom is
+- $4$
+- $2$
+- $1$
+- $3$
+= 3
+~ Close packing has one octahedral and two tetrahedral holes per atom.
+> The fcc cell has $4$ atoms.
+> Octahedral holes: $1$ at the centre and $12\times\dfrac14 = 3$ on the edges, $4$ in all.
+> So there is $1$ per atom.
+! Giving $2$, which is for tetrahedral holes.
+@ c1404191-13|Solutions
+For an ideal solution of A and B,
+- $\Delta H_{mix}<0$
+- $\Delta H_{mix}>0$
+- the A–B attractions are stronger than the A–A and B–B attractions
+- the A–A, B–B and A–B attractions are the same
+= 4
+~ An ideal solution obeys Raoult's law at all compositions.
+> This needs equal attractions between all pairs of molecules.
+> Then $\Delta H_{mix} = 0$ and $\Delta V_{mix} = 0$.
+! Linking ideal behaviour with heat given out on mixing.
+@ c1404191-14|Solutions
+A $0.10$ M solution of $\mathrm{Fe(NH_4)_2(SO_4)_2}$ has an osmotic pressure of $10.8$ atm at $25$ °C. With $R = 0.082$ L atm/(K mol), the expected and the observed van't Hoff factors are
+- $5$ and $4.42$
+- $4$ and $4.00$
+- $5$ and $3.42$
+- $3$ and $5.42$
+= 1
+~ $\pi = iCRT$.
+> Ions: $\mathrm{Fe^{2+}}$, $2\,\mathrm{NH_4^+}$, $2\,\mathrm{SO_4^{2-}}$, so $5$ are expected.
+> $i = \dfrac{10.8}{0.10\times0.082\times298} = 4.42$.
+! Counting $(\mathrm{NH_4})_2$ as one ion.
+@ c1404191-15|States of matter
+As the temperature rises, the vapour pressure of a liquid
+- increases in a straight line
+- increases, but not in a straight line
+- decreases in a straight line
+- decreases, but not in a straight line
+= 2
+~ The Clausius–Clapeyron equation gives $\ln p = -\dfrac{\Delta H}{RT}+$ constant.
+> So $p$ grows exponentially, faster and faster as $T$ rises.
+! Assuming a straight line, as for the pressure of a gas at fixed volume.
+@ c1404191-16|Metallurgy
+Malachite is an ore of copper with the formula
+- $\mathrm{CuFeS_2}$
+- $\mathrm{Cu_2O}$
+- $\mathrm{Cu_2S}$
+- $\mathrm{Cu(OH)_2\cdot CuCO_3}$
+= 4
+~ Malachite is the green basic carbonate of copper.
+> $\mathrm{CuFeS_2}$ is copper pyrites, $\mathrm{Cu_2O}$ is cuprite and $\mathrm{Cu_2S}$ is copper glance.
+! Mixing it up with cuprite.
+@ c1404191-17|Coordination compounds
+An octahedral complex has the formula $\mathrm{M\cdot5NH_3\cdot Cl\cdot SO_4}$. Isomer A gives a precipitate with $\mathrm{AgNO_3}$ and isomer B gives one with $\mathrm{BaCl_2}$. They show
+- linkage isomerism
+- geometrical isomerism
+- ionisation isomerism
+- coordination isomerism
+= 3
+~ The two isomers set free different ions in water.
+> A has $\mathrm{Cl^-}$ outside the bracket: $[\mathrm{M(NH_3)_5SO_4}]\mathrm{Cl}$.
+> B has $\mathrm{SO_4^{2-}}$ outside: $[\mathrm{M(NH_3)_5Cl}]\mathrm{SO_4}$.
+! Choosing coordination isomerism, which needs a complex cation and a complex anion.
+@ c1404191-18|Coordination compounds
+Nickel ($Z = 28$) forms a diamagnetic complex $[\mathrm{NiL_4}]^{2-}$ with a monodentate ligand $\mathrm L^-$. Its hybridisation and number of unpaired electrons are
+- $dsp^2$ and $0$
+- $dsp^2$ and $1$
+- $sp^3$ and $0$
+- $sp^3$ and $2$
+= 1
+~ Diamagnetic means that there are no unpaired electrons.
+> Nickel is $\mathrm{Ni^{2+}}$, $3d^8$.
+> Pairing all eight electrons empties one 3d orbital, so the bonds use $dsp^2$.
+> The shape is square planar, as in $[\mathrm{Ni(CN)_4}]^{2-}$.
+! Choosing $sp^3$, which leaves two unpaired electrons.
+@ c1404191-19|d- and f-block elements
+Which species has an element in the $+6$ state?
+- $\mathrm{MnO_4^-}$
+- $\mathrm{[Cr(CN)_6]^{3-}}$
+- $\mathrm{CrO_2Cl_2}$
+- $\mathrm{Cr_2O_3}$
+= 3
+~ Work out the oxidation state of the metal.
+> $\mathrm{CrO_2Cl_2}$: $x-4-2 = 0$, so $x = +6$.
+> $\mathrm{MnO_4^-}$ has $+7$. The other two have $+3$.
+! Counting $\mathrm{Cl}$ as zero.
+@ c1404191-20|Haloalkanes and haloarenes
+1,1,1-Trichloropropane is boiled with aqueous $\mathrm{KOH}$ and then acidified. The main product is
+- propyne
+- propanoic acid
+- propan-1-ol
+- propan-2-ol
+= 2
+~ Three $\mathrm{OH}$ groups on one carbon lose water to form an acid.
+> $\mathrm{CH_3CH_2CCl_3\to CH_3CH_2C(OH)_3}$.
+> This loses $\mathrm{H_2O}$ and gives $\mathrm{CH_3CH_2COOH}$.
+! Replacing only one chlorine and giving an alcohol.
+@ c1404191-21|Alcohols, phenols and ethers
+Which compound does not dissolve in $\mathrm{NaHCO_3}$ solution?
+- Benzoic acid
+- 2,4,6-Trinitrophenol
+- Benzenesulphonic acid
+- o-Nitrophenol
+= 4
+~ Only acids stronger than carbonic acid react with $\mathrm{NaHCO_3}$.
+> Benzoic acid, picric acid and sulphonic acids are strong enough.
+> o-Nitrophenol ($pK_a$ about $7.2$) is weaker than carbonic acid ($6.4$).
+! Leaving out picric acid because it is a phenol. Its three nitro groups make it strong.
+@ c1404191-22|Alcohols, phenols and ethers
+Which group at the para position makes the phenoxide ion most stable?
+- $\mathrm{-COCH_3}$
+- $\mathrm{-CH_3}$
+- $\mathrm{-OCH_3}$
+- $\mathrm{-CH_2OH}$
+= 1
+~ A group that draws electrons spreads the negative charge.
+> $\mathrm{-COCH_3}$ takes the charge onto its oxygen by resonance from the para position.
+> $\mathrm{-CH_3}$ and $\mathrm{-OCH_3}$ push electrons in and make the ion less stable.
+! Treating $\mathrm{-OCH_3}$ as electron-drawing. Its resonance effect gives electrons.
+@ c1404191-23|Alcohols, phenols and ethers
+Williamson's synthesis of ethers is an example of
+- electrophilic addition
+- electrophilic substitution
+- nucleophilic substitution
+- nucleophilic addition
+= 3
+~ An alkoxide ion attacks an alkyl halide: $\mathrm{RO^-+R'X\to ROR'+X^-}$.
+> The alkoxide is the nucleophile and the halide leaves.
+> This is an $\mathrm{S_N2}$ reaction.
+! Calling it an addition because two groups are joined.
+@ c1404191-24|Polymers
+Which is a thermosetting polymer?
+- Teflon
+- Nylon-6,6
+- Buna-N
+- Bakelite
+= 4
+~ A thermosetting polymer has cross-links and does not soften again on heating.
+> Bakelite is a cross-linked network of phenol and formaldehyde.
+> Teflon is a thermoplastic, nylon a fibre and Buna-N a rubber.
+! Choosing Teflon because it stands high temperatures.
+@ c1404191-25|Biomolecules
+The two strands of DNA are held together in a double helix by
+- electrostatic attraction
+- hydrogen bonds
+- van der Waals forces
+- dipole–dipole forces
+= 2
+~ Base pairs form between the strands.
+> A pairs with T by two hydrogen bonds, and G with C by three.
+! Naming the phosphodiester bonds, which join the units within one strand.
+@ m1404191-1|Quadratic equations
+How many real solutions does $\sqrt{3x^2+x+5} = x-3$ have?
+- none
+- one
+- two
+- four
+= 1
+~ The right side cannot be negative, so $x\ge3$.
+> Square: $3x^2+x+5 = x^2-6x+9$, so $2x^2+7x-4 = 0$.
+> $x = \dfrac12$ or $-4$, and both are less than $3$.
+> So there is no solution.
+! Accepting the roots of the squared equation without checking them.
+@ m1404191-2|Complex numbers
+$z = 1+i\alpha$ with $\alpha$ real, and $z^2 = x+iy$. Then
+- $y^2-4x+4 = 0$
+- $y^2-4x+2 = 0$
+- $y^2+4x-4 = 0$
+- $y^2+4x+2 = 0$
+= 3
+~ Square $z$ and remove $\alpha$.
+> $z^2 = 1-\alpha^2+2i\alpha$, so $x = 1-\alpha^2$ and $y = 2\alpha$.
+> $x = 1-\dfrac{y^2}4$, so $y^2+4x-4 = 0$.
+! Writing $(i\alpha)^2 = \alpha^2$.
+@ m1404191-3|Permutations and combinations
+Two women and some men play chess. Each pair of players plays two games. The men play $66$ more games among themselves than they play with the women. The number of men is
+- $9$
+- $11$
+- $12$
+- $13$
+= 2
+~ Count pairs and multiply by $2$.
+> Men with men: $2\cdot\dfrac{n(n-1)}2 = n(n-1)$. Men with women: $2\cdot2n = 4n$.
+> $n^2-5n-66 = 0$, so $(n-11)(n+6) = 0$.
+> $n = 11$.
+! Forgetting that each pair plays two games.
+@ m1404191-4|Functions
+$f(n) = \left[\dfrac13+\dfrac{3n}{100}\right]n$, where $[\,\cdot\,]$ is the greatest integer function. The value of $\displaystyle\sum_{n=1}^{56}f(n)$ is
+- $56$
+- $689$
+- $1287$
+- $1399$
+= 4
+~ Find where the bracket changes value.
+> It is $0$ for $n\le22$, $1$ for $23\le n\le55$ and $2$ for $n = 56$.
+> $23+24+\dots+55 = 33\times39 = 1287$.
+> Add $2\times56 = 112$: $1399$.
+! Missing that the bracket is $2$ at $n = 56$.
+@ m1404191-5|Sequences and series
+An AP has an even number of terms. Its odd-numbered terms add up to $24$ and its even-numbered terms to $30$. The last term is $10\dfrac12$ more than the first. The number of terms is
+- $8$
+- $4$
+- $12$
+- $16$
+= 1
+~ Each even-numbered term is $d$ more than the term before it.
+> $\dfrac n2d = 30-24 = 6$, so $nd = 12$.
+> $(n-1)d = 10.5$, so $d = 1.5$.
+> $n = 8$.
+! Using $nd$ for the gap between the first and last terms.
+@ m1404191-6|Coordinate geometry
+A line $L$ is perpendicular to $5x-y = 1$ and makes a triangle of area $5$ with the axes. The distance of $L$ from $x+5y = 0$ is
+- $\dfrac7{\sqrt5}$
+- $\dfrac7{\sqrt{13}}$
+- $\dfrac5{\sqrt{13}}$
+- $\dfrac5{\sqrt7}$
+= 3
+~ $L$ has the form $x+5y = c$, parallel to the given line.
+> Intercepts $c$ and $\dfrac c5$: area $\dfrac{c^2}{10} = 5$, so $|c| = 5\sqrt2$.
+> Distance: $\dfrac{5\sqrt2}{\sqrt{26}} = \dfrac5{\sqrt{13}}$.
+! Leaving out the $\dfrac12$ in the area.
+@ m1404191-7|Coordinate geometry
+A triangle has its circumcentre at the origin. Its centroid is the midpoint of $(a^2+1,a^2+1)$ and $(2a,-2a)$, $a\ne0$. Its orthocentre lies on the line
+- $y-2ax = 0$
+- $y-(a^2+1)x = 0$
+- $y+x = 0$
+- $(a-1)^2x-(a+1)^2y = 0$
+= 4
+~ The circumcentre, centroid and orthocentre lie on one line.
+> Centroid: $\left(\dfrac{(a+1)^2}2,\dfrac{(a-1)^2}2\right)$.
+> The line through it and the origin is $\dfrac yx = \dfrac{(a-1)^2}{(a+1)^2}$.
+> The orthocentre is on this line.
+! Trying to find the vertices, which are not needed.
+@ m1404191-8|Circles
+The circle that has the chord $3x+y+5 = 0$ of $x^2+y^2 = 16$ as its diameter is
+- $x^2+y^2+3x+y-22 = 0$
+- $x^2+y^2+3x+y-11 = 0$
+- $x^2+y^2+3x+y+1 = 0$
+- $x^2+y^2+3x+y-2 = 0$
+= 2
+~ Circles through the ends of the chord are $x^2+y^2-16+\lambda(3x+y+5) = 0$.
+> The centre $\left(-\dfrac{3\lambda}2,-\dfrac\lambda2\right)$ must lie on the chord.
+> $-5\lambda+5 = 0$, so $\lambda = 1$.
+> The circle is $x^2+y^2+3x+y-11 = 0$.
+! Forgetting to add $5\lambda$ to $-16$.
+@ m1404191-9|Conic sections
+The tangent to $\dfrac{x^2}4-\dfrac{y^2}5 = 1$ at the first-quadrant end of a latus rectum meets the $x$-axis at $A$ and the $y$-axis at $B$. With $O$ the origin, $OA^2-OB^2$ is
+- $-\dfrac{20}9$
+- $\dfrac{16}9$
+- $4$
+- $-\dfrac43$
+= 1
+~ Find the end of the latus rectum, then the intercepts of the tangent.
+> $c = \sqrt{4+5} = 3$, and the point is $\left(3,\dfrac52\right)$.
+> Tangent: $\dfrac{3x}4-\dfrac y2 = 1$, so $A = \left(\dfrac43,0\right)$ and $B = (0,-2)$.
+> $\dfrac{16}9-4 = -\dfrac{20}9$.
+! Using $c^2 = a^2-b^2$, which is for an ellipse.
+@ m1404191-10|Logic
+The contrapositive of "If I am not feeling well, then I go to the doctor" is
+- If I am feeling well, then I do not go to the doctor
+- If I go to the doctor, then I am not feeling well
+- If I do not go to the doctor, then I am feeling well
+- If I go to the doctor, then I am feeling well
+= 3
+~ The contrapositive of $p\to q$ is $\sim q\to\sim p$.
+> $\sim q$: I do not go to the doctor.
+> $\sim p$: I am feeling well.
+! Giving the inverse, $\sim p\to\sim q$.
+@ m1404191-11|Statistics
+Observations $x_i$ have mean $\bar x$, mode $M$ and variance $\sigma^2$. Let $d_i = -x_i-a$. Statement I: the variance of the $d_i$ is $\sigma^2$. Statement II: the mean and mode of the $d_i$ are $-\bar x-a$ and $-M-a$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ The change is a reflection and a shift.
+> Variance is multiplied by $(-1)^2 = 1$, so it stays $\sigma^2$.
+> Mean and mode follow the same rule as the observations.
+! Giving the variance a minus sign.
+@ m1404191-12|Matrices and determinants
+$A$ is a symmetric and $B$ a skew-symmetric $3\times3$ matrix. The matrix $AB-BA$ is
+- skew-symmetric
+- symmetric
+- neither symmetric nor skew-symmetric
+- always the zero matrix
+= 2
+~ Take the transpose, with $A^T = A$ and $B^T = -B$.
+> $(AB-BA)^T = B^TA^T-A^TB^T = -BA+AB$.
+> It equals the matrix itself.
+! Forgetting to change the order in the transpose of a product.
+@ m1404191-13|Inverse trigonometric functions
+The principal value of $\tan^{-1}\left(\cot\dfrac{43\pi}4\right)$ is
+- $\dfrac{3\pi}4$
+- $-\dfrac{3\pi}4$
+- $\dfrac\pi4$
+- $-\dfrac\pi4$
+= 4
+~ Take away whole turns first.
+> $\dfrac{43\pi}4 = 10\pi+\dfrac{3\pi}4$.
+> $\cot\dfrac{3\pi}4 = -1$.
+> $\tan^{-1}(-1) = -\dfrac\pi4$.
+! Giving $\dfrac{3\pi}4$, which is outside the range of $\tan^{-1}$.
+@ m1404191-14|Functions
+The fundamental period of $f(x) = |\sin4x|+|\cos2x|$ is
+- $\dfrac\pi2$
+- $\dfrac\pi4$
+- $\pi$
+- $2\pi$
+= 1
+~ The absolute value halves the period of sine and cosine.
+> $|\sin4x|$ has period $\dfrac\pi4$ and $|\cos2x|$ has period $\dfrac\pi2$.
+> The smallest common multiple is $\dfrac\pi2$.
+> $f(0) = 1$ and $f\left(\dfrac\pi4\right) = 0$, so $\dfrac\pi4$ fails.
+! Ignoring the absolute values.
+@ m1404191-15|Functions
+$f:\mathbb R\to\mathbb R$ is $f(x) = \dfrac{|x|-1}{|x|+1}$. Then $f$ is
+- one-one but not onto
+- onto but not one-one
+- neither one-one nor onto
+- both one-one and onto
+= 3
+~ $f$ depends only on $|x|$.
+> $f(1) = f(-1)$, so it is not one-one.
+> $f(x) = 1-\dfrac2{|x|+1}$ lies in $[-1,1)$, so it is not onto.
+! Testing positive $x$ only.
+@ m1404191-16|Limits and continuity
+$f(x) = \dfrac{\sqrt{2+\cos x}-1}{(\pi-x)^2}$ for $x\ne\pi$ and $f(\pi) = k$. If $f$ is continuous at $\pi$, then $k$ is
+- $\dfrac12$
+- $\dfrac14$
+- $0$
+- $2$
+= 2
+~ Put $x = \pi+h$ and multiply by the conjugate.
+> $\dfrac{\sqrt{2-\cos h}-1}{h^2} = \dfrac{1-\cos h}{h^2(\sqrt{2-\cos h}+1)}$.
+> As $h\to0$ this tends to $\dfrac12\cdot\dfrac12 = \dfrac14$.
+! Forgetting the conjugate factor $2$ in the denominator.
+@ m1404191-17|Limits and continuity
+$f:\mathbb R\to\mathbb R$ satisfies $|f(x)|\le x^2$ for all real $x$. At $x = 0$, $f$ is
+- continuous but not differentiable
+- differentiable but not continuous
+- neither continuous nor differentiable
+- continuous and differentiable
+= 4
+~ Squeeze $f$ between $-x^2$ and $x^2$.
+> $|f(0)|\le0$, so $f(0) = 0$.
+> $\left|\dfrac{f(x)-f(0)}x\right|\le|x|\to0$, so $f'(0) = 0$.
+> A differentiable function is also continuous.
+! Thinking that the formula for $f$ is needed.
+@ m1404191-18|Application of derivatives
+A spherical balloon is filled at $4\pi$ cm³/s. When its volume is $288\pi$ cm³, its radius grows at
+- $\dfrac1{36}$ cm/s
+- $\dfrac1{24}$ cm/s
+- $\dfrac16$ cm/s
+- $\dfrac19$ cm/s
+= 1
+~ $\dfrac{dV}{dt} = 4\pi r^2\dfrac{dr}{dt}$.
+> $\dfrac43\pi r^3 = 288\pi$ gives $r^3 = 216$, $r = 6$ cm.
+> $4\pi = 4\pi(36)\dfrac{dr}{dt}$, so $\dfrac{dr}{dt} = \dfrac1{36}$.
+! Using $r$ in place of $r^2$.
+@ m1404191-19|Quadratic equations
+$f(x) = x^2+2bx+2c^2$ and $g(x) = -x^2-2cx+b^2$, with $b\ne0$. If the least value of $f$ is greater than the greatest value of $g$, then $\left|\dfrac cb\right|$ lies in
+- $\left(0,\dfrac12\right)$
+- $\left[\dfrac12,\dfrac1{\sqrt2}\right)$
+- $(\sqrt2,\infty)$
+- $\left[\dfrac1{\sqrt2},\sqrt2\right]$
+= 3
+~ Complete the squares.
+> Least $f$: $2c^2-b^2$. Greatest $g$: $b^2+c^2$.
+> $2c^2-b^2>b^2+c^2$ gives $c^2>2b^2$.
+> So $\left|\dfrac cb\right|>\sqrt2$.
+! Writing the greatest value of $g$ as $b^2-c^2$.
+@ m1404191-20|Indefinite integration
+$\displaystyle\int\dfrac{x^{5m-1}+2x^{4m-1}}{(x^{2m}+x^m+1)^3}\,dx = f(x)+C$, with $m\ne0$. Then $f(x)$ is
+- $\dfrac{x^{5m}}{2m(x^{2m}+x^m+1)^2}$
+- $\dfrac{x^{4m}}{2m(x^{2m}+x^m+1)^2}$
+- $\dfrac{x^{5m}-x^{4m}}{2m(x^{2m}+x^m+1)^2}$
+- $\dfrac{2m(x^{5m}+x^{4m})}{(x^{2m}+x^m+1)^2}$
+= 2
+~ Divide the top and bottom by $x^{6m}$.
+> The integrand becomes $\dfrac{x^{-m-1}+2x^{-2m-1}}{(1+x^{-m}+x^{-2m})^3}$.
+> Put $t = 1+x^{-m}+x^{-2m}$, so $dt = -m(x^{-m-1}+2x^{-2m-1})dx$.
+> $-\dfrac1m\int t^{-3}dt = \dfrac1{2mt^2} = \dfrac{x^{4m}}{2m(x^{2m}+x^m+1)^2}$.
+! Changing $t^{-2}$ back to $x$ with $x^{2m}$ in place of $x^{4m}$.
+@ m1404191-21|Definite integration
+$F(x) = \displaystyle\int_1^x\dfrac{e^t}t\,dt$ for $x>0$. For $a>0$, $\displaystyle\int_1^x\dfrac{e^t}{t+a}\,dt$ equals
+- $e^{-a}[F(x+a)-F(1+a)]$
+- $e^{-a}[F(x+a)-F(a)]$
+- $e^a[F(x)-F(1+a)]$
+- $e^a[F(x+a)-F(1+a)]$
+= 1
+~ Put $u = t+a$.
+> $\displaystyle\int_{1+a}^{x+a}\dfrac{e^{u-a}}u\,du = e^{-a}\int_{1+a}^{x+a}\dfrac{e^u}u\,du$.
+> $= e^{-a}[F(x+a)-F(1+a)]$.
+! Changing the function but not the limits.
+@ m1404191-22|Area under curves
+The area above the $x$-axis enclosed by $y = \tan x$ $\left(0\le x<\dfrac\pi2\right)$, its tangent at $x = \dfrac\pi4$ and the $x$-axis is
+- $\dfrac12(1+\log2)$
+- $\dfrac12(1-\log2)$
+- $\dfrac12\left(\log2+\dfrac12\right)$
+- $\dfrac12\left(\log2-\dfrac12\right)$
+= 4
+~ Take the area under the curve and subtract the triangle under the tangent.
+> Under the curve: $\displaystyle\int_0^{\pi/4}\tan x\,dx = \dfrac12\log2$.
+> The tangent has slope $\sec^2\dfrac\pi4 = 2$, so the triangle has height $1$ and base $\dfrac12$, area $\dfrac14$.
+> Area: $\dfrac12\log2-\dfrac14$.
+! Taking the slope of the tangent as $1$.
+@ m1404191-23|Differential equations
+$\dfrac{dy}{dx}+y\tan x = \sin2x$ and $y(0) = 1$. Then $y(\pi)$ is
+- $-1$
+- $5$
+- $-5$
+- $1$
+= 3
+~ The integrating factor is $\sec x$.
+> $\dfrac d{dx}(y\sec x) = 2\sin x$, so $y\sec x = -2\cos x+C$.
+> $y(0) = 1$ gives $C = 3$.
+> $y = 3\cos x-2\cos^2x$, so $y(\pi) = -3-2 = -5$.
+! Using $\cos^2\pi = -1$.
+@ m1404191-24|Vectors
+$\vec x = 3\hat i-6\hat j-\hat k$, $\vec y = \hat i+4\hat j-3\hat k$ and $\vec z = 3\hat i-4\hat j-12\hat k$. The size of the projection of $\vec x\times\vec y$ on $\vec z$ is
+- $10$
+- $14$
+- $12$
+- $15$
+= 2
+~ Projection size: $\dfrac{|(\vec x\times\vec y)\cdot\vec z|}{|\vec z|}$.
+> $\vec x\times\vec y = 22\hat i+8\hat j+18\hat k$.
+> Dot product with $\vec z$: $66-32-216 = -182$.
+> $|\vec z| = 13$, so the size is $\dfrac{182}{13} = 14$.
+! Dividing by $|\vec x\times\vec y|$ in place of $|\vec z|$.
+@ m1404191-25|Three-dimensional geometry
+The line $2(x+1) = y = z+4$ makes an angle of $\dfrac\pi6$ with the plane $2x-y+\sqrt\lambda z+4 = 0$. Then $\lambda$ is
+- $\dfrac{45}7$
+- $\dfrac{45}{11}$
+- $\dfrac{135}7$
+- $\dfrac{135}{11}$
+= 1
+~ For a line and a plane, $\sin\theta = \dfrac{|\vec d\cdot\vec n|}{|\vec d||\vec n|}$.
+> $\vec d = (1,2,2)$ and $\vec n = (2,-1,\sqrt\lambda)$.
+> $\dfrac12 = \dfrac{2\sqrt\lambda}{3\sqrt{5+\lambda}}$, so $16\lambda = 9(5+\lambda)$.
+> $\lambda = \dfrac{45}7$.
+! Using $\cos\theta$, which gives the angle with the normal.
+@ m1404191-26|Three-dimensional geometry
+The line along which the distance between $\dfrac x1 = \dfrac y{-1} = \dfrac z1$ and $\dfrac{x-1}0 = \dfrac{y+1}{-2} = \dfrac z1$ is shortest has the equation
+- $\dfrac x{-2} = \dfrac y1 = \dfrac z2$
+- $\dfrac x1 = \dfrac y{-1} = \dfrac z{-2}$
+- $\dfrac{x-1}1 = \dfrac{y+1}{-1} = \dfrac z1$
+- $\dfrac{x-1}1 = \dfrac{y+1}{-1} = \dfrac z{-2}$
+= 4
+~ This line is perpendicular to both lines and meets both.
+> Direction: $(1,-1,1)\times(0,-2,1) = (1,-1,-2)$.
+> Take $(t,-t,t)$ and $(1,-1-2s,s)$. Their difference must be along $(1,-1,-2)$.
+> This gives $s = 0$ and $t = \dfrac23$, so the line passes through $(1,-1,0)$.
+! Taking the line through the origin. The meeting point on the first line is not the origin.
+@ m1404191-27|Probability
+$A$ and $E$ are events with positive probabilities. Statement I: $P(E|A)\ge P(A|E)P(E)$. Statement II: $P(A|E)\ge P(A\cap E)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Both right sides come down to $P(A\cap E)$.
+> $P(A|E)P(E) = P(A\cap E)$.
+> $P(E|A) = \dfrac{P(A\cap E)}{P(A)}\ge P(A\cap E)$, since $P(A)\le1$.
+> In the same way $P(A|E) = \dfrac{P(A\cap E)}{P(E)}\ge P(A\cap E)$.
+! Forgetting that dividing by a probability cannot make a number smaller.
