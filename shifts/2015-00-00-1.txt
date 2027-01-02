@@ -1,0 +1,895 @@
+# JEE Main 2015 · Offline paper
+@ p1500001-1|Errors and measurement
+A simple pendulum is used to find $g$ from $T = 2\pi\sqrt{L/g}$. Its length is $20.0$ cm, known to $1$ mm, and $100$ swings take $90$ s on a watch that reads to $1$ s. The accuracy in $g$ is about
+- $1\%$
+- $5\%$
+- $3\%$
+- $4\%$
+= 3
+~ $g\propto L/T^2$, so the error in time counts twice.
+> Length: $\dfrac{0.1}{20} = 0.5\%$.
+> Time: $\dfrac1{90} = 1.1\%$, which doubles to $2.2\%$.
+> Sum: $2.7\%\approx3\%$.
+! Dividing the watch error by $100$ swings but not the time as well. The fraction $1/90$ is the same either way.
+@ p1500001-2|Laws of motion
+Block A ($20$ N) and block B ($100$ N) are held against a vertical wall by a horizontal force $F$ that pushes on A. A touches B, and B touches the wall. The friction coefficient is $0.1$ between A and B and $0.15$ between B and the wall. Both blocks stay at rest. The friction force from the wall on B is
+- $100$ N
+- $120$ N
+- $80$ N
+- $150$ N
+= 2
+~ At rest, the forces balance, whatever the friction coefficients are.
+> Take A and B together. Only the wall can push them up.
+> Friction from the wall: $20+100 = 120$ N.
+! Using $\mu N$, which is the largest possible friction and not the actual one.
+@ p1500001-3|Rotational motion
+A uniform solid cone has height $h$ and base radius $R$. The distance of its centre of mass from the vertex is
+- $\dfrac{3h}4$
+- $\dfrac{5h}8$
+- $\dfrac{2h}3$
+- $\dfrac{3h^2}{8R}$
+= 1
+~ Cut the cone into discs. A disc at distance $y$ from the vertex has mass proportional to $y^2$.
+> $y_{cm} = \dfrac{\int_0^hy\cdot y^2\,dy}{\int_0^hy^2\,dy} = \dfrac{h^4/4}{h^3/3}$.
+> $y_{cm} = \dfrac{3h}4$.
+! Giving $h/4$, which is the distance from the base.
+@ p1500001-4|Conservation of momentum
+A particle of mass $m$ moves along $x$ with speed $2v$. It hits a particle of mass $2m$ that moves along $y$ with speed $v$, and they stick together. The loss of kinetic energy is nearest to
+- $44\%$
+- $50\%$
+- $56\%$
+- $62\%$
+= 3
+~ Momentum is conserved along each axis.
+> Both momenta have size $2mv$, so the total is $2\sqrt2mv$.
+> Before: $\dfrac12m(4v^2)+\dfrac12(2m)v^2 = 3mv^2$.
+> After: $\dfrac{8m^2v^2}{2(3m)} = \dfrac43mv^2$.
+> Loss: $\dfrac{5/3}3 = 56\%$.
+! Adding the two momenta as plain numbers.
+@ p1500001-5|Rotational motion
+The largest possible cube is cut from a uniform solid sphere of mass $M$ and radius $R$. The moment of inertia of the cube about an axis through its centre and perpendicular to one of its faces is
+- $\dfrac{MR^2}{32\sqrt2\pi}$
+- $\dfrac{4MR^2}{9\sqrt3\pi}$
+- $\dfrac{MR^2}{16\sqrt2\pi}$
+- $\dfrac{4MR^2}{3\sqrt3\pi}$
+= 2
+~ The body diagonal of the largest cube is the diameter of the sphere.
+> Side: $a = \dfrac{2R}{\sqrt3}$.
+> Mass: $M\cdot\dfrac{a^3}{\frac43\pi R^3} = \dfrac{2M}{\sqrt3\pi}$.
+> $I = \dfrac{ma^2}6 = \dfrac{2M}{\sqrt3\pi}\cdot\dfrac{4R^2}{18} = \dfrac{4MR^2}{9\sqrt3\pi}$.
+! Using the full mass $M$ for the cube.
+@ p1500001-6|Gravitation
+A spherical hole of radius $R/2$ is made in a uniform solid sphere of mass $M$ and radius $R$. The hole touches the surface of the sphere and passes through its centre. With zero potential at infinity, the potential at the centre of the hole is
+- $-\dfrac{GM}{2R}$
+- $-\dfrac{2GM}{3R}$
+- $-\dfrac{2GM}R$
+- $-\dfrac{GM}R$
+= 4
+~ Take the full sphere and subtract the small sphere that was removed.
+> Full sphere at $r = R/2$: $-\dfrac{GM}{2R^3}\left(3R^2-\dfrac{R^2}4\right) = -\dfrac{11GM}{8R}$.
+> Removed sphere, mass $M/8$, at its own centre: $-\dfrac32\cdot\dfrac{G(M/8)}{R/2} = -\dfrac{3GM}{8R}$.
+> Difference: $-\dfrac{GM}R$.
+! Using the mass $M/2$ for the removed part. Mass goes as the cube of the radius.
+@ p1500001-7|Mechanical properties of solids
+A pendulum hangs from a uniform wire of cross-section $A$ and has period $T$. When an extra mass $M$ is added to its bob, the period becomes $T_M$. If $Y$ is Young's modulus of the wire, $\dfrac1Y$ equals
+- $\left[\left(\dfrac{T_M}T\right)^2-1\right]\dfrac A{Mg}$
+- $\left[\left(\dfrac{T_M}T\right)^2-1\right]\dfrac{Mg}A$
+- $\left[1-\left(\dfrac{T_M}T\right)^2\right]\dfrac A{Mg}$
+- $\left[1-\left(\dfrac T{T_M}\right)^2\right]\dfrac A{Mg}$
+= 1
+~ The extra load stretches the wire, and the period goes as $\sqrt L$.
+> $\left(\dfrac{T_M}T\right)^2 = \dfrac{L+\Delta L}L = 1+\dfrac{\Delta L}L$.
+> $\dfrac{\Delta L}L = \dfrac{Mg}{AY}$.
+> So $\dfrac1Y = \left[\left(\dfrac{T_M}T\right)^2-1\right]\dfrac A{Mg}$.
+! Turning the factor $\dfrac A{Mg}$ upside down. $1/Y$ has the units of area over force.
+@ p1500001-8|Kinetic theory
+An ideal gas in an insulated box expands slowly. The average time between collisions of a molecule grows as $V^q$, where $V$ is the volume. With $\gamma = C_p/C_v$, $q$ is
+- $\dfrac{\gamma-1}2$
+- $\dfrac{3\gamma+5}6$
+- $\dfrac{\gamma+1}2$
+- $\dfrac{3\gamma-5}6$
+= 3
+~ Time between collisions is the mean free path divided by the speed.
+> Mean free path $\propto V$, and speed $\propto\sqrt T$.
+> Adiabatic: $T\propto V^{1-\gamma}$.
+> $\tau\propto\dfrac V{V^{(1-\gamma)/2}} = V^{(\gamma+1)/2}$.
+! Keeping the temperature fixed, which would give $q = 1$.
+@ p1500001-9|Thermodynamics
+A shell of radius $R$ is filled with radiation at temperature $T$. Its energy per unit volume is $u\propto T^4$ and its pressure is $p = u/3$. If the shell expands adiabatically, then
+- $T\propto e^{-R}$
+- $T\propto\dfrac1R$
+- $T\propto\dfrac1{R^3}$
+- $T\propto e^{-3R}$
+= 2
+~ For an adiabatic change $dU = -p\,dV$.
+> $d(uV) = -\dfrac u3dV$ gives $\dfrac{du}u = -\dfrac43\dfrac{dV}V$.
+> $u\propto V^{-4/3}$, so $T^4\propto R^{-4}$.
+> $T\propto\dfrac1R$.
+! Using $TV^{\gamma-1}$ with the $\gamma$ of an ordinary gas.
+@ p1500001-10|Thermodynamics
+A body of constant heat capacity $1$ J/K is heated from $100$ K to $200$ K in two ways. First it touches $2$ reservoirs in turn, each giving the same heat. Then, from the start again, it touches $8$ reservoirs in turn, each giving the same heat. The entropy change of the body in the two cases, in J/K, is
+- $\ln2,\ 4\ln2$
+- $2\ln2,\ 8\ln2$
+- $\ln2,\ 2\ln2$
+- $\ln2,\ \ln2$
+= 4
+~ Entropy depends only on the starting and final states of the body.
+> $\Delta S = \int_{100}^{200}\dfrac{C\,dT}T = \ln2$.
+> The end states are the same in both cases, so both changes are $\ln2$.
+! Multiplying by the number of reservoirs.
+@ p1500001-11|Waves and sound
+A train runs at $20$ m/s on a straight track and blows a whistle of $1000$ Hz. The speed of sound is $320$ m/s. As it passes a person beside the track, the frequency he hears changes by about
+- $12\%$
+- $6\%$
+- $18\%$
+- $24\%$
+= 1
+~ Use the Doppler formula before and after the train passes.
+> Coming: $f_1 = \dfrac{320}{300}f$. Going: $f_2 = \dfrac{320}{340}f$.
+> $\dfrac{f_2}{f_1} = \dfrac{300}{340} = 0.882$.
+> The fall is about $12\%$.
+! Comparing with the true frequency only, which gives about $6\%$.
+@ p1500001-12|Moving charges and magnetism
+Two long parallel wires carry equal currents $I$ and hang from one line by threads of length $L$. Each thread makes an angle $\theta$ with the vertical. The mass per unit length of each wire is $\lambda$. Then $I$ equals
+- $\sin\theta\sqrt{\dfrac{\pi\lambda gL}{\mu_0\cos\theta}}$
+- $2\sqrt{\dfrac{\pi gL}{\mu_0}\tan\theta}$
+- $2\sin\theta\sqrt{\dfrac{\pi\lambda gL}{\mu_0\cos\theta}}$
+- $\sqrt{\dfrac{\pi\lambda gL}{\mu_0}\tan\theta}$
+= 3
+~ The magnetic push, the weight and the tension balance, so push $=$ weight $\times\tan\theta$.
+> The wires are $2L\sin\theta$ apart.
+> Per unit length: $\dfrac{\mu_0I^2}{2\pi(2L\sin\theta)} = \lambda g\tan\theta$.
+> $I^2 = \dfrac{4\pi\lambda gL\sin^2\theta}{\mu_0\cos\theta}$.
+! Taking the gap as $L\sin\theta$ in place of $2L\sin\theta$.
+@ p1500001-13|Electrostatics
+A uniformly charged solid sphere of radius $R$ has potential $V_0$ at its surface. The equipotential surfaces at $\dfrac{3V_0}2,\ \dfrac{5V_0}4,\ \dfrac{3V_0}4$ and $\dfrac{V_0}4$ have radii $R_1, R_2, R_3$ and $R_4$. Then
+- $R_1 = 0$ and $R_2>R_4-R_3$
+- $R_1\ne0$ and $R_2-R_1>R_4-R_3$
+- $R_4<2R$
+- $R_1 = 0$ and $R_2<R_4-R_3$
+= 4
+~ Inside, $V = \dfrac{V_0}2\left(3-\dfrac{r^2}{R^2}\right)$. Outside, $V = \dfrac{V_0R}r$.
+> $\dfrac{3V_0}2$ is the potential at the centre, so $R_1 = 0$.
+> $\dfrac{5V_0}4$ gives $R_2 = \dfrac R{\sqrt2}\approx0.71R$.
+> $R_3 = \dfrac43R$ and $R_4 = 4R$, so $R_4-R_3\approx2.67R$.
+! Using $V_0R/r$ inside the sphere as well.
+@ p1500001-14|Current electricity
+A wire $0.1$ m long has $5$ V across it. Its electrons drift at $2.5\times10^{-4}$ m/s and their density is $8\times10^{28}$ per m³. Its resistivity in $\Omega$ m is about
+- $1.6\times10^{-8}$
+- $1.6\times10^{-7}$
+- $1.6\times10^{-5}$
+- $1.6\times10^{-6}$
+= 3
+~ $J = nev_d$ and $E = \rho J$.
+> $E = \dfrac5{0.1} = 50$ V/m.
+> $J = 8\times10^{28}\times1.6\times10^{-19}\times2.5\times10^{-4} = 3.2\times10^6$ A/m².
+> $\rho = \dfrac{50}{3.2\times10^6} = 1.6\times10^{-5}\ \Omega$ m.
+! Using the voltage in place of the field.
+@ p1500001-15|Moving charges and magnetism
+Two coaxial solenoids of different radii carry currents in the same direction. $\vec F_1$ is the magnetic force on the inner one due to the outer one, and $\vec F_2$ is the force on the outer one due to the inner one. Then
+- $\vec F_1$ is inwards and $\vec F_2$ is zero
+- $\vec F_1 = \vec F_2 = 0$
+- $\vec F_1$ is inwards and $\vec F_2$ is outwards
+- $\vec F_1$ is outwards and $\vec F_2$ is zero
+= 2
+~ Look at the net force on the whole solenoid, not on one small piece of wire.
+> The forces on each turn are radial, and pieces on opposite sides cancel.
+> So the net force on the inner solenoid is zero.
+> By Newton's third law the other net force is zero too.
+! Taking the radial push on one piece as the net force.
+@ p1500001-16|Electromagnetic induction
+A coil of $0.03$ H in series with $0.15$ k$\Omega$ has been joined to a $15$ V battery for a long time. At $t = 0$ the battery is taken out and the coil and resistor are closed on themselves. Take $e^5\approx150$. The current at $t = 1$ ms is
+- $0.67$ mA
+- $6.7$ mA
+- $67$ mA
+- $100$ mA
+= 1
+~ The current falls as $I_0e^{-t/\tau}$ with $\tau = L/R$.
+> $I_0 = \dfrac{15}{150} = 0.1$ A.
+> $\tau = \dfrac{0.03}{150} = 0.2$ ms, so $t/\tau = 5$.
+> $I = \dfrac{0.1}{150} = 0.67$ mA.
+! Reading $0.15$ k$\Omega$ as $0.15\ \Omega$.
+@ p1500001-17|Electromagnetic waves
+A red LED gives out $0.1$ W evenly in all directions. The amplitude of the electric field of its light at a distance of $1$ m is
+- $1.73$ V/m
+- $5.48$ V/m
+- $7.75$ V/m
+- $2.45$ V/m
+= 4
+~ Intensity is $\dfrac12\varepsilon_0cE_0^2$ and also $\dfrac P{4\pi r^2}$.
+> $E_0^2 = \dfrac{2P}{4\pi\varepsilon_0cr^2} = \dfrac{2\times9\times10^9\times0.1}{3\times10^8} = 6$.
+> $E_0 = 2.45$ V/m.
+! Dropping the $\dfrac12$, which gives the rms field $1.73$ V/m.
+@ p1500001-18|Ray optics
+Light falls on face AB of a glass prism of angle $A$ and refractive index $\mu$ at an angle of incidence $\theta$. It comes out through face AC only if
+- $\theta<\sin^{-1}\left[\mu\sin\left(A-\sin^{-1}\dfrac1\mu\right)\right]$
+- $\theta>\cos^{-1}\left[\mu\sin\left(A+\sin^{-1}\dfrac1\mu\right)\right]$
+- $\theta>\sin^{-1}\left[\mu\sin\left(A-\sin^{-1}\dfrac1\mu\right)\right]$
+- $\theta<\cos^{-1}\left[\mu\sin\left(A+\sin^{-1}\dfrac1\mu\right)\right]$
+= 3
+~ At AC the angle of incidence $r_2$ must be below the critical angle $C = \sin^{-1}\dfrac1\mu$.
+> $r_1+r_2 = A$, so $r_2<C$ means $r_1>A-C$.
+> $\sin\theta = \mu\sin r_1>\mu\sin(A-C)$.
+> So $\theta$ must be larger than $\sin^{-1}[\mu\sin(A-C)]$.
+! Mixing up the sides: a small $r_2$ needs a large $r_1$, so a large $\theta$.
+@ p1500001-19|Wave optics
+On a hot night the refractive index of air is least near the ground and grows with height. A light beam is sent out horizontally. By Huygens' principle the beam
+- goes straight on
+- bends upwards
+- bends downwards
+- becomes narrower
+= 2
+~ A wavefront moves slower where the refractive index is larger.
+> The top of the wavefront is in air of larger index, so it lags behind.
+> The wavefront tilts and the beam turns up, towards the larger index.
+! Thinking that light bends towards the faster, thinner air.
+@ p1500001-20|Wave optics
+The pupil of an eye has a radius of $0.25$ cm. For light of $500$ nm and a viewing distance of $25$ cm, the smallest gap between two objects that the eye can resolve is about
+- $30\ \mu$m
+- $1\ \mu$m
+- $100\ \mu$m
+- $300\ \mu$m
+= 1
+~ The limit of resolution is $\dfrac{1.22\lambda}D$, where $D$ is the diameter.
+> $\theta = \dfrac{1.22\times5\times10^{-7}}{5\times10^{-3}} = 1.22\times10^{-4}$ rad.
+> Gap: $0.25\times1.22\times10^{-4}\approx30\ \mu$m.
+! Using the radius of the pupil as $D$.
+@ p1500001-21|Dual nature of matter
+Match each experiment with what it showed.
+(A) Franck–Hertz, (B) photoelectric, (C) Davisson–Germer
+(i) particle nature of light, (ii) discrete energy levels of atoms, (iii) wave nature of the electron, (iv) structure of the atom
+- A–ii, B–iv, C–iii
+- A–iv, B–iii, C–ii
+- A–i, B–iv, C–iii
+- A–ii, B–i, C–iii
+= 4
+~ Recall what each experiment measured.
+> Franck–Hertz: electrons lose energy to atoms only in fixed amounts, so levels are discrete.
+> Photoelectric effect: light acts as photons.
+> Davisson–Germer: electrons are diffracted by a crystal, so they are waves.
+! Linking Franck–Hertz with the structure of the atom, which came from Rutherford's scattering.
+@ p1500001-22|Atoms and nuclei
+An electron in a hydrogen-like atom drops from an excited state to the ground state. Then
+- its kinetic, potential and total energies all decrease
+- its kinetic energy increases, and its potential and total energies decrease
+- its kinetic energy decreases, its potential energy increases and its total energy stays the same
+- its kinetic and total energies decrease, and its potential energy increases
+= 2
+~ $K = -E$ and $U = 2E$, where $E = -\dfrac{13.6Z^2}{n^2}$ eV.
+> $E$ becomes more negative as $n$ falls, so the total energy drops.
+> $U = 2E$ drops too.
+> $K = -E$ grows: the electron moves faster in a smaller orbit.
+! Assuming that the kinetic energy falls because energy is given out.
+@ p1500001-23|Communication systems
+A $5$ kHz signal is amplitude modulated on a carrier of $2$ MHz. The frequencies in the resulting signal are
+- $2$ MHz only
+- $2005$ kHz and $1995$ kHz
+- $2005$ kHz, $2000$ kHz and $1995$ kHz
+- $2000$ kHz and $1995$ kHz
+= 3
+~ Amplitude modulation gives the carrier and two side bands.
+> Carrier: $2000$ kHz.
+> Side bands: $2000\pm5$ kHz.
+! Leaving out the carrier itself.
+@ c1500001-1|Mole concept
+A resin has the formula $\mathrm{C_8H_7SO_3Na}$ and molar mass $206$ g/mol. It swaps its $\mathrm{Na^+}$ ions for $\mathrm{Ca^{2+}}$. The most $\mathrm{Ca^{2+}}$ it can take up, in mol per gram of resin, is
+- $\dfrac1{103}$
+- $\dfrac1{412}$
+- $\dfrac1{206}$
+- $\dfrac2{309}$
+= 2
+~ One $\mathrm{Ca^{2+}}$ takes the place of two $\mathrm{Na^+}$.
+> $1$ g of resin holds $\dfrac1{206}$ mol of $\mathrm{Na^+}$.
+> $\mathrm{Ca^{2+}}$: $\dfrac12\cdot\dfrac1{206} = \dfrac1{412}$ mol.
+! Swapping the ions one for one.
+@ c1500001-2|Atomic structure
+Which of these can be the energy of an electron in an excited state of hydrogen?
+- $-3.4$ eV
+- $-6.8$ eV
+- $+6.8$ eV
+- $+13.6$ eV
+= 1
+~ $E_n = -\dfrac{13.6}{n^2}$ eV, and a bound electron has negative energy.
+> $n = 2$: $-\dfrac{13.6}4 = -3.4$ eV.
+> $-6.8$ eV would need $n^2 = 2$, which is not possible.
+! Dividing by $n$ in place of $n^2$.
+@ c1500001-3|Periodic properties
+The ionic radii, in Å, of $\mathrm{N^{3-}}$, $\mathrm{O^{2-}}$ and $\mathrm{F^-}$, in this order, are
+- $1.36,\ 1.40,\ 1.71$
+- $1.36,\ 1.71,\ 1.40$
+- $1.71,\ 1.36,\ 1.40$
+- $1.71,\ 1.40,\ 1.36$
+= 4
+~ These ions all have $10$ electrons, so the one with the smallest nuclear charge is the largest.
+> Nuclear charge: $\mathrm N\,(7)<\mathrm O\,(8)<\mathrm F\,(9)$.
+> Radius: $\mathrm{N^{3-}>O^{2-}>F^-}$.
+! Giving the order for the neutral atoms without checking the charges.
+@ c1500001-4|Equilibrium
+At $298$ K, $2\mathrm{NO}(g)+\mathrm{O_2}(g)\rightleftharpoons2\mathrm{NO_2}(g)$ has $K_p = 1.6\times10^{12}$. The standard free energy of formation of $\mathrm{NO}$ is $86.6$ kJ/mol. That of $\mathrm{NO_2}$, in J/mol, is
+- $R(298)\ln(1.6\times10^{12})-86600$
+- $86600+R(298)\ln(1.6\times10^{12})$
+- $0.5\left[2\times86600-R(298)\ln(1.6\times10^{12})\right]$
+- $86600-\dfrac{\ln(1.6\times10^{12})}{R(298)}$
+= 3
+~ $\Delta G^\circ = -RT\ln K_p$, and $\Delta G^\circ$ is products minus reactants.
+> $\mathrm{O_2}$ is an element, so its value is zero.
+> $2G(\mathrm{NO_2})-2(86600) = -R(298)\ln(1.6\times10^{12})$.
+> Divide by $2$ to get $G(\mathrm{NO_2})$.
+! Forgetting that two moles of $\mathrm{NO_2}$ are formed.
+@ c1500001-5|Equilibrium
+For $2\mathrm A\rightleftharpoons\mathrm{B+C}$ at $300$ K, $\Delta G^\circ = 2494.2$ J. At one moment $[\mathrm A] = \dfrac12$, $[\mathrm B] = 2$ and $[\mathrm C] = \dfrac12$. With $R = 8.314$ J/(K mol), the reaction moves
+- backwards, because $Q>K_c$
+- forwards, because $Q<K_c$
+- backwards, because $Q<K_c$
+- forwards, because $Q>K_c$
+= 1
+~ Compare $Q$ with $K = e^{-\Delta G^\circ/RT}$.
+> $\dfrac{\Delta G^\circ}{RT} = \dfrac{2494.2}{8.314\times300} = 1$, so $K = e^{-1} = 0.37$.
+> $Q = \dfrac{2\times\frac12}{(\frac12)^2} = 4$.
+> $Q>K$, so it goes backwards.
+! Forgetting to square $[\mathrm A]$.
+@ c1500001-6|p-block elements
+Which statement about hydrogen peroxide is wrong?
+- It must be kept away from dust.
+- Light breaks it down.
+- It can act only as an oxidising agent.
+- It is kept in plastic or wax-lined glass bottles in the dark.
+= 3
+~ Oxygen in $\mathrm{H_2O_2}$ is in the $-1$ state, between $-2$ and $0$.
+> It can go down to $-2$, so $\mathrm{H_2O_2}$ oxidises.
+> It can also go up to $0$, so $\mathrm{H_2O_2}$ reduces, for example $\mathrm{KMnO_4}$.
+> Dust, light and rough glass all speed up its breakdown.
+! Remembering only its bleaching, oxidising action.
+@ c1500001-7|s-block elements
+Which sulphate has a hydration enthalpy larger than its lattice enthalpy?
+- $\mathrm{BaSO_4}$
+- $\mathrm{BeSO_4}$
+- $\mathrm{SrSO_4}$
+- $\mathrm{CaSO_4}$
+= 2
+~ The smaller the ion, the more strongly water holds it.
+> The sulphate ion is large, so the lattice enthalpy changes little down the group.
+> $\mathrm{Be^{2+}}$ is the smallest ion and has by far the largest hydration enthalpy.
+> So $\mathrm{BeSO_4}$ dissolves easily and $\mathrm{BaSO_4}$ does not.
+! Reversing the trend: sulphates become less soluble down group 2.
+@ c1500001-8|Organic purification
+In the Carius method $250$ mg of an organic compound gives $141$ mg of $\mathrm{AgBr}$. With $\mathrm{Ag} = 108$ and $\mathrm{Br} = 80$, the percentage of bromine is
+- $36$
+- $48$
+- $60$
+- $24$
+= 4
+~ All the bromine ends up in $\mathrm{AgBr}$, of molar mass $188$.
+> Bromine: $141\times\dfrac{80}{188} = 60$ mg.
+> Percentage: $\dfrac{60}{250}\times100 = 24$.
+! Stopping at $60$, which is the mass in mg.
+@ c1500001-9|Hydrocarbons
+Which compound shows geometrical isomerism?
+- 2-phenylbut-1-ene
+- 3-phenylbut-1-ene
+- 1-phenylbut-2-ene
+- 1,1-diphenylprop-1-ene
+= 3
+~ Each carbon of the double bond must carry two different groups.
+> But-1-enes have a $\mathrm{=CH_2}$ end with two equal H atoms.
+> 1,1-Diphenylpropene has two equal phenyl groups on one carbon.
+> $\mathrm{PhCH_2{-}CH{=}CH{-}CH_3}$ has different groups on both carbons.
+! Checking only one of the two carbons.
+@ c1500001-10|p-block elements
+Assertion: nitrogen and oxygen are the main parts of air, but they do not react to form oxides of nitrogen. Reason: the reaction of nitrogen with oxygen needs a high temperature.
+- Both are correct, and the reason explains the assertion
+- Both are correct, but the reason does not explain the assertion
+- Both are wrong
+- The assertion is wrong, but the reason is correct
+= 1
+~ The triple bond in $\mathrm{N_2}$ is very strong.
+> At ordinary temperatures the two gases do not react.
+> They react near $2000$ K, in lightning or in engines.
+> So the need for a high temperature is why air stays unreacted.
+! Calling the assertion wrong because $\mathrm{NO}$ forms during lightning.
+@ c1500001-11|Solid state
+Sodium has a body-centred cubic cell of edge $4.29$ Å. The radius of its atom is about
+- $0.93$ Å
+- $1.86$ Å
+- $3.22$ Å
+- $5.72$ Å
+= 2
+~ In a bcc cell atoms touch along the body diagonal: $\sqrt3a = 4r$.
+> $r = \dfrac{1.732\times4.29}4 = 1.86$ Å.
+! Using the face diagonal, which is for fcc.
+@ c1500001-12|Solutions
+Acetone has a vapour pressure of $185$ torr at $20$ °C. When $1.2$ g of a non-volatile solid is dissolved in $100$ g of acetone, it falls to $183$ torr. The molar mass of the solid in g/mol is about
+- $32$
+- $128$
+- $64$
+- $488$
+= 3
+~ The relative lowering of vapour pressure is the mole fraction of the solute.
+> $\dfrac{2}{185}\approx\dfrac{1.2/M}{100/58}$.
+> $M\approx\dfrac{1.2\times58\times185}{100\times2} = 64$.
+! Using $18$ for the solvent out of habit. Acetone is $58$.
+@ c1500001-13|Electrochemistry
+Two faradays are passed through a solution of $\mathrm{CuSO_4}$. The mass of copper deposited at the cathode ($\mathrm{Cu} = 63.5$) is
+- $63.5$ g
+- $127$ g
+- $2$ g
+- $0$ g
+= 1
+~ $\mathrm{Cu^{2+}}+2e^-\to\mathrm{Cu}$.
+> One mole of copper needs two faradays.
+> So $63.5$ g is deposited.
+! Allowing one mole for each faraday.
+@ c1500001-14|Chemical kinetics
+Reactions of order higher than three are rare because
+- the equilibrium shifts towards the reactants
+- active species are lost on collision
+- entropy and activation energy rise as more molecules take part
+- it is unlikely that so many molecules collide at the same moment
+= 4
+~ A step needs all its molecules to meet at once.
+> Two molecules meet often, three meet rarely, and four or more hardly ever.
+! Explaining a rate by equilibrium. They are separate matters.
+@ c1500001-15|Surface chemistry
+$3$ g of activated charcoal is added to $50$ mL of $0.06$ N acetic acid. After an hour the filtrate is $0.042$ N. The acetic acid taken up per gram of charcoal is
+- $36$ mg
+- $18$ mg
+- $42$ mg
+- $54$ mg
+= 2
+~ Find the acid lost from the solution, then divide by the mass of charcoal.
+> Lost: $50\times(0.06-0.042) = 0.9$ mmol.
+> Mass: $0.9\times60 = 54$ mg.
+> Per gram: $\dfrac{54}3 = 18$ mg.
+! Stopping at $54$ mg.
+@ c1500001-16|p-block elements
+Which is the most reactive?
+- $\mathrm{Cl_2}$
+- $\mathrm{Br_2}$
+- $\mathrm{ICl}$
+- $\mathrm{I_2}$
+= 3
+~ Interhalogens have a polar bond that is weaker than the bond in the halogens, except $\mathrm{F_2}$.
+> The overlap between iodine and chlorine is poor and the bond is polar.
+> So $\mathrm{ICl}$ reacts most easily.
+! Choosing $\mathrm{Cl_2}$ because it is the strongest oxidising agent here.
+@ c1500001-17|p-block elements
+Which noble gas has the highest boiling point?
+- Xe
+- Kr
+- Ne
+- He
+= 1
+~ Noble gas atoms attract one another only by dispersion forces.
+> These grow with the number of electrons.
+> Xenon is the largest of the four.
+! Linking the boiling point with the ionisation enthalpy, which goes the other way.
+@ c1500001-18|d- and f-block elements
+Match each catalyst with its process.
+(A) $\mathrm{TiCl_3}$, (B) $\mathrm{PdCl_2}$, (C) $\mathrm{CuCl_2}$, (D) $\mathrm{V_2O_5}$
+(i) Wacker process, (ii) Ziegler–Natta polymerisation, (iii) contact process, (iv) Deacon's process
+- A–iii, B–i, C–ii, D–iv
+- A–ii, B–iii, C–iv, D–i
+- A–iii, B–ii, C–iv, D–i
+- A–ii, B–i, C–iv, D–iii
+= 4
+~ Recall the industrial use of each compound.
+> $\mathrm{TiCl_3}$ with an aluminium alkyl: Ziegler–Natta.
+> $\mathrm{PdCl_2}$: ethene to ethanal, the Wacker process.
+> $\mathrm{CuCl_2}$: $\mathrm{HCl}$ to $\mathrm{Cl_2}$, Deacon's process.
+> $\mathrm{V_2O_5}$: $\mathrm{SO_2}$ to $\mathrm{SO_3}$, the contact process.
+! Swapping the Wacker and Deacon catalysts.
+@ c1500001-19|d- and f-block elements
+Which compound is not yellow?
+- $\mathrm{BaCrO_4}$
+- $\mathrm{Zn_2[Fe(CN)_6]}$
+- $\mathrm{K_3[Co(NO_2)_6]}$
+- $\mathrm{(NH_4)_3[As(Mo_3O_{10})_4]}$
+= 2
+~ These are the precipitates of salt analysis.
+> Barium chromate, potassium cobaltinitrite and ammonium arsenomolybdate are all yellow.
+> Zinc ferrocyanide is a white (bluish-white) precipitate.
+! Assuming that every ferrocyanide is coloured.
+@ c1500001-20|d- and f-block elements
+The deep colour of $\mathrm{KMnO_4}$ is due to
+- a d–d transition
+- a charge transfer from metal to ligand
+- a charge transfer from ligand to metal
+- a $\sigma\to\sigma^*$ transition
+= 3
+~ Manganese is in the $+7$ state, so it has no d electrons.
+> With $d^0$ there can be no d–d transition.
+> An electron moves from oxygen to the empty d orbitals of manganese.
+! Explaining every transition metal colour by d–d transitions.
+@ c1500001-21|Coordination compounds
+How many geometrical isomers does the square planar ion $[\mathrm{Pt(Cl)(py)(NH_3)(NH_2OH)}]^+$ have?
+- $3$
+- $2$
+- $4$
+- $6$
+= 1
+~ In a square planar complex with four different ligands, fix one and ask which ligand is trans to it.
+> Opposite $\mathrm{Cl}$ there can be $\mathrm{py}$, $\mathrm{NH_3}$ or $\mathrm{NH_2OH}$.
+> Each choice fixes the isomer, so there are $3$.
+! Counting $2$, which is right only for the type $\mathrm{MA_2B_2}$.
+@ c1500001-22|Haloalkanes and haloarenes
+Alkyl fluorides are best made by
+- the Finkelstein reaction
+- the Sandmeyer reaction
+- free-radical fluorination
+- the Swarts reaction
+= 4
+~ The Swarts reaction swaps $\mathrm{Cl}$ or $\mathrm{Br}$ for $\mathrm F$.
+> An alkyl chloride or bromide is heated with a metal fluoride such as $\mathrm{AgF}$ or $\mathrm{SbF_3}$.
+> Direct fluorination is too violent, and the Finkelstein reaction gives iodides.
+! Mixing up Swarts (fluorides) and Finkelstein (iodides).
+@ c1500001-23|Aldehydes and ketones
+Toluene is oxidised with $\mathrm{KMnO_4}$ to A. A with $\mathrm{SOCl_2}$ gives B, and B with $\mathrm{H_2}$ and $\mathrm{Pd/BaSO_4}$ gives C. C is
+- $\mathrm{C_6H_5COOH}$
+- $\mathrm{C_6H_5CHO}$
+- $\mathrm{C_6H_5CH_2OH}$
+- $\mathrm{C_6H_5CH_3}$
+= 2
+~ The final step is the Rosenmund reduction.
+> A is benzoic acid and B is benzoyl chloride.
+> $\mathrm{H_2}$ on poisoned palladium stops at the aldehyde, so C is benzaldehyde.
+! Carrying the reduction on to the alcohol.
+@ c1500001-24|Polymers
+Which polymer is used to make paints and lacquers?
+- Bakelite
+- Polypropene
+- Glyptal
+- Poly(vinyl chloride)
+= 3
+~ Glyptal is a polyester of ethylene glycol and phthalic acid.
+> It dissolves in suitable solvents and leaves a hard film when they dry.
+! Choosing Bakelite, which is used for switches and handles.
+@ c1500001-25|Chemistry in everyday life
+Which compound is not an antacid?
+- Phenelzine
+- Ranitidine
+- Aluminium hydroxide
+- Cimetidine
+= 1
+~ Phenelzine is an antidepressant.
+> Aluminium hydroxide neutralises acid in the stomach.
+> Cimetidine and ranitidine stop histamine from causing acid to form.
+! Leaving out drugs that prevent acid because they are not bases.
+@ c1500001-26|Biomolecules
+Which vitamin dissolves in water?
+- Vitamin D
+- Vitamin E
+- Vitamin K
+- Vitamin C
+= 4
+~ Vitamins A, D, E and K dissolve in fat. Vitamins B and C dissolve in water.
+> Vitamin C has several $\mathrm{-OH}$ groups that form hydrogen bonds with water.
+! Forgetting that K is in the fat-soluble group.
+@ m1500001-1|Quadratic equations
+$\alpha$ and $\beta$ are the roots of $x^2-6x-2 = 0$ and $a_n = \alpha^n-\beta^n$. The value of $\dfrac{a_{10}-2a_8}{2a_9}$ is
+- $6$
+- $3$
+- $-3$
+- $-6$
+= 2
+~ Each root satisfies $x^2-2 = 6x$.
+> Multiply by $x^8$: $x^{10}-2x^8 = 6x^9$.
+> Subtract the equations for $\alpha$ and $\beta$: $a_{10}-2a_8 = 6a_9$.
+> The value is $\dfrac{6a_9}{2a_9} = 3$.
+! Forgetting the $2$ in the denominator.
+@ m1500001-2|Permutations and combinations
+Using the digits $3, 5, 6, 7$ and $8$ without repetition, how many whole numbers greater than $6000$ can be formed?
+- $72$
+- $120$
+- $192$
+- $216$
+= 3
+~ Count four-digit and five-digit numbers separately.
+> Four digits: the first is $6, 7$ or $8$, so $3\times4\times3\times2 = 72$.
+> Five digits: all $5! = 120$ are greater than $6000$.
+> Total: $192$.
+! Leaving out the five-digit numbers.
+@ m1500001-3|Coordinate geometry
+How many points with whole-number coordinates lie strictly inside the triangle with vertices $(0,0)$, $(0,41)$ and $(41,0)$?
+- $780$
+- $820$
+- $861$
+- $901$
+= 1
+~ Inside means $x\ge1$, $y\ge1$ and $x+y\le40$.
+> For each $x$ from $1$ to $39$ there are $40-x$ values of $y$.
+> Sum: $39+38+\dots+1 = \dfrac{39\cdot40}2 = 780$.
+! Counting points on the line $x+y = 41$ as well, which gives $820$.
+@ m1500001-4|Sets and relations
+Sets $A$ and $B$ have $4$ and $2$ elements. The number of subsets of $A\times B$ with at least three elements is
+- $256$
+- $275$
+- $510$
+- $219$
+= 4
+~ $A\times B$ has $8$ elements. Take away the small subsets.
+> All subsets: $2^8 = 256$.
+> With $0$, $1$ or $2$ elements: $1+8+28 = 37$.
+> $256-37 = 219$.
+! Forgetting the empty set.
+@ m1500001-5|Sequences and series
+The sum of the first $9$ terms of $\dfrac{1^3}1+\dfrac{1^3+2^3}{1+3}+\dfrac{1^3+2^3+3^3}{1+3+5}+\dots$ is
+- $71$
+- $96$
+- $142$
+- $192$
+= 2
+~ Find the $n$th term with the sums of cubes and of odd numbers.
+> $T_n = \dfrac{\left(\frac{n(n+1)}2\right)^2}{n^2} = \dfrac{(n+1)^2}4$.
+> Sum: $\dfrac14(2^2+3^2+\dots+10^2) = \dfrac{385-1}4 = 96$.
+! Starting the squares from $1$. The first term is $\dfrac{2^2}4$.
+@ m1500001-6|Sequences and series
+$m$ is the arithmetic mean of two different real numbers $l$ and $n$, both greater than $1$. $G_1, G_2, G_3$ are three geometric means between $l$ and $n$. Then $G_1^4+2G_2^4+G_3^4$ equals
+- $4l^2mn$
+- $4lmn^2$
+- $4lm^2n$
+- $4l^2m^2n^2$
+= 3
+~ Write the means with the common ratio $r$, where $r^4 = \dfrac nl$.
+> The sum is $l^4(r^4+2r^8+r^{12}) = l^4r^4(1+r^4)^2$.
+> $= l^3n\cdot\dfrac{(l+n)^2}{l^2} = ln(l+n)^2$.
+> $l+n = 2m$, so it is $4lm^2n$.
+! Using $r^3 = n/l$. Three means need four steps.
+@ m1500001-7|Binomial theorem
+The sum of the coefficients of the whole-number powers of $x$ in the expansion of $(1-2\sqrt x)^{50}$ is
+- $\dfrac{3^{50}+1}2$
+- $\dfrac{3^{50}-1}2$
+- $\dfrac{3^{50}}2$
+- $\dfrac{2^{50}+1}2$
+= 1
+~ Whole-number powers of $x$ come from even powers of $\sqrt x$.
+> Put $t = \sqrt x$. The sum of the even coefficients is $\dfrac{f(1)+f(-1)}2$.
+> $f(1) = (-1)^{50} = 1$ and $f(-1) = 3^{50}$.
+> The sum is $\dfrac{3^{50}+1}2$.
+! Taking $f(1) = -1$.
+@ m1500001-8|Coordinate geometry
+The point $(2,3)$ is reflected in the line $(2x-3y+4)+k(x-2y+3) = 0$. As $k$ takes all real values, the image moves on
+- a line parallel to the $x$-axis
+- a line parallel to the $y$-axis
+- a circle of radius $\sqrt3$
+- a circle of radius $\sqrt2$
+= 4
+~ All these lines pass through one fixed point, and a reflection keeps the distance to it.
+> $2x-3y+4 = 0$ and $x-2y+3 = 0$ meet at $(1,2)$.
+> The distance from $(2,3)$ to $(1,2)$ is $\sqrt2$.
+> The image always stays at this distance from $(1,2)$.
+! Working out the image for a general $k$, which is long and not needed.
+@ m1500001-9|Circles
+How many common tangents do the circles $x^2+y^2-4x-6y-12 = 0$ and $x^2+y^2+6x+18y+26 = 0$ have?
+- $1$
+- $2$
+- $3$
+- $4$
+= 3
+~ Compare the distance between the centres with the sum of the radii.
+> Centres: $(2,3)$ and $(-3,-9)$. Radii: $5$ and $8$.
+> Distance: $\sqrt{25+144} = 13 = 5+8$.
+> The circles touch from outside, so there are $3$ tangents.
+! Taking circles that touch as circles that cut, which gives $2$.
+@ m1500001-10|Conic sections
+$O$ is the vertex of $x^2 = 8y$ and $Q$ is any point on it. $P$ divides $OQ$ internally in the ratio $1:3$. The locus of $P$ is
+- $x^2 = y$
+- $x^2 = 2y$
+- $y^2 = x$
+- $y^2 = 2x$
+= 2
+~ $P$ is a quarter of the way from $O$ to $Q$.
+> If $P = (x,y)$ then $Q = (4x,4y)$.
+> $16x^2 = 8\cdot4y$, so $x^2 = 2y$.
+! Using a third in place of a quarter.
+@ m1500001-11|Conic sections
+Tangents are drawn to $\dfrac{x^2}9+\dfrac{y^2}5 = 1$ at the four ends of its latera recta. The area of the quadrilateral they form is
+- $\dfrac{27}4$
+- $18$
+- $\dfrac{27}2$
+- $27$
+= 4
+~ By symmetry, find the triangle that one tangent cuts off from the axes and multiply by $4$.
+> $c = \sqrt{9-5} = 2$, and the end in the first quadrant is $\left(2,\dfrac53\right)$.
+> Tangent: $\dfrac{2x}9+\dfrac y3 = 1$, with intercepts $\dfrac92$ and $3$.
+> Area: $4\cdot\dfrac12\cdot\dfrac92\cdot3 = 27$.
+! Forgetting to multiply by all four quadrants.
+@ m1500001-12|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{(1-\cos2x)(3+\cos x)}{x\tan4x}$ equals
+- $2$
+- $4$
+- $\dfrac12$
+- $3$
+= 1
+~ For small $x$, $1-\cos2x\approx2x^2$ and $\tan4x\approx4x$.
+> $3+\cos x\to4$.
+> Limit: $\dfrac{2x^2\cdot4}{x\cdot4x} = 2$.
+! Writing $1-\cos2x\approx x^2$.
+@ m1500001-13|Logic
+The negation of $\sim s\vee(\sim r\wedge s)$ is equivalent to
+- $s\wedge\sim r$
+- $s\vee(r\vee\sim s)$
+- $s\wedge r$
+- $s\wedge(r\wedge\sim s)$
+= 3
+~ Use De Morgan's laws, then simplify.
+> Negation: $s\wedge(r\vee\sim s)$.
+> $= (s\wedge r)\vee(s\wedge\sim s) = s\wedge r$.
+! Changing $r\vee\sim s$ to $r\wedge\sim s$.
+@ m1500001-14|Statistics
+The mean of $16$ observations is $16$. One observation equal to $16$ is removed and three new ones, $3, 4$ and $5$, are added. The new mean is
+- $16.8$
+- $14.0$
+- $15.8$
+- $16.0$
+= 2
+~ Work with the total.
+> Old total: $16\times16 = 256$.
+> New total: $256-16+12 = 252$.
+> New count: $18$, so the mean is $\dfrac{252}{18} = 14$.
+! Dividing by $16$ or $19$ in place of $18$.
+@ m1500001-15|Trigonometry
+From three points A, B and C on a straight line that leads to the foot of a tower, the top is seen at angles of elevation $30^\circ$, $45^\circ$ and $60^\circ$. The ratio $AB:BC$ is
+- $1:\sqrt3$
+- $2:3$
+- $\sqrt3:\sqrt2$
+- $\sqrt3:1$
+= 4
+~ The distance from the foot is $h\cot$ of the angle.
+> Distances: $h\sqrt3,\ h,\ \dfrac h{\sqrt3}$.
+> $AB = h(\sqrt3-1)$ and $BC = \dfrac{h(\sqrt3-1)}{\sqrt3}$.
+> Ratio: $\sqrt3:1$.
+! Taking $BC$ as longer because its angle is larger.
+@ m1500001-16|Matrices and determinants
+$A = \begin{bmatrix}1&2&2\\2&1&-2\\a&2&b\end{bmatrix}$ satisfies $AA^T = 9I$. The pair $(a,b)$ is
+- $(-2,-1)$
+- $(2,-1)$
+- $(-2,1)$
+- $(2,1)$
+= 1
+~ Different rows of $A$ must have a zero product.
+> Rows 1 and 3: $a+4+2b = 0$.
+> Rows 2 and 3: $2a+2-2b = 0$.
+> So $a = -2$ and $b = -1$. Check: $4+4+1 = 9$.
+! Using only the length of the third row, which leaves the signs open.
+@ m1500001-17|Matrices and determinants
+The set of values of $\lambda$ for which $2x_1-2x_2+x_3 = \lambda x_1$, $2x_1-3x_2+2x_3 = \lambda x_2$, $-x_1+2x_2 = \lambda x_3$ has a non-zero solution
+- is empty
+- has exactly one element
+- has exactly two elements
+- has more than two elements
+= 3
+~ The determinant of the system must be zero.
+> $\begin{vmatrix}2-\lambda&-2&1\\2&-3-\lambda&2\\-1&2&-\lambda\end{vmatrix} = 0$.
+> It simplifies to $\lambda^3+\lambda^2-5\lambda+3 = 0$, or $(\lambda-1)^2(\lambda+3) = 0$.
+> So $\lambda = 1$ or $-3$.
+! Counting the repeated root twice.
+@ m1500001-18|Inverse trigonometric functions
+If $\tan^{-1}y = \tan^{-1}x+\tan^{-1}\left(\dfrac{2x}{1-x^2}\right)$ with $|x|<\dfrac1{\sqrt3}$, then $y$ equals
+- $\dfrac{3x+x^3}{1+3x^2}$
+- $\dfrac{3x-x^3}{1-3x^2}$
+- $\dfrac{3x-x^3}{1+3x^2}$
+- $\dfrac{3x+x^3}{1-3x^2}$
+= 2
+~ Put $x = \tan\theta$.
+> The second term is $2\theta$, so $\tan^{-1}y = 3\theta$.
+> $y = \tan3\theta = \dfrac{3x-x^3}{1-3x^2}$.
+! Mixing up the signs in the formula for $\tan3\theta$.
+@ m1500001-19|Differentiation
+$g(x) = k\sqrt{x+1}$ for $0\le x\le3$ and $g(x) = mx+2$ for $3<x\le5$. If $g$ is differentiable, then $k+m$ is
+- $2$
+- $4$
+- $\dfrac{16}5$
+- $\dfrac{10}3$
+= 1
+~ At $x = 3$ both the values and the slopes must match.
+> Values: $2k = 3m+2$.
+> Slopes: $\dfrac k4 = m$.
+> $8m = 3m+2$ gives $m = \dfrac25$ and $k = \dfrac85$, so $k+m = 2$.
+! Matching the slopes but not the values.
+@ m1500001-20|Application of derivatives
+The normal to the curve $x^2+2xy-3y^2 = 0$ at $(1,1)$
+- does not meet the curve again
+- meets the curve again in the second quadrant
+- meets the curve again in the third quadrant
+- meets the curve again in the fourth quadrant
+= 4
+~ The curve is a pair of lines: $(x-y)(x+3y) = 0$.
+> $(1,1)$ is on $x = y$, so the normal is $x+y = 2$.
+> It meets $x+3y = 0$ at $y = -1$, $x = 3$.
+> $(3,-1)$ is in the fourth quadrant.
+! Missing that the curve has a second line.
+@ m1500001-21|Application of derivatives
+A polynomial $f$ of degree four has extreme values at $x = 1$ and $x = 2$, and $\displaystyle\lim_{x\to0}\left[1+\dfrac{f(x)}{x^2}\right] = 3$. Then $f(2)$ is
+- $4$
+- $-4$
+- $0$
+- $-8$
+= 3
+~ The limit exists only if $f$ starts with the $x^2$ term.
+> $f = ax^4+bx^3+2x^2$, since $1+2 = 3$.
+> $f'(x) = x(4ax^2+3bx+4)$ is zero at $1$ and $2$: $4a+3b = -4$ and $16a+6b = -4$.
+> $a = \dfrac12$ and $b = -2$, so $f(2) = 8-16+8 = 0$.
+! Taking the $x^2$ coefficient as $3$.
+@ m1500001-22|Indefinite integration
+$\displaystyle\int\dfrac{dx}{x^2(x^4+1)^{3/4}}$ equals
+- $(x^4+1)^{1/4}+c$
+- $-\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$
+- $-(x^4+1)^{1/4}+c$
+- $\left(\dfrac{x^4+1}{x^4}\right)^{1/4}+c$
+= 2
+~ Take $x^4$ out of the bracket.
+> The integral becomes $\displaystyle\int\dfrac{dx}{x^5(1+x^{-4})^{3/4}}$.
+> Put $t = 1+x^{-4}$, so $dt = -4x^{-5}dx$.
+> $-\dfrac14\int t^{-3/4}dt = -t^{1/4}+c$.
+! Losing the minus sign of $dt$.
+@ m1500001-23|Definite integration
+$\displaystyle\int_2^4\dfrac{\log x^2}{\log x^2+\log(6-x)^2}\,dx$ equals
+- $1$
+- $2$
+- $4$
+- $6$
+= 1
+~ Replace $x$ by $2+4-x = 6-x$ and add.
+> The two forms of the integrand add up to $1$.
+> $2I = \int_2^4dx = 2$, so $I = 1$.
+! Giving $2I$ as the answer.
+@ m1500001-24|Area under curves
+The area of the region with $y^2\le2x$ and $y\ge4x-1$ is
+- $\dfrac5{64}$
+- $\dfrac{15}{64}$
+- $\dfrac7{32}$
+- $\dfrac9{32}$
+= 4
+~ Integrate with respect to $y$: the line is on the right and the parabola is on the left.
+> $\dfrac{y^2}2 = \dfrac{y+1}4$ gives $2y^2-y-1 = 0$, so $y = 1$ or $-\dfrac12$.
+> Area: $\displaystyle\int_{-1/2}^1\left(\dfrac{y+1}4-\dfrac{y^2}2\right)dy$.
+> $= \dfrac{15}{32}-\dfrac3{16} = \dfrac9{32}$.
+! Leaving out the part below the $x$-axis.
+@ m1500001-25|Differential equations
+$y(x)$ satisfies $x\log x\,\dfrac{dy}{dx}+y = 2x\log x$ for $x\ge1$. Then $y(e)$ is
+- $e$
+- $0$
+- $2$
+- $2e$
+= 3
+~ Put $x = 1$ in the equation to get the starting value.
+> At $x = 1$, $\log x = 0$, so $y(1) = 0$.
+> Dividing by $x$: $\dfrac d{dx}(y\log x) = 2\log x$.
+> $y\log x = 2(x\log x-x)+c$, and $x = 1$ gives $c = 2$.
+> At $x = e$: $y = 2(e-e)+2 = 2$.
+! Dropping the constant of integration.
+@ m1500001-26|Vectors
+$\vec a,\vec b,\vec c$ are non-zero vectors, no two of them along the same line, and $(\vec a\times\vec b)\times\vec c = \dfrac13|\vec b||\vec c|\,\vec a$. If $\theta$ is the angle between $\vec b$ and $\vec c$, then $\sin\theta$ is
+- $\dfrac23$
+- $\dfrac{2\sqrt2}3$
+- $-\dfrac{\sqrt2}3$
+- $-\dfrac{2\sqrt3}3$
+= 2
+~ $(\vec a\times\vec b)\times\vec c = (\vec a\cdot\vec c)\vec b-(\vec b\cdot\vec c)\vec a$.
+> $\vec a$ and $\vec b$ are not along one line, so compare the parts along $\vec a$.
+> $-|\vec b||\vec c|\cos\theta = \dfrac13|\vec b||\vec c|$, so $\cos\theta = -\dfrac13$.
+> $\sin\theta = \sqrt{1-\dfrac19} = \dfrac{2\sqrt2}3$.
+! Giving $\sin\theta$ a minus sign. It is never negative for an angle between vectors.
+@ m1500001-27|Three-dimensional geometry
+The line $\dfrac{x-2}3 = \dfrac{y+1}4 = \dfrac{z-2}{12}$ meets the plane $x-y+z = 16$ at a point. Its distance from $(1,0,2)$ is
+- $2\sqrt{14}$
+- $8$
+- $3\sqrt{21}$
+- $13$
+= 4
+~ Write a general point of the line and put it in the plane.
+> $(3t+2)-(4t-1)+(12t+2) = 16$ gives $11t = 11$, so $t = 1$.
+> The point is $(5,3,14)$.
+> Distance: $\sqrt{4^2+3^2+12^2} = 13$.
+! Measuring from $(2,-1,2)$, the point on the line, which also gives $13$ here only by chance.
+@ m1500001-28|Three-dimensional geometry
+A plane contains the line where $2x-5y+z = 3$ meets $x+y+4z = 5$, and it is parallel to $x+3y+6z = 1$. Its equation is
+- $x+3y+6z = 7$
+- $x+3y+6z = -7$
+- $2x+6y+12z = 13$
+- $2x+6y+12z = -13$
+= 1
+~ A parallel plane has the form $x+3y+6z = d$. Any point of the line gives $d$.
+> Put $z = 0$: $2x-5y = 3$ and $x+y = 5$ give $x = 4$, $y = 1$.
+> $d = 4+3 = 7$.
+! Taking the constant as $3+5$ without using a point.
