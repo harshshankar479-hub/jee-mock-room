@@ -1,0 +1,748 @@
+# JEE Main 2013 · 22 Apr, Shift 1
+@ p1304221-1|Units and dimensions
+The dimensions of angular momentum, latent heat and capacitance, in this order, are
+- $ML^2T^1A^2,\ L^2T^{-2},\ M^{-1}L^{-2}T^2$
+- $ML^2T^{-2},\ L^2T^2,\ M^{-1}L^{-2}T^4A^2$
+- $ML^2T^{-1},\ L^2T^{-2},\ ML^2TA^2$
+- $ML^2T^{-1},\ L^2T^{-2},\ M^{-1}L^{-2}T^4A^2$
+= 4
+~ Start from a formula for each quantity.
+> Angular momentum $mvr$: $ML^2T^{-1}$.
+> Latent heat $Q/m$: $L^2T^{-2}$.
+> Capacitance $q^2/(2U)$: $\dfrac{A^2T^2}{ML^2T^{-2}} = M^{-1}L^{-2}T^4A^2$.
+! Giving latent heat the dimensions of energy.
+@ p1304221-2|Motion in a plane
+A ball thrown from the ground at $45^\circ$ just clears a wall $4$ m away. It lands $6$ m beyond the wall. The height of the wall is
+- $1.6$ m
+- $2.4$ m
+- $3.6$ m
+- $4.4$ m
+= 2
+~ The path is $y = x\tan\theta\left(1-\dfrac xR\right)$.
+> $R = 4+6 = 10$ m.
+> $y = 4\times1\times\left(1-\dfrac4{10}\right) = 2.4$ m.
+! Taking the range as $6$ m.
+@ p1304221-3|Laws of motion
+A $20$ kg block is joined to a $12$ kg block below it by a uniform vertical metal rod of $8$ kg. The top block is pulled up with a force of $480$ N. Take $g = 10$ m/s². The tension at the middle of the rod is
+- $192$ N
+- $144$ N
+- $240$ N
+- $96$ N
+= 1
+~ Find the acceleration of the whole system, then look at the part below the midpoint.
+> $a = \dfrac{480-400}{40} = 2$ m/s².
+> Below the midpoint: $12+4 = 16$ kg.
+> $T = 16(10+2) = 192$ N.
+! Leaving out the lower half of the rod.
+@ p1304221-4|Work, energy and power
+A body slides from rest down a $45^\circ$ incline. The friction coefficient grows as $\mu = 0.3x$, where $x$ is the distance covered in metres. Its speed is greatest at $x =$
+- $12$ m
+- $9.8$ m
+- $3.33$ m
+- $27$ m
+= 3
+~ The speed is greatest when the acceleration is zero.
+> $g\sin45^\circ = \mu g\cos45^\circ$, so $\mu = 1$.
+> $0.3x = 1$ gives $x = 3.33$ m.
+! Finding where the body stops, which is at twice this distance.
+@ p1304221-5|Gravitation
+The mass of the Moon is $7.36\times10^{22}$ kg and its distance from the Earth is $3.8\times10^8$ m. When the Moon moves from between the Earth and the Sun to the opposite side of the Earth, the acceleration of the Earth towards the Sun changes by about
+- $6.8\times10^{-2}$ m/s²
+- $6.8\times10^{-3}$ m/s²
+- $6.8\times10^{-4}$ m/s²
+- $6.8\times10^{-5}$ m/s²
+= 4
+~ The pull of the Moon on the Earth reverses its direction.
+> Acceleration due to the Moon: $\dfrac{GM}{r^2} = \dfrac{6.67\times10^{-11}\times7.36\times10^{22}}{(3.8\times10^8)^2} = 3.4\times10^{-5}$ m/s².
+> The change is twice this: $6.8\times10^{-5}$ m/s².
+! Forgetting to double it.
+@ p1304221-6|Mechanical properties of solids
+A wire of Young's modulus $2\times10^{11}$ N/m² carries a tensile stress of $5\times10^7$ N/m². Its volume grows by $0.02\%$. The fractional decrease of its radius is
+- $1.0\times10^{-4}$
+- $0.25\times10^{-4}$
+- $1.5\times10^{-4}$
+- $5\times10^{-4}$
+= 2
+~ $V = \pi r^2L$, so $\dfrac{\Delta V}V = \dfrac{\Delta L}L+\dfrac{2\Delta r}r$.
+> $\dfrac{\Delta L}L = \dfrac{5\times10^7}{2\times10^{11}} = 2.5\times10^{-4}$.
+> $2\times10^{-4} = 2.5\times10^{-4}+\dfrac{2\Delta r}r$.
+> $\dfrac{\Delta r}r = -0.25\times10^{-4}$.
+! Reading $0.02\%$ as $0.02$.
+@ p1304221-7|Mechanical properties of fluids
+Air of density $1.2$ kg/m³ moves at $150$ m/s over the top of a wing and at $100$ m/s below it. The pressure difference between the two sides is
+- $7500$ N/m²
+- $60$ N/m²
+- $180$ N/m²
+- $12500$ N/m²
+= 1
+~ Bernoulli: $\Delta p = \dfrac12\rho(v_1^2-v_2^2)$.
+> $= 0.6\times(22500-10000) = 7500$ N/m².
+! Squaring the difference of the speeds.
+@ p1304221-8|Thermodynamics
+At $373$ K and $1$ atm ($10^5$ Pa), $1$ g of water fills $1$ cm³ as liquid and $1671$ cm³ as vapour. Its latent heat is $2256$ J/g. When $1$ g boils, its internal energy rises by
+- $2256$ J
+- $167$ J
+- $2089$ J
+- $2423$ J
+= 3
+~ $\Delta U = Q-p\Delta V$.
+> $p\Delta V = 10^5\times1670\times10^{-6} = 167$ J.
+> $\Delta U = 2256-167 = 2089$ J.
+! Giving all the latent heat to the internal energy.
+@ p1304221-9|Thermodynamics
+An ideal gas at atmospheric pressure is compressed adiabatically until its density is $32$ times as large and its pressure is $128$ atm. Its $\gamma$ is
+- $1.3$
+- $1.5$
+- $1.6$
+- $1.4$
+= 4
+~ For an adiabatic change $p\propto\rho^\gamma$.
+> $128 = 32^\gamma$, or $2^7 = 2^{5\gamma}$.
+> $\gamma = \dfrac75 = 1.4$.
+! Dividing $128$ by $32$.
+@ p1304221-10|Oscillations
+A $1.0$ kg body lies on a light pan fixed to a vertical spring of constant $500$ N/m. With $g = 10$ m/s², the smallest amplitude at which the body begins to leave the pan is
+- $1.0$ cm
+- $2.0$ cm
+- $4.0$ cm
+- $5.0$ cm
+= 2
+~ The body leaves when the downward acceleration at the top reaches $g$.
+> $\omega^2A = g$ with $\omega^2 = \dfrac km = 500$ s⁻².
+> $A = \dfrac{10}{500} = 2.0$ cm.
+! Testing the lowest point, where the body is pressed hardest on the pan.
+@ p1304221-11|Waves and sound
+Source A has a frequency of $500$ Hz and source B is at rest. A listener at rest hears $6$ beats per second when A moves towards him at $4$ m/s and $18$ beats per second when A moves away at $4$ m/s. The speed of sound is $340$ m/s. The frequency of B is about
+- $512$ Hz
+- $494$ Hz
+- $500$ Hz
+- $506$ Hz
+= 1
+~ Find the two Doppler frequencies of A, then the value of B that fits both.
+> Towards: $500\times\dfrac{340}{336}\approx506$ Hz. Away: $500\times\dfrac{340}{344}\approx494$ Hz.
+> B is $500$ or $512$ from the first, and $476$ or $512$ from the second.
+> So B is $512$ Hz.
+! Using only one of the two beat counts.
+@ p1304221-12|Electrostatics
+A charge of $+1\ \mu$C is at the origin. An uncharged conducting sphere has its centre at $(4,0,0)$ cm. The potential at the centre of the sphere, and the field there due to the induced charges alone, are
+- $0$ V and $0$ V/m
+- $2.25\times10^5$ V and $0$ V/m
+- $2.25\times10^5$ V and $-5.625\times10^6$ V/m
+- $1.8\times10^5$ V and $-5.625\times10^6$ V/m
+= 3
+~ The induced charges add up to zero and are all at one distance from the centre. The total field inside a conductor is zero.
+> Potential: $\dfrac{9\times10^9\times10^{-6}}{0.04} = 2.25\times10^5$ V. The induced charges add nothing.
+> Field of the point charge: $\dfrac{9\times10^3}{(0.04)^2} = 5.625\times10^6$ V/m.
+> The induced field is equal and opposite.
+! Giving the total field, which is zero, in place of the induced field.
+@ p1304221-13|Electrostatics
+Two small balls, each of mass $m$ and charge $q$, hang from one point by equal strings. Each string makes an angle $\theta$ with the vertical. With $k = \dfrac1{4\pi\varepsilon_0}$, the potential midway between the balls is
+- $\sqrt{kmg\tan\theta}$
+- $2\sqrt{kmg\tan\theta}$
+- $4\sqrt{\dfrac{kmg}{\tan\theta}}$
+- $4\sqrt{kmg\tan\theta}$
+= 4
+~ The electric force is $mg\tan\theta$.
+> If the balls are $r$ apart, $\dfrac{kq^2}{r^2} = mg\tan\theta$, so $\dfrac{kq}r = \sqrt{kmg\tan\theta}$.
+> At the midpoint $V = 2\cdot\dfrac{kq}{r/2} = \dfrac{4kq}r$.
+! Using the distance $r$ in place of $r/2$.
+@ p1304221-14|Capacitors
+At one moment the current into a $1\ \mu$F capacitor is $2$ A. The potential difference across it is changing at
+- $4\times10^6$ V/s
+- $2\times10^6$ V/s
+- $2\times10^4$ V/s
+- $4\times10^4$ V/s
+= 2
+~ $i = C\dfrac{dV}{dt}$.
+> $\dfrac{dV}{dt} = \dfrac2{10^{-6}} = 2\times10^6$ V/s.
+! Using $10^{-3}$ for micro.
+@ p1304221-15|Moving charges and magnetism
+A straight conductor of length $L$ carries a current $i$. The magnetic field at a point on the line of the conductor, beyond one of its ends, is
+- $\dfrac{\mu_0i}{2\pi L}$
+- $\dfrac{\mu_0i}{\sqrt2L}$
+- zero
+- $\dfrac{4\mu_0i}{\sqrt5\pi L}$
+= 3
+~ In the Biot–Savart law the field depends on $d\vec l\times\vec r$.
+> On the line of the wire $d\vec l$ and $\vec r$ are parallel.
+> Each cross product is zero, so the field is zero.
+! Using the formula for a point beside the wire.
+@ p1304221-16|Electromagnetic waves
+In a non-magnetic dielectric the electric field of a plane wave is $E = E_0\sin(4\times10^{-7}x-50t)$, with $x$ in metres and $t$ in seconds. The dielectric constant is about
+- $5.8$
+- $2.4$
+- $4.8$
+- $8.2$
+= 1
+~ The wave speed is $\dfrac\omega k$, and for $\mu_r = 1$ the dielectric constant is $n^2$.
+> $v = \dfrac{50}{4\times10^{-7}} = 1.25\times10^8$ m/s.
+> $n = \dfrac{3\times10^8}{1.25\times10^8} = 2.4$.
+> $K = 2.4^2 = 5.76$.
+! Stopping at the refractive index.
+@ p1304221-17|Ray optics
+A telescope with an objective of $50$ cm and an eyepiece of $5$ cm focal length is focused on a scale $2$ m from the objective. The final image is at the least distance of clear vision, $25$ cm. The magnification is
+- $-4$
+- $-8$
+- $+8$
+- $-2$
+= 4
+~ The object is near, so multiply the magnifications of the two lenses.
+> Objective: $\dfrac1v = \dfrac1{50}-\dfrac1{200}$, so $v = \dfrac{200}3$ cm and $m_o = -\dfrac13$.
+> Eyepiece: $m_e = 1+\dfrac{25}5 = 6$.
+> $m = -\dfrac13\times6 = -2$.
+! Using $f_o/f_e = 10$, which is for a very distant object.
+@ p1304221-18|Ray optics
+A converging lens forms a real image of a square that is $40$ cm from it. The area of the image is $9$ times that of the square. The focal length is
+- $27$ cm
+- $30$ cm
+- $36$ cm
+- $60$ cm
+= 2
+~ The lengths are magnified by the square root of the area ratio.
+> $|m| = 3$, so $v = 120$ cm.
+> $\dfrac1f = \dfrac1{120}+\dfrac1{40} = \dfrac1{30}$.
+! Using a magnification of $9$, which gives $36$ cm.
+@ p1304221-19|Communication systems
+Statement I: short radio waves travel far because they are totally reflected by the ionosphere. Statement II: the refractive index of a plasma does not depend on the frequency of the wave.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The index of a plasma is $n = \sqrt{1-\dfrac{f_p^2}{f^2}}$, where $f_p$ is the plasma frequency.
+> As a wave goes up, $n$ falls, and the wave is bent back. So I is true.
+> $n$ contains the frequency $f$, so II is false.
+> This is why very high frequencies pass through.
+! Treating the ionosphere like a mirror that reflects every frequency.
+@ p1304221-20|Dual nature of matter
+A charged particle circles in a uniform magnetic field. Its orbit must hold a whole number $n$ of de Broglie wavelengths. The radius of the allowed orbits is proportional to
+- $n$
+- $n^2$
+- $\sqrt n$
+- $\dfrac1n$
+= 3
+~ Combine $2\pi r = n\lambda$ with $mv = qBr$.
+> $2\pi r = \dfrac{nh}{mv} = \dfrac{nh}{qBr}$.
+> $r^2 = \dfrac{nh}{2\pi qB}$, so $r\propto\sqrt n$.
+! Using $r\propto n^2$, which is for the hydrogen atom.
+@ p1304221-21|Atoms and nuclei
+The half-life of substance A is equal to the mean life of substance B. At the start both have the same number of atoms. Then
+- A and B always decay at the same rate
+- at the start A and B decay at the same rate
+- at the start A decays faster than B
+- at the start B decays faster than A
+= 4
+~ The rate is $\lambda N$, so compare the decay constants.
+> $\dfrac{0.693}{\lambda_A} = \dfrac1{\lambda_B}$, so $\lambda_A = 0.693\lambda_B$.
+> $\lambda_B$ is larger, and B decays faster.
+! Treating half-life and mean life as the same thing.
+@ c1304221-1|Solutions
+A $3$ M solution of $\mathrm{NaCl}$ (molar mass $58.5$ g/mol) has a density of $1.252$ g/mL. Its molality is about
+- $3.00$ m
+- $2.79$ m
+- $2.60$ m
+- $2.18$ m
+= 2
+~ Work with $1$ L of solution.
+> Mass of solution: $1252$ g. Mass of salt: $175.5$ g.
+> Water: $1076.5$ g.
+> Molality: $\dfrac3{1.0765} = 2.79$ m.
+! Dividing by the mass of the solution in place of the water.
+@ c1304221-2|Atomic structure
+The wave number of the first line of the Balmer series of hydrogen, with $R$ the Rydberg constant, is
+- $\dfrac{3R}4$
+- $\dfrac{9R}{400}$
+- $\dfrac{7R}6$
+- $\dfrac{5R}{36}$
+= 4
+~ The Balmer series ends at $n = 2$, and its first line starts from $n = 3$.
+> $\bar\nu = R\left(\dfrac14-\dfrac19\right) = \dfrac{5R}{36}$.
+! Giving $\dfrac{3R}4$, the first Lyman line.
+@ c1304221-3|Periodic properties
+The order of increasing atomic radius is
+- $\mathrm{O<S<Se<As}$
+- $\mathrm{Se<S<As<O}$
+- $\mathrm{S<O<Se<As}$
+- $\mathrm{As<Se<S<O}$
+= 1
+~ Atoms grow down a group and shrink from left to right.
+> Down group 16: $\mathrm{O<S<Se}$.
+> As is just left of Se in the same period, so it is larger.
+! Placing As below Se because its atomic number is smaller.
+@ c1304221-4|s-block elements
+The solubility of the alkali metal fluorides in water increases in the order
+- $\mathrm{RbF<KF<NaF<LiF}$
+- $\mathrm{LiF<RbF<KF<NaF}$
+- $\mathrm{LiF<NaF<KF<RbF}$
+- $\mathrm{NaF<LiF<KF<RbF}$
+= 3
+~ The small fluoride ion makes the lattice enthalpy fall quickly as the metal ion grows.
+> $\mathrm{LiF}$ has the largest lattice enthalpy and hardly dissolves.
+> The solubility rises steadily down the group.
+! Ranking by hydration enthalpy alone.
+@ c1304221-5|Chemical thermodynamics
+Use these enthalpy changes in kJ/mol: $\mathrm{Li}(s)\to\mathrm{Li}(g)$: $161$; $\mathrm{Li}(g)\to\mathrm{Li^+}(g)$: $520$; $\frac12\mathrm{F_2}(g)\to\mathrm F(g)$: $77$; $\mathrm{Li^+}(g)+\mathrm{F^-}(g)\to\mathrm{LiF}(s)$: $-1047$; $\mathrm{Li}(s)+\frac12\mathrm{F_2}(g)\to\mathrm{LiF}(s)$: $-617$. The electron gain enthalpy of fluorine is
+- $-228$ kJ/mol
+- $-328$ kJ/mol
+- $-300$ kJ/mol
+- $-350$ kJ/mol
+= 2
+~ In a Born–Haber cycle the steps add up to the enthalpy of formation.
+> $161+520+77+E-1047 = -617$.
+> $E = -617+289 = -328$ kJ/mol.
+! Losing the sign of the lattice step.
+@ c1304221-6|Chemical kinetics
+The exothermic reaction $\mathrm{X\to Y}$ has an activation energy of $150$ kJ/mol and gives out $135$ kJ/mol. The activation energy of $\mathrm{Y\to X}$ is
+- $15$ kJ/mol
+- $270$ kJ/mol
+- $280$ kJ/mol
+- $285$ kJ/mol
+= 4
+~ $\Delta H = E_a(\text{forward})-E_a(\text{backward})$.
+> $-135 = 150-E_b$.
+> $E_b = 285$ kJ/mol.
+! Subtracting, which gives $15$ and is right only if heat is taken in.
+@ c1304221-7|Equilibrium
+The pH of a $5.0\times10^{-2}$ M solution of $\mathrm{NaOH}$ ($\log2 = 0.3$) is
+- $12.70$
+- $13.00$
+- $13.70$
+- $14.00$
+= 1
+~ $\mathrm{NaOH}$ is a strong base, so $[\mathrm{OH^-}] = 0.05$ M.
+> $\mathrm{pOH} = -\log0.05 = 2-0.7 = 1.3$.
+> $\mathrm{pH} = 14-1.3 = 12.7$.
+! Giving the pOH, or adding $0.3$ to $13$.
+@ c1304221-8|Equilibrium
+The acid constants of $\mathrm{HCN}$, $\mathrm{HF}$ and $\mathrm{HNO_2}$ are $6.2\times10^{-10}$, $7.2\times10^{-4}$ and $4.0\times10^{-4}$. The base strength increases in the order
+- $\mathrm{CN^-<F^-<NO_2^-}$
+- $\mathrm{NO_2^-<F^-<CN^-}$
+- $\mathrm{F^-<NO_2^-<CN^-}$
+- $\mathrm{F^-<CN^-<NO_2^-}$
+= 3
+~ The stronger the acid, the weaker its conjugate base: $K_b = \dfrac{K_w}{K_a}$.
+> Acid strength: $\mathrm{HF>HNO_2>HCN}$.
+> Base strength: $\mathrm{F^-<NO_2^-<CN^-}$.
+! Listing the acids in place of the bases.
+@ c1304221-9|Organic purification
+Kjeldahl's method can be used to find the nitrogen in
+- nitrobenzene
+- alanine
+- pyridine
+- diazomethane
+= 2
+~ The method works only if the nitrogen turns fully into ammonium sulphate.
+> It fails for nitro and azo or diazo groups and for nitrogen in a ring.
+> Alanine has an ordinary $\mathrm{-NH_2}$ group.
+! Choosing pyridine. Its nitrogen is part of the ring.
+@ c1304221-10|Aldehydes and ketones
+The Clemmensen reduction of a ketone uses
+- $\mathrm{LiAlH_4}$
+- $\mathrm{H_2}$ with $\mathrm{Pt}$
+- ethylene glycol with $\mathrm{KOH}$
+- zinc amalgam with $\mathrm{HCl}$
+= 4
+~ The Clemmensen reduction changes $\mathrm{C{=}O}$ to $\mathrm{CH_2}$ in acid.
+> $\mathrm{Zn{-}Hg}$ with concentrated $\mathrm{HCl}$ does this.
+> Glycol with $\mathrm{KOH}$ belongs to the Wolff–Kishner reduction, after hydrazine.
+! Mixing up the two reductions.
+@ c1304221-11|Hydrocarbons
+Benzene is treated with each of these in a Friedel–Crafts reaction. Which does not give 2-phenylbutane as the main product?
+- Butanoyl chloride with $\mathrm{AlCl_3}$, then $\mathrm{Zn{-}Hg/HCl}$
+- But-1-ene with $\mathrm{HF}$
+- Butan-2-ol with $\mathrm{H_2SO_4}$
+- 1-Chlorobutane with $\mathrm{AlCl_3}$
+= 1
+~ Alkylation goes through the more stable secondary cation, but acylation has no rearrangement.
+> But-1-ene, butan-2-ol and 1-chlorobutane all lead mainly to the sec-butyl cation.
+> Butanoyl chloride gives a ketone, and its reduction gives 1-phenylbutane.
+! Forgetting the hydride shift of the primary cation.
+@ c1304221-12|Solid state
+Which statement about packing is wrong?
+- The coordination number in bcc is $8$
+- The coordination number in hcp is $12$
+- The empty space in hcp is $32\%$
+- The empty space in ccp is $26\%$
+= 3
+~ Both hcp and ccp are close packings and fill $74\%$ of the space.
+> So each has $26\%$ empty space.
+> $32\%$ is the empty space in bcc.
+! Thinking that hcp is packed less tightly than ccp.
+@ c1304221-13|Solutions
+A solute associates as $n\mathrm M\rightleftharpoons\mathrm M_n$. Its van't Hoff factor is $0.9$ and the fraction associated is $0.2$. The value of $n$ is
+- $5$
+- $2$
+- $3$
+- $4$
+= 2
+~ For association $i = 1-\alpha\left(1-\dfrac1n\right)$.
+> $0.9 = 1-0.2\left(1-\dfrac1n\right)$.
+> $1-\dfrac1n = 0.5$, so $n = 2$.
+! Using the formula for dissociation.
+@ c1304221-14|Metallurgy
+The reducing agent in the Goldschmidt (aluminothermic) process is
+- coke
+- sodium
+- calcium
+- aluminium powder
+= 4
+~ Aluminium holds oxygen very strongly and can pull it from other oxides.
+> For example $\mathrm{Cr_2O_3+2Al\to Al_2O_3+2Cr}$, with much heat.
+! Choosing coke, the usual agent in a blast furnace.
+@ c1304221-15|Redox reactions
+The oxidation state of sulphur increases in the order
+- $\mathrm{S_2O_4^{2-}<SO_3^{2-}<S_2O_6^{2-}}$
+- $\mathrm{S_2O_4^{2-}<S_2O_6^{2-}<SO_3^{2-}}$
+- $\mathrm{SO_3^{2-}<S_2O_4^{2-}<S_2O_6^{2-}}$
+- $\mathrm{S_2O_6^{2-}<S_2O_4^{2-}<SO_3^{2-}}$
+= 1
+~ Take oxygen as $-2$ and balance the charge.
+> $\mathrm{S_2O_4^{2-}}$: $2x-8 = -2$, $x = +3$.
+> $\mathrm{SO_3^{2-}}$: $x-6 = -2$, $x = +4$.
+> $\mathrm{S_2O_6^{2-}}$: $2x-12 = -2$, $x = +5$.
+! Forgetting that there are two sulphur atoms.
+@ c1304221-16|Chemical bonding
+$\mathrm{XeO_4}$ is tetrahedral. The number of $p\pi$–$d\pi$ bonds in it is
+- $1$
+- $2$
+- $4$
+- $3$
+= 3
+~ Xenon forms a double bond with each oxygen.
+> Each double bond has one $\sigma$ and one $\pi$ bond.
+> There are four oxygens, so there are four $p\pi$–$d\pi$ bonds.
+! Giving $3$, which is for $\mathrm{XeO_3}$.
+@ c1304221-17|Coordination compounds
+Which complex ion is diamagnetic?
+- $[\mathrm{Fe(CN)_6}]^{3-}$
+- $[\mathrm{Co(C_2O_4)_3}]^{3-}$
+- $[\mathrm{FeF_6}]^{3-}$
+- $[\mathrm{CoF_6}]^{3-}$
+= 2
+~ Find the d electrons and whether the ligand pairs them.
+> $\mathrm{Co^{3+}}$ is $d^6$, and with oxalate all six are paired.
+> In $[\mathrm{CoF_6}]^{3-}$ fluoride is weak, so four stay unpaired.
+> $\mathrm{Fe^{3+}}$ is $d^5$, an odd number, so it always has an unpaired electron.
+! Picking a cyanide complex without counting. An odd number of electrons cannot all pair.
+@ c1304221-18|d- and f-block elements
+Which statement is wrong?
+- $\mathrm{Fe^{3+}}$ gives a blood-red colour with $\mathrm{SCN^-}$
+- $\mathrm{H_2S}$ passed into $\mathrm{Na_2ZnO_2}$ solution gives white $\mathrm{ZnS}$
+- $\mathrm{Cu^{2+}}$ gives deep blue $[\mathrm{Cu(NH_3)_4}]^{2+}$ with excess ammonia
+- $\mathrm{Fe^{2+}}$ gives a blood-red colour with $\mathrm{SCN^-}$
+= 4
+~ The blood-red colour comes from $[\mathrm{Fe(SCN)}]^{2+}$, which holds $\mathrm{Fe^{3+}}$.
+> $\mathrm{Fe^{2+}}$ gives no such colour, and this is how the two ions are told apart.
+! Treating both iron ions alike.
+@ c1304221-19|Haloalkanes and haloarenes
+The Wurtz–Fittig reaction joins
+- one aryl halide and one alkyl halide
+- two aryl halides
+- two alkyl halides
+- an aryl halide and a phenol
+= 1
+~ Sodium in dry ether couples $\mathrm{ArX}$ and $\mathrm{RX}$ to $\mathrm{Ar{-}R}$.
+> Two alkyl halides is the Wurtz reaction.
+> Two aryl halides is the Fittig reaction.
+! Mixing up the three names.
+@ c1304221-20|Alcohols, phenols and ethers
+Phenol with an excess of bromine water gives mainly
+- o-bromophenol
+- p-bromophenol
+- 2,4,6-tribromophenol
+- m-bromophenol
+= 3
+~ The $\mathrm{-OH}$ group activates the ring strongly at the ortho and para positions.
+> In water phenol forms some phenoxide, which is even more reactive.
+> All three positions are brominated, and a white solid forms.
+! Giving p-bromophenol, which forms in $\mathrm{CS_2}$ at low temperature.
+@ c1304221-21|Alcohols, phenols and ethers
+Which alcohol reacts fastest with concentrated $\mathrm{HCl}$ and anhydrous $\mathrm{ZnCl_2}$?
+- Pentan-1-ol
+- 2-Methylbutan-2-ol
+- 2-Methylbutan-1-ol
+- Pentan-2-ol
+= 2
+~ This is the Lucas test, and the rate depends on how stable the carbocation is.
+> Tertiary alcohols react at once, secondary ones in minutes, and primary ones hardly at room temperature.
+> 2-Methylbutan-2-ol is tertiary.
+! Counting the methyl branch without checking which carbon holds the $\mathrm{OH}$.
+@ c1304221-22|Alcohols, phenols and ethers
+A mixed ether with a primary and a tertiary alkyl group is to be made by Williamson's method from the tertiary halide. What happens?
+- The mixed ether forms as expected
+- A simple ether forms in place of the mixed one
+- The reaction is slow because the $\mathrm{C{-}X}$ bond breaks slowly
+- An alkene is the main product
+= 4
+~ An alkoxide is also a strong base.
+> A tertiary carbon is too crowded for an $\mathrm{S_N2}$ attack.
+> The alkoxide takes a $\beta$-hydrogen and the halide gives an alkene.
+> The right way is a tertiary alkoxide with a primary halide.
+! Forgetting elimination.
+@ c1304221-23|Polymers
+Which polymer is used to make optical lenses?
+- Poly(methyl methacrylate)
+- Polythene
+- Polypropylene
+- Poly(vinyl chloride)
+= 1
+~ Poly(methyl methacrylate), sold as Perspex or Plexiglas, is clear like glass.
+> It lets through most of the visible light and is light and tough.
+! Choosing PVC, which is used for pipes and cables.
+@ c1304221-24|Chemistry in everyday life
+Which statement about aspirin is not true?
+- It relieves pain
+- It helps to prevent blood clots
+- It is a narcotic analgesic
+- It brings down fever
+= 3
+~ Aspirin is a non-narcotic analgesic.
+> It relieves pain and fever by stopping the formation of prostaglandins.
+> It also stops platelets from clumping.
+> Morphine and codeine are narcotic.
+! Thinking that every painkiller is a narcotic.
+@ m1304221-1|Quadratic equations
+The roots $\alpha$ and $\beta$ of $x^2+px+\dfrac{3p}4 = 0$ satisfy $|\alpha-\beta| = \sqrt{10}$. Then $p$ belongs to
+- $\{2,-5\}$
+- $\{-3,2\}$
+- $\{3,-5\}$
+- $\{-2,5\}$
+= 4
+~ $(\alpha-\beta)^2 = (\alpha+\beta)^2-4\alpha\beta$.
+> $p^2-3p = 10$.
+> $(p-5)(p+2) = 0$, so $p = 5$ or $-2$.
+! Changing the signs of the roots when factorising.
+@ m1304221-2|Complex numbers
+$z$ satisfies $z+\sqrt2|z+1|+i = 0$. Then $|z|$ is
+- $1$
+- $\sqrt5$
+- $2$
+- $\sqrt3$
+= 2
+~ $|z+1|$ is real, so the imaginary part of $z$ must be $-1$.
+> Put $z = x-i$: $x+\sqrt2\sqrt{(x+1)^2+1} = 0$.
+> Square: $x^2 = 2x^2+4x+4$, so $(x+2)^2 = 0$ and $x = -2$.
+> $|z| = \sqrt{4+1} = \sqrt5$.
+! Taking $x = 2$. The equation needs $x$ to be negative.
+@ m1304221-3|Permutations and combinations
+$30$ marks are shared among $8$ questions, with a whole number of marks and at least $2$ for each. The number of ways is
+- ${}^{21}C_7$
+- ${}^{21}C_8$
+- ${}^{30}C_7$
+- ${}^{30}C_8$
+= 1
+~ Give $2$ marks to each question first, then share the rest freely.
+> Left: $30-16 = 14$ marks.
+> Ways: ${}^{14+8-1}C_{8-1} = {}^{21}C_7$.
+! Using ${}^{n+r-1}C_r$ with $r = 8$.
+@ m1304221-4|Sequences and series
+The sum of the first $n$ terms of an AP is $2n+3n^2$. A new AP has the same first term and twice the common difference. The sum of its first $n$ terms is
+- $n+4n^2$
+- $n^2+4n$
+- $6n^2-n$
+- $3n+2n^2$
+= 3
+~ Find the first term and the common difference from the given sum.
+> $S_1 = 5$ and $S_2 = 16$, so $a = 5$ and $d = 6$.
+> New AP: $a = 5$, $d = 12$.
+> Sum: $\dfrac n2[10+12(n-1)] = 6n^2-n$.
+! Doubling the whole sum.
+@ m1304221-5|Sequences and series
+The sum of the first $11$ terms of $\dfrac3{1^2}+\dfrac5{1^2+2^2}+\dfrac7{1^2+2^2+3^2}+\dots$ is
+- $\dfrac72$
+- $\dfrac{11}4$
+- $\dfrac{60}{11}$
+- $\dfrac{11}2$
+= 4
+~ The $n$th term is $\dfrac{2n+1}{n(n+1)(2n+1)/6}$.
+> $T_n = \dfrac6{n(n+1)} = 6\left(\dfrac1n-\dfrac1{n+1}\right)$.
+> Sum: $6\left(1-\dfrac1{12}\right) = \dfrac{11}2$.
+! Ending the telescoping sum at $\dfrac1{11}$, which gives $\dfrac{60}{11}$.
+@ m1304221-6|Trigonometry
+Statement I: $2\sin^2\theta-\cos2\theta = 0$ and $2\cos^2\theta-3\sin\theta = 0$ have exactly two common solutions in $[0,2\pi]$. Statement II: $2\cos^2\theta-3\sin\theta = 0$ has exactly two solutions in $[0,\pi]$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Write both equations in $\sin\theta$.
+> The first gives $4\sin^2\theta = 1$, so $\sin\theta = \pm\dfrac12$.
+> The second gives $2\sin^2\theta+3\sin\theta-2 = 0$, so $\sin\theta = \dfrac12$.
+> $\theta = \dfrac\pi6$ and $\dfrac{5\pi}6$ in both cases.
+! Keeping $\sin\theta = -2$ as a root.
+@ m1304221-7|Coordinate geometry
+A line has an $x$-intercept twice that of $3x+4y = 12$ and a $y$-intercept half that of it. Its slope is
+- $-3$
+- $-\dfrac3{16}$
+- $-\dfrac38$
+- $-\dfrac32$
+= 2
+~ Find the intercepts of the given line first.
+> Its intercepts are $4$ and $3$, so the new ones are $8$ and $\dfrac32$.
+> Slope: $-\dfrac{3/2}8 = -\dfrac3{16}$.
+! Dividing the $x$-intercept by the $y$-intercept.
+@ m1304221-8|Three-dimensional geometry
+The direction cosines of two lines satisfy $l+m+n = 0$ and $l^2+m^2-n^2 = 0$. The acute angle between the lines is
+- $60^\circ$
+- $45^\circ$
+- $30^\circ$
+- $15^\circ$
+= 1
+~ Put $n = -(l+m)$ in the second equation.
+> $l^2+m^2-(l+m)^2 = -2lm = 0$, so $l = 0$ or $m = 0$.
+> Directions: $(0,1,-1)$ and $(1,0,-1)$.
+> $\cos\theta = \dfrac1{\sqrt2\sqrt2} = \dfrac12$, so $\theta = 60^\circ$.
+! Forgetting to divide by the lengths of the two directions.
+@ m1304221-9|Circles
+A circle through $(4,0)$ touches $x^2+y^2+4x-6y-12 = 0$ externally at $(1,-1)$. Its radius is
+- $2\sqrt5$
+- $\sqrt{57}$
+- $4$
+- $5$
+= 4
+~ The centres and the point of contact lie on one line.
+> The given circle has centre $(-2,3)$ and radius $5$.
+> The new centre is $(1+3t,-1-4t)$ with radius $5t$.
+> $(3t-3)^2+(4t+1)^2 = 25t^2$ gives $10-10t = 0$, so $t = 1$.
+> The radius is $5$.
+! Placing the new centre on the same side as the first one.
+@ m1304221-10|Conic sections
+Statement I: the line $x-2y = 2$ meets $y^2+2x = 0$ only at $(-2,-2)$. Statement II: for $m\ne0$ the line $y = mx-\dfrac1{2m}$ touches $y^2 = -2x$ at $\left(-\dfrac1{2m^2},-\dfrac1m\right)$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ For $y^2 = 4ax$ the line $y = mx+\dfrac am$ touches at $\left(\dfrac a{m^2},\dfrac{2a}m\right)$.
+> Here $a = -\dfrac12$, which gives II.
+> In I put $x = 2y+2$: $y^2+4y+4 = 0$, so $y = -2$ only, and $x = -2$.
+> Both are true.
+! Using $a = \dfrac12$ for a parabola that opens to the left.
+@ m1304221-11|Conic sections
+The ellipses $\dfrac{x^2}3+\dfrac{y^2}2 = 1$ and $\dfrac{x^2}{16}+\dfrac{y^2}{b^2} = 1$, $b<4$, have eccentricities whose product is $\dfrac12$. The length of the minor axis of the second ellipse is
+- $2$
+- $4$
+- $8$
+- $9$
+= 2
+~ $e^2 = 1-\dfrac{b^2}{a^2}$.
+> First: $e_1 = \sqrt{1-\dfrac23} = \dfrac1{\sqrt3}$, so $e_2 = \dfrac{\sqrt3}2$.
+> $1-\dfrac{b^2}{16} = \dfrac34$ gives $b = 2$.
+> Minor axis: $2b = 4$.
+! Giving $b$ in place of $2b$.
+@ m1304221-12|Circles
+An equilateral triangle has vertices $A(-a,0)$ and $B(a,0)$, $a>0$, and $C$ above the $x$-axis. Its circumcircle is
+- $3x^2+3y^2-2\sqrt3ay = 3a^2$
+- $3x^2+3y^2-2ay = 3a^2$
+- $x^2+y^2-2ay = a^2$
+- $x^2+y^2-\sqrt3ay = a^2$
+= 1
+~ The circumcentre is also the centroid, one third of the way up.
+> Height: $\sqrt3a$, so the centre is $\left(0,\dfrac a{\sqrt3}\right)$.
+> The circle through $(a,0)$: $x^2+y^2-\dfrac{2a}{\sqrt3}y = a^2$.
+> Multiply by $3$: $3x^2+3y^2-2\sqrt3ay = 3a^2$.
+! Placing the centre at half the height.
+@ m1304221-13|Sets and relations
+On $A = \{3,5,9,12\}$ the relation $R$ is $\{(3,3),(5,5),(9,9),(12,12),(5,12),(3,9),(3,12),(3,5)\}$. Then $R$ is
+- reflexive and symmetric but not transitive
+- symmetric and transitive but not reflexive
+- an equivalence relation
+- reflexive and transitive but not symmetric
+= 4
+~ Test the three properties one at a time.
+> All of $(3,3),(5,5),(9,9),(12,12)$ are there: reflexive.
+> $(3,9)$ is there but $(9,3)$ is not: not symmetric.
+> $(3,5)$ and $(5,12)$ need $(3,12)$, which is there: transitive.
+! Missing the chain $3\to5\to12$.
+@ m1304221-14|Matrices and determinants
+$\begin{bmatrix}p&q&r\end{bmatrix}\begin{bmatrix}3&4&1\\3&2&3\\2&0&2\end{bmatrix} = \begin{bmatrix}3&0&1\end{bmatrix}$. The value of $2p+q-r$ is
+- $4$
+- $2$
+- $-3$
+- $-1$
+= 3
+~ Multiply the row by each column.
+> $3p+3q+2r = 3$, $4p+2q = 0$ and $p+3q+2r = 1$.
+> The first minus the third: $2p = 2$, so $p = 1$, $q = -2$ and $r = 3$.
+> $2-2-3 = -3$.
+! Multiplying along the rows of the matrix.
+@ m1304221-15|Matrices and determinants
+The system $x_1+2x_2+3x_3 = 6$, $x_1+3x_2+5x_3 = 9$, $2x_1+5x_2+ax_3 = b$ has infinitely many solutions when
+- $a = 8$ and $b\ne15$
+- $a = 8$ and $b = 15$
+- $a\ne8$ and $b = 15$
+- $a\ne8$ and $b\ne15$
+= 2
+~ The third equation must be a combination of the first two.
+> Adding the first two: $2x_1+5x_2+8x_3 = 15$.
+> This must match the third equation, so $a = 8$ and $b = 15$.
+! Setting only the determinant to zero. That allows no solution as well.
+@ m1304221-16|Limits and continuity
+$f(x) = -1+|x-2|$ and $g(x) = 1-|x|$. The set of points where $f(g(x))$ is discontinuous is
+- empty
+- $\{0\}$
+- $\{0,2\}$
+- $\{0,1,2\}$
+= 1
+~ A continuous function of a continuous function is continuous.
+> $|x|$ and $|x-2|$ are continuous everywhere, so $f$ and $g$ are too.
+> So $f(g(x)) = -1+\big|-1-|x|\big| = |x|$ has no break.
+! Listing the corners, where the function is not differentiable but still continuous.
+@ m1304221-17|Application of derivatives
+The largest area of a right-angled triangle with hypotenuse $h$ is
+- $\dfrac{h^2}2$
+- $\dfrac{h^2}{2\sqrt2}$
+- $\dfrac{h^2}{\sqrt2}$
+- $\dfrac{h^2}4$
+= 4
+~ Write the legs as $h\cos\theta$ and $h\sin\theta$.
+> Area: $\dfrac12h^2\sin\theta\cos\theta = \dfrac{h^2}4\sin2\theta$.
+> The largest value is $\dfrac{h^2}4$, at $\theta = 45^\circ$.
+! Forgetting the $\dfrac12$ in the area.
+@ m1304221-18|Indefinite integration
+$\displaystyle\int\dfrac{x^2-x+1}{x^2+1}e^{\cot^{-1}x}\,dx = A(x)e^{\cot^{-1}x}+C$. Then $A(x)$ is
+- $-x$
+- $x$
+- $\sqrt{1-x}$
+- $\sqrt{1+x}$
+= 2
+~ Differentiate $A(x)e^{\cot^{-1}x}$ and compare.
+> The derivative is $\left(A'-\dfrac A{1+x^2}\right)e^{\cot^{-1}x}$.
+> The integrand has $1-\dfrac x{x^2+1}$.
+> $A = x$ fits both parts.
+! Using $+\dfrac1{1+x^2}$ as the derivative of $\cot^{-1}x$.
+@ m1304221-19|Area under curves
+The area in the first quadrant bounded by $y = 9x^2$, $x = 0$, $y = 1$ and $y = 4$ is
+- $\dfrac{14}9$
+- $\dfrac{14}3$
+- $\dfrac73$
+- $\dfrac79$
+= 1
+~ Integrate with respect to $y$.
+> $x = \dfrac{\sqrt y}3$.
+> Area: $\displaystyle\int_1^4\dfrac{\sqrt y}3dy = \dfrac29(8-1) = \dfrac{14}9$.
+! Adding the left half of the parabola too.
+@ m1304221-20|Vectors
+$\vec a,\vec b,\vec c$ are unit vectors with $\vec a-\sqrt3\,\vec b+\vec c = \vec0$. The angle between $\vec a$ and $\vec c$ is
+- $\dfrac\pi6$
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+- $\dfrac\pi2$
+= 3
+~ Move $\vec b$ to the other side and square.
+> $|\vec a+\vec c|^2 = 3$.
+> $2+2\cos\theta = 3$, so $\cos\theta = \dfrac12$.
+> $\theta = \dfrac\pi3$.
+! Squaring $\sqrt3\,\vec b$ as $\sqrt3$.
+@ m1304221-21|Probability
+Two events are independent. The probability that exactly one of them happens is $\dfrac{26}{49}$ and the probability that neither happens is $\dfrac{15}{49}$. The probability of the more likely event is
+- $\dfrac37$
+- $\dfrac57$
+- $\dfrac67$
+- $\dfrac47$
+= 4
+~ The chances of none, exactly one and both add up to $1$.
+> Both: $pq = 1-\dfrac{41}{49} = \dfrac8{49}$.
+> $p+q = \dfrac{26}{49}+\dfrac{16}{49} = \dfrac67$.
+> $p$ and $q$ are $\dfrac47$ and $\dfrac27$.
+! Taking $p+q = \dfrac{26}{49}$.
