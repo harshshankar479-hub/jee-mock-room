@@ -1,0 +1,830 @@
+# JEE Main 2018 · 15 Apr, Shift 2
+@ p1804152-1|Electrostatics
+A ball of radius $R$ has charge density $\rho=\rho_0\left(1-\dfrac rR\right)$ for $0\le r\le R$. The field at a distance $r$ outside it is:
+- $\dfrac{\rho_0R^3}{12\varepsilon_0r^2}$
+- $\dfrac{4\rho_0R^3}{3\varepsilon_0r^2}$
+- $\dfrac{3\rho_0R^3}{4\varepsilon_0r^2}$
+- $\dfrac{\rho_0R^3}{\varepsilon_0r^2}$
+= 1
+~ Find the total charge. Outside, the ball acts like a point charge.
+> $Q=\displaystyle\int_0^R\rho_0\left(1-\dfrac rR\right)4\pi r^2dr=4\pi\rho_0\left(\dfrac{R^3}3-\dfrac{R^3}4\right)=\dfrac{\pi\rho_0R^3}3$.
+> $E=\dfrac Q{4\pi\varepsilon_0r^2}=\dfrac{\rho_0R^3}{12\varepsilon_0r^2}$.
+! The density is not uniform, so $\rho_0\times$ volume is wrong.
+@ p1804152-2|Circular motion
+A disc turns at $3.5$ revolutions per second about its axis. A coin $1.25$ cm from the axis just stays at rest on it. With $g=10$ m/s², the coefficient of friction is about:
+- $0.7$
+- $0.5$
+- $0.3$
+- $0.6$
+= 4
+~ Friction gives the centripetal force: $\mu mg=m\omega^2r$.
+> $\omega=2\pi\times3.5=22$ rad/s.
+> $\mu=\dfrac{22^2\times0.0125}{10}\approx0.6$.
+! Change revolutions per second to rad/s.
+@ p1804152-3|Thermal properties
+A body cools from $60^\circ$C to $50^\circ$C in 10 minutes. The surroundings stay at $25^\circ$C. Its temperature after the next 10 minutes is about:
+- $47^\circ$C
+- $43^\circ$C
+- $41^\circ$C
+- $45^\circ$C
+= 2
+~ By Newton's law, the excess temperature falls by the same factor in equal times.
+> The excess goes from 35 to 25, a factor of $\dfrac57$.
+> Next excess $=25\times\dfrac57=17.9$, so $T\approx43^\circ$C.
+! It does not fall by 10 degrees again.
+@ p1804152-4|Rotational motion
+A thin uniform rod $MN$ can turn in a vertical plane about its fixed end $N$. It is held level and end $M$ is let go. When the rod makes angle $\alpha$ with the horizontal, the speed of $M$ is proportional to:
+- $\cos\alpha$
+- $\sin\alpha$
+- $\sqrt{\cos\alpha}$
+- $\sqrt{\sin\alpha}$
+= 4
+~ Potential energy lost equals rotational energy gained.
+> $mg\dfrac L2\sin\alpha=\dfrac12\cdot\dfrac{mL^2}3\omega^2$.
+> $\omega^2\propto\sin\alpha$ and $v=\omega L\propto\sqrt{\sin\alpha}$.
+! The angle is from the horizontal, so the fall is $\dfrac L2\sin\alpha$.
+@ p1804152-5|Wave optics
+Plane-polarised light falls on a polariser whose pass axis makes angle $\theta$ with the $x$-axis. The light that comes out is equally strong at $\theta=8^\circ,38^\circ,188^\circ$ and $218^\circ$. The angle between the direction of polarisation and the $x$-axis can be:
+- $203^\circ$
+- $128^\circ$
+- $98^\circ$
+- $45^\circ$
+= 1
+~ By Malus's law, equal intensities lie at equal angles on the two sides of the polarisation direction.
+> The middle of $188^\circ$ and $218^\circ$ is $203^\circ$.
+> The middle of $8^\circ$ and $38^\circ$ is $23^\circ$, which is the same line.
+! Directions $180^\circ$ apart are the same for polarisation.
+@ p1804152-6|Capacitors
+A parallel-plate capacitor has plates of area $200$ cm², $1.5$ cm apart, joined to a battery. The plates attract each other with $25\times10^{-6}$ N. With $\varepsilon_0=8.5\times10^{-12}$ SI units, the e.m.f. is about:
+- $150$ V
+- $100$ V
+- $250$ V
+- $300$ V
+= 3
+~ The force between the plates is $F=\dfrac{\varepsilon_0AV^2}{2d^2}$.
+> $V^2=\dfrac{2\times25\times10^{-6}\times(0.015)^2}{8.5\times10^{-12}\times0.02}=6.6\times10^4$.
+> $V\approx257$ V, closest to 250 V.
+! A plate feels only the other plate's field, which brings in the factor $\dfrac12$.
+@ p1804152-7|Electromagnetic waves
+A plane-polarised single-frequency wave moves along $z$ in vacuum. At one instant the electric field is zero at $z_1$, and the next zero along $z$ is at $z_2$. The frequency in Hz is:
+- $\dfrac{6\times10^7}{|z_2-z_1|}$
+- $\dfrac{3\times10^8}{|z_2-z_1|}$
+- $\dfrac{6\times10^8}{|z_2-z_1|}$
+- $\dfrac{1.5\times10^8}{|z_2-z_1|}$
+= 4
+~ Neighbouring zeros of a sine wave are half a wavelength apart.
+> $\lambda=2|z_2-z_1|$.
+> $f=\dfrac c\lambda=\dfrac{1.5\times10^8}{|z_2-z_1|}$.
+! A full wavelength has two zeros in it.
+@ p1804152-8|Mechanical properties of fluids
+An air bubble rises from the bottom of a lake to the surface, and its radius grows from $r$ to $\dfrac{5r}4$. The atmosphere presses like $10$ m of water and the temperature is constant. The depth is about:
+- $11.2$ m
+- $10.5$ m
+- $9.5$ m
+- $8.7$ m
+= 3
+~ At constant temperature $pV$ is constant.
+> $(10+h)r^3=10\left(\dfrac{5r}4\right)^3$.
+> $10+h=19.5$, so $h\approx9.5$ m.
+! Cube the ratio of the radii.
+@ p1804152-9|Waves and sound
+A tuning fork gives 5 beats per second with a sonometer wire when the wire is $0.95$ m long and also when it is $1$ m long. The fork's frequency is:
+- $251$ Hz
+- $300$ Hz
+- $195$ Hz
+- $150$ Hz
+= 3
+~ The shorter wire is 5 Hz above the fork and the longer one is 5 Hz below.
+> $f\propto\dfrac1L$, so $0.95(n+5)=1\times(n-5)$.
+> $0.05n=9.75$, so $n=195$ Hz.
+! A shorter wire has the higher frequency.
+@ p1804152-10|Oscillations
+A particle moves with $x=A\sin(at+\delta)$ and $y=B\sin(bt)$. Which set gives the path named?
+- $A=B,\ a=b,\ \delta=\dfrac\pi2$: line
+- $A\ne B,\ a=b,\ \delta=0$: parabola
+- $A=B,\ a=2b,\ \delta=\dfrac\pi2$: circle
+- $A\ne B,\ a=b,\ \delta=\dfrac\pi2$: ellipse
+= 4
+~ With $a=b$ and $\delta=\dfrac\pi2$, $x=A\cos at$ and $y=B\sin at$.
+> $\dfrac{x^2}{A^2}+\dfrac{y^2}{B^2}=1$: an ellipse if $A\ne B$, and a circle if $A=B$.
+> $\delta=0$ gives a line, and $a=2b$ with $\delta=\dfrac\pi2$ gives a parabola.
+! A circle needs equal frequencies as well as equal amplitudes.
+@ p1804152-11|Current electricity
+A constant voltage is kept across a metal wire. Its length is halved and its radius is doubled. The rate at which heat is produced is:
+- 8 times as large
+- the same
+- doubled
+- halved
+= 1
+~ At constant voltage $P=\dfrac{V^2}R$ with $R=\dfrac{\rho L}{\pi r^2}$.
+> $R$ becomes $\dfrac{1/2}4=\dfrac18$ of its value.
+> $P$ becomes 8 times.
+! Use $\dfrac{V^2}R$, because $V$ is fixed, not $I$.
+@ p1804152-12|Atomic structure
+A muon has the electron's charge and 200 times its mass. It circles a proton as in hydrogen (take the proton at rest). Compared with an electron: (a) its orbits are 200 times smaller; (b) its speed in the $n$th orbit is $\dfrac1{200}$ of the electron's; (c) its ionisation energy is 200 times hydrogen's; (d) its momentum in the $n$th orbit is 200 times the electron's. The correct statements are:
+- (a), (b), (d)
+- (b), (d)
+- (a), (c), (d)
+- (c), (d)
+= 3
+~ In Bohr's model $r\propto\dfrac1m$, $v$ does not depend on $m$, and $E\propto m$.
+> So (a) and (c) are true, and (b) is false.
+> $p=mv$ is 200 times as large, so (d) is true.
+! The speed is $\dfrac{Ze^2}{2\varepsilon_0nh}$, which has no mass in it.
+@ p1804152-13|Electromagnetic induction
+A large fixed coil of radius $R$ carries current $I$. A tiny coil of radius $r$ at its centre starts in the same plane and turns at constant angular speed $\omega$ about a shared diameter. The e.m.f. in the small coil at time $t$ is:
+- $\dfrac{\mu_0I}{4R}\,\omega\pi r^2\sin\omega t$
+- $\dfrac{\mu_0I}{4R}\,\omega r^2\sin\omega t$
+- $\dfrac{\mu_0I}{2R}\,\omega r^2\sin\omega t$
+- $\dfrac{\mu_0I}{2R}\,\omega\pi r^2\sin\omega t$
+= 4
+~ The field at the centre is $\dfrac{\mu_0I}{2R}$, and it is nearly uniform over the small coil.
+> $\Phi=\dfrac{\mu_0I}{2R}\pi r^2\cos\omega t$.
+> $\varepsilon=-\dfrac{d\Phi}{dt}=\dfrac{\mu_0I}{2R}\omega\pi r^2\sin\omega t$.
+! At $t=0$ the flux is greatest, so the e.m.f. is zero.
+@ p1804152-14|Kinetic theory
+The thermal speed of a helium atom at $300$ K, in m/s, is closest to: ($k_B=1.4\times10^{-23}$ J/K, $m=7\times10^{-27}$ kg)
+- $1.3\times10^3$
+- $1.3\times10^5$
+- $1.3\times10^2$
+- $1.3\times10^4$
+= 1
+~ $\dfrac12mv^2=\dfrac32k_BT$.
+> $v=\sqrt{\dfrac{3\times1.4\times10^{-23}\times300}{7\times10^{-27}}}=\sqrt{1.8\times10^6}$.
+> $v\approx1.3\times10^3$ m/s.
+! Take the root of the power of ten too.
+@ p1804152-15|Conservation of momentum
+A proton of mass $m$ hits a particle of mass $M$ at rest in an elastic collision that is not head-on. They move off at $90^\circ$ to each other. Then $M$ is:
+- $m$
+- $2m$
+- $\dfrac m3$
+- $\dfrac m2$
+= 1
+~ Use momentum as vectors, and then energy.
+> At right angles, $p^2=p_1^2+p_2^2$.
+> Energy: $\dfrac{p^2}{2m}=\dfrac{p_1^2}{2m}+\dfrac{p_2^2}{2M}$.
+> Both can hold only if $M=m$.
+! Equal masses give $90^\circ$ only when the target was at rest.
+@ p1804152-16|Moving charges and magnetism
+A wire bent into an equilateral triangle of side $4.5\times10^{-2}$ m carries $1$ A. The field at its centre is:
+- $4\times10^{-5}$ T
+- $8\times10^{-5}$ T
+- $2\times10^{-5}$ T
+- zero
+= 1
+~ Add the fields of three equal straight wires.
+> The centre is $d=\dfrac a{2\sqrt3}=1.3\times10^{-2}$ m from each side.
+> $B=3\times\dfrac{\mu_0I}{4\pi d}(2\sin60^\circ)=\dfrac{3\times10^{-7}\times1.73}{1.3\times10^{-2}}=4\times10^{-5}$ T.
+! All three fields point the same way, so they do not cancel.
+@ p1804152-17|Units and dimensions
+Which combination of $G$, $\hbar$ and $c$ has the dimension of length?
+- $\dfrac{G\hbar^2}{c^3}$
+- $\left(\dfrac{G\hbar}{c^5}\right)^{1/2}$
+- $\left(\dfrac{G\hbar}{c^3}\right)^{1/2}$
+- $\left(\dfrac{\hbar c}G\right)^{1/2}$
+= 3
+~ Multiply $G$ and $\hbar$ to remove the mass.
+> $[G]=\mathrm{M^{-1}L^3T^{-2}}$ and $[\hbar]=\mathrm{ML^2T^{-1}}$, so $[G\hbar]=\mathrm{L^5T^{-3}}$.
+> Dividing by $c^3$ leaves $\mathrm{L^2}$. The root is a length.
+! With $c^5$ you get a time, and $\sqrt{\hbar c/G}$ is a mass.
+@ p1804152-18|Dual nature of matter
+A proton and an $\alpha$-particle have the same de Broglie wavelength. The ratio of their speeds, proton to $\alpha$, is:
+- $1:2$
+- $2:1$
+- $1:4$
+- $4:1$
+= 4
+~ The same wavelength means the same momentum.
+> $mv_p=4mv_\alpha$, so $v_p:v_\alpha=4:1$.
+! An $\alpha$-particle has 4 times the proton's mass, not 2 times.
+@ p1804152-19|Electromagnetic induction
+A copper rod of mass $m$ slides down two smooth parallel rails a distance $\ell$ apart, inclined at $\theta$ to the horizontal. The rails are joined at the bottom by a resistance $R$, and a uniform field $B$ is normal to their plane. The terminal speed is:
+- $\dfrac{mgR\sin\theta}{B^2\ell^2}$
+- $\dfrac{mgR\cot\theta}{B^2\ell^2}$
+- $\dfrac{mgR\tan\theta}{B^2\ell^2}$
+- $\dfrac{mgR\cos\theta}{B^2\ell^2}$
+= 1
+~ At terminal speed the magnetic force balances the pull down the slope.
+> $I=\dfrac{B\ell v}R$ and the force is $\dfrac{B^2\ell^2v}R$.
+> $\dfrac{B^2\ell^2v}R=mg\sin\theta$.
+! $B$ is normal to the rails, so its full value counts.
+@ p1804152-20|Atoms and nuclei
+A heavy nucleus at rest splits into two parts that move with speeds in the ratio $8:27$. The ratio of their radii is:
+- $3:2$
+- $2:3$
+- $4:9$
+- $8:27$
+= 1
+~ Equal and opposite momenta make the masses inversely proportional to the speeds.
+> Masses are as $27:8$.
+> $R\propto A^{1/3}$, so the radii are as $3:2$.
+! The slower part is the bigger one.
+@ p1804152-21|Laws of motion
+A $2$ kg body slides down a rough $30^\circ$ slope at $3$ m/s². With $g=10$ m/s², what force along the slope moves it up at the same acceleration?
+- $6$ N
+- $14$ N
+- $4$ N
+- $20$ N
+= 4
+~ Find the friction from the downward motion. It turns round when the body moves up.
+> Down: $10-f=6$, so $f=4$ N.
+> Up: $F=10+4+6=20$ N.
+! Friction always opposes the sliding.
+@ p1804152-22|Rotational motion
+A thin bar of mass $8m$ and length $L$ lies on a smooth table. Masses $m$ and $2m$ come from opposite sides at speeds $2v$ and $v$, at right angles to the bar. They stick to it on opposite sides of its centre, at $\dfrac L3$ and $\dfrac L6$ from it. The angular speed of the bar is:
+- $\dfrac{6v}{5L}$
+- $\dfrac v{6L}$
+- $\dfrac v{5L}$
+- $\dfrac{3v}{5L}$
+= 1
+~ The total momentum is zero and the centre of mass stays at the bar's centre. Use angular momentum about it.
+> $m(2v)\dfrac L3+2m(v)\dfrac L6=mvL$.
+> $I=\dfrac{8mL^2}{12}+\dfrac{mL^2}9+\dfrac{2mL^2}{36}=\dfrac56mL^2$.
+> $\omega=\dfrac{6v}{5L}$.
+! Both angular momenta turn the bar the same way, so they add.
+@ p1804152-23|Ray optics
+Two separated converging lenses are $2$ cm apart and corrected for spherical aberration. Together they have focal length $10$ cm. Their focal lengths are:
+- $18$ cm, $20$ cm
+- $12$ cm, $14$ cm
+- $16$ cm, $18$ cm
+- $10$ cm, $12$ cm
+= 1
+~ For least spherical aberration the separation equals $f_1-f_2$.
+> $f_1=f_2+2$ and $\dfrac1{10}=\dfrac{f_1+f_2-2}{f_1f_2}$.
+> So $\dfrac1{10}=\dfrac{2f_2}{f_2(f_2+2)}$, giving $f_2=18$ cm and $f_1=20$ cm.
+! Include the term $-\dfrac d{f_1f_2}$ for separated lenses.
+@ p1804152-24|Mechanical properties of solids
+Equal and opposite forces along the top and bottom faces of a cube of side $10$ cm shift the top face by $0.5$ cm. The same forces act on a cube of the same material with side $20$ cm. The shift is:
+- $0.25$ cm
+- $0.37$ cm
+- $1.00$ cm
+- $0.75$ cm
+= 1
+~ $\eta=\dfrac{F/A}{x/h}$, so $x=\dfrac{Fh}{A\eta}$.
+> For a cube $h=a$ and $A=a^2$, so $x\propto\dfrac1a$.
+> Doubling the side halves the shift: $0.25$ cm.
+! Both the height and the area change.
+@ p1804152-25|Current electricity
+A copper rod of cross-section $A$ carries a uniform current $I$. Its moving charge has volume density $\rho$. The time the charges take to drift a distance $d$ is:
+- $\dfrac{\rho Ad}I$
+- $\dfrac{\rho d}{IA}$
+- $\dfrac{2\rho Ad}I$
+- $\dfrac{I}{\rho Ad}$
+= 1
+~ $I=\rho Av_d$.
+> $v_d=\dfrac I{\rho A}$.
+> $t=\dfrac d{v_d}=\dfrac{\rho Ad}I$.
+! Here $\rho$ is charge per volume, not resistivity.
+@ c1804152-1|Chemical thermodynamics
+$\mathrm{2Fe_2O_3\to4Fe+3O_2}$ has $\Delta G^\circ=+1487.0$ kJ/mol, and $\mathrm{2CO+O_2\to2CO_2}$ has $\Delta G^\circ=-514.4$ kJ/mol. For $\mathrm{2Fe_2O_3+6CO\to4Fe+6CO_2}$, $\Delta G^\circ$ in kJ/mol is:
+- $-112.4$
+- $-56.2$
+- $168.2$
+- $208.0$
+= 2
+~ Add the reactions so that the oxygen cancels.
+> First reaction $+\,3\times$ second reaction.
+> $1487.0-3(514.4)=-56.2$.
+! Multiply the second value by 3.
+@ c1804152-2|p-block elements
+How many P–O bonds are there in $\mathrm{P_4O_6}$?
+- $18$
+- $12$
+- $9$
+- $6$
+= 2
+~ Each oxygen sits between two phosphorus atoms.
+> $6\times2=12$ bonds.
+! $\mathrm{P_4O_{10}}$ has 4 extra P=O bonds. $\mathrm{P_4O_6}$ has none.
+@ c1804152-3|Chemical bonding
+For Xe in $\mathrm{XeO_3F_2}$, the numbers of bond pairs ($\sigma$), $\pi$ bonds and lone pairs are:
+- $4,2,2$
+- $4,4,0$
+- $5,2,0$
+- $5,3,0$
+= 4
+~ Xe has 8 valence electrons.
+> Two single bonds to F use 2, and three double bonds to O use 6. None is left.
+> There are 5 $\sigma$ bonds, 3 $\pi$ bonds and 0 lone pairs.
+! Each Xe=O has one $\sigma$ and one $\pi$ bond.
+@ c1804152-4|Mole concept
+Which decomposition gives the most $\mathrm{N_2}$ per gram of reactant? (Cr = 52, Ba = 137)
+- $\mathrm{2NH_4NO_3\to2N_2+4H_2O+O_2}$
+- $\mathrm{Ba(N_3)_2\to Ba+3N_2}$
+- $\mathrm{(NH_4)_2Cr_2O_7\to N_2+Cr_2O_3+4H_2O}$
+- $\mathrm{2NH_3\to N_2+3H_2}$
+= 4
+~ Divide the mass of $\mathrm{N_2}$ by the mass of reactant.
+> $\dfrac{56}{160}=0.35$, $\dfrac{84}{221}=0.38$, $\dfrac{28}{252}=0.11$.
+> $\mathrm{NH_3}$: $\dfrac{28}{34}=0.82$.
+! More moles of $\mathrm{N_2}$ in the equation does not mean more per gram.
+@ c1804152-5|p-block elements
+The products of $\mathrm{LiAlH_4}$ with $\mathrm{SiCl_4}$ are:
+- $\mathrm{LiCl,\ AlCl_3,\ SiH_4}$
+- $\mathrm{LiCl,\ AlH_3,\ SiH_4}$
+- $\mathrm{LiH,\ AlCl_3,\ SiCl_2}$
+- $\mathrm{LiH,\ AlH_3,\ SiH_4}$
+= 1
+~ $\mathrm{LiAlH_4}$ gives hydride, and chloride takes its place.
+> $\mathrm{SiCl_4+LiAlH_4\to SiH_4+LiCl+AlCl_3}$.
+! All four hydrogens go to silicon, so no $\mathrm{AlH_3}$ is left.
+@ c1804152-6|Equilibrium
+Which mixture has pH = 1?
+- 75 mL $\dfrac M5$ HCl + 25 mL $\dfrac M5$ NaOH
+- 100 mL $\dfrac M{10}$ HCl + 100 mL $\dfrac M{10}$ NaOH
+- 55 mL $\dfrac M{10}$ HCl + 45 mL $\dfrac M{10}$ NaOH
+- 60 mL $\dfrac M{10}$ HCl + 40 mL $\dfrac M{10}$ NaOH
+= 1
+~ pH 1 needs $[\mathrm{H^+}]=0.1$ M after mixing.
+> $15-5=10$ mmol of acid is left in 100 mL: $0.1$ M.
+> The others leave 0, 1 and 2 mmol.
+! Divide by the total volume.
+@ c1804152-7|Atomic structure
+The de Broglie wavelength of the electron in the first Bohr orbit of hydrogen is:
+- $\dfrac{0.529}{2\pi}$ Å
+- $2\pi\times0.529$ Å
+- $0.529$ Å
+- $4\times0.529$ Å
+= 2
+~ The $n$th orbit holds $n$ whole waves: $2\pi r=n\lambda$.
+> For $n=1$, $\lambda=2\pi\times0.529$ Å.
+! $0.529$ Å is the radius, not the circumference.
+@ c1804152-8|p-block elements
+Bauxite is treated with concentrated NaOH to give X in solution. Passing $\mathrm{CO_2}$ through it gives a hydrated solid Y. X and Y are:
+- $\mathrm{Na[Al(OH)_4]}$ and $\mathrm{Al_2O_3\cdot xH_2O}$
+- $\mathrm{Al(OH)_3}$ and $\mathrm{Al_2O_3\cdot xH_2O}$
+- $\mathrm{Na[Al(OH)_4]}$ and $\mathrm{Al_2(CO_3)_3\cdot xH_2O}$
+- $\mathrm{NaAlO_2}$ and $\mathrm{Al_2(CO_3)_3\cdot xH_2O}$
+= 1
+~ Alumina is amphoteric, so it dissolves in alkali.
+> $\mathrm{Al_2O_3+2NaOH+3H_2O\to2Na[Al(OH)_4]}$.
+> $\mathrm{CO_2}$ neutralises the solution and hydrated alumina comes down.
+! Aluminium carbonate does not form in water.
+@ c1804152-9|Equilibrium
+In a $5$ L vessel, $2$ mol of CO and $3$ mol of $\mathrm{Cl_2}$ react by $\mathrm{CO+Cl_2\rightleftharpoons COCl_2}$. At equilibrium $1$ mol of CO is present. $K_c$ is:
+- $4$
+- $3$
+- $2$
+- $2.5$
+= 4
+~ Find the moles at equilibrium and divide by the volume.
+> CO 1, $\mathrm{Cl_2}$ 2, $\mathrm{COCl_2}$ 1, so the concentrations are $0.2,\ 0.4,\ 0.2$ M.
+> $K_c=\dfrac{0.2}{0.2\times0.4}=2.5$.
+! The volume does not cancel here, because the moles of gas change.
+@ c1804152-10|Coordination compounds
+How many isomers can the square planar ion $[\mathrm{Pt(Cl)(NO_2)(NH_3)(SCN)}]^{2-}$ have in all?
+- $16$
+- $8$
+- $24$
+- $12$
+= 4
+~ Count the geometric isomers and multiply by the linkage choices.
+> Four different ligands in a square planar complex give 3 geometric isomers.
+> $\mathrm{NO_2^-}$ and $\mathrm{SCN^-}$ can each bind in 2 ways, so $3\times2\times2=12$.
+! A square planar complex has a plane of symmetry, so there are no optical isomers.
+@ c1804152-11|Organic purification
+Compounds I and II are separated on a chromatography column. I is adsorbed more strongly than II. Then:
+- II moves faster and has the higher $R_f$
+- I moves faster and has the higher $R_f$
+- II moves slower and has the higher $R_f$
+- I moves slower and has the higher $R_f$
+= 1
+~ A strongly adsorbed compound is held back by the column.
+> II is held less, so it moves faster and farther.
+> $R_f$ is the distance moved compared with the solvent, so it is larger for II.
+! Faster and higher $R_f$ always go together.
+@ c1804152-12|Redox reactions
+In $\mathrm{KO_2}$, the oxygen species and the oxidation state of oxygen are:
+- superoxide and $-\dfrac12$
+- oxide and $-2$
+- peroxide and $-\dfrac12$
+- superoxide and $-1$
+= 1
+~ Potassium is always $+1$.
+> So $\mathrm{O_2}$ carries a charge of $-1$: the superoxide ion.
+> Shared by two atoms, this is $-\dfrac12$ each.
+! Peroxide is $\mathrm{O_2^{2-}}$, with $-1$ each.
+@ c1804152-13|Periodic properties
+The correct order of electron affinity is:
+- $\mathrm{Cl>F>O}$
+- $\mathrm{F>O>Cl}$
+- $\mathrm{F>Cl>O}$
+- $\mathrm{O>F>Cl}$
+= 1
+~ Halogens gain one electron to fill the shell, so they are above oxygen.
+> F is so small that the new electron is pushed by those already there.
+> So Cl is above F.
+! F has the highest electronegativity, but not the highest electron affinity.
+@ c1804152-14|Coordination compounds
+The order of spin-only magnetic moments of $[\mathrm{MCl_4}]^{2-}$ for M = Mn, Co, Ni, Zn is: (atomic numbers 25, 27, 28, 30)
+- $\mathrm{Zn>Ni>Co>Mn}$
+- $\mathrm{Co>Mn>Ni>Zn}$
+- $\mathrm{Mn>Co>Ni>Zn}$
+- $\mathrm{Ni>Co>Mn>Zn}$
+= 3
+~ These are tetrahedral, high-spin $\mathrm{M^{2+}}$ ions.
+> Unpaired electrons: Mn $d^5$ 5, Co $d^7$ 3, Ni $d^8$ 2, Zn $d^{10}$ 0.
+> More unpaired electrons give a larger moment.
+! Count $d$ electrons of the ion, after removing the $4s$ ones.
+@ c1804152-15|Solutions
+Two $5$ molal solutions of the same non-volatile non-electrolyte are made in solvents X and Y, with $M_X=\dfrac34M_Y$. The relative lowering of vapour pressure in X is $m$ times that in Y. Taking solute moles as negligible next to solvent moles, $m$ is:
+- $\dfrac34$
+- $\dfrac43$
+- $\dfrac12$
+- $\dfrac14$
+= 1
+~ The relative lowering is the mole fraction of the solute.
+> In 1 kg of solvent it is about $\dfrac{5}{1000/M}=\dfrac{5M}{1000}$.
+> It is proportional to $M$, so $m=\dfrac34$.
+! A lighter solvent has more moles per kg, so the lowering is smaller.
+@ c1804152-16|Hydrocarbons
+But-2-yne gives X with $\mathrm{H_2}$ and Lindlar's catalyst, and Y with Na in liquid $\mathrm{NH_3}$. Compared with Y, X has:
+- a lower dipole moment and a higher boiling point
+- a higher dipole moment and a higher boiling point
+- a lower dipole moment and a lower boiling point
+- a higher dipole moment and a lower boiling point
+= 2
+~ Lindlar's catalyst gives the cis alkene, and Na in ammonia gives the trans one.
+> In cis-but-2-ene the two bond dipoles add up. In the trans form they cancel.
+> The polar cis form has the higher boiling point.
+! The trans form packs better, so it has the higher melting point, not boiling point.
+@ c1804152-17|Chemical thermodynamics
+At $500$ K, $\Delta G^\circ$ of formation is $+100.7$ kcal/mol for liquid S and $+103$ kcal/mol for gaseous S. With $R=2$ cal K⁻¹ mol⁻¹, the vapour pressure of liquid S at $500$ K is about:
+- $0.1$ atm
+- $10$ atm
+- $100$ atm
+- $1$ atm
+= 1
+~ For liquid to gas, $K_p$ is the vapour pressure.
+> $\Delta G^\circ=103-100.7=2.3$ kcal $=2300$ cal.
+> $\ln p=-\dfrac{2300}{2\times500}=-2.3$, so $p\approx0.1$ atm.
+! Change kcal to cal.
+@ c1804152-18|Chemical kinetics
+A first-order reaction has a half-life of $10$ days. How many days does it take for one-fourth of the reactant to change? ($\ln2=0.693$, $\ln3=1.1$)
+- $5$
+- $4.1$
+- $3.2$
+- $2.5$
+= 2
+~ One-fourth changed means three-fourths left.
+> $t=\dfrac1k\ln\dfrac43$ with $k=0.0693$ per day.
+> $\ln\dfrac43=1.386-1.1=0.286$, so $t\approx4.1$ days.
+! Using $\ln4$ gives the time for three-fourths to change.
+@ c1804152-19|States of matter
+Under normal conditions, which has a different crystal structure from the others?
+- $\mathrm{RbCl}$
+- $\mathrm{CsCl}$
+- $\mathrm{LiCl}$
+- $\mathrm{NaCl}$
+= 2
+~ Compare the sizes of the cation and the anion.
+> $\mathrm{Cs^+}$ is large enough to have 8 chloride neighbours.
+> The other three have the rock-salt structure with 6 neighbours.
+! CsCl is not body-centred: the centre and the corners have different ions.
+@ m1804152-1|Statistics
+The data $7,8,9,7,8,7,\lambda,8$ have mean $8$. Their variance is:
+- $2$
+- $\dfrac78$
+- $\dfrac98$
+- $1$
+= 4
+~ Find $\lambda$ from the mean.
+> $54+\lambda=64$, so $\lambda=10$.
+> The squared deviations add up to $1+0+1+1+0+1+4+0=8$, so the variance is $1$.
+! Divide by 8, the number of data.
+@ m1804152-2|Conic sections
+Tangents from $(-8,0)$ touch $y^2=8x$ at $P$ and $Q$. If $F$ is the focus, the area of triangle $PFQ$ is:
+- $24$
+- $64$
+- $32$
+- $48$
+= 4
+~ The chord of contact from $(-h,0)$ is $x=h$.
+> $x=8$ gives $y=\pm8$, so $PQ=16$.
+> $F=(2,0)$ is 6 from the chord. Area $=\dfrac12\cdot16\cdot6=48$.
+! Use the distance from the focus, not from the vertex.
+@ m1804152-3|Application of derivatives
+A polynomial $f$ of degree 4 has extreme values at $x=1$ and $x=2$, and $\displaystyle\lim_{x\to0}\left(\dfrac{f(x)}{x^2}+1\right)=3$. Then $f(-1)$ is:
+- $\dfrac52$
+- $\dfrac92$
+- $\dfrac12$
+- $\dfrac32$
+= 2
+~ The limit means that $f$ starts with $2x^2$.
+> So $x=0$ is also a root of $f'$, and $f'=kx(x-1)(x-2)$.
+> $f=k\left(\dfrac{x^4}4-x^3+x^2\right)$ with $k=2$.
+> $f(-1)=2\left(\dfrac14+1+1\right)=\dfrac92$.
+! The constant and the $x$ term must both be zero.
+@ m1804152-4|Trigonometry
+$p$: for $\theta=240^\circ$, $2\sin\dfrac\theta2=\sqrt{1+\sin\theta}-\sqrt{1-\sin\theta}$. $q$: in any quadrilateral $ABCD$, $\cos\dfrac{A+C}2+\cos\dfrac{B+D}2=0$. The truth values of $p$ and $q$ are:
+- T, T
+- F, F
+- F, T
+- T, F
+= 3
+~ Test $p$ with numbers and $q$ with the angle sum.
+> $p$: the left side is $\sqrt3$. On the right, $\sqrt{1+\sin\theta}$ is smaller than $\sqrt{1-\sin\theta}$, so it is negative. $p$ is false.
+> $q$: $\dfrac{A+C}2$ and $\dfrac{B+D}2$ add up to $180^\circ$, so the cosines cancel. $q$ is true.
+! $\sqrt{1+\sin\theta}=\left|\sin\dfrac\theta2+\cos\dfrac\theta2\right|$. Keep the modulus.
+@ m1804152-5|Three-dimensional geometry
+A plane cuts the segment from $(1,2,3)$ to $(-3,4,5)$ at right angles at its midpoint. Which point is on the plane?
+- $(1,2,-3)$
+- $(-1,2,3)$
+- $(-3,2,1)$
+- $(3,2,1)$
+= 3
+~ The normal is along the segment.
+> The midpoint is $(-1,3,4)$ and the normal is $(2,-1,-1)$.
+> The plane is $2x-y-z=-9$.
+> $(-3,2,1)$: $-6-2-1=-9$.
+! Or check that the point is equally far from both ends.
+@ m1804152-6|Coordinate geometry
+The sides of a rhombus $ABCD$ are parallel to $x-y+2=0$ and $7x-y+3=0$, and its diagonals meet at $(1,2)$. $A$ is on the $y$-axis but is not the origin. The $y$-coordinate of $A$ is:
+- $2$
+- $\dfrac52$
+- $\dfrac74$
+- $\dfrac72$
+= 2
+~ The diagonals of a rhombus bisect the angles between the sides.
+> The side directions $(1,1)$ and $(1,7)$ have bisectors of slope $2$ and $-\dfrac12$.
+> Through $(1,2)$: $y=2x$ meets the $y$-axis at the origin, which is not allowed.
+> $y-2=-\dfrac12(x-1)$ gives $y=\dfrac52$.
+! Make both directions the same length before adding them.
+@ m1804152-7|Binomial theorem
+The coefficient of $x^{10}$ in $(1+x)^2(1+x^2)^3(1+x^3)^4$ is:
+- $50$
+- $52$
+- $44$
+- $56$
+= 2
+~ Find all $a+2b+3c=10$ with $a\le2$, $b\le3$, $c\le4$.
+> $(a,b,c)$: $(1,0,3),(0,2,2),(2,1,2),(1,3,1)$. $c=4$ gives a negative number and $c=0$ cannot reach 10.
+> Products: $2\cdot1\cdot4=8$, $1\cdot3\cdot6=18$, $1\cdot3\cdot6=18$, $2\cdot1\cdot4=8$.
+> Total $=52$.
+! Go through the values of $c$ in order, so that no case is missed.
+@ m1804152-8|Vectors
+$A$, $B$, $C$ have position vectors $4\hat i+7\hat j+8\hat k$, $2\hat i+3\hat j+4\hat k$ and $2\hat i+5\hat j+7\hat k$. The bisector of angle $A$ meets $BC$ at:
+- $\dfrac12(4\hat i+8\hat j+11\hat k)$
+- $\dfrac13(6\hat i+13\hat j+18\hat k)$
+- $\dfrac14(8\hat i+14\hat j+19\hat k)$
+- $\dfrac13(6\hat i+11\hat j+15\hat k)$
+= 2
+~ The bisector divides $BC$ in the ratio $AB:AC$.
+> $AB=6$ and $AC=3$, so the ratio is $2:1$.
+> $D=\dfrac{\vec B+2\vec C}3=\dfrac13(6\hat i+13\hat j+18\hat k)$.
+! The point is nearer to $C$, because $AC$ is shorter.
+@ m1804152-9|Conic sections
+A normal to $4x^2-9y^2=36$ meets the axes at $A$ (on the $x$-axis) and $B$ (on the $y$-axis). $OABP$ is a parallelogram with $O$ the origin. The locus of $P$ is:
+- $9x^2+4y^2=169$
+- $4x^2-9y^2=121$
+- $4x^2+9y^2=121$
+- $9x^2-4y^2=169$
+= 4
+~ Use the point $(3\sec\theta,2\tan\theta)$.
+> The normal is $3x\cos\theta+2y\cot\theta=13$.
+> $A=\left(\dfrac{13}3\sec\theta,0\right)$, $B=\left(0,\dfrac{13}2\tan\theta\right)$ and $P=B-A$.
+> $\sec^2\theta-\tan^2\theta=1$ gives $9x^2-4y^2=169$.
+! In $OABP$, $P$ is opposite $A$.
+@ m1804152-10|Complex numbers
+If $|z-3+2i|\le4$, the difference between the greatest and least values of $|z|$ is:
+- $\sqrt{13}$
+- $4+\sqrt{13}$
+- $8$
+- $2\sqrt{13}$
+= 2
+~ The disc has centre $(3,-2)$ and radius 4.
+> The origin is $\sqrt{13}<4$ from the centre, so it is inside the disc.
+> The least value is 0 and the greatest is $4+\sqrt{13}$.
+! $|\sqrt{13}-4|$ is the least value only on the edge of the disc.
+@ m1804152-11|Indefinite integration
+$\displaystyle\int\dfrac{2x+5}{\sqrt{7-6x-x^2}}dx=A\sqrt{7-6x-x^2}+B\sin^{-1}\dfrac{x+3}4+C$. Then $(A,B)$ is:
+- $(-2,-1)$
+- $(2,-1)$
+- $(-2,1)$
+- $(2,1)$
+= 1
+~ Write $2x+5$ using the derivative $-6-2x$ of the quadratic.
+> $2x+5=-(-6-2x)-1$.
+> The first part gives $-2\sqrt{7-6x-x^2}$.
+> The second gives $-\sin^{-1}\dfrac{x+3}4$, since $7-6x-x^2=16-(x+3)^2$.
+! $\displaystyle\int\dfrac{f'}{\sqrt f}=2\sqrt f$. Keep the 2.
+@ m1804152-12|Sequences and series
+$A_n=\dfrac34-\left(\dfrac34\right)^2+\left(\dfrac34\right)^3-\dots+(-1)^{n-1}\left(\dfrac34\right)^n$ and $B_n=1-A_n$. The least odd $p$ with $B_n>A_n$ for all $n\ge p$ is:
+- $11$
+- $9$
+- $5$
+- $7$
+= 4
+~ $B_n>A_n$ means $A_n<\dfrac12$.
+> $A_n=\dfrac37\left[1-\left(-\dfrac34\right)^n\right]$, so we need $\left(-\dfrac34\right)^n>-\dfrac16$.
+> For odd $n$, $\left(\dfrac34\right)^n<\dfrac16$. $0.75^5=0.237$ and $0.75^7=0.133$.
+> So $p=7$.
+! Even $n$ always works, so only odd $n$ matters.
+@ m1804152-13|Functions
+$f:\mathbb R-\{2\}\to\mathbb R-\{1\}$ is $f(x)=\dfrac{x-1}{x-2}$. Then $f$ is:
+- invertible, with $f^{-1}(y)=\dfrac{2y-1}{y-1}$
+- not invertible
+- invertible, with $f^{-1}(y)=\dfrac{3y-1}{y-1}$
+- invertible, with $f^{-1}(y)=\dfrac{2y+1}{y-1}$
+= 1
+~ Solve $y=\dfrac{x-1}{x-2}$ for $x$.
+> $xy-2y=x-1$, so $x(y-1)=2y-1$.
+> There is exactly one $x$ for every $y\ne1$, so $f$ is invertible.
+! Check with a number: $f(3)=2$ and $f^{-1}(2)=3$.
+@ m1804152-14|Circles
+The tangent to $x^2+y^2-2x-1=0$ at $(2,1)$ cuts a chord of length $4$ from a circle with centre $(3,-2)$. The radius of that circle is:
+- $\sqrt2$
+- $\sqrt6$
+- $3$
+- $2$
+= 2
+~ Radius² = (distance to the chord)² + (half the chord)².
+> The tangent is $2x+y-(x+2)-1=0$, which is $x+y=3$.
+> The distance from $(3,-2)$ is $\dfrac2{\sqrt2}=\sqrt2$.
+> $r=\sqrt{2+4}=\sqrt6$.
+! Use half the chord, 2.
+@ m1804152-15|Matrices and determinants
+The system $x+ay+z=3$, $x+2y+2z=6$, $x+5y+3z=b$ has no solution when:
+- $a=-1,\ b=9$
+- $a\ne-1,\ b=9$
+- $a=1,\ b\ne9$
+- $a=-1,\ b\ne9$
+= 4
+~ The determinant must be zero and the equations must not agree.
+> $\Delta=-1-a=0$ gives $a=-1$.
+> Then third $=2\times$ second $-$ first, which needs $b=12-3=9$.
+> There is no solution when $b\ne9$.
+! $b=9$ gives infinitely many solutions.
+@ m1804152-16|Trigonometry
+Towers of $60$ m and $80$ m stand on opposite sides of a road. From the top of the shorter one, the angle of depression of the foot of the taller is twice the angle of elevation of its top. The width of the road in metres is:
+- $20\sqrt3$
+- $10\sqrt3$
+- $10\sqrt2$
+- $20\sqrt2$
+= 1
+~ With width $w$, the tangents are $\dfrac{60}w$ and $\dfrac{20}w$.
+> $\dfrac{60}w=\dfrac{2\cdot\frac{20}w}{1-\frac{400}{w^2}}$.
+> $1-\dfrac{400}{w^2}=\dfrac23$, so $w^2=1200$ and $w=20\sqrt3$.
+! The elevation uses the difference of heights, 20 m.
+@ m1804152-17|Coordinate geometry
+$P$ is the foot of the perpendicular from the origin to $3x+y=\lambda\ (\lambda\ne0)$. The line meets the $x$-axis at $A$ and the $y$-axis at $B$. Then $BP:PA$ is:
+- $9:1$
+- $1:3$
+- $3:1$
+- $1:9$
+= 1
+~ In a right triangle the altitude divides the hypotenuse in the ratio of the squares of the legs.
+> $OA=\dfrac{|\lambda|}3$ and $OB=|\lambda|$.
+> $BP:PA=OB^2:OA^2=9:1$.
+! The ratio of the legs is $3:1$. Square it.
+@ m1804152-18|Three-dimensional geometry
+The direction cosines of two lines satisfy $l+3m+5n=0$ and $5lm-2mn+6nl=0$. The angle between the lines is:
+- $\cos^{-1}\dfrac18$
+- $\cos^{-1}\dfrac13$
+- $\cos^{-1}\dfrac14$
+- $\cos^{-1}\dfrac16$
+= 4
+~ Put $l=-3m-5n$ in the second equation.
+> $m^2+3mn+2n^2=0$, so $m=-n$ or $m=-2n$.
+> The directions are $(-2,-1,1)$ and $(1,-2,1)$.
+> $\cos\theta=\dfrac{|-2+2+1|}{\sqrt6\sqrt6}=\dfrac16$.
+! Find $l$ separately for each value of $m$.
+@ m1804152-19|Matrices and determinants
+$A$ is a non-singular $3\times3$ matrix, not a multiple of $I$, with $(A-3I)(A-5I)=O$. If $\alpha A+\beta A^{-1}=4I$, then $\alpha+\beta$ is:
+- $13$
+- $7$
+- $12$
+- $8$
+= 4
+~ Multiply the given equation by $A^{-1}$.
+> $A^2-8A+15I=O$ gives $A+15A^{-1}=8I$.
+> Halve it: $\alpha=\dfrac12$ and $\beta=\dfrac{15}2$.
+> The sum is $8$.
+! Match the right side $4I$ before reading off the numbers.
+@ m1804152-20|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{x\tan2x-2x\tan x}{(1-\cos2x)^2}$ is:
+- $-\dfrac12$
+- $\dfrac14$
+- $\dfrac12$
+- $1$
+= 3
+~ Use $\tan t\approx t+\dfrac{t^3}3$.
+> Top: $x\left(2x+\dfrac{8x^3}3\right)-2x\left(x+\dfrac{x^3}3\right)=2x^4$.
+> Bottom: $(2\sin^2x)^2\approx4x^4$.
+> The limit is $\dfrac12$.
+! Using only $\tan t\approx t$ makes the top zero. Keep the cubic term.
+@ m1804152-21|Trigonometry
+How many solutions does $\sin3x=\cos2x$ have in $\left(\dfrac\pi2,\pi\right)$?
+- $2$
+- $4$
+- $3$
+- $1$
+= 4
+~ Write $\cos2x=\sin\left(\dfrac\pi2-2x\right)$.
+> $3x=\dfrac\pi2-2x+2n\pi$ gives $x=\dfrac{(4n+1)\pi}{10}$. In the interval: $\dfrac{9\pi}{10}$.
+> $3x=\dfrac\pi2+2x+2n\pi$ gives $x=\dfrac\pi2+2n\pi$, which is never inside.
+> There is 1 solution.
+! The interval is open, so $\dfrac\pi2$ does not count.
+@ m1804152-22|Definite integration
+$\displaystyle\int_{\pi/4}^{3\pi/4}\dfrac x{1+\sin x}dx$ equals:
+- $\pi\sqrt2$
+- $2\pi(\sqrt2-1)$
+- $\dfrac\pi2(\sqrt2+1)$
+- $\pi(\sqrt2-1)$
+= 4
+~ Replace $x$ by $\pi-x$ and add.
+> $2I=\pi\displaystyle\int_{\pi/4}^{3\pi/4}\dfrac{dx}{1+\sin x}$.
+> $\dfrac1{1+\sin x}=\sec^2x-\sec x\tan x$, and its integral over the range is $2(\sqrt2-1)$.
+> $I=\pi(\sqrt2-1)$.
+! $\sin(\pi-x)=\sin x$, so the bottom does not change.
+@ m1804152-23|Differentiation
+$f(x)=\sin^{-1}\dfrac{2\cdot3^x}{1+9^x}$. Then $f'\left(-\dfrac12\right)$ is:
+- $\sqrt3\log_e\sqrt3$
+- $-\sqrt3\log_e3$
+- $-\sqrt3\log_e\sqrt3$
+- $\sqrt3\log_e3$
+= 1
+~ With $3^x=\tan\phi$, $f=2\tan^{-1}(3^x)$ when $3^x\le1$.
+> $f'(x)=\dfrac{2\cdot3^x\log_e3}{1+9^x}$.
+> At $x=-\dfrac12$: $\dfrac{\frac2{\sqrt3}\log_e3}{\frac43}=\dfrac{\sqrt3}2\log_e3=\sqrt3\log_e\sqrt3$.
+! For $x>0$ the sign changes, so check which side you are on.
+@ m1804152-24|Probability
+X has a coin with $P(\text{head})=p$ and Y has a fair coin. They toss in turn, X first, and the first head wins. Both are equally likely to win. Then $p$ is:
+- $\dfrac13$
+- $\dfrac25$
+- $\dfrac14$
+- $\dfrac15$
+= 1
+~ In one round X wins with $p$, and Y wins with $(1-p)\cdot\dfrac12$.
+> The chances of winning are in the same ratio as these two.
+> $p=\dfrac{1-p}2$, so $p=\dfrac13$.
+! Y gets a toss only if X fails.
+@ m1804152-25|Sequences and series
+$a<b<c$ are in A.P. with $a+b+c=\dfrac34$, and $a^2,b^2,c^2$ are in G.P. Then $a$ is:
+- $\dfrac14-\dfrac1{\sqrt2}$
+- $\dfrac14-\dfrac1{3\sqrt2}$
+- $\dfrac14-\dfrac1{2\sqrt2}$
+- $\dfrac14-\dfrac1{4\sqrt2}$
+= 3
+~ $b=\dfrac14$, and $b^4=a^2c^2$ gives $ac=\pm\dfrac1{16}$.
+> $ac=+\dfrac1{16}$ makes $a=b=c$, which is not allowed.
+> With $a=\dfrac14-d$, $c=\dfrac14+d$: $\dfrac1{16}-d^2=-\dfrac1{16}$, so $d=\dfrac1{2\sqrt2}$.
+! Keep the negative value of $ac$.
+@ m1804152-26|Definite integration
+$I_1=\displaystyle\int_0^1e^{-x}\cos^2x\,dx$, $I_2=\int_0^1e^{-x^2}\cos^2x\,dx$, $I_3=\int_0^1e^{-x^3}dx$. Then:
+- $I_3>I_1>I_2$
+- $I_2>I_3>I_1$
+- $I_2>I_1>I_3$
+- $I_3>I_2>I_1$
+= 4
+~ Compare the functions on $(0,1)$.
+> $x>x^2>x^3$, so $e^{-x}<e^{-x^2}<e^{-x^3}$.
+> $\cos^2x\le1$ makes $I_2$ smaller still than $I_3$.
+> So $I_3>I_2>I_1$.
+! Powers of a number between 0 and 1 get smaller.
+@ m1804152-27|Differential equations
+The curve through $(1,1)$ that satisfies $(x^2-y^2)dx+2xy\,dy=0$ is:
+- a hyperbola
+- a circle of radius 2
+- a circle of radius 1
+- an ellipse
+= 3
+~ Put $y^2=u$, or use $y=vx$.
+> $\dfrac{d}{dx}\left(\dfrac{y^2}x\right)=-1$, so $\dfrac{y^2}x=-x+c$.
+> $x^2+y^2=cx$, and $(1,1)$ gives $c=2$.
+> $(x-1)^2+y^2=1$, a circle of radius 1.
+! $c=2$ is the diameter.
+@ m1804152-28|Quadratic equations
+$f$ is a quadratic with $f(1)+f(2)=0$, and $-1$ is a root. The other root is:
+- $-\dfrac58$
+- $\dfrac85$
+- $-\dfrac85$
+- $\dfrac58$
+= 2
+~ Write $f(x)=a(x+1)(x-r)$.
+> $2(1-r)+3(2-r)=0$.
+> $8=5r$, so $r=\dfrac85$.
+! The number $a$ cancels, so you need not find it.
+@ m1804152-29|Limits and continuity
+$f(x)=(x-1)^{\frac1{2-x}}$ for $x>1$, $x\ne2$, and $f(2)=k$. For $f$ to be continuous at $2$, $k$ must be:
+- $e^{-1}$
+- $e$
+- $e^{-2}$
+- $1$
+= 1
+~ The limit has the form $1^\infty$.
+> Put $x=2+t$: $(1+t)^{-1/t}$.
+> As $t\to0$ it tends to $e^{-1}$.
+! $2-x=-t$. The minus sign gives $e^{-1}$, not $e$.
+@ m1804152-30|Permutations and combinations
+How many four-letter words can be made from the letters of BARRACK?
+- $270$
+- $120$
+- $264$
+- $144$
+= 1
+~ The letters are A, A, R, R, B, C, K. Take cases by repeats.
+> All different: ${}^5P_4=120$.
+> One pair and two others: $2\times{}^4C_2\times\dfrac{4!}{2!}=144$.
+> Two pairs: $\dfrac{4!}{2!2!}=6$. Total $=270$.
+! Do not miss the words with both pairs.
