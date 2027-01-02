@@ -1,0 +1,806 @@
+# BITSAT 2023 · Full paper
+@ pbitsat231-3|Semiconductors
+A common-emitter amplifier has a voltage gain of $50$, an input impedance of $100\ \Omega$ and an output impedance of $400\ \Omega$. Its power gain is:
+- $625$
+- $500$
+- $1000$
+- $1250$
+= 1
+~ Power gain $=A_v\times A_i$, with $A_v=A_i\dfrac{R_{out}}{R_{in}}$.
+> $A_i=50\times\dfrac{100}{400}=12.5$.
+> $50\times12.5=625$.
+! Multiply by the current gain, not by the ratio of impedances.
+@ pbitsat231-4|Dual nature of matter
+In an electron gun the electrons are accelerated through $4000$ V. With $\dfrac em=1.76\times10^{11}$ C/kg, their speed is about:
+- $3.75\times10^7$ m/s
+- $3.75\times10^6$ m/s
+- $2.65\times10^7$ m/s
+- $7.5\times10^7$ m/s
+= 1
+~ $eV=\tfrac12mv^2$.
+> $v=\sqrt{2\times1.76\times10^{11}\times4000}=3.75\times10^7$ m/s.
+! Leaving out the factor $2$ gives $2.65\times10^7$.
+@ pbitsat231-7|Waves and sound
+An open organ pipe has a fundamental frequency of $600$ Hz. Its first overtone has the same frequency as the first overtone of a closed pipe. With $v=330$ m/s, the length of the closed pipe is about:
+- $20.6$ cm
+- $27.5$ cm
+- $41.3$ cm
+- $13.8$ cm
+= 1
+~ The first overtone is $2f$ for an open pipe and $\dfrac{3v}{4L}$ for a closed one.
+> $\dfrac{3\times330}{4L}=1200$.
+> $L=0.206$ m.
+! A closed pipe has only odd harmonics, so its first overtone is the third harmonic.
+@ pbitsat231-8|Thermodynamics
+A Carnot engine works between $527^\circ$C and $127^\circ$C and gives $1.0$ kW. The heat it takes in per second is:
+- $2.0$ kJ
+- $1.0$ kJ
+- $1.3$ kJ
+- $4.0$ kJ
+= 1
+~ $\eta=1-\dfrac{T_2}{T_1}$ with temperatures in kelvin.
+> $\eta=1-\dfrac{400}{800}=0.5$.
+> $Q=\dfrac{1.0}{0.5}=2.0$ kJ each second.
+! Using Celsius values gives a wrong efficiency.
+@ pbitsat231-10|Laws of motion
+Block A (mass $m$) lies on block B (mass $M$), which is on a smooth floor. The friction between them is a constant $F$. A starts with speed $3v_0$ and B from rest. Before they reach the same velocity, A moves relative to B by:
+- $\dfrac{9mMv_0^2}{2F(m+M)}$
+- $\dfrac{9mv_0^2}{2F}$
+- $\dfrac{9(m+M)v_0^2}{2F}$
+- $\dfrac{3mMv_0^2}{2F(m+M)}$
+= 1
+~ Use the relative acceleration.
+> Friction slows A by $\dfrac Fm$ and speeds B up by $\dfrac FM$, so $a_{rel}=F\dfrac{m+M}{mM}$.
+> $d=\dfrac{(3v_0)^2}{2a_{rel}}$.
+! Square the whole of $3v_0$.
+@ pbitsat231-11|Magnetism and matter
+A bar magnet of moment $2M$ lies along a uniform field $\dfrac B2$. The work needed to turn it through $90^\circ$ is:
+- $MB$
+- $2MB$
+- $\dfrac{MB}2$
+- $0$
+= 1
+~ $W=mB'(\cos\theta_1-\cos\theta_2)$.
+> $2M\times\dfrac B2(1-0)=MB$.
+! Put in the given moment and field, not $M$ and $B$.
+@ pbitsat231-12|Waves and sound
+Two sound waves have wavelengths $40$ cm and $42$ cm in a room at $20^\circ$C. The speed of sound at $0^\circ$C is $332$ m/s. The number of beats per second is about:
+- $41$
+- $20$
+- $7$
+- $82$
+= 1
+~ Find the speed at $20^\circ$C first.
+> $v=332\sqrt{\dfrac{293}{273}}\approx344$ m/s.
+> $\dfrac{344}{0.40}-\dfrac{344}{0.42}=860-819=41$.
+! The speed rises with temperature, so $332$ m/s cannot be used directly.
+@ pbitsat231-15|Motion in a plane
+A river of width $D$ flows at speed $v$. A boat whose speed in still water is $\sqrt2v$ crosses straight to the opposite point. The time taken is:
+- $\dfrac Dv$
+- $\dfrac D{\sqrt2v}$
+- $\dfrac{\sqrt2D}v$
+- $\dfrac D{\sqrt3v}$
+= 1
+~ The boat must head upstream to cancel the flow.
+> Speed across $=\sqrt{2v^2-v^2}=v$.
+! $\dfrac D{\sqrt2v}$ is the shortest time, but then the boat drifts.
+@ pbitsat231-16|Rotational motion
+Two rings of radii $R$ and $nR$ are made of the same wire. Their moments of inertia about the central axis are in the ratio $1:64$. Then $n$ is:
+- $4$
+- $8$
+- $2$
+- $16$
+= 1
+~ The mass is proportional to the length, which is $2\pi R$.
+> $I=MR^2\propto R^3$.
+> $n^3=64$.
+! Taking equal masses would give $8$.
+@ pbitsat231-17|Waves and sound
+A stretched string is divided into four segments with fundamental frequencies $v_1,v_2,v_3,v_4$ under the same tension. The fundamental frequency $v$ of the whole string satisfies:
+- $\dfrac1v=\dfrac1{v_1}+\dfrac1{v_2}+\dfrac1{v_3}+\dfrac1{v_4}$
+- $v=v_1+v_2+v_3+v_4$
+- $v=\sqrt{v_1v_2v_3v_4}$
+- $\dfrac1{\sqrt v}=\dfrac1{\sqrt{v_1}}+\dfrac1{\sqrt{v_2}}+\dfrac1{\sqrt{v_3}}+\dfrac1{\sqrt{v_4}}$
+= 1
+~ The lengths add, and length is proportional to $\dfrac1v$.
+> $l=l_1+l_2+l_3+l_4$ with $l=\dfrac k v$.
+! The whole string has a lower frequency than any part.
+@ pbitsat231-18|Moving charges and magnetism
+A charged particle moving in a uniform magnetic field loses $16\%$ of its kinetic energy. The radius of its path falls by about:
+- $8\%$
+- $16\%$
+- $4\%$
+- $32\%$
+= 1
+~ $r=\dfrac{\sqrt{2mK}}{qB}\propto\sqrt K$.
+> $\sqrt{0.84}=0.917$, a fall of about $8\%$.
+! The radius goes as the square root of the energy.
+@ pbitsat231-22|Work, energy and power
+A particle has potential energy $U=\cos(x+y)$ in SI units. The force on it at $\left(0,\dfrac\pi6\right)$ is:
+- $\dfrac12(\hat i+\hat j)$
+- $-\dfrac12(\hat i+\hat j)$
+- $\dfrac{\sqrt3}2(\hat i+\hat j)$
+- $\dfrac12(\hat i-\hat j)$
+= 1
+~ $F_x=-\dfrac{\partial U}{\partial x}$ and $F_y=-\dfrac{\partial U}{\partial y}$.
+> Both are $\sin(x+y)=\sin\dfrac\pi6=\dfrac12$.
+! Two minus signs combine: one from the rule and one from the derivative of cosine.
+@ pbitsat231-23|Alternating current
+A direct current of $10$ A flows together with an alternating current $10\sin\omega t$ A. The effective value of the total is:
+- $5\sqrt6$ A
+- $10\sqrt2$ A
+- $20$ A
+- $5\sqrt2$ A
+= 1
+~ Take the mean of the square of $10+10\sin\omega t$.
+> $100+0+50=150$.
+> $\sqrt{150}=5\sqrt6\approx12.2$ A.
+! The rms values cannot simply be added.
+@ pbitsat231-25|Ray optics
+The lower half of a vessel has a liquid of refractive index $2\mu$ and the upper half one of index $\mu$. Seen from above, the depth looks half of the real depth. Then $\mu$ is:
+- $1.5$
+- $1.33$
+- $1.67$
+- $2.0$
+= 1
+~ Apparent depth is the sum of $\dfrac{\text{thickness}}{\text{index}}$.
+> $\dfrac h{2\mu}+\dfrac h{4\mu}=\dfrac h2$.
+> $\dfrac3{4\mu}=\dfrac12$, so $\mu=1.5$.
+! Each liquid has depth $\dfrac h2$.
+@ pbitsat231-26|Mechanical properties of fluids
+The velocity of a fluid at distance $y$ from a wall is $v=k\left(\dfrac{2y^2}{a^2}-\dfrac{y^3}{a^3}\right)$, and its coefficient of viscosity is $2\eta$. The shear stress at $y=a$ is:
+- $\dfrac{2\eta k}a$
+- $\dfrac{\eta k}a$
+- $\dfrac{4\eta k}a$
+- $0$
+= 1
+~ Shear stress $=$ viscosity $\times\dfrac{dv}{dy}$.
+> $\dfrac{dv}{dy}=k\left(\dfrac{4y}{a^2}-\dfrac{3y^2}{a^3}\right)=\dfrac ka$ at $y=a$.
+> Multiply by $2\eta$.
+! The given viscosity is $2\eta$, not $\eta$.
+@ pbitsat231-28|Wave optics
+In Young's experiment with $\lambda=5000$ Å the slits are $3\times10^{-7}$ m apart. One is covered by a sheet of thickness $1.5\times10^{-7}$ m and refractive index $1.25$. The angular position $\theta$ of the central maximum is now:
+- $\sin^{-1}(0.125)$
+- $\sin^{-1}(0.25)$
+- $\sin^{-1}(0.5)$
+- $0$
+= 1
+~ The path difference due to the sheet must be made up by $d\sin\theta$.
+> $d\sin\theta=(\mu-1)t$.
+> $\sin\theta=\dfrac{0.25\times1.5}{3}=0.125$.
+! The wavelength is not needed for the central maximum.
+@ pbitsat231-30|Dual nature of matter
+An electron of charge $e$ starts from rest in a constant field $2E$. Without relativity, the rate of change of its de Broglie wavelength at time $t$ is:
+- $-\dfrac h{2eEt^2}$
+- $-\dfrac h{eEt^2}$
+- $-\dfrac{h}{2eEt}$
+- $-\dfrac{2h}{eEt^2}$
+= 1
+~ $\lambda=\dfrac hp$ with $p=Ft$.
+> $p=2eEt$, so $\lambda=\dfrac h{2eEt}$.
+> Differentiate with respect to $t$.
+! The wavelength falls as the electron speeds up, so the sign is negative.
+@ cbitsat231-2|Biomolecules
+Glucose and mannose are:
+- epimers at C-2
+- anomers
+- epimers at C-4
+- functional isomers
+= 1
+~ Epimers differ at just one stereocentre.
+> In glucose and mannose only the OH on C-2 is on different sides.
+! Galactose is the C-4 epimer of glucose.
+@ cbitsat231-3|Hydrogen
+Which substance is added to remove the permanent hardness of water?
+- washing soda
+- quick lime
+- potassium permanganate
+- bleaching powder
+= 1
+~ Permanent hardness comes from chlorides and sulphates of $\mathrm{Ca^{2+}}$ and $\mathrm{Mg^{2+}}$.
+> $\mathrm{CaCl_2+Na_2CO_3\to CaCO_3\downarrow+2NaCl}$.
+! Boiling or lime removes only temporary hardness.
+@ cbitsat231-4|States of matter
+$10$ g of $\mathrm{CH_4}$ and $10$ g of $\mathrm{O_2}$ are in cylinders of equal volume at the same temperature. Their pressures are in the ratio:
+- $2:1$
+- $1:2$
+- $1:1$
+- $4:1$
+= 1
+~ At the same $V$ and $T$, pressure is proportional to moles.
+> $\dfrac{10}{16}:\dfrac{10}{32}=2:1$.
+! Equal masses are not equal moles.
+@ cbitsat231-5|Biomolecules
+A compound gives a negative ninhydrin test and a positive Benedict's test. It is a:
+- monosaccharide
+- protein
+- amino acid
+- lipid
+= 1
+~ Ninhydrin tests for free amino groups and Benedict's solution for reducing sugars.
+> All monosaccharides are reducing sugars.
+! Proteins and amino acids would give a colour with ninhydrin.
+@ cbitsat231-6|Polymers
+Which is a cross-linked polymer?
+- Bakelite
+- Teflon
+- Nylon-6,6
+- Polythene
+= 1
+~ Cross-linked polymers have covalent bonds in all directions.
+> In bakelite, $\mathrm{CH_2}$ groups join phenol rings into a network.
+! The others are made of separate chains and can be melted.
+@ cbitsat231-7|Coordination compounds
+Which complex has a spin-only magnetic moment of $2.82$ BM?
+- $\mathrm{[NiCl_4]^{2-}}$
+- $\mathrm{Ni(CO)_4}$
+- $\mathrm{[Ni(CN)_4]^{2-}}$
+- $\mathrm{[MnCl_4]^{2-}}$
+= 1
+~ $2.82$ BM means two unpaired electrons.
+> $\mathrm{Ni^{2+}}$ is $d^8$, and with weak $\mathrm{Cl^-}$ the complex is tetrahedral with two unpaired electrons.
+! $\mathrm{CN^-}$ makes the complex square planar with no unpaired electron.
+@ cbitsat231-11|Chemistry in everyday life
+Match: (A) sodium perborate, (B) chlorine, (C) bithional, (D) potassium stearate with (1) disinfectant, (2) antiseptic, (3) milk bleaching agent, (4) soap.
+- A-3, B-1, C-2, D-4
+- A-1, B-3, C-2, D-4
+- A-3, B-2, C-1, D-4
+- A-4, B-1, C-2, D-3
+= 1
+~ The surest pair is potassium stearate, which is a soap.
+> Chlorine at $0.2$ to $0.4$ ppm disinfects water.
+> Bithional is added to soaps as an antiseptic.
+! Antiseptics are used on living tissue, and disinfectants are not.
+@ cbitsat231-12|Chemical bonding
+Which of these are linear? (I) $\mathrm{I_3^-}$ (II) $\mathrm{NO_2^-}$ (III) $\mathrm{I_3^+}$ (IV) $\mathrm{SO_2}$ (V) $\mathrm{N_3^-}$
+- I and V
+- I, III and V
+- I and III
+- II, IV and V
+= 1
+~ Count the lone pairs on the central atom.
+> $\mathrm{I_3^-}$ has three lone pairs at equatorial places, so it is linear.
+> $\mathrm{N_3^-}$ has none. $\mathrm{I_3^+}$, $\mathrm{NO_2^-}$ and $\mathrm{SO_2}$ are bent.
+! $\mathrm{I_3^-}$ and $\mathrm{I_3^+}$ have different shapes.
+@ cbitsat231-13|Coordination compounds
+Which statement about $\mathrm{Ni(CO)_4}$ and $\mathrm{[Ni(CN)_4]^{2-}}$ is correct?
+- Both are diamagnetic, but one is tetrahedral and the other square planar.
+- Both are paramagnetic and tetrahedral.
+- Both are diamagnetic and square planar.
+- The first is paramagnetic and the second diamagnetic.
+= 1
+~ The oxidation states are $0$ and $+2$.
+> $\mathrm{Ni(0)}$ with CO is $3d^{10}$: $sp^3$, tetrahedral.
+> $\mathrm{Ni^{2+}}$ with $\mathrm{CN^-}$ pairs its electrons: $dsp^2$, square planar.
+! Equal magnetic behaviour does not mean equal shape.
+@ cbitsat231-15|Haloalkanes and haloarenes
+$\mathrm{CH_2=CH_2\xrightarrow{HBr}X\xrightarrow{aq.\,KOH}Y}$. Y with $\mathrm{Na_2CO_3}$ and excess $\mathrm{I_2}$ gives Z. Z is:
+- $\mathrm{CHI_3}$
+- $\mathrm{C_2H_5I}$
+- $\mathrm{CH_3CHO}$
+- $\mathrm{CH_3I}$
+= 1
+~ The last step is the iodoform reaction.
+> X is $\mathrm{C_2H_5Br}$ and Y is $\mathrm{C_2H_5OH}$.
+> Ethanol is oxidised to ethanal, which gives $\mathrm{CHI_3}$.
+! Aqueous KOH gives the alcohol. Alcoholic KOH would give ethene back.
+@ cbitsat231-21|Chemical thermodynamics
+For a reaction $\Delta H=-20.5$ kJ/mol and $\Delta S=-50.0$ J/K mol. $\Delta G$ is zero at:
+- $410$ K
+- $205$ K
+- $0.41$ K
+- $1025$ K
+= 1
+~ $\Delta G=\Delta H-T\Delta S=0$.
+> $T=\dfrac{20500}{50}=410$ K.
+! Change kJ to J first.
+@ cbitsat231-22|Chemical thermodynamics
+$2$ mol of CO and $1$ mol of $\mathrm{O_2}$ are ignited in a closed vessel and give $\mathrm{CO_2}$. For this change:
+- $\Delta H<\Delta E$
+- $\Delta H>\Delta E$
+- $\Delta H=\Delta E$
+- no relation can be given
+= 1
+~ $\Delta H=\Delta E+\Delta n_gRT$.
+> $\mathrm{2CO+O_2\to2CO_2}$: $\Delta n_g=2-3=-1$.
+! Both are negative, and $\Delta H$ is the more negative one.
+@ cbitsat231-24|Electrochemistry
+For $\mathrm{A(s)+2B^+(aq)\rightleftharpoons A^{2+}(aq)+2B(s)}$, $E^\circ_{cell}=0.0295$ V. With $\dfrac{2.303RT}F=0.059$ V, the equilibrium constant is:
+- $10$
+- $100$
+- $1$
+- $3.16$
+= 1
+~ $\log K=\dfrac{nE^\circ}{0.059}$.
+> $\dfrac{2\times0.0295}{0.059}=1$.
+! Two electrons are exchanged.
+@ cbitsat231-25|Chemical thermodynamics
+For $\mathrm{C_2H_5OH(l)+3O_2(g)\to2CO_2(g)+3H_2O(l)}$ at $27^\circ$C, $\Delta H=-1366.5$ kJ/mol. $\Delta U$ is about:
+- $-1364.0$ kJ/mol
+- $-1369.0$ kJ/mol
+- $-1366.5$ kJ/mol
+- $-1361.5$ kJ/mol
+= 1
+~ $\Delta U=\Delta H-\Delta n_gRT$.
+> $\Delta n_g=2-3=-1$ and $RT=2.49$ kJ/mol.
+> $-1366.5+2.5=-1364.0$.
+! The minus signs combine to a plus.
+@ cbitsat231-28|Equilibrium
+The ionic product of $\mathrm{Ni(OH)_2}$ at saturation is $1.9\times10^{-15}$. Its molar solubility in $1.0$ M NaOH is:
+- $1.9\times10^{-15}$ M
+- $7.8\times10^{-6}$ M
+- $4.4\times10^{-8}$ M
+- $1.9\times10^{-13}$ M
+= 1
+~ The $\mathrm{OH^-}$ comes almost wholly from NaOH.
+> $S\times(1.0)^2=1.9\times10^{-15}$.
+! $7.8\times10^{-6}$ M is its solubility in pure water.
+@ cbitsat231-30|Mole concept
+$20$ g of $\mathrm{CaCO_3}$ is treated with $100$ mL of $20\%$ (w/v) HCl. The mass of $\mathrm{CO_2}$ formed is:
+- $8.8$ g
+- $12.1$ g
+- $4.4$ g
+- $22$ g
+= 1
+~ Find the limiting reagent.
+> $\mathrm{CaCO_3}$: $0.2$ mol, which needs $0.4$ mol HCl. HCl: $\dfrac{20}{36.5}=0.55$ mol.
+> $0.2\times44=8.8$ g.
+! $12.1$ g comes from taking HCl as limiting.
+@ mbitsat231-4|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac8{x^8}\left(1-\cos\dfrac{x^2}2-\cos\dfrac{x^2}4+\cos\dfrac{x^2}2\cos\dfrac{x^2}4\right)$ equals:
+- $\dfrac1{32}$
+- $\dfrac1{16}$
+- $\dfrac1{256}$
+- $\dfrac18$
+= 1
+~ The bracket factorises as $\left(1-\cos\dfrac{x^2}2\right)\left(1-\cos\dfrac{x^2}4\right)$.
+> Near $0$ these are $\dfrac{x^4}8$ and $\dfrac{x^4}{32}$.
+> $8\times\dfrac1{256}=\dfrac1{32}$.
+! $1-\cos u\approx\dfrac{u^2}2$.
+@ mbitsat231-5|Sequences and series
+$\dfrac1{16},a,b$ are in geometric progression and $\dfrac1a,\dfrac1b,6$ in arithmetic progression, with $a,b>0$. Then $72(a+b)$ is:
+- $14$
+- $12$
+- $18$
+- $7$
+= 1
+~ $b=16a^2$ and $\dfrac2b=\dfrac1a+6$.
+> $48a^2+8a-1=0$ gives $a=\dfrac1{12}$, so $b=\dfrac19$.
+> $72\times\dfrac7{36}=14$.
+! Reject the negative root.
+@ mbitsat231-6|Binomial theorem
+For $x>1$, the sum of the coefficients of the odd powers of $x$ in $\left(x+\sqrt{x^3-1}\right)^5+\left(x-\sqrt{x^3-1}\right)^5$ is:
+- $2$
+- $0$
+- $1$
+- $-1$
+= 1
+~ Only even powers of the root remain.
+> $2\left[x^5+10x^3(x^3-1)+5x(x^3-1)^2\right]$.
+> Odd powers: $2(5x^7+x^5-10x^3+5x)$, with sum $2(5+1-10+5)=2$.
+! Leave out $x^6$ and $x^4$.
+@ mbitsat231-7|Permutations and combinations
+The number of six-digit numbers that use all of $1,3,5,7,9$ and no other digit is:
+- $1800$
+- $3600$
+- $360$
+- $720$
+= 1
+~ One of the five digits appears twice.
+> Choose it in $5$ ways.
+> Arrange: $\dfrac{6!}{2!}=360$, so $5\times360=1800$.
+! Divide by $2!$ for the repeated digit.
+@ mbitsat231-8|Matrices and determinants
+The system $3x-2y+z=2$, $4x-3y+3z=-5$, $7x-5y+\lambda z=9$ has no solution when $\lambda$ is:
+- $4$
+- $-4$
+- $3$
+- $5$
+= 1
+~ The determinant must vanish while the equations disagree.
+> The determinant is $4-\lambda$.
+> For $\lambda=4$ the first two add to $7x-5y+4z=-3$, which is not $9$.
+! Check that there is no solution rather than infinitely many.
+@ mbitsat231-9|Matrices and determinants
+$A=\begin{bmatrix}3&2&3\\4&1&0\\2&5&1\end{bmatrix}$ has inverse $B$, and $49B=\begin{bmatrix}1&13&-3\\-4&-3&12\\\alpha&-11&-5\end{bmatrix}$. Then $\alpha$ is:
+- $18$
+- $-18$
+- $22$
+- $12$
+= 1
+~ $49B$ is the adjoint of $A$, since $|A|=49$.
+> $\alpha$ is the cofactor of the entry in row $1$, column $3$.
+> $4\times5-1\times2=18$.
+! The adjoint is the transpose of the cofactor matrix.
+@ mbitsat231-10|Inverse trigonometric functions
+If $\cot^{-1}\sqrt{\cos\alpha}-\tan^{-1}\sqrt{\cos\alpha}=x$, then $\sin x$ is:
+- $\tan^2\dfrac\alpha2$
+- $\cot^2\dfrac\alpha2$
+- $\tan\alpha$
+- $\cot\dfrac\alpha2$
+= 1
+~ Use $\cot^{-1}t=\dfrac\pi2-\tan^{-1}t$.
+> $x=\dfrac\pi2-2\tan^{-1}t$, so $\sin x=\cos(2\tan^{-1}t)=\dfrac{1-t^2}{1+t^2}$.
+> With $t^2=\cos\alpha$ this is $\tan^2\dfrac\alpha2$.
+! $\dfrac{1-\cos\alpha}{1+\cos\alpha}$ is a square of a tangent.
+@ mbitsat231-12|Differential equations
+The general solution of $(1+x^2)\,dy+2xy\,dx=\cot x\,dx$ is:
+- $y(1+x^2)=\log|\sin x|+c$
+- $y(1+x^2)=\log|\cos x|+c$
+- $y=(1+x^2)\log|\sin x|+c$
+- $y(1+x^2)=-\mathrm{cosec}^2x+c$
+= 1
+~ The left side is $d[y(1+x^2)]$.
+> $\displaystyle\int\cot x\,dx=\log|\sin x|$.
+! Integrate $\cot x$, do not differentiate it.
+@ mbitsat231-15|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(x+1)^{3/4}(x-2)^{5/4}}$ equals:
+- $-\dfrac43\left(\dfrac{x+1}{x-2}\right)^{1/4}+c$
+- $\dfrac43\left(\dfrac{x+1}{x-2}\right)^{1/4}+c$
+- $-\dfrac43\left(\dfrac{x-2}{x+1}\right)^{1/4}+c$
+- $4\left(\dfrac{x+1}{x-2}\right)^{1/4}+c$
+= 1
+~ Put $t=\dfrac{x+1}{x-2}$.
+> $dt=-\dfrac{3\,dx}{(x-2)^2}$.
+> The integral is $-\dfrac13\displaystyle\int t^{-3/4}dt=-\dfrac43t^{1/4}$.
+! The derivative of $t$ is negative.
+@ mbitsat231-17|Vectors
+$\vec a=2\hat i+\hat j+\hat k$ and $\vec b=\hat i+2\hat j-\hat k$. A unit vector in their plane and perpendicular to $\vec a$ is:
+- $\dfrac{-\hat j+\hat k}{\sqrt2}$
+- $\dfrac{\hat j+\hat k}{\sqrt2}$
+- $\dfrac{-\hat i-\hat j-\hat k}{\sqrt3}$
+- $\dfrac{\hat i-2\hat j}{\sqrt5}$
+= 1
+~ Take $\vec b$ and remove its part along $\vec a$.
+> $\vec a\cdot\vec b=3$ and $|\vec a|^2=6$.
+> $\vec b-\tfrac12\vec a=\tfrac32(\hat j-\hat k)$, so the unit vector is $\pm\dfrac{\hat j-\hat k}{\sqrt2}$.
+! Check the dot product with $\vec a$: $-1+1=0$.
+@ mbitsat231-18|Probability
+On a biased die an odd number is three times as likely as an even one. It is thrown twice. The probability that the sum is odd is:
+- $\dfrac38$
+- $\dfrac12$
+- $\dfrac3{16}$
+- $\dfrac58$
+= 1
+~ The sum is odd when one throw is odd and the other is even.
+> $P(\text{odd})=\dfrac34$ and $P(\text{even})=\dfrac14$.
+> $2\times\dfrac34\times\dfrac14=\dfrac38$.
+! Count both orders.
+@ mbitsat231-19|Trigonometry
+On $[0,\pi]$, $2\cos x\left[4\sin\left(\dfrac\pi4+x\right)\sin\left(\dfrac\pi4-x\right)-1\right]=1$ has $n$ solutions with sum $S$. $(n,S)$ is:
+- $\left(3,\dfrac{13\pi}9\right)$
+- $\left(2,\dfrac{2\pi}3\right)$
+- $\left(2,\dfrac{8\pi}9\right)$
+- $\left(3,\dfrac{5\pi}3\right)$
+= 1
+~ The product of sines is $\tfrac12\cos2x$.
+> $2\cos x(2\cos2x-1)=2\cos3x=1$.
+> $3x=\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3$, so $x=\dfrac\pi9,\dfrac{5\pi}9,\dfrac{7\pi}9$.
+! $3x$ goes up to $3\pi$, so there are three solutions.
+@ mbitsat231-20|Trigonometry
+The upper three quarters of a vertical pole subtends $\tan^{-1}\dfrac35$ at a point on the ground $40$ m from its foot. A possible height of the pole is:
+- $40$ m
+- $20$ m
+- $60$ m
+- $80$ m
+= 1
+~ Use $\tan(A-B)$ for the whole pole and its lower quarter.
+> $\dfrac{\frac h{40}-\frac h{160}}{1+\frac{h^2}{6400}}=\dfrac35$.
+> $h^2-200h+6400=0$, so $h=40$ or $160$.
+! The angle is for the upper part, not for the whole pole.
+@ mbitsat231-21|Conic sections
+$y=m_1x+c_1$ and $y=m_2x+c_2$ $(m_1\ne m_2)$ are two common tangents of $x^2+y^2=2$ and $y^2=x$. Then $8|m_1m_2|$ is:
+- $3\sqrt2-4$
+- $3+4\sqrt2$
+- $-5+6\sqrt2$
+- $3\sqrt2-3$
+= 1
+~ A tangent to $y^2=x$ is $y=mx+\dfrac1{4m}$.
+> Distance from the origin: $\dfrac1{16m^2}=2(1+m^2)$.
+> $32m^4+32m^2-1=0$ gives $m^2=\dfrac{3\sqrt2-4}8$.
+> By symmetry $m_2=-m_1$.
+! For $y^2=x$, $4a=1$.
+@ mbitsat231-22|Permutations and combinations
+The number of arrangements of the letters of LETTER in which the two vowels are not together is:
+- $120$
+- $180$
+- $60$
+- $240$
+= 1
+~ Subtract the arrangements with the vowels together.
+> All: $\dfrac{6!}{2!\,2!}=180$.
+> Together: $\dfrac{5!}{2!}=60$.
+! Both vowels are E, so they have only one order.
+@ mbitsat231-23|Sequences and series
+$a_1,a_2,\dots,a_n$ are in harmonic progression. Then $a_1a_2+a_2a_3+\dots+a_{n-1}a_n$ equals:
+- $(n-1)a_1a_n$
+- $na_1a_n$
+- $(n-1)(a_1-a_n)$
+- $n(a_1-a_n)$
+= 1
+~ $\dfrac1{a_{k+1}}-\dfrac1{a_k}=d$ gives $a_ka_{k+1}=\dfrac{a_k-a_{k+1}}d$.
+> The sum is $\dfrac{a_1-a_n}d$.
+> $\dfrac1{a_n}-\dfrac1{a_1}=(n-1)d$ gives $a_1-a_n=(n-1)d\,a_1a_n$.
+! Test with $n=2$: the sum is just $a_1a_2$.
+@ mbitsat231-24|Three-dimensional geometry
+A line through $(-4,3,1)$ is parallel to $x+2y-z-5=0$ and meets $\dfrac{x+1}{-3}=\dfrac{y-3}2=\dfrac{z-2}{-1}$. Its equation is:
+- $\dfrac{x+4}3=\dfrac{y-3}{-1}=\dfrac{z-1}1$
+- $\dfrac{x+4}{-1}=\dfrac{y-3}1=\dfrac{z-1}1$
+- $\dfrac{x+4}1=\dfrac{y-3}1=\dfrac{z-1}3$
+- $\dfrac{x-4}2=\dfrac{y+3}1=\dfrac{z+1}4$
+= 1
+~ Join the point to a general point of the given line.
+> The direction is $(3-3t,2t,1-t)$.
+> Its dot product with $(1,2,-1)$ is $2+2t=0$, so $t=-1$.
+> The direction is $(6,-2,2)$.
+! Parallel to a plane means perpendicular to its normal.
+@ mbitsat231-25|Quadratic equations
+$\alpha,\beta$ are the roots of $x^2-px+r=0$, and $\dfrac\alpha2,2\beta$ are the roots of $x^2-qx+r=0$. Then $r$ is:
+- $\dfrac29(2p-q)(2q-p)$
+- $\dfrac29(p-q)(2q-p)$
+- $\dfrac29(q-p)(2p-q)$
+- $\dfrac29(q-2p)(2q-p)$
+= 1
+~ Solve the two sums for $\alpha$ and $\beta$.
+> $\alpha+\beta=p$ and $\alpha+4\beta=2q$.
+> $\beta=\dfrac{2q-p}3$ and $\alpha=\dfrac{2(2p-q)}3$.
+> $r=\alpha\beta$.
+! Keep the factor $2$ in $\alpha$.
+@ mbitsat231-27|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{(27+x)^{1/3}-3}{9-(27+x)^{2/3}}$ equals:
+- $-\dfrac16$
+- $\dfrac16$
+- $-\dfrac13$
+- $\dfrac13$
+= 1
+~ Put $u=(27+x)^{1/3}$, so $u\to3$.
+> $\dfrac{u-3}{9-u^2}=-\dfrac1{3+u}$.
+! The minus sign comes from $9-u^2=-(u-3)(u+3)$.
+@ mbitsat231-28|Circles
+A tangent to $x^2+y^2=1$ meets the axes at $P$ and $Q$. The mid-point of $PQ$ moves on:
+- $x^2+y^2=4x^2y^2$
+- $x^2+y^2=2x^2y^2$
+- $x^2+y^2=x^2y^2$
+- $x^2+y^2=16x^2y^2$
+= 1
+~ The tangent is $x\cos\theta+y\sin\theta=1$.
+> The mid-point is $\left(\dfrac1{2\cos\theta},\dfrac1{2\sin\theta}\right)$.
+> $\dfrac1{4x^2}+\dfrac1{4y^2}=1$.
+! Keep the factor $\dfrac12$ of the mid-point.
+@ mbitsat231-29|Definite integration
+If $f(x)=\displaystyle\int\dfrac{\sqrt x}{(1+x)^2}\,dx$ for $x\ge0$, then $f(3)-f(1)$ is:
+- $\dfrac\pi{12}+\dfrac12-\dfrac{\sqrt3}4$
+- $\dfrac\pi{12}-\dfrac12+\dfrac{\sqrt3}4$
+- $\dfrac\pi6+\dfrac12-\dfrac{\sqrt3}4$
+- $-\dfrac\pi6+\dfrac12+\dfrac{\sqrt3}4$
+= 1
+~ Put $x=\tan^2\theta$.
+> The integral becomes $\displaystyle\int2\sin^2\theta\,d\theta=\theta-\sin\theta\cos\theta$.
+> From $\dfrac\pi4$ to $\dfrac\pi3$: $\dfrac\pi{12}-\dfrac{\sqrt3}4+\dfrac12$.
+! Change the limits to $\theta$.
+@ mbitsat231-30|Statistics
+The data $4,5,6,6,7,8,x,y$ with $x<y$ have mean $6$ and variance $\dfrac94$. Then $x^2-2y$ is:
+- $0$
+- $4$
+- $8$
+- $-4$
+= 1
+~ Use the sum and the sum of squares.
+> $x+y=48-36=12$.
+> $x^2+y^2=8\left(36+\dfrac94\right)-226=80$.
+> $x=4$, $y=8$: $16-16=0$.
+! $x<y$ decides which one is $4$.
+@ mbitsat231-31|Sequences and series
+Of four numbers, the first three are in geometric progression and the last three in arithmetic progression with common difference $6$. The first and last numbers are equal. The last number is:
+- $8$
+- $6$
+- $16$
+- $14$
+= 1
+~ If the last is $a$, the numbers are $a,a-12,a-6,a$.
+> $(a-12)^2=a(a-6)$.
+> $144-24a=-6a$, so $a=8$.
+! Check: $8,-4,2,8$.
+@ mbitsat231-32|Matrices and determinants
+$(a-1)x-y-z=0$, $-x+(b-1)y-z=0$ and $-x-y+(c-1)z=0$ have a non-trivial solution, with $a,b,c\ne0$. Then $ab+bc+ca$ is:
+- $abc$
+- $a+b+c$
+- $1$
+- $0$
+= 1
+~ Write $s=x+y+z$.
+> The equations give $ax=by=cz=s$, with $s\ne0$.
+> $s=\dfrac sa+\dfrac sb+\dfrac sc$, so $\dfrac1a+\dfrac1b+\dfrac1c=1$.
+! If $s=0$, all three variables would be zero.
+@ mbitsat231-35|Trigonometry
+Towers of heights $60$ m and $80$ m stand on opposite sides of a road. From the top of the shorter one, the angle of depression of the foot of the taller one is twice the angle of elevation of its top. The width of the road is:
+- $20\sqrt3$ m
+- $10\sqrt2$ m
+- $10\sqrt3$ m
+- $20\sqrt2$ m
+= 1
+~ If the elevation is $\theta$, $\tan\theta=\dfrac{20}d$ and $\tan2\theta=\dfrac{60}d$.
+> $\dfrac{40/d}{1-400/d^2}=\dfrac{60}d$.
+> $40=60-\dfrac{24000}{d^2}$, so $d^2=1200$.
+! The height difference is $20$ m.
+@ mbitsat231-36|Application of derivatives
+Water runs at $1$ cm³/s into an inverted cone of height $35$ cm and diameter $14$ cm. When the water is $10$ cm deep, the wet curved surface grows, in cm²/s, at:
+- $\dfrac{\sqrt{26}}5$
+- $5$
+- $\dfrac{\sqrt{26}}{10}$
+- $\dfrac{\sqrt{21}}5$
+= 1
+~ At depth $h$ the radius is $\dfrac h5$.
+> $V=\dfrac{\pi h^3}{75}$, so $\dfrac{dh}{dt}=\dfrac{25}{\pi h^2}=\dfrac1{4\pi}$.
+> $S=\pi\cdot\dfrac h5\cdot\dfrac{h\sqrt{26}}5$, so $\dfrac{dS}{dt}=\dfrac{2\pi\sqrt{26}h}{25}\cdot\dfrac1{4\pi}=\dfrac{\sqrt{26}}5$.
+! Use the slant height for the curved surface.
+@ mbitsat231-37|Trigonometry
+In triangle $ABC$, $\dfrac{\sin A}{\sin B}=\dfrac{\sin(A-C)}{\sin(C-B)}$. Then:
+- $a^2,c^2,b^2$ are in arithmetic progression
+- $a,b,c$ are in arithmetic progression
+- $a^2,b^2,c^2$ are in arithmetic progression
+- $b^2,a^2,c^2$ are in arithmetic progression
+= 1
+~ Use $\sin(X+Y)\sin(X-Y)=\sin^2X-\sin^2Y$.
+> $\sin A=\sin(B+C)$ and $\sin B=\sin(A+C)$.
+> $\sin^2C-\sin^2B=\sin^2A-\sin^2C$, so $2c^2=a^2+b^2$.
+! The middle term is $c^2$.
+@ mbitsat231-38|Binomial theorem
+The sum of ${}^nC_i\,{}^nC_j$ over all $i,j$ from $0$ to $n$ with $i\ne j$ is:
+- $2^{2n}-{}^{2n}C_n$
+- $2^{2n}-2^n$
+- $2^{2n-1}-{}^{2n}C_n$
+- $2^{2n}+{}^{2n}C_n$
+= 1
+~ Take all pairs and remove those with $i=j$.
+> All pairs: $(2^n)^2$.
+> Equal: $\sum({}^nC_i)^2={}^{2n}C_n$.
+! Here both $(i,j)$ and $(j,i)$ are counted, so do not halve.
+@ mbitsat231-40|Trigonometry
+$A,B,C\in[0,\pi]$ are in arithmetic progression. Then $\dfrac{\sin A+\sin C}{\cos A+\cos C}$ is:
+- $\tan B$
+- $\sin B$
+- $\cos B$
+- $\cot B$
+= 1
+~ Use the sum formulas with $A+C=2B$.
+> $\dfrac{2\sin B\cos\frac{A-C}2}{2\cos B\cos\frac{A-C}2}$.
+! The common factor cancels.
+@ ebitsat231-3|Grammar
+Choose the passive form of "Did everybody miss the first bus?"
+- Was the first bus missed by everybody?
+- Had the first bus missed by everybody?
+- The first bus was missed by everybody.
+- Was the first bus miss by everybody?
+= 1
+~ A "did" question in the passive starts with "was" or "were".
+> The object "the first bus" becomes the subject, and the verb becomes "missed".
+! The sentence must stay a question.
+@ ebitsat231-4|Vocabulary
+Choose the word closest in meaning to WITHER.
+- shrivel
+- bloom
+- gather
+- shiver
+= 1
+~ Plants wither when they dry up.
+> To shrivel is to dry and shrink.
+! "Shiver" only looks similar.
+@ ebitsat231-5|Vocabulary
+Choose the word closest in meaning to CULMINATION.
+- climax
+- beginning
+- cultivation
+- decline
+= 1
+~ It is the highest or final point of something.
+> Example: the prize was the culmination of years of work.
+! It does not come from "cultivate".
+@ ebitsat231-6|Vocabulary
+One word for "a critical explanation of a text, especially of scripture":
+- exegesis
+- epilogue
+- exodus
+- epitome
+= 1
+~ The word comes from the Greek for "to explain".
+> An epilogue is a closing section, an exodus is a mass departure and an epitome is a perfect example.
+! Do not go by the opening letters.
+@ ebitsat231-7|Vocabulary
+One word for "destruction or slaughter on a mass scale":
+- holocaust
+- homicide
+- hologram
+- calamity
+= 1
+~ The key words are "mass scale".
+> Homicide is the killing of one person by another.
+! A calamity is any disaster, not a slaughter.
+@ ebitsat231-8|Grammar
+Which sentence means the same as "Sohan was too weak to play"?
+- Sohan was so weak that he could not play.
+- Sohan was weak but he could play.
+- Sohan was not so weak that he could not play.
+- Sohan played although he was weak.
+= 1
+~ "Too … to" carries a hidden negative.
+> It changes to "so … that … could not".
+! Do not lose the "not".
+@ lbitsat231-2|Letter and number series
+Find the next number: $61,73,99,141,201,\ ?$
+- $281$
+- $271$
+- $261$
+- $291$
+= 1
+~ Look at the differences of the differences.
+> Differences: $12,26,42,60$. Their differences: $14,16,18$.
+> Next: $60+20=80$, and $201+80=281$.
+! One level of differences is not enough here.
+@ lbitsat231-4|Analogy
+Fluorine is to halogen as helium is to:
+- noble gas
+- alkali metal
+- metalloid
+- transition element
+= 1
+~ The second word is the family of the element.
+> Helium is in group $18$.
+! Helium has two outer electrons, but it is not an alkaline earth metal.
+@ lbitsat231-10|Letter and number series
+Find the next term: KLIMC, JJFIX, IHCES, HFZAN, ?
+- GDWWI
+- GEXWI
+- GDWVI
+- GDXWJ
+= 1
+~ Each letter place has its own step.
+> Steps: $-1,-2,-3,-4,-5$.
+> H→G, F→D, Z→W, A→W, N→I.
+! Count back from A through Z: A, Z, Y, X, W.
+@ lbitsat231-11|Ordering and ranking
+T is older than P and Q. S is older than R. P is older than S but younger than Q. Who is the oldest?
+- T
+- Q
+- P
+- S
+= 1
+~ Put them in one line.
+> Q > P > S > R, and T is older than Q.
+! T is only compared with P and Q, but that is enough.
+@ lbitsat231-14|Statements and conclusions
+Statement: A cricket team scored $200$ runs, of which $160$ were made by spinners.
+Conclusion I: $80\%$ of the team are spinners.
+Conclusion II: The opening batsmen were spinners.
+- Neither conclusion follows
+- Only conclusion I follows
+- Only conclusion II follows
+- Both conclusions follow
+= 1
+~ The statement is about runs, not about players.
+> $80\%$ of the runs says nothing about how many players are spinners.
+> Nothing is said about the batting order.
+! Do not turn a share of runs into a share of players.
+@ lbitsat231-16|Arithmetic reasoning
+₹$5110$ is shared among Rajesh, Vivek and Kripal. Rajesh gets twice as much as Vivek, and Kripal twice as much as Rajesh. Kripal gets:
+- ₹$2920$
+- ₹$1460$
+- ₹$730$
+- ₹$2190$
+= 1
+~ Let Vivek get $1$ part.
+> The parts are $2:1:4$, which make $7$.
+> $\dfrac47\times5110=2920$.
+! Kripal has four parts, not two.
+@ lbitsat231-18|Seating arrangement
+Six people A to F sit round a table facing the centre. A is next to E on E's left. B is next to F on F's right. D is second to the left of F. A and C sit opposite each other. Who sits between A and F?
+- B
+- C
+- D
+- E
+= 1
+~ Facing the centre, a person's left is clockwise.
+> Number the seats clockwise with F at $0$: B is at $5$ and D at $2$.
+> A and C are opposite, so they take $1$ and $4$, and E gets $3$.
+> A is just clockwise of E, so A is at $4$. B sits between A and F.
+! Mixing up left and right changes the answer.
