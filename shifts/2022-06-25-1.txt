@@ -1,0 +1,628 @@
+# JEE Main 2022 · 25 Jun, Shift 1
+@ m2206251-1|Definite integration
+Evaluate $\displaystyle\int_0^{\pi}\dfrac{e^{\cos x}\sin x}{(1+\cos^2x)\left(e^{\cos x}+e^{-\cos x}\right)}\,dx$.
+- $\dfrac{\pi}{2}$
+- $\dfrac{\pi}{4}$
+- $\dfrac{\pi}{8}$
+- $\pi$
+= 2
+~ Put $t=\cos x$, then add the integral to its copy with $t\to-t$.
+> With $t=\cos x$, $I=\displaystyle\int_{-1}^{1}\dfrac{e^t}{(1+t^2)(e^t+e^{-t})}\,dt$.
+> Replacing $t$ by $-t$ and adding, $2I=\displaystyle\int_{-1}^{1}\dfrac{dt}{1+t^2}=\dfrac{\pi}{2}$.
+> So $I=\dfrac{\pi}{4}$.
+! Forgetting to halve the sum, which gives $\dfrac{\pi}{2}$.
+@ m2206251-2|Functions
+A function $f$ on the natural numbers satisfies $f(x+y)=2f(x)f(y)$ and $f(1)=2$. Find $\alpha$ if $\displaystyle\sum_{k=1}^{10}f(\alpha+k)=\dfrac{512}{3}\left(2^{20}-1\right)$.
+- $3$
+- $6$
+- $4$
+- $2$
+= 3
+~ Find $f(n)$ in closed form, then the sum is a geometric series.
+> $f(n+1)=2f(n)f(1)=4f(n)$, so $f(n)=2\cdot4^{n-1}=2^{2n-1}$.
+> The sum is $2^{2\alpha-1}\left(4+4^2+\dots+4^{10}\right)=2^{2\alpha-1}\cdot\dfrac{4(4^{10}-1)}{3}=\dfrac{2^{2\alpha+1}}{3}(2^{20}-1)$.
+> $2^{2\alpha+1}=512=2^9$, so $\alpha=4$.
+! Taking $f(n)=2^n$. The extra factor $2$ in the rule makes the common ratio $4$.
+@ m2206251-3|Matrices and determinants
+A real $3\times3$ matrix $A$ sends the column $(1,1,0)^T$ to $(1,1,0)^T$, $(1,0,1)^T$ to $(-1,0,1)^T$ and $(0,0,1)^T$ to $(1,1,2)^T$. How many solutions does $(A-2I)X=(4,1,1)^T$ have?
+- No solution
+- Exactly one solution
+- Exactly two solutions
+- Infinitely many solutions
+= 4
+~ Find the columns of $A$ from the given images, then solve the system.
+> The third column is $(1,1,2)^T$. The first is $(-1,0,1)^T-(1,1,2)^T=(-2,-1,-1)^T$. The second is $(1,1,0)^T-(-2,-1,-1)^T=(3,2,1)^T$.
+> The equations are $-4x+3y+z=4$, $-x+z=1$ and $-x+y=1$.
+> The last two give $z=y=1+x$. Then $-4x+3(1+x)+(1+x)=4$ holds for every $x$.
+> So there are infinitely many solutions.
+! Stopping at $|A-2I|=0$. That alone could also mean no solution, so check consistency.
+@ m2206251-4|Differentiation
+Let $f(x)=x^3+x-5$ on the real line and let $g$ satisfy $f(g(x))=x$ for all $x$. Find $g'(63)$.
+- $49$
+- $\dfrac{1}{49}$
+- $\dfrac{1}{48}$
+- $\dfrac{3}{49}$
+= 2
+~ $g$ is the inverse of $f$, so $g'(y)=\dfrac{1}{f'(x)}$ with $y=f(x)$.
+> $x^3+x-5=63$ gives $x^3+x=68$, so $x=4$ and $g(63)=4$.
+> $f'(4)=3(16)+1=49$.
+> $g'(63)=\dfrac{1}{49}$.
+! Putting $63$ into $f'$. The derivative of $f$ is needed at $g(63)=4$.
+@ m2206251-5|Sequences and series
+If $\dfrac{1}{2\cdot3^{10}}+\dfrac{1}{2^2\cdot3^9}+\dots+\dfrac{1}{2^{10}\cdot3}=\dfrac{K}{2^{10}\cdot3^{10}}$, find the remainder when $K$ is divided by $6$.
+- $1$
+- $2$
+- $3$
+- $5$
+= 4
+~ Multiply through by $2^{10}\cdot3^{10}$; what is left is a geometric series.
+> $K=2^9+2^8\cdot3+2^7\cdot3^2+\dots+3^9$.
+> This equals $\dfrac{3^{10}-2^{10}}{3-2}=59049-1024=58025$.
+> $58025=6\times9670+5$, so the remainder is $5$.
+! Miscounting the terms. There are $10$ of them, so the powers are $3^{10}$ and $2^{10}$.
+@ m2206251-6|Limits and continuity
+A polynomial $f$ satisfies $f(x)+f'(x)+f''(x)=x^5+64$. Find $\displaystyle\lim_{x\to1}\dfrac{f(x)}{x-1}$.
+- $-15$
+- $15$
+- $-60$
+- $60$
+= 1
+~ Find $f$ by matching coefficients. Then $f(1)=0$ and the limit is $f'(1)$.
+> Let $f=x^5+ax^4+bx^3+cx^2+dx+e$ and compare powers.
+> $x^4$: $a+5=0$, so $a=-5$. $x^3$: $b+4a+20=0$, so $b=0$.
+> $x^2$: $c+3b+12a=0$, so $c=60$. $x$: $d+2c+6b=0$, so $d=-120$. Constant: $e+d+2c=64$, so $e=64$.
+> $f(1)=1-5+60-120+64=0$, so the limit is $f'(1)=5-20+120-120=-15$.
+! Not checking $f(1)=0$. Without it the limit would not exist.
+@ m2206251-7|Probability
+For two events, $P(E_1|E_2)=\dfrac12$, $P(E_2|E_1)=\dfrac34$ and $P(E_1\cap E_2)=\dfrac18$. Find $P(E_1\cup E_2)$.
+- $\dfrac{5}{12}$
+- $\dfrac{13}{24}$
+- $\dfrac{7}{24}$
+- $\dfrac{1}{24}$
+= 3
+~ Get each probability from $P(A|B)=\dfrac{P(A\cap B)}{P(B)}$.
+> $P(E_2)=\dfrac{1/8}{1/2}=\dfrac14$ and $P(E_1)=\dfrac{1/8}{3/4}=\dfrac16$.
+> $P(E_1\cup E_2)=\dfrac16+\dfrac14-\dfrac18=\dfrac{7}{24}$.
+! Leaving out the overlap, which gives $\dfrac{5}{12}$.
+@ m2206251-8|Matrices and determinants
+Let $A=\begin{bmatrix}0&-2\\2&0\end{bmatrix}$, $M=\displaystyle\sum_{k=1}^{10}A^{2k}$ and $N=\displaystyle\sum_{k=1}^{10}A^{2k-1}$. What kind of matrix is $MN^2$?
+- The identity matrix
+- Symmetric, but not the identity matrix
+- Skew-symmetric and non-zero
+- Neither symmetric nor skew-symmetric
+= 2
+~ $A^2=-4I$, so even powers of $A$ are multiples of $I$.
+> $M=\displaystyle\sum_{k=1}^{10}(-4)^kI=mI$, where $m>0$.
+> $N=A\displaystyle\sum_{k=1}^{10}(-4)^{k-1}=sA$, so $N^2=s^2A^2=-4s^2I$.
+> $MN^2=-4ms^2I$, a negative multiple of $I$. It is symmetric and is not $I$.
+! Calling $MN^2$ skew-symmetric because $N$ is. Squaring $N$ makes it symmetric.
+@ m2206251-9|Indefinite integration
+$g$ is differentiable on $(0,\infty)$ and, for $x>0$, $\displaystyle\int\left[\dfrac{x(\cos x-\sin x)}{e^x+1}+\dfrac{g(x)\,(e^x+1-xe^x)}{(e^x+1)^2}\right]dx=\dfrac{x\,g(x)}{e^x+1}+c$. Which statement is true?
+- $g$ is decreasing on $\left(0,\dfrac{\pi}{4}\right)$
+- $g'$ is increasing on $\left(0,\dfrac{\pi}{4}\right)$
+- $g+g'$ is increasing on $\left(0,\dfrac{\pi}{2}\right)$
+- $g-g'$ is increasing on $\left(0,\dfrac{\pi}{2}\right)$
+= 4
+~ Differentiate both sides and compare to find $g'$.
+> The derivative of the right side is $\dfrac{x\,g'(x)}{e^x+1}+\dfrac{g(x)(e^x+1-xe^x)}{(e^x+1)^2}$.
+> Comparing, $g'(x)=\cos x-\sin x$, so $g(x)=\sin x+\cos x+C$.
+> $g-g'=2\sin x+C$, which increases on $\left(0,\dfrac{\pi}{2}\right)$.
+> Also $g'>0$ on $\left(0,\dfrac{\pi}{4}\right)$, $g''=-\sin x-\cos x<0$, and $g+g'=2\cos x+C$ decreases.
+! Trying to integrate the left side directly. Differentiating is far quicker.
+@ m2206251-10|Application of derivatives
+Let $f(x)=\ln(x^2+1)-e^{-x}+1$ and $g(x)=\dfrac{1-2e^{2x}}{e^x}$. For which $\alpha$ is $f\!\left(g\!\left(\dfrac{(\alpha-1)^2}{3}\right)\right)>f\!\left(g\!\left(\alpha-\dfrac53\right)\right)$?
+- $(-2,-1)$
+- $(2,3)$
+- $(1,2)$
+- $(-\infty,2)\cup(3,\infty)$
+= 2
+~ $f$ is increasing and $g$ is decreasing, so the inequality reverses for the inner values.
+> $f'(x)=\dfrac{2x}{x^2+1}+e^{-x}$. It is positive for $x\ge0$. For $x<0$, $\dfrac{2x}{x^2+1}\ge-1$ and $e^{-x}>1$, so it is still positive.
+> $g(x)=e^{-x}-2e^x$ has $g'(x)=-e^{-x}-2e^x<0$.
+> So $\dfrac{(\alpha-1)^2}{3}<\alpha-\dfrac53$, that is $\alpha^2-5\alpha+6<0$.
+> Hence $2<\alpha<3$.
+! Keeping the direction of the inequality after removing $g$, which gives the outside region.
+@ m2206251-11|Vectors
+Vector $\vec a$ has positive components, makes equal angles with the three axes, and has projection $7$ on $3\hat i+4\hat j$. It is turned through $90^\circ$ to give $\vec b$, with $\vec a$, $\vec b$ and the $x$-axis in one plane. Find the magnitude of the projection of $\vec b$ on $3\hat i+4\hat j$.
+- $\sqrt7$
+- $2$
+- $\sqrt2$
+- $7$
+= 3
+~ $\vec b$ has the same length as $\vec a$, is perpendicular to it, and is a combination of $\vec a$ and $\hat i$.
+> $\vec a=\lambda(1,1,1)$ and $\dfrac{3\lambda+4\lambda}{5}=7$, so $\lambda=5$ and $|\vec a|=5\sqrt3$.
+> The vectors in the plane of $\hat i$ and $\vec a$ that are perpendicular to $\vec a$ are multiples of $(-2,1,1)$, whose length is $\sqrt6$.
+> $\vec b=\pm\dfrac{5\sqrt3}{\sqrt6}(-2,1,1)=\pm\dfrac{5}{\sqrt2}(-2,1,1)$.
+> The projection has size $\dfrac{5}{\sqrt2}\cdot\dfrac{|-6+4|}{5}=\sqrt2$.
+! Forgetting that turning a vector keeps its length at $5\sqrt3$.
+@ m2206251-12|Differential equations
+The curve $y=y(x)$ solves $(x+1)y'-y=e^{3x}(x+1)^2$ with $y(0)=\dfrac13$. What is the point $x=-\dfrac43$ for this curve?
+- Not a critical point
+- A point of local minimum
+- A point of local maximum
+- A point of inflection
+= 2
+~ The left side divided by $(x+1)^2$ is the derivative of $\dfrac{y}{x+1}$.
+> $\dfrac{d}{dx}\left(\dfrac{y}{x+1}\right)=e^{3x}$, so $\dfrac{y}{x+1}=\dfrac{e^{3x}}{3}+C$.
+> $y(0)=\dfrac13$ gives $C=0$, so $y=\dfrac{(x+1)e^{3x}}{3}$.
+> $y'=\dfrac{e^{3x}(3x+4)}{3}$, which is zero at $x=-\dfrac43$.
+> $y'$ changes from negative to positive there, so it is a local minimum.
+! Finding $y'=0$ and stopping. The sign change decides between a minimum and a maximum.
+@ m2206251-13|Differential equations
+The solution of $y^2\,dx+(x^2-xy+y^2)\,dy=0$ through $(1,1)$ meets the line $y=\sqrt3\,x$ at $(\alpha,\sqrt3\,\alpha)$. Find $\ln(\sqrt3\,\alpha)$.
+- $\dfrac{\pi}{3}$
+- $\dfrac{\pi}{2}$
+- $\dfrac{\pi}{12}$
+- $\dfrac{\pi}{6}$
+= 3
+~ The equation is homogeneous, and $x=vy$ makes it separable.
+> $\dfrac{dx}{dy}=-\left(v^2-v+1\right)$ and $\dfrac{dx}{dy}=v+y\dfrac{dv}{dy}$, so $y\dfrac{dv}{dy}=-(1+v^2)$.
+> $\tan^{-1}v=-\ln y+C$. At $(1,1)$, $v=1$, so $C=\dfrac{\pi}{4}$.
+> On the line, $v=\dfrac{1}{\sqrt3}$: $\dfrac{\pi}{6}=\dfrac{\pi}{4}-\ln y$.
+> $\ln y=\ln(\sqrt3\,\alpha)=\dfrac{\pi}{12}$.
+! Using $v=\sqrt3$ on the line. Here $v$ is $\dfrac xy$, not $\dfrac yx$.
+@ m2206251-14|Conic sections
+For the parabola $x=2t,\ y=\dfrac{t^2}{3}$ with focus $S$, let $A$ be the point with parameter $t$, and $B$ the point on the axis of the parabola with $SA\perp BA$. If $k$ is the ordinate of the centroid of triangle $SAB$, find $\displaystyle\lim_{t\to1}k$.
+- $\dfrac{17}{18}$
+- $\dfrac{19}{18}$
+- $\dfrac{11}{18}$
+- $\dfrac{13}{18}$
+= 4
+~ Write the parabola as $x^2=12y$ and use perpendicular directions to find $B$.
+> $S=(0,3)$, $A=\left(2t,\dfrac{t^2}{3}\right)$ and $B=(0,b)$.
+> At $t=1$, $A=\left(2,\dfrac13\right)$ and $SA\perp BA$ gives $2\cdot2+\left(\dfrac13-3\right)\left(\dfrac13-b\right)=0$.
+> So $\dfrac13-b=\dfrac32$ and $b=-\dfrac76$.
+> $k=\dfrac13\left(3+\dfrac13-\dfrac76\right)=\dfrac{13}{18}$. Everything is continuous at $t=1$, so this is the limit.
+! Taking the $x$-axis as the axis of the parabola. For $x^2=12y$ it is the $y$-axis.
+@ m2206251-15|Complex numbers
+A circle $C$ passes through $z_1=3+4i$, $z_2=4+3i$ and $z_3=5i$. The point $z\ne z_1$ lies on $C$, and the line through $z$ and $z_1$ is perpendicular to the line through $z_2$ and $z_3$. Find $\arg z$ in $(-\pi,\pi]$.
+- $\tan^{-1}\dfrac{24}{7}-\pi$
+- $\tan^{-1}\dfrac{7}{24}-\pi$
+- $\tan^{-1}3-\pi$
+- $\tan^{-1}\dfrac{3}{4}-\pi$
+= 1
+~ All three points are at distance $5$ from the origin, so $C$ is $|z|=5$.
+> $z_2-z_3=4-2i$ has slope $-\dfrac12$, so the line through $z_1$ has slope $2$.
+> Put $z=(3+s)+(4+2s)i$: $(3+s)^2+(4+2s)^2=25$ gives $5s^2+22s=0$, so $s=-\dfrac{22}{5}$.
+> $z=-\dfrac75-\dfrac{24}{5}i$, in the third quadrant.
+> $\arg z=\tan^{-1}\dfrac{24}{7}-\pi$.
+! Giving $\tan^{-1}\dfrac{24}{7}$ alone. That is a first-quadrant angle.
+@ m2206251-16|Permutations and combinations
+How many three-digit odd numbers have a digit sum that is a multiple of $7$?
+= 63
+~ Fix the odd last digit, then count the pairs of first two digits with the right sum.
+> Let the digits be $a,b,c$ with $a\ge1$ and $c$ odd. The sum can be $7$, $14$ or $21$.
+> The number of pairs $(a,b)$ with sum $s$ is $s$ for $1\le s\le9$ and $19-s$ for $10\le s\le18$.
+> Sum $7$: $a+b=6,4,2,0$ for $c=1,3,5,7$ gives $6+4+2+0=12$.
+> Sum $14$: $a+b=13,11,9,7,5$ for $c=1,3,5,7,9$ gives $6+8+9+7+5=35$.
+> Sum $21$: $a+b=18,16,14,12$ for $c=3,5,7,9$ gives $1+3+5+7=16$.
+> Total $=12+35+16=63$.
+! Letting the first digit be zero, or missing the sum $21$.
+@ m2206251-17|Vectors
+$|\vec a|=4$, $|\vec b|=3$ and the angle between them lies in $\left(\dfrac{\pi}{4},\dfrac{\pi}{3}\right)$. Find $\left|(\vec a-\vec b)\times(\vec a+\vec b)\right|^2+4(\vec a\cdot\vec b)^2$.
+= 576
+~ Expand the cross product, then use $|\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2=|\vec a|^2|\vec b|^2$.
+> $(\vec a-\vec b)\times(\vec a+\vec b)=\vec a\times\vec b-\vec b\times\vec a=2\,\vec a\times\vec b$.
+> The expression is $4|\vec a\times\vec b|^2+4(\vec a\cdot\vec b)^2=4\times16\times9=576$.
+! Looking for the exact angle. It cancels out.
+@ m2206251-18|Circles
+The abscissae of $P$ and $Q$ are the roots of $2x^2-rx+p=0$, and their ordinates are the roots of $x^2-sx-q=0$. The circle with $PQ$ as diameter is $2(x^2+y^2)-11x-14y-22=0$. Find $2r+s-2q+p$.
+= 7
+~ The circle on $PQ$ as diameter is the sum of the two quadratics, one in $x$ and one in $y$.
+> The circle is $\left(x^2-\dfrac r2x+\dfrac p2\right)+\left(y^2-sy-q\right)=0$.
+> Times $2$: $2(x^2+y^2)-rx-2sy+p-2q=0$.
+> Comparing, $r=11$, $s=7$ and $p-2q=-22$.
+> $2r+s+(p-2q)=22+7-22=7$.
+! Comparing before making the coefficients of $x^2$ equal.
+@ m2206251-19|Functions
+Let $f(x)=\left[2\left(1-\dfrac{x^{25}}{2}\right)\left(2+x^{25}\right)\right]^{1/50}$ wherever it is defined, and $g(x)=f(f(f(x)))+f(f(x))$. Find the greatest integer not more than $g(1)$.
+= 2
+~ The bracket is $4-x^{50}$, which makes $f$ its own inverse for positive $x$.
+> $2\left(1-\dfrac{x^{25}}{2}\right)(2+x^{25})=(2-x^{25})(2+x^{25})=4-x^{50}$.
+> For positive values, $f(f(x))=\left(4-(4-x^{50})\right)^{1/50}=x$.
+> $g(1)=f(1)+1=3^{1/50}+1$.
+> $1<3^{1/50}<2$, so the greatest integer is $2$.
+! Expanding step by step. Notice $f(f(x))=x$ first.
+@ m2206251-20|Permutations and combinations
+How many $3\times3$ matrices with entries from $\{-1,0,1\}$ have the sum of all entries equal to $5$?
+= 414
+~ If there are $p$ ones and $n$ minus ones, then $p-n=5$ and $p+n\le9$.
+> $(p,n)=(5,0)$: ${}^9C_5=126$.
+> $(6,1)$: ${}^9C_6\times{}^3C_1=84\times3=252$.
+> $(7,2)$: ${}^9C_7=36$.
+> Total $=126+252+36=414$.
+! Counting only the case with five ones and four zeros.
+@ p2206251-1|Errors and measurement
+$Z=\dfrac{A^2B^3}{C^4}$. What is the largest relative error in $Z$?
+- $\dfrac{2\Delta A}{A}+\dfrac{3\Delta B}{B}-\dfrac{4\Delta C}{C}$
+- $\dfrac{\Delta A}{A}+\dfrac{\Delta B}{B}+\dfrac{\Delta C}{C}$
+- $\dfrac{2\Delta A}{A}+\dfrac{3\Delta B}{B}+\dfrac{4\Delta C}{C}$
+- $\dfrac{\Delta A}{2A}+\dfrac{\Delta B}{3B}+\dfrac{\Delta C}{4C}$
+= 3
+~ Each relative error is multiplied by the size of its power, and the errors add.
+> Taking logs, $\ln Z=2\ln A+3\ln B-4\ln C$.
+> In the worst case all the errors act the same way, so every term is added.
+> $\dfrac{\Delta Z}{Z}=\dfrac{2\Delta A}{A}+\dfrac{3\Delta B}{B}+\dfrac{4\Delta C}{C}$.
+! Subtracting the term for $C$ because it is in the denominator.
+@ p2206251-2|Vectors
+$\vec A$ is a non-zero constant vector. Which relation is true?
+- $\vec A\cdot\vec A=0$
+- $\vec A\times\vec A=\vec 0$
+- $\vec A\times\vec A=A^2\,\hat A$
+- $\vec A\cdot\vec A<0$
+= 2
+~ The angle between a vector and itself is zero.
+> $|\vec A\times\vec A|=A^2\sin0^\circ=0$.
+> $\vec A\cdot\vec A=A^2\cos0^\circ=A^2$, which is positive.
+! Swapping the roles of $\sin$ and $\cos$ in the two products.
+@ p2206251-3|Vectors
+Unit vectors $\hat A$ and $\hat B$ make an angle $\theta$ with each other, $0<\theta<\pi$. Which relation is true?
+- $|\hat A+\hat B|=|\hat A-\hat B|\tan\dfrac{\theta}{2}$
+- $|\hat A-\hat B|=|\hat A+\hat B|\cos\dfrac{\theta}{2}$
+- $|\hat A+\hat B|=|\hat A-\hat B|\cos\dfrac{\theta}{2}$
+- $|\hat A-\hat B|=|\hat A+\hat B|\tan\dfrac{\theta}{2}$
+= 4
+~ Find both lengths with the half-angle formulas.
+> $|\hat A+\hat B|=\sqrt{2+2\cos\theta}=2\cos\dfrac{\theta}{2}$.
+> $|\hat A-\hat B|=\sqrt{2-2\cos\theta}=2\sin\dfrac{\theta}{2}$.
+> The ratio of the difference to the sum is $\tan\dfrac{\theta}{2}$.
+! Turning the ratio upside down. For a small angle the difference must be the small one.
+@ p2206251-4|Rotational motion
+A force $\vec F=3\hat i+4\hat j-2\hat k$ acts at the point $\vec r=2\hat i+\hat j+2\hat k$. Find its torque about the origin.
+- $-10\hat i+10\hat j+5\hat k$
+- $10\hat i-10\hat j-5\hat k$
+- $-10\hat i-2\hat j+5\hat k$
+- $6\hat i+4\hat j-4\hat k$
+= 1
+~ $\vec\tau=\vec r\times\vec F$, in that order.
+> $x$: $1(-2)-2(4)=-10$.
+> $y$: $2(3)-2(-2)=10$.
+> $z$: $2(4)-1(3)=5$.
+> $\vec\tau=-10\hat i+10\hat j+5\hat k$.
+! Working out $\vec F\times\vec r$, which reverses every sign.
+@ p2206251-5|Gravitation
+A point is above the Earth's surface at a height equal to the Earth's diameter. If $g$ is the acceleration due to gravity at the surface, what is it at this point?
+- $\dfrac g2$
+- $\dfrac g4$
+- $\dfrac g9$
+- $\dfrac g3$
+= 3
+~ $g$ falls as the inverse square of the distance from the centre.
+> The distance from the centre is $R+2R=3R$.
+> $g'=g\left(\dfrac{R}{3R}\right)^2=\dfrac g9$.
+! Using the height $2R$ as the distance, which gives $\dfrac g4$.
+@ p2206251-6|Mechanical properties of fluids
+How does the terminal velocity $v_t$ of a small spherical raindrop depend on its radius $r$?
+- $v_t\propto r$
+- $v_t\propto r^2$
+- $v_t\propto r^3$
+- $v_t\propto\dfrac1r$
+= 2
+~ At terminal velocity the viscous drag balances the weight less the buoyant force.
+> $6\pi\eta rv_t=\dfrac43\pi r^3(\rho-\sigma)g$.
+> $v_t=\dfrac{2r^2(\rho-\sigma)g}{9\eta}$, so $v_t\propto r^2$.
+! Looking only at the weight, which varies as $r^3$. The drag also carries a factor $r$.
+@ p2206251-7|Kinetic theory
+Oxygen gas is at $300$ K. How are the rms speed $v_{rms}$ and the most probable speed $v_p$ of its molecules related?
+- $v_{rms}=v_p$
+- $v_{rms}=\sqrt{\dfrac23}\,v_p$
+- $v_{rms}=\sqrt{\dfrac{8}{3\pi}}\,v_p$
+- $v_{rms}=\sqrt{\dfrac32}\,v_p$
+= 4
+~ Both speeds vary as $\sqrt{T/M}$, so their ratio is a fixed number.
+> $v_{rms}=\sqrt{\dfrac{3RT}{M}}$ and $v_p=\sqrt{\dfrac{2RT}{M}}$.
+> $\dfrac{v_{rms}}{v_p}=\sqrt{\dfrac32}\approx1.22$.
+! Mixing up the formulas. The order is $v_p<v_{avg}<v_{rms}$.
+@ p2206251-8|Electrostatics
+A very large plane sheet has uniform surface charge density $\sigma$. Points $P_1$ and $P_2$ are at distances $l$ and $2l$ from it, both small compared with the sheet's size. How do the field strengths $E_1$ and $E_2$ compare?
+- $E_1=2E_2$
+- $E_1=4E_2$
+- $E_1=E_2$
+- $E_2=2E_1$
+= 3
+~ The field of an infinite charged sheet does not depend on distance.
+> Gauss's law gives $E=\dfrac{\sigma}{2\varepsilon_0}$ on each side of the sheet.
+> There is no distance in this, so $E_1=E_2$.
+! Using the inverse square law, which is for point charges.
+@ p2206251-9|Electromagnetic induction
+Match each device with its use. (A) AC generator, (B) galvanometer, (C) transformer, (D) metal detector. (I) shows that a current is present, (II) turns mechanical energy into electrical energy, (III) works by resonance in an AC circuit, (IV) changes an alternating voltage to a smaller or larger value.
+- A-II, B-I, C-III, D-IV
+- A-II, B-III, C-IV, D-I
+- A-III, B-I, C-II, D-IV
+- A-II, B-I, C-IV, D-III
+= 4
+~ Recall the working principle of each device.
+> A generator turns a coil in a magnetic field: mechanical to electrical, A-II.
+> A galvanometer detects small currents, B-I.
+> A transformer steps AC voltage up or down, C-IV.
+> Metal near the coil of a detector changes the resonance of its AC circuit, D-III.
+! Matching the metal detector with current detection. It depends on resonance.
+@ p2206251-10|Moving charges and magnetism
+A long straight wire of circular cross-section, radius $R$, carries a steady current spread evenly over its section. Inside the wire ($r<R$), how does the magnetic field $B$ depend on the distance $r$ from the axis?
+- $B\propto r$
+- $B\propto r^2$
+- $B\propto\dfrac1r$
+- $B$ is the same for all $r$
+= 1
+~ Ampere's law uses only the current inside the loop of radius $r$.
+> The enclosed current is $I\dfrac{r^2}{R^2}$.
+> $B(2\pi r)=\mu_0I\dfrac{r^2}{R^2}$, so $B=\dfrac{\mu_0Ir}{2\pi R^2}$.
+> Hence $B\propto r$.
+! Using $B\propto\dfrac1r$, which holds only outside the wire.
+@ p2206251-11|Alternating current
+In which of these AC circuits is the whole current wattless?
+- A pure resistor
+- A resistor and an inductor in series
+- A pure inductor
+- A series $LCR$ circuit at resonance
+= 3
+~ A wattless current uses no average power, so $\cos\phi=0$.
+> $P=V_{rms}I_{rms}\cos\phi$.
+> In a pure inductor the current lags the voltage by $90^\circ$, so $\cos\phi=0$ and $P=0$.
+> The other three circuits contain resistance, so they use power.
+! Thinking resonance makes the current wattless. At resonance $\cos\phi=1$ and the power is greatest.
+@ p2206251-12|Electromagnetic waves
+In free space a wave has electric field $E=56.5\sin\omega\left(t-\dfrac xc\right)\ \mathrm{N/C}$. Find its average intensity. Take $\varepsilon_0=8.85\times10^{-12}\ \mathrm{C^2N^{-1}m^{-2}}$ and $c=3\times10^8$ m/s.
+- $8.48\ \mathrm{W/m^2}$
+- $4.24\ \mathrm{W/m^2}$
+- $2.12\ \mathrm{W/m^2}$
+- $0.075\ \mathrm{W/m^2}$
+= 2
+~ Average intensity is $I=\dfrac12\varepsilon_0cE_0^2$.
+> $E_0^2=56.5^2=3192$.
+> $I=\dfrac12\times8.85\times10^{-12}\times3\times10^8\times3192\approx4.24\ \mathrm{W/m^2}$.
+! Leaving out the factor $\dfrac12$, which comes from averaging $\sin^2$.
+@ p2206251-13|Wave optics
+Two coherent beams of intensity $I$ and $9I$ interfere. Their phase difference is $\dfrac{\pi}{2}$ at $P$ and $\pi$ at $Q$. By how much does the intensity at $P$ exceed that at $Q$?
+- $2I$
+- $6I$
+- $5I$
+- $7I$
+= 2
+~ $I_{res}=I_1+I_2+2\sqrt{I_1I_2}\cos\phi$.
+> The interference term is $2\sqrt{9I^2}\cos\phi=6I\cos\phi$.
+> At $P$: $10I+0=10I$. At $Q$: $10I-6I=4I$.
+> The difference is $6I$.
+! Adding amplitudes at $P$ as if the beams were in phase.
+@ p2206251-14|Ray optics
+Light inside a medium of dielectric constant $4$ and relative permeability $1$ reaches its boundary with air. For which angle of incidence is all of it reflected back into the medium?
+- $15^\circ$
+- $20^\circ$
+- $25^\circ$
+- $60^\circ$
+= 4
+~ Total internal reflection needs an angle greater than the critical angle.
+> $n=\sqrt{\varepsilon_r\mu_r}=\sqrt4=2$.
+> $\sin\theta_c=\dfrac12$, so $\theta_c=30^\circ$.
+> Of the given angles only $60^\circ$ is greater than $30^\circ$.
+! Using $n=4$, which gives a critical angle of only about $14.5^\circ$.
+@ p2206251-15|Atoms and nuclei
+Find the ratio of the speed of the electron in the third orbit of $\mathrm{He^+}$ to its speed in the third orbit of hydrogen.
+- $1:1$
+- $2:1$
+- $4:1$
+- $1:2$
+= 2
+~ In the Bohr model $v\propto\dfrac Zn$.
+> $n=3$ for both, so the ratio is the ratio of $Z$.
+> $\dfrac{v_{He^+}}{v_H}=\dfrac21$.
+! Using $Z^2$, which belongs to the energy.
+@ p2206251-16|Semiconductors
+Why is a photodiode normally used in reverse bias?
+- The fractional change in reverse current caused by light is large and easy to measure
+- Light creates carriers only in reverse bias
+- The reverse current is always larger than the forward current
+- Reverse bias removes the depletion region
+= 1
+~ Light creates equal numbers of extra electrons and holes, which matters most where carriers are few.
+> The reverse current comes from minority carriers, which are few.
+> Light changes the minority carrier number by a large fraction, so the reverse current changes clearly.
+> In forward bias the majority carriers swamp this change.
+! Thinking the reverse current is large. It is small, and this is why the change shows up.
+@ p2206251-17|Ray optics
+Light travels faster in medium $A$ than in medium $B$ by $2.6\times10^7$ m/s. The refractive index of $B$ is $1.47$ and $c=3\times10^8$ m/s. Find $\mu_B:\mu_A$.
+- $1.303$
+- $1.318$
+- $1.127$
+- $0.887$
+= 3
+~ $\mu=\dfrac cv$, so $\dfrac{\mu_B}{\mu_A}=\dfrac{v_A}{v_B}$.
+> $v_B=\dfrac{3\times10^8}{1.47}=2.041\times10^8$ m/s.
+> $v_A=2.041\times10^8+0.26\times10^8=2.301\times10^8$ m/s.
+> $\dfrac{\mu_B}{\mu_A}=\dfrac{2.301}{2.041}\approx1.127$.
+! Inverting the ratio. The slower medium has the larger index, so the answer must be above $1$.
+@ p2206251-18|Laws of motion
+A uniform chain $6$ m long lies partly on a table and partly over its edge. The coefficient of static friction is $0.5$. What is the greatest length, in metres, that can hang without the chain slipping?
+= 2
+~ The weight of the hanging part is balanced by limiting friction on the part on the table.
+> Let $x$ hang and $\lambda$ be the mass per metre: $\lambda xg=0.5\,\lambda(6-x)g$.
+> $x=3-0.5x$, so $x=2$ m.
+! Using the whole weight for the normal force. Only the part on the table presses on it.
+@ p2206251-19|Work, energy and power
+A $0.5$ kg block moving at $12$ m/s on a smooth surface runs into a spring. Its speed is halved when the spring is compressed by $30$ cm. Find the spring constant in N/m.
+= 600
+~ The kinetic energy lost is stored in the spring.
+> $\dfrac12(0.5)(12^2-6^2)=27$ J.
+> $\dfrac12k(0.3)^2=27$, so $k=\dfrac{54}{0.09}=600$ N/m.
+! Taking half the speed to mean half the energy. The energy falls to a quarter.
+@ p2206251-20|Mechanical properties of fluids
+The top layer of a river moves at $36$ km/h and the bottom layer is at rest. The shear stress between horizontal layers is $10^{-3}\ \mathrm{N/m^2}$ and the viscosity of water is $10^{-2}$ Pa s. Find the depth of the river in metres.
+= 100
+~ Shear stress is $\eta\dfrac{v}{d}$ for a uniform velocity gradient.
+> $v=36$ km/h $=10$ m/s.
+> $d=\dfrac{\eta v}{\text{stress}}=\dfrac{10^{-2}\times10}{10^{-3}}=100$ m.
+! Leaving the speed in km/h, which gives $360$.
+@ p2206251-21|Waves and sound
+The first overtone of an open organ pipe has the same frequency as the fundamental of a closed pipe $20$ cm long. Find the length of the open pipe in cm.
+= 80
+~ The first overtone of an open pipe is its second harmonic.
+> Open pipe: $f=\dfrac{2v}{2L}=\dfrac vL$. Closed pipe: $f=\dfrac{v}{4\times20}$.
+> So $L=80$ cm.
+! Using the fundamental of the open pipe, which gives $40$ cm.
+@ p2206251-22|Current electricity
+A resistor produces $300$ J of heat in $15$ s when it carries $2$ A. How much heat, in joules, does it produce in $10$ s when it carries $3$ A?
+= 450
+~ $H=I^2Rt$ with the same $R$ both times.
+> $R=\dfrac{300}{2^2\times15}=5\ \Omega$.
+> $H=3^2\times5\times10=450$ J.
+! Scaling with $I$ instead of $I^2$, which gives $300$.
+@ p2206251-23|Electromagnetic induction
+The current in a coil of self-inductance $2.0$ H rises from $0$ to $2$ A. How much energy, in joules, goes into its magnetic field?
+= 4
+~ The stored energy depends only on the final current, not on how the current grows.
+> $U=\dfrac12LI^2=\dfrac12\times2\times2^2=4$ J.
+! Trying to bring in the time. The energy depends only on the two values of current.
+@ p2206251-24|Motion in a plane
+A constant force $(10\hat i+5\hat j)$ N acts on a $100$ g body that starts from rest at the origin. After $2$ s its position is $(a\hat i+b\hat j)$ m. Find $\dfrac ab$.
+= 2
+~ From rest under a constant force, displacement is parallel to the force.
+> $\vec a_{acc}=\dfrac{10\hat i+5\hat j}{0.1}=100\hat i+50\hat j\ \mathrm{m/s^2}$.
+> $\vec r=\dfrac12\vec a_{acc}t^2=200\hat i+100\hat j$.
+> $\dfrac ab=2$.
+! Forgetting to change grams to kilograms. The ratio survives, but $a$ and $b$ would be wrong.
+@ c2206251-1|Chemical bonding
+Using molecular orbital theory, which of the molecules $\mathrm{NO}$, $\mathrm{N_2}$, $\mathrm{O_2}$, $\mathrm{C_2}$ and $\mathrm{B_2}$ get a stronger bond when they lose one electron?
+- $\mathrm{N_2}$ and $\mathrm{C_2}$ only
+- $\mathrm{NO}$ and $\mathrm{O_2}$ only
+- $\mathrm{B_2}$ and $\mathrm{C_2}$ only
+- $\mathrm{O_2}$ and $\mathrm{N_2}$ only
+= 2
+~ The bond gets stronger if the electron leaves an antibonding orbital.
+> In $\mathrm{NO}$ and $\mathrm{O_2}$ the highest electron is in a $\pi^*$ orbital. Losing it raises the bond order: $2.5\to3$ and $2\to2.5$.
+> In $\mathrm{N_2}$, $\mathrm{C_2}$ and $\mathrm{B_2}$ the highest electron is in a bonding orbital, so the bond order falls by $0.5$.
+! Assuming that removing an electron always weakens a bond.
+@ c2206251-2|Atomic structure
+Which pair contains only ions with the same number of electrons as $\mathrm{Al^{3+}}$?
+- $\mathrm{Br^-}$ and $\mathrm{Be^{2+}}$
+- $\mathrm{Cl^-}$ and $\mathrm{Li^+}$
+- $\mathrm{S^{2-}}$ and $\mathrm{K^+}$
+- $\mathrm{O^{2-}}$ and $\mathrm{Mg^{2+}}$
+= 4
+~ $\mathrm{Al^{3+}}$ has $13-3=10$ electrons.
+> $\mathrm{O^{2-}}$ has $8+2=10$ and $\mathrm{Mg^{2+}}$ has $12-2=10$.
+> $\mathrm{S^{2-}}$, $\mathrm{K^+}$ and $\mathrm{Cl^-}$ have $18$, $\mathrm{Br^-}$ has $36$, and $\mathrm{Li^+}$ and $\mathrm{Be^{2+}}$ have $2$.
+! Picking $\mathrm{S^{2-}}$ and $\mathrm{K^+}$. They match each other, but with $18$ electrons.
+@ c2206251-3|Coordination compounds
+A white precipitate of $\mathrm{AgCl}$ dissolves in aqueous ammonia. Which species forms?
+- $\mathrm{[Ag(NH_3)_4]Cl_2}$
+- $\mathrm{[Ag(Cl)_2(NH_3)_2]}$
+- $\mathrm{[Ag(NH_3)_2]Cl}$
+- $\mathrm{[Ag(NH_3)Cl]Cl}$
+= 3
+~ Silver(I) forms a linear complex with two ammonia molecules.
+> $\mathrm{AgCl + 2NH_3\to[Ag(NH_3)_2]^+ + Cl^-}$.
+> The soluble compound is $\mathrm{[Ag(NH_3)_2]Cl}$.
+! Giving silver(I) a coordination number of four.
+@ c2206251-4|d- and f-block elements
+$\mathrm{Ce^{4+}}$ has a noble gas configuration. Which statement about cerium(IV) in aqueous solution is correct?
+- It cannot be reduced, because its configuration is stable
+- It is a strong oxidising agent and changes to $\mathrm{Ce^{3+}}$
+- It is a strong reducing agent
+- It easily loses one more electron
+= 2
+~ The usual oxidation state of the lanthanoids is $+3$.
+> The noble gas configuration helps $\mathrm{Ce^{4+}}$ to form.
+> The reduction potential of $\mathrm{Ce^{4+}/Ce^{3+}}$ is about $+1.74$ V, so $\mathrm{Ce^{4+}}$ readily takes an electron to reach $+3$.
+> A species that takes electrons is an oxidising agent.
+! Taking a noble gas configuration to mean the ion is unreactive.
+@ c2206251-5|Organic purification
+Phenol and dilute nitric acid give two main products. Which method separates them best on a large scale?
+- Steam distillation
+- Sublimation
+- Fractional crystallisation
+- Column chromatography
+= 1
+~ The products are o-nitrophenol and p-nitrophenol, which differ in volatility.
+> o-Nitrophenol has hydrogen bonding within the molecule, so it is steam volatile.
+> p-Nitrophenol has hydrogen bonding between molecules, so it is less volatile and stays behind.
+> Steam distillation therefore separates them, and it suits large amounts.
+! Choosing chromatography. It works, but not well for large amounts.
+@ c2206251-6|Haloalkanes and haloarenes
+What is the IUPAC name of ethylidene chloride?
+- 1,2-Dichloroethane
+- 1-Chloroethene
+- 1,2-Dichloroethene
+- 1,1-Dichloroethane
+= 4
+~ In an alkylidene halide both halogens are on the same carbon.
+> Ethylidene is $\mathrm{CH_3CH{=}}$ as a group, so the compound is $\mathrm{CH_3CHCl_2}$.
+> Its IUPAC name is 1,1-dichloroethane.
+! Mixing it up with ethylene dichloride, $\mathrm{ClCH_2CH_2Cl}$.
+@ c2206251-7|Amines
+An amide $\mathrm{RCONH_2}$ is heated with bromine and aqueous $\mathrm{KOH}$ to give $\mathrm{RNH_2}$. Which of these is an intermediate in the reaction?
+- $\mathrm{R{-}C{\equiv}N}$
+- $\mathrm{R{-}N{=}C{=}O}$
+- $\mathrm{R{-}NC}$
+- $\mathrm{R{-}NO_2}$
+= 2
+~ This is the Hofmann bromamide reaction, where R moves from carbon to nitrogen.
+> Bromine and base turn the amide into $\mathrm{RCONHBr}$.
+> Base removes a proton. R then shifts to nitrogen as bromide leaves, giving the isocyanate $\mathrm{R{-}N{=}C{=}O}$.
+> Hydrolysis of the isocyanate gives $\mathrm{RNH_2}$ and carbonate.
+! Choosing the isocyanide $\mathrm{RNC}$, which belongs to the carbylamine test.
+@ c2206251-8|Mole concept
+A $681$ g sample of $\mathrm{C_7H_5N_3O_6}$ contains $x\times10^{21}$ nitrogen atoms. Find $x$. Take $N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$ and atomic masses C $12$, H $1$, N $14$, O $16$.
+= 5418
+~ Find the moles of the compound, then multiply by three nitrogen atoms per molecule.
+> Molar mass $=84+5+42+96=227$ g/mol.
+> Moles $=\dfrac{681}{227}=3$, so there are $9$ mol of N atoms.
+> $9\times6.02\times10^{23}=5418\times10^{21}$.
+! Counting molecules instead of nitrogen atoms.
+@ c2206251-9|Atomic structure
+Treat the outer electron of a ground-state lithium atom as if it were in the $n=2$ orbit of a one-electron atom with $Z=3$ (no shielding). The longest wavelength that ionises it is $x\times10^{-8}$ m. Find $x$ to the nearest integer. Use $E_1(\mathrm H)=-2.2\times10^{-18}$ J, $h=6.63\times10^{-34}$ J s and $c=3\times10^8$ m/s.
+= 4
+~ In this model $E_n=E_1(\mathrm H)\dfrac{Z^2}{n^2}$, and the photon must supply at least this much.
+> $|E_2|=2.2\times10^{-18}\times\dfrac94=4.95\times10^{-18}$ J.
+> $\lambda=\dfrac{hc}{E}=\dfrac{6.63\times10^{-34}\times3\times10^8}{4.95\times10^{-18}}=4.02\times10^{-8}$ m.
+> So $x=4$.
+! Using $n=1$. The outer electron of lithium is in $2s$.
+@ c2206251-10|Chemical thermodynamics
+For $\mathrm{4Fe(s)+3O_2(g)\to2Fe_2O_3(s)}$ take $\Delta S^\circ=-550$ J/K and $\Delta H^\circ=-165$ kJ, both independent of temperature. At what temperature in kelvin is the reaction at equilibrium?
+= 300
+~ At equilibrium $\Delta G=\Delta H-T\Delta S=0$.
+> $T=\dfrac{\Delta H}{\Delta S}=\dfrac{-165000}{-550}=300$ K.
+! Leaving $\Delta H$ in kJ while $\Delta S$ is in J.
+@ c2206251-11|Solutions
+One litre of $\mathrm{H_2SO_4}$ solution contains $0.02$ mmol of the acid. Half of it is diluted to $1$ L to make solution A, and then $0.01$ mmol of $\mathrm{H_2SO_4}$ is added to A. The acid now in A is $y\times10^{-3}$ mmol. Find $y$.
+= 20
+~ Dilution changes the concentration, not the amount.
+> Half the solution holds $0.01$ mmol, and it still does after dilution.
+> Adding $0.01$ mmol gives $0.02$ mmol $=20\times10^{-3}$ mmol.
+! Halving the amount again because of the dilution.
+@ c2206251-12|Equilibrium
+At $27\ ^\circ$C and a total pressure of $1$ atm, $\mathrm{N_2O_4}$ is $50\%$ dissociated into $\mathrm{NO_2}$. The standard free energy change is $-x$ J/mol. Find $x$ to the nearest integer. Take $R=8.31\ \mathrm{J\,K^{-1}mol^{-1}}$, $\log1.33=0.1239$ and $\ln10=2.3$.
+= 710
+~ Find $K_p$ from the degree of dissociation, then use $\Delta G^\circ=-RT\ln K_p$.
+> For $\mathrm{N_2O_4\rightleftharpoons2NO_2}$, $K_p=\dfrac{4\alpha^2P}{1-\alpha^2}=\dfrac{4(0.25)}{0.75}=1.33$.
+> $\Delta G^\circ=-8.31\times300\times2.3\times0.1239\approx-710$ J/mol.
+> So $x=710$.
+! Taking $K_p=1$ because half has dissociated. The total number of moles also changes.
+@ c2206251-13|Electrochemistry
+The standard reduction potentials are $0.77$ V for $\mathrm{Fe^{3+}/Fe^{2+}}$ and $0.54$ V for $\mathrm{I_2/I^-}$. The standard emf of the cell in which the reaction between them is spontaneous is $x\times10^{-2}$ V at $298$ K. Find $x$.
+= 23
+~ The couple with the higher reduction potential is the cathode.
+> Cathode: $\mathrm{Fe^{3+}+e^-\to Fe^{2+}}$. Anode: $\mathrm{2I^-\to I_2+2e^-}$.
+> $E^\circ=0.77-0.54=0.23$ V, so $x=23$.
+! Doubling the iron potential to balance electrons. Potentials are not multiplied.
+@ c2206251-14|Chemical kinetics
+For $\gamma_1\mathrm A+\gamma_2\mathrm B\to\gamma_3\mathrm C+\gamma_4\mathrm D$, with the smallest whole-number coefficients, $[\mathrm C]$ rises from $10$ to $20\ \mathrm{mmol\,dm^{-3}}$ in $10$ s. D appears $1.5$ times as fast as B disappears, B disappears twice as fast as A, and D appears at $9\ \mathrm{mmol\,dm^{-3}s^{-1}}$. Find the rate of reaction in $\mathrm{mmol\,dm^{-3}s^{-1}}$.
+= 1
+~ The rates of change are in the ratio of the coefficients.
+> C: $\dfrac{20-10}{10}=1$. D: $9$. B: $\dfrac{9}{1.5}=6$. A: $\dfrac62=3$.
+> So $\gamma_1:\gamma_2:\gamma_3:\gamma_4=3:6:1:9$.
+> Rate $=\dfrac{1}{\gamma_3}\dfrac{d[\mathrm C]}{dt}=1$.
+! Giving $9$, the rate for D. It must be divided by the coefficient of D.
+@ c2206251-15|Coordination compounds
+Tetrahedral $\mathrm{[Cu(H_2O)_4]^{2+}}$ absorbs light of wavelength $600$ nm in its d-d transition. Estimate $\Delta_o$ for octahedral $\mathrm{[Cu(H_2O)_6]^{2+}}$ as $x\times10^{-21}$ J. Find $x$ to the nearest integer. Use $h=6.63\times10^{-34}$ J s, $c=3.08\times10^8$ m/s and $\Delta_t=\dfrac49\Delta_o$.
+= 766
+~ The photon energy equals $\Delta_t$, and then $\Delta_o=\dfrac94\Delta_t$.
+> $\Delta_t=\dfrac{6.63\times10^{-34}\times3.08\times10^8}{600\times10^{-9}}=3.403\times10^{-19}$ J.
+> $\Delta_o=\dfrac94\times3.403\times10^{-19}=7.66\times10^{-19}$ J $=766\times10^{-21}$ J.
+! Multiplying by $\dfrac49$. The octahedral splitting is the larger one.
+@ c2206251-16|Hydrocarbons
+The mass of bromine that reacts completely with $5.0$ g of pent-1-ene is $x\times10^{-2}$ g. Find $x$ to the nearest integer. Take C $12$, H $1$, Br $80$.
+= 1143
+~ One mole of an alkene adds one mole of $\mathrm{Br_2}$.
+> The molar mass of $\mathrm{C_5H_{10}}$ is $70$ g/mol and of $\mathrm{Br_2}$ is $160$ g/mol.
+> Mass $=\dfrac{5}{70}\times160=11.43$ g $=1143\times10^{-2}$ g.
+! Using $80$ for bromine. It adds as $\mathrm{Br_2}$.
