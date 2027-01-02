@@ -1,0 +1,718 @@
+# JEE Main 2013 · 25 Apr, Shift 1
+@ p1304251-1|Laws of motion
+A horizontal force $F = kt$, with $k$ a positive constant, acts from $t = 0$ on a block at rest on a rough level floor. The coefficients of static and kinetic friction are equal. The acceleration of the block
+- rises in a straight line from $t = 0$
+- is zero for some time and then rises in a straight line
+- is zero for some time and then stays constant
+- is constant from $t = 0$
+= 2
+~ Friction matches the force until it reaches its limit $\mu mg$.
+> For $t < \dfrac{\mu mg}k$ the block does not move.
+> After that $a = \dfrac{kt-\mu mg}m$, a straight line that starts from zero.
+! Forgetting that static friction adjusts itself to the applied force.
+@ p1304251-2|Work, energy and power
+A wind generator turns a fixed fraction of the wind energy that its blades meet into electrical energy. For a wind speed $v$ its power output varies as
+- $v$
+- $v^2$
+- $v^4$
+- $v^3$
+= 4
+~ Power is the kinetic energy of the air that arrives each second.
+> Mass per second: $\rho Av$.
+> Power $\propto\dfrac12\rho Av\cdot v^2\propto v^3$.
+! Using $v^2$ and forgetting that more air arrives when the wind is faster.
+@ p1304251-3|Rotational motion
+A ring of mass $M$ and radius $R$ turns about its own axis at $\omega$. Two bodies, each of mass $m$, are gently fixed to it at the ends of a diameter. The loss of kinetic energy is
+- $\dfrac{m(M+2m)}M\omega^2R^2$
+- $\dfrac{Mm}{M+m}\omega^2R^2$
+- $\dfrac{Mm}{M+2m}\omega^2R^2$
+- $\dfrac{(M+m)M}{M+2m}\omega^2R^2$
+= 3
+~ Angular momentum is conserved.
+> $MR^2\omega = (M+2m)R^2\omega'$.
+> Loss: $\dfrac12MR^2\omega^2\left(1-\dfrac M{M+2m}\right) = \dfrac{Mm}{M+2m}\omega^2R^2$.
+! Keeping $\omega$ the same, which would make the energy grow.
+@ p1304251-4|Mechanical properties of solids
+Blocks of masses $2m$ and $m$ hang from the ends of a light metal wire of cross-section $A$ that passes over a smooth fixed pulley. When they are let go, the stress in the wire is
+- $\dfrac{2mg}{3A}$
+- $\dfrac{4mg}{3A}$
+- $\dfrac{mg}A$
+- $\dfrac{3mg}{4A}$
+= 2
+~ The tension is $\dfrac{2m_1m_2g}{m_1+m_2}$.
+> $T = \dfrac{2(2m)(m)g}{3m} = \dfrac43mg$.
+> Stress: $\dfrac TA = \dfrac{4mg}{3A}$.
+! Taking the tension as the weight of one block.
+@ p1304251-5|Mechanical properties of fluids
+A small steel ball falls through a thick liquid at a steady $10$ cm/s. It is then pulled upwards with a steady force equal to twice its effective weight. Its steady speed upwards is
+- zero
+- $5$ cm/s
+- $10$ cm/s
+- $20$ cm/s
+= 3
+~ At a steady speed the viscous force, which goes as the speed, balances the other forces.
+> Falling: viscous force $= W$, the effective weight.
+> Going up: $2W = W+$ viscous force, so it is again $W$.
+> The speed is the same, $10$ cm/s.
+! Doubling the speed because the force is doubled.
+@ p1304251-6|Heat transfer
+$50$ g of water in a closed vessel cools from $30$ to $25$ degrees Celsius in $2$ minutes. $100$ g of another liquid in an identical vessel, in the same surroundings, takes the same time. The water equivalent of the vessel is $30$ g. The specific heat of the liquid in kcal/(kg K) is
+- $0.3$
+- $0.5$
+- $0.7$
+- $2.0$
+= 2
+~ Equal times for equal falls mean equal heat capacities.
+> $50+30 = 100s+30$.
+> $s = 0.5$.
+! Leaving out the vessel on one side only.
+@ p1304251-7|Thermodynamics
+A gas expands from a volume $V_1$ to $V_2$, from the same starting state. The work it does is greatest when the process is
+- isothermal
+- adiabatic
+- isobaric
+- the same in all of these
+= 3
+~ Work is the area under the $P$–$V$ curve.
+> At constant pressure the curve stays highest.
+> In the isothermal case the pressure falls, and in the adiabatic case it falls faster.
+! Choosing isothermal because all the heat turns into work.
+@ p1304251-8|Kinetic theory
+$10$ g of an ideal gas expands at a constant temperature to twice its volume and does $575$ J of work. The rms speed of its molecules is about
+- $398$ m/s
+- $499$ m/s
+- $520$ m/s
+- $532$ m/s
+= 2
+~ $W = nRT\ln2$ gives $nRT$, and $v_{rms} = \sqrt{\dfrac{3nRT}{m}}$, with $m$ the mass of the gas.
+> $nRT = \dfrac{575}{0.693} = 830$ J.
+> $v = \sqrt{\dfrac{3\times830}{0.010}} = 499$ m/s.
+! Using $\log2 = 0.301$ for $\ln2$.
+@ p1304251-9|Oscillations
+A uniform cylinder of mass $M$ and cross-section $A$ hangs from a light spring of constant $k$ and is half under the surface of a liquid. It is pushed down a little and let go. The period of its small oscillations is
+- equal to $2\pi\sqrt{\dfrac Mk}$
+- larger than $2\pi\sqrt{\dfrac Mk}$
+- smaller than $2\pi\sqrt{\dfrac Mk}$
+- twice $2\pi\sqrt{\dfrac Mk}$
+= 3
+~ The change in the upthrust adds to the force of the spring.
+> For a push $x$ the restoring force is $(k+A\rho g)x$.
+> $T = 2\pi\sqrt{\dfrac M{k+A\rho g}}$, which is smaller.
+! Thinking that the upthrust only moves the mean position. Here it changes with $x$.
+@ p1304251-10|Waves and sound
+In a transverse wave the height between a crest and a trough at one place is $1.0$ cm, and the next crest reaches the same place after $0.4$ s. The greatest speed of a particle is
+- $\dfrac{3\pi}2$ cm/s
+- $\dfrac{5\pi}2$ cm/s
+- $\dfrac\pi2$ cm/s
+- $2\pi$ cm/s
+= 2
+~ The greatest speed is $A\omega$.
+> $A = 0.5$ cm and $\omega = \dfrac{2\pi}{0.4} = 5\pi$ rad/s.
+> $A\omega = \dfrac{5\pi}2$ cm/s.
+! Taking $1.0$ cm as the amplitude.
+@ p1304251-11|Electrostatics
+A thin disc of radius $R$ has a uniform surface charge. Compared with the field just at its centre, the field on its axis at a distance $R$ is less by about
+- $9.7\%$
+- $14.6\%$
+- $29.3\%$
+- $70.7\%$
+= 4
+~ $E = \dfrac\sigma{2\varepsilon_0}\left(1-\dfrac x{\sqrt{x^2+R^2}}\right)$.
+> At the centre: $\dfrac\sigma{2\varepsilon_0}$. At $x = R$: $\dfrac\sigma{2\varepsilon_0}\left(1-\dfrac1{\sqrt2}\right)$.
+> The fall is the fraction $\dfrac1{\sqrt2} = 70.7\%$.
+! Giving what is left, $29.3\%$.
+@ p1304251-12|Gravitation
+The gravitational field in a region is $(5\hat i+12\hat j)$ N/kg, and the potential at the origin is zero. The ratio of the potentials at $(12\ \mathrm m, 0)$ and $(0, 5\ \mathrm m)$ is
+- $0$
+- $1$
+- $\dfrac{144}{25}$
+- $\dfrac{25}{144}$
+= 2
+~ For a uniform field $V = -\vec E\cdot\vec r$.
+> At $(12, 0)$: $-60$ J/kg. At $(0, 5)$: $-60$ J/kg.
+> The ratio is $1$.
+! Pairing each distance with the wrong part of the field.
+@ p1304251-13|Capacitors
+A parallel-plate capacitor filled with a dielectric of constant $K$ has capacitance $C_0$. One third of the material, by plate area and through the whole gap, is replaced by a dielectric of constant $2K$. The new capacitance divided by $C_0$ is
+- $\dfrac23$
+- $\dfrac43$
+- $1$
+- $\dfrac13$
+= 2
+~ The two parts are side by side, so they are in parallel.
+> Parts: $\dfrac23C_0$ and $\dfrac13\times2C_0 = \dfrac23C_0$.
+> Sum: $\dfrac43C_0$.
+! Treating the two parts as in series.
+@ p1304251-14|Magnetism and matter
+Take the Earth's magnetic dipole moment as $8\times10^{22}\ \mathrm{A\,m^2}$ and its radius as $6.4\times10^6$ m. The field at the magnetic equator is about
+- $0.3$ gauss
+- $0.6$ gauss
+- $1.2$ gauss
+- $3$ gauss
+= 1
+~ On the equatorial line $B = \dfrac{\mu_0}{4\pi}\dfrac M{r^3}$.
+> $\dfrac{10^{-7}\times8\times10^{22}}{(6.4\times10^6)^3} = 3.05\times10^{-5}$ T.
+> $1$ gauss is $10^{-4}$ T, so this is about $0.3$ gauss.
+! Using the formula for the axis, which gives $0.6$ gauss, the value at the poles.
+@ p1304251-15|Moving charges and magnetism
+A metal sample carries a current density $J$ along $x$ in a magnetic field $B$ along $z$. An electric field $E$ appears along $y$, proportional to both $J$ and $B$. The SI unit of the constant of proportionality is
+- $\dfrac{\mathrm{m^2}}{\mathrm{A\,s}}$
+- $\dfrac{\mathrm{m^3}}{\mathrm{A\,s}}$
+- $\dfrac{\mathrm{A\,s}}{\mathrm{m^3}}$
+- $\dfrac{\mathrm{m^2}}{\mathrm A}$
+= 2
+~ The constant is $\dfrac E{JB}$, and in this effect $E = vB$.
+> So it equals $\dfrac vJ = \dfrac v{nev} = \dfrac1{ne}$.
+> Its unit is $\dfrac{\mathrm{m^3}}{\mathrm C} = \dfrac{\mathrm{m^3}}{\mathrm{A\,s}}$.
+! Giving the unit of $ne$ and not of its inverse.
+@ p1304251-16|Alternating current
+Which statement about a series LCR circuit at resonance is wrong?
+- The current is in phase with the applied voltage
+- The inductive and capacitive reactances are equal
+- A smaller $R$ gives a larger voltage across the capacitor
+- The impedance is at its greatest
+= 4
+~ $Z = \sqrt{R^2+(X_L-X_C)^2}$.
+> At resonance $X_L = X_C$, so $Z = R$, its least value.
+> The current is then greatest, and with a smaller $R$ the voltage $IX_C$ grows.
+! Recalling a parallel circuit, whose impedance is greatest at resonance.
+@ p1304251-17|Wave optics
+Light with two wavelengths, $500$ nm and $600$ nm, is used in a double slit experiment. The smallest path difference at which a bright fringe of one falls on a dark fringe of the other is
+- $1000$ nm
+- $1500$ nm
+- $2000$ nm
+- $3000$ nm
+= 2
+~ Look for a path difference that is a whole number of one wavelength and an odd number of halves of the other.
+> $3\times500 = 1500$ nm and $2.5\times600 = 1500$ nm.
+> No smaller path difference satisfies this for either choice.
+! Giving $3000$ nm, where both have bright fringes.
+@ p1304251-18|Electromagnetic waves
+Statement I: Radio waves are diffracted more than microwaves by obstacles of the same size.
+Statement II: Radio waves have a higher frequency than microwaves.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ Diffraction grows with the wavelength.
+> Radio waves have longer wavelengths, so they bend more.
+> A longer wavelength means a lower frequency, so II is false.
+! Linking more bending with higher frequency.
+@ p1304251-19|Dual nature of matter
+An isolated copper ball of radius $1$ cm and work function $4.47$ eV is lit by ultraviolet light of wavelength $2500$ Å. The greatest charge it can take up is about
+- $5.5\times10^{-13}$ C
+- $7.5\times10^{-13}$ C
+- $4.5\times10^{-12}$ C
+- $2.5\times10^{-11}$ C
+= 1
+~ The ball loses electrons until its potential equals the stopping potential.
+> Photon energy: $\dfrac{1240}{250} = 4.96$ eV, so $V = 0.49$ V.
+> $Q = 4\pi\varepsilon_0RV = \dfrac{0.01\times0.49}{9\times10^9} = 5.4\times10^{-13}$ C.
+! Using the photon energy as the potential.
+@ p1304251-20|Atoms and nuclei
+A beam of $12.5$ eV electrons passes through hydrogen gas at room temperature. The gas then gives out
+- three Lyman lines
+- two Lyman lines and one Balmer line
+- one Lyman line and two Balmer lines
+- three Balmer lines
+= 2
+~ Find the highest level that $12.5$ eV can reach from the ground state.
+> To $n = 3$: $12.09$ eV. To $n = 4$: $12.75$ eV, which is too much.
+> From $n = 3$: $3\to1$ and $2\to1$ are Lyman lines, and $3\to2$ is a Balmer line.
+! Rounding $12.5$ up to $12.75$ and allowing $n = 4$.
+@ c1304251-1|Hydrocarbons
+$6$ litres of an alkene need $27$ litres of oxygen for complete combustion at the same temperature and pressure. The alkene is
+- ethene
+- propene
+- but-1-ene
+- pent-1-ene
+= 2
+~ Volumes of gases are in the ratio of moles.
+> $\mathrm{C_nH_{2n}+\dfrac{3n}2O_2\to nCO_2+nH_2O}$.
+> $\dfrac{3n}2 = \dfrac{27}6 = 4.5$ gives $n = 3$.
+! Forgetting the oxygen that goes into water.
+@ c1304251-2|Mole concept
+$10$ mL of $2$ M NaOH is added to $200$ mL of $0.5$ M NaOH. The final concentration is about
+- $0.57$ M
+- $1.14$ M
+- $5.7$ M
+- $11.4$ M
+= 1
+~ Add the moles and divide by the total volume.
+> $20+100 = 120$ mmol in $210$ mL.
+> $\dfrac{120}{210} = 0.57$ M.
+! Averaging the two concentrations.
+@ c1304251-3|Atomic structure
+The greatest numbers of electrons in an atom with (A) $n = 5$, $m_l = +1$ and (B) $n = 2$, $l = 1$, $m_l = -1$, $m_s = -\dfrac12$ are
+- $4$ and $1$
+- $8$ and $1$
+- $2$ and $4$
+- $25$ and $1$
+= 2
+~ Count the orbitals that fit, with two electrons in each unless the spin is fixed.
+> (A): $l = 1, 2, 3, 4$ each have one orbital with $m_l = +1$. Four orbitals hold $8$ electrons.
+> (B): all four quantum numbers are fixed, so $1$ electron.
+! Counting orbitals in place of electrons in (A).
+@ c1304251-4|p-block elements
+The tendency to form chains falls in the order C, Si, Ge. The C–C, Si–Si and Ge–Ge bond energies in kJ/mol are, in that order,
+- $260, 297, 348$
+- $297, 348, 260$
+- $348, 260, 297$
+- $348, 297, 260$
+= 4
+~ Strong bonds between like atoms make long chains possible.
+> The atoms grow from C to Ge, so the overlap and the bond energy fall.
+! Thinking that larger atoms form stronger bonds.
+@ c1304251-5|Redox reactions
+Which cannot act as an oxidising agent?
+- $\mathrm{S}$
+- $\mathrm{NO_3^-}$
+- $\mathrm{I^-}$
+- $\mathrm{Cr_2O_7^{2-}}$
+= 3
+~ An oxidising agent takes up electrons, so its element must be able to go to a lower state.
+> Iodine in $\mathrm{I^-}$ is at $-1$, its lowest state.
+> S can go to $-2$, N is at $+5$ and Cr is at $+6$.
+! Mixing up oxidising and reducing agents.
+@ c1304251-6|Chemical bonding
+In which set do all the species have the same shape?
+- $\mathrm{CO_2, NO_2, ClO_2, SiO_2}$
+- $\mathrm{PCl_3, AlCl_3, BCl_3, SbCl_3}$
+- $\mathrm{BF_3, NF_3, PF_3, AlF_3}$
+- $\mathrm{BF_4^-, CCl_4, NH_4^+, PCl_4^+}$
+= 4
+~ Count bond pairs and lone pairs on the central atom.
+> In $\mathrm{BF_4^-}$, $\mathrm{CCl_4}$, $\mathrm{NH_4^+}$ and $\mathrm{PCl_4^+}$ it has four bond pairs and no lone pair: tetrahedral.
+> The other sets mix planar with pyramidal, or linear with bent.
+! Comparing only the formulas.
+@ c1304251-7|Chemical bonding
+The O–O bond lengths in $\mathrm{O_2^+}$, $\mathrm{O_2}$, $\mathrm{O_2^-}$ and $\mathrm{O_2^{2-}}$, in Å, are in that order
+- $1.49, 1.30, 1.21, 1.12$
+- $1.21, 1.12, 1.49, 1.30$
+- $1.12, 1.21, 1.30, 1.49$
+- $1.30, 1.49, 1.12, 1.21$
+= 3
+~ The higher the bond order, the shorter the bond.
+> Bond orders: $2.5, 2, 1.5, 1$.
+> So the lengths grow in the same order.
+! Adding the extra electrons to bonding orbitals. They go into $\pi^*$.
+@ c1304251-8|Coordination compounds
+In which ion is the metal $dsp^2$ hybridised?
+- $[\mathrm{PdCl_4}]^{2-}$
+- $[\mathrm{FeCl_4}]^{2-}$
+- $[\mathrm{CoCl_4}]^{2-}$
+- $[\mathrm{NiCl_4}]^{2-}$
+= 1
+~ $dsp^2$ goes with a square planar shape.
+> $\mathrm{Pd^{2+}}$ is $4d^8$, and the splitting for a $4d$ metal is large even with $\mathrm{Cl^-}$, so the electrons pair up.
+> The $3d$ ions with $\mathrm{Cl^-}$ are tetrahedral, $sp^3$.
+! Treating $\mathrm{Ni^{2+}}$ and $\mathrm{Pd^{2+}}$ alike because both are $d^8$.
+@ c1304251-9|Equilibrium
+For $\mathrm{CO(g)+\dfrac12O_2(g)\rightleftharpoons CO_2(g)}$ the ratio $\dfrac{K_p}{K_c}$ is
+- $RT$
+- $1$
+- $\sqrt{RT}$
+- $\dfrac1{\sqrt{RT}}$
+= 4
+~ $\dfrac{K_p}{K_c} = (RT)^{\Delta n_g}$.
+> $\Delta n_g = 1-\dfrac32 = -\dfrac12$.
+! Taking $\Delta n_g$ as $+\dfrac12$.
+@ c1304251-10|Equilibrium
+$5$ g of acetic acid and $7.5$ g of sodium acetate are dissolved and made up to $500$ mL. With $pK_a = 4.76$, the pH is
+- less than $4.70$
+- equal to $4.70$
+- equal to $4.76$
+- between $4.76$ and $5.0$
+= 4
+~ Use the Henderson equation. The volume cancels.
+> Acid: $\dfrac5{60} = 0.0833$ mol. Salt: $\dfrac{7.5}{82} = 0.0915$ mol.
+> $\mathrm{pH} = 4.76+\log1.10 = 4.80$.
+! Using the ratio of masses in place of moles.
+@ c1304251-11|Equilibrium
+The proton affinities follow the order
+- $\mathrm{NH_2^- < HS^- < I^- < F^-}$
+- $\mathrm{I^- < F^- < HS^- < NH_2^-}$
+- $\mathrm{HS^- < NH_2^- < F^- < I^-}$
+- $\mathrm{F^- < I^- < NH_2^- < HS^-}$
+= 2
+~ The weaker the conjugate acid, the stronger the base holds a proton.
+> Acid strength: $\mathrm{HI > HF > H_2S > NH_3}$.
+> So the bases are in the reverse order.
+! Judging by electronegativity only.
+@ c1304251-12|Solid state
+Copper crystallises in an fcc lattice with a unit cell edge of $361$ pm. The radius of a copper atom is about
+- $108$ pm
+- $128$ pm
+- $157$ pm
+- $181$ pm
+= 2
+~ In fcc the atoms touch along the diagonal of a face: $4r = \sqrt2a$.
+> $r = \dfrac{361}{2\sqrt2} = 127.6$ pm.
+! Using $2r = a$, which is for a simple cubic cell.
+@ c1304251-13|Electrochemistry
+For $\dfrac23\mathrm{Al_2O_3\to\dfrac43Al+O_2}$, $\Delta G = +940$ kJ at $500$ degrees Celsius. With $F = 96500$ C/mol, the least potential difference needed to reduce $\mathrm{Al_2O_3}$ by electrolysis is about
+- $2.5$ V
+- $3.0$ V
+- $4.5$ V
+- $5.0$ V
+= 1
+~ $\Delta G = nFE$ in size, where $n$ is the number of electrons in the equation.
+> $\dfrac43$ mol of Al needs $\dfrac43\times3 = 4$ mol of electrons.
+> $E = \dfrac{940000}{4\times96500} = 2.44$ V, so about $2.5$ V is needed.
+! Using $n = 3$ or $n = 6$.
+@ c1304251-14|Electrochemistry
+A solution of $\mathrm{CuSO_4}$ is electrolysed for $10$ minutes with a current of $1.5$ A. (Cu $= 63$, $F = 96500$ C/mol.) The mass of copper deposited is about
+- $0.2398$ g
+- $0.2938$ g
+- $0.3892$ g
+- $0.3928$ g
+= 2
+~ $m = \dfrac{ItM}{nF}$ with $n = 2$.
+> $It = 1.5\times600 = 900$ C.
+> $\dfrac{900\times63}{2\times96500} = 0.2938$ g.
+! Leaving the time in minutes or using $n = 1$.
+@ c1304251-15|Coordination compounds
+For which complex is $\Delta_o$ the largest?
+- $[\mathrm{Co(H_2O)_6}]^{2+}$
+- $[\mathrm{Co(C_2O_4)_3}]^{3-}$
+- $[\mathrm{Co(NH_3)_6}]^{3+}$
+- $[\mathrm{Co(CN)_6}]^{3-}$
+= 4
+~ The splitting depends on the charge of the metal ion and the strength of the ligand.
+> $\mathrm{CN^-}$ is the strongest of these ligands.
+> The cobalt is also $+3$ there, which makes the splitting larger than for $\mathrm{Co^{2+}}$.
+! Choosing $\mathrm{NH_3}$, which is weaker than $\mathrm{CN^-}$.
+@ c1304251-16|Haloalkanes and haloarenes
+In water, the halide ions as attacking nucleophiles, and as leaving groups in $S_N2$ reactions, follow the orders
+- $\mathrm{I^- > Br^- > Cl^-}$ and $\mathrm{I^- > Br^- > Cl^-}$
+- $\mathrm{I^- > Br^- > Cl^-}$ and $\mathrm{Cl^- > Br^- > I^-}$
+- $\mathrm{Cl^- > Br^- > I^-}$ and $\mathrm{I^- > Br^- > Cl^-}$
+- $\mathrm{Cl^- > Br^- > I^-}$ and $\mathrm{Cl^- > Br^- > I^-}$
+= 1
+~ Iodide is large, easily polarised and a very weak base.
+> Water surrounds small ions tightly and slows them, so $\mathrm{I^-}$ attacks best.
+> The weakest base leaves best, and the C–I bond is the weakest.
+! Thinking that a good nucleophile must be a poor leaving group.
+@ c1304251-17|Aldehydes and ketones
+Which aldehyde does not give Cannizzaro's reaction?
+- $\mathrm{HCHO}$
+- $\mathrm{C_6H_5CHO}$
+- $\mathrm{(CH_3)_3C-CHO}$
+- $\mathrm{CH_3CHO}$
+= 4
+~ The reaction needs an aldehyde with no $\alpha$-hydrogen.
+> $\mathrm{CH_3CHO}$ has three $\alpha$-hydrogens and gives the aldol reaction in alkali.
+! Choosing $\mathrm{(CH_3)_3C-CHO}$ because it has many hydrogens. None of them is on the $\alpha$ carbon.
+@ c1304251-18|Alcohols, phenols and ethers
+Phenol treated with $\mathrm{CHCl_3}$ and NaOH gives salicylaldehyde. This is the
+- Claisen reaction
+- Cannizzaro reaction
+- Hell–Volhard–Zelinsky reaction
+- Reimer–Tiemann reaction
+= 4
+~ $\mathrm{CHCl_3}$ and base give dichlorocarbene, which attacks the ring next to the O.
+> The $\mathrm{CHCl_2}$ group that forms is hydrolysed to CHO.
+> With $\mathrm{CCl_4}$ in place of $\mathrm{CHCl_3}$ the product is salicylic acid.
+! Mixing it up with the Kolbe reaction, which uses $\mathrm{CO_2}$.
+@ c1304251-19|Amines
+The reactive intermediate in the carbylamine reaction of a primary amine is a
+- carbanion
+- carbocation
+- free radical
+- carbene
+= 4
+~ $\mathrm{CHCl_3}$ loses HCl in strong alkali.
+> This gives dichlorocarbene, $\mathrm{:CCl_2}$.
+> The amine attacks it, and loss of two HCl gives the isocyanide.
+! Stopping at $\mathrm{CCl_3^-}$, which only leads to the carbene.
+@ c1304251-20|Biomolecules
+Which statement is wrong?
+- Amylopectin is a branched polymer of $\alpha$-glucose
+- Cellulose is a linear polymer of $\beta$-glucose
+- Glycogen is the food reserve of plants
+- All proteins are polymers of $\alpha$-amino acids
+= 3
+~ Plants store starch and animals store glycogen.
+> Glycogen is found in the liver and muscles, and is also called animal starch.
+! Mixing up glycogen with starch.
+@ c1304251-21|Polymers
+Bakelite is made from phenol and
+- acetaldehyde
+- formaldehyde
+- an acetal
+- chlorobenzene
+= 2
+~ $\mathrm{CH_2}$ groups join the phenol rings at the ortho and para places.
+> Each $\mathrm{CH_2}$ comes from HCHO, and water is lost.
+! Choosing acetaldehyde, which would give CH($\mathrm{CH_3}$) links.
+@ c1304251-22|Biomolecules
+Rickets is caused by a lack of vitamin
+- A
+- B
+- C
+- D
+= 4
+~ This vitamin is needed for the body to take up calcium and phosphate.
+> Without it the bones of children stay soft and bend.
+! Choosing vitamin C, whose lack causes scurvy.
+@ m1304251-1|Quadratic equations
+$p$ and $q$ are non-zero reals with $\alpha^3+\beta^3 = -p$ and $\alpha\beta = q$. The equation with roots $\dfrac{\alpha^2}\beta$ and $\dfrac{\beta^2}\alpha$ is
+- $px^2-qx+p^2 = 0$
+- $qx^2+px+q^2 = 0$
+- $px^2+qx+p^2 = 0$
+- $qx^2-px+q^2 = 0$
+= 2
+~ Find the sum and the product of the new roots.
+> Sum: $\dfrac{\alpha^3+\beta^3}{\alpha\beta} = -\dfrac pq$. Product: $\alpha\beta = q$.
+> $x^2+\dfrac pqx+q = 0$, or $qx^2+px+q^2 = 0$.
+! Losing the minus sign in the sum.
+@ m1304251-2|Permutations and combinations
+Five-digit numbers are formed from $2, 3, 5, 7, 9$ without repetition. $p$ of them are greater than $20000$, and $q$ lie between $30000$ and $90000$. Then $p : q$ is
+- $6 : 5$
+- $3 : 2$
+- $4 : 3$
+- $5 : 3$
+= 4
+~ Look at the first digit.
+> Every number is greater than $20000$: $p = 5! = 120$.
+> Between $30000$ and $90000$ the first digit is $3, 5$ or $7$: $q = 3\times4! = 72$.
+> $120 : 72 = 5 : 3$.
+! Counting numbers that start with $9$ in $q$.
+@ m1304251-3|Sequences and series
+In a sequence of four numbers the first three are in G.P. and the last three are in A.P. with common difference $6$. The first and the last are equal. The last number is
+- $2$
+- $4$
+- $8$
+- $16$
+= 3
+~ Call the last number $a$ and work backwards.
+> The numbers are $a, a-12, a-6, a$.
+> $(a-12)^2 = a(a-6)$ gives $18a = 144$, so $a = 8$.
+> The numbers are $8, -4, 2, 8$.
+! Taking the common difference as $-6$.
+@ m1304251-4|Coordinate geometry
+The image of $P(2, 3)$ in a line $L$ is $Q(4, 5)$. The image of $R(0, 0)$ in the same line is
+- $(2, 2)$
+- $(3, 4)$
+- $(4, 5)$
+- $(7, 7)$
+= 4
+~ $L$ is the perpendicular bisector of $PQ$.
+> The midpoint is $(3, 4)$ and $PQ$ has slope $1$, so $L$ is $x+y = 7$.
+> The foot of the perpendicular from the origin is $\left(\dfrac72, \dfrac72\right)$, and the image is twice as far.
+! Giving the foot of the perpendicular.
+@ m1304251-5|Inverse trigonometric functions
+For $x\in(0, 1)$, $\sin^{-1}x > \cos^{-1}x$ holds on
+- $\left(\dfrac12, \dfrac1{\sqrt2}\right)$
+- $\left(0, \dfrac{\sqrt3}2\right)$
+- $(0, 1)$
+- $\left(\dfrac1{\sqrt2}, 1\right)$
+= 4
+~ Use $\cos^{-1}x = \dfrac\pi2-\sin^{-1}x$.
+> $2\sin^{-1}x > \dfrac\pi2$ gives $\sin^{-1}x > \dfrac\pi4$.
+> So $x > \dfrac1{\sqrt2}$.
+! Comparing $\sin$ and $\cos$ of $x$ and not their inverses.
+@ m1304251-6|Conic sections
+At which point of $4x^2+9y^2 = 36$ is the normal parallel to $4x-2y-5 = 0$?
+- $\left(\dfrac95, \dfrac85\right)$
+- $\left(\dfrac85, -\dfrac95\right)$
+- $\left(-\dfrac95, \dfrac85\right)$
+- $\left(\dfrac85, \dfrac95\right)$
+= 1
+~ The slope of the normal is $\dfrac{9y}{4x}$, and the line has slope $2$.
+> $9y = 8x$. Put this in the ellipse: $4x^2+\dfrac{64x^2}9 = 36$, so $x = \pm\dfrac95$.
+> $x = \dfrac95$ goes with $y = \dfrac85$.
+! Using the slope of the tangent, $-\dfrac{4x}{9y}$.
+@ m1304251-7|Matrices and determinants
+The system $x+ay = 0$, $y+az = 0$, $z+ax = 0$ has only one solution for real $a$ in
+- $\mathbf R-\{1\}$
+- $\mathbf R-\{-1\}$
+- $\{1, -1\}$
+- $\{1, 0, -1\}$
+= 2
+~ The determinant of the coefficients must not be zero.
+> It is $1+a^3$.
+> $1+a^3 = 0$ only for $a = -1$ among the reals.
+! Writing the determinant as $1-a^3$.
+@ m1304251-8|Logic
+$p\to(\sim p\vee q)$ is false. The truth values of $p$ and $q$ are
+- F and F
+- F and T
+- T and T
+- T and F
+= 4
+~ An implication is false only when a true statement leads to a false one.
+> $p$ is true and $\sim p\vee q$ is false.
+> With $\sim p$ false, $q$ must be false.
+! Checking only the first part.
+@ m1304251-9|Statistics
+In a set of observations half are equal to $a$ and the other half to $-a$. Their standard deviation is $2$. Then $|a|$ is
+- $2$
+- $\sqrt2$
+- $2\sqrt2$
+- $4$
+= 1
+~ The mean is zero, so the variance is the mean of the squares.
+> Every square is $a^2$, so $\sigma = |a|$.
+> $|a| = 2$.
+! Dividing by $\sqrt2$ because there are two groups.
+@ m1304251-10|Conic sections
+A common tangent to $x^2 = 6y$ and $2x^2-4y^2 = 9$ is
+- $x+y = 1$
+- $x-y = 1$
+- $x+y = \dfrac92$
+- $x-y = \dfrac32$
+= 4
+~ Try $y = mx+c$ with the condition for each curve.
+> Parabola: $c = -\dfrac32m^2$. Hyperbola: $c^2 = \dfrac92m^2-\dfrac94$.
+> $\dfrac94m^4 = \dfrac92m^2-\dfrac94$ gives $(m^2-1)^2 = 0$, so $m = \pm1$ and $c = -\dfrac32$.
+> $m = 1$ gives $x-y = \dfrac32$.
+! Using the condition $c = \dfrac am$, which is for $y^2 = 4ax$.
+@ m1304251-11|Matrices and determinants
+$S$ is the set of $2\times2$ matrices with entries from $\{0, 1, 2\}$ and $a_{11} = a_{22}$. The number of non-singular matrices in $S$ is
+- $10$
+- $20$
+- $24$
+- $27$
+= 2
+~ Count all of them and take away those with $a_{11}^2 = a_{12}a_{21}$.
+> All: $3^3 = 27$.
+> Singular: for $0$, $a_{12}a_{21} = 0$ in $5$ ways; for $1$, in $1$ way; for $2$, in $1$ way.
+> $27-7 = 20$.
+! Counting $a_{12}a_{21} = 0$ in only $4$ ways.
+@ m1304251-12|Application of derivatives
+A spherical balloon is filled at $35\ \mathrm{cm^3}$ per minute. When its diameter is $14$ cm, its surface area grows, in $\mathrm{cm^2}$ per minute, at the rate
+- $5$
+- $10$
+- $20$
+- $100$
+= 2
+~ $\dfrac{dS}{dt} = \dfrac2r\dfrac{dV}{dt}$.
+> $\dfrac{dV}{dt} = 4\pi r^2\dot r$ and $\dfrac{dS}{dt} = 8\pi r\dot r$.
+> With $r = 7$: $\dfrac27\times35 = 10$.
+! Using the diameter as $r$.
+@ m1304251-13|Application of derivatives
+$f(1) = -2$ and $f'(x)\ge4.2$ for $1\le x\le6$. The possible values of $f(6)$ lie in
+- $(-\infty, 12)$
+- $[12, 15)$
+- $[15, 19)$
+- $[19, \infty)$
+= 4
+~ Use the mean value theorem on $[1, 6]$.
+> $\dfrac{f(6)-f(1)}5\ge4.2$.
+> $f(6)\ge-2+21 = 19$.
+! Adding $2$ in place of taking it away.
+@ m1304251-14|Application of derivatives
+For $0 < x < 2$ a tangent to $y = \cos(x+y)$ is $x+2y = k$. Then $k$ is
+- $1$
+- $2$
+- $\dfrac\pi4$
+- $\dfrac\pi2$
+= 4
+~ The tangent has slope $-\dfrac12$.
+> $y' = -\sin(x+y)(1+y')$ with $y' = -\dfrac12$ gives $\sin(x+y) = 1$.
+> Then $y = \cos(x+y) = 0$ and $x = \dfrac\pi2$.
+> $k = \dfrac\pi2$.
+! Forgetting the factor $1+y'$.
+@ m1304251-15|Indefinite integration
+$\displaystyle\int\frac{\cos8x+1}{\cot2x-\tan2x}\,dx = A\cos8x+k$. Then $A$ is
+- $-\dfrac1{16}$
+- $\dfrac1{16}$
+- $\dfrac18$
+- $-\dfrac18$
+= 1
+~ $\cot2x-\tan2x = 2\cot4x$ and $\cos8x+1 = 2\cos^24x$.
+> The integrand is $\sin4x\cos4x = \dfrac12\sin8x$.
+> Its integral is $-\dfrac1{16}\cos8x+k$.
+! Losing the minus sign of $\displaystyle\int\sin$.
+@ m1304251-16|Definite integration
+For $0\le x\le\dfrac\pi2$, $\displaystyle\int_0^{\sin^2x}\sin^{-1}\sqrt t\,dt+\int_0^{\cos^2x}\cos^{-1}\sqrt t\,dt$ equals
+- $0$
+- $\dfrac\pi4$
+- $\dfrac\pi2$
+- $-\dfrac\pi4$
+= 2
+~ Show that it is constant, then use an easy value of $x$.
+> The derivative is $x\sin2x-x\sin2x = 0$.
+> At $x = \dfrac\pi4$: $\displaystyle\int_0^{1/2}(\sin^{-1}\sqrt t+\cos^{-1}\sqrt t)\,dt = \frac12\cdot\frac\pi2$.
+! Forgetting that the second limit, $\cos^2x$, has a negative derivative.
+@ m1304251-17|Definite integration
+$f:[-2, 3]\to[0, \infty)$ is continuous with $f(1-x) = f(x)$. $R_1$ is the area bounded by $y = f(x)$, $x = -2$, $x = 3$ and the $x$-axis, and $R_2 = \displaystyle\int_{-2}^3xf(x)\,dx$. Then
+- $3R_1 = 2R_2$
+- $2R_1 = 3R_2$
+- $R_1 = R_2$
+- $R_1 = 2R_2$
+= 4
+~ Replace $x$ by $1-x$, which keeps the interval $[-2, 3]$.
+> $R_2 = \displaystyle\int_{-2}^3(1-x)f(x)\,dx = R_1-R_2$.
+> $R_1 = 2R_2$.
+! Giving $R_2 = 2R_1$.
+@ m1304251-18|Differential equations
+The curve through the origin that satisfies $(1+x^2)\dfrac{dy}{dx}+2xy = 4x^2$ is
+- $3(1+x^2)y = x^3$
+- $3(1+x^2)y = 2x^3$
+- $(1+x^2)y = 3x^3$
+- $3(1+x^2)y = 4x^3$
+= 4
+~ The left side is the derivative of a product.
+> $\dfrac d{dx}\left[(1+x^2)y\right] = 4x^2$.
+> $(1+x^2)y = \dfrac43x^3+C$, and the origin gives $C = 0$.
+! Forgetting the factor $4$.
+@ m1304251-19|Vectors
+$\vec a = 2\hat i+\hat j-2\hat k$ and $\vec b = \hat i+\hat j$. A vector $\vec c$ satisfies $\vec a\cdot\vec c = |\vec c|$ and $|\vec c-\vec a| = 2\sqrt2$, and makes $30^\circ$ with $\vec a\times\vec b$. Then $|(\vec a\times\vec b)\times\vec c|$ is
+- $\dfrac12$
+- $\dfrac23$
+- $\dfrac32$
+- $\dfrac{3\sqrt3}2$
+= 3
+~ Find $|\vec c|$ and $|\vec a\times\vec b|$, then use the sine of the angle.
+> $|\vec c|^2-2|\vec c|+9 = 8$ gives $|\vec c| = 1$.
+> $\vec a\times\vec b = 2\hat i-2\hat j+\hat k$, of magnitude $3$.
+> $3\times1\times\sin30^\circ = \dfrac32$.
+! Using $\cos30^\circ$, which gives $\dfrac{3\sqrt3}2$.
+@ m1304251-20|Coordinate geometry
+In triangle $ABC$, $A = (-3, 2)$ and $B = (-2, 1)$, and the centroid lies on $3x+4y+2 = 0$. Then $C$ lies on
+- $4x+3y+5 = 0$
+- $3x+4y+3 = 0$
+- $4x+3y+3 = 0$
+- $3x+4y+5 = 0$
+= 2
+~ Write the centroid in terms of $C = (x, y)$.
+> Centroid: $\left(\dfrac{x-5}3, \dfrac{y+3}3\right)$.
+> $3(x-5)+4(y+3)+6 = 0$ gives $3x+4y+3 = 0$.
+! Forgetting to multiply the constant $2$ by $3$.
+@ m1304251-21|Three-dimensional geometry
+A triangle has corners $A(2, 3, 5)$, $B(-1, 3, 2)$ and $C(\lambda, 5, \mu)$. The median through $A$ makes equal angles with the axes. Then $(\lambda, \mu)$ is
+- $(10, 7)$
+- $(7, 5)$
+- $(5, 7)$
+- $(7, 10)$
+= 4
+~ The direction ratios of the median must be equal.
+> The midpoint of $BC$ is $\left(\dfrac{\lambda-1}2, 4, \dfrac{\mu+2}2\right)$.
+> Direction: $\left(\dfrac{\lambda-5}2, 1, \dfrac{\mu-8}2\right)$.
+> Each must be $1$: $\lambda = 7$ and $\mu = 10$.
+! Using the direction of $BC$ and not of the median.
+@ m1304251-22|Three-dimensional geometry
+The plane through the line of intersection of $x+2y = 3$ and $y-2z+1 = 0$ that is perpendicular to the first plane is
+- $2x-y-10z = 9$
+- $2x-y+7z = 11$
+- $2x-y+10z = 11$
+- $2x-y-9z = 10$
+= 3
+~ Take $x+2y-3+\lambda(y-2z+1) = 0$.
+> Its normal is $(1, 2+\lambda, -2\lambda)$. With $(1, 2, 0)$: $1+4+2\lambda = 0$, $\lambda = -\dfrac52$.
+> $x-\dfrac y2+5z-\dfrac{11}2 = 0$, or $2x-y+10z = 11$.
+! A sign slip in the constant.
+@ m1304251-23|Probability
+$A$ and $B$ are mutually exclusive, with $P(A) = \dfrac{3x+1}3$ and $P(B) = \dfrac{1-x}4$. The possible values of $x$ form the set
+- $[0, 1]$
+- $\left[\dfrac13, \dfrac23\right]$
+- $\left[-\dfrac13, \dfrac59\right]$
+- $\left[-\dfrac79, \dfrac49\right]$
+= 3
+~ Each probability is at least $0$, and together they are at most $1$.
+> $3x+1\ge0$ gives $x\ge-\dfrac13$, and $1-x\ge0$ gives $x\le1$.
+> $\dfrac{3x+1}3+\dfrac{1-x}4\le1$ gives $9x\le5$.
+! Leaving out the condition on the sum.
