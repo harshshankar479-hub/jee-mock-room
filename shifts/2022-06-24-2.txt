@@ -1,0 +1,810 @@
+# JEE Main 2022 · 24 Jun, Shift 2
+@ p2206242-1|Units and dimensions
+Which two quantities have the same dimensions?
+- Velocity gradient and decay constant
+- Wien's constant and Stefan's constant
+- Angular frequency and angular momentum
+- Wave number and Avogadro number
+= 1
+~ Write the dimensions of each pair.
+> Velocity gradient: $\dfrac{LT^{-1}}{L} = T^{-1}$. Decay constant: $T^{-1}$.
+> The other pairs differ; for example, wave number is $L^{-1}$ and Avogadro number is $\mathrm{mol^{-1}}$.
+! Matching quantities by similar names.
+@ p2206242-2|Gravitation
+The Earth is at a distance $R$ from the Sun and takes $T$ for one revolution. If the distance became $3R$, one year would last
+- $\sqrt3\,T$
+- $3T$
+- $9T$
+- $3\sqrt3\,T$
+= 4
+~ Kepler's third law: $T\propto R^{3/2}$.
+> $T' = 3^{3/2}T = 3\sqrt3\,T$.
+! Using $T\propto R^{2/3}$ or $T\propto R$.
+@ p2206242-3|Circular motion
+A stone tied to a string moves in a vertical circle at constant speed. The tension in the string is
+- the same everywhere
+- least at the highest point
+- least at the lowest point
+- least when the string is horizontal
+= 2
+~ The net force towards the centre stays $mv^2/r$, while the part of the weight along the string changes.
+> Top: $T = \dfrac{mv^2}r-mg$. Bottom: $T = \dfrac{mv^2}r+mg$. Side: $T = \dfrac{mv^2}r$.
+> The least value is at the top.
+! Thinking that constant speed means constant tension.
+@ p2206242-4|Electrostatics
+Two particles, each of mass $10$ g and charge $2.0\times10^{-7}$ C, lie on a table a distance $L$ apart and are just about to slide. The coefficient of friction is $0.25$ and $g = 10\ \mathrm{m/s^2}$. $L$ is
+- $12$ cm
+- $10$ cm
+- $8$ cm
+- $5$ cm
+= 1
+~ At the limit, the electric repulsion equals the greatest friction $\mu mg$.
+> $\dfrac{9\times10^9\times4\times10^{-14}}{L^2} = 0.25\times0.01\times10 = 0.025$.
+> $L^2 = 0.0144$, so $L = 0.12$ m.
+! Doubling the force because there are two charges.
+@ p2206242-5|Oscillations
+Massless springs of constants $2k$ and $9k$ carry masses of $50$ g and $100$ g. Both oscillate with the same maximum speed. The ratio of their amplitudes is
+- $1:2$
+- $3:2$
+- $3:1$
+- $2:3$
+= 2
+~ The greatest speed is $A\omega$ with $\omega = \sqrt{k/m}$.
+> $\dfrac{A_1}{A_2} = \dfrac{\omega_2}{\omega_1} = \sqrt{\dfrac{9k/100}{2k/50}} = \sqrt{\dfrac94} = \dfrac32$.
+! Inverting the ratio of angular frequencies.
+@ p2206242-6|Current electricity
+Resistors $A = 2\ \Omega$, $B = 4\ \Omega$ and $C = 6\ \Omega$ are to give $\dfrac{22}3\ \Omega$. The right arrangement is
+- $A$ and $C$ in parallel, in series with $B$
+- $A$ and $B$ in parallel, in series with $C$
+- $A$ and $C$ in series, in parallel with $B$
+- $B$ and $C$ in series, in parallel with $A$
+= 2
+~ The value is larger than $6$, so a resistor of $6\ \Omega$ in series is likely.
+> $A\parallel B = \dfrac{2\times4}6 = \dfrac43$.
+> $\dfrac43+6 = \dfrac{22}3$.
+! Stopping at $A\parallel C+B = 5.5\ \Omega$, which is close but not equal.
+@ p2206242-7|Magnetism and matter
+Soft iron is used for the core of an electromagnet because it has
+- low coercivity and high retentivity
+- low coercivity and low permeability
+- high permeability and low retentivity
+- high permeability and high retentivity
+= 3
+~ The core must magnetise strongly and lose it when the current stops.
+> High permeability gives a strong field, and low retentivity lets the magnetism go.
+! Choosing high retentivity, which suits permanent magnets.
+@ p2206242-8|Moving charges and magnetism
+A proton, a deuteron and an $\alpha$-particle of equal kinetic energy enter a uniform field at right angles to it. The radii of their paths are in the ratio
+- $1:\sqrt2:\sqrt2$
+- $1:1:\sqrt2$
+- $\sqrt2:1:1$
+- $1:\sqrt2:1$
+= 4
+~ $r = \dfrac{\sqrt{2mK}}{qB}\propto\dfrac{\sqrt m}q$.
+> $\dfrac{\sqrt1}1:\dfrac{\sqrt2}1:\dfrac{\sqrt4}2 = 1:\sqrt2:1$.
+! Forgetting that the $\alpha$-particle has charge $2e$.
+@ p2206242-9|Alternating current
+Statement I: The reactance of an AC circuit can be zero even when it has a capacitor and an inductor.
+Statement II: The average power drawn from an AC source can never be zero.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ The net reactance is $X_L-X_C$, and the average power is $VI\cos\phi$.
+> At resonance $X_L = X_C$, so the reactance is zero.
+> In a purely inductive or capacitive circuit $\cos\phi = 0$, so the average power is zero. Statement II is false.
+! Mixing up reactance with impedance.
+@ p2206242-10|Work, energy and power
+The potential energy of two atoms is $U = \dfrac A{r^{10}}-\dfrac B{r^5}$ with $A,B>0$. The equilibrium distance is
+- $\left(\dfrac AB\right)^{1/5}$
+- $\left(\dfrac BA\right)^{1/5}$
+- $\left(\dfrac{2A}B\right)^{1/5}$
+- $\left(\dfrac{2B}A\right)^{1/5}$
+= 3
+~ At equilibrium $\dfrac{dU}{dr} = 0$.
+> $-\dfrac{10A}{r^{11}}+\dfrac{5B}{r^6} = 0$.
+> $r^5 = \dfrac{2A}B$.
+! Setting $U = 0$, which gives $(A/B)^{1/5}$.
+@ p2206242-11|Motion in a straight line
+A $5$ kg body is thrown straight up and meets a constant air resistance of $10$ N throughout. With $g = 10\ \mathrm{m/s^2}$, the ratio of the time of rise to the time of fall is
+- $1:1$
+- $\sqrt2:\sqrt3$
+- $\sqrt3:\sqrt2$
+- $2:3$
+= 2
+~ The height is the same both ways, so $t\propto\dfrac1{\sqrt a}$.
+> Going up $a = 10+2 = 12$; coming down $a = 10-2 = 8\ \mathrm{m/s^2}$.
+> $\dfrac{t_1}{t_2} = \sqrt{\dfrac8{12}} = \sqrt{\dfrac23}$.
+! Taking the time as inversely proportional to $a$.
+@ p2206242-12|Rotational motion
+A flywheel starts from rest with constant angular acceleration and turns through $5$ rad in the first second. In the next second it turns through
+- $7.5$ rad
+- $15$ rad
+- $20$ rad
+- $30$ rad
+= 2
+~ The angle from rest grows as $t^2$.
+> In $2$ s it turns $4\times5 = 20$ rad.
+> In the second second: $20-5 = 15$ rad.
+! Giving the total angle, $20$ rad.
+@ p2206242-13|Thermal properties
+A $1.5$ kg hammer moving at $60$ m/s strikes a $100$ g iron nail. One fourth of its energy heats the nail, whose specific heat is $0.42\ \mathrm{J\,g^{-1}\,{}^\circ C^{-1}}$. The rise in temperature is
+- $675\ ^\circ$C
+- $1600\ ^\circ$C
+- $16.07\ ^\circ$C
+- $6.75\ ^\circ$C
+= 3
+~ A quarter of the kinetic energy becomes heat $ms\Delta T$.
+> Kinetic energy $= \dfrac12\times1.5\times3600 = 2700$ J, and a quarter is $675$ J.
+> $\Delta T = \dfrac{675}{100\times0.42} = 16.07\ ^\circ$C.
+! Giving the heat in place of the temperature.
+@ p2206242-14|Capacitors
+When the charge on a capacitor is raised by $2$ C, its stored energy goes up by $44\%$. The first charge was
+- $10$ C
+- $20$ C
+- $30$ C
+- $40$ C
+= 1
+~ The energy is proportional to $Q^2$.
+> $\left(\dfrac{Q+2}Q\right)^2 = 1.44$, so $\dfrac{Q+2}Q = 1.2$.
+> $Q = 10$ C.
+! Setting $(Q+2)/Q = 1.44$.
+@ p2206242-15|Electrostatics
+A very long cylinder of radius $R$ has uniform charge density $\rho$. A particle of charge $q$, attracted to it, moves round it in a circle outside the cylinder. Its kinetic energy has the size
+- $\dfrac{\rho qR^2}{4\varepsilon_0}$
+- $\dfrac{\rho qR^2}{2\varepsilon_0}$
+- $\dfrac{q\rho}{4\varepsilon_0R^2}$
+- $\dfrac{4\varepsilon_0R^2}{q\rho}$
+= 1
+~ Gauss's law gives the field outside, and it supplies the centripetal force.
+> $E\cdot2\pi r\ell = \dfrac{\rho\pi R^2\ell}{\varepsilon_0}$, so $E = \dfrac{\rho R^2}{2\varepsilon_0r}$.
+> $\dfrac{mv^2}r = qE$ gives $\dfrac12mv^2 = \dfrac{\rho qR^2}{4\varepsilon_0}$.
+! Giving $mv^2$ and not half of it.
+@ p2206242-16|Electromagnetic waves
+A $200$ W bulb acts as a point source with an efficiency of $3.5\%$. The peak magnetic field of its light at $4$ m is about
+- $1.19\times10^{-8}$ T
+- $1.71\times10^{-8}$ T
+- $0.84\times10^{-8}$ T
+- $3.36\times10^{-8}$ T
+= 2
+~ The intensity is $I = \dfrac P{4\pi r^2} = \dfrac{B_0^2c}{2\mu_0}$.
+> $P = 7$ W, so $I = \dfrac7{4\pi\times16} = 0.0348\ \mathrm{W/m^2}$.
+> $B_0 = \sqrt{\dfrac{2\mu_0I}c} = 1.71\times10^{-8}$ T.
+! Giving the rms value, which is $\sqrt2$ times smaller.
+@ p2206242-17|Dual nature of matter
+Light with photon energies $3.8$ eV and $1.4$ eV falls in turn on a metal of work function $0.6$ eV. The ratio of the greatest speeds of the electrons is
+- $1:1$
+- $2:1$
+- $4:1$
+- $1:4$
+= 2
+~ The greatest kinetic energy is $h\nu-\phi$, and the speed goes as its square root.
+> Kinetic energies: $3.2$ eV and $0.8$ eV, in the ratio $4:1$.
+> Speeds: $2:1$.
+! Giving the ratio of energies.
+@ p2206242-18|Wave optics
+Two coherent beams with intensities in the ratio $9:4$ interfere. The ratio of the greatest to the least intensity is
+- $2:3$
+- $16:81$
+- $25:169$
+- $25:1$
+= 4
+~ Amplitudes add and subtract.
+> The amplitudes are in the ratio $3:2$.
+> $\left(\dfrac{3+2}{3-2}\right)^2 = 25$.
+! Adding the intensities directly.
+@ p2206242-19|Atoms and nuclei
+In the Bohr model the electron of a hydrogen atom moves to a higher level. Its kinetic energy $K$, potential energy $P$ and total energy $E$ change so that
+- all three increase
+- $K$ decreases, $P$ and $E$ increase
+- $P$ decreases, $K$ and $E$ increase
+- $K$ increases, $P$ and $E$ decrease
+= 2
+~ $K = -E$ and $P = 2E$, with $E = -\dfrac{13.6}{n^2}$ eV.
+> As $n$ grows, $E$ rises towards zero, and so does $P$.
+> $K = \dfrac{13.6}{n^2}$ falls.
+! Forgetting that $P$ and $E$ are negative.
+@ p2206242-20|Thermodynamics
+A Carnot engine takes $5000$ kcal from a source at $727\ ^\circ$C and gives heat to a sink at $127\ ^\circ$C. The work it does is ($1$ cal $= 4.2$ J)
+- $3\times10^6$ J
+- zero
+- $12.6\times10^6$ J
+- $8.4\times10^6$ J
+= 3
+~ The efficiency is $1-\dfrac{T_2}{T_1}$ with temperatures in kelvin.
+> $\eta = 1-\dfrac{400}{1000} = 0.6$.
+> $W = 3000$ kcal $= 12.6\times10^6$ J.
+! Leaving the answer in calories.
+@ p2206242-21|Motion in a plane
+A body is thrown from the ground at $45^\circ$. Its speed after $2$ s is $20$ m/s. With $g = 10\ \mathrm{m/s^2}$, find the greatest height in m.
+= 20
+~ At $45^\circ$ the two starting components are equal.
+> Let each be $c$: $c^2+(c-20)^2 = 400$ gives $c = 20$ m/s.
+> $H = \dfrac{c^2}{2g} = 20$ m.
+! Taking $20$ m/s as the starting speed.
+@ p2206242-22|Waves and sound
+A standing wave is given by $y = 10\cos(\pi x)\sin\left(\dfrac{2\pi t}T\right)$ cm with $x$ in cm. Find the amplitude in cm at $x = \dfrac43$ cm.
+= 5
+~ The amplitude at a point is $|10\cos\pi x|$.
+> $10\left|\cos\dfrac{4\pi}3\right| = 5$ cm.
+! Giving a negative amplitude.
+@ p2206242-23|Ray optics
+A ray falls at $60^\circ$ on a parallel-sided slab of refractive index $\sqrt3$. The sideways shift of the ray that comes out is $4\sqrt3$ cm. Find the thickness of the slab in cm.
+= 12
+~ The shift is $\dfrac{t\sin(i-r)}{\cos r}$.
+> $\sin r = \dfrac{\sin60^\circ}{\sqrt3} = \dfrac12$, so $r = 30^\circ$.
+> $\dfrac{t\sin30^\circ}{\cos30^\circ} = \dfrac t{\sqrt3} = 4\sqrt3$, so $t = 12$ cm.
+! Dividing by $\cos i$.
+@ p2206242-24|Electromagnetic induction
+A coil of $1000$ turns, each of area $1\ \mathrm{m^2}$, turns once a second about a vertical diameter in a horizontal field of $0.07$ T. Find the greatest induced voltage in V. Use $\pi = \dfrac{22}7$.
+= 440
+~ The peak emf is $NBA\omega$.
+> $\omega = 2\pi$ rad/s.
+> $1000\times0.07\times1\times\dfrac{44}7 = 440$ V.
+! Using $1$ for $\omega$.
+@ p2206242-25|Thermodynamics
+A monoatomic ideal gas is given heat $Q$ and does work $\dfrac Q4$. Its molar heat capacity in this process is $xR$. Find $x$.
+= 2
+~ The first law gives $\Delta U = \dfrac{3Q}4$.
+> $nC_V\Delta T = \dfrac34nC\Delta T$.
+> $C = \dfrac43\times\dfrac32R = 2R$.
+! Adding $\dfrac14R$ to $C_V$.
+@ p2206242-26|Electromagnetic waves
+An antenna sits in a medium of dielectric constant $6.25$ and relative permeability $1$. Its length is at most $5.0$ mm and must be a quarter of the wavelength in the medium. Find the lowest frequency in GHz that it can radiate. ($c = 3\times10^8$ m/s)
+= 6
+~ The longest wavelength is four times the length, and the wave travels at $\dfrac c{\sqrt{\varepsilon_r}}$.
+> $\lambda = 20$ mm and $v = \dfrac{3\times10^8}{2.5} = 1.2\times10^8$ m/s.
+> $f = \dfrac{1.2\times10^8}{0.02} = 6\times10^9$ Hz.
+! Using the speed in vacuum.
+@ p2206242-27|Current electricity
+A potentiometer wire of length $10$ m and resistance $20\ \Omega$ is in series with a $25$ V battery and a $30\ \Omega$ resistor. A cell is balanced by $250$ cm of the wire. Its emf is $\dfrac x{10}$ V. Find $x$.
+= 25
+~ Find the potential drop per metre of wire.
+> Current $= \dfrac{25}{50} = 0.5$ A, so the wire drops $10$ V, or $1$ V per metre.
+> $2.5$ m gives $2.5$ V.
+! Putting the full $25$ V across the wire.
+@ c2206242-1|Organic analysis
+Burning $120$ g of a hydrocarbon completely gives $330$ g of $\mathrm{CO_2}$ and $270$ g of $\mathrm{H_2O}$. The percentages of C and H are
+- $25$ and $75$
+- $40$ and $60$
+- $60$ and $40$
+- $75$ and $25$
+= 4
+~ All the carbon goes to $\mathrm{CO_2}$ and all the hydrogen to water.
+> Carbon $= \dfrac{12}{44}\times330 = 90$ g; hydrogen $= \dfrac2{18}\times270 = 30$ g.
+> That is $75\%$ and $25\%$.
+! Comparing the masses of $\mathrm{CO_2}$ and water directly.
+@ c2206242-2|Atomic structure
+The energy of one mole of photons of wavelength $300$ nm is ($h = 6.63\times10^{-34}$ J s, $N_A = 6.02\times10^{23}$, $c = 3\times10^8$ m/s)
+- $235$ kJ/mol
+- $325$ kJ/mol
+- $399$ kJ/mol
+- $435$ kJ/mol
+= 3
+~ $E = \dfrac{N_Ahc}\lambda$.
+> One photon: $6.63\times10^{-19}$ J.
+> One mole: $6.63\times10^{-19}\times6.02\times10^{23} = 3.99\times10^5$ J.
+! Slipping a power of ten in the wavelength.
+@ c2206242-3|Chemical bonding
+The bond orders of $\mathrm{C_2^{2-}}$, $\mathrm{N_2^{2-}}$ and $\mathrm{O_2^{2-}}$ follow
+- $\mathrm{C_2^{2-}<N_2^{2-}<O_2^{2-}}$
+- $\mathrm{O_2^{2-}<N_2^{2-}<C_2^{2-}}$
+- $\mathrm{C_2^{2-}<O_2^{2-}<N_2^{2-}}$
+- $\mathrm{N_2^{2-}<C_2^{2-}<O_2^{2-}}$
+= 2
+~ Count the electrons: $14$, $16$ and $18$.
+> After $14$ electrons, each pair goes into antibonding orbitals.
+> The bond orders are $3$, $2$ and $1$.
+! Using the bond orders of the neutral molecules.
+@ c2206242-4|Chemical thermodynamics
+The enthalpies of combustion of $\mathrm{H_2}$, graphite and ethane are $-286$, $-394$ and $-1560$ kJ/mol. The enthalpy of formation of ethane is
+- $+54.0$ kJ/mol
+- $-68.0$ kJ/mol
+- $-86.0$ kJ/mol
+- $+97.0$ kJ/mol
+= 3
+~ Formation enthalpy $=$ combustion of the elements minus combustion of the compound.
+> $\mathrm{2C+3H_2\rightarrow C_2H_6}$.
+> $2(-394)+3(-286)-(-1560) = -86$ kJ/mol.
+! Subtracting the wrong way round.
+@ c2206242-5|Chemical kinetics
+For a first order reaction the time for $90\%$ completion is $x$ times the half-life. $x$ is about ($\log2 = 0.3010$)
+- $1.12$
+- $2.43$
+- $3.32$
+- $33.31$
+= 3
+~ $t_{90} = \dfrac{\ln10}k$ and $t_{1/2} = \dfrac{\ln2}k$.
+> $x = \dfrac1{0.3010} = 3.32$.
+! Using $\log0.9$.
+@ c2206242-6|Periodic properties
+Which metal has the highest melting point?
+- Hg
+- Ag
+- Ga
+- Cs
+= 2
+~ Three of these melt near room temperature.
+> Hg is a liquid, Cs melts at about $302$ K and Ga at about $303$ K.
+> Silver melts at about $1235$ K.
+! Judging by atomic mass.
+@ c2206242-7|p-Block elements
+$\mathrm{PCl_5}$ exists but $\mathrm{NCl_5}$ does not, because
+- nitrogen is less reactive than phosphorus
+- nitrogen has no $d$ orbitals in its valence shell
+- nitrogen shows weaker catenation
+- phosphorus is larger than nitrogen
+= 2
+~ Five bonds need more than four valence orbitals.
+> Nitrogen has only the $2s$ and $2p$ orbitals, so it cannot form five bonds.
+> Phosphorus has vacant $3d$ orbitals.
+! Giving the size difference as the main reason.
+@ c2206242-8|Coordination compounds
+Which complex has the largest crystal field splitting $\Delta_0$?
+- $\mathrm{[Cr(H_2O)_6]^{3+}}$
+- $\mathrm{[Mo(H_2O)_6]^{3+}}$
+- $\mathrm{[Fe(H_2O)_6]^{3+}}$
+- $\mathrm{[Os(H_2O)_6]^{3+}}$
+= 4
+~ With the same ligand and charge, $\Delta_0$ rises from $3d$ to $4d$ to $5d$.
+> Cr and Fe are $3d$ metals, Mo is $4d$ and Os is $5d$.
+! Comparing only the number of $d$ electrons.
+@ c2206242-9|Hydrocarbons
+Statement I: The weak $\pi$ bond makes alkenes less stable than alkanes.
+Statement II: The carbon–carbon double bond is stronger than the carbon–carbon single bond.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ A double bond is a strong $\sigma$ bond with a weaker $\pi$ bond added.
+> The $\pi$ electrons are loosely held and easily attacked, so alkenes react more readily. Statement I is true.
+> Together the two bonds need more energy to break than a single $\sigma$ bond. Statement II is true.
+! Thinking that the two statements contradict each other.
+@ c2206242-10|Aldehydes and ketones
+Hex-4-en-2-ol is oxidised by PCC to A. A with sodium hypoiodite, then acid, gives B. Heating B with soda lime gives C. C is
+- pent-2-ene
+- propanal
+- but-2-ene
+- 4-methylpent-2-ene
+= 3
+~ The haloform reaction removes the $\mathrm{CH_3}$ of a methyl ketone, and soda lime removes $\mathrm{CO_2}$.
+> A is $\mathrm{CH_3CH{=}CHCH_2COCH_3}$.
+> B is $\mathrm{CH_3CH{=}CHCH_2COOH}$.
+> C is $\mathrm{CH_3CH{=}CHCH_3}$.
+! Missing that two carbons are lost in all.
+@ c2206242-11|Amines
+Which set of reagents, used in order, turns propan-1-ol into butan-1-amine?
+- $\mathrm{SOCl_2}$; KCN; $\mathrm{H_2/Ni}$ or $\mathrm{Na(Hg)/C_2H_5OH}$
+- HCl; $\mathrm{H_2/Ni}$ or $\mathrm{Na(Hg)/C_2H_5OH}$
+- $\mathrm{SOCl_2}$; KCN; $\mathrm{CH_3NH_2}$
+- HCl; $\mathrm{CH_3NH_2}$
+= 1
+~ The chain must grow by one carbon, which cyanide supplies.
+> Propan-1-ol $\rightarrow$ 1-chloropropane $\rightarrow$ butanenitrile.
+> Reducing the nitrile gives $\mathrm{CH_3CH_2CH_2CH_2NH_2}$.
+! Using methylamine, which gives a secondary amine.
+@ c2206242-12|d- and f-block elements
+A salt mixture gives a green flame with a blue centre. The mixture may contain
+- $\mathrm{Cu^{2+}}$
+- $\mathrm{Sr^{2+}}$
+- $\mathrm{Ba^{2+}}$
+- $\mathrm{Ca^{2+}}$
+= 1
+~ Recall the flame colours.
+> Copper gives a green flame with a blue centre; barium gives apple green.
+> Strontium gives crimson and calcium brick red.
+! Choosing barium for any green flame.
+@ c2206242-13|p-Block elements
+Which overall equation describes the Hall–Heroult process?
+- $\mathrm{Cr_2O_3+2Al\rightarrow Al_2O_3+2Cr}$
+- $\mathrm{2Al_2O_3+3C\rightarrow4Al+3CO_2}$
+- $\mathrm{FeO+CO\rightarrow Fe+CO_2}$
+- $\mathrm{2[Au(CN)_2]^-+Zn\rightarrow2Au+[Zn(CN)_4]^{2-}}$
+= 2
+~ It is the electrolysis of alumina with carbon anodes.
+> Oxygen set free at the anode burns the carbon to $\mathrm{CO_2}$, and aluminium collects at the cathode.
+! Choosing the thermite reaction because it also has aluminium.
+@ c2206242-14|Electrochemistry
+Hydrogen is a by-product in the industrial manufacture of
+- NaOH
+- NaCl
+- sodium metal
+- $\mathrm{Na_2CO_3}$
+= 1
+~ Caustic soda is made by electrolysing brine.
+> At the cathode water is reduced: $\mathrm{2H_2O+2e^-\rightarrow H_2+2OH^-}$.
+> Sodium metal is made from molten NaCl, which has no water.
+! Thinking that sodium metal comes from brine.
+@ c2206242-15|p-Block elements
+Which compound is used in some fire extinguishers?
+- Baking soda
+- Soda ash
+- Washing soda
+- Caustic soda
+= 1
+~ The compound must give $\mathrm{CO_2}$ easily with acid or heat.
+> $\mathrm{NaHCO_3}$ (baking soda) gives off $\mathrm{CO_2}$, which puts out the fire.
+! Mixing up baking soda and washing soda.
+@ c2206242-16|Hydrocarbons
+Which gas does not add to the greenhouse effect?
+- $\mathrm{CH_4}$
+- $\mathrm{O_3}$
+- $\mathrm{H_2O}$ vapour
+- $\mathrm{N_2}$
+= 4
+~ A greenhouse gas must absorb infrared radiation.
+> The dipole moment of $\mathrm{N_2}$ does not change as it vibrates, so it does not absorb infrared.
+! Forgetting that water vapour is a greenhouse gas.
+@ c2206242-17|Hydrocarbons
+Which polymer is not made by condensation?
+- Nylon-6,6
+- Dacron
+- Buna-N
+- Silicone
+= 3
+~ In condensation a small molecule is lost at each step.
+> Buna-N forms by adding buta-1,3-diene to acrylonitrile, and nothing is lost.
+> The others lose water.
+! Treating every copolymer as a condensation polymer.
+@ c2206242-18|Equilibrium
+$5$ mol of $\mathrm{PCl_5}$ and $2$ mol of $\mathrm{N_2}$ are put in a $200$ L vessel at $600$ K. At equilibrium the pressure is $2.46$ atm. For $\mathrm{PCl_5\rightleftharpoons PCl_3+Cl_2}$, $K_p = x\times10^{-3}$ atm. Find $x$ to the nearest integer. ($R = 0.082\ \mathrm{L\,atm\,K^{-1}mol^{-1}}$)
+= 1107
+~ The total moles come from the gas law; nitrogen counts in the total only.
+> $n = \dfrac{2.46\times200}{0.082\times600} = 10 = 7+y$, so $y = 3$.
+> $K_p = \dfrac{3\times3}2\times\dfrac{2.46}{10} = 1.107$ atm.
+! Leaving out the nitrogen.
+@ c2206242-19|Electrochemistry
+A cell filled with $0.01$ M KCl at $298$ K has a resistance of $1750\ \Omega$. The conductivity of the solution is $0.152\times10^{-3}$ S/cm. The cell constant is $x\times10^{-3}\ \mathrm{cm^{-1}}$. Find $x$.
+= 266
+~ Cell constant $= \kappa R$.
+> $0.152\times10^{-3}\times1750 = 0.266\ \mathrm{cm^{-1}}$.
+! Dividing by the resistance.
+@ c2206242-20|d- and f-block elements
+Manganese(VI) disproportionates in acidic solution. Find the difference between the oxidation states of manganese in the two products.
+= 3
+~ $\mathrm{MnO_4^{2-}}$ goes to $\mathrm{MnO_4^-}$ and $\mathrm{MnO_2}$.
+> $\mathrm{3MnO_4^{2-}+4H^+\rightarrow2MnO_4^-+MnO_2+2H_2O}$.
+> $7-4 = 3$.
+! Taking $\mathrm{Mn^{2+}}$ as the reduced product.
+@ c2206242-21|Organic purification
+In Dumas' method, $0.2$ g of an organic compound gives $22.4$ mL of $\mathrm{N_2}$ at STP (molar volume $22.4$ L). Find the percentage of nitrogen.
+= 14
+~ Change the volume into moles, then into mass.
+> $22.4$ mL is $0.001$ mol, or $0.028$ g.
+> $\dfrac{0.028}{0.2}\times100 = 14\%$.
+! Using $14$ g/mol for $\mathrm{N_2}$.
+@ c2206242-22|Biomolecules
+How many peptide links are there in the chain alanylglycylleucylalanylvaline?
+= 4
+~ A chain of $n$ amino acids has $n-1$ peptide links.
+> The residues are Ala, Gly, Leu, Ala and Val, which is $5$.
+> The links number $4$.
+! Counting the amino acids.
+@ c2206242-23|States of matter
+At $300$ K, $3.0$ g of gas A has the same volume and pressure as $0.2$ g of $\mathrm{H_2}$ at $200$ K. Find the molar mass of A in g/mol.
+= 45
+~ At the same $P$ and $V$, $nT$ is the same.
+> $\dfrac{3.0}M\times300 = \dfrac{0.2}2\times200 = 20$.
+> $M = 45$.
+! Setting the moles equal.
+@ c2206242-24|Solutions
+$200$ mL of $0.2$ M acetic acid is shaken with $0.6$ g of charcoal. The concentration falls to $0.1$ M. Find the mass in g of acetic acid adsorbed per gram of charcoal.
+= 2
+~ Find the moles removed from solution.
+> $0.2\times(0.2-0.1) = 0.02$ mol, which is $1.2$ g.
+> $\dfrac{1.2}{0.6} = 2$.
+! Not dividing by the mass of charcoal.
+@ c2206242-25|p-Block elements
+How many of these are sulphide minerals: baryte, galena, zinc blende, copper pyrites?
+= 3
+~ Write the formulas.
+> Galena is $\mathrm{PbS}$, zinc blende $\mathrm{ZnS}$ and copper pyrites $\mathrm{CuFeS_2}$.
+> Baryte is $\mathrm{BaSO_4}$, a sulphate.
+! Counting baryte because it has sulphur.
+@ m2206242-1|Inverse trigonometric functions
+Let $x*y = x^2+y^3$ and $(x*1)*1 = x*(1*1)$. Then $2\sin^{-1}\left(\dfrac{x^4+x^2-2}{x^4+x^2+2}\right)$ equals
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+- $\dfrac\pi2$
+- $\dfrac\pi6$
+= 2
+~ Work out both sides to get an equation in $x^2$.
+> $(x^2+1)^2+1 = x^2+8$ gives $x^4+x^2-6 = 0$, so $x^2 = 2$.
+> $2\sin^{-1}\dfrac48 = \dfrac\pi3$.
+! Cubing $1*1 = 2$ wrongly.
+@ m2206242-2|Quadratic equations
+The sum of all real roots of $(e^{2x}-4)(6e^{2x}-5e^x+1) = 0$ is
+- $\ln3$
+- $-\ln3$
+- $\ln6$
+- $-\ln6$
+= 2
+~ Solve for $e^x$, which must be positive.
+> $e^x = 2,\ \dfrac12,\ \dfrac13$.
+> Sum of roots $= \ln\left(2\cdot\dfrac12\cdot\dfrac13\right) = -\ln3$.
+! Including $e^x = -2$.
+@ m2206242-3|Matrices and determinants
+The system $x+y+\alpha z = 2$, $3x+y+z = 4$, $x+2z = 1$ has a unique solution $(x^*,y^*,z^*)$. If $(\alpha,x^*)$, $(y^*,\alpha)$ and $(x^*,-y^*)$ are collinear, the sum of the absolute values of all possible $\alpha$ is
+- $4$
+- $3$
+- $2$
+- $1$
+= 3
+~ Solve the system first.
+> Eliminating gives $(3+\alpha)z = 0$, so $z^* = 0$ and $x^* = y^* = 1$.
+> The points $(\alpha,1)$, $(1,\alpha)$, $(1,-1)$ are collinear when $(\alpha-1)(\alpha+1) = 0$.
+> $|1|+|-1| = 2$.
+! Missing $\alpha = -1$, where two of the points are the same.
+@ m2206242-4|Application of derivatives
+If $x,y>0$ and $x^3y^2 = 2^{15}$, the least value of $3x+2y$ is
+- $30$
+- $32$
+- $36$
+- $40$
+= 4
+~ Use AM $\ge$ GM on $x,x,x,y,y$.
+> $\dfrac{3x+2y}5\ge(x^3y^2)^{1/5} = 8$.
+> The least value is $40$, at $x = y = 8$.
+! Using only two terms, $3x$ and $2y$.
+@ m2206242-5|Limits and continuity
+With $[t]$ the greatest integer function, let $f(x) = \dfrac{\sin(x-[x])}{x-[x]}$ for $-2<x<-1$, $f(x) = \max\{2x,3[|x|]\}$ for $|x|<1$, and $f(x) = 1$ otherwise. If $f$ is discontinuous at $m$ points and not differentiable at $n$ points, then $(m,n)$ is
+- $(3,3)$
+- $(2,4)$
+- $(2,3)$
+- $(3,4)$
+= 3
+~ Check $x = -2,-1,0,1$.
+> At $-2$ the value and both limits are $1$, and the slope is $0$ on both sides.
+> At $-1$ the limits are $\sin1$ and $0$; at $1$ they are $2$ and $1$. Both are breaks.
+> For $|x|<1$, $f = \max\{2x,0\}$ has a corner at $0$. So $m = 2$, $n = 3$.
+! Counting $x = -2$ as a break.
+@ m2206242-6|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\dfrac{dx}{(1+e^x)(\sin^6x+\cos^6x)}$ equals
+- $2\pi$
+- $0$
+- $\pi$
+- $\dfrac\pi2$
+= 3
+~ Adding $f(x)$ and $f(-x)$ removes $1+e^x$.
+> The integral is $\displaystyle\int_0^{\pi/2}\dfrac{dx}{\sin^6x+\cos^6x}$.
+> With $t = \tan x$: $\displaystyle\int_0^\infty\dfrac{(1+t^2)^2\,dt}{1+t^6} = \int_0^\infty\dfrac{1+t^2}{t^4-t^2+1}\,dt$.
+> Put $u = t-\dfrac1t$: $\displaystyle\int_{-\infty}^\infty\dfrac{du}{u^2+1} = \pi$.
+! Halving the result again after folding.
+@ m2206242-7|Definite integration
+$\displaystyle\lim_{n\to\infty}\sum_{r=1}^n\dfrac{n^2}{(n^2+r^2)(n+r)}$ equals
+- $\dfrac\pi8+\dfrac14\ln2$
+- $\dfrac\pi4+\dfrac18\ln2$
+- $\dfrac\pi4-\dfrac18\ln2$
+- $\dfrac\pi8+\dfrac18\ln\sqrt2$
+= 1
+~ Turn the sum into $\displaystyle\int_0^1\dfrac{dx}{(1+x^2)(1+x)}$.
+> $\dfrac1{(1+x^2)(1+x)} = \dfrac12\left(\dfrac1{1+x}+\dfrac{1-x}{1+x^2}\right)$.
+> The integral is $\dfrac12\left(\ln2+\dfrac\pi4-\dfrac12\ln2\right) = \dfrac\pi8+\dfrac14\ln2$.
+! Losing a factor in the partial fractions.
+@ m2206242-8|Differential equations
+A curve passes through $(3,3)$. The tangent at any point $P$ meets the $x$-axis at $Q$, and the $y$-axis bisects $PQ$. The curve is a parabola with
+- latus rectum $3$
+- latus rectum $6$
+- focus $\left(\dfrac43,0\right)$
+- focus $\left(0,\dfrac34\right)$
+= 1
+~ If $P = (x,y)$, then $Q = (-x,0)$.
+> The slope is $\dfrac y{2x}$, so $\dfrac{dy}{dx} = \dfrac y{2x}$ and $y^2 = cx$.
+> $(3,3)$ gives $y^2 = 3x$, with latus rectum $3$ and focus $\left(\dfrac34,0\right)$.
+! Writing the focus with $a = \frac43$.
+@ m2206242-9|Conic sections
+A triangle is inscribed in $\dfrac{x^2}{a^2}+\dfrac{y^2}4 = 1$, $a>2$, with one vertex at an end of the major axis and one side parallel to the $y$-axis. If its greatest area is $6\sqrt3$, the eccentricity is
+- $\dfrac{\sqrt3}2$
+- $\dfrac12$
+- $\dfrac1{\sqrt2}$
+- $\dfrac{\sqrt3}4$
+= 1
+~ Use the points $(a\cos\theta,\pm2\sin\theta)$.
+> Area $= 2a\sin\theta(1-\cos\theta)$, which is greatest at $\theta = 120^\circ$.
+> The greatest value is $\dfrac{3\sqrt3}2a = 6\sqrt3$, so $a = 4$.
+> $e = \sqrt{1-\dfrac4{16}} = \dfrac{\sqrt3}2$.
+! Assuming that the side passes through the centre.
+@ m2206242-10|Coordinate geometry
+The triangle with vertices $(1,\alpha)$, $(\alpha,0)$, $(0,\alpha)$ has area $4$. If $(\alpha,-\alpha)$, $(-\alpha,\alpha)$ and $(\alpha^2,\beta)$ are collinear, then $\beta$ is
+- $64$
+- $-8$
+- $-64$
+- $512$
+= 3
+~ Find $\alpha$ from the area, then use the line.
+> Area $= \dfrac{|\alpha|}2 = 4$, so $\alpha^2 = 64$.
+> The first two points lie on $y = -x$, so $\beta = -64$.
+! Giving $\beta = \alpha^2$ without the sign.
+@ m2206242-11|Application of derivatives
+The number of distinct real roots of $x^7-7x-2 = 0$ is
+- $5$
+- $7$
+- $1$
+- $3$
+= 4
+~ Check the signs at the turning points.
+> $7x^6-7 = 0$ at $x = \pm1$.
+> $f(-1) = 4>0$ and $f(1) = -8<0$, so there are three crossings.
+! Taking the degree as the number of real roots.
+@ m2206242-12|Probability
+$X$ takes the values $0,1,2,3,4$ with probabilities $k,2k,4k,6k,8k$. Then $P(1<X<4\mid X\le2)$ equals
+- $\dfrac47$
+- $\dfrac23$
+- $\dfrac37$
+- $\dfrac45$
+= 1
+~ Both conditions together leave only $X = 2$.
+> $\dfrac{4k}{k+2k+4k} = \dfrac47$.
+! Putting $X = 3$ in the top as well.
+@ m2206242-13|Trigonometry
+The number of solutions of $\cos\left(x+\dfrac\pi3\right)\cos\left(\dfrac\pi3-x\right) = \dfrac14\cos^22x$ in $[-3\pi,3\pi]$ is
+- $8$
+- $5$
+- $6$
+- $7$
+= 4
+~ The left side is $\cos^2x-\dfrac34$.
+> With $c = \cos2x$: $\dfrac{2c-1}4 = \dfrac{c^2}4$, so $(c-1)^2 = 0$.
+> $\cos2x = 1$ gives $x = n\pi$, with $n = -3,\ldots,3$.
+! Leaving out the end points.
+@ m2206242-14|Three-dimensional geometry
+The shortest distance between $\dfrac{x-1}2 = \dfrac{y-2}3 = \dfrac{z-3}\lambda$ and $\dfrac{x-2}1 = \dfrac{y-4}4 = \dfrac{z-5}5$ is $\dfrac1{\sqrt3}$. The sum of all possible values of $\lambda$ is
+- $16$
+- $6$
+- $12$
+- $15$
+= 1
+~ Distance $= \dfrac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> $\vec b_1\times\vec b_2 = (15-4\lambda,\lambda-10,5)$ and the top is $|5-2\lambda|$.
+> $3(5-2\lambda)^2 = (15-4\lambda)^2+(\lambda-10)^2+25$ gives $\lambda^2-16\lambda+55 = 0$.
+> The sum of the roots is $16$.
+! Forgetting to square the length of the cross product.
+@ m2206242-15|Three-dimensional geometry
+Plane $P$ is the set of points equidistant from $(-4,2,1)$ and $(2,-2,3)$. The acute angle between $P$ and $2x+y+3z = 1$ is
+- $\dfrac\pi6$
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+- $\dfrac{5\pi}{12}$
+= 3
+~ The normal of $P$ is along the line joining the two points.
+> The normal is along $(6,-4,2)$, or $(3,-2,1)$.
+> $\cos\theta = \dfrac{6-2+3}{\sqrt{14}\sqrt{14}} = \dfrac12$.
+! Finding the full equation of the plane, which is not needed.
+@ m2206242-16|Vectors
+Unit vectors $\hat a$, $\hat b$ at an angle $\theta\in(0,\pi)$ satisfy $|(\hat a+\hat b)+2(\hat a\times\hat b)| = 2$.
+Statement I: $2|\hat a\times\hat b| = |\hat a-\hat b|$.
+Statement II: The projection of $\hat a$ on $\hat a+\hat b$ is $\dfrac12$.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ $\hat a\times\hat b$ is perpendicular to $\hat a+\hat b$, so the squares add.
+> $2+2\cos\theta+4\sin^2\theta = 4$ gives $\cos\theta = -\dfrac12$, $\theta = 120^\circ$.
+> $2\sin\theta = \sqrt3$ and $|\hat a-\hat b| = \sqrt3$.
+> The projection is $\dfrac{1+\cos\theta}{|\hat a+\hat b|} = \dfrac{1/2}1$.
+! Keeping the root $\cos\theta = 1$, which is outside the range.
+@ m2206242-17|Differentiation
+If $y = \tan^{-1}(\sec x^3-\tan x^3)$ with $\dfrac\pi2<x^3<\dfrac{3\pi}2$, then
+- $xy''+2y' = 0$
+- $x^2y''-6y+\dfrac{3\pi}2 = 0$
+- $x^2y''-6y+3\pi = 0$
+- $xy''-4y' = 0$
+= 2
+~ $\sec u-\tan u = \tan\left(\dfrac\pi4-\dfrac u2\right)$.
+> Here $\dfrac\pi4-\dfrac{x^3}2$ lies in $\left(-\dfrac\pi2,0\right)$, so $y = \dfrac\pi4-\dfrac{x^3}2$.
+> $y'' = -3x$, so $x^2y'' = -3x^3 = 6y-\dfrac{3\pi}2$.
+! Differentiating without simplifying first.
+@ m2206242-18|Logic
+A: Rishi is a judge. B: Rishi is honest. C: Rishi is not arrogant. The negation of "if Rishi is a judge and he is not arrogant, then he is honest" is
+- $B\to(A\vee C)$
+- $(\sim B)\wedge(A\wedge C)$
+- $B\to((\sim A)\vee(\sim C))$
+- $B\to(A\wedge C)$
+= 2
+~ The negation of $p\to q$ is $p\wedge\sim q$.
+> Here $p = A\wedge C$ and $q = B$.
+! Writing another implication as the negation.
+@ m2206242-19|Differential equations
+The slope of the normal at $(x,y)$ to a curve in the first quadrant is $\dfrac{x^2}{xy-x^2y^2-1}$. If the curve passes through $(1,1)$, then $e\cdot y(e)$ equals
+- $\dfrac{1-\tan1}{1+\tan1}$
+- $\tan1$
+- $1$
+- $\dfrac{1+\tan1}{1-\tan1}$
+= 4
+~ Put $v = xy$.
+> $\dfrac{dy}{dx} = \dfrac{x^2y^2+1-xy}{x^2}$, which becomes $x\dfrac{dv}{dx} = v^2+1$.
+> $\tan^{-1}v = \ln x+\dfrac\pi4$.
+> At $x = e$: $v = \tan\left(1+\dfrac\pi4\right) = \dfrac{1+\tan1}{1-\tan1}$.
+! Taking the given slope as that of the tangent.
+@ m2206242-20|Application of derivatives
+Let $\lambda^*$ be the largest $\lambda$ for which $f_\lambda(x) = 4\lambda x^3-36\lambda x^2+36x+48$ increases for all real $x$. Then $f_{\lambda^*}(1)+f_{\lambda^*}(-1)$ equals
+- $36$
+- $48$
+- $64$
+- $72$
+= 4
+~ The derivative must never be negative.
+> $12\lambda x^2-72\lambda x+36\ge0$ needs $72^2\lambda^2\le4\cdot12\cdot36\lambda$, so $\lambda\le\dfrac13$.
+> Odd powers cancel: $2(-36\lambda^*+48) = 2\times36 = 72$.
+! Forgetting that the $x$ and $x^3$ terms cancel.
+@ m2206242-21|Complex numbers
+Let $S$ be the set of $z$ with $|z-3|\le1$ and $z(4+3i)+\bar z(4-3i)\le24$. If $\alpha+i\beta$ is the point of $S$ closest to $4i$, find $25(\alpha+\beta)$.
+= 80
+~ Find the nearest point of the disc, then check the line.
+> The condition is $4x-3y\le12$.
+> From the centre $(3,0)$ towards $(0,4)$ by $1$ unit: $\left(\dfrac{12}5,\dfrac45\right)$.
+> There $4x-3y = \dfrac{36}5\le12$, so it is in $S$. $25\times\dfrac{16}5 = 80$.
+! Not checking the second condition.
+@ m2206242-22|Matrices and determinants
+$S$ is the set of matrices $\begin{pmatrix}-1&a\\0&b\end{pmatrix}$ with $a,b\in\{1,2,\ldots,100\}$, and $T_n = \{A\in S:A^{n(n+1)} = I\}$. Find the number of elements common to $T_1,T_2,\ldots,T_{100}$.
+= 100
+~ $n(n+1)$ is always even, so start with $A^2$.
+> $A^2 = \begin{pmatrix}1&a(b-1)\\0&b^2\end{pmatrix}$, and $A^2 = I$ needs $b = 1$.
+> Then $A^{n(n+1)} = I$ for every $n$, and $a$ can take $100$ values.
+! Thinking that $a$ must be zero.
+@ m2206242-23|Permutations and combinations
+How many $7$-digit multiples of $11$ use each of the digits $1,2,3,4,5,7,9$ once?
+= 576
+~ The sums of the digits in odd and even places must differ by a multiple of $11$.
+> The digits add to $31$, so the three even places add to $10$ or $21$.
+> The sets are $\{1,2,7\}$, $\{1,4,5\}$, $\{2,3,5\}$ and $\{5,7,9\}$.
+> $4\times3!\times4! = 576$.
+! Missing the set that adds to $21$.
+@ m2206242-24|Number theory
+Find the sum of all $\alpha$ in $\{1,2,\ldots,100\}$ whose HCF with $24$ is $1$.
+= 1633
+~ The numbers must be odd and not divisible by $3$.
+> Sum of odd numbers up to $99$: $2500$.
+> Odd multiples of $3$ up to $99$: $3(1+3+\cdots+33) = 3\times289 = 867$.
+> $2500-867 = 1633$.
+! Taking away all multiples of $3$, even ones too.
+@ m2206242-25|Number theory
+Find the remainder when $1+3+3^2+\cdots+3^{2021}$ is divided by $50$.
+= 4
+~ Group the terms in pairs.
+> The sum is $4(1+9+9^2+\cdots+9^{1010})$, with $1011$ terms in the bracket.
+> Powers of $9$ modulo $25$ repeat every $10$ terms, and ten in a row add to a multiple of $25$.
+> The one term left over is $1$, so the bracket is $1$ modulo $25$ and the sum is $4$ modulo $100$.
+! Miscounting the number of terms, $2022$.
+@ m2206242-26|Area under curves
+Find the area enclosed by $y^2 = 2x$ and $x+y = 4$.
+= 18
+~ Integrate along $y$.
+> The curves meet at $y = 2$ and $y = -4$.
+> $\displaystyle\int_{-4}^2\left(4-y-\dfrac{y^2}2\right)dy = 24+6-12 = 18$.
+! Integrating along $x$ without splitting the region.
+@ m2206242-27|Circles
+A circle with centre $(h,k)$, $k>0$, and radius $r$ touches the $x$-axis at $(1,0)$. It cuts $x+y = 0$ in a chord of length $2$. Find $h+k+r$.
+= 7
+~ Touching the axis gives $h = 1$ and $k = r$.
+> The distance from the centre to the line is $\dfrac{1+r}{\sqrt2}$.
+> $r^2 = \dfrac{(1+r)^2}2+1$ gives $r^2-2r-3 = 0$, so $r = 3$.
+> $1+3+3 = 7$.
+! Using the full chord in place of half.
+@ m2206242-28|Conic sections
+The ellipse $3x^2+4y^2 = 12$ and the hyperbola $\dfrac{x^2}{a^2}-y^2 = 1$ have latus recta of equal length. If their eccentricities are $e_1$ and $e_2$, find $12(e_1^2+e_2^2)$.
+= 42
+~ The latus rectum is $\dfrac{2b^2}a$ for both.
+> Ellipse: $\dfrac{2\times3}2 = 3$ and $e_1^2 = \dfrac14$.
+> Hyperbola: $\dfrac2a = 3$, $a^2 = \dfrac49$, $e_2^2 = 1+\dfrac94 = \dfrac{13}4$.
+> $12\times\dfrac72 = 42$.
+! Using $1-\dfrac{b^2}{a^2}$ for the hyperbola.
+@ m2206242-29|Conic sections
+A parabola has vertex $(3,2)$ and focus $(4,4)$. Its mirror image in $x+2y = 6$ has directrix $x+2y = d$. Find $d$.
+= 10
+~ The directrix is parallel to the mirror line, so only the constant changes.
+> The directrix passes through $2(3,2)-(4,4) = (2,0)$, so it is $x+2y = 2$.
+> Its image in $x+2y = 6$ has the constant $12-2 = 10$.
+! Reflecting in the vertex in place of the line.
+@ m2206242-30|Probability
+In a test of $10$ true-false questions, a student gets each of $4$ questions right with probability $\dfrac34$ and each of the other $6$ with probability $\dfrac14$. The probability of exactly $8$ right is $\dfrac{27k}{4^{10}}$. Find $k$.
+= 479
+~ Split by how many are right in the first group: $4$, $3$ or $2$.
+> $4$ and $4$: $81\times{}^6C_4\times9 = 10935$.
+> $3$ and $5$: $4\times27\times6\times3 = 1944$.
+> $2$ and $6$: $6\times9\times1 = 54$.
+> Total $12933 = 27\times479$.
+! Using one probability for all ten questions.
