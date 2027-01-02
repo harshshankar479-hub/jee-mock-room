@@ -1,0 +1,900 @@
+# JEE Main 2014 · Offline paper
+@ m1400001-1|Quadratic equations
+$[x]$ is the greatest integer not more than $x$. The equation $-3(x-[x])^2+2(x-[x])+a^2 = 0$ has real solutions, but none of them is an integer. Then $a$ lies in
+- $(-2,-1)$
+- $(-\infty,-2)\cup(2,\infty)$
+- $(-1,0)\cup(0,1)$
+- $(1,2)$
+= 3
+~ Put $t = x-[x]$, which satisfies $0\le t<1$.
+> $a^2 = 3t^2-2t$, and $t = 0$ (an integer $x$) gives $a = 0$, so $a\ne0$.
+> For $0<t<1$, $3t^2-2t$ is less than $1$, and it takes every value in $(0,1)$.
+> So $0<a^2<1$.
+! Letting $t$ take all real values.
+@ m1400001-2|Quadratic equations
+$\alpha$, $\beta$ are the roots of $px^2+qx+r = 0$, $p\ne0$. The numbers $p, q, r$ are in AP and $\dfrac1\alpha+\dfrac1\beta = 4$. Find $|\alpha-\beta|$.
+- $\dfrac{\sqrt{34}}9$
+- $\dfrac{2\sqrt{13}}9$
+- $\dfrac{\sqrt{61}}9$
+- $\dfrac{2\sqrt{17}}9$
+= 2
+~ $\dfrac1\alpha+\dfrac1\beta = -\dfrac qr$.
+> $q = -4r$, and $2q = p+r$ gives $p = -9r$.
+> The equation is $9x^2+4x-1 = 0$.
+> $|\alpha-\beta| = \dfrac{\sqrt{16+36}}9 = \dfrac{2\sqrt{13}}9$.
+! Writing the sum of reciprocals as $-\dfrac qp$.
+@ m1400001-3|Complex numbers
+$|z|\ge2$ for a complex number $z$. The least value of $\left|z+\dfrac12\right|$
+- is more than $\dfrac52$
+- is more than $\dfrac32$ but less than $\dfrac52$
+- is equal to $\dfrac52$
+- lies in the interval $(1,2)$
+= 4
+~ It is the distance of $z$ from $-\dfrac12$.
+> $\left|z+\dfrac12\right|\ge|z|-\dfrac12\ge\dfrac32$.
+> Equality holds at $z = -2$, and $\dfrac32$ lies in $(1,2)$.
+! Adding $\dfrac12$, which gives the least value on the wrong side.
+@ m1400001-4|Sequences and series
+$10^9+2(11)(10)^8+3(11)^2(10)^7+\dots+10(11)^9 = k(10)^9$. Find $k$.
+- $100$
+- $110$
+- $121$
+- $\dfrac{441}{100}$
+= 1
+~ Divide by $10^9$ and put $r = \dfrac{11}{10}$: $k = 1+2r+\dots+10r^9$.
+> $k(1-r) = \dfrac{1-r^{10}}{1-r}-10r^{10}$.
+> With $1-r = -\dfrac1{10}$: $-\dfrac k{10} = 10r^{10}-10-10r^{10} = -10$.
+> $k = 100$.
+! Treating the sum as a plain GP.
+@ m1400001-5|Sequences and series
+Three positive numbers form an increasing GP. Doubling the middle one turns them into an AP. Find the common ratio of the GP.
+- $2-\sqrt3$
+- $2+\sqrt3$
+- $\sqrt2+\sqrt3$
+- $3+\sqrt2$
+= 2
+~ Take the numbers as $a, ar, ar^2$.
+> $2(2ar) = a+ar^2$, so $r^2-4r+1 = 0$.
+> $r = 2\pm\sqrt3$, and an increasing GP needs $r>1$.
+! Choosing $2-\sqrt3$, which is less than $1$.
+@ m1400001-6|Binomial theorem
+The coefficients of $x^3$ and $x^4$ in $(1+ax+bx^2)(1-2x)^{18}$ are both zero. Find $(a,b)$.
+- $\left(14,\dfrac{272}3\right)$
+- $\left(16,\dfrac{272}3\right)$
+- $\left(16,\dfrac{251}3\right)$
+- $\left(14,\dfrac{251}3\right)$
+= 2
+~ The first coefficients of $(1-2x)^{18}$ are $1, -36, 612, -6528, 48960$.
+> $x^3$: $-6528+612a-36b = 0$.
+> $x^4$: $48960-6528a+612b = 0$.
+> Solving, $a = 16$ and $b = \dfrac{272}3$.
+! Losing the sign of the odd powers.
+@ m1400001-7|Trigonometry
+$f_k(x) = \dfrac1k(\sin^kx+\cos^kx)$. Find $f_4(x)-f_6(x)$.
+- $\dfrac14$
+- $\dfrac1{12}$
+- $\dfrac16$
+- $\dfrac13$
+= 2
+~ Write both in terms of $s = \sin^2x\cos^2x$.
+> $f_4 = \dfrac{1-2s}4$ and $f_6 = \dfrac{1-3s}6$.
+> The $s$ terms cancel: $\dfrac14-\dfrac16 = \dfrac1{12}$.
+! Writing $\sin^6x+\cos^6x$ as $1-2s$.
+@ m1400001-8|Coordinate geometry
+$PS$ is the median of the triangle $P(2,2)$, $Q(6,-1)$, $R(7,3)$. Find the line through $(1,-1)$ parallel to $PS$.
+- $4x+7y+3 = 0$
+- $2x-9y-11 = 0$
+- $4x-7y-11 = 0$
+- $2x+9y+7 = 0$
+= 4
+~ $S$ is the midpoint of $QR$.
+> $S = \left(\dfrac{13}2,1\right)$, so the slope of $PS$ is $-\dfrac29$.
+> $y+1 = -\dfrac29(x-1)$, that is $2x+9y+7 = 0$.
+! Using the slope of $QR$.
+@ m1400001-9|Coordinate geometry
+$a, b, c, d$ are not zero. The lines $4ax+2ay+c = 0$ and $5bx+2by+d = 0$ meet in the fourth quadrant at a point equally far from the two axes. Then
+- $3bc-2ad = 0$
+- $3bc+2ad = 0$
+- $2bc-3ad = 0$
+- $2bc+3ad = 0$
+= 1
+~ The point is $(h,-h)$ with $h>0$.
+> $2ah+c = 0$ and $3bh+d = 0$.
+> $h = -\dfrac c{2a} = -\dfrac d{3b}$, so $3bc = 2ad$.
+! Taking the point as $(h,h)$.
+@ m1400001-10|Circles
+Circle $C$ has centre $(1,1)$ and radius $1$. Circle $T$ has centre $(0,y)$, passes through the origin and touches $C$ from outside. Find the radius of $T$.
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac{\sqrt3}{\sqrt2}$
+- $\dfrac{\sqrt3}2$
+= 2
+~ The distance between the centres equals the sum of the radii.
+> The radius of $T$ is $y$, with $y>0$.
+> $1+(1-y)^2 = (1+y)^2$ gives $4y = 1$.
+> The radius is $\dfrac14$.
+! Using the difference of the radii.
+@ m1400001-11|Conic sections
+Find the locus of the foot of the perpendicular from the centre of $x^2+3y^2 = 6$ to its tangents.
+- $(x^2+y^2)^2 = 6x^2+2y^2$
+- $(x^2+y^2)^2 = 6x^2-2y^2$
+- $(x^2-y^2)^2 = 6x^2+2y^2$
+- $(x^2-y^2)^2 = 6x^2-2y^2$
+= 1
+~ If the foot is $(h,k)$, the tangent is $hx+ky = h^2+k^2$.
+> For $\dfrac{x^2}6+\dfrac{y^2}2 = 1$, $lx+my = n$ is a tangent when $6l^2+2m^2 = n^2$.
+> $6h^2+2k^2 = (h^2+k^2)^2$.
+! Using the condition for a hyperbola.
+@ m1400001-12|Limits and continuity
+Find $\displaystyle\lim_{x\to0}\dfrac{\sin(\pi\cos^2x)}{x^2}$.
+- $-\pi$
+- $\pi$
+- $\dfrac\pi2$
+- $1$
+= 2
+~ $\sin(\pi-\theta) = \sin\theta$.
+> $\sin(\pi\cos^2x) = \sin(\pi\sin^2x)$.
+> This behaves like $\pi\sin^2x$, so the limit is $\pi$.
+! Putting $\cos^2x = 1$ at once and saying the limit is $0$.
+@ m1400001-13|Logic
+The statement $\sim(p\leftrightarrow\,\sim q)$ is
+- always true
+- always false
+- equivalent to $p\leftrightarrow q$
+- equivalent to $\sim p\leftrightarrow q$
+= 3
+~ $p\leftrightarrow\,\sim q$ is true exactly when $p$ and $q$ differ.
+> Its negation is true exactly when they are the same.
+> That is $p\leftrightarrow q$.
+! Negating each letter as well.
+@ m1400001-14|Statistics
+Find the variance of the first $50$ even natural numbers.
+- $437$
+- $\dfrac{437}4$
+- $\dfrac{833}4$
+- $833$
+= 4
+~ The numbers are twice $1, 2, \dots, 50$, so the variance is $4$ times as large.
+> Variance of the first $n$ natural numbers: $\dfrac{n^2-1}{12} = \dfrac{2499}{12}$.
+> $4\cdot\dfrac{2499}{12} = 833$.
+! Multiplying by $2$ instead of $4$.
+@ m1400001-15|Trigonometry
+A bird sits on top of a vertical $20$ m pole, and its angle of elevation from a point $O$ on the ground is $45^\circ$. It flies off horizontally, straight away from $O$. After one second the elevation is $30^\circ$. Find its speed in m/s.
+- $20\sqrt2$
+- $20(\sqrt3-1)$
+- $40(\sqrt2-1)$
+- $40(\sqrt3-\sqrt2)$
+= 2
+~ The height stays at $20$ m.
+> The horizontal distance is $20$ m at first and $20\sqrt3$ m after one second.
+> The speed is $20(\sqrt3-1)$ m/s.
+! Using the distances along the line of sight.
+@ m1400001-16|Sets and relations
+$X = \{4^n-3n-1: n\in\mathbb N\}$ and $Y = \{9(n-1): n\in\mathbb N\}$. Then $X\cup Y$ equals
+- $X$
+- $Y$
+- $\mathbb N$
+- $Y-X$
+= 2
+~ Expand $4^n = (1+3)^n$.
+> $4^n-3n-1 = 9\left({}^nC_2+3\,{}^nC_3+\dots\right)$, a multiple of $9$ that is not negative.
+> $Y$ has all such multiples, so $X\subset Y$ and $X\cup Y = Y$.
+! Thinking that the two sets are equal. For example, $18$ is not in $X$.
+@ m1400001-17|Matrices and determinants
+$A$ is a non-singular $3\times3$ matrix with $AA^T = A^TA$, and $B = A^{-1}A^T$. Then $BB^T$ equals
+- $I$
+- $B^{-1}$
+- $(B^{-1})^T$
+- $I+B$
+= 1
+~ $B^T = A(A^{-1})^T$.
+> $BB^T = A^{-1}A^TA(A^T)^{-1} = A^{-1}AA^T(A^T)^{-1}$.
+> This is $I\cdot I = I$.
+! Writing $(A^{-1}A^T)^T$ without changing the order.
+@ m1400001-18|Matrices and determinants
+$f(n) = \alpha^n+\beta^n$ with $\alpha,\beta\ne0$, and $\begin{vmatrix}3&1+f(1)&1+f(2)\\1+f(1)&1+f(2)&1+f(3)\\1+f(2)&1+f(3)&1+f(4)\end{vmatrix} = K(1-\alpha)^2(1-\beta)^2(\alpha-\beta)^2$. Find $K$.
+- $1$
+- $-1$
+- $\alpha\beta$
+- $\dfrac1{\alpha\beta}$
+= 1
+~ The determinant is the square of a simpler one.
+> It is $\begin{vmatrix}1&1&1\\1&\alpha&\beta\\1&\alpha^2&\beta^2\end{vmatrix}^2$, by multiplying this matrix by its transpose.
+> The value inside is $\pm(1-\alpha)(1-\beta)(\alpha-\beta)$, so $K = 1$.
+! Keeping a minus sign, which the square removes.
+@ m1400001-19|Differentiation
+$g$ is the inverse of $f$, and $f'(x) = \dfrac1{1+x^5}$. Find $g'(x)$.
+- $\dfrac1{1+\{g(x)\}^5}$
+- $1+\{g(x)\}^5$
+- $1+x^5$
+- $5x^4$
+= 2
+~ Differentiate $f(g(x)) = x$.
+> $f'(g(x))\,g'(x) = 1$.
+> $g'(x) = 1+\{g(x)\}^5$.
+! Putting $x$ in place of $g(x)$.
+@ m1400001-20|Application of derivatives
+$f$ and $g$ are continuous on $[0,1]$ and differentiable inside, with $f(0) = 2 = g(1)$, $g(0) = 0$ and $f(1) = 6$. Then for some $c\in(0,1)$
+- $f'(c) = g'(c)$
+- $f'(c) = 2g'(c)$
+- $2f'(c) = g'(c)$
+- $2f'(c) = 3g'(c)$
+= 2
+~ Use Rolle's theorem on $h = f-2g$.
+> $h(0) = 2-0 = 2$ and $h(1) = 6-4 = 2$.
+> So $h'(c) = 0$ for some $c$, which gives $f'(c) = 2g'(c)$.
+! Using the mean value theorem for $f$ and $g$ one by one, which gives different points.
+@ m1400001-21|Application of derivatives
+$x = -1$ and $x = 2$ are extreme points of $f(x) = \alpha\log|x|+\beta x^2+x$. Then
+- $\alpha = 2$, $\beta = -\dfrac12$
+- $\alpha = 2$, $\beta = \dfrac12$
+- $\alpha = -6$, $\beta = \dfrac12$
+- $\alpha = -6$, $\beta = -\dfrac12$
+= 1
+~ $f'(x) = \dfrac\alpha x+2\beta x+1$ is zero at both points.
+> $x = -1$: $\alpha+2\beta = 1$.
+> $x = 2$: $\alpha+8\beta = -2$.
+> $\beta = -\dfrac12$ and $\alpha = 2$.
+! Taking the derivative of $\log|x|$ as $\dfrac1{|x|}$.
+@ m1400001-22|Conic sections
+Find the slope of the line that touches both $y^2 = 4x$ and $x^2 = -32y$.
+- $\dfrac18$
+- $\dfrac23$
+- $\dfrac12$
+- $\dfrac32$
+= 3
+~ A tangent of slope $m$ to $y^2 = 4x$ is $y = mx+\dfrac1m$.
+> Putting it in the other curve: $x^2+32mx+\dfrac{32}m = 0$.
+> Equal roots need $(32m)^2 = \dfrac{128}m$, so $m^3 = \dfrac18$ and $m = \dfrac12$.
+! A sign slip in $x^2 = -32y$.
+@ m1400001-23|Indefinite integration
+Find $\displaystyle\int\left(1+x-\dfrac1x\right)e^{x+1/x}\,dx$.
+- $(x+1)e^{x+1/x}+c$
+- $-xe^{x+1/x}+c$
+- $(x-1)e^{x+1/x}+c$
+- $xe^{x+1/x}+c$
+= 4
+~ Look for the derivative of $x\,e^{x+1/x}$.
+> $\dfrac d{dx}\left(xe^{x+1/x}\right) = e^{x+1/x}+x\left(1-\dfrac1{x^2}\right)e^{x+1/x}$.
+> This is $\left(1+x-\dfrac1x\right)e^{x+1/x}$.
+! Integrating the exponential as if its power were $x$.
+@ m1400001-24|Definite integration
+Find $\displaystyle\int_0^\pi\sqrt{1+4\sin^2\dfrac x2-4\sin\dfrac x2}\;dx$.
+- $4\sqrt3-4$
+- $4\sqrt3-4-\dfrac\pi3$
+- $\pi-4$
+- $\dfrac{2\pi}3-4-4\sqrt3$
+= 2
+~ The root is $\left|1-2\sin\dfrac x2\right|$, which changes sign at $x = \dfrac\pi3$.
+> An antiderivative of $1-2\sin\dfrac x2$ is $F(x) = x+4\cos\dfrac x2$.
+> The integral is $2F\left(\dfrac\pi3\right)-F(0)-F(\pi) = \dfrac{2\pi}3+4\sqrt3-4-\pi$.
+> This is $4\sqrt3-4-\dfrac\pi3$.
+! Dropping the modulus, which gives $\pi-4$, a negative value.
+@ m1400001-25|Area under curves
+Find the area of $\{(x,y): x^2+y^2\le1,\ y^2\le1-x\}$.
+- $\dfrac\pi2-\dfrac23$
+- $\dfrac\pi2+\dfrac23$
+- $\dfrac\pi2+\dfrac43$
+- $\dfrac\pi2-\dfrac43$
+= 3
+~ The curves meet at $(0,\pm1)$ and $(1,0)$.
+> For $x<0$ the circle is the limit: half of the circle, $\dfrac\pi2$.
+> For $x>0$ the parabola is the limit: $2\displaystyle\int_0^1\sqrt{1-x}\,dx = \dfrac43$.
+! Using the circle on both sides.
+@ m1400001-26|Differential equations
+$\dfrac{dp}{dt} = \dfrac12p(t)-200$ and $p(0) = 100$. Find $p(t)$.
+- $600-500e^{t/2}$
+- $400-300e^{-t/2}$
+- $400-300e^{t/2}$
+- $300-200e^{-t/2}$
+= 3
+~ Separate the variables.
+> $\dfrac{dp}{p-400} = \dfrac{dt}2$, so $p-400 = Ce^{t/2}$.
+> $p(0) = 100$ gives $C = -300$.
+! Writing $e^{-t/2}$.
+@ m1400001-27|Vectors
+$[\vec a\times\vec b\;\;\vec b\times\vec c\;\;\vec c\times\vec a] = \lambda[\vec a\;\vec b\;\vec c]^2$. Find $\lambda$.
+- $0$
+- $1$
+- $2$
+- $3$
+= 2
+~ $(\vec b\times\vec c)\times(\vec c\times\vec a) = [\vec a\;\vec b\;\vec c]\,\vec c$.
+> Taking the dot product with $\vec a\times\vec b$ gives $[\vec a\;\vec b\;\vec c]^2$.
+> So $\lambda = 1$.
+! Mixing it up with $[\vec a+\vec b\;\;\vec b+\vec c\;\;\vec c+\vec a] = 2[\vec a\;\vec b\;\vec c]$.
+@ m1400001-28|Three-dimensional geometry
+Find the image of the line $\dfrac{x-1}3 = \dfrac{y-3}1 = \dfrac{z-4}{-5}$ in the plane $2x-y+z+3 = 0$.
+- $\dfrac{x-3}3 = \dfrac{y+5}1 = \dfrac{z-2}{-5}$
+- $\dfrac{x-3}{-3} = \dfrac{y+5}{-1} = \dfrac{z-2}5$
+- $\dfrac{x+3}3 = \dfrac{y-5}1 = \dfrac{z-2}{-5}$
+- $\dfrac{x+3}{-3} = \dfrac{y-5}{-1} = \dfrac{z+2}5$
+= 3
+~ $3\cdot2-1-5 = 0$, so the line is parallel to the plane and its image has the same direction.
+> The image of $(1,3,4)$ is $(1,3,4)-2\cdot\dfrac66(2,-1,1) = (-3,5,2)$.
+> The image is the line through this point along $(3,1,-5)$.
+! Giving the foot of the perpendicular instead of the image.
+@ m1400001-29|Three-dimensional geometry
+The direction cosines of two lines satisfy $l+m+n = 0$ and $l^2 = m^2+n^2$. Find the angle between the lines.
+- $\dfrac\pi6$
+- $\dfrac\pi2$
+- $\dfrac\pi3$
+- $\dfrac\pi4$
+= 3
+~ Put $l = -(m+n)$ in the second equation.
+> $2mn = 0$, so $m = 0$ or $n = 0$.
+> The directions are $(1,0,-1)$ and $(1,-1,0)$.
+> $\cos\theta = \dfrac12$.
+! Dropping one of the two cases.
+@ m1400001-30|Probability
+For events $A$ and $B$, the probability that neither happens is $\dfrac16$, $P(A\cap B) = \dfrac14$ and $P(A') = \dfrac14$. Then $A$ and $B$ are
+- independent but not equally likely
+- independent and equally likely
+- mutually exclusive and independent
+- equally likely but not independent
+= 1
+~ Find $P(A)$ and $P(B)$ first.
+> $P(A) = \dfrac34$ and $P(A\cup B) = \dfrac56$, so $P(B) = \dfrac56-\dfrac34+\dfrac14 = \dfrac13$.
+> $P(A)P(B) = \dfrac14 = P(A\cap B)$, so they are independent, and the probabilities differ.
+! Taking $\dfrac16$ as $P(A\cup B)$.
+@ p1400001-1|Errors and measurement
+The current in a diode is $I = (e^{1000V/T}-1)$ mA, with $V$ in volts and $T$ in kelvin. The voltage is measured with an error of $\pm0.01$ V while the current is $5$ mA at $300$ K. Find the error in the current.
+- $0.2$ mA
+- $0.02$ mA
+- $0.5$ mA
+- $0.05$ mA
+= 1
+~ Differentiate: $dI = \dfrac{1000}Te^{1000V/T}\,dV$.
+> $e^{1000V/T} = 5+1 = 6$.
+> $dI = \dfrac{1000}{300}\cdot6\cdot0.01 = 0.2$ mA.
+! Using $5$ instead of $6$ for the exponential.
+@ p1400001-2|Motion in a straight line
+A particle is thrown straight up with speed $u$ from the top of a tower of height $H$. It takes $n$ times as long to reach the ground as to reach its highest point. Then
+- $2gH = n^2u^2$
+- $gH = (n-2)^2u^2$
+- $2gH = nu^2(n-2)$
+- $gH = (n-2)u^2$
+= 3
+~ The time to the highest point is $\dfrac ug$, so the whole time is $\dfrac{nu}g$.
+> $-H = u\cdot\dfrac{nu}g-\dfrac g2\cdot\dfrac{n^2u^2}{g^2}$.
+> $2gH = n^2u^2-2nu^2 = nu^2(n-2)$.
+! Taking $H$ as positive when up is positive.
+@ p1400001-3|Laws of motion
+A block rests on a surface whose vertical cross-section is $y = \dfrac{x^3}6$ ($x$, $y$ in metres). The coefficient of friction is $0.5$. Find the greatest height at which it can rest without slipping.
+- $\dfrac16$ m
+- $\dfrac23$ m
+- $\dfrac13$ m
+- $\dfrac12$ m
+= 1
+~ At the limit the slope of the surface equals $\mu$.
+> $\dfrac{dy}{dx} = \dfrac{x^2}2 = 0.5$, so $x = 1$ m.
+> $y = \dfrac16$ m.
+! Giving the value of $x$ as the height.
+@ p1400001-4|Work, energy and power
+A stretched rubber band pulls back with force $F = ax+bx^2$. Find the work needed to stretch it from its natural length by $L$.
+- $aL^2+bL^3$
+- $\dfrac12(aL^2+bL^3)$
+- $\dfrac{aL^2}2+\dfrac{bL^3}3$
+- $\dfrac12\left(\dfrac{aL^2}2+\dfrac{bL^3}3\right)$
+= 3
+~ The force changes with $x$, so integrate.
+> $W = \displaystyle\int_0^L(ax+bx^2)\,dx = \dfrac{aL^2}2+\dfrac{bL^3}3$.
+! Multiplying the last force by $L$.
+@ p1400001-5|Rotational motion
+A mass $m$ hangs from a light string wound on a uniform hollow cylinder of mass $m$ and radius $R$, which turns about its fixed axis. The string does not slip. Find the acceleration of the mass when it is let go.
+- $\dfrac{2g}3$
+- $\dfrac g2$
+- $\dfrac{5g}6$
+- $g$
+= 2
+~ For a hollow cylinder $I = mR^2$.
+> $mg-T = ma$ and $TR = mR^2\cdot\dfrac aR$, so $T = ma$.
+> $a = \dfrac g2$.
+! Using $\dfrac12mR^2$, which gives $\dfrac{2g}3$.
+@ p1400001-6|Rotational motion
+A bob on a string moves in a horizontal circle at steady angular speed about the vertical line through the point of support. Its angular momentum about the point of support
+- is conserved
+- changes in size but not in direction
+- changes in direction but not in size
+- changes in both
+= 3
+~ $\vec L = \vec r\times m\vec v$ is at right angles to the string.
+> The lengths of $\vec r$ and $\vec v$ are constant and they stay at right angles, so the size is constant.
+> The string sweeps out a cone, so the direction of $\vec L$ turns with it.
+! Taking the angular momentum about the centre of the circle, which is conserved.
+@ p1400001-7|Gravitation
+Four particles of mass $M$, equally spaced, move on a circle of radius $R$ under their own gravitation. Find the speed of each.
+- $\sqrt{\dfrac{GM}R}$
+- $\sqrt{2\sqrt2\,\dfrac{GM}R}$
+- $\sqrt{\dfrac{GM}R(1+2\sqrt2)}$
+- $\dfrac12\sqrt{\dfrac{GM}R(1+2\sqrt2)}$
+= 4
+~ Add the pulls of the other three towards the centre.
+> The opposite one gives $\dfrac{GM^2}{4R^2}$.
+> The two neighbours at $\sqrt2R$ give $\sqrt2\cdot\dfrac{GM^2}{2R^2}$ together.
+> $\dfrac{Mv^2}R = \dfrac{GM^2}{4R^2}(1+2\sqrt2)$.
+! Using $R$ as the distance between neighbours.
+@ p1400001-8|Mechanical properties of fluids
+A bubble of radius $R$ stands on the bottom of a vessel of water and touches it in a circle of radius $r$, with $r\ll R$. The surface tension is $T$ and the density of water is $\rho$. Find $r$ just before the bubble leaves.
+- $R^2\sqrt{\dfrac{2\rho g}{3T}}$
+- $R^2\sqrt{\dfrac{\rho g}{6T}}$
+- $R^2\sqrt{\dfrac{\rho g}T}$
+- $R^2\sqrt{\dfrac{3\rho g}T}$
+= 1
+~ Buoyancy equals the downward part of the surface tension around the contact circle.
+> $\dfrac43\pi R^3\rho g = T\cdot2\pi r\cdot\dfrac rR$.
+> $r^2 = \dfrac{2R^4\rho g}{3T}$.
+! Leaving out the factor $\dfrac rR$ for the direction.
+@ p1400001-9|Mechanical properties of fluids
+An open glass tube stands in mercury with $8$ cm of it above the surface. Its top is closed, and the tube is raised by another $46$ cm. How long is the air column above the mercury now? (Atmospheric pressure is $76$ cm of $\mathrm{Hg}$.)
+- $16$ cm
+- $22$ cm
+- $38$ cm
+- $6$ cm
+= 1
+~ The temperature is constant, so $PV$ is constant.
+> The tube now stands $54$ cm above the surface. With an air column $x$, the mercury in it stands at $54-x$.
+> $76\cdot8 = (76-54+x)x$, so $x^2+22x-608 = 0$.
+> $x = 16$ cm.
+! Taking the mercury level in the tube as unchanged.
+@ p1400001-10|Mechanical properties of solids
+What pressure must act on the ends of a steel wire to keep its length the same when it is heated by $100^\circ$C? ($Y = 2\times10^{11}$ N/m$^2$, $\alpha = 1.1\times10^{-5}$ K$^{-1}$)
+- $2.2\times10^8$ Pa
+- $2.2\times10^9$ Pa
+- $2.2\times10^7$ Pa
+- $2.2\times10^6$ Pa
+= 1
+~ The strain that must be undone is $\alpha\Delta T$.
+> $P = Y\alpha\Delta T = 2\times10^{11}\times1.1\times10^{-5}\times100 = 2.2\times10^8$ Pa.
+! Looking for the length of the wire, which cancels.
+@ p1400001-11|Heat transfer
+Rods of copper, brass and steel, each $4$ cm$^2$ in area, are joined at one point in a Y. The free end of copper is at $100^\circ$C and those of brass and steel at $0^\circ$C. Their lengths are $46$, $13$ and $12$ cm and their conductivities $0.92$, $0.26$ and $0.12$ CGS units. Heat is lost only at the ends. Find the heat flow in the copper rod.
+- $1.2$ cal/s
+- $2.4$ cal/s
+- $4.8$ cal/s
+- $6.0$ cal/s
+= 3
+~ The heat coming in through copper leaves through the other two.
+> $\dfrac{0.92}{46}(100-T) = \dfrac{0.26}{13}T+\dfrac{0.12}{12}T$, so $0.02(100-T) = 0.03T$ and $T = 40^\circ$C.
+> The flow is $\dfrac{0.92\cdot4\cdot60}{46} = 4.8$ cal/s.
+! Forgetting the area of the rods.
+@ p1400001-12|Thermodynamics
+One mole of a diatomic ideal gas goes round a cycle $ABC$, in which $BC$ is adiabatic. The temperatures at $A$, $B$, $C$ are $400$ K, $800$ K and $600$ K. Which is right?
+- $\Delta U$ for the whole cycle is $250R$
+- $\Delta U$ for $CA$ is $700R$
+- $\Delta U$ for $AB$ is $-350R$
+- $\Delta U$ for $BC$ is $-500R$
+= 4
+~ $\Delta U = \dfrac52R\Delta T$ for any process of this gas.
+> $BC$: $\dfrac52R(600-800) = -500R$.
+> $AB$: $+1000R$. $CA$: $-500R$. The whole cycle: $0$.
+! Thinking that $\Delta U = 0$ for an adiabatic change.
+@ p1400001-13|Oscillations
+A particle in simple harmonic motion starts from rest. It moves a distance $a$ in the first $\tau$ seconds and $2a$ in the next $\tau$ seconds, in the same direction. Then
+- its amplitude is $3a$
+- its period is $8\tau$
+- its amplitude is $4a$
+- its period is $6\tau$
+= 4
+~ It starts at an end point, so $x = A\cos\omega t$.
+> $A(1-\cos\omega\tau) = a$ and $A(1-\cos2\omega\tau) = 3a$.
+> Dividing: $2(1+\cos\omega\tau) = 3$, so $\cos\omega\tau = \dfrac12$ and $A = 2a$.
+> $\omega\tau = \dfrac\pi3$, so the period is $6\tau$.
+! Using $x = A\sin\omega t$, which starts from the centre.
+@ p1400001-14|Waves and sound
+A pipe $85$ cm long is closed at one end. How many of its natural frequencies are below $1250$ Hz? (Speed of sound $340$ m/s)
+- $12$
+- $8$
+- $6$
+- $4$
+= 3
+~ A closed pipe has only odd multiples of $\dfrac v{4L}$.
+> $\dfrac{340}{4\times0.85} = 100$ Hz.
+> $100, 300, 500, 700, 900, 1100$ Hz: six.
+! Counting the even multiples as well.
+@ p1400001-15|Electrostatics
+The electric field is $\vec E = 30x^2\hat i$ (SI units). $V_O$ is the potential at the origin and $V_A$ at $x = 2$ m. Find $V_A-V_O$.
+- $120$ V
+- $-120$ V
+- $-80$ V
+- $80$ V
+= 3
+~ $V_A-V_O = -\displaystyle\int_0^2E\,dx$.
+> $-\left[10x^3\right]_0^2 = -80$ V.
+! Losing the minus sign.
+@ p1400001-16|Capacitors
+A parallel plate capacitor has plates $5$ mm apart with a dielectric of constant $2.2$ between them. The field in the dielectric is $3\times10^4$ V/m. About how large is the charge density on the positive plate?
+- $6\times10^{-7}$ C/m$^2$
+- $3\times10^{-7}$ C/m$^2$
+- $3\times10^4$ C/m$^2$
+- $6\times10^4$ C/m$^2$
+= 1
+~ In a dielectric $E = \dfrac\sigma{K\epsilon_0}$.
+> $\sigma = 2.2\times8.85\times10^{-12}\times3\times10^4 = 5.8\times10^{-7}$ C/m$^2$.
+! Leaving out the dielectric constant.
+@ p1400001-17|Current electricity
+A building has $15$ bulbs of $40$ W, $5$ bulbs of $100$ W, $5$ fans of $80$ W and a $1$ kW heater on $220$ V mains. What is the smallest suitable rating for the main fuse?
+- $8$ A
+- $10$ A
+- $12$ A
+- $14$ A
+= 3
+~ Add the powers and divide by the voltage.
+> $600+500+400+1000 = 2500$ W.
+> $I = \dfrac{2500}{220} = 11.4$ A, so a $12$ A fuse is needed.
+! Rounding down to $10$ A.
+@ p1400001-18|Magnetism and matter
+A small magnet has coercivity $3\times10^3$ A/m. It is put inside a solenoid $10$ cm long with $100$ turns. What current removes its magnetism?
+- $30$ mA
+- $60$ mA
+- $3$ A
+- $6$ A
+= 3
+~ The field $H = nI$ must equal the coercivity.
+> $n = \dfrac{100}{0.1} = 1000$ turns per metre.
+> $I = \dfrac{3000}{1000} = 3$ A.
+! Using the total number of turns as $n$.
+@ p1400001-19|Electromagnetic waves
+In an electromagnetic wave travelling in a medium, the energy density of the electric field is
+- twice that of the magnetic field
+- half that of the magnetic field
+- equal to that of the magnetic field
+- zero, and so is that of the magnetic field
+= 3
+~ $E = vB$ with $v^2 = \dfrac1{\mu\epsilon}$.
+> $\dfrac12\epsilon E^2 = \dfrac12\epsilon v^2B^2 = \dfrac{B^2}{2\mu}$.
+! Thinking that this holds only in vacuum.
+@ p1400001-20|Electromagnetic waves
+Match each wave with a use or fact.<br>A. Infrared<br>B. Radio<br>C. X-rays<br>D. Ultraviolet<br>I. Treating muscular strain, II. Broadcasting, III. Finding bone fractures, IV. Absorbed by the ozone layer
+- A-IV, B-III, C-II, D-I
+- A-I, B-II, C-IV, D-III
+- A-III, B-II, C-I, D-IV
+- A-I, B-II, C-III, D-IV
+= 4
+~ Think of the effect of each kind of wave.
+> Infrared gives heat. Radio waves carry broadcasts.
+> X-rays pass through flesh but not bone. Ozone stops ultraviolet rays.
+! Mixing up X-rays and ultraviolet rays.
+@ p1400001-21|Ray optics
+A thin convex lens of crown glass ($\mu = \dfrac32$) has focal length $f$ in air. In liquids of index $\dfrac43$ and $\dfrac53$ its focal lengths are $f_1$ and $f_2$. Then
+- $f_1 = f_2<f$
+- $f_1>f$ and $f_2$ is negative
+- $f_2>f$ and $f_1$ is negative
+- $f_1$ and $f_2$ are both negative
+= 2
+~ $\dfrac1f\propto\dfrac{\mu_g}{\mu_l}-1$.
+> In air it is $\dfrac12$. In the first liquid it is $\dfrac98-1 = \dfrac18$, so $f_1 = 4f$.
+> In the second it is $\dfrac9{10}-1<0$, so the lens diverges.
+! Keeping the focal length the same in every medium.
+@ p1400001-22|Ray optics
+Green light goes from water to air and meets the surface at its critical angle. If white light is sent at the same angle,
+- the whole visible spectrum comes out at $90^\circ$ to the normal
+- colours of frequency lower than green come out into the air
+- colours of frequency higher than green come out into the air
+- the whole visible spectrum comes out at different angles
+= 2
+~ $\sin C = \dfrac1\mu$, and $\mu$ is smaller for lower frequencies.
+> Lower frequencies have a larger critical angle, so they are still refracted out.
+> Higher frequencies are totally reflected.
+! Thinking that $\mu$ is larger for red light.
+@ p1400001-23|Wave optics
+Beams $A$ and $B$ are plane polarised at right angles to each other. Through a polaroid placed so that $A$ is brightest, $B$ is not seen. After the polaroid is turned by $30^\circ$ the two look equally bright. Find $\dfrac{I_A}{I_B}$.
+- $3$
+- $\dfrac32$
+- $1$
+- $\dfrac13$
+= 4
+~ Use Malus' law for each beam.
+> $I_A\cos^230^\circ = I_B\cos^260^\circ$.
+> $\dfrac{I_A}{I_B} = \dfrac{1/4}{3/4} = \dfrac13$.
+! Turning the ratio upside down.
+@ p1400001-24|Dual nature of matter
+Light from the $3\to2$ transition in hydrogen falls on a metal. The electrons that come out enter a field of $3\times10^{-4}$ T, and the largest radius of their paths is $10.0$ mm. The work function is about
+- $1.8$ eV
+- $1.1$ eV
+- $0.8$ eV
+- $1.6$ eV
+= 2
+~ The radius gives the momentum, and so the greatest kinetic energy.
+> $p = eBr = 4.8\times10^{-25}$ kg m/s and $K = \dfrac{p^2}{2m} = 1.27\times10^{-19}$ J, about $0.8$ eV.
+> The photon has $13.6\left(\dfrac14-\dfrac19\right) = 1.9$ eV.
+> $W = 1.9-0.8 = 1.1$ eV.
+! Giving the kinetic energy as the answer.
+@ p1400001-25|Atoms and nuclei
+$\lambda_1, \lambda_2, \lambda_3, \lambda_4$ are the wavelengths for $n = 2\to1$ in ${}^1\mathrm H$, ${}^2\mathrm H$, $\mathrm{He^+}$ and $\mathrm{Li^{2+}}$. Approximately,
+- $4\lambda_1 = 2\lambda_2 = 2\lambda_3 = \lambda_4$
+- $\lambda_1 = 2\lambda_2 = 2\lambda_3 = \lambda_4$
+- $\lambda_1 = \lambda_2 = 4\lambda_3 = 9\lambda_4$
+- $\lambda_1 = 2\lambda_2 = 3\lambda_3 = 4\lambda_4$
+= 3
+~ $\dfrac1\lambda\propto Z^2$ for the same transition.
+> $Z = 1, 1, 2, 3$.
+> $\lambda_1 = \lambda_2 = 4\lambda_3 = 9\lambda_4$.
+! Using $Z$ instead of $Z^2$.
+@ p1400001-26|Experimental skills
+A student writes the length of a rod as $3.50$ cm. Which instrument was used?
+- A metre scale
+- A vernier calliper with $10$ vernier divisions equal to $9$ main divisions, and $10$ main divisions in $1$ cm
+- A screw gauge with $100$ divisions on the circular scale and pitch $1$ mm
+- A screw gauge with $50$ divisions on the circular scale and pitch $1$ mm
+= 2
+~ The reading has a least count of $0.01$ cm.
+> Vernier: $\dfrac{1\text{ mm}}{10} = 0.01$ cm.
+> The metre scale has $0.1$ cm, and the screw gauges have $0.001$ cm and $0.002$ cm.
+! Forgetting that the last zero carries meaning.
+@ c1400001-1|Mole concept
+In a mixture the masses of $\mathrm{O_2}$ and $\mathrm{N_2}$ are in the ratio $1:4$. Find the ratio of the numbers of molecules.
+- $1:4$
+- $7:32$
+- $1:8$
+- $3:16$
+= 2
+~ Divide each mass by the molar mass.
+> $\dfrac1{32}:\dfrac4{28} = \dfrac1{32}:\dfrac17 = 7:32$.
+! Using the atomic masses for one gas and the molar mass for the other.
+@ c1400001-2|Atomic structure
+Which quantum numbers $(n,l,m_l,m_s)$ fit the valence electron of rubidium ($Z = 37$)?
+- $5, 0, 0, +\dfrac12$
+- $5, 1, 0, +\dfrac12$
+- $5, 1, 1, +\dfrac12$
+- $5, 0, 1, +\dfrac12$
+= 1
+~ Rubidium is $[\mathrm{Kr}]5s^1$.
+> $5s$ means $n = 5$ and $l = 0$, so $m_l = 0$.
+! Giving $m_l = 1$ with $l = 0$, which is not allowed.
+@ c1400001-3|p-block elements
+Which property does nitric oxide not show?
+- It is diamagnetic as a gas
+- It is a neutral oxide
+- It combines with oxygen to give nitrogen dioxide
+- Its bond order is $2.5$
+= 1
+~ $\mathrm{NO}$ has $15$ electrons, an odd number.
+> One electron is unpaired, so the gas is paramagnetic.
+> The other three statements are true.
+! Using the liquid or solid, in which $\mathrm{NO}$ pairs up to some extent.
+@ c1400001-4|States of matter
+At low pressure the van der Waals equation for one mole gives a compressibility factor of
+- $1-\dfrac a{VRT}$
+- $1-\dfrac{Pb}{RT}$
+- $1+\dfrac{Pb}{RT}$
+- $1+\dfrac{RT}{Pb}$
+= 1
+~ At low pressure $V$ is large, so $b$ can be left out.
+> $\left(P+\dfrac a{V^2}\right)V = RT$ gives $PV = RT-\dfrac aV$.
+> $Z = \dfrac{PV}{RT} = 1-\dfrac a{VRT}$.
+! Leaving out $a$ instead of $b$, which is right at high pressure.
+@ c1400001-5|Chemical thermodynamics
+Burning ethanol, $\mathrm{C_2H_5OH(l)+3O_2(g)\to2CO_2(g)+3H_2O(l)}$, in a bomb calorimeter at $25^\circ$C gives out $1364.47$ kJ/mol. Find the enthalpy of combustion. ($R = 8.314$ J/K mol)
+- $-1366.95$ kJ/mol
+- $-1361.95$ kJ/mol
+- $-1460.50$ kJ/mol
+- $-1350.50$ kJ/mol
+= 1
+~ A bomb calorimeter gives $\Delta U$, and $\Delta H = \Delta U+\Delta n_gRT$.
+> $\Delta n_g = 2-3 = -1$.
+> $\Delta H = -1364.47-2.48 = -1366.95$ kJ/mol.
+! Counting liquid water in $\Delta n_g$.
+@ c1400001-6|Equilibrium
+For $\mathrm{SO_2(g)+\dfrac12O_2(g)\rightleftharpoons SO_3(g)}$, $K_P = K_C(RT)^x$. Find $x$.
+- $-1$
+- $-\dfrac12$
+- $\dfrac12$
+- $1$
+= 2
+~ $x$ is the change in the moles of gas.
+> $1-\left(1+\dfrac12\right) = -\dfrac12$.
+! Taking reactants minus products.
+@ c1400001-7|Redox reactions
+In which changes does $\mathrm{H_2O_2}$ act as a reducing agent?<br>A. $\mathrm{H_2O_2+2H^++2e^-\to2H_2O}$<br>B. $\mathrm{H_2O_2-2e^-\to O_2+2H^+}$<br>C. $\mathrm{H_2O_2+2e^-\to2OH^-}$<br>D. $\mathrm{H_2O_2+2OH^--2e^-\to O_2+2H_2O}$
+- A and B
+- C and D
+- A and C
+- B and D
+= 4
+~ A reducing agent loses electrons.
+> In B and D, $\mathrm{H_2O_2}$ loses two electrons and becomes $\mathrm{O_2}$.
+> In A and C it gains electrons, so it is an oxidising agent.
+! Mixing up being reduced with being a reducing agent.
+@ c1400001-8|Organic analysis
+In the Kjeldahl method, the ammonia from $1.4$ g of a compound is taken up in $60$ mL of M/10 $\mathrm{H_2SO_4}$. The acid left over needs $20$ mL of M/10 $\mathrm{NaOH}$. Find the percentage of nitrogen.
+- $6$
+- $10$
+- $3$
+- $5$
+= 2
+~ Work in milliequivalents. $\mathrm{H_2SO_4}$ gives two $\mathrm{H^+}$.
+> Acid: $12$. Left over: $2$. Used by ammonia: $10$ mmol.
+> Nitrogen: $10\times14 = 140$ mg, and $\dfrac{0.14}{1.4}\times100 = 10\%$.
+! Treating $\mathrm{H_2SO_4}$ as an acid with one $\mathrm{H^+}$.
+@ c1400001-9|Amines
+Which amine has the smallest $\mathrm pK_b$ in water?
+- $\mathrm{(CH_3)_2NH}$
+- $\mathrm{CH_3NH_2}$
+- $\mathrm{(CH_3)_3N}$
+- $\mathrm{C_6H_5NH_2}$
+= 1
+~ The smallest $\mathrm pK_b$ means the strongest base.
+> For methylamines in water the order is $2^\circ>1^\circ>3^\circ$, because of solvation, the electron push and crowding together.
+> Aniline is much weaker, as its lone pair is shared with the ring.
+! Choosing the tertiary amine, which is right only in the gas phase.
+@ c1400001-10|Haloalkanes and haloarenes
+What is the main organic product when 1,1,1-trichloroethane is heated with silver powder?
+- Acetylene
+- Ethene
+- But-2-yne
+- But-2-ene
+= 3
+~ Silver takes away the chlorine atoms and joins two molecules.
+> $\mathrm{2CH_3CCl_3+6Ag\to CH_3C{\equiv}CCH_3+6AgCl}$.
+! Stopping at a product with two carbon atoms.
+@ c1400001-11|Solid state
+$\mathrm{CsCl}$ has a cubic cell of edge $a$ with $\mathrm{Cs^+}$ at the body centre. Which is right?
+- $r_{\mathrm{Cs^+}}+r_{\mathrm{Cl^-}} = 3a$
+- $r_{\mathrm{Cs^+}}+r_{\mathrm{Cl^-}} = \dfrac{3a}2$
+- $r_{\mathrm{Cs^+}}+r_{\mathrm{Cl^-}} = \dfrac{\sqrt3}2a$
+- $r_{\mathrm{Cs^+}}+r_{\mathrm{Cl^-}} = \sqrt3a$
+= 3
+~ The ions touch along the body diagonal.
+> The diagonal is $\sqrt3a = 2(r_{\mathrm{Cs^+}}+r_{\mathrm{Cl^-}})$.
+! Using the whole diagonal for one pair of ions.
+@ c1400001-12|Solutions
+At $25^\circ$C, compare $0.500$ M $\mathrm{C_2H_5OH}$, $0.100$ M $\mathrm{Mg_3(PO_4)_2}$, $0.250$ M $\mathrm{KBr}$ and $0.125$ M $\mathrm{Na_3PO_4}$ in water. Treat the salts as fully ionised.
+- All have the same osmotic pressure
+- $0.100$ M $\mathrm{Mg_3(PO_4)_2}$ has the highest osmotic pressure
+- $0.125$ M $\mathrm{Na_3PO_4}$ has the highest osmotic pressure
+- $0.500$ M $\mathrm{C_2H_5OH}$ has the highest osmotic pressure
+= 1
+~ Osmotic pressure depends on $i\times C$.
+> Ethanol: $0.5$. Magnesium phosphate: $5\times0.1 = 0.5$.
+> Potassium bromide: $2\times0.25 = 0.5$. Sodium phosphate: $4\times0.125 = 0.5$.
+! Comparing the molarities only.
+@ c1400001-13|Electrochemistry
+A $0.2$ M solution of an electrolyte has resistance $50\ \Omega$ and conductivity $1.4$ S/m. In the same cell a $0.5$ M solution has resistance $280\ \Omega$. Find the molar conductivity of the $0.5$ M solution in S m$^2$ mol$^{-1}$.
+- $5\times10^{-4}$
+- $5\times10^{-3}$
+- $5\times10^3$
+- $5\times10^2$
+= 1
+~ The cell constant is the same for both.
+> Cell constant $= 1.4\times50 = 70$ m$^{-1}$.
+> $\kappa = \dfrac{70}{280} = 0.25$ S/m.
+> $\Lambda_m = \dfrac{0.25}{500} = 5\times10^{-4}$ S m$^2$ mol$^{-1}$.
+! Forgetting that $0.5$ M is $500$ mol/m$^3$.
+@ c1400001-14|Electrochemistry
+$\lambda_C$ and $\lambda_\infty$ are the equivalent conductances of $\mathrm{NaCl}$ at concentration $C$ and at infinite dilution. With a positive constant $B$,
+- $\lambda_C = \lambda_\infty+BC$
+- $\lambda_C = \lambda_\infty-BC$
+- $\lambda_C = \lambda_\infty-B\sqrt C$
+- $\lambda_C = \lambda_\infty+B\sqrt C$
+= 3
+~ This is the Debye-Hückel-Onsager equation for a strong electrolyte.
+> At higher concentration the ions slow each other, so the conductance falls.
+> It falls in a straight line against $\sqrt C$.
+! Using $C$ in place of $\sqrt C$.
+@ c1400001-15|Electrochemistry
+Which metal cannot be obtained by electrolysis of an aqueous solution of its salt?
+- $\mathrm{Ag}$
+- $\mathrm{Ca}$
+- $\mathrm{Cu}$
+- $\mathrm{Cr}$
+= 2
+~ Water is reduced before ions of very active metals.
+> $E^\circ$ for $\mathrm{Ca^{2+}/Ca}$ is $-2.87$ V, so hydrogen forms at the cathode instead.
+! Choosing chromium, which is plated from aqueous solution.
+@ c1400001-16|Electrochemistry
+$\mathrm{Mn^{2+}+2e^-\to Mn}$, $E^\circ = -1.18$ V, and $\mathrm{Mn^{3+}+e^-\to Mn^{2+}}$, $E^\circ = +1.51$ V. For $\mathrm{3Mn^{2+}\to Mn+2Mn^{3+}}$,
+- $E^\circ = -2.69$ V, and the reaction does not occur
+- $E^\circ = -2.69$ V, and the reaction occurs
+- $E^\circ = -0.33$ V, and the reaction does not occur
+- $E^\circ = -0.33$ V, and the reaction occurs
+= 1
+~ $E^\circ = E^\circ_{\text{cathode}}-E^\circ_{\text{anode}}$.
+> $-1.18-1.51 = -2.69$ V.
+> A negative value means it does not go on its own.
+! Doubling $1.51$ V because of the factor $2$.
+@ c1400001-17|Chemical kinetics
+For $\mathrm{2A+B\to C+D}$, the first rate of formation of $\mathrm C$ is $1.2\times10^{-3}$ for $[\mathrm A] = [\mathrm B] = 0.1$ M. It is $1.2\times10^{-3}$ for $0.1$ and $0.2$ M, and $2.4\times10^{-3}$ for $0.2$ and $0.1$ M. The rate law is
+- $k[\mathrm A][\mathrm B]$
+- $k[\mathrm A]^2[\mathrm B]$
+- $k[\mathrm A][\mathrm B]^2$
+- $k[\mathrm A]$
+= 4
+~ Change one concentration at a time.
+> Doubling $[\mathrm B]$ changes nothing: order $0$.
+> Doubling $[\mathrm A]$ doubles the rate: order $1$.
+! Taking the orders from the balanced equation.
+@ c1400001-18|p-block elements
+Arrange the oxoacids of chlorine in decreasing order of acid strength.
+- $\mathrm{HOCl>HClO_2>HClO_3>HClO_4}$
+- $\mathrm{HClO_4>HOCl>HClO_2>HClO_3}$
+- $\mathrm{HClO_4>HClO_3>HClO_2>HOCl}$
+- $\mathrm{HClO_2>HClO_4>HClO_3>HOCl}$
+= 3
+~ More oxygen atoms spread the negative charge of the ion better.
+> $\mathrm{ClO_4^-}$ is the most stable ion, so $\mathrm{HClO_4}$ is the strongest acid.
+! Thinking that the acid with fewer oxygen atoms gives up $\mathrm{H^+}$ more easily.
+@ c1400001-19|Coordination compounds
+An $\mathrm{M^{3+}}$ ion forms octahedral complexes with the ligands $L_1$, $L_2$, $L_3$, $L_4$, which absorb red, green, yellow and blue light in that order. Find the increasing order of ligand strength.
+- $L_4<L_3<L_2<L_1$
+- $L_1<L_3<L_2<L_4$
+- $L_3<L_2<L_4<L_1$
+- $L_1<L_2<L_4<L_3$
+= 2
+~ A stronger ligand gives a larger splitting, so light of higher energy is absorbed.
+> Energy rises from red to yellow to green to blue.
+> So $L_1<L_3<L_2<L_4$.
+! Using the colours seen instead of the colours absorbed.
+@ c1400001-20|p-block elements
+Which is right for $\mathrm{CsI_3}$?
+- It is a covalent molecule
+- It contains $\mathrm{Cs^+}$ and $\mathrm{I_3^-}$ ions
+- It contains $\mathrm{Cs^{3+}}$ and $\mathrm{I^-}$ ions
+- It contains $\mathrm{Cs^+}$, $\mathrm{I^-}$ and lattice $\mathrm{I_2}$ molecules
+= 2
+~ Caesium shows only the oxidation state $+1$.
+> Iodide joins with $\mathrm{I_2}$ and gives the linear $\mathrm{I_3^-}$ ion.
+! Giving caesium a charge of $+3$ from the formula.
+@ c1400001-21|Haloalkanes and haloarenes
+Arrange these in decreasing order of $\mathrm{S_N2}$ reactivity: $\mathrm{CH_3Cl}$, $\mathrm{CH_3CH_2Cl}$, $\mathrm{(CH_3)_2CHCl}$, $\mathrm{(CH_3)_3CCl}$.
+- $\mathrm{CH_3Cl>(CH_3)_2CHCl>CH_3CH_2Cl>(CH_3)_3CCl}$
+- $\mathrm{CH_3Cl>CH_3CH_2Cl>(CH_3)_2CHCl>(CH_3)_3CCl}$
+- $\mathrm{CH_3CH_2Cl>CH_3Cl>(CH_3)_2CHCl>(CH_3)_3CCl}$
+- $\mathrm{(CH_3)_2CHCl>CH_3CH_2Cl>CH_3Cl>(CH_3)_3CCl}$
+= 2
+~ In $\mathrm{S_N2}$ the nucleophile comes from the back, so crowding slows it.
+> The crowding grows from methyl to primary to secondary to tertiary.
+! Giving the $\mathrm{S_N1}$ order.
+@ c1400001-22|Alcohols, phenols and ethers
+Which reagent is best for changing $\mathrm{RCH_2OH}$ into $\mathrm{RCHO}$?
+- $\mathrm{KMnO_4}$
+- $\mathrm{K_2Cr_2O_7}$
+- $\mathrm{CrO_3}$
+- PCC
+= 4
+~ The oxidation must stop at the aldehyde.
+> PCC in dichloromethane is mild and free of water, so the aldehyde is not oxidised further.
+> The strong oxidising agents go on to the acid.
+! Choosing $\mathrm{K_2Cr_2O_7}$, which gives mostly the acid.
+@ c1400001-23|Alcohols, phenols and ethers
+$\mathrm{CH_3COOH}$ gives $A$ with $\mathrm{LiAlH_4}$, $A$ gives $B$ with $\mathrm{PCl_5}$, and $B$ gives $C$ with alcoholic $\mathrm{KOH}$. Name $C$.
+- Acetaldehyde
+- Acetylene
+- Ethylene
+- Acetyl chloride
+= 3
+~ Reduction, substitution, then elimination.
+> $A$ is $\mathrm{CH_3CH_2OH}$ and $B$ is $\mathrm{CH_3CH_2Cl}$.
+> Alcoholic $\mathrm{KOH}$ removes $\mathrm{HCl}$ and gives $\mathrm{CH_2{=}CH_2}$.
+! Stopping the reduction at the aldehyde.
+@ c1400001-24|Amines
+An aliphatic primary amine is heated with chloroform and ethanolic $\mathrm{KOH}$. The organic product is
+- an alkanol
+- an alkanediol
+- an alkyl cyanide
+- an alkyl isocyanide
+= 4
+~ This is the carbylamine test.
+> $\mathrm{RNH_2+CHCl_3+3KOH\to RNC+3KCl+3H_2O}$.
+! Writing the cyanide $\mathrm{RCN}$.
+@ c1400001-25|Polymers
+Which polymer is made by condensation?
+- Dacron
+- Neoprene
+- Teflon
+- Polyacrylonitrile
+= 1
+~ Look for monomers that lose a small molecule.
+> Dacron forms from ethylene glycol and terephthalic acid with loss of water.
+> The other three form by addition to a double bond.
+! Choosing Teflon.
+@ c1400001-26|Biomolecules
+Which base is not present in DNA?
+- Quinoline
+- Adenine
+- Cytosine
+- Thymine
+= 1
+~ DNA has adenine, guanine, cytosine and thymine.
+> Quinoline is not a base of any nucleic acid.
+! Looking for uracil, which is the usual answer to this kind of question.
