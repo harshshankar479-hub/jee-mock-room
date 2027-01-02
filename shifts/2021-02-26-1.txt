@@ -1,0 +1,637 @@
+# JEE Main 2021 · 26 Feb, Shift 1
+@ p2102261-1|Atoms and nuclei
+$\lambda_1$ is the wavelength of the third line of the Lyman series and $\lambda_2$ that of the first line of the Paschen series of hydrogen. Then $\lambda_1 : \lambda_2$ is
+- $1 : 3$
+- $1 : 9$
+- $7 : 108$
+- $7 : 135$
+= 4
+~ $\dfrac1\lambda = R\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$.
+> Third Lyman line, $4\to1$: $\dfrac1{\lambda_1} = \dfrac{15R}{16}$.
+> First Paschen line, $4\to3$: $\dfrac1{\lambda_2} = \dfrac{7R}{144}$.
+> $\dfrac{\lambda_1}{\lambda_2} = \dfrac{16}{15}\cdot\dfrac7{144} = \dfrac7{135}$.
+! Taking the third Lyman line as $3\to1$.
+@ p2102261-2|Heat transfer
+Two insulating sheets of thermal resistances $R_1$ and $R_2$ are in contact. The outer face of the first is at $\theta_1$ and that of the second at $\theta_2$. In the steady state the temperature where they meet is
+- $\dfrac{\theta_1R_1+\theta_2R_2}{R_1+R_2}$
+- $\dfrac{\theta_1R_2-\theta_2R_1}{R_2-R_1}$
+- $\dfrac{\theta_1R_2+\theta_2R_1}{R_1+R_2}$
+- $\dfrac{\theta_2R_2-\theta_1R_1}{R_2-R_1}$
+= 3
+~ The same heat current flows through both sheets.
+> $\dfrac{\theta_1-\theta}{R_1} = \dfrac{\theta-\theta_2}{R_2}$.
+> $\theta = \dfrac{\theta_1R_2+\theta_2R_1}{R_1+R_2}$.
+! Pairing each temperature with its own resistance.
+@ p2102261-3|Wave optics
+In Young's experiment the slits are $2$ mm apart, the screen is $1$ m away and the wavelength is $500$ nm. The fringe spacing is
+- $0.25$ mm
+- $0.50$ mm
+- $0.75$ mm
+- $1$ mm
+= 1
+~ $\beta = \dfrac{\lambda D}d$.
+> $\dfrac{500\times10^{-9}\times1}{2\times10^{-3}} = 2.5\times10^{-4}$ m.
+! Slipping in the powers of ten.
+@ p2102261-4|Rotational motion
+Four equal solid spheres, each of mass $m$ and radius $a$, have their centres at the corners of a square of side $b$. Their moment of inertia about one side of the square is
+- $\dfrac45ma^2+2mb^2$
+- $\dfrac85ma^2+mb^2$
+- $\dfrac85ma^2+2mb^2$
+- $\dfrac45ma^2$
+= 3
+~ Two spheres have their centres on the axis and two are at a distance $b$ from it.
+> On the axis: $2\times\dfrac25ma^2$.
+> At $b$: $2\left(\dfrac25ma^2+mb^2\right)$.
+> Total: $\dfrac85ma^2+2mb^2$.
+! Leaving out the spin term $\dfrac25ma^2$ for the two far spheres.
+@ p2102261-5|Mechanical properties of solids
+A substance has density $\rho$ and bulk modulus $K$. Under a uniform extra pressure $P$ its density rises by about
+- $\dfrac{\rho K}P$
+- $\dfrac K{\rho P}$
+- $\dfrac{PK}\rho$
+- $\dfrac{\rho P}K$
+= 4
+~ The fractional rise in density equals the fractional fall in volume, for small changes.
+> $\dfrac{\Delta V}V = \dfrac PK$ in size.
+> $\Delta\rho = \rho\dfrac PK$.
+! Giving the fraction only, without $\rho$.
+@ p2102261-6|Semiconductors
+An LED made of GaAsP has an energy gap of $1.9$ eV. The light it gives out has a wavelength and colour of about
+- $654$ nm, blue
+- $1046$ nm, red
+- $654$ nm, red
+- $1046$ nm, blue
+= 3
+~ $\lambda = \dfrac{hc}{E_g}$.
+> $\dfrac{1243}{1.9} = 654$ nm.
+> This is in the red part of the visible range.
+! Calling light of a long wavelength blue.
+@ p2102261-7|Gravitation
+A thin ring of mass $m$ and a sphere of mass $M$ have the same radius $R$. The centre of the sphere is on the axis of the ring, at a distance $\sqrt8R$ from its centre. The force between them is
+- $\dfrac{\sqrt8}9\dfrac{GmM}{R^2}$
+- $\dfrac{\sqrt8}{27}\dfrac{GmM}{R^2}$
+- $\dfrac{2\sqrt2}3\dfrac{GmM}{R^2}$
+- $\dfrac1{3\sqrt8}\dfrac{GmM}{R^2}$
+= 2
+~ The sphere acts like a point mass at its centre, in the field of the ring.
+> Field of a ring on its axis: $\dfrac{Gmx}{(R^2+x^2)^{3/2}}$.
+> With $x = \sqrt8R$: $(9R^2)^{3/2} = 27R^3$.
+> Force: $\dfrac{\sqrt8}{27}\dfrac{GmM}{R^2}$.
+! Treating the ring as a point mass too, which gives $\dfrac18$.
+@ p2102261-8|Oscillations
+A smooth straight tunnel is dug along a chord of the Earth at a distance $\dfrac R2$ from its centre. A particle let go at one end moves with a period
+- $\dfrac1{2\pi}\sqrt{\dfrac gR}$
+- $2\pi\sqrt{\dfrac Rg}$
+- $\dfrac{2\pi R}g$
+- $\dfrac g{2\pi R}$
+= 2
+~ Inside a uniform Earth the pull is $\dfrac{mgr}R$, towards the centre.
+> Its part along the tunnel is $\dfrac{mgr}R\cdot\dfrac xr = \dfrac{mg}Rx$.
+> This is simple harmonic motion with $\omega^2 = \dfrac gR$, for any chord.
+! Thinking that the period depends on the distance of the tunnel from the centre.
+@ p2102261-9|Electrostatics
+A thin straight wire of length $L$ has a charge $Q$ spread evenly on it. The field at a point on its perpendicular bisector, $\dfrac{\sqrt3}2L$ from it, is
+- $\dfrac Q{2\sqrt3\pi\varepsilon_0L^2}$
+- $\dfrac{\sqrt3Q}{4\pi\varepsilon_0L^2}$
+- $\dfrac Q{3\pi\varepsilon_0L^2}$
+- $\dfrac Q{4\pi\varepsilon_0L^2}$
+= 1
+~ $E = \dfrac\lambda{4\pi\varepsilon_0a}\cdot2\sin\theta$, where $\theta$ is half the angle the wire makes at the point.
+> $\tan\theta = \dfrac{L/2}{\sqrt3L/2}$ gives $\theta = 30^\circ$.
+> $E = \dfrac{Q/L}{4\pi\varepsilon_0\cdot\frac{\sqrt3}2L} = \dfrac Q{2\sqrt3\pi\varepsilon_0L^2}$.
+! Using the formula for an infinitely long wire.
+@ p2102261-10|Ray optics
+A short object $100$ cm high stands in front of a spherical mirror of focal length $40$ cm in size. Its image is $25$ cm high and the same way up. The image and mirror are
+- real, on the same side as the object, concave
+- virtual, on the opposite side, convex
+- virtual, on the opposite side, concave
+- real, on the same side as the object, convex
+= 2
+~ An upright image is virtual, and a smaller virtual image comes only from a convex mirror.
+> The image is upright, so it is behind the mirror.
+> A concave mirror makes its virtual images larger, so this one is convex.
+! Linking a smaller image with a concave mirror. That image is upside down.
+@ p2102261-11|Circular motion
+A particle moves at a steady speed on a circle of radius $R$ under a central force that varies as $\dfrac1{R^3}$. Its period varies as
+- $R^{4/3}$
+- $R^{3/2}$
+- $R^2$
+- $R^{5/2}$
+= 3
+~ The central force gives $\dfrac{mv^2}R$.
+> $\dfrac{v^2}R\propto\dfrac1{R^3}$, so $v\propto\dfrac1R$.
+> $T = \dfrac{2\pi R}v\propto R^2$.
+! Using $R^{3/2}$, which is for an inverse square force.
+@ p2102261-12|Mechanical properties of fluids
+Many drops of water of radius $r$ join into one drop of radius $R$. With $T$ the surface tension and $J$ the mechanical equivalent of heat, the heat produced per unit volume is
+- $\dfrac{2T}{rJ}$
+- $\dfrac{3T}{rJ}$
+- $\dfrac{2T}J\left(\dfrac1r-\dfrac1R\right)$
+- $\dfrac{3T}J\left(\dfrac1r-\dfrac1R\right)$
+= 4
+~ The energy comes from the loss of surface area.
+> For a sphere, area per unit volume is $\dfrac3{\text{radius}}$.
+> Energy per unit volume: $3T\left(\dfrac1r-\dfrac1R\right)$. Divide by $J$ for heat.
+! Using $\dfrac2r$, which belongs to the excess pressure.
+@ p2102261-13|Gravitation
+Which is right for a planet in an elliptical orbit round the sun?
+- Its velocity is constant
+- It is slowest when it is nearest to the sun
+- It follows a path on which its areal velocity is constant
+- Its areal velocity is proportional to its speed
+= 3
+~ The pull of the sun has no torque about the sun, so angular momentum is conserved.
+> Areal velocity $= \dfrac L{2m}$, which is constant. This is Kepler's second law.
+> The speed changes, and it is greatest nearest to the sun.
+! Mixing up constant areal velocity with constant speed.
+@ p2102261-14|Alternating current
+A current is $i = i_1\sin\omega t+i_2\cos\omega t$. Its rms value is
+- $\dfrac12\sqrt{i_1^2+i_2^2}$
+- $\sqrt{\dfrac{i_1^2+i_2^2}2}$
+- $\dfrac{(i_1+i_2)^2}{\sqrt2}$
+- $\dfrac{i_1+i_2}{\sqrt2}$
+= 2
+~ A sine and a cosine of the same frequency are $90^\circ$ apart.
+> The amplitude is $\sqrt{i_1^2+i_2^2}$.
+> Divide by $\sqrt2$ for the rms value.
+! Adding the two amplitudes directly.
+@ p2102261-15|Oscillations
+Two equal springs, each of constant $K$, are joined in series. Compared with one of them carrying the same mass, the spring constant and the period change by the factors
+- $\dfrac14, \sqrt2$
+- $\dfrac12, 2\sqrt2$
+- $\dfrac14, 2\sqrt2$
+- $\dfrac12, \sqrt2$
+= 4
+~ In series $\dfrac1{K'} = \dfrac1K+\dfrac1K$.
+> $K' = \dfrac K2$.
+> $T\propto\dfrac1{\sqrt K}$, so $T' = \sqrt2T$.
+! Adding the constants, as for springs in parallel.
+@ p2102261-16|Units and dimensions
+The work done by a gas molecule is $W = \alpha^2\beta e^{-\beta x^2/kT}$, where $x$ is displacement, $k$ is Boltzmann's constant and $T$ is temperature. The dimensions of $\alpha$ are
+- $[M^0LT^0]$
+- $[M^2LT^{-2}]$
+- $[MLT^{-2}]$
+- $[MLT^{-1}]$
+= 1
+~ The power of $e$ has no dimensions.
+> $[\beta] = \dfrac{[kT]}{[x^2]} = [MT^{-2}]$.
+> $[\alpha^2] = \dfrac{[ML^2T^{-2}]}{[MT^{-2}]} = [L^2]$, so $[\alpha] = [L]$.
+! Giving the dimensions of $\alpha^2$.
+@ p2102261-17|Waves and sound
+A wire has a mass of $0.135$ g per cm. A transverse wave on it is $y = -0.21\sin(x+30t)$, with $x$ and $y$ in metres and $t$ in seconds. Its tension is $X\times10^{-2}$ N. Find $X$.
+= 1215
+~ $v = \dfrac\omega k$ and $T = \mu v^2$.
+> $v = 30$ m/s and $\mu = 0.0135$ kg/m.
+> $T = 0.0135\times900 = 12.15$ N.
+! Changing g/cm to kg/m wrongly. $1$ g/cm is $0.1$ kg/m.
+@ p2102261-18|Electromagnetic waves
+A $1000$ W bulb turns $1.25\%$ of its power into radiation, sent out equally in all directions. The peak electric field $2$ m away is $X\times10^{-1}$ V/m. Find $X$ to the nearest integer. ($\varepsilon_0 = 8.85\times10^{-12}$ F/m, $c = 3\times10^8$ m/s.)
+= 137
+~ The intensity is $\dfrac P{4\pi r^2} = \dfrac12\varepsilon_0cE_0^2$.
+> $I = \dfrac{12.5}{16\pi} = 0.249\ \mathrm{W/m^2}$.
+> $E_0 = \sqrt{\dfrac{2\times0.249}{2.655\times10^{-3}}} = 13.7$ V/m.
+! Leaving out the factor $\dfrac12$, which gives the rms value.
+@ p2102261-19|Laws of motion
+A block of mass $\sqrt3$ kg rests on a rough floor with $\mu = \dfrac1{3\sqrt3}$. A force $F$ pushes on it at $60^\circ$ below the horizontal. The greatest $F$ for which the block stays at rest is $3x$ newton. With $g = 10\ \mathrm{m/s^2}$, find $x$ to two decimal places.
+= 3.33
+~ The push adds to the normal force.
+> $F\cos60^\circ = \mu(mg+F\sin60^\circ)$.
+> $\dfrac F2 = \dfrac1{3\sqrt3}\left(10\sqrt3+\dfrac{\sqrt3}2F\right) = \dfrac{10}3+\dfrac F6$.
+> $F = 10$ N, so $x = 3.33$.
+! Taking the normal force as $mg$ only.
+@ p2102261-20|Alternating current
+A series LCR circuit has a quality factor of $100$. Its inductance is doubled and its resistance halved. Find the new quality factor to two decimal places. ($\sqrt2 = 1.4142$.)
+= 282.84
+~ $Q = \dfrac1R\sqrt{\dfrac LC}$.
+> Doubling $L$ gives a factor $\sqrt2$, and halving $R$ gives $2$.
+> $Q' = 2\sqrt2\times100 = 282.84$.
+! Using $Q = \dfrac{\omega L}R$ with the old $\omega$, which gives $400$. The resonant frequency also changes.
+@ p2102261-21|Current electricity
+A battery sends $20$ C of charge round a circuit at a potential difference of $15$ V. Find the work done in joules.
+= 300
+~ $W = qV$.
+> $20\times15 = 300$ J.
+! Using $\dfrac12qV$, which is for charging a capacitor.
+@ p2102261-22|Kinetic theory
+A wall divides an insulated container. One side has $4.5$ L of an ideal gas at $2.0$ atm and the other has $5.5$ L of the same gas at $3.0$ atm. The wall is taken away. Find the final pressure in atm to two decimal places.
+= 2.55
+~ No heat or work is exchanged, so the total internal energy, which is proportional to $PV$, stays the same.
+> $P(4.5+5.5) = 2.0\times4.5+3.0\times5.5 = 25.5$.
+> $P = 2.55$ atm.
+! Averaging the two pressures.
+@ p2102261-23|Laws of motion
+A $2$ kg box at rest on a smooth floor is pushed with a force $(20\hat i+10\hat j)$ N, with $x$ and $y$ along the floor. Find its displacement along $x$ in metres after $10$ s.
+= 500
+~ Only the $x$ part of the force matters.
+> $a_x = \dfrac{20}2 = 10\ \mathrm{m/s^2}$.
+> $x = \dfrac12\times10\times100 = 500$ m.
+! Using the full size of the force.
+@ p2102261-24|Communication systems
+An amplitude-modulated wave has a greatest amplitude of $16$ V and a least amplitude of $8$ V. Its modulation index is $X\times10^{-2}$. Find $X$ to the nearest integer.
+= 33
+~ $\mu = \dfrac{A_{max}-A_{min}}{A_{max}+A_{min}}$.
+> $\dfrac8{24} = 0.33$.
+! Using $\dfrac{A_{min}}{A_{max}}$.
+@ p2102261-25|Laws of motion
+A person reads $60$ kg on a spring balance in a lift at rest. The lift then moves down with an acceleration of $1.8\ \mathrm{m/s^2}$. With $g = 10\ \mathrm{m/s^2}$, find the force in newtons that the balance now shows.
+= 492
+~ $mg-N = ma$.
+> $N = 60\times(10-1.8) = 492$ N.
+! Adding the acceleration to $g$.
+@ c2102261-1|Organic purification
+Which statement is false?
+- The Carius method is used to estimate nitrogen
+- Kjeldahl's method is used to estimate nitrogen
+- A Carius tube is used in estimating sulphur
+- Phosphorus is precipitated as $\mathrm{MgNH_4PO_4}$ with magnesia mixture and weighed as $\mathrm{Mg_2P_2O_7}$
+= 1
+~ Nitrogen is estimated by the Dumas and Kjeldahl methods.
+> In the Carius method the compound is heated with fuming nitric acid in a sealed tube.
+> It is used for halogens, sulphur and phosphorus.
+! Mixing up Carius with Kjeldahl.
+@ c2102261-2|s-block elements
+In the Solvay process $\mathrm{NH_3+A+CO_2\to(NH_4)_2CO_3}$, then $\mathrm{(NH_4)_2CO_3+H_2O+B\to NH_4HCO_3}$, then $\mathrm{NH_4HCO_3+NaCl\to NH_4Cl+C}$. A, B and C are
+- $\mathrm{O_2, CO_2, Na_2CO_3}$
+- $\mathrm{H_2O, O_2, NaHCO_3}$
+- $\mathrm{H_2O, O_2, Na_2CO_3}$
+- $\mathrm{H_2O, CO_2, NaHCO_3}$
+= 4
+~ Balance the atoms in each step.
+> $\mathrm{2NH_3+H_2O+CO_2\to(NH_4)_2CO_3}$.
+> $\mathrm{(NH_4)_2CO_3+H_2O+CO_2\to2NH_4HCO_3}$.
+> $\mathrm{NaHCO_3}$ comes out as a solid, since it is the least soluble.
+! Giving $\mathrm{Na_2CO_3}$ as C. It forms later, when $\mathrm{NaHCO_3}$ is heated.
+@ c2102261-3|Periodic properties
+The first ionisation enthalpies of atoms with configurations $1s^22s^2$, $1s^22s^22p^4$, $1s^22s^22p^3$ and $1s^22s^22p^1$ are, in that order and in kJ/mol,
+- $801, 1314, 1402, 899$
+- $1402, 801, 899, 1314$
+- $899, 1314, 1402, 801$
+- $801, 1402, 1314, 899$
+= 3
+~ The atoms are Be, O, N and B.
+> Be $(2s^2)$ is above B, whose $2p$ electron leaves more easily: $899$ and $801$.
+> N has a half-filled $2p$ subshell and is above O: $1402$ and $1314$.
+! Expecting a steady rise from Be to O.
+@ c2102261-4|Organic purification
+Statement I: Chloroform and aniline can be separated by simple distillation.
+Statement II: In the steam distillation of a mixture of aniline and water, aniline boils below its normal boiling point.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 3
+~ Simple distillation needs a large difference in boiling points, and steam distillation needs a liquid that does not mix with water.
+> Chloroform boils at $334$ K and aniline at $457$ K.
+> In steam distillation the mixture boils when the two vapour pressures add up to the outside pressure, which happens below $373$ K.
+! Thinking that aniline must reach $457$ K to pass over.
+@ c2102261-5|d- and f-block elements
+Which lanthanoid does not form an oxide $\mathrm{MO_2}$?
+- Yb
+- Pr
+- Nd
+- Dy
+= 1
+~ $\mathrm{MO_2}$ needs the $+4$ state.
+> Pr, Nd, Dy and a few others can show $+4$ in their oxides.
+> Yb prefers $+3$ and $+2$, since $\mathrm{Yb^{2+}}$ is $4f^{14}$.
+! Thinking that only cerium can reach $+4$.
+@ c2102261-6|Atomic structure
+Which orbital has two radial nodes and two angular nodes?
+- $4f$
+- $4d$
+- $5d$
+- $3p$
+= 3
+~ Angular nodes $= l$, and radial nodes $= n-l-1$.
+> $l = 2$, a $d$ orbital.
+> $n-2-1 = 2$ gives $n = 5$.
+! Taking $n$ as the total number of nodes. The total is $n-1$.
+@ c2102261-7|Electrochemistry
+An oxide A is a strong oxidising agent, is amphoteric and is part of the lead storage battery. A is
+- $\mathrm{PbO}$
+- $\mathrm{Pb_3O_4}$
+- $\mathrm{PbSO_4}$
+- $\mathrm{PbO_2}$
+= 4
+~ The cathode of the battery is a lead grid packed with this oxide.
+> Lead is $+4$ in $\mathrm{PbO_2}$ and is easily reduced to the more stable $+2$.
+> It reacts with both acids and bases.
+! Choosing $\mathrm{PbSO_4}$, which forms as the battery runs down and is not an oxide.
+@ c2102261-8|d- and f-block elements
+A base is added to a solution of dichromate ions. What is the oxidation number of chromium in the product?
+= 6
+~ Dichromate turns into chromate in alkali, without any change in oxidation number.
+> $\mathrm{Cr_2O_7^{2-}+2OH^-\to2CrO_4^{2-}+H_2O}$.
+> In $\mathrm{CrO_4^{2-}}$ Cr is $+6$.
+! Taking the colour change from orange to yellow as a reduction.
+@ c2102261-9|Coordination compounds
+How many bridging CO ligands are there in $[\mathrm{Mn_2(CO)_{10}}]$?
+= 0
+~ Each Mn atom has five terminal CO ligands, and the two halves are held by a metal–metal bond.
+> Mn has $7$ valence electrons. Five CO give $10$ and the Mn–Mn bond gives $1$, which makes $18$.
+> So no bridging CO is needed.
+! Mixing it up with $[\mathrm{Co_2(CO)_8}]$, which has two.
+@ c2102261-10|Equilibrium
+$1$ mol of $\mathrm{AB_2}$ gas in a $25$ L flask at $300$ K reaches the equilibrium $\mathrm{AB_2(g)\rightleftharpoons A(g)+2B(g)}$ at a total pressure of $1.9$ atm. If $K_p = y\times10^{-2}$ in units of atm, find $y$ to the nearest integer. ($R = 0.08206\ \mathrm{L\,atm\,K^{-1}mol^{-1}}$.)
+= 73
+~ Find the degree of dissociation from the total pressure.
+> Starting pressure: $\dfrac{0.08206\times300}{25} = 0.985$ atm.
+> $0.985(1+2\alpha) = 1.9$ gives $\alpha = 0.465$.
+> $p_A = 0.458$, $p_B = 0.915$ and $p_{AB_2} = 0.527$ atm.
+> $K_p = \dfrac{0.458\times0.915^2}{0.527} = 0.73$.
+! Forgetting to square the pressure of B.
+@ c2102261-11|p-block elements
+A gas X turns acidified potassium dichromate solution green by forming Y. X and Y can be
+- $\mathrm{SO_3}$ and $\mathrm{Cr_2O_3}$
+- $\mathrm{SO_2}$ and $\mathrm{Cr_2(SO_4)_3}$
+- $\mathrm{CO_2}$ and $\mathrm{Cr_2(SO_4)_3}$
+- $\mathrm{SO_2}$ and $\mathrm{K_2CrO_4}$
+= 2
+~ The gas must reduce orange $\mathrm{Cr(VI)}$ to green $\mathrm{Cr(III)}$.
+> $\mathrm{K_2Cr_2O_7+H_2SO_4+3SO_2\to K_2SO_4+Cr_2(SO_4)_3+H_2O}$.
+> $\mathrm{CO_2}$ and $\mathrm{SO_3}$ cannot reduce it.
+! Choosing $\mathrm{SO_3}$, in which sulphur is already at its highest state.
+@ m2102261-1|Permutations and combinations
+How many seven-digit numbers with digit sum $10$ can be formed with only the digits $1, 2$ and $3$?
+- $35$
+- $42$
+- $77$
+- $82$
+= 3
+~ Seven ones add up to $7$, so $3$ more must be shared out.
+> Three digits $2$ and four digits $1$: ${}^7C_3 = 35$.
+> One $3$, one $2$ and five $1$: $7\times6 = 42$.
+> Total: $77$.
+! Counting only one of the two cases.
+@ m2102261-2|Binomial theorem
+For $x\in(0, 1)$, the greatest value of the term free of $t$ in $\left(tx^{1/5}+\dfrac{(1-x)^{1/10}}t\right)^{10}$ is
+- $\dfrac{10!}{\sqrt3(5!)^2}$
+- $\dfrac{2\cdot10!}{3\sqrt3(5!)^2}$
+- $\dfrac{10!}{3(5!)^2}$
+- $\dfrac{2\cdot10!}{3(5!)^2}$
+= 2
+~ The term free of $t$ is the middle one. Then find its greatest value in $x$.
+> It is ${}^{10}C_5\,x\sqrt{1-x}$.
+> The derivative is zero when $2(1-x) = x$, so $x = \dfrac23$.
+> $x\sqrt{1-x} = \dfrac2{3\sqrt3}$.
+! Taking the greatest value at $x = \dfrac12$.
+@ m2102261-3|Definite integration
+$\displaystyle\sum_{n=1}^{100}\int_{n-1}^ne^{x-[x]}\,dx$, with $[x]$ the greatest integer $\le x$, equals
+- $100(1-e)$
+- $100e$
+- $100(e-1)$
+- $100(e+1)$
+= 3
+~ $e^{x-[x]}$ has period $1$, so all the integrals are equal.
+> Each is $\displaystyle\int_0^1e^x\,dx = e-1$.
+> The sum is $100(e-1)$.
+! Replacing $[x]$ by $n$ in place of $n-1$.
+@ m2102261-4|Differential equations
+Bacteria grow at a rate proportional to their number. There are $1000$ at $t = 0$ and $20\%$ more after $2$ hours. The number is $2000$ after $\dfrac k{\log_e(6/5)}$ hours. Then $\left(\dfrac k{\log_e2}\right)^2$ is
+- $2$
+- $4$
+- $8$
+- $16$
+= 2
+~ The number is $1000e^{ct}$.
+> $e^{2c} = \dfrac65$ gives $c = \dfrac12\log_e\dfrac65$.
+> $2 = e^{ct}$ gives $t = \dfrac{2\log_e2}{\log_e(6/5)}$, so $k = 2\log_e2$.
+> The square is $4$.
+! Leaving out the factor $2$ from the two hours.
+@ m2102261-5|Vectors
+If $\vec a$ and $\vec b$ are perpendicular, $\vec a\times(\vec a\times(\vec a\times(\vec a\times\vec b)))$ equals
+- $\vec0$
+- $\dfrac12|\vec a|^4\vec b$
+- $\vec a\times\vec b$
+- $|\vec a|^4\vec b$
+= 4
+~ $\vec a\times(\vec a\times\vec b) = (\vec a\cdot\vec b)\vec a-|\vec a|^2\vec b$.
+> With $\vec a\cdot\vec b = 0$ this is $-|\vec a|^2\vec b$.
+> Doing it twice gives $|\vec a|^4\vec b$.
+! Giving $\vec0$ because $\vec a$ appears many times.
+@ m2102261-6|Sequences and series
+In an increasing G.P. of positive terms the sum of the 2nd and 6th terms is $\dfrac{25}2$ and the product of the 3rd and 5th is $25$. The sum of the 4th, 6th and 8th terms is
+- $26$
+- $30$
+- $32$
+- $35$
+= 4
+~ The product of the 3rd and 5th terms is the square of the 4th.
+> $T_4 = 5$.
+> $5\left(\dfrac1{r^2}+r^2\right) = \dfrac{25}2$ gives $r^2 = 2$.
+> $5+10+20 = 35$.
+! Taking $r^2 = \dfrac12$, for which the terms decrease.
+@ m2102261-7|Three-dimensional geometry
+For the planes $P_1: 3x+15y+21z = 9$, $P_2: x-3y-z = 5$ and $P_3: 2x+10y+14z = 5$,
+- $P_1$ and $P_2$ are parallel
+- $P_1$ and $P_3$ are parallel
+- $P_2$ and $P_3$ are parallel
+- all three are parallel
+= 2
+~ Parallel planes have proportional normals.
+> $(3, 15, 21) = 3(1, 5, 7)$ and $(2, 10, 14) = 2(1, 5, 7)$.
+> $(1, -3, -1)$ is not proportional to these.
+! Comparing only the first coefficients.
+@ m2102261-8|Sequences and series
+$1+\dfrac23+\dfrac7{3^2}+\dfrac{12}{3^3}+\dfrac{17}{3^4}+\dfrac{22}{3^5}+\dots$ equals
+- $\dfrac94$
+- $\dfrac{11}4$
+- $\dfrac{13}4$
+- $\dfrac{15}4$
+= 3
+~ After the first term this is an A.P. divided by powers of $3$.
+> Let $S = \dfrac23+\dfrac79+\dfrac{12}{27}+\dots$. Then $S-\dfrac S3 = \dfrac23+5\left(\dfrac19+\dfrac1{27}+\dots\right) = \dfrac23+\dfrac56 = \dfrac32$.
+> $S = \dfrac94$, and the whole sum is $\dfrac{13}4$.
+! Forgetting to add back the first term, $1$.
+@ m2102261-9|Matrices and determinants
+$\begin{vmatrix}(a+1)(a+2)&a+2&1\\(a+2)(a+3)&a+3&1\\(a+3)(a+4)&a+4&1\end{vmatrix}$ equals
+- $0$
+- $-2$
+- $(a+1)(a+2)(a+3)$
+- $(a+2)(a+3)(a+4)$
+= 2
+~ Subtract rows to remove the ones.
+> $R_2-R_1$: $2(a+2), 1, 0$. $R_3-R_2$: $2(a+3), 1, 0$.
+> Expand along the third column: $2(a+2)-2(a+3) = -2$.
+! Assuming that the answer must contain $a$.
+@ m2102261-10|Inverse trigonometric functions
+$\dfrac{\sin^{-1}x}a = \dfrac{\cos^{-1}x}b = \dfrac{\tan^{-1}y}c$ with $0 < x < 1$. Then $\cos\left(\dfrac{\pi c}{a+b}\right)$ is
+- $\dfrac{1-y^2}{1+y^2}$
+- $\dfrac{1-y^2}{2y}$
+- $1-y^2$
+- $\dfrac{1-y^2}{y\sqrt y}$
+= 1
+~ Equal ratios are also equal to the ratio of sums.
+> $\dfrac{\sin^{-1}x+\cos^{-1}x}{a+b} = \dfrac\pi{2(a+b)} = \dfrac{\tan^{-1}y}c$.
+> So $\dfrac{\pi c}{a+b} = 2\tan^{-1}y$, whose cosine is $\dfrac{1-y^2}{1+y^2}$.
+! Dropping the factor $2$.
+@ m2102261-11|Matrices and determinants
+How many symmetric $2\times2$ matrices $A$ with integer entries have the sum of the diagonal entries of $A^2$ equal to $1$?
+- $1$
+- $4$
+- $6$
+- $12$
+= 2
+~ For $A = \begin{bmatrix}a&b\\b&d\end{bmatrix}$ that sum is $a^2+2b^2+d^2$.
+> $a^2+2b^2+d^2 = 1$ needs $b = 0$.
+> Then $(a, d)$ is $(\pm1, 0)$ or $(0, \pm1)$: $4$ matrices.
+! Counting $b$ only once in the sum.
+@ m2102261-12|Coordinate geometry
+The lines $x-y = 0$, $x+2y = 3$ and $2x+y = 6$ form a triangle that is
+- equilateral
+- right-angled
+- isosceles
+- none of these
+= 3
+~ Find the corners and compare the sides.
+> Corners: $(1, 1)$, $(2, 2)$ and $(3, 0)$.
+> Sides: $\sqrt2$, $\sqrt5$ and $\sqrt5$.
+> Two are equal, and $2+5\ne5$, so there is no right angle.
+! Multiplying the slopes $-\dfrac12$ and $-2$ to $-1$. Their product is $+1$.
+@ m2102261-13|Application of derivatives
+On the curve $y = \dfrac{x^4}2-5x^3+18x^2-19x$ the slope has a local maximum at
+- $(0, 0)$
+- $(2, 9)$
+- $\left(3, \dfrac{21}2\right)$
+- $(2, 2)$
+= 4
+~ Find where the derivative of the slope is zero.
+> Slope: $m = 2x^3-15x^2+36x-19$, and $m' = 6(x-2)(x-3)$.
+> $m'$ changes from $+$ to $-$ at $x = 2$.
+> $y(2) = 8-40+72-38 = 2$.
+! Giving the value of the slope, $9$, as $y$.
+@ m2102261-14|Functions
+$f$ is defined on the reals with $|f(x)-f(y)|\le|x-y|^2$ for all $x, y$ and $f(0) = 1$. Then
+- $f(x) = 0$ for all $x$
+- $f(x) < 0$ for all $x$
+- $f(x) > 0$ for all $x$
+- $f(x)$ can take any real value
+= 3
+~ Divide by $|x-y|$ and let $y\to x$.
+> $|f'(x)|\le\displaystyle\lim_{y\to x}|x-y| = 0$.
+> So $f$ is constant, and $f(x) = 1$ everywhere.
+! Trying $f(x) = x^2+1$, which does not satisfy the condition for all pairs.
+@ m2102261-15|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\frac{\cos^2x}{1+3^x}\,dx$ equals
+- $\dfrac\pi4$
+- $\dfrac\pi2$
+- $2\pi$
+- $4\pi$
+= 1
+~ Replace $x$ by $-x$ and add.
+> $\dfrac1{1+3^x}+\dfrac1{1+3^{-x}} = 1$.
+> $2I = \displaystyle\int_{-\pi/2}^{\pi/2}\cos^2x\,dx = \frac\pi2$, so $I = \dfrac\pi4$.
+! Forgetting to divide by $2$.
+@ m2102261-16|Limits and continuity
+$\displaystyle\lim_{h\to0}2\left\{\frac{\sqrt3\sin\left(\frac\pi6+h\right)-\cos\left(\frac\pi6+h\right)}{\sqrt3h(\sqrt3\cos h-\sin h)}\right\}$ equals
+- $\dfrac34$
+- $\dfrac23$
+- $\dfrac2{\sqrt3}$
+- $\dfrac43$
+= 4
+~ Write the top as a single sine.
+> $\sqrt3\sin\theta-\cos\theta = 2\sin\left(\theta-\dfrac\pi6\right)$, so the top is $2\sin h$.
+> The limit is $\dfrac{4\sin h}{\sqrt3h(\sqrt3\cos h-\sin h)}\to\dfrac4{\sqrt3\cdot\sqrt3}$.
+! Losing one of the two factors $\sqrt3$ below.
+@ m2102261-17|Probability
+A fair coin is tossed $n$ times, and $7$ heads are as likely as $9$ heads. The probability of exactly $2$ heads is
+- $\dfrac{15}{2^8}$
+- $\dfrac{15}{2^{12}}$
+- $\dfrac{15}{2^{13}}$
+- $\dfrac{15}{2^{14}}$
+= 3
+~ ${}^nC_7 = {}^nC_9$ gives $n$.
+> $n = 7+9 = 16$.
+> $\dfrac{{}^{16}C_2}{2^{16}} = \dfrac{120}{2^{16}} = \dfrac{15}{2^{13}}$.
+! Cancelling $8$ as $2^2$ or $2^4$.
+@ m2102261-18|Three-dimensional geometry
+The points $(1, 5, 35)$, $(7, 5, 5)$, $(1, \lambda, 7)$ and $(2\lambda, 1, 2)$ lie in one plane. The sum of all possible values of $\lambda$ is
+- $-\dfrac{44}5$
+- $\dfrac{39}5$
+- $\dfrac{44}5$
+- $-\dfrac{39}5$
+= 3
+~ The scalar triple product of the vectors from one point is zero.
+> The vectors from $(1, 5, 35)$ are $(6, 0, -30)$, $(0, \lambda-5, -28)$ and $(2\lambda-1, -4, -33)$.
+> Expanding: $5\lambda^2-44\lambda+39 = 0$, so $\lambda = 1$ or $\dfrac{39}5$.
+> The sum of the roots is $\dfrac{44}5$.
+! Solving for one value of $\lambda$ only.
+@ m2102261-19|Sets and relations
+Points $P$ and $Q$ of the plane are related if they are at equal distances from the origin. The equivalence class of $(1, -1)$ is the set of $(x, y)$ with
+- $x^2+y^2 = 1$
+- $x^2+y^2 = \sqrt2$
+- $x^2+y^2 = 2$
+- $x^2+y^2 = 4$
+= 3
+~ The class holds all points as far from the origin as $(1, -1)$.
+> The distance is $\sqrt2$.
+> So $x^2+y^2 = (\sqrt2)^2 = 2$.
+! Putting the distance itself on the right side.
+@ m2102261-20|Trigonometry
+For how many integers $k$ does $3\sin x+4\cos x = k+1$ have a solution?
+= 11
+~ $3\sin x+4\cos x$ takes all values from $-5$ to $5$.
+> $-5\le k+1\le5$ gives $-6\le k\le4$.
+> That is $11$ integers.
+! Leaving out the two ends.
+@ m2102261-21|Binomial theorem
+$30\,{}^{30}C_0+29\,{}^{30}C_1+\dots+2\,{}^{30}C_{28}+1\,{}^{30}C_{29} = n\cdot2^m$ with $n$ odd. Find $n+m$.
+= 45
+~ Write ${}^{30}C_r = {}^{30}C_{30-r}$, so the sum is $\sum k\,{}^{30}C_k$.
+> $\displaystyle\sum_{k=1}^{30}k\,{}^{30}C_k = 30\cdot2^{29} = 15\cdot2^{30}$.
+> $n = 15$ and $m = 30$.
+! Stopping at $30\cdot2^{29}$, where $30$ is even.
+@ m2102261-22|Differential equations
+$y(x)$ satisfies $e^{\sin y}\cos y\dfrac{dy}{dx}+e^{\sin y}\cos x = \cos x$ and $y(0) = 0$. Find $1+y\left(\dfrac\pi6\right)+\dfrac{\sqrt3}2y\left(\dfrac\pi3\right)+\dfrac1{\sqrt2}y\left(\dfrac\pi4\right)$.
+= 1
+~ Put $u = e^{\sin y}$ to get a linear equation.
+> $\dfrac{du}{dx}+u\cos x = \cos x$, so $u = 1+Ce^{-\sin x}$.
+> $u(0) = 1$ gives $C = 0$, so $u = 1$ and $y = 0$ near $0$ and on the whole range.
+> The value is $1$.
+! Missing that the solution is simply $y = 0$.
+@ m2102261-23|Logarithms
+How many solutions does $\log_4(x-1) = \log_2(x-3)$ have?
+= 1
+~ Bring both sides to base $2$, and keep $x > 3$.
+> $\log_4(x-1) = \dfrac12\log_2(x-1)$, so $x-1 = (x-3)^2$.
+> $x^2-7x+10 = 0$ gives $x = 2$ or $5$.
+> Only $x = 5$ is allowed.
+! Counting $x = 2$.
+@ m2102261-24|Trigonometry
+How many solutions does $\sqrt3\cos^2x = (\sqrt3-1)\cos x+1$ have in $\left[0, \dfrac\pi2\right]$?
+= 1
+~ Factorise as a quadratic in $\cos x$.
+> $(\sqrt3\cos x+1)(\cos x-1) = 0$.
+> $\cos x = -\dfrac1{\sqrt3}$ is not possible here, and $\cos x = 1$ gives $x = 0$.
+! Counting the negative value of $\cos x$.
+@ m2102261-25|Three-dimensional geometry
+$(\lambda, 2, 1)$ lies on the plane through $(4, -2, 2)$ that is perpendicular to the line joining $(-2, -21, 29)$ and $(-1, -16, 23)$. Find $\left(\dfrac\lambda{11}\right)^2-\dfrac{4\lambda}{11}-4$.
+= 8
+~ The direction of the line is the normal of the plane.
+> Normal: $(1, 5, -6)$.
+> $(\lambda-4)+5(4)-6(-1) = 0$ gives $\lambda = -22$.
+> $(-2)^2-4(-2)-4 = 8$.
+! A sign slip in $z$, where $1-2 = -1$.
+@ m2102261-26|Differential equations
+For the family $y^2 = a\left(x+\dfrac{\sqrt a}2\right)$, $a > 0$, find the degree minus the order of its differential equation.
+= 2
+~ Differentiate once to remove the one constant.
+> $2yy' = a$, so $y^2 = 2yy'x+2yy'\cdot\dfrac{\sqrt{2yy'}}2$.
+> Divide by $y$ and square: $(y-2xy')^2 = 2y(y')^3$.
+> Order $1$ and degree $3$: the difference is $2$.
+! Reading the degree before the root is removed.
+@ m2102261-27|Complex numbers
+Find the sum of the $162$nd powers of the roots of $x^3-2x^2+2x-1 = 0$.
+= 3
+~ Factorise the cubic.
+> $(x-1)(x^2-x+1) = 0$, with roots $1, -\omega$ and $-\omega^2$.
+> $162$ is a multiple of $6$, so each power is $1$.
+> The sum is $3$.
+! Forgetting that the even power removes the minus signs.
+@ m2102261-28|Definite integration
+Find $\displaystyle\int_0^\pi|\sin2x|\,dx$.
+= 2
+~ $|\sin2x|$ has period $\dfrac\pi2$.
+> $\displaystyle\int_0^{\pi/2}\sin2x\,dx = 1$.
+> Two periods give $2$.
+! Dropping the modulus, which gives $0$.
