@@ -1,0 +1,456 @@
+# JEE Advanced 2020 · Paper 1
+@ padv201-1|Rotational motion
+A football of radius $R$ rests on a circular hole of radius $r$ $(r<R)$ in a plank. One end of the plank is slowly raised to make an angle $\theta$ with the horizontal. The greatest $\theta$ for which the ball does not roll down satisfies:
+* 3 -1
+- $\sin\theta=\dfrac rR$
+- $\tan\theta=\dfrac rR$
+- $\sin\theta=\dfrac r{2R}$
+- $\cos\theta=\dfrac r{2R}$
+= 1
+~ At the limit the weight acts through the lower edge of the hole.
+> The line from the ball's centre to the edge makes an angle $\alpha$ with the normal to the plank, where $\sin\alpha=\dfrac rR$.
+> Tipping starts when the vertical through the centre passes the edge, at $\theta=\alpha$.
+! The distance from the centre to the edge is $R$, so it is a sine.
+@ padv201-2|Electromagnetic induction
+A light aluminium disc can turn freely about its axis. A strong magnet is held above it, away from the axis, and is carried round the axis. The disc:
+* 3 -1
+- turns in the same direction as the magnet
+- turns in the opposite direction
+- stays at rest and its temperature does not change
+- stays at rest and slowly becomes warmer
+= 1
+~ The moving magnet causes eddy currents in the disc.
+> By Lenz's law they oppose the relative motion.
+> So the disc is dragged along behind the magnet.
+! Aluminium is not attracted by a magnet at rest. The effect comes from motion.
+@ padv201-4|Moving charges and magnetism
+A coil of radius $R$ and $N$ turns, of negligible resistance, hangs upright. A horizontal field $B_0$ lies in its plane. A capacitor with charge $Q$ is discharged through it, so fast that the coil does not turn meanwhile. The angular momentum it gains is:
+* 3 -1
+- $\pi NQB_0R^2$
+- $\dfrac\pi2NQB_0R^2$
+- $2\pi NQB_0R^2$
+- $4\pi NQB_0R^2$
+= 1
+~ Angular momentum gained is the integral of torque over time.
+> $\tau=NIAB_0$ with $A=\pi R^2$.
+> $\displaystyle\int\tau\,dt=NAB_0\int I\,dt=NAB_0Q$.
+! The field is in the plane of the coil, so $\sin\theta=1$.
+@ padv201-6|Mechanical properties of fluids
+An open U-tube of uniform cross-section has water (density $10^3$ kg/m³) up to $0.29$ m from the bottom in each arm. Kerosene (density $800$ kg/m³) is added to the left arm until its column is $0.1$ m long. The heights of liquid in the left and right arms are $h_1$ and $h_2$. $\dfrac{h_1}{h_2}$ is:
+* 3 -1
+- $\dfrac{35}{33}$
+- $\dfrac{15}{14}$
+- $\dfrac76$
+- $\dfrac54$
+= 1
+~ The water level falls on the left by as much as it rises on the right.
+> Let the water heights be $0.29-x$ and $0.29+x$.
+> $2x\times1000=0.1\times800$, so $x=0.04$ m.
+> $h_1=0.25+0.1=0.35$ m and $h_2=0.33$ m.
+! Add the kerosene column to the left arm.
+@ padv201-7|Atoms and nuclei
+A particle of mass $m$ moves in circles in the potential energy $V(r)=Fr$, where $F$ is a positive constant. In Bohr's model, $R$ is the radius, $v$ the speed and $E$ the energy in the $n$th orbit, and $h$ is Planck's constant. Which are correct?
+* 4 -2 adv
+- $R\propto n^{1/3}$ and $v\propto n^{2/3}$
+- $R\propto n^{2/3}$ and $v\propto n^{1/3}$
+- $E=\dfrac32\left(\dfrac{n^2h^2F^2}{4\pi^2m}\right)^{1/3}$
+- $E=2\left(\dfrac{n^2h^2F^2}{4\pi^2m}\right)^{1/3}$
+=m 2,3
+~ The force is the constant $F$, directed inwards.
+> $\dfrac{mv^2}R=F$ and $mvR=\dfrac{nh}{2\pi}$.
+> $R^3=\dfrac{n^2h^2}{4\pi^2mF}$, and $v\propto\sqrt R\propto n^{1/3}$.
+> $E=\tfrac12FR+FR=\tfrac32FR$.
+! Kinetic energy is $\tfrac12FR$ here, not minus half of the potential energy.
+@ padv201-8|Heat transfer
+A bulb's filament of surface area $64$ mm² acts as a black body at $2500$ K. From far away it looks like a point source. An observer is $100$ m away, and the pupil of the eye has a radius of $3$ mm. ($\sigma=5.67\times10^{-8}$ W m⁻² K⁻⁴, Wien constant $2.90\times10^{-3}$ m K, $h=6.63\times10^{-34}$ J s, $c=3\times10^8$ m/s.) Which are correct?
+* 4 -2 adv
+- The filament radiates between $642$ W and $645$ W
+- The power entering one eye is between $3.15\times10^{-8}$ W and $3.25\times10^{-8}$ W
+- The wavelength of greatest intensity is $1160$ nm
+- With an average wavelength of $1740$ nm, between $2.75\times10^{11}$ and $2.85\times10^{11}$ photons enter one eye each second
+=m 2,3,4
+~ Use Stefan's law, then the share of the sphere covered by the pupil.
+> $P=5.67\times10^{-8}\times64\times10^{-6}\times2500^4=141.8$ W.
+> Into the eye: $141.8\times\dfrac{(3\times10^{-3})^2}{4\times100^2}=3.19\times10^{-8}$ W.
+> Wien: $\dfrac{2.90\times10^{-3}}{2500}=1160$ nm.
+> Photons: $\dfrac{3.19\times10^{-8}\times1740\times10^{-9}}{hc}=2.79\times10^{11}$.
+! $64$ mm² is $64\times10^{-6}$ m².
+@ padv201-9|Units and dimensions
+In a system of units every quantity is written as a power of one quantity $X$: position $X^\alpha$, speed $X^\beta$, acceleration $X^p$, linear momentum $X^q$ and force $X^r$. Which relations hold?
+* 4 -2 adv
+- $\alpha+p=2\beta$
+- $p+q-r=\beta$
+- $p-q+r=\alpha$
+- $p+q+r=\beta$
+=m 1,2
+~ Use equations that connect the quantities.
+> Speed² $=$ acceleration $\times$ position gives $2\beta=p+\alpha$.
+> Force $\times$ speed $=$ momentum $\times$ acceleration gives $r+\beta=q+p$.
+! Multiplying quantities adds the powers.
+@ padv201-10|Motion in a plane
+A field $\vec E=-400\sqrt3\,\hat y$ N/C fills a region. A positive particle with $\dfrac qm=10^{10}$ C/kg enters it at $2\sqrt{10}\times10^6$ m/s, at angle $\theta$ above the $x$-axis. The target T is on the $x$-axis, $5$ m from the point of entry. Gravity is ignored. Which are correct?
+* 4 -2 adv
+- It hits T if $\theta=45^\circ$
+- It hits T if $\theta=30^\circ$ or $60^\circ$
+- The time to hit T can be $\sqrt{\dfrac56}\ \mu$s or $\sqrt{\dfrac52}\ \mu$s
+- The time to hit T is $\sqrt{\dfrac53}\ \mu$s
+=m 2,3
+~ It is like projectile motion with $a=\dfrac{qE}m=4\sqrt3\times10^{12}$ m/s².
+> Range: $\dfrac{4\times10^{13}\sin2\theta}{4\sqrt3\times10^{12}}=5$ gives $\sin2\theta=\dfrac{\sqrt3}2$.
+> $t=\dfrac{2v\sin\theta}a$ gives $0.913\ \mu$s and $1.58\ \mu$s.
+! Two angles that add to $90^\circ$ give the same range but different times.
+@ padv201-11|Current electricity
+A semicircular metal strip has thickness $t$, resistivity $\rho$, inner radius $R_1$ and outer radius $R_2$. A voltage $V_0$ between its two ends drives a current $I$. A voltage $\Delta V$ also appears between the inner and outer surfaces because of the motion of the electrons (magnetic fields of the currents are ignored). Which are correct?
+* 4 -2 adv
+- $I=\dfrac{V_0t}{\pi\rho}\ln\dfrac{R_2}{R_1}$
+- The outer surface is at a higher voltage than the inner
+- The outer surface is at a lower voltage than the inner
+- $\Delta V\propto I^2$
+=m 1,3,4
+~ Thin half rings of radius $r$ are in parallel, and the electrons need a centripetal force.
+> $dI=\dfrac{V_0t\,dr}{\rho\pi r}$, which integrates to the given $I$.
+> The force on electrons must be inwards, so the field points outwards and the outer side is at lower voltage.
+> $eE=\dfrac{mv^2}r$ with $v\propto I$.
+! Electrons are negative: the force on them is opposite to the field.
+@ padv201-12|Kinetic theory
+Two vessels with dilute solutions of number densities $n_1>n_2$ of the dissolved molecules are joined by a tube of length $l$ and cross-section $S$. Treat the molecules as an ideal gas at temperature $T$. A viscous force $-\beta v$ acts on each molecule moving at speed $v$. $\Delta n=n_1-n_2\ll n_1$, and terms in $(\Delta n)^2$ are ignored. Which are correct?
+* 4 -2 adv
+- The force driving the molecules across the tube is $\Delta n\,k_BTS$
+- Force balance gives $n_1\beta vl=\Delta n\,k_BT$
+- The number of molecules crossing per second is $\dfrac{\Delta n}l\cdot\dfrac{k_BT}\beta S$
+- The rate of crossing does not change with time
+=m 1,2,3
+~ The pressure difference is $\Delta n\,k_BT$.
+> Driving force: pressure difference $\times S$.
+> The tube holds $n_1Sl$ molecules, so the viscous force is $n_1Sl\beta v$.
+> Rate: $n_1vS=\dfrac{\Delta n\,k_BTS}{\beta l}$.
+! As molecules cross, $\Delta n$ gets smaller, and so does the rate.
+@ padv201-13|Laws of motion
+A uniform metre scale rests on two fingers, the left at the $0.00$ cm mark and the right at the $90.00$ cm mark. The fingers are slowly moved towards each other. At first only the left one slips. It stops when the right one starts to slip, and then the right one stops at a distance $x_R$ from the centre ($50.00$ cm) as the left one starts again. The coefficients of static and kinetic friction are $0.40$ and $0.32$. Find $x_R$ in cm.
+* 4 0
+= 25.6
+~ The normal forces are inversely proportional to the distances from the centre. Slipping changes over when kinetic friction on one side equals the static limit on the other.
+> Left slips from $50$ cm until $0.32N_L=0.40N_R$. With $N_Lx_L=N_R\times40$, $x_L=32$ cm.
+> Then the right slips until $0.32N_R=0.40N_L$, so $x_R=0.8\times32=25.6$ cm.
+! The finger that slips has kinetic friction, and the other one has static friction.
+@ padv201-15|Oscillations
+A spring of constant $k$ and negligible natural length is fixed at the origin. A mass $m$ with charge $q$ is at its free end on a smooth surface. A short dipole at the origin points towards the charge and keeps the spring stretched to length $l$. The mass is moved by a small $\Delta l$ along the line and let go. Its frequency is $\dfrac1\delta\sqrt{\dfrac km}$. Find $\delta$ to two decimal places.
+* 4 0
+= 3.14
+~ The dipole's force is $\dfrac C{r^3}$, which equals $kl$ at $r=l$.
+> Net restoring force for a small $x$: $kx+\dfrac{3C}{l^4}x=kx+3kx=4kx$.
+> $f=\dfrac1{2\pi}\sqrt{\dfrac{4k}m}=\dfrac1\pi\sqrt{\dfrac km}$.
+! The dipole's force changes with distance too, so the spring alone is not enough.
+@ padv201-16|Thermodynamics
+One mole of helium expands at constant temperature from $V_1$ to $4V_1$, and then adiabatically to $32V_1$. The works done in the two steps satisfy $\dfrac{W_{iso}}{W_{adia}}=f\ln2$. Find $f$ to two decimal places.
+* 4 0
+= 1.78
+~ Use $W_{iso}=RT\ln4$ and $W_{adia}=C_v(T-T')$.
+> $T'=T\left(\dfrac4{32}\right)^{2/3}=\dfrac T4$.
+> $W_{adia}=\dfrac32R\cdot\dfrac34T=\dfrac98RT$.
+> Ratio: $\dfrac{2\ln2}{9/8}=\dfrac{16}9\ln2$.
+! Helium is monatomic, so $\gamma-1=\dfrac23$.
+@ padv201-17|Waves and sound
+A tuning fork at rest is in resonance with the air column in a pipe. The fork is now moved at $2$ m/s along the line to the open end of the pipe, and the pipe's length is changed until there is resonance again. Sound travels at $320$ m/s. Find the smallest percentage change needed, to three decimal places.
+* 4 0
+= 0.625
+~ The length for resonance is inversely proportional to the frequency heard.
+> $f'=f\dfrac{320}{320\mp2}$.
+> $\dfrac{L'}L=\dfrac{320\mp2}{320}$, a change of $\dfrac2{320}=0.625\%$.
+! The source moves, so the speed $2$ m/s goes into the denominator of $f'$.
+@ padv201-18|Electrostatics
+A thin disc of radius $R$ has surface charge density $\sigma(r)=\sigma_0\left(1-\dfrac rR\right)$ at distance $r$ from its centre. The electric flux through a large sphere enclosing the disc is $\phi_0$. Through a sphere of radius $\dfrac R4$ with the same centre it is $\phi$. Find $\dfrac{\phi_0}\phi$.
+* 4 0
+= 6.4
+~ By Gauss's law the ratio is that of the charges inside.
+> Charge up to $a$: $2\pi\sigma_0\left(\dfrac{a^2}2-\dfrac{a^3}{3R}\right)$.
+> $a=R$: $\dfrac{R^2}6$. $a=\dfrac R4$: $R^2\left(\dfrac1{32}-\dfrac1{192}\right)=\dfrac{5R^2}{192}$.
+> Ratio: $\dfrac{32}5$.
+! The density is highest at the centre, so the ratio is below $16$.
+@ cadv201-2|s-block elements
+Which one gives $\mathrm{O_2}$ on hydrolysis?
+* 3 -1
+- $\mathrm{KO_2}$
+- $\mathrm{Pb_3O_4}$
+- $\mathrm{Na_2O_2}$
+- $\mathrm{Li_2O_2}$
+= 1
+~ Superoxides give oxygen with water.
+> $\mathrm{2KO_2+2H_2O\to2KOH+H_2O_2+O_2}$.
+> Peroxides give $\mathrm{H_2O_2}$ only.
+! $\mathrm{Na_2O_2}$ and $\mathrm{Li_2O_2}$ are peroxides.
+@ cadv201-3|Organic analysis
+A colourless solution holds the nitrates of metals X and Y. NaCl gives a white precipitate that is partly soluble in hot water, leaving a residue P and a solution Q. P dissolves in aqueous $\mathrm{NH_3}$ and in excess sodium thiosulphate. Hot Q gives a yellow precipitate with KI. X and Y are:
+* 3 -1
+- Ag and Pb
+- Ag and Cd
+- Cd and Pb
+- Cd and Zn
+= 1
+~ The white chlorides are those of group I cations.
+> $\mathrm{PbCl_2}$ dissolves in hot water and gives yellow $\mathrm{PbI_2}$.
+> $\mathrm{AgCl}$ dissolves as $\mathrm{[Ag(NH_3)_2]^+}$ and $\mathrm{[Ag(S_2O_3)_2]^{3-}}$.
+! Cadmium and zinc chlorides are soluble in cold water.
+@ cadv201-7|Chemical thermodynamics
+The work done on a system is found from $w=-\displaystyle\int dV\left(\dfrac{RT}{V-b}-\dfrac a{V^2}\right)$ for one mole. This equation can be used:
+* 4 -2 adv
+- when the system obeys the van der Waals equation of state
+- for a process that is reversible and isothermal
+- for a process that is reversible and adiabatic
+- for a process that is irreversible and at constant pressure
+=m 1,2,3
+~ The bracket is the gas pressure given by the van der Waals equation.
+> In a reversible process the outside pressure equals the gas pressure, whether it is isothermal or adiabatic.
+> In an irreversible process the outside pressure is different.
+! In the adiabatic case $T$ changes with $V$ inside the integral, but the equation still holds.
+@ cadv201-10|Coordination compounds
+Which statements about $\mathrm{[FeCl_4]^-}$ and $\mathrm{[Co(en)(NH_3)_2Cl_2]^+}$ are correct?
+* 4 -2 adv
+- $\mathrm{[FeCl_4]^-}$ is tetrahedral
+- $\mathrm{[Co(en)(NH_3)_2Cl_2]^+}$ has $2$ geometrical isomers
+- $\mathrm{[FeCl_4]^-}$ has a higher spin-only magnetic moment than $\mathrm{[Co(en)(NH_3)_2Cl_2]^+}$
+- Cobalt in $\mathrm{[Co(en)(NH_3)_2Cl_2]^+}$ is $sp^3d^2$ hybridised
+=m 1,3
+~ Both metals are in state $+3$.
+> $\mathrm{Fe^{3+}}$ with $\mathrm{Cl^-}$: five unpaired electrons, tetrahedral.
+> $\mathrm{Co^{3+}}$ with en and $\mathrm{NH_3}$: low spin, $d^2sp^3$, no unpaired electron.
+> The cobalt complex has $3$ geometrical isomers: Cl trans, $\mathrm{NH_3}$ trans, or both cis.
+! Count the isomer in which both pairs are cis.
+@ cadv201-11|p-block elements
+Which statements about hypochlorite, chlorate and perchlorate ions are correct?
+* 4 -2 adv
+- Hypochlorite is the strongest conjugate base
+- Only the shape of chlorate is influenced by a lone pair on Cl
+- Hypochlorite and chlorate disproportionate to the same set of ions
+- Hypochlorite oxidises sulphite
+=m 1,2,4
+~ HOCl is the weakest acid of the three, so its ion is the strongest base.
+> $\mathrm{ClO_3^-}$ is pyramidal because of a lone pair. $\mathrm{ClO_4^-}$ has none on Cl, and $\mathrm{ClO^-}$ has only two atoms.
+> $\mathrm{3ClO^-\to2Cl^-+ClO_3^-}$, but $\mathrm{4ClO_3^-\to Cl^-+3ClO_4^-}$.
+> $\mathrm{ClO^-+SO_3^{2-}\to Cl^-+SO_4^{2-}}$.
+! An ion of two atoms is always linear, whatever its lone pairs.
+@ cadv201-13|Mole concept
+$5.00$ mL of $0.10$ M oxalic acid is titrated with NaOH from a burette, with phenolphthalein. Five runs need $12.5$, $10.5$, $9.0$, $9.0$ and $9.0$ mL of NaOH. Find the molarity of the NaOH to two decimal places.
+* 4 0
+= 0.11
+~ Use the readings that agree, $9.0$ mL.
+> Oxalic acid gives two $\mathrm{H^+}$: $2\times5.00\times0.10=1.0$ mmol.
+> $\dfrac{1.0}{9.0}=0.11$ M.
+! Do not take the average of all five readings.
+@ cadv201-15|Electrochemistry
+A hydrogen–oxygen fuel cell works at $1$ bar and $298$ K with $70\%$ efficiency: $\mathrm{H_2+\tfrac12O_2\to H_2O(l)}$. The work from $1.0\times10^{-3}$ mol of $\mathrm{H_2}$ compresses $1.00$ mol of a monatomic ideal gas in an insulated container. ($E^\circ=1.23$ V, $F=96500$ C/mol, $R=8.314$ J/mol K.) Find the rise in temperature in K to two decimal places.
+* 4 0
+= 13.32
+~ The electrical work all goes into the internal energy of the gas.
+> $w=0.70\times2\times96500\times1.23\times10^{-3}=166.2$ J.
+> $\Delta T=\dfrac{166.2}{1.5\times8.314}=13.32$ K.
+! Each $\mathrm{H_2}$ gives two electrons.
+@ cadv201-16|Mole concept
+$5.4$ g of aluminium is added to $50.0$ mL of $5.0$ M $\mathrm{H_2SO_4}$. Find the volume of $\mathrm{H_2}$ in litres at $300$ K and $1.0$ atm. (Al $=27.0$, $R=0.082$ L atm/mol K.) Give two decimal places.
+* 4 0
+= 6.15
+~ $\mathrm{2Al+3H_2SO_4\to Al_2(SO_4)_3+3H_2}$.
+> Al: $0.20$ mol, which needs $0.30$ mol of acid. Acid: $0.25$ mol, which is limiting.
+> $\mathrm{H_2}$: $0.25$ mol, or $0.25\times0.082\times300=6.15$ L.
+! Each mole of acid gives one mole of $\mathrm{H_2}$.
+@ cadv201-17|Atoms and nuclei
+$\mathrm{{}^{238}_{92}U}$ changes to $\mathrm{{}^{206}_{82}Pb}$ by $\alpha$ and $\beta$ emission. A rock had $68\times10^{-6}$ g of $\mathrm{{}^{238}U}$ at the start. In three half-lives it gives out $Z\times10^{18}$ $\alpha$-particles. With $N_A=6.022\times10^{23}$, find $Z$ to one decimal place.
+* 4 0
+= 1.2
+~ Each uranium atom gives $\dfrac{238-206}4=8$ $\alpha$-particles.
+> Atoms at the start: $\dfrac{68\times10^{-6}}{238}N_A=1.72\times10^{17}$.
+> Decayed: $\dfrac78$ of them.
+> $8\times\dfrac78\times1.72\times10^{17}=1.2\times10^{18}$.
+! Only $\alpha$-particles change the mass number.
+@ madv201-1|Quadratic equations
+$a,b$ are the distinct real roots of $x^2+20x-2020$, and $c,d$ the distinct complex roots of $x^2-20x+2020$. Then $ac(a-c)+ad(a-d)+bc(b-c)+bd(b-d)$ is:
+* 3 -1
+- $16000$
+- $0$
+- $8000$
+- $8080$
+= 1
+~ Group by sums and sums of squares.
+> It equals $(a^2+b^2)(c+d)-(a+b)(c^2+d^2)$.
+> $a^2+b^2=400+4040=4440$ and $c^2+d^2=400-4040=-3640$.
+> $4440(20)-(-20)(-3640)=88800-72800=16000$.
+! The sum of squares of complex roots can be negative.
+@ madv201-2|Functions
+$f:\mathbb R\to\mathbb R$ is $f(x)=|x|(x-\sin x)$. Then $f$ is:
+* 3 -1
+- both one-one and onto
+- one-one but not onto
+- onto but not one-one
+- neither one-one nor onto
+= 1
+~ $f$ is odd, so look at $x>0$.
+> $f(x)=x^2-x\sin x$ and $f'(x)=(x-\sin x)+x(1-\cos x)\ge0$, zero only at isolated points.
+> $f$ always increases and goes to $\pm\infty$.
+! Isolated zeros of the derivative do not stop a function from being strictly increasing.
+@ madv201-4|Conic sections
+$a,b,\lambda>0$. The ellipse $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ passes through an end $P$ of the latus rectum of $y^2=4\lambda x$. The tangents to the two curves at $P$ are perpendicular. The eccentricity of the ellipse is:
+* 3 -1
+- $\dfrac1{\sqrt2}$
+- $\dfrac12$
+- $\dfrac13$
+- $\dfrac25$
+= 1
+~ Take $P=(\lambda,2\lambda)$, where the parabola has slope $1$.
+> The ellipse has slope $-\dfrac{b^2\lambda}{a^2\cdot2\lambda}=-\dfrac{b^2}{2a^2}=-1$.
+> $b^2=2a^2$, so the major axis is along $y$.
+> $e^2=1-\dfrac{a^2}{b^2}=\dfrac12$.
+! Here $b>a$, so use $\dfrac{a^2}{b^2}$.
+@ madv201-5|Probability
+Coins $C_1$ and $C_2$ show heads with probabilities $\dfrac23$ and $\dfrac13$. $\alpha$ is the number of heads in two tosses of $C_1$, and $\beta$ that in two tosses of $C_2$. The probability that $x^2-\alpha x+\beta$ has equal real roots is:
+* 3 -1
+- $\dfrac{20}{81}$
+- $\dfrac{40}{81}$
+- $\dfrac12$
+- $\dfrac14$
+= 1
+~ Equal roots need $\alpha^2=4\beta$.
+> The possible pairs are $(0,0)$ and $(2,1)$.
+> $\dfrac19\cdot\dfrac49+\dfrac49\cdot\dfrac49=\dfrac{20}{81}$.
+! $\beta=1$ can come in two ways: $2\cdot\dfrac13\cdot\dfrac23$.
+@ madv201-6|Application of derivatives
+Rectangles lie in the region $0\le x\le\dfrac\pi2$, $0\le y\le2\sin2x$ with one side on the $x$-axis. The area of the one with the greatest perimeter is:
+* 3 -1
+- $\dfrac\pi{2\sqrt3}$
+- $\dfrac{3\pi}2$
+- $\pi$
+- $\dfrac{\pi\sqrt3}2$
+= 1
+~ With corners at $x$ and $\dfrac\pi2-x$ the width is $\dfrac\pi2-2x$ and the height $2\sin2x$.
+> Half the perimeter has derivative $-2+4\cos2x=0$, so $x=\dfrac\pi6$.
+> Width $\dfrac\pi6$ and height $\sqrt3$: area $\dfrac{\pi\sqrt3}6=\dfrac\pi{2\sqrt3}$.
+! Maximise the perimeter, not the area.
+@ madv201-7|Differentiation
+Let $f(x)=x^3-x^2+(x-1)\sin x$ and let $g$ be any real function on $\mathbb R$. $fg$ is their product. Which are true?
+* 4 -2 adv
+- If $g$ is continuous at $1$, then $fg$ is differentiable at $1$
+- If $fg$ is differentiable at $1$, then $g$ is continuous at $1$
+- If $g$ is differentiable at $1$, then $fg$ is differentiable at $1$
+- If $fg$ is differentiable at $1$, then $g$ is differentiable at $1$
+=m 1,3
+~ $f(x)=(x-1)(x^2+\sin x)$, so $f(1)=0$.
+> $\dfrac{f(x)g(x)}{x-1}=(x^2+\sin x)g(x)$.
+> The limit exists exactly when $\displaystyle\lim_{x\to1}g(x)$ exists.
+! $g(1)$ itself does not matter, so $g$ may have a removable break at $1$.
+@ madv201-8|Matrices and determinants
+$M$ is a $3\times3$ invertible real matrix with $M^{-1}=\mathrm{adj}(\mathrm{adj}\,M)$. Which must be true?
+* 4 -2 adv
+- $M=I$
+- $\det M=1$
+- $M^2=I$
+- $(\mathrm{adj}\,M)^2=I$
+=m 2,3,4
+~ For order $3$, $\mathrm{adj}(\mathrm{adj}\,M)=|M|M$.
+> $M^{-1}=|M|M$ gives determinants $\dfrac1d=d^4$, so $d=1$.
+> Then $M^2=I$, and $\mathrm{adj}\,M=M^{-1}=M$.
+! $M=\mathrm{diag}(1,-1,-1)$ shows that $M$ need not be $I$.
+@ madv201-9|Complex numbers
+$S=\{z\in\mathbb C:|z^2+z+1|=1\}$. Which are true?
+* 4 -2 adv
+- $\left|z+\dfrac12\right|\le\dfrac12$ for all $z\in S$
+- $|z|\le2$ for all $z\in S$
+- $\left|z+\dfrac12\right|\ge\dfrac12$ for all $z\in S$
+- $S$ has exactly four elements
+=m 2,3
+~ Put $w=z+\dfrac12$, so $\left|w^2+\dfrac34\right|=1$.
+> $|w|^2\ge1-\dfrac34=\dfrac14$ and $|w|^2\le1+\dfrac34=\dfrac74$.
+> $|z|\le\dfrac{\sqrt7}2+\dfrac12<2$.
+! It is a curve, so it has infinitely many points.
+@ madv201-10|Trigonometry
+$x,y,z$ are the sides opposite the angles $X,Y,Z$ of a triangle. If $\tan\dfrac X2+\tan\dfrac Z2=\dfrac{2y}{x+y+z}$, which are true?
+* 4 -2 adv
+- $2Y=X+Z$
+- $Y=X+Z$
+- $\tan\dfrac X2=\dfrac x{y+z}$
+- $x^2+z^2-y^2=xz$
+=m 2,3
+~ Use $\tan\dfrac X2=\dfrac\Delta{s(s-x)}$.
+> The sum is $\dfrac{\Delta y}{s(s-x)(s-z)}=\dfrac ys$.
+> $\Delta=(s-x)(s-z)$, so $\tan\dfrac Y2=1$ and $Y=90^\circ$.
+> In a right triangle with hypotenuse $y$: $\tan\dfrac X2=\dfrac{\sin X}{1+\cos X}=\dfrac x{y+z}$.
+! $\tan\dfrac Y2=\dfrac{(s-x)(s-z)}\Delta$.
+@ madv201-11|Three-dimensional geometry
+$L_1:\dfrac{x-1}1=\dfrac y{-1}=\dfrac{z-1}3$ and $L_2:\dfrac{x-1}{-3}=\dfrac y{-1}=\dfrac{z-1}1$. The line $\dfrac{x-\alpha}l=\dfrac{y-1}m=\dfrac{z-\gamma}{-2}$ lies in their plane, passes through their common point and bisects the acute angle between them. Which are true?
+* 4 -2 adv
+- $\alpha-\gamma=3$
+- $l+m=2$
+- $\alpha-\gamma=1$
+- $l+m=0$
+=m 1,2
+~ The common point is $(1,0,1)$, and both directions have length $\sqrt{11}$.
+> Their dot product is $1>0$, so the acute bisector is their sum, $(-2,-2,4)$, along $(1,1,-2)$.
+> $l=m=1$.
+> Through $(1,0,1)$: $1-\alpha=-1$ and $\dfrac{1-\gamma}{-2}=-1$, so $\alpha=2$, $\gamma=-1$.
+! Check the sign of the dot product before adding the directions.
+@ madv201-12|Definite integration
+Which inequalities are true?
+* 4 -2 adv
+- $\displaystyle\int_0^1x\cos x\,dx\ge\dfrac38$
+- $\displaystyle\int_0^1x\sin x\,dx\ge\dfrac3{10}$
+- $\displaystyle\int_0^1x^2\cos x\,dx\ge\dfrac12$
+- $\displaystyle\int_0^1x^2\sin x\,dx\ge\dfrac29$
+=m 1,2,4
+~ Use $\cos x\ge1-\dfrac{x^2}2$ and $\sin x\ge x-\dfrac{x^3}6$.
+> First: $\dfrac12-\dfrac18=\dfrac38$. Second: $\dfrac13-\dfrac1{30}=\dfrac3{10}$.
+> Fourth: $\dfrac14-\dfrac1{36}=\dfrac29$.
+> Third: it is less than $\displaystyle\int_0^1x^2dx=\dfrac13$.
+! The bounds match the numbers given, which shows the method.
+@ madv201-13|Logarithms
+$m$ is the least value of $\log_3(3^{y_1}+3^{y_2}+3^{y_3})$ for real $y_i$ with sum $9$. $M$ is the greatest value of $\log_3x_1+\log_3x_2+\log_3x_3$ for positive $x_i$ with sum $9$. Find $\log_2(m^3)+\log_3(M^2)$.
+* 4 0
+= 8
+~ Use AM $\ge$ GM both times.
+> $3^{y_1}+3^{y_2}+3^{y_3}\ge3\cdot3^3=81$, so $m=4$.
+> $x_1x_2x_3\le3^3=27$, so $M=3$.
+> $\log_264+\log_39=6+2$.
+! Equality holds when the three numbers are equal.
+@ madv201-14|Sequences and series
+$a_1,a_2,\dots$ are positive integers in arithmetic progression with common difference $2$, and $b_1,b_2,\dots$ positive integers in geometric progression with ratio $2$. $a_1=b_1=c$. Find the number of values of $c$ for which $2(a_1+\dots+a_n)=b_1+\dots+b_n$ for some positive integer $n$.
+* 4 0
+= 1
+~ The condition is $2n(c+n-1)=c(2^n-1)$.
+> $c=\dfrac{2n(n-1)}{2^n-1-2n}$.
+> $n=1,2$ give no positive $c$. $n=3$: $12$. $n=4$: $\dfrac{24}7$. $n=5$: $\dfrac{40}{21}$. $n=6$: $\dfrac{60}{51}$.
+> For $n\ge7$ the value is below $1$.
+! $c$ must be a positive integer.
+@ madv201-15|Trigonometry
+On $[0,2]$ let $f(x)=(3-\sin2\pi x)\sin\left(\pi x-\dfrac\pi4\right)-\sin\left(3\pi x+\dfrac\pi4\right)$. The set where $f(x)\ge0$ is $[\alpha,\beta]$. Find $\beta-\alpha$.
+* 4 0
+= 1
+~ Put $\theta=\pi x-\dfrac\pi4$.
+> $\sin2\pi x=\cos2\theta$ and $\sin\left(3\pi x+\dfrac\pi4\right)=-\sin3\theta$.
+> $f=(3-\cos2\theta)\sin\theta+\sin3\theta=\sin\theta(2+2\sin^2\theta+3-4\sin^2\theta)=\sin\theta(5-2\sin^2\theta)$.
+> The factor beside $\sin\theta$ is positive, so $f\ge0$ when $0\le\theta\le\pi$.
+> $x$ runs from $\dfrac14$ to $\dfrac54$.
+! Change back from $\theta$ to $x$.
+@ madv201-16|Vectors
+In triangle $PQR$, $\vec a=\vec{QR}$, $\vec b=\vec{RP}$ and $\vec c=\vec{PQ}$, with $|\vec a|=3$, $|\vec b|=4$ and $\dfrac{\vec a\cdot(\vec c-\vec b)}{\vec c\cdot(\vec a-\vec b)}=\dfrac{|\vec a|}{|\vec a|+|\vec b|}$. Find $|\vec a\times\vec b|^2$.
+* 4 0
+= 108
+~ Use $\vec c=-\vec a-\vec b$.
+> Top: $-9-2\vec a\cdot\vec b$. Bottom: $-(9-16)=7$.
+> $\dfrac{-9-2\vec a\cdot\vec b}7=\dfrac37$, so $\vec a\cdot\vec b=-6$.
+> $|\vec a\times\vec b|^2=144-36=108$.
+! $(\vec a+\vec b)\cdot(\vec a-\vec b)=|\vec a|^2-|\vec b|^2$.
+@ madv201-17|Application of derivatives
+$S$ is the set of polynomials $f(x)=(x^2-1)^2(a_0+a_1x+a_2x^2+a_3x^3)$ with real $a_i$. $m_g$ is the number of distinct real roots of $g$. Find the least value of $m_{f'}+m_{f''}$ for non-zero $f\in S$.
+* 4 0
+= 5
+~ Use Rolle's theorem with the double roots at $\pm1$.
+> $f'$ is zero at $-1$, at $1$ and somewhere between: at least $3$ roots.
+> So $f''$ has at least $2$ roots.
+> $f=(x^2-1)^2$ has $f'=4x(x^2-1)$ and $f''=12x^2-4$, with just $3$ and $2$ roots.
+! Show an example that reaches the least value.
+@ madv201-18|Limits and continuity
+Find the real number $a$ for which $\displaystyle\lim_{x\to0^+}\dfrac{(1-x)^{1/x}-e^{-1}}{x^a}$ is a non-zero real number.
+* 4 0
+= 1
+~ Expand the top near $x=0$.
+> $\dfrac1x\ln(1-x)=-1-\dfrac x2-\dots$
+> $(1-x)^{1/x}-e^{-1}\approx-\dfrac x{2e}$.
+> So $a=1$, and the limit is $-\dfrac1{2e}$.
+! Keep the second term of the logarithm.
