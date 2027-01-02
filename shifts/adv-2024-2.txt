@@ -1,0 +1,386 @@
+# JEE Advanced 2024 · Paper 2
+@ madv242-1|Inverse trigonometric functions
+With principal values, $\tan\left(\sin^{-1}\dfrac35-2\cos^{-1}\dfrac2{\sqrt5}\right)$ equals:
+* 3 -1
+- $-\dfrac7{24}$
+- $\dfrac7{24}$
+- $-\dfrac5{24}$
+- $\dfrac5{24}$
+= 1
+~ Find the tangent of each angle first.
+> $\tan\left(\sin^{-1}\tfrac35\right)=\tfrac34$.
+> $\cos^{-1}\tfrac2{\sqrt5}=\tan^{-1}\tfrac12$, and its double has tangent $\dfrac1{1-\frac14}=\tfrac43$.
+> $\dfrac{\frac34-\frac43}{1+1}=-\dfrac7{24}$.
+! $\tfrac34\cdot\tfrac43=1$, so the denominator is $2$.
+@ madv242-2|Area under curves
+The region $x\ge0$, $y\ge0$, $y^2\le4x$, $y^2\le12-2x$, $3y+\sqrt8x\le5\sqrt8$ has area $\alpha\sqrt2$. Then $\alpha$ is:
+* 3 -1
+- $\dfrac{17}3$
+- $\dfrac{17}2$
+- $\dfrac{17}4$
+- $\dfrac{17}5$
+= 1
+~ All three curves pass through $(2,2\sqrt2)$.
+> For $0\le x\le2$ the limit is $y=2\sqrt x$, with area $\tfrac83\sqrt2$.
+> For $2\le x\le5$ the line is the lowest. It gives a triangle of area $\tfrac12\cdot3\cdot2\sqrt2=3\sqrt2$.
+> Total: $\tfrac{17}3\sqrt2$.
+! Check whether the line or $y^2=12-2x$ is lower for $x>2$.
+@ madv242-3|Limits and continuity
+For a real $k$, $\displaystyle\lim_{x\to0^+}\left(\sin(\sin kx)+\cos x+x\right)^{2/x}=e^6$. Then $k$ is:
+* 3 -1
+- $2$
+- $1$
+- $3$
+- $4$
+= 1
+~ It has the form $1^\infty$, so use $e^{\lim(\text{base}-1)\cdot\text{power}}$.
+> $\sin(\sin kx)+\cos x+x-1\approx(k+1)x$.
+> The exponent is $2(k+1)=6$.
+! $\cos x-1$ is of order $x^2$ and adds nothing.
+@ madv242-4|Limits and continuity
+Let $f(0)=0$ and $f(x)=x^2\sin\dfrac\pi{x^2}$ for $x\ne0$. Which statement is true?
+* 3 -1
+- $f(x)=0$ has more than $25$ solutions in $\left(\dfrac1{\pi^2},\dfrac1\pi\right)$
+- $f(x)=0$ has infinitely many solutions in $\left[\dfrac1{10^{10}},\infty\right)$
+- $f(x)=0$ has no solution in $\left[\dfrac1\pi,\infty\right)$
+- $f(x)=0$ has only finitely many solutions in $\left(0,\dfrac1{10^{10}}\right)$
+= 1
+~ For $x>0$ the zeros are $x=\dfrac1{\sqrt n}$, $n=1,2,3,\dots$
+> $\dfrac1{\pi^2}<\dfrac1{\sqrt n}<\dfrac1\pi$ means $\pi^2<n<\pi^4$, so $n=10,\dots,97$.
+> That is $88$ zeros.
+> The zeros crowd only near $0$, and $x=1$ is a zero.
+! $n$ goes as $\dfrac1{x^2}$, so the ends must be squared.
+@ madv242-5|Limits and continuity
+$S$ is the set of real pairs $(\alpha,\beta)$ for which $\displaystyle\lim_{x\to\infty}\dfrac{\sin(x^2)(\ln x)^\alpha\sin\frac1{x^2}}{x^{\alpha\beta}(\ln(1+x))^\beta}=0$. Which pairs are in $S$?
+* 4 -2 adv
+- $(-1,3)$
+- $(-1,1)$
+- $(1,-1)$
+- $(1,-2)$
+=m 2,3
+~ For large $x$, $\sin\dfrac1{x^2}\approx\dfrac1{x^2}$ and $\ln(1+x)\approx\ln x$.
+> The expression behaves like $\sin(x^2)\dfrac{(\ln x)^{\alpha-\beta}}{x^{\alpha\beta+2}}$.
+> It goes to $0$ if $\alpha\beta>-2$, or if $\alpha\beta=-2$ and $\alpha<\beta$.
+> The products are $-3,-1,-1,-2$. For $(1,-2)$, $\alpha-\beta=3>0$, so it fails.
+! A power of $x$ always beats a power of $\ln x$.
+@ madv242-6|Three-dimensional geometry
+A line through $P(1,3,2)$ parallel to $\dfrac{x-2}1=\dfrac{y-4}2=\dfrac{z-6}1$ meets $L_1:x-y+3z=6$ at $Q$. The line through $Q$ perpendicular to $L_1$ meets $L_2:2x-y+z=-4$ at $R$. Which statements are true?
+* 4 -2 adv
+- $PQ=\sqrt6$
+- $R=(1,6,3)$
+- The centroid of triangle $PQR$ is $\left(\dfrac43,\dfrac{14}3,\dfrac53\right)$
+- The perimeter of triangle $PQR$ is $\sqrt2+\sqrt6+\sqrt{11}$
+=m 1,3
+~ Find $Q$ and $R$ with one parameter each.
+> $(1+t,3+2t,2+t)$ on $L_1$ gives $t=1$: $Q=(2,5,3)$.
+> $(2+s,5-s,3+3s)$ on $L_2$ gives $s=-1$: $R=(1,6,0)$.
+> $PQ=\sqrt6$, $QR=\sqrt{11}$, $PR=\sqrt{13}$.
+! The normal to $L_1$ gives the direction of the second line.
+@ madv242-7|Conic sections
+The lines $A_1C_1$ and $B_1C_1$ are tangents to $y^2=8x$ at $A_1$ and $B_1$. $O$ is the origin and $C_1=(-4,0)$. Which statements are true?
+* 4 -2 adv
+- $OA_1=4\sqrt3$
+- $A_1B_1=16$
+- The orthocentre of triangle $A_1B_1C_1$ is $(0,0)$
+- The orthocentre of triangle $A_1B_1C_1$ is $(1,0)$
+=m 1,3
+~ The tangent at $(x_1,y_1)$ meets the $x$-axis at $(-x_1,0)$.
+> So $x_1=4$ and the points are $(4,\pm4\sqrt2)$.
+> $OA_1=\sqrt{16+32}=4\sqrt3$ and $A_1B_1=8\sqrt2$.
+> The altitude from $A_1$ has slope $\sqrt2$ and passes through $(0,0)$.
+! By symmetry the orthocentre lies on the $x$-axis.
+@ madv242-8|Functions
+$f:\mathbb R\to\mathbb R$ satisfies $f(x+y)=f(x)+f(y)$ and $g:\mathbb R\to(0,\infty)$ satisfies $g(x+y)=g(x)g(y)$ for all real $x,y$. If $f\left(-\dfrac35\right)=12$ and $g\left(-\dfrac13\right)=2$, find $\left(f\left(\dfrac14\right)+g(-2)-8\right)g(0)$.
+* 4 0
+= 51
+~ For rational numbers, $f(x)=cx$ and $g(x)=b^x$.
+> $f(1)=-20$, so $f\left(\tfrac14\right)=-5$.
+> $g(-2)=g\left(-\tfrac13\right)^6=64$ and $g(0)=1$.
+> $-5+64-8=51$.
+! $-2$ is six times $-\tfrac13$.
+@ madv242-9|Probability
+A bag has $N$ balls: $3$ white, $6$ green and the rest blue. Three are drawn one by one without replacement. $P(W_1\cap G_2\cap B_3)=\dfrac2{5N}$ and $P(B_3\,|\,W_1\cap G_2)=\dfrac29$. Find $N$.
+* 4 0
+= 11
+~ The conditional probability alone gives $N$.
+> After a white and a green ball, $N-2$ are left, of which $N-9$ are blue.
+> $\dfrac{N-9}{N-2}=\dfrac29$ gives $N=11$.
+> Check: $\dfrac3{11}\cdot\dfrac6{10}\cdot\dfrac29=\dfrac2{55}$.
+! All blue balls are still in the bag at the third draw.
+@ madv242-10|Functions
+Find the number of real solutions of $f(x)=0$, where $f(x)=\left(\dfrac{\sin x}{e^{\pi x}}+\dfrac2{e^{\pi x}}\right)\dfrac{x^{2023}+2024x+2025}{x^2-x+3}$.
+* 4 0
+= 1
+~ Most of the factors can never be zero.
+> $\sin x+2>0$, $e^{\pi x}>0$ and $x^2-x+3>0$.
+> $x^{2023}+2024x+2025$ has derivative $2023x^{2022}+2024>0$, so it has exactly one root, $x=-1$.
+! An odd-degree polynomial may have many roots, so show that it always increases.
+@ madv242-11|Vectors
+$\vec p=2\hat i+\hat j+3\hat k$ and $\vec q=\hat i-\hat j+\hat k$. If $15\hat i+10\hat j+6\hat k=\alpha(2\vec p+\vec q)+\beta(\vec p-2\vec q)+\gamma(\vec p\times\vec q)$, find $\gamma$.
+* 4 0
+= 2
+~ Take the dot product with $\vec p\times\vec q$, which removes $\alpha$ and $\beta$.
+> $\vec p\times\vec q=(4,1,-3)$.
+> $60+10-18=52=26\gamma$.
+! There is no need to find $\alpha$ and $\beta$.
+@ madv242-12|Conic sections
+A normal of slope $\dfrac1{\sqrt6}$ is drawn from $(0,-\alpha)$ to $x^2=-4ay$, $a>0$. The line through $(0,-\alpha)$ parallel to the directrix meets the parabola at $A$ and $B$. $r$ is the length of the latus rectum and $s=AB^2$. If $r:s=1:16$, find $24a$.
+* 4 0
+= 12
+~ Use the point $(2at,-at^2)$, where the tangent has slope $-t$.
+> The normal has slope $\dfrac1t$, so $t=\sqrt6$ and the point is $(2\sqrt6a,-6a)$.
+> At $x=0$: $y=-6a-2a=-8a$, so $\alpha=8a$.
+> $s=4\cdot4a\cdot8a=128a^2$ and $r=4a$, so $\dfrac1{32a}=\dfrac1{16}$ and $a=\tfrac12$.
+! $s$ is the square of $AB$.
+@ madv242-13|Definite integration
+For natural $n$, $f(2n-1)=(-1)^{n+1}2$. Between $2n-1$ and $2n+1$, $f$ is the straight line joining its end values. Let $g(x)=\displaystyle\int_1^xf(t)\,dt$ for $x>1$. $\alpha$ is the number of solutions of $g(x)=0$ in $(1,8]$, and $\beta=\displaystyle\lim_{x\to1^+}\dfrac{g(x)}{x-1}$. Find $\alpha+\beta$.
+* 4 0
+= 5
+~ $f$ is a zigzag through $2,-2,2,-2,\dots$ at $x=1,3,5,7,\dots$
+> Over each interval such as $[1,3]$ the signed areas cancel, so $g=0$ at $3,5,7$.
+> Between them $g$ keeps one sign, so $\alpha=3$.
+> $\beta=f(1)=2$.
+! $x=1$ is not in the interval.
+@ madv242-14|Sets and relations
+Let $S=\{1,2,3,4,5,6\}$, and let $X$ be the set of relations $R$ from $S$ to $S$ that have exactly $6$ elements, with $|a-b|\ge2$ for every $(a,b)\in R$. If $n(X)={}^mC_6$, find $m$.
+* 3 0
+= 20
+~ $m$ is the number of allowed ordered pairs.
+> All pairs: $36$. With $a=b$: $6$. With $|a-b|=1$: $10$.
+> $36-16=20$.
+! Count $(a,b)$ and $(b,a)$ separately.
+@ madv242-15|Permutations and combinations
+Let $S=\{1,2,3,4,5,6\}$. Find the number of functions $h:S\to S$ with $|a-h(a)|\ge2$ for every $a$.
+* 3 0
+= 1296
+~ Count the choices for each $a$ on its own.
+> $a=1,6$: four choices each. $a=2,3,4,5$: three choices each.
+> $4^2\cdot3^4=1296$.
+! The values may repeat, since $h$ need not be one-one.
+@ padv242-2|Gravitation
+A small mass $m$ moves round a large mass $M$ in a circle of radius $r_0$ with period $T_0$. An extra potential energy $\dfrac{m\alpha}{r^3}$, $\alpha>0$, is now added. In a circle of the same radius the period is $T_1$. Then $\dfrac{T_1^2-T_0^2}{T_1^2}$ is:
+* 3 -1
+- $\dfrac{3\alpha}{GMr_0^2}$
+- $\dfrac{\alpha}{2GMr_0^2}$
+- $\dfrac{\alpha}{GMr_0^2}$
+- $\dfrac{2\alpha}{GMr_0^2}$
+= 1
+~ The extra force is $-\dfrac{dV}{dr}=\dfrac{3m\alpha}{r^4}$, directed outwards.
+> $\dfrac{4\pi^2}{T^2}r_0=$ net inward force per unit mass.
+> $\dfrac{T_0^2}{T_1^2}=1-\dfrac{3\alpha}{GMr_0^2}$.
+! The outward force makes the period longer, so the answer is positive.
+@ padv242-3|Atoms and nuclei
+For a target with $Z=46$, the ratio $r$ of the wavelength of the $K_\alpha$ line to the cut-off wavelength is $2$. With the same electron beam on a target with $Z=41$, $r$ is about:
+* 3 -1
+- $2.53$
+- $1.27$
+- $2.24$
+- $1.58$
+= 1
+~ The cut-off wavelength depends only on the beam. By Moseley's law $\lambda_{K_\alpha}\propto\dfrac1{(Z-1)^2}$.
+> $r=2\left(\dfrac{45}{40}\right)^2=2.53$.
+! Use $Z-1$, not $Z$.
+@ padv242-5|Oscillations
+A small dipole of moment $p_0$ and moment of inertia $I$ is free to rotate about its centre, which is at distance $r$ from the centre of a spherical shell. The shell has radius $R$ and a uniform positive surface charge density $\sigma$. The dipole is turned through a small angle from the outward radial direction and let go. Which statements are correct?
+* 4 -2 adv
+- It oscillates at any finite $r$
+- It oscillates at any finite $r>R$
+- At $r=2R$ its angular frequency is $\sqrt{\dfrac{2\sigma p_0}{\varepsilon_0I}}$
+- At $r=10R$ its angular frequency is $\sqrt{\dfrac{\sigma p_0}{100\varepsilon_0I}}$
+=m 2,4
+~ The torque is $-p_0E\theta$, so $\omega=\sqrt{\dfrac{p_0E}I}$.
+> Inside the shell $E=0$, so there is no oscillation.
+> Outside $E=\dfrac{\sigma R^2}{\varepsilon_0r^2}$.
+> $r=2R$: $\dfrac\sigma{4\varepsilon_0}$. $r=10R$: $\dfrac\sigma{100\varepsilon_0}$.
+! The field inside a uniformly charged shell is zero.
+@ padv242-6|Mechanical properties of fluids
+A table tennis ball has radius $\dfrac32\times10^{-2}$ m and mass $\dfrac{22}7\times10^{-3}$ kg. It is slowly pushed down to a depth of $0.7$ m in water and let go. It comes out with speed $v$ and rises to a height $H$. ($\pi=\dfrac{22}7$, $g=10$ m/s², density of water $10^3$ kg/m³, viscosity $10^{-3}$ Pa s.) Which statements are correct?
+* 4 -2 adv
+- The work done in pushing it down is $0.077$ J
+- Without viscous force, $v=7$ m/s
+- Without viscous force, $H=1.4$ m
+- The ratio of the net force (without the viscous force) to the greatest viscous force is $\dfrac{500}9$
+=m 1,2,4
+~ The net upward force is buoyancy minus weight.
+> Buoyancy: $\tfrac43\pi r^3\rho g=\pi\times0.045$ N. Weight: $\pi\times0.01$ N. Net: $0.035\pi=0.11$ N.
+> Work $=0.11\times0.7=0.077$ J, and $\tfrac12mv^2=0.077$ gives $v=7$ m/s.
+> $H=\dfrac{49}{20}=2.45$ m.
+> Viscous force at $7$ m/s: $6\pi\eta rv=6.3\pi\times10^{-4}$ N, and the ratio is $\dfrac{500}9$.
+! The work is done against the net force, not against the full buoyancy.
+@ padv242-7|Moving charges and magnetism
+Singly ionised atoms of mass number $A$ start from rest and are accelerated through $192$ V. They then enter a region with a field of $0.1$ T at right angles to their path, turn through half a circle and hit a detector at a distance $x$ from the line of entry. (Mass of a nucleon $\dfrac53\times10^{-27}$ kg, $e=1.6\times10^{-19}$ C.) Which statements are correct?
+* 4 -2 adv
+- For $\mathrm{H^+}$, $x=4$ cm
+- For $A=144$, $x=48$ cm
+- To detect all ions with $1\le A\le196$, a detector of length $40$ cm is enough
+- For $A=196$, the field region needs a width of at least $56$ cm
+=m 1,2
+~ $x=2r$ with $r=\dfrac1B\sqrt{\dfrac{2mV}q}$.
+> For $A=1$: $r=10\sqrt{4\times10^{-6}}=0.02$ m, so $x=4$ cm. In general $x=4\sqrt A$ cm.
+> $A=144$: $48$ cm. $A=196$: $56$ cm, so the detector must cover $56-4=52$ cm.
+> The width needed is only $r=28$ cm.
+! The width is set by the radius, and $x$ by the diameter.
+@ padv242-8|Errors and measurement
+The base diameter and the height of a cone are both measured as $20.0$ cm with a scale of least count $2$ mm. Find the greatest percentage error in its volume.
+* 4 0
+= 3
+~ $V\propto d^2h$.
+> $\dfrac{\Delta V}V=2\cdot\dfrac{0.2}{20}+\dfrac{0.2}{20}=0.03$.
+! The diameter counts twice.
+@ padv242-9|Motion in a plane
+A ball is thrown from $(0,0)$ with speed $v_0$ at angle $\theta_0$ to the $+x$ axis. At the same time a stone is thrown from $(L,0)$ at angle $180^\circ-\theta_1$ to the $+x$ axis, with a speed that makes it hit the ball. For fixed $v_0$ the time to hit is $T_1$ when $(\theta_0,\theta_1)=(45^\circ,45^\circ)$ and $T_2$ when it is $(60^\circ,30^\circ)$. Find $\left(\dfrac{T_1}{T_2}\right)^2$.
+* 4 0
+= 2
+~ Both have the same acceleration, so their relative motion is uniform.
+> Equal heights: $v_0\sin\theta_0=v_1\sin\theta_1$.
+> $T=\dfrac L{v_0\cos\theta_0+v_1\cos\theta_1}=\dfrac{L\sin\theta_1}{v_0\sin(\theta_0+\theta_1)}$.
+> $\dfrac{T_1}{T_2}=\dfrac{\sin45^\circ}{\sin30^\circ}=\sqrt2$.
+! In both cases $\theta_0+\theta_1=90^\circ$, so only $\sin\theta_1$ matters.
+@ padv242-10|Electrostatics
+A point charge is at the centre P of a closed cylinder. The rim of each flat face subtends a half-angle $\theta$ at P. The flux through the curved surface is $\Phi$ for $\theta=30^\circ$ and $\dfrac\Phi{\sqrt n}$ for $\theta=60^\circ$. Find $n$.
+* 4 0
+= 3
+~ A cone of half-angle $\theta$ carries the fraction $\dfrac{1-\cos\theta}2$ of the total flux.
+> The two flat faces carry $1-\cos\theta$, so the curved surface carries $\cos\theta$ of $\dfrac q{\varepsilon_0}$.
+> $\dfrac{\cos30^\circ}{\cos60^\circ}=\sqrt3$.
+! Count both flat faces.
+@ padv242-13|Mechanical properties of fluids
+A soap bubble is in a chamber at $10^5$ Pa. The excess pressure inside it is $144$ Pa. The chamber's pressure is lowered to $\dfrac8{27}$ of its first value at constant temperature. The excess pressure is always far smaller than the chamber's pressure. Find the new excess pressure in Pa.
+* 4 0
+= 96
+~ The air in the bubble has nearly the pressure of the chamber.
+> $Pr^3$ is constant, so $r$ becomes $\left(\dfrac{27}8\right)^{1/3}=\dfrac32$ times as large.
+> Excess pressure $\dfrac{4S}r$: $144\times\dfrac23=96$ Pa.
+! The excess pressure goes as $\dfrac1r$, not as the chamber's pressure.
+@ padv242-14|Wave optics
+In Young's experiment the slits move so that their separation is $d=(0.8+0.04\sin\omega t)$ mm with $\omega=0.08$ rad/s, about a fixed centre. The screen is $1$ m away and $\lambda=6000$ Å. Find the distance in micrometres between the two extreme positions of the $8$th bright fringe above the centre. (Answer to two decimal places.)
+* 3 0
+= 601.50
+~ The fringe is at $y=\dfrac{8\lambda D}d$.
+> $d$ varies from $0.76$ mm to $0.84$ mm.
+> $4.8\times10^{-6}\left(\dfrac1{0.76\times10^{-3}}-\dfrac1{0.84\times10^{-3}}\right)=6.015\times10^{-4}$ m.
+! $y$ goes as $\dfrac1d$, so take the difference of the inverses.
+@ padv242-15|Wave optics
+In Young's experiment the slit separation is $d=(0.8+0.04\sin\omega t)$ mm with $\omega=0.08$ rad/s, about a fixed centre. The screen is $1$ m away and $\lambda=6000$ Å. Find the greatest speed of the $8$th bright fringe in micrometres per second. (Since $0.04\ll0.8$, use $d=0.8$ mm where $\cos\omega t=1$.)
+* 3 0
+= 24
+~ Differentiate $y=\dfrac{8\lambda D}d$.
+> $|v|=\dfrac{8\lambda D}{d^2}\left|\dfrac{dd}{dt}\right|$.
+> $\dfrac{4.8\times10^{-6}}{(0.8\times10^{-3})^2}\times0.04\times10^{-3}\times0.08=2.4\times10^{-5}$ m/s.
+! Change mm to m in every factor.
+@ cadv242-1|Atomic structure
+In Bohr's model, which electron has the highest kinetic energy?
+* 3 -1
+- the one in the first orbit of $\mathrm{He^+}$
+- the one in the first orbit of H
+- the one in the second orbit of $\mathrm{He^+}$
+- the one in the second orbit of $\mathrm{Li^{2+}}$
+= 1
+~ Kinetic energy is proportional to $\dfrac{Z^2}{n^2}$.
+> $\mathrm{He^+}$, $n=1$: $4$. H: $1$. $\mathrm{He^+}$, $n=2$: $1$. $\mathrm{Li^{2+}}$, $n=2$: $\dfrac94$.
+! The total energy has the same size but a negative sign.
+@ cadv242-2|Solid state
+In a metal-deficient oxide $\mathrm{M_xY_2O_4}$, M is present as $+2$ and $+3$ and Y as $+3$. One third of all the M is $\mathrm{M^{2+}}$. The value of $x$ is:
+* 3 -1
+- $0.75$
+- $0.25$
+- $0.33$
+- $0.67$
+= 1
+~ The total charge must be zero.
+> $2\cdot\dfrac x3+3\cdot\dfrac{2x}3+6=8$.
+> $\dfrac{8x}3=2$, so $x=0.75$.
+! Two thirds of M is $+3$.
+@ cadv242-4|p-block elements
+Fluorination of $\mathrm{PCl_5}$ in a polar organic solvent gives:
+* 3 -1
+- $\mathrm{[PCl_4]^+[PCl_4F_2]^-}$ and $\mathrm{[PCl_4]^+[PF_6]^-}$
+- $\mathrm{[PF_4]^+[PF_6]^-}$ and $\mathrm{[PCl_4]^+[PF_6]^-}$
+- $\mathrm{PF_3}$ and $\mathrm{PCl_3}$
+- $\mathrm{PF_5}$ and $\mathrm{PCl_3}$
+= 1
+~ A polar solvent favours ions.
+> In it $\mathrm{PCl_5}$ is $\mathrm{[PCl_4]^+[PCl_6]^-}$.
+> Fluorine replaces chlorine in the anion, and the cation $\mathrm{[PCl_4]^+}$ stays.
+! In non-polar solvents, covalent mixed halides form instead.
+@ cadv242-5|Electrochemistry
+Hydrazine is oxidised by oxygen in a fuel cell with an alkaline electrolyte, and $\mathrm{N_2}$ is a product. Which statements are correct?
+* 4 -2 adv
+- At the anode $\mathrm{N_2H_4}$ reacts with $\mathrm{OH^-}$ to give $\mathrm{N_2}$ and water, with release of $4$ electrons
+- At the cathode $\mathrm{N_2H_4}$ breaks up into $\mathrm{N_2}$ and hydrogen, which reacts with oxygen
+- At the cathode $\mathrm{O_2}$ is changed to $\mathrm{OH^-}$
+- Oxides of nitrogen are major by-products
+=m 1,3
+~ Write the two half-reactions.
+> Anode: $\mathrm{N_2H_4+4OH^-\to N_2+4H_2O+4e^-}$.
+> Cathode: $\mathrm{O_2+2H_2O+4e^-\to4OH^-}$.
+! The fuel reacts at the anode, never at the cathode.
+@ cadv242-7|p-block elements
+Which acids have a peroxide (O–O) linkage?
+* 4 -2 adv
+- $\mathrm{H_2S_2O_7}$
+- $\mathrm{H_2S_2O_8}$
+- $\mathrm{H_2S_2O_5}$
+- $\mathrm{H_2SO_5}$
+=m 2,4
+~ If sulphur seems to be above $+6$, some oxygens must be $-1$.
+> $\mathrm{H_2S_2O_8}$ would give $+7$, and $\mathrm{H_2SO_5}$ would give $+8$.
+> $\mathrm{H_2S_2O_7}$ gives $+6$ and has an S–O–S link.
+! Names help: peroxodisulphuric and peroxomonosulphuric acids.
+@ cadv242-8|Surface chemistry
+$1$ g of charcoal (area $1.5\times10^2$ m²) is shaken with $100$ mL of $0.5$ M acetic acid until a single layer is adsorbed. The acid left needs $40$ mL of $1$ M NaOH. Each adsorbed molecule covers $P\times10^{-23}$ m². With $N_A=6.0\times10^{23}$, find $P$.
+* 4 0
+= 2500
+~ Adsorbed acid $=$ acid taken $-$ acid left.
+> $50-40=10$ mmol, which is $6\times10^{21}$ molecules.
+> $\dfrac{150}{6\times10^{21}}=2.5\times10^{-20}=2500\times10^{-23}$ m².
+! Watch the unusual power $10^{-23}$.
+@ cadv242-9|Solutions
+Vessels 1 and 2 hold equal masses of water. Equal masses of solutes X and Y are dissolved in them. The molar mass of X is $80\%$ of that of Y, and the van't Hoff factor of X is $1.2$ times that of Y. Find the elevation of boiling point in vessel 1 as a percentage of that in vessel 2.
+* 4 0
+= 150
+~ $\Delta T_b=iK_bm$.
+> For equal masses the molality goes as $\dfrac1M$: a factor $\dfrac1{0.8}=1.25$.
+> $1.2\times1.25=1.5$.
+! The smaller molar mass raises the molality.
+@ cadv242-11|Atoms and nuclei
+A rock was pure $\mathrm{{}^{238}U}$ when it formed, and this decays to $\mathrm{{}^{206}Pb}$. Now the mass ratio of $\mathrm{{}^{206}Pb}$ to $\mathrm{{}^{238}U}$ is $7$. The half-life is $4.5\times10^9$ years and $\ln2=0.693$. The age is $P\times10^8$ years. Find $P$ to the nearest integer.
+* 4 0
+= 143
+~ Change the mass ratio to a ratio of atoms.
+> $\dfrac{N_{Pb}}{N_U}=7\times\dfrac{238}{206}=8.09$.
+> $t=\dfrac{4.5\times10^9}{0.693}\ln(1+8.09)=1.43\times10^{10}$ years.
+! Using the mass ratio as it is would give exactly three half-lives, $135$.
+@ cadv242-12|Coordination compounds
+How many of these are tetrahedral? $\mathrm{[Co(CN)_4]^{4-}}$, $\mathrm{[Co(CO)_3(NO)]}$, $\mathrm{XeF_4}$, $\mathrm{[PCl_4]^+}$, $\mathrm{[PdCl_4]^{2-}}$, $\mathrm{[ICl_4]^-}$, $\mathrm{[Cu(CN)_4]^{3-}}$, $\mathrm{P_4}$
+* 4 0
+= 5
+~ Look for $sp^3$ centres, and leave out $d^8$ metals with four strong bonds and species with two lone pairs.
+> Tetrahedral: $\mathrm{[Co(CN)_4]^{4-}}$, $\mathrm{[Co(CO)_3(NO)]}$, $\mathrm{[PCl_4]^+}$, $\mathrm{[Cu(CN)_4]^{3-}}$ and $\mathrm{P_4}$.
+> Square planar: $\mathrm{XeF_4}$, $\mathrm{[ICl_4]^-}$ and $\mathrm{[PdCl_4]^{2-}}$.
+! $\mathrm{[Co(CN)_4]^{4-}}$ has Co in state $0$.
+@ cadv242-13|Aromatic compounds
+P, $\mathrm{C_6H_6O_3}$, gives a colour with $\mathrm{FeCl_3}$, has no hydrogen bond within the molecule and forms a tri-oxime with $3$ equivalents of $\mathrm{NH_2OH}$. Excess $\mathrm{CH_3I}$/KOH turns P into the triketone R, with every $\alpha$-hydrogen of the keto form replaced by methyl. R with excess isobutylmagnesium bromide, then $\mathrm{H_3O^+}$, gives S. Find the number of $\mathrm{CH_3}$ groups in S.
+* 4 0
+= 12
+~ P is benzene-1,3,5-triol, which also reacts as cyclohexane-1,3,5-trione.
+> R is 2,2,4,4,6,6-hexamethylcyclohexane-1,3,5-trione, with $6$ methyl groups.
+> Each of the three $\mathrm{C=O}$ groups takes one isobutyl group, which has $2$ methyl groups.
+> $6+3\times2=12$.
+! The oxime test shows that P can react in its keto form.
+@ cadv242-16|d- and f-block elements
+Aqueous KI and potassium ferricyanide react reversibly and give the complex P. In strong acid the reaction goes fully to P. Find the number of moles of KI needed for $2$ mol of P.
+* 3 0
+= 2
+~ Iodide reduces $\mathrm{Fe(III)}$ to $\mathrm{Fe(II)}$.
+> $\mathrm{2[Fe(CN)_6]^{3-}+2I^-\rightleftharpoons2[Fe(CN)_6]^{4-}+I_2}$.
+> P is the ferrocyanide.
+! Each iodide gives one electron.
+@ cadv242-17|d- and f-block elements
+$\mathrm{ZnCl_2}$ is added to potassium ferrocyanide in a slightly acidic medium. A sparingly soluble double salt Q of potassium and zinc forms. Find the number of zinc ions in its formula.
+* 3 0
+= 3
+~ The precipitate is potassium zinc ferrocyanide.
+> $\mathrm{2K_4[Fe(CN)_6]+3ZnCl_2\to K_2Zn_3[Fe(CN)_6]_2+6KCl}$.
+> Charge check: $2+6-8=0$.
+! The simple salt $\mathrm{Zn_2[Fe(CN)_6]}$ has no potassium.
