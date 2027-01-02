@@ -1,0 +1,682 @@
+# JEE Main 2016 · 10 Apr, Shift 1
+@ p1604101-2|Units and dimensions
+$A,B,C,D$ have different dimensions and none is dimensionless. They satisfy $AD=C\ln(BD)$. Which combination has no meaning?
+- $\dfrac{A^2-AC}D$
+- $\dfrac C{BD}-\dfrac{A^2D^2}C$
+- $A^2-B^2C^2$
+- $\dfrac AB-C$
+= 1
+~ The argument of a logarithm has no dimensions, so $[BD]=1$ and $[AD]=[C]$.
+> $[BC]=[B][A][D]=[A]$, so $A^2-B^2C^2$ is fine.
+> $\left[\dfrac AB\right]=[AD]=[C]$, so $\dfrac AB-C$ is fine, and so is $C-\dfrac{A^2D^2}C$.
+> $A^2$ and $AC$ would match only if $[A]=[C]$, which is not so.
+! Only quantities of the same dimensions can be subtracted.
+@ p1604101-3|Laws of motion
+A mass $m$ feels a force $F=\dfrac R{t^2}v(t)$, where $R$ is a constant and $v$ is its speed. Which graph of the data is a straight line?
+- $\log v$ against $\dfrac1t$
+- $v$ against $t^2$
+- $\log v$ against $\dfrac1{t^2}$
+- $\log v$ against $t$
+= 1
+~ Separate the variables in Newton's second law.
+> $\dfrac{dv}v=\dfrac Rm\dfrac{dt}{t^2}$.
+> $\ln v=-\dfrac R{mt}+c$.
+! The integral of $t^{-2}$ is $-t^{-1}$.
+@ p1604101-4|Circular motion
+A concrete mixer is a drum of radius $1.25$ m that turns about a horizontal axle. For proper mixing, the concrete must fall from the top. The highest rate of turning is close to:
+- $27$ rpm
+- $0.4$ rpm
+- $1.3$ rpm
+- $8$ rpm
+= 1
+~ At the limit, gravity alone gives the centripetal force at the top.
+> $\omega=\sqrt{\dfrac gr}=\sqrt{\dfrac{9.8}{1.25}}=2.8$ rad/s.
+> $2.8\times\dfrac{60}{2\pi}\approx27$ rpm.
+! Change rad/s to revolutions per minute.
+@ p1604101-6|Circular motion
+A particle of mass $M$ moves on a circle of radius $R$ with centripetal acceleration $n^2Rt^2$, where $n$ is a constant. The power given to it by the force is:
+- $Mn^2R^2t$
+- $\dfrac12Mn^2R^2t^2$
+- $MnR^2t^2$
+- $MnR^2t$
+= 1
+~ Only the tangential force does work.
+> $\dfrac{v^2}R=n^2Rt^2$ gives $v=nRt$, so $a_t=nR$.
+> $P=Ma_tv=Mn^2R^2t$.
+! The centripetal force is at right angles to the velocity, so its power is zero.
+@ p1604101-8|Gravitation
+An astronaut of mass $m$ works on a satellite at height $h$ above the Earth (mass $M$, radius $R$). The Earth's pull on the astronaut is:
+- $\dfrac{GMm}{(R+h)^2}$
+- zero, as the astronaut is weightless
+- more than $\dfrac{GMm}{(R+h)^2}$ but less than $\dfrac{GMm}{R^2}$
+- not zero, but it cannot be found from these data
+= 1
+~ Newton's law holds in orbit just as on the ground.
+> The distance from the Earth's centre is $R+h$.
+> This pull is what keeps the astronaut in orbit.
+! Weightless means no contact force, not no gravity.
+@ p1604101-10|Thermodynamics
+A Carnot freezer takes heat from water at $0^\circ$C and gives it to a room at $27^\circ$C. The latent heat of ice is $336\times10^3$ J/kg. The energy it uses to freeze $5$ kg of water at $0^\circ$C is close to:
+- $1.67\times10^5$ J
+- $1.51\times10^5$ J
+- $1.68\times10^6$ J
+- $1.71\times10^7$ J
+= 1
+~ $W=Q_2\dfrac{T_1-T_2}{T_2}$ for a Carnot refrigerator.
+> $Q_2=5\times336\times10^3=1.68\times10^6$ J.
+> $W=1.68\times10^6\times\dfrac{27}{273}\approx1.66\times10^5$ J.
+! $Q_2$ is the heat removed, not the energy used.
+@ p1604101-12|Oscillations
+A piston moves up and down in simple harmonic motion of amplitude $7$ cm with a washer resting on top. The motor is slowly speeded up. The washer first leaves the piston at a frequency close to:
+- $1.9$ Hz
+- $0.7$ Hz
+- $1.2$ Hz
+- $0.1$ Hz
+= 1
+~ Contact is lost when the piston's greatest downward acceleration reaches $g$.
+> $\omega^2A=g$, so $\omega=\sqrt{\dfrac{10}{0.07}}\approx12$ rad/s.
+> $f=\dfrac\omega{2\pi}\approx1.9$ Hz.
+! $12$ is in rad/s. Divide by $2\pi$.
+@ p1604101-13|Waves and sound
+A toy car with a horn moves at $5$ m/s away from a wall and towards an observer, who hears $5$ beats per second. Sound travels at $340$ m/s. The horn's frequency is close to:
+- $170$ Hz
+- $680$ Hz
+- $510$ Hz
+- $340$ Hz
+= 1
+~ The observer hears the direct sound and the sound reflected by the wall.
+> Direct: $f\dfrac{340}{335}$. Reflected: $f\dfrac{340}{345}$, since the car moves away from the wall.
+> The difference is $f\times340\times\dfrac{10}{335\times345}=0.0294f=5$.
+> $f\approx170$ Hz.
+! The wall sends on the frequency that it receives.
+@ p1604101-14|Electrostatics
+The equipotential surfaces of a spherical charge distribution, drawn at equal steps of potential, have radii that also differ by equal steps. The charge density $\rho(r)$ varies as:
+- $\dfrac1r$
+- constant
+- $\dfrac1{r^2}$
+- $r$
+= 1
+~ Equal steps of $V$ in equal steps of $r$ mean a field of constant size.
+> By Gauss's law the charge inside is $q(r)=4\pi\varepsilon_0Er^2\propto r^2$.
+> $\rho=\dfrac1{4\pi r^2}\dfrac{dq}{dr}\propto\dfrac1r$.
+! A constant density gives $E\propto r$, not a constant $E$.
+@ p1604101-17|Current electricity
+A resistance varies as $R=R_0[1+\alpha(T-T_0)]$. It is $100\ \Omega$ at $300$ K and $120\ \Omega$ at $500$ K. It is joined to a $200$ V source while its temperature rises at a steady rate from $300$ K to $500$ K in $30$ s. The work done by the source is:
+- $60000\ln\dfrac65$ J
+- $200\ln\dfrac23$ J
+- $300$ J
+- $400\ln\dfrac{1.5}{1.3}$ J
+= 1
+~ $W=\displaystyle\int\dfrac{V^2}R\,dt$, where $R$ rises evenly with time.
+> $R=100+\dfrac{20}{30}t$, so $dt=\dfrac{30}{20}dR$.
+> $W=40000\times1.5\displaystyle\int_{100}^{120}\dfrac{dR}R=60000\ln\dfrac65$ J.
+! The resistance changes, so $\dfrac{V^2}Rt$ cannot be used directly.
+@ p1604101-18|Electromagnetic induction
+A plane $20$ m long, with wingspan $15$ m and height $5$ m, flies east over Delhi at $240$ m/s. The Earth's field there is $5\times10^{-5}$ T, with no declination and a dip $\theta$ with $\sin\theta=\dfrac23$. Let $V_B$ be the voltage between its top and bottom and $V_W$ that between its wing tips. Then:
+- $V_B=45$ mV, $V_W=120$ mV, left tip at higher potential
+- $V_B=45$ mV, $V_W=120$ mV, right tip at higher potential
+- $V_B=40$ mV, $V_W=135$ mV, left tip at higher potential
+- $V_B=40$ mV, $V_W=135$ mV, right tip at higher potential
+= 1
+~ The horizontal part of the field acts on the height, and the vertical part on the wings.
+> $V_B=B\cos\theta\cdot5\cdot240=5\times10^{-5}\times0.745\times1200\approx45$ mV.
+> $V_W=B\sin\theta\cdot15\cdot240=120$ mV.
+> The vertical field points down, so $\vec v\times\vec B$ points north, which is to the pilot's left.
+! In the northern hemisphere the vertical part points down.
+@ p1604101-19|Electromagnetic induction
+A loop of radius $r$ and resistance $R$ lies at right angles to a field $B=B_0e^{-t/\tau}$. The total heat produced in it as $t\to\infty$ is:
+- $\dfrac{\pi^2r^4B_0^2}{2\tau R}$
+- $\dfrac{\pi^2r^4B_0^4}{2\tau R}$
+- $\dfrac{\pi^2r^4B_0^2R}\tau$
+- $\dfrac{\pi^2r^4B_0^2}{\tau R}$
+= 1
+~ Find the emf, then integrate $\dfrac{\varepsilon^2}R$ over time.
+> $\varepsilon=\dfrac{\pi r^2B_0}\tau e^{-t/\tau}$.
+> $\displaystyle\int_0^\infty e^{-2t/\tau}dt=\dfrac\tau2$.
+> Heat $=\dfrac{\pi^2r^4B_0^2}{\tau^2R}\cdot\dfrac\tau2$.
+! Squaring the emf doubles the exponent.
+@ p1604101-21|Electromagnetic waves
+For a plane wave moving along $+x$ in vacuum, which pair of directions of $\vec E$ and $\vec B$ is possible at one instant?
+- $\vec E$ along $\hat y-\hat z$, $\vec B$ along $\hat y+\hat z$
+- $\vec E$ along $\hat y+\hat z$, $\vec B$ along $\hat y+\hat z$
+- $\vec E$ along $\hat x$, $\vec B$ along $\hat y$
+- $\vec E$ along $\hat y+\hat z$, $\vec B$ along $\hat y-\hat z$
+= 1
+~ $\vec E\times\vec B$ must point along the direction of travel.
+> $(\hat y-\hat z)\times(\hat y+\hat z)=2\hat x$.
+> With the two interchanged the product is $-2\hat x$, a wave along $-x$.
+! Being perpendicular is not enough. The order decides the direction.
+@ p1604101-22|Experimental skills
+To find the refractive index of a glass slab with a travelling microscope, the least number of readings needed is:
+- three
+- two
+- four
+- five
+= 1
+~ The index is real thickness divided by apparent thickness.
+> Reading 1: a mark without the slab. Reading 2: the same mark seen through the slab.
+> Reading 3: powder on the top of the slab.
+! Two readings give only the shift, not the thickness.
+@ p1604101-24|Wave optics
+Two stars are $10$ light years away. They are seen through a telescope of objective diameter $30$ cm in light of wavelength $600$ nm ($1$ light year $=9.46\times10^{15}$ m). The least distance between them for which they are just resolved is of the order of:
+- $10^8$ km
+- $10^{10}$ km
+- $10^{11}$ km
+- $10^6$ km
+= 1
+~ The limit of resolution is $\theta=\dfrac{1.22\lambda}D$.
+> $\theta=\dfrac{1.22\times6\times10^{-7}}{0.3}=2.44\times10^{-6}$ rad.
+> Separation $=9.46\times10^{16}\times2.44\times10^{-6}=2.3\times10^{11}$ m $=2.3\times10^8$ km.
+! The options are in km, not m.
+@ p1604101-25|Dual nature of matter
+A metal is lit first with light of wavelength $\lambda$ and then with $\dfrac\lambda2$. The greatest kinetic energy of the electrons in the second case is three times that in the first. The work function is:
+- $\dfrac{hc}{2\lambda}$
+- $\dfrac{hc}\lambda$
+- $\dfrac{hc}{3\lambda}$
+- $\dfrac{3hc}\lambda$
+= 1
+~ Write Einstein's equation for both cases.
+> $\dfrac{2hc}\lambda-\phi=3\left(\dfrac{hc}\lambda-\phi\right)$.
+> $2\phi=\dfrac{hc}\lambda$.
+! The photon energy doubles, but the kinetic energy more than doubles.
+@ p1604101-26|Atoms and nuclei
+A neutron hits a hydrogen atom at rest in its ground state head-on. For the collision to be able to be perfectly inelastic, with the atom excited, the least kinetic energy of the neutron is:
+- $20.4$ eV
+- $10.2$ eV
+- $12.1$ eV
+- $16.8$ eV
+= 1
+~ The masses are nearly equal, so at most half of the kinetic energy can be lost.
+> The smallest excitation energy is $10.2$ eV ($n=1$ to $n=2$).
+> $\dfrac K2=10.2$ eV, so $K=20.4$ eV.
+! Momentum is conserved, so not all of the energy can go to the atom.
+@ p1604101-30|Communication systems
+A modulated signal is $30\sin(300\pi t)+10[\cos(200\pi t)-\cos(400\pi t)]$. Its carrier frequency, message frequency and modulation index are:
+- $150$ Hz, $50$ Hz, $\dfrac23$
+- $200$ Hz, $50$ Hz, $\dfrac12$
+- $150$ Hz, $30$ Hz, $\dfrac13$
+- $200$ Hz, $30$ Hz, $\dfrac12$
+= 1
+~ The side bands lie at $f_c\pm f_m$ and have amplitude $\dfrac{\mu A_c}2$.
+> $f_c=150$ Hz, and the side bands are at $100$ Hz and $200$ Hz, so $f_m=50$ Hz.
+> $\dfrac{\mu\times30}2=10$ gives $\mu=\dfrac23$.
+! Divide $300\pi$ by $2\pi$ to get the frequency.
+@ c1604101-31|Atomic structure
+Which salt's aqueous solution has no ion with the configuration $1s^22s^22p^63s^23p^6$?
+- $\mathrm{NaF}$
+- $\mathrm{KBr}$
+- $\mathrm{NaCl}$
+- $\mathrm{CaI_2}$
+= 1
+~ That is the argon configuration, with $18$ electrons.
+> $\mathrm{K^+}$, $\mathrm{Cl^-}$ and $\mathrm{Ca^{2+}}$ all have $18$ electrons.
+> $\mathrm{Na^+}$ and $\mathrm{F^-}$ have $10$ each.
+! Look at both ions of each salt.
+@ c1604101-33|Chemical bonding
+The H–X–H bond angle is greatest in:
+- $\mathrm{CH_4}$
+- $\mathrm{PH_3}$
+- $\mathrm{NH_3}$
+- $\mathrm{H_2O}$
+= 1
+~ Lone pairs push bond pairs together.
+> $\mathrm{CH_4}$ has no lone pair: $109.5^\circ$.
+> $\mathrm{NH_3}$: about $107^\circ$, $\mathrm{H_2O}$: $104.5^\circ$, $\mathrm{PH_3}$: about $93.5^\circ$.
+! $\mathrm{PH_3}$ has the smallest angle because its bonds are nearly pure $p$.
+@ c1604101-34|Kinetic theory
+The rms speed of $\mathrm{N_2}$ at temperature $T$ is $u$. The temperature is doubled and all the $\mathrm{N_2}$ breaks into atoms. The new rms speed is:
+- $2u$
+- $14u$
+- $4u$
+- $\dfrac u2$
+= 1
+~ $v_{rms}=\sqrt{\dfrac{3RT}M}$.
+> $T$ doubles and $M$ halves, so $\dfrac TM$ is four times as large.
+> The speed is $\sqrt4\,u=2u$.
+! Both changes raise the speed.
+@ c1604101-35|Chemical thermodynamics
+$100$ mol of $\mathrm{H_2O_2}$ decompose at $1$ bar and $300$ K: $\mathrm{2H_2O_2(l)\to2H_2O(l)+O_2(g)}$. With $R=8.3$ J/K mol, the work done by the oxygen formed as it expands against $1$ bar is:
+- $124.5$ kJ
+- $249$ kJ
+- $498$ kJ
+- $62.25$ kJ
+= 1
+~ $P\Delta V=\Delta n_gRT$.
+> $100$ mol of $\mathrm{H_2O_2}$ give $50$ mol of $\mathrm{O_2}$.
+> $50\times8.3\times300=124500$ J.
+! Two moles of peroxide give only one mole of oxygen.
+@ c1604101-36|Equilibrium
+A solid XY in a closed vessel, empty at the start, decomposes into the gases X and Y. At equilibrium the total pressure is $10$ bar. $K_p$ (in bar²) is:
+- $25$
+- $100$
+- $10$
+- $5$
+= 1
+~ Equal amounts of X and Y form.
+> $P_X=P_Y=5$ bar.
+> $K_p=5\times5=25$.
+! Use partial pressures, not the total pressure.
+@ c1604101-37|Mole concept
+One gram of a base gives $0.04$ mol of $\mathrm{OH^-}$ in water. The volume of a $0.1$ M strong dibasic acid needed to neutralise it is:
+- $200$ mL
+- $400$ mL
+- $600$ mL
+- $800$ mL
+= 1
+~ Each mole of a dibasic acid gives two moles of $\mathrm{H^+}$.
+> Acid needed $=\dfrac{0.04}2=0.02$ mol.
+> Volume $=\dfrac{0.02}{0.1}=0.2$ L.
+! Forgetting the factor $2$ gives $400$ mL.
+@ c1604101-39|Hydrogen
+Which process does not give hydrogen gas?
+- $\mathrm{LiH}$ reacting with $\mathrm{B_2H_6}$
+- electrolysis of acidified water with platinum electrodes
+- zinc reacting with aqueous alkali
+- a solution of sodium in liquid ammonia left to stand
+= 1
+~ Lithium hydride gives its hydride ion to diborane.
+> $\mathrm{2LiH+B_2H_6\to2LiBH_4}$.
+> Sodium in ammonia slowly gives $\mathrm{NaNH_2}$ and $\mathrm{H_2}$.
+! Zinc gives hydrogen with alkali as well as with acids.
+@ c1604101-41|Organic analysis
+Before testing for halogens, the sodium extract is boiled with concentrated $\mathrm{HNO_3}$ because:
+- it destroys $\mathrm{S^{2-}}$ and $\mathrm{CN^-}$, which would interfere
+- $\mathrm{Ag_2S}$ and $\mathrm{AgCN}$ dissolve in acid
+- silver halides do not dissolve in $\mathrm{HNO_3}$
+- silver reacts faster with halides in acid
+= 1
+~ Sulphide and cyanide also give precipitates with $\mathrm{AgNO_3}$.
+> $\mathrm{Ag_2S}$ is black and $\mathrm{AgCN}$ is white, so they would mislead.
+> Boiling with the acid drives them off as $\mathrm{H_2S}$ and $\mathrm{HCN}$ or oxidises them.
+! The acid is for removing these ions, not for speed.
+@ c1604101-44|Solutions
+A salt $\mathrm{MX_2}$ has a van't Hoff factor of $2$ in solution. Its degree of dissociation is:
+- $0.50$
+- $0.33$
+- $0.67$
+- $0.80$
+= 1
+~ $\mathrm{MX_2\to M^{2+}+2X^-}$ gives $i=1+2\alpha$.
+> $2=1+2\alpha$, so $\alpha=0.5$.
+! Three ions form, so the factor with $\alpha$ is $3-1=2$.
+@ c1604101-45|Electrochemistry
+Electrolysis of aqueous potassium succinate gives ethylene and $\mathrm{CO_2}$ at the anode. When $0.2$ F is passed, the total volume of gas at STP ($22.4$ L/mol) from both electrodes is:
+- $8.96$ L
+- $4.48$ L
+- $6.72$ L
+- $2.24$ L
+= 1
+~ Count the gas at the cathode too.
+> Anode: $2$ F give $1$ mol $\mathrm{C_2H_4}$ and $2$ mol $\mathrm{CO_2}$. Cathode: $2$ F give $1$ mol $\mathrm{H_2}$.
+> $0.2$ F give $0.1+0.2+0.1=0.4$ mol.
+> $0.4\times22.4=8.96$ L.
+! Leaving out the hydrogen gives $6.72$ L.
+@ c1604101-47|Chemical kinetics
+A reaction has rate $=k[A][B]$. With $[A]$ kept at $0.1$ M, $[B]$ is raised from $0.1$ M to $0.3$ M. The rate constant becomes:
+- $k$
+- $3k$
+- $9k$
+- $\dfrac k3$
+= 1
+~ A rate constant depends on temperature, not on concentration.
+> The rate becomes three times as large.
+> $k$ stays the same.
+! Do not mix up the rate and the rate constant.
+@ c1604101-48|Surface chemistry
+The gold numbers are: gelatin $0.005$ to $0.01$, gum arabic $0.15$ to $0.25$, oleate $0.04$ to $1.0$, starch $15$ to $25$. The best protective colloid is:
+- gelatin
+- starch
+- oleate
+- gum arabic
+= 1
+~ The gold number is the mass in mg needed to protect a gold sol.
+> A smaller mass means better protection, and gelatin needs the least.
+! A large gold number means a poor protector.
+@ c1604101-49|Metallurgy
+In the smelting of copper, silica is added to remove:
+- $\mathrm{FeO}$
+- $\mathrm{Cu_2O}$
+- $\mathrm{FeS}$
+- $\mathrm{Cu_2S}$
+= 1
+~ Silica is an acidic flux and joins a basic impurity.
+> $\mathrm{FeO+SiO_2\to FeSiO_3}$, which is the slag.
+! $\mathrm{FeS}$ is first turned into $\mathrm{FeO}$ by roasting.
+@ c1604101-50|p-block elements
+Which statement about sulphur is incorrect?
+- The S–S–S angles in the $\mathrm{S_8}$ and $\mathrm{S_6}$ rings are equal.
+- Rhombic and monoclinic sulphur both have $\mathrm{S_8}$ molecules.
+- $\mathrm{S_2}$ is paramagnetic, like oxygen.
+- The $\mathrm{S_8}$ ring is crown shaped.
+= 1
+~ Rings of different sizes and shapes have different angles.
+> The angle is about $107^\circ$ in $\mathrm{S_8}$ and $102^\circ$ in the chair-shaped $\mathrm{S_6}$.
+! $\mathrm{S_2}$ exists in hot vapour and has two unpaired electrons.
+@ c1604101-51|Coordination compounds
+The colours of ruby and emerald are due, in that order, to:
+- $\mathrm{Cr^{3+}}$ and $\mathrm{Cr^{3+}}$
+- $\mathrm{Co^{3+}}$ and $\mathrm{Cr^{3+}}$
+- $\mathrm{Co^{3+}}$ and $\mathrm{Co^{3+}}$
+- $\mathrm{Cr^{3+}}$ and $\mathrm{Ag^+}$
+= 1
+~ The same ion gives different colours in different crystals.
+> Ruby is $\mathrm{Al_2O_3}$ with some $\mathrm{Cr^{3+}}$.
+> Emerald is beryl with $\mathrm{Cr^{3+}}$, where the crystal field is a little weaker.
+! Different colours do not have to mean different ions.
+@ c1604101-52|Coordination compounds
+Which is a homoleptic complex?
+- $\mathrm{[Co(NH_3)_6]Cl_3}$
+- $\mathrm{[Pt(NH_3)_2Cl_2]}$
+- $\mathrm{[Co(NH_3)_4Cl_2]Cl}$
+- $\mathrm{[Co(NH_3)_5Cl]Cl_2}$
+= 1
+~ In a homoleptic complex the metal has only one kind of donor group.
+> In $\mathrm{[Co(NH_3)_6]^{3+}}$ all six ligands are ammonia.
+> The chloride ions outside the bracket are not ligands.
+! Look only inside the square brackets.
+@ c1604101-56|Aldehydes and ketones
+Pentaerythritol, $\mathrm{C(CH_2OH)_4}$, is made from acetaldehyde and excess formaldehyde in alkali. The reaction consists of:
+- three aldol additions and one Cannizzaro reaction
+- two aldol additions and two Cannizzaro reactions
+- four aldol additions
+- one aldol addition and three Cannizzaro reactions
+= 1
+~ Acetaldehyde has three $\alpha$-hydrogens.
+> Each one is replaced by $\mathrm{CH_2OH}$ in an aldol addition, giving $\mathrm{(HOCH_2)_3CCHO}$.
+> No $\alpha$-hydrogen is left, so formaldehyde reduces the $\mathrm{CHO}$ in a crossed Cannizzaro reaction.
+! The last step is a reduction, not a fourth aldol addition.
+@ c1604101-58|Polymers
+Which polymer is made by free-radical polymerisation?
+- Teflon
+- Terylene
+- Melamine polymer
+- Nylon-6,6
+= 1
+~ Monomers with $\mathrm{C=C}$ add to each other by free radicals.
+> Teflon forms from $\mathrm{CF_2=CF_2}$ with a persulphate or peroxide.
+> The others are condensation polymers.
+! Condensation polymers lose a small molecule such as water.
+@ c1604101-59|Chemistry in everyday life
+Which antibiotic is bactericidal?
+- Ofloxacin
+- Tetracycline
+- Chloramphenicol
+- Erythromycin
+= 1
+~ Bactericidal drugs kill bacteria. Bacteriostatic drugs only stop their growth.
+> Penicillin, aminoglycosides and ofloxacin are bactericidal.
+> Erythromycin, tetracycline and chloramphenicol are bacteriostatic.
+! Do not mix up the two lists.
+@ m1604101-61|Quadratic equations
+For $x\ge\dfrac12$, $\sqrt{2x+1}-\sqrt{2x-1}=1$. Then $\sqrt{4x^2-1}$ equals:
+- $\dfrac34$
+- $\dfrac12$
+- $2\sqrt2$
+- $2$
+= 1
+~ Move one root across and square.
+> $2x+1=1+2x-1+2\sqrt{2x-1}$, so $\sqrt{2x-1}=\tfrac12$.
+> Then $\sqrt{2x+1}=\tfrac32$.
+> Their product is $\tfrac34$.
+! $\sqrt{4x^2-1}$ is the product of the two roots, so $x$ need not be found.
+@ m1604101-62|Complex numbers
+Let $z=1+ai$ with $a>0$, and let $z^3$ be real. Then $1+z+z^2+\dots+z^{11}$ equals:
+- $-1365\sqrt3\,i$
+- $1365\sqrt3\,i$
+- $-1250\sqrt3\,i$
+- $1250\sqrt3\,i$
+= 1
+~ The imaginary part of $z^3$ is $3a-a^3$.
+> So $a=\sqrt3$ and $z=2e^{i\pi/3}$, which gives $z^{12}=2^{12}=4096$.
+> Sum $=\dfrac{z^{12}-1}{z-1}=\dfrac{4095}{\sqrt3\,i}=-1365\sqrt3\,i$.
+! $\dfrac1i=-i$.
+@ m1604101-63|Permutations and combinations
+If $\dfrac{{}^{n+2}C_6}{{}^{n-2}P_2}=11$, then $n$ satisfies:
+- $n^2+3n-108=0$
+- $n^2+n-110=0$
+- $n^2+2n-80=0$
+- $n^2+5n-84=0$
+= 1
+~ Cancel the common factors $(n-2)(n-3)$.
+> $(n+2)(n+1)n(n-1)=11\times720=7920=11\cdot10\cdot9\cdot8$.
+> $n=9$, and $81+27-108=0$.
+! Check the value of $n$ in each equation.
+@ m1604101-64|Sequences and series
+In an arithmetic progression $a_3+a_7+a_{11}+a_{15}=72$. The sum of its first $17$ terms is:
+- $306$
+- $204$
+- $153$
+- $612$
+= 1
+~ Terms at equal distance from $a_9$ add to $2a_9$.
+> $4a_9=72$, so $a_9=18$.
+> $S_{17}=17a_9=306$.
+! The middle term of $17$ terms is the ninth.
+@ m1604101-65|Sequences and series
+$\displaystyle\sum_{r=1}^{10}(r^2+1)\,r!$ equals:
+- $10\times11!$
+- $11\times11!$
+- $11!$
+- $101\times10!$
+= 1
+~ Write each term as a difference.
+> $(r^2+1)r!=r\,(r+1)!-(r-1)\,r!$.
+> The sum collapses to $10\times11!$.
+! Test with one term: $2=1\times2!$.
+@ m1604101-66|Binomial theorem
+In $\left(x^{1/3}+\dfrac1{2x^{1/3}}\right)^{18}$, $x>0$, the coefficients of $x^{-2}$ and $x^{-4}$ are $m$ and $n$. Then $\dfrac mn$ is:
+- $182$
+- $27$
+- $\dfrac54$
+- $\dfrac45$
+= 1
+~ The general term is ${}^{18}C_r\dfrac1{2^r}x^{(18-2r)/3}$.
+> $x^{-2}$: $r=12$. $x^{-4}$: $r=15$.
+> $\dfrac mn=\dfrac{{}^{18}C_{12}}{{}^{18}C_{15}}\cdot2^3=\dfrac{18564\times8}{816}=182$.
+! Keep the powers of $2$.
+@ m1604101-67|Trigonometry
+$A,B>0$ and $A+B=\dfrac\pi6$. The least value of $\tan A+\tan B$ is:
+- $4-2\sqrt3$
+- $\sqrt3-\sqrt2$
+- $\dfrac2{\sqrt3}$
+- $2-\sqrt3$
+= 1
+~ $\tan$ curves upwards on $\left(0,\tfrac\pi2\right)$, so the sum is least when $A=B$.
+> $A=B=15^\circ$.
+> $2\tan15^\circ=2(2-\sqrt3)=4-2\sqrt3$.
+! $2-\sqrt3$ is only one of the two tangents.
+@ m1604101-68|Trigonometry
+Let $P=\{\theta:\sin\theta-\cos\theta=\sqrt2\cos\theta\}$ and $Q=\{\theta:\sin\theta+\cos\theta=\sqrt2\sin\theta\}$. Then:
+- $P=Q$
+- $P\subset Q$ and $Q-P\ne\varnothing$
+- $Q\subset P$ and $P-Q\ne\varnothing$
+- $P\cap Q=\varnothing$
+= 1
+~ Turn each condition into a value of $\tan\theta$.
+> $P$: $\tan\theta=\sqrt2+1$.
+> $Q$: $\tan\theta=\dfrac1{\sqrt2-1}=\sqrt2+1$.
+! Rationalise before deciding that they differ.
+@ m1604101-71|Circles
+The centre of a circle is the meeting point of $x-y=1$ and $2x+y=3$. The tangent to it at $(1,-1)$ is:
+- $x+4y+3=0$
+- $3x-y-4=0$
+- $x-3y-4=0$
+- $4x+y-3=0$
+= 1
+~ The tangent is at right angles to the radius.
+> Centre $\left(\tfrac43,\tfrac13\right)$, so the radius has slope $4$.
+> The tangent has slope $-\tfrac14$: $y+1=-\tfrac14(x-1)$.
+! Use the negative reciprocal of the slope.
+@ m1604101-72|Conic sections
+The normal to $y^2=4x$ at the point with parameter $t$ meets the curve again at parameter $t_1$. The least value of $t_1^2$ is:
+- $8$
+- $4$
+- $6$
+- $2$
+= 1
+~ $t_1=-t-\dfrac2t$.
+> $t_1^2=t^2+\dfrac4{t^2}+4$.
+> $t^2+\dfrac4{t^2}\ge4$, so $t_1^2\ge8$.
+! Add the $4$ from the cross term.
+@ m1604101-73|Conic sections
+A hyperbola has its transverse axis along the major axis of $\dfrac{x^2}3+\dfrac{y^2}4=4$ and its vertices at the foci of this ellipse. Its eccentricity is $\dfrac32$. Which point is not on it?
+- $(5,2\sqrt3)$
+- $(\sqrt5,2\sqrt2)$
+- $(0,2)$
+- $(\sqrt{10},2\sqrt3)$
+= 1
+~ The ellipse is $\dfrac{x^2}{12}+\dfrac{y^2}{16}=1$, with foci $(0,\pm2)$.
+> The hyperbola has $a=2$, $c=3$, $b^2=5$: $\dfrac{y^2}4-\dfrac{x^2}5=1$.
+> $(5,2\sqrt3)$ gives $3-5=-2$.
+! The transverse axis is along $y$.
+@ m1604101-74|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{(1-\cos2x)^2}{2x\tan x-x\tan2x}$ equals:
+- $-2$
+- $2$
+- $-\dfrac12$
+- $\dfrac12$
+= 1
+~ Use the series of $\tan$ up to the cubic term.
+> Top: $(2\sin^2x)^2\approx4x^4$.
+> Bottom: $2x\left(x+\tfrac{x^3}3\right)-x\left(2x+\tfrac{8x^3}3\right)=-2x^4$.
+> The limit is $-2$.
+! The $x^2$ terms cancel, so the next terms are needed.
+@ m1604101-76|Statistics
+Five observations have mean $5$ and variance $12.4$. Three of them are $1,2,6$. The other two are:
+- $5$ and $11$
+- $1$ and $11$
+- $5$ and $5$
+- $6$ and $10$
+= 1
+~ Use the sum and the sum of squares.
+> The other two add to $25-9=16$.
+> Sum of squares: $5(12.4+25)-41=146$.
+> $5+11=16$ and $25+121=146$.
+! $6$ and $10$ have the right sum but not the right squares.
+@ m1604101-79|Matrices and determinants
+For $A=\begin{bmatrix}-4&-1\\3&1\end{bmatrix}$, the determinant of $A^{2016}-2A^{2015}-A^{2014}$ is:
+- $-25$
+- $-175$
+- $2014$
+- $2016$
+= 1
+~ Take out $A^{2014}$.
+> $|A|=-1$, so $|A^{2014}|=1$.
+> $A^2-2A-I=\begin{bmatrix}20&5\\-15&-5\end{bmatrix}$.
+> Its determinant is $-100+75=-25$.
+! Subtract $I$, not the number $1$ from every entry.
+@ m1604101-80|Limits and continuity
+Let $f(x)=\dfrac{2x^2}a$ on $[0,1)$, $f(x)=a$ on $[1,\sqrt2)$ and $f(x)=\dfrac{2b^2-4b}{x^3}$ for $x\ge\sqrt2$, with $a\ne0$. If $f$ is continuous, $(a,b)$ can be:
+- $(\sqrt2,1-\sqrt3)$
+- $(-\sqrt2,1-\sqrt3)$
+- $(\sqrt2,-1+\sqrt3)$
+- $(-\sqrt2,1+\sqrt3)$
+= 1
+~ Match the values at $x=1$ and $x=\sqrt2$.
+> $\dfrac2a=a$ gives $a=\pm\sqrt2$.
+> $2b^2-4b=2\sqrt2\,a$. For $a=\sqrt2$: $b^2-2b-2=0$, so $b=1\pm\sqrt3$.
+> For $a=-\sqrt2$: $b^2-2b+2=0$ has no real root.
+! Test both signs of $a$.
+@ m1604101-81|Application of derivatives
+At a point $P$ of $y=1+\sqrt{4x-3}$ the tangent has slope $\dfrac23$. The normal at $P$ passes through:
+- $(1,7)$
+- $(3,-4)$
+- $(4,-3)$
+- $(2,3)$
+= 1
+~ $y'=\dfrac2{\sqrt{4x-3}}$.
+> $\sqrt{4x-3}=3$ gives $P=(3,4)$.
+> The normal has slope $-\tfrac32$: at $x=1$, $y=4+3=7$.
+! Use the normal's slope, not the tangent's.
+@ m1604101-82|Application of derivatives
+$f(x)=\sin^4x+\cos^4x$ is increasing on:
+- $\left(\dfrac\pi4,\dfrac\pi2\right)$
+- $\left(0,\dfrac\pi4\right)$
+- $\left(\dfrac\pi2,\dfrac{5\pi}8\right)$
+- $\left(\dfrac{5\pi}8,\dfrac{3\pi}4\right)$
+= 1
+~ $f(x)=\dfrac34+\dfrac14\cos4x$.
+> $f'(x)=-\sin4x$, which is positive when $\pi<4x<2\pi$.
+> That is $\dfrac\pi4<x<\dfrac\pi2$.
+! Watch the minus sign in the derivative.
+@ m1604101-83|Indefinite integration
+$\displaystyle\int\dfrac{dx}{(1+\sqrt x)\sqrt{x-x^2}}$ equals:
+- $-2\sqrt{\dfrac{1-\sqrt x}{1+\sqrt x}}+c$
+- $-2\sqrt{\dfrac{1+\sqrt x}{1-\sqrt x}}+c$
+- $-\sqrt{\dfrac{1-\sqrt x}{1+\sqrt x}}+c$
+- $\sqrt{\dfrac{1+\sqrt x}{1-\sqrt x}}+c$
+= 1
+~ Put $\sqrt x=\cos\theta$.
+> $dx=-2\cos\theta\sin\theta\,d\theta$ and $\sqrt{x-x^2}=\cos\theta\sin\theta$.
+> The integral is $-2\displaystyle\int\dfrac{d\theta}{1+\cos\theta}=-2\tan\dfrac\theta2$.
+> $\tan\dfrac\theta2=\sqrt{\dfrac{1-\cos\theta}{1+\cos\theta}}$.
+! $\dfrac1{1+\cos\theta}=\tfrac12\sec^2\dfrac\theta2$, and its integral is $\tan\dfrac\theta2$.
+@ m1604101-85|Definite integration
+With $[\,\cdot\,]$ the greatest integer function, $\displaystyle\int_4^{10}\dfrac{[x^2]}{[x^2-28x+196]+[x^2]}\,dx$ equals:
+- $3$
+- $\dfrac13$
+- $6$
+- $7$
+= 1
+~ $x^2-28x+196=(14-x)^2$, and $4+10=14$.
+> Replacing $x$ by $14-x$ swaps the two parts.
+> Adding the two forms: $2I=\displaystyle\int_4^{10}dx=6$.
+! The brackets cause no trouble, because they swap as well.
+@ m1604101-86|Differential equations
+For $0\le x<\dfrac\pi2$, $\dfrac{dy}{dx}+\dfrac y2\sec x=\dfrac{\tan x}{2y}$ with $y(0)=1$. The solution is:
+- $y^2=1-\dfrac x{\sec x+\tan x}$
+- $y^2=1+\dfrac x{\sec x+\tan x}$
+- $y=1+\dfrac x{\sec x+\tan x}$
+- $y=1-\dfrac x{\sec x+\tan x}$
+= 1
+~ Multiply by $2y$ and put $u=y^2$.
+> $u'+u\sec x=\tan x$ has integrating factor $\sec x+\tan x$.
+> $u(\sec x+\tan x)=\displaystyle\int(\sec x\tan x+\tan^2x)\,dx=\sec x+\tan x-x+C$.
+> $u(0)=1$ gives $C=0$.
+! $\tan^2x=\sec^2x-1$ brings the $-x$.
+@ m1604101-87|Three-dimensional geometry
+The number of distinct real $\lambda$ for which $\dfrac{x-1}1=\dfrac{y-2}2=\dfrac{z+3}{\lambda^2}$ and $\dfrac{x-3}1=\dfrac{y-2}{\lambda^2}=\dfrac{z-1}2$ are coplanar is:
+- $3$
+- $2$
+- $4$
+- $1$
+= 1
+~ The join of two points must lie in the plane of the two directions.
+> $\begin{vmatrix}2&0&4\\1&2&\lambda^2\\1&\lambda^2&2\end{vmatrix}=-2\lambda^4+4\lambda^2=0$.
+> $\lambda=0,\pm\sqrt2$.
+! $\lambda=0$ counts once.
+@ m1604101-88|Three-dimensional geometry
+A triangle has vertices $A(2,3,5)$, $B(-1,3,2)$ and $C(\lambda,5,\mu)$. Its median through $A$ is equally inclined to the axes. Then $\lambda^3+\mu^3+5$ is:
+- $1348$
+- $1130$
+- $1077$
+- $676$
+= 1
+~ The median's direction must be a multiple of $(1,1,1)$.
+> The midpoint of $BC$ minus $A$ is $\left(\tfrac{\lambda-5}2,1,\tfrac{\mu-8}2\right)$.
+> So $\lambda=7$ and $\mu=10$.
+> $343+1000+5=1348$.
+! The middle component is $4-3=1$, so the others are $1$ as well.
+@ m1604101-89|Vectors
+The vertices of triangle $ABC$ have position vectors $\vec a,\vec b,\vec c$, and its circumcentre has position vector $\dfrac{\vec a+\vec b+\vec c}4$. The position vector of its orthocentre is:
+- $\dfrac{\vec a+\vec b+\vec c}2$
+- $-\dfrac{\vec a+\vec b+\vec c}2$
+- $\vec a+\vec b+\vec c$
+- $\vec0$
+= 1
+~ The centroid divides the join of orthocentre and circumcentre in the ratio $2:1$.
+> $\vec G=\dfrac{\vec H+2\vec P}3$.
+> $\vec H=(\vec a+\vec b+\vec c)-\dfrac{\vec a+\vec b+\vec c}2$.
+! $\vec H=\vec a+\vec b+\vec c$ holds only when the circumcentre is the origin.
+@ m1604101-90|Probability
+An experiment succeeds twice as often as it fails. The probability of at least $5$ successes in $6$ trials is:
+- $\dfrac{256}{729}$
+- $\dfrac{496}{729}$
+- $\dfrac{192}{729}$
+- $\dfrac{240}{729}$
+= 1
+~ $p=\dfrac23$ and $q=\dfrac13$.
+> Five: $6\cdot\dfrac{32}{243}\cdot\dfrac13=\dfrac{192}{729}$.
+> Six: $\dfrac{64}{729}$.
+> The total is $\dfrac{256}{729}$.
+! Include the case of six successes.
