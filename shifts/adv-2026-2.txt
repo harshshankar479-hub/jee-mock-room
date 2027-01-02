@@ -1,0 +1,436 @@
+# JEE Advanced 2026 · Paper 2
+@ madv262-1|Vectors
+$\vec a$ and $\vec b$ are vectors with $|\vec a+\vec b| = \sqrt{21}$ and $|\vec a-\vec b| = 3$, and $\vec a$ is perpendicular to $\vec a-\vec b$. $O$ is the origin, and $P$ and $R$ have position vectors $\vec a$ and $\vec a+\vec b$. The area of the triangle $OPR$ is
+* 3 -1
+- $\sqrt3$
+- $\dfrac{\sqrt3}2$
+- $\dfrac{3\sqrt3}2$
+- $\dfrac32$
+= 3
+~ The area is $\dfrac12|\vec a\times(\vec a+\vec b)| = \dfrac12|\vec a\times\vec b|$.
+> $4\vec a\cdot\vec b = 21-9$ gives $\vec a\cdot\vec b = 3$, and $|\vec a|^2+|\vec b|^2 = 15$.
+> $\vec a\cdot(\vec a-\vec b) = 0$ gives $|\vec a|^2 = 3$, so $|\vec b|^2 = 12$.
+> $|\vec a\times\vec b| = \sqrt{36-9} = 3\sqrt3$, and half of it is the area.
+! Giving the area of the parallelogram, $3\sqrt3$.
+@ madv262-2|Conic sections
+$T$ is the tangent to $y^2 = 16x$ at $(64, 32)$, and $L$ is the tangent at another point $(x_1, y_1)$ of the parabola, perpendicular to $T$. The distance from $(x_1, y_1)$ to the focus is
+* 3 -1
+- $\dfrac{15}4$
+- $4$
+- $\dfrac{17}4$
+- $5$
+= 3
+~ With points $(4t^2, 8t)$ the tangents at $t_1$ and $t_2$ are perpendicular when $t_1t_2 = -1$.
+> $8t = 32$ gives $t = 4$, so the other point has $t = -\dfrac14$.
+> $x_1 = \dfrac4{16} = \dfrac14$.
+> The focal distance is $x_1+4 = \dfrac{17}4$.
+! Finding the distance from the vertex and not from the focus.
+@ madv262-3|Differential equations
+$y > 0$ satisfies $\dfrac{dy}{dx} = \dfrac{e^{5x}y^3+y^3}{e^x+e^xy^4}$ for all real $x$, with $y(0) = \dfrac1{\sqrt2}$. Then $y(\log_e2)$ is
+* 3 -1
+- $\sqrt{\dfrac{5+\sqrt{35}}2}$
+- $\sqrt{\dfrac{7+\sqrt{53}}2}$
+- $\dfrac{7+\sqrt{53}}2$
+- $\dfrac{5+\sqrt{35}}2$
+= 2
+~ Separate the variables.
+> $\left(\dfrac1{y^3}+y\right)dy = (e^{4x}+e^{-x})\,dx$, so $\dfrac{y^2}2-\dfrac1{2y^2} = \dfrac{e^{4x}}4-e^{-x}+C$.
+> At $x = 0$: $\dfrac14-1 = \dfrac14-1+C$, so $C = 0$.
+> At $x = \log_e2$: $y^2-\dfrac1{y^2} = 7$, so $y^2 = \dfrac{7+\sqrt{53}}2$.
+! Giving $y^2$ in place of $y$.
+@ madv262-4|Differentiation
+Let $f(x) = \dfrac{d^{10}}{dx^{10}}\left[(x^2-1)^{10}\right]$. Which statements are true?
+* 4 -1 adv
+- The coefficient of $x^8$ in $f(x)$ is $-10\cdot\dfrac{18!}{8!}$
+- $f(1)+f(-1) = 10!\cdot2^{11}$
+- The degree of $f$ is $10$
+- The constant term of $f$ is $-\dfrac{10!}{5!}$
+=m 1,2,3
+~ Expand $(x^2-1)^{10}$ for the coefficients, and write it as $(x-1)^{10}(x+1)^{10}$ for the values at $\pm1$.
+> The term $-10x^{18}$ gives $-10\cdot\dfrac{18!}{8!}x^8$, and $x^{20}$ gives the leading term in $x^{10}$.
+> At $x = 1$ only the term with all ten derivatives on $(x-1)^{10}$ stays: $10!\cdot2^{10}$. The same holds at $x = -1$.
+> The constant term comes from $-{}^{10}C_5x^{10}$: it is $-252\cdot10!$, not $-\dfrac{10!}{5!}$.
+! Forgetting that the tenth derivative of $x^{10}$ is $10!$.
+@ madv262-5|Quadratic equations
+Positive integers $a, b, c$ are in A.P., and both roots of $ax^2+bx+c = 0$ are integers. Which statements are true?
+* 4 -1 adv
+- $c-b$ is an integer multiple of $a$
+- Both roots are odd integers
+- If $c = 15$, then $ab = 8$
+- If $b = 8$, then $x = 3$ is a root
+=m 1,2,3
+~ The roots are negative. Call them $-p$ and $-q$.
+> $b = a(p+q)$, $c = apq$ and $2b = a+c$ give $2(p+q) = 1+pq$, or $(p-2)(q-2) = 3$.
+> So $\{p, q\} = \{3, 5\}$, with $b = 8a$ and $c = 15a$.
+> $c-b = 7a$. For $c = 15$: $a = 1$ and $b = 8$. The roots are $-3$ and $-5$, so $3$ is never a root.
+! Losing the minus signs of the roots.
+@ madv262-6|Three-dimensional geometry
+$L$ is the line through $P(1, 2, -1)$ and $Q(2, 3, 1)$, and $S$ is the foot of the perpendicular from $R(4, -1, 5)$ to $L$. Another line through $R$ meets $L$ at $T$ so that $S$ divides $PT$ internally with $PS : ST = 1 : 2$. For the triangle $PRT$, which are true?
+* 4 -1 adv
+- The orthocentre is $\left(\dfrac{23}5, -4, \dfrac{31}5\right)$
+- The orthocentre is $(4, 3, 5)$
+- The area is $6\sqrt5$
+- The area is $18\sqrt5$
+=m 1,4
+~ Find $S$ first. Then $T = P+3\overrightarrow{PS}$.
+> $\overrightarrow{PR}\cdot(1, 1, 2) = 12$, so $\overrightarrow{PS} = 2(1, 1, 2)$, $S = (3, 4, 3)$ and $T = (7, 8, 11)$.
+> Area: $\dfrac12PT\cdot RS = \dfrac12\cdot6\sqrt6\cdot\sqrt{30} = 18\sqrt5$.
+> The orthocentre is on $RS$: $H = S+s(1, -5, 2)$. $\overrightarrow{PH}\cdot\overrightarrow{RT} = 48-30s = 0$ gives $s = \dfrac85$.
+> $H = \left(\dfrac{23}5, -4, \dfrac{31}5\right)$.
+! Taking $ST$ as half of $PS$.
+@ madv262-7|Differential equations
+For $x > 0$, $y = f(x)$ satisfies $x\dfrac{dy}{dx} = y-x^3$ and $f(1) = 0$. Which statements are true?
+* 4 -1 adv
+- $f$ has a local minimum at $x = \dfrac1{\sqrt3}$
+- $f$ has a local maximum at $x = \dfrac1{\sqrt3}$
+- $f$ is increasing on $(1, 2)$
+- With $g(x) = 4x^3-5x^2+\dfrac32x$, the equation $f(x) = g(x)$ has exactly two solutions for $x > 0$
+=m 2,4
+~ Divide by $x^2$: $\dfrac d{dx}\left(\dfrac yx\right) = -x$.
+> $y = x\left(\dfrac12-\dfrac{x^2}2\right) = \dfrac{x-x^3}2$.
+> $f'(x) = \dfrac{1-3x^2}2$ changes from $+$ to $-$ at $\dfrac1{\sqrt3}$, a maximum, and is negative on $(1, 2)$.
+> $f = g$ gives $9x^2-10x+2 = 0$, with discriminant $28 > 0$ and two positive roots.
+! Counting $x = 0$, which is not allowed.
+@ madv262-8|Matrices and determinants
+$S = \begin{bmatrix}0&-1\\1&0\end{bmatrix}$, $T = \begin{bmatrix}1&1\\0&1\end{bmatrix}$ and $ST = \begin{bmatrix}a&b\\c&d\end{bmatrix}$. $H$ is the set of complex numbers with positive imaginary part, and $\omega = \dfrac{-1+i\sqrt3}2$. Which statements are true?
+* 4 -1 adv
+- $\dfrac{b+ia}{d+ic} = i$
+- $\dfrac{a\omega+b}{c\omega+d} = \omega$
+- If $m > 2$ is an integer with $(ST)^2 = (ST)^m$, then $m$ is a multiple of $8$
+- If $z\in H$, then $\dfrac{az+b}{cz+d}\in H$
+=m 2,4
+~ $ST = \begin{bmatrix}0&-1\\1&1\end{bmatrix}$, so the map is $z\mapsto\dfrac{-1}{z+1}$.
+> At $\omega$: $\dfrac{-1}{\omega+1} = \dfrac{-1}{-\omega^2} = \omega$.
+> The first expression is $\dfrac{-1}{1+i}$, which is not $i$.
+> $(ST)^3 = -I$ and $(ST)^6 = I$, so $m = 8, 14, 20, \dots$, and $14$ is not a multiple of $8$.
+> $ad-bc = 1 > 0$ with real entries, so $H$ is sent into $H$.
+! Testing only $m = 8$ in the third statement.
+@ madv262-9|Permutations and combinations
+$A = \{1, 2, 3, 4, 5\}$ and $B = \{1, 2, \dots, 7\}$. Count the functions $f: A\to B$ with $f(2)\ne2$ and $f(4)\ne4$ for which there is a function $g: B\to\mathbf N$ with $g(f(x)) = 2^x$ for all $x\in A$.
+* 4 0
+= 1860
+~ The values $2^x$ are all different, so $f$ must be one-one. Every one-one $f$ then works.
+> One-one functions: $7\cdot6\cdot5\cdot4\cdot3 = 2520$.
+> With $f(2) = 2$: $360$, and the same for $f(4) = 4$. With both: $60$.
+> $2520-720+60 = 1860$.
+! Counting all functions and missing that $f$ must be one-one.
+@ madv262-10|Probability
+Six books are picked at random from $6$ different Mathematics books and $5$ different Physics books. $X$ is the size of the difference between the numbers of Mathematics and Physics books picked, and $\alpha$ is the expected value of $X$. Find $77\alpha$.
+* 4 0
+= 100
+~ With $m$ Mathematics books $X = |2m-6|$, and $m$ runs from $1$ to $6$.
+> Ways for $m = 1, \dots, 6$: $6, 75, 200, 150, 30, 1$, out of $462$.
+> $\sum X\cdot\text{ways} = 24+150+0+300+120+6 = 600$.
+> $77\alpha = 77\cdot\dfrac{600}{462} = 100$.
+! Allowing $m = 0$. There are only five Physics books.
+@ madv262-11|Statistics
+Ten observations $x_1, \dots, x_{10}$ have mean $5$ and variance $7$. The first eight have mean $4$ and variance $3.5$. If $x_9 < x_{10}$, find $3x_9+2x_{10}$. (Variance is the mean of the squared deviations.)
+* 4 0
+= 44
+~ Find the sum and the sum of squares of the last two.
+> Sum: $50-32 = 18$.
+> Squares: $10(7+25)-8(3.5+16) = 320-156 = 164$.
+> The product is $\dfrac{324-164}2 = 80$, so they are $8$ and $10$.
+> $24+20 = 44$.
+! Giving the larger value to $x_9$.
+@ madv262-12|Conic sections
+A hyperbola has the same foci as $\dfrac{x^2}{18}+\dfrac{y^2}{12} = 1$, and its eccentricity is the reciprocal of that of the ellipse. It meets the parabola $\sqrt5y = x^2$ at $P$ and $Q$ in the first quadrant. If $PQ^2 = a+b\sqrt5$ with $a$ and $b$ integers, find $a-b$.
+* 4 0
+= 18
+~ Find the hyperbola, then the two points.
+> Ellipse: $c^2 = 6$ and $e = \dfrac1{\sqrt3}$. Hyperbola: $e = \sqrt3$ and $c^2 = 6$, so $\dfrac{x^2}2-\dfrac{y^2}4 = 1$.
+> With $x^2 = \sqrt5y$: $y^2-2\sqrt5y+4 = 0$, so $y = \sqrt5\pm1$ and $x^2 = 5\pm\sqrt5$.
+> $PQ^2 = 2^2+\left(10-2\sqrt{20}\right) = 14-4\sqrt5$.
+> $a-b = 14+4 = 18$.
+! Writing $a-b$ as $14-4$.
+@ madv262-13|Limits and continuity
+On $(-3, 3)$, with $[\cdot]$ the greatest integer function, let $f(x) = [x^3]\log_e\left(1+\sin^2(\pi(x-[x]))\right)$ and $g(x) = x^3\sin^2\left(\pi\log_e(1+x-[x])\right)$. $A$ and $B$ are the sets of points where $f$ and $g$ are discontinuous, and $n(\cdot)$ is the number of elements. Find $n(A)+2n(B)-n(A\cap B)$.
+* 4 0
+= 56
+~ Look at where each greatest integer jumps, and whether the other factor is zero there.
+> $\sin^2(\pi(x-[x])) = \sin^2\pi x$ is continuous and is zero only at integers. $[x^3]$ jumps at the cube roots of $-26, \dots, 26$.
+> Leave out the whole numbers $-2, -1, 0, 1, 2$: $n(A) = 53-5 = 48$.
+> For $g$, at an integer the left limit has $\sin^2(\pi\log_e2)\ne0$ and the right limit is $0$. So it jumps at $\pm1, \pm2$, but not at $0$, where $x^3 = 0$: $n(B) = 4$.
+> $A\cap B$ is empty: $48+8 = 56$.
+! Counting $x = 0$ in $B$, or the whole numbers in $A$.
+@ madv262-14|Trigonometry
+The curves $y = e^{-x}$ and $y = e^{-x}(\sin x+\cos x)$ are drawn for $0\le x\le10\pi$. In how many points do they meet?
+* 2 0
+= 11
+~ They meet where $\sin x+\cos x = 1$.
+> $x = 2k\pi$ or $x = 2k\pi+\dfrac\pi2$.
+> In $[0, 10\pi]$ the first gives $6$ points and the second $5$.
+! Leaving out one of the ends, $0$ or $10\pi$.
+@ madv262-15|Area under curves
+The curves $y = e^{-x}$ and $y = e^{-x}(\sin x+\cos x)$, $x\ge0$, meet at $x = \alpha_1 < \alpha_2 < \alpha_3 < \alpha_4 < \dots$. $\beta$ is the area between them from $x = \alpha_1$ to $x = \alpha_4$. Find $-\dfrac1\pi\log_e\left(\beta-2e^{-\pi/2}\right)$.
+* 2 0
+= 2.5
+~ The difference $e^{-x}(\sin x+\cos x-1)$ has the integral $F(x) = e^{-x}(1-\cos x)$.
+> The points are $0, \dfrac\pi2, 2\pi, \dfrac{5\pi}2$, and the difference changes sign at each.
+> $F$ is $0, e^{-\pi/2}, 0, e^{-5\pi/2}$ there, so $\beta = e^{-\pi/2}+e^{-\pi/2}+e^{-5\pi/2}$.
+> $-\dfrac1\pi\log_ee^{-5\pi/2} = 2.5$.
+! Integrating without changing the sign on the middle part.
+@ madv262-16|Conic sections
+The ellipses $x^2+4y^2 = 1$ and $4x^2+y^2 = 1$ meet at $P$ in the first quadrant, and $\theta$ is the acute angle between their tangents at $P$. Find $4\tan\theta$.
+* 2 0
+= 7.5
+~ By symmetry $P$ is on $y = x$.
+> The slopes at $P$ are $-\dfrac x{4y} = -\dfrac14$ and $-\dfrac{4x}y = -4$.
+> $\tan\theta = \dfrac{4-\frac14}{1+1} = \dfrac{15}8$.
+! Forgetting that the product of the slopes is $+1$, so the bottom is $2$.
+@ madv262-17|Area under curves
+$\alpha$ is the area of the region that lies inside both $x^2+4y^2 = 1$ and $4x^2+y^2 = 1$. Find $\cot\alpha$.
+* 2 0
+= 0.75
+~ Use polar coordinates. The region is made of $8$ equal parts.
+> For $0\le\theta\le\dfrac\pi4$ the boundary is $4x^2+y^2 = 1$, so $r^2 = \dfrac1{4\cos^2\theta+\sin^2\theta}$.
+> $\alpha = 8\cdot\dfrac12\displaystyle\int_0^{\pi/4}\frac{\sec^2\theta}{4+\tan^2\theta}\,d\theta = 2\tan^{-1}\frac12$.
+> $\tan\alpha = \dfrac{2\cdot\frac12}{1-\frac14} = \dfrac43$, so $\cot\alpha = 0.75$.
+! Using the wrong ellipse as the boundary near the $x$-axis.
+@ padv262-1|Current electricity
+A wire $100$ m long with a cross-section of $0.5\ \mathrm{mm^2}$ is joined to a battery of emf $2$ V and internal resistance $1\ \Omega$. The metal has density $6.35\times10^3\ \mathrm{kg/m^3}$, atomic mass $63.5$ g/mol, conductivity $2\times10^8\ \mathrm{\Omega^{-1}m^{-1}}$ and one conduction electron per atom. With $N_A = 6\times10^{23}$ per mol and $e = 1.6\times10^{-19}$ C, the drift speed in mm/s is
+* 3 -1
+- $0.052$
+- $0.104$
+- $0.208$
+- $0.156$
+= 3
+~ $I = neAv_d$. Find $I$ and $n$ first.
+> $R = \dfrac{100}{2\times10^8\times5\times10^{-7}} = 1\ \Omega$, so $I = \dfrac2{1+1} = 1$ A.
+> $n = \dfrac{6.35\times10^3}{63.5\times10^{-3}}\times6\times10^{23} = 6\times10^{28}\ \mathrm{m^{-3}}$.
+> $v_d = \dfrac1{6\times10^{28}\times1.6\times10^{-19}\times5\times10^{-7}} = 2.08\times10^{-4}$ m/s.
+! Leaving out the internal resistance, which doubles the answer.
+@ padv262-2|Atoms and nuclei
+From $t = 0$ a reactor makes a radioactive nuclide at a steady $\alpha$ nuclei per second. Its decay constant is $\lambda$, and each decay gives an energy $E_0$ that heats a liquid of mass $m$ and specific heat $s$ with no loss. The temperature of the liquid rises at the rate
+* 3 -1
+- $\dfrac{\alpha E_0}{ms}(1-e^{-\lambda t})$
+- $\dfrac{\alpha E_0}{ms}(e^{\lambda t}-1)$
+- $\dfrac{\lambda E_0}{ms}(1-e^{-\lambda t})$
+- $\dfrac{E_0}{ms}(\alpha-\lambda e^{-\lambda t})$
+= 1
+~ The heating power is the activity times $E_0$.
+> $\dfrac{dN}{dt} = \alpha-\lambda N$ with $N(0) = 0$ gives $\lambda N = \alpha(1-e^{-\lambda t})$.
+> $ms\dfrac{dT}{dt} = \lambda NE_0 = \alpha E_0(1-e^{-\lambda t})$.
+! Using the rate of production in place of the rate of decay.
+@ padv262-3|Ray optics
+A thin prism of angle $6^\circ$ has refractive index $n(\lambda) = \alpha\lambda+\dfrac\beta{\lambda^2}$ with $\alpha = 3\ \mathrm{\mu m^{-1}}$ and $\beta = 0.096\ \mathrm{\mu m^2}$. At the wavelength for which its angle of minimum deviation is smallest, this angle is
+* 3 -1
+- $6.4^\circ$
+- $4.8^\circ$
+- $3.2^\circ$
+- $2.4^\circ$
+= 2
+~ For a thin prism $D_m = (n-1)A$, so look for the least $n$.
+> $\alpha-\dfrac{2\beta}{\lambda^3} = 0$ gives $\lambda^3 = 0.064$, so $\lambda = 0.4\ \mu$m.
+> $n = 1.2+0.6 = 1.8$.
+> $D_m = 0.8\times6^\circ = 4.8^\circ$.
+! Using $nA$ in place of $(n-1)A$.
+@ padv262-4|Oscillations
+A particle of mass $m$ and angular momentum $l$ moves in a circle under the force $-\dfrac k{r^2}\hat r$. It is given a small radial displacement with its angular momentum unchanged. The period of its radial oscillation is
+* 3 -1
+- $\dfrac{2\pi l^3}{mk^2}$
+- $2\pi\sqrt{\dfrac mk}$
+- $\dfrac{2\pi l^3}{3mk^2}$
+- $\dfrac{2\pi l^3}{5mk^2}$
+= 1
+~ The radial force is $F(r) = \dfrac{l^2}{mr^3}-\dfrac k{r^2}$, which is zero at $r_0$.
+> $r_0 = \dfrac{l^2}{mk}$.
+> $-F'(r_0) = \dfrac{3l^2}{mr_0^4}-\dfrac{2k}{r_0^3} = \dfrac k{r_0^3}$.
+> $T = 2\pi\sqrt{\dfrac{mr_0^3}k} = \dfrac{2\pi l^3}{mk^2}$, the same as the period of the orbit.
+! Leaving out the term with $l^2$, which also changes with $r$.
+@ padv262-5|Moving charges and magnetism
+A particle of charge $1\ \mu$C and mass $1$ mg leaves the $XZ$ plane at $t = 0$ with velocity $(\hat i+2\hat j)$ m/s. There is an electric field of $1\hat i$ V/m. At $t = 0.2$ s it is switched off, and a magnetic field of $6\hat j$ T is switched on. Gravity is $-10\hat j\ \mathrm{m/s^2}$. Which statements are true?
+* 4 -1 adv
+- At $t = 0.3$ s the particle is $15$ cm from the $XZ$ plane
+- At $t = 0.4$ s the particle is $10$ cm from the $XZ$ plane
+- For $t > 0.2$ s its path, seen along the $y$-axis, is a circle of radius $20$ cm
+- The particle is in the $XZ$ plane at $t = 0.35$ s
+=m 1,3
+~ The electric force changes only $v_x$. A field along $y$ does not change $v_y$, so the vertical motion is free fall throughout.
+> $y = 2t-5t^2$: $0.15$ m at $0.3$ s, $0$ at $0.4$ s and $0.0875$ m at $0.35$ s.
+> The electric field gives $1\ \mathrm{m/s^2}$, so $v_x = 1.2$ m/s at $0.2$ s.
+> $r = \dfrac{mv_x}{qB} = \dfrac{10^{-6}\times1.2}{10^{-6}\times6} = 0.2$ m.
+! Thinking that the magnetic field stops the fall.
+@ padv262-6|Electrostatics
+In the $XY$ plane a charge $q$ is at $(a, b)$ and a charge $mq$ is at $(ma, mb)$, with $a, b\ne0$ and $m\ne0, 1$. $V_1$ and $V_2$ are the potentials due to each of them alone. For the points of the plane where $|V_1| = |V_2|$, which are true?
+* 4 -1 adv
+- For $m = -1$ they form the line $ax+by = 0$
+- For $m = 2$ they form a circle of radius $\dfrac23\sqrt{a^2+b^2}$ with centre $\left(\dfrac{2a}3, \dfrac{2b}3\right)$
+- For $m = -2$ they form a circle of radius $2\sqrt{a^2+b^2}$ with centre $(2a, 2b)$
+- For $m = -3$ they form the line $3bx+3ay = 0$
+=m 1,2,3
+~ $|V_1| = |V_2|$ means $r_2 = |m|r_1$.
+> $m = -1$: equal distances from $(a, b)$ and $(-a, -b)$, which is $ax+by = 0$.
+> $m = 2$: $r_2^2 = 4r_1^2$ gives $3(x^2+y^2)-4(ax+by) = 0$.
+> $m = -2$: $3(x^2+y^2)-12(ax+by) = 0$.
+> $m = -3$: $r_2 = 3r_1$ is a circle, not a line.
+! Using the sign of $m$ in the ratio of distances.
+@ padv262-7|Electrostatics
+Charges $+q$ and $-q$, each of mass $m$, are a fixed distance $d$ apart. This dipole is at rest with its moment along $\hat i$. A uniform field $E\hat j$ is on from $t = 0$ until the moment makes an angle $\theta_f$ with $\hat i$, and is then switched off. Which statements are true?
+* 4 -1 adv
+- The centre of mass moves towards $\hat j$ while the field is on
+- If the final angular speed is $\sqrt{\dfrac{2qE}{md}}$, then $\theta_f = \dfrac\pi6$
+- If $\theta_f = \dfrac\pi3$, the gain in kinetic energy is $2\sqrt3qEd$
+- For $\theta_f = \dfrac\pi4$ the dipole turns about its centre of mass at a constant rate after the field is off
+=m 2,4
+~ The net force is zero, and the torque does work $qEd\sin\theta_f$.
+> $I = 2m\left(\dfrac d2\right)^2 = \dfrac{md^2}2$, so $qEd\sin\theta_f = \dfrac14md^2\omega_f^2$.
+> With $\omega_f^2 = \dfrac{2qE}{md}$: $\sin\theta_f = \dfrac12$.
+> For $\theta_f = \dfrac\pi3$ the gain is $\dfrac{\sqrt3}2qEd$.
+> With no field there is no torque, so $\omega$ stays constant.
+! Using $1-\cos\theta$ for the work. The moment starts at right angles to the field.
+@ padv262-8|Thermodynamics
+$10$ mol of a monatomic ideal gas at $27$ degrees Celsius and atmospheric pressure is suddenly compressed in a metal cylinder to one third of its volume $V_0$ (state b). With the piston fixed, the cylinder is put in a water bath at $11$ degrees Celsius until the gas reaches that temperature (state c). The piston is then moved slowly back to $V_0$ in the bath. With $9^{1/3} = 2.08$ and $R$ the gas constant, which are true?
+* 4 -1 adv
+- The gas gives $5100R$ of heat to the bath between states b and c
+- The internal energy rises by $4860R$ in the sudden compression
+- The net change in internal energy over the whole process is $-240R$
+- In state b the pressure is $2.08$ times atmospheric pressure
+=m 1,2,3
+~ The sudden compression is adiabatic with $\gamma = \dfrac53$, and $\Delta U = nC_V\Delta T = 15R\,\Delta T$.
+> $T_b = 300\times3^{2/3} = 300\times2.08 = 624$ K, so $\Delta U = 15R\times324 = 4860R$.
+> From b to c the volume is fixed: the heat given out is $15R(624-284) = 5100R$.
+> Overall: $15R(284-300) = -240R$.
+> $P_b = 3\times2.08$ atmospheres, since the volume is also three times smaller.
+! Using $\dfrac{P_b}{P_a} = \dfrac{T_b}{T_a}$ although the volume changes.
+@ padv262-9|Errors and measurement
+In single slit diffraction the slit width is $(0.016\pm0.002)$ mm, and the angle from the central maximum to the first minimum is $2^\circ\pm40'$. With $\sin2^\circ = 0.035$ and $\cos2^\circ\approx1$, find the fractional error in the wavelength to two decimal places.
+* 4 0
+= 0.46
+~ $\lambda = a\sin\theta$, so $\dfrac{\Delta\lambda}\lambda = \dfrac{\Delta a}a+\dfrac{\cos\theta}{\sin\theta}\Delta\theta$.
+> $\dfrac{\Delta a}a = \dfrac{0.002}{0.016} = 0.125$.
+> $\Delta\theta = 40' = 0.01164$ rad, and $\dfrac{0.01164}{0.035} = 0.332$.
+> Total: $0.457\approx0.46$.
+! Leaving $\Delta\theta$ in degrees.
+@ padv262-10|Units and dimensions
+In a new system the units of mass, length, time and current are $5$ kg, $5$ m, $5$ s and $5$ A. How many new units make one SI unit of $\sqrt{\dfrac{\mu_0}{\varepsilon_0}}$?
+* 4 0
+= 25
+~ $\sqrt{\dfrac{\mu_0}{\varepsilon_0}}$ is a resistance, with dimensions $[ML^2T^{-3}I^{-2}]$.
+> One new unit is $5^{1+2-3-2} = 5^{-2}$ SI units.
+> So one SI unit is $25$ new units.
+! Giving the size of the new unit, $\dfrac1{25}$.
+@ padv262-11|Mechanical properties of fluids
+A tank $2$ m high, $2$ m long and $1$ m wide is divided into two equal chambers by a thin vertical wall with a small hole of area $\sqrt{10}\ \mathrm{cm^2}$ near the bottom. At $t = 0$ the left chamber is full of liquid, the right one is empty, and the hole is opened. Both chambers are open to the air. With $g = 10\ \mathrm{m/s^2}$, find the height in metres of the liquid on the left at $t = 500$ s.
+* 2 0
+= 1.25
+~ The speed through the hole depends on the difference $h$ of the two levels: $v = \sqrt{2gh}$.
+> Each chamber has a base of $1\ \mathrm{m^2}$, and $h$ falls twice as fast as the left level: $\dfrac{dh}{dt} = -2a\sqrt{2gh}$.
+> $\sqrt2-\sqrt h = a\sqrt{2g}\,t = \sqrt{10}\times10^{-4}\times\sqrt{20}\times500 = \dfrac1{\sqrt2}$.
+> $h = 0.5$ m, and the two heights add up to $2$ m, so the left one is $1.25$ m.
+! Treating the right chamber as always empty.
+@ padv262-12|Capacitors
+Two large horizontal metal plates are $2$ m apart. Between them are two chambers side by side, each $1\ \mathrm{m^2}$ in area and $2$ m high. At first the left one is full of a liquid of relative permittivity $15$ and the right one holds only air. Later the liquid stands $1.25$ m high on the left and $0.75$ m high on the right, with air above. The capacitance falls by $(8-n)\varepsilon_0$ in SI units. Find $n$ to two decimal places.
+* 2 0
+= 1.97
+~ In each chamber the liquid and the air are in series, and the two chambers are in parallel.
+> At first: $\dfrac{15\varepsilon_0}2+\dfrac{\varepsilon_0}2 = 8\varepsilon_0$.
+> Left later: $\dfrac{\varepsilon_0}{\frac{1.25}{15}+0.75} = 1.2\varepsilon_0$. Right later: $\dfrac{\varepsilon_0}{\frac{0.75}{15}+1.25} = 0.77\varepsilon_0$.
+> The sum is $1.97\varepsilon_0$, so $n = 1.97$.
+! Treating the liquid and the air above it as in parallel.
+@ cadv262-1|Chemical bonding
+The order of the O–N–O bond angle is
+* 3 -1
+- $\mathrm{NO_2^+ < NO_2 < NO_3^- < NO_2^-}$
+- $\mathrm{NO_2^- < NO_3^- < NO_2 < NO_2^+}$
+- $\mathrm{NO_3^- < NO_2^- < NO_2 < NO_2^+}$
+- $\mathrm{NO_2^- < NO_3^- < NO_2^+ < NO_2}$
+= 2
+~ The more electrons nitrogen keeps to itself, the more the bonds are pushed together.
+> $\mathrm{NO_2^+}$ has none and is linear: $180^\circ$. $\mathrm{NO_2}$ has one: about $134^\circ$.
+> $\mathrm{NO_3^-}$ is a regular flat triangle: $120^\circ$. $\mathrm{NO_2^-}$ has a lone pair: about $115^\circ$.
+! Treating the single electron of $\mathrm{NO_2}$ like a full lone pair.
+@ cadv262-2|Aldehydes and ketones
+Natural rubber on ozonolysis with $\mathrm{O_3}$ and then $\mathrm{Zn/H_2O}$ gives X, which passes both the iodoform and Tollens' tests. X heated with aqueous NaOH gives mainly Y. Y is
+* 3 -1
+- cyclopent-2-en-1-one
+- cyclohex-2-en-1-one
+- 2-methylcyclobut-1-ene-1-carbaldehyde
+- 4-hydroxypentanoic acid
+= 1
+~ Rubber is a polymer of isoprene, and X holds the carbons from one C=C to the next.
+> X is 4-oxopentanal, $\mathrm{CH_3COCH_2CH_2CHO}$.
+> The $\mathrm{CH_3}$ next to C=O attacks the CHO group in the same molecule and closes a five-membered ring.
+> Loss of water gives cyclopent-2-en-1-one.
+! Closing the ring through the $\mathrm{CH_2}$ next to the ketone, which would give a strained three-membered ring.
+@ cadv262-3|Periodic properties
+Which statements are true?
+* 4 -1 adv
+- The second ionisation enthalpy of C is less than that of B
+- Ionic radii increase in the order $\mathrm{Al^{3+} < Mg^{2+} < Na^+}$
+- Under the same conditions solid potassium is denser than solid sodium
+- The H–H bond is weaker than the F–F bond
+=m 1,2
+~ For the second ionisation compare the ions $\mathrm{B^+}$ and $\mathrm{C^+}$.
+> $\mathrm{B^+}$ is $2s^2$, a full subshell. $\mathrm{C^+}$ is $2s^22p^1$ and loses its $2p$ electron more easily.
+> $\mathrm{Al^{3+}}$, $\mathrm{Mg^{2+}}$ and $\mathrm{Na^+}$ have equal numbers of electrons, and the largest nuclear charge gives the smallest ion.
+> K ($0.86\ \mathrm{g/cm^3}$) is less dense than Na ($0.97$). H–H ($436$ kJ/mol) is much stronger than F–F (about $159$).
+! Using the order of the first ionisation enthalpies.
+@ cadv262-4|Biomolecules
+The specific rotation of L-glucose is $-52.5^\circ$ and that of L-fructose is $+92.5^\circ$. Which statements are true?
+* 4 -1 adv
+- Nitric acid oxidises gluconic acid to saccharic acid but does not oxidise glucose to saccharic acid
+- Fructose passes Fehling's test because the reagent turns it into glucose and another aldohexose
+- Invert sugar is an equimolar mixture of D-glucose and D-fructose made by hydrolysis of a disaccharide
+- The specific rotation of invert sugar is $-40^\circ$
+=m 2,3
+~ The D forms have rotations of the opposite sign, and a mixture of equal masses has the mean value.
+> Nitric acid turns both glucose and gluconic acid into saccharic acid.
+> In alkali fructose changes into glucose and mannose, which reduce Fehling's solution.
+> Invert sugar: $\dfrac{52.5-92.5}2 = -20^\circ$.
+! Adding the two rotations and forgetting to take the mean.
+@ cadv262-5|Atomic structure
+$\mathrm X^{a+}$ and $\mathrm Y^{b+}$ are hydrogen-like ions. The $n = 1\to2$ transition of $\mathrm X^{a+}$ absorbs light of wavelength $\lambda$, and the $n = 2\to4$ transition of $\mathrm Y^{b+}$ absorbs light of wavelength $9\lambda$. Find the least possible value of $a+b$.
+* 4 0
+= 3
+~ $\dfrac1\lambda = RZ^2\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$, and the charge of a hydrogen-like ion is $Z-1$.
+> $\dfrac34Z_X^2 = 9\times\dfrac3{16}Z_Y^2$ gives $\dfrac{Z_X}{Z_Y} = \dfrac32$.
+> The least values are $Z_X = 3$ and $Z_Y = 2$: $\mathrm{Li^{2+}}$ and $\mathrm{He^+}$.
+> $a+b = 2+1 = 3$.
+! Adding the atomic numbers in place of the charges.
+@ cadv262-6|Surface chemistry
+$0.45$ g of acetic acid in $50$ mL of water is shaken with $1.0$ g of charcoal. The pH of the solution is then $3.0$. The adsorption follows $\dfrac xm = kC^{1/n}$, and the plot of $\log\dfrac xm$ against $\log C$ is a line of slope $1$. Find $k$ in L/mol. ($M = 60$ g/mol, $K_a = 1.0\times10^{-5}$. Take the ionised part of the acid as negligible next to the rest.)
+* 4 0
+= 1.5
+~ The pH gives the concentration that is left, and the rest has been adsorbed.
+> $C = \dfrac{[\mathrm{H^+}]^2}{K_a} = \dfrac{10^{-6}}{10^{-5}} = 0.1$ M.
+> Starting value: $\dfrac{0.45/60}{0.05} = 0.15$ M. Adsorbed: $0.05\times0.05\times60 = 0.15$ g.
+> With slope $1$: $0.15 = k\times0.1$, so $k = 1.5$.
+! Taking $C$ as the concentration of $\mathrm{H^+}$.
+@ cadv262-7|Solutions
+In a solvent S the non-volatile compound B partly dissociates: $\mathrm{B\rightleftharpoons2C+2D}$, with C and D also non-volatile. The molar mass of B is $10$ times that of S. S boils at $400$ K and its enthalpy of vaporisation is $10R$ J/mol, with $R$ the gas constant in SI units. A solution with $0.25\%$ of B by mass boils at $408$ K. Use $\Delta T_b = iK_bm$ and find the percentage of B that has dissociated, to the nearest integer.
+* 4 0
+= 33
+~ $K_bm = \dfrac{RT_b^2}{\Delta H_{vap}}\times$ (moles of solute per mole of solvent).
+> $\dfrac{RT_b^2}{\Delta H_{vap}} = \dfrac{400^2}{10} = 16000$ K.
+> Moles of B per mole of S: $\dfrac{0.0025}{10} = 2.5\times10^{-4}$.
+> $8 = i\times16000\times2.5\times10^{-4} = 4i$, so $i = 2$.
+> $i = 1+3\alpha$ gives $\alpha = 0.33$.
+! Writing $i = 1+\alpha$.
+@ cadv262-8|Coordination compounds
+Draw the octahedra of cis-$[\mathrm{Co(NH_3)_4Cl_2}]\mathrm{Cl}$ and mer-$[\mathrm{Co(NH_3)_3Cl_3}]$ with the donor atoms at the corners. Find the total number of triangular faces, over the two complexes, that have one N and two Cl at their corners.
+* 4 0
+= 6
+~ Each face takes one corner from each of the three axes.
+> cis: the two Cl are on different axes, and the third corner can be either end of the N–N axis: $2$ faces.
+> mer: one axis has Cl at both ends, one has N at both ends and one has Cl and N. Two Cl and one N need the Cl end of the mixed axis: $2\times2 = 4$ faces.
+> Total: $6$.
+! Counting the chloride ion outside the bracket.
+@ cadv262-9|Solutions
+Volatile liquids A and B form an ideal solution. A $5$ molal solution of B in A has a vapour pressure of $100$ mm Hg at $300$ K, where pure A has $105$ mm Hg. The molar masses are $50$ (A) and $57$ g/mol (B), and liquid B has a density of $0.5$ g/mL. With $R = 0.08\ \mathrm{L\,atm\,K^{-1}mol^{-1}}$, find the ratio of the molar volume of pure B as saturated vapour to its molar volume as a liquid at $300$ K.
+* 2 0
+= 2000
+~ Find the vapour pressure of pure B from Raoult's law.
+> $5$ mol of B go with $\dfrac{1000}{50} = 20$ mol of A, so $x_B = 0.2$.
+> $100 = 0.8\times105+0.2p_B$ gives $p_B = 80$ mm Hg.
+> Vapour: $\dfrac{0.08\times300\times760}{80} = 228$ L. Liquid: $\dfrac{57}{0.5} = 114$ mL.
+> Ratio: $2000$.
+! Using the total pressure, $100$ mm Hg, for pure B.
+@ cadv262-10|Solutions
+Volatile liquids A $(M = 50$ g/mol$)$ and B form an ideal solution. A $5$ molal solution of B in A has a vapour pressure of $100$ mm Hg at $300$ K, where pure A has $105$ mm Hg. Find the mole fraction of B in the vapour over this solution.
+* 2 0
+= 0.16
+~ The mole fraction in the vapour is the partial pressure over the total pressure.
+> $x_A = \dfrac{20}{25} = 0.8$, so $p_A = 84$ mm Hg.
+> $p_B = 100-84 = 16$ mm Hg, and $y_B = 0.16$.
+! Giving the value in the liquid, $0.2$.
