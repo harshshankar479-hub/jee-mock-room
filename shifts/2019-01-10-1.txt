@@ -1,0 +1,423 @@
+# JEE Main 2019 · 10 Jan, Shift 1
+@ p1901101-1|Motion in a plane
+Two guns A and B fire bullets at $1$ km/s and $2$ km/s from the same spot on level ground, in all directions. The greatest areas of ground they can cover are in the ratio
+- $1 : 2$
+- $1 : 4$
+- $1 : 8$
+- $1 : 16$
+= 4
+~ The area is a circle whose radius is the greatest range, $\dfrac{u^2}g$.
+> Area $= \pi\left(\dfrac{u^2}g\right)^2\propto u^4$.
+> Ratio: $1^4 : 2^4 = 1 : 16$.
+! Stopping at the ratio of the ranges, $1 : 4$.
+@ p1901101-2|Heat transfer
+A copper slab $1$ m thick joins a heat source at $10^3$ K to a reservoir at $10^2$ K. Taking its thermal conductivity as $0.1\ \mathrm{W\,K^{-1}m^{-1}}$, the energy flux through it in the steady state is
+- $65\ \mathrm{W/m^2}$
+- $90\ \mathrm{W/m^2}$
+- $120\ \mathrm{W/m^2}$
+- $200\ \mathrm{W/m^2}$
+= 2
+~ The flux is $K\dfrac{\Delta T}{l}$.
+> $0.1\times\dfrac{1000-100}1 = 90\ \mathrm{W/m^2}$.
+! Using the law of radiation because of the high temperature. Here the heat is conducted.
+@ p1901101-3|Gravitation
+A satellite circles the Earth at a steady speed $v$. An object of mass $m$ is thrown out of it so that it just escapes the Earth. The kinetic energy of the object as it is thrown out is
+- $\dfrac12mv^2$
+- $mv^2$
+- $\dfrac32mv^2$
+- $2mv^2$
+= 2
+~ At any distance, escape speed is $\sqrt2$ times the speed in a circular orbit.
+> $v = \sqrt{\dfrac{GM}r}$ and $v_e = \sqrt{\dfrac{2GM}r} = \sqrt2v$.
+> $K = \dfrac12m(\sqrt2v)^2 = mv^2$.
+! Giving the extra energy, $\dfrac12mv^2$, in place of the whole kinetic energy.
+@ p1901101-4|Rotational motion
+A circular mop of radius $R$ is pressed on the floor with a total force $F$ spread evenly over it, and is turned at a steady rate. The coefficient of friction is $\mu$. The torque needed is
+- $\mu FR$
+- $\dfrac12\mu FR$
+- $\dfrac23\mu FR$
+- $\dfrac13\mu FR$
+= 3
+~ Add up the torque of friction on thin rings.
+> Force on a ring: $\mu\dfrac F{\pi R^2}2\pi r\,dr$.
+> $\tau = \displaystyle\int_0^R\frac{2\mu F}{R^2}r^2\,dr = \frac23\mu FR$.
+! Taking all the friction at the rim, which gives $\mu FR$.
+@ p1901101-5|Mechanical properties of fluids
+Water runs into a large tank at $10^{-4}\ \mathrm{m^3s^{-1}}$ and leaks out of a hole of area $1\ \mathrm{cm^2}$ in its flat bottom. With $g = 9.8\ \mathrm{m/s^2}$, the steady height of water is about
+- $1.7$ cm
+- $2.9$ cm
+- $4.0$ cm
+- $5.1$ cm
+= 4
+~ In the steady state the outflow equals the inflow, and the speed of outflow is $\sqrt{2gh}$.
+> $v = \dfrac{10^{-4}}{10^{-4}} = 1$ m/s.
+> $h = \dfrac{v^2}{2g} = \dfrac1{19.6} = 0.051$ m.
+! Changing $1\ \mathrm{cm^2}$ to $10^{-2}\ \mathrm{m^2}$.
+@ p1901101-6|Electromagnetic induction
+A solid metal cube of edge $2$ cm moves at $6$ m/s along $+y$ in a uniform field of $0.1$ T along $+z$. The potential difference between its two faces at right angles to the $x$-axis is
+- $12$ mV
+- $6$ mV
+- $2$ mV
+- $1$ mV
+= 1
+~ The force on the charges is along $\vec v\times\vec B$, which is along $x$, so the emf is $Blv$.
+> $0.1\times0.02\times6 = 0.012$ V $= 12$ mV.
+! Leaving the edge in centimetres.
+@ p1901101-7|Units and dimensions
+The density of a material is $128\ \mathrm{kg/m^3}$. In units where length is measured in $25$ cm and mass in $50$ g, its numerical value is
+- $640$
+- $410$
+- $40$
+- $16$
+= 3
+~ Find how many new units of mass are in one new unit of volume.
+> The new unit of volume is $(0.25)^3 = \dfrac1{64}\ \mathrm{m^3}$. It holds $\dfrac{128}{64} = 2$ kg.
+> $\dfrac{2\ \mathrm{kg}}{0.05\ \mathrm{kg}} = 40$.
+! Turning one of the conversion factors upside down.
+@ p1901101-8|Current electricity
+A uniform wire of resistance $18\ \Omega$ is bent into an equilateral triangle. The resistance between any two corners is
+- $2\ \Omega$
+- $4\ \Omega$
+- $8\ \Omega$
+- $12\ \Omega$
+= 2
+~ One side is in parallel with the other two in series.
+> Each side is $6\ \Omega$.
+> $\dfrac{6\times12}{18} = 4\ \Omega$.
+! Taking each side as $18\ \Omega$, which gives $12\ \Omega$.
+@ p1901101-9|Ray optics
+A plano-convex lens (index $\mu_1$, focal length of size $f_1$) is in contact with a plano-concave lens (index $\mu_2$, focal length of size $f_2$). Their curved faces have the same radius $R$. If $f_1 = 2f_2$, then
+- $2\mu_1-\mu_2 = 1$
+- $2\mu_2-\mu_1 = 1$
+- $3\mu_2-2\mu_1 = 1$
+- $\mu_1+\mu_2 = 3$
+= 1
+~ With one flat face, $\dfrac1f = \dfrac{\mu-1}R$ in size.
+> $f_1 = \dfrac R{\mu_1-1}$ and $f_2 = \dfrac R{\mu_2-1}$.
+> $f_1 = 2f_2$ gives $\mu_2-1 = 2(\mu_1-1)$, so $2\mu_1-\mu_2 = 1$.
+! Turning the ratio upside down and getting $2\mu_2-\mu_1 = 1$.
+@ p1901101-10|Dual nature of matter
+The resolution of an electron microscope is about the wavelength of its electrons. To resolve a width of $7.5\times10^{-12}$ m, the electrons need a least energy closest to
+- $1$ keV
+- $25$ keV
+- $100$ keV
+- $500$ keV
+= 2
+~ $K = \dfrac{h^2}{2m\lambda^2}$.
+> $p = \dfrac{6.63\times10^{-34}}{7.5\times10^{-12}} = 8.8\times10^{-23}$ kg m/s.
+> $K = \dfrac{p^2}{2m} = 4.3\times10^{-15}$ J, which is about $27$ keV.
+! Using $E = \dfrac{hc}\lambda$, which is for photons and gives about $165$ keV.
+@ p1901101-11|Rotational motion
+A solid cylindrical roller of mass $M$ and radius $R$ is pulled along a level pitch by a horizontal force $F$ acting at its axis, and rolls without slipping. Its angular acceleration is
+- $\dfrac F{2MR}$
+- $\dfrac F{3MR}$
+- $\dfrac{2F}{3MR}$
+- $\dfrac{3F}{2MR}$
+= 3
+~ Take torques about the line of contact, where friction has no torque.
+> $I = \dfrac12MR^2+MR^2 = \dfrac32MR^2$.
+> $FR = \dfrac32MR^2\alpha$, so $\alpha = \dfrac{2F}{3MR}$.
+! Using $\dfrac12MR^2$ with the torque $FR$. About the centre, only friction has a torque.
+@ p1901101-12|Waves and sound
+A string $1$ m long with mass $5$ g is fixed at both ends under a tension of $8.0$ N and driven at $100$ Hz. Successive nodes are separated by about
+- $10$ cm
+- $16.6$ cm
+- $20$ cm
+- $33.3$ cm
+= 3
+~ Nodes are half a wavelength apart.
+> $\mu = 5\times10^{-3}$ kg/m, so $v = \sqrt{\dfrac8{5\times10^{-3}}} = 40$ m/s.
+> $\lambda = \dfrac{40}{100} = 0.4$ m, and $\dfrac\lambda2 = 20$ cm.
+! Giving the whole wavelength, $40$ cm.
+@ p1901101-13|Electromagnetic waves
+The magnetic field of a plane electromagnetic wave in vacuum has an amplitude of $100\times10^{-6}$ T. With $c = 3\times10^8$ m/s, the greatest electric field is
+- $3\times10^4$ N/C
+- $4\times10^4$ N/C
+- $4.5\times10^4$ N/C
+- $6\times10^4$ N/C
+= 1
+~ $E_0 = cB_0$.
+> $3\times10^8\times10^{-4} = 3\times10^4$ N/C.
+! Dividing by $c$ in place of multiplying.
+@ p1901101-14|Electrostatics
+A charge $Q$ is spread over three concentric spherical shells of radii $a < b < c$ so that their surface charge densities are equal. The potential at a distance $r < a$ from the centre is
+- $\dfrac Q{4\pi\varepsilon_0(a+b+c)}$
+- $\dfrac{Q(a+b+c)}{4\pi\varepsilon_0(a^2+b^2+c^2)}$
+- $\dfrac{Q(a^2+b^2+c^2)}{4\pi\varepsilon_0(a^3+b^3+c^3)}$
+- $\dfrac{Q\,(ab+bc+ca)}{12\pi\varepsilon_0\,abc}$
+= 2
+~ Inside a shell the potential is the same as at its surface, $\dfrac{\sigma R}{\varepsilon_0}$.
+> $\sigma = \dfrac Q{4\pi(a^2+b^2+c^2)}$.
+> $V = \dfrac\sigma{\varepsilon_0}(a+b+c) = \dfrac{Q(a+b+c)}{4\pi\varepsilon_0(a^2+b^2+c^2)}$.
+! Sharing the charge equally among the shells. It is the density that is equal.
+@ p1901101-15|Conservation of momentum
+A $0.03$ kg piece of wood is dropped from the top of a building $100$ m high. At the same moment a $0.02$ kg bullet is fired straight up at it from the ground at $100$ m/s, and it stays in the wood. With $g = 10\ \mathrm{m/s^2}$, the two together rise above the top of the building by at most
+- $10$ m
+- $20$ m
+- $30$ m
+- $40$ m
+= 4
+~ Find where and how fast they meet, then conserve momentum.
+> They approach at $100$ m/s, so they meet after $1$ s, $5$ m below the top. The wood then moves down at $10$ m/s and the bullet up at $90$ m/s.
+> $0.02\times90-0.03\times10 = 0.05V$ gives $V = 30$ m/s upwards.
+> They rise $\dfrac{30^2}{20} = 45$ m, which is $40$ m above the top.
+! Forgetting that the wood has already fallen $5$ m.
+@ p1901101-16|Work, energy and power
+A block of mass $m$ rests on a platform that starts from rest and moves up with a steady acceleration $\dfrac g2$. The work done on the block by the normal force in time $t$ is
+- $\dfrac{mg^2t^2}8$
+- $0$
+- $-\dfrac{mg^2t^2}8$
+- $\dfrac{3mg^2t^2}8$
+= 4
+~ Work is the normal force times the distance moved.
+> $N-mg = \dfrac{mg}2$, so $N = \dfrac{3mg}2$.
+> Distance: $\dfrac12\cdot\dfrac g2t^2 = \dfrac{gt^2}4$.
+> Work: $\dfrac{3mg}2\cdot\dfrac{gt^2}4 = \dfrac{3mg^2t^2}8$.
+! Giving the kinetic energy, $\dfrac{mg^2t^2}8$. That is the work of all the forces together.
+@ c1901101-1|Chemical thermodynamics
+For a process $\Delta H = 200\ \mathrm{J\,mol^{-1}}$ and $\Delta S = 40\ \mathrm{J\,K^{-1}mol^{-1}}$. It is spontaneous above
+- $5$ K
+- $12$ K
+- $4$ K
+- $20$ K
+= 1
+~ The process is spontaneous when $\Delta G = \Delta H-T\Delta S < 0$.
+> $T > \dfrac{\Delta H}{\Delta S} = \dfrac{200}{40} = 5$ K.
+! Dividing the other way round.
+@ c1901101-2|Periodic properties
+The electronegativity of aluminium is close to that of
+- lithium
+- carbon
+- boron
+- beryllium
+= 4
+~ An element of period 2 often resembles the one diagonally below it in period 3.
+> Be and Al are diagonal neighbours, and both have a value of about $1.5$.
+> Li is $1.0$, B is $2.0$ and C is $2.5$.
+! Choosing boron because it is in the same group.
+@ c1901101-3|Equilibrium
+At $300$ K, $RT = 24.62\ \mathrm{dm^3\,atm\,mol^{-1}}$. The values of $\dfrac{K_p}{K_c}$ for $\mathrm{N_2+O_2\rightleftharpoons2NO}$, $\mathrm{N_2O_4\rightleftharpoons2NO_2}$ and $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$, with units left out, are
+- $1,\ 24.62,\ 606.0$
+- $1,\ 4.1\times10^{-2},\ 606.0$
+- $24.62,\ 606.0,\ 1.65\times10^{-3}$
+- $1,\ 24.62,\ 1.65\times10^{-3}$
+= 4
+~ $\dfrac{K_p}{K_c} = (RT)^{\Delta n_g}$.
+> $\Delta n_g$ is $0$, $1$ and $-2$.
+> The ratios are $1$, $24.62$ and $\dfrac1{24.62^2} = 1.65\times10^{-3}$.
+! Taking $\Delta n_g$ as reactants minus products.
+@ c1901101-4|Organic purification
+Dichloromethane (DCM) and water are shaken together in a separating funnel for differential extraction and left to stand. Which is correct?
+- The two mix completely
+- They form a cloudy liquid that never separates
+- DCM is the upper layer and water the lower
+- DCM is the lower layer and water the upper
+= 4
+~ The two liquids do not mix, and the denser one sinks.
+> DCM has a density of about $1.3\ \mathrm{g/cm^3}$, more than that of water.
+> So DCM is the lower layer.
+! Assuming that an organic solvent always floats on water, as ether does.
+@ c1901101-5|Chemical bonding
+By molecular orbital theory, which species has two $\pi$ bonds and half a $\sigma$ bond?
+- $\mathrm{N_2}$
+- $\mathrm{N_2^+}$
+- $\mathrm{O_2}$
+- $\mathrm{O_2^+}$
+= 2
+~ In $\mathrm{N_2}$ the highest filled orbital is $\sigma_{2p_z}$, which lies above $\pi_{2p}$.
+> $\mathrm{N_2}$ has one $\sigma$ and two $\pi$ bonds.
+> $\mathrm{N_2^+}$ loses one electron from $\sigma_{2p_z}$, which leaves half a $\sigma$ bond and both $\pi$ bonds.
+! Removing the electron from a $\pi$ orbital, as in the order for $\mathrm{O_2}$.
+@ c1901101-6|Coordination compounds
+Wilkinson's catalyst is
+- $[(\mathrm{Ph_3P})_3\mathrm{RhCl}]$
+- $[(\mathrm{Ph_3P})_3\mathrm{IrCl}]$
+- $[(\mathrm{Et_3P})_3\mathrm{RhCl}]$
+- $[(\mathrm{Et_3P})_3\mathrm{IrCl}]$
+= 1
+~ It is a rhodium(I) complex used to add hydrogen to alkenes.
+> Its name is chloridotris(triphenylphosphine)rhodium(I).
+! Choosing iridium, which is in the same group but is not in this catalyst.
+@ c1901101-7|d- and f-block elements
+The lanthanoid contraction means that, along the $4f$ series, there is a decrease in
+- the atomic radii only
+- the ionic radii only
+- both the atomic and the ionic radii
+- the nuclear charge felt by the outer electrons
+= 3
+~ The $4f$ electrons shield each other poorly.
+> The pull of the nucleus on the outer electrons grows along the series.
+> Both the atoms and their $3+$ ions become smaller.
+! Thinking only of the $\mathrm{M^{3+}}$ ions, for which the trend is smoother.
+@ c1901101-8|Solutions
+Liquids A and B form an ideal solution. At $350$ K their vapour pressures are $7\times10^3$ Pa and $12\times10^3$ Pa. Above a solution with $40$ mole per cent of A, the mole fractions in the vapour are
+- $x_A = 0.37,\ x_B = 0.63$
+- $x_A = 0.28,\ x_B = 0.72$
+- $x_A = 0.4,\ x_B = 0.6$
+- $x_A = 0.76,\ x_B = 0.24$
+= 2
+~ Raoult's law gives the partial pressures, and each share of the total is the mole fraction in the vapour.
+> $p_A = 0.4\times7 = 2.8$ kPa and $p_B = 0.6\times12 = 7.2$ kPa. The total is $10$ kPa.
+> $x_A = 0.28$ and $x_B = 0.72$.
+! Leaving out the composition of the liquid and using $\dfrac7{19} = 0.37$.
+@ c1901101-9|Electrochemistry
+Standard reduction potentials: $\mathrm{Zn^{2+}/Zn} = -0.76$ V, $\mathrm{Ca^{2+}/Ca} = -2.87$ V, $\mathrm{Mg^{2+}/Mg} = -2.36$ V, $\mathrm{Ni^{2+}/Ni} = -0.25$ V. The reducing power of the metals increases in the order
+- $\mathrm{Ca < Mg < Zn < Ni}$
+- $\mathrm{Ni < Zn < Mg < Ca}$
+- $\mathrm{Zn < Mg < Ni < Ca}$
+- $\mathrm{Ca < Zn < Mg < Ni}$
+= 2
+~ The more negative the reduction potential, the more easily the metal gives up electrons.
+> Ni ($-0.25$), Zn ($-0.76$), Mg ($-2.36$), Ca ($-2.87$).
+> So calcium is the strongest reducing agent.
+! Reading the order backwards, as the order of the ions as oxidising agents.
+@ c1901101-10|Chemical bonding
+In $\mathrm{XeOF_4}$ the hybridisation of xenon and its number of lone pairs are
+- $sp^3d$ and $1$
+- $sp^3d$ and $2$
+- $sp^3d^2$ and $1$
+- $sp^3d^2$ and $2$
+= 3
+~ Count $\sigma$ bonds and lone pairs on Xe.
+> Xe has $8$ electrons: $4$ go into bonds with F and $2$ into the double bond with O, which leaves $1$ lone pair.
+> $5$ $\sigma$ bonds and $1$ lone pair make $6$: $sp^3d^2$, square pyramidal.
+! Counting the $\pi$ bond to oxygen as another pair.
+@ c1901101-11|Aldehydes and ketones
+On heating with a dehydrating agent, which acid forms an anhydride least easily?
+- maleic acid
+- phthalic acid
+- succinic acid
+- adipic acid
+= 4
+~ A cyclic anhydride forms easily when the ring has five or six members.
+> Maleic, phthalic and succinic acids all give five-membered rings.
+> Adipic acid, $\mathrm{HOOC(CH_2)_4COOH}$, would need a seven-membered ring.
+! Choosing phthalic acid. Its two acid groups are held next to each other, which helps.
+@ c1901101-12|Coordination compounds
+How many isomers in all are possible for the square planar complex $[\mathrm{M(F)(Cl)(SCN)(NO_2)}]$, where M is a metal and linkage isomers are counted?
+- $4$
+- $8$
+- $12$
+- $16$
+= 3
+~ Count the geometrical isomers, then the ways in which $\mathrm{SCN^-}$ and $\mathrm{NO_2^-}$ can bind.
+> A square planar complex with four different ligands has $3$ geometrical isomers.
+> Each of the two ambidentate ligands can bind in $2$ ways, a factor of $4$.
+> $3\times4 = 12$.
+! Forgetting that both SCN and $\mathrm{NO_2}$ are ambidentate.
+@ m1901101-1|Sets and relations
+Students are numbered $1$ to $140$. Those with even numbers take Mathematics, those with multiples of $3$ take Physics, and those with multiples of $5$ take Chemistry. The number who take none of these is
+- $1$
+- $38$
+- $42$
+- $102$
+= 2
+~ Use the inclusion–exclusion rule.
+> $70+46+28 = 144$. Pairs: multiples of $6$, $10$ and $15$: $23+14+9 = 46$. All three: multiples of $30$: $4$.
+> At least one: $144-46+4 = 102$.
+> None: $140-102 = 38$.
+! Giving $102$, the number taking at least one.
+@ m1901101-2|Statistics
+Five observations have mean $5$ and variance $9.20$. Three of them are $1, 3$ and $8$. The other two are in the ratio
+- $4 : 9$
+- $6 : 7$
+- $5 : 8$
+- $10 : 3$
+= 1
+~ Find the sum and the sum of squares of the two.
+> Sum: $25-12 = 13$.
+> Squares: $5(9.2+25)-74 = 171-74 = 97$.
+> $ab = \dfrac{169-97}2 = 36$, so the two are $4$ and $9$.
+! Leaving out the square of the mean in the formula for variance.
+@ m1901101-3|Sequences and series
+The sides of a triangle are $5, 5r$ and $5r^2$. Then $r$ cannot be
+- $\dfrac32$
+- $\dfrac54$
+- $\dfrac74$
+- $\dfrac34$
+= 3
+~ The sum of any two sides must be more than the third.
+> $r > 1$: $1+r > r^2$ gives $r < \dfrac{1+\sqrt5}2 = 1.618$.
+> $r < 1$: $r+r^2 > 1$ gives $r > 0.618$.
+> Only $\dfrac74 = 1.75$ is outside this range.
+! Checking only the case $r < 1$ or only $r > 1$.
+@ m1901101-4|Probability
+A fair coin is tossed. For a head, two fair dice are rolled and their sum is noted. For a tail, one card is drawn from nine cards numbered $1$ to $9$ and its number is noted. The probability that the noted number is $7$ or $8$ is
+- $\dfrac{13}{36}$
+- $\dfrac{19}{72}$
+- $\dfrac{15}{72}$
+- $\dfrac{19}{36}$
+= 2
+~ Use the law of total probability.
+> Dice: $7$ in $6$ ways and $8$ in $5$ ways, so $\dfrac{11}{36}$. Card: $\dfrac29$.
+> $\dfrac12\cdot\dfrac{11}{36}+\dfrac12\cdot\dfrac29 = \dfrac{11}{72}+\dfrac8{72} = \dfrac{19}{72}$.
+! Forgetting the factor $\dfrac12$ for the coin.
+@ m1901101-5|Differentiation
+If $f(x) = x^3+x^2f'(1)+xf''(2)+f'''(3)$ for all real $x$, then $f(2)$ is
+- $-4$
+- $30$
+- $8$
+- $-2$
+= 4
+~ The three derivatives are constants. Call them $a, b, c$ and find them.
+> $f'''(x) = 6$, so $c = 6$.
+> $a = f'(1) = 3+2a+b$ and $b = f''(2) = 12+2a$, so $a = -5$ and $b = 2$.
+> $f(2) = 8-20+4+6 = -2$.
+! Differentiating $f'(1)$ as if it changed with $x$.
+@ m1901101-6|Coordinate geometry
+$P$ moves on the line $2x-3y+4 = 0$, while $Q(1, 4)$ and $R(3, -2)$ are fixed. The centroid of the triangle $PQR$ moves on a line
+- parallel to the $x$-axis
+- parallel to the $y$-axis
+- of slope $\dfrac23$
+- of slope $\dfrac32$
+= 3
+~ The centroid moves as $\dfrac13$ of $P$ plus a fixed shift, so its path is parallel to that of $P$.
+> Let the centroid be $(h, k)$: $P = (3h-4, 3k-2)$.
+> $2(3h-4)-3(3k-2)+4 = 0$ gives $6h-9k+2 = 0$, of slope $\dfrac23$.
+! Reading the slope of the given line as $\dfrac32$.
+@ m1901101-7|Sequences and series
+The sum of all two-digit positive numbers that leave a remainder of $2$ or $5$ on division by $7$ is
+- $1256$
+- $1365$
+- $1465$
+- $1356$
+= 4
+~ The numbers form two arithmetic progressions with common difference $7$.
+> Remainder $2$: $16, 23, \dots, 93$, which is $12$ terms with sum $654$.
+> Remainder $5$: $12, 19, \dots, 96$, which is $13$ terms with sum $702$.
+> Total: $1356$.
+! Starting with $9$ or $5$, which have only one digit.
+@ m1901101-8|Quadratic equations
+$S$ is the set of integers $c\ne5$ for which $(c-5)x^2-2cx+(c-4) = 0$ has one root in $(0, 2)$ and the other in $(2, 3)$. The number of elements in $S$ is
+- $10$
+- $11$
+- $12$
+- $18$
+= 2
+~ The quadratic must change sign between $0$ and $2$, and again between $2$ and $3$.
+> $f(0) = c-4$, $f(2) = c-24$ and $f(3) = 4c-49$.
+> $(c-4)(c-24) < 0$ and $(c-24)(4c-49) < 0$ give $12.25 < c < 24$.
+> $c = 13, \dots, 23$, which is $11$ values.
+! Counting $c = 24$, where $2$ itself is a root.
+@ m1901101-9|Area under curves
+The area enclosed between $y = kx^2$ and $x = ky^2$ $(k > 0)$ is $1$ square unit. Then $k$ is
+- $\sqrt3$
+- $\dfrac1{\sqrt3}$
+- $\dfrac2{\sqrt3}$
+- $\dfrac{\sqrt3}2$
+= 2
+~ The curves meet at the origin and at $\left(\dfrac1k, \dfrac1k\right)$.
+> Area $= \displaystyle\int_0^{1/k}\left(\sqrt{\frac xk}-kx^2\right)dx = \frac2{3k^2}-\frac1{3k^2} = \frac1{3k^2}$.
+> $\dfrac1{3k^2} = 1$ gives $k = \dfrac1{\sqrt3}$.
+! Reading the equations as $y^2 = 4ax$ with $a = k$.
+@ m1901101-10|Coordinate geometry
+The line $3x+4y-24 = 0$ meets the $x$-axis at $A$ and the $y$-axis at $B$. With $O$ the origin, the incentre of the triangle $OAB$ is
+- $(3, 4)$
+- $(2, 2)$
+- $(4, 3)$
+- $(4, 4)$
+= 2
+~ In a right triangle with its right angle at the origin, the incentre is $(r, r)$.
+> $OA = 8$, $OB = 6$ and $AB = 10$.
+> $r = \dfrac{8+6-10}2 = 2$.
+! Giving the circumcentre, $(4, 3)$.
