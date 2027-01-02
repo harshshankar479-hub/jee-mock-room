@@ -1,0 +1,519 @@
+# JEE Main 2021 · 20 Jul, Shift 1
+@ p2107201-1|Moving charges and magnetism
+A deuteron and an alpha particle with equal kinetic energies move at right angles to the same uniform magnetic field. The ratio of their path radii, $r_d : r_\alpha$, is
+- $\sqrt2 : 1$
+- $1 : \sqrt2$
+- $1 : 1$
+- $2 : 1$
+= 1
+~ $r = \dfrac{\sqrt{2mK}}{qB}$, so for equal $K$ the radius goes as $\dfrac{\sqrt m}q$.
+> Deuteron: mass $2$, charge $1$, giving $\sqrt2$.
+> Alpha: mass $4$, charge $2$, giving $\dfrac22 = 1$.
+> The ratio is $\sqrt2 : 1$.
+! Using $r\propto\dfrac mq$, which is for equal speeds.
+@ p2107201-2|Circular motion
+An $800$ kg car takes a turn on a road banked at $30^\circ$, at the greatest speed for which it does not skid. With $\mu_s = 0.2$, $\cos30^\circ = 0.87$ and $g = 9.8\ \mathrm{m/s^2}$, the normal force on it is about
+- $6.8\times10^3$ N
+- $7.8\times10^3$ N
+- $8.1\times10^3$ N
+- $10.2\times10^3$ N
+= 4
+~ At the greatest speed friction is at its limit and acts down the slope. Balance the vertical forces.
+> $N\cos30^\circ = mg+\mu N\sin30^\circ$.
+> $N = \dfrac{800\times9.8}{0.87-0.1} = \dfrac{7840}{0.77} = 1.02\times10^4$ N.
+! Using $N = mg\cos\theta$, which holds only for a body with no acceleration at right angles to the slope.
+@ p2107201-3|Kinetic theory
+Three gases A, B and C with molecular masses $m_A < m_B < m_C$ are mixed in one vessel at NTP. Their rms speeds satisfy
+- $v_A : v_B : v_C = \dfrac1{\sqrt{m_A}} : \dfrac1{\sqrt{m_B}} : \dfrac1{\sqrt{m_C}}$
+- $v_A : v_B : v_C = \sqrt{m_A} : \sqrt{m_B} : \sqrt{m_C}$
+- $v_A : v_B : v_C = \dfrac1{m_A} : \dfrac1{m_B} : \dfrac1{m_C}$
+- $v_A = v_B = v_C$
+= 1
+~ In a mixture all the gases have the same temperature, and $v_{rms} = \sqrt{\dfrac{3kT}m}$.
+> $T$ is common, so $v_{rms}\propto\dfrac1{\sqrt m}$.
+> The lightest gas, A, is the fastest.
+! Taking equal speeds because the temperature is equal. It is the mean kinetic energy that is equal.
+@ p2107201-4|Thermodynamics
+$4$ mol of a rigid diatomic gas is heated from $0\^\circ$C to $50\^\circ$C without doing any work. The heat supplied is
+- $700R$
+- $500R$
+- $300R$
+- $250R$
+= 2
+~ With no work, all the heat becomes internal energy: $Q = nC_V\Delta T$.
+> For a rigid diatomic gas $C_V = \dfrac52R$.
+> $Q = 4\times\dfrac52R\times50 = 500R$.
+! Using $C_p = \dfrac72R$, which gives $700R$.
+@ p2107201-5|Motion in a plane
+A butterfly flies at $4\sqrt2$ m/s towards the north-east relative to the air, while a wind of $1$ m/s blows from north to south. Its displacement in $3$ s has magnitude
+- $3$ m
+- $12\sqrt2$ m
+- $15$ m
+- $20$ m
+= 3
+~ Add the velocity of the wind to the velocity relative to the air.
+> Relative to the air: $4$ m/s east and $4$ m/s north. The wind takes $1$ m/s off the northward part.
+> Resultant: $\sqrt{4^2+3^2} = 5$ m/s, so in $3$ s it covers $15$ m.
+! Subtracting the speeds directly, as if both were along one line.
+@ p2107201-6|Electrostatics
+A charge $Q$ is split into $q$ and $Q-q$, which are then held a fixed distance apart. Their repulsion is greatest when $q$ equals
+- $\dfrac Q4$
+- $\dfrac Q3$
+- $\dfrac{3Q}4$
+- $\dfrac Q2$
+= 4
+~ The force goes as $q(Q-q)$.
+> $\dfrac d{dq}(qQ-q^2) = Q-2q = 0$.
+> So $q = \dfrac Q2$, and the second derivative is negative, a maximum.
+! Thinking that an uneven split gives the larger force.
+@ p2107201-7|Atoms and nuclei
+A free nucleus of mass $M$, at rest, emits a gamma photon of frequency $\nu$. The loss in its internal energy is
+- $h\nu$
+- $h\nu\left[1+\dfrac{h\nu}{2Mc^2}\right]$
+- $h\nu\left[1-\dfrac{h\nu}{2Mc^2}\right]$
+- $\dfrac{(h\nu)^2}{2Mc^2}$
+= 2
+~ The internal energy supplies both the photon and the recoil of the nucleus.
+> The recoil momentum equals that of the photon, $p = \dfrac{h\nu}c$.
+> Recoil energy $= \dfrac{p^2}{2M} = \dfrac{(h\nu)^2}{2Mc^2}$.
+> Total: $h\nu\left[1+\dfrac{h\nu}{2Mc^2}\right]$.
+! Leaving out the recoil energy.
+@ p2107201-8|Dual nature of matter
+Light from the $n = 3\to2$ transition in hydrogen falls on a metal. The photoelectrons enter a field of $5\times10^{-4}$ T at right angles, and the largest circle they follow has radius $7$ mm. With $m_e = 9.1\times10^{-31}$ kg, the work function is about
+- $0.82$ eV
+- $1.08$ eV
+- $1.36$ eV
+- $1.89$ eV
+= 1
+~ Find the greatest kinetic energy from the radius, then take it from the photon energy.
+> Photon energy: $13.6\left(\dfrac14-\dfrac19\right) = 1.89$ eV.
+> $K = \dfrac{(eBr)^2}{2m} = \dfrac{(5.6\times10^{-25})^2}{1.82\times10^{-30}} = 1.72\times10^{-19}$ J $= 1.08$ eV.
+> $\phi = 1.89-1.08\approx0.82$ eV.
+! Giving the kinetic energy, $1.08$ eV, as the answer.
+@ p2107201-9|Vectors
+Two non-zero vectors satisfy $\vec A\cdot\vec B = |\vec A\times\vec B|$. Then $|\vec A-\vec B|$ is
+- $\sqrt{A^2+B^2}$
+- $\sqrt{A^2+B^2+\sqrt2AB}$
+- $\sqrt{A^2+B^2-\sqrt2AB}$
+- $\sqrt{A^2+B^2-AB}$
+= 3
+~ Equal dot product and cross product give $\tan\theta = 1$.
+> $AB\cos\theta = AB\sin\theta$, so $\theta = 45^\circ$.
+> $|\vec A-\vec B|^2 = A^2+B^2-2AB\cos45^\circ = A^2+B^2-\sqrt2AB$.
+! Using the plus sign, which is for $|\vec A+\vec B|$.
+@ p2107201-10|Units and dimensions
+The entropy of a system is $S = \alpha^2\beta\ln\left[\dfrac{\mu kR}{J\beta^2}+3\right]$, where $\mu$ is the number of moles, $k$ Boltzmann's constant, $R$ the gas constant and $J$ the mechanical equivalent of heat, which has no dimensions. Which statement is wrong?
+- $S$ and $\beta$ have the same dimensions
+- $\alpha$ and $J$ have the same dimensions
+- $S$, $\beta$, $k$ and $\mu R$ have the same dimensions
+- $\alpha$ and $k$ have the same dimensions
+= 4
+~ The quantity inside a logarithm has no dimensions, and entropy has those of energy per kelvin.
+> $k$ and $\mu R$ are both in J/K, so $\beta^2$ is in $(\mathrm{J/K})^2$ and $\beta$ is in J/K, like $S$.
+> Then $\alpha^2 = S/\beta$ has no dimensions, and neither has $J$.
+> But $k$ is in J/K, so $\alpha$ and $k$ differ.
+! Forgetting that the number of moles turns $R$ into J/K.
+@ p2107201-11|Electromagnetic waves
+A voltage $20\sin\omega t$ volt of frequency $50$ Hz is applied to a parallel-plate capacitor of plate area $1\ \mathrm{m^2}$ and gap $2$ mm. With $\varepsilon_0 = 8.85\times10^{-12}$ F/m, the amplitude of the displacement current is about
+- $27.79\ \mu$A
+- $55.58\ \mu$A
+- $21.14\ \mu$A
+- $83.37\ \mu$A
+= 1
+~ The displacement current equals the current in the wires, of amplitude $\omega CV_0$.
+> $C = \dfrac{8.85\times10^{-12}\times1}{2\times10^{-3}} = 4.425\times10^{-9}$ F.
+> $I_0 = 314\times4.425\times10^{-9}\times20 = 2.78\times10^{-5}$ A.
+! Using $50$ in place of $\omega = 2\pi\times50$.
+@ p2107201-12|Mechanical properties of solids
+A metal wire has length $l_1$ under tension $T_1$ and $l_2$ under tension $T_2$. Its natural length is
+- $\dfrac{T_1l_1-T_2l_2}{T_2-T_1}$
+- $\dfrac{T_2l_1-T_1l_2}{T_2-T_1}$
+- $\dfrac{T_2l_1+T_1l_2}{T_2+T_1}$
+- $\dfrac{l_1+l_2}2$
+= 2
+~ The extension is proportional to the tension.
+> $\dfrac{l_1-l_0}{l_2-l_0} = \dfrac{T_1}{T_2}$.
+> $T_2l_1-T_2l_0 = T_1l_2-T_1l_0$, so $l_0 = \dfrac{T_2l_1-T_1l_2}{T_2-T_1}$.
+! Taking the length, not the extension, as proportional to the tension.
+@ p2107201-13|Rotational motion
+A disc slides without friction down an incline in time $t_1$, and rolls without slipping down the same incline in time $t_2$, from rest each time. If $\dfrac{t_2}{t_1} = \sqrt{\dfrac3x}$, find $x$.
+= 2
+~ For rolling, $a = \dfrac{g\sin\theta}{1+I/(mR^2)}$.
+> Sliding: $a_1 = g\sin\theta$. Rolling disc: $a_2 = \dfrac{g\sin\theta}{3/2}$.
+> For the same length $t\propto\dfrac1{\sqrt a}$, so $\dfrac{t_2}{t_1} = \sqrt{\dfrac32}$ and $x = 2$.
+! Using the moment of inertia of a ring, $mR^2$.
+@ p2107201-14|Waves and sound
+A pulse of fixed shape moves along $+x$. It is $y = \dfrac1{1+x^2}$ at $t = 0$ and $y = \dfrac1{1+(x-2)^2}$ at $t = 1$ s, with $x$ and $y$ in metres. Find its speed in m/s.
+= 2
+~ A pulse moving along $+x$ has the form $y = f(x-vt)$.
+> At $t = 1$ s, $x-v$ must equal $x-2$.
+> So $v = 2$ m/s.
+! Reading the shift from the height of the pulse and not from its position.
+@ p2107201-15|Alternating current
+In a series LCR circuit $L = 30$ mH, $R = 1\ \Omega$ and $\omega = 300$ rad/s. The current leads the voltage by $45^\circ$. If $C = \dfrac1x\times10^{-3}$ F, find $x$.
+= 3
+~ The current leads, so $X_C > X_L$, and $\tan45^\circ = \dfrac{X_C-X_L}R$.
+> $X_L = 300\times0.03 = 9\ \Omega$, so $X_C = 10\ \Omega$.
+> $C = \dfrac1{300\times10} = \dfrac13\times10^{-3}$ F, so $x = 3$.
+! Writing $X_L-X_C = R$, which is for a lagging current.
+@ p2107201-16|Rotational motion
+A uniform rod of mass $M$ lies free on a smooth table. A particle of mass $m$ moving at right angles to the rod hits one end elastically and stops. If $\dfrac mM = \dfrac1x$, find $x$.
+= 4
+~ Conserve linear and angular momentum. For an elastic hit, the speed of separation at the point of contact equals the speed of approach.
+> $mu = MV$ gives $V = \dfrac{mu}M$.
+> $mu\dfrac L2 = \dfrac{ML^2}{12}\omega$ gives $\dfrac{\omega L}2 = \dfrac{3mu}M$.
+> The end leaves at $V+\dfrac{\omega L}2 = u$, so $\dfrac{4m}M = 1$ and $x = 4$.
+! Leaving out the rotation of the rod, which gives $m = M$.
+@ c2107201-1|Coordination compounds
+By valence bond theory, in which complex is the central metal $dsp^2$ hybridised?
+- $[\mathrm{Ni(CO)_4}]$
+- $[\mathrm{NiCl_4}]^{2-}$
+- $[\mathrm{Ni(CN)_4}]^{2-}$
+- $[\mathrm{Zn(NH_3)_4}]^{2+}$
+= 3
+~ $dsp^2$ means a square planar complex, which needs an empty inner $d$ orbital.
+> $\mathrm{CN^-}$ is a strong ligand. It pairs the $3d^8$ electrons of $\mathrm{Ni^{2+}}$ and frees one $3d$ orbital.
+> The other three are tetrahedral, with $sp^3$ hybridisation.
+! Choosing $[\mathrm{Ni(CO)_4}]$ because CO is strong. Nickel is $3d^{10}$ there, so no $3d$ orbital is free.
+@ c2107201-2|Redox reactions
+Which of these ions cannot disproportionate?
+- $\mathrm{BrO^-}$
+- $\mathrm{BrO_2^-}$
+- $\mathrm{BrO_3^-}$
+- $\mathrm{BrO_4^-}$
+= 4
+~ To disproportionate, an element must be able to go both up and down in oxidation state.
+> Bromine is $+1$, $+3$, $+5$ and $+7$ in the four ions.
+> $+7$ is its highest state, so $\mathrm{BrO_4^-}$ can only be reduced.
+! Thinking that the ion with the lowest state here, $+1$, is stuck. It can still fall to $-1$.
+@ c2107201-3|d- and f-block elements
+A salt X gives brown fumes with concentrated $\mathrm{H_2SO_4}$ and a dark brown ring with $\mathrm{FeSO_4}$. $\mathrm{H_2S}$ in dilute HCl throws down a precipitate Y from it; Y dissolved in concentrated $\mathrm{HNO_3}$ turns deep blue with excess ammonia. X is
+- $\mathrm{Cu(NO_3)_2}$
+- $\mathrm{Co(NO_3)_2}$
+- $\mathrm{Pb(NO_3)_2}$
+- $\mathrm{CuSO_4}$
+= 1
+~ The brown ring shows nitrate, and the deep blue ammonia complex shows copper.
+> Brown fumes of $\mathrm{NO_2}$ and the brown ring: $\mathrm{NO_3^-}$.
+> Y is CuS. It gives $\mathrm{Cu^{2+}}$, and excess ammonia forms $[\mathrm{Cu(NH_3)_4}]^{2+}$, which is deep blue.
+! Choosing lead nitrate. PbS also precipitates, but lead gives no blue colour with ammonia.
+@ c2107201-4|Haloalkanes and haloarenes
+3-Bromo-2,2-dimethylbutane is warmed with ethanol. The main ether formed is
+- 3-ethoxy-2,2-dimethylbutane
+- 2-ethoxy-2,3-dimethylbutane
+- 1-ethoxy-2,3-dimethylbutane
+- 1-ethoxy-3,3-dimethylbutane
+= 2
+~ Ethanol is a weak nucleophile and polar, so the reaction is $S_N1$ and the carbocation can rearrange.
+> Loss of $\mathrm{Br^-}$ gives the secondary cation $\mathrm{(CH_3)_3C-\overset{+}{C}H-CH_3}$.
+> A methyl group shifts to give the tertiary cation $\mathrm{(CH_3)_2\overset{+}{C}-CH(CH_3)_2}$.
+> Ethanol adds there: 2-ethoxy-2,3-dimethylbutane.
+! Putting the ethoxy group where the bromine was and missing the methyl shift.
+@ c2107201-5|Amines
+An amine A warmed with $\mathrm{CHCl_3}$ and KOH gives B, which is toxic and foul smelling and is destroyed by C. A, B and C can be
+- aniline, phenyl isocyanide, HCl
+- N-methylaniline, phenyl isocyanide, HCl
+- aniline, benzonitrile, NaOH
+- aniline, phenyl isocyanide, NaOH
+= 1
+~ This is the carbylamine reaction, given only by primary amines.
+> $\mathrm{C_6H_5NH_2+CHCl_3+3KOH\to C_6H_5NC+3KCl+3H_2O}$.
+> Isocyanides are stable to alkali. Dilute acid hydrolyses them to the amine and methanoic acid.
+! Choosing NaOH. The isocyanide is made in strong alkali, so alkali cannot destroy it.
+@ c2107201-6|Chemical bonding
+How many lone pairs are there on the central iodine atom of $\mathrm{I_3^-}$?
+= 3
+~ Count the electrons around the central atom: its own, one from each bond and one for the charge.
+> $7+2+1 = 10$ electrons make $5$ pairs.
+> $2$ are bond pairs, so $3$ are lone pairs. They lie in the equatorial positions, and the ion is linear.
+! Leaving out the extra electron of the negative charge.
+@ c2107201-7|Mole concept
+$250$ mL of $0.5$ M NaOH is added to $500$ mL of $1$ M HCl. The number of HCl molecules left without reacting is $y\times10^{21}$. With $N_A = 6.022\times10^{23}$, find $y$ to the nearest integer.
+= 226
+~ Take the moles of base from the moles of acid.
+> HCl: $0.5$ mol. NaOH: $0.125$ mol. Left: $0.375$ mol of HCl.
+> $0.375\times6.022\times10^{23} = 2.258\times10^{23} = 225.8\times10^{21}$.
+! Giving $75$, which is the number that reacted.
+@ c2107201-8|Atomic structure
+What is the azimuthal quantum number of the valence electrons of $\mathrm{Ga^+}$? (Atomic number of Ga $= 31$.)
+= 0
+~ Write the configuration of the atom, then remove the electron from the outermost subshell.
+> Ga: $[\mathrm{Ar}]\,3d^{10}4s^24p^1$, so $\mathrm{Ga^+}$: $[\mathrm{Ar}]\,3d^{10}4s^2$.
+> The valence electrons are in $4s$, for which $l = 0$.
+! Giving $1$, for the $4p$ electron that has been removed.
+@ c2107201-9|Coordination compounds
+Find the spin-only magnetic moment, in BM and to the nearest integer, of the low-spin complex $[\mathrm{Co(CN)_6}]^{4-}$. (Atomic number of Co $= 27$.)
+= 2
+~ $\mathrm{Co^{2+}}$ is $d^7$, and $\mathrm{CN^-}$ pairs the electrons as far as possible.
+> Low-spin $d^7$ is $t_{2g}^6e_g^1$, with one unpaired electron.
+> $\mu = \sqrt{1\times3} = 1.73\approx2$ BM.
+! Taking cobalt as $+3$, which would leave no unpaired electrons.
+@ c2107201-10|Equilibrium
+For $2\mathrm{SO_2(g)+O_2(g)\rightleftharpoons2SO_3(g)}$ the equilibrium partial pressures are $43$ kPa of $\mathrm{SO_3}$, $45$ kPa of $\mathrm{SO_2}$ and $530$ Pa of $\mathrm{O_2}$. If $K_p = y\times10^{-2}\ \mathrm{kPa^{-1}}$, find $y$ to the nearest integer.
+= 172
+~ Put all the pressures in kPa before using $K_p = \dfrac{p_{SO_3}^2}{p_{SO_2}^2\,p_{O_2}}$.
+> $p_{O_2} = 0.530$ kPa.
+> $K_p = \dfrac{43^2}{45^2\times0.530} = \dfrac{1849}{1073} = 1.72\ \mathrm{kPa^{-1}}$.
+! Using $530$ for oxygen while the others are in kPa.
+@ c2107201-11|Aldehydes and ketones
+How many nitrogen atoms are there in one molecule of the semicarbazone of acetone?
+= 3
+~ A ketone joins with semicarbazide, $\mathrm{H_2N-NH-CO-NH_2}$, losing only water.
+> The product is $\mathrm{(CH_3)_2C{=}N-NH-CO-NH_2}$.
+> It keeps all $3$ nitrogen atoms.
+! Thinking that a nitrogen atom is lost. Only the oxygen of the ketone leaves, as water.
+@ c2107201-12|Alcohols, phenols and ethers
+How many equivalents of $\mathrm{CH_3MgBr}$ are needed to turn ethyl ethanoate into 2-methylpropan-2-ol, followed by work-up with acid?
+= 2
+~ An ester reacts twice with a Grignard reagent, and passes through a ketone.
+> The first equivalent replaces $\mathrm{OC_2H_5}$ and gives propanone.
+> The second adds to propanone and gives $\mathrm{(CH_3)_3COH}$ after work-up.
+! Stopping at the ketone, which reacts faster than the ester.
+@ c2107201-13|Chemical kinetics
+A virus is inactivated at a rate proportional to the amount present, and $10\%$ is inactivated in the first minute. With $\ln10 = 2.303$ and $\log3 = 0.477$, the rate constant is about
+- $0.106\ \mathrm{min^{-1}}$
+- $0.046\ \mathrm{min^{-1}}$
+- $0.212\ \mathrm{min^{-1}}$
+- $2.303\ \mathrm{min^{-1}}$
+= 1
+~ The rate is first order, so $k = \dfrac{2.303}t\log\dfrac{a}{a-x}$.
+> $\log\dfrac{100}{90} = 1-2\log3 = 1-0.954 = 0.046$.
+> $k = 2.303\times0.046 = 0.106\ \mathrm{min^{-1}}$.
+! Putting $\dfrac{100}{10}$ in the logarithm. The $10\%$ is what has gone, not what is left.
+@ c2107201-14|Chemical thermodynamics
+A person needs $10000$ kJ of energy a day. If all of it comes from glucose ($M = 180$ g/mol, $\Delta_cH = -2700$ kJ/mol), what mass of glucose in grams is needed? Give the nearest integer.
+= 667
+~ Moles needed $= \dfrac{\text{energy needed}}{\text{energy per mole}}$.
+> $\dfrac{10000}{2700} = 3.704$ mol.
+> $3.704\times180 = 667$ g.
+! Rounding the moles to $4$ too early, which gives $720$ g.
+@ c2107201-15|Solutions
+At $20\^\circ$C the vapour pressures of pure benzene and pure methylbenzene are $70$ torr and $20$ torr. For an equimolar ideal liquid mixture, the mole fraction of benzene in the vapour is $y\times10^{-2}$. Find $y$ to the nearest integer.
+= 78
+~ Use Raoult's law for the partial pressures, then $y_A = \dfrac{p_A}{p_{total}}$.
+> $p_{benzene} = 35$ torr and $p_{methylbenzene} = 10$ torr.
+> $y = \dfrac{35}{45} = 0.78$.
+! Giving $50$, the value in the liquid.
+@ m2107201-1|Definite integration
+For $a > 0$, $\displaystyle\int_0^ae^{x-[x]}\,dx = 10e-9$, where $[x]$ is the greatest integer $\le x$. Then $a$ is
+- $10-\log_e2$
+- $10+\log_e(1+e)$
+- $10\log_e2$
+- $10+\log_e2$
+= 4
+~ $e^{x-[x]}$ has period $1$, and over one period its integral is $e-1$.
+> Write $a = n+f$ with $0\le f < 1$. The integral is $n(e-1)+e^f-1$.
+> With $n = 10$: $10e-10+e^f-1 = 10e-9$, so $e^f = 2$.
+> $a = 10+\log_e2$.
+! Taking $n = 9$. That would need $e^f = e+1$, which is more than $e$.
+@ m2107201-2|Statistics
+Six different observations have mean $6.5$ and variance $10.25$. Four of them are $2, 4, 5$ and $7$. The other two are
+- $10, 11$
+- $8, 13$
+- $3, 18$
+- $9, 12$
+= 1
+~ The mean gives the sum of the two, and the variance gives the sum of their squares.
+> Sum: $39-18 = 21$.
+> Squares: $6(10.25+42.25) = 315$, and $315-(4+16+25+49) = 221$.
+> $a+b = 21$ and $a^2+b^2 = 221$ give $ab = 110$, so the two are $10$ and $11$.
+! Checking only the sum. All four pairs add up to $21$.
+@ m2107201-3|Definite integration
+The value of $\displaystyle\int_{-1}^1\log_e\left(\sqrt{1-x}+\sqrt{1+x}\right)dx$ is
+- $\dfrac12\log_e2+\dfrac\pi4-\dfrac32$
+- $2\log_e2+\dfrac\pi4-1$
+- $\log_e2+\dfrac\pi2-1$
+- $2\log_e2+\dfrac\pi2-\dfrac12$
+= 3
+~ The function is even. Double the integral over $[0, 1]$ and integrate by parts.
+> The derivative of the logarithm simplifies to $\dfrac{\sqrt{1-x^2}-1}{2x\sqrt{1-x^2}}$.
+> $2\Big[x\log_e(\sqrt{1-x}+\sqrt{1+x})\Big]_0^1 = \log_e2$.
+> $-2\displaystyle\int_0^1\frac12\left(1-\frac1{\sqrt{1-x^2}}\right)dx = -1+\dfrac\pi2$.
+! Forgetting to double the value on $[0, 1]$.
+@ m2107201-4|Complex numbers
+If $\alpha$ and $\beta$ are the roots of $x^2+3^{1/4}x+3^{1/2} = 0$, then $\alpha^{96}(\alpha^{12}-1)+\beta^{96}(\beta^{12}-1)$ equals
+- $56\times3^{25}$
+- $56\times3^{24}$
+- $52\times3^{24}$
+- $28\times3^{25}$
+= 3
+~ With $c = 3^{1/4}$ the equation is $x^2+cx+c^2 = 0$, whose roots are $c\omega$ and $c\omega^2$.
+> $96$ and $12$ are multiples of $3$, so the powers of $\omega$ become $1$.
+> $\alpha^{12} = \beta^{12} = 3^3 = 27$ and $\alpha^{96} = \beta^{96} = 3^{24}$.
+> Sum: $2\times3^{24}\times26 = 52\times3^{24}$.
+! Taking $\alpha^{12} = 3^4$.
+@ m2107201-5|Matrices and determinants
+The matrix $A = \begin{bmatrix}2&3\\a&0\end{bmatrix}$, $a$ real, is written as $P+Q$ with $P$ symmetric and $Q$ skew-symmetric. If $\det Q = 9$, the modulus of the sum of all possible values of $\det P$ is
+- $24$
+- $18$
+- $45$
+- $36$
+= 4
+~ $P = \dfrac{A+A^T}2$ and $Q = \dfrac{A-A^T}2$.
+> $\det Q = \dfrac{(3-a)^2}4 = 9$, so $a = -3$ or $a = 9$.
+> $\det P = -\dfrac{(a+3)^2}4$, which is $0$ or $-36$.
+> The sum is $-36$, with modulus $36$.
+! Finding only one value of $a$.
+@ m2107201-6|Complex numbers
+$z$ and $\omega$ satisfy $|z\omega| = 1$ and $\arg z-\arg\omega = \dfrac{3\pi}2$. The principal argument of $\dfrac{1-2\bar z\omega}{1+3\bar z\omega}$ is
+- $\dfrac\pi4$
+- $-\dfrac{3\pi}4$
+- $-\dfrac\pi4$
+- $\dfrac{3\pi}4$
+= 2
+~ Find $\bar z\omega$ first. Its modulus is $1$ and its argument is $\arg\omega-\arg z$.
+> $\bar z\omega = e^{-3\pi i/2} = i$.
+> $\dfrac{1-2i}{1+3i} = \dfrac{(1-2i)(1-3i)}{10} = \dfrac{-5-5i}{10} = -\dfrac12(1+i)$.
+> This lies in the third quadrant, so the argument is $-\dfrac{3\pi}4$.
+! Giving $\dfrac\pi4$ from $\tan^{-1}1$ without looking at the quadrant.
+@ m2107201-7|Functions
+With $[x]$ the greatest integer $\le x$, the domain of $f(x) = \sqrt{\dfrac{|[x]|-2}{|[x]|-3}}$ is $(-\infty, a)\cup[b, c)\cup[4, \infty)$ with $a < b < c$. Then $a+b+c$ is
+- $-2$
+- $1$
+- $-3$
+- $8$
+= 1
+~ The fraction is not negative when $|[x]|\le2$ or $|[x]| > 3$.
+> $|[x]|\le2$: $[x]$ runs from $-2$ to $2$, so $-2\le x < 3$.
+> $[x]\ge4$ gives $x\ge4$, and $[x]\le-4$ gives $x < -3$.
+> $a+b+c = -3-2+3 = -2$.
+! Taking $[x]\le-4$ as $x\le-4$.
+@ m2107201-8|Area under curves
+A curve $y = y(x)$ satisfies $x\tan\dfrac yx\,dy = \left(y\tan\dfrac yx-x\right)dx$ with $y\left(\dfrac12\right) = \dfrac\pi6$. The area in the upper half plane bounded by the curve, $x = 0$ and $x = \dfrac1{\sqrt2}$ is
+- $\dfrac14(\pi-2)$
+- $\dfrac18(\pi-1)$
+- $\dfrac16(\pi-1)$
+- $\dfrac1{12}(\pi-3)$
+= 2
+~ Put $y = vx$ to solve the equation, then integrate by parts.
+> $x\dfrac{dv}{dx} = -\cot v$, so $\cos v = kx$. At $x = \dfrac12$, $v = \dfrac\pi3$, which gives $k = 1$.
+> So $y = x\cos^{-1}x$.
+> Area $= \left[\dfrac{x^2}2\cos^{-1}x\right]_0^{1/\sqrt2}+\dfrac12\displaystyle\int_0^{1/\sqrt2}\frac{x^2}{\sqrt{1-x^2}}\,dx = \dfrac\pi{16}+\dfrac\pi{16}-\dfrac18$.
+! Taking $v = \dfrac\pi6$ at $x = \dfrac12$. It is $y$ that equals $\dfrac\pi6$, so $v = \dfrac\pi3$.
+@ m2107201-9|Application of derivatives
+A $3\times3$ matrix has $a_{ij} = 1$ for $i = j$, $a_{ij} = -x$ for $|i-j| = 1$ and $a_{ij} = 2x+1$ otherwise. If $f(x)$ is its determinant, the sum of the local maximum and local minimum values of $f$ is
+- $-\dfrac{20}{27}$
+- $\dfrac{88}{27}$
+- $-\dfrac{88}{27}$
+- $\dfrac{20}{27}$
+= 3
+~ Expand the determinant to a cubic, then use $f'(x) = 0$.
+> $f(x) = 4x^3-4x^2-4x$.
+> $f'(x) = 4(3x+1)(x-1) = 0$ gives $x = -\dfrac13$ and $x = 1$.
+> $f\left(-\dfrac13\right)+f(1) = \dfrac{20}{27}-4 = -\dfrac{88}{27}$.
+! Giving only the maximum, $\dfrac{20}{27}$.
+@ m2107201-10|Inverse trigonometric functions
+The number of real roots of $\tan^{-1}\sqrt{x(x+1)}+\sin^{-1}\sqrt{x^2+x+1} = \dfrac\pi4$ is
+- $0$
+- $1$
+- $2$
+- $4$
+= 1
+~ Look at where both terms are defined.
+> The square root needs $x^2+x\ge0$, and the inverse sine needs $x^2+x+1\le1$, so $x^2+x\le0$.
+> So $x^2+x = 0$, and the left side is $0+\dfrac\pi2$.
+> This is not $\dfrac\pi4$, so there is no root.
+! Counting $x = 0$ and $x = -1$ as roots without putting them back in.
+@ m2107201-11|Application of derivatives
+$f(x) = ax^2+6x-15$ increases on $\left(-\infty, \dfrac34\right)$ and decreases on $\left(\dfrac34, \infty\right)$. Then $g(x) = ax^2-6x+15$ has a
+- local minimum at $x = -\dfrac34$
+- local maximum at $x = \dfrac34$
+- local minimum at $x = \dfrac34$
+- local maximum at $x = -\dfrac34$
+= 4
+~ $f'\left(\dfrac34\right) = 0$ gives $a$.
+> $2a\cdot\dfrac34+6 = 0$, so $a = -4$.
+> $g'(x) = -8x-6 = 0$ at $x = -\dfrac34$, and $g'' = -8 < 0$, a maximum.
+! Keeping the turning point of $f$ for $g$.
+@ m2107201-12|Limits and continuity
+$f(x) = \sin x-e^x$ for $x\le0$, $a+[-x]$ for $0 < x < 1$ and $2x-b$ for $x\ge1$, where $[\cdot]$ is the greatest integer function. If $f$ is continuous everywhere, $a+b$ is
+- $4$
+- $3$
+- $2$
+- $5$
+= 2
+~ For $0 < x < 1$, $[-x] = -1$, so the middle part is the constant $a-1$.
+> At $x = 0$: $-1 = a-1$, so $a = 0$.
+> At $x = 1$: $a-1 = 2-b$, so $b = 3$.
+! Taking $[-x]$ as $0$ just to the right of $0$.
+@ m2107201-13|Probability
+All the letters of EXAMINATION are arranged at random in a row. The probability that M is in the fourth place is
+- $\dfrac1{66}$
+- $\dfrac2{11}$
+- $\dfrac19$
+- $\dfrac1{11}$
+= 4
+~ There is only one M, and it is equally likely to be in any of the places.
+> The word has $11$ letters, so the probability is $\dfrac1{11}$.
+! Counting $9$ letters by leaving out the repeated ones.
+@ m2107201-14|Probability
+An integer $a$ is picked at random from $[-5, 30]$. The probability that $x^2+2(a+4)x-5a+64 > 0$ for every real $x$ is
+- $\dfrac7{36}$
+- $\dfrac29$
+- $\dfrac14$
+- $\dfrac16$
+= 2
+~ The quadratic is always positive when its discriminant is negative.
+> $(a+4)^2 < 64-5a$ gives $a^2+13a-48 < 0$, or $(a+16)(a-3) < 0$.
+> In the given range $a = -5, \dots, 2$, which is $8$ values out of $36$.
+! Counting $a = 3$, where the expression can be zero.
+@ m2107201-15|Vectors
+$\vec a, \vec b, \vec c$ are mutually perpendicular and of equal magnitude, and each makes an angle $\theta$ with $\vec a+\vec b+\vec c$. Find $36\cos^22\theta$.
+= 4
+~ $\cos\theta = \dfrac{\vec a\cdot(\vec a+\vec b+\vec c)}{|\vec a||\vec a+\vec b+\vec c|}$.
+> With magnitude $k$, $|\vec a+\vec b+\vec c| = \sqrt3k$, so $\cos\theta = \dfrac1{\sqrt3}$.
+> $\cos2\theta = \dfrac23-1 = -\dfrac13$, and $36\times\dfrac19 = 4$.
+! Using $\cos\theta$ in place of $\cos2\theta$, which gives $12$.
+@ m2107201-16|Matrices and determinants
+Let $A = \begin{bmatrix}1&-1&0\\0&1&-1\\0&0&1\end{bmatrix}$ and $B = 7A^{20}-20A^7+2I$. Find the entry $b_{13}$.
+= 910
+~ Write $A = I+N$, where $N^3 = 0$, and use the binomial theorem.
+> $A^n = I+nN+\dfrac{n(n-1)}2N^2$, and only $N^2$ has a $(1, 3)$ entry, equal to $1$.
+> $b_{13} = 7\times190-20\times21 = 1330-420 = 910$.
+! Taking the sign of $N^2$ as negative. The two minus signs multiply to plus.
+@ m2107201-17|Binomial theorem
+Find the number of rational terms in the expansion of $\left(4^{1/4}+5^{1/6}\right)^{120}$.
+= 21
+~ The general term is ${}^{120}C_r\,2^{(120-r)/2}\,5^{r/6}$, and both powers must be whole.
+> $r$ must be a multiple of $6$. Then $120-r$ is even as well.
+> $r = 0, 6, \dots, 120$ gives $21$ terms.
+! Asking for $r$ to be a multiple of $12$, by not writing $4^{1/4}$ as $2^{1/2}$.
+@ m2107201-18|Three-dimensional geometry
+The shortest distance between $\vec r = \alpha\hat i+2\hat j+2\hat k+\lambda(\hat i-2\hat j+2\hat k)$, $\alpha > 0$, and $\vec r = -4\hat i-\hat k+\mu(3\hat i-2\hat j-2\hat k)$ is $9$. Find $\alpha$.
+= 6
+~ The distance is $\dfrac{|(\vec a_1-\vec a_2)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|}$.
+> $\vec b_1\times\vec b_2 = 8\hat i+8\hat j+4\hat k$, of magnitude $12$.
+> $\vec a_1-\vec a_2 = (\alpha+4)\hat i+2\hat j+3\hat k$, so $\dfrac{|8\alpha+60|}{12} = 9$.
+> $8\alpha+60 = 108$ gives $\alpha = 6$.
+! A wrong sign in the cross product.
+@ m2107201-19|Area under curves
+$T$ is the tangent to $x^2+4y^2 = 5$ at $(1, 1)$. The area bounded by $T$, the ellipse, $x = 1$ and $x = \sqrt5$ is $\alpha\sqrt5+\beta+\gamma\cos^{-1}\dfrac1{\sqrt5}$ with $\alpha, \beta, \gamma$ rational. Find $|\alpha+\beta+\gamma|$.
+= 1.25
+~ Integrate the gap between the tangent $x+4y = 5$ and the upper half of the ellipse.
+> Under the tangent: $\displaystyle\int_1^{\sqrt5}\frac{5-x}4\,dx = \frac{5\sqrt5}4-\frac74$.
+> Under the ellipse: $\displaystyle\int_1^{\sqrt5}\frac{\sqrt{5-x^2}}2\,dx = \frac54\cos^{-1}\frac1{\sqrt5}-\frac12$.
+> The difference has $\alpha = \dfrac54$, $\beta = -\dfrac54$ and $\gamma = -\dfrac54$.
+! Losing the $-\dfrac12$ from the lower limit of the second integral.
+@ m2107201-20|Matrices and determinants
+$a, b, c, d$ are in A.P. with common difference $\lambda$. If $\begin{vmatrix}x+a-c&x+b&x+a\\x-1&x+c&x+b\\x-b+d&x+d&x+c\end{vmatrix} = 2$, find $\lambda^2$.
+= 1
+~ Take the third column from the second. Each entry becomes $\lambda$.
+> The first column is $x-2\lambda,\ x-1,\ x+2\lambda$ and the second is now $\lambda, \lambda, \lambda$.
+> Use $R_1-R_2$ and $R_3-R_2$: the third column gives $-\lambda$ and $\lambda$, and the second gives zeros.
+> The determinant is $\lambda\left[(1-2\lambda)\lambda+\lambda(2\lambda+1)\right] = 2\lambda^2$, so $\lambda^2 = 1$.
+! Writing $a-c$ as $2\lambda$ in place of $-2\lambda$.
+@ m2107201-21|Permutations and combinations
+A squad of $15$ has $6$ bowlers, $7$ batsmen and $2$ wicketkeepers. In how many ways can a team of $11$ be picked with at least $4$ bowlers, $5$ batsmen and $1$ wicketkeeper?
+= 777
+~ The least numbers add up to $10$, so only one more player is free.
+> $5$ bowlers, $5$ batsmen, $1$ keeper: $6\times21\times2 = 252$.
+> $4$ bowlers, $6$ batsmen, $1$ keeper: $15\times7\times2 = 210$.
+> $4$ bowlers, $5$ batsmen, $2$ keepers: $15\times21\times1 = 315$. Total $777$.
+! Picking the least numbers first and then any one of the rest, which counts the same team many times.
+@ m2107201-22|Limits and continuity
+If $\displaystyle\lim_{x\to0}\left(2-\cos x\sqrt{\cos2x}\right)^{\frac{x+2}{x^2}} = e^a$, find $a$.
+= 3
+~ This is a $1^\infty$ form, so $a = \displaystyle\lim_{x\to0}\left(1-\cos x\sqrt{\cos2x}\right)\frac{x+2}{x^2}$.
+> Near $0$, $\cos x\approx1-\dfrac{x^2}2$ and $\sqrt{\cos2x}\approx1-x^2$.
+> So $1-\cos x\sqrt{\cos2x}\approx\dfrac{3x^2}2$, and $a = \dfrac32\times2 = 3$.
+! Leaving out the factor $2$ from $x+2$.
