@@ -1,0 +1,692 @@
+# JEE Main 2020 · 5 Sep, Shift 1
+@ p2009051-1|Semiconductors
+A reverse-biased photodiode is lit with steady light. As the biasing voltage is increased, the size of the photocurrent:
+- Rises at first and then saturates
+- Stays constant
+- Rises linearly
+- Rises and then falls after a certain value
+= 1
+~ The light sets how many charge pairs form each second. The voltage only helps to collect them.
+> At a small voltage some pairs recombine, so the current grows as the voltage rises.
+> Once all the pairs are collected, more voltage cannot add to the current.
+! The saturation current depends on the intensity of light, not on the voltage.
+@ p2009051-2|Moving charges and magnetism
+A square loop of side $2a$ carries a current $I$. It lies in the $XZ$ plane with its centre at the origin and sides parallel to the axes. A long wire with the same current $I$ runs parallel to the $z$-axis through $(0,b,0)$, with $b\gg a$. The size of the torque on the loop about the $z$-axis is:
+- $\dfrac{2\mu_0I^2a^3}{\pi b^2}$
+- $\dfrac{\mu_0I^2a^3}{2\pi b^2}$
+- $\dfrac{2\mu_0I^2a^2}{\pi b}$
+- $\dfrac{\mu_0I^2a^2}{2\pi b}$
+= 3
+~ As $b\gg a$, the field over the loop is nearly uniform, so $\tau=mB\sin\theta$.
+> The wire's field at the loop is $B=\dfrac{\mu_0I}{2\pi b}$, along the $x$ direction, in the plane of the loop.
+> The loop's moment is $m=I(2a)^2=4Ia^2$ along $y$, so $\theta=90^\circ$.
+> $\tau=4Ia^2\cdot\dfrac{\mu_0I}{2\pi b}=\dfrac{2\mu_0I^2a^2}{\pi b}$.
+! The side is $2a$, so the area is $4a^2$.
+@ p2009051-3|Units and dimensions
+The displacement $s$ of air in a sound wave is proportional to the pressure change $\Delta p$. It also depends on the speed of sound $v$, the density $\rho$ and the frequency $f$. Take $\Delta p\approx10$ Pa, $v\approx300$ m/s, $\rho\approx1$ kg/m³, $f\approx1000$ Hz and the constant as $1$. Then $s$ is of the order of:
+- $1$ mm
+- $10$ mm
+- $\dfrac1{10}$ mm
+- $\dfrac3{100}$ mm
+= 4
+~ Find the combination with the dimensions of length.
+> $\dfrac{\Delta p}{\rho v}$ is a speed, and dividing by $f$ gives a length: $s=\dfrac{\Delta p}{\rho vf}$.
+> $s=\dfrac{10}{1\times300\times1000}=3.3\times10^{-5}$ m $\approx\dfrac3{100}$ mm.
+! Change metres to millimetres with care: $10^{-5}$ m is $10^{-2}$ mm.
+@ p2009051-4|Capacitors
+Capacitors $C$ and $2C$ are charged to $V$ and $2V$. They are then joined in parallel, with the positive plate of one connected to the negative plate of the other. The final energy of the pair is:
+- Zero
+- $\dfrac92CV^2$
+- $\dfrac{25}6CV^2$
+- $\dfrac32CV^2$
+= 4
+~ With opposite plates joined, the charges subtract.
+> Charges are $CV$ and $4CV$, so the net charge is $3CV$.
+> The total capacitance is $3C$.
+> $U=\dfrac{(3CV)^2}{2\cdot3C}=\dfrac32CV^2$.
+! Adding the charges gives $\dfrac{25}6CV^2$, which is for like plates joined.
+@ p2009051-5|Motion in a straight line
+A helicopter rises from rest on the ground with a constant upward acceleration $g$. At a height $h$ it drops a food packet. The packet reaches the ground after a time close to:
+- $3.4\sqrt{\dfrac hg}$
+- $\sqrt{\dfrac{2h}{3g}}$
+- $\dfrac23\sqrt{\dfrac hg}$
+- $1.8\sqrt{\dfrac hg}$
+= 1
+~ The packet leaves with the upward speed of the helicopter.
+> Speed at height $h$: $u=\sqrt{2gh}$ upwards.
+> $-h=ut-\tfrac12gt^2$ gives $t=\dfrac{u+\sqrt{u^2+2gh}}g$.
+> $t=(\sqrt2+2)\sqrt{\dfrac hg}\approx3.4\sqrt{\dfrac hg}$.
+! The packet is not released from rest as seen from the ground.
+@ p2009051-6|Thermal properties
+A $5$ g bullet moving at $210$ m/s stops in a fixed wooden target. Half of its kinetic energy heats the bullet, and the other half heats the wood. The bullet's specific heat is $0.030$ cal/(g °C), and $1$ cal $=4.2\times10^7$ erg. The bullet's temperature rises by about:
+- $38.4$ °C
+- $87.5$ °C
+- $83.3$ °C
+- $119.2$ °C
+= 2
+~ Set half the kinetic energy equal to $ms\Delta T$. The mass cancels.
+> Specific heat $=0.030\times4.2\times10^3=126$ J/(kg °C).
+> $\dfrac12\cdot\dfrac12v^2=\dfrac{210^2}4=11025$ J/kg.
+> $\Delta T=\dfrac{11025}{126}=87.5$ °C.
+! Only half of the energy goes to the bullet.
+@ p2009051-7|Rotational motion
+A wheel of moment of inertia $I$ turns freely at angular speed $\omega$ on a light shaft. A second wheel of moment of inertia $3I$, at rest, is suddenly coupled to the same shaft. The fraction of kinetic energy lost is:
+- $\dfrac34$
+- $0$
+- $\dfrac56$
+- $\dfrac14$
+= 1
+~ Angular momentum is conserved. Use $K=\dfrac{L^2}{2I}$.
+> The moment of inertia goes from $I$ to $4I$ with $L$ unchanged.
+> The final energy is $\dfrac14$ of the first.
+> The fraction lost is $\dfrac34$.
+! $\dfrac14$ is the fraction that remains.
+@ p2009051-8|Alternating current
+A power line with a total resistance of $2\ \Omega$ delivers $1$ kW at $220$ V. The efficiency of transmission is about:
+- $72\%$
+- $91\%$
+- $85\%$
+- $96\%$
+= 4
+~ Find the current, then the heat lost in the line.
+> $i=\dfrac{1000}{220}=4.55$ A.
+> Loss $=i^2R=20.7\times2\approx41$ W.
+> Efficiency $=\dfrac{1000}{1041}\approx96\%$.
+! The $220$ V is at the user's end. It is not the voltage across the line's resistance.
+@ p2009051-9|Gravitation
+The acceleration due to gravity at a height $\dfrac R2$ above the Earth's surface equals that at a depth $d$ below it, where $R$ is the Earth's radius. Then $\dfrac dR$ is:
+- $\dfrac49$
+- $\dfrac13$
+- $\dfrac59$
+- $\dfrac79$
+= 3
+~ Use the exact formula for height, since $\dfrac R2$ is not small.
+> Height: $g'=\dfrac g{(3/2)^2}=\dfrac49g$.
+> Depth: $g'=g\left(1-\dfrac dR\right)$.
+> $\dfrac dR=1-\dfrac49=\dfrac59$.
+! The formula $g\left(1-\tfrac{2h}R\right)$ holds only for small $h$.
+@ p2009051-10|Mechanical properties of fluids
+A hollow spherical shell of outer radius $R$ floats just fully submerged in water. Its material has specific gravity $\dfrac{27}8$. The inner radius is close to:
+- $\dfrac49R$
+- $\dfrac89R$
+- $\dfrac13R$
+- $\dfrac23R$
+= 2
+~ The weight of the material equals the weight of water in the full outer volume.
+> $\dfrac{27}8(R^3-r^3)=R^3$.
+> $r^3=\dfrac{19}{27}R^3$, so $r=\dfrac{19^{1/3}}3R\approx0.89R\approx\dfrac89R$.
+! The buoyant force uses the outer volume, hollow part included.
+@ p2009051-11|Waves and sound
+In a resonance tube with a tuning fork, resonance occurs when the water column is $17.0$ cm high and next when it is $24.5$ cm high. The speed of sound is $330$ m/s. The frequency of the fork is:
+- $2200$ Hz
+- $550$ Hz
+- $3300$ Hz
+- $1100$ Hz
+= 1
+~ Two resonances in a row differ in air length by half a wavelength.
+> $\dfrac\lambda2=24.5-17.0=7.5$ cm, so $\lambda=0.15$ m.
+> $f=\dfrac{330}{0.15}=2200$ Hz.
+! The difference is $\dfrac\lambda2$, not $\dfrac\lambda4$ or $\lambda$.
+@ p2009051-12|Current electricity
+A galvanometer of resistance $G$ becomes a voltmeter of range $0$ to $1$ V with a resistance $R_1$ in series. To raise the range to $0$ to $2$ V, the extra resistance needed in series with $R_1$ is:
+- $G$
+- $R_1$
+- $R_1-G$
+- $R_1+G$
+= 4
+~ The full-scale current stays the same, so twice the range needs twice the total resistance.
+> At first the total is $R_1+G$.
+> The new total is $2(R_1+G)$, so the extra resistance is $R_1+G$.
+! Doubling only $R_1$ leaves out the coil's resistance.
+@ p2009051-13|Kinetic theory
+An ideal monatomic gas fills $4$ cm³ at a pressure of $2$ cm of mercury. The mean kinetic energy per molecule is $4\times10^{-14}$ erg. Take $g=980$ cm/s² and the density of mercury as $13.6$ g/cm³. The number of molecules is close to:
+- $4.0\times10^{18}$
+- $4.0\times10^6$
+- $5.8\times10^{16}$
+- $5.8\times10^{18}$
+= 1
+~ For a monatomic gas, $PV=\dfrac23N\overline{K}$.
+> $P=2\times13.6\times980=2.67\times10^4$ dyn/cm².
+> $PV=1.07\times10^5$ erg.
+> $N=\dfrac{3\times1.07\times10^5}{2\times4\times10^{-14}}=4.0\times10^{18}$.
+! Keep all quantities in CGS units.
+@ p2009051-14|Electromagnetic waves
+An electron can move only along the $y$-axis and has speed $0.1c$. An electromagnetic wave with $\vec E=30\hat j\sin(1.5\times10^7t-5\times10^{-2}x)$ V/m passes. With $c=3\times10^8$ m/s and $e=1.6\times10^{-19}$ C, the largest magnetic force on the electron is:
+- $2.4\times10^{-18}$ N
+- $4.8\times10^{-19}$ N
+- $3.2\times10^{-18}$ N
+- $1.6\times10^{-19}$ N
+= 2
+~ $B_0=\dfrac{E_0}c$, and $\vec B$ is along $z$, at right angles to the electron's velocity.
+> $B_0=\dfrac{30}{3\times10^8}=10^{-7}$ T.
+> $F=evB_0=1.6\times10^{-19}\times3\times10^7\times10^{-7}=4.8\times10^{-19}$ N.
+! The force $eE_0$ is the electric one. The magnetic force is $0.1$ of it.
+@ p2009051-15|Errors and measurement
+A quantity is given by $z=\dfrac{a^2b^{2/3}}{\sqrt c\,d^3}$. The percentage errors in $a$, $b$, $c$ and $d$ are $2\%$, $1.5\%$, $4\%$ and $2.5\%$. The percentage error in $z$ is:
+- $16.5\%$
+- $12.25\%$
+- $13.5\%$
+- $14.5\%$
+= 4
+~ Multiply each error by the size of its power and add them all.
+> $2(2)+\dfrac23(1.5)+\dfrac12(4)+3(2.5)$.
+> $=4+1+2+7.5=14.5\%$.
+! Errors in the denominator are added too, never taken away.
+@ p2009051-16|Atoms and nuclei
+A particle of mass $200$ MeV/$c^2$ hits a hydrogen atom at rest and comes to rest itself. The atom recoils and goes to its first excited state. The atom's mass is $1$ GeV/$c^2$, and its ground-state energy is $-13.6$ eV. The particle's initial kinetic energy is $\dfrac N4$ eV. Find $N$.
+= 51
+~ Momentum passes fully to the atom. The lost kinetic energy excites it.
+> With the same momentum, $K=\dfrac{p^2}{2m}$ gives the atom $\dfrac{200}{1000}K=0.2K$.
+> The excitation energy is $13.6\left(1-\dfrac14\right)=10.2$ eV $=0.8K$.
+> $K=12.75=\dfrac{51}4$ eV, so $N=51$.
+! Do not set $K=10.2$ eV. The recoiling atom keeps some of the energy.
+@ p2009051-17|Electromagnetic induction
+Two coils lie in one plane with the same centre. $C_1$ has $500$ turns and radius $1$ cm. $C_2$ has $200$ turns and radius $20$ cm and carries $I=5t^2-2t+3$ A, with $t$ in seconds. The emf induced in $C_1$ at $t=1$ s is $\dfrac4x$ mV. Find $x$ to the nearest whole number.
+= 5
+~ The small coil lies in the nearly uniform field at the centre of the big one.
+> $B=\dfrac{\mu_0N_2I}{2R_2}=\dfrac{4\pi\times10^{-7}\times200}{0.4}I=6.28\times10^{-4}I$.
+> $M=N_1\pi r^2\dfrac BI=500\times\pi\times10^{-4}\times6.28\times10^{-4}=9.87\times10^{-5}$ H.
+> $\dfrac{dI}{dt}=10t-2=8$ A/s, so the emf is $0.79$ mV, and $x\approx5$.
+! Use the area of the small coil with the field of the large coil.
+@ p2009051-18|Dual nature of matter
+Electrons of energy $E$ strike a crystal with planes $1$ Å apart. The first Bragg maximum is seen when the beam makes an angle of $60^\circ$ with the planes. Take $h=6.64\times10^{-34}$ J s, $1$ eV $=1.6\times10^{-19}$ J and electron mass $9.1\times10^{-31}$ kg. Find $E$ in eV, to the nearest whole number.
+= 50
+~ Get the wavelength from Bragg's law, then the energy from $E=\dfrac{h^2}{2m\lambda^2}$.
+> $\lambda=2d\sin60^\circ=\sqrt3$ Å $=1.732\times10^{-10}$ m.
+> $p=\dfrac h\lambda=3.83\times10^{-24}$ kg m/s.
+> $E=\dfrac{p^2}{2m}=8.07\times10^{-18}$ J $\approx50$ eV.
+! In Bragg's law the angle is measured from the planes, not from the normal.
+@ p2009051-19|Ray optics
+A compound microscope has an objective of focal length $1$ cm and an eyepiece of focal length $5$ cm, $10$ cm apart. The eye is under the least strain when the object is $\dfrac n{40}$ cm from the objective. Find $n$.
+= 50
+~ The eye is relaxed when the final image is at infinity.
+> The first image must then be at the focus of the eyepiece, $10-5=5$ cm from the objective.
+> $\dfrac15+\dfrac1{u}=\dfrac11$, so $u=\dfrac54$ cm.
+> $\dfrac n{40}=\dfrac54$ gives $n=50$.
+! An image at $25$ cm gives the largest magnification, but not the least strain.
+@ p2009051-20|Rotational motion
+A force $\vec F=\hat i+2\hat j+3\hat k$ N acts at the point $4\hat i+3\hat j-\hat k$ m. The size of its torque about the point $\hat i+2\hat j+\hat k$ m is $\sqrt x$ N m. Find $x$.
+= 195
+~ $\vec\tau=\vec r\times\vec F$, where $\vec r$ goes from the reference point to the point of action.
+> $\vec r=3\hat i+\hat j-2\hat k$.
+> $\vec r\times\vec F=7\hat i-11\hat j+5\hat k$.
+> $x=49+121+25=195$.
+! Take away the position of the reference point first.
+@ p2009051-21|Rotational motion
+A force $-P\hat k$ acts at the origin. Its torque about the point $(2,-3,0)$ is $P(a\hat i+b\hat j)$, and $\dfrac ab=\dfrac x2$. Find $x$.
+= 3
+~ The vector $\vec r$ goes from $(2,-3,0)$ to the origin.
+> $\vec r=-2\hat i+3\hat j$.
+> $\vec r\times(-P\hat k)=P(-3\hat i-2\hat j)$.
+> $\dfrac ab=\dfrac32$, so $x=3$.
+! Reversing $\vec r$ flips both signs. Mixing up $\hat i\times\hat k=-\hat j$ flips only one.
+@ c2009051-1|Amines
+Which reagent is best for changing C$_2$H$_5$CN to CH$_3$CH$_2$CH$_2$NH$_2$?
+- NaBH$_4$
+- Na(CN)BH$_3$
+- CaH$_2$
+- LiAlH$_4$
+= 4
+~ A nitrile needs a strong hydride reducing agent to become a primary amine.
+> LiAlH$_4$ reduces $-\mathrm{C\equiv N}$ to $-\mathrm{CH_2NH_2}$.
+> NaBH$_4$ and Na(CN)BH$_3$ are too mild, and CaH$_2$ acts as a base and drying agent.
+! NaBH$_4$ reduces aldehydes and ketones but not nitriles.
+@ c2009051-2|Biomolecules
+Which of these is not an essential amino acid?
+- Valine
+- Tyrosine
+- Lysine
+- Leucine
+= 2
+~ Essential amino acids cannot be made by the body and must come from food.
+> Valine, lysine and leucine are essential.
+> The body makes tyrosine from phenylalanine.
+! Phenylalanine is essential, but tyrosine is not.
+@ c2009051-3|Chemical bonding
+In the solid state, PCl$_5$ exists as:
+- Square planar $[\mathrm{PCl_4}]^+$ and octahedral $[\mathrm{PCl_6}]^-$
+- Tetrahedral $[\mathrm{PCl_4}]^+$ and octahedral $[\mathrm{PCl_6}]^-$
+- Trigonal bipyramidal molecules
+- Square pyramidal molecules
+= 2
+~ Solid PCl$_5$ is ionic.
+> $[\mathrm{PCl_4}]^+$ has four bond pairs on P ($sp^3$), so it is tetrahedral.
+> $[\mathrm{PCl_6}]^-$ has six bond pairs ($sp^3d^2$), so it is octahedral.
+! The trigonal bipyramid is the shape in the gas and liquid.
+@ c2009051-4|States of matter
+A diatomic molecular solid X$_2$ has a body-centred cubic cell, with one molecule at each lattice point. The cell edge is $300$ pm and the density is $6.17$ g/cm³. Taking $N_A=6\times10^{23}$, the number of molecules in $200$ g of X$_2$ is:
+- $8N_A$
+- $2N_A$
+- $40N_A$
+- $4N_A$
+= 4
+~ Find the molar mass from the density with $Z=2$ molecules per cell.
+> $M=\dfrac{\rho a^3N_A}Z=\dfrac{6.17\times27\times10^{-24}\times6\times10^{23}}2\approx50$ g/mol.
+> $200$ g is $4$ mol, or $4N_A$ molecules.
+! $8N_A$ is the number of atoms.
+@ c2009051-5|Biomolecules
+A person has a low level of noradrenaline. Which class of drug is usually suggested?
+- Antihistamine
+- Antidepressant
+- Anti-inflammatory
+- Analgesic
+= 2
+~ Noradrenaline is a neurotransmitter that affects mood.
+> Low noradrenaline weakens signalling and is linked with depression.
+> Antidepressants slow its breakdown, so its effect lasts longer.
+! Antihistamines act on histamine, which is a different messenger.
+@ c2009051-6|Coordination compounds
+The crystal field stabilisation energies of a high-spin $d^6$ ion in octahedral and tetrahedral fields are:
+- $-2.4\Delta_o$ and $-0.6\Delta_t$
+- $-1.6\Delta_o$ and $-0.4\Delta_t$
+- $-0.4\Delta_o$ and $-0.27\Delta_t$
+- $-0.4\Delta_o$ and $-0.6\Delta_t$
+= 4
+~ Fill the orbitals singly first, then pair the sixth electron in the lower set.
+> Octahedral $t_{2g}^4e_g^2$: $4(-0.4)+2(0.6)=-0.4\Delta_o$.
+> Tetrahedral $e^3t_2^3$: $3(-0.6)+3(0.4)=-0.6\Delta_t$.
+! In a tetrahedral field the lower set is $e$, with two orbitals.
+@ c2009051-7|Chemical kinetics
+A and B both decay by first-order kinetics with half-lives $300$ s and $180$ s. They start at equal concentrations. The time in seconds after which $[A]=4[B]$ is:
+- $180$
+- $300$
+- $120$
+- $900$
+= 4
+~ Write each concentration as a power of $\tfrac12$.
+> $\dfrac{[A]}{[B]}=2^{t/180-t/300}=2^2$.
+> $t\left(\dfrac1{180}-\dfrac1{300}\right)=\dfrac t{450}=2$.
+> $t=900$ s.
+! $A$ has the longer half-life, so it is the one left in excess.
+@ c2009051-8|p-block elements
+Which of these is a sign of a polluted environment?
+- Rain water with pH $5.6$
+- Water with BOD of $5$ ppm
+- $0.03\%$ of CO$_2$ in air
+- Eutrophication
+= 4
+~ Compare each value with the normal one.
+> Clean rain has pH about $5.6$ due to dissolved CO$_2$, and air normally has about $0.03\%$ CO$_2$.
+> Clean water has BOD of about $5$ ppm or less.
+> Eutrophication is the excess growth of algae fed by nutrient run-off, which uses up oxygen.
+! Rain becomes acid rain only when its pH is below $5.6$.
+@ c2009051-9|Atomic structure
+Which orbitals are filled across the sixth period?
+- $6s, 5d, 5f, 6p$
+- $6s, 4f, 5d, 6p$
+- $6s, 6p, 6d, 6f$
+- $6s, 5f, 6d, 6p$
+= 2
+~ Order the orbitals by $n+l$.
+> $6s$ has $n+l=6$. $4f$, $5d$ and $6p$ all have $7$ and fill in order of $n$.
+> The order is $6s, 4f, 5d, 6p$, which holds $32$ elements.
+! $5f$ and $6d$ belong to the seventh period.
+@ c2009051-10|Atomic structure
+Let $\Delta R_1$ be the difference between the radii of the 3rd and 4th Bohr orbits of Li$^{2+}$, and $\Delta R_2$ the same for He$^+$. Then $\Delta R_1:\Delta R_2$ is:
+- $8:3$
+- $3:8$
+- $3:2$
+- $2:3$
+= 4
+~ $r_n=\dfrac{a_0n^2}Z$, so the difference varies as $\dfrac1Z$.
+> $\Delta R=\dfrac{a_0(16-9)}Z=\dfrac{7a_0}Z$.
+> $\Delta R_1:\Delta R_2=\dfrac13:\dfrac12=2:3$.
+! A larger $Z$ gives a smaller orbit, so Li$^{2+}$ has the smaller gap.
+@ c2009051-11|d- and f-block elements
+The electronic configuration and spin-only magnetic moment in BM of Gd$^{3+}$ ($Z=64$) are:
+- $[\mathrm{Xe}]5f^7$ and $7.9$
+- $[\mathrm{Xe}]4f^7$ and $7.9$
+- $[\mathrm{Xe}]5f^7$ and $8.9$
+- $[\mathrm{Xe}]4f^7$ and $8.9$
+= 2
+~ Remove the outer $5d$ and $6s$ electrons first.
+> Gd is $[\mathrm{Xe}]4f^75d^16s^2$, so Gd$^{3+}$ is $[\mathrm{Xe}]4f^7$.
+> $\mu=\sqrt{7\times9}=7.94$ BM.
+! $8.9$ is for eight unpaired electrons, which fits the neutral atom.
+@ c2009051-12|d- and f-block elements
+An Ellingham diagram gives information about:
+- How the electrode potentials of reductions in metal extraction change with pressure
+- The pH and potential at which a species is stable
+- The rate of the reduction process
+- How the standard Gibbs energies of formation of some metal oxides change with temperature
+= 4
+~ The diagram plots $\Delta_fG^\circ$ against $T$.
+> A metal can reduce any oxide whose line lies above its own at that temperature.
+> So it helps to choose a reducing agent and a temperature.
+! It says whether a reaction is possible, not how fast it goes.
+@ c2009051-13|Equilibrium
+For $\mathrm{N_2O_4(g)\rightleftharpoons2NO_2(g)}$, $\Delta H=+58$ kJ. In two separate changes, (a) the temperature is lowered, and (b) N$_2$ gas is added at constant volume and temperature. The equilibrium:
+- (a) shifts to the reactant, (b) shifts to the product
+- (a) shifts to the reactant, (b) does not change
+- (a) shifts to the product, (b) shifts to the reactant
+- (a) shifts to the product, (b) does not change
+= 2
+~ Apply Le Chatelier's principle to each change.
+> The forward reaction takes in heat, so cooling favours the reverse one.
+> At constant volume, N$_2$ does not change the partial pressures of N$_2$O$_4$ or NO$_2$.
+! An inert gas does shift this equilibrium if it is added at constant pressure.
+@ c2009051-14|p-block elements
+Which equation is the water-gas shift reaction?
+- $\mathrm{CO+H_2O\to CO_2+H_2}$ at $673$ K with a catalyst
+- $\mathrm{CH_4+H_2O\to CO+3H_2}$ at $1270$ K with Ni
+- $\mathrm{C+H_2O\to CO+H_2}$ at $1270$ K
+- $\mathrm{2C+O_2+4N_2\to2CO+4N_2}$ at $1273$ K
+= 1
+~ The shift reaction takes the CO in water gas and makes more H$_2$ from it.
+> CO in the gas mixture reacts with steam over an iron chromate catalyst.
+> The CO$_2$ formed is then washed out.
+! Passing steam over hot carbon makes water gas. That is the step before the shift.
+@ c2009051-15|Hydrocarbons
+Find the least number of moles of O$_2$ needed to burn $1$ mol of propane and $2$ mol of butane completely.
+= 18
+~ A hydrocarbon C$_x$H$_y$ needs $x+\dfrac y4$ mol of O$_2$.
+> Propane C$_3$H$_8$: $3+2=5$ mol.
+> Butane C$_4$H$_{10}$: $4+2.5=6.5$ mol, so $2$ mol need $13$ mol.
+> Total $=18$ mol.
+! Multiply the butane value by $2$.
+@ c2009051-16|Solutions
+A soft drink is bottled at a CO$_2$ partial pressure of $3$ bar. When $44$ g of CO$_2$ is dissolved in $1$ kg of water at the same temperature, its partial pressure is $30$ bar. For H$_2$CO$_3$, $K_{a1}=4.0\times10^{-7}$. Take $\log2=0.3$ and the density of the drink as $1$ g/mL. The pH is $x\times10^{-1}$. Find $x$.
+= 37
+~ Henry's law gives the concentration, and then treat it as a weak acid.
+> $30$ bar goes with $1$ mol per kg, so $3$ bar goes with $0.1$ mol per kg, or $0.1$ M.
+> $[\mathrm H^+]=\sqrt{4\times10^{-7}\times0.1}=2\times10^{-4}$.
+> pH $=4-0.3=3.7$, so $x=37$.
+! Use the concentration at $3$ bar, not at $30$ bar.
+@ c2009051-17|Electrochemistry
+A redox reaction moves $3$ electrons and has $\Delta G^\circ=17.37$ kJ/mol at $25$ °C. Its $E^\circ_{cell}$ is $x\times10^{-2}$ V. Find $x$, with its sign. Take $1$ F $=96500$ C/mol.
+= -6
+~ $\Delta G^\circ=-nFE^\circ$.
+> $E^\circ=-\dfrac{17370}{3\times96500}=-0.06$ V.
+> So $x=-6$.
+! A positive $\Delta G^\circ$ means a negative $E^\circ$. Change kJ to J.
+@ c2009051-18|Coordination compounds
+How many coordination sites does EDTA$^{4-}$ have?
+= 6
+~ Count the donor atoms.
+> Two nitrogen atoms and four carboxylate oxygen atoms.
+> $2+4=6$, so it is a hexadentate ligand.
+! Each $-\mathrm{COO^-}$ group binds through one oxygen only.
+@ c2009051-19|Biomolecules
+How many chiral carbon atoms are there in the tripeptide Ile-Arg-Pro?
+= 4
+~ Count the chiral carbons in each amino acid unit.
+> Isoleucine has two: the $\alpha$-carbon and the $\beta$-carbon.
+> Arginine and proline have one each, the $\alpha$-carbon.
+> Total $=4$.
+! Isoleucine and threonine have a second chiral carbon in the side chain.
+@ m2009051-1|Differentiation
+Let $f(x)=k_1(x-\pi)^2-1$ for $x\le\pi$ and $f(x)=k_2\cos x$ for $x>\pi$. If $f$ is twice differentiable, then $(k_1,k_2)$ is:
+- $\left(\dfrac12,-1\right)$
+- $(1,1)$
+- $(1,0)$
+- $\left(\dfrac12,1\right)$
+= 4
+~ Match the value, the first derivative and the second derivative at $x=\pi$.
+> Value: $-1=-k_2$, so $k_2=1$.
+> First derivative: both sides are $0$.
+> Second derivative: $2k_1=-k_2\cos\pi=1$, so $k_1=\dfrac12$.
+! The first derivative gives no condition here. Go on to the second.
+@ m2009051-2|Matrices and determinants
+Let $f(\theta)=\begin{vmatrix}-\sin^2\theta&-1-\sin^2\theta&1\\-\cos^2\theta&-1-\cos^2\theta&1\\12&10&-2\end{vmatrix}$ for $\theta\in\left[\dfrac\pi4,\dfrac\pi2\right]$. If its least and greatest values are $m$ and $M$, then $(m,M)$ is:
+- $(0,2\sqrt2)$
+- $(-4,0)$
+- $(-4,4)$
+- $(0,4)$
+= 2
+~ Simplify with $C_2\to C_2-C_1$ and $R_1\to R_1-R_2$.
+> $C_2$ becomes $(-1,-1,-2)$. Then $R_1$ becomes $(\cos2\theta,0,0)$.
+> $f(\theta)=\cos2\theta\,[(-1)(-2)-(1)(-2)]=4\cos2\theta$.
+> For $2\theta\in\left[\dfrac\pi2,\pi\right]$, this runs from $0$ down to $-4$.
+! On this interval $\cos2\theta$ is never positive.
+@ m2009051-3|Differential equations
+Let $y(x)$ satisfy $\dfrac{5+e^x}{2+y}\cdot\dfrac{dy}{dx}+e^x=0$ with $y(0)=1$. Then $y(\log_e13)$ is:
+- $-1$
+- $1$
+- $0$
+- $2$
+= 1
+~ Separate the variables.
+> $\dfrac{dy}{2+y}=-\dfrac{e^x}{5+e^x}dx$, so $(2+y)(5+e^x)=C$.
+> At $x=0$, $C=3\times6=18$.
+> At $x=\log_e13$: $(2+y)\times18=18$, so $y=-1$.
+! Keep the minus sign, which makes the product constant and not the ratio.
+@ m2009051-4|Matrices and determinants
+The system $2x_1-4x_2+\lambda x_3=1$, $x_1-6x_2+x_3=2$, $\lambda x_1-10x_2+4x_3=3$ has no solution for:
+- Exactly one positive value of $\lambda$
+- Exactly one negative value of $\lambda$
+- Exactly two values of $\lambda$
+- Every value of $\lambda$
+= 2
+~ Find where the determinant is zero, then test each value.
+> $\Delta=6\lambda^2-14\lambda-12=2(3\lambda+2)(\lambda-3)$, so $\lambda=3$ or $-\dfrac23$.
+> $\lambda=3$: the third equation is the sum of the first two, so there are infinitely many solutions.
+> $\lambda=-\dfrac23$: the equations contradict each other, so there is no solution.
+! $\Delta=0$ alone does not mean there is no solution.
+@ m2009051-5|Inverse trigonometric functions
+Let $S$ be the sum of the first $10$ terms of $\tan^{-1}\dfrac13+\tan^{-1}\dfrac17+\tan^{-1}\dfrac1{13}+\tan^{-1}\dfrac1{21}+\dots$. Then $\tan S$ is:
+- $\dfrac{10}{11}$
+- $\dfrac5{11}$
+- $-\dfrac65$
+- $\dfrac56$
+= 4
+~ Each term is a difference of two inverse tangents.
+> The $n$th term is $\tan^{-1}\dfrac1{1+n(n+1)}=\tan^{-1}(n+1)-\tan^{-1}n$.
+> $S=\tan^{-1}11-\tan^{-1}1$.
+> $\tan S=\dfrac{11-1}{1+11}=\dfrac56$.
+! For $10$ terms the last one left is $\tan^{-1}11$, not $\tan^{-1}10$.
+@ m2009051-6|Indefinite integration
+If $\displaystyle\int(e^{2x}+2e^x-e^{-x}-1)e^{(e^x+e^{-x})}dx=g(x)e^{(e^x+e^{-x})}+c$, then $g(0)$ is:
+- $1$
+- $2$
+- $e$
+- $e^2$
+= 2
+~ Differentiate the right side: we need $g'+g(e^x-e^{-x})=e^{2x}+2e^x-e^{-x}-1$.
+> Try $g=e^x+1$.
+> $g'+g(e^x-e^{-x})=e^x+e^{2x}-1+e^x-e^{-x}$, which matches.
+> $g(0)=2$.
+! $g=e^x$ alone leaves $e^x-e^{-x}$ unmatched.
+@ m2009051-7|Limits and continuity
+Let $p(x)=x^2-x-2$ and let $\alpha$ be the positive root of $p(x)=0$. Then $\displaystyle\lim_{x\to\alpha^+}\dfrac{\sqrt{1-\cos p(x)}}{x+\alpha-4}$ is:
+- $\dfrac1{\sqrt2}$
+- $\dfrac12$
+- $\dfrac3{\sqrt2}$
+- $\dfrac32$
+= 3
+~ Use $1-\cos p=2\sin^2\dfrac p2$.
+> $\alpha=2$, so the denominator is $x-2$ and $p=(x-2)(x+1)$.
+> For $x\to2^+$, $\sqrt{1-\cos p}=\sqrt2\sin\dfrac p2\approx\dfrac p{\sqrt2}$.
+> The limit is $\dfrac{x+1}{\sqrt2}\to\dfrac3{\sqrt2}$.
+! The square root gives $|\sin\tfrac p2|$. It is positive here because $x>2$.
+@ m2009051-8|Conic sections
+For the points $A(\sqrt7,0)$ and $B(-\sqrt7,0)$ and any point $P$ on $9x^2+16y^2=144$, $PA+PB$ is:
+- $8$
+- $9$
+- $16$
+- $6$
+= 1
+~ Check whether $A$ and $B$ are the foci.
+> The curve is $\dfrac{x^2}{16}+\dfrac{y^2}9=1$, so $a=4$ and $b=3$.
+> The foci are at $(\pm\sqrt{16-9},0)=(\pm\sqrt7,0)$, which are $A$ and $B$.
+> $PA+PB=2a=8$.
+! $a^2=16$, so $2a=8$, not $16$.
+@ m2009051-9|Quadratic equations
+The product of all real roots of $9x^2-18|x|+5=0$ is:
+- $\dfrac59$
+- $\dfrac5{27}$
+- $\dfrac{25}{81}$
+- $\dfrac{25}9$
+= 3
+~ Put $t=|x|$. Each positive $t$ gives two roots.
+> $9t^2-18t+5=(3t-1)(3t-5)=0$, so $t=\dfrac13$ or $\dfrac53$.
+> The roots are $\pm\dfrac13$ and $\pm\dfrac53$.
+> Product $=\dfrac19\cdot\dfrac{25}9=\dfrac{25}{81}$.
+! $\dfrac59$ is the product of the values of $|x|$ only.
+@ m2009051-10|Sequences and series
+For some $\alpha$, the first three terms of an A.P. are $3^{2\sin2\alpha-1}$, $14$ and $3^{4-2\sin2\alpha}$. The sixth term is:
+- $66$
+- $81$
+- $65$
+- $78$
+= 1
+~ Put $u=3^{2\sin2\alpha}$ and use $a+c=2b$.
+> $\dfrac u3+\dfrac{81}u=28$, so $u^2-84u+243=0$ and $u=3$ or $81$.
+> $2\sin2\alpha\le2$, so $u\le9$ and $u=3$.
+> The terms are $1,14,27$. The sixth is $1+5\times13=66$.
+! $u=81$ needs $\sin2\alpha=2$, which cannot be.
+@ m2009051-11|Conic sections
+$P$ is the point on $4x^2+5y^2=20$ that is farthest from $Q(0,-4)$. Then $PQ^2$ is:
+- $36$
+- $48$
+- $21$
+- $29$
+= 1
+~ Write $PQ^2$ in terms of $y$ alone and remember that $-2\le y\le2$.
+> $x^2=5-\dfrac54y^2$, so $PQ^2=5-\dfrac54y^2+(y+4)^2=21+8y-\dfrac{y^2}4$.
+> Its derivative $8-\dfrac y2$ is positive on $[-2,2]$.
+> The greatest value is at $y=2$: $21+16-1=36$.
+! The turning point $y=16$ is not on the ellipse.
+@ m2009051-12|Sets and relations
+In a survey, $73\%$ of people like coffee and $65\%$ like tea. If $x\%$ like both, $x$ cannot be:
+- $63$
+- $36$
+- $54$
+- $38$
+= 2
+~ The union cannot be over $100\%$.
+> $73+65-x\le100$, so $x\ge38$.
+> Also $x\le65$. So $38\le x\le65$, and $36$ is not possible.
+! $38$ itself is allowed. Then everyone likes at least one drink.
+@ m2009051-13|Complex numbers
+The points $z$, $\bar z$, $\bar z-2\,\mathrm{Re}(\bar z)$ and $z-2\,\mathrm{Re}(z)$ are the corners of a square of side $4$. Then $|z|$ is:
+- $4\sqrt2$
+- $4$
+- $2$
+- $2\sqrt2$
+= 4
+~ With $z=x+iy$, find the four points.
+> They are $(x,y)$, $(x,-y)$, $(-x,-y)$ and $(-x,y)$.
+> The sides are $2|x|$ and $2|y|$, both equal to $4$, so $|x|=|y|=2$.
+> $|z|=\sqrt{4+4}=2\sqrt2$.
+! $|z|$ is half the diagonal, not half the side.
+@ m2009051-14|Statistics
+Seven observations have mean $8$ and variance $16$. Five of them are $2,4,10,12,14$. The absolute difference of the other two is:
+- $2$
+- $4$
+- $3$
+- $1$
+= 1
+~ Find the sum and the sum of squares of the two unknown values.
+> Sum: $56-42=14$.
+> Sum of squares: $7(16+64)-460=100$.
+> $(x-y)^2=2(100)-14^2=4$, so the difference is $2$.
+! Variance $16$ is already a square. Do not square it again.
+@ m2009051-15|Three-dimensional geometry
+The mirror image of $(1,2,-3)$ in the line $\dfrac{x+1}2=\dfrac{y-3}{-2}=\dfrac z{-1}$ is $(a,b,c)$. Then $a+b+c$ is:
+- $1$
+- $2$
+- $3$
+- $-1$
+= 2
+~ The foot of the perpendicular is the midpoint of the point and its image.
+> A point of the line is $(2t-1,3-2t,-t)$. At right angles: $2(2t-2)-2(1-2t)-(3-t)=0$, so $t=1$.
+> The foot is $(1,1,-1)$.
+> Image $=(2-1,2-2,-2+3)=(1,0,1)$, with sum $2$.
+! The foot is not the image. Double it and take away the point.
+@ m2009051-16|Definite integration
+$\displaystyle\int_{-\pi/2}^{\pi/2}\dfrac{dx}{1+e^{\sin x}}$ equals:
+- $\pi$
+- $\dfrac{3\pi}2$
+- $\dfrac\pi2$
+- $\dfrac\pi4$
+= 3
+~ Add the integrand at $x$ and at $-x$.
+> $\dfrac1{1+e^{\sin x}}+\dfrac1{1+e^{-\sin x}}=1$.
+> So the integral is $\displaystyle\int_0^{\pi/2}1\,dx=\dfrac\pi2$.
+! The sum is $1$ over half the interval, so do not use the full length $\pi$.
+@ m2009051-17|Conic sections
+A common tangent to $y^2=4x$ and $x^2=4y$ also touches the circle $x^2+y^2=c^2$, with $c>0$. Then $c$ is:
+- $\dfrac1{\sqrt2}$
+- $\dfrac1{2\sqrt2}$
+- $\dfrac12$
+- $\dfrac14$
+= 1
+~ Write the tangent to one parabola and make it touch the other.
+> $y=mx+\dfrac1m$ touches $y^2=4x$. In $x^2=4y$: $x^2-4mx-\dfrac4m=0$.
+> Zero discriminant: $16m^2+\dfrac{16}m=0$, so $m=-1$.
+> The line is $x+y+1=0$, at distance $\dfrac1{\sqrt2}$ from the origin.
+! $m^3=-1$ has one real root, $m=-1$.
+@ m2009051-18|Sequences and series
+If $2^{10}+2^9\cdot3+2^8\cdot3^2+\dots+2\cdot3^9+3^{10}=S-2^{11}$, then $S$ is:
+- $\dfrac{3^{11}}2+2^{10}$
+- $3^{11}-2^{12}$
+- $2\cdot3^{11}$
+- $3^{11}$
+= 4
+~ The left side is a G.P. of $11$ terms with ratio $\dfrac32$.
+> Sum $=2^{10}\cdot\dfrac{(3/2)^{11}-1}{1/2}=3^{11}-2^{11}$.
+> So $S=3^{11}$.
+! There are $11$ terms, not $10$.
+@ m2009051-19|Vectors
+A parallelepiped has edges $\vec a=\hat i+\hat j+n\hat k$, $\vec b=2\hat i+4\hat j-n\hat k$ and $\vec c=\hat i+n\hat j+3\hat k$, with $n\ge0$. Its volume is $158$. Then:
+- $n=7$
+- $\vec b\cdot\vec c=10$
+- $\vec a\cdot\vec c=17$
+- $n=9$
+= 2
+~ The volume is the size of the scalar triple product.
+> $[\vec a\,\vec b\,\vec c]=(12+n^2)-(6+n)+n(2n-4)=3n^2-5n+6$.
+> $3n^2-5n-152=0$ gives $n=8$ for $n\ge0$.
+> $\vec b\cdot\vec c=2+4n-3n=10$, while $\vec a\cdot\vec c=1+4n=33$.
+! The value $-158$ gives no real $n$, so only one case is left.
+@ m2009051-20|Logic
+The negation of $x\leftrightarrow\neg y$ is equivalent to:
+- $(x\land y)\lor(\neg x\land\neg y)$
+- $(\neg x\land y)\lor(\neg x\land\neg y)$
+- $(x\land y)\land(\neg x\lor\neg y)$
+- $(x\land\neg y)\lor(\neg x\land y)$
+= 1
+~ $x\leftrightarrow\neg y$ is true when $x$ and $y$ have different truth values.
+> Its negation is true when they have the same truth value.
+> That is both true or both false: $(x\land y)\lor(\neg x\land\neg y)$.
+! $(x\land\neg y)\lor(\neg x\land y)$ is the statement itself, not its negation.
+@ m2009051-21|Coordinate geometry
+The line $2x-y+3=0$ is at a distance $\dfrac1{\sqrt5}$ from $4x-2y+\alpha=0$ and $\dfrac2{\sqrt5}$ from $6x-3y+\beta=0$. Find the sum of all possible values of $\alpha$ and $\beta$.
+= 30
+~ Make the coefficients match before using the distance formula for parallel lines.
+> $4x-2y+6=0$: $\dfrac{|\alpha-6|}{2\sqrt5}=\dfrac1{\sqrt5}$, so $\alpha=8$ or $4$.
+> $6x-3y+9=0$: $\dfrac{|\beta-9|}{3\sqrt5}=\dfrac2{\sqrt5}$, so $\beta=15$ or $3$.
+> Sum $=8+4+15+3=30$.
+! Each distance gives two lines, one on each side.
+@ m2009051-22|Limits and continuity
+Let $f(x)=x\left[\dfrac x2\right]$ for $-10<x<10$, where $[\cdot]$ is the greatest integer function. At how many points is $f$ not continuous?
+= 8
+~ $\left[\dfrac x2\right]$ jumps at even integers. Then check $x=0$ on its own.
+> The even integers in the interval are $-8,-6,\dots,8$, which is $9$ points.
+> At $x=0$, the factor $x$ makes both limits and the value $0$, so $f$ is continuous there.
+> $9-1=8$.
+! The ends $\pm10$ are not in the interval.
+@ m2009051-23|Probability
+Four fair dice are thrown together $27$ times. Find the expected number of times at least two of the dice show a $3$ or a $5$.
+= 11
+~ Use the binomial distribution for one throw, then multiply by $27$.
+> Each die shows $3$ or $5$ with probability $\dfrac13$.
+> $P(\text{at least }2)=1-\dfrac{16}{81}-4\cdot\dfrac13\cdot\dfrac8{27}=\dfrac{33}{81}=\dfrac{11}{27}$.
+> Expected number $=27\times\dfrac{11}{27}=11$.
+! Take away both the case of none and the case of exactly one.
+@ m2009051-24|Permutations and combinations
+How many words of $4$ letters, with or without meaning, can be made from the letters of SYLLABUS so that two letters are alike and the other two are different?
+= 240
+~ Choose the repeated letter, then two others, then arrange.
+> Letters: S and L twice, and Y, A, B, U once.
+> Repeated letter: $2$ ways. The other two come from the remaining $5$ kinds: ${}^5C_2=10$ ways.
+> Arrangements: $\dfrac{4!}{2!}=12$. Total $=2\times10\times12=240$.
+! The repeated letter not used for the pair can still appear once, so there are $5$ other kinds.
+@ m2009051-25|Binomial theorem
+The coefficient of $x$ in $\left(x^m+\dfrac1{x^2}\right)^{22}$ is $1540$, where $m$ is a natural number. Find $m$.
+= 13
+~ Find which ${}^{22}C_r$ is $1540$, then set the power of $x$ to $1$.
+> The general term is ${}^{22}C_r\,x^{m(22-r)-2r}$.
+> ${}^{22}C_r=1540$ gives $r=3$ or $r=19$.
+> $r=3$: $19m=7$, not possible. $r=19$: $3m-38=1$, so $m=13$.
+! Try both values of $r$.
