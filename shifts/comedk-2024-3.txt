@@ -1,0 +1,818 @@
+# COMEDK 2024 · Evening shift
+@ mcomedk243-2|Probability
+Three cards are lost from a pack of $52$ during shuffling. The chance that they are of different suits is:
+- $\dfrac{169}{425}$
+- $\dfrac{261}{425}$
+- $\dfrac{104}{425}$
+- $\dfrac{169}{261}$
+= 1
+~ Choose three suits, then one card from each.
+> $\dfrac{{}^4C_3\times13^3}{{}^{52}C_3}=\dfrac{8788}{22100}=\dfrac{169}{425}$.
+! Do not forget the factor ${}^4C_3$.
+@ mcomedk243-3|Coordinate geometry
+The triangle with vertices $(-2,a)$, $(2,-6)$, $(5,4)$ has area $35$ square units. The integer value of $a$ is:
+- $4$
+- $-4$
+- $12$
+- $8$
+= 1
+~ Write the area with the determinant formula.
+> $\dfrac12|-2(-6-4)+2(4-a)+5(a+6)|=\dfrac12|58+3a|=35$.
+> $58+3a=\pm70$. The plus sign gives $a=4$ and the minus sign gives $-\dfrac{128}3$.
+! Use both signs, then pick the integer.
+@ mcomedk243-4|Matrices and determinants
+$3A+4B^T=\begin{pmatrix}7&-10&17\\0&6&31\end{pmatrix}$ and $2B-3A^T=\begin{pmatrix}-1&18\\4&-6\\-5&-7\end{pmatrix}$. Then $(5B)^T$ is:
+- $\begin{pmatrix}5&-5&10\\15&0&20\end{pmatrix}$
+- $\begin{pmatrix}5&5&10\\15&0&20\end{pmatrix}$
+- $\begin{pmatrix}5&-5&10\\15&1&20\end{pmatrix}$
+- $\begin{pmatrix}5&-10&10\\15&0&-20\end{pmatrix}$
+= 1
+~ Transpose the second equation and add it to the first.
+> $2B^T-3A=\begin{pmatrix}-1&4&-5\\18&-6&-7\end{pmatrix}$.
+> Adding: $6B^T=\begin{pmatrix}6&-6&12\\18&0&24\end{pmatrix}$, so $B^T=\begin{pmatrix}1&-1&2\\3&0&4\end{pmatrix}$.
+! The two matrices have different orders, so they cannot be added before transposing.
+@ mcomedk243-5|Functions
+The domain of $y=\dfrac1{\log_{10}(3-x)}+\sqrt{x+7}$ is:
+- $[-7,3)-\{2\}$
+- $[-7,3)$
+- $(-7,3)-\{2\}$
+- $[-7,3]-\{2\}$
+= 1
+~ The log needs $x<3$ and the root needs $x\ge-7$.
+> The log is zero when $3-x=1$, so $x\ne2$.
+! Leave out the point where the denominator is zero.
+@ mcomedk243-6|Sequences and series
+An infinite G.P. with first term $a$ and ratio $r$ has sum $4$ and second term $\dfrac34$. Then a possible pair is:
+- $a=3,\ r=\dfrac14$
+- $a=\dfrac74,\ r=\dfrac37$
+- $a=2,\ r=\dfrac38$
+- $a=\dfrac32,\ r=\dfrac12$
+= 1
+~ $a=4(1-r)$ and $ar=\dfrac34$.
+> $4r(1-r)=\dfrac34$, so $16r^2-16r+3=0$ and $r=\dfrac14$ or $\dfrac34$.
+> $r=\dfrac14$ gives $a=3$.
+! Every pair listed has second term $\dfrac34$. Check the sum.
+@ mcomedk243-7|Limits and continuity
+$\alpha\ne\beta$ are the roots of $ax^2+bx+c=0$. $\displaystyle\lim_{x\to\alpha}\dfrac{1-\cos(ax^2+bx+c)}{(x-\alpha)^2}$ is:
+- $\dfrac{a^2(\alpha-\beta)^2}2$
+- $\dfrac{(\alpha-\beta)^2}2$
+- $0$
+- $-\dfrac{a^2(\alpha-\beta)^2}2$
+= 1
+~ $1-\cos\theta\approx\dfrac{\theta^2}2$ for small $\theta$.
+> $ax^2+bx+c=a(x-\alpha)(x-\beta)$.
+> The ratio tends to $\dfrac{a^2(\alpha-\beta)^2}2$.
+! Do not lose the factor $a^2$.
+@ mcomedk243-9|Definite integration
+$\displaystyle\int_{1/3}^1\dfrac{(x-x^3)^{1/3}}{x^4}\,dx$ equals:
+- $6$
+- $3$
+- $4$
+- $0$
+= 1
+~ Take $x^3$ out of the cube root.
+> The integrand is $\dfrac{(x^{-2}-1)^{1/3}}{x^3}$.
+> With $t=x^{-2}-1$, $dt=-2x^{-3}dx$, and $t$ goes from $8$ to $0$.
+> $\dfrac12\displaystyle\int_0^8t^{1/3}\,dt=\dfrac12\cdot\dfrac34\cdot16=6$.
+! Change the limits along with the variable.
+@ mcomedk243-10|Statistics
+Five observations have mean $4$ and variance $5.2$. Three of them are $1,2,6$. The other two are:
+- $4$ and $7$
+- $5$ and $6$
+- $3$ and $8$
+- $2$ and $9$
+= 1
+~ Use the sum and the sum of squares.
+> The sum is $20$, so the two add up to $11$.
+> The sum of squares is $5(5.2+16)=106$, so theirs is $106-41=65$.
+> $16+49=65$.
+! All the pairs add up to $11$. The squares decide.
+@ mcomedk243-11|Coordinate geometry
+The segment from $A(2,0)$ to $B(3,1)$ is turned about $A$ by $15^\circ$ anticlockwise. The new position of $B$ is:
+- $\left(2+\dfrac1{\sqrt2},\sqrt{\dfrac32}\right)$
+- $\left(2+\sqrt{\dfrac32},\dfrac1{\sqrt2}\right)$
+- $\left(2-\dfrac1{\sqrt2},\sqrt{\dfrac32}\right)$
+- $\left(\dfrac1{\sqrt2},\sqrt{\dfrac32}\right)$
+= 1
+~ Find the length and the direction of $AB$.
+> Length $\sqrt2$, angle $45^\circ$. After turning, the angle is $60^\circ$.
+> $(2+\sqrt2\cos60^\circ,\ \sqrt2\sin60^\circ)$.
+! Add the coordinates of $A$ at the end.
+@ mcomedk243-12|Trigonometry
+If $\dfrac{\cos x}{\cos(x-2y)}=\lambda$, then $\tan(x-y)\tan y$ is:
+- $\dfrac{1-\lambda}{1+\lambda}$
+- $\dfrac{1+\lambda}{1-\lambda}$
+- $\dfrac\lambda{1+\lambda}$
+- $\dfrac\lambda{1-\lambda}$
+= 1
+~ Write $x=(x-y)+y$ and $x-2y=(x-y)-y$.
+> With $t=\tan(x-y)\tan y$, the ratio is $\dfrac{1-t}{1+t}=\lambda$.
+> $t=\dfrac{1-\lambda}{1+\lambda}$.
+! Divide top and bottom by $\cos(x-y)\cos y$.
+@ mcomedk243-13|Differentiation
+If $p=\dfrac{dy}{dx}$ and $q=\dfrac{d^2y}{dx^2}$, then $\dfrac{d^2x}{dy^2}$ is:
+- $-\dfrac q{p^3}$
+- $\dfrac1q$
+- $-\dfrac q{p^2}$
+- $\dfrac q{p^3}$
+= 1
+~ $\dfrac{dx}{dy}=\dfrac1p$.
+> $\dfrac{d}{dy}\left(\dfrac1p\right)=-\dfrac1{p^2}\cdot\dfrac{dp}{dx}\cdot\dfrac{dx}{dy}=-\dfrac q{p^3}$.
+! The second derivative does not simply turn upside down.
+@ mcomedk243-15|Matrices and determinants
+$A=\begin{pmatrix}5a&-b\\3&2\end{pmatrix}$ and $A\,\mathrm{adj}A=AA^T$. Then $5a+b$ is:
+- $5$
+- $13$
+- $-1$
+- $4$
+= 1
+~ $A\,\mathrm{adj}A=|A|I$.
+> The other entries of $AA^T$ are zero: $15a-2b=0$.
+> The last entry: $9+4=|A|=10a+3b$.
+> So $a=\dfrac25$, $b=3$, and $5a+b=5$.
+! $|A|=10a+3b$, because $-(-b)(3)=3b$.
+@ mcomedk243-16|Inverse trigonometric functions
+With principal values, $\cot^{-1}(-\sqrt3)-\sec^{-1}(-\sqrt2)-\mathrm{cosec}^{-1}(-1)-\tan^{-1}1$ is:
+- $\dfrac\pi3$
+- $\dfrac{5\pi}6$
+- $-\dfrac{2\pi}3$
+- $\dfrac\pi6$
+= 1
+~ Find each principal value.
+> $\dfrac{5\pi}6-\dfrac{3\pi}4+\dfrac\pi2-\dfrac\pi4=\dfrac\pi3$.
+! $\cot^{-1}$ and $\sec^{-1}$ of a negative number lie between $\dfrac\pi2$ and $\pi$.
+@ mcomedk243-17|Differential equations
+The general solution of $x\dfrac{dy}{dx}=y+x\tan\dfrac yx$ is:
+- $\sin\dfrac yx=Cx$
+- $\cos\dfrac yx=Cx$
+- $\sin\dfrac xy=Cx$
+- $x\sin\dfrac yx=C$
+= 1
+~ Put $y=vx$.
+> $x\dfrac{dv}{dx}=\tan v$, so $\cot v\,dv=\dfrac{dx}x$.
+> $\log\sin v=\log x+\log C$.
+! $\int\cot v\,dv=\log\sin v$.
+@ mcomedk243-18|Application of derivatives
+$y=\dfrac{ax-b}{(x-1)(x-4)}$ has a turning point at $(2,-1)$. Then:
+- $a=1,\ b=0$
+- $a=0,\ b=1$
+- $a=1,\ b=1$
+- $a=2,\ b=2$
+= 1
+~ The point is on the curve, and the slope there is zero.
+> On the curve: $\dfrac{2a-b}{-2}=-1$, so $2a-b=2$.
+> Zero slope: $a(-2)-(2a-b)(2\cdot2-5)=0$, so $-2a+2=0$.
+! Use both conditions.
+@ mcomedk243-20|Circles
+A circle in the first quadrant touches the x-axis, passes through $(1,1)$ and has its centre on $x+y=3$. Its equation is:
+- $x^2+y^2-4x-2y+4=0$
+- $x^2+y^2+4x-10y+4=0$
+- $x^2+y^2-2x-4y+4=0$
+- $x^2+y^2-4x-2y+5=0$
+= 1
+~ The centre is $(3-k,k)$ and the radius is $k$.
+> $(2-k)^2+(1-k)^2=k^2$ gives $k^2-6k+5=0$.
+> $k=5$ puts the centre at $(-2,5)$, so $k=1$: centre $(2,1)$, radius $1$.
+! Reject the centre outside the first quadrant.
+@ mcomedk243-21|Permutations and combinations
+Seven questions are chosen from groups of $4$, $5$ and $6$ questions, with at least two from each group. The number of ways is:
+- $2700$
+- $1800$
+- $6435$
+- $2100$
+= 1
+~ One group gives three questions and the others two each.
+> ${}^4C_3{}^5C_2{}^6C_2=600$, ${}^4C_2{}^5C_3{}^6C_2=900$, ${}^4C_2{}^5C_2{}^6C_3=1200$.
+> The total is $2700$.
+! Choosing two from each first and then one more counts choices many times.
+@ mcomedk243-22|Permutations and combinations
+The arrangements of the letters of COCHIN are listed in alphabetical order. The number of words before COCHIN is:
+- $96$
+- $48$
+- $192$
+- $360$
+= 1
+~ All words that start with CC, CH, CI and CN come before.
+> Each has $4!=24$ words, which makes $96$.
+> The first word that starts with CO is COCHIN.
+! After the first C, the letters left are C, H, I, N, O, all different.
+@ mcomedk243-23|Three-dimensional geometry
+The foot of the perpendicular from $(1,8,4)$ to the line through $(0,-1,3)$ and $(2,-3,-1)$ is:
+- $\left(-\dfrac53,\dfrac23,\dfrac{19}3\right)$
+- $\left(\dfrac53,\dfrac23,\dfrac{19}3\right)$
+- $\left(-\dfrac53,-\dfrac23,\dfrac{19}3\right)$
+- $\left(\dfrac53,-\dfrac23,-\dfrac{19}3\right)$
+= 1
+~ Points on the line are $(t,-1-t,3-2t)$.
+> The join to $(1,8,4)$ is at right angles to $(1,-1,-2)$: $(t-1)+(9+t)+2(1+2t)=0$.
+> $6t+10=0$, so $t=-\dfrac53$.
+! Simplify the direction $(2,-2,-4)$ to $(1,-1,-2)$ first.
+@ mcomedk243-25|Definite integration
+For $I_n=\displaystyle\int_0^{\pi/4}\tan^nx\,dx$ with $n\ge2$, $I_n+I_{n-2}$ is:
+- $\dfrac1{n-1}$
+- $\dfrac1n$
+- $\dfrac1{n+1}$
+- $\dfrac{n-1}n$
+= 1
+~ $\tan^nx+\tan^{n-2}x=\tan^{n-2}x\sec^2x$.
+> Put $t=\tan x$: $\displaystyle\int_0^1t^{n-2}dt=\dfrac1{n-1}$.
+! The power of $t$ goes up by one from $n-2$.
+@ mcomedk243-26|Sets and relations
+Two finite sets have $m$ and $n$ elements. The first has $112$ more subsets than the second. Then $(m,n)$ is:
+- $(7,4)$
+- $(7,7)$
+- $(4,4)$
+- $(6,3)$
+= 1
+~ $2^m-2^n=112$.
+> $2^n(2^{m-n}-1)=16\times7$.
+> $n=4$ and $m-n=3$.
+! Split $112$ into a power of $2$ and an odd number.
+@ mcomedk243-27|Indefinite integration
+$\displaystyle\int e^x\dfrac{x^2+1}{(x+1)^2}\,dx$ is:
+- $e^x\dfrac{x-1}{x+1}+C$
+- $e^x\dfrac{x+1}{x-1}+C$
+- $\dfrac{e^x}{x+1}+C$
+- $e^x\dfrac{2}{(x+1)^2}+C$
+= 1
+~ Use the form $\int e^x(f+f')\,dx=e^xf$.
+> $\dfrac{x^2+1}{(x+1)^2}=\dfrac{x-1}{x+1}+\dfrac2{(x+1)^2}$.
+> The second part is the derivative of the first.
+! Write $x^2+1=(x^2-1)+2$.
+@ mcomedk243-28|Application of derivatives
+The greatest value of $P=500x+400y$ with $x+y\le200$, $x\ge20$, $y\ge4x$ is:
+- $84000$
+- $82000$
+- $90000$
+- $42000$
+= 1
+~ Check the corners of the region.
+> Corners: $(20,80)$, $(20,180)$, $(40,160)$.
+> $P=42000$, $82000$, $84000$.
+! $(100,100)$ breaks $y\ge4x$.
+@ mcomedk243-29|Three-dimensional geometry
+The lines $\dfrac{x-2}1=\dfrac{y-3}1=\dfrac{z-4}{-t}$ and $\dfrac{x-1}t=\dfrac{y-4}2=\dfrac{z-5}1$ lie in one plane for:
+- exactly two values of $t$
+- exactly one value of $t$
+- no value of $t$
+- exactly three values of $t$
+= 1
+~ The join of the two points and the two directions must be coplanar.
+> $\begin{vmatrix}-1&1&1\\1&1&-t\\t&2&1\end{vmatrix}=-t^2-3t=0$.
+> $t=0$ or $t=-3$.
+! Do not divide by $t$.
+@ ccomedk243-1|Biomolecules
+About glucose: A. bromine water changes it to saccharic acid. B. it forms a tetraacetate with excess acetic anhydride. C. hydroxylamine gives an oxime. D. ammoniacal $\mathrm{AgNO_3}$ gives ammonium gluconate and silver. The two wrong statements are:
+- A and B
+- B and C
+- C and D
+- A and D
+= 1
+~ Count the OH groups, and compare mild with strong oxidation.
+> Bromine water is mild and gives gluconic acid. Nitric acid gives saccharic acid.
+> Glucose has five OH groups, so it gives a pentaacetate.
+! Saccharic acid has two COOH groups.
+@ ccomedk243-2|Amines
+$\mathrm{C_4H_{11}N}$ gives a foul smell with $\mathrm{CHCl_3}$ and hot alcoholic KOH. The isomer that does this and is also optically active is:
+- butan-2-amine
+- butan-1-amine
+- 2-methylpropan-2-amine
+- N-methylpropan-2-amine
+= 1
+~ The test needs a primary amine.
+> Butan-2-amine is primary, and its C-2 carries H, $\mathrm{NH_2}$, $\mathrm{CH_3}$ and $\mathrm{C_2H_5}$.
+! The $\mathrm{NH_2}$ group may sit on a secondary carbon and the amine is still primary.
+@ ccomedk243-3|Hydrocarbons
+$\mathrm{C_3H_6}$ adds $\mathrm{Br_2}$ to give B. B with two moles of a strong base gives C. Three moles of C passed through a red-hot iron tube give:
+- 1,3,5-trimethylbenzene
+- 1,2,3-trimethylbenzene
+- 1,2,4-trimethylbenzene
+- benzene
+= 1
+~ Propene gives 1,2-dibromopropane, and then propyne.
+> Three propyne molecules join in a ring to give mesitylene.
+! Ethyne gives benzene. Propyne adds three methyl groups.
+@ ccomedk243-4|Chemical kinetics
+A reaction has order $m$ in X and $n$ in Y. [X] is made three times as large and [Y] one third. The ratio of the new rate to the old is:
+- $3^{m-n}$
+- $3^{m+n}$
+- $3^{n-m}$
+- $\dfrac mn$
+= 1
+~ Rate $=k[\mathrm X]^m[\mathrm Y]^n$.
+> $3^m\times\left(\dfrac13\right)^n=3^{m-n}$.
+! The powers, not the numbers, are the orders.
+@ ccomedk243-7|Solutions
+Benzene freezes at $5.48^\circ$C and has $K_f=5.12^\circ$C kg/mol. When $20$ g of propane ($44$ g/mol) is dissolved in $400$ g of benzene, the freezing point is about:
+- $-0.34^\circ$C
+- $5.82^\circ$C
+- $-5.82^\circ$C
+- $0.34^\circ$C
+= 1
+~ $\Delta T_f=K_fm$.
+> $m=\dfrac{20/44}{0.4}=1.136$ mol/kg, so $\Delta T_f=5.82^\circ$C.
+> $5.48-5.82=-0.34^\circ$C.
+! $5.82$ is the fall, not the new freezing point.
+@ ccomedk243-8|d- and f-block elements
+W is heated with $\mathrm{Na_2CO_3}$ in air to give X. Acid changes X to Y, and Y with KCl gives orange crystals of Z, an oxidising agent in acid. W is:
+- $\mathrm{FeCr_2O_4}$
+- $\mathrm{MnO_2}$
+- $\mathrm{Cr_2(SO_4)_3}$
+- $\mathrm{Fe_2O_3}$
+= 1
+~ Z is $\mathrm{K_2Cr_2O_7}$.
+> X is yellow $\mathrm{Na_2CrO_4}$ and Y is $\mathrm{Na_2Cr_2O_7}$.
+> The usual ore for this is chromite.
+! $\mathrm{MnO_2}$ leads to purple $\mathrm{KMnO_4}$, not to orange crystals.
+@ ccomedk243-9|Aldehydes and ketones
+Which two do NOT undergo the Cannizzaro reaction? A. 2-chlorobutanal, B. 2,2-dimethylpropanal, C. benzaldehyde, D. 2-phenylethanol
+- A and D
+- A and B
+- B and C
+- C and D
+= 1
+~ The reaction needs an aldehyde without α-hydrogen.
+> A has an α-hydrogen, and D is an alcohol.
+> B and C have no α-hydrogen, so they react.
+! In 2-chlorobutanal one hydrogen is still left on C-2.
+@ ccomedk243-10|Hydrocarbons
+1,1,2,2-Tetrabromopropane is treated with two moles of zinc, and the product with two moles of HBr. The final product is:
+- 2,2-dibromopropane
+- 1,2-dibromopropane
+- 1,1-dibromopropane
+- 1,3-dibromopropane
+= 1
+~ Zinc removes all four bromine atoms and gives propyne.
+> By Markovnikov's rule both HBr molecules put Br on C-2.
+! HBr does not give back a compound with Br on two carbons.
+@ ccomedk243-11|Mole concept
+$150$ mL of $32\%$ (w/v) $\mathrm{AgNO_3}$ is mixed with $150$ mL of $11\%$ (w/v) NaCl. The AgCl formed is about: (Ag 108, N 14, O 16, Na 23, Cl 35.5)
+- $40.5$ g
+- $16.5$ g
+- $48$ g
+- $20.2$ g
+= 1
+~ Change both to moles and find the smaller amount.
+> $\mathrm{AgNO_3}$: $\dfrac{48}{170}=0.282$ mol. NaCl: $\dfrac{16.5}{58.5}=0.282$ mol.
+> AgCl: $0.282\times143.5=40.5$ g.
+! Find the grams in $150$ mL, not in $100$ mL.
+@ ccomedk243-12|Coordination compounds
+Which two show both geometrical and structural isomerism? A. $\mathrm{[Co(NH_3)_4Cl_2]NO_2}$, B. $\mathrm{[Co(NH_3)_5Br]SO_4}$, C. $\mathrm{[Co(NH_3)_3(NO_2)_3]}$, D. $\mathrm{[Cr(H_2O)_6]Cl_3}$
+- A and C
+- A and B
+- B and D
+- C and D
+= 1
+~ Check each for both kinds.
+> A has cis and trans forms, and its $\mathrm{Cl^-}$ and $\mathrm{NO_2^-}$ can change places (ionisation isomers).
+> C has fac and mer forms, and $\mathrm{NO_2^-}$ can bind through N or O (linkage isomers).
+> B and D show only structural isomerism.
+! $\mathrm{[MA_5B]}$ and $\mathrm{[MA_6]}$ have no geometrical isomers.
+@ ccomedk243-13|Atomic structure
+The wavenumber of the longest-wavelength line in the Balmer series of hydrogen is about: ($R=109677$ cm⁻¹)
+- $15233$ cm⁻¹
+- $27419$ cm⁻¹
+- $82258$ cm⁻¹
+- $20565$ cm⁻¹
+= 1
+~ The longest wavelength has the smallest energy gap: $n=3\to2$.
+> $\bar\nu=109677\left(\dfrac14-\dfrac19\right)=109677\times\dfrac5{36}=15233$ cm⁻¹.
+! $\dfrac R4$ is the series limit, which has the shortest wavelength.
+@ ccomedk243-14|Coordination compounds
+Match each ion with its number of unpaired electrons. (A) $\mathrm{[FeF_6]^{3-}}$, (B) $\mathrm{[Fe(CN)_6]^{4-}}$, (C) $\mathrm{[Fe(H_2O)_6]^{2+}}$, (D) $\mathrm{[Fe(CN)_6]^{3-}}$. (P) 0, (Q) 1, (R) 5, (S) 4.
+- A-R, B-P, C-S, D-Q
+- A-R, B-Q, C-S, D-P
+- A-S, B-P, C-R, D-Q
+- A-Q, B-P, C-S, D-R
+= 1
+~ $\mathrm{CN^-}$ pairs the electrons, but $\mathrm{F^-}$ and $\mathrm{H_2O}$ do not.
+> $\mathrm{Fe^{3+}}$ ($d^5$): 5 with $\mathrm{F^-}$, 1 with $\mathrm{CN^-}$.
+> $\mathrm{Fe^{2+}}$ ($d^6$): 4 with water, 0 with $\mathrm{CN^-}$.
+! Find the oxidation state before counting.
+@ ccomedk243-16|Equilibrium
+What volume of $0.2$ M acetic acid ($pK_a=4.76$) must be added to $100$ mL of $0.4$ M sodium acetate for a buffer of pH $4.94$? ($10^{0.18}=1.51$)
+- $132$ mL
+- $200$ mL
+- $66$ mL
+- $302$ mL
+= 1
+~ $pH=pK_a+\log\dfrac{[\text{salt}]}{[\text{acid}]}$.
+> The ratio is $1.51$. Salt $=40$ mmol, so acid $=26.5$ mmol.
+> Volume $=\dfrac{26.5}{0.2}=132$ mL.
+! The total volume cancels, so use millimoles.
+@ ccomedk243-17|Chemical kinetics
+For $\mathrm{5X+Y\to3Z}$, Z forms at $2.4\times10^{-5}$ mol L⁻¹ s⁻¹. X is used up at:
+- $4.0\times10^{-5}$ mol L⁻¹ s⁻¹
+- $1.44\times10^{-5}$ mol L⁻¹ s⁻¹
+- $1.2\times10^{-4}$ mol L⁻¹ s⁻¹
+- $2.4\times10^{-5}$ mol L⁻¹ s⁻¹
+= 1
+~ Five X are used for every three Z formed.
+> $2.4\times10^{-5}\times\dfrac53=4.0\times10^{-5}$.
+! X changes faster than Z, so the answer must be larger.
+@ ccomedk243-18|Chemical bonding
+Which two species are diamagnetic? A. $\mathrm{O_2^-}$, B. $\mathrm{N_2^+}$, C. $\mathrm{C_2}$, D. $\mathrm{O_2^{2-}}$
+- C and D
+- A and B
+- B and C
+- A and D
+= 1
+~ An odd number of electrons always leaves one unpaired.
+> $\mathrm{O_2^-}$ has 17 and $\mathrm{N_2^+}$ has 13 electrons, so both are paramagnetic.
+> In $\mathrm{C_2}$ the $\pi_{2p}$ level is full, and in $\mathrm{O_2^{2-}}$ the $\pi^*_{2p}$ level is full.
+! $\mathrm{O_2}$ is paramagnetic, but the peroxide ion is not.
+@ ccomedk243-19|Chemical thermodynamics
+For the burning of solid benzoic acid to $\mathrm{CO_2(g)}$ and $\mathrm{H_2O(l)}$ at $25^\circ$C, $\Delta H=-2546$ kJ/mol. $\Delta U$ is about:
+- $-2544.8$ kJ/mol
+- $-2547.2$ kJ/mol
+- $-2546.0$ kJ/mol
+- $-2541.0$ kJ/mol
+= 1
+~ $\Delta U=\Delta H-\Delta n_gRT$.
+> $\mathrm{C_6H_5COOH+\frac{15}2O_2\to7CO_2+3H_2O}$: $\Delta n_g=7-7.5=-0.5$.
+> $\Delta U=-2546+0.5\times2.48=-2544.8$ kJ/mol.
+! Water is liquid here, so it is not counted.
+@ ccomedk243-21|Chemical thermodynamics
+$\Delta_fH$ in kJ/mol: $\mathrm{CO_2(g)}=-393.5$, $\mathrm{H_2O(l)}=-286$, propene(g) $=+20.6$. Cyclopropane changes to propene with $\Delta H=-33$ kJ/mol. The enthalpy of combustion of cyclopropane is about:
+- $-2092$ kJ/mol
+- $-2059$ kJ/mol
+- $-2026$ kJ/mol
+- $-1985$ kJ/mol
+= 1
+~ First find $\Delta_fH$ of cyclopropane.
+> $20.6-\Delta_fH=-33$, so $\Delta_fH=53.6$ kJ/mol.
+> $3(-393.5)+3(-286)-53.6=-2092.1$ kJ/mol.
+! Cyclopropane has more energy than propene, so it gives out more heat.
+@ ccomedk243-22|Electrochemistry
+A current of $3.0$ A is passed for $2$ h through $750$ mL of $0.45$ M $\mathrm{CuSO_4}$, and $90\%$ of it deposits copper. The final concentration of $\mathrm{CuSO_4}$ is about:
+- $0.316$ M
+- $0.301$ M
+- $0.349$ M
+- $0.134$ M
+= 1
+~ Only $90\%$ of the charge is useful.
+> $\dfrac{0.9\times3\times7200}{2\times96500}=0.101$ mol of Cu is deposited.
+> Left: $0.3375-0.1007=0.2368$ mol in $0.75$ L, which is $0.316$ M.
+! Each $\mathrm{Cu^{2+}}$ needs two electrons.
+@ ccomedk243-23|Chemical thermodynamics
+$5.0$ mol of an ideal gas at $3.0$ atm and $27^\circ$C is pressed at constant temperature to half its volume by an outside pressure of $3.5$ atm. The work done on the gas is about: ($R=0.082$ L atm/K mol, $1$ L atm $=101.3$ J)
+- $7.27\times10^3$ J
+- $6.23\times10^3$ J
+- $1.45\times10^4$ J
+- $72$ J
+= 1
+~ The outside pressure is constant, so $w=P_{ext}|\Delta V|$.
+> $V=\dfrac{5\times0.082\times300}{3}=41$ L, so $|\Delta V|=20.5$ L.
+> $3.5\times20.5\times101.3=7268$ J.
+! Use the outside pressure, not that of the gas.
+@ ccomedk243-24|Solutions
+$200$ mL of a solution at $27^\circ$C has $3.6$ g of glucose and $1.2$ g of urea. Its osmotic pressure is: ($R=0.082$ L atm/K mol)
+- $4.92$ atm
+- $2.46$ atm
+- $9.84$ atm
+- $0.98$ atm
+= 1
+~ All the dissolved particles count.
+> Glucose: $0.02$ mol. Urea: $0.02$ mol.
+> $\Pi=\dfrac{0.04}{0.2}\times0.082\times300=4.92$ atm.
+! Add the moles of both solutes.
+@ ccomedk243-25|Chemical bonding
+Which statement is NOT correct?
+- Isoelectronic diatomic species such as $\mathrm{N_2}$ and $\mathrm{CO}$ have the same bond order
+- The dipole moment of $\mathrm{NH_3}$ is larger than that of $\mathrm{NF_3}$
+- Carbon in the methyl carbocation is $sp^3$ hybridised
+- Lattice enthalpy measures the stability of an ionic compound
+= 3
+~ $\mathrm{CH_3^+}$ has three bond pairs and no lone pair.
+> So the carbon is $sp^2$ and the ion is flat, with an empty p orbital.
+! The methyl carbanion, with a lone pair, is the $sp^3$ one.
+@ ccomedk243-26|Coordination compounds
+Match each ion with its d-electron arrangement. (A) $\mathrm{[Mn(CN)_6]^{4-}}$, (B) $\mathrm{[Co(H_2O)_6]^{2+}}$, (C) $\mathrm{[Fe(H_2O)_6]^{2+}}$, (D) $\mathrm{[MnCl_4]^{2-}}$. (P) $e^2t_2^3$, (Q) $t_{2g}^4e_g^2$, (R) $t_{2g}^5$, (S) $t_{2g}^5e_g^2$.
+- A-R, B-S, C-Q, D-P
+- A-P, B-S, C-Q, D-R
+- A-R, B-Q, C-S, D-P
+- A-S, B-R, C-Q, D-P
+= 1
+~ Count the d electrons, then use the ligand strength and the shape.
+> A: $d^5$, strong ligand. B: $d^7$, weak ligand. C: $d^6$, weak ligand.
+> D is tetrahedral, where the $e$ level is the lower one, with $d^5$ high-spin.
+! In a tetrahedral field the order of the two levels is turned round.
+@ pcomedk243-1|Atoms and nuclei
+The binding energy per nucleon is $7.68$ MeV for ${}^{12}\mathrm C$ and $7.47$ MeV for ${}^{13}\mathrm C$. The energy needed to take one neutron out of ${}^{13}\mathrm C$ is:
+- $4.95$ MeV
+- $0.21$ MeV
+- $2.52$ MeV
+- $7.47$ MeV
+= 1
+~ It is the difference between the two total binding energies.
+> $13\times7.47-12\times7.68=97.11-92.16=4.95$ MeV.
+! Multiply by the number of nucleons before subtracting.
+@ pcomedk243-2|Laws of motion
+A scooter of weight $W$ moving at $7$ m/s is stopped by steady resistance in $10$ m. With $g=9.8$ m/s², the resistance is:
+- $\dfrac W4$
+- $\dfrac W2$
+- $W$
+- $\dfrac W8$
+= 1
+~ The work of the resistance equals the kinetic energy.
+> $a=\dfrac{7^2}{2\times10}=2.45$ m/s².
+> $F=\dfrac W{9.8}\times2.45=\dfrac W4$.
+! $W$ is a weight, so the mass is $\dfrac Wg$.
+@ pcomedk243-3|Wave optics
+In Young's experiment with $500$ nm light, a glass plate ($\mu=1.5$) $0.1$ mm thick is put in the path of one beam. The number of fringes by which the pattern shifts is:
+- $100$
+- $300$
+- $50$
+- $200$
+= 1
+~ The added path is $(\mu-1)t$.
+> $\dfrac{0.5\times10^{-4}}{5\times10^{-7}}=100$.
+! Use $\mu-1$, since the glass replaces air.
+@ pcomedk243-4|Motion in a plane
+A cricketer throws a ball from a height of $2.5$ m at $30^\circ$ to the horizontal, and another one $50$ m away catches it at the same height. The greatest height of the ball above the ground is about: ($\tan30^\circ=0.577$)
+- $9.7$ m
+- $7.2$ m
+- $12.2$ m
+- $14.4$ m
+= 1
+~ For a projectile, $H=\dfrac{R\tan\theta}4$.
+> $H=\dfrac{50\times0.577}4=7.2$ m above the hands.
+> $7.2+2.5=9.7$ m.
+! Add the height from which it is thrown.
+@ pcomedk243-5|Atoms and nuclei
+When the electron of a hydrogen-like atom falls from the 3rd to the 2nd orbit, the light has wavelength $\lambda$. For a fall from the 2nd to the 1st orbit it is:
+- $\dfrac5{27}\lambda$
+- $\dfrac{27}5\lambda$
+- $\dfrac23\lambda$
+- $\dfrac{20}7\lambda$
+= 1
+~ $\dfrac1\lambda\propto\dfrac1{n_1^2}-\dfrac1{n_2^2}$.
+> $3\to2$: $\dfrac5{36}$. $2\to1$: $\dfrac34$.
+> $\lambda'=\lambda\cdot\dfrac{5/36}{3/4}=\dfrac5{27}\lambda$.
+! The larger jump gives the shorter wavelength.
+@ pcomedk243-6|Electrostatics
+A water molecule is in line with a field of $2.5\times10^4$ N/C. The work needed to turn it by $180^\circ$ is $5\times10^{-25}$ J. It has $10$ electrons. The distance between its centres of positive and negative charge is about:
+- $6.25\times10^{-12}$ m
+- $1.25\times10^{-11}$ m
+- $6.25\times10^{-11}$ m
+- $3.1\times10^{-12}$ m
+= 1
+~ $W=2pE$ for a turn of $180^\circ$.
+> $p=\dfrac{5\times10^{-25}}{2\times2.5\times10^4}=10^{-29}$ C m.
+> $d=\dfrac{10^{-29}}{10\times1.6\times10^{-19}}=6.25\times10^{-12}$ m.
+! The charge is that of all ten electrons.
+@ pcomedk243-7|Capacitors
+A $60$ pF parallel plate capacitor must work at $2$ kV. Its dielectric has constant $5$ and strength $10^6$ V/m, and the field may be at most $10\%$ of the strength. The least plate area is about: ($\varepsilon_0=8.85\times10^{-12}$ F/m)
+- $2.7\times10^{-2}$ m²
+- $2.7\times10^{-3}$ m²
+- $1.4\times10^{-1}$ m²
+- $5.4\times10^{-3}$ m²
+= 1
+~ The allowed field fixes the gap.
+> $d=\dfrac{2000}{10^5}=0.02$ m.
+> $A=\dfrac{Cd}{K\varepsilon_0}=\dfrac{60\times10^{-12}\times0.02}{5\times8.85\times10^{-12}}=0.027$ m².
+! Use one tenth of the dielectric strength.
+@ pcomedk243-9|Current electricity
+Bulbs marked $40$ W, $60$ W and $100$ W, all for $220$ V, are in series across $220$ V. The brightest is the:
+- $40$ W bulb
+- $60$ W bulb
+- $100$ W bulb
+- all glow equally
+= 1
+~ In series the current is the same, so $P=I^2R$.
+> $R=\dfrac{V^2}{P}$ is greatest for the $40$ W bulb.
+! In parallel the $100$ W bulb would be the brightest.
+@ pcomedk243-10|Atoms and nuclei
+Hydrogen atoms fall from state $n$ to the second excited state. The photons fall on a metal of work function $0.5$ eV, and the stopping voltage is $0.47$ V. Then $n$ is:
+- $5$
+- $4$
+- $6$
+- $7$
+= 1
+~ The photon energy is $0.5+0.47=0.97$ eV.
+> The second excited state is $n=3$, at $-1.51$ eV.
+> $E_n=-1.51+0.97=-0.54$ eV $=-\dfrac{13.6}{25}$ eV, so $n=5$.
+! The second excited state is $n=3$, not $n=2$.
+@ pcomedk243-11|Magnetism and matter
+A bar magnet is at right angles to a uniform magnetic field. To halve the couple on it, it must be turned through:
+- $60^\circ$
+- $30^\circ$
+- $45^\circ$
+- $90^\circ$
+= 1
+~ $\tau=mB\sin\theta$, which is greatest at $90^\circ$.
+> $\sin\theta=\dfrac12$ gives $\theta=30^\circ$ with the field.
+> It turns from $90^\circ$ to $30^\circ$, which is $60^\circ$.
+! $30^\circ$ is the final angle with the field, not the turn.
+@ pcomedk243-12|Moving charges and magnetism
+A negative charge moves straight up in a magnetic field that points north. It is pushed towards the:
+- east
+- west
+- south
+- north
+= 1
+~ For a positive charge the force is along $\vec v\times\vec B$.
+> Up × north is west.
+> For a negative charge the force is the other way: east.
+! Reverse the direction for a negative charge.
+@ pcomedk243-14|Electromagnetic induction
+A circular loop is at right angles to a field of $0.125$ T. Its radius shrinks at $2$ mm/s. When the radius is $4$ cm the induced emf is about:
+- $63$ μV
+- $31$ μV
+- $126$ μV
+- $6.3$ μV
+= 1
+~ $\phi=B\pi r^2$, so $\varepsilon=2\pi rB\dfrac{dr}{dt}$.
+> $2\pi\times0.04\times0.125\times0.002=6.28\times10^{-5}$ V.
+! Differentiate $r^2$ to get $2r$.
+@ pcomedk243-15|Moving charges and magnetism
+A wire $2$ m long on the x-axis carries $1$ A in $\vec B=B_0(\hat i+\hat j+\hat k)$ T. The size of the force on it is:
+- $2\sqrt2B_0$ N
+- $2\sqrt3B_0$ N
+- $\sqrt2B_0$ N
+- $2B_0$ N
+= 1
+~ $\vec F=I\vec L\times\vec B$.
+> $2\hat i\times B_0(\hat i+\hat j+\hat k)=2B_0(\hat k-\hat j)$.
+> Its size is $2\sqrt2B_0$.
+! The part of $\vec B$ along the wire gives no force.
+@ pcomedk243-17|Oscillations
+A particle in simple harmonic motion has speeds $10$ cm/s and $8$ cm/s at $4$ cm and $5$ cm from the centre. Its period is:
+- $\pi$ s
+- $2\pi$ s
+- $\dfrac\pi2$ s
+- $\dfrac{3\pi}2$ s
+= 1
+~ $v^2=\omega^2(A^2-x^2)$.
+> Subtract: $100-64=\omega^2(25-16)$, so $\omega=2$ rad/s.
+> $T=\dfrac{2\pi}2=\pi$ s.
+! The amplitude cancels, so it need not be found.
+@ pcomedk243-18|Work, energy and power
+Water falls $80$ m at $20$ kg/s onto a turbine, and $20\%$ of the energy is lost. With $g=10$ m/s², the power produced is:
+- $12.8$ kW
+- $16$ kW
+- $3.2$ kW
+- $19.2$ kW
+= 1
+~ The input power is $\dfrac{dm}{dt}gh$.
+> $20\times10\times80=16000$ W.
+> $80\%$ of this is $12.8$ kW.
+! $20\%$ is the part that is lost.
+@ pcomedk243-19|Atoms and nuclei
+The radius of the ${}^{27}\mathrm{Al}$ nucleus is $3.6$ fermi. A nucleus of mass number $125$ has a radius of about:
+- $6.0$ fermi
+- $16.7$ fermi
+- $7.7$ fermi
+- $4.8$ fermi
+= 1
+~ $R\propto A^{1/3}$.
+> $3.6\times\dfrac53=6.0$ fermi.
+! Take the cube root of the mass numbers.
+@ pcomedk243-20|Gravitation
+A satellite in a circular orbit has kinetic energy $1.69\times10^{10}$ J. The extra kinetic energy it needs to escape is:
+- $1.69\times10^{10}$ J
+- $3.38\times10^{10}$ J
+- $0.845\times10^{10}$ J
+- $0.70\times10^{10}$ J
+= 1
+~ In a circular orbit, total energy $=-K$.
+> To escape, the total energy must be zero, so $K$ more is needed.
+! The escape kinetic energy is $2K$ in all, but $K$ is already there.
+@ pcomedk243-21|Circular motion
+A ball on a circle of radius $5$ m has tangential acceleration $10$ m/s². Its net acceleration makes $30^\circ$ with the centripetal acceleration. Its speed is about:
+- $9.3$ m/s
+- $5.4$ m/s
+- $7.1$ m/s
+- $6.6$ m/s
+= 1
+~ $\tan30^\circ=\dfrac{a_t}{a_c}$.
+> $a_c=10\sqrt3=17.3$ m/s².
+> $v=\sqrt{a_cr}=\sqrt{86.6}=9.3$ m/s.
+! The angle is measured from the centripetal part, so $a_t$ is on top.
+@ pcomedk243-22|Electrostatics
+$216$ equal drops, each at $200$ V, join to make one drop. Its potential is:
+- $7200$ V
+- $1200$ V
+- $43200$ V
+- $3600$ V
+= 1
+~ The charge is $216q$ and the radius is $216^{1/3}r=6r$.
+> $V'=\dfrac{216}6V=36\times200=7200$ V.
+! The volume adds up, not the radius.
+@ pcomedk243-23|Semiconductors
+The conductivity of a semiconductor rises with temperature mainly because:
+- the number density of carriers rises
+- the relaxation time rises
+- both the number density and the relaxation time rise
+- the number density rises much more than the relaxation time falls, so the net effect is a rise
+= 4
+~ $\sigma$ depends on both the carrier density $n$ and the relaxation time $\tau$.
+> Heat frees many more electrons and holes, so $n$ grows very fast.
+> More collisions make $\tau$ a little smaller, but this effect is much weaker.
+! In a metal $n$ is fixed, so only the fall in $\tau$ is seen.
+@ pcomedk243-25|Dual nature of matter
+A particle of mass $2$ mg has the same de Broglie wavelength as a neutron ($1.67\times10^{-27}$ kg) moving at $3\times10^5$ m/s. Its speed is about:
+- $2.5\times10^{-16}$ m/s
+- $2.5\times10^{-19}$ m/s
+- $5.0\times10^{-16}$ m/s
+- $2.5\times10^{-13}$ m/s
+= 1
+~ The same wavelength means the same momentum.
+> $v=\dfrac{1.67\times10^{-27}\times3\times10^5}{2\times10^{-6}}=2.5\times10^{-16}$ m/s.
+! $2$ mg is $2\times10^{-6}$ kg.
+@ pcomedk243-26|Current electricity
+A voltmeter of $1000$ Ω reads $0.5$ V per division. To read $1$ V per division, the resistance to join in series is:
+- $1000$ Ω
+- $500$ Ω
+- $2000$ Ω
+- $1500$ Ω
+= 1
+~ The full-scale current stays the same while the range doubles.
+> The total resistance must be $2000$ Ω.
+> So $1000$ Ω is added.
+! Find the added part, not the total.
+@ pcomedk243-28|Wave optics
+Light of $800$ nm passes slits of width $0.020$ mm that are $0.20$ mm apart. The number of interference fringe widths that fit in the central maximum of single-slit diffraction is:
+- $20$
+- $10$
+- $40$
+- $5$
+= 1
+~ Compare the two angular widths.
+> Central maximum: $\dfrac{2\lambda}a$. One fringe: $\dfrac\lambda d$.
+> $\dfrac{2d}a=\dfrac{2\times0.20}{0.020}=20$.
+! The central maximum is twice as wide as $\dfrac\lambda a$.
+@ pcomedk243-29|Kinetic theory
+$n_1$ mol of hydrogen at $T$ and $n_2$ mol of helium at $2T$ have equal internal energies. Taking both as ideal, with no vibration, $\dfrac{n_1}{n_2}$ is:
+- $\dfrac65$
+- $\dfrac56$
+- $2$
+- $\dfrac35$
+= 1
+~ $U=\dfrac f2nRT$, with $f=5$ for $\mathrm{H_2}$ and $3$ for He.
+> $5n_1T=3n_2(2T)$.
+> $\dfrac{n_1}{n_2}=\dfrac65$.
+! Use the right number of degrees of freedom for each gas.
+@ pcomedk243-30|Wave optics
+Light of $800$ nm falls on a slit $0.5$ mm wide, and the screen is $1.5$ m away. The distance between the first dark fringes on the two sides of the centre is:
+- $4.8$ mm
+- $2.4$ mm
+- $1.2$ mm
+- $9.6$ mm
+= 1
+~ The first dark fringe is at $\dfrac{\lambda D}a$ from the centre.
+> $\dfrac{2\times8\times10^{-7}\times1.5}{5\times10^{-4}}=4.8$ mm.
+! Count both sides.
+@ pcomedk243-31|Electromagnetic induction
+The current in a coil changes from $3$ A to $5$ A in $0.2$ s and induces $2$ μV. The self-inductance is:
+- $0.2$ μH
+- $2$ μH
+- $20$ μH
+- $0.8$ μH
+= 1
+~ $L=\dfrac{\varepsilon}{\Delta I/\Delta t}$.
+> $\dfrac{2\times10^{-6}}{2/0.2}=2\times10^{-7}$ H.
+! Use the change in current, $2$ A.
+@ pcomedk243-32|Electromagnetic induction
+The flux through a coil is $\phi=8t^2+t+10$ (SI units). The average emf induced in the third second has size:
+- $41$ V
+- $49$ V
+- $33$ V
+- $25$ V
+= 1
+~ The third second runs from $t=2$ to $t=3$ s.
+> $\phi(3)-\phi(2)=(72+3)-(32+2)=41$ Wb in $1$ s.
+! $49$ V is the emf at the moment $t=3$ s.
+@ pcomedk243-33|Thermodynamics
+A rigid $44.8$ L cylinder holds hydrogen at STP. The heat needed to warm it by $20^\circ$C is: ($R=8.31$ J/mol K, $C_V=\dfrac52R$)
+- $831$ J
+- $1163$ J
+- $415.5$ J
+- $499$ J
+= 1
+~ The volume is fixed, so $Q=nC_V\Delta T$.
+> $n=\dfrac{44.8}{22.4}=2$ mol.
+> $2\times\dfrac52\times8.31\times20=831$ J.
+! $1163$ J uses $C_P$.
+@ pcomedk243-34|Waves and sound
+A pipe closed at one end is $85$ cm long. With a sound speed of $340$ m/s, the number of natural frequencies below $1250$ Hz is:
+- $6$
+- $12$
+- $5$
+- $7$
+= 1
+~ A closed pipe has only odd harmonics.
+> $f_1=\dfrac{340}{4\times0.85}=100$ Hz.
+> $100,300,500,700,900,1100$ Hz: six.
+! Even multiples are missing.
+@ pcomedk243-35|Mechanical properties of fluids
+Three liquids with densities $\rho_1<\rho_2<\rho_3$ and the same surface tension rise to equal heights in identical capillaries. Their contact angles satisfy:
+- $\theta_1>\theta_2>\theta_3$
+- $\theta_1<\theta_2<\theta_3$
+- $\theta_1=\theta_2=\theta_3$
+- $\theta_2>\theta_1>\theta_3$
+= 1
+~ $h=\dfrac{2T\cos\theta}{\rho gr}$.
+> For the same $h$, $\cos\theta\propto\rho$.
+> The densest liquid has the greatest $\cos\theta$ and so the smallest angle.
+! The cosine falls as the angle grows.
