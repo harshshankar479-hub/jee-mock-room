@@ -1,0 +1,517 @@
+# JEE Main 2021 · 17 Mar, Shift 2
+@ m2103172-1|Circles
+The tangent to $x^2+y^2=25$ at $R(3,4)$ meets the $x$-axis at $P$ and the $y$-axis at $Q$. A circle of radius $r$ passes through the origin $O$, and its centre is the incentre of triangle $OPQ$. Find $r^2$.
+- $\dfrac{625}{72}$
+- $\dfrac{585}{66}$
+- $\dfrac{125}{72}$
+- $\dfrac{529}{64}$
+= 1
+~ In a right triangle the inradius is $\dfrac{\text{sum of legs}-\text{hypotenuse}}2$.
+> The tangent is $3x+4y=25$, so $OP=\dfrac{25}3$, $OQ=\dfrac{25}4$ and $PQ=\dfrac{125}{12}$.
+> The inradius is $\dfrac12\left(\dfrac{175}{12}-\dfrac{125}{12}\right)=\dfrac{25}{12}$.
+> The incentre is $\left(\dfrac{25}{12},\dfrac{25}{12}\right)$, so $r^2=2\times\dfrac{625}{144}=\dfrac{625}{72}$.
+! $r$ is the distance from $O$ to the incentre, not the inradius.
+@ m2103172-2|Trigonometry
+How many solutions does $x+2\tan x=\dfrac\pi2$ have in $[0,2\pi]$?
+- $5$
+- $2$
+- $4$
+- $3$
+= 4
+~ Count where $y=\tan x$ meets the line $y=\dfrac\pi4-\dfrac x2$.
+> $\tan x$ rises on each branch and the line falls, so there is at most one meeting on a branch.
+> On $\left[0,\dfrac\pi2\right)$ there is one, and on $\left(\dfrac\pi2,\dfrac{3\pi}2\right)$ there is one.
+> On $\left(\dfrac{3\pi}2,2\pi\right]$, $\tan x$ goes from $-\infty$ up to 0 and the line is negative at $2\pi$, so there is one.
+! Check the ends of the interval. The last branch is only half a branch.
+@ m2103172-3|Three-dimensional geometry
+A plane contains the line $\dfrac{x-2}3=\dfrac{1-y}2=\dfrac{z+1}1$ and passes through the mirror image of $(2,3,1)$ in the line $\dfrac{x+1}2=\dfrac{y-3}1=\dfrac{z+2}{-1}$. Its equation is $\alpha x+\beta y+\gamma z=24$. Find $\alpha+\beta+\gamma$.
+- $21$
+- $19$
+- $18$
+- $20$
+= 2
+~ Find the image first, then the normal of the plane.
+> The foot on the second line is at parameter $\dfrac{(3,0,3)\cdot(2,1,-1)}6=\dfrac12$: $\left(0,\dfrac72,-\dfrac52\right)$.
+> The image is $(-2,4,-6)$.
+> The plane has the directions $(3,-2,1)$ and $(-2,4,-6)-(2,1,-1)=(-4,3,-5)$. Its normal is $(7,11,1)$.
+> At $(2,1,-1)$: $14+11-1=24$. The sum is $7+11+1=19$.
+! $\dfrac{1-y}2$ means a direction of $-2$ along $y$.
+@ m2103172-4|Vectors
+$\overrightarrow{OP}=x\hat i+y\hat j-\hat k$ and $\overrightarrow{OQ}=-\hat i+2\hat j+3x\hat k$ with $x>0$ are perpendicular, and $|\overrightarrow{PQ}|=\sqrt{20}$. $\overrightarrow{OR}=3\hat i+z\hat j-7\hat k$ is coplanar with them. Find $x^2+y^2+z^2$.
+- $2$
+- $9$
+- $1$
+- $7$
+= 2
+~ Use the three conditions one after the other.
+> Perpendicular: $-x+2y-3x=0$, so $y=2x$.
+> $|\overrightarrow{PQ}|^2=(1+x)^2+(2-2x)^2+(3x+1)^2=14x^2+6=20$, so $x=1$ and $y=2$.
+> Coplanar: $\begin{vmatrix}1&2&-1\\-1&2&3\\3&z&-7\end{vmatrix}=-4-2z=0$, so $z=-2$.
+> The sum is $1+4+4=9$.
+! Take $x=1$, not $-1$, because $x>0$.
+@ m2103172-5|Conic sections
+The tangent to $y^2=4x-20$ at $(6,2)$ also touches $\dfrac{x^2}2+\dfrac{y^2}b=1$. Find $b$.
+- $20$
+- $14$
+- $16$
+- $11$
+= 2
+~ A line $y=mx+c$ touches the ellipse when $c^2=a^2m^2+b^2$.
+> The tangent at $(6,2)$ is $2y=2(x+6)-20$, which is $y=x-4$.
+> Here $a^2=2$, and $b$ itself takes the place of $b^2$: $16=2+b$.
+> $b=14$.
+! The denominator is $b$, so do not take a square root.
+@ m2103172-6|Definite integration
+$f(x)=e^{-x}\sin x$ and $F(x)=\displaystyle\int_0^xf(t)\,dt$. The value of $\displaystyle\int_0^1\left(F'(x)+f(x)\right)e^x\,dx$ lies in
+- $\left(\dfrac{330}{360},\dfrac{331}{360}\right)$
+- $\left(\dfrac{327}{360},\dfrac{329}{360}\right)$
+- $\left(\dfrac{331}{360},\dfrac{334}{360}\right)$
+- $\left(\dfrac{335}{360},\dfrac{336}{360}\right)$
+= 1
+~ $F'(x)=f(x)$, so the exponentials cancel.
+> The integral is $\displaystyle\int_0^12\sin x\,dx=2(1-\cos1)$.
+> $\cos1\approx0.540302$, so the value is about $0.919395$.
+> $0.919395\times360\approx330.98$, between 330 and 331.
+! The angle is 1 radian, not 1 degree. Keep enough decimals.
+@ m2103172-7|Complex numbers
+$S_1$ is $|z-1|\le\sqrt2$, $S_2$ is $\mathrm{Re}\left((1-i)z\right)\ge1$ and $S_3$ is $\mathrm{Im}\,z\le1$. Then $S_1\cap S_2\cap S_3$
+- has infinitely many elements
+- has exactly two elements
+- has exactly three elements
+- has exactly one element
+= 1
+~ Draw the three regions with $z=x+iy$.
+> $S_1$ is a disc with centre $(1,0)$ and radius $\sqrt2$.
+> $S_2$ is $x+y\ge1$, and its edge passes through the centre of the disc. $S_3$ is $y\le1$.
+> The point $(1.5,0)$ is strictly inside all three, so a whole region is common.
+! $\mathrm{Re}\left((1-i)z\right)=x+y$, not $x-y$.
+@ m2103172-8|Permutations and combinations
+On the sides $AB$, $BC$ and $CA$ of a triangle there are 3, 5 and 6 interior points. How many triangles have these points as vertices?
+- $360$
+- $240$
+- $333$
+- $364$
+= 3
+~ Choose any three points, then take away the collinear choices.
+> ${}^{14}C_3=364$.
+> Collinear: ${}^3C_3+{}^5C_3+{}^6C_3=1+10+20=31$.
+> $364-31=333$.
+! $A$, $B$ and $C$ themselves are not among the points.
+@ m2103172-9|Binomial theorem
+Find $\displaystyle\sum_{r=0}^6{}^6C_r\,{}^6C_{6-r}$.
+- $1124$
+- $924$
+- $1324$
+- $1024$
+= 2
+~ This is the coefficient of $x^6$ in $(1+x)^6(1+x)^6$.
+> That product is $(1+x)^{12}$.
+> The sum is ${}^{12}C_6=924$.
+! $1024=2^{10}$ is not linked to this sum.
+@ m2103172-10|Matrices and determinants
+$A=\begin{bmatrix}a&b\\c&d\end{bmatrix}$, $B=\begin{bmatrix}\alpha\\\beta\end{bmatrix}$ is not zero, $AB=B$ and $a+d=2021$. Find $ad-bc$.
+= 2020
+~ $(A-I)B=0$ with $B\ne0$, so $\det(A-I)=0$.
+> $(a-1)(d-1)-bc=0$.
+> $ad-bc=a+d-1=2020$.
+! $AB=B$ does not mean $A=I$.
+@ m2103172-11|Application of derivatives
+On $[-1,1]$, $f(x)=ax^2+bx+c$ has $f(-1)=2$, $f'(-1)=1$, and the greatest value of $f''(x)$ is $\dfrac12$. Find the least $\alpha$ with $f(x)\le\alpha$ on $[-1,1]$.
+= 5
+~ $f''$ is constant, so it equals $\dfrac12$.
+> $2a=\dfrac12$ gives $a=\dfrac14$. $-2a+b=1$ gives $b=\dfrac32$.
+> $a-b+c=2$ gives $c=\dfrac{13}4$.
+> $f'(x)=\dfrac x2+\dfrac32>0$ on the interval, so the greatest value is $f(1)=\dfrac14+\dfrac32+\dfrac{13}4=5$.
+! The vertex is at $x=-3$, outside the interval.
+@ m2103172-12|Statistics
+$3n$ numbers have variance 4. The first $2n$ have mean 6 and the last $n$ have mean 3. Each of the first $2n$ is increased by 1 and each of the last $n$ is decreased by 1. If the new variance is $k$, find $9k$.
+= 68
+~ Follow the sum and the sum of squares.
+> Old mean $=\dfrac{12n+3n}{3n}=5$, so the sum of squares is $3n(4+25)=87n$.
+> The sum of squares changes by $2(12n)+2n-2(3n)+n=21n$, so it becomes $108n$.
+> New mean $=\dfrac{14n+2n}{3n}=\dfrac{16}3$.
+> $k=36-\dfrac{256}9=\dfrac{68}9$, so $9k=68$.
+! The variance changes because the two groups are moved by different amounts.
+@ m2103172-13|Three-dimensional geometry
+The sum of the squares of the distances of $P$ from the planes $x+y+z=0$, $lx-nz=0$ and $x-2y+z=0$ is 9. The locus of $P$ is $x^2+y^2+z^2=9$. Find $l-n$.
+= 0
+~ The $xz$ term of the sum must vanish.
+> The sum is $\dfrac{(x+y+z)^2}3+\dfrac{(lx-nz)^2}{l^2+n^2}+\dfrac{(x-2y+z)^2}6$.
+> The $xz$ coefficient is $\dfrac23-\dfrac{2ln}{l^2+n^2}+\dfrac13=0$.
+> So $l^2+n^2=2ln$, and $l=n$.
+! Divide each square by the squared length of its normal.
+@ p2103172-1|Conservation of momentum
+Blocks A and B, each of mass $m$, rest on a smooth floor and are joined by a spring of constant $K$. Block C, also of mass $m$, moves along their line at speed $v$ and hits A elastically. Find the greatest compression of the spring.
+- $\sqrt{\dfrac{mv}{2K}}$
+- $\sqrt{\dfrac m{2K}}$
+- $\sqrt{\dfrac{mv}K}$
+- $v\sqrt{\dfrac m{2K}}$
+= 4
+~ C gives all its velocity to A. At the greatest compression A and B move together.
+> After the hit A has speed $v$. The common speed is $\dfrac v2$.
+> $\dfrac12mv^2-\dfrac12(2m)\dfrac{v^2}4=\dfrac14mv^2=\dfrac12Kx^2$.
+> $x=v\sqrt{\dfrac m{2K}}$.
+! Not all the kinetic energy goes into the spring, because the blocks keep moving.
+@ p2103172-2|Rotational motion
+A solid sphere rolls without slipping up a $30^\circ$ incline with a first speed of 1 m/s. After how long does it come back to its starting point? ($g=9.8\ \mathrm{m\,s^{-2}}$)
+- 0.80 s
+- 0.60 s
+- 0.52 s
+- 0.57 s
+= 4
+~ For rolling, $a=\dfrac{g\sin\theta}{1+\frac{k^2}{r^2}}$.
+> For a solid sphere $a=\dfrac57g\sin30^\circ=3.5\ \mathrm{m\,s^{-2}}$.
+> It is the same going up and coming down, so $t=\dfrac{2v}a=\dfrac2{3.5}=0.57$ s.
+! The mass and radius are not needed.
+@ p2103172-3|Kinetic theory
+One mole of a polyatomic gas has two vibrational modes. Find $\dfrac{C_p}{C_v}$.
+- $1.35$
+- $1.02$
+- $1.25$
+- $1.2$
+= 4
+~ Each vibrational mode adds 2 degrees of freedom.
+> $f=3+3+2\times2=10$.
+> $\gamma=1+\dfrac2f=1.2$.
+! A mode has both kinetic and potential energy, so count it twice.
+@ p2103172-4|Waves and sound
+A wave of frequency 245 Hz travels along $+x$ at 300 m/s. A particle of the medium swings through 6 cm from one end of its path to the other. The wave, in SI units, is
+- $Y=0.03\sin\left(5.1x-0.2\times10^3t\right)$
+- $Y=0.06\sin\left(5.1x-1.5\times10^3t\right)$
+- $Y=0.06\sin\left(0.8x-0.5\times10^3t\right)$
+- $Y=0.03\sin\left(5.1x-1.5\times10^3t\right)$
+= 4
+~ Find $A$, $\omega$ and $k$.
+> The amplitude is half the swing: $0.03$ m.
+> $\omega=2\pi\times245\approx1.5\times10^3$ rad/s.
+> $k=\dfrac\omega v\approx5.1\ \mathrm{m^{-1}}$.
+! The full swing is twice the amplitude.
+@ p2103172-5|Oscillations
+Two equal masses A and B hang on springs of constants $K_1$ and $K_2$. Their greatest speeds are equal. Find the ratio of the amplitudes of A and B.
+- $\dfrac{K_1}{K_2}$
+- $\sqrt{\dfrac{K_1}{K_2}}$
+- $\sqrt{\dfrac{K_2}{K_1}}$
+- $\dfrac{K_2}{K_1}$
+= 3
+~ The greatest speed is $A\omega$ with $\omega=\sqrt{\dfrac Km}$.
+> $A_1\sqrt{K_1}=A_2\sqrt{K_2}$.
+> $\dfrac{A_1}{A_2}=\sqrt{\dfrac{K_2}{K_1}}$.
+! The stiffer spring has the smaller amplitude.
+@ p2103172-6|Alternating current
+Match each AC circuit with the phase difference between current and voltage. (a) Pure resistor, (b) pure inductor, (c) pure capacitor, (d) series LCR. (i) $\dfrac\pi2$, current leads, (ii) zero, (iii) $\dfrac\pi2$, current lags, (iv) $\tan^{-1}\dfrac{X_C-X_L}R$.
+- a-ii, b-iii, c-iv, d-i
+- a-i, b-iii, c-iv, d-ii
+- a-ii, b-iv, c-iii, d-i
+- a-ii, b-iii, c-i, d-iv
+= 4
+~ Current lags in an inductor and leads in a capacitor.
+> Resistor: in phase. Inductor: lags by $\dfrac\pi2$. Capacitor: leads by $\dfrac\pi2$.
+> Series LCR: the angle depends on $X_C-X_L$ and $R$.
+! Do not mix up "leads" and "lags" for L and C.
+@ p2103172-7|Gravitation
+A planet of radius $R$ turns once in 24 hours. Its geostationary satellite is at a height $11R$ above the surface. Find the period in hours of a satellite at a height $2R$.
+- $\dfrac6{\sqrt2}$
+- $3$
+- $6\sqrt2$
+- $5$
+= 2
+~ Kepler's third law uses distances from the centre.
+> $r_1=12R$ and $r_2=3R$.
+> $T_2=24\left(\dfrac3{12}\right)^{3/2}=\dfrac{24}8=3$ h.
+! Add $R$ to each height.
+@ p2103172-8|Motion in a straight line
+The velocity of a particle is $v=v_0+gt+Ft^2$, and $x=0$ at $t=0$. Its displacement at $t=1$ is
+- $v_0+\dfrac g2+F$
+- $v_0+2g+3F$
+- $v_0+g+F$
+- $v_0+\dfrac g2+\dfrac F3$
+= 4
+~ Displacement is the integral of velocity.
+> $x=v_0t+\dfrac{gt^2}2+\dfrac{Ft^3}3$.
+> At $t=1$: $v_0+\dfrac g2+\dfrac F3$.
+! $v_0+g+F$ is the velocity at $t=1$.
+@ p2103172-9|Oscillations
+A 1 kg mass on a spring has a damped oscillation with amplitude $A=A_0e^{-bt/2m}$. The amplitude falls from 12 cm to 6 cm in 2 minutes. Find $b$. ($\ln2=0.693$)
+- $3.3\times10^2$ kg/s
+- $5.7\times10^{-3}$ kg/s
+- $1.16\times10^{-2}$ kg/s
+- $0.69\times10^2$ kg/s
+= 3
+~ The amplitude is halved, so $\dfrac{bt}{2m}=\ln2$.
+> $b=\dfrac{2m\ln2}t=\dfrac{2\times0.693}{120}$.
+> $=1.16\times10^{-2}$ kg/s.
+! Do not miss the 2 in $\dfrac{bt}{2m}$.
+@ p2103172-10|Mechanical properties of solids
+An object 2 km under water has a fractional compression of $1.36\%$. Find the ratio of hydraulic stress to strain. (Density of water $1000\ \mathrm{kg\,m^{-3}}$, $g=9.8\ \mathrm{m\,s^{-2}}$)
+- $2.26\times10^9\ \mathrm{N\,m^{-2}}$
+- $1.96\times10^7\ \mathrm{N\,m^{-2}}$
+- $1.44\times10^7\ \mathrm{N\,m^{-2}}$
+- $1.44\times10^9\ \mathrm{N\,m^{-2}}$
+= 4
+~ The ratio is the bulk modulus, $\dfrac{\rho gh}{\Delta V/V}$.
+> $\rho gh=1000\times9.8\times2000=1.96\times10^7$ Pa.
+> $\dfrac{1.96\times10^7}{0.0136}=1.44\times10^9\ \mathrm{N\,m^{-2}}$.
+! $1.36\%$ is $0.0136$.
+@ p2103172-11|Dual nature of matter
+Light of frequencies $f_1$ and $f_2$ falls on two identical photocathodes. The greatest speeds of the electrons (mass $m$) are $v_1$ and $v_2$. Then
+- $v_1+v_2=\left[\dfrac{2h}m(f_1+f_2)\right]^{1/2}$
+- $v_1-v_2=\left[\dfrac{2h}m(f_1-f_2)\right]^{1/2}$
+- $v_1^2+v_2^2=\dfrac{2h}m(f_1+f_2)$
+- $v_1^2-v_2^2=\dfrac{2h}m(f_1-f_2)$
+= 4
+~ The work function is the same, so subtract the two equations.
+> $\dfrac12mv_1^2=hf_1-\phi$ and $\dfrac12mv_2^2=hf_2-\phi$.
+> $v_1^2-v_2^2=\dfrac{2h}m(f_1-f_2)$.
+! Adding the equations leaves $\phi$ in the result.
+@ p2103172-12|Atoms and nuclei
+Which series of the hydrogen spectrum has lines in the visible region?
+- Balmer
+- Lyman
+- Brackett
+- Paschen
+= 1
+~ Visible light has photon energies of about 1.6 to 3.3 eV.
+> Balmer lines end at $n=2$, with energies from 1.9 eV to 3.4 eV.
+> Lyman is ultraviolet, and Paschen and Brackett are infrared.
+! The Balmer series limit itself is in the near ultraviolet.
+@ p2103172-13|Motion in a straight line
+A ball is dropped from 5 m. After every bounce it rises to $\dfrac{81}{100}$ of the height before. Find its average speed until it stops. ($g=10\ \mathrm{m\,s^{-2}}$)
+- 2.50 m/s
+- 3.50 m/s
+- 3.0 m/s
+- 2.0 m/s
+= 1
+~ The distance and the time are both geometric series.
+> Distance $=5+2\times5\left(0.81+0.81^2+\dots\right)=5\times\dfrac{1.81}{0.19}=47.6$ m.
+> The first fall takes 1 s and the speeds fall by a factor $0.9$: time $=1+2(0.9+0.81+\dots)=19$ s.
+> Average speed $\approx2.5$ m/s.
+! Every height except the first is covered twice.
+@ p2103172-14|Alternating current
+The frequency in a purely inductive AC circuit is made half, with the same voltage. Then
+- $X_L$ and the current both double
+- $X_L$ and the current both become half
+- $X_L$ becomes half and the current doubles
+- $X_L$ doubles and the current becomes half
+= 3
+~ $X_L=2\pi fL$ and $I=\dfrac V{X_L}$.
+> Half the frequency gives half the reactance.
+> The current then doubles.
+! For a capacitor it would be the other way round.
+@ p2103172-15|Electromagnetic waves
+At 3 m from a 100 W bulb the electric field is $E$. At 3 m from a 60 W bulb of the same kind it is $\sqrt{\dfrac x5}\,E$. Find $x$.
+= 3
+~ Intensity is proportional to $E^2$ and to the power.
+> $\dfrac{E'}E=\sqrt{\dfrac{60}{100}}=\sqrt{\dfrac35}$.
+> $x=3$.
+! The field varies as the square root of the power.
+@ p2103172-16|Capacitors
+A $2\ \mu\mathrm F$ capacitor is charged to 10 V and removed from the battery. It is then joined to an uncharged $8\ \mu\mathrm F$ capacitor. Find the final charge on the $8\ \mu\mathrm F$ capacitor in $\mu\mathrm C$.
+= 16
+~ The total charge stays the same and the voltages become equal.
+> $Q=20\ \mu\mathrm C$ and $V=\dfrac{20}{2+8}=2$ V.
+> Charge on $8\ \mu\mathrm F$: $16\ \mu\mathrm C$.
+! The charge is shared in the ratio of the capacitances, not equally.
+@ p2103172-17|Atoms and nuclei
+A particle moves in a circle with potential energy $U=U_0r^4$. If Bohr's rule for angular momentum holds, the radius of the $n$th orbit varies as $n^{1/\alpha}$. Find $\alpha$.
+= 3
+~ Use the force from $U$ with $mvr=\dfrac{nh}{2\pi}$.
+> $\dfrac{mv^2}r=4U_0r^3$, so $v\propto r^2$.
+> $mvr\propto r^3\propto n$, so $r\propto n^{1/3}$.
+! $r\propto n^2$ holds only for the $\dfrac1r$ potential.
+@ p2103172-18|Electrostatics
+$\vec E=\dfrac25E_0\hat i+\dfrac35E_0\hat j$ with $E_0=4.0\times10^3$ N/C. Find the flux in $\mathrm{N\,m^2\,C^{-1}}$ through a rectangle of area $0.4\ \mathrm{m^2}$ parallel to the $y$-$z$ plane.
+= 640
+~ The area vector points along $x$.
+> $\phi=\dfrac25\times4000\times0.4=640$.
+! The $\hat j$ part runs along the surface and gives no flux.
+@ p2103172-19|Laws of motion
+A 1 kg block lies on a floor with $\mu_s=\dfrac1{\sqrt3}$. Find the smallest force in newton, at any angle, that can move it. ($g=10\ \mathrm{m\,s^{-2}}$)
+= 5
+~ Pulling at the best angle upwards gives $F_{min}=\dfrac{\mu mg}{\sqrt{1+\mu^2}}$.
+> $\mu=\tan30^\circ$, so this is $mg\sin30^\circ$.
+> $F_{min}=10\times\dfrac12=5$ N.
+! A horizontal pull needs 5.8 N, which is not the least.
+@ c2103172-1|Haloalkanes and haloarenes
+In which pairs does the attacking anion have two different donor atoms, so that the silver salt and the potassium salt give different products with an alkyl halide? (A) $\mathrm{AgCN/KCN}$, (B) $\mathrm{RCOOAg/RCOOK}$, (C) $\mathrm{AgNO_2/KNO_2}$, (D) $\mathrm{AgI/KI}$
+- A and C only
+- B only
+- B and C only
+- A only
+= 1
+~ These are ambident nucleophiles.
+> $\mathrm{CN^-}$ attacks through C (from KCN) or N (from AgCN).
+> $\mathrm{NO_2^-}$ attacks through O (from $\mathrm{KNO_2}$) or N (from $\mathrm{AgNO_2}$).
+> In $\mathrm{RCOO^-}$ both donor atoms are equal oxygen atoms, and $\mathrm{I^-}$ has one atom.
+! Two donor atoms of the same kind do not give two products.
+@ c2103172-2|Chemical thermodynamics
+In which of these does the entropy of the system fall? (A) Water freezes at $0^\circ$C, (B) water freezes at $-10^\circ$C, (C) $\mathrm{N_2(g)+3H_2(g)\rightarrow2NH_3(g)}$, (D) CO(g) is adsorbed on a lead surface, (E) NaCl dissolves in water
+- A, B, C and D only
+- A, C and E only
+- A and E only
+- B and C only
+= 1
+~ Entropy falls when the particles become more ordered.
+> A and B: liquid to solid.
+> C: 4 moles of gas become 2.
+> D: gas molecules are held on a surface.
+> E: the crystal breaks up, so the entropy rises.
+! Water freezes by itself at $-10^\circ$C, but the entropy of the system still falls.
+@ c2103172-3|Coordination compounds
+Match the complex with its type of isomerism. (a) $[\mathrm{Co(NH_3)_6}][\mathrm{Cr(CN)_6}]$, (b) $[\mathrm{Co(NH_3)_3(NO_2)_3}]$, (c) $[\mathrm{Cr(H_2O)_6}]\mathrm{Cl_3}$, (d) cis-$[\mathrm{CrCl_2(ox)_2}]^{3-}$. (i) Linkage, (ii) solvate, (iii) coordination, (iv) optical.
+- a-iii, b-i, c-ii, d-iv
+- a-i, b-ii, c-iii, d-iv
+- a-ii, b-i, c-iii, d-iv
+- a-iv, b-ii, c-iii, d-i
+= 1
+~ Look for the feature that causes each type.
+> (a) Both ions are complexes: ligands can be exchanged.
+> (b) $\mathrm{NO_2^-}$ binds through N or O.
+> (c) Water can move out of the complex ion.
+> (d) The cis form with two chelate rings has no plane of symmetry.
+! The trans form of (d) is not optically active.
+@ c2103172-4|d- and f-block elements
+The common positive oxidation states of the element with atomic number 24 are
+- $+1$ and $+3$
+- $+1$ to $+6$
+- $+1$ and $+3$ to $+6$
+- $+2$ to $+6$
+= 4
+~ The element is chromium, $3d^54s^1$.
+> It shows $+2,+3,+4,+5$ and $+6$.
+> $+6$ uses all six outer electrons, and $+3$ is the most stable.
+! One $4s$ electron does not make $+1$ a common state.
+@ c2103172-5|Periodic properties
+Three of these pairs are related in the same way. Which pair is different?
+- Be and Al
+- Li and Na
+- B and Si
+- Li and Mg
+= 2
+~ Look for the diagonal relationship.
+> Li–Mg, Be–Al and B–Si are diagonal pairs of periods 2 and 3.
+> Li and Na are in the same group.
+! Diagonal pairs are alike because their charge-to-size ratios are close.
+@ c2103172-6|Hydrocarbons
+Statement I: $\mathrm{KMnO_4}$ oxidises 2-methylbutane to 2-methylbutan-2-ol. Statement II: $\mathrm{KMnO_4}$ easily oxidises $n$-alkanes to alcohols.
+- I is true, II is false
+- I is false, II is true
+- Both are true
+- Both are false
+= 1
+~ $\mathrm{KMnO_4}$ can oxidise a tertiary $\mathrm{C-H}$ bond.
+> 2-Methylbutane has a tertiary hydrogen at C-2, so it gives the tertiary alcohol.
+> $n$-Alkanes have no tertiary hydrogen and do not react easily.
+! The tertiary alcohol has no H on its C–OH carbon, so it is not oxidised further.
+@ c2103172-7|Chemical bonding
+Which species is linear?
+- $\mathrm{N_3^-}$
+- $\mathrm{Cl_2O}$
+- $\mathrm{O_3}$
+- $\mathrm{NO_2}$
+= 1
+~ The central atom must have no lone pair or single electron.
+> The central N of azide makes two double bonds and is $sp$.
+> In $\mathrm{Cl_2O}$, $\mathrm{O_3}$ and $\mathrm{NO_2}$ the central atom has electrons left over, so they are bent.
+! $\mathrm{N_3^-}$ has the same number of electrons as $\mathrm{CO_2}$.
+@ c2103172-8|Biomolecules
+Fructose is
+- a heptose
+- an aldohexose
+- a pyranose polymer
+- a ketohexose
+= 4
+~ Count the carbon atoms and find the carbonyl group.
+> Fructose has six carbon atoms.
+> Its carbonyl group is at C-2, so it is a ketone.
+! Fructose still reduces Tollens' reagent, because it changes to an aldose in base.
+@ c2103172-9|Amines
+Which reagent is used to separate primary, secondary and tertiary amines?
+- $p$-Toluenesulphonyl chloride
+- Chloroform and KOH
+- Acetamide
+- Benzenesulphonic acid
+= 1
+~ This is the Hinsberg method.
+> A primary amine gives a sulphonamide that dissolves in alkali.
+> A secondary amine gives one that does not dissolve, and a tertiary amine does not react.
+! Chloroform with KOH only detects primary amines.
+@ c2103172-10|d- and f-block elements
+Match the ore with its formula. (a) Haematite, (b) bauxite, (c) magnetite, (d) malachite. (i) $\mathrm{Al_2O_3\cdot xH_2O}$, (ii) $\mathrm{Fe_2O_3}$, (iii) $\mathrm{CuCO_3\cdot Cu(OH)_2}$, (iv) $\mathrm{Fe_3O_4}$.
+- a-ii, b-iii, c-i, d-iv
+- a-iv, b-i, c-ii, d-iii
+- a-i, b-iii, c-ii, d-iv
+- a-ii, b-i, c-iv, d-iii
+= 4
+~ Two of them are iron oxides.
+> Haematite is $\mathrm{Fe_2O_3}$ and magnetite is $\mathrm{Fe_3O_4}$.
+> Bauxite is hydrated alumina, and malachite is a green copper ore.
+! Magnetite, the magnetic one, is $\mathrm{Fe_3O_4}$.
+@ c2103172-11|p-block elements
+Which two oxides of nitrogen are neutral?
+- $\mathrm{NO}$ and $\mathrm{N_2O}$
+- $\mathrm{NO}$ and $\mathrm{NO_2}$
+- $\mathrm{N_2O}$ and $\mathrm{NO_2}$
+- $\mathrm{N_2O}$ and $\mathrm{N_2O_3}$
+= 1
+~ The oxides with nitrogen in low oxidation states are neutral.
+> $\mathrm{N_2O}$ ($+1$) and NO ($+2$) are neutral.
+> $\mathrm{N_2O_3}$, $\mathrm{NO_2}$ and $\mathrm{N_2O_5}$ are acidic.
+! $\mathrm{N_2O_3}$ is the anhydride of nitrous acid.
+@ c2103172-12|Chemical kinetics
+For the elementary gas reaction $\mathrm{2A+B_2\rightarrow2AB}$, the volume of the vessel is made one third. By what factor does the rate rise?
+= 27
+~ The rate law of an elementary step follows the equation.
+> Rate $=k[\mathrm A]^2[\mathrm{B_2}]$.
+> Each concentration becomes 3 times, so the rate becomes $3^3=27$ times.
+! The order is 3, not 2.
+@ c2103172-13|d- and f-block elements
+The spin-only magnetic moment of a free iron atom (Z = 26) in its ground state is $x\times10^{-1}$ BM. Find $x$ to the nearest integer.
+= 49
+~ Count the unpaired electrons in $3d^64s^2$.
+> $3d^6$ has 4 unpaired electrons.
+> $\mu=\sqrt{4\times6}=\sqrt{24}=4.9$ BM.
+! The $4s$ electrons are paired.
+@ c2103172-14|Coordination compounds
+$\mathrm{FeCl_3}$ reacts completely with oxalic acid in aqueous KOH to give a complex A. Find the secondary valency of iron in A.
+= 6
+~ Secondary valency is the coordination number.
+> The complex is $\mathrm{K_3}[\mathrm{Fe(C_2O_4)_3}]$.
+> Each oxalate binds through two oxygen atoms: $3\times2=6$.
+! Three ligands do not mean coordination number 3.
+@ c2103172-15|Equilibrium
+For $\mathrm{N_2O_4(g)\rightleftharpoons2NO_2(g)}$, $K_c=20.4$ and $K_p=600.1$ at temperature $T$. Find $T$ in K, to the nearest integer. ($R=0.0831\ \mathrm{L\,bar\,K^{-1}mol^{-1}}$)
+= 354
+~ $K_p=K_c(RT)^{\Delta n}$ with $\Delta n=1$.
+> $RT=\dfrac{600.1}{20.4}=29.42$.
+> $T=\dfrac{29.42}{0.0831}=354$ K.
+! Use $R$ in the same pressure unit as $K_p$.
+@ c2103172-16|Solutions
+A 1 molal solution of $\mathrm{K_4}[\mathrm{Fe(CN)_6}]$ with degree of dissociation $0.4$ boils at the same temperature as a solution with $18.1\%$ by mass of a non-electrolyte A. Find the molar mass of A in g/mol, to the nearest integer.
+= 85
+~ Equal boiling points mean equal $i\times m$.
+> $i=1+4\times0.4=2.6$.
+> For A: $\dfrac{18.1}M\times\dfrac{1000}{81.9}=2.6$.
+> $M=85$.
+! The solvent is $100-18.1=81.9$ g, not 100 g.
+@ c2103172-17|Mole concept
+The number of chlorine atoms in 20 mL of $\mathrm{Cl_2}$ at 273 K and 1 bar is $x\times10^{21}$. Find $x$ to the nearest integer. ($R=0.083\ \mathrm{L\,bar\,K^{-1}mol^{-1}}$)
+= 1
+~ Find the moles of gas, then count two atoms per molecule.
+> $n=\dfrac{1\times0.020}{0.083\times273}=8.83\times10^{-4}$ mol.
+> Atoms $=2\times8.83\times10^{-4}\times6.023\times10^{23}=1.06\times10^{21}$.
+! Each molecule has two atoms.
+@ c2103172-18|States of matter
+KBr is doped with $10^{-5}$ mole % of $\mathrm{SrBr_2}$. The number of cation vacancies in 1 g of KBr is $x\times10^{14}$. Find $x$ to the nearest integer. (K = 39.1, Br = 79.9)
+= 5
+~ Each $\mathrm{Sr^{2+}}$ replaces two $\mathrm{K^+}$ and leaves one vacancy.
+> Moles of KBr $=\dfrac1{119}=8.40\times10^{-3}$.
+> Moles of $\mathrm{Sr^{2+}}$ $=8.40\times10^{-3}\times10^{-7}$.
+> Vacancies $=8.40\times10^{-10}\times6.023\times10^{23}=5.06\times10^{14}$.
+! $10^{-5}$ mole % is $10^{-7}$ as a fraction.
+@ c2103172-19|Aldehydes and ketones
+How many carbon–carbon $\sigma$ bonds are there in mesityl oxide, $\mathrm{C_6H_{10}O}$?
+= 5
+~ Write the structure: $\mathrm{(CH_3)_2C=CH-CO-CH_3}$.
+> Six carbon atoms in an open chain are joined by 5 bonds.
+> The double bond also has one $\sigma$ bond, so all 5 links count.
+! Do not count the $\pi$ bond, and do not leave out the $\sigma$ bond of $\mathrm{C=C}$.
