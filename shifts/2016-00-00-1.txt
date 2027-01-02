@@ -1,0 +1,459 @@
+# JEE Main 2016 · Offline paper
+@ m1600001-1|Sequences and series
+The 2nd, 5th and 9th terms of a non-constant AP are in GP. Find the common ratio of this GP.
+- $\dfrac43$
+- $1$
+- $\dfrac74$
+- $\dfrac85$
+= 1
+~ Write the three terms with $a$ and $d$ and use the GP condition.
+> $(a+4d)^2=(a+d)(a+8d)$ gives $8d^2=ad$, so $a=8d$.
+> The terms are $9d,12d,16d$.
+> The ratio is $\dfrac{12}{9}=\dfrac43$.
+! Cancelling $d$ too early and accepting $d=0$, which gives ratio $1$.
+@ m1600001-2|Conic sections
+A hyperbola has latus rectum $8$, and its conjugate axis is half the distance between its foci. Find its eccentricity.
+- $\dfrac{4}{\sqrt3}$
+- $\dfrac{2}{\sqrt3}$
+- $\sqrt3$
+- $\dfrac43$
+= 2
+~ Turn the second condition into a relation between $b$, $a$ and $e$.
+> $2b=\dfrac12(2ae)$, so $b=\dfrac{ae}{2}$.
+> $b^2=a^2(e^2-1)$ gives $\dfrac{e^2}{4}=e^2-1$.
+> $e^2=\dfrac43$, so $e=\dfrac{2}{\sqrt3}$.
+! Giving $e^2$ in place of $e$.
+@ m1600001-3|Statistics
+The standard deviation of $2,3,a,11$ is $3.5$. Which equation does $a$ satisfy?
+- $3a^2-34a+91=0$
+- $3a^2-23a+44=0$
+- $3a^2-26a+55=0$
+- $3a^2-32a+84=0$
+= 4
+~ Variance is the mean of the squares less the square of the mean.
+> $\dfrac{134+a^2}{4}-\left(\dfrac{16+a}{4}\right)^2=\dfrac{49}{4}$.
+> Multiplying by $16$: $536+4a^2-(256+32a+a^2)=196$.
+> $3a^2-32a+84=0$.
+! Using $3.5$ as the variance.
+@ m1600001-4|Trigonometry
+How many real $x$ with $0\le x<2\pi$ satisfy $\cos x+\cos2x+\cos3x+\cos4x=0$?
+- $5$
+- $7$
+- $9$
+- $3$
+= 2
+~ Pair the terms and factorise.
+> $(\cos x+\cos4x)+(\cos2x+\cos3x)=2\cos\dfrac{5x}{2}\left(\cos\dfrac{3x}{2}+\cos\dfrac x2\right)=4\cos\dfrac{5x}{2}\cos x\cos\dfrac x2$.
+> $\cos x=0$: $\dfrac\pi2,\dfrac{3\pi}{2}$. $\cos\dfrac x2=0$: $\pi$.
+> $\cos\dfrac{5x}{2}=0$: $\dfrac\pi5,\dfrac{3\pi}{5},\pi,\dfrac{7\pi}{5},\dfrac{9\pi}{5}$.
+> $\pi$ comes twice, so there are $7$ values.
+! Counting $\pi$ twice.
+@ m1600001-5|Application of derivatives
+A wire $2$ units long is cut in two. One part becomes a square of side $x$ and the other a circle of radius $r$. The sum of the areas is least when
+- $2x=(\pi+4)r$
+- $(4-\pi)x=\pi r$
+- $x=2r$
+- $2x=r$
+= 3
+~ Use the fixed length to link $dx$ and $dr$.
+> $4x+2\pi r=2$, so $\dfrac{dx}{dr}=-\dfrac\pi2$.
+> $S=x^2+\pi r^2$ and $\dfrac{dS}{dr}=2x\left(-\dfrac\pi2\right)+2\pi r=0$.
+> So $x=2r$. The area is a quadratic that opens upward, so this is a minimum.
+! Treating $x$ and $r$ as independent.
+@ m1600001-6|Probability
+Two fair dice A and B are thrown. $E_1$: A shows four. $E_2$: B shows two. $E_3$: the sum is odd. Which statement is not true?
+- $E_1$ and $E_2$ are independent
+- $E_2$ and $E_3$ are independent
+- $E_1$ and $E_3$ are independent
+- $E_1$, $E_2$ and $E_3$ are independent
+= 4
+~ Independence in pairs does not mean that all three are independent.
+> $P(E_1)=P(E_2)=\dfrac16$ and $P(E_3)=\dfrac12$.
+> $P(E_1\cap E_2)=\dfrac{1}{36}$, and $P(E_1\cap E_3)=P(E_2\cap E_3)=\dfrac{1}{12}$, so each pair is independent.
+> If $E_1$ and $E_2$ both happen the sum is $6$, which is even. So $P(E_1\cap E_2\cap E_3)=0\ne\dfrac{1}{72}$.
+! Stopping after checking the pairs.
+@ m1600001-7|Conic sections
+A circle above the $x$-axis touches the $x$-axis and also touches a fixed circle with centre $(4,4)$ externally. On what curve does its centre lie?
+- A circle
+- An ellipse that is not a circle
+- A hyperbola
+- A parabola
+= 4
+~ Compare the distance from a fixed point with the distance from a fixed line.
+> Let the centre be $(h,k)$, so its radius is $k$, and let the fixed circle have radius $R$.
+> The distance from $(4,4)$ is $k+R$.
+> $k+R$ is also the distance from the line $y=-R$. So the centre is equally far from a point and a line, which is a parabola.
+! Expecting a circle because the given curve is a circle.
+@ m1600001-8|Permutations and combinations
+All five-letter words made from the letters of SMALL are listed in dictionary order. What is the position of SMALL?
+- $46$th
+- $59$th
+- $52$nd
+- $58$th
+= 4
+~ Count the words that come before it, letter by letter. The letters are A, L, L, M, S.
+> Starting with A: $\dfrac{4!}{2!}=12$. With L: $4!=24$. With M: $12$. Total $48$.
+> Starting with SA: $\dfrac{3!}{2!}=3$. With SL: $3!=6$. Total $57$.
+> Then come SMA words, and SMALL is the first of them, so it is at $58$.
+! Forgetting to divide by $2!$ when both L are still to be placed.
+@ m1600001-9|Circles
+A diameter of $x^2+y^2-4x+6y-12=0$ is a chord of a circle $S$ whose centre is $(-3,2)$. Find the radius of $S$.
+- $5\sqrt2$
+- $5\sqrt3$
+- $5$
+- $10$
+= 2
+~ The centre of the first circle is the midpoint of the chord.
+> The first circle has centre $(2,-3)$ and radius $\sqrt{4+9+12}=5$.
+> Its centre is $\sqrt{25+25}=\sqrt{50}$ from $(-3,2)$.
+> Radius of $S=\sqrt{50+25}=5\sqrt3$.
+! Giving only the distance between the centres.
+@ m1600001-10|Trigonometry
+A man walks at a steady speed along a straight path towards a tall pillar. At $A$ the top is at an elevation of $30^\circ$, and $10$ minutes later, at $B$, it is at $60^\circ$. How many more minutes does he take to reach the pillar?
+- $6$
+- $10$
+- $20$
+- $5$
+= 4
+~ Write both distances in terms of the height $h$.
+> From $A$: $h\cot30^\circ=\sqrt3h$. From $B$: $h\cot60^\circ=\dfrac{h}{\sqrt3}$.
+> $AB=\sqrt3h-\dfrac{h}{\sqrt3}=\dfrac{2h}{\sqrt3}$, twice the distance left.
+> He takes half of $10$ minutes, which is $5$.
+! Assuming that equal changes of angle take equal times.
+@ p1600001-1|Errors and measurement
+A student times $100$ oscillations of a pendulum four times and gets $90$ s, $91$ s, $95$ s and $92$ s. The clock's smallest division is $1$ s. What mean time should be reported?
+- $92\pm5.0$ s
+- $92\pm1.8$ s
+- $92\pm3$ s
+- $92\pm2$ s
+= 4
+~ The error is the mean absolute deviation, rounded to suit the clock.
+> The mean is $92$ s. The deviations are $2,1,3,0$, with mean $1.5$ s.
+> The clock reads only whole seconds, so $1.5$ s becomes $2$ s.
+> The result is $92\pm2$ s.
+! Keeping a decimal place that the clock cannot show.
+@ p1600001-2|Errors and measurement
+A screw gauge has a pitch of $0.5$ mm and $50$ circular divisions. With its jaws closed, the $45$th division is on the main scale line and the zero of the main scale is barely visible. For a sheet, the main scale reads $0.5$ mm and the $25$th division is on the line. How thick is the sheet?
+- $0.75$ mm
+- $0.80$ mm
+- $0.70$ mm
+- $0.50$ mm
+= 2
+~ The zero error here is negative, so it is added to the reading.
+> Least count $=\dfrac{0.5}{50}=0.01$ mm.
+> Zero error $=-(50-45)\times0.01=-0.05$ mm.
+> Reading $=0.5+25(0.01)=0.75$ mm. Thickness $=0.75+0.05=0.80$ mm.
+! Subtracting $0.05$ mm, which gives $0.70$ mm.
+@ p1600001-3|Gravitation
+A satellite goes round the Earth in a circular orbit at a height $h\ll R$. What least increase in its orbital speed lets it escape? Ignore the atmosphere.
+- $\sqrt{2gR}$
+- $\sqrt{gR}$
+- $\sqrt{\dfrac{gR}{2}}$
+- $\sqrt{gR}\,(\sqrt2-1)$
+= 4
+~ The escape speed is $\sqrt2$ times the orbital speed at the same place.
+> Orbital speed $\approx\sqrt{gR}$ and escape speed $\approx\sqrt{2gR}$.
+> The increase is $\sqrt{gR}\,(\sqrt2-1)$.
+! Giving the whole escape speed.
+@ p1600001-4|Thermodynamics
+An ideal gas goes through a reversible process in which its molar heat capacity $C$ is constant, and $PV^n$ is constant. Find $n$.
+- $\dfrac{C_P}{C_V}$
+- $\dfrac{C-C_P}{C-C_V}$
+- $\dfrac{C_P-C}{C-C_V}$
+- $\dfrac{C-C_V}{C-C_P}$
+= 2
+~ For $PV^n=$ constant, $C=C_V+\dfrac{R}{1-n}$.
+> $1-n=\dfrac{R}{C-C_V}=\dfrac{C_P-C_V}{C-C_V}$.
+> $n=\dfrac{C-C_V-C_P+C_V}{C-C_V}=\dfrac{C-C_P}{C-C_V}$.
+! Not testing the result. For $C=0$ it must give $\dfrac{C_P}{C_V}$, as in an adiabatic process.
+@ p1600001-5|Waves and sound
+A pipe open at both ends has fundamental frequency $f$ in air. It is dipped upright in water so that half of it is under water. What is the fundamental frequency of the air column now?
+- $\dfrac f2$
+- $\dfrac{3f}{4}$
+- $2f$
+- $f$
+= 4
+~ The pipe becomes closed at one end, and its air column is halved.
+> Before: $f=\dfrac{v}{2L}$.
+> After: $f'=\dfrac{v}{4(L/2)}=\dfrac{v}{2L}=f$.
+! Halving the length but still using the formula for an open pipe.
+@ p1600001-6|Moving charges and magnetism
+Two identical wires carry the same current. One is bent into a circle and the other into a square. The fields at their centres are $B_A$ and $B_B$. Find $\dfrac{B_A}{B_B}$.
+- $\dfrac{\pi^2}{8\sqrt2}$
+- $\dfrac{\pi^2}{8}$
+- $\dfrac{\pi^2}{16\sqrt2}$
+- $\dfrac{\pi^2}{16}$
+= 1
+~ Write both fields in terms of the length $l$ of the wire.
+> Circle: $R=\dfrac{l}{2\pi}$, so $B_A=\dfrac{\mu_0I}{2R}=\dfrac{\mu_0\pi I}{l}$.
+> Square: the side is $a=\dfrac l4$, and $B_B=\dfrac{2\sqrt2\,\mu_0I}{\pi a}=\dfrac{8\sqrt2\,\mu_0I}{\pi l}$.
+> $\dfrac{B_A}{B_B}=\dfrac{\pi^2}{8\sqrt2}$.
+! Using the field of one side of the square and forgetting the other three.
+@ p1600001-7|Wave optics
+A pinhole camera has a box of length $L$ and a hole of radius $a$. The spot size is taken as the sum of the geometrical spread $a$ and the diffraction spread $\dfrac{\lambda L}{a}$. For what $a$ is the spot smallest, and how big is it then?
+- $a=\dfrac{\lambda^2}{L}$, spot $\dfrac{2\lambda^2}{L}$
+- $a=\sqrt{\lambda L}$, spot $2\sqrt{\lambda L}$
+- $a=\sqrt{\lambda L}$, spot $\dfrac{2\lambda^2}{L}$
+- $a=\dfrac{\lambda^2}{L}$, spot $2\sqrt{\lambda L}$
+= 2
+~ Find the least value of $b=a+\dfrac{\lambda L}{a}$.
+> $\dfrac{db}{da}=1-\dfrac{\lambda L}{a^2}=0$ gives $a=\sqrt{\lambda L}$.
+> Then $b=\sqrt{\lambda L}+\sqrt{\lambda L}=2\sqrt{\lambda L}$.
+! Making the hole as small as possible. Diffraction then spreads the light more.
+@ p1600001-8|Alternating current
+An arc lamp needs $10$ A at $80$ V DC. What series inductor, nearly, lets it run on a $220$ V (rms), $50$ Hz supply?
+- $0.08$ H
+- $0.044$ H
+- $0.065$ H
+- $80$ H
+= 3
+~ The lamp acts as a resistance, and the inductor's voltage is at right angles to that of the lamp.
+> $R=\dfrac{80}{10}=8\ \Omega$.
+> $V_L=\sqrt{220^2-80^2}=205$ V, so $X_L=20.5\ \Omega$.
+> $L=\dfrac{20.5}{2\pi\times50}=0.065$ H.
+! Subtracting the voltages as numbers, which gives $0.045$ H.
+@ p1600001-9|Electromagnetic waves
+Arrange these in order of increasing energy per photon: A blue light, B yellow light, C X-rays, D radio waves.
+- D, B, A, C
+- A, B, D, C
+- C, A, B, D
+- B, A, D, C
+= 1
+~ Photon energy rises with frequency.
+> Radio waves have the lowest frequency, then yellow light, blue light and X-rays.
+> The order is D, B, A, C.
+! Ordering by wavelength, which is the reverse.
+@ p1600001-10|Waves and sound
+A uniform string $20$ m long hangs from a rigid support. A short pulse starts at its lower end. How long does it take to reach the support? Take $g=10\ \mathrm{m/s^2}$.
+- $2$ s
+- $2\sqrt2$ s
+- $\sqrt2$ s
+- $2\pi\sqrt2$ s
+= 2
+~ The tension at height $x$ above the lower end is the weight of the string below.
+> $v=\sqrt{\dfrac{\mu xg}{\mu}}=\sqrt{gx}$.
+> $t=\displaystyle\int_0^L\dfrac{dx}{\sqrt{gx}}=2\sqrt{\dfrac Lg}$.
+> $t=2\sqrt2$ s.
+! Using one constant speed for the whole string.
+@ c1600001-1|Atomic structure
+Electrons of mass $m$ and charge $e$ are accelerated from rest through a potential difference $V$. Their de Broglie wavelength is $\lambda$. What is $\dfrac h\lambda$?
+- $2meV$
+- $\sqrt{meV}$
+- $\sqrt{2meV}$
+- $meV$
+= 3
+~ $\dfrac h\lambda$ is the momentum.
+> $\dfrac{p^2}{2m}=eV$, so $p=\sqrt{2meV}$.
+! Leaving out the factor $2$.
+@ c1600001-2|d- and f-block elements
+Which oxide is metallic and ferromagnetic?
+- $\mathrm{VO_2}$
+- $\mathrm{MnO_2}$
+- $\mathrm{TiO_2}$
+- $\mathrm{CrO_2}$
+= 4
+~ This is a standard fact about transition metal oxides.
+> $\mathrm{CrO_2}$ conducts like a metal and is strongly magnetic.
+> It has been used in magnetic recording tapes.
+! Choosing $\mathrm{MnO_2}$, which is not ferromagnetic.
+@ c1600001-3|Chemical thermodynamics
+The heats of combustion of carbon and carbon monoxide are $-393.5$ and $-283.5$ kJ/mol. Find the heat of formation of carbon monoxide in kJ/mol.
+- $+676.5$
+- $-676.5$
+- $-110.0$
+- $+110.0$
+= 3
+~ Use Hess's law.
+> $\mathrm{C+O_2\to CO_2}$: $-393.5$. $\mathrm{CO+\frac12O_2\to CO_2}$: $-283.5$.
+> Subtracting, $\mathrm{C+\frac12O_2\to CO}$: $-393.5+283.5=-110.0$ kJ/mol.
+! Adding the two values.
+@ c1600001-4|Solutions
+$18$ g of glucose is added to $178.2$ g of water. The vapour pressure of pure water is $760$ torr at this temperature. Find that of the solution.
+- $76.0$ torr
+- $752.4$ torr
+- $759.0$ torr
+- $7.6$ torr
+= 2
+~ The fall in vapour pressure is the mole fraction of the solute times $P^\circ$.
+> Glucose: $0.1$ mol. Water: $\dfrac{178.2}{18}=9.9$ mol.
+> $x_{solute}=\dfrac{0.1}{10}=0.01$, so the fall is $7.6$ torr.
+> $760-7.6=752.4$ torr.
+! Giving the fall itself.
+@ c1600001-5|Organic purification
+Which distillation method is best for separating glycerol from spent lye in the soap industry?
+- Simple distillation
+- Fractional distillation
+- Steam distillation
+- Distillation under reduced pressure
+= 4
+~ Glycerol decomposes near its normal boiling point.
+> Lower pressure lowers the boiling point, so it distils without breaking down.
+! Choosing steam distillation. Glycerol mixes with water, so that does not work.
+@ c1600001-6|Chemical kinetics
+$\mathrm{H_2O_2}$ decomposes by first-order kinetics, and in $50$ min its concentration falls from $0.5$ M to $0.125$ M. What is the rate of formation of $\mathrm{O_2}$ when $[\mathrm{H_2O_2}]=0.05$ M?
+- $6.93\times10^{-4}$ mol L⁻¹ min⁻¹
+- $1.39\times10^{-3}$ mol L⁻¹ min⁻¹
+- $1.34\times10^{-2}$ mol L⁻¹ min⁻¹
+- $6.93\times10^{-2}$ mol L⁻¹ min⁻¹
+= 1
+~ Find $k$ from the half-life, then use $\mathrm{2H_2O_2\to2H_2O+O_2}$.
+> The concentration falls to a quarter in $50$ min, so $t_{1/2}=25$ min and $k=\dfrac{0.693}{25}=0.0277\ \mathrm{min^{-1}}$.
+> $\mathrm{H_2O_2}$ is used at $0.0277\times0.05=1.39\times10^{-3}$.
+> $\mathrm{O_2}$ forms at half this rate: $6.93\times10^{-4}$.
+! Forgetting that two moles of $\mathrm{H_2O_2}$ give one mole of $\mathrm{O_2}$.
+@ c1600001-7|Coordination compounds
+Which pair has the same spin-only magnetic moment? Atomic numbers: Cr $24$, Mn $25$, Fe $26$, Co $27$.
+- $\mathrm{[Cr(H_2O)_6]^{2+}}$ and $\mathrm{[CoCl_4]^{2-}}$
+- $\mathrm{[Cr(H_2O)_6]^{2+}}$ and $\mathrm{[Fe(H_2O)_6]^{2+}}$
+- $\mathrm{[Mn(H_2O)_6]^{2+}}$ and $\mathrm{[Cr(H_2O)_6]^{2+}}$
+- $\mathrm{[CoCl_4]^{2-}}$ and $\mathrm{[Fe(H_2O)_6]^{2+}}$
+= 2
+~ The moment depends only on the number of unpaired electrons. Water and chloride are weak ligands.
+> $\mathrm{Cr^{2+}}$, $d^4$: $4$. $\mathrm{Fe^{2+}}$, $d^6$: $4$.
+> $\mathrm{Mn^{2+}}$, $d^5$: $5$. $\mathrm{Co^{2+}}$ in a tetrahedral field, $d^7$: $3$.
+! Treating the aqua complexes as low spin.
+@ c1600001-8|Equilibrium
+For $\mathrm{A+B\rightleftharpoons C+D}$ the equilibrium constant is $100$ at $298$ K. All four start at $1$ M. Find the equilibrium concentration of D.
+- $0.182$ M
+- $0.818$ M
+- $1.818$ M
+- $1.182$ M
+= 3
+~ At the start $Q=1<K$, so the reaction goes forward.
+> $\left(\dfrac{1+x}{1-x}\right)^2=100$, so $\dfrac{1+x}{1-x}=10$.
+> $x=\dfrac{9}{11}=0.818$.
+> $[\mathrm D]=1+x=1.818$ M.
+! Giving $x$ itself.
+@ c1600001-9|p-block elements
+Which ore is best concentrated by froth flotation?
+- Galena
+- Siderite
+- Malachite
+- Magnetite
+= 1
+~ Froth flotation is used for sulphide ores.
+> Galena is $\mathrm{PbS}$. The oil wets it and it rises with the froth.
+> Siderite and malachite are carbonates, and magnetite is an oxide.
+! Mixing up galena with an oxide ore.
+@ c1600001-10|Mole concept
+At $300$ K and $1$ atm, $15$ mL of a gaseous hydrocarbon needs $375$ mL of air ($20\%$ $\mathrm{O_2}$ by volume) for complete combustion. Afterwards the gases occupy $345$ mL, with water as a liquid. Find the hydrocarbon.
+- $\mathrm{C_4H_8}$
+- $\mathrm{C_4H_{10}}$
+- $\mathrm{C_3H_6}$
+- $\mathrm{C_3H_8}$
+= 4
+~ The gases left are nitrogen and carbon dioxide.
+> $\mathrm{O_2}$ used $=75$ mL and $\mathrm{N_2}=300$ mL, so $\mathrm{CO_2}=45$ mL.
+> Carbon atoms: $\dfrac{45}{15}=3$.
+> $\mathrm{O_2}$ per volume of gas: $\dfrac{75}{15}=5=3+\dfrac y4$, so $y=8$.
+! Forgetting the nitrogen in the final volume.
+@ c1600001-11|Coordination compounds
+Which complex shows optical isomerism? (en is ethylenediamine.)
+- $\mathrm{[Co(NH_3)_3Cl_3]}$
+- trans-$\mathrm{[Co(en)_2Cl_2]Cl}$
+- $\mathrm{[Co(NH_3)_4Cl_2]Cl}$
+- cis-$\mathrm{[Co(en)_2Cl_2]Cl}$
+= 4
+~ An optically active complex has no plane of symmetry.
+> The cis form with two en rings cannot be placed on its mirror image.
+> The trans form has a plane of symmetry, and so do the other two.
+! Assuming that every complex with en is optically active.
+@ c1600001-12|p-block elements
+What gases do zinc and nitric acid give, with dilute and with concentrated acid, in order?
+- $\mathrm{N_2O}$ and $\mathrm{NO_2}$
+- $\mathrm{NO_2}$ and $\mathrm{NO}$
+- $\mathrm{NO}$ and $\mathrm{N_2O}$
+- $\mathrm{NO_2}$ and $\mathrm{N_2O}$
+= 1
+~ The dilute acid is reduced further than the concentrated acid by zinc.
+> Dilute: $\mathrm{4Zn+10HNO_3\to4Zn(NO_3)_2+5H_2O+N_2O}$.
+> Concentrated: $\mathrm{Zn+4HNO_3\to Zn(NO_3)_2+2H_2O+2NO_2}$.
+! Using the result for copper, which gives $\mathrm{NO}$ with dilute acid.
+@ c1600001-13|Chemical bonding
+Which statement about water is false?
+- It can act both as an acid and as a base
+- Its condensed phase has extensive hydrogen bonding within each molecule
+- Ice made of heavy water sinks in ordinary water
+- It is oxidised to oxygen in photosynthesis
+= 2
+~ Look at where the hydrogen bonds are.
+> The hydrogen bonds in water are between different molecules, not within one.
+> The other three statements are true.
+! Reading "within" as "between" and passing over the false statement.
+@ c1600001-14|Solutions
+A water sample has fluoride $1000$ ppb, lead $40$ ppb, nitrate $100$ ppm and iron $0.2$ ppm. Which one makes it unfit for drinking?
+- Nitrate
+- Fluoride
+- Lead
+- Iron
+= 1
+~ Compare each with its permitted limit in drinking water.
+> The limits are about: fluoride $1$ ppm ($1000$ ppb), lead $50$ ppb, nitrate $50$ ppm, iron $0.2$ ppm.
+> Only nitrate, at $100$ ppm, is above its limit.
+! Comparing the numbers without changing ppb to ppm.
+@ c1600001-15|p-block elements
+What are the main oxides formed when Li, Na and K burn in excess air, in order?
+- $\mathrm{Li_2O,\ Na_2O,\ KO_2}$
+- $\mathrm{LiO_2,\ Na_2O_2,\ K_2O}$
+- $\mathrm{Li_2O_2,\ Na_2O_2,\ KO_2}$
+- $\mathrm{Li_2O,\ Na_2O_2,\ KO_2}$
+= 4
+~ A larger cation can hold a larger oxygen anion.
+> Small $\mathrm{Li^+}$ forms the normal oxide $\mathrm{Li_2O}$.
+> $\mathrm{Na^+}$ forms the peroxide $\mathrm{Na_2O_2}$, and $\mathrm{K^+}$ the superoxide $\mathrm{KO_2}$.
+! Expecting the same type of oxide from every metal of the group.
+@ c1600001-16|Biomolecules
+Which of these has a thiol group?
+- Cystine
+- Methionine
+- Cysteine
+- Cytosine
+= 3
+~ A thiol group is $\mathrm{{-}SH}$.
+> Cysteine has the side chain $\mathrm{{-}CH_2SH}$.
+> Cystine has a disulphide link, methionine has a thioether, and cytosine has no sulphur.
+! Mixing up cysteine and cystine.
+@ c1600001-17|d- and f-block elements
+Galvanisation means coating a metal with
+- $\mathrm{Cu}$
+- $\mathrm{Zn}$
+- $\mathrm{Pb}$
+- $\mathrm{Cr}$
+= 2
+~ The coating must protect iron even when it is scratched.
+> Zinc has a more negative electrode potential than iron, so it is oxidised first.
+! Choosing chromium. That is chrome plating.
+@ c1600001-18|Periodic properties
+Which of these atoms has the highest first ionisation energy?
+- $\mathrm{Na}$
+- $\mathrm{K}$
+- $\mathrm{Rb}$
+- $\mathrm{Sc}$
+= 4
+~ Alkali metals have the lowest values in their periods.
+> Na, K and Rb each lose a single outer s electron easily.
+> Sc has a higher effective nuclear charge, and its value is about $631$ kJ/mol, against $496$ for Na.
+! Choosing Na because it is the smallest of the alkali metals listed.
+@ c1600001-19|Amines
+How many moles of $\mathrm{NaOH}$ and $\mathrm{Br_2}$ are used for each mole of amine in the Hofmann bromamide reaction?
+- Four of $\mathrm{NaOH}$ and two of $\mathrm{Br_2}$
+- Two of $\mathrm{NaOH}$ and two of $\mathrm{Br_2}$
+- Four of $\mathrm{NaOH}$ and one of $\mathrm{Br_2}$
+- One of $\mathrm{NaOH}$ and one of $\mathrm{Br_2}$
+= 3
+~ Use the balanced equation.
+> $\mathrm{RCONH_2+Br_2+4NaOH\to RNH_2+Na_2CO_3+2NaBr+2H_2O}$.
+> So four moles of $\mathrm{NaOH}$ and one of $\mathrm{Br_2}$.
+! Leaving out the base used to form the carbonate.
+@ c1600001-20|States of matter
+Two closed bulbs of equal volume, joined by a narrow tube, hold an ideal gas at pressure $p_i$ and temperature $T_1$. One bulb is then heated to $T_2$ while the other stays at $T_1$. Find the final pressure.
+- $p_i\left(\dfrac{T_1T_2}{T_1+T_2}\right)$
+- $2p_i\left(\dfrac{T_1}{T_1+T_2}\right)$
+- $2p_i\left(\dfrac{T_2}{T_1+T_2}\right)$
+- $2p_i\left(\dfrac{T_1T_2}{T_1+T_2}\right)$
+= 3
+~ The total amount of gas does not change, and both bulbs end at the same pressure.
+> $\dfrac{2p_iV}{RT_1}=\dfrac{p_fV}{RT_1}+\dfrac{p_fV}{RT_2}$.
+> $\dfrac{2p_i}{T_1}=p_f\,\dfrac{T_1+T_2}{T_1T_2}$.
+> $p_f=2p_i\,\dfrac{T_2}{T_1+T_2}$.
+! Choosing an expression with the wrong units. The bracket must be a pure number.
