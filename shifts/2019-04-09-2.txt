@@ -1,0 +1,486 @@
+# JEE Main 2019 · 9 Apr, Shift 2
+@ m1904092-1|Matrices and determinants
+For what $k$ does the system $2x+3y-z=0$, $x+ky-2z=0$, $2x-y+z=0$ have a non-trivial solution?
+- $\dfrac12$
+- $\dfrac72$
+- $-4$
+- $\dfrac92$
+= 4
+~ A homogeneous system has a non-trivial solution only when its determinant is zero.
+> The determinant is $2(k-2)-3(1+4)-1(-1-2k)$.
+> This is $4k-18=0$, so $k=\dfrac92$.
+! Sign slips while expanding along the first row.
+@ m1904092-2|Sequences and series
+The sum and the product of the first three terms of an AP are $33$ and $1155$. Which is a possible value of its $11$th term?
+- $-35$
+- $25$
+- $-36$
+- $-25$
+= 4
+~ Take the three terms as $a-d,\ a,\ a+d$.
+> $3a=33$, so $a=11$.
+> $11(121-d^2)=1155$ gives $d^2=16$, so $d=\pm4$.
+> $d=4$: the first term is $7$ and $T_{11}=47$. $d=-4$: the first term is $15$ and $T_{11}=15-40=-25$.
+! Using $a=11$ as the first term. It is the second.
+@ m1904092-3|Trigonometry
+Evaluate $\sin10^\circ\sin30^\circ\sin50^\circ\sin70^\circ$.
+- $\dfrac{1}{36}$
+- $\dfrac{1}{32}$
+- $\dfrac{1}{18}$
+- $\dfrac{1}{16}$
+= 4
+~ Use $\sin\theta\sin(60^\circ-\theta)\sin(60^\circ+\theta)=\dfrac14\sin3\theta$.
+> With $\theta=10^\circ$: $\sin10^\circ\sin50^\circ\sin70^\circ=\dfrac14\sin30^\circ=\dfrac18$.
+> Times $\sin30^\circ=\dfrac12$ gives $\dfrac{1}{16}$.
+! Forgetting the separate factor $\sin30^\circ$.
+@ m1904092-4|Coordinate geometry
+The lines $x+(a-1)y=1$ and $2x+a^2y=1$, with $a$ real and $a\ne0,1$, are perpendicular. How far is their point of intersection from the origin?
+- $\dfrac25$
+- $\sqrt{\dfrac25}$
+- $\dfrac{2}{\sqrt5}$
+- $\dfrac{\sqrt2}{5}$
+= 2
+~ For perpendicular lines $a_1a_2+b_1b_2=0$.
+> $2+a^2(a-1)=0$ gives $a^3-a^2+2=0$, whose only real root is $a=-1$.
+> The lines are $x-2y=1$ and $2x+y=1$, which meet at $\left(\dfrac35,-\dfrac15\right)$.
+> Distance $=\sqrt{\dfrac{9+1}{25}}=\sqrt{\dfrac25}$.
+! Giving the distance squared.
+@ m1904092-5|Quadratic equations
+In $(m^2+1)x^2-3x+(m^2+1)^2=0$, $m$ is chosen so that the sum of the roots is greatest. Find the absolute difference of the cubes of the roots.
+- $4\sqrt3$
+- $10\sqrt5$
+- $8\sqrt3$
+- $8\sqrt5$
+= 4
+~ The sum of the roots is $\dfrac{3}{m^2+1}$, which is greatest at $m=0$.
+> The equation becomes $x^2-3x+1=0$.
+> $|\alpha-\beta|=\sqrt{9-4}=\sqrt5$.
+> $|\alpha^3-\beta^3|=|\alpha-\beta|\left[(\alpha+\beta)^2-\alpha\beta\right]=\sqrt5(9-1)=8\sqrt5$.
+! Using $(\alpha+\beta)^2-3\alpha\beta$, which belongs to the sum of cubes.
+@ m1904092-6|Probability
+In a city $25\%$ of people read newspaper A, $20\%$ read B and $8\%$ read both. Advertisements are looked at by $30\%$ of those who read A but not B, $40\%$ of those who read B but not A, and $50\%$ of those who read both. What percentage of the population looks at advertisements?
+- $13.9$
+- $12.8$
+- $13$
+- $13.5$
+= 1
+~ Split the readers into three separate groups.
+> A only: $17\%$. B only: $12\%$. Both: $8\%$.
+> $0.30\times17+0.40\times12+0.50\times8=5.1+4.8+4.0=13.9$.
+! Using $25\%$ and $20\%$ for the "only" groups.
+@ m1904092-7|Statistics
+Ten numbers in increasing order are $10,22,26,29,34,x,42,67,70,y$. Their mean is $42$ and their median is $35$. Find $\dfrac yx$.
+- $\dfrac94$
+- $\dfrac73$
+- $\dfrac72$
+- $\dfrac83$
+= 2
+~ The median gives $x$, then the mean gives $y$.
+> $\dfrac{34+x}{2}=35$, so $x=36$.
+> The total is $420$. The other nine add up to $336$, so $y=84$.
+> $\dfrac yx=\dfrac{84}{36}=\dfrac73$.
+! Taking $x$ itself as the median.
+@ m1904092-8|Vectors
+A unit vector makes angles $\dfrac\pi3$ with $\hat i$, $\dfrac\pi4$ with $\hat j$ and $\theta\in(0,\pi)$ with $\hat k$. Which is a possible value of $\theta$?
+- $\dfrac{5\pi}{6}$
+- $\dfrac{5\pi}{12}$
+- $\dfrac{2\pi}{3}$
+- $\dfrac\pi4$
+= 3
+~ The squares of the direction cosines add up to $1$.
+> $\dfrac14+\dfrac12+\cos^2\theta=1$, so $\cos\theta=\pm\dfrac12$.
+> $\theta=\dfrac\pi3$ or $\dfrac{2\pi}{3}$.
+! Dropping the negative value of $\cos\theta$ and finding no match.
+@ m1904092-9|Circles
+A rectangle is inscribed in a circle that has a diameter along $3y=x+7$. Two adjacent vertices are $(-8,5)$ and $(6,5)$. Find the area of the rectangle.
+- $72$
+- $84$
+- $98$
+- $56$
+= 2
+~ The centre is on the diameter and also on the perpendicular bisector of the given side.
+> The bisector is $x=-1$, and then $3y=6$, so the centre is $(-1,2)$.
+> The side through the two vertices has length $14$ and is $3$ units from the centre, so the other side is $6$.
+> Area $=14\times6=84$.
+! Using the distance $3$ as the whole second side.
+@ p1904092-1|Electromagnetic induction
+A current of $3$ A in coil P sends a flux of $10^{-3}$ Wb through coil Q, with no current in Q. With no current in P and $2$ A in Q, what flux passes through P?
+- $6.67\times10^{-4}$ Wb
+- $3.67\times10^{-4}$ Wb
+- $6.67\times10^{-3}$ Wb
+- $3.67\times10^{-3}$ Wb
+= 1
+~ The mutual inductance is the same both ways.
+> $M=\dfrac{10^{-3}}{3}$ H.
+> $\phi_P=M\times2=6.67\times10^{-4}$ Wb.
+! Thinking that the number of turns of each coil is needed.
+@ p1904092-2|Current electricity
+A wire of resistance $3\ \Omega$ is stretched to twice its length and bent into a circle with its ends joined. Find the resistance between two points of the circle that subtend $60^\circ$ at its centre.
+- $\dfrac52\ \Omega$
+- $\dfrac53\ \Omega$
+- $\dfrac{12}{5}\ \Omega$
+- $\dfrac72\ \Omega$
+= 2
+~ Stretching at constant volume makes $R\propto l^2$.
+> The new resistance is $4\times3=12\ \Omega$.
+> The arcs are $\dfrac16$ and $\dfrac56$ of the circle: $2\ \Omega$ and $10\ \Omega$, in parallel.
+> $\dfrac{2\times10}{12}=\dfrac53\ \Omega$.
+! Only doubling the resistance and forgetting that the area halves.
+@ p1904092-3|Moving charges and magnetism
+A galvanometer of resistance $50\ \Omega$ takes at most $0.002$ A. What shunt changes it into an ammeter of range $0$ to $0.5$ A?
+- $0.5\ \Omega$
+- $0.002\ \Omega$
+- $0.02\ \Omega$
+- $0.2\ \Omega$
+= 4
+~ The shunt and the galvanometer have the same voltage.
+> $S=\dfrac{I_gG}{I-I_g}=\dfrac{0.002\times50}{0.498}=0.2\ \Omega$.
+! Joining the resistance in series, which makes a voltmeter.
+@ p1904092-4|Motion in a straight line
+A particle has position $x=at+bt^2-ct^3$. What is its velocity when its acceleration is zero?
+- $a+\dfrac{b^2}{c}$
+- $a+\dfrac{b^2}{4c}$
+- $a+\dfrac{b^2}{3c}$
+- $a+\dfrac{b^2}{2c}$
+= 3
+~ Find the time at which the acceleration is zero and put it in the velocity.
+> $v=a+2bt-3ct^2$ and $\dfrac{dv}{dt}=2b-6ct=0$ at $t=\dfrac{b}{3c}$.
+> $v=a+\dfrac{2b^2}{3c}-\dfrac{b^2}{3c}=a+\dfrac{b^2}{3c}$.
+! Putting the time in the position formula.
+@ p1904092-5|Ray optics
+A thin convex lens of index $1.5$ with equal radii lies on a plane mirror. A pin $18$ cm above it coincides with its own real image. With a liquid of index $\mu$ filling the space between lens and mirror, this distance becomes $27$ cm. Find $\mu$.
+- $\sqrt2$
+- $\dfrac43$
+- $\sqrt3$
+- $\dfrac32$
+= 2
+~ The pin coincides with its image when it is at the focus of what lies above the mirror.
+> Lens alone: $f=18$ cm. $\dfrac{1}{18}=0.5\times\dfrac2R$, so $R=18$ cm.
+> The liquid is a plano-concave lens with $\dfrac{1}{f'}=-\dfrac{\mu-1}{18}$.
+> $\dfrac{1}{27}=\dfrac{1}{18}-\dfrac{\mu-1}{18}$, so $\mu-1=\dfrac13$ and $\mu=\dfrac43$.
+! Doubling the power for the two passes. With a plane mirror the pin is simply at the focus.
+@ p1904092-6|Moving charges and magnetism
+A moving coil galvanometer has $175$ turns of area $1\ \mathrm{cm^2}$ and a torsion constant of $10^{-6}$ N m/rad. The field is parallel to the plane of the coil, which turns by $1^\circ$ for $1$ mA. Find the field, nearly.
+- $10^{-4}$ T
+- $10^{-2}$ T
+- $10^{-1}$ T
+- $10^{-3}$ T
+= 4
+~ The magnetic torque equals the restoring torque, $NIAB=C\theta$.
+> $C\theta=10^{-6}\times\dfrac{\pi}{180}=1.75\times10^{-8}$ N m.
+> $NIA=175\times10^{-3}\times10^{-4}=1.75\times10^{-5}$.
+> $B=10^{-3}$ T.
+! Using the angle in degrees.
+@ p1904092-7|Dual nature of matter
+Particles $x$ and $y$, with de Broglie wavelengths $\lambda_x$ and $\lambda_y$, move in opposite directions and stick together. What is the wavelength of the combined particle?
+- $\lambda_x+\lambda_y$
+- $\dfrac{\lambda_x\lambda_y}{\lambda_x+\lambda_y}$
+- $\lambda_x-\lambda_y$
+- $\dfrac{\lambda_x\lambda_y}{|\lambda_x-\lambda_y|}$
+= 4
+~ Momentum $\dfrac h\lambda$ is conserved, and here the momenta are opposite.
+> $\dfrac h\lambda=\left|\dfrac{h}{\lambda_x}-\dfrac{h}{\lambda_y}\right|$.
+> $\lambda=\dfrac{\lambda_x\lambda_y}{|\lambda_x-\lambda_y|}$.
+! Adding the momenta, which is right only for the same direction.
+@ p1904092-8|Ray optics
+A convex lens of focal length $20$ cm gives images twice the size of the object at two object distances $x_1$ and $x_2$, with $x_1>x_2$. Find $x_1:x_2$.
+- $5:3$
+- $2:1$
+- $4:3$
+- $3:1$
+= 4
+~ One image is real and the other is virtual.
+> $m=\dfrac{f}{f-x}$, where $x$ is the object distance.
+> Real image, $m=-2$: $x=30$ cm. Virtual image, $m=+2$: $x=10$ cm.
+> The ratio is $3:1$.
+! Looking only for real images.
+@ p1904092-9|Wave optics
+A telescope objective is $250$ cm in diameter. For light of wavelength $600$ nm from a distant object, what is the limit of resolution, nearly?
+- $3.0\times10^{-7}$ rad
+- $2.0\times10^{-7}$ rad
+- $1.5\times10^{-7}$ rad
+- $4.5\times10^{-7}$ rad
+= 1
+~ The limit is $\dfrac{1.22\lambda}{D}$.
+> $\dfrac{1.22\times600\times10^{-9}}{2.5}=2.9\times10^{-7}$ rad, which is nearly $3.0\times10^{-7}$.
+! Using the radius in place of the diameter.
+@ p1904092-10|Rotational motion
+A body with moment of inertia $1.5\ \mathrm{kg\,m^2}$ is at rest. For how long must an angular acceleration of $20\ \mathrm{rad/s^2}$ act to give it $1200$ J of rotational kinetic energy?
+- $2.5$ s
+- $2$ s
+- $5$ s
+- $3$ s
+= 2
+~ Find the final angular speed from the energy.
+> $\dfrac12(1.5)\omega^2=1200$ gives $\omega=40$ rad/s.
+> $t=\dfrac{40}{20}=2$ s.
+! Dropping the factor $\dfrac12$ in the kinetic energy.
+@ p1904092-11|Electromagnetic waves
+Sunlight of intensity $50\ \mathrm{W/m^2}$ falls normally on a solar panel. $25\%$ is reflected and the rest is absorbed. Find the force on $1\ \mathrm{m^2}$ of the panel, nearly.
+- $15\times10^{-8}$ N
+- $35\times10^{-8}$ N
+- $10\times10^{-8}$ N
+- $20\times10^{-8}$ N
+= 4
+~ Absorbed light gives a pressure $\dfrac Ic$ and reflected light gives twice that.
+> $F=\dfrac{I}{c}(0.75+2\times0.25)=\dfrac{1.25\times50}{3\times10^8}$.
+> $F=2.08\times10^{-7}\approx20\times10^{-8}$ N.
+! Using $\dfrac Ic$ for all the light.
+@ p1904092-12|Errors and measurement
+The area of a square is $5.29\ \mathrm{cm^2}$. Give the area of $7$ such squares with the correct number of significant figures.
+- $37\ \mathrm{cm^2}$
+- $37.030\ \mathrm{cm^2}$
+- $37.03\ \mathrm{cm^2}$
+- $37.0\ \mathrm{cm^2}$
+= 4
+~ The number $7$ is exact, so the answer keeps the three significant figures of the area.
+> $7\times5.29=37.03$.
+> To three significant figures this is $37.0\ \mathrm{cm^2}$.
+! Treating $7$ as a measured value with one significant figure.
+@ p1904092-13|Electrostatics
+Charges $-q,+q,+q,-q$ are at $y=-2d,-d,+d,+2d$ on the $y$-axis. How does the size of the field vary with $D$ at the point $x=D$, for $D\gg d$?
+- $\dfrac{1}{D^2}$
+- $\dfrac{1}{D^4}$
+- $\dfrac1D$
+- $\dfrac{1}{D^3}$
+= 2
+~ Both the total charge and the dipole moment are zero, so the first surviving term is the quadrupole one.
+> $E=2kq\left[\dfrac{D}{(D^2+d^2)^{3/2}}-\dfrac{D}{(D^2+4d^2)^{3/2}}\right]$.
+> For $D\gg d$: $E\approx\dfrac{2kq}{D^2}\left[\left(1-\dfrac{3d^2}{2D^2}\right)-\left(1-\dfrac{6d^2}{D^2}\right)\right]=\dfrac{9kqd^2}{D^4}$.
+! Choosing $\dfrac{1}{D^3}$ by treating the set as one dipole. It is two opposite dipoles.
+@ p1904092-14|Kinetic theory
+For two diatomic gases, in J/(mol K), A has $C_p=29$, $C_v=22$ and B has $C_p=30$, $C_v=21$. They are treated as ideal gases. Which statement fits the data best?
+- Both A and B have a vibrational mode
+- A is rigid and B has a vibrational mode
+- A has a vibrational mode and B has none
+- Both A and B are rigid
+= 3
+~ A rigid diatomic gas has $\dfrac{C_p}{C_v}=1.4$, and a vibrational mode lowers this ratio.
+> A: $\dfrac{29}{22}=1.32<1.4$, so there is some vibration.
+> B: $\dfrac{30}{21}=1.43$, close to $1.4$, so it behaves as rigid.
+! Comparing $C_p$ alone. B has the larger $C_p$ but the larger ratio too.
+@ p1904092-15|Conservation of momentum
+A particle of mass $m$ and speed $2v$ hits a mass $2m$ moving at $v$ in the same direction. The first stops, and the second splits into two pieces of mass $m$ that move at $45^\circ$ to the original direction. Find the speed of each piece.
+- $2\sqrt2\,v$
+- $\sqrt2\,v$
+- $\dfrac{v}{2\sqrt2}$
+- $\dfrac{v}{\sqrt2}$
+= 1
+~ Momentum along the original direction is conserved.
+> Before: $m(2v)+2m(v)=4mv$.
+> After: $2mu\cos45^\circ=\sqrt2\,mu$.
+> $u=\dfrac{4v}{\sqrt2}=2\sqrt2\,v$.
+! Leaving out the momentum of the second body before the collision.
+@ p1904092-16|Mechanical properties of fluids
+A wooden block floats in water with $\dfrac45$ of its volume under the surface. Oil is poured on until the block is just below the oil surface, with half of its volume in water and half in oil. Find the density of the oil relative to water.
+- $0.5$
+- $0.7$
+- $0.8$
+- $0.6$
+= 4
+~ The weight of the block equals the weight of the liquids it displaces.
+> The block's relative density is $0.8$.
+> $0.8=0.5(1)+0.5\rho$, so $\rho=0.6$.
+! Ignoring the push of the oil.
+@ p1904092-17|Work, energy and power
+A wedge of mass $4m$ is free to slide on a smooth floor. A particle of mass $m$ moving at speed $v$ on the floor climbs the smooth wedge. What is the greatest height it reaches?
+- $\dfrac{2v^2}{7g}$
+- $\dfrac{v^2}{g}$
+- $\dfrac{2v^2}{5g}$
+- $\dfrac{v^2}{2g}$
+= 3
+~ At the top the particle and the wedge move with the same velocity.
+> $mv=5mV$, so $V=\dfrac v5$.
+> $\dfrac12mv^2-\dfrac12(5m)\dfrac{v^2}{25}=mgh$.
+> $h=\dfrac{v^2}{2g}\cdot\dfrac45=\dfrac{2v^2}{5g}$.
+! Treating the wedge as fixed, which gives $\dfrac{v^2}{2g}$.
+@ p1904092-18|Atoms and nuclei
+What is the ionisation energy of a $\mathrm{He^+}$ ion in its first excited state?
+- $54.40$ eV
+- $13.60$ eV
+- $48.36$ eV
+- $6.04$ eV
+= 2
+~ $E_n=\dfrac{13.6Z^2}{n^2}$ eV, and the first excited state is $n=2$.
+> $\dfrac{13.6\times4}{4}=13.6$ eV.
+! Using $n=1$, which gives $54.4$ eV.
+@ p1904092-19|Heat transfer
+A slab is made of a layer of conductivity $3K$ and thickness $d$ joined to a layer of conductivity $K$ and thickness $3d$. The outer face of the first is at $\theta_2$ and that of the second is at $\theta_1$, with $\theta_2>\theta_1$. Find the temperature of the junction.
+- $\dfrac{\theta_1}{10}+\dfrac{9\theta_2}{10}$
+- $\dfrac{\theta_2+\theta_1}{2}$
+- $\dfrac{\theta_1}{6}+\dfrac{5\theta_2}{6}$
+- $\dfrac{\theta_1}{3}+\dfrac{2\theta_2}{3}$
+= 1
+~ In the steady state the same heat current flows through both layers.
+> $\dfrac{3K(\theta_2-\theta)}{d}=\dfrac{K(\theta-\theta_1)}{3d}$.
+> $9(\theta_2-\theta)=\theta-\theta_1$, so $\theta=\dfrac{9\theta_2+\theta_1}{10}$.
+! Taking the average. The better and thinner conductor has the smaller drop.
+@ p1904092-20|Rotational motion
+A thin smooth rod of length $L$ and mass $M$ turns freely with angular speed $\omega_0$ about a perpendicular axis through its centre. Two small beads, each of mass $m$, start at the centre and slide outward. What is the angular speed when they reach the ends?
+- $\dfrac{M\omega_0}{M+3m}$
+- $\dfrac{M\omega_0}{M+m}$
+- $\dfrac{M\omega_0}{M+6m}$
+- $\dfrac{M\omega_0}{M+2m}$
+= 3
+~ There is no outside torque, so angular momentum is conserved.
+> $\dfrac{ML^2}{12}\omega_0=\left(\dfrac{ML^2}{12}+2m\dfrac{L^2}{4}\right)\omega$.
+> $\omega=\dfrac{M\omega_0}{M+6m}$.
+! Counting only one bead.
+@ p1904092-21|Capacitors
+Two air-filled capacitors $C$ and $nC$ are in parallel across a battery of voltage $V$. After charging, the battery is removed and a dielectric of constant $K$ fills the first capacitor. Find the new voltage across the pair.
+- $V$
+- $\dfrac{(n+1)V}{K+n}$
+- $\dfrac{nV}{K+n}$
+- $\dfrac{V}{K+n}$
+= 2
+~ The total charge stays the same once the battery is removed.
+> $Q=(n+1)CV$.
+> The new capacitance is $KC+nC$.
+> $V'=\dfrac{(n+1)V}{K+n}$.
+! Keeping the voltage fixed, which needs the battery to stay connected.
+@ p1904092-22|Current electricity
+In a metal the density of conduction electrons is $8.5\times10^{28}\ \mathrm{m^{-3}}$ and the mean free time is $25$ fs. Take $m_e=9.1\times10^{-31}$ kg and $e=1.6\times10^{-19}$ C. Find the resistivity, nearly.
+- $10^{-5}\ \Omega$ m
+- $10^{-6}\ \Omega$ m
+- $10^{-7}\ \Omega$ m
+- $10^{-8}\ \Omega$ m
+= 4
+~ $\rho=\dfrac{m}{ne^2\tau}$.
+> $ne^2\tau=8.5\times10^{28}\times2.56\times10^{-38}\times25\times10^{-15}=5.44\times10^{-23}$.
+> $\rho=\dfrac{9.1\times10^{-31}}{5.44\times10^{-23}}=1.7\times10^{-8}\ \Omega$ m, of the order of $10^{-8}$.
+! Forgetting to square the charge.
+@ p1904092-23|Waves and sound
+A string $2.0$ m long is fixed at both ends and driven at $240$ Hz. It vibrates in its third harmonic. Find the wave speed and the fundamental frequency.
+- $320$ m/s, $80$ Hz
+- $180$ m/s, $80$ Hz
+- $320$ m/s, $120$ Hz
+- $180$ m/s, $120$ Hz
+= 1
+~ In the third harmonic three half-wavelengths fit in the string.
+> $\lambda=\dfrac{2\times2}{3}=\dfrac43$ m, so $v=240\times\dfrac43=320$ m/s.
+> The fundamental is $\dfrac{240}{3}=80$ Hz.
+! Taking the third harmonic as three full wavelengths.
+@ c1904092-1|Chemical thermodynamics
+$10$ kJ of work is done to compress a spring, and $2$ kJ escapes to the surroundings as heat. What is the change in internal energy?
+- $+12$ kJ
+- $+8$ kJ
+- $-12$ kJ
+- $-8$ kJ
+= 2
+~ $\Delta U=q+w$, with $w$ the work done on the system.
+> $w=+10$ kJ and $q=-2$ kJ.
+> $\Delta U=+8$ kJ.
+! Adding the heat lost instead of subtracting it.
+@ c1904092-2|Atomic structure
+Which statement about the electron in the $1s$ orbital of hydrogen is incorrect? ($a_0$ is the Bohr radius.)
+- It can be found at a distance $2a_0$ from the nucleus
+- The probability density $|\psi|^2$ is greatest at the nucleus
+- The radial probability is greatest at $a_0$
+- The probability density $|\psi|^2$ is greatest at $a_0$
+= 4
+~ Keep the probability density $|\psi|^2$ apart from the radial probability $4\pi r^2|\psi|^2$.
+> $\psi\propto e^{-r/a_0}$, so $|\psi|^2$ is greatest at $r=0$.
+> The radial probability has its peak at $r=a_0$.
+> The electron has some chance of being at any distance, including $2a_0$.
+! Mixing up the two kinds of probability.
+@ c1904092-3|p-block elements
+Which statements about oxides of group 13 are correct? (I) Boron trioxide is acidic. (II) Oxides of aluminium and gallium are amphoteric. (III) Oxides of indium and thallium are basic.
+- I and II only
+- II and III only
+- I and III only
+- I, II and III
+= 4
+~ Oxides become more basic down the group as the element becomes more metallic.
+> $\mathrm{B_2O_3}$ is acidic.
+> $\mathrm{Al_2O_3}$ and $\mathrm{Ga_2O_3}$ react with both acids and bases.
+> The oxides of indium and thallium are basic. All three statements are correct.
+! Treating gallium oxide as basic.
+@ c1904092-4|Electrochemistry
+A solution of $\mathrm{Ni(NO_3)_2}$ is electrolysed between platinum electrodes with $0.1$ faraday. How many moles of nickel are deposited?
+- $0.20$
+- $0.10$
+- $0.15$
+- $0.05$
+= 4
+~ Each $\mathrm{Ni^{2+}}$ needs two electrons.
+> $\dfrac{0.1}{2}=0.05$ mol.
+! Taking one electron for each nickel ion.
+@ c1904092-5|d- and f-block elements
+Which two actinoids show the largest number of oxidation states?
+- Np and Pu
+- U and Pa
+- Pa and Np
+- Pu and Am
+= 1
+~ The number of oxidation states is greatest just before the middle of the series.
+> Neptunium and plutonium show $+3$ to $+7$.
+> Uranium shows $+3$ to $+6$, and protactinium $+3$ to $+5$.
+! Choosing uranium because it is the best known.
+@ c1904092-6|Solutions
+The molal depression constant of a solvent is $4.0\ \mathrm{K\,kg\,mol^{-1}}$. Find the depression of freezing point for $0.03\ \mathrm{mol\,kg^{-1}}$ $\mathrm{K_2SO_4}$, if it is completely dissociated.
+- $0.18$ K
+- $0.24$ K
+- $0.12$ K
+- $0.36$ K
+= 4
+~ $\Delta T_f=iK_fm$.
+> $\mathrm{K_2SO_4}$ gives three ions, so $i=3$.
+> $\Delta T_f=3\times4.0\times0.03=0.36$ K.
+! Leaving out $i$, which gives $0.12$ K.
+@ c1904092-7|Amines
+What is Hinsberg's reagent?
+- $\mathrm{SOCl_2}$
+- $\mathrm{C_6H_5COCl}$
+- $\mathrm{C_6H_5SO_2Cl}$
+- $\mathrm{(COCl)_2}$
+= 3
+~ It tells primary, secondary and tertiary amines apart.
+> It is benzenesulphonyl chloride, $\mathrm{C_6H_5SO_2Cl}$.
+> Primary amines give a product soluble in alkali, secondary amines an insoluble one, and tertiary amines do not react.
+! Mixing it up with benzoyl chloride, used in the Schotten–Baumann reaction.
+@ c1904092-8|Chemical bonding
+Why does $\mathrm{HF}$ have the highest boiling point among the hydrogen halides?
+- It has the strongest van der Waals forces
+- It has the strongest hydrogen bonding
+- It has the lowest ionic character
+- It has the largest molar mass
+= 2
+~ Fluorine is small and very electronegative.
+> The $\mathrm{H{-}F}$ bond is highly polar, so strong hydrogen bonds form between the molecules.
+> $\mathrm{HF}$ has the smallest molar mass and the weakest dispersion forces, so those cannot be the reason.
+! Following the trend in molar mass, which holds only from $\mathrm{HCl}$ to $\mathrm{HI}$.
+@ c1904092-9|Solutions
+What is the molality of a $20\%$ (mass/mass) aqueous solution of KI? The molar mass of KI is $166$ g/mol.
+- $1.48$
+- $1.51$
+- $1.35$
+- $1.08$
+= 2
+~ Molality uses the mass of the solvent, not of the solution.
+> $100$ g of solution has $20$ g of KI and $80$ g of water.
+> $m=\dfrac{20/166}{0.080}=1.51$ mol/kg.
+! Dividing by $0.100$ kg, the mass of the solution.
+@ c1904092-10|Coordination compounds
+Which statements about valence bond theory are correct? (I) It cannot explain the colour of transition metal complexes. (II) It can predict the magnetic properties of these complexes quantitatively. (III) It cannot tell weak field ligands from strong field ligands.
+- I and II only
+- I, II and III
+- I and III only
+- II and III only
+= 3
+~ Recall the known limits of valence bond theory.
+> It gives no account of colour or spectra, so I is correct.
+> It says nothing quantitative about magnetic data, so II is wrong.
+> It does not separate weak and strong ligands, so III is correct.
+! Thinking that counting unpaired electrons is a quantitative account of magnetism.
+@ c1904092-11|Alcohols, phenols and ethers
+p-Hydroxybenzophenone is treated with one equivalent of bromine in carbon tetrachloride. Where does the bromine go?
+- On the unsubstituted ring, para to the carbonyl group
+- On the ring with the $\mathrm{OH}$ group, ortho to $\mathrm{OH}$
+- On the ring with the $\mathrm{OH}$ group, ortho to the carbonyl group
+- On the unsubstituted ring, meta to the carbonyl group
+= 2
+~ The $\mathrm{OH}$ group activates its ring strongly and directs ortho and para.
+> The carbonyl group draws electrons from both rings, so the ring without $\mathrm{OH}$ is less reactive.
+> The position para to $\mathrm{OH}$ is taken by the carbonyl group, so bromine goes ortho to $\mathrm{OH}$.
+> This position is also meta to the carbonyl group, so both groups agree.
+! Letting the carbonyl group alone decide the ring that reacts.
