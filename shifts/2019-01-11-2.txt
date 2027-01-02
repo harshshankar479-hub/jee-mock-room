@@ -1,0 +1,760 @@
+# JEE Main 2019 · 11 Jan, Shift 2
+@ p1901112-1|Wave optics
+In a double-slit set-up with light of $5303$ Å, the slits are $19.44\,\mu$m apart and each is $4.05\,\mu$m wide. How many bright fringes lie between the first and the second diffraction minima?
+- $4$
+- $5$
+- $10$
+- $9$
+= 2
+~ Compare the angles of the interference maxima and the diffraction minima.
+> Diffraction minima: $a\sin\theta=\lambda,2\lambda$. Maxima: $d\sin\theta=n\lambda$.
+> $\dfrac da=\dfrac{19.44}{4.05}=4.8$, so $n$ lies between $4.8$ and $9.6$.
+> $n=5,6,7,8,9$: five fringes.
+! The wavelength cancels, so it is not needed.
+@ p1901112-2|Electrostatics
+A dipole of moment $10^{-29}$ C m is at $45^\circ$ to a field of $1000$ V/m. Its potential energy is about:
+- $-7\times10^{-27}$ J
+- $-9\times10^{-20}$ J
+- $-10\times10^{-29}$ J
+- $-20\times10^{-18}$ J
+= 1
+~ $U=-pE\cos\theta$.
+> $U=-10^{-29}\times10^3\times0.707$.
+> $U\approx-7\times10^{-27}$ J.
+! Torque uses $\sin\theta$. Energy uses $\cos\theta$.
+@ p1901112-3|Thermal properties
+Rods A and B have equal lengths at $30^\circ$C. A is heated to $180^\circ$C and B to $T$, and their lengths are equal again. The coefficients of linear expansion are in the ratio $\alpha_A:\alpha_B=4:3$. Find $T$.
+- $200^\circ$C
+- $270^\circ$C
+- $230^\circ$C
+- $250^\circ$C
+= 3
+~ Equal starting and final lengths mean equal values of $\alpha\,\Delta T$.
+> $4\times150=3\times(T-30)$.
+> $T-30=200$, so $T=230^\circ$C.
+! Add the starting $30^\circ$C at the end.
+@ p1901112-4|Thermal properties
+$100$ g of liquid A at $100^\circ$C mixed with $50$ g of liquid B at $75^\circ$C settles at $90^\circ$C. If $100$ g of A at $100^\circ$C is mixed with $50$ g of B at $50^\circ$C, the final temperature is:
+- $60^\circ$C
+- $70^\circ$C
+- $85^\circ$C
+- $80^\circ$C
+= 4
+~ The first mixing gives the ratio of specific heats.
+> $100c_A(10)=50c_B(15)$ gives $c_A=0.75c_B$.
+> $75(100-T)=50(T-50)$.
+> $125T=10000$, so $T=80^\circ$C.
+! The specific heats are not equal, so a plain weighted average fails.
+@ p1901112-5|Thermal properties
+A thermometer with a linear scale reads $x_0$ in boiling water and $\dfrac{x_0}3$ in melting ice. It reads $\dfrac{x_0}2$ on an object. The object's temperature in °C is:
+- $60$
+- $35$
+- $25$
+- $40$
+= 3
+~ On a linear scale, temperature is the fraction of the way from the ice reading to the steam reading.
+> $\dfrac T{100}=\dfrac{\frac{x_0}2-\frac{x_0}3}{x_0-\frac{x_0}3}=\dfrac{1/6}{2/3}=\dfrac14$.
+> $T=25^\circ$C.
+! The ice reading is not zero, so subtract it.
+@ p1901112-6|Dual nature of matter
+In a photoelectric experiment the wavelength is changed from $300$ nm to $400$ nm. With $\dfrac{hc}e=1240$ nm V, the stopping potential falls by about:
+- $0.5$ V
+- $1.0$ V
+- $2.0$ V
+- $1.5$ V
+= 2
+~ $eV_s=\dfrac{hc}\lambda-\phi$, and the work function cancels in the difference.
+> $\Delta V=1240\left(\dfrac1{300}-\dfrac1{400}\right)$.
+> $\Delta V=4.13-3.10=1.03$ V.
+! Subtract the two energies. Do not use the change in wavelength.
+@ p1901112-7|Oscillations
+A simple pendulum swings with a small angular amplitude and its greatest kinetic energy is $K_1$. The length is doubled and the angular amplitude stays the same. The greatest kinetic energy is now $K_2$. Then:
+- $K_2=\dfrac{K_1}2$
+- $K_2=2K_1$
+- $K_2=K_1$
+- $K_2=\dfrac{K_1}4$
+= 2
+~ All of the potential energy at the end of the swing becomes kinetic energy at the lowest point.
+> $K_{\max}=mgL(1-\cos\theta_0)$.
+> With the same $\theta_0$, $K\propto L$, so $K_2=2K_1$.
+! If the distance amplitude were kept the same instead, the energy would halve.
+@ p1901112-8|Gravitation
+A planet has 3 times the Earth's mass and 3 times its diameter. A simple pendulum has a period of $2$ s on the Earth. Its period on the planet is:
+- $\dfrac{\sqrt3}2$ s
+- $\dfrac32$ s
+- $\dfrac2{\sqrt3}$ s
+- $2\sqrt3$ s
+= 4
+~ $g=\dfrac{GM}{R^2}$ and $T\propto\dfrac1{\sqrt g}$.
+> $\dfrac{g'}g=\dfrac3{3^2}=\dfrac13$.
+> $T'=2\sqrt3$ s.
+! Weaker gravity makes the period longer.
+@ p1901112-9|Magnetism and matter
+A paramagnetic cube of side $1$ cm has a dipole moment of $20\times10^{-6}$ J/T in a field of intensity $60\times10^3$ A/m. Its magnetic susceptibility is:
+- $3.3\times10^{-4}$
+- $2.3\times10^{-2}$
+- $4.3\times10^{-2}$
+- $3.3\times10^{-2}$
+= 1
+~ $\chi=\dfrac MH$, where $M$ is the dipole moment per unit volume.
+> $M=\dfrac{20\times10^{-6}}{10^{-6}}=20$ A/m.
+> $\chi=\dfrac{20}{60\times10^3}=3.3\times10^{-4}$.
+! $1$ cm³ is $10^{-6}$ m³.
+@ p1901112-10|Thermal properties
+A $0.1$ kg metal ball at $500^\circ$C is dropped into a vessel of heat capacity $800$ J/K that holds $0.5$ kg of water. The vessel and water are at $30^\circ$C. Specific heats: water $4200$, metal $400$ J kg⁻¹ K⁻¹. The rise in the water's temperature, as a percentage of $30^\circ$C, is closest to:
+- $20\%$
+- $25\%$
+- $15\%$
+- $30\%$
+= 1
+~ Heat lost by the ball equals heat gained by the water and the vessel.
+> $40(500-T)=(2100+800)(T-30)$.
+> $T=\dfrac{107000}{2940}=36.4^\circ$C.
+> Rise $=\dfrac{6.4}{30}\approx21\%$, closest to $20\%$.
+! Do not leave out the heat taken by the vessel.
+@ p1901112-11|Conservation of momentum
+A particle of momentum $p$ moves in a straight line. From $t=0$ a force $F=kt$ acts on it in the same direction for a time $T$, and its momentum becomes $3p$. Then $T$ is:
+- $2\sqrt{\dfrac kp}$
+- $2\sqrt{\dfrac pk}$
+- $\sqrt{\dfrac{2p}k}$
+- $\sqrt{\dfrac{2k}p}$
+= 2
+~ The change in momentum is the integral of force over time.
+> $\displaystyle\int_0^Tkt\,dt=\dfrac{kT^2}2=3p-p=2p$.
+> $T=2\sqrt{\dfrac pk}$.
+! The change is $2p$, not $3p$.
+@ p1901112-12|Electromagnetic waves
+A $27$ mW laser beam has a cross-section of $10$ mm². With $\varepsilon_0=9\times10^{-12}$ SI units and $c=3\times10^8$ m/s, the greatest electric field in it is about:
+- $2$ kV/m
+- $1$ kV/m
+- $1.4$ kV/m
+- $0.7$ kV/m
+= 3
+~ $I=\dfrac12\varepsilon_0cE_0^2$.
+> $I=\dfrac{27\times10^{-3}}{10\times10^{-6}}=2700$ W/m².
+> $E_0=\sqrt{\dfrac{2\times2700}{9\times10^{-12}\times3\times10^8}}=\sqrt{2\times10^6}\approx1.4\times10^3$ V/m.
+! Without the factor $\dfrac12$ you get the rms field, 1 kV/m.
+@ p1901112-13|Ray optics
+Light passes through an equilateral glass prism of refractive index $\sqrt3$ at minimum deviation. The angle of incidence is:
+- $60^\circ$
+- $45^\circ$
+- $90^\circ$
+- $30^\circ$
+= 1
+~ At minimum deviation each angle of refraction inside is $\dfrac A2$.
+> $r=30^\circ$.
+> $\sin i=\sqrt3\sin30^\circ=\dfrac{\sqrt3}2$, so $i=60^\circ$.
+! $30^\circ$ is the angle inside the prism.
+@ p1901112-14|Atoms and nuclei
+In a hydrogen-like atom, the jump from the M shell to the L shell gives wavelength $\lambda$. The jump from N to L gives:
+- $\dfrac{25}{16}\lambda$
+- $\dfrac{27}{20}\lambda$
+- $\dfrac{16}{25}\lambda$
+- $\dfrac{20}{27}\lambda$
+= 4
+~ $\dfrac1\lambda\propto\dfrac1{n_1^2}-\dfrac1{n_2^2}$, with L, M, N meaning $n=2,3,4$.
+> M to L: $\dfrac14-\dfrac19=\dfrac5{36}$. N to L: $\dfrac14-\dfrac1{16}=\dfrac3{16}$.
+> $\lambda'=\lambda\cdot\dfrac{5/36}{3/16}=\dfrac{20}{27}\lambda$.
+! A bigger energy gap gives a shorter wavelength.
+@ p1901112-15|Current electricity
+A galvanometer of resistance $20\ \Omega$ has $30$ divisions on each side of zero and a figure of merit of $0.005$ A per division. What series resistance makes it a voltmeter that reads up to $15$ V?
+- $120\ \Omega$
+- $125\ \Omega$
+- $80\ \Omega$
+- $100\ \Omega$
+= 3
+~ Find the full-scale current first.
+> $I_g=30\times0.005=0.15$ A.
+> $R+20=\dfrac{15}{0.15}=100\ \Omega$, so $R=80\ \Omega$.
+! $100\ \Omega$ is the total. Take away the galvanometer's own resistance.
+@ p1901112-16|Moving charges and magnetism
+A charge $q$ moves from the origin to $(1,1)$ in a straight line, where $\vec E=2\hat i+3\hat j$ and $\vec B=4\hat j+6\hat k$ (SI units). The total work done on it by the fields is:
+- $2.5q$
+- $0.35q$
+- $0.15q$
+- $5q$
+= 4
+~ A magnetic force is always at right angles to the motion, so it does no work.
+> $W=q\vec E\cdot\vec d=q(2\hat i+3\hat j)\cdot(\hat i+\hat j)$.
+> $W=5q$.
+! The field $\vec B$ is extra data here.
+@ p1901112-17|Motion in a plane
+At $t=0$ a particle is at $(2\hat i+4\hat j)$ m with velocity $(5\hat i+4\hat j)$ m/s. Its acceleration is a constant $(4\hat i+4\hat j)$ m/s². Its distance from the origin at $t=2$ s is:
+- $15$ m
+- $20\sqrt2$ m
+- $10\sqrt2$ m
+- $5$ m
+= 2
+~ Use $\vec r=\vec r_0+\vec ut+\dfrac12\vec at^2$.
+> $x=2+10+8=20$ and $y=4+8+8=20$.
+> Distance $=20\sqrt2$ m.
+! Add the starting position, because the distance is from the origin.
+@ p1901112-18|Units and dimensions
+If speed $V$, acceleration $A$ and force $F$ are the base quantities, the dimensions of Young's modulus are:
+- $V^{-2}A^2F^2$
+- $V^{-4}A^{-2}F$
+- $V^{-4}A^2F$
+- $V^{-2}A^2F^{-2}$
+= 3
+~ Young's modulus is force per area. Build a length from $V$ and $A$.
+> $\dfrac{V^2}A$ has the dimension of length.
+> Area is $\dfrac{V^4}{A^2}$, so $Y=\dfrac{FA^2}{V^4}$.
+! Strain has no dimensions, so only the stress matters.
+@ p1901112-19|Rotational motion
+A force of $1$ N acts on a particle $5$ m from the origin. Its torque about the origin is $2.5$ N m. The angle between the force and the position vector, in radians, can be:
+- $\dfrac\pi8$
+- $\dfrac\pi6$
+- $\dfrac\pi4$
+- $\dfrac\pi3$
+= 2
+~ $\tau=rF\sin\theta$.
+> $2.5=5\times1\times\sin\theta$.
+> $\sin\theta=\dfrac12$, so $\theta=\dfrac\pi6$.
+! Use sine for torque, not cosine.
+@ p1901112-20|Thermodynamics
+One mole of a monatomic ideal gas goes through a process with $VT=K$, a constant. Its temperature rises by $\Delta T$. The heat absorbed is:
+- $\dfrac12KR\,\Delta T$
+- $\dfrac12R\,\Delta T$
+- $\dfrac32R\,\Delta T$
+- $\dfrac{2K}3\Delta T$
+= 2
+~ Use the first law and find the work from $V=\dfrac KT$.
+> $\dfrac{dV}V=-\dfrac{dT}T$, so $W=\displaystyle\int\dfrac{RT}VdV=-R\,\Delta T$.
+> $\Delta U=\dfrac32R\,\Delta T$.
+> $Q=\dfrac32R\,\Delta T-R\,\Delta T=\dfrac12R\,\Delta T$.
+! The volume falls as the temperature rises, so the work is negative.
+@ c1901112-1|Periodic properties
+Which relation between Pauling electronegativities is right?
+- $\mathrm{Ga<Ge}$
+- $\mathrm{Si<Al}$
+- $\mathrm{Te>Se}$
+- $\mathrm{P>S}$
+= 1
+~ Electronegativity rises across a period and falls down a group.
+> Ge is just to the right of Ga, so Ga < Ge.
+> Si is to the right of Al, Se is above Te, and S is to the right of P, so the others are reversed.
+! Check whether each pair is in the same row or the same column first.
+@ c1901112-2|Biomolecules
+Match the tests with the amino acids that answer them. Tests: (A) ester test, (B) carbylamine test, (C) phthalein dye test. Amino acids: (P) Tyr, (Q) Asp, (R) Ser, (S) Lys.
+- A-Q, B-S, C-P
+- A-R, B-S, C-Q
+- A-R, B-Q, C-P
+- A-Q, B-S, C-R
+= 1
+~ Look at the group in the side chain of each amino acid.
+> Asp has an extra COOH, which gives the ester test.
+> Lys has an extra $\mathrm{NH_2}$, which gives the carbylamine test.
+> Tyr has a phenol ring, which gives a phthalein dye.
+! The dye test needs a phenolic OH. Ser has an ordinary alcohol OH.
+@ c1901112-3|Equilibrium
+For $\mathrm{2H_2O\rightleftharpoons H_3O^++OH^-}$, $K=10^{-14}$ at $298$ K. $\Delta G^\circ$ is about:
+- $-80$ kJ/mol
+- $100$ kJ/mol
+- $-100$ kJ/mol
+- $80$ kJ/mol
+= 4
+~ $\Delta G^\circ=-2.303RT\log K$.
+> $=-2.303\times8.314\times298\times(-14)$ J/mol.
+> $\approx+80$ kJ/mol.
+! $K$ is less than 1, so $\Delta G^\circ$ is positive.
+@ c1901112-4|States of matter
+In a body-centred cubic cell of edge $a$, what is the radius of the largest sphere that fits at the centre of an edge?
+- $0.134a$
+- $0.067a$
+- $0.047a$
+- $0.027a$
+= 2
+~ At the edge centre the nearest atoms are the two corner atoms, $\dfrac a2$ away.
+> In bcc, $R=\dfrac{\sqrt3}4a=0.433a$.
+> $r=0.5a-0.433a=0.067a$.
+! In bcc the corner atoms do not touch along the edge.
+@ c1901112-5|Solutions
+$\mathrm{K_2HgI_4}$ is $40\%$ ionised in water. Its van't Hoff factor is:
+- $1.6$
+- $2.2$
+- $2.0$
+- $1.8$
+= 4
+~ $i=1+(n-1)\alpha$, where $n$ is the number of ions.
+> $\mathrm{K_2HgI_4\to2K^++HgI_4^{2-}}$, so $n=3$.
+> $i=1+2\times0.4=1.8$.
+! The complex ion $\mathrm{HgI_4^{2-}}$ stays in one piece.
+@ c1901112-6|Chemical thermodynamics
+For $\mathrm{MgO(s)+C(s)\to Mg(s)+CO(g)}$, $\Delta H^\circ=+491.1$ kJ/mol and $\Delta S^\circ=198.0$ J K⁻¹ mol⁻¹. Above what temperature is it feasible?
+- $2480.3$ K
+- $2040.5$ K
+- $2380.5$ K
+- $1890.0$ K
+= 1
+~ It becomes feasible when $T\Delta S^\circ>\Delta H^\circ$.
+> $T=\dfrac{491.1\times10^3}{198.0}=2480.3$ K.
+! Change kJ to J before dividing.
+@ c1901112-7|Atomic structure
+Light of frequency $\nu$ falls on a metal of threshold frequency $\nu_0$. The de Broglie wavelength $\lambda$ of the fastest photoelectrons varies as:
+- $\dfrac1{(\nu-\nu_0)^{3/2}}$
+- $\dfrac1{(\nu-\nu_0)^{1/4}}$
+- $\dfrac1{\nu-\nu_0}$
+- $\dfrac1{(\nu-\nu_0)^{1/2}}$
+= 4
+~ Join the photoelectric equation to $\lambda=\dfrac h{\sqrt{2mK}}$.
+> $K=h(\nu-\nu_0)$.
+> $\lambda=\dfrac h{\sqrt{2mh(\nu-\nu_0)}}\propto(\nu-\nu_0)^{-1/2}$.
+! $\lambda$ depends on the square root of the energy.
+@ c1901112-8|Mole concept
+$25$ mL of an HCl solution needs $30$ mL of $0.1$ M $\mathrm{Na_2CO_3}$ for complete reaction. What volume of the same HCl is needed for $30$ mL of $0.2$ M NaOH?
+- $50$ mL
+- $12.5$ mL
+- $25$ mL
+- $75$ mL
+= 3
+~ One mole of $\mathrm{Na_2CO_3}$ takes two moles of HCl.
+> HCl in 25 mL $=2\times30\times0.1=6$ mmol.
+> NaOH $=30\times0.2=6$ mmol, so the same 25 mL is needed.
+! Forgetting the factor 2 for carbonate gives 50 mL.
+@ c1901112-9|d- and f-block elements
+$\mathrm{2A+4KOH+O_2\to2B\,(green)+2H_2O}$, $\mathrm{3B+4HCl\to2C\,(purple)+MnO_2+2H_2O}$, and $\mathrm{2C+H_2O+KI\to2A+2KOH+D}$. Here A and D are:
+- $\mathrm{KI}$ and $\mathrm{KMnO_4}$
+- $\mathrm{KI}$ and $\mathrm{K_2MnO_4}$
+- $\mathrm{KIO_3}$ and $\mathrm{MnO_2}$
+- $\mathrm{MnO_2}$ and $\mathrm{KIO_3}$
+= 4
+~ The colours give the manganese compounds: green $\mathrm{K_2MnO_4}$ and purple $\mathrm{KMnO_4}$.
+> $\mathrm{2MnO_2+4KOH+O_2\to2K_2MnO_4+2H_2O}$, so A is $\mathrm{MnO_2}$.
+> $\mathrm{2KMnO_4+H_2O+KI\to2MnO_2+2KOH+KIO_3}$, so D is $\mathrm{KIO_3}$.
+! In neutral or basic medium iodide goes to iodate, not iodine.
+@ c1901112-10|Chemical thermodynamics
+For a reaction $\Delta_rG^\circ=A-BT$, where $A$ and $B$ are non-zero constants. Which is true?
+- It is exothermic if $B<0$
+- It is endothermic if $A>0$
+- It is exothermic if $A>0$ and $B<0$
+- It is endothermic if $A<0$ and $B>0$
+= 2
+~ Compare with $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$.
+> $A=\Delta H^\circ$ and $B=\Delta S^\circ$.
+> $A>0$ means heat is absorbed, so the reaction is endothermic.
+! The sign of $B$ tells you about entropy, not about heat.
+@ c1901112-11|Amines
+X reacts with $\mathrm{Br_2/NaOH}$ to give $\mathrm{C_3H_9N}$, which gives a positive carbylamine test. X is:
+- $\mathrm{CH_3CH_2CH_2CONH_2}$
+- $\mathrm{CH_3CON(CH_3)_2}$
+- $\mathrm{CH_3CH_2COCH_2NH_2}$
+- $\mathrm{CH_3COCH_2NHCH_3}$
+= 1
+~ $\mathrm{Br_2/NaOH}$ turns a primary amide into a primary amine with one carbon fewer.
+> The amine has 3 carbons, so the amide has 4.
+> Butanamide gives $\mathrm{CH_3CH_2CH_2NH_2}$, a primary amine.
+! Amides with groups on nitrogen do not give this reaction.
+@ c1901112-12|Biomolecules
+Match these terms about enzymes. Terms: (A) allosteric effect, (B) competitive inhibitor, (C) receptor, (D) poison. Meanings: (P) a molecule that binds at the active site, (Q) a molecule needed for communication in the body, (R) a molecule that binds away from the active site, (S) a molecule that binds to the enzyme covalently.
+- A-P, B-R, C-Q, D-S
+- A-P, B-R, C-S, D-Q
+- A-R, B-P, C-S, D-Q
+- A-R, B-P, C-Q, D-S
+= 4
+~ "Competitive" means that it fights the substrate for the same site.
+> A competitive inhibitor binds at the active site. An allosteric one binds elsewhere.
+> Receptors carry messages in the body. A poison binds to the enzyme by a strong covalent bond.
+! "Allosteric" means "other site".
+@ c1901112-13|Chemical kinetics
+$\mathrm{2X\to B}$ is a zero-order reaction. With $[\mathrm X]_0=0.2$ M the half-life is $6$ h. The time for $[\mathrm X]$ to fall from $0.5$ M to $0.2$ M is:
+- $18.0$ h
+- $9.0$ h
+- $7.2$ h
+- $12.0$ h
+= 1
+~ In a zero-order reaction the concentration falls at a constant rate.
+> $0.1$ M is used up in 6 h.
+> A fall of $0.3$ M takes $18$ h.
+! The half-life changes with the starting amount, so do not count half-lives.
+@ c1901112-14|Electrochemistry
+For $\mathrm{Cu(s)+2Ag^+(aq)\to Cu^{2+}(aq)+2Ag(s)}$, $K_c=10\times10^{15}$ at 298 K. With $\dfrac{2.303RT}F=0.059$ V, $E^\circ_{cell}$ is closest to:
+- $0.4736$ mV
+- $0.04736$ V
+- $0.4736$ V
+- $0.04736$ mV
+= 3
+~ $E^\circ=\dfrac{0.059}n\log K_c$ with $n=2$.
+> $\log K_c=16$.
+> $E^\circ=\dfrac{0.059\times16}2=0.472$ V, closest to $0.4736$ V.
+! Two electrons are transferred, so divide by 2.
+@ c1901112-15|Coordination compounds
+In the usual solid form of $\mathrm{Co_2(CO)_8}$, the number of bridging CO ligands and the number of Co–Co bonds are:
+- $2$ and $0$
+- $0$ and $2$
+- $4$ and $0$
+- $2$ and $1$
+= 4
+~ Each cobalt needs 18 electrons.
+> Each Co has 9 electrons, plus 6 from three terminal CO and 2 from its share of two bridging CO.
+> That is 17, so one Co–Co bond completes 18.
+! The other six CO groups are terminal, three on each cobalt.
+@ c1901112-16|p-block elements
+Which hydride is not electron deficient?
+- $\mathrm{B_2H_6}$
+- $\mathrm{AlH_3}$
+- $\mathrm{GaH_3}$
+- $\mathrm{SiH_4}$
+= 4
+~ Group 13 atoms have only 3 valence electrons.
+> Their hydrides leave the central atom with less than an octet from normal bonds.
+> Si has 4 valence electrons and makes four normal bonds, so its octet is complete.
+! $\mathrm{B_2H_6}$ has 3-centre 2-electron bonds because it is short of electrons.
+@ c1901112-17|Coordination compounds
+The coordination number of Th in $\mathrm{K_4[Th(C_2O_4)_4(OH_2)_2]}$ is:
+- $14$
+- $10$
+- $8$
+- $6$
+= 2
+~ Count the donor atoms, not the ligands.
+> Four oxalate ions give $4\times2=8$.
+> Two water molecules give 2, so the total is 10.
+! Oxalate is bidentate.
+@ c1901112-18|p-block elements
+The order of stability of the $+1$ oxidation state in Group 13 is:
+- $\mathrm{Tl<In<Ga<Al}$
+- $\mathrm{Al<Ga<Tl<In}$
+- $\mathrm{Al<Ga<In<Tl}$
+- $\mathrm{Ga<Al<In<Tl}$
+= 3
+~ The inert pair effect grows down the group.
+> The $ns^2$ pair takes less part in bonding in the heavier atoms.
+> So $+1$ is most stable for Tl.
+! The stability of $+3$ goes the opposite way.
+@ m1901112-1|Differential equations
+The solution of $\dfrac{dy}{dx}=(x-y)^2$ with $y(1)=1$ is:
+- $-\log_e\left|\dfrac{1+x-y}{1-x+y}\right|=x+y-2$
+- $\log_e\left|\dfrac{2-x}{2-y}\right|=x-y$
+- $\log_e\left|\dfrac{2-y}{2-x}\right|=2(y-1)$
+- $-\log_e\left|\dfrac{1-x+y}{1+x-y}\right|=2(x-1)$
+= 4
+~ Put $u=x-y$.
+> $\dfrac{du}{dx}=1-u^2$, so $\dfrac12\log_e\left|\dfrac{1+u}{1-u}\right|=x+C$.
+> $u=0$ at $x=1$ gives $C=-1$.
+> $\log_e\left|\dfrac{1+x-y}{1-x+y}\right|=2(x-1)$.
+! A minus sign outside the log turns the fraction over.
+@ m1901112-2|Limits and continuity
+$f(x)=\sin|x|-|x|+2(x-\pi)\cos|x|$. The set of points where $f$ is not differentiable is:
+- $\{0,\pi\}$
+- the empty set
+- $\{\pi\}$
+- $\{0\}$
+= 2
+~ Only $x=0$ can give trouble, because $|x|$ has a corner there.
+> $\cos|x|=\cos x$, which is smooth.
+> For $\sin|x|-|x|$, the derivative is $\cos x-1$ on the right and $-\cos x+1$ on the left. Both are 0 at $x=0$.
+> So $f$ is differentiable everywhere.
+! Two parts that are not differentiable can add up to one that is.
+@ m1901112-3|Permutations and combinations
+How many functions from $\{1,2,\dots,20\}$ onto itself make $f(k)$ a multiple of 3 whenever $k$ is a multiple of 4?
+- $6^5\times15!$
+- $5^6\times15$
+- $15!\times6!$
+- $5!\times6!$
+= 3
+~ An onto function from a finite set to itself is one-one.
+> The 5 multiples of 4 take different values from the 6 multiples of 3: ${}^6P_5=6!$ ways.
+> The other 15 numbers take the 15 values left: $15!$ ways.
+! $6^5$ would allow the same value twice.
+@ m1901112-4|Sequences and series
+The 19th term of a non-constant A.P. is zero. The ratio of its 49th term to its 29th term is:
+- $2:1$
+- $4:1$
+- $1:3$
+- $3:1$
+= 4
+~ Count steps from the 19th term.
+> The 49th term is $30d$ and the 29th term is $10d$.
+> The ratio is $3:1$.
+! Starting from the zero term is quicker than finding $a$.
+@ m1901112-5|Complex numbers
+$|z|+z=3+i$. Then $|z|$ is:
+- $\dfrac{\sqrt{34}}3$
+- $\dfrac53$
+- $\dfrac54$
+- $\dfrac{\sqrt{41}}4$
+= 2
+~ $|z|$ is real, so the imaginary part of $z$ is 1.
+> Let $z=x+i$. Then $\sqrt{x^2+1}=3-x$.
+> $x^2+1=9-6x+x^2$ gives $x=\dfrac43$.
+> $|z|=3-\dfrac43=\dfrac53$.
+! The question asks for $|z|$, not $x$.
+@ m1901112-6|Sequences and series
+$\alpha<\beta$ are the roots of $x^2\sin\theta-x(\sin\theta\cos\theta+1)+\cos\theta=0$, with $0<\theta<45^\circ$. Then $\displaystyle\sum_{n=0}^\infty\left(\alpha^n+\dfrac{(-1)^n}{\beta^n}\right)$ is:
+- $\dfrac1{1+\cos\theta}+\dfrac1{1-\sin\theta}$
+- $\dfrac1{1-\cos\theta}+\dfrac1{1+\sin\theta}$
+- $\dfrac1{1-\cos\theta}-\dfrac1{1+\sin\theta}$
+- $\dfrac1{1+\cos\theta}-\dfrac1{1-\sin\theta}$
+= 2
+~ The quadratic factors as $(x\sin\theta-1)(x-\cos\theta)=0$.
+> $\cos\theta<1<\mathrm{cosec}\,\theta$, so $\alpha=\cos\theta$ and $\dfrac1\beta=\sin\theta$.
+> The two sums are $\dfrac1{1-\cos\theta}$ and $\dfrac1{1+\sin\theta}$.
+! The second series has ratio $-\sin\theta$.
+@ m1901112-7|Matrices and determinants
+$\begin{vmatrix}a-b-c&2a&2a\\2b&b-c-a&2b\\2c&2c&c-a-b\end{vmatrix}=(a+b+c)(x+a+b+c)^2$, with $x\ne0$ and $a+b+c\ne0$. Then $x$ is:
+- $-2(a+b+c)$
+- $2(a+b+c)$
+- $abc$
+- $-(a+b+c)$
+= 1
+~ The determinant on the left is $(a+b+c)^3$.
+> Add all rows to the first and take out $a+b+c$. Column operations then give $(a+b+c)^3$.
+> $(x+a+b+c)^2=(a+b+c)^2$.
+> $x=0$ or $x=-2(a+b+c)$, and $x\ne0$.
+! Take both square roots. The positive one gives $x=0$.
+@ m1901112-8|Limits and continuity
+$\displaystyle\lim_{x\to0}\dfrac{x\cot4x}{\sin^2x\,\cot^22x}$ equals:
+- $0$
+- $4$
+- $1$
+- $2$
+= 3
+~ Write cot as 1/tan and use $\tan kx\approx kx$, $\sin x\approx x$.
+> The expression is $\dfrac{x\tan^22x}{\tan4x\,\sin^2x}$.
+> It tends to $\dfrac{x\cdot4x^2}{4x\cdot x^2}=1$.
+! Square the 2 in $\tan^22x$.
+@ m1901112-9|Binomial theorem
+$(x+10)^{50}+(x-10)^{50}=a_0+a_1x+a_2x^2+\dots+a_{50}x^{50}$ for all real $x$. Then $\dfrac{a_2}{a_0}$ is:
+- $12.25$
+- $12.75$
+- $12.00$
+- $12.50$
+= 1
+~ Even powers of 10 add up and odd powers cancel.
+> $a_0=2\times10^{50}$ and $a_2=2\times{}^{50}C_2\times10^{48}$.
+> $\dfrac{a_2}{a_0}=\dfrac{1225}{100}=12.25$.
+! ${}^{50}C_2=1225$, not $2450$.
+@ m1901112-10|Area under curves
+The area in the first quadrant bounded by $y=x^2+1$, its tangent at $(2,5)$ and the two axes, in square units, is:
+- $\dfrac83$
+- $\dfrac{14}3$
+- $\dfrac{187}{24}$
+- $\dfrac{37}{24}$
+= 4
+~ Take the area under the curve and remove the triangle under the tangent.
+> The tangent is $y=4x-3$, which cuts the $x$-axis at $\dfrac34$.
+> Under the curve: $\displaystyle\int_0^2(x^2+1)dx=\dfrac{14}3$. Triangle: $\dfrac12\cdot\dfrac54\cdot5=\dfrac{25}8$.
+> $\dfrac{14}3-\dfrac{25}8=\dfrac{37}{24}$.
+! Below $x=\dfrac34$ the region goes down to the $x$-axis, not to the tangent.
+@ m1901112-11|Three-dimensional geometry
+The lines $\dfrac{x-3}1=\dfrac{y+1}3=\dfrac{z-6}{-1}$ and $\dfrac{x+5}7=\dfrac{y-2}{-6}=\dfrac{z-3}4$ meet at $R$. The reflection of $R$ in the $xy$-plane is:
+- $(2,4,7)$
+- $(2,-4,-7)$
+- $(2,-4,7)$
+- $(-2,4,7)$
+= 2
+~ Find $R$ with a parameter for each line, and then change the sign of $z$.
+> $3+s=-5+7t$ and $-1+3s=2-6t$ give $t=1$, $s=-1$.
+> $R=(2,-4,7)$, and the $z$ values agree.
+> The reflection is $(2,-4,-7)$.
+! Only $z$ changes sign for the $xy$-plane.
+@ m1901112-12|Matrices and determinants
+$A$ and $B$ are invertible $3\times3$ matrices with $\det(ABA^T)=8$ and $\det(AB^{-1})=8$. Then $\det(BA^{-1}B^T)$ is:
+- $\dfrac14$
+- $16$
+- $\dfrac1{16}$
+- $1$
+= 3
+~ Turn every condition into numbers $|A|$ and $|B|$.
+> $|A|^2|B|=8$ and $\dfrac{|A|}{|B|}=8$ give $|A|^3=64$.
+> $|A|=4$ and $|B|=\dfrac12$.
+> $\dfrac{|B|^2}{|A|}=\dfrac1{16}$.
+! A matrix and its transpose have the same determinant.
+@ m1901112-13|Indefinite integration
+$\displaystyle\int\dfrac{x+1}{\sqrt{2x-1}}dx=f(x)\sqrt{2x-1}+C$. Then $f(x)$ is:
+- $\dfrac23(x-4)$
+- $\dfrac13(x+4)$
+- $\dfrac13(x+1)$
+- $\dfrac23(x+2)$
+= 2
+~ Put $2x-1=t^2$.
+> $x+1=\dfrac{t^2+3}2$ and $dx=t\,dt$, so the integral is $\displaystyle\int\dfrac{t^2+3}2dt=\dfrac{t^3}6+\dfrac{3t}2$.
+> $=\dfrac t6(t^2+9)=\dfrac{\sqrt{2x-1}}6(2x+8)$.
+> $f(x)=\dfrac13(x+4)$.
+! Differentiate your answer to check it.
+@ m1901112-14|Logic
+The contrapositive of "If two numbers are not equal, then their squares are not equal" is:
+- If the squares of two numbers are equal, then the numbers are not equal
+- If the squares of two numbers are equal, then the numbers are equal
+- If the squares of two numbers are not equal, then the numbers are equal
+- If the squares of two numbers are not equal, then the numbers are not equal
+= 2
+~ The contrapositive of $p\to q$ is $\sim q\to\sim p$.
+> $\sim q$: the squares are equal. $\sim p$: the numbers are equal.
+! You need not ask whether the statement is true. Only its form matters.
+@ m1901112-15|Application of derivatives
+$f(x)=\dfrac x{\sqrt{a^2+x^2}}-\dfrac{d-x}{\sqrt{b^2+(d-x)^2}}$ for real $x$, where $a,b,d$ are non-zero constants. Then $f$ is:
+- increasing
+- neither increasing nor decreasing
+- a function whose derivative is not continuous
+- decreasing
+= 1
+~ $\dfrac{d}{dt}\left(\dfrac t{\sqrt{k^2+t^2}}\right)=\dfrac{k^2}{(k^2+t^2)^{3/2}}>0$.
+> The first term gives $\dfrac{a^2}{(a^2+x^2)^{3/2}}$.
+> The second gives $+\dfrac{b^2}{(b^2+(d-x)^2)^{3/2}}$, since the two minus signs cancel.
+> $f'(x)>0$ for all $x$.
+! The derivative of $d-x$ is $-1$.
+@ m1901112-16|Definite integration
+$\displaystyle\int_{\pi/6}^{\pi/4}\dfrac{dx}{\sin2x\,(\tan^5x+\cot^5x)}$ equals:
+- $\dfrac\pi{40}$
+- $\dfrac1{20}\tan^{-1}\dfrac1{9\sqrt3}$
+- $\dfrac1{10}\left(\dfrac\pi4-\tan^{-1}\dfrac1{9\sqrt3}\right)$
+- $\dfrac15\left(\dfrac\pi4-\tan^{-1}\dfrac1{3\sqrt3}\right)$
+= 3
+~ Put $t=\tan x$ and then $u=t^5$.
+> The integral becomes $\dfrac12\displaystyle\int\dfrac{t^4}{1+t^{10}}dt=\dfrac1{10}\int\dfrac{du}{1+u^2}$.
+> The limits of $u$ are $\left(\dfrac1{\sqrt3}\right)^5=\dfrac1{9\sqrt3}$ and $1$.
+> Value $=\dfrac1{10}\left(\dfrac\pi4-\tan^{-1}\dfrac1{9\sqrt3}\right)$.
+! $(\sqrt3)^5=9\sqrt3$.
+@ m1901112-17|Conic sections
+An ellipse centred at the origin has its major axis along the $x$-axis and latus rectum $8$. The distance between its foci equals its minor axis. Which point lies on it?
+- $(4\sqrt2,2\sqrt3)$
+- $(4\sqrt3,2\sqrt3)$
+- $(4\sqrt3,2\sqrt2)$
+- $(4\sqrt2,2\sqrt2)$
+= 3
+~ $2ae=2b$ gives $a^2-b^2=b^2$.
+> $a^2=2b^2$ and $\dfrac{2b^2}a=8$ give $a=8$, $b^2=32$.
+> $\dfrac{x^2}{64}+\dfrac{y^2}{32}=1$.
+> $(4\sqrt3,2\sqrt2)$: $\dfrac{48}{64}+\dfrac8{32}=1$.
+! The minor axis is $2b$, not $b$.
+@ m1901112-18|Conic sections
+A hyperbola has a conjugate axis of length $5$, and its foci are $13$ apart. Its eccentricity is:
+- $\dfrac{13}6$
+- $2$
+- $\dfrac{13}{12}$
+- $\dfrac{13}8$
+= 3
+~ $(ae)^2=a^2+b^2$.
+> $b=\dfrac52$ and $ae=\dfrac{13}2$.
+> $a^2=\dfrac{169-25}4=36$, so $a=6$.
+> $e=\dfrac{13/2}6=\dfrac{13}{12}$.
+! Halve both lengths before using them.
+@ m1901112-19|Probability
+$S=\{1,2,\dots,20\}$. A subset is called nice if its elements add up to $203$. The probability that a random subset of $S$ is nice is:
+- $\dfrac5{2^{20}}$
+- $\dfrac7{2^{20}}$
+- $\dfrac4{2^{20}}$
+- $\dfrac6{2^{20}}$
+= 1
+~ All of $S$ adds up to $210$, so count the sets of left-out elements that add up to $7$.
+> These are $\{7\},\{1,6\},\{2,5\},\{3,4\},\{1,2,4\}$.
+> There are 5 of them, out of $2^{20}$ subsets.
+! Do not miss the set with three elements.
+@ m1901112-20|Application of derivatives
+$x,y$ are positive reals and $m,n$ are positive integers. The greatest value of $\dfrac{x^my^n}{(1+x^{2m})(1+y^{2n})}$ is:
+- $\dfrac12$
+- $\dfrac14$
+- $\dfrac{m+n}{6mn}$
+- $1$
+= 2
+~ Split it into two factors of the form $\dfrac t{1+t^2}$.
+> $\dfrac t{1+t^2}=\dfrac1{t+\frac1t}\le\dfrac12$, since $t+\dfrac1t\ge2$.
+> The greatest value is $\dfrac12\times\dfrac12=\dfrac14$, at $x=y=1$.
+! Both factors can be greatest together, because $x$ and $y$ are free.
+@ m1901112-21|Three-dimensional geometry
+The point $(2,\alpha,\beta)$ lies on the plane that passes through $(3,4,2)$ and $(7,0,6)$ and is perpendicular to $2x-5y=15$. Then $2\alpha-3\beta$ is:
+- $12$
+- $7$
+- $17$
+- $5$
+= 2
+~ The normal is perpendicular to the line joining the points and to the normal of the other plane.
+> $(1,-1,1)\times(2,-5,0)=(5,2,-3)$.
+> The plane is $5x+2y-3z=17$.
+> $10+2\alpha-3\beta=17$, so the value is $7$.
+! You cannot find $\alpha$ and $\beta$ separately, and you do not need to.
+@ m1901112-22|Binomial theorem
+$S_n=1+q+\dots+q^n$ and $T_n=1+\dfrac{q+1}2+\dots+\left(\dfrac{q+1}2\right)^n$ with $q\ne1$. If ${}^{101}C_1+{}^{101}C_2S_1+\dots+{}^{101}C_{101}S_{100}=\alpha T_{100}$, then $\alpha$ is:
+- $202$
+- $200$
+- $2^{100}$
+- $2^{99}$
+= 3
+~ Write $S_{k-1}=\dfrac{q^k-1}{q-1}$ and use the binomial theorem.
+> Left side $=\dfrac{(1+q)^{101}-2^{101}}{q-1}$.
+> $T_{100}=\dfrac{\left(\frac{q+1}2\right)^{101}-1}{\frac{q-1}2}=\dfrac{(q+1)^{101}-2^{101}}{2^{100}(q-1)}$.
+> $\alpha=2^{100}$.
+! The $k=0$ terms cancel, so they can be added safely.
+@ m1901112-23|Vectors
+$A$, $B$, $C$ have position vectors $\sqrt3\hat i+\hat j$, $\hat i+\sqrt3\hat j$ and $\beta\hat i+(1-\beta)\hat j$. The distance of $C$ from the bisector of the acute angle between $OA$ and $OB$ is $\dfrac3{\sqrt2}$. The sum of all possible $\beta$ is:
+- $4$
+- $1$
+- $2$
+- $3$
+= 2
+~ $OA$ and $OB$ make $30^\circ$ and $60^\circ$ with the $x$-axis, so the bisector is $y=x$.
+> $\dfrac{|\beta-(1-\beta)|}{\sqrt2}=\dfrac3{\sqrt2}$.
+> $2\beta-1=\pm3$, so $\beta=2$ or $-1$.
+> The sum is $1$.
+! Keep both signs of the modulus.
+@ m1901112-24|Inverse trigonometric functions
+All $x$ with $(\cot^{-1}x)^2-7\cot^{-1}x+10>0$ lie in:
+- $(\cot2,\infty)$
+- $(-\infty,\cot5)\cup(\cot2,\infty)$
+- $(\cot5,\cot4)$
+- $(-\infty,\cot5)\cup(\cot4,\cot2)$
+= 1
+~ Factor it, and remember that $0<\cot^{-1}x<\pi$.
+> $(\cot^{-1}x-2)(\cot^{-1}x-5)>0$ means $\cot^{-1}x<2$ or $\cot^{-1}x>5$.
+> The second is impossible because $5>\pi$.
+> cot is decreasing, so $\cot^{-1}x<2$ gives $x>\cot2$.
+! The inequality turns around when you take cot.
+@ m1901112-25|Probability
+A bag has $30$ white and $10$ red balls. $16$ balls are drawn one at a time with replacement, and $X$ is the number of white ones. The mean of $X$ divided by its standard deviation is:
+- $4$
+- $3\sqrt2$
+- $\dfrac{4\sqrt3}3$
+- $4\sqrt3$
+= 4
+~ $X$ is binomial with $n=16$ and $p=\dfrac34$.
+> Mean $=np=12$.
+> Standard deviation $=\sqrt{16\cdot\dfrac34\cdot\dfrac14}=\sqrt3$.
+> The ratio is $\dfrac{12}{\sqrt3}=4\sqrt3$.
+! Divide by the standard deviation, not the variance.
+@ m1901112-26|Trigonometry
+In triangle $ABC$, $\dfrac{b+c}{11}=\dfrac{c+a}{12}=\dfrac{a+b}{13}$ and $\dfrac{\cos A}\alpha=\dfrac{\cos B}\beta=\dfrac{\cos C}\gamma$. Then $(\alpha,\beta,\gamma)$ can be:
+- $(19,7,25)$
+- $(7,19,25)$
+- $(5,12,13)$
+- $(3,4,5)$
+= 2
+~ Find the ratio of the sides, and then use the cosine rule.
+> Adding, $a+b+c=18k$, so $a:b:c=7:6:5$.
+> $\cos A=\dfrac15$, $\cos B=\dfrac{19}{35}$, $\cos C=\dfrac57$.
+> Multiply by 35: $7:19:25$.
+! The longest side $a$ has the smallest cosine.
+@ m1901112-27|Conic sections
+A circle cuts a chord of length $4a$ on the $x$-axis and passes through a point on the $y$-axis at distance $2b$ from the origin. Its centre moves on:
+- an ellipse
+- a parabola
+- a hyperbola
+- a straight line
+= 2
+~ Write the radius in two ways for centre $(h,k)$.
+> From the chord, $r^2=k^2+4a^2$. From the point $(0,2b)$, $r^2=h^2+(k-2b)^2$.
+> $h^2-4bk+4b^2-4a^2=0$.
+> $h$ is squared and $k$ is not, so it is a parabola.
+! Half of the chord is $2a$.
+@ m1901112-28|Coordinate geometry
+In parallelogram $ABDC$, $A(1,2)$, $B(3,4)$ and $C(2,5)$. The diagonal $AD$ is:
+- $5x+3y-11=0$
+- $5x-3y+1=0$
+- $3x-5y+7=0$
+- $3x+5y-13=0$
+= 2
+~ In $ABDC$, $D=B+C-A$.
+> $D=(4,7)$.
+> The slope of $AD$ is $\dfrac53$, so $5x-3y+1=0$.
+! Read the order of the letters: $D$ is opposite $A$.
+@ m1901112-29|Conic sections
+A triangle has one corner at the vertex of $y^2+4(x-a^2)=0$ and the other two where the curve meets the $y$-axis. Its area is $250$. A value of $a$ is:
+- $5\sqrt5$
+- $10^{2/3}$
+- $5\cdot2^{1/3}$
+- $5$
+= 4
+~ The vertex is $(a^2,0)$.
+> At $x=0$, $y=\pm2a$, so the base is $4a$ and the height is $a^2$.
+> Area $=2a^3=250$, so $a=5$.
+! The height is $a^2$, not $a$.
